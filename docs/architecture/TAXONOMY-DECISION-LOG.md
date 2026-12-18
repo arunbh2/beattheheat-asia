@@ -1,6 +1,6 @@
 # Heat vocabulary: decision log
 
-The decisions are recorded in `research/2026-12/heat-taxonomy/decision-log.csv` (kit columns). D-0001 to D-0012 and D-0014 to D-0026 are `proposed`; D-0013 is the owner's approval. D-0014 to D-0021 belong to the Phase 6.0A.1 amendment (`INDIA-CLIMATE-FINANCE-TAXONOMY-AMENDMENT.md`). Summary:
+The decisions are recorded in `research/2026-12/heat-taxonomy/decision-log.csv` (kit columns). D-0001 to D-0012 and D-0014 to D-0031 are `proposed`; D-0013 is the owner's approval. D-0014 to D-0021 belong to the Phase 6.0A.1 amendment (`INDIA-CLIMATE-FINANCE-TAXONOMY-AMENDMENT.md`). Summary:
 
 | Id | Decision |
 | --- | --- |
@@ -30,5 +30,10 @@ The decisions are recorded in `research/2026-12/heat-taxonomy/decision-log.csv` 
 | D-0024 | An approved concept that links to a draft keeps the link (approval is hash-bound); it is a warning, and the public view leaves the link out. |
 | D-0025 | `integration: false`: no site builder reads the taxonomy; the migration is a dry run only. |
 | D-0026 | Kit contracts copied unchanged; repository schemas add optional fields only, converted round trip. |
+| D-0027 | Lookup tables map exact controlled values only (direct, candidate, none, open, flag); a few cue words propose candidates in titles; every tag is a draft. |
+| D-0028 | Classification in reversible sidecars (`data/taxonomy/classification/`): direct drafts and candidates on separate paths; supported, partial, unresolved, with nothing unassessed. |
+| D-0029 | Records read against India's Climate Finance Taxonomy get an analytical state only; no official classification, no tier; unresolved readings stay unresolved. |
+| D-0030 | An approved tag whose record changed keeps its approval, is listed as stale and stays out of a release until reconciled. |
+| D-0031 | Every inferred, finance, status, contested and framework reading is queued for a person, with a fixed stratified sample of direct tags. |
 
 Add a decision by appending a row with the next id, then a line here. A decision that replaces another names it in `supersedes`.

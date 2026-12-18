@@ -1,0 +1,1235 @@
+{
+ "version": "0.1.0",
+ "note": "Records and tags are counted apart. Assessment is not classification: an unresolved record was read and holds no tag. direct_share is the proportion of tags that rest directly on an exact controlled value.",
+ "totals": {
+  "raw": 2339,
+  "duplicate_aliases": 29,
+  "unique_entities": 2310,
+  "excluded": 26,
+  "eligible": 2284,
+  "supported": 1320,
+  "partial": 387,
+  "unresolved": 577,
+  "unassessed": 0,
+  "direct_tags": 2652,
+  "inferred_tags": 1457
+ },
+ "collections": [
+  {
+   "collection": "systems",
+   "raw": 10,
+   "duplicate_aliases": 0,
+   "unique_entities": 10,
+   "excluded": 0,
+   "eligible": 10,
+   "supported": 7,
+   "partial": 0,
+   "unresolved": 3,
+   "unassessed": 0,
+   "direct_tags": 7,
+   "inferred_tags": 0,
+   "source_hash": "8cf162239967a167",
+   "direct_share": 1,
+   "records_with_direct_tag": 7,
+   "questions": {
+    "group": "system",
+    "answered": {
+     "drivers": 0,
+     "outcomes": 0,
+     "mechanism": 10,
+     "direction": 0,
+     "uncertainty": 0
+    },
+    "not_in_any_record": [
+     "drivers",
+     "outcomes",
+     "direction",
+     "uncertainty"
+    ]
+   },
+   "exclusions": [],
+   "aliases": []
+  },
+  {
+   "collection": "consequences",
+   "raw": 92,
+   "duplicate_aliases": 0,
+   "unique_entities": 92,
+   "excluded": 0,
+   "eligible": 92,
+   "supported": 63,
+   "partial": 5,
+   "unresolved": 24,
+   "unassessed": 0,
+   "direct_tags": 63,
+   "inferred_tags": 13,
+   "source_hash": "ebe874a01edd3a61",
+   "direct_share": 0.829,
+   "records_with_direct_tag": 63,
+   "questions": {
+    "group": "system",
+    "answered": {
+     "drivers": 82,
+     "outcomes": 91,
+     "mechanism": 92,
+     "direction": 92,
+     "uncertainty": 92
+    },
+    "not_in_any_record": []
+   },
+   "exclusions": [],
+   "aliases": []
+  },
+  {
+   "collection": "loops",
+   "raw": 22,
+   "duplicate_aliases": 0,
+   "unique_entities": 22,
+   "excluded": 0,
+   "eligible": 22,
+   "supported": 22,
+   "partial": 0,
+   "unresolved": 0,
+   "unassessed": 0,
+   "direct_tags": 35,
+   "inferred_tags": 4,
+   "source_hash": "39eec624a39b3176",
+   "direct_share": 0.897,
+   "records_with_direct_tag": 22,
+   "questions": {
+    "group": "system",
+    "answered": {
+     "drivers": 22,
+     "outcomes": 22,
+     "mechanism": 22,
+     "direction": 22,
+     "uncertainty": 22
+    },
+    "not_in_any_record": []
+   },
+   "exclusions": [],
+   "aliases": []
+  },
+  {
+   "collection": "levers",
+   "raw": 37,
+   "duplicate_aliases": 0,
+   "unique_entities": 37,
+   "excluded": 0,
+   "eligible": 37,
+   "supported": 32,
+   "partial": 5,
+   "unresolved": 0,
+   "unassessed": 0,
+   "direct_tags": 44,
+   "inferred_tags": 49,
+   "source_hash": "882e09304e60993d",
+   "direct_share": 0.473,
+   "records_with_direct_tag": 32,
+   "questions": {
+    "group": "system",
+    "answered": {
+     "drivers": 37,
+     "outcomes": 37,
+     "mechanism": 37,
+     "direction": 37,
+     "uncertainty": 12
+    },
+    "not_in_any_record": []
+   },
+   "exclusions": [],
+   "aliases": []
+  },
+  {
+   "collection": "solutions",
+   "raw": 131,
+   "duplicate_aliases": 0,
+   "unique_entities": 131,
+   "excluded": 0,
+   "eligible": 131,
+   "supported": 131,
+   "partial": 0,
+   "unresolved": 0,
+   "unassessed": 0,
+   "direct_tags": 804,
+   "inferred_tags": 220,
+   "source_hash": "245fb1e42c1c849b",
+   "direct_share": 0.785,
+   "records_with_direct_tag": 131,
+   "questions": {
+    "group": "intervention",
+    "answered": {
+     "mechanism": 131,
+     "type": 131,
+     "setting": 131,
+     "enabling": 131,
+     "exclusions": 131,
+     "rights": 0,
+     "transfer": 131
+    },
+    "not_in_any_record": [
+     "rights"
+    ]
+   },
+   "exclusions": [],
+   "aliases": []
+  },
+  {
+   "collection": "solutions_sx",
+   "raw": 20,
+   "duplicate_aliases": 0,
+   "unique_entities": 20,
+   "excluded": 0,
+   "eligible": 20,
+   "supported": 20,
+   "partial": 0,
+   "unresolved": 0,
+   "unassessed": 0,
+   "direct_tags": 51,
+   "inferred_tags": 11,
+   "source_hash": "b36011c634091238",
+   "direct_share": 0.823,
+   "records_with_direct_tag": 20,
+   "questions": {
+    "group": "intervention",
+    "answered": {
+     "mechanism": 20,
+     "type": 20,
+     "setting": 20,
+     "enabling": 20,
+     "exclusions": 20,
+     "rights": 0,
+     "transfer": 20
+    },
+    "not_in_any_record": [
+     "rights"
+    ]
+   },
+   "exclusions": [],
+   "aliases": []
+  },
+  {
+   "collection": "lk_practices",
+   "raw": 82,
+   "duplicate_aliases": 0,
+   "unique_entities": 82,
+   "excluded": 2,
+   "eligible": 80,
+   "supported": 77,
+   "partial": 3,
+   "unresolved": 0,
+   "unassessed": 0,
+   "direct_tags": 271,
+   "inferred_tags": 38,
+   "source_hash": "ddfda49a72b2140a",
+   "direct_share": 0.877,
+   "records_with_direct_tag": 80,
+   "questions": {
+    "group": "intervention",
+    "answered": {
+     "mechanism": 80,
+     "type": 80,
+     "setting": 80,
+     "enabling": 80,
+     "exclusions": 80,
+     "rights": 80,
+     "transfer": 80
+    },
+    "not_in_any_record": []
+   },
+   "exclusions": [
+    {
+     "id": "morocco-courtyards",
+     "reason": "held: a claim's source did not pass the content check"
+    },
+    {
+     "id": "swahili-mombasa",
+     "reason": "held: a claim's source did not pass the content check"
+    }
+   ],
+   "aliases": []
+  },
+  {
+   "collection": "lk_claims",
+   "raw": 260,
+   "duplicate_aliases": 0,
+   "unique_entities": 260,
+   "excluded": 10,
+   "eligible": 250,
+   "supported": 78,
+   "partial": 101,
+   "unresolved": 71,
+   "unassessed": 0,
+   "direct_tags": 78,
+   "inferred_tags": 303,
+   "source_hash": "b45206108ce0c7c2",
+   "direct_share": 0.205,
+   "records_with_direct_tag": 78,
+   "questions": {
+    "group": "research",
+    "answered": {
+     "studied": 250,
+     "unit": 14,
+     "method": 250,
+     "population": 0,
+     "place": 0,
+     "endpoint": 250
+    },
+    "not_in_any_record": [
+     "population",
+     "place"
+    ]
+   },
+   "exclusions": [
+    {
+     "id": "c-mor-night",
+     "reason": "claim of a held practice"
+    },
+    {
+     "id": "c-mor-small",
+     "reason": "claim of a held practice"
+    },
+    {
+     "id": "c-mor-uses",
+     "reason": "claim of a held practice"
+    },
+    {
+     "id": "c-mor-water",
+     "reason": "claim of a held practice"
+    },
+    {
+     "id": "c-sw-baraza",
+     "reason": "claim of a held practice"
+    },
+    {
+     "id": "c-sw-breeze",
+     "reason": "claim of a held practice"
+    },
+    {
+     "id": "c-sw-court",
+     "reason": "claim of a held practice"
+    },
+    {
+     "id": "c-sw-logger",
+     "reason": "claim of a held practice"
+    },
+    {
+     "id": "c-sw-shutters",
+     "reason": "claim of a held practice"
+    },
+    {
+     "id": "c-sw-walls",
+     "reason": "claim of a held practice"
+    }
+   ],
+   "aliases": []
+  },
+  {
+   "collection": "evidence_studies",
+   "raw": 132,
+   "duplicate_aliases": 0,
+   "unique_entities": 132,
+   "excluded": 10,
+   "eligible": 122,
+   "supported": 33,
+   "partial": 66,
+   "unresolved": 23,
+   "unassessed": 0,
+   "direct_tags": 33,
+   "inferred_tags": 196,
+   "source_hash": "8457da07eb30dbaf",
+   "direct_share": 0.144,
+   "records_with_direct_tag": 33,
+   "questions": {
+    "group": "research",
+    "answered": {
+     "studied": 122,
+     "unit": 81,
+     "method": 116,
+     "population": 0,
+     "place": 122,
+     "endpoint": 122
+    },
+    "not_in_any_record": [
+     "population"
+    ]
+   },
+   "exclusions": [
+    {
+     "id": "doi:10.1016/j.envres.2026.125991",
+     "reason": "not accepted by the weekly review (pending)"
+    },
+    {
+     "id": "doi:10.1016/j.isci.2026.117349",
+     "reason": "not accepted by the weekly review (pending)"
+    },
+    {
+     "id": "doi:10.1177/17449871261486792",
+     "reason": "not accepted by the weekly review (pending)"
+    },
+    {
+     "id": "doi:10.17632/6yngnrd589",
+     "reason": "not accepted by the weekly review (pending)"
+    },
+    {
+     "id": "doi:10.21203/rs.3.rs-10780874/v1",
+     "reason": "not accepted by the weekly review (pending)"
+    },
+    {
+     "id": "doi:10.21203/rs.3.rs-11314189/v1",
+     "reason": "not accepted by the weekly review (pending)"
+    },
+    {
+     "id": "doi:10.4103/tjem.tjem_417_25",
+     "reason": "not accepted by the weekly review (pending)"
+    },
+    {
+     "id": "doi:10.5271/sjweh.4336",
+     "reason": "not accepted by the weekly review (pending)"
+    },
+    {
+     "id": "doi:10.53941/jhrr.2026.100029",
+     "reason": "not accepted by the weekly review (pending)"
+    },
+    {
+     "id": "doi:10.64898/2026.10.23.26366352",
+     "reason": "not accepted by the weekly review (pending)"
+    }
+   ],
+   "aliases": []
+  },
+  {
+   "collection": "kb_records",
+   "raw": 43,
+   "duplicate_aliases": 0,
+   "unique_entities": 43,
+   "excluded": 0,
+   "eligible": 43,
+   "supported": 0,
+   "partial": 6,
+   "unresolved": 37,
+   "unassessed": 0,
+   "direct_tags": 0,
+   "inferred_tags": 7,
+   "source_hash": "b3a43e57c968666e",
+   "direct_share": 0,
+   "records_with_direct_tag": 0,
+   "questions": {
+    "group": "research",
+    "answered": {
+     "studied": 43,
+     "unit": 0,
+     "method": 40,
+     "population": 0,
+     "place": 4,
+     "endpoint": 0
+    },
+    "not_in_any_record": [
+     "unit",
+     "population",
+     "endpoint"
+    ]
+   },
+   "exclusions": [],
+   "aliases": []
+  },
+  {
+   "collection": "cities",
+   "raw": 50,
+   "duplicate_aliases": 25,
+   "unique_entities": 25,
+   "excluded": 0,
+   "eligible": 25,
+   "supported": 25,
+   "partial": 0,
+   "unresolved": 0,
+   "unassessed": 0,
+   "direct_tags": 25,
+   "inferred_tags": 0,
+   "source_hash": "9c393838dbbbe506",
+   "direct_share": 1,
+   "records_with_direct_tag": 25,
+   "questions": {
+    "group": "place",
+    "answered": {
+     "date": 0,
+     "jurisdiction": 25,
+     "scope": 25,
+     "adoption": 25,
+     "thresholds": 25,
+     "implementation": 9
+    },
+    "not_in_any_record": [
+     "date"
+    ]
+   },
+   "exclusions": [],
+   "aliases": [
+    "city_profiles:ahmedabad",
+    "city_profiles:akola",
+    "city_profiles:bangkok",
+    "city_profiles:bengaluru",
+    "city_profiles:bhubaneswar",
+    "city_profiles:chattogram",
+    "city_profiles:chennai",
+    "city_profiles:chiangmai",
+    "city_profiles:colombo",
+    "city_profiles:delhi",
+    "city_profiles:dhaka",
+    "city_profiles:hanoi",
+    "city_profiles:hochiminh",
+    "city_profiles:hyderabad",
+    "city_profiles:jakarta",
+    "city_profiles:jalgaon",
+    "city_profiles:kathmandu",
+    "city_profiles:kolkata",
+    "city_profiles:manila",
+    "city_profiles:mumbai",
+    "city_profiles:nanded",
+    "city_profiles:phnompenh",
+    "city_profiles:quezoncity",
+    "city_profiles:singapore",
+    "city_profiles:surabaya"
+   ]
+  },
+  {
+   "collection": "national",
+   "raw": 2,
+   "duplicate_aliases": 0,
+   "unique_entities": 2,
+   "excluded": 0,
+   "eligible": 2,
+   "supported": 0,
+   "partial": 0,
+   "unresolved": 2,
+   "unassessed": 0,
+   "direct_tags": 0,
+   "inferred_tags": 0,
+   "source_hash": "5e42bf9332da1335",
+   "direct_share": null,
+   "records_with_direct_tag": 0,
+   "questions": {
+    "group": "place",
+    "answered": {
+     "date": 0,
+     "jurisdiction": 2,
+     "scope": 2,
+     "adoption": 2,
+     "thresholds": 0,
+     "implementation": 2
+    },
+    "not_in_any_record": [
+     "date",
+     "thresholds"
+    ]
+   },
+   "exclusions": [],
+   "aliases": []
+  },
+  {
+   "collection": "heatwaves",
+   "raw": 10,
+   "duplicate_aliases": 0,
+   "unique_entities": 10,
+   "excluded": 0,
+   "eligible": 10,
+   "supported": 10,
+   "partial": 0,
+   "unresolved": 0,
+   "unassessed": 0,
+   "direct_tags": 10,
+   "inferred_tags": 2,
+   "source_hash": "a6b271155e4b79fb",
+   "direct_share": 0.833,
+   "records_with_direct_tag": 10,
+   "questions": {
+    "group": "place",
+    "answered": {
+     "date": 10,
+     "jurisdiction": 10,
+     "scope": 10,
+     "adoption": 0,
+     "thresholds": 10,
+     "implementation": 10
+    },
+    "not_in_any_record": [
+     "adoption"
+    ]
+   },
+   "exclusions": [],
+   "aliases": []
+  },
+  {
+   "collection": "hap_archive",
+   "raw": 147,
+   "duplicate_aliases": 0,
+   "unique_entities": 147,
+   "excluded": 0,
+   "eligible": 147,
+   "supported": 85,
+   "partial": 48,
+   "unresolved": 14,
+   "unassessed": 0,
+   "direct_tags": 85,
+   "inferred_tags": 115,
+   "source_hash": "1b822059b8d6a0c7",
+   "direct_share": 0.425,
+   "records_with_direct_tag": 85,
+   "questions": {
+    "group": "place",
+    "answered": {
+     "date": 147,
+     "jurisdiction": 147,
+     "scope": 147,
+     "adoption": 0,
+     "thresholds": 0,
+     "implementation": 0
+    },
+    "not_in_any_record": [
+     "adoption",
+     "thresholds",
+     "implementation"
+    ]
+   },
+   "exclusions": [],
+   "aliases": []
+  },
+  {
+   "collection": "worked_examples",
+   "raw": 5,
+   "duplicate_aliases": 0,
+   "unique_entities": 5,
+   "excluded": 0,
+   "eligible": 5,
+   "supported": 0,
+   "partial": 2,
+   "unresolved": 3,
+   "unassessed": 0,
+   "direct_tags": 0,
+   "inferred_tags": 2,
+   "source_hash": "5143f5c333d23797",
+   "direct_share": 0,
+   "records_with_direct_tag": 0,
+   "questions": {
+    "group": "place",
+    "answered": {
+     "date": 5,
+     "jurisdiction": 5,
+     "scope": 5,
+     "adoption": 5,
+     "thresholds": 5,
+     "implementation": 5
+    },
+    "not_in_any_record": []
+   },
+   "exclusions": [],
+   "aliases": []
+  },
+  {
+   "collection": "organisations",
+   "raw": 389,
+   "duplicate_aliases": 0,
+   "unique_entities": 389,
+   "excluded": 0,
+   "eligible": 389,
+   "supported": 148,
+   "partial": 51,
+   "unresolved": 190,
+   "unassessed": 0,
+   "direct_tags": 148,
+   "inferred_tags": 51,
+   "source_hash": "dc1216944d2d6ff1",
+   "direct_share": 0.744,
+   "records_with_direct_tag": 148,
+   "questions": {
+    "group": "actor",
+    "answered": {
+     "role_time": 0,
+     "geography": 288,
+     "instrument": 0,
+     "stage": 0,
+     "risk_bearer": 0,
+     "recipient": 0
+    },
+    "not_in_any_record": [
+     "role_time",
+     "instrument",
+     "stage",
+     "risk_bearer",
+     "recipient"
+    ]
+   },
+   "exclusions": [],
+   "aliases": []
+  },
+  {
+   "collection": "funding_organisations",
+   "raw": 38,
+   "duplicate_aliases": 0,
+   "unique_entities": 38,
+   "excluded": 0,
+   "eligible": 38,
+   "supported": 38,
+   "partial": 0,
+   "unresolved": 0,
+   "unassessed": 0,
+   "direct_tags": 38,
+   "inferred_tags": 0,
+   "source_hash": "63f4aa26f4c9e65c",
+   "direct_share": 1,
+   "records_with_direct_tag": 38,
+   "questions": {
+    "group": "actor",
+    "answered": {
+     "role_time": 0,
+     "geography": 0,
+     "instrument": 34,
+     "stage": 0,
+     "risk_bearer": 0,
+     "recipient": 0
+    },
+    "not_in_any_record": [
+     "role_time",
+     "geography",
+     "stage",
+     "risk_bearer",
+     "recipient"
+    ]
+   },
+   "exclusions": [],
+   "aliases": []
+  },
+  {
+   "collection": "funding_programmes",
+   "raw": 32,
+   "duplicate_aliases": 0,
+   "unique_entities": 32,
+   "excluded": 0,
+   "eligible": 32,
+   "supported": 27,
+   "partial": 0,
+   "unresolved": 5,
+   "unassessed": 0,
+   "direct_tags": 28,
+   "inferred_tags": 2,
+   "source_hash": "1ec104124299ecda",
+   "direct_share": 0.933,
+   "records_with_direct_tag": 27,
+   "questions": {
+    "group": "actor",
+    "answered": {
+     "role_time": 32,
+     "geography": 1,
+     "instrument": 31,
+     "stage": 32,
+     "risk_bearer": 0,
+     "recipient": 32
+    },
+    "not_in_any_record": [
+     "risk_bearer"
+    ]
+   },
+   "exclusions": [],
+   "aliases": []
+  },
+  {
+   "collection": "opportunities",
+   "raw": 21,
+   "duplicate_aliases": 0,
+   "unique_entities": 21,
+   "excluded": 0,
+   "eligible": 21,
+   "supported": 9,
+   "partial": 3,
+   "unresolved": 9,
+   "unassessed": 0,
+   "direct_tags": 9,
+   "inferred_tags": 5,
+   "source_hash": "fe3ebeb9372009b5",
+   "direct_share": 0.643,
+   "records_with_direct_tag": 9,
+   "questions": {
+    "group": "actor",
+    "answered": {
+     "role_time": 16,
+     "geography": 21,
+     "instrument": 19,
+     "stage": 20,
+     "risk_bearer": 0,
+     "recipient": 21
+    },
+    "not_in_any_record": [
+     "risk_bearer"
+    ]
+   },
+   "exclusions": [],
+   "aliases": []
+  },
+  {
+   "collection": "insurance_products",
+   "raw": 52,
+   "duplicate_aliases": 4,
+   "unique_entities": 48,
+   "excluded": 0,
+   "eligible": 48,
+   "supported": 45,
+   "partial": 1,
+   "unresolved": 2,
+   "unassessed": 0,
+   "direct_tags": 90,
+   "inferred_tags": 46,
+   "source_hash": "c9669f50630ec50a",
+   "direct_share": 0.662,
+   "records_with_direct_tag": 45,
+   "questions": {
+    "group": "actor",
+    "answered": {
+     "role_time": 47,
+     "geography": 48,
+     "instrument": 48,
+     "stage": 30,
+     "risk_bearer": 26,
+     "recipient": 38
+    },
+    "not_in_any_record": []
+   },
+   "exclusions": [],
+   "aliases": [
+    "insurance_products:green_delta_heat",
+    "insurance_products:in-sewa-2024",
+    "insurance_products:sewa_2023",
+    "insurance_products:sewa_2024"
+   ]
+  },
+  {
+   "collection": "social_protection",
+   "raw": 55,
+   "duplicate_aliases": 0,
+   "unique_entities": 55,
+   "excluded": 0,
+   "eligible": 55,
+   "supported": 55,
+   "partial": 0,
+   "unresolved": 0,
+   "unassessed": 0,
+   "direct_tags": 66,
+   "inferred_tags": 3,
+   "source_hash": "ef194eb04e0a9197",
+   "direct_share": 0.957,
+   "records_with_direct_tag": 55,
+   "questions": {
+    "group": "actor",
+    "answered": {
+     "role_time": 55,
+     "geography": 55,
+     "instrument": 55,
+     "stage": 52,
+     "risk_bearer": 0,
+     "recipient": 51
+    },
+    "not_in_any_record": [
+     "risk_bearer"
+    ]
+   },
+   "exclusions": [],
+   "aliases": []
+  },
+  {
+   "collection": "businesses",
+   "raw": 196,
+   "duplicate_aliases": 0,
+   "unique_entities": 196,
+   "excluded": 4,
+   "eligible": 192,
+   "supported": 189,
+   "partial": 3,
+   "unresolved": 0,
+   "unassessed": 0,
+   "direct_tags": 497,
+   "inferred_tags": 171,
+   "source_hash": "a001d3a237553372",
+   "direct_share": 0.744,
+   "records_with_direct_tag": 189,
+   "questions": {
+    "group": "actor",
+    "answered": {
+     "role_time": 28,
+     "geography": 173,
+     "instrument": 192,
+     "stage": 192,
+     "risk_bearer": 0,
+     "recipient": 192
+    },
+    "not_in_any_record": [
+     "risk_bearer"
+    ]
+   },
+   "exclusions": [
+    {
+     "id": "empower",
+     "reason": "source not confirmed by the content check (hb-empower)"
+    },
+    {
+     "id": "equivital",
+     "reason": "source not confirmed by the content check (hb-equivital)"
+    },
+    {
+     "id": "fujidenzo",
+     "reason": "source not confirmed by the content check (hb-fujidenzo)"
+    },
+    {
+     "id": "mitsubishi-kyw",
+     "reason": "source not confirmed by the content check (hb-mitsubishi-kyw)"
+    }
+   ],
+   "aliases": []
+  },
+  {
+   "collection": "city_ecosystem_activities",
+   "raw": 83,
+   "duplicate_aliases": 0,
+   "unique_entities": 83,
+   "excluded": 0,
+   "eligible": 83,
+   "supported": 19,
+   "partial": 58,
+   "unresolved": 6,
+   "unassessed": 0,
+   "direct_tags": 19,
+   "inferred_tags": 118,
+   "source_hash": "1331f0cf28b51130",
+   "direct_share": 0.139,
+   "records_with_direct_tag": 19,
+   "questions": {
+    "group": "actor",
+    "answered": {
+     "role_time": 53,
+     "geography": 83,
+     "instrument": 0,
+     "stage": 74,
+     "risk_bearer": 0,
+     "recipient": 17
+    },
+    "not_in_any_record": [
+     "instrument",
+     "risk_bearer"
+    ]
+   },
+   "exclusions": [],
+   "aliases": []
+  },
+  {
+   "collection": "heat_economy_flows",
+   "raw": 97,
+   "duplicate_aliases": 0,
+   "unique_entities": 97,
+   "excluded": 0,
+   "eligible": 97,
+   "supported": 78,
+   "partial": 6,
+   "unresolved": 13,
+   "unassessed": 0,
+   "direct_tags": 102,
+   "inferred_tags": 45,
+   "source_hash": "3ff74b9f236905f1",
+   "direct_share": 0.694,
+   "records_with_direct_tag": 78,
+   "questions": {
+    "group": "actor",
+    "answered": {
+     "role_time": 0,
+     "geography": 97,
+     "instrument": 0,
+     "stage": 0,
+     "risk_bearer": 97,
+     "recipient": 0
+    },
+    "not_in_any_record": [
+     "role_time",
+     "instrument",
+     "stage",
+     "recipient"
+    ]
+   },
+   "exclusions": [],
+   "aliases": []
+  },
+  {
+   "collection": "protections",
+   "raw": 11,
+   "duplicate_aliases": 0,
+   "unique_entities": 11,
+   "excluded": 0,
+   "eligible": 11,
+   "supported": 0,
+   "partial": 1,
+   "unresolved": 10,
+   "unassessed": 0,
+   "direct_tags": 0,
+   "inferred_tags": 2,
+   "source_hash": "fc2f815440069aa4",
+   "direct_share": 0,
+   "records_with_direct_tag": 0,
+   "questions": {
+    "group": "actor",
+    "answered": {
+     "role_time": 0,
+     "geography": 0,
+     "instrument": 0,
+     "stage": 0,
+     "risk_bearer": 11,
+     "recipient": 11
+    },
+    "not_in_any_record": [
+     "role_time",
+     "geography",
+     "instrument",
+     "stage"
+    ]
+   },
+   "exclusions": [],
+   "aliases": []
+  },
+  {
+   "collection": "heat_tools",
+   "raw": 40,
+   "duplicate_aliases": 0,
+   "unique_entities": 40,
+   "excluded": 0,
+   "eligible": 40,
+   "supported": 16,
+   "partial": 6,
+   "unresolved": 18,
+   "unassessed": 0,
+   "direct_tags": 19,
+   "inferred_tags": 8,
+   "source_hash": "d5592faedcd4836d",
+   "direct_share": 0.704,
+   "records_with_direct_tag": 16,
+   "questions": {
+    "group": "learning",
+    "answered": {
+     "intent": 40,
+     "scope": 40
+    },
+    "not_in_any_record": []
+   },
+   "exclusions": [],
+   "aliases": []
+  },
+  {
+   "collection": "learning_questions",
+   "raw": 62,
+   "duplicate_aliases": 0,
+   "unique_entities": 62,
+   "excluded": 0,
+   "eligible": 62,
+   "supported": 0,
+   "partial": 0,
+   "unresolved": 62,
+   "unassessed": 0,
+   "direct_tags": 0,
+   "inferred_tags": 0,
+   "source_hash": "6dbc006c962a097e",
+   "direct_share": null,
+   "records_with_direct_tag": 0,
+   "questions": {
+    "group": "learning",
+    "answered": {
+     "intent": 62,
+     "scope": 62
+    },
+    "not_in_any_record": []
+   },
+   "exclusions": [],
+   "aliases": []
+  },
+  {
+   "collection": "signals",
+   "raw": 79,
+   "duplicate_aliases": 0,
+   "unique_entities": 79,
+   "excluded": 0,
+   "eligible": 79,
+   "supported": 38,
+   "partial": 9,
+   "unresolved": 32,
+   "unassessed": 0,
+   "direct_tags": 38,
+   "inferred_tags": 21,
+   "source_hash": "f0b275512ee2bbc4",
+   "direct_share": 0.644,
+   "records_with_direct_tag": 38,
+   "questions": {
+    "group": "signal",
+    "answered": {
+     "event_date": 79,
+     "publication_date": 0,
+     "claim_status": 79,
+     "source_family": 79
+    },
+    "not_in_any_record": [
+     "publication_date"
+    ]
+   },
+   "exclusions": [],
+   "aliases": []
+  },
+  {
+   "collection": "at_risk",
+   "raw": 10,
+   "duplicate_aliases": 0,
+   "unique_entities": 10,
+   "excluded": 0,
+   "eligible": 10,
+   "supported": 8,
+   "partial": 2,
+   "unresolved": 0,
+   "unassessed": 0,
+   "direct_tags": 8,
+   "inferred_tags": 4,
+   "source_hash": "94e758f88ee4d6bb",
+   "direct_share": 0.667,
+   "records_with_direct_tag": 8,
+   "questions": {
+    "group": "other",
+    "answered": {
+     "definition": 10
+    },
+    "not_in_any_record": []
+   },
+   "exclusions": [],
+   "aliases": []
+  },
+  {
+   "collection": "glossary",
+   "raw": 96,
+   "duplicate_aliases": 0,
+   "unique_entities": 96,
+   "excluded": 0,
+   "eligible": 96,
+   "supported": 44,
+   "partial": 9,
+   "unresolved": 43,
+   "unassessed": 0,
+   "direct_tags": 56,
+   "inferred_tags": 18,
+   "source_hash": "cc263cf5af2a8d3d",
+   "direct_share": 0.757,
+   "records_with_direct_tag": 44,
+   "questions": {
+    "group": "other",
+    "answered": {
+     "definition": 96
+    },
+    "not_in_any_record": []
+   },
+   "exclusions": [],
+   "aliases": []
+  },
+  {
+   "collection": "equity_people",
+   "raw": 10,
+   "duplicate_aliases": 0,
+   "unique_entities": 10,
+   "excluded": 0,
+   "eligible": 10,
+   "supported": 10,
+   "partial": 0,
+   "unresolved": 0,
+   "unassessed": 0,
+   "direct_tags": 11,
+   "inferred_tags": 0,
+   "source_hash": "bcf0161ddc8c802a",
+   "direct_share": 1,
+   "records_with_direct_tag": 10,
+   "questions": {
+    "group": "other",
+    "answered": {
+     "definition": 10
+    },
+    "not_in_any_record": []
+   },
+   "exclusions": [],
+   "aliases": []
+  },
+  {
+   "collection": "equity_provisions",
+   "raw": 10,
+   "duplicate_aliases": 0,
+   "unique_entities": 10,
+   "excluded": 0,
+   "eligible": 10,
+   "supported": 8,
+   "partial": 1,
+   "unresolved": 1,
+   "unassessed": 0,
+   "direct_tags": 12,
+   "inferred_tags": 2,
+   "source_hash": "518abfaaf947f9ad",
+   "direct_share": 0.857,
+   "records_with_direct_tag": 8,
+   "questions": {
+    "group": "other",
+    "answered": {
+     "definition": 10
+    },
+    "not_in_any_record": []
+   },
+   "exclusions": [],
+   "aliases": []
+  },
+  {
+   "collection": "cool_places",
+   "raw": 8,
+   "duplicate_aliases": 0,
+   "unique_entities": 8,
+   "excluded": 0,
+   "eligible": 8,
+   "supported": 5,
+   "partial": 1,
+   "unresolved": 2,
+   "unassessed": 0,
+   "direct_tags": 5,
+   "inferred_tags": 1,
+   "source_hash": "e8e6239b078d392c",
+   "direct_share": 0.833,
+   "records_with_direct_tag": 5,
+   "questions": {
+    "group": "other",
+    "answered": {
+     "definition": 8
+    },
+    "not_in_any_record": []
+   },
+   "exclusions": [],
+   "aliases": []
+  },
+  {
+   "collection": "stalls",
+   "raw": 7,
+   "duplicate_aliases": 0,
+   "unique_entities": 7,
+   "excluded": 0,
+   "eligible": 7,
+   "supported": 0,
+   "partial": 0,
+   "unresolved": 7,
+   "unassessed": 0,
+   "direct_tags": 0,
+   "inferred_tags": 0,
+   "source_hash": "8be44b483a207b87",
+   "direct_share": null,
+   "records_with_direct_tag": 0,
+   "questions": {
+    "group": "other",
+    "answered": {
+     "definition": 7
+    },
+    "not_in_any_record": []
+   },
+   "exclusions": [],
+   "aliases": []
+  }
+ ]
+}

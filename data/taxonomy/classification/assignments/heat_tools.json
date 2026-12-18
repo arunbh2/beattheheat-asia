@@ -1,0 +1,1226 @@
+{
+ "collection": "heat_tools",
+ "source": "data/heat-tools/catalogue.json",
+ "version": "0.1.0",
+ "note": "Direct tags from exact controlled values, all drafts under D-0027. Candidates are kept in ../candidates/. A record's state: supported (a direct tag, nothing open), partial (direct tags with an open item, or candidates only), unresolved (no tag).",
+ "records": [
+  {
+   "record": "heat_tools:artpark_heat_forecast",
+   "sourceHash": "0eb7916606fa6ca9",
+   "state": "unresolved",
+   "answers": {
+    "intent": true,
+    "scope": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "resource_type",
+     "value": "modelling_tool",
+     "why": "a kind of tool"
+    },
+    {
+     "field": "heat_metrics",
+     "value": "provider_defined",
+     "why": "a provider's own measure"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "heat_tools:asmc_enso",
+   "sourceHash": "f84d6121916dc16b",
+   "state": "unresolved",
+   "answers": {
+    "intent": true,
+    "scope": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "resource_type",
+     "value": "data_portal",
+     "why": "a kind of tool"
+    },
+    {
+     "field": "heat_metrics",
+     "value": "provider_defined",
+     "why": "a provider's own measure"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "heat_tools:asmc_so",
+   "sourceHash": "2550de2db213678f",
+   "state": "unresolved",
+   "answers": {
+    "intent": true,
+    "scope": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "resource_type",
+     "value": "guidance",
+     "why": "a kind of tool: no concept for tool types in this release"
+    },
+    {
+     "field": "heat_metrics",
+     "value": "provider_defined",
+     "why": "a provider's own measure"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "heat_tools:bmd",
+   "sourceHash": "4de5672122371424",
+   "state": "supported",
+   "answers": {
+    "intent": true,
+    "scope": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "heat_metrics",
+     "value": "provider_defined",
+     "why": "a provider's own measure"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "heat_tools:bom_enso",
+   "sourceHash": "a9985ee0fa21775b",
+   "state": "unresolved",
+   "answers": {
+    "intent": true,
+    "scope": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "resource_type",
+     "value": "data_portal",
+     "why": "a kind of tool"
+    },
+    {
+     "field": "heat_metrics",
+     "value": "provider_defined",
+     "why": "a provider's own measure"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "heat_tools:cbe",
+   "sourceHash": "e57f42df6d1acf1a",
+   "state": "partial",
+   "answers": {
+    "intent": true,
+    "scope": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "resource_type",
+     "value": "calculator",
+     "why": "a kind of tool"
+    },
+    {
+     "field": "heat_metrics",
+     "value": "thermal_comfort",
+     "why": "an outcome name, not a measure"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "heat_tools:cckp",
+   "sourceHash": "70e1223faaf485d7",
+   "state": "supported",
+   "answers": {
+    "intent": true,
+    "scope": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "resource_type",
+     "value": "data_portal",
+     "why": "a kind of tool"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "heat_tools:ceew",
+   "sourceHash": "cea2a5dcc08443ec",
+   "state": "unresolved",
+   "answers": {
+    "intent": true,
+    "scope": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "resource_type",
+     "value": "assessment",
+     "why": "a kind of tool"
+    },
+    {
+     "field": "heat_metrics",
+     "value": "composite_risk",
+     "why": "a provider's composite"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "heat_tools:chirts_era5",
+   "sourceHash": "43a4b8acd25a41fd",
+   "state": "supported",
+   "answers": {
+    "intent": true,
+    "scope": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "resource_type",
+     "value": "dataset",
+     "why": "a kind of tool"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "heat_tools:cil_gdpcir",
+   "sourceHash": "73c04d4db52a8e99",
+   "state": "supported",
+   "answers": {
+    "intent": true,
+    "scope": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "resource_type",
+     "value": "dataset",
+     "why": "a kind of tool"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "heat_tools:climate_shift_index",
+   "sourceHash": "c30262bb28415b67",
+   "state": "supported",
+   "answers": {
+    "intent": true,
+    "scope": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "resource_type",
+     "value": "data_portal",
+     "why": "a kind of tool"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "heat_tools:cooling_singapore_duct",
+   "sourceHash": "78c6d258b76bb91f",
+   "state": "unresolved",
+   "answers": {
+    "intent": true,
+    "scope": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "resource_type",
+     "value": "modelling_tool",
+     "why": "a kind of tool"
+    },
+    {
+     "field": "heat_metrics",
+     "value": "provider_defined",
+     "why": "a provider's own measure"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "heat_tools:cs_build",
+   "sourceHash": "74d2844370a74d97",
+   "state": "partial",
+   "answers": {
+    "intent": true,
+    "scope": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "resource_type",
+     "value": "planning_tool",
+     "why": "a kind of tool"
+    },
+    {
+     "field": "heat_metrics",
+     "value": "not_applicable",
+     "why": "no heat measure"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "heat_tools:cs_enso_worksheet",
+   "sourceHash": "5d239da001cdae2c",
+   "state": "unresolved",
+   "answers": {
+    "intent": true,
+    "scope": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "resource_type",
+     "value": "planning_tool",
+     "why": "a kind of tool"
+    },
+    {
+     "field": "heat_metrics",
+     "value": "not_applicable",
+     "why": "no heat measure"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "heat_tools:cs_finance",
+   "sourceHash": "f6f20f6a5ed25110",
+   "state": "partial",
+   "answers": {
+    "intent": true,
+    "scope": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "resource_type",
+     "value": "directory",
+     "why": "a kind of tool"
+    },
+    {
+     "field": "heat_metrics",
+     "value": "not_applicable",
+     "why": "no heat measure"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "heat_tools:cs_intersections",
+   "sourceHash": "6231572f7ac9ee62",
+   "state": "partial",
+   "answers": {
+    "intent": true,
+    "scope": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "resource_type",
+     "value": "learning_exercise",
+     "why": "a learning resource, kept apart from observations"
+    },
+    {
+     "field": "heat_metrics",
+     "value": "not_applicable",
+     "why": "no heat measure"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "heat_tools:cs_plan",
+   "sourceHash": "606dae850c31c1d5",
+   "state": "partial",
+   "answers": {
+    "intent": true,
+    "scope": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "resource_type",
+     "value": "planning_tool",
+     "why": "a kind of tool"
+    },
+    {
+     "field": "heat_metrics",
+     "value": "not_applicable",
+     "why": "no heat measure"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "heat_tools:cstep_deft",
+   "sourceHash": "0a040edc3cd0162a",
+   "state": "unresolved",
+   "answers": {
+    "intent": true,
+    "scope": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "resource_type",
+     "value": "planning_tool",
+     "why": "a kind of tool"
+    },
+    {
+     "field": "heat_metrics",
+     "value": "not_applicable",
+     "why": "no heat measure"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "heat_tools:dhm",
+   "sourceHash": "2bb0aac8e0d3dc37",
+   "state": "supported",
+   "answers": {
+    "intent": true,
+    "scope": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "heat_metrics",
+     "value": "provider_defined",
+     "why": "a provider's own measure"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "heat_tools:edge",
+   "sourceHash": "0886dbfdc3114e54",
+   "state": "unresolved",
+   "answers": {
+    "intent": true,
+    "scope": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "resource_type",
+     "value": "modelling_tool",
+     "why": "a kind of tool"
+    },
+    {
+     "field": "heat_metrics",
+     "value": "energy_resource_use",
+     "why": "not a heat measure"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "heat_tools:era5",
+   "sourceHash": "ff88e9b2baae4947",
+   "state": "supported",
+   "answers": {
+    "intent": true,
+    "scope": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "resource_type",
+     "value": "dataset",
+     "why": "a kind of tool"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "heat_tools:ghhin",
+   "sourceHash": "14cc862d1942c3b4",
+   "state": "unresolved",
+   "answers": {
+    "intent": true,
+    "scope": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "resource_type",
+     "value": "directory",
+     "why": "a kind of tool"
+    },
+    {
+     "field": "heat_metrics",
+     "value": "multiple_not_interchangeable",
+     "why": "several measures"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "heat_tools:heatwatch_apartment_charter",
+   "sourceHash": "c3042a6be65d133f",
+   "state": "unresolved",
+   "answers": {
+    "intent": true,
+    "scope": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "resource_type",
+     "value": "guidance",
+     "why": "a kind of tool: no concept for tool types in this release"
+    },
+    {
+     "field": "heat_metrics",
+     "value": "not_applicable",
+     "why": "no heat measure"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "heat_tools:iitd_heat_vulnerability_zones",
+   "sourceHash": "e5146735f4eaf3ca",
+   "state": "unresolved",
+   "answers": {
+    "intent": true,
+    "scope": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "resource_type",
+     "value": "assessment",
+     "why": "a kind of tool"
+    },
+    {
+     "field": "heat_metrics",
+     "value": "composite_risk",
+     "why": "a provider's composite"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "heat_tools:imd",
+   "sourceHash": "acaa7f76726889a7",
+   "state": "supported",
+   "answers": {
+    "intent": true,
+    "scope": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "heat_metrics",
+     "value": "multiple_not_interchangeable",
+     "why": "several measures"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "heat_tools:imd_enso",
+   "sourceHash": "3b4433e63422fac5",
+   "state": "supported",
+   "answers": {
+    "intent": true,
+    "scope": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "heat_metrics",
+     "value": "provider_defined",
+     "why": "a provider's own measure"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "heat_tools:imd_erf",
+   "sourceHash": "3c83924b601bc86e",
+   "state": "supported",
+   "answers": {
+    "intent": true,
+    "scope": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "heat_metrics",
+     "value": "provider_defined",
+     "why": "a provider's own measure"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "heat_tools:niosh",
+   "sourceHash": "5a57f423f7b64ced",
+   "state": "supported",
+   "answers": {
+    "intent": true,
+    "scope": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "resource_type",
+     "value": "mobile_app",
+     "why": "a kind of tool"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "heat_tools:niua_heat_resilient_cities_framework",
+   "sourceHash": "e0892839a6d4b408",
+   "state": "unresolved",
+   "answers": {
+    "intent": true,
+    "scope": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "resource_type",
+     "value": "guidance",
+     "why": "a kind of tool: no concept for tool types in this release"
+    },
+    {
+     "field": "heat_metrics",
+     "value": "not_applicable",
+     "why": "no heat measure"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "heat_tools:noaa_enso",
+   "sourceHash": "4d69d8caf992bc12",
+   "state": "supported",
+   "answers": {
+    "intent": true,
+    "scope": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "heat_metrics",
+     "value": "provider_defined",
+     "why": "a provider's own measure"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "heat_tools:seforall_cooling_access_dashboard",
+   "sourceHash": "0ee9849c9507d910",
+   "state": "unresolved",
+   "answers": {
+    "intent": true,
+    "scope": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "resource_type",
+     "value": "data_portal",
+     "why": "a kind of tool"
+    },
+    {
+     "field": "heat_metrics",
+     "value": "provider_defined",
+     "why": "a provider's own measure"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "heat_tools:seforall_investment_prospectus_guide",
+   "sourceHash": "43d9e24e5b8d3286",
+   "state": "unresolved",
+   "answers": {
+    "intent": true,
+    "scope": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "resource_type",
+     "value": "guidance",
+     "why": "a kind of tool: no concept for tool types in this release"
+    },
+    {
+     "field": "heat_metrics",
+     "value": "provider_defined",
+     "why": "a provider's own measure"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "heat_tools:sg",
+   "sourceHash": "78788434d279c44e",
+   "state": "supported",
+   "answers": {
+    "intent": true,
+    "scope": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "heat_tools:solweig",
+   "sourceHash": "ffd4de40bbcffa6f",
+   "state": "supported",
+   "answers": {
+    "intent": true,
+    "scope": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "resource_type",
+     "value": "modelling_tool",
+     "why": "a kind of tool"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "heat_tools:thinkhazard",
+   "sourceHash": "1311fa077e8bb299",
+   "state": "supported",
+   "answers": {
+    "intent": true,
+    "scope": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "resource_type",
+     "value": "screening_tool",
+     "why": "a kind of tool"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "heat_tools:who_hhap",
+   "sourceHash": "9bdeca591979b226",
+   "state": "unresolved",
+   "answers": {
+    "intent": true,
+    "scope": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "resource_type",
+     "value": "guidance",
+     "why": "a kind of tool: no concept for tool types in this release"
+    },
+    {
+     "field": "heat_metrics",
+     "value": "not_applicable",
+     "why": "no heat measure"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "heat_tools:who_work",
+   "sourceHash": "6e1a87ed62c2aeae",
+   "state": "partial",
+   "answers": {
+    "intent": true,
+    "scope": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "resource_type",
+     "value": "guidance",
+     "why": "a kind of tool: no concept for tool types in this release"
+    },
+    {
+     "field": "heat_metrics",
+     "value": "multiple_not_interchangeable",
+     "why": "several measures"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "heat_tools:wmo_gscu",
+   "sourceHash": "685132b3ba91e32d",
+   "state": "unresolved",
+   "answers": {
+    "intent": true,
+    "scope": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "resource_type",
+     "value": "guidance",
+     "why": "a kind of tool: no concept for tool types in this release"
+    },
+    {
+     "field": "heat_metrics",
+     "value": "provider_defined",
+     "why": "a provider's own measure"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "heat_tools:workheat",
+   "sourceHash": "5a19f2e0112b7d46",
+   "state": "supported",
+   "answers": {
+    "intent": true,
+    "scope": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "resource_type",
+     "value": "modelling_tool",
+     "why": "a kind of tool"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "heat_tools:wri_cool_cities_lab",
+   "sourceHash": "283a85a92f20ca43",
+   "state": "unresolved",
+   "answers": {
+    "intent": true,
+    "scope": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "resource_type",
+     "value": "modelling_tool",
+     "why": "a kind of tool"
+    },
+    {
+     "field": "heat_metrics",
+     "value": "multiple_not_interchangeable",
+     "why": "several measures"
+    }
+   ],
+   "notes": []
+  }
+ ],
+ "assignments": [
+  {
+   "id": "assignment:heat_tools:bmd/CS-C-000122",
+   "record": "heat_tools:bmd",
+   "concept": "CS-C-000122",
+   "field": "resource_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-tools/catalogue.json",
+     "locator": "records[id=bmd] resource_type=\"warning_service\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_tools"
+  },
+  {
+   "id": "assignment:heat_tools:cckp/CS-C-000014",
+   "record": "heat_tools:cckp",
+   "concept": "CS-C-000014",
+   "field": "heat_metrics",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-tools/catalogue.json",
+     "locator": "records[id=cckp] heat_metrics=\"air_temperature\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_tools"
+  },
+  {
+   "id": "assignment:heat_tools:chirts_era5/CS-C-000014",
+   "record": "heat_tools:chirts_era5",
+   "concept": "CS-C-000014",
+   "field": "heat_metrics",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-tools/catalogue.json",
+     "locator": "records[id=chirts_era5] heat_metrics=\"air_temperature\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_tools"
+  },
+  {
+   "id": "assignment:heat_tools:chirts_era5/CS-C-000023",
+   "record": "heat_tools:chirts_era5",
+   "concept": "CS-C-000023",
+   "field": "heat_metrics",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-tools/catalogue.json",
+     "locator": "records[id=chirts_era5] heat_metrics=\"wbgt\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_tools"
+  },
+  {
+   "id": "assignment:heat_tools:chirts_era5/CS-C-000025",
+   "record": "heat_tools:chirts_era5",
+   "concept": "CS-C-000025",
+   "field": "heat_metrics",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-tools/catalogue.json",
+     "locator": "records[id=chirts_era5] heat_metrics=\"heat_index\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_tools"
+  },
+  {
+   "id": "assignment:heat_tools:cil_gdpcir/CS-C-000014",
+   "record": "heat_tools:cil_gdpcir",
+   "concept": "CS-C-000014",
+   "field": "heat_metrics",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-tools/catalogue.json",
+     "locator": "records[id=cil_gdpcir] heat_metrics=\"air_temperature\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_tools"
+  },
+  {
+   "id": "assignment:heat_tools:climate_shift_index/CS-C-000014",
+   "record": "heat_tools:climate_shift_index",
+   "concept": "CS-C-000014",
+   "field": "heat_metrics",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-tools/catalogue.json",
+     "locator": "records[id=climate_shift_index] heat_metrics=\"air_temperature\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_tools"
+  },
+  {
+   "id": "assignment:heat_tools:dhm/CS-C-000122",
+   "record": "heat_tools:dhm",
+   "concept": "CS-C-000122",
+   "field": "resource_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-tools/catalogue.json",
+     "locator": "records[id=dhm] resource_type=\"warning_service\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_tools"
+  },
+  {
+   "id": "assignment:heat_tools:era5/CS-C-000024",
+   "record": "heat_tools:era5",
+   "concept": "CS-C-000024",
+   "field": "heat_metrics",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-tools/catalogue.json",
+     "locator": "records[id=era5] heat_metrics=\"utci\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_tools"
+  },
+  {
+   "id": "assignment:heat_tools:imd/CS-C-000122",
+   "record": "heat_tools:imd",
+   "concept": "CS-C-000122",
+   "field": "resource_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-tools/catalogue.json",
+     "locator": "records[id=imd] resource_type=\"warning_service\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_tools"
+  },
+  {
+   "id": "assignment:heat_tools:imd_enso/CS-C-000122",
+   "record": "heat_tools:imd_enso",
+   "concept": "CS-C-000122",
+   "field": "resource_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-tools/catalogue.json",
+     "locator": "records[id=imd_enso] resource_type=\"warning_service\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_tools"
+  },
+  {
+   "id": "assignment:heat_tools:imd_erf/CS-C-000122",
+   "record": "heat_tools:imd_erf",
+   "concept": "CS-C-000122",
+   "field": "resource_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-tools/catalogue.json",
+     "locator": "records[id=imd_erf] resource_type=\"warning_service\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_tools"
+  },
+  {
+   "id": "assignment:heat_tools:niosh/CS-C-000025",
+   "record": "heat_tools:niosh",
+   "concept": "CS-C-000025",
+   "field": "heat_metrics",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-tools/catalogue.json",
+     "locator": "records[id=niosh] heat_metrics=\"heat_index\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_tools"
+  },
+  {
+   "id": "assignment:heat_tools:noaa_enso/CS-C-000122",
+   "record": "heat_tools:noaa_enso",
+   "concept": "CS-C-000122",
+   "field": "resource_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-tools/catalogue.json",
+     "locator": "records[id=noaa_enso] resource_type=\"warning_service\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_tools"
+  },
+  {
+   "id": "assignment:heat_tools:sg/CS-C-000023",
+   "record": "heat_tools:sg",
+   "concept": "CS-C-000023",
+   "field": "heat_metrics",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-tools/catalogue.json",
+     "locator": "records[id=sg] heat_metrics=\"wbgt\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_tools"
+  },
+  {
+   "id": "assignment:heat_tools:sg/CS-C-000122",
+   "record": "heat_tools:sg",
+   "concept": "CS-C-000122",
+   "field": "resource_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-tools/catalogue.json",
+     "locator": "records[id=sg] resource_type=\"warning_service\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_tools"
+  },
+  {
+   "id": "assignment:heat_tools:solweig/CS-C-000019",
+   "record": "heat_tools:solweig",
+   "concept": "CS-C-000019",
+   "field": "heat_metrics",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-tools/catalogue.json",
+     "locator": "records[id=solweig] heat_metrics=\"mean_radiant_temperature\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_tools"
+  },
+  {
+   "id": "assignment:heat_tools:thinkhazard/CS-C-000023",
+   "record": "heat_tools:thinkhazard",
+   "concept": "CS-C-000023",
+   "field": "heat_metrics",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-tools/catalogue.json",
+     "locator": "records[id=thinkhazard] heat_metrics=\"wbgt\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_tools"
+  },
+  {
+   "id": "assignment:heat_tools:workheat/CS-C-000023",
+   "record": "heat_tools:workheat",
+   "concept": "CS-C-000023",
+   "field": "heat_metrics",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-tools/catalogue.json",
+     "locator": "records[id=workheat] heat_metrics=\"wbgt\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_tools"
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "collection": "national",
+ "source": "data/national/*.json",
+ "version": "0.1.0",
+ "note": "Direct tags from exact controlled values, all drafts under D-0027. Candidates are kept in ../candidates/. A record's state: supported (a direct tag, nothing open), partial (direct tags with an open item, or candidates only), unresolved (no tag).",
+ "records": [
+  {
+   "record": "national:bangladesh",
+   "sourceHash": "efeb7c31b6430fd4",
+   "state": "unresolved",
+   "answers": {
+    "date": false,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": true,
+    "thresholds": false,
+    "implementation": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "national:india",
+   "sourceHash": "ebb0be0a3d6dec9c",
+   "state": "unresolved",
+   "answers": {
+    "date": false,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": true,
+    "thresholds": false,
+    "implementation": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  }
+ ],
+ "assignments": []
+}

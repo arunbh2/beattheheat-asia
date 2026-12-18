@@ -1,0 +1,3114 @@
+{
+ "collection": "evidence_studies",
+ "source": "data/evidence/inbox/*.json",
+ "version": "0.1.0",
+ "note": "Direct tags from exact controlled values, all drafts under D-0027. Candidates are kept in ../candidates/. A record's state: supported (a direct tag, nothing open), partial (direct tags with an open item, or candidates only), unresolved (no tag).",
+ "records": [
+  {
+   "record": "evidence_studies:adra-landscape-2026",
+   "sourceHash": "44814c831fa6df00",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:poverty"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:dh-bd-sanitation",
+   "sourceHash": "82d511b3f46a3f3e",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:clinic"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:dh-china-dementia",
+   "sourceHash": "12be1a2bcc1a59cd",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:clinic"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:dh-deaf-israel",
+   "sourceHash": "a14d6b4796f6dc5a",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:clinic"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:dh-dev-review",
+   "sourceHash": "8f560749ae190ba6",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:invisible"
+   ],
+   "flags": [],
+   "none": [
+    {
+     "field": "review.result_kind",
+     "value": "author interpretation",
+     "why": "an interpretation, not a method"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:dh-evac-review",
+   "sourceHash": "7939ac1fd33fd82d",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:clinic"
+   ],
+   "flags": [],
+   "none": [
+    {
+     "field": "review.result_kind",
+     "value": "author interpretation",
+     "why": "an interpretation, not a method"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:dh-hfps-data",
+   "sourceHash": "cf95bad49f92d7d0",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:invisible"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:dh-id-crisis",
+   "sourceHash": "83e775488c662613",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:clinic"
+   ],
+   "flags": [],
+   "none": [
+    {
+     "field": "review.result_kind",
+     "value": "author interpretation",
+     "why": "an interpretation, not a method"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:dh-id-wash",
+   "sourceHash": "7f68127a6f252f2c",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:reactive"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:dh-iran-mobility",
+   "sourceHash": "0aab4cfa18a4421c",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:clinic"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:dh-japan-dementia",
+   "sourceHash": "7d43730fda72bf87",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:clinic"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:dh-jilin-rehab",
+   "sourceHash": "6a8afa4af71eab92",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:clinic"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:dh-kr-heatwave",
+   "sourceHash": "b34e8b298bd6806b",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:invisible"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:dh-medicare-meds",
+   "sourceHash": "0b49cd3a2d721162",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:clinic"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:dh-ms-sweden",
+   "sourceHash": "d65e7693a0ea48c2",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:clinic"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:dh-ny-bhd",
+   "sourceHash": "e2405b3756ee7cde",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:clinic"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:dh-nyc-outages",
+   "sourceHash": "da3a210f4bad3402",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:energywater"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:dh-older-mental-meta",
+   "sourceHash": "5bc4f88c91090078",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:clinic"
+   ],
+   "flags": [],
+   "none": [
+    {
+     "field": "review.result_kind",
+     "value": "author interpretation",
+     "why": "an interpretation, not a method"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:dh-pmr-scoping",
+   "sourceHash": "fd96f9a0e26ba99a",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:invisible"
+   ],
+   "flags": [],
+   "none": [
+    {
+     "field": "review.result_kind",
+     "value": "author interpretation",
+     "why": "an interpretation, not a method"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:dh-prosthetic-review",
+   "sourceHash": "dee9e270c764b93b",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:energypoverty"
+   ],
+   "flags": [],
+   "none": [
+    {
+     "field": "review.result_kind",
+     "value": "author interpretation",
+     "why": "an interpretation, not a method"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:dh-pwd-sysreview",
+   "sourceHash": "1db303dd4bcb9635",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:invisible"
+   ],
+   "flags": [],
+   "none": [
+    {
+     "field": "review.result_kind",
+     "value": "author interpretation",
+     "why": "an interpretation, not a method"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:dh-sci-climate",
+   "sourceHash": "fb97c1794d602f79",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:clinic"
+   ],
+   "flags": [],
+   "none": [
+    {
+     "field": "review.result_kind",
+     "value": "author interpretation",
+     "why": "an interpretation, not a method"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:dh-sci-review",
+   "sourceHash": "532b4aa5ed5a26f1",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:clinic"
+   ],
+   "flags": [],
+   "none": [
+    {
+     "field": "review.result_kind",
+     "value": "author interpretation",
+     "why": "an interpretation, not a method"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:dh-shanghai-mental",
+   "sourceHash": "e31d62213853e564",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:clinic"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:dh-social-media",
+   "sourceHash": "58bc6a614d7b42c0",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:clinic"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:dh-spmi-education",
+   "sourceHash": "43ec1a228ac9b3b1",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:clinic"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:dh-tn-caregiving",
+   "sourceHash": "f417fe66164a4b96",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:clinic"
+   ],
+   "flags": [],
+   "none": [
+    {
+     "field": "review.result_kind",
+     "value": "author interpretation",
+     "why": "an interpretation, not a method"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:dh-us-outages",
+   "sourceHash": "53835235257ca9ca",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:energywater"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:dh-wg-ss",
+   "sourceHash": "0293839fb3ccfaed",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": false,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:invisible"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:fo-ceew-hri",
+   "sourceHash": "331ac0a4d9f36155",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:invisible"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:fo-ceew-lwh",
+   "sourceHash": "b02e3529fea21a75",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:invisible"
+   ],
+   "flags": [],
+   "none": [
+    {
+     "field": "review.result_kind",
+     "value": "author interpretation",
+     "why": "an interpretation, not a method"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:fo-wri-ccl-release",
+   "sourceHash": "f8f944e7f9b823f5",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:cooling"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:fo-wrii-mp",
+   "sourceHash": "78316b63c09ff7a6",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:invisible"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:fo-wrii-riders",
+   "sourceHash": "1b76d8818b73dfc9",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:poverty"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:fo-wrii-surat",
+   "sourceHash": "0119a31cc9fbccf6",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:poverty"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:h2-cdri-nepal",
+   "sourceHash": "ae70ec37d51d4f11",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:invisible"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:h2-cdri-power",
+   "sourceHash": "60445f7cdedf0c00",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:energywater"
+   ],
+   "flags": [],
+   "none": [
+    {
+     "field": "review.result_kind",
+     "value": "author interpretation",
+     "why": "an interpretation, not a method"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:h2-cil-health",
+   "sourceHash": "246534029a653138",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:clinic"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:h2-clasp-ac26",
+   "sourceHash": "62e65b2404b5920f",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:cooling"
+   ],
+   "flags": [],
+   "none": [
+    {
+     "field": "review.result_kind",
+     "value": "author interpretation",
+     "why": "an interpretation, not a method"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:h2-clasp-gap",
+   "sourceHash": "795257fe4bfef6bc",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:cooling"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:h2-gli-news",
+   "sourceHash": "cdf3165fdf3b4aef",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:poverty"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:h2-gli-six",
+   "sourceHash": "148cb990affa42c6",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:poverty"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:hr-esc-118",
+   "sourceHash": "4b09da268c0ae2b4",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:reactive"
+   ],
+   "flags": [],
+   "none": [
+    {
+     "field": "review.result_kind",
+     "value": "author interpretation",
+     "why": "an interpretation, not a method"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:hr-lan-10",
+   "sourceHash": "31a77358263efe7c",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:clinic"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:pf-ac-identity",
+   "sourceHash": "3bb5fc681e965af1",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:sleep,cooling (not found)"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:pf-ac-tradeoff",
+   "sourceHash": "cc24842291dcb5bd",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:global,cooling (not found)"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:pf-ahmedabad-hap-eval",
+   "sourceHash": "860c3bba91af42e8",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:reactive,invisible (not found)"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:pf-bkk-schoolboys",
+   "sourceHash": "cdfca84ba18cc823",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:school"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:pf-cccp-ap",
+   "sourceHash": "4fc94bd4a017e87a",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:clinic"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:pf-ckdu-against",
+   "sourceHash": "f01a66bbe0483ff5",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:poverty"
+   ],
+   "flags": [],
+   "none": [
+    {
+     "field": "review.result_kind",
+     "value": "author interpretation",
+     "why": "an interpretation, not a method"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:pf-gender-scoping",
+   "sourceHash": "55e637f64bcd3d08",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:protection"
+   ],
+   "flags": [],
+   "none": [
+    {
+     "field": "review.result_kind",
+     "value": "author interpretation",
+     "why": "an interpretation, not a method"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:pf-gujarat-indoor",
+   "sourceHash": "a109e4469f4c2bb7",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:sleep,deadgreen (not found)"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:pf-hap-eight-cities",
+   "sourceHash": "eb350d2d8c5184d1",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:reactive"
+   ],
+   "flags": [],
+   "none": [
+    {
+     "field": "review.result_kind",
+     "value": "author interpretation",
+     "why": "an interpretation, not a method"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:pf-heat-ed-karachi",
+   "sourceHash": "effddf694c23d29c",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:clinic"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:pf-heat-ed-karachi-10y",
+   "sourceHash": "7d360a6f0bb42c16",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:clinic"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:pf-home-births",
+   "sourceHash": "bfeae31336fad421",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:clinic"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:pf-india-mds-temp",
+   "sourceHash": "74e26af1d4b3963a",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:invisible"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:pf-ipv-drought-heat",
+   "sourceHash": "7e831913af02743b",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:poverty"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:pf-isb-green",
+   "sourceHash": "92321402e53a4483",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:greendisplace"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:pf-nepal-sanitation",
+   "sourceHash": "799749528c12ecf9",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:poverty"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:pf-pak-lbw",
+   "sourceHash": "5a7b60bfd954c45d",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:poverty"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:pf-rmg-crossover",
+   "sourceHash": "12d7e8ac2a47923f",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:poverty,cooling (not found)"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:pf-rmg-roofs-model",
+   "sourceHash": "84a6cfc1bf0ba99f",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:cooling"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:pf-sleep-manikin",
+   "sourceHash": "55bd3188fee7f598",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:sleep"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:pf-thai-fire-heat",
+   "sourceHash": "249b64b27e7b327c",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:fire"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:pf-thai-kidney",
+   "sourceHash": "13cf9efb2ad6018d",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:poverty"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:pf-thatta-nutrition",
+   "sourceHash": "b1c3d9992d51d678",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:poverty"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:pf-tn-productivity",
+   "sourceHash": "43aad9d00c33910d",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:poverty"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:pf-ugs-ageing",
+   "sourceHash": "5630548664ab8603",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:deadgreen,greendisplace (not found)"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:pf-utci-maternal",
+   "sourceHash": "440940560f8390c5",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:clinic"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:pf2-ac-deficit",
+   "sourceHash": "78f7b9f8cdd3e693",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:energypoverty"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:pf2-blackout-heat",
+   "sourceHash": "0e7a8def49ac53ee",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:energywater"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:pf2-ca-ac-svi",
+   "sourceHash": "bf4f5017493528d8",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:energypoverty"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:pf2-cooling-centre-lab",
+   "sourceHash": "260022207a768037",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:displacement"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:pf2-cooling-centre-reach",
+   "sourceHash": "447949ff49110db8",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:displacement"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:pf2-cyp-heatwaves",
+   "sourceHash": "ad19bdccb56a750f",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:school"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:pf2-green-gent",
+   "sourceHash": "62cc07fcedd3ef82",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:greendisplace"
+   ],
+   "flags": [],
+   "none": [
+    {
+     "field": "review.result_kind",
+     "value": "author interpretation",
+     "why": "an interpretation, not a method"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:pf2-hanoi-injury",
+   "sourceHash": "b70594d369cb9659",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:clinic"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:pf2-hanoi-older",
+   "sourceHash": "285e4775eba9b61a",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:invisible"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:pf2-hanoi-resp",
+   "sourceHash": "90c12067407d2c94",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:clinic"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:pf2-hot-polluted",
+   "sourceHash": "63510911385259a6",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:clinic"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:pf2-klang-valley",
+   "sourceHash": "8d91cb34475f3b65",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:sleep"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:pf2-metro-hhr",
+   "sourceHash": "0422982ccdd8573f",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:cooling"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:pf2-nursinghome-power",
+   "sourceHash": "c42049c2bc157559",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:energywater"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:pf2-ph-diarrhoea",
+   "sourceHash": "cf418062f0c78df0",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:poverty"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:pf2-ph-heatwave-defs",
+   "sourceHash": "630dbb82b114cabd",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:invisible"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:pf2-ph-used-ac",
+   "sourceHash": "f135629f9cbe2d8b",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:cooling"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:pf2-pk-heat-migration",
+   "sourceHash": "ed4e9da8536e2127",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:displacement"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:pf2-refugee-settlements",
+   "sourceHash": "a302988780537b5b",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:displacement"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:pf2-rome-isolation",
+   "sourceHash": "f1cafd7344b9efd6",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:clinic"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:pf2-tokyo-outage",
+   "sourceHash": "6279f57596eb408d",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:energywater"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:se-cp-hva",
+   "sourceHash": "7d10f1c7393cb0a5",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:invisible"
+   ],
+   "flags": [],
+   "none": [
+    {
+     "field": "review.result_kind",
+     "value": "author interpretation",
+     "why": "an interpretation, not a method"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:se-cp-kills",
+   "sourceHash": "835100ee99319c04",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:sleep"
+   ],
+   "flags": [],
+   "none": [
+    {
+     "field": "review.result_kind",
+     "value": "author interpretation",
+     "why": "an interpretation, not a method"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:se-cp-lowenergy",
+   "sourceHash": "4140318b167a88de",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:cooling"
+   ],
+   "flags": [],
+   "none": [
+    {
+     "field": "review.result_kind",
+     "value": "author interpretation",
+     "why": "an interpretation, not a method"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:se-cp-measure",
+   "sourceHash": "d566a2a390e6f3fc",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:invisible"
+   ],
+   "flags": [],
+   "none": [
+    {
+     "field": "review.result_kind",
+     "value": "author interpretation",
+     "why": "an interpretation, not a method"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:se-cp-passive",
+   "sourceHash": "04b8ed1e983b8ab0",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:cooling"
+   ],
+   "flags": [],
+   "none": [
+    {
+     "field": "review.result_kind",
+     "value": "author interpretation",
+     "why": "an interpretation, not a method"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:se-cp-resilience",
+   "sourceHash": "fee339850bdfaa83",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:reactive"
+   ],
+   "flags": [],
+   "none": [
+    {
+     "field": "review.result_kind",
+     "value": "author interpretation",
+     "why": "an interpretation, not a method"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:se-cp-workers",
+   "sourceHash": "4d0e7ed9e494859d",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:poverty"
+   ],
+   "flags": [],
+   "none": [
+    {
+     "field": "review.result_kind",
+     "value": "author interpretation",
+     "why": "an interpretation, not a method"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:se-gca",
+   "sourceHash": "4bb512ecb55b49e4",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:energypoverty"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:se-prospectus",
+   "sourceHash": "642143e27f26735f",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:reactive"
+   ],
+   "flags": [],
+   "none": [
+    {
+     "field": "review.result_kind",
+     "value": "author interpretation",
+     "why": "an interpretation, not a method"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:se-threads",
+   "sourceHash": "e1728ee53d90ad57",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:poverty"
+   ],
+   "flags": [],
+   "none": [
+    {
+     "field": "review.result_kind",
+     "value": "author interpretation",
+     "why": "an interpretation, not a method"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:src-lk-makassar-settlements",
+   "sourceHash": "ab86d4971ce5f1d0",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:sleep"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:src-lk-wb-brickfields",
+   "sourceHash": "5996c7e7078ad3c0",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:poverty"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:url:https://en.evn.com.vn/d6/news/Ministry-of-Industry-and-Trade-informs-about-power-supply-situation-in-hot-season-66-163-3527.aspx",
+   "sourceHash": "4155d119e3db73e2",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": false,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:energywater"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:url:https://ntrs.nasa.gov/citations/20180003614",
+   "sourceHash": "01aa2528983c9a8a",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": false,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:soil"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:url:https://pmc.ncbi.nlm.nih.gov/articles/PMC10329802/",
+   "sourceHash": "ac767a213ee6a279",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": false,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:sleep"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:url:https://www.aoemj.org/journal/view.php?doi=10.35371/aoem.2026.38.e3",
+   "sourceHash": "e326585bdf9717ca",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": false,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:sleep"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:url:https://www.nature.com/articles/s41598-026-62477-4",
+   "sourceHash": "703308cb5dd7ab84",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": false,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:cooling"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:w3a-adb-th",
+   "sourceHash": "c215ecf3cd715f66",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:reactive"
+   ],
+   "flags": [],
+   "none": [
+    {
+     "field": "review.result_kind",
+     "value": "author interpretation",
+     "why": "an interpretation, not a method"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:w3a-brac-survey",
+   "sourceHash": "5f9c5ba9ceda4a30",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:poverty"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:w3a-cane-th",
+   "sourceHash": "3ad2ef3a8fd8c20c",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:poverty"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:w3a-concern-bd",
+   "sourceHash": "81d40aa9ba3f139b",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:poverty"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:w3a-dcj-th",
+   "sourceHash": "486ac4a11054b3de",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:clinic"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:w3a-ghhin-bd",
+   "sourceHash": "4e26f726d5b3fd15",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:invisible"
+   ],
+   "flags": [],
+   "none": [
+    {
+     "field": "review.result_kind",
+     "value": "author interpretation",
+     "why": "an interpretation, not a method"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:w3a-ghhin-np",
+   "sourceHash": "9ec79c58910a74a8",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:invisible"
+   ],
+   "flags": [],
+   "none": [
+    {
+     "field": "review.result_kind",
+     "value": "author interpretation",
+     "why": "an interpretation, not a method"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:w3a-ilo-lk",
+   "sourceHash": "c09a16b7162fd06f",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:poverty"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:w3a-mc-np",
+   "sourceHash": "bbb7f8a53abd94f8",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:reactive"
+   ],
+   "flags": [],
+   "none": [
+    {
+     "field": "review.result_kind",
+     "value": "author interpretation",
+     "why": "an interpretation, not a method"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:w3a-pmi-medan",
+   "sourceHash": "ecd37728ea102662",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:invisible"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:w3a-slycan",
+   "sourceHash": "6876bb4129a8521d",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:poverty"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:w3c-ieefa-bd",
+   "sourceHash": "357613c1c90719f2",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:cooling"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:w3f-cgap-sewa",
+   "sourceHash": "ce4935a63be6696a",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:poverty"
+   ],
+   "flags": [],
+   "none": [
+    {
+     "field": "review.result_kind",
+     "value": "author interpretation",
+     "why": "an interpretation, not a method"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:w3f-hera-eval",
+   "sourceHash": "49987b5c8b240775",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:poverty"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  }
+ ],
+ "assignments": [
+  {
+   "id": "assignment:evidence_studies:dh-hfps-data/CS-C-000187",
+   "record": "evidence_studies:dh-hfps-data",
+   "concept": "CS-C-000187",
+   "field": "review.result_kind",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-disability-heat.json",
+     "locator": "candidates[id=dh-hfps-data] review.result_kind=\"measured result\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:dh-id-wash/CS-C-000187",
+   "record": "evidence_studies:dh-id-wash",
+   "concept": "CS-C-000187",
+   "field": "review.result_kind",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-disability-heat.json",
+     "locator": "candidates[id=dh-id-wash] review.result_kind=\"measured result\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:dh-nyc-outages/CS-C-000187",
+   "record": "evidence_studies:dh-nyc-outages",
+   "concept": "CS-C-000187",
+   "field": "review.result_kind",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-disability-heat.json",
+     "locator": "candidates[id=dh-nyc-outages] review.result_kind=\"measured result\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:dh-spmi-education/CS-C-000187",
+   "record": "evidence_studies:dh-spmi-education",
+   "concept": "CS-C-000187",
+   "field": "review.result_kind",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-disability-heat.json",
+     "locator": "candidates[id=dh-spmi-education] review.result_kind=\"measured result\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:dh-us-outages/CS-C-000187",
+   "record": "evidence_studies:dh-us-outages",
+   "concept": "CS-C-000187",
+   "field": "review.result_kind",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-disability-heat.json",
+     "locator": "candidates[id=dh-us-outages] review.result_kind=\"measured result\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:fo-ceew-hri/CS-C-000188",
+   "record": "evidence_studies:fo-ceew-hri",
+   "concept": "CS-C-000188",
+   "field": "review.result_kind",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-five-orgs-heat.json",
+     "locator": "candidates[id=fo-ceew-hri] review.result_kind=\"modelled result\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:fo-wri-ccl-release/CS-C-000188",
+   "record": "evidence_studies:fo-wri-ccl-release",
+   "concept": "CS-C-000188",
+   "field": "review.result_kind",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-five-orgs-heat.json",
+     "locator": "candidates[id=fo-wri-ccl-release] review.result_kind=\"modelled result\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:fo-wrii-mp/CS-C-000188",
+   "record": "evidence_studies:fo-wrii-mp",
+   "concept": "CS-C-000188",
+   "field": "review.result_kind",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-five-orgs-heat.json",
+     "locator": "candidates[id=fo-wrii-mp] review.result_kind=\"modelled result\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:fo-wrii-surat/CS-C-000187",
+   "record": "evidence_studies:fo-wrii-surat",
+   "concept": "CS-C-000187",
+   "field": "review.result_kind",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-five-orgs-heat.json",
+     "locator": "candidates[id=fo-wrii-surat] review.result_kind=\"measured result\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:h2-cdri-nepal/CS-C-000188",
+   "record": "evidence_studies:h2-cdri-nepal",
+   "concept": "CS-C-000188",
+   "field": "review.result_kind",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-heat-orgs-2.json",
+     "locator": "candidates[id=h2-cdri-nepal] review.result_kind=\"modelled result\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:h2-cil-health/CS-C-000188",
+   "record": "evidence_studies:h2-cil-health",
+   "concept": "CS-C-000188",
+   "field": "review.result_kind",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-heat-orgs-2.json",
+     "locator": "candidates[id=h2-cil-health] review.result_kind=\"modelled result\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:h2-clasp-gap/CS-C-000188",
+   "record": "evidence_studies:h2-clasp-gap",
+   "concept": "CS-C-000188",
+   "field": "review.result_kind",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-heat-orgs-2.json",
+     "locator": "candidates[id=h2-clasp-gap] review.result_kind=\"modelled result\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:h2-gli-six/CS-C-000187",
+   "record": "evidence_studies:h2-gli-six",
+   "concept": "CS-C-000187",
+   "field": "review.result_kind",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-heat-orgs-2.json",
+     "locator": "candidates[id=h2-gli-six] review.result_kind=\"measured result\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf-ac-tradeoff/CS-C-000188",
+   "record": "evidence_studies:pf-ac-tradeoff",
+   "concept": "CS-C-000188",
+   "field": "review.result_kind",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers.json",
+     "locator": "candidates[id=pf-ac-tradeoff] review.result_kind=\"modelled result\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf-bkk-schoolboys/CS-C-000187",
+   "record": "evidence_studies:pf-bkk-schoolboys",
+   "concept": "CS-C-000187",
+   "field": "review.result_kind",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers.json",
+     "locator": "candidates[id=pf-bkk-schoolboys] review.result_kind=\"measured result\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf-cccp-ap/CS-C-000187",
+   "record": "evidence_studies:pf-cccp-ap",
+   "concept": "CS-C-000187",
+   "field": "review.result_kind",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers.json",
+     "locator": "candidates[id=pf-cccp-ap] review.result_kind=\"measured result\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf-gujarat-indoor/CS-C-000187",
+   "record": "evidence_studies:pf-gujarat-indoor",
+   "concept": "CS-C-000187",
+   "field": "review.result_kind",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers.json",
+     "locator": "candidates[id=pf-gujarat-indoor] review.result_kind=\"measured result\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf-heat-ed-karachi/CS-C-000187",
+   "record": "evidence_studies:pf-heat-ed-karachi",
+   "concept": "CS-C-000187",
+   "field": "review.result_kind",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers.json",
+     "locator": "candidates[id=pf-heat-ed-karachi] review.result_kind=\"measured result\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf-heat-ed-karachi-10y/CS-C-000187",
+   "record": "evidence_studies:pf-heat-ed-karachi-10y",
+   "concept": "CS-C-000187",
+   "field": "review.result_kind",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers.json",
+     "locator": "candidates[id=pf-heat-ed-karachi-10y] review.result_kind=\"measured result\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf-isb-green/CS-C-000187",
+   "record": "evidence_studies:pf-isb-green",
+   "concept": "CS-C-000187",
+   "field": "review.result_kind",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers.json",
+     "locator": "candidates[id=pf-isb-green] review.result_kind=\"measured result\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf-rmg-crossover/CS-C-000187",
+   "record": "evidence_studies:pf-rmg-crossover",
+   "concept": "CS-C-000187",
+   "field": "review.result_kind",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers.json",
+     "locator": "candidates[id=pf-rmg-crossover] review.result_kind=\"measured result\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf-rmg-roofs-model/CS-C-000188",
+   "record": "evidence_studies:pf-rmg-roofs-model",
+   "concept": "CS-C-000188",
+   "field": "review.result_kind",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers.json",
+     "locator": "candidates[id=pf-rmg-roofs-model] review.result_kind=\"modelled result\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf-sleep-manikin/CS-C-000188",
+   "record": "evidence_studies:pf-sleep-manikin",
+   "concept": "CS-C-000188",
+   "field": "review.result_kind",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers.json",
+     "locator": "candidates[id=pf-sleep-manikin] review.result_kind=\"modelled result\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf2-blackout-heat/CS-C-000188",
+   "record": "evidence_studies:pf2-blackout-heat",
+   "concept": "CS-C-000188",
+   "field": "review.result_kind",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers-2.json",
+     "locator": "candidates[id=pf2-blackout-heat] review.result_kind=\"modelled result\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf2-cooling-centre-lab/CS-C-000187",
+   "record": "evidence_studies:pf2-cooling-centre-lab",
+   "concept": "CS-C-000187",
+   "field": "review.result_kind",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers-2.json",
+     "locator": "candidates[id=pf2-cooling-centre-lab] review.result_kind=\"measured result\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf2-hot-polluted/CS-C-000188",
+   "record": "evidence_studies:pf2-hot-polluted",
+   "concept": "CS-C-000188",
+   "field": "review.result_kind",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers-2.json",
+     "locator": "candidates[id=pf2-hot-polluted] review.result_kind=\"modelled result\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf2-metro-hhr/CS-C-000188",
+   "record": "evidence_studies:pf2-metro-hhr",
+   "concept": "CS-C-000188",
+   "field": "review.result_kind",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers-2.json",
+     "locator": "candidates[id=pf2-metro-hhr] review.result_kind=\"modelled result\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf2-refugee-settlements/CS-C-000187",
+   "record": "evidence_studies:pf2-refugee-settlements",
+   "concept": "CS-C-000187",
+   "field": "review.result_kind",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers-2.json",
+     "locator": "candidates[id=pf2-refugee-settlements] review.result_kind=\"measured result\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:se-gca/CS-C-000188",
+   "record": "evidence_studies:se-gca",
+   "concept": "CS-C-000188",
+   "field": "review.result_kind",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-seforall-heat.json",
+     "locator": "candidates[id=se-gca] review.result_kind=\"modelled result\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:src-lk-makassar-settlements/CS-C-000187",
+   "record": "evidence_studies:src-lk-makassar-settlements",
+   "concept": "CS-C-000187",
+   "field": "review.result_kind",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers-2.json",
+     "locator": "candidates[id=src-lk-makassar-settlements] review.result_kind=\"measured result\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:src-lk-wb-brickfields/CS-C-000187",
+   "record": "evidence_studies:src-lk-wb-brickfields",
+   "concept": "CS-C-000187",
+   "field": "review.result_kind",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-heat-reports.json",
+     "locator": "candidates[id=src-lk-wb-brickfields] review.result_kind=\"measured result\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:w3a-cane-th/CS-C-000187",
+   "record": "evidence_studies:w3a-cane-th",
+   "concept": "CS-C-000187",
+   "field": "review.result_kind",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-heat-orgs-3a.json",
+     "locator": "candidates[id=w3a-cane-th] review.result_kind=\"measured result\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:w3a-ilo-lk/CS-C-000188",
+   "record": "evidence_studies:w3a-ilo-lk",
+   "concept": "CS-C-000188",
+   "field": "review.result_kind",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-heat-orgs-3a.json",
+     "locator": "candidates[id=w3a-ilo-lk] review.result_kind=\"modelled result\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  }
+ ]
+}

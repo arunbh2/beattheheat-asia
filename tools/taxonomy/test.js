@@ -106,6 +106,68 @@ const mig = require("./migrate.js").dryRun();
 t("integration is off and no site builder reads the taxonomy", mig.integration === false && !mig.readers.length, `readers: ${mig.readers.join(", ")}`);
 t("legacy records unchanged by a taxonomy build", !mig.changed.length, mig.changed.join(", "));
 
+// 12. content classification (Prompt 03): sidecars, partition, provenance, separation, stale tags, framework readings
+{
+  const C = require("./classify.js"), CL = require("./collections.js");
+  const F1 = C.run({ prior: {} }), F2 = C.run({ prior: {} }), ser = v => typeof v === "string" ? v : L.ser(v);
+  t("two classification runs are identical", Object.keys(F1).every(k => ser(F1[k]) === ser(F2[k])), "classify.js output differs between runs");
+  const drift = Object.keys(F1).filter(k => { const p = path.join(C.OUT, k); return !fs.existsSync(p) || fs.readFileSync(p, "utf8") !== ser(F1[k]); });
+  t("committed classification matches a fresh run", !drift.length, `rerun node tools/taxonomy/classify.js; differs: ${drift.join(", ")}`);
+  const cov = F1["coverage.json"].collections;
+  for (const c of cov) {
+    t(`partition ${c.collection}`, c.supported + c.partial + c.unresolved + c.unassessed === c.eligible && c.unassessed === 0 && c.eligible === c.unique_entities - c.excluded && c.raw === c.unique_entities + c.duplicate_aliases,
+      "supported + partial + unresolved + unassessed must equal eligible, with nothing unassessed");
+  }
+  const side = pre => Object.entries(F1).filter(([k]) => k.startsWith(pre)).flatMap(([, v]) => v.assignments);
+  const direct = side("assignments/"), cands = side("candidates/"), cb = C.codebook(), dim = id => cb.byId.get(id)?.dimension;
+  t("direct sidecars hold only direct drafts", direct.every(a => a.method === "direct" && a.status === "draft" && a.reviewRef === null), "an inferred, reviewed or approved tag sits in assignments/");
+  t("candidates stay on their own path", cands.every(a => a.method === "inferred" && a.status === "review" && a.reviewRef === null), "a direct or approved tag sits in candidates/");
+  t("every tag passes the assignment schema", [...direct, ...cands].every(a => !L.check("assignment", a).length), "rerun after fixing classify.js assign()");
+  t("every tag names a known concept", [...direct, ...cands].every(a => cb.byId.has(a.concept)), "a tag names a concept outside the codebook");
+  t("no candidate reaches a public view", C.publicView(F1).length === 0, "nothing is approved, so a release has nothing to read");
+  // provenance: the value a tag rests on is present at its field in the record as loaded
+  const rows = {}; for (const col of CL.COLLECTIONS) for (const r of col.load().rows) rows[col.name + ":" + r.id] = r.rec;
+  const bad = [...direct, ...cands].filter(a => a.refs.some(ref => {
+    const m = /^(.*) ([^ =]+)=(.+)$/.exec(ref.locator); if (!m) return true;
+    const [, , f, v] = m, val = JSON.parse(v), rec = rows[a.record];
+    if (f === "(collection)") return a.record.split(":")[0] !== val;
+    if (f === "id") return a.record.slice(a.record.indexOf(":") + 1) !== val;
+    const got = CL.vals(rec, f); return CL.text(rec, f) ? !(got.includes(val) || CL.text(rec, f).toLowerCase().includes(String(val).toLowerCase())) : true;
+  }));
+  t("every tag's value is present at its field", !bad.length, `provenance broken: ${bad.slice(0, 3).map(a => a.id).join(", ")}`);
+  // a population is never inferred from a place
+  const placeFields = /^(country|countries|place|places|geography|_country|_city|state|district_or_city)$/;
+  t("no population tag from a place", ![...direct, ...cands].some(a => dim(a.concept) === "T04" && (placeFields.test(a.field) || /^(cities|national|heatwaves|hap_archive):/.test(a.record))), "a T04 tag rests on a place");
+  // the kit's decision example: a proposal never counts as implementation
+  const fx = C.classifyRow(cb, { name: "fixture", fields: [{ path: "status", vocab: "eco_status" }], subject: ["title"] },
+    { id: "proposal", file: "fixture.json", locator: "[id=proposal]", rec: { id: "proposal", title: "We propose shade at a market to preserve income.", status: "proposed" } });
+  const fxs = fx.assignments.map(a => [dim(a.concept), a.concept, a.method]);
+  t("a proposal is a concept, never implementation", fxs.some(([d, c, m]) => d === "T15" && c === "CS-C-000209" && m === "direct") && !fxs.some(([d, c]) => d === "T15" && c !== "CS-C-000209"), JSON.stringify(fxs));
+  t("market and shade are candidates from the words, outcome only intended", fxs.some(([d, , m]) => d === "T03" && m === "inferred") && fxs.some(([d, , m]) => d === "T09" && m === "inferred") && !fxs.some(([d, , m]) => d === "T14" && m === "direct"), JSON.stringify(fxs));
+  t("an unknown status is a flag, never a tag", C.classifyRow(cb, { name: "fixture", fields: [{ path: "status", vocab: "ins_status" }] }, { id: "u", file: "f.json", locator: "[id=u]", rec: { id: "u", status: "unknown" } }).assignments.length === 0, "unknown status tagged");
+  // stale: an approved tag whose record changed keeps its approval and leaves the public view until reconciled
+  const one = direct[0], P = r => ({ [one.record]: { sourceHash: r, assignments: [{ ...one, status: "approved", reviewRef: "D-TEST" }] } });
+  const now = F1["assignments/" + one.collection + ".json"].records.find(r => r.record === one.record).sourceHash;
+  const S1 = C.run({ prior: P("0000000000000000") }), S2 = C.run({ prior: P(now) });
+  t("a changed source marks an approved tag stale", S1["ledger.json"].stale.some(s => s.assignment === one.id) && !C.publicView(S1).length, JSON.stringify(S1["ledger.json"].stale));
+  t("an unchanged approved tag reaches the public view", C.publicView(S2).length === 1 && !S2["ledger.json"].stale.length, "approved tag lost on rerun");
+  // every open record has an open item; every inferred tag and framework reading is queued for a person
+  const U = new Set(F1["unresolved.json"].items.map(i => i.record));
+  const states = Object.entries(F1).filter(([k]) => k.startsWith("assignments/")).flatMap(([, v]) => v.records);
+  t("every partial or unresolved record is listed as unresolved", states.filter(r => r.state !== "supported").every(r => U.has(r.record)), "a record lacks an unresolved entry");
+  const Q = F1["review-queue.csv"];
+  t("every candidate is in the review queue", cands.every(a => Q.includes(a.record + ",") && Q.includes(a.concept)), "a candidate is not queued");
+  const FR = F1["framework-relevance.json"].readings;
+  t("framework readings: an analytical state, no classification, no tier", FR.length > 0 && FR.every(f => f.officialClassification === null && L.STATES.includes(f.assessment) && !/\btier\b/i.test(JSON.stringify(f))) && !L.FORBIDDEN.test(JSON.stringify(FR)), "a reading breaks the 6.0A.1 rules");
+  t("a non-India record is outside the assessed scope", FR.filter(f => f.assessment === "outside assessed scope").every(f => /not India/.test(f.reason)) && FR.some(f => f.assessment === "outside assessed scope"), "no reading outside scope");
+  t("every tracked data file has a disposition", F1["register.json"].files.every(f => f.disposition !== "unregistered"), `unregistered: ${F1["register.json"].files.filter(f => f.disposition === "unregistered").map(f => f.file).join(", ")}`);
+  // Prompt 01's coverage and review queue are historical inputs
+  // hashes as committed at Gate 01 (4c809d1e), so a shallow checkout can test them
+  const HIST = { "coverage.csv": "d4f505bad6d07499e4cd1498c9afbc3f19a12fb703ac5284994da99f29b23df8", "review-queue.csv": "b3cf9d62184ba677d64e92f9eea9f1e06a4d72cc72898e0dc33ae7bdc7a8dbf1" };
+  const histBad = Object.entries(HIST).filter(([f, h]) => L.sha(fs.readFileSync(path.join(L.ROOT, "research/2026-12/heat-taxonomy", f))) !== h).map(([f]) => f);
+  t("Prompt 01 coverage and review queue unchanged", !histBad.length, `restore research/2026-12/heat-taxonomy/${histBad.join(", ")}; Prompt 03 writes its own files`);
+}
+
 console.log(`taxonomy tests: ${pass} passed, ${fails.length} failed`);
 if (fails.length) { console.log(fails.map(f => "  FAIL " + f).join("\n")); process.exit(1); }
 module.exports = {};

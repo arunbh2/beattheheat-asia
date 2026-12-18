@@ -1,0 +1,1617 @@
+{
+ "note": "The lookup tables as proposed (D-0027), exported from research/2026-12/heat-taxonomy/lookups.js.",
+ "lookups": {
+  "setting": {
+   "work": {
+    "kind": "direct",
+    "concepts": [
+     "CS-C-000032"
+    ],
+    "why": ""
+   },
+   "workplaces": {
+    "kind": "direct",
+    "concepts": [
+     "CS-C-000032"
+    ],
+    "why": ""
+   },
+   "homes": {
+    "kind": "direct",
+    "concepts": [
+     "CS-C-000030"
+    ],
+    "why": ""
+   },
+   "schools": {
+    "kind": "direct",
+    "concepts": [
+     "CS-C-000040"
+    ],
+    "why": ""
+   },
+   "clinics": {
+    "kind": "direct",
+    "concepts": [
+     "CS-C-000041"
+    ],
+    "why": ""
+   },
+   "farms": {
+    "kind": "direct",
+    "concepts": [
+     "CS-C-000037"
+    ],
+    "why": ""
+   },
+   "outdoors": {
+    "kind": "candidate",
+    "concepts": [
+     "CS-C-000035",
+     "CS-C-000037"
+    ],
+    "why": "outdoors may be streets and public space or fields"
+   },
+   "neighbourhoods": {
+    "kind": "candidate",
+    "concepts": [
+     "CS-C-000035",
+     "CS-C-000042",
+     "CS-C-000034"
+    ],
+    "why": "ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts"
+   },
+   "summer": {
+    "kind": "direct",
+    "concepts": [
+     "CS-C-000134"
+    ],
+    "why": "ACTION_SETTINGS 'Before summer: for municipalities' is the season's preparation, a timing, not a place"
+   }
+  },
+  "place": {
+   "homes": {
+    "kind": "direct",
+    "concepts": [
+     "CS-C-000030"
+    ],
+    "why": ""
+   },
+   "work": {
+    "kind": "direct",
+    "concepts": [
+     "CS-C-000032"
+    ],
+    "why": ""
+   },
+   "schools": {
+    "kind": "direct",
+    "concepts": [
+     "CS-C-000040"
+    ],
+    "why": ""
+   },
+   "markets": {
+    "kind": "direct",
+    "concepts": [
+     "CS-C-000034"
+    ],
+    "why": ""
+   },
+   "waiting": {
+    "kind": "direct",
+    "concepts": [
+     "CS-C-000042"
+    ],
+    "why": ""
+   },
+   "flood": {
+    "kind": "none",
+    "why": "heat and waterlogging: a second hazard outside this release; kept on the record"
+   },
+   "dry": {
+    "kind": "candidate",
+    "concepts": [
+     "CS-C-000222"
+    ],
+    "why": "COOL_PLACES 'Greening where water is short' describes water scarcity, which may or may not be a dry climate"
+   },
+   "system": {
+    "kind": "none",
+    "why": "COOL_PLACES 'Making it last' is about upkeep across every setting, not one setting"
+   }
+  },
+  "system": {
+   "energy": {
+    "kind": "direct",
+    "concepts": [
+     "CS-C-000085"
+    ],
+    "why": ""
+   },
+   "water": {
+    "kind": "direct",
+    "concepts": [
+     "CS-C-000086"
+    ],
+    "why": ""
+   },
+   "health": {
+    "kind": "direct",
+    "concepts": [
+     "CS-C-000087"
+    ],
+    "why": ""
+   },
+   "education": {
+    "kind": "direct",
+    "concepts": [
+     "CS-C-000088"
+    ],
+    "why": ""
+   },
+   "food": {
+    "kind": "direct",
+    "concepts": [
+     "CS-C-000089"
+    ],
+    "why": ""
+   },
+   "work": {
+    "kind": "direct",
+    "concepts": [
+     "CS-C-000090"
+    ],
+    "why": ""
+   },
+   "gov": {
+    "kind": "direct",
+    "concepts": [
+     "CS-C-000091"
+    ],
+    "why": ""
+   },
+   "nature": {
+    "kind": "none",
+    "why": "no T07 concept for nature and ecosystems in this release"
+   },
+   "cities": {
+    "kind": "none",
+    "why": "no T07 concept for cities as a system; T16 urban setting describes a place"
+   },
+   "society": {
+    "kind": "none",
+    "why": "no T07 concept for society as a system in this release"
+   }
+  },
+  "family": {
+   "Building envelope: facades, windows and external shading": {
+    "kind": "direct",
+    "concepts": [
+     "CS-C-000111"
+    ],
+    "why": ""
+   },
+   "building_envelope_roofs": {
+    "kind": "direct",
+    "concepts": [
+     "CS-C-000111"
+    ],
+    "why": ""
+   },
+   "ventilation_and_thermal_storage": {
+    "kind": "direct",
+    "concepts": [
+     "CS-C-000111"
+    ],
+    "why": ""
+   },
+   "materials": {
+    "kind": "direct",
+    "concepts": [
+     "CS-C-000111"
+    ],
+    "why": ""
+   },
+   "Urban scale and public space": {
+    "kind": "candidate",
+    "concepts": [
+     "CS-C-000110",
+     "CS-C-000112",
+     "CS-C-000111"
+    ],
+    "why": "a family that holds trees, shade and street design together"
+   },
+   "Nature-based and rural cooling": {
+    "kind": "direct",
+    "concepts": [
+     "CS-C-000109"
+    ],
+    "why": ""
+   },
+   "evaporative and vernacular": {
+    "kind": "candidate",
+    "concepts": [
+     "CS-C-000111"
+    ],
+    "why": "vernacular buildings and evaporative devices sit together"
+   },
+   "Cold chains and resilient energy systems": {
+    "kind": "candidate",
+    "concepts": [
+     "CS-C-000233"
+    ],
+    "why": "cold rooms sit beside power systems in this family"
+   },
+   "Shared cooling infrastructure, solar supply, storage and service delivery": {
+    "kind": "candidate",
+    "concepts": [
+     "CS-C-000117",
+     "CS-C-000233"
+    ],
+    "why": "district cooling, solar supply and cold storage sit together"
+   },
+   "Policy, procurement and access finance": {
+    "kind": "none",
+    "why": "a mixed family of policies and finance; the records' own names decide"
+   },
+   "Fans and fan-assisted cooling": {
+    "kind": "direct",
+    "concepts": [
+     "CS-C-000116"
+    ],
+    "why": ""
+   },
+   "personal cooling": {
+    "kind": "direct",
+    "concepts": [
+     "CS-C-000115"
+    ],
+    "why": ""
+   },
+   "evaporative_air_cooling": {
+    "kind": "direct",
+    "concepts": [
+     "CS-C-000115"
+    ],
+    "why": ""
+   },
+   "humidity_managed_cooling": {
+    "kind": "direct",
+    "concepts": [
+     "CS-C-000115"
+    ],
+    "why": ""
+   },
+   "vapour_compression_cooling": {
+    "kind": "direct",
+    "concepts": [
+     "CS-C-000117"
+    ],
+    "why": ""
+   },
+   "cooled places": {
+    "kind": "direct",
+    "concepts": [
+     "CS-C-000124"
+    ],
+    "why": ""
+   },
+   "refrigerant_lifecycle_and_transition": {
+    "kind": "none",
+    "why": "refrigerant handling has no intervention concept in this release"
+   },
+   "cooling_delivery_and_maintenance": {
+    "kind": "none",
+    "why": "delivery and upkeep of cooling: a role (T11 Maintainer) and timing, not an intervention type"
+   },
+   "monitoring_and_action_protocols": {
+    "kind": "candidate",
+    "concepts": [
+     "CS-C-000121"
+    ],
+    "why": "monitoring may or may not reach people as a warning"
+   },
+   "Money": {
+    "kind": "candidate",
+    "concepts": [
+     "CS-C-000126"
+    ],
+    "why": "the Money family holds budgets as well as protection"
+   },
+   "Work": {
+    "kind": "direct",
+    "concepts": [
+     "CS-C-000118"
+    ],
+    "why": ""
+   },
+   "Plans and warnings": {
+    "kind": "candidate",
+    "concepts": [
+     "CS-C-000121",
+     "CS-C-000131"
+    ],
+    "why": "plans and warnings sit together"
+   },
+   "Communities": {
+    "kind": "none",
+    "why": "a grouping by who acts, not an intervention type"
+   },
+   "Health": {
+    "kind": "none",
+    "why": "a grouping by system"
+   },
+   "Schools": {
+    "kind": "none",
+    "why": "a grouping by setting"
+   }
+  },
+  "lk_setting": {
+   "home": {
+    "kind": "direct",
+    "concepts": [
+     "CS-C-000030"
+    ],
+    "why": ""
+   },
+   "work": {
+    "kind": "direct",
+    "concepts": [
+     "CS-C-000032"
+    ],
+    "why": ""
+   },
+   "public": {
+    "kind": "direct",
+    "concepts": [
+     "CS-C-000035"
+    ],
+    "why": ""
+   },
+   "neighbourhood": {
+    "kind": "candidate",
+    "concepts": [
+     "CS-C-000035"
+    ],
+    "why": "a neighbourhood may be streets or homes"
+   },
+   "care": {
+    "kind": "open",
+    "why": "care as a setting: in homes, in facilities, or both; needs a decision"
+   },
+   "livestock": {
+    "kind": "none",
+    "why": "animal shelter; no exposure-setting concept for animals"
+   }
+  },
+  "lk_heat_type": {
+   "humid": {
+    "kind": "direct",
+    "concepts": [
+     "CS-C-000004"
+    ],
+    "why": ""
+   },
+   "dry": {
+    "kind": "direct",
+    "concepts": [
+     "CS-C-000005"
+    ],
+    "why": ""
+   },
+   "coastal-humid": {
+    "kind": "direct",
+    "concepts": [
+     "CS-C-000004",
+     "CS-C-000223"
+    ],
+    "why": "humid heat on a coast: both are named by the value"
+   },
+   "hot-nights": {
+    "kind": "direct",
+    "concepts": [
+     "CS-C-000003"
+    ],
+    "why": ""
+   },
+   "compound": {
+    "kind": "candidate",
+    "concepts": [
+     "CS-C-000006"
+    ],
+    "why": "compound heat may be heat with drought or with humidity"
+   }
+  },
+  "climate": {
+   "hot-humid": {
+    "kind": "direct",
+    "concepts": [
+     "CS-C-000221"
+    ],
+    "why": ""
+   },
+   "hot-dry": {
+    "kind": "direct",
+    "concepts": [
+     "CS-C-000222"
+    ],
+    "why": ""
+   },
+   "tropical": {
+    "kind": "candidate",
+    "concepts": [
+     "CS-C-000221"
+    ],
+    "why": "tropical climates include dry seasons"
+   },
+   "composite": {
+    "kind": "none",
+    "why": "a composite climate has no single concept"
+   }
+  },
+  "lk_claim_status": {
+   "measured": {
+    "kind": "direct",
+    "concepts": [
+     "CS-C-000187"
+    ],
+    "why": ""
+   },
+   "observed": {
+    "kind": "direct",
+    "concepts": [
+     "CS-C-000187"
+    ],
+    "why": ""
+   },
+   "modelled": {
+    "kind": "direct",
+    "concepts": [
+     "CS-C-000188"
+    ],
+    "why": ""
+   },
+   "reported": {
+    "kind": "candidate",
+    "concepts": [
+     "CS-C-000190",
+     "CS-C-000191",
+     "CS-C-000192"
+    ],
+    "why": "what people report may come from local knowledge, interviews or a survey"
+   },
+   "policy": {
+    "kind": "none",
+    "why": "what a plan says: a kind of claim, not an evidence method"
+   },
+   "guidance": {
+    "kind": "none",
+    "why": "what guidance says: a kind of claim"
+   },
+   "interpretation": {
+    "kind": "none",
+    "why": "an author's interpretation: a kind of claim"
+   }
+  },
+  "result_kind": {
+   "measured result": {
+    "kind": "direct",
+    "concepts": [
+     "CS-C-000187"
+    ],
+    "why": ""
+   },
+   "modelled result": {
+    "kind": "direct",
+    "concepts": [
+     "CS-C-000188"
+    ],
+    "why": ""
+   },
+   "observational association": {
+    "kind": "candidate",
+    "concepts": [
+     "CS-C-000192",
+     "CS-C-000189",
+     "CS-C-000187"
+    ],
+    "why": "an association may come from a survey, records or measurement"
+   },
+   "participant-reported experience": {
+    "kind": "candidate",
+    "concepts": [
+     "CS-C-000191",
+     "CS-C-000192"
+    ],
+    "why": "interviews or a survey"
+   },
+   "author interpretation": {
+    "kind": "none",
+    "why": "an interpretation, not a method"
+   }
+  },
+  "instrument": {
+   "grant": {
+    "kind": "direct",
+    "concepts": [
+     "CS-C-000155"
+    ],
+    "why": ""
+   },
+   "equity": {
+    "kind": "direct",
+    "concepts": [
+     "CS-C-000158"
+    ],
+    "why": ""
+   },
+   "debt": {
+    "kind": "candidate",
+    "concepts": [
+     "CS-C-000156"
+    ],
+    "why": "debt not stated as concessional"
+   },
+   "equity-free": {
+    "kind": "none",
+    "why": "funding without equity: the record's own term"
+   },
+   "technical-assistance": {
+    "kind": "none",
+    "why": "technical help, not money"
+   },
+   "contract": {
+    "kind": "none",
+    "why": "procurement, not a grant"
+   },
+   "none": {
+    "kind": "none",
+    "why": "the record says no instrument"
+   },
+   "mixed": {
+    "kind": "open",
+    "why": "several instruments; read the record"
+   }
+  },
+  "org_role": {
+   "funders": {
+    "kind": "direct",
+    "concepts": [
+     "CS-C-000145"
+    ],
+    "why": "listed among funders; undated"
+   },
+   "research": {
+    "kind": "direct",
+    "concepts": [
+     "CS-C-000150"
+    ],
+    "why": "listed among research bodies; undated"
+   },
+   "ground": {
+    "kind": "candidate",
+    "concepts": [
+     "CS-C-000147"
+    ],
+    "why": "listed as working on the ground"
+   },
+   "global": {
+    "kind": "none",
+    "why": "a list group by geography"
+   },
+   "asia": {
+    "kind": "none",
+    "why": "a list group by geography"
+   },
+   "cooling": {
+    "kind": "none",
+    "why": "a list group by topic"
+   },
+   "finance": {
+    "kind": "none",
+    "why": "a list group; no instrument stated"
+   },
+   "lending": {
+    "kind": "none",
+    "why": "a list group; no instrument stated"
+   }
+  },
+  "ins_status": {
+   "active": {
+    "kind": "direct",
+    "concepts": [
+     "CS-C-000214"
+    ],
+    "why": ""
+   },
+   "pilot": {
+    "kind": "direct",
+    "concepts": [
+     "CS-C-000213"
+    ],
+    "why": ""
+   },
+   "ended": {
+    "kind": "direct",
+    "concepts": [
+     "CS-C-000218"
+    ],
+    "why": ""
+   },
+   "paused": {
+    "kind": "direct",
+    "concepts": [
+     "CS-C-000217"
+    ],
+    "why": ""
+   },
+   "proposed": {
+    "kind": "direct",
+    "concepts": [
+     "CS-C-000209"
+    ],
+    "why": ""
+   },
+   "unclear": {
+    "kind": "flag",
+    "why": "status not documented"
+   },
+   "unknown": {
+    "kind": "flag",
+    "why": "status not documented"
+   }
+  },
+  "ins_role": {
+   "insurer": {
+    "kind": "direct",
+    "concepts": [
+     "CS-C-000152"
+    ],
+    "why": ""
+   },
+   "reinsurer": {
+    "kind": "direct",
+    "concepts": [
+     "CS-C-000152"
+    ],
+    "why": ""
+   },
+   "pool": {
+    "kind": "direct",
+    "concepts": [
+     "CS-C-000152"
+    ],
+    "why": ""
+   },
+   "funder": {
+    "kind": "direct",
+    "concepts": [
+     "CS-C-000145"
+    ],
+    "why": ""
+   },
+   "implementer": {
+    "kind": "direct",
+    "concepts": [
+     "CS-C-000147"
+    ],
+    "why": ""
+   },
+   "research funder and evaluator": {
+    "kind": "candidate",
+    "concepts": [
+     "CS-C-000145",
+     "CS-C-000150"
+    ],
+    "why": "two roles named together"
+   },
+   "government": {
+    "kind": "none",
+    "why": "a kind of body, not a role"
+   },
+   "technical": {
+    "kind": "none",
+    "why": "technical partner"
+   },
+   "distributor": {
+    "kind": "none",
+    "why": "distribution channel"
+   },
+   "aggregator": {
+    "kind": "none",
+    "why": "distribution channel"
+   },
+   "broker": {
+    "kind": "none",
+    "why": "intermediary"
+   },
+   "programme and premium co-funder": {
+    "kind": "candidate",
+    "concepts": [
+     "CS-C-000145"
+    ],
+    "why": "co-funds the premium"
+   },
+   "cooperative insurer or distributor": {
+    "kind": "candidate",
+    "concepts": [
+     "CS-C-000152"
+    ],
+    "why": "insurer or distributor"
+   },
+   "supporter": {
+    "kind": "none",
+    "why": "unspecified support"
+   },
+   "provider and payment channel": {
+    "kind": "none",
+    "why": "payment channel"
+   },
+   "temperature data": {
+    "kind": "none",
+    "why": "data provider"
+   },
+   "provider": {
+    "kind": "none",
+    "why": "unspecified provider"
+   }
+  },
+  "ins_category": {
+   "direct-heat": {
+    "kind": "direct",
+    "concepts": [
+     "CS-C-000159"
+    ],
+    "why": "a heat insurance product"
+   },
+   "adjacent": {
+    "kind": "candidate",
+    "concepts": [
+     "CS-C-000159"
+    ],
+    "why": "insurance whose cover may touch heat"
+   },
+   "concept": {
+    "kind": "none",
+    "why": "a product concept, not an offered product"
+   },
+   "infrastructure": {
+    "kind": "none",
+    "why": "risk-finance infrastructure, not a product"
+   }
+  },
+  "sig_stage": {
+   "announced": {
+    "kind": "direct",
+    "concepts": [
+     "CS-C-000210"
+    ],
+    "why": ""
+   },
+   "adopted": {
+    "kind": "direct",
+    "concepts": [
+     "CS-C-000212"
+    ],
+    "why": ""
+   },
+   "delivered": {
+    "kind": "direct",
+    "concepts": [
+     "CS-C-000214"
+    ],
+    "why": ""
+   },
+   "funded": {
+    "kind": "none",
+    "why": "money committed or disbursed is a kind of amount (T12), not an implementation status"
+   }
+  },
+  "sig_population": {
+   "workers": {
+    "kind": "candidate",
+    "concepts": [
+     "CS-C-000048"
+    ],
+    "why": "workers named; heat exposure is not stated by the field"
+   }
+  },
+  "sp_type": {
+   "insurance": {
+    "kind": "direct",
+    "concepts": [
+     "CS-C-000159"
+    ],
+    "why": ""
+   },
+   "cash": {
+    "kind": "none",
+    "why": "cash transfer: a kind of social protection programme (the collection's type)"
+   },
+   "food": {
+    "kind": "none",
+    "why": "food transfer"
+   },
+   "public-works": {
+    "kind": "none",
+    "why": "public works"
+   },
+   "credit": {
+    "kind": "none",
+    "why": "credit"
+   },
+   "health": {
+    "kind": "none",
+    "why": "health cover"
+   },
+   "pension": {
+    "kind": "none",
+    "why": "pension"
+   },
+   "welfare-fund": {
+    "kind": "none",
+    "why": "welfare fund"
+   },
+   "relief": {
+    "kind": "none",
+    "why": "relief"
+   },
+   "livelihood": {
+    "kind": "none",
+    "why": "livelihood support"
+   }
+  },
+  "flow_method": {
+   "administrative": {
+    "kind": "direct",
+    "concepts": [
+     "CS-C-000189"
+    ],
+    "why": ""
+   },
+   "observed": {
+    "kind": "direct",
+    "concepts": [
+     "CS-C-000187"
+    ],
+    "why": ""
+   },
+   "modelled": {
+    "kind": "candidate",
+    "concepts": [
+     "CS-C-000188",
+     "CS-C-000196"
+    ],
+    "why": "physical or economic modelling"
+   },
+   "estimate": {
+    "kind": "candidate",
+    "concepts": [
+     "CS-C-000196"
+    ],
+    "why": "an estimate, method not named by the field"
+   },
+   "reported": {
+    "kind": "none",
+    "why": "reported by a source; method not named"
+   },
+   "guidance": {
+    "kind": "none",
+    "why": "guidance, not an evidence method"
+   }
+  },
+  "flow_channel": {
+   "health": {
+    "kind": "direct",
+    "concepts": [
+     "CS-C-000087"
+    ],
+    "why": ""
+   },
+   "energy": {
+    "kind": "direct",
+    "concepts": [
+     "CS-C-000085"
+    ],
+    "why": ""
+   },
+   "food": {
+    "kind": "direct",
+    "concepts": [
+     "CS-C-000089"
+    ],
+    "why": ""
+   },
+   "work": {
+    "kind": "direct",
+    "concepts": [
+     "CS-C-000090"
+    ],
+    "why": ""
+   },
+   "household": {
+    "kind": "direct",
+    "concepts": [
+     "CS-C-000090"
+    ],
+    "why": ""
+   },
+   "public": {
+    "kind": "direct",
+    "concepts": [
+     "CS-C-000091"
+    ],
+    "why": ""
+   },
+   "water": {
+    "kind": "direct",
+    "concepts": [
+     "CS-C-000086"
+    ],
+    "why": ""
+   },
+   "protection": {
+    "kind": "none",
+    "why": "the cost of protection itself: a channel, not a system"
+   },
+   "firms": {
+    "kind": "none",
+    "why": "no T07 concept for firms"
+   },
+   "finance": {
+    "kind": "none",
+    "why": "no T07 concept for the finance system"
+   },
+   "markets": {
+    "kind": "none",
+    "why": "no T07 concept for markets"
+   },
+   "infrastructure": {
+    "kind": "none",
+    "why": "infrastructure spans several systems"
+   },
+   "macro": {
+    "kind": "none",
+    "why": "the whole economy"
+   }
+  },
+  "biz_segment": {
+   "efficient-ac": {
+    "kind": "direct",
+    "concepts": [
+     "CS-C-000117"
+    ],
+    "why": ""
+   },
+   "district-cooling": {
+    "kind": "direct",
+    "concepts": [
+     "CS-C-000117"
+    ],
+    "why": ""
+   },
+   "efficient-fans": {
+    "kind": "direct",
+    "concepts": [
+     "CS-C-000116"
+    ],
+    "why": ""
+   },
+   "cool-roofs": {
+    "kind": "direct",
+    "concepts": [
+     "CS-C-000113"
+    ],
+    "why": ""
+   },
+   "heat-insurance": {
+    "kind": "direct",
+    "concepts": [
+     "CS-C-000159"
+    ],
+    "why": ""
+   },
+   "heat-data-warnings": {
+    "kind": "direct",
+    "concepts": [
+     "CS-C-000121"
+    ],
+    "why": ""
+   },
+   "evaporative-cooling": {
+    "kind": "direct",
+    "concepts": [
+     "CS-C-000115"
+    ],
+    "why": ""
+   },
+   "personal-cooling": {
+    "kind": "direct",
+    "concepts": [
+     "CS-C-000115"
+    ],
+    "why": ""
+   },
+   "passive-buildings": {
+    "kind": "direct",
+    "concepts": [
+     "CS-C-000111"
+    ],
+    "why": ""
+   },
+   "heat-resilient-agriculture": {
+    "kind": "direct",
+    "concepts": [
+     "CS-C-000231"
+    ],
+    "why": ""
+   },
+   "cold-chains": {
+    "kind": "candidate",
+    "concepts": [
+     "CS-C-000233"
+    ],
+    "why": "cold chains reach beyond the farm gate"
+   },
+   "shade-greening": {
+    "kind": "candidate",
+    "concepts": [
+     "CS-C-000110",
+     "CS-C-000112"
+    ],
+    "why": "shade or greening"
+   },
+   "workplace-heat-services": {
+    "kind": "candidate",
+    "concepts": [
+     "CS-C-000118"
+    ],
+    "why": "services for workplaces"
+   },
+   "heat-water-services": {
+    "kind": "candidate",
+    "concepts": [
+     "CS-C-000125"
+    ],
+    "why": "water services in heat"
+   },
+   "refrigerant-services": {
+    "kind": "none",
+    "why": "refrigerant handling"
+   },
+   "heat-sensing": {
+    "kind": "none",
+    "why": "sensing equipment; no concept for a product type"
+   },
+   "heat-ready-healthcare": {
+    "kind": "none",
+    "why": "health facility supplies"
+   },
+   "cooling-power-flexibility": {
+    "kind": "none",
+    "why": "power flexibility for cooling"
+   }
+  },
+  "hap_doctype": {
+   "HAP": {
+    "kind": "direct",
+    "concepts": [
+     "CS-C-000131"
+    ],
+    "why": ""
+   },
+   "NATIONAL_PLAN": {
+    "kind": "candidate",
+    "concepts": [
+     "CS-C-000131"
+    ],
+    "why": "a national plan may be a heat action plan or a broader plan"
+   },
+   "EMBEDDED_HEAT_HEALTH_PLAN": {
+    "kind": "candidate",
+    "concepts": [
+     "CS-C-000131"
+    ],
+    "why": "a heat chapter inside a wider health plan"
+   },
+   "GUIDANCE": {
+    "kind": "none",
+    "why": "guidance on preparing plans, not a plan"
+   }
+  },
+  "tool_type": {
+   "warning_service": {
+    "kind": "direct",
+    "concepts": [
+     "CS-C-000122"
+    ],
+    "why": ""
+   },
+   "guidance": {
+    "kind": "none",
+    "why": "a kind of tool: no concept for tool types in this release"
+   },
+   "modelling_tool": {
+    "kind": "none",
+    "why": "a kind of tool"
+   },
+   "data_portal": {
+    "kind": "none",
+    "why": "a kind of tool"
+   },
+   "planning_tool": {
+    "kind": "none",
+    "why": "a kind of tool"
+   },
+   "dataset": {
+    "kind": "none",
+    "why": "a kind of tool"
+   },
+   "assessment": {
+    "kind": "none",
+    "why": "a kind of tool"
+   },
+   "directory": {
+    "kind": "none",
+    "why": "a kind of tool"
+   },
+   "calculator": {
+    "kind": "none",
+    "why": "a kind of tool"
+   },
+   "learning_exercise": {
+    "kind": "none",
+    "why": "a learning resource, kept apart from observations"
+   },
+   "mobile_app": {
+    "kind": "none",
+    "why": "a kind of tool"
+   },
+   "screening_tool": {
+    "kind": "none",
+    "why": "a kind of tool"
+   }
+  },
+  "tool_metric": {
+   "wbgt": {
+    "kind": "direct",
+    "concepts": [
+     "CS-C-000023"
+    ],
+    "why": ""
+   },
+   "air_temperature": {
+    "kind": "direct",
+    "concepts": [
+     "CS-C-000014"
+    ],
+    "why": ""
+   },
+   "utci": {
+    "kind": "direct",
+    "concepts": [
+     "CS-C-000024"
+    ],
+    "why": ""
+   },
+   "heat_index": {
+    "kind": "direct",
+    "concepts": [
+     "CS-C-000025"
+    ],
+    "why": ""
+   },
+   "mean_radiant_temperature": {
+    "kind": "direct",
+    "concepts": [
+     "CS-C-000019"
+    ],
+    "why": ""
+   },
+   "thermal_comfort": {
+    "kind": "none",
+    "why": "an outcome name, not a measure"
+   },
+   "composite_risk": {
+    "kind": "none",
+    "why": "a provider's composite"
+   },
+   "provider_defined": {
+    "kind": "none",
+    "why": "a provider's own measure"
+   },
+   "multiple_not_interchangeable": {
+    "kind": "none",
+    "why": "several measures"
+   },
+   "not_applicable": {
+    "kind": "none",
+    "why": "no heat measure"
+   },
+   "energy_resource_use": {
+    "kind": "none",
+    "why": "not a heat measure"
+   }
+  },
+  "eco_status": {
+   "announced": {
+    "kind": "direct",
+    "concepts": [
+     "CS-C-000210"
+    ],
+    "why": ""
+   },
+   "proposed": {
+    "kind": "direct",
+    "concepts": [
+     "CS-C-000209"
+    ],
+    "why": ""
+   },
+   "planned": {
+    "kind": "candidate",
+    "concepts": [
+     "CS-C-000209",
+     "CS-C-000211"
+    ],
+    "why": "planned may be a concept or a design"
+   },
+   "underway": {
+    "kind": "candidate",
+    "concepts": [
+     "CS-C-000213",
+     "CS-C-000214"
+    ],
+    "why": "underway may be a pilot or an operating service"
+   },
+   "completed": {
+    "kind": "candidate",
+    "concepts": [
+     "CS-C-000214"
+    ],
+    "why": "a completed activity may be a finished study or plan, not a running service"
+   },
+   "evaluated": {
+    "kind": "none",
+    "why": "an evaluation is evidence, not a status"
+   },
+   "not_stated": {
+    "kind": "flag",
+    "why": "status not documented"
+   }
+  },
+  "lever_when": {
+   "years": {
+    "kind": "direct",
+    "concepts": [
+     "CS-C-000133"
+    ],
+    "why": ""
+   },
+   "decade": {
+    "kind": "direct",
+    "concepts": [
+     "CS-C-000133"
+    ],
+    "why": ""
+   },
+   "season": {
+    "kind": "candidate",
+    "concepts": [
+     "CS-C-000134",
+     "CS-C-000137"
+    ],
+    "why": "a season's action may be preparation or response"
+   }
+  }
+ },
+ "byId": {
+  "levers": {
+   "hap": {
+    "kind": "direct",
+    "concepts": [
+     "CS-C-000131"
+    ],
+    "why": ""
+   },
+   "socialprotection": {
+    "kind": "direct",
+    "concepts": [
+     "CS-C-000127"
+    ],
+    "why": ""
+   },
+   "coolingcentres": {
+    "kind": "direct",
+    "concepts": [
+     "CS-C-000124"
+    ],
+    "why": ""
+   },
+   "anticipatory": {
+    "kind": "direct",
+    "concepts": [
+     "CS-C-000136"
+    ],
+    "why": ""
+   },
+   "heatcash": {
+    "kind": "candidate",
+    "concepts": [
+     "CS-C-000106",
+     "CS-C-000127"
+    ],
+    "why": "income protection may be a cash programme or insurance"
+   },
+   "greencity": {
+    "kind": "direct",
+    "concepts": [
+     "CS-C-000110"
+    ],
+    "why": ""
+   },
+   "keepgreen": {
+    "kind": "candidate",
+    "concepts": [
+     "CS-C-000110",
+     "CS-C-000140"
+    ],
+    "why": "keeping trees alive is a maintenance cycle"
+   },
+   "readyclinics": {
+    "kind": "candidate",
+    "concepts": [
+     "CS-C-000105"
+    ],
+    "why": "keeping health services running"
+   },
+   "heatbudget": {
+    "kind": "direct",
+    "concepts": [
+     "CS-C-000164"
+    ],
+    "why": ""
+   },
+   "riskpools": {
+    "kind": "candidate",
+    "concepts": [
+     "CS-C-000159",
+     "CS-C-000161"
+    ],
+    "why": "a shared risk pool"
+   },
+   "farmcredit": {
+    "kind": "candidate",
+    "concepts": [
+     "CS-C-000159",
+     "CS-C-000156"
+    ],
+    "why": "crop insurance and credit"
+   },
+   "maternalheat": {
+    "kind": "candidate",
+    "concepts": [
+     "CS-C-000046"
+    ],
+    "why": "pregnancy and newborn care"
+   },
+   "childwater": {
+    "kind": "direct",
+    "concepts": [
+     "CS-C-000125",
+     "CS-C-000044"
+    ],
+    "why": "drinking water for young children"
+   },
+   "affordablecool": {
+    "kind": "direct",
+    "concepts": [
+     "CS-C-000205"
+    ],
+    "why": ""
+   },
+   "countdeaths": {
+    "kind": "candidate",
+    "concepts": [
+     "CS-C-000072",
+     "CS-C-000189"
+    ],
+    "why": "counting deaths: the consequence and the records"
+   },
+   "freecare": {
+    "kind": "candidate",
+    "concepts": [
+     "CS-C-000200"
+    ],
+    "why": "free care for heat illness"
+   },
+   "keepinschool": {
+    "kind": "candidate",
+    "concepts": [
+     "CS-C-000203"
+    ],
+    "why": "children kept in school"
+   },
+   "mindheat": {
+    "kind": "candidate",
+    "concepts": [
+     "CS-C-000073"
+    ],
+    "why": "mental health in heat plans"
+   },
+   "heatlending": {
+    "kind": "none",
+    "why": "lending practice; no concept"
+   },
+   "coolbydesign": {
+    "kind": "direct",
+    "concepts": [
+     "CS-C-000111"
+    ],
+    "why": ""
+   },
+   "cleancool": {
+    "kind": "candidate",
+    "concepts": [
+     "CS-C-000115"
+    ],
+    "why": "clean and efficient cooling equipment"
+   },
+   "emissions": {
+    "kind": "none",
+    "why": "mitigation: outside this release"
+   },
+   "blackcarbon": {
+    "kind": "none",
+    "why": "mitigation: outside this release"
+   },
+   "firesmart": {
+    "kind": "none",
+    "why": "fire: outside this release"
+   },
+   "soilwater": {
+    "kind": "none",
+    "why": "soil water: no concept in this release"
+   },
+   "irrigate": {
+    "kind": "none",
+    "why": "irrigation: no concept in this release"
+   },
+   "drypower": {
+    "kind": "none",
+    "why": "power generation design"
+   },
+   "pumpbackup": {
+    "kind": "candidate",
+    "concepts": [
+     "CS-C-000105"
+    ],
+    "why": "backup power keeps water running"
+   },
+   "fairgreen": {
+    "kind": "candidate",
+    "concepts": [
+     "CS-C-000207"
+    ],
+    "why": "equitable access to green space"
+   },
+   "safeathome": {
+    "kind": "none",
+    "why": "violence prevention: no concept in this release"
+   }
+  },
+  "at_risk": {
+   "mothers": {
+    "kind": "candidate",
+    "concepts": [
+     "CS-C-000046",
+     "CS-C-000044"
+    ],
+    "why": "pregnant women, babies and young children"
+   },
+   "disability": {
+    "kind": "direct",
+    "concepts": [
+     "CS-C-000047"
+    ],
+    "why": ""
+   },
+   "women": {
+    "kind": "direct",
+    "concepts": [
+     "CS-C-000056"
+    ],
+    "why": ""
+   },
+   "excluded": {
+    "kind": "candidate",
+    "concepts": [
+     "CS-C-000053"
+    ],
+    "why": "migrants, prisoners and other excluded groups"
+   },
+   "coastal": {
+    "kind": "none",
+    "why": "a place-based group; T16 coastal setting describes the place"
+   },
+   "remote": {
+    "kind": "none",
+    "why": "a place-based group"
+   }
+  },
+  "cool_places": "place"
+ },
+ "cues": {
+  "market": {
+   "kind": "candidate",
+   "concepts": [
+    "CS-C-000034"
+   ],
+   "why": "a market may be a place where people trade or a trade itself (the air-conditioner market)"
+  },
+  "markets": {
+   "kind": "candidate",
+   "concepts": [
+    "CS-C-000034"
+   ],
+   "why": "a place where people trade, or a trade"
+  },
+  "school": {
+   "kind": "candidate",
+   "concepts": [
+    "CS-C-000040"
+   ],
+   "why": "a school as a place; a school of thought is not"
+  },
+  "schools": {
+   "kind": "candidate",
+   "concepts": [
+    "CS-C-000040"
+   ],
+   "why": "schools as places"
+  },
+  "clinic": {
+   "kind": "candidate",
+   "concepts": [
+    "CS-C-000041"
+   ],
+   "why": "a health facility"
+  },
+  "clinics": {
+   "kind": "candidate",
+   "concepts": [
+    "CS-C-000041"
+   ],
+   "why": "health facilities"
+  },
+  "hospital": {
+   "kind": "candidate",
+   "concepts": [
+    "CS-C-000041"
+   ],
+   "why": "a health facility"
+  },
+  "hospitals": {
+   "kind": "candidate",
+   "concepts": [
+    "CS-C-000041"
+   ],
+   "why": "health facilities"
+  },
+  "farm": {
+   "kind": "candidate",
+   "concepts": [
+    "CS-C-000037"
+   ],
+   "why": "a farm as a workplace; a farm loan names money, not a place"
+  },
+  "farms": {
+   "kind": "candidate",
+   "concepts": [
+    "CS-C-000037"
+   ],
+   "why": "farms as workplaces"
+  }
+ }
+}

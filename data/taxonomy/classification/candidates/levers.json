@@ -1,0 +1,889 @@
+{
+ "collection": "levers",
+ "version": "0.1.0",
+ "note": "Inferred tags: unapproved suggestions for a person to read. Never counted as support and never in a public artefact.",
+ "assignments": [
+  {
+   "id": "assignment:levers:animalcool/CS-C-000112",
+   "record": "levers:animalcool",
+   "concept": "CS-C-000112",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'shade'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LEVERS.json",
+     "locator": "[id=animalcool] title=\"shade\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "levers"
+  },
+  {
+   "id": "assignment:levers:animalcool/CS-C-000134",
+   "record": "levers:animalcool",
+   "concept": "CS-C-000134",
+   "field": "when",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a season's action may be preparation or response",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LEVERS.json",
+     "locator": "[id=animalcool] when=\"season\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "levers"
+  },
+  {
+   "id": "assignment:levers:animalcool/CS-C-000137",
+   "record": "levers:animalcool",
+   "concept": "CS-C-000137",
+   "field": "when",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a season's action may be preparation or response",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LEVERS.json",
+     "locator": "[id=animalcool] when=\"season\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "levers"
+  },
+  {
+   "id": "assignment:levers:childwater/CS-C-000134",
+   "record": "levers:childwater",
+   "concept": "CS-C-000134",
+   "field": "when",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a season's action may be preparation or response",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LEVERS.json",
+     "locator": "[id=childwater] when=\"season\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "levers"
+  },
+  {
+   "id": "assignment:levers:childwater/CS-C-000137",
+   "record": "levers:childwater",
+   "concept": "CS-C-000137",
+   "field": "when",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a season's action may be preparation or response",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LEVERS.json",
+     "locator": "[id=childwater] when=\"season\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "levers"
+  },
+  {
+   "id": "assignment:levers:cleancool/CS-C-000115",
+   "record": "levers:cleancool",
+   "concept": "CS-C-000115",
+   "field": "id",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: clean and efficient cooling equipment",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LEVERS.json",
+     "locator": "[id=cleancool] id=\"cleancool\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "levers"
+  },
+  {
+   "id": "assignment:levers:coolingcentres/CS-C-000134",
+   "record": "levers:coolingcentres",
+   "concept": "CS-C-000134",
+   "field": "when",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a season's action may be preparation or response",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LEVERS.json",
+     "locator": "[id=coolingcentres] when=\"season\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "levers"
+  },
+  {
+   "id": "assignment:levers:coolingcentres/CS-C-000137",
+   "record": "levers:coolingcentres",
+   "concept": "CS-C-000137",
+   "field": "when",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a season's action may be preparation or response",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LEVERS.json",
+     "locator": "[id=coolingcentres] when=\"season\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "levers"
+  },
+  {
+   "id": "assignment:levers:coolnights/CS-C-000134",
+   "record": "levers:coolnights",
+   "concept": "CS-C-000134",
+   "field": "when",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a season's action may be preparation or response",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LEVERS.json",
+     "locator": "[id=coolnights] when=\"season\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "levers"
+  },
+  {
+   "id": "assignment:levers:coolnights/CS-C-000137",
+   "record": "levers:coolnights",
+   "concept": "CS-C-000137",
+   "field": "when",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a season's action may be preparation or response",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LEVERS.json",
+     "locator": "[id=coolnights] when=\"season\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "levers"
+  },
+  {
+   "id": "assignment:levers:countdeaths/CS-C-000072",
+   "record": "levers:countdeaths",
+   "concept": "CS-C-000072",
+   "field": "id",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: counting deaths: the consequence and the records",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LEVERS.json",
+     "locator": "[id=countdeaths] id=\"countdeaths\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "levers"
+  },
+  {
+   "id": "assignment:levers:countdeaths/CS-C-000189",
+   "record": "levers:countdeaths",
+   "concept": "CS-C-000189",
+   "field": "id",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: counting deaths: the consequence and the records",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LEVERS.json",
+     "locator": "[id=countdeaths] id=\"countdeaths\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "levers"
+  },
+  {
+   "id": "assignment:levers:drypower/CS-C-000085",
+   "record": "levers:drypower",
+   "concept": "CS-C-000085",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'power'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LEVERS.json",
+     "locator": "[id=drypower] title=\"power\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "levers"
+  },
+  {
+   "id": "assignment:levers:fairgreen/CS-C-000207",
+   "record": "levers:fairgreen",
+   "concept": "CS-C-000207",
+   "field": "id",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: equitable access to green space",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LEVERS.json",
+     "locator": "[id=fairgreen] id=\"fairgreen\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "levers"
+  },
+  {
+   "id": "assignment:levers:farmcredit/CS-C-000156",
+   "record": "levers:farmcredit",
+   "concept": "CS-C-000156",
+   "field": "id",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: crop insurance and credit",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LEVERS.json",
+     "locator": "[id=farmcredit] id=\"farmcredit\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "levers"
+  },
+  {
+   "id": "assignment:levers:farmcredit/CS-C-000159",
+   "record": "levers:farmcredit",
+   "concept": "CS-C-000159",
+   "field": "id",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: crop insurance and credit",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LEVERS.json",
+     "locator": "[id=farmcredit] id=\"farmcredit\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "levers"
+  },
+  {
+   "id": "assignment:levers:farmgatecold/CS-C-000037",
+   "record": "levers:farmgatecold",
+   "concept": "CS-C-000037",
+   "field": "title",
+   "method": "inferred",
+   "reason": "cue word in title: 'farm' (a farm as a workplace; a farm loan names money, not a place)",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LEVERS.json",
+     "locator": "[id=farmgatecold] title=\"farm\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "levers"
+  },
+  {
+   "id": "assignment:levers:freecare/CS-C-000071",
+   "record": "levers:freecare",
+   "concept": "CS-C-000071",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'heat illness'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LEVERS.json",
+     "locator": "[id=freecare] title=\"heat illness\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "levers"
+  },
+  {
+   "id": "assignment:levers:freecare/CS-C-000134",
+   "record": "levers:freecare",
+   "concept": "CS-C-000134",
+   "field": "when",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a season's action may be preparation or response",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LEVERS.json",
+     "locator": "[id=freecare] when=\"season\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "levers"
+  },
+  {
+   "id": "assignment:levers:freecare/CS-C-000137",
+   "record": "levers:freecare",
+   "concept": "CS-C-000137",
+   "field": "when",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a season's action may be preparation or response",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LEVERS.json",
+     "locator": "[id=freecare] when=\"season\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "levers"
+  },
+  {
+   "id": "assignment:levers:freecare/CS-C-000200",
+   "record": "levers:freecare",
+   "concept": "CS-C-000200",
+   "field": "id",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: free care for heat illness",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LEVERS.json",
+     "locator": "[id=freecare] id=\"freecare\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "levers"
+  },
+  {
+   "id": "assignment:levers:hap/CS-C-000134",
+   "record": "levers:hap",
+   "concept": "CS-C-000134",
+   "field": "when",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a season's action may be preparation or response",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LEVERS.json",
+     "locator": "[id=hap] when=\"season\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "levers"
+  },
+  {
+   "id": "assignment:levers:hap/CS-C-000137",
+   "record": "levers:hap",
+   "concept": "CS-C-000137",
+   "field": "when",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a season's action may be preparation or response",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LEVERS.json",
+     "locator": "[id=hap] when=\"season\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "levers"
+  },
+  {
+   "id": "assignment:levers:heatcash/CS-C-000002",
+   "record": "levers:heatcash",
+   "concept": "CS-C-000002",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'heatwaves'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LEVERS.json",
+     "locator": "[id=heatcash] title=\"heatwaves\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "levers"
+  },
+  {
+   "id": "assignment:levers:heatcash/CS-C-000106",
+   "record": "levers:heatcash",
+   "concept": "CS-C-000106",
+   "field": "id",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: income protection may be a cash programme or insurance",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LEVERS.json",
+     "locator": "[id=heatcash] id=\"heatcash\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "levers"
+  },
+  {
+   "id": "assignment:levers:heatcash/CS-C-000127",
+   "record": "levers:heatcash",
+   "concept": "CS-C-000127",
+   "field": "id",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: income protection may be a cash programme or insurance",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LEVERS.json",
+     "locator": "[id=heatcash] id=\"heatcash\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "levers"
+  },
+  {
+   "id": "assignment:levers:heatrules/CS-C-000120",
+   "record": "levers:heatrules",
+   "concept": "CS-C-000120",
+   "field": "id",
+   "method": "inferred",
+   "reason": "the codebook cites this record for several concepts in one facet",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LEVERS.json",
+     "locator": "[id=heatrules] id=\"heatrules\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "levers"
+  },
+  {
+   "id": "assignment:levers:heatrules/CS-C-000130",
+   "record": "levers:heatrules",
+   "concept": "CS-C-000130",
+   "field": "id",
+   "method": "inferred",
+   "reason": "the codebook cites this record for several concepts in one facet",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LEVERS.json",
+     "locator": "[id=heatrules] id=\"heatrules\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "levers"
+  },
+  {
+   "id": "assignment:levers:heatrules/CS-C-000134",
+   "record": "levers:heatrules",
+   "concept": "CS-C-000134",
+   "field": "when",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a season's action may be preparation or response",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LEVERS.json",
+     "locator": "[id=heatrules] when=\"season\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "levers"
+  },
+  {
+   "id": "assignment:levers:heatrules/CS-C-000137",
+   "record": "levers:heatrules",
+   "concept": "CS-C-000137",
+   "field": "when",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a season's action may be preparation or response",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LEVERS.json",
+     "locator": "[id=heatrules] when=\"season\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "levers"
+  },
+  {
+   "id": "assignment:levers:keepgreen/CS-C-000110",
+   "record": "levers:keepgreen",
+   "concept": "CS-C-000110",
+   "field": "id",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: keeping trees alive is a maintenance cycle",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LEVERS.json",
+     "locator": "[id=keepgreen] id=\"keepgreen\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "levers"
+  },
+  {
+   "id": "assignment:levers:keepgreen/CS-C-000140",
+   "record": "levers:keepgreen",
+   "concept": "CS-C-000140",
+   "field": "id",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: keeping trees alive is a maintenance cycle",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LEVERS.json",
+     "locator": "[id=keepgreen] id=\"keepgreen\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "levers"
+  },
+  {
+   "id": "assignment:levers:keepinschool/CS-C-000040",
+   "record": "levers:keepinschool",
+   "concept": "CS-C-000040",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'school'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LEVERS.json",
+     "locator": "[id=keepinschool] title=\"school\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "levers"
+  },
+  {
+   "id": "assignment:levers:keepinschool/CS-C-000044",
+   "record": "levers:keepinschool",
+   "concept": "CS-C-000044",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'children'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LEVERS.json",
+     "locator": "[id=keepinschool] title=\"children\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "levers"
+  },
+  {
+   "id": "assignment:levers:keepinschool/CS-C-000134",
+   "record": "levers:keepinschool",
+   "concept": "CS-C-000134",
+   "field": "when",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a season's action may be preparation or response",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LEVERS.json",
+     "locator": "[id=keepinschool] when=\"season\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "levers"
+  },
+  {
+   "id": "assignment:levers:keepinschool/CS-C-000137",
+   "record": "levers:keepinschool",
+   "concept": "CS-C-000137",
+   "field": "when",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a season's action may be preparation or response",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LEVERS.json",
+     "locator": "[id=keepinschool] when=\"season\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "levers"
+  },
+  {
+   "id": "assignment:levers:keepinschool/CS-C-000203",
+   "record": "levers:keepinschool",
+   "concept": "CS-C-000203",
+   "field": "id",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: children kept in school",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LEVERS.json",
+     "locator": "[id=keepinschool] id=\"keepinschool\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "levers"
+  },
+  {
+   "id": "assignment:levers:maternalheat/CS-C-000046",
+   "record": "levers:maternalheat",
+   "concept": "CS-C-000046",
+   "field": "id",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: pregnancy and newborn care",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LEVERS.json",
+     "locator": "[id=maternalheat] id=\"maternalheat\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "levers"
+  },
+  {
+   "id": "assignment:levers:maternalheat/CS-C-000134",
+   "record": "levers:maternalheat",
+   "concept": "CS-C-000134",
+   "field": "when",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a season's action may be preparation or response",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LEVERS.json",
+     "locator": "[id=maternalheat] when=\"season\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "levers"
+  },
+  {
+   "id": "assignment:levers:maternalheat/CS-C-000137",
+   "record": "levers:maternalheat",
+   "concept": "CS-C-000137",
+   "field": "when",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a season's action may be preparation or response",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LEVERS.json",
+     "locator": "[id=maternalheat] when=\"season\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "levers"
+  },
+  {
+   "id": "assignment:levers:mindheat/CS-C-000073",
+   "record": "levers:mindheat",
+   "concept": "CS-C-000073",
+   "field": "id",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: mental health in heat plans",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LEVERS.json",
+     "locator": "[id=mindheat] id=\"mindheat\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "levers"
+  },
+  {
+   "id": "assignment:levers:pumpbackup/CS-C-000085",
+   "record": "levers:pumpbackup",
+   "concept": "CS-C-000085",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'power'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LEVERS.json",
+     "locator": "[id=pumpbackup] title=\"power\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "levers"
+  },
+  {
+   "id": "assignment:levers:pumpbackup/CS-C-000105",
+   "record": "levers:pumpbackup",
+   "concept": "CS-C-000105",
+   "field": "id",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: backup power keeps water running",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LEVERS.json",
+     "locator": "[id=pumpbackup] id=\"pumpbackup\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "levers"
+  },
+  {
+   "id": "assignment:levers:readyclinics/CS-C-000087",
+   "record": "levers:readyclinics",
+   "concept": "CS-C-000087",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'health services'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LEVERS.json",
+     "locator": "[id=readyclinics] title=\"health services\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "levers"
+  },
+  {
+   "id": "assignment:levers:readyclinics/CS-C-000105",
+   "record": "levers:readyclinics",
+   "concept": "CS-C-000105",
+   "field": "id",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: keeping health services running",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LEVERS.json",
+     "locator": "[id=readyclinics] id=\"readyclinics\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "levers"
+  },
+  {
+   "id": "assignment:levers:readyclinics/CS-C-000134",
+   "record": "levers:readyclinics",
+   "concept": "CS-C-000134",
+   "field": "when",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a season's action may be preparation or response",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LEVERS.json",
+     "locator": "[id=readyclinics] when=\"season\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "levers"
+  },
+  {
+   "id": "assignment:levers:readyclinics/CS-C-000137",
+   "record": "levers:readyclinics",
+   "concept": "CS-C-000137",
+   "field": "when",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a season's action may be preparation or response",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LEVERS.json",
+     "locator": "[id=readyclinics] when=\"season\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "levers"
+  },
+  {
+   "id": "assignment:levers:riskpools/CS-C-000159",
+   "record": "levers:riskpools",
+   "concept": "CS-C-000159",
+   "field": "id",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a shared risk pool",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LEVERS.json",
+     "locator": "[id=riskpools] id=\"riskpools\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "levers"
+  },
+  {
+   "id": "assignment:levers:riskpools/CS-C-000161",
+   "record": "levers:riskpools",
+   "concept": "CS-C-000161",
+   "field": "id",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a shared risk pool",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LEVERS.json",
+     "locator": "[id=riskpools] id=\"riskpools\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "levers"
+  }
+ ]
+}

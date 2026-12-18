@@ -49,6 +49,33 @@ Built under the 6.0A.1 amendment. Details in `TAXONOMY-DATA-ARCHITECTURE.md` and
 
 **Implemented and verified:** the files above, rebuilt by the scripts; `node tools/check-all.js --only taxonomy` passes. **Approved:** nothing new; the 232 concepts approved under D-0013 are unchanged and still hash-bound. **Published:** nothing; the folders are not served.
 
+## Gate 03: content classification (18 December 2026)
+
+Every eligible record in 34 collections was read through reversible sidecars in `data/taxonomy/classification/` (not served). `node tools/taxonomy/classify.js` rebuilds them; `--check` fails when the committed files differ. No source record changed.
+
+| Deliverable | File | State |
+| --- | --- | --- |
+| Collections and register | `tools/taxonomy/collections.js`, `classification/register.json` | 34 collections with their loaders, controlled fields, question checks and framework kind; every tracked data file is a collection or a bounded exclusion with its reason |
+| Lookup tables | `research/2026-12/heat-taxonomy/lookups.js`, `classification/lookups.json` | exact controlled values only; cue words propose candidates in titles; proposed (D-0027) |
+| Direct tags | `classification/assignments/` | 2,652 drafts, each with the field and value it rests on |
+| Candidates | `classification/candidates/` | 1,457 inferred tags, on their own path, never counted or public |
+| Coverage | `classification/coverage.csv`, `coverage.json` | 2,284 eligible: 1,320 supported, 387 partial, 577 unresolved, 0 unassessed; records and tags counted apart |
+| Unresolved | `classification/unresolved.json` | every open item: record, facet, reason, next check |
+| Framework readings | `classification/framework-relevance.json` | 895 readings: 683 insufficient information, 204 outside assessed scope, 8 sectoral guidance required; no official classification, no tier |
+| Review queue | `classification/review-queue.csv` | every inferred, finance, status, contested and framework reading, and a stratified sample of direct tags |
+| Ledger | `classification/ledger.json` | batches of 25, completed ids and source hashes; stale approved tags listed (none: nothing is approved) |
+| Tests | `tools/taxonomy/test.js` section 12 | partition, provenance, schema, separate paths, no population from a place, the proposal fixture, stale tags, framework rules, register, two identical runs, Prompt 01 files unchanged |
+| Decision log | `decision-log.csv` | D-0027 to D-0031 proposed |
+
+**Where coverage is thin.** Assessment is not classification: an unresolved record was read and holds no tag.
+- Learning questions (62), STALLS (7), the two national records and most knowledge-base records hold no controlled field a lookup can read; they are unresolved, not tagged from their words.
+- Organisations: 190 of 389 are in list groups that name no role (geography or topic groups), and every list role is undated.
+- Living Knowledge claims and evidence studies rest mostly on candidates (direct share 0.21 and 0.14): how a claim was established is often "reported", which may be interviews, a survey or local knowledge.
+- City ecosystem activities: "underway" and "completed" may be a pilot, a service or a finished study, so status stays a candidate (direct share 0.14).
+- No solutions record states rights; no Signals record's sources carry a publication date apart from the event date; who bears the risk is recorded only for insurance products and heat economy flows.
+
+**Implemented and verified:** the files above; `node tools/check-all.js --only taxonomy` passes. **Approved:** nothing; every tag is a draft or awaits review, and `reviewRef` is null throughout. **Published:** nothing; `integration` stays false.
+
 ## Open
 
 - Restage UNDRR MH0501, ISO 7243, Climate Bonds and the W3C pages through readable copies; rerun `build.js`.
@@ -57,4 +84,5 @@ Built under the 6.0A.1 amendment. Details in `TAXONOMY-DATA-ARCHITECTURE.md` and
 - Owner to decide D-0014 to D-0021 and the four draft concepts and six refinements from the amendment.
 - Owner to decide D-0022 to D-0026 (Prompt 02).
 - One warning to resolve by decision: approved CS-C-000093 links to draft CS-C-000027; the public view leaves the link out until one of them changes.
-- Prompt 03: the reviewed public view under `/evidence/heat-taxonomy/`.
+- Owner to decide D-0027 to D-0031 (Prompt 03) and to review the queue in `classification/review-queue.csv`; approving a tag writes its decision id into `reviewRef`.
+- Prompt 04 onward: the reviewed public view under `/evidence/heat-taxonomy/`.

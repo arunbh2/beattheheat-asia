@@ -1,0 +1,1025 @@
+{
+ "collection": "cities",
+ "source": "data/core/LIVE_CITIES.json + CITY_PROFILES.json",
+ "version": "0.1.0",
+ "note": "Direct tags from exact controlled values, all drafts under D-0027. Candidates are kept in ../candidates/. A record's state: supported (a direct tag, nothing open), partial (direct tags with an open item, or candidates only), unresolved (no tag).",
+ "records": [
+  {
+   "record": "cities:ahmedabad",
+   "sourceHash": "9fccf63d76b5ab29",
+   "state": "supported",
+   "answers": {
+    "date": false,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": true,
+    "thresholds": true,
+    "implementation": true
+   },
+   "links": [
+    "organisations:ahmedabad",
+    "organisations:aidmi",
+    "organisations:c40",
+    "organisations:hera",
+    "organisations:ibisa",
+    "organisations:indianinstituteofpublich",
+    "organisations:mht",
+    "organisations:nrdc-india"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "cities:akola",
+   "sourceHash": "3aeb4a7edfaa41a6",
+   "state": "supported",
+   "answers": {
+    "date": false,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": true,
+    "thresholds": true,
+    "implementation": true
+   },
+   "links": [
+    "organisations:aidmi",
+    "organisations:krushivikas",
+    "organisations:practicalaction"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "cities:bangkok",
+   "sourceHash": "1a59fc25ea310723",
+   "state": "supported",
+   "answers": {
+    "date": false,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": true,
+    "thresholds": true,
+    "implementation": false
+   },
+   "links": [
+    "organisations:adb",
+    "organisations:bangkokmetropolitanadmin",
+    "organisations:bot",
+    "organisations:homenet",
+    "organisations:undp"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "cities:bengaluru",
+   "sourceHash": "36ed000d4ce74a9c",
+   "state": "supported",
+   "answers": {
+    "date": false,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": true,
+    "thresholds": true,
+    "implementation": false
+   },
+   "links": [
+    "organisations:artpark",
+    "organisations:baf",
+    "organisations:bengaluruheatcollective",
+    "organisations:bengalurunorthcitycorp",
+    "organisations:bengalurusouthcitycorp",
+    "organisations:bengalurusustainabilityf",
+    "organisations:bruhatbengalurumahanagar",
+    "organisations:c40",
+    "organisations:cstep",
+    "organisations:greaterbengaluruautho",
+    "organisations:hasirudala",
+    "organisations:heatwatch",
+    "organisations:jansahas",
+    "organisations:sensinglocal",
+    "organisations:socratus",
+    "organisations:wriindia"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "cities:bhubaneswar",
+   "sourceHash": "ce6fd6d3ed7523c8",
+   "state": "supported",
+   "answers": {
+    "date": false,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": true,
+    "thresholds": true,
+    "implementation": false
+   },
+   "links": [
+    "organisations:bhubaneswarmunicipalcorp",
+    "organisations:iforest",
+    "organisations:irade",
+    "organisations:singaporeethcentre"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "cities:chattogram",
+   "sourceHash": "f8e445d2af12caf7",
+   "state": "supported",
+   "answers": {
+    "date": false,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": true,
+    "thresholds": true,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "cities:chennai",
+   "sourceHash": "79805ba3bdb3d894",
+   "state": "supported",
+   "answers": {
+    "date": false,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": true,
+    "thresholds": true,
+    "implementation": true
+   },
+   "links": [
+    "organisations:ceew",
+    "organisations:ceptuniversity",
+    "organisations:coolcoalition",
+    "organisations:greaterchennaicorp",
+    "organisations:tngcc"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "cities:chiangmai",
+   "sourceHash": "a6cd95c274962e6c",
+   "state": "supported",
+   "answers": {
+    "date": false,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": true,
+    "thresholds": true,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "cities:colombo",
+   "sourceHash": "345d6a8056cf37d7",
+   "state": "supported",
+   "answers": {
+    "date": false,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": true,
+    "thresholds": true,
+    "implementation": false
+   },
+   "links": [
+    "organisations:apn",
+    "organisations:escap",
+    "organisations:wmo"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "cities:delhi",
+   "sourceHash": "41a3ca14c84cb0ce",
+   "state": "supported",
+   "answers": {
+    "date": false,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": true,
+    "thresholds": true,
+    "implementation": true
+   },
+   "links": [
+    "organisations:ceew",
+    "organisations:cse",
+    "organisations:greenpeaceindia",
+    "organisations:heatwatch",
+    "organisations:igsss",
+    "organisations:imd",
+    "organisations:mht",
+    "organisations:nationalhawkersfed",
+    "organisations:ncdc",
+    "organisations:ndma",
+    "organisations:seeds",
+    "organisations:sewa",
+    "organisations:wiego"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "cities:dhaka",
+   "sourceHash": "4eb6e9d2811e9aae",
+   "state": "supported",
+   "answers": {
+    "date": false,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": true,
+    "thresholds": true,
+    "implementation": true
+   },
+   "links": [
+    "organisations:bangladeshbank",
+    "organisations:bdrcs",
+    "organisations:bracngo",
+    "organisations:crc",
+    "organisations:dncc",
+    "organisations:icddrb",
+    "organisations:iclei",
+    "organisations:ifrc",
+    "organisations:iwmbangladesh",
+    "organisations:practicalaction",
+    "organisations:shaktifoundation"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "cities:hanoi",
+   "sourceHash": "d1f326cf181f9982",
+   "state": "supported",
+   "answers": {
+    "date": false,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": true,
+    "thresholds": true,
+    "implementation": false
+   },
+   "links": [
+    "organisations:sbv"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "cities:hochiminh",
+   "sourceHash": "776374cd80a0393a",
+   "state": "supported",
+   "answers": {
+    "date": false,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": true,
+    "thresholds": true,
+    "implementation": false
+   },
+   "links": [
+    "organisations:cornellgli"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "cities:hyderabad",
+   "sourceHash": "2ac69e4c77b7043f",
+   "state": "supported",
+   "answers": {
+    "date": false,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": true,
+    "thresholds": true,
+    "implementation": false
+   },
+   "links": [
+    "organisations:asci",
+    "organisations:ghmc",
+    "organisations:iiith",
+    "organisations:maudtelangana",
+    "organisations:nrdc-india",
+    "organisations:unicef"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "cities:jakarta",
+   "sourceHash": "bb86b609c4d8a024",
+   "state": "supported",
+   "answers": {
+    "date": false,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": true,
+    "thresholds": true,
+    "implementation": false
+   },
+   "links": [
+    "organisations:komida",
+    "organisations:nusantarafund",
+    "organisations:ojk"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "cities:jalgaon",
+   "sourceHash": "8bc96a9526479771",
+   "state": "supported",
+   "answers": {
+    "date": false,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": true,
+    "thresholds": true,
+    "implementation": true
+   },
+   "links": [
+    "organisations:aidmi",
+    "organisations:krushivikas",
+    "organisations:mht",
+    "organisations:practicalaction"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "cities:kathmandu",
+   "sourceHash": "a89470a8cdd3be3c",
+   "state": "supported",
+   "answers": {
+    "date": false,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": true,
+    "thresholds": true,
+    "implementation": false
+   },
+   "links": [
+    "organisations:ndrrma",
+    "organisations:nrb",
+    "organisations:nrcs",
+    "organisations:pci",
+    "organisations:practicalaction",
+    "organisations:tewa",
+    "organisations:unhabitat",
+    "organisations:worldbank"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "cities:kolkata",
+   "sourceHash": "3aa2a1873213a674",
+   "state": "supported",
+   "answers": {
+    "date": false,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": true,
+    "thresholds": true,
+    "implementation": false
+   },
+   "links": [
+    "organisations:cse",
+    "organisations:forskningsradet",
+    "organisations:kolkatamunicipalcorp",
+    "organisations:nsf"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "cities:manila",
+   "sourceHash": "78fea2eea8eb8169",
+   "state": "supported",
+   "answers": {
+    "date": false,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": true,
+    "thresholds": true,
+    "implementation": false
+   },
+   "links": [
+    "organisations:deped",
+    "organisations:pagasa"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "cities:mumbai",
+   "sourceHash": "52cef9e32a59e1d1",
+   "state": "supported",
+   "answers": {
+    "date": false,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": true,
+    "thresholds": true,
+    "implementation": true
+   },
+   "links": [
+    "organisations:c40",
+    "organisations:cbalance",
+    "organisations:hdfclife",
+    "organisations:iclei",
+    "organisations:tarutium",
+    "organisations:wriindia"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "cities:nanded",
+   "sourceHash": "948d6a5d9a342e5f",
+   "state": "supported",
+   "answers": {
+    "date": false,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": true,
+    "thresholds": true,
+    "implementation": true
+   },
+   "links": [
+    "organisations:aidmi",
+    "organisations:practicalaction",
+    "organisations:ssm"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "cities:phnompenh",
+   "sourceHash": "37295874c7159e0a",
+   "state": "supported",
+   "answers": {
+    "date": false,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": true,
+    "thresholds": true,
+    "implementation": false
+   },
+   "links": [
+    "organisations:adb",
+    "organisations:escap",
+    "organisations:worldbank"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "cities:quezoncity",
+   "sourceHash": "b36c2630b97e0c08",
+   "state": "supported",
+   "answers": {
+    "date": false,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": true,
+    "thresholds": true,
+    "implementation": false
+   },
+   "links": [
+    "organisations:quezoncitygovernment"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "cities:singapore",
+   "sourceHash": "5bc6d90b1e0acbd7",
+   "state": "supported",
+   "answers": {
+    "date": false,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": true,
+    "thresholds": true,
+    "implementation": true
+   },
+   "links": [
+    "organisations:c40",
+    "organisations:ghhinsea",
+    "organisations:mas",
+    "organisations:ministryofsustainability",
+    "organisations:mom",
+    "organisations:nea",
+    "organisations:nrfsg",
+    "organisations:smu"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "cities:surabaya",
+   "sourceHash": "dcd63b2dfcadd5a9",
+   "state": "supported",
+   "answers": {
+    "date": false,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": true,
+    "thresholds": true,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  }
+ ],
+ "assignments": [
+  {
+   "id": "assignment:cities:ahmedabad/CS-C-000224",
+   "record": "cities:ahmedabad",
+   "concept": "CS-C-000224",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a city in the site's list of covered cities",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LIVE_CITIES.json",
+     "locator": "[id=ahmedabad] (collection)=\"cities\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "cities"
+  },
+  {
+   "id": "assignment:cities:akola/CS-C-000224",
+   "record": "cities:akola",
+   "concept": "CS-C-000224",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a city in the site's list of covered cities",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LIVE_CITIES.json",
+     "locator": "[id=akola] (collection)=\"cities\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "cities"
+  },
+  {
+   "id": "assignment:cities:bangkok/CS-C-000224",
+   "record": "cities:bangkok",
+   "concept": "CS-C-000224",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a city in the site's list of covered cities",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LIVE_CITIES.json",
+     "locator": "[id=bangkok] (collection)=\"cities\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "cities"
+  },
+  {
+   "id": "assignment:cities:bengaluru/CS-C-000224",
+   "record": "cities:bengaluru",
+   "concept": "CS-C-000224",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a city in the site's list of covered cities",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LIVE_CITIES.json",
+     "locator": "[id=bengaluru] (collection)=\"cities\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "cities"
+  },
+  {
+   "id": "assignment:cities:bhubaneswar/CS-C-000224",
+   "record": "cities:bhubaneswar",
+   "concept": "CS-C-000224",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a city in the site's list of covered cities",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LIVE_CITIES.json",
+     "locator": "[id=bhubaneswar] (collection)=\"cities\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "cities"
+  },
+  {
+   "id": "assignment:cities:chattogram/CS-C-000224",
+   "record": "cities:chattogram",
+   "concept": "CS-C-000224",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a city in the site's list of covered cities",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LIVE_CITIES.json",
+     "locator": "[id=chattogram] (collection)=\"cities\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "cities"
+  },
+  {
+   "id": "assignment:cities:chennai/CS-C-000224",
+   "record": "cities:chennai",
+   "concept": "CS-C-000224",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a city in the site's list of covered cities",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LIVE_CITIES.json",
+     "locator": "[id=chennai] (collection)=\"cities\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "cities"
+  },
+  {
+   "id": "assignment:cities:chiangmai/CS-C-000224",
+   "record": "cities:chiangmai",
+   "concept": "CS-C-000224",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a city in the site's list of covered cities",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LIVE_CITIES.json",
+     "locator": "[id=chiangmai] (collection)=\"cities\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "cities"
+  },
+  {
+   "id": "assignment:cities:colombo/CS-C-000224",
+   "record": "cities:colombo",
+   "concept": "CS-C-000224",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a city in the site's list of covered cities",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LIVE_CITIES.json",
+     "locator": "[id=colombo] (collection)=\"cities\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "cities"
+  },
+  {
+   "id": "assignment:cities:delhi/CS-C-000224",
+   "record": "cities:delhi",
+   "concept": "CS-C-000224",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a city in the site's list of covered cities",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LIVE_CITIES.json",
+     "locator": "[id=delhi] (collection)=\"cities\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "cities"
+  },
+  {
+   "id": "assignment:cities:dhaka/CS-C-000224",
+   "record": "cities:dhaka",
+   "concept": "CS-C-000224",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a city in the site's list of covered cities",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LIVE_CITIES.json",
+     "locator": "[id=dhaka] (collection)=\"cities\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "cities"
+  },
+  {
+   "id": "assignment:cities:hanoi/CS-C-000224",
+   "record": "cities:hanoi",
+   "concept": "CS-C-000224",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a city in the site's list of covered cities",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LIVE_CITIES.json",
+     "locator": "[id=hanoi] (collection)=\"cities\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "cities"
+  },
+  {
+   "id": "assignment:cities:hochiminh/CS-C-000224",
+   "record": "cities:hochiminh",
+   "concept": "CS-C-000224",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a city in the site's list of covered cities",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LIVE_CITIES.json",
+     "locator": "[id=hochiminh] (collection)=\"cities\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "cities"
+  },
+  {
+   "id": "assignment:cities:hyderabad/CS-C-000224",
+   "record": "cities:hyderabad",
+   "concept": "CS-C-000224",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a city in the site's list of covered cities",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LIVE_CITIES.json",
+     "locator": "[id=hyderabad] (collection)=\"cities\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "cities"
+  },
+  {
+   "id": "assignment:cities:jakarta/CS-C-000224",
+   "record": "cities:jakarta",
+   "concept": "CS-C-000224",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a city in the site's list of covered cities",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LIVE_CITIES.json",
+     "locator": "[id=jakarta] (collection)=\"cities\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "cities"
+  },
+  {
+   "id": "assignment:cities:jalgaon/CS-C-000224",
+   "record": "cities:jalgaon",
+   "concept": "CS-C-000224",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a city in the site's list of covered cities",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LIVE_CITIES.json",
+     "locator": "[id=jalgaon] (collection)=\"cities\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "cities"
+  },
+  {
+   "id": "assignment:cities:kathmandu/CS-C-000224",
+   "record": "cities:kathmandu",
+   "concept": "CS-C-000224",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a city in the site's list of covered cities",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LIVE_CITIES.json",
+     "locator": "[id=kathmandu] (collection)=\"cities\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "cities"
+  },
+  {
+   "id": "assignment:cities:kolkata/CS-C-000224",
+   "record": "cities:kolkata",
+   "concept": "CS-C-000224",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a city in the site's list of covered cities",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LIVE_CITIES.json",
+     "locator": "[id=kolkata] (collection)=\"cities\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "cities"
+  },
+  {
+   "id": "assignment:cities:manila/CS-C-000224",
+   "record": "cities:manila",
+   "concept": "CS-C-000224",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a city in the site's list of covered cities",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LIVE_CITIES.json",
+     "locator": "[id=manila] (collection)=\"cities\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "cities"
+  },
+  {
+   "id": "assignment:cities:mumbai/CS-C-000224",
+   "record": "cities:mumbai",
+   "concept": "CS-C-000224",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a city in the site's list of covered cities",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LIVE_CITIES.json",
+     "locator": "[id=mumbai] (collection)=\"cities\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "cities"
+  },
+  {
+   "id": "assignment:cities:nanded/CS-C-000224",
+   "record": "cities:nanded",
+   "concept": "CS-C-000224",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a city in the site's list of covered cities",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LIVE_CITIES.json",
+     "locator": "[id=nanded] (collection)=\"cities\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "cities"
+  },
+  {
+   "id": "assignment:cities:phnompenh/CS-C-000224",
+   "record": "cities:phnompenh",
+   "concept": "CS-C-000224",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a city in the site's list of covered cities",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LIVE_CITIES.json",
+     "locator": "[id=phnompenh] (collection)=\"cities\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "cities"
+  },
+  {
+   "id": "assignment:cities:quezoncity/CS-C-000224",
+   "record": "cities:quezoncity",
+   "concept": "CS-C-000224",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a city in the site's list of covered cities",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LIVE_CITIES.json",
+     "locator": "[id=quezoncity] (collection)=\"cities\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "cities"
+  },
+  {
+   "id": "assignment:cities:singapore/CS-C-000224",
+   "record": "cities:singapore",
+   "concept": "CS-C-000224",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a city in the site's list of covered cities",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LIVE_CITIES.json",
+     "locator": "[id=singapore] (collection)=\"cities\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "cities"
+  },
+  {
+   "id": "assignment:cities:surabaya/CS-C-000224",
+   "record": "cities:surabaya",
+   "concept": "CS-C-000224",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a city in the site's list of covered cities",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LIVE_CITIES.json",
+     "locator": "[id=surabaya] (collection)=\"cities\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "cities"
+  }
+ ]
+}

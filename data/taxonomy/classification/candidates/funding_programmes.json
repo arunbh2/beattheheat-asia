@@ -1,0 +1,43 @@
+{
+ "collection": "funding_programmes",
+ "version": "0.1.0",
+ "note": "Inferred tags: unapproved suggestions for a person to read. Never counted as support and never in a public artefact.",
+ "assignments": [
+  {
+   "id": "assignment:funding_programmes:prog-cerf-aa/CS-C-000136",
+   "record": "funding_programmes:prog-cerf-aa",
+   "concept": "CS-C-000136",
+   "field": "name",
+   "method": "inferred",
+   "reason": "label match in name: 'anticipatory action'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/funding/programmes.json",
+     "locator": "records[id=prog-cerf-aa] name=\"anticipatory action\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "funding_programmes"
+  },
+  {
+   "id": "assignment:funding_programmes:prog-gcf-accredited/CS-C-000156",
+   "record": "funding_programmes:prog-gcf-accredited",
+   "concept": "CS-C-000156",
+   "field": "instruments",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: debt not stated as concessional",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/funding/programmes.json",
+     "locator": "records[id=prog-gcf-accredited] instruments=\"debt\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "funding_programmes"
+  }
+ ]
+}

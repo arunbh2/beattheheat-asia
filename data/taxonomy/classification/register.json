@@ -1,0 +1,4225 @@
+{
+ "note": "Every tracked file under data/ (the taxonomy's own folder aside) and every research file a collection reads: a collection (read by its loader in tools/taxonomy/collections.js) or a bounded exclusion with its reason.",
+ "files": [
+  {
+   "file": "data/README.md",
+   "disposition": "excluded",
+   "reason": "corpus index, monthly report, scenario or empty partner slots: not heat records (the AIDMI index is read on its own page)"
+  },
+  {
+   "file": "data/atlas-india/conditions.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/geometry/andaman-nicobar.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/geometry/andaman-nicobar.sub.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/geometry/andhra-pradesh.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/geometry/arunachal-pradesh.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/geometry/assam.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/geometry/bihar.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/geometry/chandigarh.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/geometry/chhattisgarh.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/geometry/chhattisgarh.sub.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/geometry/dadra-and-nagar-haveli-and-daman-and-diu.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/geometry/delhi.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/geometry/goa.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/geometry/gujarat.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/geometry/haryana.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/geometry/himachal-pradesh.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/geometry/india.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/geometry/jammu-kashmir.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/geometry/jharkhand.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/geometry/karnataka.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/geometry/kerala.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/geometry/ladakh.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/geometry/lakshadweep.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/geometry/madhya-pradesh.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/geometry/maharashtra.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/geometry/maharashtra.sub.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/geometry/manipur.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/geometry/meghalaya.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/geometry/mizoram.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/geometry/nagaland.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/geometry/odisha.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/geometry/puducherry.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/geometry/punjab.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/geometry/rajasthan.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/geometry/sikkim.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/geometry/tamil-nadu.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/geometry/telangana.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/geometry/tripura.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/geometry/uttar-pradesh.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/geometry/uttarakhand.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/geometry/west-bengal.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/observed/andaman-nicobar.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/observed/andhra-pradesh.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/observed/arunachal-pradesh.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/observed/assam.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/observed/bihar.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/observed/chandigarh.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/observed/chhattisgarh.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/observed/dadra-and-nagar-haveli-and-daman-and-diu.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/observed/delhi.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/observed/goa.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/observed/gujarat.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/observed/haryana.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/observed/himachal-pradesh.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/observed/jammu-kashmir.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/observed/jharkhand.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/observed/karnataka.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/observed/kerala.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/observed/ladakh.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/observed/lakshadweep.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/observed/madhya-pradesh.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/observed/maharashtra.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/observed/manipur.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/observed/meghalaya.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/observed/mizoram.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/observed/nagaland.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/observed/odisha.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/observed/puducherry.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/observed/punjab.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/observed/rajasthan.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/observed/sikkim.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/observed/tamil-nadu.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/observed/telangana.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/observed/tripura.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/observed/uttar-pradesh.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/observed/uttarakhand.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/observed/west-bengal.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/projections/andaman-nicobar.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/projections/andhra-pradesh.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/projections/arunachal-pradesh.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/projections/assam.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/projections/bihar.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/projections/chandigarh.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/projections/chhattisgarh.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/projections/dadra-and-nagar-haveli-and-daman-and-diu.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/projections/delhi.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/projections/goa.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/projections/gujarat.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/projections/haryana.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/projections/himachal-pradesh.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/projections/jammu-kashmir.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/projections/jharkhand.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/projections/karnataka.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/projections/kerala.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/projections/ladakh.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/projections/lakshadweep.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/projections/madhya-pradesh.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/projections/maharashtra.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/projections/manipur.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/projections/meghalaya.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/projections/mizoram.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/projections/nagaland.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/projections/odisha.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/projections/puducherry.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/projections/punjab.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/projections/rajasthan.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/projections/sikkim.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/projections/tamil-nadu.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/projections/telangana.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/projections/tripura.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/projections/uttar-pradesh.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/projections/uttarakhand.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/projections/west-bengal.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/spine.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/subdistricts.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/weights/cpc050.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/weights/imd100.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/weights/nex025-sub.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/atlas-india/weights/nex025.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/city-districts/bangkok.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/city-districts/delhi.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/city-districts/hochiminh.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/city-districts/jakarta.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/city-districts/phnompenh.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/city-ecosystems/README.md",
+   "disposition": "excluded",
+   "reason": "documentation of a data folder: describes the schema, holds no records"
+  },
+  {
+   "file": "data/city-ecosystems/ahmedabad.json",
+   "disposition": "collection",
+   "reason": null
+  },
+  {
+   "file": "data/city-ecosystems/bangkok.json",
+   "disposition": "collection",
+   "reason": null
+  },
+  {
+   "file": "data/city-ecosystems/bengaluru.json",
+   "disposition": "collection",
+   "reason": null
+  },
+  {
+   "file": "data/city-ecosystems/bhubaneswar.json",
+   "disposition": "collection",
+   "reason": null
+  },
+  {
+   "file": "data/city-ecosystems/chennai.json",
+   "disposition": "collection",
+   "reason": null
+  },
+  {
+   "file": "data/city-ecosystems/delhi.json",
+   "disposition": "collection",
+   "reason": null
+  },
+  {
+   "file": "data/city-ecosystems/dhaka.json",
+   "disposition": "collection",
+   "reason": null
+  },
+  {
+   "file": "data/city-ecosystems/hyderabad.json",
+   "disposition": "collection",
+   "reason": null
+  },
+  {
+   "file": "data/city-ecosystems/jakarta.json",
+   "disposition": "collection",
+   "reason": null
+  },
+  {
+   "file": "data/city-ecosystems/kathmandu.json",
+   "disposition": "collection",
+   "reason": null
+  },
+  {
+   "file": "data/city-ecosystems/kolkata.json",
+   "disposition": "collection",
+   "reason": null
+  },
+  {
+   "file": "data/city-ecosystems/mumbai.json",
+   "disposition": "collection",
+   "reason": null
+  },
+  {
+   "file": "data/city-ecosystems/singapore.json",
+   "disposition": "collection",
+   "reason": null
+  },
+  {
+   "file": "data/city-history/ahmedabad.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/city-history/akola.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/city-history/bangkok.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/city-history/bengaluru.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/city-history/bhubaneswar.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/city-history/chattogram.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/city-history/chennai.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/city-history/chiangmai.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/city-history/colombo.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/city-history/delhi.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/city-history/dhaka.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/city-history/hanoi.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/city-history/hochiminh.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/city-history/hyderabad.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/city-history/jakarta.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/city-history/jalgaon.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/city-history/kathmandu.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/city-history/kolkata.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/city-history/manila.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/city-history/mumbai.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/city-history/nanded.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/city-history/phnompenh.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/city-history/quezoncity.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/city-history/singapore.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/city-history/surabaya.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/core/ACTION_HORIZONS.json",
+   "disposition": "excluded",
+   "reason": "site words, map layout, planner wording or narrative blocks: page text and configuration, not records; their vocabularies are cited by the codebook"
+  },
+  {
+   "file": "data/core/ACTION_JOURNEYS.json",
+   "disposition": "excluded",
+   "reason": "site words, map layout, planner wording or narrative blocks: page text and configuration, not records; their vocabularies are cited by the codebook"
+  },
+  {
+   "file": "data/core/ACTION_LINES.json",
+   "disposition": "excluded",
+   "reason": "site words, map layout, planner wording or narrative blocks: page text and configuration, not records; their vocabularies are cited by the codebook"
+  },
+  {
+   "file": "data/core/ACTION_SETTINGS.json",
+   "disposition": "excluded",
+   "reason": "site words, map layout, planner wording or narrative blocks: page text and configuration, not records; their vocabularies are cited by the codebook"
+  },
+  {
+   "file": "data/core/AT_RISK.json",
+   "disposition": "collection",
+   "reason": null
+  },
+  {
+   "file": "data/core/AT_RISK_BARRIERS.json",
+   "disposition": "excluded",
+   "reason": "site words, map layout, planner wording or narrative blocks: page text and configuration, not records; their vocabularies are cited by the codebook"
+  },
+  {
+   "file": "data/core/CITY_HAP.json",
+   "disposition": "excluded",
+   "reason": "site words, map layout, planner wording or narrative blocks: page text and configuration, not records; their vocabularies are cited by the codebook"
+  },
+  {
+   "file": "data/core/CITY_PROFILES.json",
+   "disposition": "collection",
+   "reason": null
+  },
+  {
+   "file": "data/core/CONSEQUENCES.json",
+   "disposition": "collection",
+   "reason": null
+  },
+  {
+   "file": "data/core/COOL_ASK.json",
+   "disposition": "excluded",
+   "reason": "site words, map layout, planner wording or narrative blocks: page text and configuration, not records; their vocabularies are cited by the codebook"
+  },
+  {
+   "file": "data/core/COOL_ASSET_LEVERS.json",
+   "disposition": "excluded",
+   "reason": "site words, map layout, planner wording or narrative blocks: page text and configuration, not records; their vocabularies are cited by the codebook"
+  },
+  {
+   "file": "data/core/COOL_COST_NOTE.json",
+   "disposition": "excluded",
+   "reason": "site words, map layout, planner wording or narrative blocks: page text and configuration, not records; their vocabularies are cited by the codebook"
+  },
+  {
+   "file": "data/core/COOL_EVIDENCE.json",
+   "disposition": "excluded",
+   "reason": "site words, map layout, planner wording or narrative blocks: page text and configuration, not records; their vocabularies are cited by the codebook"
+  },
+  {
+   "file": "data/core/COOL_FX.json",
+   "disposition": "excluded",
+   "reason": "site words, map layout, planner wording or narrative blocks: page text and configuration, not records; their vocabularies are cited by the codebook"
+  },
+  {
+   "file": "data/core/COOL_PLACES.json",
+   "disposition": "collection",
+   "reason": null
+  },
+  {
+   "file": "data/core/COOL_READING.json",
+   "disposition": "excluded",
+   "reason": "site words, map layout, planner wording or narrative blocks: page text and configuration, not records; their vocabularies are cited by the codebook"
+  },
+  {
+   "file": "data/core/COOL_REGION.json",
+   "disposition": "excluded",
+   "reason": "site words, map layout, planner wording or narrative blocks: page text and configuration, not records; their vocabularies are cited by the codebook"
+  },
+  {
+   "file": "data/core/COOL_TRAPS.json",
+   "disposition": "excluded",
+   "reason": "site words, map layout, planner wording or narrative blocks: page text and configuration, not records; their vocabularies are cited by the codebook"
+  },
+  {
+   "file": "data/core/COOL_VALUE.json",
+   "disposition": "excluded",
+   "reason": "site words, map layout, planner wording or narrative blocks: page text and configuration, not records; their vocabularies are cited by the codebook"
+  },
+  {
+   "file": "data/core/EVIDENCE.json",
+   "disposition": "excluded",
+   "reason": "site words, map layout, planner wording or narrative blocks: page text and configuration, not records; their vocabularies are cited by the codebook"
+  },
+  {
+   "file": "data/core/EVIDENCE_STATUS.json",
+   "disposition": "excluded",
+   "reason": "site words, map layout, planner wording or narrative blocks: page text and configuration, not records; their vocabularies are cited by the codebook"
+  },
+  {
+   "file": "data/core/FINANCE.json",
+   "disposition": "excluded",
+   "reason": "site words, map layout, planner wording or narrative blocks: page text and configuration, not records; their vocabularies are cited by the codebook"
+  },
+  {
+   "file": "data/core/FIRST_FIVE.json",
+   "disposition": "excluded",
+   "reason": "site words, map layout, planner wording or narrative blocks: page text and configuration, not records; their vocabularies are cited by the codebook"
+  },
+  {
+   "file": "data/core/GLOSSARY.json",
+   "disposition": "collection",
+   "reason": null
+  },
+  {
+   "file": "data/core/GLOSSARY_GROUPS.json",
+   "disposition": "excluded",
+   "reason": "site words, map layout, planner wording or narrative blocks: page text and configuration, not records; their vocabularies are cited by the codebook"
+  },
+  {
+   "file": "data/core/GUIDE.json",
+   "disposition": "excluded",
+   "reason": "site words, map layout, planner wording or narrative blocks: page text and configuration, not records; their vocabularies are cited by the codebook"
+  },
+  {
+   "file": "data/core/HARM_HOPE.json",
+   "disposition": "excluded",
+   "reason": "site words, map layout, planner wording or narrative blocks: page text and configuration, not records; their vocabularies are cited by the codebook"
+  },
+  {
+   "file": "data/core/HEATWAVES.json",
+   "disposition": "collection",
+   "reason": null
+  },
+  {
+   "file": "data/core/HEATWAVES_NOTE.json",
+   "disposition": "excluded",
+   "reason": "site words, map layout, planner wording or narrative blocks: page text and configuration, not records; their vocabularies are cited by the codebook"
+  },
+  {
+   "file": "data/core/HEATWAVE_DAY.json",
+   "disposition": "excluded",
+   "reason": "site words, map layout, planner wording or narrative blocks: page text and configuration, not records; their vocabularies are cited by the codebook"
+  },
+  {
+   "file": "data/core/HEAT_VISIBILITY.json",
+   "disposition": "excluded",
+   "reason": "site words, map layout, planner wording or narrative blocks: page text and configuration, not records; their vocabularies are cited by the codebook"
+  },
+  {
+   "file": "data/core/HEAT_WEEK.json",
+   "disposition": "excluded",
+   "reason": "site words, map layout, planner wording or narrative blocks: page text and configuration, not records; their vocabularies are cited by the codebook"
+  },
+  {
+   "file": "data/core/HOME_HEATS.json",
+   "disposition": "excluded",
+   "reason": "site words, map layout, planner wording or narrative blocks: page text and configuration, not records; their vocabularies are cited by the codebook"
+  },
+  {
+   "file": "data/core/HOME_OPEN.json",
+   "disposition": "excluded",
+   "reason": "site words, map layout, planner wording or narrative blocks: page text and configuration, not records; their vocabularies are cited by the codebook"
+  },
+  {
+   "file": "data/core/INSTITUTIONS.json",
+   "disposition": "excluded",
+   "reason": "actor types (who acts): used as entity references, never tagged as concepts"
+  },
+  {
+   "file": "data/core/LEVERS.json",
+   "disposition": "collection",
+   "reason": null
+  },
+  {
+   "file": "data/core/LINKS.json",
+   "disposition": "excluded",
+   "reason": "edges between consequences: read as the consequences' relationship direction, not records"
+  },
+  {
+   "file": "data/core/LIVE_CITIES.json",
+   "disposition": "collection",
+   "reason": null
+  },
+  {
+   "file": "data/core/LIVE_FINGERPRINT.json",
+   "disposition": "excluded",
+   "reason": "site words, map layout, planner wording or narrative blocks: page text and configuration, not records; their vocabularies are cited by the codebook"
+  },
+  {
+   "file": "data/core/LIVE_LEVELS.json",
+   "disposition": "excluded",
+   "reason": "site words, map layout, planner wording or narrative blocks: page text and configuration, not records; their vocabularies are cited by the codebook"
+  },
+  {
+   "file": "data/core/LIVE_LEVELS_NOTE.json",
+   "disposition": "excluded",
+   "reason": "site words, map layout, planner wording or narrative blocks: page text and configuration, not records; their vocabularies are cited by the codebook"
+  },
+  {
+   "file": "data/core/LIVE_NOTE.json",
+   "disposition": "excluded",
+   "reason": "site words, map layout, planner wording or narrative blocks: page text and configuration, not records; their vocabularies are cited by the codebook"
+  },
+  {
+   "file": "data/core/LIVE_SOURCES.json",
+   "disposition": "excluded",
+   "reason": "site words, map layout, planner wording or narrative blocks: page text and configuration, not records; their vocabularies are cited by the codebook"
+  },
+  {
+   "file": "data/core/LIVE_WBGT.json",
+   "disposition": "excluded",
+   "reason": "site words, map layout, planner wording or narrative blocks: page text and configuration, not records; their vocabularies are cited by the codebook"
+  },
+  {
+   "file": "data/core/LOOPS.json",
+   "disposition": "collection",
+   "reason": null
+  },
+  {
+   "file": "data/core/LOOP_GROUPS.json",
+   "disposition": "excluded",
+   "reason": "site words, map layout, planner wording or narrative blocks: page text and configuration, not records; their vocabularies are cited by the codebook"
+  },
+  {
+   "file": "data/core/LOOP_PLACES.json",
+   "disposition": "excluded",
+   "reason": "site words, map layout, planner wording or narrative blocks: page text and configuration, not records; their vocabularies are cited by the codebook"
+  },
+  {
+   "file": "data/core/LOOP_SOLUTIONS.json",
+   "disposition": "excluded",
+   "reason": "site words, map layout, planner wording or narrative blocks: page text and configuration, not records; their vocabularies are cited by the codebook"
+  },
+  {
+   "file": "data/core/LOOP_STAKES.json",
+   "disposition": "excluded",
+   "reason": "site words, map layout, planner wording or narrative blocks: page text and configuration, not records; their vocabularies are cited by the codebook"
+  },
+  {
+   "file": "data/core/MARKET_EXPLORER.json",
+   "disposition": "excluded",
+   "reason": "site words, map layout, planner wording or narrative blocks: page text and configuration, not records; their vocabularies are cited by the codebook"
+  },
+  {
+   "file": "data/core/MCR2030.json",
+   "disposition": "excluded",
+   "reason": "site words, map layout, planner wording or narrative blocks: page text and configuration, not records; their vocabularies are cited by the codebook"
+  },
+  {
+   "file": "data/core/NBS_BOOK.json",
+   "disposition": "excluded",
+   "reason": "site words, map layout, planner wording or narrative blocks: page text and configuration, not records; their vocabularies are cited by the codebook"
+  },
+  {
+   "file": "data/core/ORGANISATIONS.json",
+   "disposition": "collection",
+   "reason": null
+  },
+  {
+   "file": "data/core/ORG_FACETS.json",
+   "disposition": "excluded",
+   "reason": "heat network facets and list groups: read with the organisations"
+  },
+  {
+   "file": "data/core/ORG_ROLES.json",
+   "disposition": "excluded",
+   "reason": "heat network facets and list groups: read with the organisations"
+  },
+  {
+   "file": "data/core/ORG_SIDE.json",
+   "disposition": "excluded",
+   "reason": "heat network facets and list groups: read with the organisations"
+  },
+  {
+   "file": "data/core/ORG_SIDES.json",
+   "disposition": "excluded",
+   "reason": "heat network facets and list groups: read with the organisations"
+  },
+  {
+   "file": "data/core/PACKAGES.json",
+   "disposition": "excluded",
+   "reason": "site words, map layout, planner wording or narrative blocks: page text and configuration, not records; their vocabularies are cited by the codebook"
+  },
+  {
+   "file": "data/core/PLACE_SIM.json",
+   "disposition": "excluded",
+   "reason": "site words, map layout, planner wording or narrative blocks: page text and configuration, not records; their vocabularies are cited by the codebook"
+  },
+  {
+   "file": "data/core/PLAN_CAPACITY.json",
+   "disposition": "excluded",
+   "reason": "site words, map layout, planner wording or narrative blocks: page text and configuration, not records; their vocabularies are cited by the codebook"
+  },
+  {
+   "file": "data/core/PLAN_CHANNELS.json",
+   "disposition": "excluded",
+   "reason": "site words, map layout, planner wording or narrative blocks: page text and configuration, not records; their vocabularies are cited by the codebook"
+  },
+  {
+   "file": "data/core/PLAN_CHECKLIST.json",
+   "disposition": "excluded",
+   "reason": "site words, map layout, planner wording or narrative blocks: page text and configuration, not records; their vocabularies are cited by the codebook"
+  },
+  {
+   "file": "data/core/PLAN_CHECKLIST_SOURCES.json",
+   "disposition": "excluded",
+   "reason": "site words, map layout, planner wording or narrative blocks: page text and configuration, not records; their vocabularies are cited by the codebook"
+  },
+  {
+   "file": "data/core/PLAN_CONTINUITY.json",
+   "disposition": "excluded",
+   "reason": "site words, map layout, planner wording or narrative blocks: page text and configuration, not records; their vocabularies are cited by the codebook"
+  },
+  {
+   "file": "data/core/PLAN_COUPLING.json",
+   "disposition": "excluded",
+   "reason": "site words, map layout, planner wording or narrative blocks: page text and configuration, not records; their vocabularies are cited by the codebook"
+  },
+  {
+   "file": "data/core/PLAN_DELIVER.json",
+   "disposition": "excluded",
+   "reason": "site words, map layout, planner wording or narrative blocks: page text and configuration, not records; their vocabularies are cited by the codebook"
+  },
+  {
+   "file": "data/core/PLAN_EXPOSURE.json",
+   "disposition": "excluded",
+   "reason": "site words, map layout, planner wording or narrative blocks: page text and configuration, not records; their vocabularies are cited by the codebook"
+  },
+  {
+   "file": "data/core/PLAN_GROUPS.json",
+   "disposition": "excluded",
+   "reason": "site words, map layout, planner wording or narrative blocks: page text and configuration, not records; their vocabularies are cited by the codebook"
+  },
+  {
+   "file": "data/core/PLAN_LEVELS.json",
+   "disposition": "excluded",
+   "reason": "site words, map layout, planner wording or narrative blocks: page text and configuration, not records; their vocabularies are cited by the codebook"
+  },
+  {
+   "file": "data/core/PLAN_MECHANISMS.json",
+   "disposition": "excluded",
+   "reason": "site words, map layout, planner wording or narrative blocks: page text and configuration, not records; their vocabularies are cited by the codebook"
+  },
+  {
+   "file": "data/core/PLAN_MECH_NOTE.json",
+   "disposition": "excluded",
+   "reason": "site words, map layout, planner wording or narrative blocks: page text and configuration, not records; their vocabularies are cited by the codebook"
+  },
+  {
+   "file": "data/core/PLAN_PAYERS.json",
+   "disposition": "excluded",
+   "reason": "site words, map layout, planner wording or narrative blocks: page text and configuration, not records; their vocabularies are cited by the codebook"
+  },
+  {
+   "file": "data/core/PLAN_PHASES.json",
+   "disposition": "excluded",
+   "reason": "site words, map layout, planner wording or narrative blocks: page text and configuration, not records; their vocabularies are cited by the codebook"
+  },
+  {
+   "file": "data/core/PLAN_PHASE_DEFAULT.json",
+   "disposition": "excluded",
+   "reason": "site words, map layout, planner wording or narrative blocks: page text and configuration, not records; their vocabularies are cited by the codebook"
+  },
+  {
+   "file": "data/core/PLAN_PHASE_SOURCE.json",
+   "disposition": "excluded",
+   "reason": "site words, map layout, planner wording or narrative blocks: page text and configuration, not records; their vocabularies are cited by the codebook"
+  },
+  {
+   "file": "data/core/PLAN_POINTS.json",
+   "disposition": "excluded",
+   "reason": "site words, map layout, planner wording or narrative blocks: page text and configuration, not records; their vocabularies are cited by the codebook"
+  },
+  {
+   "file": "data/core/PLAN_REVIEW.json",
+   "disposition": "excluded",
+   "reason": "site words, map layout, planner wording or narrative blocks: page text and configuration, not records; their vocabularies are cited by the codebook"
+  },
+  {
+   "file": "data/core/PLAN_REVIEWLOG.json",
+   "disposition": "excluded",
+   "reason": "site words, map layout, planner wording or narrative blocks: page text and configuration, not records; their vocabularies are cited by the codebook"
+  },
+  {
+   "file": "data/core/PLAN_TRIGGER_BASES.json",
+   "disposition": "excluded",
+   "reason": "site words, map layout, planner wording or narrative blocks: page text and configuration, not records; their vocabularies are cited by the codebook"
+  },
+  {
+   "file": "data/core/PLAN_TWOWAY.json",
+   "disposition": "excluded",
+   "reason": "site words, map layout, planner wording or narrative blocks: page text and configuration, not records; their vocabularies are cited by the codebook"
+  },
+  {
+   "file": "data/core/PLAN_W2A.json",
+   "disposition": "excluded",
+   "reason": "site words, map layout, planner wording or narrative blocks: page text and configuration, not records; their vocabularies are cited by the codebook"
+  },
+  {
+   "file": "data/core/PLAN_WORKSHOP.json",
+   "disposition": "excluded",
+   "reason": "site words, map layout, planner wording or narrative blocks: page text and configuration, not records; their vocabularies are cited by the codebook"
+  },
+  {
+   "file": "data/core/PLAYBOOKS.json",
+   "disposition": "excluded",
+   "reason": "site words, map layout, planner wording or narrative blocks: page text and configuration, not records; their vocabularies are cited by the codebook"
+  },
+  {
+   "file": "data/core/SECTION_FILMS.json",
+   "disposition": "excluded",
+   "reason": "site words, map layout, planner wording or narrative blocks: page text and configuration, not records; their vocabularies are cited by the codebook"
+  },
+  {
+   "file": "data/core/SECTION_SUMMARIES.json",
+   "disposition": "excluded",
+   "reason": "site words, map layout, planner wording or narrative blocks: page text and configuration, not records; their vocabularies are cited by the codebook"
+  },
+  {
+   "file": "data/core/SITE_ANALYTICS.json",
+   "disposition": "excluded",
+   "reason": "site words, map layout, planner wording or narrative blocks: page text and configuration, not records; their vocabularies are cited by the codebook"
+  },
+  {
+   "file": "data/core/STAKES_LABEL.json",
+   "disposition": "excluded",
+   "reason": "site words, map layout, planner wording or narrative blocks: page text and configuration, not records; their vocabularies are cited by the codebook"
+  },
+  {
+   "file": "data/core/STALLS.json",
+   "disposition": "collection",
+   "reason": null
+  },
+  {
+   "file": "data/core/STORIES.json",
+   "disposition": "excluded",
+   "reason": "site words, map layout, planner wording or narrative blocks: page text and configuration, not records; their vocabularies are cited by the codebook"
+  },
+  {
+   "file": "data/core/STRAIN.json",
+   "disposition": "excluded",
+   "reason": "site words, map layout, planner wording or narrative blocks: page text and configuration, not records; their vocabularies are cited by the codebook"
+  },
+  {
+   "file": "data/core/SYSTEMS.json",
+   "disposition": "collection",
+   "reason": null
+  },
+  {
+   "file": "data/core/WHO_ELEMENTS.json",
+   "disposition": "excluded",
+   "reason": "site words, map layout, planner wording or narrative blocks: page text and configuration, not records; their vocabularies are cited by the codebook"
+  },
+  {
+   "file": "data/core/WHO_ELEMENTS_SOURCES.json",
+   "disposition": "excluded",
+   "reason": "site words, map layout, planner wording or narrative blocks: page text and configuration, not records; their vocabularies are cited by the codebook"
+  },
+  {
+   "file": "data/core/WORKED_EXAMPLES.json",
+   "disposition": "collection",
+   "reason": null
+  },
+  {
+   "file": "data/core/manifest.json",
+   "disposition": "excluded",
+   "reason": "build manifest"
+  },
+  {
+   "file": "data/evidence/README.md",
+   "disposition": "excluded",
+   "reason": "evidence review configuration and documentation"
+  },
+  {
+   "file": "data/evidence/inbox/2026-11-gap-lenses.json",
+   "disposition": "collection",
+   "reason": null
+  },
+  {
+   "file": "data/evidence/inbox/2026-12-adra-heat.json",
+   "disposition": "collection",
+   "reason": null
+  },
+  {
+   "file": "data/evidence/inbox/2026-12-disability-heat.json",
+   "disposition": "collection",
+   "reason": null
+  },
+  {
+   "file": "data/evidence/inbox/2026-12-five-orgs-heat.json",
+   "disposition": "collection",
+   "reason": null
+  },
+  {
+   "file": "data/evidence/inbox/2026-12-heat-orgs-2.json",
+   "disposition": "collection",
+   "reason": null
+  },
+  {
+   "file": "data/evidence/inbox/2026-12-heat-orgs-3a.json",
+   "disposition": "collection",
+   "reason": null
+  },
+  {
+   "file": "data/evidence/inbox/2026-12-heat-orgs-3c.json",
+   "disposition": "collection",
+   "reason": null
+  },
+  {
+   "file": "data/evidence/inbox/2026-12-heat-orgs-3f.json",
+   "disposition": "collection",
+   "reason": null
+  },
+  {
+   "file": "data/evidence/inbox/2026-12-heat-reports.json",
+   "disposition": "collection",
+   "reason": null
+  },
+  {
+   "file": "data/evidence/inbox/2026-12-pmc-frontiers-2.json",
+   "disposition": "collection",
+   "reason": null
+  },
+  {
+   "file": "data/evidence/inbox/2026-12-pmc-frontiers.json",
+   "disposition": "collection",
+   "reason": null
+  },
+  {
+   "file": "data/evidence/inbox/2026-12-seforall-heat.json",
+   "disposition": "collection",
+   "reason": null
+  },
+  {
+   "file": "data/evidence/inbox/2026-W45.json",
+   "disposition": "collection",
+   "reason": null
+  },
+  {
+   "file": "data/evidence/seen.json",
+   "disposition": "excluded",
+   "reason": "evidence review configuration and documentation"
+  },
+  {
+   "file": "data/funding/README.md",
+   "disposition": "excluded",
+   "reason": "funding harvest registry, coverage ledger and documentation"
+  },
+  {
+   "file": "data/funding/candidates/sweep-2026-11-28.json",
+   "disposition": "excluded",
+   "reason": "harvest leads awaiting review: never evidence"
+  },
+  {
+   "file": "data/funding/candidates/sweep-2026-11-30.json",
+   "disposition": "excluded",
+   "reason": "harvest leads awaiting review: never evidence"
+  },
+  {
+   "file": "data/funding/candidates/sweep-2026-12-07.json",
+   "disposition": "excluded",
+   "reason": "harvest leads awaiting review: never evidence"
+  },
+  {
+   "file": "data/funding/careers.json",
+   "disposition": "excluded",
+   "reason": "individual job and consultancy listings: employment offers, not heat measures, places or finance; shown by heat relevance on the hub"
+  },
+  {
+   "file": "data/funding/coverage.json",
+   "disposition": "excluded",
+   "reason": "funding harvest registry, coverage ledger and documentation"
+  },
+  {
+   "file": "data/funding/network-sources.json",
+   "disposition": "excluded",
+   "reason": "funding harvest registry, coverage ledger and documentation"
+  },
+  {
+   "file": "data/funding/opportunities.json",
+   "disposition": "collection",
+   "reason": null
+  },
+  {
+   "file": "data/funding/organisations.json",
+   "disposition": "collection",
+   "reason": null
+  },
+  {
+   "file": "data/funding/programmes.json",
+   "disposition": "collection",
+   "reason": null
+  },
+  {
+   "file": "data/funding/registry.json",
+   "disposition": "excluded",
+   "reason": "funding harvest registry, coverage ledger and documentation"
+  },
+  {
+   "file": "data/funding/rejected.json",
+   "disposition": "excluded",
+   "reason": "candidates the funding review rejected: never published"
+  },
+  {
+   "file": "data/heat-assembly/scenario.json",
+   "disposition": "excluded",
+   "reason": "corpus index, monthly report, scenario or empty partner slots: not heat records (the AIDMI index is read on its own page)"
+  },
+  {
+   "file": "data/heat-economy/README.md",
+   "disposition": "excluded",
+   "reason": "heat economy documentation"
+  },
+  {
+   "file": "data/heat-economy/flows-wave-a.json",
+   "disposition": "collection",
+   "reason": null
+  },
+  {
+   "file": "data/heat-economy/flows-wave-b.json",
+   "disposition": "collection",
+   "reason": null
+  },
+  {
+   "file": "data/heat-economy/flows-wave-c.json",
+   "disposition": "collection",
+   "reason": null
+  },
+  {
+   "file": "data/heat-economy/flows-wave-d.json",
+   "disposition": "collection",
+   "reason": null
+  },
+  {
+   "file": "data/heat-economy/flows.json",
+   "disposition": "collection",
+   "reason": null
+  },
+  {
+   "file": "data/heat-economy/protections.json",
+   "disposition": "collection",
+   "reason": null
+  },
+  {
+   "file": "data/heat-tools/README.md",
+   "disposition": "excluded",
+   "reason": "Tool Finder documentation"
+  },
+  {
+   "file": "data/heat-tools/catalogue.json",
+   "disposition": "collection",
+   "reason": null
+  },
+  {
+   "file": "data/heat-tools/catalogue.schema.json",
+   "disposition": "excluded",
+   "reason": "Tool Finder documentation"
+  },
+  {
+   "file": "data/inbox/2026-10/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-10/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-10/records.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-10/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-agri-heat/README.md",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-agri-heat/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-agri-heat/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-agri-heat/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-bangkok-heat-finance/README.md",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-bangkok-heat-finance/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-bangkok-heat-finance/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-bangkok-heat-finance/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-bengaluru-ecosystem/README.md",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-bengaluru-ecosystem/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-bengaluru-ecosystem/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-bengaluru-ecosystem/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-chirts-era5/README.md",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-chirts-era5/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-chirts-era5/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-chirts-era5/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-city-ecosystems/README.md",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-city-ecosystems/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-city-ecosystems/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-city-ecosystems/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-city-heat/README.md",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-city-heat/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-city-heat/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-city-heat/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-compound-dry-hot/README.md",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-compound-dry-hot/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-compound-dry-hot/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-compound-dry-hot/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-cotton-heat/README.md",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-cotton-heat/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-cotton-heat/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-cotton-heat/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-csd9-heat/README.md",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-csd9-heat/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-csd9-heat/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-csd9-heat/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-el-nino-cities/README.md",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-el-nino-cities/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-el-nino-cities/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-el-nino-cities/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-enso-asia/README.md",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-enso-asia/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-enso-asia/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-enso-asia/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-enso-update/README.md",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-enso-update/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-enso-update/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-enso-update/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-factory-heat/README.md",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-factory-heat/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-factory-heat/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-factory-heat/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-funding-opps/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-funding-opps/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-funding-opps/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-future-heatwaves/README.md",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-future-heatwaves/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-future-heatwaves/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-future-heatwaves/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-gap-lenses/README.md",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-gap-lenses/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-gap-lenses/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-gap-lenses/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-health-equity/README.md",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-health-equity/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-health-equity/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-health-equity/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-heat-india-policy/README.md",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-heat-india-policy/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-heat-india-policy/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-heat-india-policy/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-heat-interactives/README.md",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-heat-interactives/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-heat-interactives/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-heat-interactives/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-heat-network/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-heat-network/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-heat-network/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-heat-plan-running-costs-2/README.md",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-heat-plan-running-costs-2/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-heat-plan-running-costs-2/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-heat-plan-running-costs-2/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-heat-plan-running-costs/README.md",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-heat-plan-running-costs/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-heat-plan-running-costs/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-heat-plan-running-costs/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-heat-visibility/README.md",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-heat-visibility/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-heat-visibility/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-heat-visibility/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-jalgaon-hap/README.md",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-jalgaon-hap/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-jalgaon-hap/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-jalgaon-hap/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-living-knowledge/README.md",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-living-knowledge/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-living-knowledge/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-living-knowledge/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-lk-wave1-india/README.md",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-lk-wave1-india/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-lk-wave1-india/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-lk-wave1-india/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-lk-wave2-south-asia/README.md",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-lk-wave2-south-asia/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-lk-wave2-south-asia/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-lk-wave2-south-asia/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-lk-wave3-southeast-asia/README.md",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-lk-wave3-southeast-asia/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-lk-wave3-southeast-asia/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-lk-wave3-southeast-asia/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-lk-wave4-africa/README.md",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-lk-wave4-africa/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-lk-wave4-africa/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-lk-wave4-africa/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-lk-wave5-domains/README.md",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-lk-wave5-domains/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-lk-wave5-domains/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-lk-wave5-domains/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-market-heat/README.md",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-market-heat/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-market-heat/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-market-heat/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-niua-cities-climate/README.md",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-niua-cities-climate/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-niua-cities-climate/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-niua-cities-climate/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-oxfam-heat-work/README.md",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-oxfam-heat-work/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-oxfam-heat-work/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-oxfam-heat-work/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-ph-labor-advisories/README.md",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-ph-labor-advisories/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-ph-labor-advisories/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-ph-labor-advisories/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-sea-humid-heat/README.md",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-sea-humid-heat/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-sea-humid-heat/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-sea-humid-heat/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-signals-cop31-2/README.md",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-signals-cop31-2/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-signals-cop31-2/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-signals-cop31-2/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-signals-cop31-3/README.md",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-signals-cop31-3/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-signals-cop31-3/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-signals-cop31-3/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-signals-cop31-4/README.md",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-signals-cop31-4/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-signals-cop31-4/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-signals-cop31-4/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-signals-cop31-5/README.md",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-signals-cop31-5/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-signals-cop31-5/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-signals-cop31-5/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-signals-cop31-6/README.md",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-signals-cop31-6/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-signals-cop31-6/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-signals-cop31-6/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-signals-cop31-7/README.md",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-signals-cop31-7/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-signals-cop31-7/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-signals-cop31-7/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-signals-cop31-8/README.md",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-signals-cop31-8/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-signals-cop31-8/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-signals-cop31-8/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-signals-cop31/README.md",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-signals-cop31/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-signals-cop31/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-signals-cop31/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-signals-india-heat-centres/README.md",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-signals-india-heat-centres/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-signals-india-heat-centres/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-signals-india-heat-centres/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-singapore-brief/README.md",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-singapore-brief/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-singapore-brief/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-singapore-brief/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-social-protection/README.md",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-social-protection/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-social-protection/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-social-protection/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-wmo-soc-heat/README.md",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-wmo-soc-heat/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-wmo-soc-heat/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-11-wmo-soc-heat/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-100x-esg-workplace/README.md",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-100x-esg-workplace/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-100x-esg-workplace/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-100x-esg-workplace/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-100x-fund/README.md",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-100x-fund/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-100x-fund/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-100x-fund/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-100x-reports/README.md",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-100x-reports/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-100x-reports/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-100x-reports/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-100x-systems/README.md",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-100x-systems/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-100x-systems/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-100x-systems/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-adra-heat/README.md",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-adra-heat/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-adra-heat/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-adra-heat/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-aidmi/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-aidmi/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-aidmi/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-climate-to-capital/README.md",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-climate-to-capital/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-climate-to-capital/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-climate-to-capital/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-construction-heat/README.md",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-construction-heat/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-construction-heat/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-construction-heat/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-cooling-spaces/README.md",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-cooling-spaces/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-cooling-spaces/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-cooling-spaces/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-csr-100x/README.md",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-csr-100x/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-csr-100x/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-csr-100x/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-csr-heat/README.md",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-csr-heat/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-csr-heat/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-csr-heat/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-disability-heat/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-disability-heat/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-disability-heat/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-escap-heat/README.md",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-escap-heat/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-escap-heat/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-escap-heat/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-esg-workplace/README.md",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-esg-workplace/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-esg-workplace/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-esg-workplace/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-five-orgs-heat/README.md",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-five-orgs-heat/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-five-orgs-heat/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-five-orgs-heat/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-fund-lenses/README.md",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-fund-lenses/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-fund-lenses/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-fund-lenses/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-ground-check/README.md",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-ground-check/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-ground-check/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-ground-check/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-heat-businesses/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-heat-businesses/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-heat-businesses/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-heat-economy-inclusion/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-heat-economy-inclusion/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-heat-economy-inclusion/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-heat-economy-wave-a/README.md",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-heat-economy-wave-a/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-heat-economy-wave-a/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-heat-economy-wave-a/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-heat-economy-wave-b/README.md",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-heat-economy-wave-b/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-heat-economy-wave-b/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-heat-economy-wave-b/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-heat-economy-wave-c/README.md",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-heat-economy-wave-c/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-heat-economy-wave-c/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-heat-economy-wave-c/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-heat-economy-wave-d/README.md",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-heat-economy-wave-d/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-heat-economy-wave-d/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-heat-economy-wave-d/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-heat-insurance-wave-a/README.md",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-heat-insurance-wave-a/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-heat-insurance-wave-a/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-heat-insurance-wave-a/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-heat-insurance-wave-b/README.md",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-heat-insurance-wave-b/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-heat-insurance-wave-b/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-heat-insurance-wave-b/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-heat-investment/README.md",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-heat-investment/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-heat-investment/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-heat-investment/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-heat-orgs-2/README.md",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-heat-orgs-2/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-heat-orgs-2/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-heat-orgs-2/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-heat-orgs-3a/README.md",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-heat-orgs-3a/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-heat-orgs-3a/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-heat-orgs-3a/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-heat-orgs-3c/README.md",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-heat-orgs-3c/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-heat-orgs-3c/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-heat-orgs-3c/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-heat-orgs-3d/README.md",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-heat-orgs-3d/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-heat-orgs-3d/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-heat-orgs-3d/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-heat-orgs-3e/README.md",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-heat-orgs-3e/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-heat-orgs-3e/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-heat-orgs-3e/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-heat-orgs-3f/README.md",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-heat-orgs-3f/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-heat-orgs-3f/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-heat-orgs-3f/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-heat-reports-2/README.md",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-heat-reports-2/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-heat-reports-2/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-heat-reports-2/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-heat-reports/README.md",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-heat-reports/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-heat-reports/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-heat-reports/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-heat-security/README.md",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-heat-security/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-heat-security/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-heat-security/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-heat-taxonomy/README.md",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-heat-taxonomy/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-heat-taxonomy/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-heat-taxonomy/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-india-cft/README.md",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-india-cft/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-india-cft/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-india-cft/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-india-heat-atlas/README.md",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-india-heat-atlas/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-india-heat-atlas/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-india-heat-atlas/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-institutional-heat/README.md",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-institutional-heat/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-institutional-heat/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-institutional-heat/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-investment-review/README.md",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-investment-review/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-investment-review/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-investment-review/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-kiln-heat/README.md",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-kiln-heat/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-kiln-heat/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-kiln-heat/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-maharashtra-partners/README.md",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-maharashtra-partners/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-maharashtra-partners/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-maharashtra-partners/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-map-cooling-food/README.md",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-map-cooling-food/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-map-cooling-food/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-map-cooling-food/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-national-100x/README.md",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-national-100x/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-national-100x/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-national-100x/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-national-scaffold/README.md",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-national-scaffold/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-national-scaffold/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-national-scaffold/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-oecd-philanthropy/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-oecd-philanthropy/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-oecd-philanthropy/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-pmc-frontiers-2/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-pmc-frontiers-2/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-pmc-frontiers-2/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-pmc-frontiers/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-pmc-frontiers/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-pmc-frontiers/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-research-ecosystem-2/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-research-ecosystem-2/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-research-ecosystem-2/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-research-ecosystem/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-research-ecosystem/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-research-ecosystem/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-seforall-heat/README.md",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-seforall-heat/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-seforall-heat/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-seforall-heat/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-signals-regulators/README.md",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-signals-regulators/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-signals-regulators/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-signals-regulators/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-signals-update/README.md",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-signals-update/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-signals-update/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-signals-update/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-sx500/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-sx500/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-sx500/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-system-lenses/README.md",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-system-lenses/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-system-lenses/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-system-lenses/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-urban-heat-risk/README.md",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-urban-heat-risk/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-urban-heat-risk/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-urban-heat-risk/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-water-pulse/README.md",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-water-pulse/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-water-pulse/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-water-pulse/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-wb-heat/README.md",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-wb-heat/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-wb-heat/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-wb-heat/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/held/2026-10.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/kb/_changes.json",
+   "disposition": "excluded",
+   "reason": "knowledge-base change log"
+  },
+  {
+   "file": "data/kb/funding.json",
+   "disposition": "collection",
+   "reason": null
+  },
+  {
+   "file": "data/kb/milestone.json",
+   "disposition": "collection",
+   "reason": null
+  },
+  {
+   "file": "data/kb/question.json",
+   "disposition": "collection",
+   "reason": null
+  },
+  {
+   "file": "data/kb/source.json",
+   "disposition": "collection",
+   "reason": null
+  },
+  {
+   "file": "data/kg/aidmi_southasiadisasters_22_issues.json",
+   "disposition": "excluded",
+   "reason": "corpus index, monthly report, scenario or empty partner slots: not heat records (the AIDMI index is read on its own page)"
+  },
+  {
+   "file": "data/live/heat-pulse.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/live/ilostat-informal.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/live/nasa-power.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/live/osm-places.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/live/who-gho.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/live/wmo-warnings.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/live/worldbank.json",
+   "disposition": "excluded",
+   "reason": "measured series and boundaries (open data feeds, station records, district atlas): measurements, not records"
+  },
+  {
+   "file": "data/living-knowledge/README.md",
+   "disposition": "excluded",
+   "reason": "Living Knowledge sources, families and links: evidence and structure read with the practices"
+  },
+  {
+   "file": "data/living-knowledge/claims.json",
+   "disposition": "collection",
+   "reason": null
+  },
+  {
+   "file": "data/living-knowledge/families.json",
+   "disposition": "excluded",
+   "reason": "Living Knowledge sources, families and links: evidence and structure read with the practices"
+  },
+  {
+   "file": "data/living-knowledge/links.json",
+   "disposition": "excluded",
+   "reason": "Living Knowledge sources, families and links: evidence and structure read with the practices"
+  },
+  {
+   "file": "data/living-knowledge/practices.json",
+   "disposition": "collection",
+   "reason": null
+  },
+  {
+   "file": "data/living-knowledge/sources.json",
+   "disposition": "excluded",
+   "reason": "Living Knowledge sources, families and links: evidence and structure read with the practices"
+  },
+  {
+   "file": "data/local_ground_truth.json",
+   "disposition": "excluded",
+   "reason": "corpus index, monthly report, scenario or empty partner slots: not heat records (the AIDMI index is read on its own page)"
+  },
+  {
+   "file": "data/national/README.md",
+   "disposition": "excluded",
+   "reason": "national money map and documentation: read on the country pages; a later collection"
+  },
+  {
+   "file": "data/national/bangladesh.json",
+   "disposition": "collection",
+   "reason": null
+  },
+  {
+   "file": "data/national/india.json",
+   "disposition": "collection",
+   "reason": null
+  },
+  {
+   "file": "data/national/money.json",
+   "disposition": "excluded",
+   "reason": "national money map and documentation: read on the country pages; a later collection"
+  },
+  {
+   "file": "data/reports/2026-10.md",
+   "disposition": "excluded",
+   "reason": "corpus index, monthly report, scenario or empty partner slots: not heat records (the AIDMI index is read on its own page)"
+  },
+  {
+   "file": "data/schema/records.json",
+   "disposition": "excluded",
+   "reason": "schemas and tone configuration"
+  },
+  {
+   "file": "data/schema/taxonomy/assignment.schema.json",
+   "disposition": "excluded",
+   "reason": "schemas and tone configuration"
+  },
+  {
+   "file": "data/schema/taxonomy/concept.schema.json",
+   "disposition": "excluded",
+   "reason": "schemas and tone configuration"
+  },
+  {
+   "file": "data/schema/taxonomy/economic-activity.schema.json",
+   "disposition": "excluded",
+   "reason": "schemas and tone configuration"
+  },
+  {
+   "file": "data/schema/taxonomy/entity.schema.json",
+   "disposition": "excluded",
+   "reason": "schemas and tone configuration"
+  },
+  {
+   "file": "data/schema/taxonomy/framework-mapping.schema.json",
+   "disposition": "excluded",
+   "reason": "schemas and tone configuration"
+  },
+  {
+   "file": "data/schema/taxonomy/framework.schema.json",
+   "disposition": "excluded",
+   "reason": "schemas and tone configuration"
+  },
+  {
+   "file": "data/schema/taxonomy/kit/assignment-schema.json",
+   "disposition": "excluded",
+   "reason": "schemas and tone configuration"
+  },
+  {
+   "file": "data/schema/taxonomy/kit/concept-schema.json",
+   "disposition": "excluded",
+   "reason": "schemas and tone configuration"
+  },
+  {
+   "file": "data/schema/taxonomy/kit/mapping-schema.json",
+   "disposition": "excluded",
+   "reason": "schemas and tone configuration"
+  },
+  {
+   "file": "data/schema/taxonomy/kit/predicates.json",
+   "disposition": "excluded",
+   "reason": "schemas and tone configuration"
+  },
+  {
+   "file": "data/schema/taxonomy/kit/relationship-schema.json",
+   "disposition": "excluded",
+   "reason": "schemas and tone configuration"
+  },
+  {
+   "file": "data/schema/taxonomy/kit/translation-schema.json",
+   "disposition": "excluded",
+   "reason": "schemas and tone configuration"
+  },
+  {
+   "file": "data/schema/taxonomy/mapping.schema.json",
+   "disposition": "excluded",
+   "reason": "schemas and tone configuration"
+  },
+  {
+   "file": "data/schema/taxonomy/registry-entry.schema.json",
+   "disposition": "excluded",
+   "reason": "schemas and tone configuration"
+  },
+  {
+   "file": "data/schema/taxonomy/relationship.schema.json",
+   "disposition": "excluded",
+   "reason": "schemas and tone configuration"
+  },
+  {
+   "file": "data/schema/taxonomy/screening-criterion.schema.json",
+   "disposition": "excluded",
+   "reason": "schemas and tone configuration"
+  },
+  {
+   "file": "data/schema/taxonomy/source.schema.json",
+   "disposition": "excluded",
+   "reason": "schemas and tone configuration"
+  },
+  {
+   "file": "data/schema/tone.json",
+   "disposition": "excluded",
+   "reason": "schemas and tone configuration"
+  },
+  {
+   "file": "data/schema/weight-budget.json",
+   "disposition": "excluded",
+   "reason": "schemas and tone configuration"
+  },
+  {
+   "file": "data/signals-candidates/2026-11-21.json",
+   "disposition": "excluded",
+   "reason": "weekly leads: never evidence; a lead becomes a record only through a research batch"
+  },
+  {
+   "file": "data/signals-candidates/README.md",
+   "disposition": "excluded",
+   "reason": "weekly leads: never evidence; a lead becomes a record only through a research batch"
+  },
+  {
+   "file": "data/site/api.json",
+   "disposition": "excluded",
+   "reason": "site configuration, menus, counts, share words, growth log or page records"
+  },
+  {
+   "file": "data/site/brand.json",
+   "disposition": "excluded",
+   "reason": "site configuration, menus, counts, share words, growth log or page records"
+  },
+  {
+   "file": "data/site/briefs/2026-10.json",
+   "disposition": "excluded",
+   "reason": "State of the field editions: release-specific publications, sealed by their own ledger; their claims cite Signals and sources already classified"
+  },
+  {
+   "file": "data/site/briefs/2026-11.json",
+   "disposition": "excluded",
+   "reason": "State of the field editions: release-specific publications, sealed by their own ledger; their claims cite Signals and sources already classified"
+  },
+  {
+   "file": "data/site/briefs/_ledger.json",
+   "disposition": "excluded",
+   "reason": "State of the field editions: release-specific publications, sealed by their own ledger; their claims cite Signals and sources already classified"
+  },
+  {
+   "file": "data/site/briefs/_next.json",
+   "disposition": "excluded",
+   "reason": "State of the field editions: release-specific publications, sealed by their own ledger; their claims cite Signals and sources already classified"
+  },
+  {
+   "file": "data/site/corrections.json",
+   "disposition": "excluded",
+   "reason": "site configuration, menus, counts, share words, growth log or page records"
+  },
+  {
+   "file": "data/site/counts.json",
+   "disposition": "excluded",
+   "reason": "site configuration, menus, counts, share words, growth log or page records"
+  },
+  {
+   "file": "data/site/enso-outlook.json",
+   "disposition": "excluded",
+   "reason": "derived measurements or reviews written by research scripts; a later collection"
+  },
+  {
+   "file": "data/site/equity-taxonomy.json",
+   "disposition": "collection",
+   "reason": null
+  },
+  {
+   "file": "data/site/growth-dates.json",
+   "disposition": "excluded",
+   "reason": "site configuration, menus, counts, share words, growth log or page records"
+  },
+  {
+   "file": "data/site/growth.json",
+   "disposition": "excluded",
+   "reason": "site configuration, menus, counts, share words, growth log or page records"
+  },
+  {
+   "file": "data/site/hap-equity-review.json",
+   "disposition": "excluded",
+   "reason": "derived measurements or reviews written by research scripts; a later collection"
+  },
+  {
+   "file": "data/site/heat-futures.json",
+   "disposition": "excluded",
+   "reason": "derived measurements or reviews written by research scripts; a later collection"
+  },
+  {
+   "file": "data/site/heat-indices-cities.json",
+   "disposition": "excluded",
+   "reason": "derived measurements or reviews written by research scripts; a later collection"
+  },
+  {
+   "file": "data/site/learning.json",
+   "disposition": "collection",
+   "reason": null
+  },
+  {
+   "file": "data/site/menu.json",
+   "disposition": "excluded",
+   "reason": "site configuration, menus, counts, share words, growth log or page records"
+  },
+  {
+   "file": "data/site/milestones.json",
+   "disposition": "excluded",
+   "reason": "site configuration, menus, counts, share words, growth log or page records"
+  },
+  {
+   "file": "data/site/national-futures.json",
+   "disposition": "excluded",
+   "reason": "derived measurements or reviews written by research scripts; a later collection"
+  },
+  {
+   "file": "data/site/nav.json",
+   "disposition": "excluded",
+   "reason": "site configuration, menus, counts, share words, growth log or page records"
+  },
+  {
+   "file": "data/site/page-firsts.json",
+   "disposition": "excluded",
+   "reason": "site configuration, menus, counts, share words, growth log or page records"
+  },
+  {
+   "file": "data/site/page-versions.json",
+   "disposition": "excluded",
+   "reason": "site configuration, menus, counts, share words, growth log or page records"
+  },
+  {
+   "file": "data/site/paths.json",
+   "disposition": "excluded",
+   "reason": "site configuration, menus, counts, share words, growth log or page records"
+  },
+  {
+   "file": "data/site/people.json",
+   "disposition": "excluded",
+   "reason": "site configuration, menus, counts, share words, growth log or page records"
+  },
+  {
+   "file": "data/site/share.json",
+   "disposition": "excluded",
+   "reason": "site configuration, menus, counts, share words, growth log or page records"
+  },
+  {
+   "file": "data/site/signals-checks.json",
+   "disposition": "excluded",
+   "reason": "derived evidence states for Signals (signals-sync.js): a generated copy"
+  },
+  {
+   "file": "data/site/signals.json",
+   "disposition": "collection",
+   "reason": null
+  },
+  {
+   "file": "data/social-protection/README.md",
+   "disposition": "excluded",
+   "reason": "documentation of a data folder: describes the schema, holds no records"
+  },
+  {
+   "file": "data/social-protection/bangladesh.json",
+   "disposition": "collection",
+   "reason": null
+  },
+  {
+   "file": "data/social-protection/india.json",
+   "disposition": "collection",
+   "reason": null
+  },
+  {
+   "file": "data/social-protection/indonesia.json",
+   "disposition": "collection",
+   "reason": null
+  },
+  {
+   "file": "data/social-protection/nepal.json",
+   "disposition": "collection",
+   "reason": null
+  },
+  {
+   "file": "data/social-protection/singapore.json",
+   "disposition": "collection",
+   "reason": null
+  },
+  {
+   "file": "data/social-protection/thailand.json",
+   "disposition": "collection",
+   "reason": null
+  },
+  {
+   "file": "data/solutions/sx500.json",
+   "disposition": "collection",
+   "reason": null
+  },
+  {
+   "file": "data/static/aidmi_heat_corpus_kg.json",
+   "disposition": "excluded",
+   "reason": "open data written by the builders: generated copies of classified records"
+  },
+  {
+   "file": "data/static/atlas-india/andaman-nicobar.json",
+   "disposition": "excluded",
+   "reason": "open data written by the builders: generated copies of classified records"
+  },
+  {
+   "file": "data/static/atlas-india/andhra-pradesh.json",
+   "disposition": "excluded",
+   "reason": "open data written by the builders: generated copies of classified records"
+  },
+  {
+   "file": "data/static/atlas-india/arunachal-pradesh.json",
+   "disposition": "excluded",
+   "reason": "open data written by the builders: generated copies of classified records"
+  },
+  {
+   "file": "data/static/atlas-india/assam.json",
+   "disposition": "excluded",
+   "reason": "open data written by the builders: generated copies of classified records"
+  },
+  {
+   "file": "data/static/atlas-india/bihar.json",
+   "disposition": "excluded",
+   "reason": "open data written by the builders: generated copies of classified records"
+  },
+  {
+   "file": "data/static/atlas-india/chandigarh.json",
+   "disposition": "excluded",
+   "reason": "open data written by the builders: generated copies of classified records"
+  },
+  {
+   "file": "data/static/atlas-india/chhattisgarh.json",
+   "disposition": "excluded",
+   "reason": "open data written by the builders: generated copies of classified records"
+  },
+  {
+   "file": "data/static/atlas-india/dadra-and-nagar-haveli-and-daman-and-diu.json",
+   "disposition": "excluded",
+   "reason": "open data written by the builders: generated copies of classified records"
+  },
+  {
+   "file": "data/static/atlas-india/delhi.json",
+   "disposition": "excluded",
+   "reason": "open data written by the builders: generated copies of classified records"
+  },
+  {
+   "file": "data/static/atlas-india/goa.json",
+   "disposition": "excluded",
+   "reason": "open data written by the builders: generated copies of classified records"
+  },
+  {
+   "file": "data/static/atlas-india/gujarat.json",
+   "disposition": "excluded",
+   "reason": "open data written by the builders: generated copies of classified records"
+  },
+  {
+   "file": "data/static/atlas-india/haryana.json",
+   "disposition": "excluded",
+   "reason": "open data written by the builders: generated copies of classified records"
+  },
+  {
+   "file": "data/static/atlas-india/himachal-pradesh.json",
+   "disposition": "excluded",
+   "reason": "open data written by the builders: generated copies of classified records"
+  },
+  {
+   "file": "data/static/atlas-india/index.json",
+   "disposition": "excluded",
+   "reason": "open data written by the builders: generated copies of classified records"
+  },
+  {
+   "file": "data/static/atlas-india/jammu-kashmir.json",
+   "disposition": "excluded",
+   "reason": "open data written by the builders: generated copies of classified records"
+  },
+  {
+   "file": "data/static/atlas-india/jharkhand.json",
+   "disposition": "excluded",
+   "reason": "open data written by the builders: generated copies of classified records"
+  },
+  {
+   "file": "data/static/atlas-india/karnataka.json",
+   "disposition": "excluded",
+   "reason": "open data written by the builders: generated copies of classified records"
+  },
+  {
+   "file": "data/static/atlas-india/kerala.json",
+   "disposition": "excluded",
+   "reason": "open data written by the builders: generated copies of classified records"
+  },
+  {
+   "file": "data/static/atlas-india/ladakh.json",
+   "disposition": "excluded",
+   "reason": "open data written by the builders: generated copies of classified records"
+  },
+  {
+   "file": "data/static/atlas-india/lakshadweep.json",
+   "disposition": "excluded",
+   "reason": "open data written by the builders: generated copies of classified records"
+  },
+  {
+   "file": "data/static/atlas-india/madhya-pradesh.json",
+   "disposition": "excluded",
+   "reason": "open data written by the builders: generated copies of classified records"
+  },
+  {
+   "file": "data/static/atlas-india/maharashtra.json",
+   "disposition": "excluded",
+   "reason": "open data written by the builders: generated copies of classified records"
+  },
+  {
+   "file": "data/static/atlas-india/manipur.json",
+   "disposition": "excluded",
+   "reason": "open data written by the builders: generated copies of classified records"
+  },
+  {
+   "file": "data/static/atlas-india/meghalaya.json",
+   "disposition": "excluded",
+   "reason": "open data written by the builders: generated copies of classified records"
+  },
+  {
+   "file": "data/static/atlas-india/mizoram.json",
+   "disposition": "excluded",
+   "reason": "open data written by the builders: generated copies of classified records"
+  },
+  {
+   "file": "data/static/atlas-india/nagaland.json",
+   "disposition": "excluded",
+   "reason": "open data written by the builders: generated copies of classified records"
+  },
+  {
+   "file": "data/static/atlas-india/odisha.json",
+   "disposition": "excluded",
+   "reason": "open data written by the builders: generated copies of classified records"
+  },
+  {
+   "file": "data/static/atlas-india/puducherry.json",
+   "disposition": "excluded",
+   "reason": "open data written by the builders: generated copies of classified records"
+  },
+  {
+   "file": "data/static/atlas-india/punjab.json",
+   "disposition": "excluded",
+   "reason": "open data written by the builders: generated copies of classified records"
+  },
+  {
+   "file": "data/static/atlas-india/rajasthan.json",
+   "disposition": "excluded",
+   "reason": "open data written by the builders: generated copies of classified records"
+  },
+  {
+   "file": "data/static/atlas-india/sikkim.json",
+   "disposition": "excluded",
+   "reason": "open data written by the builders: generated copies of classified records"
+  },
+  {
+   "file": "data/static/atlas-india/tamil-nadu.json",
+   "disposition": "excluded",
+   "reason": "open data written by the builders: generated copies of classified records"
+  },
+  {
+   "file": "data/static/atlas-india/telangana.json",
+   "disposition": "excluded",
+   "reason": "open data written by the builders: generated copies of classified records"
+  },
+  {
+   "file": "data/static/atlas-india/tripura.json",
+   "disposition": "excluded",
+   "reason": "open data written by the builders: generated copies of classified records"
+  },
+  {
+   "file": "data/static/atlas-india/uttar-pradesh.json",
+   "disposition": "excluded",
+   "reason": "open data written by the builders: generated copies of classified records"
+  },
+  {
+   "file": "data/static/atlas-india/uttarakhand.json",
+   "disposition": "excluded",
+   "reason": "open data written by the builders: generated copies of classified records"
+  },
+  {
+   "file": "data/static/atlas-india/west-bengal.json",
+   "disposition": "excluded",
+   "reason": "open data written by the builders: generated copies of classified records"
+  },
+  {
+   "file": "data/static/cooling-trap-sources.json",
+   "disposition": "excluded",
+   "reason": "open data written by the builders: generated copies of classified records"
+  },
+  {
+   "file": "data/static/csr-rules.json",
+   "disposition": "excluded",
+   "reason": "open data written by the builders: generated copies of classified records"
+  },
+  {
+   "file": "data/static/finance-and-banking-sources.json",
+   "disposition": "excluded",
+   "reason": "open data written by the builders: generated copies of classified records"
+  },
+  {
+   "file": "data/static/food-and-agriculture-sources.json",
+   "disposition": "excluded",
+   "reason": "open data written by the builders: generated copies of classified records"
+  },
+  {
+   "file": "data/static/heat-unit-costs-india.json",
+   "disposition": "excluded",
+   "reason": "open data written by the builders: generated copies of classified records"
+  },
+  {
+   "file": "data/static/heat-unit-costs-indonesia.json",
+   "disposition": "excluded",
+   "reason": "open data written by the builders: generated copies of classified records"
+  },
+  {
+   "file": "data/static/institutional-heat.json",
+   "disposition": "excluded",
+   "reason": "open data written by the builders: generated copies of classified records"
+  },
+  {
+   "file": "data/static/public-finance-sources.json",
+   "disposition": "excluded",
+   "reason": "open data written by the builders: generated copies of classified records"
+  },
+  {
+   "file": "data/static/who-carries-heat-risk.csv",
+   "disposition": "excluded",
+   "reason": "open data written by the builders: generated copies of classified records"
+  },
+  {
+   "file": "data/static/who-carries-heat-risk.json",
+   "disposition": "excluded",
+   "reason": "open data written by the builders: generated copies of classified records"
+  },
+  {
+   "file": "data/structural_water_baseline.json",
+   "disposition": "excluded",
+   "reason": "corpus index, monthly report, scenario or empty partner slots: not heat records (the AIDMI index is read on its own page)"
+  },
+  {
+   "file": "research/2026-10/active_solutions.json",
+   "disposition": "collection",
+   "reason": null
+  },
+  {
+   "file": "research/2026-10/passive_solutions.json",
+   "disposition": "collection",
+   "reason": null
+  },
+  {
+   "file": "research/2026-10/policy_and_finance_solutions.json",
+   "disposition": "collection",
+   "reason": null
+  }
+ ]
+}

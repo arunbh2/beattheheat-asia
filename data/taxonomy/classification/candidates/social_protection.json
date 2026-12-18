@@ -1,0 +1,61 @@
+{
+ "collection": "social_protection",
+ "version": "0.1.0",
+ "note": "Inferred tags: unapproved suggestions for a person to read. Never counted as support and never in a public artefact.",
+ "assignments": [
+  {
+   "id": "assignment:social_protection:bd-vwb/CS-C-000056",
+   "record": "social_protection:bd-vwb",
+   "concept": "CS-C-000056",
+   "field": "name",
+   "method": "inferred",
+   "reason": "label match in name: 'women'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/social-protection/bangladesh.json",
+     "locator": "schemes[id=bd-vwb] name=\"women\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "social_protection"
+  },
+  {
+   "id": "assignment:social_protection:np-singlewomen/CS-C-000056",
+   "record": "social_protection:np-singlewomen",
+   "concept": "CS-C-000056",
+   "field": "name",
+   "method": "inferred",
+   "reason": "label match in name: 'women'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/social-protection/nepal.json",
+     "locator": "schemes[id=np-singlewomen] name=\"women\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "social_protection"
+  },
+  {
+   "id": "assignment:social_protection:sg-pcp/CS-C-000053",
+   "record": "social_protection:sg-pcp",
+   "concept": "CS-C-000053",
+   "field": "name",
+   "method": "inferred",
+   "reason": "label match in name: 'migrant workers'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/social-protection/singapore.json",
+     "locator": "schemes[id=sg-pcp] name=\"migrant workers\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "social_protection"
+  }
+ ]
+}

@@ -1,0 +1,2890 @@
+{
+ "collection": "insurance_products",
+ "source": "research/2026-10/riskfin + research/2026-12/heat-insurance/wave-*",
+ "version": "0.1.0",
+ "note": "Direct tags from exact controlled values, all drafts under D-0027. Candidates are kept in ../candidates/. A record's state: supported (a direct tag, nothing open), partial (direct tags with an open item, or candidates only), unresolved (no tag).",
+ "records": [
+  {
+   "record": "insurance_products:prod-aic-laghu-fasal-kawach",
+   "sourceHash": "dc60ad43ce7d77e7",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [
+    {
+     "field": "status",
+     "value": "unknown",
+     "why": "status not documented"
+    }
+   ],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "insurance_products:prod-aidmi-smallbiz-heat-2026",
+   "sourceHash": "33669b6df6a7e986",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "insurance_products:prod-arbol_temperature",
+   "sourceHash": "6750305233cc62d1",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "partners[].role",
+     "value": "technical",
+     "why": "technical partner"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "insurance_products:prod-arc",
+   "sourceHash": "6c390874f0464212",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": true,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "insurance_products:prod-arc_xcf",
+   "sourceHash": "bd5ed54174940577",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [
+    {
+     "field": "status",
+     "value": "unclear",
+     "why": "status not documented"
+    }
+   ],
+   "none": [
+    {
+     "field": "category",
+     "value": "concept",
+     "why": "a product concept, not an offered product"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "insurance_products:prod-axa_climate",
+   "sourceHash": "72dcb6ea4b2b0387",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "partners[].role",
+     "value": "technical",
+     "why": "technical partner"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "insurance_products:prod-axa_hk_2024",
+   "sourceHash": "2123f2f3373f4d5c",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [
+    {
+     "field": "status",
+     "value": "unclear",
+     "why": "status not documented"
+    }
+   ],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "insurance_products:prod-ccrif",
+   "sourceHash": "a7aaf6098d8509b8",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": true,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "insurance_products:prod-celsiuspro-parameterpro",
+   "sourceHash": "537a870b8fb95354",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "partners[].role",
+     "value": "provider",
+     "why": "unspecified provider"
+    },
+    {
+     "field": "category",
+     "value": "infrastructure",
+     "why": "risk-finance infrastructure, not a product"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "insurance_products:prod-climatesafe_2025",
+   "sourceHash": "a4514befe2769cd9",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": true,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "insurance_products:prod-descartes_heat",
+   "sourceHash": "a09c35f7493f8d99",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "partners[].role",
+     "value": "technical",
+     "why": "technical partner"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "insurance_products:prod-esewa-heat-2025",
+   "sourceHash": "2e79c0112a48f218",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "partners[].role",
+     "value": "provider and payment channel",
+     "why": "payment channel"
+    },
+    {
+     "field": "partners[].role",
+     "value": "temperature data",
+     "why": "data provider"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "insurance_products:prod-france_heat_stress",
+   "sourceHash": "415b6d6c6a3aa00e",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [
+    {
+     "field": "status",
+     "value": "unclear",
+     "why": "status not documented"
+    }
+   ],
+   "none": [
+    {
+     "field": "partners[].role",
+     "value": "technical",
+     "why": "technical partner"
+    },
+    {
+     "field": "partners[].role",
+     "value": "technical",
+     "why": "technical partner"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "insurance_products:prod-green_delta_dairy",
+   "sourceHash": "9da375f0006a1ffa",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [
+    {
+     "field": "status",
+     "value": "unclear",
+     "why": "status not documented"
+    }
+   ],
+   "none": [
+    {
+     "field": "partners[].role",
+     "value": "technical",
+     "why": "technical partner"
+    },
+    {
+     "field": "partners[].role",
+     "value": "aggregator",
+     "why": "distribution channel"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "insurance_products:prod-hera-india-2026",
+   "sourceHash": "ffa4c6f87fa580f0",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": false,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [
+    {
+     "field": "status",
+     "value": "unknown",
+     "why": "status not documented"
+    }
+   ],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "insurance_products:prod-hillridge_heat",
+   "sourceHash": "a305e9759cf4319d",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": true,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "partners[].role",
+     "value": "technical",
+     "why": "technical partner"
+    },
+    {
+     "field": "partners[].role",
+     "value": "broker",
+     "why": "intermediary"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "insurance_products:prod-homenet-th-2026",
+   "sourceHash": "c2b3f6b49e799e94",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "partners[].role",
+     "value": "supporter",
+     "why": "unspecified support"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "insurance_products:prod-in-digital-retail-heat",
+   "sourceHash": "47fb832f407a729a",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": true,
+    "stage": false,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [
+    {
+     "field": "status",
+     "value": "unknown",
+     "why": "status not documented"
+    }
+   ],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "insurance_products:prod-india_dairy_channels_2023",
+   "sourceHash": "6b11e0864de2d1c1",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [
+    {
+     "field": "status",
+     "value": "unclear",
+     "why": "status not documented"
+    }
+   ],
+   "none": [
+    {
+     "field": "partners[].role",
+     "value": "technical",
+     "why": "technical partner"
+    },
+    {
+     "field": "partners[].role",
+     "value": "aggregator",
+     "why": "distribution channel"
+    },
+    {
+     "field": "partners[].role",
+     "value": "aggregator",
+     "why": "distribution channel"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "insurance_products:prod-iraq_wfp_2025",
+   "sourceHash": "c59254a8993ff790",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": true,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "partners[].role",
+     "value": "technical",
+     "why": "technical partner"
+    },
+    {
+     "field": "partners[].role",
+     "value": "technical",
+     "why": "technical partner"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "insurance_products:prod-jamaica_bond_2024",
+   "sourceHash": "749ed0b14615ee43",
+   "state": "partial",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": false,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [
+    {
+     "field": "status",
+     "value": "unclear",
+     "why": "status not documented"
+    }
+   ],
+   "none": [
+    {
+     "field": "partners[].role",
+     "value": "technical",
+     "why": "technical partner"
+    },
+    {
+     "field": "partners[].role",
+     "value": "government",
+     "why": "a kind of body, not a role"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "insurance_products:prod-jansahas_digit_2025",
+   "sourceHash": "c6754d246dce3cc1",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [
+    {
+     "field": "status",
+     "value": "unclear",
+     "why": "status not documented"
+    }
+   ],
+   "none": [
+    {
+     "field": "partners[].role",
+     "value": "distributor",
+     "why": "distribution channel"
+    },
+    {
+     "field": "partners[].role",
+     "value": "broker",
+     "why": "intermediary"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "insurance_products:prod-jpal-gig-heat",
+   "sourceHash": "1ffda52f0ebbb8eb",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "category",
+     "value": "concept",
+     "why": "a product concept, not an offered product"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "insurance_products:prod-kerala_insurance_concept",
+   "sourceHash": "d21d694ea59a8326",
+   "state": "unresolved",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": false,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [
+    {
+     "field": "status",
+     "value": "unclear",
+     "why": "status not documented"
+    }
+   ],
+   "none": [
+    {
+     "field": "partners[].role",
+     "value": "government",
+     "why": "a kind of body, not a role"
+    },
+    {
+     "field": "category",
+     "value": "concept",
+     "why": "a product concept, not an offered product"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "insurance_products:prod-lao_people",
+   "sourceHash": "d16eaf695881dee9",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "partners[].role",
+     "value": "government",
+     "why": "a kind of body, not a role"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "insurance_products:prod-lao_seadrif_2025",
+   "sourceHash": "06552ebee35c8ec8",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": true,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "partners[].role",
+     "value": "government",
+     "why": "a kind of body, not a role"
+    },
+    {
+     "field": "partners[].role",
+     "value": "technical",
+     "why": "technical partner"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "insurance_products:prod-lao_wfp",
+   "sourceHash": "4202d5b04740e726",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": true,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "partners[].role",
+     "value": "aggregator",
+     "why": "distribution channel"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "insurance_products:prod-mht-heat-2026",
+   "sourceHash": "ff5dc75fa9c428b8",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "insurance_products:prod-mht_heat_2024",
+   "sourceHash": "2b554938fc81d9f3",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": true,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "partners[].role",
+     "value": "aggregator",
+     "why": "distribution channel"
+    },
+    {
+     "field": "partners[].role",
+     "value": "distributor",
+     "why": "distribution channel"
+    },
+    {
+     "field": "partners[].role",
+     "value": "technical",
+     "why": "technical partner"
+    },
+    {
+     "field": "partners[].role",
+     "value": "broker",
+     "why": "intermediary"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "insurance_products:prod-nagaland_rain",
+   "sourceHash": "8b8b4811b99dcc97",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": true,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "partners[].role",
+     "value": "government",
+     "why": "a kind of body, not a role"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "insurance_products:prod-pcric",
+   "sourceHash": "83b9bea092e62d57",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": true,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "insurance_products:prod-ph_catbond2019",
+   "sourceHash": "744d9e5ac6735a41",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "partners[].role",
+     "value": "government",
+     "why": "a kind of body, not a role"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "insurance_products:prod-ph_city_pool",
+   "sourceHash": "b35a28302f486ca0",
+   "state": "unresolved",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": false,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [
+    {
+     "field": "status",
+     "value": "unclear",
+     "why": "status not documented"
+    }
+   ],
+   "none": [
+    {
+     "field": "partners[].role",
+     "value": "government",
+     "why": "a kind of body, not a role"
+    },
+    {
+     "field": "category",
+     "value": "concept",
+     "why": "a product concept, not an offered product"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "insurance_products:prod-ph_parametric_pilot",
+   "sourceHash": "23f272c39f56aabf",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "partners[].role",
+     "value": "government",
+     "why": "a kind of body, not a role"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "insurance_products:prod-rwbcis_framework",
+   "sourceHash": "3789b0f5b0d40664",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": false,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [
+    {
+     "field": "status",
+     "value": "unclear",
+     "why": "status not documented"
+    }
+   ],
+   "none": [
+    {
+     "field": "partners[].role",
+     "value": "government",
+     "why": "a kind of body, not a role"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "insurance_products:prod-saral_dairy_2023",
+   "sourceHash": "2cf754ea4715b5c1",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [
+    {
+     "field": "status",
+     "value": "unclear",
+     "why": "status not documented"
+    }
+   ],
+   "none": [
+    {
+     "field": "partners[].role",
+     "value": "technical",
+     "why": "technical partner"
+    },
+    {
+     "field": "partners[].role",
+     "value": "broker",
+     "why": "intermediary"
+    },
+    {
+     "field": "partners[].role",
+     "value": "aggregator",
+     "why": "distribution channel"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "insurance_products:prod-seadrif",
+   "sourceHash": "80b334311ce56202",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": true,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "insurance_products:prod-sewa_heat_2023",
+   "sourceHash": "bcb0104ec22cf842",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": true,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "partners[].role",
+     "value": "distributor",
+     "why": "distribution channel"
+    },
+    {
+     "field": "partners[].role",
+     "value": "technical",
+     "why": "technical partner"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "insurance_products:prod-sewa_heat_cyclone_2025",
+   "sourceHash": "934f8b36bc3cf961",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": true,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "partners[].role",
+     "value": "distributor",
+     "why": "distribution channel"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "insurance_products:prod-sewa_heat_rain_2025",
+   "sourceHash": "bea428e2a8bb79d0",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "partners[].role",
+     "value": "distributor",
+     "why": "distribution channel"
+    },
+    {
+     "field": "partners[].role",
+     "value": "technical",
+     "why": "technical partner"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "insurance_products:prod-sewa_wcs_2024",
+   "sourceHash": "f0bdf4b74013be3c",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": true,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "partners[].role",
+     "value": "distributor",
+     "why": "distribution channel"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "insurance_products:prod-sl_nndis",
+   "sourceHash": "a98ad771cb0919f0",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "partners[].role",
+     "value": "government",
+     "why": "a kind of body, not a role"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "insurance_products:prod-tokio_heatstroke",
+   "sourceHash": "4ed1c426b4c6b906",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [
+    {
+     "field": "status",
+     "value": "unclear",
+     "why": "status not documented"
+    }
+   ],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "insurance_products:prod-uk_dairy_heat_2023",
+   "sourceHash": "f1ca5e016bc69849",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [
+    {
+     "field": "status",
+     "value": "unclear",
+     "why": "status not documented"
+    }
+   ],
+   "none": [
+    {
+     "field": "partners[].role",
+     "value": "distributor",
+     "why": "distribution channel"
+    },
+    {
+     "field": "partners[].role",
+     "value": "broker",
+     "why": "intermediary"
+    },
+    {
+     "field": "partners[].role",
+     "value": "technical",
+     "why": "technical partner"
+    },
+    {
+     "field": "partners[].role",
+     "value": "technical",
+     "why": "technical partner"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "insurance_products:prod-ushma_kavach",
+   "sourceHash": "029f35b3d176900a",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": false,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [
+    {
+     "field": "status",
+     "value": "unclear",
+     "why": "status not documented"
+    }
+   ],
+   "none": [
+    {
+     "field": "partners[].role",
+     "value": "technical",
+     "why": "technical partner"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "insurance_products:prod-vimosewa-heat-v2",
+   "sourceHash": "339b12aeac40d0ae",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [
+    {
+     "field": "status",
+     "value": "unknown",
+     "why": "status not documented"
+    }
+   ],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "insurance_products:prod-vimosewa-rain-2024",
+   "sourceHash": "a987d45323db04d4",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": true,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "insurance_products:prod-vimosewa_heat_2024",
+   "sourceHash": "7fcdae1efa3792a8",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "partners[].role",
+     "value": "distributor",
+     "why": "distribution channel"
+    },
+    {
+     "field": "partners[].role",
+     "value": "technical",
+     "why": "technical partner"
+    }
+   ],
+   "notes": []
+  }
+ ],
+ "assignments": [
+  {
+   "id": "assignment:insurance_products:prod-aic-laghu-fasal-kawach/CS-C-000152",
+   "record": "insurance_products:prod-aic-laghu-fasal-kawach",
+   "concept": "CS-C-000152",
+   "field": "partners[].role",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-insurance/wave-b/records.json",
+     "locator": "product version prod-aic-laghu-fasal-kawach partners[].role=\"insurer\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-aidmi-smallbiz-heat-2026/CS-C-000147",
+   "record": "insurance_products:prod-aidmi-smallbiz-heat-2026",
+   "concept": "CS-C-000147",
+   "field": "partners[].role",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-insurance/wave-c/records.json",
+     "locator": "product version prod-aidmi-smallbiz-heat-2026 partners[].role=\"implementer\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-aidmi-smallbiz-heat-2026/CS-C-000159",
+   "record": "insurance_products:prod-aidmi-smallbiz-heat-2026",
+   "concept": "CS-C-000159",
+   "field": "category",
+   "method": "direct",
+   "reason": "a heat insurance product",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-insurance/wave-c/records.json",
+     "locator": "product version prod-aidmi-smallbiz-heat-2026 category=\"direct-heat\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-aidmi-smallbiz-heat-2026/CS-C-000213",
+   "record": "insurance_products:prod-aidmi-smallbiz-heat-2026",
+   "concept": "CS-C-000213",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-insurance/wave-c/records.json",
+     "locator": "product version prod-aidmi-smallbiz-heat-2026 status=\"pilot\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-arbol_temperature/CS-C-000159",
+   "record": "insurance_products:prod-arbol_temperature",
+   "concept": "CS-C-000159",
+   "field": "category",
+   "method": "direct",
+   "reason": "a heat insurance product",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/riskfin/R2.json",
+     "locator": "product version prod-arbol_temperature category=\"direct-heat\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-arbol_temperature/CS-C-000214",
+   "record": "insurance_products:prod-arbol_temperature",
+   "concept": "CS-C-000214",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/riskfin/R2.json",
+     "locator": "product version prod-arbol_temperature status=\"active\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-arc/CS-C-000152",
+   "record": "insurance_products:prod-arc",
+   "concept": "CS-C-000152",
+   "field": "partners[].role",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/riskfin/R3.json",
+     "locator": "product version prod-arc partners[].role=\"pool\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-arc/CS-C-000214",
+   "record": "insurance_products:prod-arc",
+   "concept": "CS-C-000214",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/riskfin/R3.json",
+     "locator": "product version prod-arc status=\"active\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-arc_xcf/CS-C-000152",
+   "record": "insurance_products:prod-arc_xcf",
+   "concept": "CS-C-000152",
+   "field": "partners[].role",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/riskfin/R3.json",
+     "locator": "product version prod-arc_xcf partners[].role=\"pool\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-axa_climate/CS-C-000159",
+   "record": "insurance_products:prod-axa_climate",
+   "concept": "CS-C-000159",
+   "field": "category",
+   "method": "direct",
+   "reason": "a heat insurance product",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/riskfin/R2.json",
+     "locator": "product version prod-axa_climate category=\"direct-heat\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-axa_climate/CS-C-000214",
+   "record": "insurance_products:prod-axa_climate",
+   "concept": "CS-C-000214",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/riskfin/R2.json",
+     "locator": "product version prod-axa_climate status=\"active\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-axa_hk_2024/CS-C-000152",
+   "record": "insurance_products:prod-axa_hk_2024",
+   "concept": "CS-C-000152",
+   "field": "partners[].role",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/riskfin/R1.json",
+     "locator": "product version prod-axa_hk_2024 partners[].role=\"insurer\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-axa_hk_2024/CS-C-000159",
+   "record": "insurance_products:prod-axa_hk_2024",
+   "concept": "CS-C-000159",
+   "field": "category",
+   "method": "direct",
+   "reason": "a heat insurance product",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/riskfin/R1.json",
+     "locator": "product version prod-axa_hk_2024 category=\"direct-heat\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-ccrif/CS-C-000152",
+   "record": "insurance_products:prod-ccrif",
+   "concept": "CS-C-000152",
+   "field": "partners[].role",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/riskfin/R3.json",
+     "locator": "product version prod-ccrif partners[].role=\"pool\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-ccrif/CS-C-000214",
+   "record": "insurance_products:prod-ccrif",
+   "concept": "CS-C-000214",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/riskfin/R3.json",
+     "locator": "product version prod-ccrif status=\"active\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-celsiuspro-parameterpro/CS-C-000214",
+   "record": "insurance_products:prod-celsiuspro-parameterpro",
+   "concept": "CS-C-000214",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-insurance/wave-a/records.json",
+     "locator": "product version prod-celsiuspro-parameterpro status=\"active\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-climatesafe_2025/CS-C-000152",
+   "record": "insurance_products:prod-climatesafe_2025",
+   "concept": "CS-C-000152",
+   "field": "partners[].role",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/riskfin/R2.json",
+     "locator": "product version prod-climatesafe_2025 partners[].role=\"insurer\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-climatesafe_2025/CS-C-000159",
+   "record": "insurance_products:prod-climatesafe_2025",
+   "concept": "CS-C-000159",
+   "field": "category",
+   "method": "direct",
+   "reason": "a heat insurance product",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/riskfin/R2.json",
+     "locator": "product version prod-climatesafe_2025 category=\"direct-heat\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-climatesafe_2025/CS-C-000214",
+   "record": "insurance_products:prod-climatesafe_2025",
+   "concept": "CS-C-000214",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/riskfin/R2.json",
+     "locator": "product version prod-climatesafe_2025 status=\"active\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-descartes_heat/CS-C-000159",
+   "record": "insurance_products:prod-descartes_heat",
+   "concept": "CS-C-000159",
+   "field": "category",
+   "method": "direct",
+   "reason": "a heat insurance product",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/riskfin/R2.json",
+     "locator": "product version prod-descartes_heat category=\"direct-heat\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-descartes_heat/CS-C-000214",
+   "record": "insurance_products:prod-descartes_heat",
+   "concept": "CS-C-000214",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/riskfin/R2.json",
+     "locator": "product version prod-descartes_heat status=\"active\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-esewa-heat-2025/CS-C-000218",
+   "record": "insurance_products:prod-esewa-heat-2025",
+   "concept": "CS-C-000218",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-insurance/wave-a/records.json",
+     "locator": "product version prod-esewa-heat-2025 status=\"ended\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-france_heat_stress/CS-C-000152",
+   "record": "insurance_products:prod-france_heat_stress",
+   "concept": "CS-C-000152",
+   "field": "partners[].role",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/riskfin/R2.json",
+     "locator": "product version prod-france_heat_stress partners[].role=\"reinsurer\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-france_heat_stress/CS-C-000159",
+   "record": "insurance_products:prod-france_heat_stress",
+   "concept": "CS-C-000159",
+   "field": "category",
+   "method": "direct",
+   "reason": "a heat insurance product",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/riskfin/R2.json",
+     "locator": "product version prod-france_heat_stress category=\"direct-heat\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-green_delta_dairy/CS-C-000152",
+   "record": "insurance_products:prod-green_delta_dairy",
+   "concept": "CS-C-000152",
+   "field": "partners[].role",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/riskfin/R2.json",
+     "locator": "product version prod-green_delta_dairy partners[].role=\"insurer\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-green_delta_dairy/CS-C-000159",
+   "record": "insurance_products:prod-green_delta_dairy",
+   "concept": "CS-C-000159",
+   "field": "category",
+   "method": "direct",
+   "reason": "a heat insurance product",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/riskfin/R2.json",
+     "locator": "product version prod-green_delta_dairy category=\"direct-heat\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-hera-india-2026/CS-C-000159",
+   "record": "insurance_products:prod-hera-india-2026",
+   "concept": "CS-C-000159",
+   "field": "category",
+   "method": "direct",
+   "reason": "a heat insurance product",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-insurance/wave-a/records.json",
+     "locator": "product version prod-hera-india-2026 category=\"direct-heat\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-hillridge_heat/CS-C-000152",
+   "record": "insurance_products:prod-hillridge_heat",
+   "concept": "CS-C-000152",
+   "field": "partners[].role",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/riskfin/R2.json",
+     "locator": "product version prod-hillridge_heat partners[].role=\"insurer\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-hillridge_heat/CS-C-000159",
+   "record": "insurance_products:prod-hillridge_heat",
+   "concept": "CS-C-000159",
+   "field": "category",
+   "method": "direct",
+   "reason": "a heat insurance product",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/riskfin/R2.json",
+     "locator": "product version prod-hillridge_heat category=\"direct-heat\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-hillridge_heat/CS-C-000214",
+   "record": "insurance_products:prod-hillridge_heat",
+   "concept": "CS-C-000214",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/riskfin/R2.json",
+     "locator": "product version prod-hillridge_heat status=\"active\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-homenet-th-2026/CS-C-000147",
+   "record": "insurance_products:prod-homenet-th-2026",
+   "concept": "CS-C-000147",
+   "field": "partners[].role",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-insurance/wave-a/records.json",
+     "locator": "product version prod-homenet-th-2026 partners[].role=\"implementer\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-homenet-th-2026/CS-C-000159",
+   "record": "insurance_products:prod-homenet-th-2026",
+   "concept": "CS-C-000159",
+   "field": "category",
+   "method": "direct",
+   "reason": "a heat insurance product",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-insurance/wave-a/records.json",
+     "locator": "product version prod-homenet-th-2026 category=\"direct-heat\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-homenet-th-2026/CS-C-000213",
+   "record": "insurance_products:prod-homenet-th-2026",
+   "concept": "CS-C-000213",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-insurance/wave-a/records.json",
+     "locator": "product version prod-homenet-th-2026 status=\"pilot\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-in-digital-retail-heat/CS-C-000159",
+   "record": "insurance_products:prod-in-digital-retail-heat",
+   "concept": "CS-C-000159",
+   "field": "category",
+   "method": "direct",
+   "reason": "a heat insurance product",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-insurance/wave-a/records.json",
+     "locator": "product version prod-in-digital-retail-heat category=\"direct-heat\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-india_dairy_channels_2023/CS-C-000152",
+   "record": "insurance_products:prod-india_dairy_channels_2023",
+   "concept": "CS-C-000152",
+   "field": "partners[].role",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/riskfin/R2.json",
+     "locator": "product version prod-india_dairy_channels_2023 partners[].role=\"insurer\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-india_dairy_channels_2023/CS-C-000159",
+   "record": "insurance_products:prod-india_dairy_channels_2023",
+   "concept": "CS-C-000159",
+   "field": "category",
+   "method": "direct",
+   "reason": "a heat insurance product",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/riskfin/R2.json",
+     "locator": "product version prod-india_dairy_channels_2023 category=\"direct-heat\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-iraq_wfp_2025/CS-C-000152",
+   "record": "insurance_products:prod-iraq_wfp_2025",
+   "concept": "CS-C-000152",
+   "field": "partners[].role",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/riskfin/R2.json",
+     "locator": "product version prod-iraq_wfp_2025 partners[].role=\"insurer\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-iraq_wfp_2025/CS-C-000159",
+   "record": "insurance_products:prod-iraq_wfp_2025",
+   "concept": "CS-C-000159",
+   "field": "category",
+   "method": "direct",
+   "reason": "a heat insurance product",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/riskfin/R2.json",
+     "locator": "product version prod-iraq_wfp_2025 category=\"direct-heat\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-iraq_wfp_2025/CS-C-000218",
+   "record": "insurance_products:prod-iraq_wfp_2025",
+   "concept": "CS-C-000218",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/riskfin/R2.json",
+     "locator": "product version prod-iraq_wfp_2025 status=\"ended\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-jansahas_digit_2025/CS-C-000152",
+   "record": "insurance_products:prod-jansahas_digit_2025",
+   "concept": "CS-C-000152",
+   "field": "partners[].role",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/riskfin/R2.json",
+     "locator": "product version prod-jansahas_digit_2025 partners[].role=\"insurer\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-jansahas_digit_2025/CS-C-000159",
+   "record": "insurance_products:prod-jansahas_digit_2025",
+   "concept": "CS-C-000159",
+   "field": "category",
+   "method": "direct",
+   "reason": "a heat insurance product",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/riskfin/R2.json",
+     "locator": "product version prod-jansahas_digit_2025 category=\"direct-heat\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-jpal-gig-heat/CS-C-000209",
+   "record": "insurance_products:prod-jpal-gig-heat",
+   "concept": "CS-C-000209",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-insurance/wave-a/records.json",
+     "locator": "product version prod-jpal-gig-heat status=\"proposed\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-lao_people/CS-C-000214",
+   "record": "insurance_products:prod-lao_people",
+   "concept": "CS-C-000214",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/riskfin/R3.json",
+     "locator": "product version prod-lao_people status=\"active\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-lao_seadrif_2025/CS-C-000152",
+   "record": "insurance_products:prod-lao_seadrif_2025",
+   "concept": "CS-C-000152",
+   "field": "partners[].role",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/riskfin/R1.json",
+     "locator": "product version prod-lao_seadrif_2025 partners[].role=\"insurer\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-lao_seadrif_2025/CS-C-000214",
+   "record": "insurance_products:prod-lao_seadrif_2025",
+   "concept": "CS-C-000214",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/riskfin/R1.json",
+     "locator": "product version prod-lao_seadrif_2025 status=\"active\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-lao_wfp/CS-C-000152",
+   "record": "insurance_products:prod-lao_wfp",
+   "concept": "CS-C-000152",
+   "field": "partners[].role",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/riskfin/R3.json",
+     "locator": "product version prod-lao_wfp partners[].role=\"insurer\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-lao_wfp/CS-C-000214",
+   "record": "insurance_products:prod-lao_wfp",
+   "concept": "CS-C-000214",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/riskfin/R3.json",
+     "locator": "product version prod-lao_wfp status=\"active\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-mht-heat-2026/CS-C-000147",
+   "record": "insurance_products:prod-mht-heat-2026",
+   "concept": "CS-C-000147",
+   "field": "partners[].role",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-insurance/wave-a/records.json",
+     "locator": "product version prod-mht-heat-2026 partners[].role=\"implementer\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-mht-heat-2026/CS-C-000159",
+   "record": "insurance_products:prod-mht-heat-2026",
+   "concept": "CS-C-000159",
+   "field": "category",
+   "method": "direct",
+   "reason": "a heat insurance product",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-insurance/wave-a/records.json",
+     "locator": "product version prod-mht-heat-2026 category=\"direct-heat\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-mht-heat-2026/CS-C-000218",
+   "record": "insurance_products:prod-mht-heat-2026",
+   "concept": "CS-C-000218",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-insurance/wave-a/records.json",
+     "locator": "product version prod-mht-heat-2026 status=\"ended\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-mht_heat_2024/CS-C-000145",
+   "record": "insurance_products:prod-mht_heat_2024",
+   "concept": "CS-C-000145",
+   "field": "partners[].role",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/riskfin/R2.json",
+     "locator": "product version prod-mht_heat_2024 partners[].role=\"funder\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-mht_heat_2024/CS-C-000152",
+   "record": "insurance_products:prod-mht_heat_2024",
+   "concept": "CS-C-000152",
+   "field": "partners[].role",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/riskfin/R2.json",
+     "locator": "product version prod-mht_heat_2024 partners[].role=\"insurer\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-mht_heat_2024/CS-C-000159",
+   "record": "insurance_products:prod-mht_heat_2024",
+   "concept": "CS-C-000159",
+   "field": "category",
+   "method": "direct",
+   "reason": "a heat insurance product",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/riskfin/R2.json",
+     "locator": "product version prod-mht_heat_2024 category=\"direct-heat\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-mht_heat_2024/CS-C-000218",
+   "record": "insurance_products:prod-mht_heat_2024",
+   "concept": "CS-C-000218",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/riskfin/R2.json",
+     "locator": "product version prod-mht_heat_2024 status=\"ended\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-nagaland_rain/CS-C-000145",
+   "record": "insurance_products:prod-nagaland_rain",
+   "concept": "CS-C-000145",
+   "field": "partners[].role",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/riskfin/R3.json",
+     "locator": "product version prod-nagaland_rain partners[].role=\"funder\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-nagaland_rain/CS-C-000152",
+   "record": "insurance_products:prod-nagaland_rain",
+   "concept": "CS-C-000152",
+   "field": "partners[].role",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/riskfin/R3.json",
+     "locator": "product version prod-nagaland_rain partners[].role=\"insurer\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-nagaland_rain/CS-C-000214",
+   "record": "insurance_products:prod-nagaland_rain",
+   "concept": "CS-C-000214",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/riskfin/R3.json",
+     "locator": "product version prod-nagaland_rain status=\"active\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-pcric/CS-C-000152",
+   "record": "insurance_products:prod-pcric",
+   "concept": "CS-C-000152",
+   "field": "partners[].role",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/riskfin/R3.json",
+     "locator": "product version prod-pcric partners[].role=\"pool\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-pcric/CS-C-000214",
+   "record": "insurance_products:prod-pcric",
+   "concept": "CS-C-000214",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/riskfin/R3.json",
+     "locator": "product version prod-pcric status=\"active\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-ph_catbond2019/CS-C-000218",
+   "record": "insurance_products:prod-ph_catbond2019",
+   "concept": "CS-C-000218",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/riskfin/R3.json",
+     "locator": "product version prod-ph_catbond2019 status=\"ended\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-ph_parametric_pilot/CS-C-000218",
+   "record": "insurance_products:prod-ph_parametric_pilot",
+   "concept": "CS-C-000218",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/riskfin/R3.json",
+     "locator": "product version prod-ph_parametric_pilot status=\"ended\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-rwbcis_framework/CS-C-000159",
+   "record": "insurance_products:prod-rwbcis_framework",
+   "concept": "CS-C-000159",
+   "field": "category",
+   "method": "direct",
+   "reason": "a heat insurance product",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/riskfin/R2.json",
+     "locator": "product version prod-rwbcis_framework category=\"direct-heat\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-saral_dairy_2023/CS-C-000152",
+   "record": "insurance_products:prod-saral_dairy_2023",
+   "concept": "CS-C-000152",
+   "field": "partners[].role",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/riskfin/R2.json",
+     "locator": "product version prod-saral_dairy_2023 partners[].role=\"insurer\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-saral_dairy_2023/CS-C-000159",
+   "record": "insurance_products:prod-saral_dairy_2023",
+   "concept": "CS-C-000159",
+   "field": "category",
+   "method": "direct",
+   "reason": "a heat insurance product",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/riskfin/R2.json",
+     "locator": "product version prod-saral_dairy_2023 category=\"direct-heat\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-seadrif/CS-C-000152",
+   "record": "insurance_products:prod-seadrif",
+   "concept": "CS-C-000152",
+   "field": "partners[].role",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/riskfin/R3.json",
+     "locator": "product version prod-seadrif partners[].role=\"pool\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-seadrif/CS-C-000214",
+   "record": "insurance_products:prod-seadrif",
+   "concept": "CS-C-000214",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/riskfin/R3.json",
+     "locator": "product version prod-seadrif status=\"active\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-sewa_heat_2023/CS-C-000145",
+   "record": "insurance_products:prod-sewa_heat_2023",
+   "concept": "CS-C-000145",
+   "field": "partners[].role",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/riskfin/R2.json",
+     "locator": "product version prod-sewa_heat_2023 partners[].role=\"funder\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-sewa_heat_2023/CS-C-000152",
+   "record": "insurance_products:prod-sewa_heat_2023",
+   "concept": "CS-C-000152",
+   "field": "partners[].role",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/riskfin/R2.json",
+     "locator": "product version prod-sewa_heat_2023 partners[].role=\"insurer\""
+    },
+    {
+     "sourceId": "site:research/2026-10/riskfin/R2.json",
+     "locator": "product version prod-sewa_heat_2023 partners[].role=\"reinsurer\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-sewa_heat_2023/CS-C-000159",
+   "record": "insurance_products:prod-sewa_heat_2023",
+   "concept": "CS-C-000159",
+   "field": "category",
+   "method": "direct",
+   "reason": "a heat insurance product",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/riskfin/R2.json",
+     "locator": "product version prod-sewa_heat_2023 category=\"direct-heat\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-sewa_heat_2023/CS-C-000218",
+   "record": "insurance_products:prod-sewa_heat_2023",
+   "concept": "CS-C-000218",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/riskfin/R2.json",
+     "locator": "product version prod-sewa_heat_2023 status=\"ended\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-sewa_heat_cyclone_2025/CS-C-000145",
+   "record": "insurance_products:prod-sewa_heat_cyclone_2025",
+   "concept": "CS-C-000145",
+   "field": "partners[].role",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/riskfin/R2.json",
+     "locator": "product version prod-sewa_heat_cyclone_2025 partners[].role=\"funder\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-sewa_heat_cyclone_2025/CS-C-000152",
+   "record": "insurance_products:prod-sewa_heat_cyclone_2025",
+   "concept": "CS-C-000152",
+   "field": "partners[].role",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/riskfin/R2.json",
+     "locator": "product version prod-sewa_heat_cyclone_2025 partners[].role=\"reinsurer\""
+    },
+    {
+     "sourceId": "site:research/2026-10/riskfin/R2.json",
+     "locator": "product version prod-sewa_heat_cyclone_2025 partners[].role=\"insurer\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-sewa_heat_cyclone_2025/CS-C-000159",
+   "record": "insurance_products:prod-sewa_heat_cyclone_2025",
+   "concept": "CS-C-000159",
+   "field": "category",
+   "method": "direct",
+   "reason": "a heat insurance product",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/riskfin/R2.json",
+     "locator": "product version prod-sewa_heat_cyclone_2025 category=\"direct-heat\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-sewa_heat_cyclone_2025/CS-C-000218",
+   "record": "insurance_products:prod-sewa_heat_cyclone_2025",
+   "concept": "CS-C-000218",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/riskfin/R2.json",
+     "locator": "product version prod-sewa_heat_cyclone_2025 status=\"ended\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-sewa_heat_rain_2025/CS-C-000145",
+   "record": "insurance_products:prod-sewa_heat_rain_2025",
+   "concept": "CS-C-000145",
+   "field": "partners[].role",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/riskfin/R2.json",
+     "locator": "product version prod-sewa_heat_rain_2025 partners[].role=\"funder\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-sewa_heat_rain_2025/CS-C-000159",
+   "record": "insurance_products:prod-sewa_heat_rain_2025",
+   "concept": "CS-C-000159",
+   "field": "category",
+   "method": "direct",
+   "reason": "a heat insurance product",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/riskfin/R2.json",
+     "locator": "product version prod-sewa_heat_rain_2025 category=\"direct-heat\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-sewa_heat_rain_2025/CS-C-000218",
+   "record": "insurance_products:prod-sewa_heat_rain_2025",
+   "concept": "CS-C-000218",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/riskfin/R2.json",
+     "locator": "product version prod-sewa_heat_rain_2025 status=\"ended\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-sewa_wcs_2024/CS-C-000145",
+   "record": "insurance_products:prod-sewa_wcs_2024",
+   "concept": "CS-C-000145",
+   "field": "partners[].role",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/riskfin/R2.json",
+     "locator": "product version prod-sewa_wcs_2024 partners[].role=\"funder\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-sewa_wcs_2024/CS-C-000152",
+   "record": "insurance_products:prod-sewa_wcs_2024",
+   "concept": "CS-C-000152",
+   "field": "partners[].role",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/riskfin/R2.json",
+     "locator": "product version prod-sewa_wcs_2024 partners[].role=\"insurer\""
+    },
+    {
+     "sourceId": "site:research/2026-10/riskfin/R2.json",
+     "locator": "product version prod-sewa_wcs_2024 partners[].role=\"reinsurer\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-sewa_wcs_2024/CS-C-000159",
+   "record": "insurance_products:prod-sewa_wcs_2024",
+   "concept": "CS-C-000159",
+   "field": "category",
+   "method": "direct",
+   "reason": "a heat insurance product",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/riskfin/R2.json",
+     "locator": "product version prod-sewa_wcs_2024 category=\"direct-heat\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-sewa_wcs_2024/CS-C-000218",
+   "record": "insurance_products:prod-sewa_wcs_2024",
+   "concept": "CS-C-000218",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/riskfin/R2.json",
+     "locator": "product version prod-sewa_wcs_2024 status=\"ended\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-sl_nndis/CS-C-000218",
+   "record": "insurance_products:prod-sl_nndis",
+   "concept": "CS-C-000218",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/riskfin/R3.json",
+     "locator": "product version prod-sl_nndis status=\"ended\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-tokio_heatstroke/CS-C-000152",
+   "record": "insurance_products:prod-tokio_heatstroke",
+   "concept": "CS-C-000152",
+   "field": "partners[].role",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/riskfin/R1.json",
+     "locator": "product version prod-tokio_heatstroke partners[].role=\"insurer\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-uk_dairy_heat_2023/CS-C-000152",
+   "record": "insurance_products:prod-uk_dairy_heat_2023",
+   "concept": "CS-C-000152",
+   "field": "partners[].role",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/riskfin/R2.json",
+     "locator": "product version prod-uk_dairy_heat_2023 partners[].role=\"insurer\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-uk_dairy_heat_2023/CS-C-000159",
+   "record": "insurance_products:prod-uk_dairy_heat_2023",
+   "concept": "CS-C-000159",
+   "field": "category",
+   "method": "direct",
+   "reason": "a heat insurance product",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/riskfin/R2.json",
+     "locator": "product version prod-uk_dairy_heat_2023 category=\"direct-heat\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-ushma_kavach/CS-C-000159",
+   "record": "insurance_products:prod-ushma_kavach",
+   "concept": "CS-C-000159",
+   "field": "category",
+   "method": "direct",
+   "reason": "a heat insurance product",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/riskfin/R1.json",
+     "locator": "product version prod-ushma_kavach category=\"direct-heat\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-vimosewa-heat-v2/CS-C-000159",
+   "record": "insurance_products:prod-vimosewa-heat-v2",
+   "concept": "CS-C-000159",
+   "field": "category",
+   "method": "direct",
+   "reason": "a heat insurance product",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-insurance/wave-a/records.json",
+     "locator": "product version prod-vimosewa-heat-v2 category=\"direct-heat\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-vimosewa-rain-2024/CS-C-000218",
+   "record": "insurance_products:prod-vimosewa-rain-2024",
+   "concept": "CS-C-000218",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-insurance/wave-a/records.json",
+     "locator": "product version prod-vimosewa-rain-2024 status=\"ended\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-vimosewa_heat_2024/CS-C-000159",
+   "record": "insurance_products:prod-vimosewa_heat_2024",
+   "concept": "CS-C-000159",
+   "field": "category",
+   "method": "direct",
+   "reason": "a heat insurance product",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/riskfin/R2.json",
+     "locator": "product version prod-vimosewa_heat_2024 category=\"direct-heat\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-vimosewa_heat_2024/CS-C-000217",
+   "record": "insurance_products:prod-vimosewa_heat_2024",
+   "concept": "CS-C-000217",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/riskfin/R2.json",
+     "locator": "product version prod-vimosewa_heat_2024 status=\"paused\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  }
+ ]
+}

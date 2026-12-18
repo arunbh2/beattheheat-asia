@@ -1,0 +1,3539 @@
+{
+ "collection": "evidence_studies",
+ "version": "0.1.0",
+ "note": "Inferred tags: unapproved suggestions for a person to read. Never counted as support and never in a public artefact.",
+ "assignments": [
+  {
+   "id": "assignment:evidence_studies:adra-landscape-2026/CS-C-000002",
+   "record": "evidence_studies:adra-landscape-2026",
+   "concept": "CS-C-000002",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'heatwave'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-adra-heat.json",
+     "locator": "candidates[id=adra-landscape-2026] title=\"heatwave\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:adra-landscape-2026/CS-C-000191",
+   "record": "evidence_studies:adra-landscape-2026",
+   "concept": "CS-C-000191",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-adra-heat.json",
+     "locator": "candidates[id=adra-landscape-2026] review.result_kind=\"participant-reported experience\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:adra-landscape-2026/CS-C-000192",
+   "record": "evidence_studies:adra-landscape-2026",
+   "concept": "CS-C-000192",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-adra-heat.json",
+     "locator": "candidates[id=adra-landscape-2026] review.result_kind=\"participant-reported experience\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:dh-bd-sanitation/CS-C-000187",
+   "record": "evidence_studies:dh-bd-sanitation",
+   "concept": "CS-C-000187",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-disability-heat.json",
+     "locator": "candidates[id=dh-bd-sanitation] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:dh-bd-sanitation/CS-C-000189",
+   "record": "evidence_studies:dh-bd-sanitation",
+   "concept": "CS-C-000189",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-disability-heat.json",
+     "locator": "candidates[id=dh-bd-sanitation] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:dh-bd-sanitation/CS-C-000192",
+   "record": "evidence_studies:dh-bd-sanitation",
+   "concept": "CS-C-000192",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-disability-heat.json",
+     "locator": "candidates[id=dh-bd-sanitation] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:dh-china-dementia/CS-C-000002",
+   "record": "evidence_studies:dh-china-dementia",
+   "concept": "CS-C-000002",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'heatwaves'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-disability-heat.json",
+     "locator": "candidates[id=dh-china-dementia] title=\"heatwaves\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:dh-china-dementia/CS-C-000045",
+   "record": "evidence_studies:dh-china-dementia",
+   "concept": "CS-C-000045",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'elderly'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-disability-heat.json",
+     "locator": "candidates[id=dh-china-dementia] title=\"elderly\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:dh-china-dementia/CS-C-000072",
+   "record": "evidence_studies:dh-china-dementia",
+   "concept": "CS-C-000072",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'mortality'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-disability-heat.json",
+     "locator": "candidates[id=dh-china-dementia] title=\"mortality\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:dh-china-dementia/CS-C-000187",
+   "record": "evidence_studies:dh-china-dementia",
+   "concept": "CS-C-000187",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-disability-heat.json",
+     "locator": "candidates[id=dh-china-dementia] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:dh-china-dementia/CS-C-000189",
+   "record": "evidence_studies:dh-china-dementia",
+   "concept": "CS-C-000189",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-disability-heat.json",
+     "locator": "candidates[id=dh-china-dementia] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:dh-china-dementia/CS-C-000192",
+   "record": "evidence_studies:dh-china-dementia",
+   "concept": "CS-C-000192",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-disability-heat.json",
+     "locator": "candidates[id=dh-china-dementia] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:dh-deaf-israel/CS-C-000191",
+   "record": "evidence_studies:dh-deaf-israel",
+   "concept": "CS-C-000191",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-disability-heat.json",
+     "locator": "candidates[id=dh-deaf-israel] review.result_kind=\"participant-reported experience\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:dh-deaf-israel/CS-C-000192",
+   "record": "evidence_studies:dh-deaf-israel",
+   "concept": "CS-C-000192",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-disability-heat.json",
+     "locator": "candidates[id=dh-deaf-israel] review.result_kind=\"participant-reported experience\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:dh-dev-review/CS-C-000047",
+   "record": "evidence_studies:dh-dev-review",
+   "concept": "CS-C-000047",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'persons with disabilities'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-disability-heat.json",
+     "locator": "candidates[id=dh-dev-review] title=\"persons with disabilities\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:dh-iran-mobility/CS-C-000191",
+   "record": "evidence_studies:dh-iran-mobility",
+   "concept": "CS-C-000191",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-disability-heat.json",
+     "locator": "candidates[id=dh-iran-mobility] review.result_kind=\"participant-reported experience\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:dh-iran-mobility/CS-C-000192",
+   "record": "evidence_studies:dh-iran-mobility",
+   "concept": "CS-C-000192",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-disability-heat.json",
+     "locator": "candidates[id=dh-iran-mobility] review.result_kind=\"participant-reported experience\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:dh-japan-dementia/CS-C-000072",
+   "record": "evidence_studies:dh-japan-dementia",
+   "concept": "CS-C-000072",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'mortality'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-disability-heat.json",
+     "locator": "candidates[id=dh-japan-dementia] title=\"mortality\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:dh-japan-dementia/CS-C-000187",
+   "record": "evidence_studies:dh-japan-dementia",
+   "concept": "CS-C-000187",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-disability-heat.json",
+     "locator": "candidates[id=dh-japan-dementia] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:dh-japan-dementia/CS-C-000189",
+   "record": "evidence_studies:dh-japan-dementia",
+   "concept": "CS-C-000189",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-disability-heat.json",
+     "locator": "candidates[id=dh-japan-dementia] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:dh-japan-dementia/CS-C-000192",
+   "record": "evidence_studies:dh-japan-dementia",
+   "concept": "CS-C-000192",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-disability-heat.json",
+     "locator": "candidates[id=dh-japan-dementia] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:dh-jilin-rehab/CS-C-000139",
+   "record": "evidence_studies:dh-jilin-rehab",
+   "concept": "CS-C-000139",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'rehabilitation'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-disability-heat.json",
+     "locator": "candidates[id=dh-jilin-rehab] title=\"rehabilitation\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:dh-jilin-rehab/CS-C-000187",
+   "record": "evidence_studies:dh-jilin-rehab",
+   "concept": "CS-C-000187",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-disability-heat.json",
+     "locator": "candidates[id=dh-jilin-rehab] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:dh-jilin-rehab/CS-C-000189",
+   "record": "evidence_studies:dh-jilin-rehab",
+   "concept": "CS-C-000189",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-disability-heat.json",
+     "locator": "candidates[id=dh-jilin-rehab] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:dh-jilin-rehab/CS-C-000192",
+   "record": "evidence_studies:dh-jilin-rehab",
+   "concept": "CS-C-000192",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-disability-heat.json",
+     "locator": "candidates[id=dh-jilin-rehab] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:dh-kr-heatwave/CS-C-000002",
+   "record": "evidence_studies:dh-kr-heatwave",
+   "concept": "CS-C-000002",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'heatwave'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-disability-heat.json",
+     "locator": "candidates[id=dh-kr-heatwave] title=\"heatwave\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:dh-kr-heatwave/CS-C-000187",
+   "record": "evidence_studies:dh-kr-heatwave",
+   "concept": "CS-C-000187",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-disability-heat.json",
+     "locator": "candidates[id=dh-kr-heatwave] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:dh-kr-heatwave/CS-C-000189",
+   "record": "evidence_studies:dh-kr-heatwave",
+   "concept": "CS-C-000189",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-disability-heat.json",
+     "locator": "candidates[id=dh-kr-heatwave] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:dh-kr-heatwave/CS-C-000192",
+   "record": "evidence_studies:dh-kr-heatwave",
+   "concept": "CS-C-000192",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-disability-heat.json",
+     "locator": "candidates[id=dh-kr-heatwave] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:dh-medicare-meds/CS-C-000002",
+   "record": "evidence_studies:dh-medicare-meds",
+   "concept": "CS-C-000002",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'heatwaves'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-disability-heat.json",
+     "locator": "candidates[id=dh-medicare-meds] title=\"heatwaves\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:dh-medicare-meds/CS-C-000187",
+   "record": "evidence_studies:dh-medicare-meds",
+   "concept": "CS-C-000187",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-disability-heat.json",
+     "locator": "candidates[id=dh-medicare-meds] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:dh-medicare-meds/CS-C-000189",
+   "record": "evidence_studies:dh-medicare-meds",
+   "concept": "CS-C-000189",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-disability-heat.json",
+     "locator": "candidates[id=dh-medicare-meds] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:dh-medicare-meds/CS-C-000192",
+   "record": "evidence_studies:dh-medicare-meds",
+   "concept": "CS-C-000192",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-disability-heat.json",
+     "locator": "candidates[id=dh-medicare-meds] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:dh-ms-sweden/CS-C-000191",
+   "record": "evidence_studies:dh-ms-sweden",
+   "concept": "CS-C-000191",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-disability-heat.json",
+     "locator": "candidates[id=dh-ms-sweden] review.result_kind=\"participant-reported experience\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:dh-ms-sweden/CS-C-000192",
+   "record": "evidence_studies:dh-ms-sweden",
+   "concept": "CS-C-000192",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-disability-heat.json",
+     "locator": "candidates[id=dh-ms-sweden] review.result_kind=\"participant-reported experience\""
+    },
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-disability-heat.json",
+     "locator": "candidates[id=dh-ms-sweden] title=\"survey\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:dh-ny-bhd/CS-C-000187",
+   "record": "evidence_studies:dh-ny-bhd",
+   "concept": "CS-C-000187",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-disability-heat.json",
+     "locator": "candidates[id=dh-ny-bhd] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:dh-ny-bhd/CS-C-000189",
+   "record": "evidence_studies:dh-ny-bhd",
+   "concept": "CS-C-000189",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-disability-heat.json",
+     "locator": "candidates[id=dh-ny-bhd] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:dh-ny-bhd/CS-C-000192",
+   "record": "evidence_studies:dh-ny-bhd",
+   "concept": "CS-C-000192",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-disability-heat.json",
+     "locator": "candidates[id=dh-ny-bhd] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:dh-older-mental-meta/CS-C-000195",
+   "record": "evidence_studies:dh-older-mental-meta",
+   "concept": "CS-C-000195",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'systematic review'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-disability-heat.json",
+     "locator": "candidates[id=dh-older-mental-meta] title=\"systematic review\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:dh-pmr-scoping/CS-C-000139",
+   "record": "evidence_studies:dh-pmr-scoping",
+   "concept": "CS-C-000139",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'rehabilitation'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-disability-heat.json",
+     "locator": "candidates[id=dh-pmr-scoping] title=\"rehabilitation\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:dh-pwd-sysreview/CS-C-000195",
+   "record": "evidence_studies:dh-pwd-sysreview",
+   "concept": "CS-C-000195",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'systematic review'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-disability-heat.json",
+     "locator": "candidates[id=dh-pwd-sysreview] title=\"systematic review\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:dh-sci-review/CS-C-000195",
+   "record": "evidence_studies:dh-sci-review",
+   "concept": "CS-C-000195",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'systematic review'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-disability-heat.json",
+     "locator": "candidates[id=dh-sci-review] title=\"systematic review\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:dh-shanghai-mental/CS-C-000002",
+   "record": "evidence_studies:dh-shanghai-mental",
+   "concept": "CS-C-000002",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'heatwave'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-disability-heat.json",
+     "locator": "candidates[id=dh-shanghai-mental] title=\"heatwave\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:dh-shanghai-mental/CS-C-000072",
+   "record": "evidence_studies:dh-shanghai-mental",
+   "concept": "CS-C-000072",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'mortality'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-disability-heat.json",
+     "locator": "candidates[id=dh-shanghai-mental] title=\"mortality\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:dh-shanghai-mental/CS-C-000187",
+   "record": "evidence_studies:dh-shanghai-mental",
+   "concept": "CS-C-000187",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-disability-heat.json",
+     "locator": "candidates[id=dh-shanghai-mental] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:dh-shanghai-mental/CS-C-000189",
+   "record": "evidence_studies:dh-shanghai-mental",
+   "concept": "CS-C-000189",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-disability-heat.json",
+     "locator": "candidates[id=dh-shanghai-mental] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:dh-shanghai-mental/CS-C-000192",
+   "record": "evidence_studies:dh-shanghai-mental",
+   "concept": "CS-C-000192",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-disability-heat.json",
+     "locator": "candidates[id=dh-shanghai-mental] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:dh-social-media/CS-C-000191",
+   "record": "evidence_studies:dh-social-media",
+   "concept": "CS-C-000191",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-disability-heat.json",
+     "locator": "candidates[id=dh-social-media] review.result_kind=\"participant-reported experience\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:dh-social-media/CS-C-000192",
+   "record": "evidence_studies:dh-social-media",
+   "concept": "CS-C-000192",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-disability-heat.json",
+     "locator": "candidates[id=dh-social-media] review.result_kind=\"participant-reported experience\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:dh-spmi-education/CS-C-000071",
+   "record": "evidence_studies:dh-spmi-education",
+   "concept": "CS-C-000071",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'heat-related illness'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-disability-heat.json",
+     "locator": "candidates[id=dh-spmi-education] title=\"heat-related illness\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:dh-tn-caregiving/CS-C-000044",
+   "record": "evidence_studies:dh-tn-caregiving",
+   "concept": "CS-C-000044",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'children'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-disability-heat.json",
+     "locator": "candidates[id=dh-tn-caregiving] title=\"children\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:dh-us-outages/CS-C-000085",
+   "record": "evidence_studies:dh-us-outages",
+   "concept": "CS-C-000085",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'power'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-disability-heat.json",
+     "locator": "candidates[id=dh-us-outages] title=\"power\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:fo-wrii-riders/CS-C-000191",
+   "record": "evidence_studies:fo-wrii-riders",
+   "concept": "CS-C-000191",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-five-orgs-heat.json",
+     "locator": "candidates[id=fo-wrii-riders] review.result_kind=\"participant-reported experience\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:fo-wrii-riders/CS-C-000192",
+   "record": "evidence_studies:fo-wrii-riders",
+   "concept": "CS-C-000192",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-five-orgs-heat.json",
+     "locator": "candidates[id=fo-wrii-riders] review.result_kind=\"participant-reported experience\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:fo-wrii-surat/CS-C-000004",
+   "record": "evidence_studies:fo-wrii-surat",
+   "concept": "CS-C-000004",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'humid heat'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-five-orgs-heat.json",
+     "locator": "candidates[id=fo-wrii-surat] title=\"humid heat\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:h2-cdri-power/CS-C-000085",
+   "record": "evidence_studies:h2-cdri-power",
+   "concept": "CS-C-000085",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'power'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-heat-orgs-2.json",
+     "locator": "candidates[id=h2-cdri-power] title=\"power\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:h2-cil-health/CS-C-000072",
+   "record": "evidence_studies:h2-cil-health",
+   "concept": "CS-C-000072",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'mortality'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-heat-orgs-2.json",
+     "locator": "candidates[id=h2-cil-health] title=\"mortality\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:h2-gli-news/CS-C-000191",
+   "record": "evidence_studies:h2-gli-news",
+   "concept": "CS-C-000191",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-heat-orgs-2.json",
+     "locator": "candidates[id=h2-gli-news] review.result_kind=\"participant-reported experience\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:h2-gli-news/CS-C-000192",
+   "record": "evidence_studies:h2-gli-news",
+   "concept": "CS-C-000192",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-heat-orgs-2.json",
+     "locator": "candidates[id=h2-gli-news] review.result_kind=\"participant-reported experience\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:hr-lan-10/CS-C-000072",
+   "record": "evidence_studies:hr-lan-10",
+   "concept": "CS-C-000072",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'mortality'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-heat-reports.json",
+     "locator": "candidates[id=hr-lan-10] title=\"mortality\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:hr-lan-10/CS-C-000187",
+   "record": "evidence_studies:hr-lan-10",
+   "concept": "CS-C-000187",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-heat-reports.json",
+     "locator": "candidates[id=hr-lan-10] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:hr-lan-10/CS-C-000189",
+   "record": "evidence_studies:hr-lan-10",
+   "concept": "CS-C-000189",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-heat-reports.json",
+     "locator": "candidates[id=hr-lan-10] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:hr-lan-10/CS-C-000192",
+   "record": "evidence_studies:hr-lan-10",
+   "concept": "CS-C-000192",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-heat-reports.json",
+     "locator": "candidates[id=hr-lan-10] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf-ac-identity/CS-C-000191",
+   "record": "evidence_studies:pf-ac-identity",
+   "concept": "CS-C-000191",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers.json",
+     "locator": "candidates[id=pf-ac-identity] review.result_kind=\"participant-reported experience\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf-ac-identity/CS-C-000192",
+   "record": "evidence_studies:pf-ac-identity",
+   "concept": "CS-C-000192",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers.json",
+     "locator": "candidates[id=pf-ac-identity] review.result_kind=\"participant-reported experience\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf-ahmedabad-hap-eval/CS-C-000072",
+   "record": "evidence_studies:pf-ahmedabad-hap-eval",
+   "concept": "CS-C-000072",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'mortality'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers.json",
+     "locator": "candidates[id=pf-ahmedabad-hap-eval] title=\"mortality\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf-ahmedabad-hap-eval/CS-C-000131",
+   "record": "evidence_studies:pf-ahmedabad-hap-eval",
+   "concept": "CS-C-000131",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'heat action plan'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers.json",
+     "locator": "candidates[id=pf-ahmedabad-hap-eval] title=\"heat action plan\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf-ahmedabad-hap-eval/CS-C-000187",
+   "record": "evidence_studies:pf-ahmedabad-hap-eval",
+   "concept": "CS-C-000187",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers.json",
+     "locator": "candidates[id=pf-ahmedabad-hap-eval] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf-ahmedabad-hap-eval/CS-C-000189",
+   "record": "evidence_studies:pf-ahmedabad-hap-eval",
+   "concept": "CS-C-000189",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers.json",
+     "locator": "candidates[id=pf-ahmedabad-hap-eval] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf-ahmedabad-hap-eval/CS-C-000192",
+   "record": "evidence_studies:pf-ahmedabad-hap-eval",
+   "concept": "CS-C-000192",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers.json",
+     "locator": "candidates[id=pf-ahmedabad-hap-eval] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf-bkk-schoolboys/CS-C-000071",
+   "record": "evidence_studies:pf-bkk-schoolboys",
+   "concept": "CS-C-000071",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'heat illness'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers.json",
+     "locator": "candidates[id=pf-bkk-schoolboys] title=\"heat illness\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf-bkk-schoolboys/CS-C-000088",
+   "record": "evidence_studies:pf-bkk-schoolboys",
+   "concept": "CS-C-000088",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'education'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers.json",
+     "locator": "candidates[id=pf-bkk-schoolboys] title=\"education\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf-home-births/CS-C-000002",
+   "record": "evidence_studies:pf-home-births",
+   "concept": "CS-C-000002",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'heatwaves'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers.json",
+     "locator": "candidates[id=pf-home-births] title=\"heatwaves\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf-home-births/CS-C-000187",
+   "record": "evidence_studies:pf-home-births",
+   "concept": "CS-C-000187",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers.json",
+     "locator": "candidates[id=pf-home-births] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf-home-births/CS-C-000189",
+   "record": "evidence_studies:pf-home-births",
+   "concept": "CS-C-000189",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers.json",
+     "locator": "candidates[id=pf-home-births] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf-home-births/CS-C-000192",
+   "record": "evidence_studies:pf-home-births",
+   "concept": "CS-C-000192",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers.json",
+     "locator": "candidates[id=pf-home-births] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf-india-mds-temp/CS-C-000072",
+   "record": "evidence_studies:pf-india-mds-temp",
+   "concept": "CS-C-000072",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'mortality'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers.json",
+     "locator": "candidates[id=pf-india-mds-temp] title=\"mortality\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf-india-mds-temp/CS-C-000187",
+   "record": "evidence_studies:pf-india-mds-temp",
+   "concept": "CS-C-000187",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers.json",
+     "locator": "candidates[id=pf-india-mds-temp] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf-india-mds-temp/CS-C-000189",
+   "record": "evidence_studies:pf-india-mds-temp",
+   "concept": "CS-C-000189",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers.json",
+     "locator": "candidates[id=pf-india-mds-temp] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf-india-mds-temp/CS-C-000192",
+   "record": "evidence_studies:pf-india-mds-temp",
+   "concept": "CS-C-000192",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers.json",
+     "locator": "candidates[id=pf-india-mds-temp] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf-ipv-drought-heat/CS-C-000187",
+   "record": "evidence_studies:pf-ipv-drought-heat",
+   "concept": "CS-C-000187",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers.json",
+     "locator": "candidates[id=pf-ipv-drought-heat] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf-ipv-drought-heat/CS-C-000189",
+   "record": "evidence_studies:pf-ipv-drought-heat",
+   "concept": "CS-C-000189",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers.json",
+     "locator": "candidates[id=pf-ipv-drought-heat] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf-ipv-drought-heat/CS-C-000192",
+   "record": "evidence_studies:pf-ipv-drought-heat",
+   "concept": "CS-C-000192",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers.json",
+     "locator": "candidates[id=pf-ipv-drought-heat] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf-nepal-sanitation/CS-C-000191",
+   "record": "evidence_studies:pf-nepal-sanitation",
+   "concept": "CS-C-000191",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers.json",
+     "locator": "candidates[id=pf-nepal-sanitation] review.result_kind=\"participant-reported experience\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf-nepal-sanitation/CS-C-000192",
+   "record": "evidence_studies:pf-nepal-sanitation",
+   "concept": "CS-C-000192",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers.json",
+     "locator": "candidates[id=pf-nepal-sanitation] review.result_kind=\"participant-reported experience\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf-pak-lbw/CS-C-000187",
+   "record": "evidence_studies:pf-pak-lbw",
+   "concept": "CS-C-000187",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers.json",
+     "locator": "candidates[id=pf-pak-lbw] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf-pak-lbw/CS-C-000189",
+   "record": "evidence_studies:pf-pak-lbw",
+   "concept": "CS-C-000189",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers.json",
+     "locator": "candidates[id=pf-pak-lbw] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf-pak-lbw/CS-C-000192",
+   "record": "evidence_studies:pf-pak-lbw",
+   "concept": "CS-C-000192",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers.json",
+     "locator": "candidates[id=pf-pak-lbw] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf-rmg-crossover/CS-C-000038",
+   "record": "evidence_studies:pf-rmg-crossover",
+   "concept": "CS-C-000038",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'factory'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers.json",
+     "locator": "candidates[id=pf-rmg-crossover] title=\"factory\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf-rmg-roofs-model/CS-C-000038",
+   "record": "evidence_studies:pf-rmg-roofs-model",
+   "concept": "CS-C-000038",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'factory'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers.json",
+     "locator": "candidates[id=pf-rmg-roofs-model] title=\"factory\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf-sleep-manikin/CS-C-000199",
+   "record": "evidence_studies:pf-sleep-manikin",
+   "concept": "CS-C-000199",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'thermal comfort'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers.json",
+     "locator": "candidates[id=pf-sleep-manikin] title=\"thermal comfort\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf-thai-fire-heat/CS-C-000072",
+   "record": "evidence_studies:pf-thai-fire-heat",
+   "concept": "CS-C-000072",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'mortality'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers.json",
+     "locator": "candidates[id=pf-thai-fire-heat] title=\"mortality\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf-thai-fire-heat/CS-C-000187",
+   "record": "evidence_studies:pf-thai-fire-heat",
+   "concept": "CS-C-000187",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers.json",
+     "locator": "candidates[id=pf-thai-fire-heat] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf-thai-fire-heat/CS-C-000189",
+   "record": "evidence_studies:pf-thai-fire-heat",
+   "concept": "CS-C-000189",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers.json",
+     "locator": "candidates[id=pf-thai-fire-heat] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf-thai-fire-heat/CS-C-000192",
+   "record": "evidence_studies:pf-thai-fire-heat",
+   "concept": "CS-C-000192",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers.json",
+     "locator": "candidates[id=pf-thai-fire-heat] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf-thai-kidney/CS-C-000187",
+   "record": "evidence_studies:pf-thai-kidney",
+   "concept": "CS-C-000187",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers.json",
+     "locator": "candidates[id=pf-thai-kidney] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf-thai-kidney/CS-C-000189",
+   "record": "evidence_studies:pf-thai-kidney",
+   "concept": "CS-C-000189",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers.json",
+     "locator": "candidates[id=pf-thai-kidney] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf-thai-kidney/CS-C-000192",
+   "record": "evidence_studies:pf-thai-kidney",
+   "concept": "CS-C-000192",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers.json",
+     "locator": "candidates[id=pf-thai-kidney] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf-thatta-nutrition/CS-C-000046",
+   "record": "evidence_studies:pf-thatta-nutrition",
+   "concept": "CS-C-000046",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'maternal'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers.json",
+     "locator": "candidates[id=pf-thatta-nutrition] title=\"maternal\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf-thatta-nutrition/CS-C-000056",
+   "record": "evidence_studies:pf-thatta-nutrition",
+   "concept": "CS-C-000056",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'women'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers.json",
+     "locator": "candidates[id=pf-thatta-nutrition] title=\"women\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf-thatta-nutrition/CS-C-000187",
+   "record": "evidence_studies:pf-thatta-nutrition",
+   "concept": "CS-C-000187",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers.json",
+     "locator": "candidates[id=pf-thatta-nutrition] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf-thatta-nutrition/CS-C-000189",
+   "record": "evidence_studies:pf-thatta-nutrition",
+   "concept": "CS-C-000189",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers.json",
+     "locator": "candidates[id=pf-thatta-nutrition] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf-thatta-nutrition/CS-C-000192",
+   "record": "evidence_studies:pf-thatta-nutrition",
+   "concept": "CS-C-000192",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers.json",
+     "locator": "candidates[id=pf-thatta-nutrition] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf-tn-productivity/CS-C-000191",
+   "record": "evidence_studies:pf-tn-productivity",
+   "concept": "CS-C-000191",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers.json",
+     "locator": "candidates[id=pf-tn-productivity] review.result_kind=\"participant-reported experience\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf-tn-productivity/CS-C-000192",
+   "record": "evidence_studies:pf-tn-productivity",
+   "concept": "CS-C-000192",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers.json",
+     "locator": "candidates[id=pf-tn-productivity] review.result_kind=\"participant-reported experience\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf-ugs-ageing/CS-C-000191",
+   "record": "evidence_studies:pf-ugs-ageing",
+   "concept": "CS-C-000191",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers.json",
+     "locator": "candidates[id=pf-ugs-ageing] review.result_kind=\"participant-reported experience\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf-ugs-ageing/CS-C-000192",
+   "record": "evidence_studies:pf-ugs-ageing",
+   "concept": "CS-C-000192",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers.json",
+     "locator": "candidates[id=pf-ugs-ageing] review.result_kind=\"participant-reported experience\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf-utci-maternal/CS-C-000046",
+   "record": "evidence_studies:pf-utci-maternal",
+   "concept": "CS-C-000046",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'maternal'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers.json",
+     "locator": "candidates[id=pf-utci-maternal] title=\"maternal\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf-utci-maternal/CS-C-000187",
+   "record": "evidence_studies:pf-utci-maternal",
+   "concept": "CS-C-000187",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers.json",
+     "locator": "candidates[id=pf-utci-maternal] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf-utci-maternal/CS-C-000189",
+   "record": "evidence_studies:pf-utci-maternal",
+   "concept": "CS-C-000189",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers.json",
+     "locator": "candidates[id=pf-utci-maternal] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf-utci-maternal/CS-C-000192",
+   "record": "evidence_studies:pf-utci-maternal",
+   "concept": "CS-C-000192",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers.json",
+     "locator": "candidates[id=pf-utci-maternal] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf2-ac-deficit/CS-C-000187",
+   "record": "evidence_studies:pf2-ac-deficit",
+   "concept": "CS-C-000187",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers-2.json",
+     "locator": "candidates[id=pf2-ac-deficit] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf2-ac-deficit/CS-C-000189",
+   "record": "evidence_studies:pf2-ac-deficit",
+   "concept": "CS-C-000189",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers-2.json",
+     "locator": "candidates[id=pf2-ac-deficit] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf2-ac-deficit/CS-C-000192",
+   "record": "evidence_studies:pf2-ac-deficit",
+   "concept": "CS-C-000192",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers-2.json",
+     "locator": "candidates[id=pf2-ac-deficit] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf2-blackout-heat/CS-C-000072",
+   "record": "evidence_studies:pf2-blackout-heat",
+   "concept": "CS-C-000072",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'mortality'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers-2.json",
+     "locator": "candidates[id=pf2-blackout-heat] title=\"mortality\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf2-ca-ac-svi/CS-C-000187",
+   "record": "evidence_studies:pf2-ca-ac-svi",
+   "concept": "CS-C-000187",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers-2.json",
+     "locator": "candidates[id=pf2-ca-ac-svi] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf2-ca-ac-svi/CS-C-000189",
+   "record": "evidence_studies:pf2-ca-ac-svi",
+   "concept": "CS-C-000189",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers-2.json",
+     "locator": "candidates[id=pf2-ca-ac-svi] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf2-ca-ac-svi/CS-C-000192",
+   "record": "evidence_studies:pf2-ca-ac-svi",
+   "concept": "CS-C-000192",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers-2.json",
+     "locator": "candidates[id=pf2-ca-ac-svi] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf2-cooling-centre-lab/CS-C-000002",
+   "record": "evidence_studies:pf2-cooling-centre-lab",
+   "concept": "CS-C-000002",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'heat wave'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers-2.json",
+     "locator": "candidates[id=pf2-cooling-centre-lab] title=\"heat wave\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf2-cooling-centre-lab/CS-C-000188",
+   "record": "evidence_studies:pf2-cooling-centre-lab",
+   "concept": "CS-C-000188",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'simulation'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers-2.json",
+     "locator": "candidates[id=pf2-cooling-centre-lab] title=\"simulation\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf2-cooling-centre-reach/CS-C-000187",
+   "record": "evidence_studies:pf2-cooling-centre-reach",
+   "concept": "CS-C-000187",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers-2.json",
+     "locator": "candidates[id=pf2-cooling-centre-reach] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf2-cooling-centre-reach/CS-C-000189",
+   "record": "evidence_studies:pf2-cooling-centre-reach",
+   "concept": "CS-C-000189",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers-2.json",
+     "locator": "candidates[id=pf2-cooling-centre-reach] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf2-cooling-centre-reach/CS-C-000192",
+   "record": "evidence_studies:pf2-cooling-centre-reach",
+   "concept": "CS-C-000192",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers-2.json",
+     "locator": "candidates[id=pf2-cooling-centre-reach] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf2-cyp-heatwaves/CS-C-000044",
+   "record": "evidence_studies:pf2-cyp-heatwaves",
+   "concept": "CS-C-000044",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'children'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers-2.json",
+     "locator": "candidates[id=pf2-cyp-heatwaves] title=\"children\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf2-cyp-heatwaves/CS-C-000191",
+   "record": "evidence_studies:pf2-cyp-heatwaves",
+   "concept": "CS-C-000191",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers-2.json",
+     "locator": "candidates[id=pf2-cyp-heatwaves] review.result_kind=\"participant-reported experience\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf2-cyp-heatwaves/CS-C-000192",
+   "record": "evidence_studies:pf2-cyp-heatwaves",
+   "concept": "CS-C-000192",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers-2.json",
+     "locator": "candidates[id=pf2-cyp-heatwaves] review.result_kind=\"participant-reported experience\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf2-hanoi-injury/CS-C-000187",
+   "record": "evidence_studies:pf2-hanoi-injury",
+   "concept": "CS-C-000187",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers-2.json",
+     "locator": "candidates[id=pf2-hanoi-injury] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf2-hanoi-injury/CS-C-000189",
+   "record": "evidence_studies:pf2-hanoi-injury",
+   "concept": "CS-C-000189",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers-2.json",
+     "locator": "candidates[id=pf2-hanoi-injury] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf2-hanoi-injury/CS-C-000192",
+   "record": "evidence_studies:pf2-hanoi-injury",
+   "concept": "CS-C-000192",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers-2.json",
+     "locator": "candidates[id=pf2-hanoi-injury] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf2-hanoi-older/CS-C-000072",
+   "record": "evidence_studies:pf2-hanoi-older",
+   "concept": "CS-C-000072",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'mortality'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers-2.json",
+     "locator": "candidates[id=pf2-hanoi-older] title=\"mortality\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf2-hanoi-older/CS-C-000187",
+   "record": "evidence_studies:pf2-hanoi-older",
+   "concept": "CS-C-000187",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers-2.json",
+     "locator": "candidates[id=pf2-hanoi-older] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf2-hanoi-older/CS-C-000189",
+   "record": "evidence_studies:pf2-hanoi-older",
+   "concept": "CS-C-000189",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers-2.json",
+     "locator": "candidates[id=pf2-hanoi-older] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf2-hanoi-older/CS-C-000192",
+   "record": "evidence_studies:pf2-hanoi-older",
+   "concept": "CS-C-000192",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers-2.json",
+     "locator": "candidates[id=pf2-hanoi-older] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf2-hanoi-resp/CS-C-000041",
+   "record": "evidence_studies:pf2-hanoi-resp",
+   "concept": "CS-C-000041",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'hospital'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers-2.json",
+     "locator": "candidates[id=pf2-hanoi-resp] title=\"hospital\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf2-hanoi-resp/CS-C-000187",
+   "record": "evidence_studies:pf2-hanoi-resp",
+   "concept": "CS-C-000187",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers-2.json",
+     "locator": "candidates[id=pf2-hanoi-resp] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf2-hanoi-resp/CS-C-000189",
+   "record": "evidence_studies:pf2-hanoi-resp",
+   "concept": "CS-C-000189",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers-2.json",
+     "locator": "candidates[id=pf2-hanoi-resp] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf2-hanoi-resp/CS-C-000192",
+   "record": "evidence_studies:pf2-hanoi-resp",
+   "concept": "CS-C-000192",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers-2.json",
+     "locator": "candidates[id=pf2-hanoi-resp] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf2-hot-polluted/CS-C-000072",
+   "record": "evidence_studies:pf2-hot-polluted",
+   "concept": "CS-C-000072",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'mortality'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers-2.json",
+     "locator": "candidates[id=pf2-hot-polluted] title=\"mortality\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf2-klang-valley/CS-C-000191",
+   "record": "evidence_studies:pf2-klang-valley",
+   "concept": "CS-C-000191",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers-2.json",
+     "locator": "candidates[id=pf2-klang-valley] review.result_kind=\"participant-reported experience\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf2-klang-valley/CS-C-000192",
+   "record": "evidence_studies:pf2-klang-valley",
+   "concept": "CS-C-000192",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers-2.json",
+     "locator": "candidates[id=pf2-klang-valley] review.result_kind=\"participant-reported experience\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf2-nursinghome-power/CS-C-000072",
+   "record": "evidence_studies:pf2-nursinghome-power",
+   "concept": "CS-C-000072",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'mortality'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers-2.json",
+     "locator": "candidates[id=pf2-nursinghome-power] title=\"mortality\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf2-nursinghome-power/CS-C-000085",
+   "record": "evidence_studies:pf2-nursinghome-power",
+   "concept": "CS-C-000085",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'power'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers-2.json",
+     "locator": "candidates[id=pf2-nursinghome-power] title=\"power\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf2-nursinghome-power/CS-C-000187",
+   "record": "evidence_studies:pf2-nursinghome-power",
+   "concept": "CS-C-000187",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers-2.json",
+     "locator": "candidates[id=pf2-nursinghome-power] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf2-nursinghome-power/CS-C-000189",
+   "record": "evidence_studies:pf2-nursinghome-power",
+   "concept": "CS-C-000189",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers-2.json",
+     "locator": "candidates[id=pf2-nursinghome-power] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf2-nursinghome-power/CS-C-000192",
+   "record": "evidence_studies:pf2-nursinghome-power",
+   "concept": "CS-C-000192",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers-2.json",
+     "locator": "candidates[id=pf2-nursinghome-power] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf2-ph-diarrhoea/CS-C-000187",
+   "record": "evidence_studies:pf2-ph-diarrhoea",
+   "concept": "CS-C-000187",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers-2.json",
+     "locator": "candidates[id=pf2-ph-diarrhoea] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf2-ph-diarrhoea/CS-C-000189",
+   "record": "evidence_studies:pf2-ph-diarrhoea",
+   "concept": "CS-C-000189",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers-2.json",
+     "locator": "candidates[id=pf2-ph-diarrhoea] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf2-ph-diarrhoea/CS-C-000192",
+   "record": "evidence_studies:pf2-ph-diarrhoea",
+   "concept": "CS-C-000192",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers-2.json",
+     "locator": "candidates[id=pf2-ph-diarrhoea] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf2-ph-heatwave-defs/CS-C-000002",
+   "record": "evidence_studies:pf2-ph-heatwave-defs",
+   "concept": "CS-C-000002",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'heat wave'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers-2.json",
+     "locator": "candidates[id=pf2-ph-heatwave-defs] title=\"heat wave\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf2-ph-heatwave-defs/CS-C-000072",
+   "record": "evidence_studies:pf2-ph-heatwave-defs",
+   "concept": "CS-C-000072",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'mortality'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers-2.json",
+     "locator": "candidates[id=pf2-ph-heatwave-defs] title=\"mortality\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf2-ph-heatwave-defs/CS-C-000187",
+   "record": "evidence_studies:pf2-ph-heatwave-defs",
+   "concept": "CS-C-000187",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers-2.json",
+     "locator": "candidates[id=pf2-ph-heatwave-defs] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf2-ph-heatwave-defs/CS-C-000189",
+   "record": "evidence_studies:pf2-ph-heatwave-defs",
+   "concept": "CS-C-000189",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers-2.json",
+     "locator": "candidates[id=pf2-ph-heatwave-defs] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf2-ph-heatwave-defs/CS-C-000192",
+   "record": "evidence_studies:pf2-ph-heatwave-defs",
+   "concept": "CS-C-000192",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers-2.json",
+     "locator": "candidates[id=pf2-ph-heatwave-defs] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf2-ph-used-ac/CS-C-000034",
+   "record": "evidence_studies:pf2-ph-used-ac",
+   "concept": "CS-C-000034",
+   "field": "title",
+   "method": "inferred",
+   "reason": "cue word in title: 'markets' (a place where people trade, or a trade)",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers-2.json",
+     "locator": "candidates[id=pf2-ph-used-ac] title=\"markets\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf2-ph-used-ac/CS-C-000191",
+   "record": "evidence_studies:pf2-ph-used-ac",
+   "concept": "CS-C-000191",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers-2.json",
+     "locator": "candidates[id=pf2-ph-used-ac] review.result_kind=\"participant-reported experience\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf2-ph-used-ac/CS-C-000192",
+   "record": "evidence_studies:pf2-ph-used-ac",
+   "concept": "CS-C-000192",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers-2.json",
+     "locator": "candidates[id=pf2-ph-used-ac] review.result_kind=\"participant-reported experience\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf2-pk-heat-migration/CS-C-000187",
+   "record": "evidence_studies:pf2-pk-heat-migration",
+   "concept": "CS-C-000187",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers-2.json",
+     "locator": "candidates[id=pf2-pk-heat-migration] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf2-pk-heat-migration/CS-C-000189",
+   "record": "evidence_studies:pf2-pk-heat-migration",
+   "concept": "CS-C-000189",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers-2.json",
+     "locator": "candidates[id=pf2-pk-heat-migration] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf2-pk-heat-migration/CS-C-000192",
+   "record": "evidence_studies:pf2-pk-heat-migration",
+   "concept": "CS-C-000192",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers-2.json",
+     "locator": "candidates[id=pf2-pk-heat-migration] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf2-rome-isolation/CS-C-000072",
+   "record": "evidence_studies:pf2-rome-isolation",
+   "concept": "CS-C-000072",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'mortality'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers-2.json",
+     "locator": "candidates[id=pf2-rome-isolation] title=\"mortality\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf2-rome-isolation/CS-C-000083",
+   "record": "evidence_studies:pf2-rome-isolation",
+   "concept": "CS-C-000083",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'social isolation'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers-2.json",
+     "locator": "candidates[id=pf2-rome-isolation] title=\"social isolation\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf2-rome-isolation/CS-C-000187",
+   "record": "evidence_studies:pf2-rome-isolation",
+   "concept": "CS-C-000187",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers-2.json",
+     "locator": "candidates[id=pf2-rome-isolation] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf2-rome-isolation/CS-C-000189",
+   "record": "evidence_studies:pf2-rome-isolation",
+   "concept": "CS-C-000189",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers-2.json",
+     "locator": "candidates[id=pf2-rome-isolation] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf2-rome-isolation/CS-C-000192",
+   "record": "evidence_studies:pf2-rome-isolation",
+   "concept": "CS-C-000192",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers-2.json",
+     "locator": "candidates[id=pf2-rome-isolation] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf2-tokyo-outage/CS-C-000072",
+   "record": "evidence_studies:pf2-tokyo-outage",
+   "concept": "CS-C-000072",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'mortality'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers-2.json",
+     "locator": "candidates[id=pf2-tokyo-outage] title=\"mortality\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf2-tokyo-outage/CS-C-000085",
+   "record": "evidence_studies:pf2-tokyo-outage",
+   "concept": "CS-C-000085",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'power'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers-2.json",
+     "locator": "candidates[id=pf2-tokyo-outage] title=\"power\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf2-tokyo-outage/CS-C-000187",
+   "record": "evidence_studies:pf2-tokyo-outage",
+   "concept": "CS-C-000187",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers-2.json",
+     "locator": "candidates[id=pf2-tokyo-outage] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf2-tokyo-outage/CS-C-000189",
+   "record": "evidence_studies:pf2-tokyo-outage",
+   "concept": "CS-C-000189",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers-2.json",
+     "locator": "candidates[id=pf2-tokyo-outage] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf2-tokyo-outage/CS-C-000192",
+   "record": "evidence_studies:pf2-tokyo-outage",
+   "concept": "CS-C-000192",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers-2.json",
+     "locator": "candidates[id=pf2-tokyo-outage] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:se-cp-measure/CS-C-000072",
+   "record": "evidence_studies:se-cp-measure",
+   "concept": "CS-C-000072",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'mortality'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-seforall-heat.json",
+     "locator": "candidates[id=se-cp-measure] title=\"mortality\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:se-cp-resilience/CS-C-000072",
+   "record": "evidence_studies:se-cp-resilience",
+   "concept": "CS-C-000072",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'mortality'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-seforall-heat.json",
+     "locator": "candidates[id=se-cp-resilience] title=\"mortality\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:se-cp-workers/CS-C-000049",
+   "record": "evidence_studies:se-cp-workers",
+   "concept": "CS-C-000049",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'outdoor workers'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-seforall-heat.json",
+     "locator": "candidates[id=se-cp-workers] title=\"outdoor workers\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:se-threads/CS-C-000056",
+   "record": "evidence_studies:se-threads",
+   "concept": "CS-C-000056",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'women'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-seforall-heat.json",
+     "locator": "candidates[id=se-threads] title=\"women\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:url:https://en.evn.com.vn/d6/news/Ministry-of-Industry-and-Trade-informs-about-power-supply-situation-in-hot-season-66-163-3527.aspx/CS-C-000085",
+   "record": "evidence_studies:url:https://en.evn.com.vn/d6/news/Ministry-of-Industry-and-Trade-informs-about-power-supply-situation-in-hot-season-66-163-3527.aspx",
+   "concept": "CS-C-000085",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'power'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-11-gap-lenses.json",
+     "locator": "candidates[id=url:https://en.evn.com.vn/d6/news/Ministry-of-Industry-and-Trade-informs-about-power-supply-situation-in-hot-season-66-163-3527.aspx] title=\"power\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:url:https://ntrs.nasa.gov/citations/20180003614/CS-C-000002",
+   "record": "evidence_studies:url:https://ntrs.nasa.gov/citations/20180003614",
+   "concept": "CS-C-000002",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'heat wave'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-11-gap-lenses.json",
+     "locator": "candidates[id=url:https://ntrs.nasa.gov/citations/20180003614] title=\"heat wave\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:url:https://pmc.ncbi.nlm.nih.gov/articles/PMC10329802//CS-C-000053",
+   "record": "evidence_studies:url:https://pmc.ncbi.nlm.nih.gov/articles/PMC10329802/",
+   "concept": "CS-C-000053",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'migrant workers'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-11-gap-lenses.json",
+     "locator": "candidates[id=url:https://pmc.ncbi.nlm.nih.gov/articles/PMC10329802/] title=\"migrant workers\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:url:https://pmc.ncbi.nlm.nih.gov/articles/PMC10329802//CS-C-000191",
+   "record": "evidence_studies:url:https://pmc.ncbi.nlm.nih.gov/articles/PMC10329802/",
+   "concept": "CS-C-000191",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'qualitative study'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-11-gap-lenses.json",
+     "locator": "candidates[id=url:https://pmc.ncbi.nlm.nih.gov/articles/PMC10329802/] title=\"qualitative study\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:url:https://www.aoemj.org/journal/view.php?doi=10.35371/aoem.2026.38.e3/CS-C-000048",
+   "record": "evidence_studies:url:https://www.aoemj.org/journal/view.php?doi=10.35371/aoem.2026.38.e3",
+   "concept": "CS-C-000048",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'heat-exposed workers'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-11-gap-lenses.json",
+     "locator": "candidates[id=url:https://www.aoemj.org/journal/view.php?doi=10.35371/aoem.2026.38.e3] title=\"heat-exposed workers\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:url:https://www.aoemj.org/journal/view.php?doi=10.35371/aoem.2026.38.e3/CS-C-000195",
+   "record": "evidence_studies:url:https://www.aoemj.org/journal/view.php?doi=10.35371/aoem.2026.38.e3",
+   "concept": "CS-C-000195",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'systematic review'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-11-gap-lenses.json",
+     "locator": "candidates[id=url:https://www.aoemj.org/journal/view.php?doi=10.35371/aoem.2026.38.e3] title=\"systematic review\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:w3a-brac-survey/CS-C-000002",
+   "record": "evidence_studies:w3a-brac-survey",
+   "concept": "CS-C-000002",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'heatwave'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-heat-orgs-3a.json",
+     "locator": "candidates[id=w3a-brac-survey] title=\"heatwave\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:w3a-brac-survey/CS-C-000191",
+   "record": "evidence_studies:w3a-brac-survey",
+   "concept": "CS-C-000191",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-heat-orgs-3a.json",
+     "locator": "candidates[id=w3a-brac-survey] review.result_kind=\"participant-reported experience\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:w3a-brac-survey/CS-C-000192",
+   "record": "evidence_studies:w3a-brac-survey",
+   "concept": "CS-C-000192",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-heat-orgs-3a.json",
+     "locator": "candidates[id=w3a-brac-survey] review.result_kind=\"participant-reported experience\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:w3a-concern-bd/CS-C-000002",
+   "record": "evidence_studies:w3a-concern-bd",
+   "concept": "CS-C-000002",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'heat wave'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-heat-orgs-3a.json",
+     "locator": "candidates[id=w3a-concern-bd] title=\"heat wave\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:w3a-concern-bd/CS-C-000191",
+   "record": "evidence_studies:w3a-concern-bd",
+   "concept": "CS-C-000191",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-heat-orgs-3a.json",
+     "locator": "candidates[id=w3a-concern-bd] review.result_kind=\"participant-reported experience\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:w3a-concern-bd/CS-C-000192",
+   "record": "evidence_studies:w3a-concern-bd",
+   "concept": "CS-C-000192",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-heat-orgs-3a.json",
+     "locator": "candidates[id=w3a-concern-bd] review.result_kind=\"participant-reported experience\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:w3a-dcj-th/CS-C-000187",
+   "record": "evidence_studies:w3a-dcj-th",
+   "concept": "CS-C-000187",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-heat-orgs-3a.json",
+     "locator": "candidates[id=w3a-dcj-th] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:w3a-dcj-th/CS-C-000189",
+   "record": "evidence_studies:w3a-dcj-th",
+   "concept": "CS-C-000189",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-heat-orgs-3a.json",
+     "locator": "candidates[id=w3a-dcj-th] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:w3a-dcj-th/CS-C-000192",
+   "record": "evidence_studies:w3a-dcj-th",
+   "concept": "CS-C-000192",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-heat-orgs-3a.json",
+     "locator": "candidates[id=w3a-dcj-th] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:w3a-pmi-medan/CS-C-000191",
+   "record": "evidence_studies:w3a-pmi-medan",
+   "concept": "CS-C-000191",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-heat-orgs-3a.json",
+     "locator": "candidates[id=w3a-pmi-medan] review.result_kind=\"participant-reported experience\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:w3a-pmi-medan/CS-C-000192",
+   "record": "evidence_studies:w3a-pmi-medan",
+   "concept": "CS-C-000192",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-heat-orgs-3a.json",
+     "locator": "candidates[id=w3a-pmi-medan] review.result_kind=\"participant-reported experience\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:w3a-slycan/CS-C-000191",
+   "record": "evidence_studies:w3a-slycan",
+   "concept": "CS-C-000191",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-heat-orgs-3a.json",
+     "locator": "candidates[id=w3a-slycan] review.result_kind=\"participant-reported experience\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:w3a-slycan/CS-C-000192",
+   "record": "evidence_studies:w3a-slycan",
+   "concept": "CS-C-000192",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-heat-orgs-3a.json",
+     "locator": "candidates[id=w3a-slycan] review.result_kind=\"participant-reported experience\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:w3c-ieefa-bd/CS-C-000191",
+   "record": "evidence_studies:w3c-ieefa-bd",
+   "concept": "CS-C-000191",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-heat-orgs-3c.json",
+     "locator": "candidates[id=w3c-ieefa-bd] review.result_kind=\"participant-reported experience\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:w3c-ieefa-bd/CS-C-000192",
+   "record": "evidence_studies:w3c-ieefa-bd",
+   "concept": "CS-C-000192",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-heat-orgs-3c.json",
+     "locator": "candidates[id=w3c-ieefa-bd] review.result_kind=\"participant-reported experience\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:w3f-hera-eval/CS-C-000191",
+   "record": "evidence_studies:w3f-hera-eval",
+   "concept": "CS-C-000191",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-heat-orgs-3f.json",
+     "locator": "candidates[id=w3f-hera-eval] review.result_kind=\"participant-reported experience\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:w3f-hera-eval/CS-C-000192",
+   "record": "evidence_studies:w3f-hera-eval",
+   "concept": "CS-C-000192",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-heat-orgs-3f.json",
+     "locator": "candidates[id=w3f-hera-eval] review.result_kind=\"participant-reported experience\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  }
+ ]
+}

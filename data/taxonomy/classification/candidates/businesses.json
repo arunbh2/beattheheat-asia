@@ -1,0 +1,3097 @@
+{
+ "collection": "businesses",
+ "version": "0.1.0",
+ "note": "Inferred tags: unapproved suggestions for a person to read. Never counted as support and never in a public artefact.",
+ "assignments": [
+  {
+   "id": "assignment:businesses:airveda/CS-C-000034",
+   "record": "businesses:airveda",
+   "concept": "CS-C-000034",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-c/records.json",
+     "locator": "records[id=airveda] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:airveda/CS-C-000035",
+   "record": "businesses:airveda",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-c/records.json",
+     "locator": "records[id=airveda] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:airveda/CS-C-000042",
+   "record": "businesses:airveda",
+   "concept": "CS-C-000042",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-c/records.json",
+     "locator": "records[id=airveda] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:aurassure/CS-C-000034",
+   "record": "businesses:aurassure",
+   "concept": "CS-C-000034",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-c/records.json",
+     "locator": "records[id=aurassure] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:aurassure/CS-C-000035",
+   "record": "businesses:aurassure",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-c/records.json",
+     "locator": "records[id=aurassure] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:aurassure/CS-C-000042",
+   "record": "businesses:aurassure",
+   "concept": "CS-C-000042",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-c/records.json",
+     "locator": "records[id=aurassure] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:blue-star-water/CS-C-000034",
+   "record": "businesses:blue-star-water",
+   "concept": "CS-C-000034",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-a/records.json",
+     "locator": "records[id=blue-star-water] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:blue-star-water/CS-C-000035",
+   "record": "businesses:blue-star-water",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-a/records.json",
+     "locator": "records[id=blue-star-water] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:blue-star-water/CS-C-000042",
+   "record": "businesses:blue-star-water",
+   "concept": "CS-C-000042",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-a/records.json",
+     "locator": "records[id=blue-star-water] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:blue-star-water/CS-C-000125",
+   "record": "businesses:blue-star-water",
+   "concept": "CS-C-000125",
+   "field": "segment",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: water services in heat",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-a/records.json",
+     "locator": "records[id=blue-star-water] segment=\"heat-water-services\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:coldhubs/CS-C-000034",
+   "record": "businesses:coldhubs",
+   "concept": "CS-C-000034",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=coldhubs] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:coldhubs/CS-C-000035",
+   "record": "businesses:coldhubs",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=coldhubs] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:coldhubs/CS-C-000042",
+   "record": "businesses:coldhubs",
+   "concept": "CS-C-000042",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=coldhubs] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:coldhubs/CS-C-000233",
+   "record": "businesses:coldhubs",
+   "concept": "CS-C-000233",
+   "field": "segment",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: cold chains reach beyond the farm gate",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=coldhubs] segment=\"cold-chains\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:coldspace/CS-C-000034",
+   "record": "businesses:coldspace",
+   "concept": "CS-C-000034",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=coldspace] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:coldspace/CS-C-000035",
+   "record": "businesses:coldspace",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=coldspace] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:coldspace/CS-C-000042",
+   "record": "businesses:coldspace",
+   "concept": "CS-C-000042",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=coldspace] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:coldspace/CS-C-000233",
+   "record": "businesses:coldspace",
+   "concept": "CS-C-000233",
+   "field": "segment",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: cold chains reach beyond the farm gate",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=coldspace] segment=\"cold-chains\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:coldstar/CS-C-000034",
+   "record": "businesses:coldstar",
+   "concept": "CS-C-000034",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-c/records.json",
+     "locator": "records[id=coldstar] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:coldstar/CS-C-000035",
+   "record": "businesses:coldstar",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-c/records.json",
+     "locator": "records[id=coldstar] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:coldstar/CS-C-000042",
+   "record": "businesses:coldstar",
+   "concept": "CS-C-000042",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-c/records.json",
+     "locator": "records[id=coldstar] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:coldstar/CS-C-000233",
+   "record": "businesses:coldstar",
+   "concept": "CS-C-000233",
+   "field": "segment",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: cold chains reach beyond the farm gate",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-c/records.json",
+     "locator": "records[id=coldstar] segment=\"cold-chains\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:coolant/CS-C-000034",
+   "record": "businesses:coolant",
+   "concept": "CS-C-000034",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=coolant] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:coolant/CS-C-000035",
+   "record": "businesses:coolant",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=coolant] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:coolant/CS-C-000042",
+   "record": "businesses:coolant",
+   "concept": "CS-C-000042",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=coolant] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:coolcrop/CS-C-000034",
+   "record": "businesses:coolcrop",
+   "concept": "CS-C-000034",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=coolcrop] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:coolcrop/CS-C-000035",
+   "record": "businesses:coolcrop",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=coolcrop] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:coolcrop/CS-C-000042",
+   "record": "businesses:coolcrop",
+   "concept": "CS-C-000042",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=coolcrop] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:coolcrop/CS-C-000233",
+   "record": "businesses:coolcrop",
+   "concept": "CS-C-000233",
+   "field": "segment",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: cold chains reach beyond the farm gate",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=coolcrop] segment=\"cold-chains\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:devidayal/CS-C-000034",
+   "record": "businesses:devidayal",
+   "concept": "CS-C-000034",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=devidayal] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:devidayal/CS-C-000035",
+   "record": "businesses:devidayal",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=devidayal] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:devidayal/CS-C-000042",
+   "record": "businesses:devidayal",
+   "concept": "CS-C-000042",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=devidayal] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:devidayal/CS-C-000233",
+   "record": "businesses:devidayal",
+   "concept": "CS-C-000233",
+   "field": "segment",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: cold chains reach beyond the farm gate",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=devidayal] segment=\"cold-chains\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:dimo/CS-C-000034",
+   "record": "businesses:dimo",
+   "concept": "CS-C-000034",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-a/records.json",
+     "locator": "records[id=dimo] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:dimo/CS-C-000035",
+   "record": "businesses:dimo",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-a/records.json",
+     "locator": "records[id=dimo] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:dimo/CS-C-000042",
+   "record": "businesses:dimo",
+   "concept": "CS-C-000042",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-a/records.json",
+     "locator": "records[id=dimo] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:dimo/CS-C-000233",
+   "record": "businesses:dimo",
+   "concept": "CS-C-000233",
+   "field": "segment",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: cold chains reach beyond the farm gate",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-a/records.json",
+     "locator": "records[id=dimo] segment=\"cold-chains\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:ecozen/CS-C-000034",
+   "record": "businesses:ecozen",
+   "concept": "CS-C-000034",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=ecozen] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:ecozen/CS-C-000035",
+   "record": "businesses:ecozen",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=ecozen] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:ecozen/CS-C-000042",
+   "record": "businesses:ecozen",
+   "concept": "CS-C-000042",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=ecozen] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:ecozen/CS-C-000233",
+   "record": "businesses:ecozen",
+   "concept": "CS-C-000233",
+   "field": "segment",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: cold chains reach beyond the farm gate",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=ecozen] segment=\"cold-chains\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:elanpro/CS-C-000034",
+   "record": "businesses:elanpro",
+   "concept": "CS-C-000034",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-a/records.json",
+     "locator": "records[id=elanpro] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:elanpro/CS-C-000035",
+   "record": "businesses:elanpro",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-a/records.json",
+     "locator": "records[id=elanpro] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:elanpro/CS-C-000042",
+   "record": "businesses:elanpro",
+   "concept": "CS-C-000042",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-a/records.json",
+     "locator": "records[id=elanpro] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:elanpro/CS-C-000125",
+   "record": "businesses:elanpro",
+   "concept": "CS-C-000125",
+   "field": "segment",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: water services in heat",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-a/records.json",
+     "locator": "records[id=elanpro] segment=\"heat-water-services\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:ergodyne/CS-C-000118",
+   "record": "businesses:ergodyne",
+   "concept": "CS-C-000118",
+   "field": "segment",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: services for workplaces",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-a/records.json",
+     "locator": "records[id=ergodyne] segment=\"workplace-heat-services\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:freshbox-ke/CS-C-000034",
+   "record": "businesses:freshbox-ke",
+   "concept": "CS-C-000034",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-b/records.json",
+     "locator": "records[id=freshbox-ke] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:freshbox-ke/CS-C-000035",
+   "record": "businesses:freshbox-ke",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-b/records.json",
+     "locator": "records[id=freshbox-ke] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:freshbox-ke/CS-C-000042",
+   "record": "businesses:freshbox-ke",
+   "concept": "CS-C-000042",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-b/records.json",
+     "locator": "records[id=freshbox-ke] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:freshbox-ke/CS-C-000233",
+   "record": "businesses:freshbox-ke",
+   "concept": "CS-C-000233",
+   "field": "segment",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: cold chains reach beyond the farm gate",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-b/records.json",
+     "locator": "records[id=freshbox-ke] segment=\"cold-chains\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:godrej/CS-C-000034",
+   "record": "businesses:godrej",
+   "concept": "CS-C-000034",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=godrej] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:godrej/CS-C-000035",
+   "record": "businesses:godrej",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=godrej] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:godrej/CS-C-000042",
+   "record": "businesses:godrej",
+   "concept": "CS-C-000042",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=godrej] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:godrej/CS-C-000233",
+   "record": "businesses:godrej",
+   "concept": "CS-C-000233",
+   "field": "segment",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: cold chains reach beyond the farm gate",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=godrej] segment=\"cold-chains\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:hayleys-fentons/CS-C-000099",
+   "record": "businesses:hayleys-fentons",
+   "concept": "CS-C-000099",
+   "field": "name",
+   "method": "inferred",
+   "reason": "label match in name: 'ventilation'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-a/records.json",
+     "locator": "records[id=hayleys-fentons] name=\"ventilation\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:icici/CS-C-000025",
+   "record": "businesses:icici",
+   "concept": "CS-C-000025",
+   "field": "name",
+   "method": "inferred",
+   "reason": "label match in name: 'heat index'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=icici] name=\"heat index\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:inficold/CS-C-000034",
+   "record": "businesses:inficold",
+   "concept": "CS-C-000034",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=inficold] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:inficold/CS-C-000035",
+   "record": "businesses:inficold",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=inficold] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:inficold/CS-C-000042",
+   "record": "businesses:inficold",
+   "concept": "CS-C-000042",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=inficold] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:inficold/CS-C-000233",
+   "record": "businesses:inficold",
+   "concept": "CS-C-000233",
+   "field": "segment",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: cold chains reach beyond the farm gate",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=inficold] segment=\"cold-chains\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:inspirafarms/CS-C-000034",
+   "record": "businesses:inspirafarms",
+   "concept": "CS-C-000034",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=inspirafarms] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:inspirafarms/CS-C-000035",
+   "record": "businesses:inspirafarms",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=inspirafarms] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:inspirafarms/CS-C-000042",
+   "record": "businesses:inspirafarms",
+   "concept": "CS-C-000042",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=inspirafarms] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:inspirafarms/CS-C-000233",
+   "record": "businesses:inspirafarms",
+   "concept": "CS-C-000233",
+   "field": "segment",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: cold chains reach beyond the farm gate",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=inspirafarms] segment=\"cold-chains\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:keepitcool/CS-C-000034",
+   "record": "businesses:keepitcool",
+   "concept": "CS-C-000034",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=keepitcool] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:keepitcool/CS-C-000035",
+   "record": "businesses:keepitcool",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=keepitcool] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:keepitcool/CS-C-000042",
+   "record": "businesses:keepitcool",
+   "concept": "CS-C-000042",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=keepitcool] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:keepitcool/CS-C-000233",
+   "record": "businesses:keepitcool",
+   "concept": "CS-C-000233",
+   "field": "segment",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: cold chains reach beyond the farm gate",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=keepitcool] segment=\"cold-chains\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:kenzen/CS-C-000118",
+   "record": "businesses:kenzen",
+   "concept": "CS-C-000118",
+   "field": "segment",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: services for workplaces",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-a/records.json",
+     "locator": "records[id=kenzen] segment=\"workplace-heat-services\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:kirloskar-pneumatic/CS-C-000034",
+   "record": "businesses:kirloskar-pneumatic",
+   "concept": "CS-C-000034",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-c/records.json",
+     "locator": "records[id=kirloskar-pneumatic] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:kirloskar-pneumatic/CS-C-000035",
+   "record": "businesses:kirloskar-pneumatic",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-c/records.json",
+     "locator": "records[id=kirloskar-pneumatic] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:kirloskar-pneumatic/CS-C-000042",
+   "record": "businesses:kirloskar-pneumatic",
+   "concept": "CS-C-000042",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-c/records.json",
+     "locator": "records[id=kirloskar-pneumatic] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:kirloskar-pneumatic/CS-C-000233",
+   "record": "businesses:kirloskar-pneumatic",
+   "concept": "CS-C-000233",
+   "field": "segment",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: cold chains reach beyond the farm gate",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-c/records.json",
+     "locator": "records[id=kirloskar-pneumatic] segment=\"cold-chains\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:koolboks/CS-C-000034",
+   "record": "businesses:koolboks",
+   "concept": "CS-C-000034",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=koolboks] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:koolboks/CS-C-000035",
+   "record": "businesses:koolboks",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=koolboks] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:koolboks/CS-C-000042",
+   "record": "businesses:koolboks",
+   "concept": "CS-C-000042",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=koolboks] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:koolboks/CS-C-000233",
+   "record": "businesses:koolboks",
+   "concept": "CS-C-000233",
+   "field": "segment",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: cold chains reach beyond the farm gate",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=koolboks] segment=\"cold-chains\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:kooltech/CS-C-000034",
+   "record": "businesses:kooltech",
+   "concept": "CS-C-000034",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=kooltech] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:kooltech/CS-C-000035",
+   "record": "businesses:kooltech",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=kooltech] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:kooltech/CS-C-000042",
+   "record": "businesses:kooltech",
+   "concept": "CS-C-000042",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=kooltech] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:kooltech/CS-C-000233",
+   "record": "businesses:kooltech",
+   "concept": "CS-C-000233",
+   "field": "segment",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: cold chains reach beyond the farm gate",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=kooltech] segment=\"cold-chains\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:newleaf/CS-C-000034",
+   "record": "businesses:newleaf",
+   "concept": "CS-C-000034",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=newleaf] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:newleaf/CS-C-000035",
+   "record": "businesses:newleaf",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=newleaf] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:newleaf/CS-C-000042",
+   "record": "businesses:newleaf",
+   "concept": "CS-C-000042",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=newleaf] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:newleaf/CS-C-000233",
+   "record": "businesses:newleaf",
+   "concept": "CS-C-000233",
+   "field": "segment",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: cold chains reach beyond the farm gate",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=newleaf] segment=\"cold-chains\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:nexleaf/CS-C-000233",
+   "record": "businesses:nexleaf",
+   "concept": "CS-C-000233",
+   "field": "name",
+   "method": "inferred",
+   "reason": "label match in name: 'cold chain'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-c/records.json",
+     "locator": "records[id=nexleaf] name=\"cold chain\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:oizom/CS-C-000034",
+   "record": "businesses:oizom",
+   "concept": "CS-C-000034",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-c/records.json",
+     "locator": "records[id=oizom] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:oizom/CS-C-000035",
+   "record": "businesses:oizom",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-c/records.json",
+     "locator": "records[id=oizom] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:oizom/CS-C-000042",
+   "record": "businesses:oizom",
+   "concept": "CS-C-000042",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-c/records.json",
+     "locator": "records[id=oizom] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:onkar-crystal/CS-C-000034",
+   "record": "businesses:onkar-crystal",
+   "concept": "CS-C-000034",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-c/records.json",
+     "locator": "records[id=onkar-crystal] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:onkar-crystal/CS-C-000035",
+   "record": "businesses:onkar-crystal",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-c/records.json",
+     "locator": "records[id=onkar-crystal] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:onkar-crystal/CS-C-000042",
+   "record": "businesses:onkar-crystal",
+   "concept": "CS-C-000042",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-c/records.json",
+     "locator": "records[id=onkar-crystal] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:onkar-crystal/CS-C-000233",
+   "record": "businesses:onkar-crystal",
+   "concept": "CS-C-000233",
+   "field": "segment",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: cold chains reach beyond the farm gate",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-c/records.json",
+     "locator": "records[id=onkar-crystal] segment=\"cold-chains\""
+    },
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-c/records.json",
+     "locator": "records[id=onkar-crystal] name=\"cold chain\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:paxel/CS-C-000034",
+   "record": "businesses:paxel",
+   "concept": "CS-C-000034",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=paxel] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:paxel/CS-C-000035",
+   "record": "businesses:paxel",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=paxel] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:paxel/CS-C-000042",
+   "record": "businesses:paxel",
+   "concept": "CS-C-000042",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=paxel] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:paxel/CS-C-000233",
+   "record": "businesses:paxel",
+   "concept": "CS-C-000233",
+   "field": "segment",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: cold chains reach beyond the farm gate",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=paxel] segment=\"cold-chains\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:phaesun/CS-C-000034",
+   "record": "businesses:phaesun",
+   "concept": "CS-C-000034",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=phaesun] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:phaesun/CS-C-000035",
+   "record": "businesses:phaesun",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=phaesun] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:phaesun/CS-C-000042",
+   "record": "businesses:phaesun",
+   "concept": "CS-C-000042",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=phaesun] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:phaesun/CS-C-000230",
+   "record": "businesses:phaesun",
+   "concept": "CS-C-000230",
+   "field": "name",
+   "method": "inferred",
+   "reason": "label match in name: 'off-grid'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=phaesun] name=\"off-grid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:phaesun/CS-C-000233",
+   "record": "businesses:phaesun",
+   "concept": "CS-C-000233",
+   "field": "segment",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: cold chains reach beyond the farm gate",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=phaesun] segment=\"cold-chains\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:portacool/CS-C-000118",
+   "record": "businesses:portacool",
+   "concept": "CS-C-000118",
+   "field": "segment",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: services for workplaces",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-a/records.json",
+     "locator": "records[id=portacool] segment=\"workplace-heat-services\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:promethean/CS-C-000034",
+   "record": "businesses:promethean",
+   "concept": "CS-C-000034",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=promethean] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:promethean/CS-C-000035",
+   "record": "businesses:promethean",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=promethean] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:promethean/CS-C-000042",
+   "record": "businesses:promethean",
+   "concept": "CS-C-000042",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=promethean] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:promethean/CS-C-000085",
+   "record": "businesses:promethean",
+   "concept": "CS-C-000085",
+   "field": "name",
+   "method": "inferred",
+   "reason": "label match in name: 'power'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=promethean] name=\"power\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:promethean/CS-C-000233",
+   "record": "businesses:promethean",
+   "concept": "CS-C-000233",
+   "field": "segment",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: cold chains reach beyond the farm gate",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=promethean] segment=\"cold-chains\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:rockwell/CS-C-000034",
+   "record": "businesses:rockwell",
+   "concept": "CS-C-000034",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-c/records.json",
+     "locator": "records[id=rockwell] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:rockwell/CS-C-000035",
+   "record": "businesses:rockwell",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-c/records.json",
+     "locator": "records[id=rockwell] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:rockwell/CS-C-000042",
+   "record": "businesses:rockwell",
+   "concept": "CS-C-000042",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-c/records.json",
+     "locator": "records[id=rockwell] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:rockwell/CS-C-000233",
+   "record": "businesses:rockwell",
+   "concept": "CS-C-000233",
+   "field": "segment",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: cold chains reach beyond the farm gate",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-c/records.json",
+     "locator": "records[id=rockwell] segment=\"cold-chains\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:rukart/CS-C-000034",
+   "record": "businesses:rukart",
+   "concept": "CS-C-000034",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=rukart] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:rukart/CS-C-000035",
+   "record": "businesses:rukart",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=rukart] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:rukart/CS-C-000042",
+   "record": "businesses:rukart",
+   "concept": "CS-C-000042",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=rukart] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:rukart/CS-C-000233",
+   "record": "businesses:rukart",
+   "concept": "CS-C-000233",
+   "field": "segment",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: cold chains reach beyond the farm gate",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=rukart] segment=\"cold-chains\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:sankalptaru/CS-C-000034",
+   "record": "businesses:sankalptaru",
+   "concept": "CS-C-000034",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-a/records.json",
+     "locator": "records[id=sankalptaru] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:sankalptaru/CS-C-000035",
+   "record": "businesses:sankalptaru",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-a/records.json",
+     "locator": "records[id=sankalptaru] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:sankalptaru/CS-C-000042",
+   "record": "businesses:sankalptaru",
+   "concept": "CS-C-000042",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-a/records.json",
+     "locator": "records[id=sankalptaru] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:sankalptaru/CS-C-000110",
+   "record": "businesses:sankalptaru",
+   "concept": "CS-C-000110",
+   "field": "segment",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: shade or greening",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-a/records.json",
+     "locator": "records[id=sankalptaru] segment=\"shade-greening\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:sankalptaru/CS-C-000112",
+   "record": "businesses:sankalptaru",
+   "concept": "CS-C-000112",
+   "field": "segment",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: shade or greening",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-a/records.json",
+     "locator": "records[id=sankalptaru] segment=\"shade-greening\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:saytrees/CS-C-000034",
+   "record": "businesses:saytrees",
+   "concept": "CS-C-000034",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-a/records.json",
+     "locator": "records[id=saytrees] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:saytrees/CS-C-000035",
+   "record": "businesses:saytrees",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-a/records.json",
+     "locator": "records[id=saytrees] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:saytrees/CS-C-000042",
+   "record": "businesses:saytrees",
+   "concept": "CS-C-000042",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-a/records.json",
+     "locator": "records[id=saytrees] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:saytrees/CS-C-000110",
+   "record": "businesses:saytrees",
+   "concept": "CS-C-000110",
+   "field": "segment",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: shade or greening",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-a/records.json",
+     "locator": "records[id=saytrees] segment=\"shade-greening\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:saytrees/CS-C-000112",
+   "record": "businesses:saytrees",
+   "concept": "CS-C-000112",
+   "field": "segment",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: shade or greening",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-a/records.json",
+     "locator": "records[id=saytrees] segment=\"shade-greening\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:scgjwd/CS-C-000034",
+   "record": "businesses:scgjwd",
+   "concept": "CS-C-000034",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-b/records.json",
+     "locator": "records[id=scgjwd] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:scgjwd/CS-C-000035",
+   "record": "businesses:scgjwd",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-b/records.json",
+     "locator": "records[id=scgjwd] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:scgjwd/CS-C-000042",
+   "record": "businesses:scgjwd",
+   "concept": "CS-C-000042",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-b/records.json",
+     "locator": "records[id=scgjwd] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:scgjwd/CS-C-000233",
+   "record": "businesses:scgjwd",
+   "concept": "CS-C-000233",
+   "field": "segment",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: cold chains reach beyond the farm gate",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-b/records.json",
+     "locator": "records[id=scgjwd] segment=\"cold-chains\""
+    },
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-b/records.json",
+     "locator": "records[id=scgjwd] name=\"cold chain\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:sokofresh/CS-C-000034",
+   "record": "businesses:sokofresh",
+   "concept": "CS-C-000034",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=sokofresh] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:sokofresh/CS-C-000035",
+   "record": "businesses:sokofresh",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=sokofresh] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:sokofresh/CS-C-000042",
+   "record": "businesses:sokofresh",
+   "concept": "CS-C-000042",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=sokofresh] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:sokofresh/CS-C-000233",
+   "record": "businesses:sokofresh",
+   "concept": "CS-C-000233",
+   "field": "segment",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: cold chains reach beyond the farm gate",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=sokofresh] segment=\"cold-chains\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:stellapps/CS-C-000034",
+   "record": "businesses:stellapps",
+   "concept": "CS-C-000034",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-c/records.json",
+     "locator": "records[id=stellapps] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:stellapps/CS-C-000035",
+   "record": "businesses:stellapps",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-c/records.json",
+     "locator": "records[id=stellapps] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:stellapps/CS-C-000042",
+   "record": "businesses:stellapps",
+   "concept": "CS-C-000042",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-c/records.json",
+     "locator": "records[id=stellapps] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:stellapps/CS-C-000233",
+   "record": "businesses:stellapps",
+   "concept": "CS-C-000233",
+   "field": "segment",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: cold chains reach beyond the farm gate",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-c/records.json",
+     "locator": "records[id=stellapps] segment=\"cold-chains\""
+    },
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-c/records.json",
+     "locator": "records[id=stellapps] name=\"cold chain\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:sugi/CS-C-000034",
+   "record": "businesses:sugi",
+   "concept": "CS-C-000034",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-c/records.json",
+     "locator": "records[id=sugi] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:sugi/CS-C-000035",
+   "record": "businesses:sugi",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-c/records.json",
+     "locator": "records[id=sugi] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:sugi/CS-C-000042",
+   "record": "businesses:sugi",
+   "concept": "CS-C-000042",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-c/records.json",
+     "locator": "records[id=sugi] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:sugi/CS-C-000110",
+   "record": "businesses:sugi",
+   "concept": "CS-C-000110",
+   "field": "segment",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: shade or greening",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-c/records.json",
+     "locator": "records[id=sugi] segment=\"shade-greening\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:sugi/CS-C-000112",
+   "record": "businesses:sugi",
+   "concept": "CS-C-000112",
+   "field": "segment",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: shade or greening",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-c/records.json",
+     "locator": "records[id=sugi] segment=\"shade-greening\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:sundanzer/CS-C-000034",
+   "record": "businesses:sundanzer",
+   "concept": "CS-C-000034",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=sundanzer] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:sundanzer/CS-C-000035",
+   "record": "businesses:sundanzer",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=sundanzer] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:sundanzer/CS-C-000042",
+   "record": "businesses:sundanzer",
+   "concept": "CS-C-000042",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=sundanzer] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:sundanzer/CS-C-000233",
+   "record": "businesses:sundanzer",
+   "concept": "CS-C-000233",
+   "field": "segment",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: cold chains reach beyond the farm gate",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=sundanzer] segment=\"cold-chains\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:superkul/CS-C-000034",
+   "record": "businesses:superkul",
+   "concept": "CS-C-000034",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=superkul] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:superkul/CS-C-000035",
+   "record": "businesses:superkul",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=superkul] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:superkul/CS-C-000042",
+   "record": "businesses:superkul",
+   "concept": "CS-C-000042",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=superkul] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:superkul/CS-C-000233",
+   "record": "businesses:superkul",
+   "concept": "CS-C-000233",
+   "field": "segment",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: cold chains reach beyond the farm gate",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=superkul] segment=\"cold-chains\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:symphony/CS-C-000034",
+   "record": "businesses:symphony",
+   "concept": "CS-C-000034",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=symphony] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:symphony/CS-C-000035",
+   "record": "businesses:symphony",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=symphony] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:symphony/CS-C-000042",
+   "record": "businesses:symphony",
+   "concept": "CS-C-000042",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=symphony] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:tan90/CS-C-000034",
+   "record": "businesses:tan90",
+   "concept": "CS-C-000034",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=tan90] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:tan90/CS-C-000035",
+   "record": "businesses:tan90",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=tan90] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:tan90/CS-C-000042",
+   "record": "businesses:tan90",
+   "concept": "CS-C-000042",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=tan90] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:tan90/CS-C-000233",
+   "record": "businesses:tan90",
+   "concept": "CS-C-000233",
+   "field": "segment",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: cold chains reach beyond the farm gate",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=tan90] segment=\"cold-chains\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:tessol/CS-C-000034",
+   "record": "businesses:tessol",
+   "concept": "CS-C-000034",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=tessol] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:tessol/CS-C-000035",
+   "record": "businesses:tessol",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=tessol] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:tessol/CS-C-000042",
+   "record": "businesses:tessol",
+   "concept": "CS-C-000042",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=tessol] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:tessol/CS-C-000233",
+   "record": "businesses:tessol",
+   "concept": "CS-C-000233",
+   "field": "segment",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: cold chains reach beyond the farm gate",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=tessol] segment=\"cold-chains\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:transimex/CS-C-000034",
+   "record": "businesses:transimex",
+   "concept": "CS-C-000034",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-b/records.json",
+     "locator": "records[id=transimex] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:transimex/CS-C-000035",
+   "record": "businesses:transimex",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-b/records.json",
+     "locator": "records[id=transimex] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:transimex/CS-C-000042",
+   "record": "businesses:transimex",
+   "concept": "CS-C-000042",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-b/records.json",
+     "locator": "records[id=transimex] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:transimex/CS-C-000233",
+   "record": "businesses:transimex",
+   "concept": "CS-C-000233",
+   "field": "segment",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: cold chains reach beyond the farm gate",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-b/records.json",
+     "locator": "records[id=transimex] segment=\"cold-chains\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:vestfrost/CS-C-000233",
+   "record": "businesses:vestfrost",
+   "concept": "CS-C-000233",
+   "field": "name",
+   "method": "inferred",
+   "reason": "label match in name: 'cold chain'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-c/records.json",
+     "locator": "records[id=vestfrost] name=\"cold chain\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:western-refrigeration/CS-C-000034",
+   "record": "businesses:western-refrigeration",
+   "concept": "CS-C-000034",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-c/records.json",
+     "locator": "records[id=western-refrigeration] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:western-refrigeration/CS-C-000035",
+   "record": "businesses:western-refrigeration",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-c/records.json",
+     "locator": "records[id=western-refrigeration] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:western-refrigeration/CS-C-000042",
+   "record": "businesses:western-refrigeration",
+   "concept": "CS-C-000042",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-c/records.json",
+     "locator": "records[id=western-refrigeration] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:businesses:western-refrigeration/CS-C-000233",
+   "record": "businesses:western-refrigeration",
+   "concept": "CS-C-000233",
+   "field": "segment",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: cold chains reach beyond the farm gate",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-c/records.json",
+     "locator": "records[id=western-refrigeration] segment=\"cold-chains\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "businesses"
+  }
+ ]
+}

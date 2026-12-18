@@ -1,0 +1,5461 @@
+{
+ "collection": "lk_claims",
+ "version": "0.1.0",
+ "note": "Inferred tags: unapproved suggestions for a person to read. Never counted as support and never in a public artefact.",
+ "assignments": [
+  {
+   "id": "assignment:lk_claims:c-banco-cool/CS-C-000190",
+   "record": "lk_claims:c-banco-cool",
+   "concept": "CS-C-000190",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-banco-cool] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-banco-cool/CS-C-000191",
+   "record": "lk_claims:c-banco-cool",
+   "concept": "CS-C-000191",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-banco-cool] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-banco-cool/CS-C-000192",
+   "record": "lk_claims:c-banco-cool",
+   "concept": "CS-C-000192",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-banco-cool] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-banco-poor/CS-C-000190",
+   "record": "lk_claims:c-banco-poor",
+   "concept": "CS-C-000190",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-banco-poor] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-banco-poor/CS-C-000191",
+   "record": "lk_claims:c-banco-poor",
+   "concept": "CS-C-000191",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-banco-poor] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-banco-poor/CS-C-000192",
+   "record": "lk_claims:c-banco-poor",
+   "concept": "CS-C-000192",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-banco-poor] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-banco-skill/CS-C-000190",
+   "record": "lk_claims:c-banco-skill",
+   "concept": "CS-C-000190",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-banco-skill] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-banco-skill/CS-C-000191",
+   "record": "lk_claims:c-banco-skill",
+   "concept": "CS-C-000191",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-banco-skill] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-banco-skill/CS-C-000192",
+   "record": "lk_claims:c-banco-skill",
+   "concept": "CS-C-000192",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-banco-skill] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-bawku-chores/CS-C-000190",
+   "record": "lk_claims:c-bawku-chores",
+   "concept": "CS-C-000190",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-bawku-chores] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-bawku-chores/CS-C-000191",
+   "record": "lk_claims:c-bawku-chores",
+   "concept": "CS-C-000191",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-bawku-chores] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-bawku-chores/CS-C-000192",
+   "record": "lk_claims:c-bawku-chores",
+   "concept": "CS-C-000192",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-bawku-chores] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-bawku-cloth/CS-C-000190",
+   "record": "lk_claims:c-bawku-cloth",
+   "concept": "CS-C-000190",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-bawku-cloth] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-bawku-cloth/CS-C-000191",
+   "record": "lk_claims:c-bawku-cloth",
+   "concept": "CS-C-000191",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-bawku-cloth] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-bawku-cloth/CS-C-000192",
+   "record": "lk_claims:c-bawku-cloth",
+   "concept": "CS-C-000192",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-bawku-cloth] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-bawku-food/CS-C-000190",
+   "record": "lk_claims:c-bawku-food",
+   "concept": "CS-C-000190",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-bawku-food] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-bawku-food/CS-C-000191",
+   "record": "lk_claims:c-bawku-food",
+   "concept": "CS-C-000191",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-bawku-food] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-bawku-food/CS-C-000192",
+   "record": "lk_claims:c-bawku-food",
+   "concept": "CS-C-000192",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-bawku-food] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-bawku-shade/CS-C-000190",
+   "record": "lk_claims:c-bawku-shade",
+   "concept": "CS-C-000190",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-bawku-shade] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-bawku-shade/CS-C-000191",
+   "record": "lk_claims:c-bawku-shade",
+   "concept": "CS-C-000191",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-bawku-shade] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-bawku-shade/CS-C-000192",
+   "record": "lk_claims:c-bawku-shade",
+   "concept": "CS-C-000192",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-bawku-shade] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-bottle-sanitation/CS-C-000190",
+   "record": "lk_claims:c-bottle-sanitation",
+   "concept": "CS-C-000190",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-bottle-sanitation] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-bottle-sanitation/CS-C-000191",
+   "record": "lk_claims:c-bottle-sanitation",
+   "concept": "CS-C-000191",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-bottle-sanitation] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-bottle-sanitation/CS-C-000192",
+   "record": "lk_claims:c-bottle-sanitation",
+   "concept": "CS-C-000192",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-bottle-sanitation] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-bottle-toilets/CS-C-000190",
+   "record": "lk_claims:c-bottle-toilets",
+   "concept": "CS-C-000190",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-bottle-toilets] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-bottle-toilets/CS-C-000191",
+   "record": "lk_claims:c-bottle-toilets",
+   "concept": "CS-C-000191",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-bottle-toilets] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-bottle-toilets/CS-C-000192",
+   "record": "lk_claims:c-bottle-toilets",
+   "concept": "CS-C-000192",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-bottle-toilets] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-breaks-bd/CS-C-000190",
+   "record": "lk_claims:c-breaks-bd",
+   "concept": "CS-C-000190",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-breaks-bd] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-breaks-bd/CS-C-000191",
+   "record": "lk_claims:c-breaks-bd",
+   "concept": "CS-C-000191",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-breaks-bd] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-breaks-bd/CS-C-000192",
+   "record": "lk_claims:c-breaks-bd",
+   "concept": "CS-C-000192",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-breaks-bd] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-bs-hose/CS-C-000190",
+   "record": "lk_claims:c-bs-hose",
+   "concept": "CS-C-000190",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-bs-hose] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-bs-hose/CS-C-000191",
+   "record": "lk_claims:c-bs-hose",
+   "concept": "CS-C-000191",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-bs-hose] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-bs-hose/CS-C-000192",
+   "record": "lk_claims:c-bs-hose",
+   "concept": "CS-C-000192",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-bs-hose] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-cane-layers/CS-C-000190",
+   "record": "lk_claims:c-cane-layers",
+   "concept": "CS-C-000190",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-cane-layers] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-cane-layers/CS-C-000191",
+   "record": "lk_claims:c-cane-layers",
+   "concept": "CS-C-000191",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-cane-layers] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-cane-layers/CS-C-000192",
+   "record": "lk_claims:c-cane-layers",
+   "concept": "CS-C-000192",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-cane-layers] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-cane-shade/CS-C-000190",
+   "record": "lk_claims:c-cane-shade",
+   "concept": "CS-C-000190",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-cane-shade] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-cane-shade/CS-C-000191",
+   "record": "lk_claims:c-cane-shade",
+   "concept": "CS-C-000191",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-cane-shade] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-cane-shade/CS-C-000192",
+   "record": "lk_claims:c-cane-shade",
+   "concept": "CS-C-000192",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-cane-shade] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-cane-women/CS-C-000190",
+   "record": "lk_claims:c-cane-women",
+   "concept": "CS-C-000190",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-cane-women] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-cane-women/CS-C-000191",
+   "record": "lk_claims:c-cane-women",
+   "concept": "CS-C-000191",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-cane-women] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-cane-women/CS-C-000192",
+   "record": "lk_claims:c-cane-women",
+   "concept": "CS-C-000192",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-cane-women] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-chappra/CS-C-000190",
+   "record": "lk_claims:c-chappra",
+   "concept": "CS-C-000190",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-chappra] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-chappra/CS-C-000191",
+   "record": "lk_claims:c-chappra",
+   "concept": "CS-C-000191",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-chappra] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-chappra/CS-C-000192",
+   "record": "lk_claims:c-chappra",
+   "concept": "CS-C-000192",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-chappra] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-clothing-bd/CS-C-000190",
+   "record": "lk_claims:c-clothing-bd",
+   "concept": "CS-C-000190",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-clothing-bd] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-clothing-bd/CS-C-000191",
+   "record": "lk_claims:c-clothing-bd",
+   "concept": "CS-C-000191",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-clothing-bd] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-clothing-bd/CS-C-000192",
+   "record": "lk_claims:c-clothing-bd",
+   "concept": "CS-C-000192",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-clothing-bd] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-col-privacy/CS-C-000190",
+   "record": "lk_claims:c-col-privacy",
+   "concept": "CS-C-000190",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-col-privacy] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-col-privacy/CS-C-000191",
+   "record": "lk_claims:c-col-privacy",
+   "concept": "CS-C-000191",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-col-privacy] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-col-privacy/CS-C-000192",
+   "record": "lk_claims:c-col-privacy",
+   "concept": "CS-C-000192",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-col-privacy] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-cook-report/CS-C-000190",
+   "record": "lk_claims:c-cook-report",
+   "concept": "CS-C-000190",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-cook-report] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-cook-report/CS-C-000191",
+   "record": "lk_claims:c-cook-report",
+   "concept": "CS-C-000191",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-cook-report] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-cook-report/CS-C-000192",
+   "record": "lk_claims:c-cook-report",
+   "concept": "CS-C-000192",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-cook-report] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-crv-cost/CS-C-000190",
+   "record": "lk_claims:c-crv-cost",
+   "concept": "CS-C-000190",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-crv-cost] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-crv-cost/CS-C-000191",
+   "record": "lk_claims:c-crv-cost",
+   "concept": "CS-C-000191",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-crv-cost] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-crv-cost/CS-C-000192",
+   "record": "lk_claims:c-crv-cost",
+   "concept": "CS-C-000192",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-crv-cost] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-crv-informal/CS-C-000190",
+   "record": "lk_claims:c-crv-informal",
+   "concept": "CS-C-000190",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-crv-informal] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-crv-informal/CS-C-000191",
+   "record": "lk_claims:c-crv-informal",
+   "concept": "CS-C-000191",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-crv-informal] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-crv-informal/CS-C-000192",
+   "record": "lk_claims:c-crv-informal",
+   "concept": "CS-C-000192",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-crv-informal] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-crv-nouna/CS-C-000190",
+   "record": "lk_claims:c-crv-nouna",
+   "concept": "CS-C-000190",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-crv-nouna] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-crv-nouna/CS-C-000191",
+   "record": "lk_claims:c-crv-nouna",
+   "concept": "CS-C-000191",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-crv-nouna] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-crv-nouna/CS-C-000192",
+   "record": "lk_claims:c-crv-nouna",
+   "concept": "CS-C-000192",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-crv-nouna] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-crv-older/CS-C-000190",
+   "record": "lk_claims:c-crv-older",
+   "concept": "CS-C-000190",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-crv-older] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-crv-older/CS-C-000191",
+   "record": "lk_claims:c-crv-older",
+   "concept": "CS-C-000191",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-crv-older] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-crv-older/CS-C-000192",
+   "record": "lk_claims:c-crv-older",
+   "concept": "CS-C-000192",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-crv-older] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-delga-shadow/CS-C-000190",
+   "record": "lk_claims:c-delga-shadow",
+   "concept": "CS-C-000190",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-delga-shadow] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-delga-shadow/CS-C-000191",
+   "record": "lk_claims:c-delga-shadow",
+   "concept": "CS-C-000191",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-delga-shadow] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-delga-shadow/CS-C-000192",
+   "record": "lk_claims:c-delga-shadow",
+   "concept": "CS-C-000192",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-delga-shadow] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-floor-delhi/CS-C-000190",
+   "record": "lk_claims:c-floor-delhi",
+   "concept": "CS-C-000190",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-floor-delhi] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-floor-delhi/CS-C-000191",
+   "record": "lk_claims:c-floor-delhi",
+   "concept": "CS-C-000191",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-floor-delhi] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-floor-delhi/CS-C-000192",
+   "record": "lk_claims:c-floor-delhi",
+   "concept": "CS-C-000192",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-floor-delhi] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-food-afford/CS-C-000190",
+   "record": "lk_claims:c-food-afford",
+   "concept": "CS-C-000190",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-food-afford] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-food-afford/CS-C-000191",
+   "record": "lk_claims:c-food-afford",
+   "concept": "CS-C-000191",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-food-afford] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-food-afford/CS-C-000192",
+   "record": "lk_claims:c-food-afford",
+   "concept": "CS-C-000192",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-food-afford] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-food-kevala/CS-C-000190",
+   "record": "lk_claims:c-food-kevala",
+   "concept": "CS-C-000190",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-food-kevala] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-food-kevala/CS-C-000191",
+   "record": "lk_claims:c-food-kevala",
+   "concept": "CS-C-000191",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-food-kevala] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-food-kevala/CS-C-000192",
+   "record": "lk_claims:c-food-kevala",
+   "concept": "CS-C-000192",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-food-kevala] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-food-report/CS-C-000190",
+   "record": "lk_claims:c-food-report",
+   "concept": "CS-C-000190",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-food-report] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-food-report/CS-C-000191",
+   "record": "lk_claims:c-food-report",
+   "concept": "CS-C-000191",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-food-report] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-food-report/CS-C-000192",
+   "record": "lk_claims:c-food-report",
+   "concept": "CS-C-000192",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-food-report] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-fsd-nights/CS-C-000190",
+   "record": "lk_claims:c-fsd-nights",
+   "concept": "CS-C-000190",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-fsd-nights] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-fsd-nights/CS-C-000191",
+   "record": "lk_claims:c-fsd-nights",
+   "concept": "CS-C-000191",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-fsd-nights] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-fsd-nights/CS-C-000192",
+   "record": "lk_claims:c-fsd-nights",
+   "concept": "CS-C-000192",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-fsd-nights] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-gl-clothing/CS-C-000190",
+   "record": "lk_claims:c-gl-clothing",
+   "concept": "CS-C-000190",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-gl-clothing] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-gl-clothing/CS-C-000191",
+   "record": "lk_claims:c-gl-clothing",
+   "concept": "CS-C-000191",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-gl-clothing] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-gl-clothing/CS-C-000192",
+   "record": "lk_claims:c-gl-clothing",
+   "concept": "CS-C-000192",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-gl-clothing] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-gl-quota/CS-C-000190",
+   "record": "lk_claims:c-gl-quota",
+   "concept": "CS-C-000190",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-gl-quota] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-gl-quota/CS-C-000191",
+   "record": "lk_claims:c-gl-quota",
+   "concept": "CS-C-000191",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-gl-quota] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-gl-quota/CS-C-000192",
+   "record": "lk_claims:c-gl-quota",
+   "concept": "CS-C-000192",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-gl-quota] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-gm-cowife/CS-C-000190",
+   "record": "lk_claims:c-gm-cowife",
+   "concept": "CS-C-000190",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-gm-cowife] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-gm-cowife/CS-C-000191",
+   "record": "lk_claims:c-gm-cowife",
+   "concept": "CS-C-000191",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-gm-cowife] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-gm-cowife/CS-C-000192",
+   "record": "lk_claims:c-gm-cowife",
+   "concept": "CS-C-000192",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-gm-cowife] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-gm-dress/CS-C-000190",
+   "record": "lk_claims:c-gm-dress",
+   "concept": "CS-C-000190",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-gm-dress] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-gm-dress/CS-C-000191",
+   "record": "lk_claims:c-gm-dress",
+   "concept": "CS-C-000191",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-gm-dress] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-gm-dress/CS-C-000192",
+   "record": "lk_claims:c-gm-dress",
+   "concept": "CS-C-000192",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-gm-dress] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-gm-shade/CS-C-000190",
+   "record": "lk_claims:c-gm-shade",
+   "concept": "CS-C-000190",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-gm-shade] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-gm-shade/CS-C-000191",
+   "record": "lk_claims:c-gm-shade",
+   "concept": "CS-C-000191",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-gm-shade] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-gm-shade/CS-C-000192",
+   "record": "lk_claims:c-gm-shade",
+   "concept": "CS-C-000192",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-gm-shade] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-gm-water/CS-C-000190",
+   "record": "lk_claims:c-gm-water",
+   "concept": "CS-C-000190",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-gm-water] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-gm-water/CS-C-000191",
+   "record": "lk_claims:c-gm-water",
+   "concept": "CS-C-000191",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-gm-water] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-gm-water/CS-C-000192",
+   "record": "lk_claims:c-gm-water",
+   "concept": "CS-C-000192",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-gm-water] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-isa-school/CS-C-000190",
+   "record": "lk_claims:c-isa-school",
+   "concept": "CS-C-000190",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-isa-school] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-isa-school/CS-C-000191",
+   "record": "lk_claims:c-isa-school",
+   "concept": "CS-C-000191",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-isa-school] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-isa-school/CS-C-000192",
+   "record": "lk_claims:c-isa-school",
+   "concept": "CS-C-000192",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-isa-school] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-isa-site/CS-C-000190",
+   "record": "lk_claims:c-isa-site",
+   "concept": "CS-C-000190",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-isa-site] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-isa-site/CS-C-000191",
+   "record": "lk_claims:c-isa-site",
+   "concept": "CS-C-000191",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-isa-site] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-isa-site/CS-C-000192",
+   "record": "lk_claims:c-isa-site",
+   "concept": "CS-C-000192",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-isa-site] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-isa-water/CS-C-000190",
+   "record": "lk_claims:c-isa-water",
+   "concept": "CS-C-000190",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-isa-water] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-isa-water/CS-C-000191",
+   "record": "lk_claims:c-isa-water",
+   "concept": "CS-C-000191",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-isa-water] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-isa-water/CS-C-000192",
+   "record": "lk_claims:c-isa-water",
+   "concept": "CS-C-000192",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-isa-water] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-kc-conditions/CS-C-000190",
+   "record": "lk_claims:c-kc-conditions",
+   "concept": "CS-C-000190",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-kc-conditions] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-kc-conditions/CS-C-000191",
+   "record": "lk_claims:c-kc-conditions",
+   "concept": "CS-C-000191",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-kc-conditions] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-kc-conditions/CS-C-000192",
+   "record": "lk_claims:c-kc-conditions",
+   "concept": "CS-C-000192",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-kc-conditions] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-kil-five/CS-C-000190",
+   "record": "lk_claims:c-kil-five",
+   "concept": "CS-C-000190",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-kil-five] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-kil-five/CS-C-000191",
+   "record": "lk_claims:c-kil-five",
+   "concept": "CS-C-000191",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-kil-five] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-kil-five/CS-C-000192",
+   "record": "lk_claims:c-kil-five",
+   "concept": "CS-C-000192",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-kil-five] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-kil-mat/CS-C-000190",
+   "record": "lk_claims:c-kil-mat",
+   "concept": "CS-C-000190",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-kil-mat] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-kil-mat/CS-C-000191",
+   "record": "lk_claims:c-kil-mat",
+   "concept": "CS-C-000191",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-kil-mat] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-kil-mat/CS-C-000192",
+   "record": "lk_claims:c-kil-mat",
+   "concept": "CS-C-000192",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-kil-mat] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-kil-mil/CS-C-000190",
+   "record": "lk_claims:c-kil-mil",
+   "concept": "CS-C-000190",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-kil-mil] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-kil-mil/CS-C-000191",
+   "record": "lk_claims:c-kil-mil",
+   "concept": "CS-C-000191",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-kil-mil] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-kil-mil/CS-C-000192",
+   "record": "lk_claims:c-kil-mil",
+   "concept": "CS-C-000192",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-kil-mil] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-kil-night/CS-C-000190",
+   "record": "lk_claims:c-kil-night",
+   "concept": "CS-C-000190",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-kil-night] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-kil-night/CS-C-000191",
+   "record": "lk_claims:c-kil-night",
+   "concept": "CS-C-000191",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-kil-night] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-kil-night/CS-C-000192",
+   "record": "lk_claims:c-kil-night",
+   "concept": "CS-C-000192",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-kil-night] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-kil-trees/CS-C-000190",
+   "record": "lk_claims:c-kil-trees",
+   "concept": "CS-C-000190",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-kil-trees] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-kil-trees/CS-C-000191",
+   "record": "lk_claims:c-kil-trees",
+   "concept": "CS-C-000191",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-kil-trees] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-kil-trees/CS-C-000192",
+   "record": "lk_claims:c-kil-trees",
+   "concept": "CS-C-000192",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-kil-trees] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-kutcha-recall/CS-C-000190",
+   "record": "lk_claims:c-kutcha-recall",
+   "concept": "CS-C-000190",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-kutcha-recall] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-kutcha-recall/CS-C-000191",
+   "record": "lk_claims:c-kutcha-recall",
+   "concept": "CS-C-000191",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-kutcha-recall] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-kutcha-recall/CS-C-000192",
+   "record": "lk_claims:c-kutcha-recall",
+   "concept": "CS-C-000192",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-kutcha-recall] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-kutcha-thatch/CS-C-000190",
+   "record": "lk_claims:c-kutcha-thatch",
+   "concept": "CS-C-000190",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-kutcha-thatch] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-kutcha-thatch/CS-C-000191",
+   "record": "lk_claims:c-kutcha-thatch",
+   "concept": "CS-C-000191",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-kutcha-thatch] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-kutcha-thatch/CS-C-000192",
+   "record": "lk_claims:c-kutcha-thatch",
+   "concept": "CS-C-000192",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-kutcha-thatch] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-lemon-drink/CS-C-000190",
+   "record": "lk_claims:c-lemon-drink",
+   "concept": "CS-C-000190",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-lemon-drink] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-lemon-drink/CS-C-000191",
+   "record": "lk_claims:c-lemon-drink",
+   "concept": "CS-C-000191",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-lemon-drink] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-lemon-drink/CS-C-000192",
+   "record": "lk_claims:c-lemon-drink",
+   "concept": "CS-C-000192",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-lemon-drink] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-lemon-kids/CS-C-000190",
+   "record": "lk_claims:c-lemon-kids",
+   "concept": "CS-C-000190",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-lemon-kids] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-lemon-kids/CS-C-000191",
+   "record": "lk_claims:c-lemon-kids",
+   "concept": "CS-C-000191",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-lemon-kids] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-lemon-kids/CS-C-000192",
+   "record": "lk_claims:c-lemon-kids",
+   "concept": "CS-C-000192",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-lemon-kids] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-lemon-store/CS-C-000190",
+   "record": "lk_claims:c-lemon-store",
+   "concept": "CS-C-000190",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-lemon-store] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-lemon-store/CS-C-000191",
+   "record": "lk_claims:c-lemon-store",
+   "concept": "CS-C-000191",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-lemon-store] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-lemon-store/CS-C-000192",
+   "record": "lk_claims:c-lemon-store",
+   "concept": "CS-C-000192",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-lemon-store] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-lemon-water/CS-C-000190",
+   "record": "lk_claims:c-lemon-water",
+   "concept": "CS-C-000190",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-lemon-water] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-lemon-water/CS-C-000191",
+   "record": "lk_claims:c-lemon-water",
+   "concept": "CS-C-000191",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-lemon-water] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-lemon-water/CS-C-000192",
+   "record": "lk_claims:c-lemon-water",
+   "concept": "CS-C-000192",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-lemon-water] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-lime-report/CS-C-000190",
+   "record": "lk_claims:c-lime-report",
+   "concept": "CS-C-000190",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-lime-report] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-lime-report/CS-C-000191",
+   "record": "lk_claims:c-lime-report",
+   "concept": "CS-C-000191",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-lime-report] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-lime-report/CS-C-000192",
+   "record": "lk_claims:c-lime-report",
+   "concept": "CS-C-000192",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-lime-report] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-lkw-women/CS-C-000190",
+   "record": "lk_claims:c-lkw-women",
+   "concept": "CS-C-000190",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-lkw-women] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-lkw-women/CS-C-000191",
+   "record": "lk_claims:c-lkw-women",
+   "concept": "CS-C-000191",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-lkw-women] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-lkw-women/CS-C-000192",
+   "record": "lk_claims:c-lkw-women",
+   "concept": "CS-C-000192",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-lkw-women] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-matka-tradition/CS-C-000190",
+   "record": "lk_claims:c-matka-tradition",
+   "concept": "CS-C-000190",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-matka-tradition] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-matka-tradition/CS-C-000191",
+   "record": "lk_claims:c-matka-tradition",
+   "concept": "CS-C-000191",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-matka-tradition] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-matka-tradition/CS-C-000192",
+   "record": "lk_claims:c-matka-tradition",
+   "concept": "CS-C-000192",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-matka-tradition] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-mks-fans/CS-C-000190",
+   "record": "lk_claims:c-mks-fans",
+   "concept": "CS-C-000190",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-mks-fans] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-mks-fans/CS-C-000191",
+   "record": "lk_claims:c-mks-fans",
+   "concept": "CS-C-000191",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-mks-fans] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-mks-fans/CS-C-000192",
+   "record": "lk_claims:c-mks-fans",
+   "concept": "CS-C-000192",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-mks-fans] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-neigh-call/CS-C-000190",
+   "record": "lk_claims:c-neigh-call",
+   "concept": "CS-C-000190",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-neigh-call] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-neigh-call/CS-C-000191",
+   "record": "lk_claims:c-neigh-call",
+   "concept": "CS-C-000191",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-neigh-call] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-neigh-call/CS-C-000192",
+   "record": "lk_claims:c-neigh-call",
+   "concept": "CS-C-000192",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-neigh-call] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-neigh-warn/CS-C-000190",
+   "record": "lk_claims:c-neigh-warn",
+   "concept": "CS-C-000190",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-neigh-warn] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-neigh-warn/CS-C-000191",
+   "record": "lk_claims:c-neigh-warn",
+   "concept": "CS-C-000191",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-neigh-warn] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-neigh-warn/CS-C-000192",
+   "record": "lk_claims:c-neigh-warn",
+   "concept": "CS-C-000192",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-neigh-warn] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-np-strat/CS-C-000190",
+   "record": "lk_claims:c-np-strat",
+   "concept": "CS-C-000190",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-np-strat] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-np-strat/CS-C-000191",
+   "record": "lk_claims:c-np-strat",
+   "concept": "CS-C-000191",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-np-strat] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-np-strat/CS-C-000192",
+   "record": "lk_claims:c-np-strat",
+   "concept": "CS-C-000192",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-np-strat] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-np-wage/CS-C-000190",
+   "record": "lk_claims:c-np-wage",
+   "concept": "CS-C-000190",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-np-wage] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-np-wage/CS-C-000191",
+   "record": "lk_claims:c-np-wage",
+   "concept": "CS-C-000191",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-np-wage] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-np-wage/CS-C-000192",
+   "record": "lk_claims:c-np-wage",
+   "concept": "CS-C-000192",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-np-wage] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-pp-ac/CS-C-000190",
+   "record": "lk_claims:c-pp-ac",
+   "concept": "CS-C-000190",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-pp-ac] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-pp-ac/CS-C-000191",
+   "record": "lk_claims:c-pp-ac",
+   "concept": "CS-C-000191",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-pp-ac] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-pp-ac/CS-C-000192",
+   "record": "lk_claims:c-pp-ac",
+   "concept": "CS-C-000192",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-pp-ac] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-pp-site/CS-C-000190",
+   "record": "lk_claims:c-pp-site",
+   "concept": "CS-C-000190",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-pp-site] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-pp-site/CS-C-000191",
+   "record": "lk_claims:c-pp-site",
+   "concept": "CS-C-000191",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-pp-site] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-pp-site/CS-C-000192",
+   "record": "lk_claims:c-pp-site",
+   "concept": "CS-C-000192",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-pp-site] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-pp-water/CS-C-000190",
+   "record": "lk_claims:c-pp-water",
+   "concept": "CS-C-000190",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-pp-water] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-pp-water/CS-C-000191",
+   "record": "lk_claims:c-pp-water",
+   "concept": "CS-C-000191",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-pp-water] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-pp-water/CS-C-000192",
+   "record": "lk_claims:c-pp-water",
+   "concept": "CS-C-000192",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-pp-water] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-remedy-clay/CS-C-000190",
+   "record": "lk_claims:c-remedy-clay",
+   "concept": "CS-C-000190",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-remedy-clay] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-remedy-clay/CS-C-000191",
+   "record": "lk_claims:c-remedy-clay",
+   "concept": "CS-C-000191",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-remedy-clay] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-remedy-clay/CS-C-000192",
+   "record": "lk_claims:c-remedy-clay",
+   "concept": "CS-C-000192",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-remedy-clay] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-rick-head/CS-C-000190",
+   "record": "lk_claims:c-rick-head",
+   "concept": "CS-C-000190",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-rick-head] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-rick-head/CS-C-000191",
+   "record": "lk_claims:c-rick-head",
+   "concept": "CS-C-000191",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-rick-head] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-rick-head/CS-C-000192",
+   "record": "lk_claims:c-rick-head",
+   "concept": "CS-C-000192",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-rick-head] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-rick-hours/CS-C-000190",
+   "record": "lk_claims:c-rick-hours",
+   "concept": "CS-C-000190",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-rick-hours] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-rick-hours/CS-C-000191",
+   "record": "lk_claims:c-rick-hours",
+   "concept": "CS-C-000191",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-rick-hours] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-rick-hours/CS-C-000192",
+   "record": "lk_claims:c-rick-hours",
+   "concept": "CS-C-000192",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-rick-hours] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-sajag/CS-C-000190",
+   "record": "lk_claims:c-sajag",
+   "concept": "CS-C-000190",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-sajag] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-sajag/CS-C-000191",
+   "record": "lk_claims:c-sajag",
+   "concept": "CS-C-000191",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-sajag] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-sajag/CS-C-000192",
+   "record": "lk_claims:c-sajag",
+   "concept": "CS-C-000192",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-sajag] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-seg-proposals/CS-C-000190",
+   "record": "lk_claims:c-seg-proposals",
+   "concept": "CS-C-000190",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-seg-proposals] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-seg-proposals/CS-C-000191",
+   "record": "lk_claims:c-seg-proposals",
+   "concept": "CS-C-000191",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-seg-proposals] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-seg-proposals/CS-C-000192",
+   "record": "lk_claims:c-seg-proposals",
+   "concept": "CS-C-000192",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-seg-proposals] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-sg-cases/CS-C-000190",
+   "record": "lk_claims:c-sg-cases",
+   "concept": "CS-C-000190",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-sg-cases] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-sg-cases/CS-C-000191",
+   "record": "lk_claims:c-sg-cases",
+   "concept": "CS-C-000191",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-sg-cases] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-sg-cases/CS-C-000192",
+   "record": "lk_claims:c-sg-cases",
+   "concept": "CS-C-000192",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-sg-cases] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-sg-rest/CS-C-000190",
+   "record": "lk_claims:c-sg-rest",
+   "concept": "CS-C-000190",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-sg-rest] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-sg-rest/CS-C-000191",
+   "record": "lk_claims:c-sg-rest",
+   "concept": "CS-C-000191",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-sg-rest] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-sg-rest/CS-C-000192",
+   "record": "lk_claims:c-sg-rest",
+   "concept": "CS-C-000192",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-sg-rest] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-site-gap/CS-C-000190",
+   "record": "lk_claims:c-site-gap",
+   "concept": "CS-C-000190",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-site-gap] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-site-gap/CS-C-000191",
+   "record": "lk_claims:c-site-gap",
+   "concept": "CS-C-000191",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-site-gap] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-site-gap/CS-C-000192",
+   "record": "lk_claims:c-site-gap",
+   "concept": "CS-C-000192",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-site-gap] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-site-practice/CS-C-000190",
+   "record": "lk_claims:c-site-practice",
+   "concept": "CS-C-000190",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-site-practice] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-site-practice/CS-C-000191",
+   "record": "lk_claims:c-site-practice",
+   "concept": "CS-C-000191",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-site-practice] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-site-practice/CS-C-000192",
+   "record": "lk_claims:c-site-practice",
+   "concept": "CS-C-000192",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-site-practice] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-sk-drink/CS-C-000190",
+   "record": "lk_claims:c-sk-drink",
+   "concept": "CS-C-000190",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-sk-drink] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-sk-drink/CS-C-000191",
+   "record": "lk_claims:c-sk-drink",
+   "concept": "CS-C-000191",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-sk-drink] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-sk-drink/CS-C-000192",
+   "record": "lk_claims:c-sk-drink",
+   "concept": "CS-C-000192",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-sk-drink] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-sk-ponds/CS-C-000190",
+   "record": "lk_claims:c-sk-ponds",
+   "concept": "CS-C-000190",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-sk-ponds] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-sk-ponds/CS-C-000191",
+   "record": "lk_claims:c-sk-ponds",
+   "concept": "CS-C-000191",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-sk-ponds] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-sk-ponds/CS-C-000192",
+   "record": "lk_claims:c-sk-ponds",
+   "concept": "CS-C-000192",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-sk-ponds] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-sk-women/CS-C-000190",
+   "record": "lk_claims:c-sk-women",
+   "concept": "CS-C-000190",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-sk-women] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-sk-women/CS-C-000191",
+   "record": "lk_claims:c-sk-women",
+   "concept": "CS-C-000191",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-sk-women] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-sk-women/CS-C-000192",
+   "record": "lk_claims:c-sk-women",
+   "concept": "CS-C-000192",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-sk-women] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-sleep-delhi/CS-C-000190",
+   "record": "lk_claims:c-sleep-delhi",
+   "concept": "CS-C-000190",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-sleep-delhi] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-sleep-delhi/CS-C-000191",
+   "record": "lk_claims:c-sleep-delhi",
+   "concept": "CS-C-000191",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-sleep-delhi] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-sleep-delhi/CS-C-000192",
+   "record": "lk_claims:c-sleep-delhi",
+   "concept": "CS-C-000192",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-sleep-delhi] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-straw-report/CS-C-000190",
+   "record": "lk_claims:c-straw-report",
+   "concept": "CS-C-000190",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-straw-report] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-straw-report/CS-C-000191",
+   "record": "lk_claims:c-straw-report",
+   "concept": "CS-C-000191",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-straw-report] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-straw-report/CS-C-000192",
+   "record": "lk_claims:c-straw-report",
+   "concept": "CS-C-000192",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-straw-report] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-straw-trad/CS-C-000190",
+   "record": "lk_claims:c-straw-trad",
+   "concept": "CS-C-000190",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-straw-trad] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-straw-trad/CS-C-000191",
+   "record": "lk_claims:c-straw-trad",
+   "concept": "CS-C-000191",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-straw-trad] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-straw-trad/CS-C-000192",
+   "record": "lk_claims:c-straw-trad",
+   "concept": "CS-C-000192",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-straw-trad] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-sumba-tolerance/CS-C-000190",
+   "record": "lk_claims:c-sumba-tolerance",
+   "concept": "CS-C-000190",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-sumba-tolerance] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-sumba-tolerance/CS-C-000191",
+   "record": "lk_claims:c-sumba-tolerance",
+   "concept": "CS-C-000191",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-sumba-tolerance] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-sumba-tolerance/CS-C-000192",
+   "record": "lk_claims:c-sumba-tolerance",
+   "concept": "CS-C-000192",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-sumba-tolerance] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-taidam-help/CS-C-000190",
+   "record": "lk_claims:c-taidam-help",
+   "concept": "CS-C-000190",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-taidam-help] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-taidam-help/CS-C-000191",
+   "record": "lk_claims:c-taidam-help",
+   "concept": "CS-C-000191",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-taidam-help] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-taidam-help/CS-C-000192",
+   "record": "lk_claims:c-taidam-help",
+   "concept": "CS-C-000192",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-taidam-help] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-tak-night/CS-C-000190",
+   "record": "lk_claims:c-tak-night",
+   "concept": "CS-C-000190",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-tak-night] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-tak-night/CS-C-000191",
+   "record": "lk_claims:c-tak-night",
+   "concept": "CS-C-000191",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-tak-night] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-tak-night/CS-C-000192",
+   "record": "lk_claims:c-tak-night",
+   "concept": "CS-C-000192",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-tak-night] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-tak-pregnant/CS-C-000190",
+   "record": "lk_claims:c-tak-pregnant",
+   "concept": "CS-C-000190",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-tak-pregnant] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-tak-pregnant/CS-C-000191",
+   "record": "lk_claims:c-tak-pregnant",
+   "concept": "CS-C-000191",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-tak-pregnant] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-tak-pregnant/CS-C-000192",
+   "record": "lk_claims:c-tak-pregnant",
+   "concept": "CS-C-000192",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-tak-pregnant] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-terai-hats/CS-C-000190",
+   "record": "lk_claims:c-terai-hats",
+   "concept": "CS-C-000190",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-terai-hats] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-terai-hats/CS-C-000191",
+   "record": "lk_claims:c-terai-hats",
+   "concept": "CS-C-000191",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-terai-hats] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-terai-hats/CS-C-000192",
+   "record": "lk_claims:c-terai-hats",
+   "concept": "CS-C-000192",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-terai-hats] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-terai-hired/CS-C-000190",
+   "record": "lk_claims:c-terai-hired",
+   "concept": "CS-C-000190",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-terai-hired] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-terai-hired/CS-C-000191",
+   "record": "lk_claims:c-terai-hired",
+   "concept": "CS-C-000191",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-terai-hired] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-terai-hired/CS-C-000192",
+   "record": "lk_claims:c-terai-hired",
+   "concept": "CS-C-000192",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-terai-hired] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-terai-shift/CS-C-000190",
+   "record": "lk_claims:c-terai-shift",
+   "concept": "CS-C-000190",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-terai-shift] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-terai-shift/CS-C-000191",
+   "record": "lk_claims:c-terai-shift",
+   "concept": "CS-C-000191",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-terai-shift] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-terai-shift/CS-C-000192",
+   "record": "lk_claims:c-terai-shift",
+   "concept": "CS-C-000192",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-terai-shift] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-terai-wet/CS-C-000190",
+   "record": "lk_claims:c-terai-wet",
+   "concept": "CS-C-000190",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-terai-wet] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-terai-wet/CS-C-000191",
+   "record": "lk_claims:c-terai-wet",
+   "concept": "CS-C-000191",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-terai-wet] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-terai-wet/CS-C-000192",
+   "record": "lk_claims:c-terai-wet",
+   "concept": "CS-C-000192",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-terai-wet] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-tp-cope/CS-C-000190",
+   "record": "lk_claims:c-tp-cope",
+   "concept": "CS-C-000190",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-tp-cope] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-tp-cope/CS-C-000191",
+   "record": "lk_claims:c-tp-cope",
+   "concept": "CS-C-000191",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-tp-cope] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-tp-cope/CS-C-000192",
+   "record": "lk_claims:c-tp-cope",
+   "concept": "CS-C-000192",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-tp-cope] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-tp-nobreaks/CS-C-000190",
+   "record": "lk_claims:c-tp-nobreaks",
+   "concept": "CS-C-000190",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-tp-nobreaks] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-tp-nobreaks/CS-C-000191",
+   "record": "lk_claims:c-tp-nobreaks",
+   "concept": "CS-C-000191",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-tp-nobreaks] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-tp-nobreaks/CS-C-000192",
+   "record": "lk_claims:c-tp-nobreaks",
+   "concept": "CS-C-000192",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-tp-nobreaks] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-tp-uniform/CS-C-000190",
+   "record": "lk_claims:c-tp-uniform",
+   "concept": "CS-C-000190",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-tp-uniform] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-tp-uniform/CS-C-000191",
+   "record": "lk_claims:c-tp-uniform",
+   "concept": "CS-C-000191",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-tp-uniform] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-tp-uniform/CS-C-000192",
+   "record": "lk_claims:c-tp-uniform",
+   "concept": "CS-C-000192",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-tp-uniform] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-tp-water/CS-C-000190",
+   "record": "lk_claims:c-tp-water",
+   "concept": "CS-C-000190",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-tp-water] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-tp-water/CS-C-000191",
+   "record": "lk_claims:c-tp-water",
+   "concept": "CS-C-000191",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-tp-water] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-tp-water/CS-C-000192",
+   "record": "lk_claims:c-tp-water",
+   "concept": "CS-C-000192",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-tp-water] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-trees-eastindia/CS-C-000190",
+   "record": "lk_claims:c-trees-eastindia",
+   "concept": "CS-C-000190",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-trees-eastindia] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-trees-eastindia/CS-C-000191",
+   "record": "lk_claims:c-trees-eastindia",
+   "concept": "CS-C-000191",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-trees-eastindia] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-trees-eastindia/CS-C-000192",
+   "record": "lk_claims:c-trees-eastindia",
+   "concept": "CS-C-000192",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-trees-eastindia] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-vn-sources/CS-C-000190",
+   "record": "lk_claims:c-vn-sources",
+   "concept": "CS-C-000190",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-vn-sources] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-vn-sources/CS-C-000191",
+   "record": "lk_claims:c-vn-sources",
+   "concept": "CS-C-000191",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-vn-sources] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-vn-sources/CS-C-000192",
+   "record": "lk_claims:c-vn-sources",
+   "concept": "CS-C-000192",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-vn-sources] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-water-eastindia/CS-C-000190",
+   "record": "lk_claims:c-water-eastindia",
+   "concept": "CS-C-000190",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-water-eastindia] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-water-eastindia/CS-C-000191",
+   "record": "lk_claims:c-water-eastindia",
+   "concept": "CS-C-000191",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-water-eastindia] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-water-eastindia/CS-C-000192",
+   "record": "lk_claims:c-water-eastindia",
+   "concept": "CS-C-000192",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-water-eastindia] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-west-bath/CS-C-000190",
+   "record": "lk_claims:c-west-bath",
+   "concept": "CS-C-000190",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-west-bath] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-west-bath/CS-C-000191",
+   "record": "lk_claims:c-west-bath",
+   "concept": "CS-C-000191",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-west-bath] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-west-bath/CS-C-000192",
+   "record": "lk_claims:c-west-bath",
+   "concept": "CS-C-000192",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-west-bath] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-west-name/CS-C-000190",
+   "record": "lk_claims:c-west-name",
+   "concept": "CS-C-000190",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-west-name] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-west-name/CS-C-000191",
+   "record": "lk_claims:c-west-name",
+   "concept": "CS-C-000191",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-west-name] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-west-name/CS-C-000192",
+   "record": "lk_claims:c-west-name",
+   "concept": "CS-C-000192",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-west-name] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-wetscreen-report/CS-C-000190",
+   "record": "lk_claims:c-wetscreen-report",
+   "concept": "CS-C-000190",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-wetscreen-report] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-wetscreen-report/CS-C-000191",
+   "record": "lk_claims:c-wetscreen-report",
+   "concept": "CS-C-000191",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-wetscreen-report] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-wetscreen-report/CS-C-000192",
+   "record": "lk_claims:c-wetscreen-report",
+   "concept": "CS-C-000192",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-wetscreen-report] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-wetscreen-water/CS-C-000190",
+   "record": "lk_claims:c-wetscreen-water",
+   "concept": "CS-C-000190",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-wetscreen-water] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-wetscreen-water/CS-C-000191",
+   "record": "lk_claims:c-wetscreen-water",
+   "concept": "CS-C-000191",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-wetscreen-water] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-wetscreen-water/CS-C-000192",
+   "record": "lk_claims:c-wetscreen-water",
+   "concept": "CS-C-000192",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-wetscreen-water] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-work-bd/CS-C-000190",
+   "record": "lk_claims:c-work-bd",
+   "concept": "CS-C-000190",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-work-bd] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-work-bd/CS-C-000191",
+   "record": "lk_claims:c-work-bd",
+   "concept": "CS-C-000191",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-work-bd] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-work-bd/CS-C-000192",
+   "record": "lk_claims:c-work-bd",
+   "concept": "CS-C-000192",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-work-bd] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-work-dhaka/CS-C-000190",
+   "record": "lk_claims:c-work-dhaka",
+   "concept": "CS-C-000190",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-work-dhaka] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-work-dhaka/CS-C-000191",
+   "record": "lk_claims:c-work-dhaka",
+   "concept": "CS-C-000191",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-work-dhaka] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-work-dhaka/CS-C-000192",
+   "record": "lk_claims:c-work-dhaka",
+   "concept": "CS-C-000192",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-work-dhaka] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-work-mnrega/CS-C-000190",
+   "record": "lk_claims:c-work-mnrega",
+   "concept": "CS-C-000190",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-work-mnrega] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-work-mnrega/CS-C-000191",
+   "record": "lk_claims:c-work-mnrega",
+   "concept": "CS-C-000191",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-work-mnrega] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-work-mnrega/CS-C-000192",
+   "record": "lk_claims:c-work-mnrega",
+   "concept": "CS-C-000192",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-work-mnrega] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-work-wages/CS-C-000190",
+   "record": "lk_claims:c-work-wages",
+   "concept": "CS-C-000190",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-work-wages] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-work-wages/CS-C-000191",
+   "record": "lk_claims:c-work-wages",
+   "concept": "CS-C-000191",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-work-wages] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-work-wages/CS-C-000192",
+   "record": "lk_claims:c-work-wages",
+   "concept": "CS-C-000192",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-work-wages] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-yog-common/CS-C-000190",
+   "record": "lk_claims:c-yog-common",
+   "concept": "CS-C-000190",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-yog-common] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-yog-common/CS-C-000191",
+   "record": "lk_claims:c-yog-common",
+   "concept": "CS-C-000191",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-yog-common] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-yog-common/CS-C-000192",
+   "record": "lk_claims:c-yog-common",
+   "concept": "CS-C-000192",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-yog-common] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-yog-low/CS-C-000190",
+   "record": "lk_claims:c-yog-low",
+   "concept": "CS-C-000190",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-yog-low] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-yog-low/CS-C-000191",
+   "record": "lk_claims:c-yog-low",
+   "concept": "CS-C-000191",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-yog-low] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-yog-low/CS-C-000192",
+   "record": "lk_claims:c-yog-low",
+   "concept": "CS-C-000192",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-yog-low] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-yog-women/CS-C-000190",
+   "record": "lk_claims:c-yog-women",
+   "concept": "CS-C-000190",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-yog-women] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-yog-women/CS-C-000191",
+   "record": "lk_claims:c-yog-women",
+   "concept": "CS-C-000191",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-yog-women] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-yog-women/CS-C-000192",
+   "record": "lk_claims:c-yog-women",
+   "concept": "CS-C-000192",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: what people report may come from local knowledge, interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-yog-women] status=\"reported\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  }
+ ]
+}

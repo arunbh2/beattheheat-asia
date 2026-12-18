@@ -1,0 +1,939 @@
+{
+ "collection": "learning_questions",
+ "source": "data/site/learning.json",
+ "version": "0.1.0",
+ "note": "Direct tags from exact controlled values, all drafts under D-0027. Candidates are kept in ../candidates/. A record's state: supported (a direct tag, nothing open), partial (direct tags with an open item, or candidates only), unresolved (no tag).",
+ "records": [
+  {
+   "record": "learning_questions:q-adolescent-heat",
+   "sourceHash": "8266fdb2d0554c76",
+   "state": "unresolved",
+   "answers": {
+    "intent": true,
+    "scope": true
+   },
+   "links": [
+    "loops:school"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "learning_questions:q-assisted-access",
+   "sourceHash": "44b4c32ebd43e70b",
+   "state": "unresolved",
+   "answers": {
+    "intent": true,
+    "scope": true
+   },
+   "links": [
+    "loops:clinic"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "learning_questions:q-atlas-india-districts",
+   "sourceHash": "655364cb882ed0e6",
+   "state": "unresolved",
+   "answers": {
+    "intent": true,
+    "scope": true
+   },
+   "links": [
+    "loops:reactive"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "learning_questions:q-care-time",
+   "sourceHash": "da8d583971fadcd2",
+   "state": "unresolved",
+   "answers": {
+    "intent": true,
+    "scope": true
+   },
+   "links": [
+    "loops:squeeze"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "learning_questions:q-child-diarrhoea",
+   "sourceHash": "e3c7361aed0b40db",
+   "state": "unresolved",
+   "answers": {
+    "intent": true,
+    "scope": true
+   },
+   "links": [
+    "loops:poverty"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "learning_questions:q-classroom-heat",
+   "sourceHash": "9a163838893f5a8e",
+   "state": "unresolved",
+   "answers": {
+    "intent": true,
+    "scope": true
+   },
+   "links": [
+    "loops:school"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "learning_questions:q-clinic-load",
+   "sourceHash": "b35c2c51dffd04f2",
+   "state": "unresolved",
+   "answers": {
+    "intent": true,
+    "scope": true
+   },
+   "links": [
+    "loops:clinic"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "learning_questions:q-cold-storage-service",
+   "sourceHash": "1e9eaa4351eacc35",
+   "state": "unresolved",
+   "answers": {
+    "intent": true,
+    "scope": true
+   },
+   "links": [
+    "loops:farmdebt"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "learning_questions:q-cool-dealer-margins",
+   "sourceHash": "765baab07581a215",
+   "state": "unresolved",
+   "answers": {
+    "intent": true,
+    "scope": true
+   },
+   "links": [
+    "loops:cooling"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "learning_questions:q-cool-refrigerant-leaks",
+   "sourceHash": "28e87d91c3a749bc",
+   "state": "unresolved",
+   "answers": {
+    "intent": true,
+    "scope": true
+   },
+   "links": [
+    "loops:cooling"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "learning_questions:q-cool-refuge-access",
+   "sourceHash": "c0d62ba7af23b491",
+   "state": "unresolved",
+   "answers": {
+    "intent": true,
+    "scope": true
+   },
+   "links": [
+    "loops:displacement"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "learning_questions:q-cool-roof-ageing",
+   "sourceHash": "5ea3ed12804302b7",
+   "state": "unresolved",
+   "answers": {
+    "intent": true,
+    "scope": true
+   },
+   "links": [
+    "loops:cooling"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "learning_questions:q-cool-space-after",
+   "sourceHash": "489be16e949cad25",
+   "state": "unresolved",
+   "answers": {
+    "intent": true,
+    "scope": true
+   },
+   "links": [
+    "loops:clinic"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "learning_questions:q-cooling-access",
+   "sourceHash": "21f2fe9ca8df67ea",
+   "state": "unresolved",
+   "answers": {
+    "intent": true,
+    "scope": true
+   },
+   "links": [
+    "loops:energypoverty"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "learning_questions:q-cooling-debt",
+   "sourceHash": "7e8dfc0324ee5149",
+   "state": "unresolved",
+   "answers": {
+    "intent": true,
+    "scope": true
+   },
+   "links": [
+    "loops:energypoverty"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "learning_questions:q-cooling-package",
+   "sourceHash": "28da281ef8ce2d0d",
+   "state": "unresolved",
+   "answers": {
+    "intent": true,
+    "scope": true
+   },
+   "links": [
+    "loops:energypoverty"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "learning_questions:q-cooling-spillover",
+   "sourceHash": "3b6cb231e83e529b",
+   "state": "unresolved",
+   "answers": {
+    "intent": true,
+    "scope": true
+   },
+   "links": [
+    "loops:cooling"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "learning_questions:q-credit-squeeze",
+   "sourceHash": "fae71353b9bb988b",
+   "state": "unresolved",
+   "answers": {
+    "intent": true,
+    "scope": true
+   },
+   "links": [
+    "loops:squeeze"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "learning_questions:q-csr-heat",
+   "sourceHash": "6b74a79004e7e732",
+   "state": "unresolved",
+   "answers": {
+    "intent": true,
+    "scope": true
+   },
+   "links": [
+    "loops:squeeze"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "learning_questions:q-debt-duration",
+   "sourceHash": "4c7985803b0b28d4",
+   "state": "unresolved",
+   "answers": {
+    "intent": true,
+    "scope": true
+   },
+   "links": [
+    "loops:debt"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "learning_questions:q-disability-counted",
+   "sourceHash": "663e8b395ce19613",
+   "state": "unresolved",
+   "answers": {
+    "intent": true,
+    "scope": true
+   },
+   "links": [
+    "loops:invisible"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "learning_questions:q-dormitory-nights",
+   "sourceHash": "76fafe97133f0404",
+   "state": "unresolved",
+   "answers": {
+    "intent": true,
+    "scope": true
+   },
+   "links": [
+    "loops:sleep"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "learning_questions:q-early-growth",
+   "sourceHash": "0b9313d65fc666f7",
+   "state": "unresolved",
+   "answers": {
+    "intent": true,
+    "scope": true
+   },
+   "links": [
+    "loops:poverty"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "learning_questions:q-elevation-health",
+   "sourceHash": "df1602041a3e996a",
+   "state": "unresolved",
+   "answers": {
+    "intent": true,
+    "scope": true
+   },
+   "links": [
+    "loops:clinic"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "learning_questions:q-farm-debt",
+   "sourceHash": "7ebb187b5080210c",
+   "state": "unresolved",
+   "answers": {
+    "intent": true,
+    "scope": true
+   },
+   "links": [
+    "loops:farmdebt"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "learning_questions:q-green-rents",
+   "sourceHash": "1332afbe6384afcd",
+   "state": "unresolved",
+   "answers": {
+    "intent": true,
+    "scope": true
+   },
+   "links": [
+    "loops:greendisplace"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "learning_questions:q-hap-intentional",
+   "sourceHash": "f7a9f5400f0ac465",
+   "state": "unresolved",
+   "answers": {
+    "intent": true,
+    "scope": true
+   },
+   "links": [
+    "loops:reactive"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "learning_questions:q-hap-outcomes",
+   "sourceHash": "e7ea7bd511064e6d",
+   "state": "unresolved",
+   "answers": {
+    "intent": true,
+    "scope": true
+   },
+   "links": [
+    "loops:reactive"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "learning_questions:q-heat-budget-reach",
+   "sourceHash": "a301d8d6d844553a",
+   "state": "unresolved",
+   "answers": {
+    "intent": true,
+    "scope": true
+   },
+   "links": [
+    "loops:protection"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "learning_questions:q-heat-debt",
+   "sourceHash": "1f9e6aaf86e315f9",
+   "state": "unresolved",
+   "answers": {
+    "intent": true,
+    "scope": true
+   },
+   "links": [
+    "loops:debt"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "learning_questions:q-heat-injury-recorded",
+   "sourceHash": "3b570684e4e16f8c",
+   "state": "unresolved",
+   "answers": {
+    "intent": true,
+    "scope": true
+   },
+   "links": [
+    "loops:invisible"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "learning_questions:q-heat-ipv",
+   "sourceHash": "65cd0b55a8f203b5",
+   "state": "unresolved",
+   "answers": {
+    "intent": true,
+    "scope": true
+   },
+   "links": [
+    "loops:poverty"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "learning_questions:q-heat-moves",
+   "sourceHash": "411349f6ffc1191b",
+   "state": "unresolved",
+   "answers": {
+    "intent": true,
+    "scope": true
+   },
+   "links": [
+    "loops:displacement"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "learning_questions:q-heat-repayment",
+   "sourceHash": "bd9fda65a502dc73",
+   "state": "unresolved",
+   "answers": {
+    "intent": true,
+    "scope": true
+   },
+   "links": [
+    "loops:debt"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "learning_questions:q-heat-suicide",
+   "sourceHash": "93874a1538995dc6",
+   "state": "unresolved",
+   "answers": {
+    "intent": true,
+    "scope": true
+   },
+   "links": [
+    "loops:farmdebt"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "learning_questions:q-household-continuity",
+   "sourceHash": "401e3d5678eabeac",
+   "state": "unresolved",
+   "answers": {
+    "intent": true,
+    "scope": true
+   },
+   "links": [
+    "loops:energywater"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "learning_questions:q-joint-alerts",
+   "sourceHash": "6377a80051433098",
+   "state": "unresolved",
+   "answers": {
+    "intent": true,
+    "scope": true
+   },
+   "links": [
+    "loops:clinic"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "learning_questions:q-kidney-persist",
+   "sourceHash": "24ae32fb1915be12",
+   "state": "unresolved",
+   "answers": {
+    "intent": true,
+    "scope": true
+   },
+   "links": [
+    "loops:clinic"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "learning_questions:q-longer-heat",
+   "sourceHash": "e7c109b05e4f2b84",
+   "state": "unresolved",
+   "answers": {
+    "intent": true,
+    "scope": true
+   },
+   "links": [
+    "loops:reactive"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "learning_questions:q-missing-indicator",
+   "sourceHash": "6734c522d0f6c30f",
+   "state": "unresolved",
+   "answers": {
+    "intent": true,
+    "scope": true
+   },
+   "links": [
+    "loops:invisible"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "learning_questions:q-multi-hazard-schools",
+   "sourceHash": "b54ea7cc0fb5da7d",
+   "state": "unresolved",
+   "answers": {
+    "intent": true,
+    "scope": true
+   },
+   "links": [
+    "loops:school"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "learning_questions:q-national-handoffs",
+   "sourceHash": "edae3c4efdbe5bdb",
+   "state": "unresolved",
+   "answers": {
+    "intent": true,
+    "scope": true
+   },
+   "links": [
+    "loops:reactive"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "learning_questions:q-national-running-costs",
+   "sourceHash": "2bc04dcf041ab16c",
+   "state": "unresolved",
+   "answers": {
+    "intent": true,
+    "scope": true
+   },
+   "links": [
+    "loops:reactive"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "learning_questions:q-national-unit-costs",
+   "sourceHash": "70814885fe2bba61",
+   "state": "unresolved",
+   "answers": {
+    "intent": true,
+    "scope": true
+   },
+   "links": [
+    "loops:reactive"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "learning_questions:q-newborn-units",
+   "sourceHash": "9ba0242a7ea03cd3",
+   "state": "unresolved",
+   "answers": {
+    "intent": true,
+    "scope": true
+   },
+   "links": [
+    "loops:clinic"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "learning_questions:q-night-recovery",
+   "sourceHash": "15c5a76a4c9b27fd",
+   "state": "unresolved",
+   "answers": {
+    "intent": true,
+    "scope": true
+   },
+   "links": [
+    "loops:sleep"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "learning_questions:q-outage-heat",
+   "sourceHash": "eec7e638846aad78",
+   "state": "unresolved",
+   "answers": {
+    "intent": true,
+    "scope": true
+   },
+   "links": [
+    "loops:energywater"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "learning_questions:q-outbreak-cooling",
+   "sourceHash": "508187f7fe266df2",
+   "state": "unresolved",
+   "answers": {
+    "intent": true,
+    "scope": true
+   },
+   "links": [
+    "loops:clinic"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "learning_questions:q-outer-islands",
+   "sourceHash": "428969de5c632d46",
+   "state": "unresolved",
+   "answers": {
+    "intent": true,
+    "scope": true
+   },
+   "links": [
+    "loops:poverty"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "learning_questions:q-paid-rest-uptake",
+   "sourceHash": "ef2edd55f1b0e9ea",
+   "state": "unresolved",
+   "answers": {
+    "intent": true,
+    "scope": true
+   },
+   "links": [
+    "loops:squeeze"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "learning_questions:q-postpartum-heat",
+   "sourceHash": "2800817ce5c0e512",
+   "state": "unresolved",
+   "answers": {
+    "intent": true,
+    "scope": true
+   },
+   "links": [
+    "loops:clinic"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "learning_questions:q-power-dependent",
+   "sourceHash": "809fa06cf39f73c2",
+   "state": "unresolved",
+   "answers": {
+    "intent": true,
+    "scope": true
+   },
+   "links": [
+    "loops:energywater"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "learning_questions:q-pregnancy-heat",
+   "sourceHash": "3644d2381d852214",
+   "state": "unresolved",
+   "answers": {
+    "intent": true,
+    "scope": true
+   },
+   "links": [
+    "loops:poverty"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "learning_questions:q-prevention-pays",
+   "sourceHash": "98912d7b69b9b559",
+   "state": "unresolved",
+   "answers": {
+    "intent": true,
+    "scope": true
+   },
+   "links": [
+    "loops:reactive"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "learning_questions:q-protection-gap",
+   "sourceHash": "479eecf1959b962b",
+   "state": "unresolved",
+   "answers": {
+    "intent": true,
+    "scope": true
+   },
+   "links": [
+    "loops:protection"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "learning_questions:q-rice-heat-adoption",
+   "sourceHash": "ce12812bbdf3b1a1",
+   "state": "unresolved",
+   "answers": {
+    "intent": true,
+    "scope": true
+   },
+   "links": [
+    "loops:farmdebt"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "learning_questions:q-short-nights",
+   "sourceHash": "872e0e014d011322",
+   "state": "unresolved",
+   "answers": {
+    "intent": true,
+    "scope": true
+   },
+   "links": [
+    "loops:sleep"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "learning_questions:q-soil-moisture",
+   "sourceHash": "3ff70927e0709ebe",
+   "state": "unresolved",
+   "answers": {
+    "intent": true,
+    "scope": true
+   },
+   "links": [
+    "loops:soil"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "learning_questions:q-street-trees",
+   "sourceHash": "01042711cdbc5ec8",
+   "state": "unresolved",
+   "answers": {
+    "intent": true,
+    "scope": true
+   },
+   "links": [
+    "loops:deadgreen"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "learning_questions:q-successive-shocks",
+   "sourceHash": "c72c57023f146867",
+   "state": "unresolved",
+   "answers": {
+    "intent": true,
+    "scope": true
+   },
+   "links": [
+    "loops:poverty"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "learning_questions:q-uncounted",
+   "sourceHash": "3b2e4dca8ce86736",
+   "state": "unresolved",
+   "answers": {
+    "intent": true,
+    "scope": true
+   },
+   "links": [
+    "loops:invisible"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "learning_questions:q-waste-heat",
+   "sourceHash": "3df3f945808b96b3",
+   "state": "unresolved",
+   "answers": {
+    "intent": true,
+    "scope": true
+   },
+   "links": [
+    "loops:cooling"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  }
+ ],
+ "assignments": []
+}

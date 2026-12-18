@@ -1,0 +1,2397 @@
+{
+ "collection": "social_protection",
+ "source": "data/social-protection/*.json",
+ "version": "0.1.0",
+ "note": "Direct tags from exact controlled values, all drafts under D-0027. Candidates are kept in ../candidates/. A record's state: supported (a direct tag, nothing open), partial (direct tags with an open item, or candidates only), unresolved (no tag).",
+ "records": [
+  {
+   "record": "social_protection:bd-egpp",
+   "sourceHash": "0a49aa42f9f1574e",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "type",
+     "value": "public-works",
+     "why": "public works"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "social_protection:bd-eis",
+   "sourceHash": "e40f0547e15cc302",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "social_protection:bd-familycard",
+   "sourceHash": "6febe4f5b5599aa0",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "type",
+     "value": "cash",
+     "why": "cash transfer: a kind of social protection programme (the collection's type)"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "social_protection:bd-ffp",
+   "sourceHash": "acb681ca5e4cb137",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "type",
+     "value": "food",
+     "why": "food transfer"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "social_protection:bd-medicalaid",
+   "sourceHash": "610ad96641183ffc",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "type",
+     "value": "health",
+     "why": "health cover"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "social_protection:bd-rss",
+   "sourceHash": "89b756ac94926ff1",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "type",
+     "value": "credit",
+     "why": "credit"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "social_protection:bd-ssk",
+   "sourceHash": "7ab478a80f1c7f4e",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": false,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "type",
+     "value": "health",
+     "why": "health cover"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "social_protection:bd-vgf",
+   "sourceHash": "2927a5ce0b623aa9",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "type",
+     "value": "food",
+     "why": "food transfer"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "social_protection:bd-vwb",
+   "sourceHash": "42007abc3daac1aa",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "type",
+     "value": "food",
+     "why": "food transfer"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "social_protection:id-bpujht",
+   "sourceHash": "d5e5f803998202e5",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "type",
+     "value": "pension",
+     "why": "pension"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "social_protection:id-bpujkk",
+   "sourceHash": "267015f2c47b9dbe",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "social_protection:id-bpujkm",
+   "sourceHash": "1a25f08a81cee07f",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "social_protection:id-bsu",
+   "sourceHash": "d0281df2656bee1e",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "type",
+     "value": "cash",
+     "why": "cash transfer: a kind of social protection programme (the collection's type)"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "social_protection:id-construction",
+   "sourceHash": "76c61bd9b0570638",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "social_protection:id-jkp",
+   "sourceHash": "6d7d626d18586f5c",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "social_protection:id-kur",
+   "sourceHash": "6c3f8ca97eed0552",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "type",
+     "value": "credit",
+     "why": "credit"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "social_protection:in-disability",
+   "sourceHash": "a272fd9553207ea6",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "type",
+     "value": "pension",
+     "why": "pension"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "social_protection:in-familybenefit",
+   "sourceHash": "80e72f212664a4f8",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "type",
+     "value": "cash",
+     "why": "cash transfer: a kind of social protection programme (the collection's type)"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "social_protection:in-farmcredit",
+   "sourceHash": "afa6ecae45d6ba15",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "type",
+     "value": "credit",
+     "why": "credit"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "social_protection:in-food",
+   "sourceHash": "a419d45ad9d454c8",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "type",
+     "value": "food",
+     "why": "food transfer"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "social_protection:in-freecare",
+   "sourceHash": "15adfc538e388cb1",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "type",
+     "value": "health",
+     "why": "health cover"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "social_protection:in-megbocw",
+   "sourceHash": "f5031445926200bd",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": false,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "type",
+     "value": "welfare-fund",
+     "why": "welfare fund"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "social_protection:in-oldage",
+   "sourceHash": "58159ae005ca6d55",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "type",
+     "value": "pension",
+     "why": "pension"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "social_protection:in-pmfby",
+   "sourceHash": "f58396b54d468d66",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "social_protection:in-pmjjby",
+   "sourceHash": "6fb83cd99c0d7619",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "social_protection:in-pmsym",
+   "sourceHash": "b3ff50b431e52b2c",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "type",
+     "value": "pension",
+     "why": "pension"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "social_protection:in-ruralwork",
+   "sourceHash": "dc7a39026215cfd4",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "type",
+     "value": "public-works",
+     "why": "public works"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "social_protection:in-widow",
+   "sourceHash": "b7bf031bcf08834d",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "type",
+     "value": "pension",
+     "why": "pension"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "social_protection:np-childgrant",
+   "sourceHash": "39dbfc6201f4fb9b",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "type",
+     "value": "cash",
+     "why": "cash transfer: a kind of social protection programme (the collection's type)"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "social_protection:np-disabilitya",
+   "sourceHash": "eb995c006cb4c74b",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "type",
+     "value": "cash",
+     "why": "cash transfer: a kind of social protection programme (the collection's type)"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "social_protection:np-disabilityb",
+   "sourceHash": "24a61c2a05d114e9",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "type",
+     "value": "cash",
+     "why": "cash transfer: a kind of social protection programme (the collection's type)"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "social_protection:np-informalssf",
+   "sourceHash": "e1efd05811c9e9af",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "social_protection:np-oldage",
+   "sourceHash": "130e689594eb3253",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": false,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "type",
+     "value": "pension",
+     "why": "pension"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "social_protection:np-singlewomen",
+   "sourceHash": "f86c4e5d28c9cf8d",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "type",
+     "value": "cash",
+     "why": "cash transfer: a kind of social protection programme (the collection's type)"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "social_protection:np-specifiedcommunities",
+   "sourceHash": "571bc24c45ed7dc0",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "type",
+     "value": "cash",
+     "why": "cash transfer: a kind of social protection programme (the collection's type)"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "social_protection:np-specifiedoldage",
+   "sourceHash": "98fcdbeaf09ec3ea",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "type",
+     "value": "pension",
+     "why": "pension"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "social_protection:np-widows",
+   "sourceHash": "229cee60577d5d88",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "type",
+     "value": "cash",
+     "why": "cash transfer: a kind of social protection programme (the collection's type)"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "social_protection:sg-actfund",
+   "sourceHash": "d3eefbea3e1af330",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "type",
+     "value": "livelihood",
+     "why": "livelihood support"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "social_protection:sg-cdc",
+   "sourceHash": "f6500a87c0f08964",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "type",
+     "value": "food",
+     "why": "food transfer"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "social_protection:sg-chas",
+   "sourceHash": "d26173a80985b788",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "type",
+     "value": "health",
+     "why": "health cover"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "social_protection:sg-efswcl",
+   "sourceHash": "cee80c01e907b100",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "type",
+     "value": "credit",
+     "why": "credit"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "social_protection:sg-ia",
+   "sourceHash": "7131c881a318a539",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "type",
+     "value": "relief",
+     "why": "relief"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "social_protection:sg-medifund",
+   "sourceHash": "e44d8da197e8649e",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "type",
+     "value": "health",
+     "why": "health cover"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "social_protection:sg-medisave",
+   "sourceHash": "b6236c5bae5ec1dd",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "type",
+     "value": "health",
+     "why": "health cover"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "social_protection:sg-medishield",
+   "sourceHash": "9ef707b752b647d7",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "type",
+     "value": "health",
+     "why": "health cover"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "social_protection:sg-pcp",
+   "sourceHash": "06cadc628482d6d8",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "type",
+     "value": "health",
+     "why": "health cover"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "social_protection:sg-silver",
+   "sourceHash": "335da7a1fe608e4b",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "type",
+     "value": "pension",
+     "why": "pension"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "social_protection:sg-usave",
+   "sourceHash": "cbb170513b8eddba",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "type",
+     "value": "cash",
+     "why": "cash transfer: a kind of social protection programme (the collection's type)"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "social_protection:sg-wica",
+   "sourceHash": "b992fb39c08d28eb",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "social_protection:sg-wis",
+   "sourceHash": "11b224e2f46796de",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "type",
+     "value": "cash",
+     "why": "cash transfer: a kind of social protection programme (the collection's type)"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "social_protection:th-croprelief",
+   "sourceHash": "b377a4fa055552d0",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "type",
+     "value": "relief",
+     "why": "relief"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "social_protection:th-disasterinsurance",
+   "sourceHash": "f9d921def9d71762",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "social_protection:th-oldage",
+   "sourceHash": "9b8b578d05a39a4b",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "type",
+     "value": "pension",
+     "why": "pension"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "social_protection:th-s40",
+   "sourceHash": "3982504ab1431cdd",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "social_protection:th-ssochild",
+   "sourceHash": "9435caff1a21b2cc",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "type",
+     "value": "cash",
+     "why": "cash transfer: a kind of social protection programme (the collection's type)"
+    }
+   ],
+   "notes": []
+  }
+ ],
+ "assignments": [
+  {
+   "id": "assignment:social_protection:bd-egpp/CS-C-000127",
+   "record": "social_protection:bd-egpp",
+   "concept": "CS-C-000127",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a scheme in a country's social protection record",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/social-protection/bangladesh.json",
+     "locator": "schemes[id=bd-egpp] (collection)=\"social_protection\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "social_protection"
+  },
+  {
+   "id": "assignment:social_protection:bd-eis/CS-C-000127",
+   "record": "social_protection:bd-eis",
+   "concept": "CS-C-000127",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a scheme in a country's social protection record",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/social-protection/bangladesh.json",
+     "locator": "schemes[id=bd-eis] (collection)=\"social_protection\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "social_protection"
+  },
+  {
+   "id": "assignment:social_protection:bd-eis/CS-C-000159",
+   "record": "social_protection:bd-eis",
+   "concept": "CS-C-000159",
+   "field": "type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/social-protection/bangladesh.json",
+     "locator": "schemes[id=bd-eis] type=\"insurance\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "social_protection"
+  },
+  {
+   "id": "assignment:social_protection:bd-familycard/CS-C-000127",
+   "record": "social_protection:bd-familycard",
+   "concept": "CS-C-000127",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a scheme in a country's social protection record",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/social-protection/bangladesh.json",
+     "locator": "schemes[id=bd-familycard] (collection)=\"social_protection\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "social_protection"
+  },
+  {
+   "id": "assignment:social_protection:bd-ffp/CS-C-000127",
+   "record": "social_protection:bd-ffp",
+   "concept": "CS-C-000127",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a scheme in a country's social protection record",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/social-protection/bangladesh.json",
+     "locator": "schemes[id=bd-ffp] (collection)=\"social_protection\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "social_protection"
+  },
+  {
+   "id": "assignment:social_protection:bd-medicalaid/CS-C-000127",
+   "record": "social_protection:bd-medicalaid",
+   "concept": "CS-C-000127",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a scheme in a country's social protection record",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/social-protection/bangladesh.json",
+     "locator": "schemes[id=bd-medicalaid] (collection)=\"social_protection\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "social_protection"
+  },
+  {
+   "id": "assignment:social_protection:bd-rss/CS-C-000127",
+   "record": "social_protection:bd-rss",
+   "concept": "CS-C-000127",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a scheme in a country's social protection record",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/social-protection/bangladesh.json",
+     "locator": "schemes[id=bd-rss] (collection)=\"social_protection\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "social_protection"
+  },
+  {
+   "id": "assignment:social_protection:bd-ssk/CS-C-000127",
+   "record": "social_protection:bd-ssk",
+   "concept": "CS-C-000127",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a scheme in a country's social protection record",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/social-protection/bangladesh.json",
+     "locator": "schemes[id=bd-ssk] (collection)=\"social_protection\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "social_protection"
+  },
+  {
+   "id": "assignment:social_protection:bd-vgf/CS-C-000127",
+   "record": "social_protection:bd-vgf",
+   "concept": "CS-C-000127",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a scheme in a country's social protection record",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/social-protection/bangladesh.json",
+     "locator": "schemes[id=bd-vgf] (collection)=\"social_protection\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "social_protection"
+  },
+  {
+   "id": "assignment:social_protection:bd-vwb/CS-C-000127",
+   "record": "social_protection:bd-vwb",
+   "concept": "CS-C-000127",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a scheme in a country's social protection record",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/social-protection/bangladesh.json",
+     "locator": "schemes[id=bd-vwb] (collection)=\"social_protection\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "social_protection"
+  },
+  {
+   "id": "assignment:social_protection:id-bpujht/CS-C-000127",
+   "record": "social_protection:id-bpujht",
+   "concept": "CS-C-000127",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a scheme in a country's social protection record",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/social-protection/indonesia.json",
+     "locator": "schemes[id=id-bpujht] (collection)=\"social_protection\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "social_protection"
+  },
+  {
+   "id": "assignment:social_protection:id-bpujkk/CS-C-000127",
+   "record": "social_protection:id-bpujkk",
+   "concept": "CS-C-000127",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a scheme in a country's social protection record",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/social-protection/indonesia.json",
+     "locator": "schemes[id=id-bpujkk] (collection)=\"social_protection\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "social_protection"
+  },
+  {
+   "id": "assignment:social_protection:id-bpujkk/CS-C-000159",
+   "record": "social_protection:id-bpujkk",
+   "concept": "CS-C-000159",
+   "field": "type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/social-protection/indonesia.json",
+     "locator": "schemes[id=id-bpujkk] type=\"insurance\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "social_protection"
+  },
+  {
+   "id": "assignment:social_protection:id-bpujkm/CS-C-000127",
+   "record": "social_protection:id-bpujkm",
+   "concept": "CS-C-000127",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a scheme in a country's social protection record",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/social-protection/indonesia.json",
+     "locator": "schemes[id=id-bpujkm] (collection)=\"social_protection\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "social_protection"
+  },
+  {
+   "id": "assignment:social_protection:id-bpujkm/CS-C-000159",
+   "record": "social_protection:id-bpujkm",
+   "concept": "CS-C-000159",
+   "field": "type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/social-protection/indonesia.json",
+     "locator": "schemes[id=id-bpujkm] type=\"insurance\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "social_protection"
+  },
+  {
+   "id": "assignment:social_protection:id-bsu/CS-C-000127",
+   "record": "social_protection:id-bsu",
+   "concept": "CS-C-000127",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a scheme in a country's social protection record",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/social-protection/indonesia.json",
+     "locator": "schemes[id=id-bsu] (collection)=\"social_protection\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "social_protection"
+  },
+  {
+   "id": "assignment:social_protection:id-construction/CS-C-000127",
+   "record": "social_protection:id-construction",
+   "concept": "CS-C-000127",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a scheme in a country's social protection record",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/social-protection/indonesia.json",
+     "locator": "schemes[id=id-construction] (collection)=\"social_protection\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "social_protection"
+  },
+  {
+   "id": "assignment:social_protection:id-construction/CS-C-000159",
+   "record": "social_protection:id-construction",
+   "concept": "CS-C-000159",
+   "field": "type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/social-protection/indonesia.json",
+     "locator": "schemes[id=id-construction] type=\"insurance\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "social_protection"
+  },
+  {
+   "id": "assignment:social_protection:id-jkp/CS-C-000127",
+   "record": "social_protection:id-jkp",
+   "concept": "CS-C-000127",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a scheme in a country's social protection record",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/social-protection/indonesia.json",
+     "locator": "schemes[id=id-jkp] (collection)=\"social_protection\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "social_protection"
+  },
+  {
+   "id": "assignment:social_protection:id-jkp/CS-C-000159",
+   "record": "social_protection:id-jkp",
+   "concept": "CS-C-000159",
+   "field": "type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/social-protection/indonesia.json",
+     "locator": "schemes[id=id-jkp] type=\"insurance\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "social_protection"
+  },
+  {
+   "id": "assignment:social_protection:id-kur/CS-C-000127",
+   "record": "social_protection:id-kur",
+   "concept": "CS-C-000127",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a scheme in a country's social protection record",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/social-protection/indonesia.json",
+     "locator": "schemes[id=id-kur] (collection)=\"social_protection\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "social_protection"
+  },
+  {
+   "id": "assignment:social_protection:in-disability/CS-C-000127",
+   "record": "social_protection:in-disability",
+   "concept": "CS-C-000127",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a scheme in a country's social protection record",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/social-protection/india.json",
+     "locator": "schemes[id=in-disability] (collection)=\"social_protection\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "social_protection"
+  },
+  {
+   "id": "assignment:social_protection:in-familybenefit/CS-C-000127",
+   "record": "social_protection:in-familybenefit",
+   "concept": "CS-C-000127",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a scheme in a country's social protection record",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/social-protection/india.json",
+     "locator": "schemes[id=in-familybenefit] (collection)=\"social_protection\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "social_protection"
+  },
+  {
+   "id": "assignment:social_protection:in-farmcredit/CS-C-000127",
+   "record": "social_protection:in-farmcredit",
+   "concept": "CS-C-000127",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a scheme in a country's social protection record",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/social-protection/india.json",
+     "locator": "schemes[id=in-farmcredit] (collection)=\"social_protection\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "social_protection"
+  },
+  {
+   "id": "assignment:social_protection:in-food/CS-C-000127",
+   "record": "social_protection:in-food",
+   "concept": "CS-C-000127",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a scheme in a country's social protection record",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/social-protection/india.json",
+     "locator": "schemes[id=in-food] (collection)=\"social_protection\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "social_protection"
+  },
+  {
+   "id": "assignment:social_protection:in-freecare/CS-C-000127",
+   "record": "social_protection:in-freecare",
+   "concept": "CS-C-000127",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a scheme in a country's social protection record",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/social-protection/india.json",
+     "locator": "schemes[id=in-freecare] (collection)=\"social_protection\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "social_protection"
+  },
+  {
+   "id": "assignment:social_protection:in-megbocw/CS-C-000127",
+   "record": "social_protection:in-megbocw",
+   "concept": "CS-C-000127",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a scheme in a country's social protection record",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/social-protection/india.json",
+     "locator": "schemes[id=in-megbocw] (collection)=\"social_protection\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "social_protection"
+  },
+  {
+   "id": "assignment:social_protection:in-oldage/CS-C-000127",
+   "record": "social_protection:in-oldage",
+   "concept": "CS-C-000127",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a scheme in a country's social protection record",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/social-protection/india.json",
+     "locator": "schemes[id=in-oldage] (collection)=\"social_protection\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "social_protection"
+  },
+  {
+   "id": "assignment:social_protection:in-pmfby/CS-C-000127",
+   "record": "social_protection:in-pmfby",
+   "concept": "CS-C-000127",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a scheme in a country's social protection record",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/social-protection/india.json",
+     "locator": "schemes[id=in-pmfby] (collection)=\"social_protection\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "social_protection"
+  },
+  {
+   "id": "assignment:social_protection:in-pmfby/CS-C-000159",
+   "record": "social_protection:in-pmfby",
+   "concept": "CS-C-000159",
+   "field": "type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/social-protection/india.json",
+     "locator": "schemes[id=in-pmfby] type=\"insurance\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "social_protection"
+  },
+  {
+   "id": "assignment:social_protection:in-pmjjby/CS-C-000127",
+   "record": "social_protection:in-pmjjby",
+   "concept": "CS-C-000127",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a scheme in a country's social protection record",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/social-protection/india.json",
+     "locator": "schemes[id=in-pmjjby] (collection)=\"social_protection\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "social_protection"
+  },
+  {
+   "id": "assignment:social_protection:in-pmjjby/CS-C-000159",
+   "record": "social_protection:in-pmjjby",
+   "concept": "CS-C-000159",
+   "field": "type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/social-protection/india.json",
+     "locator": "schemes[id=in-pmjjby] type=\"insurance\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "social_protection"
+  },
+  {
+   "id": "assignment:social_protection:in-pmsym/CS-C-000127",
+   "record": "social_protection:in-pmsym",
+   "concept": "CS-C-000127",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a scheme in a country's social protection record",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/social-protection/india.json",
+     "locator": "schemes[id=in-pmsym] (collection)=\"social_protection\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "social_protection"
+  },
+  {
+   "id": "assignment:social_protection:in-ruralwork/CS-C-000127",
+   "record": "social_protection:in-ruralwork",
+   "concept": "CS-C-000127",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a scheme in a country's social protection record",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/social-protection/india.json",
+     "locator": "schemes[id=in-ruralwork] (collection)=\"social_protection\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "social_protection"
+  },
+  {
+   "id": "assignment:social_protection:in-widow/CS-C-000127",
+   "record": "social_protection:in-widow",
+   "concept": "CS-C-000127",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a scheme in a country's social protection record",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/social-protection/india.json",
+     "locator": "schemes[id=in-widow] (collection)=\"social_protection\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "social_protection"
+  },
+  {
+   "id": "assignment:social_protection:np-childgrant/CS-C-000127",
+   "record": "social_protection:np-childgrant",
+   "concept": "CS-C-000127",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a scheme in a country's social protection record",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/social-protection/nepal.json",
+     "locator": "schemes[id=np-childgrant] (collection)=\"social_protection\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "social_protection"
+  },
+  {
+   "id": "assignment:social_protection:np-disabilitya/CS-C-000127",
+   "record": "social_protection:np-disabilitya",
+   "concept": "CS-C-000127",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a scheme in a country's social protection record",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/social-protection/nepal.json",
+     "locator": "schemes[id=np-disabilitya] (collection)=\"social_protection\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "social_protection"
+  },
+  {
+   "id": "assignment:social_protection:np-disabilityb/CS-C-000127",
+   "record": "social_protection:np-disabilityb",
+   "concept": "CS-C-000127",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a scheme in a country's social protection record",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/social-protection/nepal.json",
+     "locator": "schemes[id=np-disabilityb] (collection)=\"social_protection\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "social_protection"
+  },
+  {
+   "id": "assignment:social_protection:np-informalssf/CS-C-000127",
+   "record": "social_protection:np-informalssf",
+   "concept": "CS-C-000127",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a scheme in a country's social protection record",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/social-protection/nepal.json",
+     "locator": "schemes[id=np-informalssf] (collection)=\"social_protection\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "social_protection"
+  },
+  {
+   "id": "assignment:social_protection:np-informalssf/CS-C-000159",
+   "record": "social_protection:np-informalssf",
+   "concept": "CS-C-000159",
+   "field": "type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/social-protection/nepal.json",
+     "locator": "schemes[id=np-informalssf] type=\"insurance\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "social_protection"
+  },
+  {
+   "id": "assignment:social_protection:np-oldage/CS-C-000127",
+   "record": "social_protection:np-oldage",
+   "concept": "CS-C-000127",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a scheme in a country's social protection record",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/social-protection/nepal.json",
+     "locator": "schemes[id=np-oldage] (collection)=\"social_protection\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "social_protection"
+  },
+  {
+   "id": "assignment:social_protection:np-singlewomen/CS-C-000127",
+   "record": "social_protection:np-singlewomen",
+   "concept": "CS-C-000127",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a scheme in a country's social protection record",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/social-protection/nepal.json",
+     "locator": "schemes[id=np-singlewomen] (collection)=\"social_protection\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "social_protection"
+  },
+  {
+   "id": "assignment:social_protection:np-specifiedcommunities/CS-C-000127",
+   "record": "social_protection:np-specifiedcommunities",
+   "concept": "CS-C-000127",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a scheme in a country's social protection record",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/social-protection/nepal.json",
+     "locator": "schemes[id=np-specifiedcommunities] (collection)=\"social_protection\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "social_protection"
+  },
+  {
+   "id": "assignment:social_protection:np-specifiedoldage/CS-C-000127",
+   "record": "social_protection:np-specifiedoldage",
+   "concept": "CS-C-000127",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a scheme in a country's social protection record",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/social-protection/nepal.json",
+     "locator": "schemes[id=np-specifiedoldage] (collection)=\"social_protection\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "social_protection"
+  },
+  {
+   "id": "assignment:social_protection:np-widows/CS-C-000127",
+   "record": "social_protection:np-widows",
+   "concept": "CS-C-000127",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a scheme in a country's social protection record",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/social-protection/nepal.json",
+     "locator": "schemes[id=np-widows] (collection)=\"social_protection\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "social_protection"
+  },
+  {
+   "id": "assignment:social_protection:sg-actfund/CS-C-000127",
+   "record": "social_protection:sg-actfund",
+   "concept": "CS-C-000127",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a scheme in a country's social protection record",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/social-protection/singapore.json",
+     "locator": "schemes[id=sg-actfund] (collection)=\"social_protection\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "social_protection"
+  },
+  {
+   "id": "assignment:social_protection:sg-cdc/CS-C-000127",
+   "record": "social_protection:sg-cdc",
+   "concept": "CS-C-000127",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a scheme in a country's social protection record",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/social-protection/singapore.json",
+     "locator": "schemes[id=sg-cdc] (collection)=\"social_protection\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "social_protection"
+  },
+  {
+   "id": "assignment:social_protection:sg-chas/CS-C-000127",
+   "record": "social_protection:sg-chas",
+   "concept": "CS-C-000127",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a scheme in a country's social protection record",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/social-protection/singapore.json",
+     "locator": "schemes[id=sg-chas] (collection)=\"social_protection\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "social_protection"
+  },
+  {
+   "id": "assignment:social_protection:sg-efswcl/CS-C-000127",
+   "record": "social_protection:sg-efswcl",
+   "concept": "CS-C-000127",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a scheme in a country's social protection record",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/social-protection/singapore.json",
+     "locator": "schemes[id=sg-efswcl] (collection)=\"social_protection\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "social_protection"
+  },
+  {
+   "id": "assignment:social_protection:sg-ia/CS-C-000127",
+   "record": "social_protection:sg-ia",
+   "concept": "CS-C-000127",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a scheme in a country's social protection record",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/social-protection/singapore.json",
+     "locator": "schemes[id=sg-ia] (collection)=\"social_protection\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "social_protection"
+  },
+  {
+   "id": "assignment:social_protection:sg-medifund/CS-C-000127",
+   "record": "social_protection:sg-medifund",
+   "concept": "CS-C-000127",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a scheme in a country's social protection record",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/social-protection/singapore.json",
+     "locator": "schemes[id=sg-medifund] (collection)=\"social_protection\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "social_protection"
+  },
+  {
+   "id": "assignment:social_protection:sg-medisave/CS-C-000127",
+   "record": "social_protection:sg-medisave",
+   "concept": "CS-C-000127",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a scheme in a country's social protection record",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/social-protection/singapore.json",
+     "locator": "schemes[id=sg-medisave] (collection)=\"social_protection\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "social_protection"
+  },
+  {
+   "id": "assignment:social_protection:sg-medishield/CS-C-000127",
+   "record": "social_protection:sg-medishield",
+   "concept": "CS-C-000127",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a scheme in a country's social protection record",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/social-protection/singapore.json",
+     "locator": "schemes[id=sg-medishield] (collection)=\"social_protection\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "social_protection"
+  },
+  {
+   "id": "assignment:social_protection:sg-pcp/CS-C-000127",
+   "record": "social_protection:sg-pcp",
+   "concept": "CS-C-000127",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a scheme in a country's social protection record",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/social-protection/singapore.json",
+     "locator": "schemes[id=sg-pcp] (collection)=\"social_protection\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "social_protection"
+  },
+  {
+   "id": "assignment:social_protection:sg-silver/CS-C-000127",
+   "record": "social_protection:sg-silver",
+   "concept": "CS-C-000127",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a scheme in a country's social protection record",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/social-protection/singapore.json",
+     "locator": "schemes[id=sg-silver] (collection)=\"social_protection\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "social_protection"
+  },
+  {
+   "id": "assignment:social_protection:sg-usave/CS-C-000127",
+   "record": "social_protection:sg-usave",
+   "concept": "CS-C-000127",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a scheme in a country's social protection record",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/social-protection/singapore.json",
+     "locator": "schemes[id=sg-usave] (collection)=\"social_protection\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "social_protection"
+  },
+  {
+   "id": "assignment:social_protection:sg-wica/CS-C-000127",
+   "record": "social_protection:sg-wica",
+   "concept": "CS-C-000127",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a scheme in a country's social protection record",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/social-protection/singapore.json",
+     "locator": "schemes[id=sg-wica] (collection)=\"social_protection\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "social_protection"
+  },
+  {
+   "id": "assignment:social_protection:sg-wica/CS-C-000159",
+   "record": "social_protection:sg-wica",
+   "concept": "CS-C-000159",
+   "field": "type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/social-protection/singapore.json",
+     "locator": "schemes[id=sg-wica] type=\"insurance\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "social_protection"
+  },
+  {
+   "id": "assignment:social_protection:sg-wis/CS-C-000127",
+   "record": "social_protection:sg-wis",
+   "concept": "CS-C-000127",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a scheme in a country's social protection record",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/social-protection/singapore.json",
+     "locator": "schemes[id=sg-wis] (collection)=\"social_protection\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "social_protection"
+  },
+  {
+   "id": "assignment:social_protection:th-croprelief/CS-C-000127",
+   "record": "social_protection:th-croprelief",
+   "concept": "CS-C-000127",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a scheme in a country's social protection record",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/social-protection/thailand.json",
+     "locator": "schemes[id=th-croprelief] (collection)=\"social_protection\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "social_protection"
+  },
+  {
+   "id": "assignment:social_protection:th-disasterinsurance/CS-C-000127",
+   "record": "social_protection:th-disasterinsurance",
+   "concept": "CS-C-000127",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a scheme in a country's social protection record",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/social-protection/thailand.json",
+     "locator": "schemes[id=th-disasterinsurance] (collection)=\"social_protection\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "social_protection"
+  },
+  {
+   "id": "assignment:social_protection:th-disasterinsurance/CS-C-000159",
+   "record": "social_protection:th-disasterinsurance",
+   "concept": "CS-C-000159",
+   "field": "type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/social-protection/thailand.json",
+     "locator": "schemes[id=th-disasterinsurance] type=\"insurance\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "social_protection"
+  },
+  {
+   "id": "assignment:social_protection:th-oldage/CS-C-000127",
+   "record": "social_protection:th-oldage",
+   "concept": "CS-C-000127",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a scheme in a country's social protection record",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/social-protection/thailand.json",
+     "locator": "schemes[id=th-oldage] (collection)=\"social_protection\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "social_protection"
+  },
+  {
+   "id": "assignment:social_protection:th-s40/CS-C-000127",
+   "record": "social_protection:th-s40",
+   "concept": "CS-C-000127",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a scheme in a country's social protection record",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/social-protection/thailand.json",
+     "locator": "schemes[id=th-s40] (collection)=\"social_protection\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "social_protection"
+  },
+  {
+   "id": "assignment:social_protection:th-s40/CS-C-000159",
+   "record": "social_protection:th-s40",
+   "concept": "CS-C-000159",
+   "field": "type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/social-protection/thailand.json",
+     "locator": "schemes[id=th-s40] type=\"insurance\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "social_protection"
+  },
+  {
+   "id": "assignment:social_protection:th-ssochild/CS-C-000127",
+   "record": "social_protection:th-ssochild",
+   "concept": "CS-C-000127",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a scheme in a country's social protection record",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/social-protection/thailand.json",
+     "locator": "schemes[id=th-ssochild] (collection)=\"social_protection\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "social_protection"
+  }
+ ]
+}

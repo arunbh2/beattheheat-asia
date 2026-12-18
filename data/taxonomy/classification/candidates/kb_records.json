@@ -1,0 +1,133 @@
+{
+ "collection": "kb_records",
+ "version": "0.1.0",
+ "note": "Inferred tags: unapproved suggestions for a person to read. Never counted as support and never in a public artefact.",
+ "assignments": [
+  {
+   "id": "assignment:kb_records:ms-narayanganj-heat-plan-2026/CS-C-000002",
+   "record": "kb_records:ms-narayanganj-heat-plan-2026",
+   "concept": "CS-C-000002",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'heatwave'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/kb/milestone.json",
+     "locator": "[id=ms-narayanganj-heat-plan-2026] title=\"heatwave\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "kb_records"
+  },
+  {
+   "id": "assignment:kb_records:src-s31-wmo-2022/CS-C-000002",
+   "record": "kb_records:src-s31-wmo-2022",
+   "concept": "CS-C-000002",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'heatwaves'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/kb/source.json",
+     "locator": "[id=src-s31-wmo-2022] title=\"heatwaves\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "kb_records"
+  },
+  {
+   "id": "assignment:kb_records:src-s37-unicef-2024/CS-C-000044",
+   "record": "kb_records:src-s37-unicef-2024",
+   "concept": "CS-C-000044",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'children'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/kb/source.json",
+     "locator": "[id=src-s37-unicef-2024] title=\"children\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "kb_records"
+  },
+  {
+   "id": "assignment:kb_records:src-s37-unicef-2024/CS-C-000056",
+   "record": "kb_records:src-s37-unicef-2024",
+   "concept": "CS-C-000056",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'women'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/kb/source.json",
+     "locator": "[id=src-s37-unicef-2024] title=\"women\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "kb_records"
+  },
+  {
+   "id": "assignment:kb_records:src-s48-who-2026/CS-C-000046",
+   "record": "kb_records:src-s48-who-2026",
+   "concept": "CS-C-000046",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'maternal'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/kb/source.json",
+     "locator": "[id=src-s48-who-2026] title=\"maternal\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "kb_records"
+  },
+  {
+   "id": "assignment:kb_records:src-s8-wmo-2015/CS-C-000002",
+   "record": "kb_records:src-s8-wmo-2015",
+   "concept": "CS-C-000002",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'heatwaves'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/kb/source.json",
+     "locator": "[id=src-s8-wmo-2015] title=\"heatwaves\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "kb_records"
+  },
+  {
+   "id": "assignment:kb_records:src-s9-who-2018/CS-C-000002",
+   "record": "kb_records:src-s9-who-2018",
+   "concept": "CS-C-000002",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'heat wave'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/kb/source.json",
+     "locator": "[id=src-s9-who-2018] title=\"heat wave\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "kb_records"
+  }
+ ]
+}

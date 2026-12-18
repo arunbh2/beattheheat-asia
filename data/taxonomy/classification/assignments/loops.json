@@ -1,0 +1,1004 @@
+{
+ "collection": "loops",
+ "source": "data/core/LOOPS.json",
+ "version": "0.1.0",
+ "note": "Direct tags from exact controlled values, all drafts under D-0027. Candidates are kept in ../candidates/. A record's state: supported (a direct tag, nothing open), partial (direct tags with an open item, or candidates only), unresolved (no tag).",
+ "records": [
+  {
+   "record": "loops:clinic",
+   "sourceHash": "18dc9b0d5d051395",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "loops:coldgap",
+   "sourceHash": "4a7c8353337feb4c",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "loops:cooling",
+   "sourceHash": "8262ba00a95c200a",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "loops:deadgreen",
+   "sourceHash": "e86350bbe0eac198",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "loops:debt",
+   "sourceHash": "f0579f331180f7d7",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "loops:displacement",
+   "sourceHash": "b837c117b755fe55",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "loops:energypoverty",
+   "sourceHash": "decf0bc18c439eb2",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "loops:energywater",
+   "sourceHash": "4d675103196d3fba",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "loops:farmdebt",
+   "sourceHash": "50709f9124d44e12",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "loops:fire",
+   "sourceHash": "2c3661873a671811",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "loops:global",
+   "sourceHash": "101b9797a81f3ace",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "loops:greendisplace",
+   "sourceHash": "ff916cd929dad73d",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "loops:ice",
+   "sourceHash": "f6b0fcd0d3c73bd6",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "loops:invisible",
+   "sourceHash": "4b7625a5df3b5d1a",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "loops:poverty",
+   "sourceHash": "1ee456518e18fa8f",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "loops:protection",
+   "sourceHash": "1808a15040626745",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "loops:pumping",
+   "sourceHash": "042931718a4ac884",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "loops:reactive",
+   "sourceHash": "9a4bf8f1a5d4d75c",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "loops:school",
+   "sourceHash": "50065d2988154cf2",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "loops:sleep",
+   "sourceHash": "62808877c6d51cb2",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "loops:soil",
+   "sourceHash": "94f58559693354fa",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "loops:squeeze",
+   "sourceHash": "279395c39aab9de6",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  }
+ ],
+ "assignments": [
+  {
+   "id": "assignment:loops:clinic/CS-C-000087",
+   "record": "loops:clinic",
+   "concept": "CS-C-000087",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/core/LOOPS.json, id=clinic)",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LOOPS.json",
+     "locator": "[id=clinic] id=\"clinic\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "loops"
+  },
+  {
+   "id": "assignment:loops:clinic/CS-C-000092",
+   "record": "loops:clinic",
+   "concept": "CS-C-000092",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a record in the site's list of vicious cycles",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LOOPS.json",
+     "locator": "[id=clinic] (collection)=\"loops\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "loops"
+  },
+  {
+   "id": "assignment:loops:coldgap/CS-C-000089",
+   "record": "loops:coldgap",
+   "concept": "CS-C-000089",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/core/LOOPS.json, id=coldgap)",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LOOPS.json",
+     "locator": "[id=coldgap] id=\"coldgap\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "loops"
+  },
+  {
+   "id": "assignment:loops:coldgap/CS-C-000092",
+   "record": "loops:coldgap",
+   "concept": "CS-C-000092",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a record in the site's list of vicious cycles",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LOOPS.json",
+     "locator": "[id=coldgap] (collection)=\"loops\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "loops"
+  },
+  {
+   "id": "assignment:loops:coldgap/CS-C-000233",
+   "record": "loops:coldgap",
+   "concept": "CS-C-000233",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/core/LOOPS.json, id=coldgap)",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LOOPS.json",
+     "locator": "[id=coldgap] id=\"coldgap\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "loops"
+  },
+  {
+   "id": "assignment:loops:cooling/CS-C-000093",
+   "record": "loops:cooling",
+   "concept": "CS-C-000093",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/core/LOOPS.json, id=cooling)",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LOOPS.json",
+     "locator": "[id=cooling] id=\"cooling\""
+    },
+    {
+     "sourceId": "site:data/core/LOOPS.json",
+     "locator": "[id=cooling] name=\"cooling trap\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "loops"
+  },
+  {
+   "id": "assignment:loops:deadgreen/CS-C-000092",
+   "record": "loops:deadgreen",
+   "concept": "CS-C-000092",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a record in the site's list of vicious cycles",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LOOPS.json",
+     "locator": "[id=deadgreen] (collection)=\"loops\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "loops"
+  },
+  {
+   "id": "assignment:loops:debt/CS-C-000082",
+   "record": "loops:debt",
+   "concept": "CS-C-000082",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/core/LOOPS.json, id=debt)",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LOOPS.json",
+     "locator": "[id=debt] id=\"debt\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "loops"
+  },
+  {
+   "id": "assignment:loops:debt/CS-C-000094",
+   "record": "loops:debt",
+   "concept": "CS-C-000094",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/core/LOOPS.json, id=debt)",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LOOPS.json",
+     "locator": "[id=debt] id=\"debt\""
+    },
+    {
+     "sourceId": "site:data/core/LOOPS.json",
+     "locator": "[id=debt] name=\"medical-debt trap\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "loops"
+  },
+  {
+   "id": "assignment:loops:displacement/CS-C-000092",
+   "record": "loops:displacement",
+   "concept": "CS-C-000092",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a record in the site's list of vicious cycles",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LOOPS.json",
+     "locator": "[id=displacement] (collection)=\"loops\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "loops"
+  },
+  {
+   "id": "assignment:loops:energypoverty/CS-C-000059",
+   "record": "loops:energypoverty",
+   "concept": "CS-C-000059",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/core/LOOPS.json, id=energypoverty)",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LOOPS.json",
+     "locator": "[id=energypoverty] id=\"energypoverty\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "loops"
+  },
+  {
+   "id": "assignment:loops:energypoverty/CS-C-000092",
+   "record": "loops:energypoverty",
+   "concept": "CS-C-000092",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a record in the site's list of vicious cycles",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LOOPS.json",
+     "locator": "[id=energypoverty] (collection)=\"loops\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "loops"
+  },
+  {
+   "id": "assignment:loops:energywater/CS-C-000011",
+   "record": "loops:energywater",
+   "concept": "CS-C-000011",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/core/LOOPS.json, id=energywater)",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LOOPS.json",
+     "locator": "[id=energywater] id=\"energywater\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "loops"
+  },
+  {
+   "id": "assignment:loops:energywater/CS-C-000092",
+   "record": "loops:energywater",
+   "concept": "CS-C-000092",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a record in the site's list of vicious cycles",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LOOPS.json",
+     "locator": "[id=energywater] (collection)=\"loops\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "loops"
+  },
+  {
+   "id": "assignment:loops:energywater/CS-C-000229",
+   "record": "loops:energywater",
+   "concept": "CS-C-000229",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/core/LOOPS.json, id=energywater)",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LOOPS.json",
+     "locator": "[id=energywater] id=\"energywater\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "loops"
+  },
+  {
+   "id": "assignment:loops:farmdebt/CS-C-000094",
+   "record": "loops:farmdebt",
+   "concept": "CS-C-000094",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/core/LOOPS.json, id=farmdebt)",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LOOPS.json",
+     "locator": "[id=farmdebt] id=\"farmdebt\""
+    },
+    {
+     "sourceId": "site:data/core/LOOPS.json",
+     "locator": "[id=farmdebt] name=\"farm-debt loop\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "loops"
+  },
+  {
+   "id": "assignment:loops:fire/CS-C-000092",
+   "record": "loops:fire",
+   "concept": "CS-C-000092",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a record in the site's list of vicious cycles",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LOOPS.json",
+     "locator": "[id=fire] (collection)=\"loops\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "loops"
+  },
+  {
+   "id": "assignment:loops:global/CS-C-000092",
+   "record": "loops:global",
+   "concept": "CS-C-000092",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a record in the site's list of vicious cycles",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LOOPS.json",
+     "locator": "[id=global] (collection)=\"loops\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "loops"
+  },
+  {
+   "id": "assignment:loops:greendisplace/CS-C-000092",
+   "record": "loops:greendisplace",
+   "concept": "CS-C-000092",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a record in the site's list of vicious cycles",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LOOPS.json",
+     "locator": "[id=greendisplace] (collection)=\"loops\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "loops"
+  },
+  {
+   "id": "assignment:loops:ice/CS-C-000092",
+   "record": "loops:ice",
+   "concept": "CS-C-000092",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a record in the site's list of vicious cycles",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LOOPS.json",
+     "locator": "[id=ice] (collection)=\"loops\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "loops"
+  },
+  {
+   "id": "assignment:loops:invisible/CS-C-000072",
+   "record": "loops:invisible",
+   "concept": "CS-C-000072",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/core/LOOPS.json, id=invisible)",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LOOPS.json",
+     "locator": "[id=invisible] id=\"invisible\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "loops"
+  },
+  {
+   "id": "assignment:loops:invisible/CS-C-000092",
+   "record": "loops:invisible",
+   "concept": "CS-C-000092",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a record in the site's list of vicious cycles",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LOOPS.json",
+     "locator": "[id=invisible] (collection)=\"loops\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "loops"
+  },
+  {
+   "id": "assignment:loops:poverty/CS-C-000092",
+   "record": "loops:poverty",
+   "concept": "CS-C-000092",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a record in the site's list of vicious cycles",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LOOPS.json",
+     "locator": "[id=poverty] (collection)=\"loops\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "loops"
+  },
+  {
+   "id": "assignment:loops:protection/CS-C-000092",
+   "record": "loops:protection",
+   "concept": "CS-C-000092",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a record in the site's list of vicious cycles",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LOOPS.json",
+     "locator": "[id=protection] (collection)=\"loops\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "loops"
+  },
+  {
+   "id": "assignment:loops:pumping/CS-C-000092",
+   "record": "loops:pumping",
+   "concept": "CS-C-000092",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a record in the site's list of vicious cycles",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LOOPS.json",
+     "locator": "[id=pumping] (collection)=\"loops\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "loops"
+  },
+  {
+   "id": "assignment:loops:reactive/CS-C-000091",
+   "record": "loops:reactive",
+   "concept": "CS-C-000091",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/core/LOOPS.json, id=reactive)",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LOOPS.json",
+     "locator": "[id=reactive] id=\"reactive\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "loops"
+  },
+  {
+   "id": "assignment:loops:reactive/CS-C-000092",
+   "record": "loops:reactive",
+   "concept": "CS-C-000092",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a record in the site's list of vicious cycles",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LOOPS.json",
+     "locator": "[id=reactive] (collection)=\"loops\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "loops"
+  },
+  {
+   "id": "assignment:loops:school/CS-C-000077",
+   "record": "loops:school",
+   "concept": "CS-C-000077",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/core/LOOPS.json, id=school)",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LOOPS.json",
+     "locator": "[id=school] id=\"school\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "loops"
+  },
+  {
+   "id": "assignment:loops:school/CS-C-000092",
+   "record": "loops:school",
+   "concept": "CS-C-000092",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a record in the site's list of vicious cycles",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LOOPS.json",
+     "locator": "[id=school] (collection)=\"loops\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "loops"
+  },
+  {
+   "id": "assignment:loops:school/CS-C-000203",
+   "record": "loops:school",
+   "concept": "CS-C-000203",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/core/LOOPS.json, id=school)",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LOOPS.json",
+     "locator": "[id=school] id=\"school\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "loops"
+  },
+  {
+   "id": "assignment:loops:sleep/CS-C-000074",
+   "record": "loops:sleep",
+   "concept": "CS-C-000074",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/core/LOOPS.json, id=sleep)",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LOOPS.json",
+     "locator": "[id=sleep] id=\"sleep\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "loops"
+  },
+  {
+   "id": "assignment:loops:sleep/CS-C-000092",
+   "record": "loops:sleep",
+   "concept": "CS-C-000092",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a record in the site's list of vicious cycles",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LOOPS.json",
+     "locator": "[id=sleep] (collection)=\"loops\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "loops"
+  },
+  {
+   "id": "assignment:loops:soil/CS-C-000006",
+   "record": "loops:soil",
+   "concept": "CS-C-000006",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/core/LOOPS.json, id=soil)",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LOOPS.json",
+     "locator": "[id=soil] id=\"soil\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "loops"
+  },
+  {
+   "id": "assignment:loops:soil/CS-C-000092",
+   "record": "loops:soil",
+   "concept": "CS-C-000092",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a record in the site's list of vicious cycles",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LOOPS.json",
+     "locator": "[id=soil] (collection)=\"loops\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "loops"
+  },
+  {
+   "id": "assignment:loops:squeeze/CS-C-000092",
+   "record": "loops:squeeze",
+   "concept": "CS-C-000092",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a record in the site's list of vicious cycles",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LOOPS.json",
+     "locator": "[id=squeeze] (collection)=\"loops\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "loops"
+  }
+ ]
+}

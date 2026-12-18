@@ -1,0 +1,241 @@
+{
+ "collection": "consequences",
+ "version": "0.1.0",
+ "note": "Inferred tags: unapproved suggestions for a person to read. Never counted as support and never in a public artefact.",
+ "assignments": [
+  {
+   "id": "assignment:consequences:abroad/CS-C-000053",
+   "record": "consequences:abroad",
+   "concept": "CS-C-000053",
+   "field": "label",
+   "method": "inferred",
+   "reason": "label match in label: 'migrant workers'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/CONSEQUENCES.json",
+     "locator": "[id=abroad] label=\"migrant workers\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "consequences"
+  },
+  {
+   "id": "assignment:consequences:care/CS-C-000056",
+   "record": "consequences:care",
+   "concept": "CS-C-000056",
+   "field": "label",
+   "method": "inferred",
+   "reason": "label match in label: 'women'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/CONSEQUENCES.json",
+     "locator": "[id=care] label=\"women\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "consequences"
+  },
+  {
+   "id": "assignment:consequences:childdiarrhoea/CS-C-000044",
+   "record": "consequences:childdiarrhoea",
+   "concept": "CS-C-000044",
+   "field": "label",
+   "method": "inferred",
+   "reason": "label match in label: 'children'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/CONSEQUENCES.json",
+     "locator": "[id=childdiarrhoea] label=\"children\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "consequences"
+  },
+  {
+   "id": "assignment:consequences:dropout/CS-C-000040",
+   "record": "consequences:dropout",
+   "concept": "CS-C-000040",
+   "field": "label",
+   "method": "inferred",
+   "reason": "label match in label: 'school'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/CONSEQUENCES.json",
+     "locator": "[id=dropout] label=\"school\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "consequences"
+  },
+  {
+   "id": "assignment:consequences:dropout/CS-C-000044",
+   "record": "consequences:dropout",
+   "concept": "CS-C-000044",
+   "field": "label",
+   "method": "inferred",
+   "reason": "label match in label: 'children'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/CONSEQUENCES.json",
+     "locator": "[id=dropout] label=\"children\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "consequences"
+  },
+  {
+   "id": "assignment:consequences:gbv/CS-C-000056",
+   "record": "consequences:gbv",
+   "concept": "CS-C-000056",
+   "field": "label",
+   "method": "inferred",
+   "reason": "label match in label: 'women'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/CONSEQUENCES.json",
+     "locator": "[id=gbv] label=\"women\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "consequences"
+  },
+  {
+   "id": "assignment:consequences:informal/CS-C-000050",
+   "record": "consequences:informal",
+   "concept": "CS-C-000050",
+   "field": "label",
+   "method": "inferred",
+   "reason": "label match in label: 'informal workers'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/CONSEQUENCES.json",
+     "locator": "[id=informal] label=\"informal workers\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "consequences"
+  },
+  {
+   "id": "assignment:consequences:isolation/CS-C-000045",
+   "record": "consequences:isolation",
+   "concept": "CS-C-000045",
+   "field": "label",
+   "method": "inferred",
+   "reason": "label match in label: 'older people'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/CONSEQUENCES.json",
+     "locator": "[id=isolation] label=\"older people\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "consequences"
+  },
+  {
+   "id": "assignment:consequences:marine/CS-C-000002",
+   "record": "consequences:marine",
+   "concept": "CS-C-000002",
+   "field": "label",
+   "method": "inferred",
+   "reason": "label match in label: 'heatwaves'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/CONSEQUENCES.json",
+     "locator": "[id=marine] label=\"heatwaves\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "consequences"
+  },
+  {
+   "id": "assignment:consequences:newborns/CS-C-000044",
+   "record": "consequences:newborns",
+   "concept": "CS-C-000044",
+   "field": "label",
+   "method": "inferred",
+   "reason": "label match in label: 'children'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/CONSEQUENCES.json",
+     "locator": "[id=newborns] label=\"children\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "consequences"
+  },
+  {
+   "id": "assignment:consequences:schoolclose/CS-C-000002",
+   "record": "consequences:schoolclose",
+   "concept": "CS-C-000002",
+   "field": "label",
+   "method": "inferred",
+   "reason": "label match in label: 'heatwaves'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/CONSEQUENCES.json",
+     "locator": "[id=schoolclose] label=\"heatwaves\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "consequences"
+  },
+  {
+   "id": "assignment:consequences:schoolclose/CS-C-000040",
+   "record": "consequences:schoolclose",
+   "concept": "CS-C-000040",
+   "field": "label",
+   "method": "inferred",
+   "reason": "cue word in label: 'schools' (schools as places)",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/CONSEQUENCES.json",
+     "locator": "[id=schoolclose] label=\"schools\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "consequences"
+  },
+  {
+   "id": "assignment:consequences:wildlife/CS-C-000037",
+   "record": "consequences:wildlife",
+   "concept": "CS-C-000037",
+   "field": "label",
+   "method": "inferred",
+   "reason": "cue word in label: 'farms' (farms as workplaces)",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/CONSEQUENCES.json",
+     "locator": "[id=wildlife] label=\"farms\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "consequences"
+  }
+ ]
+}

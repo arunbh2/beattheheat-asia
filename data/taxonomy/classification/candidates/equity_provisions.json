@@ -1,0 +1,43 @@
+{
+ "collection": "equity_provisions",
+ "version": "0.1.0",
+ "note": "Inferred tags: unapproved suggestions for a person to read. Never counted as support and never in a public artefact.",
+ "assignments": [
+  {
+   "id": "assignment:equity_provisions:v-care/CS-C-000202",
+   "record": "equity_provisions:v-care",
+   "concept": "CS-C-000202",
+   "field": "label",
+   "method": "inferred",
+   "reason": "label match in label: 'service continuity'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/site/equity-taxonomy.json",
+     "locator": "provisions[id=v-care] label=\"service continuity\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "equity_provisions"
+  },
+  {
+   "id": "assignment:equity_provisions:v-maternal/CS-C-000046",
+   "record": "equity_provisions:v-maternal",
+   "concept": "CS-C-000046",
+   "field": "label",
+   "method": "inferred",
+   "reason": "label match in label: 'maternal'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/site/equity-taxonomy.json",
+     "locator": "provisions[id=v-maternal] label=\"maternal\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "equity_provisions"
+  }
+ ]
+}

@@ -1,0 +1,1823 @@
+{
+ "collection": "city_ecosystem_activities",
+ "source": "data/city-ecosystems/*.json",
+ "version": "0.1.0",
+ "note": "Direct tags from exact controlled values, all drafts under D-0027. Candidates are kept in ../candidates/. A record's state: supported (a direct tag, nothing open), partial (direct tags with an open item, or candidates only), unresolved (no tag).",
+ "records": [
+  {
+   "record": "city_ecosystem_activities:ahmedabad/ahm-bus-stop",
+   "sourceHash": "0bfaacb6806dadd1",
+   "state": "partial",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "city_ecosystem_activities:ahmedabad/ahm-cool-roofs",
+   "sourceHash": "78600457e9136458",
+   "state": "partial",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": false,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "city_ecosystem_activities:ahmedabad/ahm-hap",
+   "sourceHash": "f1d2a2965b6a68b6",
+   "state": "partial",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": false,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "city_ecosystem_activities:ahmedabad/ahm-insurance",
+   "sourceHash": "66c661e590d111e3",
+   "state": "partial",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": false,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "city_ecosystem_activities:ahmedabad/ahm-roof-pilot",
+   "sourceHash": "2eec8fa8faa4972c",
+   "state": "partial",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": false,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "city_ecosystem_activities:bangkok/bk-centres",
+   "sourceHash": "fcc86f1a478801d5",
+   "state": "partial",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "city_ecosystem_activities:bangkok/bk-cost",
+   "sourceHash": "2a76538c406b9520",
+   "state": "partial",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": false,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "city_ecosystem_activities:bangkok/bk-hhap",
+   "sourceHash": "3fe70ca4fe1ef3d9",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": false,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "city_ecosystem_activities:bangkok/bk-insure",
+   "sourceHash": "c4810c72e382107d",
+   "state": "partial",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [
+    {
+     "field": "status",
+     "value": "not_stated",
+     "why": "status not documented"
+    }
+   ],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "city_ecosystem_activities:bangkok/bk-plan",
+   "sourceHash": "16363ac96dc595f4",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": false,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "city_ecosystem_activities:bangkok/bk-trees",
+   "sourceHash": "7646bd268fd5ea96",
+   "state": "partial",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": false,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "city_ecosystem_activities:bangkok/bk-wb",
+   "sourceHash": "0ef6cd7ff48d21a4",
+   "state": "partial",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": false,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "city_ecosystem_activities:bangkok/bk-workers",
+   "sourceHash": "e372d5faa869ec94",
+   "state": "partial",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": false,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "city_ecosystem_activities:bengaluru/blr-apartment-charter",
+   "sourceHash": "6126f92ba357446c",
+   "state": "partial",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": false,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "city_ecosystem_activities:bengaluru/blr-artpark-forecast",
+   "sourceHash": "a88e257a74ad4fd3",
+   "state": "unresolved",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [
+    {
+     "field": "status",
+     "value": "not_stated",
+     "why": "status not documented"
+    }
+   ],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "city_ecosystem_activities:bengaluru/blr-begur-budget",
+   "sourceHash": "d5c8c0b0cc86301d",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": false,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "city_ecosystem_activities:bengaluru/blr-c40-hia",
+   "sourceHash": "56634be75247fdf7",
+   "state": "partial",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": false,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "city_ecosystem_activities:bengaluru/blr-climate-charche",
+   "sourceHash": "084c905c2429692e",
+   "state": "partial",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": false,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "city_ecosystem_activities:bengaluru/blr-cooling-centres",
+   "sourceHash": "25e8a1c719cb63c2",
+   "state": "partial",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": false,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "city_ecosystem_activities:bengaluru/blr-cooling-kits",
+   "sourceHash": "118b7e34a6236594",
+   "state": "partial",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": false,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "city_ecosystem_activities:bengaluru/blr-deft",
+   "sourceHash": "6dd820ff4f921dac",
+   "state": "partial",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": false,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "city_ecosystem_activities:bengaluru/blr-domestic-workers",
+   "sourceHash": "ee2fddada5b9ece4",
+   "state": "partial",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": false,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "city_ecosystem_activities:bengaluru/blr-niua-pilot",
+   "sourceHash": "2fce8ba7c96eb3b3",
+   "state": "partial",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": false,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "city_ecosystem_activities:bengaluru/blr-open-parks",
+   "sourceHash": "575cd71dbab9d63f",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": false,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "city_ecosystem_activities:bengaluru/blr-ward-plans",
+   "sourceHash": "e30b1213a8b788f1",
+   "state": "partial",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": false,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "city_ecosystem_activities:bengaluru/blr-waste-report",
+   "sourceHash": "e625a7aa6d8518fa",
+   "state": "partial",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": false,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "city_ecosystem_activities:bhubaneswar/bbs-hap",
+   "sourceHash": "925f0a1027b229b7",
+   "state": "partial",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "city_ecosystem_activities:bhubaneswar/bbs-ihcap",
+   "sourceHash": "9ca24c83742ad371",
+   "state": "partial",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": false,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "city_ecosystem_activities:chennai/che-ceew-pmu",
+   "sourceHash": "7cd52c6ae7638a0e",
+   "state": "partial",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": false,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "city_ecosystem_activities:chennai/che-heat-map",
+   "sourceHash": "13e71492d35cddca",
+   "state": "partial",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "city_ecosystem_activities:chennai/che-school-roofs",
+   "sourceHash": "f007661c872fef3c",
+   "state": "partial",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "city_ecosystem_activities:delhi/del-audit",
+   "sourceHash": "da7dc48fcba513b7",
+   "state": "partial",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": false,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "city_ecosystem_activities:delhi/del-cool-roofs",
+   "sourceHash": "f006a62b367cefcc",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": false,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "city_ecosystem_activities:delhi/del-cse-wards",
+   "sourceHash": "fd6f3258bab71428",
+   "state": "partial",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "city_ecosystem_activities:delhi/del-gp-survey",
+   "sourceHash": "78d621c5c609f8db",
+   "state": "partial",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "city_ecosystem_activities:delhi/del-hap",
+   "sourceHash": "eab14ecea0089d59",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": false,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "city_ecosystem_activities:delhi/del-hap26",
+   "sourceHash": "6e23256bbf989fe3",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": false,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "city_ecosystem_activities:delhi/del-igsss-panels",
+   "sourceHash": "e1576d8949814a5a",
+   "state": "partial",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": false,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "city_ecosystem_activities:delhi/del-roof-paint-study",
+   "sourceHash": "5fe625c6d5cb071f",
+   "state": "partial",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [
+    {
+     "field": "status",
+     "value": "not_stated",
+     "why": "status not documented"
+    }
+   ],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "city_ecosystem_activities:delhi/del-water",
+   "sourceHash": "ea85090ebe873922",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": false,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "city_ecosystem_activities:delhi/del-wiego-survey",
+   "sourceHash": "8a17cd40d5583ffe",
+   "state": "partial",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": false,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "city_ecosystem_activities:dhaka/dha-cho",
+   "sourceHash": "7865dbe30c9a36ce",
+   "state": "partial",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": false,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "city_ecosystem_activities:dhaka/dha-eap",
+   "sourceHash": "b8be7c51fc9b5f67",
+   "state": "partial",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": false,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "city_ecosystem_activities:dhaka/dha-heat-map",
+   "sourceHash": "0e5b78ed8d5a78ae",
+   "state": "partial",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": false,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "city_ecosystem_activities:dhaka/dha-iclei",
+   "sourceHash": "39e0502c978a28a6",
+   "state": "partial",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "city_ecosystem_activities:dhaka/dha-urban-rc",
+   "sourceHash": "4c165eacbcbc84b6",
+   "state": "partial",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "city_ecosystem_activities:hyderabad/hyd-ghmc-summer",
+   "sourceHash": "76e850f609e0fd5d",
+   "state": "partial",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": false,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "city_ecosystem_activities:hyderabad/hyd-materials",
+   "sourceHash": "a5e2c50f784be7a7",
+   "state": "partial",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": false,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "city_ecosystem_activities:hyderabad/hyd-pilot",
+   "sourceHash": "37070e45a2ffcf4e",
+   "state": "partial",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": false,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "status",
+     "value": "evaluated",
+     "why": "an evaluation is evidence, not a status"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "city_ecosystem_activities:hyderabad/hyd-policy",
+   "sourceHash": "6a34218732b2c8e8",
+   "state": "partial",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": false,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "city_ecosystem_activities:hyderabad/hyd-state-hap",
+   "sourceHash": "b672f05b2e7799e1",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": false,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "city_ecosystem_activities:jakarta/jk-advisory26",
+   "sourceHash": "56ab46d3d9ae943c",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": false,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "city_ecosystem_activities:jakarta/jk-green",
+   "sourceHash": "1c5adc6c55433d98",
+   "state": "unresolved",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [
+    {
+     "field": "status",
+     "value": "not_stated",
+     "why": "status not documented"
+    }
+   ],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "city_ecosystem_activities:jakarta/jk-informal",
+   "sourceHash": "e68a927ca6c84cfa",
+   "state": "partial",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": false,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "city_ecosystem_activities:jakarta/jk-justice",
+   "sourceHash": "c74867719900e33c",
+   "state": "partial",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": false,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "city_ecosystem_activities:jakarta/jk-ojol",
+   "sourceHash": "490988330447235b",
+   "state": "partial",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [
+    {
+     "field": "status",
+     "value": "not_stated",
+     "why": "status not documented"
+    }
+   ],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "city_ecosystem_activities:jakarta/jk-omc26",
+   "sourceHash": "a0e29a3eb2cb9575",
+   "state": "partial",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": false,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "city_ecosystem_activities:jakarta/jk-play",
+   "sourceHash": "71b0495f8867f76c",
+   "state": "unresolved",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [
+    {
+     "field": "status",
+     "value": "not_stated",
+     "why": "status not documented"
+    }
+   ],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "city_ecosystem_activities:jakarta/jk-response",
+   "sourceHash": "029ca1c41134677f",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "city_ecosystem_activities:jakarta/jk-schools",
+   "sourceHash": "06edc0aa79d3196d",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "city_ecosystem_activities:jakarta/jk-standby26",
+   "sourceHash": "39aa177d3de80b49",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": false,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "city_ecosystem_activities:jakarta/jk-uhi",
+   "sourceHash": "e0f187454304475b",
+   "state": "partial",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "city_ecosystem_activities:kathmandu/ktm-greening",
+   "sourceHash": "b1f4782ba08a2687",
+   "state": "partial",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "city_ecosystem_activities:kathmandu/ktm-pavements",
+   "sourceHash": "51334a44061188c1",
+   "state": "partial",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "city_ecosystem_activities:kathmandu/ktm-pci-study",
+   "sourceHash": "52c358b964c22264",
+   "state": "partial",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "city_ecosystem_activities:kathmandu/ktm-wb-report",
+   "sourceHash": "a8f946f98e0241f4",
+   "state": "partial",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "city_ecosystem_activities:kolkata/kol-cse-zones",
+   "sourceHash": "19e9151b5490acd6",
+   "state": "partial",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "city_ecosystem_activities:kolkata/kol-wb-hap",
+   "sourceHash": "21522ff77f5f130e",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": false,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "city_ecosystem_activities:mumbai/mum-coolroof",
+   "sourceHash": "34e438fa51a08b9a",
+   "state": "partial",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": false,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "city_ecosystem_activities:mumbai/mum-hap-call",
+   "sourceHash": "77fbbb7956561581",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": false,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "city_ecosystem_activities:mumbai/mum-health",
+   "sourceHash": "c4aacc73d1dab1c2",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": false,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "city_ecosystem_activities:mumbai/mum-mcap",
+   "sourceHash": "19ab680352cc1980",
+   "state": "partial",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": false,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "city_ecosystem_activities:mumbai/mum-pathway",
+   "sourceHash": "7fd25cfb0e7a87dd",
+   "state": "unresolved",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [
+    {
+     "field": "status",
+     "value": "not_stated",
+     "why": "status not documented"
+    }
+   ],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "city_ecosystem_activities:mumbai/mum-slum-cooling",
+   "sourceHash": "ea1a6b689a8c8275",
+   "state": "unresolved",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [
+    {
+     "field": "status",
+     "value": "not_stated",
+     "why": "status not documented"
+    }
+   ],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "city_ecosystem_activities:mumbai/mum-unep",
+   "sourceHash": "50004b65e0b2c49b",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": false,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "city_ecosystem_activities:singapore/sg-duct",
+   "sourceHash": "15885cb2606942ec",
+   "state": "unresolved",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [
+    {
+     "field": "status",
+     "value": "not_stated",
+     "why": "status not documented"
+    }
+   ],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "city_ecosystem_activities:singapore/sg-green",
+   "sourceHash": "7649cc62719967a4",
+   "state": "partial",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "city_ecosystem_activities:singapore/sg-heatwave",
+   "sourceHash": "213f9602ddba1519",
+   "state": "partial",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "city_ecosystem_activities:singapore/sg-hrpc",
+   "sourceHash": "98eef63d4d8db196",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": false,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "city_ecosystem_activities:singapore/sg-hsa",
+   "sourceHash": "aa3e7120141396d3",
+   "state": "partial",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": false,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "city_ecosystem_activities:singapore/sg-paint",
+   "sourceHash": "4ea5a88c09e8e04d",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "city_ecosystem_activities:singapore/sg-strategy",
+   "sourceHash": "02c6f1f857d24bfe",
+   "state": "partial",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "city_ecosystem_activities:singapore/sg-work",
+   "sourceHash": "85c4d0ff9db2e8ce",
+   "state": "partial",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  }
+ ],
+ "assignments": [
+  {
+   "id": "assignment:city_ecosystem_activities:bangkok/bk-hhap/CS-C-000210",
+   "record": "city_ecosystem_activities:bangkok/bk-hhap",
+   "concept": "CS-C-000210",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/bangkok.json",
+     "locator": "activities[id=bk-hhap] status=\"announced\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:bangkok/bk-plan/CS-C-000210",
+   "record": "city_ecosystem_activities:bangkok/bk-plan",
+   "concept": "CS-C-000210",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/bangkok.json",
+     "locator": "activities[id=bk-plan] status=\"announced\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:bengaluru/blr-begur-budget/CS-C-000210",
+   "record": "city_ecosystem_activities:bengaluru/blr-begur-budget",
+   "concept": "CS-C-000210",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/bengaluru.json",
+     "locator": "activities[id=blr-begur-budget] status=\"announced\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:bengaluru/blr-open-parks/CS-C-000209",
+   "record": "city_ecosystem_activities:bengaluru/blr-open-parks",
+   "concept": "CS-C-000209",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/bengaluru.json",
+     "locator": "activities[id=blr-open-parks] status=\"proposed\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:delhi/del-cool-roofs/CS-C-000209",
+   "record": "city_ecosystem_activities:delhi/del-cool-roofs",
+   "concept": "CS-C-000209",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/delhi.json",
+     "locator": "activities[id=del-cool-roofs] status=\"proposed\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:delhi/del-hap/CS-C-000210",
+   "record": "city_ecosystem_activities:delhi/del-hap",
+   "concept": "CS-C-000210",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/delhi.json",
+     "locator": "activities[id=del-hap] status=\"announced\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:delhi/del-hap26/CS-C-000210",
+   "record": "city_ecosystem_activities:delhi/del-hap26",
+   "concept": "CS-C-000210",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/delhi.json",
+     "locator": "activities[id=del-hap26] status=\"announced\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:delhi/del-water/CS-C-000210",
+   "record": "city_ecosystem_activities:delhi/del-water",
+   "concept": "CS-C-000210",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/delhi.json",
+     "locator": "activities[id=del-water] status=\"announced\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:hyderabad/hyd-state-hap/CS-C-000210",
+   "record": "city_ecosystem_activities:hyderabad/hyd-state-hap",
+   "concept": "CS-C-000210",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/hyderabad.json",
+     "locator": "activities[id=hyd-state-hap] status=\"announced\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:jakarta/jk-advisory26/CS-C-000210",
+   "record": "city_ecosystem_activities:jakarta/jk-advisory26",
+   "concept": "CS-C-000210",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/jakarta.json",
+     "locator": "activities[id=jk-advisory26] status=\"announced\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:jakarta/jk-response/CS-C-000210",
+   "record": "city_ecosystem_activities:jakarta/jk-response",
+   "concept": "CS-C-000210",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/jakarta.json",
+     "locator": "activities[id=jk-response] status=\"announced\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:jakarta/jk-schools/CS-C-000210",
+   "record": "city_ecosystem_activities:jakarta/jk-schools",
+   "concept": "CS-C-000210",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/jakarta.json",
+     "locator": "activities[id=jk-schools] status=\"announced\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:jakarta/jk-standby26/CS-C-000210",
+   "record": "city_ecosystem_activities:jakarta/jk-standby26",
+   "concept": "CS-C-000210",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/jakarta.json",
+     "locator": "activities[id=jk-standby26] status=\"announced\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:kolkata/kol-wb-hap/CS-C-000210",
+   "record": "city_ecosystem_activities:kolkata/kol-wb-hap",
+   "concept": "CS-C-000210",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/kolkata.json",
+     "locator": "activities[id=kol-wb-hap] status=\"announced\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:mumbai/mum-hap-call/CS-C-000209",
+   "record": "city_ecosystem_activities:mumbai/mum-hap-call",
+   "concept": "CS-C-000209",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/mumbai.json",
+     "locator": "activities[id=mum-hap-call] status=\"proposed\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:mumbai/mum-health/CS-C-000210",
+   "record": "city_ecosystem_activities:mumbai/mum-health",
+   "concept": "CS-C-000210",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/mumbai.json",
+     "locator": "activities[id=mum-health] status=\"announced\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:mumbai/mum-unep/CS-C-000210",
+   "record": "city_ecosystem_activities:mumbai/mum-unep",
+   "concept": "CS-C-000210",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/mumbai.json",
+     "locator": "activities[id=mum-unep] status=\"announced\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:singapore/sg-hrpc/CS-C-000210",
+   "record": "city_ecosystem_activities:singapore/sg-hrpc",
+   "concept": "CS-C-000210",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/singapore.json",
+     "locator": "activities[id=sg-hrpc] status=\"announced\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:singapore/sg-paint/CS-C-000210",
+   "record": "city_ecosystem_activities:singapore/sg-paint",
+   "concept": "CS-C-000210",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/singapore.json",
+     "locator": "activities[id=sg-paint] status=\"announced\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  }
+ ]
+}

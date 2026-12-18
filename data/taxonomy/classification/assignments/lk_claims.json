@@ -1,0 +1,6092 @@
+{
+ "collection": "lk_claims",
+ "source": "data/living-knowledge/claims.json",
+ "version": "0.1.0",
+ "note": "Direct tags from exact controlled values, all drafts under D-0027. Candidates are kept in ../candidates/. A record's state: supported (a direct tag, nothing open), partial (direct tags with an open item, or candidates only), unresolved (no tag).",
+ "records": [
+  {
+   "record": "lk_claims:c-airwell-conclusion",
+   "sourceHash": "2af2a928e013e7c6",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "status",
+     "value": "interpretation",
+     "why": "an author's interpretation: a kind of claim"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-airwell-measured",
+   "sourceHash": "c7c0aa185b6847c5",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-banco-cool",
+   "sourceHash": "5d9fbe1f11646e2a",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-banco-poor",
+   "sourceHash": "ef990de838177de0",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-banco-replaced",
+   "sourceHash": "239522ad8c18e295",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "status",
+     "value": "interpretation",
+     "why": "an author's interpretation: a kind of claim"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-banco-skill",
+   "sourceHash": "27cbca8b701491b0",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-banco-wood",
+   "sourceHash": "0d43881640c807a3",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "status",
+     "value": "interpretation",
+     "why": "an author's interpretation: a kind of claim"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-bawku-chores",
+   "sourceHash": "2b438c2a3869bfb1",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-bawku-cloth",
+   "sourceHash": "a7433c59f6886188",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-bawku-food",
+   "sourceHash": "fa0867926870d149",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-bawku-shade",
+   "sourceHash": "d3e8e214db59d95d",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-bottle-practice",
+   "sourceHash": "198d2fa3dc505857",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-bottle-sanitation",
+   "sourceHash": "cc08bb755c9728e9",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-bottle-toilets",
+   "sourceHash": "00fd6277be9f7a34",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-bottle-wait",
+   "sourceHash": "8dbc966802c337ed",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-breaks-bd",
+   "sourceHash": "c0f04ee7e0b2958b",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-breaks-dhaka",
+   "sourceHash": "6c6f677f4cbfd32e",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "status",
+     "value": "interpretation",
+     "why": "an author's interpretation: a kind of claim"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-breaks-welding",
+   "sourceHash": "933eb4c5afa35d49",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "status",
+     "value": "interpretation",
+     "why": "an author's interpretation: a kind of claim"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-brick-home",
+   "sourceHash": "ad92a4d95ce4c1b1",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-brick-rest",
+   "sourceHash": "6f8c8e96b82f821b",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-bs-cost",
+   "sourceHash": "fe20acf82bc8ff64",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "status",
+     "value": "interpretation",
+     "why": "an author's interpretation: a kind of claim"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-bs-hose",
+   "sourceHash": "d86a6988014a56ba",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-bs-milk",
+   "sourceHash": "30d0ca3983f05bc3",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-bs-wallow",
+   "sourceHash": "95c23a34bc1eb60c",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "status",
+     "value": "interpretation",
+     "why": "an author's interpretation: a kind of claim"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-bugis-features",
+   "sourceHash": "c28a0f6c5084b5d6",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-bugis-site",
+   "sourceHash": "ec70cb3032de8994",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-cane-layers",
+   "sourceHash": "693a11f28b8bf85d",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-cane-nobreaks",
+   "sourceHash": "aa8f0079b3f1f3b0",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-cane-shade",
+   "sourceHash": "2e9895bb0e76f0e8",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-cane-site",
+   "sourceHash": "bf3f73f53a4a6b40",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-cane-women",
+   "sourceHash": "e6a7e37773894857",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-chak-afford",
+   "sourceHash": "f0a827016d7c2ece",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "status",
+     "value": "interpretation",
+     "why": "an author's interpretation: a kind of claim"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-chak-shade",
+   "sourceHash": "3c98725252f48c99",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-chak-trees",
+   "sourceHash": "5f2189d1507f57e8",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-chak-walls",
+   "sourceHash": "748a5fc7473d23fd",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-chali-buttermilk",
+   "sourceHash": "c4ae83232d459d6b",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "status",
+     "value": "policy",
+     "why": "what a plan says: a kind of claim, not an evidence method"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-chali-plan",
+   "sourceHash": "b22525e575f8f979",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "status",
+     "value": "policy",
+     "why": "what a plan says: a kind of claim, not an evidence method"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-chali-pots",
+   "sourceHash": "5b13bb8af00facc6",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "status",
+     "value": "policy",
+     "why": "what a plan says: a kind of claim, not an evidence method"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-chali-trad",
+   "sourceHash": "c32b3a70102ac45f",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "status",
+     "value": "policy",
+     "why": "what a plan says: a kind of claim, not an evidence method"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-chappra",
+   "sourceHash": "e913d8d3ebf38355",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-clothing-bd",
+   "sourceHash": "568d0ee8cafaa3cb",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-clothing-churu",
+   "sourceHash": "a0daa21d320bb408",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "status",
+     "value": "policy",
+     "why": "what a plan says: a kind of claim, not an evidence method"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-clothing-unicef",
+   "sourceHash": "dc3b5b12440d328a",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "status",
+     "value": "guidance",
+     "why": "what guidance says: a kind of claim"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-clothing-who",
+   "sourceHash": "b5d8aa093e60afbb",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "status",
+     "value": "guidance",
+     "why": "what guidance says: a kind of claim"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-col-privacy",
+   "sourceHash": "84da1c6abc29fdcb",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-col-sample",
+   "sourceHash": "37915c1677f22052",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-col-wells",
+   "sourceHash": "79bb30cc7f7aeafa",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-cook-madhesh",
+   "sourceHash": "5deaeda8bc87adf2",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "status",
+     "value": "interpretation",
+     "why": "an author's interpretation: a kind of claim"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-cook-report",
+   "sourceHash": "c68030556bb8a50e",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-cook-who",
+   "sourceHash": "755d11484c004ba5",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "status",
+     "value": "guidance",
+     "why": "what guidance says: a kind of claim"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-crv-cost",
+   "sourceHash": "3b6a6ce3416c911f",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-crv-diy",
+   "sourceHash": "0ecf24693dbbb125",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "status",
+     "value": "interpretation",
+     "why": "an author's interpretation: a kind of claim"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-crv-electric",
+   "sourceHash": "68fcc43342255b26",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-crv-informal",
+   "sourceHash": "502ce5ff12114ec6",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-crv-nouna",
+   "sourceHash": "76afab1f8effa013",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-crv-older",
+   "sourceHash": "d26484ee2ff702ad",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-delga-40",
+   "sourceHash": "1d8d67b6a18d9ef5",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "status",
+     "value": "interpretation",
+     "why": "an author's interpretation: a kind of claim"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-delga-power",
+   "sourceHash": "61e5b8eed2f4a82d",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "status",
+     "value": "interpretation",
+     "why": "an author's interpretation: a kind of claim"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-delga-shadow",
+   "sourceHash": "34b543a8b604cdd7",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-dhaka-mud",
+   "sourceHash": "bf47fb5ed4dfa8b9",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-drinks-bbsr",
+   "sourceHash": "10aa3c12208e4d09",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "status",
+     "value": "guidance",
+     "why": "what guidance says: a kind of claim"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-drinks-ka",
+   "sourceHash": "f2ca7e836a0d2532",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "status",
+     "value": "guidance",
+     "why": "what guidance says: a kind of claim"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-drinks-tg",
+   "sourceHash": "8d1dc445d64d5c5f",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "status",
+     "value": "guidance",
+     "why": "what guidance says: a kind of claim"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-drinks-wb",
+   "sourceHash": "6949f84f8d96b362",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "status",
+     "value": "guidance",
+     "why": "what guidance says: a kind of claim"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-floor-delhi",
+   "sourceHash": "9dcbc9de8f80731c",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-food-afford",
+   "sourceHash": "66dbc4309b4e6f0e",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-food-kevala",
+   "sourceHash": "1ca1b5105ea2b51a",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": [
+    "possible negative or inconclusive finding: kept in its own words, never recast"
+   ]
+  },
+  {
+   "record": "lk_claims:c-food-report",
+   "sourceHash": "246507954a39909c",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-fsd-indoor",
+   "sourceHash": "404d4651ff63d473",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-fsd-nights",
+   "sourceHash": "40c2efc55881e971",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-garments-churu",
+   "sourceHash": "b80d2750e771063a",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "status",
+     "value": "policy",
+     "why": "what a plan says: a kind of claim, not an evidence method"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-garments-layer",
+   "sourceHash": "d2ba42c3248a3931",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "status",
+     "value": "policy",
+     "why": "what a plan says: a kind of claim, not an evidence method"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-gl-clothing",
+   "sourceHash": "a64d0de8ff14abe1",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-gl-quota",
+   "sourceHash": "9cd1235766fceb8c",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-gl-stations",
+   "sourceHash": "5e96b512d05727b3",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-gm-cowife",
+   "sourceHash": "214fbeacc0a2faca",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-gm-dress",
+   "sourceHash": "aabcda2999350941",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-gm-group",
+   "sourceHash": "c5601274ed69db1a",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "status",
+     "value": "interpretation",
+     "why": "an author's interpretation: a kind of claim"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-gm-income",
+   "sourceHash": "167bfbf39c467201",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "status",
+     "value": "interpretation",
+     "why": "an author's interpretation: a kind of claim"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-gm-older",
+   "sourceHash": "5432211f1b4c7b7e",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "status",
+     "value": "interpretation",
+     "why": "an author's interpretation: a kind of claim"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-gm-shade",
+   "sourceHash": "20e3d5dc7f631074",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-gm-water",
+   "sourceHash": "0c65d793e4abc84b",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-hoian-alleys",
+   "sourceHash": "c7bc59948f006863",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "status",
+     "value": "interpretation",
+     "why": "an author's interpretation: a kind of claim"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-hoian-hotter",
+   "sourceHash": "eb3301f3ed6977d2",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-hoian-method",
+   "sourceHash": "444b52af864e365d",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-hoian-trees",
+   "sourceHash": "588c28bffdef0cea",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-infant-review",
+   "sourceHash": "65f508dccac944b1",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "status",
+     "value": "guidance",
+     "why": "what guidance says: a kind of claim"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-infant-unicef",
+   "sourceHash": "03bc358f204d59bf",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "status",
+     "value": "guidance",
+     "why": "what guidance says: a kind of claim"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-inj-factors",
+   "sourceHash": "16c0459918c9828a",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-inj-mitad",
+   "sourceHash": "5651bb5b86ee0420",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "status",
+     "value": "interpretation",
+     "why": "an author's interpretation: a kind of claim"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-inj-rooms",
+   "sourceHash": "cf6914adab11fe21",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "status",
+     "value": "interpretation",
+     "why": "an author's interpretation: a kind of claim"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-isa-school",
+   "sourceHash": "2006ad6a8e700173",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-isa-site",
+   "sourceHash": "a6d30de5ac3924b6",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-isa-water",
+   "sourceHash": "964140282aacb763",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-jaffna",
+   "sourceHash": "ca7f9ce74fcf460b",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-joglo-method",
+   "sourceHash": "ce98a80c65c68a7b",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-joglo-result",
+   "sourceHash": "a7832e210c98da6d",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-jute-observed",
+   "sourceHash": "47499f8c8bbb27e8",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-kc-adds",
+   "sourceHash": "5a3384037c521a80",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "status",
+     "value": "interpretation",
+     "why": "an author's interpretation: a kind of claim"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-kc-clo",
+   "sourceHash": "8de9ba978f27d143",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-kc-conditions",
+   "sourceHash": "19dbfee4b82eb01a",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-kc-men",
+   "sourceHash": "3159623f031292f1",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-kh-eaves",
+   "sourceHash": "eb21a331e420c723",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "status",
+     "value": "interpretation",
+     "why": "an author's interpretation: a kind of claim"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-kh-roofs",
+   "sourceHash": "883d27e49cff261c",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-kh-survey",
+   "sourceHash": "d70c3761a9b71476",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-kil-five",
+   "sourceHash": "fb175286f812e020",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-kil-mat",
+   "sourceHash": "6bc54b70353e6335",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-kil-mil",
+   "sourceHash": "8f334a073bd637db",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-kil-night",
+   "sourceHash": "a0c810e3abfbcfca",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-kil-norms",
+   "sourceHash": "2d05d9fb1a34b396",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "status",
+     "value": "interpretation",
+     "why": "an author's interpretation: a kind of claim"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-kil-share",
+   "sourceHash": "40fec7b4453c3dd0",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "status",
+     "value": "interpretation",
+     "why": "an author's interpretation: a kind of claim"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-kil-trees",
+   "sourceHash": "1302c3042bbbe686",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-kil-water",
+   "sourceHash": "0405a3f5ff3aefbe",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "status",
+     "value": "interpretation",
+     "why": "an author's interpretation: a kind of claim"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-kubo-form",
+   "sourceHash": "7323ec25a42d0e36",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "status",
+     "value": "interpretation",
+     "why": "an author's interpretation: a kind of claim"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-kubo-lowincome",
+   "sourceHash": "cdc0680ec19cf209",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "status",
+     "value": "interpretation",
+     "why": "an author's interpretation: a kind of claim"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-kubo-measured",
+   "sourceHash": "1b846f6b2df2da51",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-kubo-model",
+   "sourceHash": "3be9a1b750f7eb09",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-kutcha-recall",
+   "sourceHash": "87f697ea416fb6ce",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-kutcha-thatch",
+   "sourceHash": "e613868be753068f",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-lanes-bikaner",
+   "sourceHash": "d2cbd3122e3cfa01",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "status",
+     "value": "interpretation",
+     "why": "an author's interpretation: a kind of claim"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-lanes-churu",
+   "sourceHash": "c4ad766c0df71f01",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "status",
+     "value": "policy",
+     "why": "what a plan says: a kind of claim, not an evidence method"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-lemon-drink",
+   "sourceHash": "c2763977c2c2881b",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-lemon-kids",
+   "sourceHash": "b0848080dbfc86b0",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-lemon-store",
+   "sourceHash": "f2c49d45e2e5261d",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-lemon-water",
+   "sourceHash": "2080ad506df06f34",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-lime-bikaner",
+   "sourceHash": "57ea751368ad3e0e",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-lime-churu",
+   "sourceHash": "f8d09da4d96cd26e",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "status",
+     "value": "policy",
+     "why": "what a plan says: a kind of claim, not an evidence method"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-lime-report",
+   "sourceHash": "3762e403e62e27ff",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-lkw-ro",
+   "sourceHash": "cf807ff5204c2f14",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-lkw-women",
+   "sourceHash": "2020c19889b65de2",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-malay-result",
+   "sourceHash": "ea63b6f2877cf771",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-malay-site",
+   "sourceHash": "03cf721881f0bbdd",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-malqaf-height",
+   "sourceHash": "7f39cf0396a4a046",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-malqaf-lost",
+   "sourceHash": "2d28efbeb5c23a58",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "status",
+     "value": "interpretation",
+     "why": "an author's interpretation: a kind of claim"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-malqaf-old",
+   "sourceHash": "47065f435b830995",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "status",
+     "value": "interpretation",
+     "why": "an author's interpretation: a kind of claim"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-malqaf-shaft",
+   "sourceHash": "7bd741f2c16f2291",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "status",
+     "value": "interpretation",
+     "why": "an author's interpretation: a kind of claim"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-malqaf-water",
+   "sourceHash": "00d39b17c6929a6d",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-matka-churu",
+   "sourceHash": "804ca44ebca3c1a5",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "status",
+     "value": "policy",
+     "why": "what a plan says: a kind of claim, not an evidence method"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-matka-observed",
+   "sourceHash": "ecdb6486a971bee2",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-matka-tradition",
+   "sourceHash": "a264e8bdc6d451ab",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-meat-kol",
+   "sourceHash": "0ad580acf4becc67",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-mks-fan-limit",
+   "sourceHash": "6f38987b471eb2d5",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "status",
+     "value": "interpretation",
+     "why": "an author's interpretation: a kind of claim"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-mks-fans",
+   "sourceHash": "b4b37f0214c33d24",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-mks-network",
+   "sourceHash": "16dd0390116c57dc",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-mks-night",
+   "sourceHash": "69b980f218bf78ea",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-neigh-call",
+   "sourceHash": "a6fd6932e1804e77",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-neigh-check",
+   "sourceHash": "d266237ce8d7ed49",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-neigh-warn",
+   "sourceHash": "c9224d120eed06aa",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-np-strat",
+   "sourceHash": "ff5c07c96685b259",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-np-wage",
+   "sourceHash": "781e70115ba83bd9",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-np-women",
+   "sourceHash": "4f6d18c328f6a2f6",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-nv-comfort",
+   "sourceHash": "6bf2584eb40a7c0b",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-nv-sahel",
+   "sourceHash": "ccfc8a5b78b4187b",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "status",
+     "value": "interpretation",
+     "why": "an author's interpretation: a kind of claim"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-nv-sim",
+   "sourceHash": "cce17da0ee1f1dc5",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-palu-measured",
+   "sourceHash": "ede5c7d93d7ee4ec",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-pond-men",
+   "sourceHash": "b7527f93f2dcd659",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-pond-slum",
+   "sourceHash": "b670069e06b63a84",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-pp-ac",
+   "sourceHash": "9e2f029a7d9ff7aa",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-pp-piece",
+   "sourceHash": "dce777705bef2e5a",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "status",
+     "value": "interpretation",
+     "why": "an author's interpretation: a kind of claim"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-pp-site",
+   "sourceHash": "98921cf7e0a2cd55",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-pp-water",
+   "sourceHash": "ead65f959ebdfeaa",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-remedy-clay",
+   "sourceHash": "5bbbdb4aaab61a2c",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-remedy-noevidence",
+   "sourceHash": "37ca16f40af882cb",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "status",
+     "value": "interpretation",
+     "why": "an author's interpretation: a kind of claim"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-rick-head",
+   "sourceHash": "aaf5b10179f857ff",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-rick-hours",
+   "sourceHash": "5e6c75106cfc3080",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-rick-men",
+   "sourceHash": "379edf3d5bfd2797",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "status",
+     "value": "interpretation",
+     "why": "an author's interpretation: a kind of claim"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-roof-ahd",
+   "sourceHash": "0b3edf30d371ba3a",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "status",
+     "value": "policy",
+     "why": "what a plan says: a kind of claim, not an evidence method"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-roof-ka-collate",
+   "sourceHash": "a875a0ed93baf919",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "status",
+     "value": "policy",
+     "why": "what a plan says: a kind of claim, not an evidence method"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-roof-ka-trad",
+   "sourceHash": "14df2546b178a1d3",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "status",
+     "value": "policy",
+     "why": "what a plan says: a kind of claim, not an evidence method"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-roof-slum-measured",
+   "sourceHash": "ca418b922eb34783",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-roof-slum-tenure",
+   "sourceHash": "576493b488c26293",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "status",
+     "value": "interpretation",
+     "why": "an author's interpretation: a kind of claim"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-sajag",
+   "sourceHash": "18abbdca0f7d76f4",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-seg-peak",
+   "sourceHash": "6bef3881a56d6559",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-seg-proposals",
+   "sourceHash": "8e69cc2cea31e94a",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-seg-site",
+   "sourceHash": "5354728cb086853e",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-seg-spots",
+   "sourceHash": "eee81a7e95cf0d2f",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-sg-cases",
+   "sourceHash": "9f4f3a43326d58b2",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-sg-cycle",
+   "sourceHash": "a0963fe8a0e66f29",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "status",
+     "value": "policy",
+     "why": "what a plan says: a kind of claim, not an evidence method"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-sg-ice",
+   "sourceHash": "8abc31aa679bd4e4",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-sg-ice-test",
+   "sourceHash": "9ae69a416c599fcf",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-sg-rest",
+   "sourceHash": "3f77989a5aba14f6",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-sg-water",
+   "sourceHash": "8b22c5af8f78b932",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "status",
+     "value": "policy",
+     "why": "what a plan says: a kind of claim, not an evidence method"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-shade-sg",
+   "sourceHash": "fec25aa396e80a46",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-shade-wb",
+   "sourceHash": "94bb94e4dcb97581",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "status",
+     "value": "policy",
+     "why": "what a plan says: a kind of claim, not an evidence method"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-sheep-pot",
+   "sourceHash": "7412289fa8b69e66",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-siaya-houses",
+   "sourceHash": "e49b3a68b34a98d8",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-siaya-mats",
+   "sourceHash": "975547b6180614bc",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-siaya-nets",
+   "sourceHash": "57926b54b23334b5",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "status",
+     "value": "interpretation",
+     "why": "an author's interpretation: a kind of claim"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-siaya-night",
+   "sourceHash": "d392402ee831535a",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-siaya-roof",
+   "sourceHash": "d01f29272fcaae48",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-simalungun",
+   "sourceHash": "03fbea9cc39e1cd8",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-sindh-hist",
+   "sourceHash": "725bb85345f23cc8",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "status",
+     "value": "interpretation",
+     "why": "an author's interpretation: a kind of claim"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-sindh-trial",
+   "sourceHash": "b1f2a0a8faf835ee",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "status",
+     "value": "policy",
+     "why": "what a plan says: a kind of claim, not an evidence method"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-sindh-women",
+   "sourceHash": "b292f838f7b225e8",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "status",
+     "value": "policy",
+     "why": "what a plan says: a kind of claim, not an evidence method"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-site-gap",
+   "sourceHash": "9e1da9d7ad4662f1",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-site-practice",
+   "sourceHash": "78d0ce01f9104688",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-sk-drink",
+   "sourceHash": "5982b409dc804ca2",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-sk-ponds",
+   "sourceHash": "6bc35194d03b213a",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-sk-women",
+   "sourceHash": "33aef4c49490bfee",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-sleep-coastal",
+   "sourceHash": "f62922f2969b031e",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-sleep-delhi",
+   "sourceHash": "eb62bb3f4366b2fb",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-sleep-kol",
+   "sourceHash": "1ca76c4d216f46dd",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-straw-report",
+   "sourceHash": "f9837ff378f64608",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-straw-trad",
+   "sourceHash": "2eb5debfbe6669c4",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-sumba-pace",
+   "sourceHash": "d7b593be69129d74",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "status",
+     "value": "interpretation",
+     "why": "an author's interpretation: a kind of claim"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-sumba-site",
+   "sourceHash": "9909f9cefa788174",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-sumba-tolerance",
+   "sourceHash": "af2469961a0a4e37",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-taidam-form",
+   "sourceHash": "c7c2e4d7b5bff0c2",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-taidam-help",
+   "sourceHash": "1bdf2deee049674a",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-taidam-shade",
+   "sourceHash": "adfd030943ebb734",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-taidam-site",
+   "sourceHash": "ed581f254d9753fc",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-tak-legal",
+   "sourceHash": "aed320150b429d35",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "status",
+     "value": "interpretation",
+     "why": "an author's interpretation: a kind of claim"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-tak-night",
+   "sourceHash": "cf83d3944c226ef3",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-tak-pregnant",
+   "sourceHash": "5f2d9f263cdf3678",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-tak-safety",
+   "sourceHash": "f521130d1a87ca66",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "status",
+     "value": "interpretation",
+     "why": "an author's interpretation: a kind of claim"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-tak-site",
+   "sourceHash": "39141aa387276ec8",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-terai-hats",
+   "sourceHash": "bec38dc724ab670e",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-terai-hired",
+   "sourceHash": "7e2d1718eaa6f22c",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-terai-shift",
+   "sourceHash": "14a78b853d4abe24",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-terai-wet",
+   "sourceHash": "13deaa2777cdfd1e",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-thatch-shed",
+   "sourceHash": "913b4735465702e1",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-tp-cope",
+   "sourceHash": "f44bf77cb91ce829",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-tp-nobreaks",
+   "sourceHash": "12c05aa7b3f812fa",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-tp-uniform",
+   "sourceHash": "3a3e858b03af81a7",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-tp-water",
+   "sourceHash": "377fbfd7cf355e7c",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-tp-wbgt",
+   "sourceHash": "f25d82eb700886fa",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-trees-angkor",
+   "sourceHash": "5eb52a8cffd53a44",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-trees-eastindia",
+   "sourceHash": "cd4bf297ff2bf848",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-trees-rajasthan",
+   "sourceHash": "b0a7847356a0fc16",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-trees-wb",
+   "sourceHash": "9bb2f2703b9fac5e",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "status",
+     "value": "policy",
+     "why": "what a plan says: a kind of claim, not an evidence method"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-vn-cost",
+   "sourceHash": "de0a2487cc615aa9",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-vn-gap",
+   "sourceHash": "fa7d0b4944ec8981",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "status",
+     "value": "interpretation",
+     "why": "an author's interpretation: a kind of claim"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-vn-site",
+   "sourceHash": "f5886a7d046e2501",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-vn-sources",
+   "sourceHash": "a6ac47bfa65b270a",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-water-churu",
+   "sourceHash": "13b6457f9a79dab1",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "status",
+     "value": "policy",
+     "why": "what a plan says: a kind of claim, not an evidence method"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-water-eastindia",
+   "sourceHash": "da82f6e675a9acdd",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-west-bath",
+   "sourceHash": "217064b17e8e1f43",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-west-name",
+   "sourceHash": "df9a8b7adaa66458",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-west-share",
+   "sourceHash": "fa51aebeba848080",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-wetscreen-report",
+   "sourceHash": "952a0aff7a15c924",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-wetscreen-water",
+   "sourceHash": "26f02247e1a9b084",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-work-bd",
+   "sourceHash": "64d7b70b61f67d4b",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-work-dhaka",
+   "sourceHash": "68361430c516e31f",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-work-mnrega",
+   "sourceHash": "58301560711d1f82",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-work-wages",
+   "sourceHash": "3e2783f4db140022",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-work-who",
+   "sourceHash": "ec73ac649cd98797",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "status",
+     "value": "guidance",
+     "why": "what guidance says: a kind of claim"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-yog-common",
+   "sourceHash": "7beb38bf2368feeb",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-yog-low",
+   "sourceHash": "41450df363ee16b3",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-yog-site",
+   "sourceHash": "2765618c07e8d431",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_claims:c-yog-women",
+   "sourceHash": "b3dc37bfc3e75a61",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  }
+ ],
+ "assignments": [
+  {
+   "id": "assignment:lk_claims:c-airwell-measured/CS-C-000187",
+   "record": "lk_claims:c-airwell-measured",
+   "concept": "CS-C-000187",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-airwell-measured] status=\"measured\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-bottle-practice/CS-C-000187",
+   "record": "lk_claims:c-bottle-practice",
+   "concept": "CS-C-000187",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-bottle-practice] status=\"observed\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-bottle-wait/CS-C-000187",
+   "record": "lk_claims:c-bottle-wait",
+   "concept": "CS-C-000187",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-bottle-wait] status=\"observed\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-brick-home/CS-C-000187",
+   "record": "lk_claims:c-brick-home",
+   "concept": "CS-C-000187",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-brick-home] status=\"observed\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-brick-rest/CS-C-000187",
+   "record": "lk_claims:c-brick-rest",
+   "concept": "CS-C-000187",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-brick-rest] status=\"observed\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-bs-milk/CS-C-000187",
+   "record": "lk_claims:c-bs-milk",
+   "concept": "CS-C-000187",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-bs-milk] status=\"measured\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-bugis-features/CS-C-000187",
+   "record": "lk_claims:c-bugis-features",
+   "concept": "CS-C-000187",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-bugis-features] status=\"measured\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-bugis-site/CS-C-000187",
+   "record": "lk_claims:c-bugis-site",
+   "concept": "CS-C-000187",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-bugis-site] status=\"measured\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-cane-nobreaks/CS-C-000187",
+   "record": "lk_claims:c-cane-nobreaks",
+   "concept": "CS-C-000187",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-cane-nobreaks] status=\"observed\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-cane-site/CS-C-000187",
+   "record": "lk_claims:c-cane-site",
+   "concept": "CS-C-000187",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-cane-site] status=\"observed\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-chak-shade/CS-C-000187",
+   "record": "lk_claims:c-chak-shade",
+   "concept": "CS-C-000187",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-chak-shade] status=\"measured\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-chak-trees/CS-C-000187",
+   "record": "lk_claims:c-chak-trees",
+   "concept": "CS-C-000187",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-chak-trees] status=\"measured\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-chak-walls/CS-C-000187",
+   "record": "lk_claims:c-chak-walls",
+   "concept": "CS-C-000187",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-chak-walls] status=\"measured\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-col-sample/CS-C-000187",
+   "record": "lk_claims:c-col-sample",
+   "concept": "CS-C-000187",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-col-sample] status=\"observed\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-col-wells/CS-C-000187",
+   "record": "lk_claims:c-col-wells",
+   "concept": "CS-C-000187",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-col-wells] status=\"observed\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-crv-electric/CS-C-000187",
+   "record": "lk_claims:c-crv-electric",
+   "concept": "CS-C-000187",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-crv-electric] status=\"observed\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-dhaka-mud/CS-C-000187",
+   "record": "lk_claims:c-dhaka-mud",
+   "concept": "CS-C-000187",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-dhaka-mud] status=\"measured\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-fsd-indoor/CS-C-000187",
+   "record": "lk_claims:c-fsd-indoor",
+   "concept": "CS-C-000187",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-fsd-indoor] status=\"measured\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-gl-stations/CS-C-000187",
+   "record": "lk_claims:c-gl-stations",
+   "concept": "CS-C-000187",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-gl-stations] status=\"observed\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-hoian-hotter/CS-C-000187",
+   "record": "lk_claims:c-hoian-hotter",
+   "concept": "CS-C-000187",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-hoian-hotter] status=\"measured\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-hoian-method/CS-C-000187",
+   "record": "lk_claims:c-hoian-method",
+   "concept": "CS-C-000187",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-hoian-method] status=\"measured\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-hoian-trees/CS-C-000187",
+   "record": "lk_claims:c-hoian-trees",
+   "concept": "CS-C-000187",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-hoian-trees] status=\"observed\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-inj-factors/CS-C-000188",
+   "record": "lk_claims:c-inj-factors",
+   "concept": "CS-C-000188",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-inj-factors] status=\"modelled\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-jaffna/CS-C-000187",
+   "record": "lk_claims:c-jaffna",
+   "concept": "CS-C-000187",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-jaffna] status=\"measured\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-joglo-method/CS-C-000188",
+   "record": "lk_claims:c-joglo-method",
+   "concept": "CS-C-000188",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-joglo-method] status=\"modelled\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-joglo-result/CS-C-000188",
+   "record": "lk_claims:c-joglo-result",
+   "concept": "CS-C-000188",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-joglo-result] status=\"modelled\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-jute-observed/CS-C-000187",
+   "record": "lk_claims:c-jute-observed",
+   "concept": "CS-C-000187",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-jute-observed] status=\"observed\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-kc-clo/CS-C-000187",
+   "record": "lk_claims:c-kc-clo",
+   "concept": "CS-C-000187",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-kc-clo] status=\"measured\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-kc-men/CS-C-000187",
+   "record": "lk_claims:c-kc-men",
+   "concept": "CS-C-000187",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-kc-men] status=\"measured\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-kh-roofs/CS-C-000187",
+   "record": "lk_claims:c-kh-roofs",
+   "concept": "CS-C-000187",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-kh-roofs] status=\"observed\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-kh-survey/CS-C-000187",
+   "record": "lk_claims:c-kh-survey",
+   "concept": "CS-C-000187",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-kh-survey] status=\"observed\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-kubo-measured/CS-C-000187",
+   "record": "lk_claims:c-kubo-measured",
+   "concept": "CS-C-000187",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-kubo-measured] status=\"measured\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-kubo-model/CS-C-000188",
+   "record": "lk_claims:c-kubo-model",
+   "concept": "CS-C-000188",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-kubo-model] status=\"modelled\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-lime-bikaner/CS-C-000187",
+   "record": "lk_claims:c-lime-bikaner",
+   "concept": "CS-C-000187",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-lime-bikaner] status=\"observed\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-lkw-ro/CS-C-000187",
+   "record": "lk_claims:c-lkw-ro",
+   "concept": "CS-C-000187",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-lkw-ro] status=\"observed\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-malay-result/CS-C-000187",
+   "record": "lk_claims:c-malay-result",
+   "concept": "CS-C-000187",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-malay-result] status=\"measured\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-malay-site/CS-C-000187",
+   "record": "lk_claims:c-malay-site",
+   "concept": "CS-C-000187",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-malay-site] status=\"measured\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-malqaf-height/CS-C-000187",
+   "record": "lk_claims:c-malqaf-height",
+   "concept": "CS-C-000187",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-malqaf-height] status=\"observed\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-malqaf-water/CS-C-000187",
+   "record": "lk_claims:c-malqaf-water",
+   "concept": "CS-C-000187",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-malqaf-water] status=\"observed\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-matka-observed/CS-C-000187",
+   "record": "lk_claims:c-matka-observed",
+   "concept": "CS-C-000187",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-matka-observed] status=\"observed\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-meat-kol/CS-C-000188",
+   "record": "lk_claims:c-meat-kol",
+   "concept": "CS-C-000188",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-meat-kol] status=\"modelled\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-mks-network/CS-C-000187",
+   "record": "lk_claims:c-mks-network",
+   "concept": "CS-C-000187",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-mks-network] status=\"measured\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-mks-night/CS-C-000187",
+   "record": "lk_claims:c-mks-night",
+   "concept": "CS-C-000187",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-mks-night] status=\"measured\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-neigh-check/CS-C-000187",
+   "record": "lk_claims:c-neigh-check",
+   "concept": "CS-C-000187",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-neigh-check] status=\"observed\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-np-women/CS-C-000188",
+   "record": "lk_claims:c-np-women",
+   "concept": "CS-C-000188",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-np-women] status=\"modelled\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-nv-comfort/CS-C-000188",
+   "record": "lk_claims:c-nv-comfort",
+   "concept": "CS-C-000188",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-nv-comfort] status=\"modelled\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-nv-sim/CS-C-000188",
+   "record": "lk_claims:c-nv-sim",
+   "concept": "CS-C-000188",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-nv-sim] status=\"modelled\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-palu-measured/CS-C-000187",
+   "record": "lk_claims:c-palu-measured",
+   "concept": "CS-C-000187",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-palu-measured] status=\"measured\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-pond-men/CS-C-000187",
+   "record": "lk_claims:c-pond-men",
+   "concept": "CS-C-000187",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-pond-men] status=\"observed\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-pond-slum/CS-C-000187",
+   "record": "lk_claims:c-pond-slum",
+   "concept": "CS-C-000187",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-pond-slum] status=\"observed\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-roof-slum-measured/CS-C-000187",
+   "record": "lk_claims:c-roof-slum-measured",
+   "concept": "CS-C-000187",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-roof-slum-measured] status=\"measured\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-seg-peak/CS-C-000187",
+   "record": "lk_claims:c-seg-peak",
+   "concept": "CS-C-000187",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-seg-peak] status=\"measured\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-seg-site/CS-C-000187",
+   "record": "lk_claims:c-seg-site",
+   "concept": "CS-C-000187",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-seg-site] status=\"observed\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-seg-spots/CS-C-000187",
+   "record": "lk_claims:c-seg-spots",
+   "concept": "CS-C-000187",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-seg-spots] status=\"observed\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-sg-ice/CS-C-000187",
+   "record": "lk_claims:c-sg-ice",
+   "concept": "CS-C-000187",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-sg-ice] status=\"measured\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-sg-ice-test/CS-C-000187",
+   "record": "lk_claims:c-sg-ice-test",
+   "concept": "CS-C-000187",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-sg-ice-test] status=\"measured\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-shade-sg/CS-C-000187",
+   "record": "lk_claims:c-shade-sg",
+   "concept": "CS-C-000187",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-shade-sg] status=\"measured\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-sheep-pot/CS-C-000187",
+   "record": "lk_claims:c-sheep-pot",
+   "concept": "CS-C-000187",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-sheep-pot] status=\"measured\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-siaya-houses/CS-C-000187",
+   "record": "lk_claims:c-siaya-houses",
+   "concept": "CS-C-000187",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-siaya-houses] status=\"observed\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-siaya-mats/CS-C-000187",
+   "record": "lk_claims:c-siaya-mats",
+   "concept": "CS-C-000187",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-siaya-mats] status=\"observed\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-siaya-night/CS-C-000187",
+   "record": "lk_claims:c-siaya-night",
+   "concept": "CS-C-000187",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-siaya-night] status=\"measured\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-siaya-roof/CS-C-000187",
+   "record": "lk_claims:c-siaya-roof",
+   "concept": "CS-C-000187",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-siaya-roof] status=\"measured\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-simalungun/CS-C-000187",
+   "record": "lk_claims:c-simalungun",
+   "concept": "CS-C-000187",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-simalungun] status=\"measured\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-sleep-coastal/CS-C-000187",
+   "record": "lk_claims:c-sleep-coastal",
+   "concept": "CS-C-000187",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-sleep-coastal] status=\"observed\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-sleep-kol/CS-C-000188",
+   "record": "lk_claims:c-sleep-kol",
+   "concept": "CS-C-000188",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-sleep-kol] status=\"modelled\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-sumba-site/CS-C-000187",
+   "record": "lk_claims:c-sumba-site",
+   "concept": "CS-C-000187",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-sumba-site] status=\"observed\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-taidam-form/CS-C-000187",
+   "record": "lk_claims:c-taidam-form",
+   "concept": "CS-C-000187",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-taidam-form] status=\"observed\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-taidam-shade/CS-C-000187",
+   "record": "lk_claims:c-taidam-shade",
+   "concept": "CS-C-000187",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-taidam-shade] status=\"observed\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-taidam-site/CS-C-000187",
+   "record": "lk_claims:c-taidam-site",
+   "concept": "CS-C-000187",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-taidam-site] status=\"observed\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-tak-site/CS-C-000187",
+   "record": "lk_claims:c-tak-site",
+   "concept": "CS-C-000187",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-tak-site] status=\"observed\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-thatch-shed/CS-C-000187",
+   "record": "lk_claims:c-thatch-shed",
+   "concept": "CS-C-000187",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-thatch-shed] status=\"measured\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-tp-wbgt/CS-C-000187",
+   "record": "lk_claims:c-tp-wbgt",
+   "concept": "CS-C-000187",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-tp-wbgt] status=\"measured\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-trees-angkor/CS-C-000187",
+   "record": "lk_claims:c-trees-angkor",
+   "concept": "CS-C-000187",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-trees-angkor] status=\"measured\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-trees-rajasthan/CS-C-000187",
+   "record": "lk_claims:c-trees-rajasthan",
+   "concept": "CS-C-000187",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-trees-rajasthan] status=\"observed\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-vn-cost/CS-C-000188",
+   "record": "lk_claims:c-vn-cost",
+   "concept": "CS-C-000188",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-vn-cost] status=\"modelled\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-vn-site/CS-C-000187",
+   "record": "lk_claims:c-vn-site",
+   "concept": "CS-C-000187",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-vn-site] status=\"observed\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-west-share/CS-C-000187",
+   "record": "lk_claims:c-west-share",
+   "concept": "CS-C-000187",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-west-share] status=\"observed\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  },
+  {
+   "id": "assignment:lk_claims:c-yog-site/CS-C-000187",
+   "record": "lk_claims:c-yog-site",
+   "concept": "CS-C-000187",
+   "field": "status",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/claims.json",
+     "locator": "records[id=c-yog-site] status=\"observed\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_claims"
+  }
+ ]
+}

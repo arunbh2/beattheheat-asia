@@ -1,0 +1,595 @@
+{
+ "collection": "opportunities",
+ "source": "data/funding/opportunities.json",
+ "version": "0.1.0",
+ "note": "Direct tags from exact controlled values, all drafts under D-0027. Candidates are kept in ../candidates/. A record's state: supported (a direct tag, nothing open), partial (direct tags with an open item, or candidates only), unresolved (no tag).",
+ "records": [
+  {
+   "record": "opportunities:opp-apcrda-district-cooling-seed-road-2026",
+   "sourceHash": "9197151e8c599c58",
+   "state": "unresolved",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "instrument",
+     "value": "contract",
+     "why": "procurement, not a grant"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "opportunities:opp-apn-2026",
+   "sourceHash": "38b51928c5002463",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "opportunities:opp-c40-mumbai-heat-health-2026",
+   "sourceHash": "0cdc68711eedc569",
+   "state": "partial",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "instrument",
+     "value": "contract",
+     "why": "procurement, not a grant"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "opportunities:opp-ceew-incris-heat-insurance-broker-2026",
+   "sourceHash": "bc8e2e6efb47a523",
+   "state": "unresolved",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "instrument",
+     "value": "contract",
+     "why": "procurement, not a grant"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "opportunities:opp-cool-bth-eoi",
+   "sourceHash": "db70606575f9c6b6",
+   "state": "unresolved",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": true,
+    "stage": false,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "instrument",
+     "value": "technical-assistance",
+     "why": "technical help, not money"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "opportunities:opp-ctcn-ap-2026",
+   "sourceHash": "f42b28b1c6124c4f",
+   "state": "unresolved",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "instrument",
+     "value": "technical-assistance",
+     "why": "technical help, not money"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "opportunities:opp-cwf-2026",
+   "sourceHash": "60f0ec7bf398e0df",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "opportunities:opp-gcc-nexa-lighthouse-2026",
+   "sourceHash": "ce0605ab9b6de543",
+   "state": "unresolved",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "opportunities:opp-gcf-readiness-2027",
+   "sourceHash": "549fa1215c849581",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "opportunities:opp-ghhinsea-heritage-practices-2026",
+   "sourceHash": "e980d98718d1a5e6",
+   "state": "unresolved",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": false,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "instrument",
+     "value": "none",
+     "why": "the record says no instrument"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "opportunities:opp-global-eba-small-2026",
+   "sourceHash": "43a2b2a1048e4bd3",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "opportunities:opp-grp-2026",
+   "sourceHash": "af89da4703391407",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "opportunities:opp-he-envhlth-02-2027",
+   "sourceHash": "951a0a8a10b7ca79",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "opportunities:opp-iki-medium-2026",
+   "sourceHash": "afc09da539748096",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "opportunities:opp-iki-small-2026",
+   "sourceHash": "67205c20a33eb644",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "opportunities:opp-ilo-th-heat-review-2026",
+   "sourceHash": "e2c56688d3b1ab72",
+   "state": "unresolved",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "instrument",
+     "value": "contract",
+     "why": "procurement, not a grant"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "opportunities:opp-liveability-cool-earth-2027",
+   "sourceHash": "6c2725812e159870",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "opportunities:opp-plos-climate-heat-health-2026",
+   "sourceHash": "ae05044fb68b1de3",
+   "state": "unresolved",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "instrument",
+     "value": "none",
+     "why": "the record says no instrument"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "opportunities:opp-undp-brc-women-heat-2026",
+   "sourceHash": "25fc77da35aa1bdc",
+   "state": "partial",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "instrument",
+     "value": "contract",
+     "why": "procurement, not a grant"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "opportunities:opp-undp-ind-heatsmart-2026",
+   "sourceHash": "af4b9976facd4a56",
+   "state": "unresolved",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "instrument",
+     "value": "contract",
+     "why": "procurement, not a grant"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "opportunities:opp-unicef-climate-health-2026",
+   "sourceHash": "e4bc73e90982358c",
+   "state": "partial",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "instrument",
+     "value": "equity-free",
+     "why": "funding without equity: the record's own term"
+    }
+   ],
+   "notes": []
+  }
+ ],
+ "assignments": [
+  {
+   "id": "assignment:opportunities:opp-apn-2026/CS-C-000155",
+   "record": "opportunities:opp-apn-2026",
+   "concept": "CS-C-000155",
+   "field": "instrument",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/funding/opportunities.json",
+     "locator": "records[id=opp-apn-2026] instrument=\"grant\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "opportunities"
+  },
+  {
+   "id": "assignment:opportunities:opp-cwf-2026/CS-C-000155",
+   "record": "opportunities:opp-cwf-2026",
+   "concept": "CS-C-000155",
+   "field": "instrument",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/funding/opportunities.json",
+     "locator": "records[id=opp-cwf-2026] instrument=\"grant\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "opportunities"
+  },
+  {
+   "id": "assignment:opportunities:opp-gcf-readiness-2027/CS-C-000155",
+   "record": "opportunities:opp-gcf-readiness-2027",
+   "concept": "CS-C-000155",
+   "field": "instrument",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/funding/opportunities.json",
+     "locator": "records[id=opp-gcf-readiness-2027] instrument=\"grant\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "opportunities"
+  },
+  {
+   "id": "assignment:opportunities:opp-global-eba-small-2026/CS-C-000155",
+   "record": "opportunities:opp-global-eba-small-2026",
+   "concept": "CS-C-000155",
+   "field": "instrument",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/funding/opportunities.json",
+     "locator": "records[id=opp-global-eba-small-2026] instrument=\"grant\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "opportunities"
+  },
+  {
+   "id": "assignment:opportunities:opp-grp-2026/CS-C-000155",
+   "record": "opportunities:opp-grp-2026",
+   "concept": "CS-C-000155",
+   "field": "instrument",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/funding/opportunities.json",
+     "locator": "records[id=opp-grp-2026] instrument=\"grant\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "opportunities"
+  },
+  {
+   "id": "assignment:opportunities:opp-he-envhlth-02-2027/CS-C-000155",
+   "record": "opportunities:opp-he-envhlth-02-2027",
+   "concept": "CS-C-000155",
+   "field": "instrument",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/funding/opportunities.json",
+     "locator": "records[id=opp-he-envhlth-02-2027] instrument=\"grant\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "opportunities"
+  },
+  {
+   "id": "assignment:opportunities:opp-iki-medium-2026/CS-C-000155",
+   "record": "opportunities:opp-iki-medium-2026",
+   "concept": "CS-C-000155",
+   "field": "instrument",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/funding/opportunities.json",
+     "locator": "records[id=opp-iki-medium-2026] instrument=\"grant\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "opportunities"
+  },
+  {
+   "id": "assignment:opportunities:opp-iki-small-2026/CS-C-000155",
+   "record": "opportunities:opp-iki-small-2026",
+   "concept": "CS-C-000155",
+   "field": "instrument",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/funding/opportunities.json",
+     "locator": "records[id=opp-iki-small-2026] instrument=\"grant\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "opportunities"
+  },
+  {
+   "id": "assignment:opportunities:opp-liveability-cool-earth-2027/CS-C-000155",
+   "record": "opportunities:opp-liveability-cool-earth-2027",
+   "concept": "CS-C-000155",
+   "field": "instrument",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/funding/opportunities.json",
+     "locator": "records[id=opp-liveability-cool-earth-2027] instrument=\"grant\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "opportunities"
+  }
+ ]
+}

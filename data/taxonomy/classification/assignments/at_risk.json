@@ -1,0 +1,353 @@
+{
+ "collection": "at_risk",
+ "source": "data/core/AT_RISK.json",
+ "version": "0.1.0",
+ "note": "Direct tags from exact controlled values, all drafts under D-0027. Candidates are kept in ../candidates/. A record's state: supported (a direct tag, nothing open), partial (direct tags with an open item, or candidates only), unresolved (no tag).",
+ "records": [
+  {
+   "record": "at_risk:coastal",
+   "sourceHash": "70a6c417fe18a289",
+   "state": "supported",
+   "answers": {
+    "definition": true
+   },
+   "links": [
+    "levers:anticipatory",
+    "levers:hap",
+    "levers:readyclinics",
+    "levers:socialprotection"
+   ],
+   "flags": [],
+   "none": [
+    {
+     "field": "id",
+     "value": "coastal",
+     "why": "a place-based group; T16 coastal setting describes the place"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "at_risk:disability",
+   "sourceHash": "825c1249af0e7579",
+   "state": "supported",
+   "answers": {
+    "definition": true
+   },
+   "links": [
+    "levers:coolingcentres",
+    "levers:freecare",
+    "levers:hap",
+    "levers:mindheat",
+    "levers:readyclinics"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "at_risk:excluded",
+   "sourceHash": "000a0e802c239396",
+   "state": "partial",
+   "answers": {
+    "definition": true
+   },
+   "links": [
+    "levers:coolhousing",
+    "levers:freecare",
+    "levers:heatrules",
+    "levers:socialprotection"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "at_risk:farmers",
+   "sourceHash": "99c033ff3902f2c2",
+   "state": "supported",
+   "answers": {
+    "definition": true
+   },
+   "links": [
+    "levers:farmcredit",
+    "levers:irrigate",
+    "levers:mindheat",
+    "levers:socialprotection",
+    "levers:soilwater"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "at_risk:mothers",
+   "sourceHash": "4f4255b860dafccc",
+   "state": "partial",
+   "answers": {
+    "definition": true
+   },
+   "links": [
+    "levers:childwater",
+    "levers:freecare",
+    "levers:hap",
+    "levers:maternalheat",
+    "levers:readyclinics",
+    "levers:socialprotection"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "at_risk:older",
+   "sourceHash": "1d3c6d24fc01363d",
+   "state": "supported",
+   "answers": {
+    "definition": true
+   },
+   "links": [
+    "levers:affordablecool",
+    "levers:coolingcentres",
+    "levers:countdeaths",
+    "levers:hap"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "at_risk:remote",
+   "sourceHash": "288d31e8e32680f4",
+   "state": "supported",
+   "answers": {
+    "definition": true
+   },
+   "links": [
+    "levers:anticipatory",
+    "levers:countdeaths",
+    "levers:hap",
+    "levers:readyclinics"
+   ],
+   "flags": [],
+   "none": [
+    {
+     "field": "id",
+     "value": "remote",
+     "why": "a place-based group"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "at_risk:settlements",
+   "sourceHash": "117964ff7afc534a",
+   "state": "supported",
+   "answers": {
+    "definition": true
+   },
+   "links": [
+    "levers:affordablecool",
+    "levers:coolhousing",
+    "levers:coolingcentres",
+    "levers:coolnights"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "at_risk:women",
+   "sourceHash": "dcd94bc17340a81c",
+   "state": "supported",
+   "answers": {
+    "definition": true
+   },
+   "links": [
+    "levers:coolhousing",
+    "levers:hap",
+    "levers:heatcash",
+    "levers:safeathome",
+    "levers:socialprotection"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "at_risk:workers",
+   "sourceHash": "0f9fc2218cbea9b9",
+   "state": "supported",
+   "answers": {
+    "definition": true
+   },
+   "links": [
+    "levers:freecare",
+    "levers:heatcash",
+    "levers:heatrules",
+    "levers:socialprotection"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  }
+ ],
+ "assignments": [
+  {
+   "id": "assignment:at_risk:coastal/CS-C-000223",
+   "record": "at_risk:coastal",
+   "concept": "CS-C-000223",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/core/AT_RISK.json, id=coastal)",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/AT_RISK.json",
+     "locator": "[id=coastal] id=\"coastal\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "at_risk"
+  },
+  {
+   "id": "assignment:at_risk:disability/CS-C-000047",
+   "record": "at_risk:disability",
+   "concept": "CS-C-000047",
+   "field": "id",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/AT_RISK.json",
+     "locator": "[id=disability] id=\"disability\""
+    },
+    {
+     "sourceId": "site:data/core/AT_RISK.json",
+     "locator": "[id=disability] name=\"persons with disabilities\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "at_risk"
+  },
+  {
+   "id": "assignment:at_risk:farmers/CS-C-000054",
+   "record": "at_risk:farmers",
+   "concept": "CS-C-000054",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/core/AT_RISK.json, id=farmers)",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/AT_RISK.json",
+     "locator": "[id=farmers] id=\"farmers\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "at_risk"
+  },
+  {
+   "id": "assignment:at_risk:older/CS-C-000045",
+   "record": "at_risk:older",
+   "concept": "CS-C-000045",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/core/AT_RISK.json, id=older)",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/AT_RISK.json",
+     "locator": "[id=older] id=\"older\""
+    },
+    {
+     "sourceId": "site:data/core/AT_RISK.json",
+     "locator": "[id=older] name=\"older people\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "at_risk"
+  },
+  {
+   "id": "assignment:at_risk:remote/CS-C-000226",
+   "record": "at_risk:remote",
+   "concept": "CS-C-000226",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/core/AT_RISK.json, id=remote)",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/AT_RISK.json",
+     "locator": "[id=remote] id=\"remote\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "at_risk"
+  },
+  {
+   "id": "assignment:at_risk:settlements/CS-C-000057",
+   "record": "at_risk:settlements",
+   "concept": "CS-C-000057",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/core/AT_RISK.json, id=settlements)",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/AT_RISK.json",
+     "locator": "[id=settlements] id=\"settlements\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "at_risk"
+  },
+  {
+   "id": "assignment:at_risk:women/CS-C-000056",
+   "record": "at_risk:women",
+   "concept": "CS-C-000056",
+   "field": "id",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/AT_RISK.json",
+     "locator": "[id=women] id=\"women\""
+    },
+    {
+     "sourceId": "site:data/core/AT_RISK.json",
+     "locator": "[id=women] name=\"women\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "at_risk"
+  },
+  {
+   "id": "assignment:at_risk:workers/CS-C-000048",
+   "record": "at_risk:workers",
+   "concept": "CS-C-000048",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/core/AT_RISK.json, id=workers)",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/AT_RISK.json",
+     "locator": "[id=workers] id=\"workers\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "at_risk"
+  }
+ ]
+}

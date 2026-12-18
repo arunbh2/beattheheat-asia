@@ -1,0 +1,6374 @@
+{
+ "collection": "lk_practices",
+ "source": "data/living-knowledge/practices.json",
+ "version": "0.1.0",
+ "note": "Direct tags from exact controlled values, all drafts under D-0027. Candidates are kept in ../candidates/. A record's state: supported (a direct tag, nothing open), partial (direct tags with an open item, or candidates only), unresolved (no tag).",
+ "records": [
+  {
+   "record": "lk_practices:air-well-terrace",
+   "sourceHash": "fede813fc1668b13",
+   "state": "supported",
+   "answers": {
+    "mechanism": true,
+    "type": true,
+    "setting": true,
+    "enabling": true,
+    "exclusions": true,
+    "rights": true,
+    "transfer": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_practices:bahay-kubo-strategies",
+   "sourceHash": "4e0ca83dba8cf46b",
+   "state": "supported",
+   "answers": {
+    "mechanism": true,
+    "type": true,
+    "setting": true,
+    "enabling": true,
+    "exclusions": true,
+    "rights": true,
+    "transfer": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_practices:banco-roofs-burkina",
+   "sourceHash": "c25d4de1f279f51a",
+   "state": "supported",
+   "answers": {
+    "mechanism": true,
+    "type": true,
+    "setting": true,
+    "enabling": true,
+    "exclusions": true,
+    "rights": true,
+    "transfer": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_practices:bawku-food-cloth",
+   "sourceHash": "99650f09ebe1da7c",
+   "state": "supported",
+   "answers": {
+    "mechanism": true,
+    "type": true,
+    "setting": true,
+    "enabling": true,
+    "exclusions": true,
+    "rights": true,
+    "transfer": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_practices:brickfield-rest",
+   "sourceHash": "38833db0d55c8ed1",
+   "state": "supported",
+   "answers": {
+    "mechanism": true,
+    "type": true,
+    "setting": true,
+    "enabling": true,
+    "exclusions": true,
+    "rights": true,
+    "transfer": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_practices:buffalo-sprinkling",
+   "sourceHash": "caf7d9c04a8f396e",
+   "state": "supported",
+   "answers": {
+    "mechanism": true,
+    "type": true,
+    "setting": true,
+    "enabling": true,
+    "exclusions": true,
+    "rights": true,
+    "transfer": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "settings",
+     "value": "livestock",
+     "why": "animal shelter; no exposure-setting concept for animals"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "lk_practices:bugis-raised-houses",
+   "sourceHash": "54bf98f0437a535a",
+   "state": "supported",
+   "answers": {
+    "mechanism": true,
+    "type": true,
+    "setting": true,
+    "enabling": true,
+    "exclusions": true,
+    "rights": true,
+    "transfer": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_practices:central-vn-heat-info",
+   "sourceHash": "bb8e9f263828f322",
+   "state": "supported",
+   "answers": {
+    "mechanism": true,
+    "type": true,
+    "setting": true,
+    "enabling": true,
+    "exclusions": true,
+    "rights": true,
+    "transfer": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_practices:chalivendram",
+   "sourceHash": "a997af1d1efe7767",
+   "state": "supported",
+   "answers": {
+    "mechanism": true,
+    "type": true,
+    "setting": true,
+    "enabling": true,
+    "exclusions": true,
+    "rights": true,
+    "transfer": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_practices:colombo-lightwells-privacy",
+   "sourceHash": "26a22f25509f66d7",
+   "state": "supported",
+   "answers": {
+    "mechanism": true,
+    "type": true,
+    "setting": true,
+    "enabling": true,
+    "exclusions": true,
+    "rights": true,
+    "transfer": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_practices:cooking-timing",
+   "sourceHash": "b9acdca66fdcf7c9",
+   "state": "supported",
+   "answers": {
+    "mechanism": true,
+    "type": true,
+    "setting": true,
+    "enabling": true,
+    "exclusions": true,
+    "rights": true,
+    "transfer": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_practices:cool-roof-views-africa",
+   "sourceHash": "2c74b1c78fb2fef5",
+   "state": "supported",
+   "answers": {
+    "mechanism": true,
+    "type": true,
+    "setting": true,
+    "enabling": true,
+    "exclusions": true,
+    "rights": true,
+    "transfer": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_practices:courtyards-lanes",
+   "sourceHash": "8bfc99da826b6ec8",
+   "state": "supported",
+   "answers": {
+    "mechanism": true,
+    "type": true,
+    "setting": true,
+    "enabling": true,
+    "exclusions": true,
+    "rights": true,
+    "transfer": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_practices:delga-shadow-to-shadow",
+   "sourceHash": "f6820ccfe60fc033",
+   "state": "partial",
+   "answers": {
+    "mechanism": true,
+    "type": true,
+    "setting": true,
+    "enabling": true,
+    "exclusions": true,
+    "rights": true,
+    "transfer": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_practices:double-height-mud-house",
+   "sourceHash": "431b96bddeb0b592",
+   "state": "supported",
+   "answers": {
+    "mechanism": true,
+    "type": true,
+    "setting": true,
+    "enabling": true,
+    "exclusions": true,
+    "rights": true,
+    "transfer": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_practices:egypt-malqaf",
+   "sourceHash": "6b62693a6a9735a1",
+   "state": "supported",
+   "answers": {
+    "mechanism": true,
+    "type": true,
+    "setting": true,
+    "enabling": true,
+    "exclusions": true,
+    "rights": true,
+    "transfer": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_practices:faisalabad-rooftop-nights",
+   "sourceHash": "267f5b2581394787",
+   "state": "supported",
+   "answers": {
+    "mechanism": true,
+    "type": true,
+    "setting": true,
+    "enabling": true,
+    "exclusions": true,
+    "rights": true,
+    "transfer": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_practices:floor-wetting",
+   "sourceHash": "40962e3cd5957e8c",
+   "state": "supported",
+   "answers": {
+    "mechanism": true,
+    "type": true,
+    "setting": true,
+    "enabling": true,
+    "exclusions": true,
+    "rights": true,
+    "transfer": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "climates",
+     "value": "composite",
+     "why": "a composite climate has no single concept"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "lk_practices:gambia-farm-shade",
+   "sourceHash": "98fdc57eb2f82605",
+   "state": "supported",
+   "answers": {
+    "mechanism": true,
+    "type": true,
+    "setting": true,
+    "enabling": true,
+    "exclusions": true,
+    "rights": true,
+    "transfer": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_practices:garment-line-water",
+   "sourceHash": "35a63a2d36ddb1cc",
+   "state": "supported",
+   "answers": {
+    "mechanism": true,
+    "type": true,
+    "setting": true,
+    "enabling": true,
+    "exclusions": true,
+    "rights": true,
+    "transfer": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_practices:hoian-alleys-houses",
+   "sourceHash": "675ddcc29a483869",
+   "state": "supported",
+   "answers": {
+    "mechanism": true,
+    "type": true,
+    "setting": true,
+    "enabling": true,
+    "exclusions": true,
+    "rights": true,
+    "transfer": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_practices:home-remedies",
+   "sourceHash": "816c0a0af9066a4c",
+   "state": "supported",
+   "answers": {
+    "mechanism": true,
+    "type": true,
+    "setting": true,
+    "enabling": true,
+    "exclusions": true,
+    "rights": true,
+    "transfer": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_practices:homestead-shade-chakaria",
+   "sourceHash": "23116c9bcebc7681",
+   "state": "supported",
+   "answers": {
+    "mechanism": true,
+    "type": true,
+    "setting": true,
+    "enabling": true,
+    "exclusions": true,
+    "rights": true,
+    "transfer": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_practices:infant-feeding-heat",
+   "sourceHash": "ee74b90766d15710",
+   "state": "partial",
+   "answers": {
+    "mechanism": true,
+    "type": true,
+    "setting": true,
+    "enabling": true,
+    "exclusions": true,
+    "rights": true,
+    "transfer": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_practices:injera-bakers-rest",
+   "sourceHash": "0af0dafc0fda609d",
+   "state": "supported",
+   "answers": {
+    "mechanism": true,
+    "type": true,
+    "setting": true,
+    "enabling": true,
+    "exclusions": true,
+    "rights": true,
+    "transfer": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "climates",
+     "value": "composite",
+     "why": "a composite climate has no single concept"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "lk_practices:isabela-campus",
+   "sourceHash": "6b965a53f408537d",
+   "state": "supported",
+   "answers": {
+    "mechanism": true,
+    "type": true,
+    "setting": true,
+    "enabling": true,
+    "exclusions": true,
+    "rights": true,
+    "transfer": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_practices:jaffna-courtyard",
+   "sourceHash": "0eb6b0f339230231",
+   "state": "supported",
+   "answers": {
+    "mechanism": true,
+    "type": true,
+    "setting": true,
+    "enabling": true,
+    "exclusions": true,
+    "rights": true,
+    "transfer": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_practices:joglo-roof-openings",
+   "sourceHash": "acf17e56cb3268de",
+   "state": "supported",
+   "answers": {
+    "mechanism": true,
+    "type": true,
+    "setting": true,
+    "enabling": true,
+    "exclusions": true,
+    "rights": true,
+    "transfer": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_practices:karachi-lemonade-lassi",
+   "sourceHash": "2bf7c4a979ae69a5",
+   "state": "supported",
+   "answers": {
+    "mechanism": true,
+    "type": true,
+    "setting": true,
+    "enabling": true,
+    "exclusions": true,
+    "rights": true,
+    "transfer": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_practices:khmer-eaves-roofs",
+   "sourceHash": "9bf9177aa800d245",
+   "state": "supported",
+   "answers": {
+    "mechanism": true,
+    "type": true,
+    "setting": true,
+    "enabling": true,
+    "exclusions": true,
+    "rights": true,
+    "transfer": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_practices:kilifi-mothers-shade",
+   "sourceHash": "2696b300ac2f24b1",
+   "state": "partial",
+   "answers": {
+    "mechanism": true,
+    "type": true,
+    "setting": true,
+    "enabling": true,
+    "exclusions": true,
+    "rights": true,
+    "transfer": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_practices:kiln-clothing",
+   "sourceHash": "7d5d00197ccbec1b",
+   "state": "supported",
+   "answers": {
+    "mechanism": true,
+    "type": true,
+    "setting": true,
+    "enabling": true,
+    "exclusions": true,
+    "rights": true,
+    "transfer": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_practices:kutcha-roofs",
+   "sourceHash": "603bcee0a345a9aa",
+   "state": "supported",
+   "answers": {
+    "mechanism": true,
+    "type": true,
+    "setting": true,
+    "enabling": true,
+    "exclusions": true,
+    "rights": true,
+    "transfer": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_practices:lime-coating",
+   "sourceHash": "bfb887c00bf42d0c",
+   "state": "supported",
+   "answers": {
+    "mechanism": true,
+    "type": true,
+    "setting": true,
+    "enabling": true,
+    "exclusions": true,
+    "rights": true,
+    "transfer": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_practices:livestock-pot-water",
+   "sourceHash": "f3034992b87b9247",
+   "state": "supported",
+   "answers": {
+    "mechanism": true,
+    "type": true,
+    "setting": true,
+    "enabling": true,
+    "exclusions": true,
+    "rights": true,
+    "transfer": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "settings",
+     "value": "livestock",
+     "why": "animal shelter; no exposure-setting concept for animals"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "lk_practices:livestock-sheds",
+   "sourceHash": "5b57af45f7bc994a",
+   "state": "supported",
+   "answers": {
+    "mechanism": true,
+    "type": true,
+    "setting": true,
+    "enabling": true,
+    "exclusions": true,
+    "rights": true,
+    "transfer": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "settings",
+     "value": "livestock",
+     "why": "animal shelter; no exposure-setting concept for animals"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "lk_practices:lk-dryzone-water",
+   "sourceHash": "f5509208c0d144a9",
+   "state": "supported",
+   "answers": {
+    "mechanism": true,
+    "type": true,
+    "setting": true,
+    "enabling": true,
+    "exclusions": true,
+    "rights": true,
+    "transfer": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_practices:loose-cotton-clothing",
+   "sourceHash": "b0b68bfc8057f0b2",
+   "state": "supported",
+   "answers": {
+    "mechanism": true,
+    "type": true,
+    "setting": true,
+    "enabling": true,
+    "exclusions": true,
+    "rights": true,
+    "transfer": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_practices:makassar-fans-nights",
+   "sourceHash": "396ba9e6cca631d3",
+   "state": "supported",
+   "answers": {
+    "mechanism": true,
+    "type": true,
+    "setting": true,
+    "enabling": true,
+    "exclusions": true,
+    "rights": true,
+    "transfer": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_practices:malay-raised-houses",
+   "sourceHash": "88f9e47b4a010e54",
+   "state": "supported",
+   "answers": {
+    "mechanism": true,
+    "type": true,
+    "setting": true,
+    "enabling": true,
+    "exclusions": true,
+    "rights": true,
+    "transfer": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_practices:matka",
+   "sourceHash": "ef7c82da8d6e9e69",
+   "state": "supported",
+   "answers": {
+    "mechanism": true,
+    "type": true,
+    "setting": true,
+    "enabling": true,
+    "exclusions": true,
+    "rights": true,
+    "transfer": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_practices:neighbour-warnings",
+   "sourceHash": "4de33738a404ee10",
+   "state": "supported",
+   "answers": {
+    "mechanism": true,
+    "type": true,
+    "setting": true,
+    "enabling": true,
+    "exclusions": true,
+    "rights": true,
+    "transfer": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_practices:nepal-worker-shade",
+   "sourceHash": "b5b6487a1a7157f4",
+   "state": "supported",
+   "answers": {
+    "mechanism": true,
+    "type": true,
+    "setting": true,
+    "enabling": true,
+    "exclusions": true,
+    "rights": true,
+    "transfer": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "climates",
+     "value": "composite",
+     "why": "a composite climate has no single concept"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "lk_practices:nubian-vault-burkina",
+   "sourceHash": "1733f4ed1d967f4c",
+   "state": "supported",
+   "answers": {
+    "mechanism": true,
+    "type": true,
+    "setting": true,
+    "enabling": true,
+    "exclusions": true,
+    "rights": true,
+    "transfer": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_practices:phnompenh-garment-relief",
+   "sourceHash": "0121d42e84d7660e",
+   "state": "supported",
+   "answers": {
+    "mechanism": true,
+    "type": true,
+    "setting": true,
+    "enabling": true,
+    "exclusions": true,
+    "rights": true,
+    "transfer": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_practices:plan-homemade-drinks",
+   "sourceHash": "48ff3a0d4cf92a4e",
+   "state": "supported",
+   "answers": {
+    "mechanism": true,
+    "type": true,
+    "setting": true,
+    "enabling": true,
+    "exclusions": true,
+    "rights": true,
+    "transfer": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_practices:plan-light-roofs",
+   "sourceHash": "0a1f981f010dab7c",
+   "state": "supported",
+   "answers": {
+    "mechanism": true,
+    "type": true,
+    "setting": true,
+    "enabling": true,
+    "exclusions": true,
+    "rights": true,
+    "transfer": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_practices:public-water",
+   "sourceHash": "7b345dfdfc0dcb6f",
+   "state": "supported",
+   "answers": {
+    "mechanism": true,
+    "type": true,
+    "setting": true,
+    "enabling": true,
+    "exclusions": true,
+    "rights": true,
+    "transfer": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_practices:rajasthani-garments",
+   "sourceHash": "34754a9091a302bc",
+   "state": "supported",
+   "answers": {
+    "mechanism": true,
+    "type": true,
+    "setting": true,
+    "enabling": true,
+    "exclusions": true,
+    "rights": true,
+    "transfer": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_practices:rest-breaks",
+   "sourceHash": "927618d0b991fffb",
+   "state": "supported",
+   "answers": {
+    "mechanism": true,
+    "type": true,
+    "setting": true,
+    "enabling": true,
+    "exclusions": true,
+    "rights": true,
+    "transfer": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_practices:rickshaw-wet-towels",
+   "sourceHash": "14e880469103de98",
+   "state": "supported",
+   "answers": {
+    "mechanism": true,
+    "type": true,
+    "setting": true,
+    "enabling": true,
+    "exclusions": true,
+    "rights": true,
+    "transfer": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_practices:satkhira-water-summer",
+   "sourceHash": "1b0b57f7395d083e",
+   "state": "supported",
+   "answers": {
+    "mechanism": true,
+    "type": true,
+    "setting": true,
+    "enabling": true,
+    "exclusions": true,
+    "rights": true,
+    "transfer": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_practices:segamat-school-mapping",
+   "sourceHash": "5a5f1592afa11749",
+   "state": "supported",
+   "answers": {
+    "mechanism": true,
+    "type": true,
+    "setting": true,
+    "enabling": true,
+    "exclusions": true,
+    "rights": true,
+    "transfer": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_practices:sg-rest-ice-ppe",
+   "sourceHash": "0b819d7868a206bb",
+   "state": "supported",
+   "answers": {
+    "mechanism": true,
+    "type": true,
+    "setting": true,
+    "enabling": true,
+    "exclusions": true,
+    "rights": true,
+    "transfer": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_practices:sg-work-rest-cycles",
+   "sourceHash": "cc78d042e206b4f6",
+   "state": "supported",
+   "answers": {
+    "mechanism": true,
+    "type": true,
+    "setting": true,
+    "enabling": true,
+    "exclusions": true,
+    "rights": true,
+    "transfer": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_practices:siaya-mat-ceilings",
+   "sourceHash": "7c089bbf8ad81954",
+   "state": "supported",
+   "answers": {
+    "mechanism": true,
+    "type": true,
+    "setting": true,
+    "enabling": true,
+    "exclusions": true,
+    "rights": true,
+    "transfer": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_practices:simalungun-house",
+   "sourceHash": "95ddc52c9bfcdaa0",
+   "state": "supported",
+   "answers": {
+    "mechanism": true,
+    "type": true,
+    "setting": true,
+    "enabling": true,
+    "exclusions": true,
+    "rights": true,
+    "transfer": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_practices:sindh-vernacular-retrofit",
+   "sourceHash": "ab6b03b4952075bb",
+   "state": "supported",
+   "answers": {
+    "mechanism": true,
+    "type": true,
+    "setting": true,
+    "enabling": true,
+    "exclusions": true,
+    "rights": true,
+    "transfer": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_practices:site-water-shade",
+   "sourceHash": "347b219f82d9e035",
+   "state": "supported",
+   "answers": {
+    "mechanism": true,
+    "type": true,
+    "setting": true,
+    "enabling": true,
+    "exclusions": true,
+    "rights": true,
+    "transfer": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_practices:sleeping-cool",
+   "sourceHash": "daf7dec97d86dce8",
+   "state": "supported",
+   "answers": {
+    "mechanism": true,
+    "type": true,
+    "setting": true,
+    "enabling": true,
+    "exclusions": true,
+    "rights": true,
+    "transfer": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "climates",
+     "value": "composite",
+     "why": "a composite climate has no single concept"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "lk_practices:stilt-house",
+   "sourceHash": "cf3eeb13aec78797",
+   "state": "supported",
+   "answers": {
+    "mechanism": true,
+    "type": true,
+    "setting": true,
+    "enabling": true,
+    "exclusions": true,
+    "rights": true,
+    "transfer": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_practices:straw-roofs",
+   "sourceHash": "466f60ca6ff7963c",
+   "state": "supported",
+   "answers": {
+    "mechanism": true,
+    "type": true,
+    "setting": true,
+    "enabling": true,
+    "exclusions": true,
+    "rights": true,
+    "transfer": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_practices:street-shade",
+   "sourceHash": "29e6b42e3cd5ab38",
+   "state": "supported",
+   "answers": {
+    "mechanism": true,
+    "type": true,
+    "setting": true,
+    "enabling": true,
+    "exclusions": true,
+    "rights": true,
+    "transfer": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_practices:sugarcane-shade-layers",
+   "sourceHash": "279a46186beeb1d5",
+   "state": "supported",
+   "answers": {
+    "mechanism": true,
+    "type": true,
+    "setting": true,
+    "enabling": true,
+    "exclusions": true,
+    "rights": true,
+    "transfer": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_practices:sumba-site-pace",
+   "sourceHash": "a25f7111616b46df",
+   "state": "supported",
+   "answers": {
+    "mechanism": true,
+    "type": true,
+    "setting": true,
+    "enabling": true,
+    "exclusions": true,
+    "rights": true,
+    "transfer": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_practices:summer-foods",
+   "sourceHash": "2de474cd7eb38adb",
+   "state": "supported",
+   "answers": {
+    "mechanism": true,
+    "type": true,
+    "setting": true,
+    "enabling": true,
+    "exclusions": true,
+    "rights": true,
+    "transfer": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_practices:summer-meat-avoidance",
+   "sourceHash": "53a9fce8d8edcac8",
+   "state": "supported",
+   "answers": {
+    "mechanism": true,
+    "type": true,
+    "setting": true,
+    "enabling": true,
+    "exclusions": true,
+    "rights": true,
+    "transfer": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_practices:taidam-thatch-houses",
+   "sourceHash": "50e42a12bade719b",
+   "state": "supported",
+   "answers": {
+    "mechanism": true,
+    "type": true,
+    "setting": true,
+    "enabling": true,
+    "exclusions": true,
+    "rights": true,
+    "transfer": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_practices:tak-night-work",
+   "sourceHash": "0e07cd04156c7c46",
+   "state": "supported",
+   "answers": {
+    "mechanism": true,
+    "type": true,
+    "setting": true,
+    "enabling": true,
+    "exclusions": true,
+    "rights": true,
+    "transfer": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_practices:terai-farm-hours",
+   "sourceHash": "9c48247264ca8b2c",
+   "state": "supported",
+   "answers": {
+    "mechanism": true,
+    "type": true,
+    "setting": true,
+    "enabling": true,
+    "exclusions": true,
+    "rights": true,
+    "transfer": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_practices:traffic-police-rest",
+   "sourceHash": "4fab764aee22b3bf",
+   "state": "supported",
+   "answers": {
+    "mechanism": true,
+    "type": true,
+    "setting": true,
+    "enabling": true,
+    "exclusions": true,
+    "rights": true,
+    "transfer": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_practices:trees-shade",
+   "sourceHash": "c913802b9add7981",
+   "state": "supported",
+   "answers": {
+    "mechanism": true,
+    "type": true,
+    "setting": true,
+    "enabling": true,
+    "exclusions": true,
+    "rights": true,
+    "transfer": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_practices:village-alert-group",
+   "sourceHash": "19abf9102bbf3827",
+   "state": "supported",
+   "answers": {
+    "mechanism": true,
+    "type": true,
+    "setting": true,
+    "enabling": true,
+    "exclusions": true,
+    "rights": true,
+    "transfer": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_practices:village-ponds",
+   "sourceHash": "c5113ec60fc30421",
+   "state": "supported",
+   "answers": {
+    "mechanism": true,
+    "type": true,
+    "setting": true,
+    "enabling": true,
+    "exclusions": true,
+    "rights": true,
+    "transfer": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_practices:west-open-karachi",
+   "sourceHash": "cae044fbb75e726c",
+   "state": "supported",
+   "answers": {
+    "mechanism": true,
+    "type": true,
+    "setting": true,
+    "enabling": true,
+    "exclusions": true,
+    "rights": true,
+    "transfer": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_practices:wet-jute-bottle",
+   "sourceHash": "4e611757ec0873cb",
+   "state": "supported",
+   "answers": {
+    "mechanism": true,
+    "type": true,
+    "setting": true,
+    "enabling": true,
+    "exclusions": true,
+    "rights": true,
+    "transfer": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_practices:wet-screens",
+   "sourceHash": "59ff06002661336e",
+   "state": "supported",
+   "answers": {
+    "mechanism": true,
+    "type": true,
+    "setting": true,
+    "enabling": true,
+    "exclusions": true,
+    "rights": true,
+    "transfer": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_practices:work-timing",
+   "sourceHash": "cb369f377d3acbec",
+   "state": "supported",
+   "answers": {
+    "mechanism": true,
+    "type": true,
+    "setting": true,
+    "enabling": true,
+    "exclusions": true,
+    "rights": true,
+    "transfer": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_practices:work-water-bottles",
+   "sourceHash": "43986ccf9c17add7",
+   "state": "supported",
+   "answers": {
+    "mechanism": true,
+    "type": true,
+    "setting": true,
+    "enabling": true,
+    "exclusions": true,
+    "rights": true,
+    "transfer": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "lk_practices:yogya-water-cover",
+   "sourceHash": "d1a125567ad51ed1",
+   "state": "supported",
+   "answers": {
+    "mechanism": true,
+    "type": true,
+    "setting": true,
+    "enabling": true,
+    "exclusions": true,
+    "rights": true,
+    "transfer": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  }
+ ],
+ "assignments": [
+  {
+   "id": "assignment:lk_practices:air-well-terrace/CS-C-000004",
+   "record": "lk_practices:air-well-terrace",
+   "concept": "CS-C-000004",
+   "field": "heat_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=air-well-terrace] heat_type=\"humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:air-well-terrace/CS-C-000030",
+   "record": "lk_practices:air-well-terrace",
+   "concept": "CS-C-000030",
+   "field": "settings",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=air-well-terrace] settings=\"home\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:air-well-terrace/CS-C-000221",
+   "record": "lk_practices:air-well-terrace",
+   "concept": "CS-C-000221",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=air-well-terrace] climates=\"hot-humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:bahay-kubo-strategies/CS-C-000004",
+   "record": "lk_practices:bahay-kubo-strategies",
+   "concept": "CS-C-000004",
+   "field": "heat_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=bahay-kubo-strategies] heat_type=\"humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:bahay-kubo-strategies/CS-C-000030",
+   "record": "lk_practices:bahay-kubo-strategies",
+   "concept": "CS-C-000030",
+   "field": "settings",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=bahay-kubo-strategies] settings=\"home\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:bahay-kubo-strategies/CS-C-000221",
+   "record": "lk_practices:bahay-kubo-strategies",
+   "concept": "CS-C-000221",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=bahay-kubo-strategies] climates=\"hot-humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:banco-roofs-burkina/CS-C-000005",
+   "record": "lk_practices:banco-roofs-burkina",
+   "concept": "CS-C-000005",
+   "field": "heat_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=banco-roofs-burkina] heat_type=\"dry\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:banco-roofs-burkina/CS-C-000030",
+   "record": "lk_practices:banco-roofs-burkina",
+   "concept": "CS-C-000030",
+   "field": "settings",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=banco-roofs-burkina] settings=\"home\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:banco-roofs-burkina/CS-C-000222",
+   "record": "lk_practices:banco-roofs-burkina",
+   "concept": "CS-C-000222",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=banco-roofs-burkina] climates=\"hot-dry\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:bawku-food-cloth/CS-C-000005",
+   "record": "lk_practices:bawku-food-cloth",
+   "concept": "CS-C-000005",
+   "field": "heat_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=bawku-food-cloth] heat_type=\"dry\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:bawku-food-cloth/CS-C-000030",
+   "record": "lk_practices:bawku-food-cloth",
+   "concept": "CS-C-000030",
+   "field": "settings",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=bawku-food-cloth] settings=\"home\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:bawku-food-cloth/CS-C-000032",
+   "record": "lk_practices:bawku-food-cloth",
+   "concept": "CS-C-000032",
+   "field": "settings",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=bawku-food-cloth] settings=\"work\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:bawku-food-cloth/CS-C-000222",
+   "record": "lk_practices:bawku-food-cloth",
+   "concept": "CS-C-000222",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=bawku-food-cloth] climates=\"hot-dry\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:brickfield-rest/CS-C-000004",
+   "record": "lk_practices:brickfield-rest",
+   "concept": "CS-C-000004",
+   "field": "heat_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=brickfield-rest] heat_type=\"humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:brickfield-rest/CS-C-000032",
+   "record": "lk_practices:brickfield-rest",
+   "concept": "CS-C-000032",
+   "field": "settings",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=brickfield-rest] settings=\"work\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:brickfield-rest/CS-C-000221",
+   "record": "lk_practices:brickfield-rest",
+   "concept": "CS-C-000221",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=brickfield-rest] climates=\"hot-humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:buffalo-sprinkling/CS-C-000005",
+   "record": "lk_practices:buffalo-sprinkling",
+   "concept": "CS-C-000005",
+   "field": "heat_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=buffalo-sprinkling] heat_type=\"dry\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:buffalo-sprinkling/CS-C-000222",
+   "record": "lk_practices:buffalo-sprinkling",
+   "concept": "CS-C-000222",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=buffalo-sprinkling] climates=\"hot-dry\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:bugis-raised-houses/CS-C-000004",
+   "record": "lk_practices:bugis-raised-houses",
+   "concept": "CS-C-000004",
+   "field": "heat_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=bugis-raised-houses] heat_type=\"humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:bugis-raised-houses/CS-C-000030",
+   "record": "lk_practices:bugis-raised-houses",
+   "concept": "CS-C-000030",
+   "field": "settings",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=bugis-raised-houses] settings=\"home\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:bugis-raised-houses/CS-C-000221",
+   "record": "lk_practices:bugis-raised-houses",
+   "concept": "CS-C-000221",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=bugis-raised-houses] climates=\"hot-humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:central-vn-heat-info/CS-C-000004",
+   "record": "lk_practices:central-vn-heat-info",
+   "concept": "CS-C-000004",
+   "field": "heat_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=central-vn-heat-info] heat_type=\"humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:central-vn-heat-info/CS-C-000030",
+   "record": "lk_practices:central-vn-heat-info",
+   "concept": "CS-C-000030",
+   "field": "settings",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=central-vn-heat-info] settings=\"home\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:central-vn-heat-info/CS-C-000035",
+   "record": "lk_practices:central-vn-heat-info",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=central-vn-heat-info] settings=\"public\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:central-vn-heat-info/CS-C-000221",
+   "record": "lk_practices:central-vn-heat-info",
+   "concept": "CS-C-000221",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=central-vn-heat-info] climates=\"hot-humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:chalivendram/CS-C-000005",
+   "record": "lk_practices:chalivendram",
+   "concept": "CS-C-000005",
+   "field": "heat_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=chalivendram] heat_type=\"dry\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:chalivendram/CS-C-000032",
+   "record": "lk_practices:chalivendram",
+   "concept": "CS-C-000032",
+   "field": "settings",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=chalivendram] settings=\"work\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:chalivendram/CS-C-000035",
+   "record": "lk_practices:chalivendram",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=chalivendram] settings=\"public\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:chalivendram/CS-C-000222",
+   "record": "lk_practices:chalivendram",
+   "concept": "CS-C-000222",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=chalivendram] climates=\"hot-dry\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:colombo-lightwells-privacy/CS-C-000004",
+   "record": "lk_practices:colombo-lightwells-privacy",
+   "concept": "CS-C-000004",
+   "field": "heat_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=colombo-lightwells-privacy] heat_type=\"humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:colombo-lightwells-privacy/CS-C-000030",
+   "record": "lk_practices:colombo-lightwells-privacy",
+   "concept": "CS-C-000030",
+   "field": "settings",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=colombo-lightwells-privacy] settings=\"home\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:colombo-lightwells-privacy/CS-C-000221",
+   "record": "lk_practices:colombo-lightwells-privacy",
+   "concept": "CS-C-000221",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=colombo-lightwells-privacy] climates=\"hot-humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:cooking-timing/CS-C-000005",
+   "record": "lk_practices:cooking-timing",
+   "concept": "CS-C-000005",
+   "field": "heat_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=cooking-timing] heat_type=\"dry\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:cooking-timing/CS-C-000030",
+   "record": "lk_practices:cooking-timing",
+   "concept": "CS-C-000030",
+   "field": "settings",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=cooking-timing] settings=\"home\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:cooking-timing/CS-C-000222",
+   "record": "lk_practices:cooking-timing",
+   "concept": "CS-C-000222",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=cooking-timing] climates=\"hot-dry\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:cool-roof-views-africa/CS-C-000004",
+   "record": "lk_practices:cool-roof-views-africa",
+   "concept": "CS-C-000004",
+   "field": "heat_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=cool-roof-views-africa] heat_type=\"humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:cool-roof-views-africa/CS-C-000005",
+   "record": "lk_practices:cool-roof-views-africa",
+   "concept": "CS-C-000005",
+   "field": "heat_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=cool-roof-views-africa] heat_type=\"dry\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:cool-roof-views-africa/CS-C-000030",
+   "record": "lk_practices:cool-roof-views-africa",
+   "concept": "CS-C-000030",
+   "field": "settings",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=cool-roof-views-africa] settings=\"home\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:cool-roof-views-africa/CS-C-000221",
+   "record": "lk_practices:cool-roof-views-africa",
+   "concept": "CS-C-000221",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=cool-roof-views-africa] climates=\"hot-humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:cool-roof-views-africa/CS-C-000222",
+   "record": "lk_practices:cool-roof-views-africa",
+   "concept": "CS-C-000222",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=cool-roof-views-africa] climates=\"hot-dry\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:courtyards-lanes/CS-C-000005",
+   "record": "lk_practices:courtyards-lanes",
+   "concept": "CS-C-000005",
+   "field": "heat_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=courtyards-lanes] heat_type=\"dry\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:courtyards-lanes/CS-C-000030",
+   "record": "lk_practices:courtyards-lanes",
+   "concept": "CS-C-000030",
+   "field": "settings",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=courtyards-lanes] settings=\"home\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:courtyards-lanes/CS-C-000222",
+   "record": "lk_practices:courtyards-lanes",
+   "concept": "CS-C-000222",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=courtyards-lanes] climates=\"hot-dry\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:delga-shadow-to-shadow/CS-C-000005",
+   "record": "lk_practices:delga-shadow-to-shadow",
+   "concept": "CS-C-000005",
+   "field": "heat_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=delga-shadow-to-shadow] heat_type=\"dry\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:delga-shadow-to-shadow/CS-C-000030",
+   "record": "lk_practices:delga-shadow-to-shadow",
+   "concept": "CS-C-000030",
+   "field": "settings",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=delga-shadow-to-shadow] settings=\"home\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:delga-shadow-to-shadow/CS-C-000222",
+   "record": "lk_practices:delga-shadow-to-shadow",
+   "concept": "CS-C-000222",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=delga-shadow-to-shadow] climates=\"hot-dry\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:double-height-mud-house/CS-C-000004",
+   "record": "lk_practices:double-height-mud-house",
+   "concept": "CS-C-000004",
+   "field": "heat_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=double-height-mud-house] heat_type=\"humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:double-height-mud-house/CS-C-000030",
+   "record": "lk_practices:double-height-mud-house",
+   "concept": "CS-C-000030",
+   "field": "settings",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=double-height-mud-house] settings=\"home\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:double-height-mud-house/CS-C-000221",
+   "record": "lk_practices:double-height-mud-house",
+   "concept": "CS-C-000221",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=double-height-mud-house] climates=\"hot-humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:egypt-malqaf/CS-C-000005",
+   "record": "lk_practices:egypt-malqaf",
+   "concept": "CS-C-000005",
+   "field": "heat_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=egypt-malqaf] heat_type=\"dry\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:egypt-malqaf/CS-C-000030",
+   "record": "lk_practices:egypt-malqaf",
+   "concept": "CS-C-000030",
+   "field": "settings",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=egypt-malqaf] settings=\"home\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:egypt-malqaf/CS-C-000222",
+   "record": "lk_practices:egypt-malqaf",
+   "concept": "CS-C-000222",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=egypt-malqaf] climates=\"hot-dry\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:faisalabad-rooftop-nights/CS-C-000003",
+   "record": "lk_practices:faisalabad-rooftop-nights",
+   "concept": "CS-C-000003",
+   "field": "heat_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=faisalabad-rooftop-nights] heat_type=\"hot-nights\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:faisalabad-rooftop-nights/CS-C-000005",
+   "record": "lk_practices:faisalabad-rooftop-nights",
+   "concept": "CS-C-000005",
+   "field": "heat_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=faisalabad-rooftop-nights] heat_type=\"dry\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:faisalabad-rooftop-nights/CS-C-000030",
+   "record": "lk_practices:faisalabad-rooftop-nights",
+   "concept": "CS-C-000030",
+   "field": "settings",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=faisalabad-rooftop-nights] settings=\"home\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:faisalabad-rooftop-nights/CS-C-000222",
+   "record": "lk_practices:faisalabad-rooftop-nights",
+   "concept": "CS-C-000222",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=faisalabad-rooftop-nights] climates=\"hot-dry\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:floor-wetting/CS-C-000003",
+   "record": "lk_practices:floor-wetting",
+   "concept": "CS-C-000003",
+   "field": "heat_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=floor-wetting] heat_type=\"hot-nights\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:floor-wetting/CS-C-000005",
+   "record": "lk_practices:floor-wetting",
+   "concept": "CS-C-000005",
+   "field": "heat_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=floor-wetting] heat_type=\"dry\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:floor-wetting/CS-C-000030",
+   "record": "lk_practices:floor-wetting",
+   "concept": "CS-C-000030",
+   "field": "settings",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=floor-wetting] settings=\"home\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:gambia-farm-shade/CS-C-000004",
+   "record": "lk_practices:gambia-farm-shade",
+   "concept": "CS-C-000004",
+   "field": "heat_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=gambia-farm-shade] heat_type=\"humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:gambia-farm-shade/CS-C-000005",
+   "record": "lk_practices:gambia-farm-shade",
+   "concept": "CS-C-000005",
+   "field": "heat_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=gambia-farm-shade] heat_type=\"dry\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:gambia-farm-shade/CS-C-000032",
+   "record": "lk_practices:gambia-farm-shade",
+   "concept": "CS-C-000032",
+   "field": "settings",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=gambia-farm-shade] settings=\"work\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:gambia-farm-shade/CS-C-000221",
+   "record": "lk_practices:gambia-farm-shade",
+   "concept": "CS-C-000221",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=gambia-farm-shade] climates=\"hot-humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:gambia-farm-shade/CS-C-000222",
+   "record": "lk_practices:gambia-farm-shade",
+   "concept": "CS-C-000222",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=gambia-farm-shade] climates=\"hot-dry\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:garment-line-water/CS-C-000004",
+   "record": "lk_practices:garment-line-water",
+   "concept": "CS-C-000004",
+   "field": "heat_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=garment-line-water] heat_type=\"humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:garment-line-water/CS-C-000032",
+   "record": "lk_practices:garment-line-water",
+   "concept": "CS-C-000032",
+   "field": "settings",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=garment-line-water] settings=\"work\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:garment-line-water/CS-C-000221",
+   "record": "lk_practices:garment-line-water",
+   "concept": "CS-C-000221",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=garment-line-water] climates=\"hot-humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:hoian-alleys-houses/CS-C-000004",
+   "record": "lk_practices:hoian-alleys-houses",
+   "concept": "CS-C-000004",
+   "field": "heat_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=hoian-alleys-houses] heat_type=\"humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:hoian-alleys-houses/CS-C-000030",
+   "record": "lk_practices:hoian-alleys-houses",
+   "concept": "CS-C-000030",
+   "field": "settings",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=hoian-alleys-houses] settings=\"home\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:hoian-alleys-houses/CS-C-000221",
+   "record": "lk_practices:hoian-alleys-houses",
+   "concept": "CS-C-000221",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=hoian-alleys-houses] climates=\"hot-humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:home-remedies/CS-C-000005",
+   "record": "lk_practices:home-remedies",
+   "concept": "CS-C-000005",
+   "field": "heat_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=home-remedies] heat_type=\"dry\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:home-remedies/CS-C-000030",
+   "record": "lk_practices:home-remedies",
+   "concept": "CS-C-000030",
+   "field": "settings",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=home-remedies] settings=\"home\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:home-remedies/CS-C-000222",
+   "record": "lk_practices:home-remedies",
+   "concept": "CS-C-000222",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=home-remedies] climates=\"hot-dry\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:homestead-shade-chakaria/CS-C-000004",
+   "record": "lk_practices:homestead-shade-chakaria",
+   "concept": "CS-C-000004",
+   "field": "heat_type",
+   "method": "direct",
+   "reason": "humid heat on a coast: both are named by the value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=homestead-shade-chakaria] heat_type=\"coastal-humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:homestead-shade-chakaria/CS-C-000030",
+   "record": "lk_practices:homestead-shade-chakaria",
+   "concept": "CS-C-000030",
+   "field": "settings",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=homestead-shade-chakaria] settings=\"home\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:homestead-shade-chakaria/CS-C-000221",
+   "record": "lk_practices:homestead-shade-chakaria",
+   "concept": "CS-C-000221",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=homestead-shade-chakaria] climates=\"hot-humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:homestead-shade-chakaria/CS-C-000223",
+   "record": "lk_practices:homestead-shade-chakaria",
+   "concept": "CS-C-000223",
+   "field": "heat_type",
+   "method": "direct",
+   "reason": "humid heat on a coast: both are named by the value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=homestead-shade-chakaria] heat_type=\"coastal-humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:infant-feeding-heat/CS-C-000004",
+   "record": "lk_practices:infant-feeding-heat",
+   "concept": "CS-C-000004",
+   "field": "heat_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=infant-feeding-heat] heat_type=\"humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:infant-feeding-heat/CS-C-000005",
+   "record": "lk_practices:infant-feeding-heat",
+   "concept": "CS-C-000005",
+   "field": "heat_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=infant-feeding-heat] heat_type=\"dry\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:infant-feeding-heat/CS-C-000030",
+   "record": "lk_practices:infant-feeding-heat",
+   "concept": "CS-C-000030",
+   "field": "settings",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=infant-feeding-heat] settings=\"home\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:infant-feeding-heat/CS-C-000221",
+   "record": "lk_practices:infant-feeding-heat",
+   "concept": "CS-C-000221",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=infant-feeding-heat] climates=\"hot-humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:infant-feeding-heat/CS-C-000222",
+   "record": "lk_practices:infant-feeding-heat",
+   "concept": "CS-C-000222",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=infant-feeding-heat] climates=\"hot-dry\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:injera-bakers-rest/CS-C-000032",
+   "record": "lk_practices:injera-bakers-rest",
+   "concept": "CS-C-000032",
+   "field": "settings",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=injera-bakers-rest] settings=\"work\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:isabela-campus/CS-C-000004",
+   "record": "lk_practices:isabela-campus",
+   "concept": "CS-C-000004",
+   "field": "heat_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=isabela-campus] heat_type=\"humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:isabela-campus/CS-C-000035",
+   "record": "lk_practices:isabela-campus",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=isabela-campus] settings=\"public\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:isabela-campus/CS-C-000221",
+   "record": "lk_practices:isabela-campus",
+   "concept": "CS-C-000221",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=isabela-campus] climates=\"hot-humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:jaffna-courtyard/CS-C-000005",
+   "record": "lk_practices:jaffna-courtyard",
+   "concept": "CS-C-000005",
+   "field": "heat_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=jaffna-courtyard] heat_type=\"dry\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:jaffna-courtyard/CS-C-000030",
+   "record": "lk_practices:jaffna-courtyard",
+   "concept": "CS-C-000030",
+   "field": "settings",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=jaffna-courtyard] settings=\"home\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:jaffna-courtyard/CS-C-000222",
+   "record": "lk_practices:jaffna-courtyard",
+   "concept": "CS-C-000222",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=jaffna-courtyard] climates=\"hot-dry\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:joglo-roof-openings/CS-C-000004",
+   "record": "lk_practices:joglo-roof-openings",
+   "concept": "CS-C-000004",
+   "field": "heat_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=joglo-roof-openings] heat_type=\"humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:joglo-roof-openings/CS-C-000030",
+   "record": "lk_practices:joglo-roof-openings",
+   "concept": "CS-C-000030",
+   "field": "settings",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=joglo-roof-openings] settings=\"home\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:joglo-roof-openings/CS-C-000221",
+   "record": "lk_practices:joglo-roof-openings",
+   "concept": "CS-C-000221",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=joglo-roof-openings] climates=\"hot-humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:karachi-lemonade-lassi/CS-C-000004",
+   "record": "lk_practices:karachi-lemonade-lassi",
+   "concept": "CS-C-000004",
+   "field": "heat_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=karachi-lemonade-lassi] heat_type=\"humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:karachi-lemonade-lassi/CS-C-000030",
+   "record": "lk_practices:karachi-lemonade-lassi",
+   "concept": "CS-C-000030",
+   "field": "settings",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=karachi-lemonade-lassi] settings=\"home\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:karachi-lemonade-lassi/CS-C-000221",
+   "record": "lk_practices:karachi-lemonade-lassi",
+   "concept": "CS-C-000221",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=karachi-lemonade-lassi] climates=\"hot-humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:khmer-eaves-roofs/CS-C-000004",
+   "record": "lk_practices:khmer-eaves-roofs",
+   "concept": "CS-C-000004",
+   "field": "heat_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=khmer-eaves-roofs] heat_type=\"humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:khmer-eaves-roofs/CS-C-000030",
+   "record": "lk_practices:khmer-eaves-roofs",
+   "concept": "CS-C-000030",
+   "field": "settings",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=khmer-eaves-roofs] settings=\"home\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:kilifi-mothers-shade/CS-C-000004",
+   "record": "lk_practices:kilifi-mothers-shade",
+   "concept": "CS-C-000004",
+   "field": "heat_type",
+   "method": "direct",
+   "reason": "humid heat on a coast: both are named by the value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=kilifi-mothers-shade] heat_type=\"coastal-humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:kilifi-mothers-shade/CS-C-000030",
+   "record": "lk_practices:kilifi-mothers-shade",
+   "concept": "CS-C-000030",
+   "field": "settings",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=kilifi-mothers-shade] settings=\"home\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:kilifi-mothers-shade/CS-C-000221",
+   "record": "lk_practices:kilifi-mothers-shade",
+   "concept": "CS-C-000221",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=kilifi-mothers-shade] climates=\"hot-humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:kilifi-mothers-shade/CS-C-000223",
+   "record": "lk_practices:kilifi-mothers-shade",
+   "concept": "CS-C-000223",
+   "field": "heat_type",
+   "method": "direct",
+   "reason": "humid heat on a coast: both are named by the value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=kilifi-mothers-shade] heat_type=\"coastal-humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:kiln-clothing/CS-C-000004",
+   "record": "lk_practices:kiln-clothing",
+   "concept": "CS-C-000004",
+   "field": "heat_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=kiln-clothing] heat_type=\"humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:kiln-clothing/CS-C-000032",
+   "record": "lk_practices:kiln-clothing",
+   "concept": "CS-C-000032",
+   "field": "settings",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=kiln-clothing] settings=\"work\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:kiln-clothing/CS-C-000221",
+   "record": "lk_practices:kiln-clothing",
+   "concept": "CS-C-000221",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=kiln-clothing] climates=\"hot-humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:kutcha-roofs/CS-C-000005",
+   "record": "lk_practices:kutcha-roofs",
+   "concept": "CS-C-000005",
+   "field": "heat_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=kutcha-roofs] heat_type=\"dry\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:kutcha-roofs/CS-C-000030",
+   "record": "lk_practices:kutcha-roofs",
+   "concept": "CS-C-000030",
+   "field": "settings",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=kutcha-roofs] settings=\"home\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:kutcha-roofs/CS-C-000222",
+   "record": "lk_practices:kutcha-roofs",
+   "concept": "CS-C-000222",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=kutcha-roofs] climates=\"hot-dry\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:lime-coating/CS-C-000005",
+   "record": "lk_practices:lime-coating",
+   "concept": "CS-C-000005",
+   "field": "heat_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=lime-coating] heat_type=\"dry\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:lime-coating/CS-C-000030",
+   "record": "lk_practices:lime-coating",
+   "concept": "CS-C-000030",
+   "field": "settings",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=lime-coating] settings=\"home\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:lime-coating/CS-C-000222",
+   "record": "lk_practices:lime-coating",
+   "concept": "CS-C-000222",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=lime-coating] climates=\"hot-dry\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:livestock-pot-water/CS-C-000005",
+   "record": "lk_practices:livestock-pot-water",
+   "concept": "CS-C-000005",
+   "field": "heat_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=livestock-pot-water] heat_type=\"dry\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:livestock-pot-water/CS-C-000222",
+   "record": "lk_practices:livestock-pot-water",
+   "concept": "CS-C-000222",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=livestock-pot-water] climates=\"hot-dry\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:livestock-sheds/CS-C-000005",
+   "record": "lk_practices:livestock-sheds",
+   "concept": "CS-C-000005",
+   "field": "heat_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=livestock-sheds] heat_type=\"dry\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:livestock-sheds/CS-C-000222",
+   "record": "lk_practices:livestock-sheds",
+   "concept": "CS-C-000222",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=livestock-sheds] climates=\"hot-dry\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:lk-dryzone-water/CS-C-000005",
+   "record": "lk_practices:lk-dryzone-water",
+   "concept": "CS-C-000005",
+   "field": "heat_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=lk-dryzone-water] heat_type=\"dry\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:lk-dryzone-water/CS-C-000030",
+   "record": "lk_practices:lk-dryzone-water",
+   "concept": "CS-C-000030",
+   "field": "settings",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=lk-dryzone-water] settings=\"home\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:lk-dryzone-water/CS-C-000032",
+   "record": "lk_practices:lk-dryzone-water",
+   "concept": "CS-C-000032",
+   "field": "settings",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=lk-dryzone-water] settings=\"work\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:lk-dryzone-water/CS-C-000222",
+   "record": "lk_practices:lk-dryzone-water",
+   "concept": "CS-C-000222",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=lk-dryzone-water] climates=\"hot-dry\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:loose-cotton-clothing/CS-C-000004",
+   "record": "lk_practices:loose-cotton-clothing",
+   "concept": "CS-C-000004",
+   "field": "heat_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=loose-cotton-clothing] heat_type=\"humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:loose-cotton-clothing/CS-C-000005",
+   "record": "lk_practices:loose-cotton-clothing",
+   "concept": "CS-C-000005",
+   "field": "heat_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=loose-cotton-clothing] heat_type=\"dry\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:loose-cotton-clothing/CS-C-000030",
+   "record": "lk_practices:loose-cotton-clothing",
+   "concept": "CS-C-000030",
+   "field": "settings",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=loose-cotton-clothing] settings=\"home\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:loose-cotton-clothing/CS-C-000032",
+   "record": "lk_practices:loose-cotton-clothing",
+   "concept": "CS-C-000032",
+   "field": "settings",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=loose-cotton-clothing] settings=\"work\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:loose-cotton-clothing/CS-C-000035",
+   "record": "lk_practices:loose-cotton-clothing",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=loose-cotton-clothing] settings=\"public\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:loose-cotton-clothing/CS-C-000221",
+   "record": "lk_practices:loose-cotton-clothing",
+   "concept": "CS-C-000221",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=loose-cotton-clothing] climates=\"hot-humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:loose-cotton-clothing/CS-C-000222",
+   "record": "lk_practices:loose-cotton-clothing",
+   "concept": "CS-C-000222",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=loose-cotton-clothing] climates=\"hot-dry\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:makassar-fans-nights/CS-C-000003",
+   "record": "lk_practices:makassar-fans-nights",
+   "concept": "CS-C-000003",
+   "field": "heat_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=makassar-fans-nights] heat_type=\"hot-nights\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:makassar-fans-nights/CS-C-000004",
+   "record": "lk_practices:makassar-fans-nights",
+   "concept": "CS-C-000004",
+   "field": "heat_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=makassar-fans-nights] heat_type=\"humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:makassar-fans-nights/CS-C-000030",
+   "record": "lk_practices:makassar-fans-nights",
+   "concept": "CS-C-000030",
+   "field": "settings",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=makassar-fans-nights] settings=\"home\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:makassar-fans-nights/CS-C-000221",
+   "record": "lk_practices:makassar-fans-nights",
+   "concept": "CS-C-000221",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=makassar-fans-nights] climates=\"hot-humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:malay-raised-houses/CS-C-000004",
+   "record": "lk_practices:malay-raised-houses",
+   "concept": "CS-C-000004",
+   "field": "heat_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=malay-raised-houses] heat_type=\"humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:malay-raised-houses/CS-C-000030",
+   "record": "lk_practices:malay-raised-houses",
+   "concept": "CS-C-000030",
+   "field": "settings",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=malay-raised-houses] settings=\"home\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:malay-raised-houses/CS-C-000221",
+   "record": "lk_practices:malay-raised-houses",
+   "concept": "CS-C-000221",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=malay-raised-houses] climates=\"hot-humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:matka/CS-C-000005",
+   "record": "lk_practices:matka",
+   "concept": "CS-C-000005",
+   "field": "heat_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=matka] heat_type=\"dry\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:matka/CS-C-000030",
+   "record": "lk_practices:matka",
+   "concept": "CS-C-000030",
+   "field": "settings",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=matka] settings=\"home\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:matka/CS-C-000035",
+   "record": "lk_practices:matka",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=matka] settings=\"public\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:matka/CS-C-000222",
+   "record": "lk_practices:matka",
+   "concept": "CS-C-000222",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=matka] climates=\"hot-dry\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:neighbour-warnings/CS-C-000005",
+   "record": "lk_practices:neighbour-warnings",
+   "concept": "CS-C-000005",
+   "field": "heat_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=neighbour-warnings] heat_type=\"dry\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:neighbour-warnings/CS-C-000030",
+   "record": "lk_practices:neighbour-warnings",
+   "concept": "CS-C-000030",
+   "field": "settings",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=neighbour-warnings] settings=\"home\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:neighbour-warnings/CS-C-000035",
+   "record": "lk_practices:neighbour-warnings",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=neighbour-warnings] settings=\"public\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:neighbour-warnings/CS-C-000222",
+   "record": "lk_practices:neighbour-warnings",
+   "concept": "CS-C-000222",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=neighbour-warnings] climates=\"hot-dry\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:nepal-worker-shade/CS-C-000004",
+   "record": "lk_practices:nepal-worker-shade",
+   "concept": "CS-C-000004",
+   "field": "heat_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=nepal-worker-shade] heat_type=\"humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:nepal-worker-shade/CS-C-000005",
+   "record": "lk_practices:nepal-worker-shade",
+   "concept": "CS-C-000005",
+   "field": "heat_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=nepal-worker-shade] heat_type=\"dry\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:nepal-worker-shade/CS-C-000032",
+   "record": "lk_practices:nepal-worker-shade",
+   "concept": "CS-C-000032",
+   "field": "settings",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=nepal-worker-shade] settings=\"work\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:nepal-worker-shade/CS-C-000221",
+   "record": "lk_practices:nepal-worker-shade",
+   "concept": "CS-C-000221",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=nepal-worker-shade] climates=\"hot-humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:nubian-vault-burkina/CS-C-000005",
+   "record": "lk_practices:nubian-vault-burkina",
+   "concept": "CS-C-000005",
+   "field": "heat_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=nubian-vault-burkina] heat_type=\"dry\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:nubian-vault-burkina/CS-C-000030",
+   "record": "lk_practices:nubian-vault-burkina",
+   "concept": "CS-C-000030",
+   "field": "settings",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=nubian-vault-burkina] settings=\"home\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:nubian-vault-burkina/CS-C-000222",
+   "record": "lk_practices:nubian-vault-burkina",
+   "concept": "CS-C-000222",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=nubian-vault-burkina] climates=\"hot-dry\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:phnompenh-garment-relief/CS-C-000004",
+   "record": "lk_practices:phnompenh-garment-relief",
+   "concept": "CS-C-000004",
+   "field": "heat_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=phnompenh-garment-relief] heat_type=\"humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:phnompenh-garment-relief/CS-C-000032",
+   "record": "lk_practices:phnompenh-garment-relief",
+   "concept": "CS-C-000032",
+   "field": "settings",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=phnompenh-garment-relief] settings=\"work\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:phnompenh-garment-relief/CS-C-000221",
+   "record": "lk_practices:phnompenh-garment-relief",
+   "concept": "CS-C-000221",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=phnompenh-garment-relief] climates=\"hot-humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:plan-homemade-drinks/CS-C-000004",
+   "record": "lk_practices:plan-homemade-drinks",
+   "concept": "CS-C-000004",
+   "field": "heat_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=plan-homemade-drinks] heat_type=\"humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:plan-homemade-drinks/CS-C-000005",
+   "record": "lk_practices:plan-homemade-drinks",
+   "concept": "CS-C-000005",
+   "field": "heat_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=plan-homemade-drinks] heat_type=\"dry\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:plan-homemade-drinks/CS-C-000030",
+   "record": "lk_practices:plan-homemade-drinks",
+   "concept": "CS-C-000030",
+   "field": "settings",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=plan-homemade-drinks] settings=\"home\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:plan-homemade-drinks/CS-C-000221",
+   "record": "lk_practices:plan-homemade-drinks",
+   "concept": "CS-C-000221",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=plan-homemade-drinks] climates=\"hot-humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:plan-homemade-drinks/CS-C-000222",
+   "record": "lk_practices:plan-homemade-drinks",
+   "concept": "CS-C-000222",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=plan-homemade-drinks] climates=\"hot-dry\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:plan-light-roofs/CS-C-000004",
+   "record": "lk_practices:plan-light-roofs",
+   "concept": "CS-C-000004",
+   "field": "heat_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=plan-light-roofs] heat_type=\"humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:plan-light-roofs/CS-C-000005",
+   "record": "lk_practices:plan-light-roofs",
+   "concept": "CS-C-000005",
+   "field": "heat_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=plan-light-roofs] heat_type=\"dry\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:plan-light-roofs/CS-C-000030",
+   "record": "lk_practices:plan-light-roofs",
+   "concept": "CS-C-000030",
+   "field": "settings",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=plan-light-roofs] settings=\"home\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:plan-light-roofs/CS-C-000222",
+   "record": "lk_practices:plan-light-roofs",
+   "concept": "CS-C-000222",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=plan-light-roofs] climates=\"hot-dry\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:public-water/CS-C-000004",
+   "record": "lk_practices:public-water",
+   "concept": "CS-C-000004",
+   "field": "heat_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=public-water] heat_type=\"humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:public-water/CS-C-000005",
+   "record": "lk_practices:public-water",
+   "concept": "CS-C-000005",
+   "field": "heat_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=public-water] heat_type=\"dry\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:public-water/CS-C-000035",
+   "record": "lk_practices:public-water",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=public-water] settings=\"public\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:public-water/CS-C-000221",
+   "record": "lk_practices:public-water",
+   "concept": "CS-C-000221",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=public-water] climates=\"hot-humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:public-water/CS-C-000222",
+   "record": "lk_practices:public-water",
+   "concept": "CS-C-000222",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=public-water] climates=\"hot-dry\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:rajasthani-garments/CS-C-000005",
+   "record": "lk_practices:rajasthani-garments",
+   "concept": "CS-C-000005",
+   "field": "heat_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=rajasthani-garments] heat_type=\"dry\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:rajasthani-garments/CS-C-000032",
+   "record": "lk_practices:rajasthani-garments",
+   "concept": "CS-C-000032",
+   "field": "settings",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=rajasthani-garments] settings=\"work\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:rajasthani-garments/CS-C-000035",
+   "record": "lk_practices:rajasthani-garments",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=rajasthani-garments] settings=\"public\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:rajasthani-garments/CS-C-000222",
+   "record": "lk_practices:rajasthani-garments",
+   "concept": "CS-C-000222",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=rajasthani-garments] climates=\"hot-dry\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:rest-breaks/CS-C-000004",
+   "record": "lk_practices:rest-breaks",
+   "concept": "CS-C-000004",
+   "field": "heat_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=rest-breaks] heat_type=\"humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:rest-breaks/CS-C-000032",
+   "record": "lk_practices:rest-breaks",
+   "concept": "CS-C-000032",
+   "field": "settings",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=rest-breaks] settings=\"work\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:rest-breaks/CS-C-000221",
+   "record": "lk_practices:rest-breaks",
+   "concept": "CS-C-000221",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=rest-breaks] climates=\"hot-humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:rickshaw-wet-towels/CS-C-000004",
+   "record": "lk_practices:rickshaw-wet-towels",
+   "concept": "CS-C-000004",
+   "field": "heat_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=rickshaw-wet-towels] heat_type=\"humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:rickshaw-wet-towels/CS-C-000032",
+   "record": "lk_practices:rickshaw-wet-towels",
+   "concept": "CS-C-000032",
+   "field": "settings",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=rickshaw-wet-towels] settings=\"work\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:rickshaw-wet-towels/CS-C-000035",
+   "record": "lk_practices:rickshaw-wet-towels",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=rickshaw-wet-towels] settings=\"public\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:rickshaw-wet-towels/CS-C-000221",
+   "record": "lk_practices:rickshaw-wet-towels",
+   "concept": "CS-C-000221",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=rickshaw-wet-towels] climates=\"hot-humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:satkhira-water-summer/CS-C-000004",
+   "record": "lk_practices:satkhira-water-summer",
+   "concept": "CS-C-000004",
+   "field": "heat_type",
+   "method": "direct",
+   "reason": "humid heat on a coast: both are named by the value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=satkhira-water-summer] heat_type=\"coastal-humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:satkhira-water-summer/CS-C-000030",
+   "record": "lk_practices:satkhira-water-summer",
+   "concept": "CS-C-000030",
+   "field": "settings",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=satkhira-water-summer] settings=\"home\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:satkhira-water-summer/CS-C-000032",
+   "record": "lk_practices:satkhira-water-summer",
+   "concept": "CS-C-000032",
+   "field": "settings",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=satkhira-water-summer] settings=\"work\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:satkhira-water-summer/CS-C-000221",
+   "record": "lk_practices:satkhira-water-summer",
+   "concept": "CS-C-000221",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=satkhira-water-summer] climates=\"hot-humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:satkhira-water-summer/CS-C-000223",
+   "record": "lk_practices:satkhira-water-summer",
+   "concept": "CS-C-000223",
+   "field": "heat_type",
+   "method": "direct",
+   "reason": "humid heat on a coast: both are named by the value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=satkhira-water-summer] heat_type=\"coastal-humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:segamat-school-mapping/CS-C-000004",
+   "record": "lk_practices:segamat-school-mapping",
+   "concept": "CS-C-000004",
+   "field": "heat_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=segamat-school-mapping] heat_type=\"humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:segamat-school-mapping/CS-C-000035",
+   "record": "lk_practices:segamat-school-mapping",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=segamat-school-mapping] settings=\"public\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:segamat-school-mapping/CS-C-000221",
+   "record": "lk_practices:segamat-school-mapping",
+   "concept": "CS-C-000221",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=segamat-school-mapping] climates=\"hot-humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:sg-rest-ice-ppe/CS-C-000004",
+   "record": "lk_practices:sg-rest-ice-ppe",
+   "concept": "CS-C-000004",
+   "field": "heat_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=sg-rest-ice-ppe] heat_type=\"humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:sg-rest-ice-ppe/CS-C-000032",
+   "record": "lk_practices:sg-rest-ice-ppe",
+   "concept": "CS-C-000032",
+   "field": "settings",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=sg-rest-ice-ppe] settings=\"work\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:sg-rest-ice-ppe/CS-C-000221",
+   "record": "lk_practices:sg-rest-ice-ppe",
+   "concept": "CS-C-000221",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=sg-rest-ice-ppe] climates=\"hot-humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:sg-work-rest-cycles/CS-C-000004",
+   "record": "lk_practices:sg-work-rest-cycles",
+   "concept": "CS-C-000004",
+   "field": "heat_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=sg-work-rest-cycles] heat_type=\"humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:sg-work-rest-cycles/CS-C-000032",
+   "record": "lk_practices:sg-work-rest-cycles",
+   "concept": "CS-C-000032",
+   "field": "settings",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=sg-work-rest-cycles] settings=\"work\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:sg-work-rest-cycles/CS-C-000221",
+   "record": "lk_practices:sg-work-rest-cycles",
+   "concept": "CS-C-000221",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=sg-work-rest-cycles] climates=\"hot-humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:siaya-mat-ceilings/CS-C-000004",
+   "record": "lk_practices:siaya-mat-ceilings",
+   "concept": "CS-C-000004",
+   "field": "heat_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=siaya-mat-ceilings] heat_type=\"humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:siaya-mat-ceilings/CS-C-000030",
+   "record": "lk_practices:siaya-mat-ceilings",
+   "concept": "CS-C-000030",
+   "field": "settings",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=siaya-mat-ceilings] settings=\"home\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:siaya-mat-ceilings/CS-C-000221",
+   "record": "lk_practices:siaya-mat-ceilings",
+   "concept": "CS-C-000221",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=siaya-mat-ceilings] climates=\"hot-humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:simalungun-house/CS-C-000004",
+   "record": "lk_practices:simalungun-house",
+   "concept": "CS-C-000004",
+   "field": "heat_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=simalungun-house] heat_type=\"humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:simalungun-house/CS-C-000030",
+   "record": "lk_practices:simalungun-house",
+   "concept": "CS-C-000030",
+   "field": "settings",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=simalungun-house] settings=\"home\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:sindh-vernacular-retrofit/CS-C-000004",
+   "record": "lk_practices:sindh-vernacular-retrofit",
+   "concept": "CS-C-000004",
+   "field": "heat_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=sindh-vernacular-retrofit] heat_type=\"humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:sindh-vernacular-retrofit/CS-C-000005",
+   "record": "lk_practices:sindh-vernacular-retrofit",
+   "concept": "CS-C-000005",
+   "field": "heat_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=sindh-vernacular-retrofit] heat_type=\"dry\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:sindh-vernacular-retrofit/CS-C-000030",
+   "record": "lk_practices:sindh-vernacular-retrofit",
+   "concept": "CS-C-000030",
+   "field": "settings",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=sindh-vernacular-retrofit] settings=\"home\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:sindh-vernacular-retrofit/CS-C-000222",
+   "record": "lk_practices:sindh-vernacular-retrofit",
+   "concept": "CS-C-000222",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=sindh-vernacular-retrofit] climates=\"hot-dry\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:site-water-shade/CS-C-000004",
+   "record": "lk_practices:site-water-shade",
+   "concept": "CS-C-000004",
+   "field": "heat_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=site-water-shade] heat_type=\"humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:site-water-shade/CS-C-000005",
+   "record": "lk_practices:site-water-shade",
+   "concept": "CS-C-000005",
+   "field": "heat_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=site-water-shade] heat_type=\"dry\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:site-water-shade/CS-C-000032",
+   "record": "lk_practices:site-water-shade",
+   "concept": "CS-C-000032",
+   "field": "settings",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=site-water-shade] settings=\"work\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:site-water-shade/CS-C-000222",
+   "record": "lk_practices:site-water-shade",
+   "concept": "CS-C-000222",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=site-water-shade] climates=\"hot-dry\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:sleeping-cool/CS-C-000003",
+   "record": "lk_practices:sleeping-cool",
+   "concept": "CS-C-000003",
+   "field": "heat_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=sleeping-cool] heat_type=\"hot-nights\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:sleeping-cool/CS-C-000004",
+   "record": "lk_practices:sleeping-cool",
+   "concept": "CS-C-000004",
+   "field": "heat_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=sleeping-cool] heat_type=\"humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:sleeping-cool/CS-C-000005",
+   "record": "lk_practices:sleeping-cool",
+   "concept": "CS-C-000005",
+   "field": "heat_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=sleeping-cool] heat_type=\"dry\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:sleeping-cool/CS-C-000030",
+   "record": "lk_practices:sleeping-cool",
+   "concept": "CS-C-000030",
+   "field": "settings",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=sleeping-cool] settings=\"home\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:sleeping-cool/CS-C-000221",
+   "record": "lk_practices:sleeping-cool",
+   "concept": "CS-C-000221",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=sleeping-cool] climates=\"hot-humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:stilt-house/CS-C-000004",
+   "record": "lk_practices:stilt-house",
+   "concept": "CS-C-000004",
+   "field": "heat_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=stilt-house] heat_type=\"humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:stilt-house/CS-C-000030",
+   "record": "lk_practices:stilt-house",
+   "concept": "CS-C-000030",
+   "field": "settings",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=stilt-house] settings=\"home\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:straw-roofs/CS-C-000004",
+   "record": "lk_practices:straw-roofs",
+   "concept": "CS-C-000004",
+   "field": "heat_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=straw-roofs] heat_type=\"humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:straw-roofs/CS-C-000030",
+   "record": "lk_practices:straw-roofs",
+   "concept": "CS-C-000030",
+   "field": "settings",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=straw-roofs] settings=\"home\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:straw-roofs/CS-C-000221",
+   "record": "lk_practices:straw-roofs",
+   "concept": "CS-C-000221",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=straw-roofs] climates=\"hot-humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:street-shade/CS-C-000004",
+   "record": "lk_practices:street-shade",
+   "concept": "CS-C-000004",
+   "field": "heat_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=street-shade] heat_type=\"humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:street-shade/CS-C-000035",
+   "record": "lk_practices:street-shade",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=street-shade] settings=\"neighbourhood\""
+    },
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=street-shade] settings=\"public\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:street-shade/CS-C-000221",
+   "record": "lk_practices:street-shade",
+   "concept": "CS-C-000221",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=street-shade] climates=\"hot-humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:sugarcane-shade-layers/CS-C-000004",
+   "record": "lk_practices:sugarcane-shade-layers",
+   "concept": "CS-C-000004",
+   "field": "heat_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=sugarcane-shade-layers] heat_type=\"humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:sugarcane-shade-layers/CS-C-000032",
+   "record": "lk_practices:sugarcane-shade-layers",
+   "concept": "CS-C-000032",
+   "field": "settings",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=sugarcane-shade-layers] settings=\"work\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:sumba-site-pace/CS-C-000004",
+   "record": "lk_practices:sumba-site-pace",
+   "concept": "CS-C-000004",
+   "field": "heat_type",
+   "method": "direct",
+   "reason": "humid heat on a coast: both are named by the value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=sumba-site-pace] heat_type=\"coastal-humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:sumba-site-pace/CS-C-000032",
+   "record": "lk_practices:sumba-site-pace",
+   "concept": "CS-C-000032",
+   "field": "settings",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=sumba-site-pace] settings=\"work\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:sumba-site-pace/CS-C-000221",
+   "record": "lk_practices:sumba-site-pace",
+   "concept": "CS-C-000221",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=sumba-site-pace] climates=\"hot-humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:sumba-site-pace/CS-C-000223",
+   "record": "lk_practices:sumba-site-pace",
+   "concept": "CS-C-000223",
+   "field": "heat_type",
+   "method": "direct",
+   "reason": "humid heat on a coast: both are named by the value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=sumba-site-pace] heat_type=\"coastal-humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:summer-foods/CS-C-000005",
+   "record": "lk_practices:summer-foods",
+   "concept": "CS-C-000005",
+   "field": "heat_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=summer-foods] heat_type=\"dry\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:summer-foods/CS-C-000030",
+   "record": "lk_practices:summer-foods",
+   "concept": "CS-C-000030",
+   "field": "settings",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=summer-foods] settings=\"home\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:summer-foods/CS-C-000222",
+   "record": "lk_practices:summer-foods",
+   "concept": "CS-C-000222",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=summer-foods] climates=\"hot-dry\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:summer-meat-avoidance/CS-C-000004",
+   "record": "lk_practices:summer-meat-avoidance",
+   "concept": "CS-C-000004",
+   "field": "heat_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=summer-meat-avoidance] heat_type=\"humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:summer-meat-avoidance/CS-C-000005",
+   "record": "lk_practices:summer-meat-avoidance",
+   "concept": "CS-C-000005",
+   "field": "heat_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=summer-meat-avoidance] heat_type=\"dry\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:summer-meat-avoidance/CS-C-000030",
+   "record": "lk_practices:summer-meat-avoidance",
+   "concept": "CS-C-000030",
+   "field": "settings",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=summer-meat-avoidance] settings=\"home\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:summer-meat-avoidance/CS-C-000221",
+   "record": "lk_practices:summer-meat-avoidance",
+   "concept": "CS-C-000221",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=summer-meat-avoidance] climates=\"hot-humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:taidam-thatch-houses/CS-C-000004",
+   "record": "lk_practices:taidam-thatch-houses",
+   "concept": "CS-C-000004",
+   "field": "heat_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=taidam-thatch-houses] heat_type=\"humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:taidam-thatch-houses/CS-C-000030",
+   "record": "lk_practices:taidam-thatch-houses",
+   "concept": "CS-C-000030",
+   "field": "settings",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=taidam-thatch-houses] settings=\"home\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:tak-night-work/CS-C-000004",
+   "record": "lk_practices:tak-night-work",
+   "concept": "CS-C-000004",
+   "field": "heat_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=tak-night-work] heat_type=\"humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:tak-night-work/CS-C-000032",
+   "record": "lk_practices:tak-night-work",
+   "concept": "CS-C-000032",
+   "field": "settings",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=tak-night-work] settings=\"work\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:terai-farm-hours/CS-C-000004",
+   "record": "lk_practices:terai-farm-hours",
+   "concept": "CS-C-000004",
+   "field": "heat_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=terai-farm-hours] heat_type=\"humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:terai-farm-hours/CS-C-000032",
+   "record": "lk_practices:terai-farm-hours",
+   "concept": "CS-C-000032",
+   "field": "settings",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=terai-farm-hours] settings=\"work\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:terai-farm-hours/CS-C-000221",
+   "record": "lk_practices:terai-farm-hours",
+   "concept": "CS-C-000221",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=terai-farm-hours] climates=\"hot-humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:traffic-police-rest/CS-C-000005",
+   "record": "lk_practices:traffic-police-rest",
+   "concept": "CS-C-000005",
+   "field": "heat_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=traffic-police-rest] heat_type=\"dry\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:traffic-police-rest/CS-C-000032",
+   "record": "lk_practices:traffic-police-rest",
+   "concept": "CS-C-000032",
+   "field": "settings",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=traffic-police-rest] settings=\"work\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:traffic-police-rest/CS-C-000035",
+   "record": "lk_practices:traffic-police-rest",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=traffic-police-rest] settings=\"public\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:traffic-police-rest/CS-C-000222",
+   "record": "lk_practices:traffic-police-rest",
+   "concept": "CS-C-000222",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=traffic-police-rest] climates=\"hot-dry\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:trees-shade/CS-C-000004",
+   "record": "lk_practices:trees-shade",
+   "concept": "CS-C-000004",
+   "field": "heat_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=trees-shade] heat_type=\"humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:trees-shade/CS-C-000005",
+   "record": "lk_practices:trees-shade",
+   "concept": "CS-C-000005",
+   "field": "heat_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=trees-shade] heat_type=\"dry\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:trees-shade/CS-C-000030",
+   "record": "lk_practices:trees-shade",
+   "concept": "CS-C-000030",
+   "field": "settings",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=trees-shade] settings=\"home\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:trees-shade/CS-C-000221",
+   "record": "lk_practices:trees-shade",
+   "concept": "CS-C-000221",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=trees-shade] climates=\"hot-humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:trees-shade/CS-C-000222",
+   "record": "lk_practices:trees-shade",
+   "concept": "CS-C-000222",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=trees-shade] climates=\"hot-dry\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:village-alert-group/CS-C-000005",
+   "record": "lk_practices:village-alert-group",
+   "concept": "CS-C-000005",
+   "field": "heat_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=village-alert-group] heat_type=\"dry\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:village-alert-group/CS-C-000032",
+   "record": "lk_practices:village-alert-group",
+   "concept": "CS-C-000032",
+   "field": "settings",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=village-alert-group] settings=\"work\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:village-alert-group/CS-C-000035",
+   "record": "lk_practices:village-alert-group",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=village-alert-group] settings=\"public\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:village-alert-group/CS-C-000222",
+   "record": "lk_practices:village-alert-group",
+   "concept": "CS-C-000222",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=village-alert-group] climates=\"hot-dry\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:village-ponds/CS-C-000004",
+   "record": "lk_practices:village-ponds",
+   "concept": "CS-C-000004",
+   "field": "heat_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=village-ponds] heat_type=\"humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:village-ponds/CS-C-000221",
+   "record": "lk_practices:village-ponds",
+   "concept": "CS-C-000221",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=village-ponds] climates=\"hot-humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:west-open-karachi/CS-C-000004",
+   "record": "lk_practices:west-open-karachi",
+   "concept": "CS-C-000004",
+   "field": "heat_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=west-open-karachi] heat_type=\"humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:west-open-karachi/CS-C-000030",
+   "record": "lk_practices:west-open-karachi",
+   "concept": "CS-C-000030",
+   "field": "settings",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=west-open-karachi] settings=\"home\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:west-open-karachi/CS-C-000221",
+   "record": "lk_practices:west-open-karachi",
+   "concept": "CS-C-000221",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=west-open-karachi] climates=\"hot-humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:wet-jute-bottle/CS-C-000005",
+   "record": "lk_practices:wet-jute-bottle",
+   "concept": "CS-C-000005",
+   "field": "heat_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=wet-jute-bottle] heat_type=\"dry\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:wet-jute-bottle/CS-C-000032",
+   "record": "lk_practices:wet-jute-bottle",
+   "concept": "CS-C-000032",
+   "field": "settings",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=wet-jute-bottle] settings=\"work\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:wet-jute-bottle/CS-C-000035",
+   "record": "lk_practices:wet-jute-bottle",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=wet-jute-bottle] settings=\"public\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:wet-jute-bottle/CS-C-000222",
+   "record": "lk_practices:wet-jute-bottle",
+   "concept": "CS-C-000222",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=wet-jute-bottle] climates=\"hot-dry\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:wet-screens/CS-C-000005",
+   "record": "lk_practices:wet-screens",
+   "concept": "CS-C-000005",
+   "field": "heat_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=wet-screens] heat_type=\"dry\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:wet-screens/CS-C-000030",
+   "record": "lk_practices:wet-screens",
+   "concept": "CS-C-000030",
+   "field": "settings",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=wet-screens] settings=\"home\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:wet-screens/CS-C-000222",
+   "record": "lk_practices:wet-screens",
+   "concept": "CS-C-000222",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=wet-screens] climates=\"hot-dry\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:work-timing/CS-C-000004",
+   "record": "lk_practices:work-timing",
+   "concept": "CS-C-000004",
+   "field": "heat_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=work-timing] heat_type=\"humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:work-timing/CS-C-000005",
+   "record": "lk_practices:work-timing",
+   "concept": "CS-C-000005",
+   "field": "heat_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=work-timing] heat_type=\"dry\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:work-timing/CS-C-000032",
+   "record": "lk_practices:work-timing",
+   "concept": "CS-C-000032",
+   "field": "settings",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=work-timing] settings=\"work\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:work-timing/CS-C-000221",
+   "record": "lk_practices:work-timing",
+   "concept": "CS-C-000221",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=work-timing] climates=\"hot-humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:work-timing/CS-C-000222",
+   "record": "lk_practices:work-timing",
+   "concept": "CS-C-000222",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=work-timing] climates=\"hot-dry\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:work-water-bottles/CS-C-000004",
+   "record": "lk_practices:work-water-bottles",
+   "concept": "CS-C-000004",
+   "field": "heat_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=work-water-bottles] heat_type=\"humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:work-water-bottles/CS-C-000032",
+   "record": "lk_practices:work-water-bottles",
+   "concept": "CS-C-000032",
+   "field": "settings",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=work-water-bottles] settings=\"work\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:work-water-bottles/CS-C-000221",
+   "record": "lk_practices:work-water-bottles",
+   "concept": "CS-C-000221",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=work-water-bottles] climates=\"hot-humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:yogya-water-cover/CS-C-000004",
+   "record": "lk_practices:yogya-water-cover",
+   "concept": "CS-C-000004",
+   "field": "heat_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=yogya-water-cover] heat_type=\"humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:yogya-water-cover/CS-C-000035",
+   "record": "lk_practices:yogya-water-cover",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=yogya-water-cover] settings=\"public\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:yogya-water-cover/CS-C-000221",
+   "record": "lk_practices:yogya-water-cover",
+   "concept": "CS-C-000221",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=yogya-water-cover] climates=\"hot-humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  }
+ ]
+}

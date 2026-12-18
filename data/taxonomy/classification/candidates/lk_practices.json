@@ -1,0 +1,691 @@
+{
+ "collection": "lk_practices",
+ "version": "0.1.0",
+ "note": "Inferred tags: unapproved suggestions for a person to read. Never counted as support and never in a public artefact.",
+ "assignments": [
+  {
+   "id": "assignment:lk_practices:bawku-food-cloth/CS-C-000112",
+   "record": "lk_practices:bawku-food-cloth",
+   "concept": "CS-C-000112",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'shade'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=bawku-food-cloth] title=\"shade\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:brickfield-rest/CS-C-000112",
+   "record": "lk_practices:brickfield-rest",
+   "concept": "CS-C-000112",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'shade'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=brickfield-rest] title=\"shade\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:courtyards-lanes/CS-C-000035",
+   "record": "lk_practices:courtyards-lanes",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a neighbourhood may be streets or homes",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=courtyards-lanes] settings=\"neighbourhood\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:delga-shadow-to-shadow/CS-C-000112",
+   "record": "lk_practices:delga-shadow-to-shadow",
+   "concept": "CS-C-000112",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'shade'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=delga-shadow-to-shadow] title=\"shade\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:faisalabad-rooftop-nights/CS-C-000035",
+   "record": "lk_practices:faisalabad-rooftop-nights",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a neighbourhood may be streets or homes",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=faisalabad-rooftop-nights] settings=\"neighbourhood\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:faisalabad-rooftop-nights/CS-C-000112",
+   "record": "lk_practices:faisalabad-rooftop-nights",
+   "concept": "CS-C-000112",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'shade'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=faisalabad-rooftop-nights] title=\"shade\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:gambia-farm-shade/CS-C-000056",
+   "record": "lk_practices:gambia-farm-shade",
+   "concept": "CS-C-000056",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'women'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=gambia-farm-shade] title=\"women\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:gambia-farm-shade/CS-C-000112",
+   "record": "lk_practices:gambia-farm-shade",
+   "concept": "CS-C-000112",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'shade'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=gambia-farm-shade] title=\"shade\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:hoian-alleys-houses/CS-C-000035",
+   "record": "lk_practices:hoian-alleys-houses",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a neighbourhood may be streets or homes",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=hoian-alleys-houses] settings=\"neighbourhood\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:home-remedies/CS-C-000071",
+   "record": "lk_practices:home-remedies",
+   "concept": "CS-C-000071",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'heat illness'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=home-remedies] title=\"heat illness\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:infant-feeding-heat/CS-C-000044",
+   "record": "lk_practices:infant-feeding-heat",
+   "concept": "CS-C-000044",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'infants'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=infant-feeding-heat] title=\"infants\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:injera-bakers-rest/CS-C-000006",
+   "record": "lk_practices:injera-bakers-rest",
+   "concept": "CS-C-000006",
+   "field": "heat_type",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: compound heat may be heat with drought or with humidity",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=injera-bakers-rest] heat_type=\"compound\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:injera-bakers-rest/CS-C-000056",
+   "record": "lk_practices:injera-bakers-rest",
+   "concept": "CS-C-000056",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'women'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=injera-bakers-rest] title=\"women\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:isabela-campus/CS-C-000112",
+   "record": "lk_practices:isabela-campus",
+   "concept": "CS-C-000112",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'shade'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=isabela-campus] title=\"shade\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:khmer-eaves-roofs/CS-C-000221",
+   "record": "lk_practices:khmer-eaves-roofs",
+   "concept": "CS-C-000221",
+   "field": "climates",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: tropical climates include dry seasons",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=khmer-eaves-roofs] climates=\"tropical\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:kilifi-mothers-shade/CS-C-000006",
+   "record": "lk_practices:kilifi-mothers-shade",
+   "concept": "CS-C-000006",
+   "field": "heat_type",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: compound heat may be heat with drought or with humidity",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=kilifi-mothers-shade] heat_type=\"compound\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:kilifi-mothers-shade/CS-C-000044",
+   "record": "lk_practices:kilifi-mothers-shade",
+   "concept": "CS-C-000044",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'newborns'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=kilifi-mothers-shade] title=\"newborns\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:kilifi-mothers-shade/CS-C-000112",
+   "record": "lk_practices:kilifi-mothers-shade",
+   "concept": "CS-C-000112",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'shade'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=kilifi-mothers-shade] title=\"shade\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:lk-dryzone-water/CS-C-000006",
+   "record": "lk_practices:lk-dryzone-water",
+   "concept": "CS-C-000006",
+   "field": "heat_type",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: compound heat may be heat with drought or with humidity",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=lk-dryzone-water] heat_type=\"compound\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:nepal-worker-shade/CS-C-000049",
+   "record": "lk_practices:nepal-worker-shade",
+   "concept": "CS-C-000049",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'outdoor workers'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=nepal-worker-shade] title=\"outdoor workers\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:nepal-worker-shade/CS-C-000112",
+   "record": "lk_practices:nepal-worker-shade",
+   "concept": "CS-C-000112",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'shade'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=nepal-worker-shade] title=\"shade\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:plan-light-roofs/CS-C-000221",
+   "record": "lk_practices:plan-light-roofs",
+   "concept": "CS-C-000221",
+   "field": "climates",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: tropical climates include dry seasons",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=plan-light-roofs] climates=\"tropical\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:rickshaw-wet-towels/CS-C-000112",
+   "record": "lk_practices:rickshaw-wet-towels",
+   "concept": "CS-C-000112",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'shade'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=rickshaw-wet-towels] title=\"shade\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:segamat-school-mapping/CS-C-000040",
+   "record": "lk_practices:segamat-school-mapping",
+   "concept": "CS-C-000040",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'school'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=segamat-school-mapping] title=\"school\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:sg-rest-ice-ppe/CS-C-000041",
+   "record": "lk_practices:sg-rest-ice-ppe",
+   "concept": "CS-C-000041",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'hospital'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=sg-rest-ice-ppe] title=\"hospital\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:simalungun-house/CS-C-000221",
+   "record": "lk_practices:simalungun-house",
+   "concept": "CS-C-000221",
+   "field": "climates",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: tropical climates include dry seasons",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=simalungun-house] climates=\"tropical\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:site-water-shade/CS-C-000112",
+   "record": "lk_practices:site-water-shade",
+   "concept": "CS-C-000112",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'shade'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=site-water-shade] title=\"shade\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:stilt-house/CS-C-000221",
+   "record": "lk_practices:stilt-house",
+   "concept": "CS-C-000221",
+   "field": "climates",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: tropical climates include dry seasons",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=stilt-house] climates=\"tropical\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:sugarcane-shade-layers/CS-C-000112",
+   "record": "lk_practices:sugarcane-shade-layers",
+   "concept": "CS-C-000112",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'shade'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=sugarcane-shade-layers] title=\"shade\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:sugarcane-shade-layers/CS-C-000221",
+   "record": "lk_practices:sugarcane-shade-layers",
+   "concept": "CS-C-000221",
+   "field": "climates",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: tropical climates include dry seasons",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=sugarcane-shade-layers] climates=\"tropical\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:sumba-site-pace/CS-C-000112",
+   "record": "lk_practices:sumba-site-pace",
+   "concept": "CS-C-000112",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'shade'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=sumba-site-pace] title=\"shade\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:taidam-thatch-houses/CS-C-000221",
+   "record": "lk_practices:taidam-thatch-houses",
+   "concept": "CS-C-000221",
+   "field": "climates",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: tropical climates include dry seasons",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=taidam-thatch-houses] climates=\"tropical\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:tak-night-work/CS-C-000037",
+   "record": "lk_practices:tak-night-work",
+   "concept": "CS-C-000037",
+   "field": "title",
+   "method": "inferred",
+   "reason": "cue word in title: 'farms' (farms as workplaces)",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=tak-night-work] title=\"farms\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:tak-night-work/CS-C-000221",
+   "record": "lk_practices:tak-night-work",
+   "concept": "CS-C-000221",
+   "field": "climates",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: tropical climates include dry seasons",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=tak-night-work] climates=\"tropical\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:terai-farm-hours/CS-C-000112",
+   "record": "lk_practices:terai-farm-hours",
+   "concept": "CS-C-000112",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'shade'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=terai-farm-hours] title=\"shade\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:trees-shade/CS-C-000035",
+   "record": "lk_practices:trees-shade",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a neighbourhood may be streets or homes",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=trees-shade] settings=\"neighbourhood\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:village-ponds/CS-C-000035",
+   "record": "lk_practices:village-ponds",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a neighbourhood may be streets or homes",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=village-ponds] settings=\"neighbourhood\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:work-water-bottles/CS-C-000056",
+   "record": "lk_practices:work-water-bottles",
+   "concept": "CS-C-000056",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'women'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=work-water-bottles] title=\"women\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  }
+ ]
+}

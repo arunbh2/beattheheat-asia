@@ -1,0 +1,25 @@
+{
+ "collection": "cool_places",
+ "version": "0.1.0",
+ "note": "Inferred tags: unapproved suggestions for a person to read. Never counted as support and never in a public artefact.",
+ "assignments": [
+  {
+   "id": "assignment:cool_places:dry/CS-C-000222",
+   "record": "cool_places:dry",
+   "concept": "CS-C-000222",
+   "field": "id",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: COOL_PLACES 'Greening where water is short' describes water scarcity, which may or may not be a dry climate",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/COOL_PLACES.json",
+     "locator": "[id=dry] id=\"dry\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "cool_places"
+  }
+ ]
+}

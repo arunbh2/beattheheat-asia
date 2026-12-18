@@ -1,0 +1,3884 @@
+{
+ "collection": "heat_economy_flows",
+ "source": "data/heat-economy/flows*.json",
+ "version": "0.1.0",
+ "note": "Direct tags from exact controlled values, all drafts under D-0027. Candidates are kept in ../candidates/. A record's state: supported (a direct tag, nothing open), partial (direct tags with an open item, or candidates only), unresolved (no tag).",
+ "records": [
+  {
+   "record": "heat_economy_flows:f-a-asia-hours",
+   "sourceHash": "4a0e5c7612f5ab2b",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "heat_economy_flows:f-a-bd-boiler-insulation",
+   "sourceHash": "5cbcfaae679bb00f",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "channel",
+     "value": "firms",
+     "why": "no T07 concept for firms"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "heat_economy_flows:f-a-bd-lights-off",
+   "sourceHash": "68506fe4a8505fc2",
+   "state": "unresolved",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "method",
+     "value": "reported",
+     "why": "reported by a source; method not named"
+    },
+    {
+     "field": "channel",
+     "value": "firms",
+     "why": "no T07 concept for firms"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "heat_economy_flows:f-a-bd-rmg-leave-pay",
+   "sourceHash": "98b3b43f114ca793",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "method",
+     "value": "reported",
+     "why": "reported by a source; method not named"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "heat_economy_flows:f-a-bd-rmg-no-allowance",
+   "sourceHash": "2d0f38c3ec0633fe",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "method",
+     "value": "reported",
+     "why": "reported by a source; method not named"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "heat_economy_flows:f-a-bd-rmg-no-fans",
+   "sourceHash": "850126fbca3b3d2c",
+   "state": "unresolved",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "method",
+     "value": "reported",
+     "why": "reported by a source; method not named"
+    },
+    {
+     "field": "channel",
+     "value": "firms",
+     "why": "no T07 concept for firms"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "heat_economy_flows:f-a-brands-codes",
+   "sourceHash": "51d62b48c3609910",
+   "state": "unresolved",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "method",
+     "value": "reported",
+     "why": "reported by a source; method not named"
+    },
+    {
+     "field": "channel",
+     "value": "firms",
+     "why": "no T07 concept for firms"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "heat_economy_flows:f-a-cannot-stop",
+   "sourceHash": "56d2d341b206b1df",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "method",
+     "value": "guidance",
+     "why": "guidance, not an evidence method"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "heat_economy_flows:f-a-capital-buyer-support",
+   "sourceHash": "c54200471e0ab48a",
+   "state": "unresolved",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "method",
+     "value": "guidance",
+     "why": "guidance, not an evidence method"
+    },
+    {
+     "field": "channel",
+     "value": "firms",
+     "why": "no T07 concept for firms"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "heat_economy_flows:f-a-exposure-pay-gap",
+   "sourceHash": "d7d1b465e7c0d7f2",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "heat_economy_flows:f-a-id-forest-productivity",
+   "sourceHash": "ec763316f008afc4",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "heat_economy_flows:f-a-informal-outside",
+   "sourceHash": "12461d796243d6a9",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "method",
+     "value": "guidance",
+     "why": "guidance, not an evidence method"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "heat_economy_flows:f-a-jodhpur-cooling-station",
+   "sourceHash": "659bdc2b30eff3c7",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "heat_economy_flows:f-a-kh-union-bargaining",
+   "sourceHash": "115cb7597648e534",
+   "state": "unresolved",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "method",
+     "value": "reported",
+     "why": "reported by a source; method not named"
+    },
+    {
+     "field": "channel",
+     "value": "firms",
+     "why": "no T07 concept for firms"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "heat_economy_flows:f-a-kiln-wage-loss",
+   "sourceHash": "b013d7b797789f2b",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "method",
+     "value": "reported",
+     "why": "reported by a source; method not named"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "heat_economy_flows:f-a-lk-apparel-injuries",
+   "sourceHash": "2b1203603e86e097",
+   "state": "unresolved",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "method",
+     "value": "reported",
+     "why": "reported by a source; method not named"
+    },
+    {
+     "field": "channel",
+     "value": "firms",
+     "why": "no T07 concept for firms"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "heat_economy_flows:f-a-nepal-fluid-restriction",
+   "sourceHash": "37e8dd60d458d648",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "method",
+     "value": "reported",
+     "why": "reported by a source; method not named"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "heat_economy_flows:f-a-nepal-household-income",
+   "sourceHash": "303eb7c3a0d33656",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "method",
+     "value": "reported",
+     "why": "reported by a source; method not named"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "heat_economy_flows:f-a-nepal-remittance-trap",
+   "sourceHash": "def9f6a6a160dc0c",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "method",
+     "value": "reported",
+     "why": "reported by a source; method not named"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "heat_economy_flows:f-a-no-income-support",
+   "sourceHash": "da9a523a929581d7",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "method",
+     "value": "reported",
+     "why": "reported by a source; method not named"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "heat_economy_flows:f-a-sg-paid-rest",
+   "sourceHash": "0db398e06cdb56ae",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "method",
+     "value": "guidance",
+     "why": "guidance, not an evidence method"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "heat_economy_flows:f-b-ahd-cool-roofs",
+   "sourceHash": "2621b73c06de3841",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "heat_economy_flows:f-b-ahd-cooling-demand",
+   "sourceHash": "a55784e95e37242e",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "heat_economy_flows:f-b-bd-outages-sleep",
+   "sourceHash": "f2c406f0021ce945",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "method",
+     "value": "reported",
+     "why": "reported by a source; method not named"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "heat_economy_flows:f-b-cool-roofs-evidence",
+   "sourceHash": "6529bb44de654efd",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "channel",
+     "value": "protection",
+     "why": "the cost of protection itself: a channel, not a system"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "heat_economy_flows:f-b-in-cooling-ownership",
+   "sourceHash": "7f66b7ed2fcc7150",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "heat_economy_flows:f-b-in-cooling-use",
+   "sourceHash": "42a037e76730a390",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "heat_economy_flows:f-b-pk-outages",
+   "sourceHash": "81e590bccc84c5b5",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "method",
+     "value": "reported",
+     "why": "reported by a source; method not named"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "heat_economy_flows:f-b-pk-water-sources",
+   "sourceHash": "705e469b49d3715e",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "method",
+     "value": "reported",
+     "why": "reported by a source; method not named"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "heat_economy_flows:f-b-sa-indoor-amenities",
+   "sourceHash": "10223c34fb7a4044",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "method",
+     "value": "guidance",
+     "why": "guidance, not an evidence method"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "heat_economy_flows:f-b-sa-loose-buildings",
+   "sourceHash": "824be7bd7b6828da",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "heat_economy_flows:f-b-sa-passive-cooling",
+   "sourceHash": "3f4edad5f9b03bda",
+   "state": "unresolved",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "method",
+     "value": "guidance",
+     "why": "guidance, not an evidence method"
+    },
+    {
+     "field": "channel",
+     "value": "protection",
+     "why": "the cost of protection itself: a channel, not a system"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "heat_economy_flows:f-b-sa-regressive",
+   "sourceHash": "47273793ed929aec",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "heat_economy_flows:f-b-world-ac-quintiles",
+   "sourceHash": "ded2d17ea085b3ff",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "heat_economy_flows:f-b-world-ac-warming",
+   "sourceHash": "089b2b509700644d",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "heat_economy_flows:f-b-world-lack-ac",
+   "sourceHash": "f9b40ecffd01e3c5",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "heat_economy_flows:f-bd-health-adaptation",
+   "sourceHash": "fd4b06d9f8798047",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "heat_economy_flows:f-bd-narayanganj",
+   "sourceHash": "9f663a20445e7f0f",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "heat_economy_flows:f-bkk-childcare-power",
+   "sourceHash": "89a66550e583f35f",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "method",
+     "value": "reported",
+     "why": "reported by a source; method not named"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "heat_economy_flows:f-bkk-plan-cost",
+   "sourceHash": "7763848599980151",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "heat_economy_flows:f-bkk-public-goods",
+   "sourceHash": "691e44d69d660f3c",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "heat_economy_flows:f-bkk-running-gap",
+   "sourceHash": "a8ed49e26c16dc9c",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "heat_economy_flows:f-bkk-unregistered",
+   "sourceHash": "23c47cfb2c13eadf",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "method",
+     "value": "reported",
+     "why": "reported by a source; method not named"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "heat_economy_flows:f-blr-led",
+   "sourceHash": "3d00a054f39a0f09",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "channel",
+     "value": "firms",
+     "why": "no T07 concept for firms"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "heat_economy_flows:f-c-asia-rice-labour",
+   "sourceHash": "ff666e2a21b9ed7a",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "heat_economy_flows:f-c-bd-fish-losses",
+   "sourceHash": "8ab2595e89cefa35",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "method",
+     "value": "reported",
+     "why": "reported by a source; method not named"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "heat_economy_flows:f-c-haryana-milk",
+   "sourceHash": "c1eafebd4767ffde",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "heat_economy_flows:f-c-in-heatstroke-stays",
+   "sourceHash": "d792a5fb9049eb2b",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "heat_economy_flows:f-c-in-psychiatric-admissions",
+   "sourceHash": "becf42400330540b",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "heat_economy_flows:f-c-np-dialysis-costs",
+   "sourceHash": "f761247fce957043",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "heat_economy_flows:f-c-np-migrant-compensation",
+   "sourceHash": "d63f3b59fb3e32c7",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "method",
+     "value": "reported",
+     "why": "reported by a source; method not named"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "heat_economy_flows:f-c-odisha-kidney",
+   "sourceHash": "578ebee84886d645",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "heat_economy_flows:f-c-sasia-age-burden",
+   "sourceHash": "fdaf3b07dc1550a1",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "heat_economy_flows:f-c-sea-attribution-gap",
+   "sourceHash": "b159bdcbeb8e5163",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "heat_economy_flows:f-c-th-hospital-admissions",
+   "sourceHash": "9a620ae5d4ba9e2a",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "heat_economy_flows:f-c-tn-caregiving",
+   "sourceHash": "79da4a041839883b",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "heat_economy_flows:f-c-vn-rice-farmers",
+   "sourceHash": "d7941d6d8941ef33",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "method",
+     "value": "reported",
+     "why": "reported by a source; method not named"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "heat_economy_flows:f-c-wb-rice-bundles",
+   "sourceHash": "0096dbd3043bacba",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "heat_economy_flows:f-c-world-health-plans",
+   "sourceHash": "5d6146dbfc5deb0b",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "heat_economy_flows:f-care-recovery",
+   "sourceHash": "cbb1c6ca75a33d52",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "method",
+     "value": "guidance",
+     "why": "guidance, not an evidence method"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "heat_economy_flows:f-cotton-yield",
+   "sourceHash": "c26d4c83a99377df",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "heat_economy_flows:f-d-agriculture-hours",
+   "sourceHash": "bf5ba545ec3a8eb8",
+   "state": "partial",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "channel",
+     "value": "macro",
+     "why": "the whole economy"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "heat_economy_flows:f-d-in-heat-finance-architecture",
+   "sourceHash": "a1a759d0593e0e15",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "heat_economy_flows:f-d-in-maternal-plans-finance",
+   "sourceHash": "410f890a7898a65a",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "heat_economy_flows:f-d-in-power-demand-2022",
+   "sourceHash": "7ff908c4c5e87c96",
+   "state": "unresolved",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "method",
+     "value": "reported",
+     "why": "reported by a source; method not named"
+    },
+    {
+     "field": "channel",
+     "value": "infrastructure",
+     "why": "infrastructure spans several systems"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "heat_economy_flows:f-d-in-premium-affordability",
+   "sourceHash": "63393e711446ab43",
+   "state": "unresolved",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "method",
+     "value": "reported",
+     "why": "reported by a source; method not named"
+    },
+    {
+     "field": "channel",
+     "value": "finance",
+     "why": "no T07 concept for the finance system"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "heat_economy_flows:f-d-in-sdrf-state-disasters",
+   "sourceHash": "87935a2ab50d57e0",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "heat_economy_flows:f-d-pk-cash-transfers",
+   "sourceHash": "a653a8430499ca7d",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "method",
+     "value": "reported",
+     "why": "reported by a source; method not named"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "heat_economy_flows:f-d-pk-work-tools",
+   "sourceHash": "b777c876870bdfb3",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "method",
+     "value": "reported",
+     "why": "reported by a source; method not named"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "heat_economy_flows:f-d-sea-labour-productivity",
+   "sourceHash": "4d2e32755747bfa8",
+   "state": "partial",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "channel",
+     "value": "macro",
+     "why": "the whole economy"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "heat_economy_flows:f-d-sewa-2023-no-payout",
+   "sourceHash": "d2dc12bfd7f33226",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "channel",
+     "value": "finance",
+     "why": "no T07 concept for the finance system"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "heat_economy_flows:f-d-sewa-2024-payouts",
+   "sourceHash": "760e92440276fbd1",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "channel",
+     "value": "finance",
+     "why": "no T07 concept for the finance system"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "heat_economy_flows:f-d-south-asia-hours",
+   "sourceHash": "713ed05b95dd4328",
+   "state": "partial",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "channel",
+     "value": "macro",
+     "why": "the whole economy"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "heat_economy_flows:f-d-world-earmarking",
+   "sourceHash": "093f71e5bacb28d9",
+   "state": "unresolved",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "method",
+     "value": "reported",
+     "why": "reported by a source; method not named"
+    },
+    {
+     "field": "channel",
+     "value": "finance",
+     "why": "no T07 concept for the finance system"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "heat_economy_flows:f-d-world-gdp-2060",
+   "sourceHash": "026d676ec428c2b0",
+   "state": "partial",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "channel",
+     "value": "macro",
+     "why": "the whole economy"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "heat_economy_flows:f-d-world-labour-losses-2020",
+   "sourceHash": "5bba338c9424e6cc",
+   "state": "partial",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "channel",
+     "value": "macro",
+     "why": "the whole economy"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "heat_economy_flows:f-delhi-vendors",
+   "sourceHash": "64b96bd4a2785290",
+   "state": "unresolved",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "method",
+     "value": "reported",
+     "why": "reported by a source; method not named"
+    },
+    {
+     "field": "channel",
+     "value": "markets",
+     "why": "no T07 concept for markets"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "heat_economy_flows:f-dhaka-quota-water",
+   "sourceHash": "011d77bcc7639fa4",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "method",
+     "value": "reported",
+     "why": "reported by a source; method not named"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "heat_economy_flows:f-gig-riders",
+   "sourceHash": "ef6515778d44efa9",
+   "state": "unresolved",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "method",
+     "value": "reported",
+     "why": "reported by a source; method not named"
+    },
+    {
+     "field": "channel",
+     "value": "firms",
+     "why": "no T07 concept for firms"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "heat_economy_flows:f-home-recovery",
+   "sourceHash": "3d56d50055f764a2",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "method",
+     "value": "reported",
+     "why": "reported by a source; method not named"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "heat_economy_flows:f-in-disaster-funds",
+   "sourceHash": "bfc13ac1c6fbe75c",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "heat_economy_flows:f-in-plans-finance",
+   "sourceHash": "96557b2fc1f9b09a",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "heat_economy_flows:f-in-salt-kidney",
+   "sourceHash": "870d17ee129dcf8c",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "heat_economy_flows:f-in-toilets",
+   "sourceHash": "1152d4c710c656d5",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "method",
+     "value": "reported",
+     "why": "reported by a source; method not named"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "heat_economy_flows:f-manufacturing-productivity",
+   "sourceHash": "2c837466ccdf887c",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "heat_economy_flows:f-mp-cotton-unprotected",
+   "sourceHash": "d0dd97932b02da7b",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "method",
+     "value": "reported",
+     "why": "reported by a source; method not named"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "heat_economy_flows:f-nagpur-seasonal",
+   "sourceHash": "6a0a5c64db76c008",
+   "state": "unresolved",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "method",
+     "value": "reported",
+     "why": "reported by a source; method not named"
+    },
+    {
+     "field": "channel",
+     "value": "infrastructure",
+     "why": "infrastructure spans several systems"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "heat_economy_flows:f-pk-health-costs",
+   "sourceHash": "10371a54cf54c24d",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "method",
+     "value": "reported",
+     "why": "reported by a source; method not named"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "heat_economy_flows:f-pk-weighed-pay",
+   "sourceHash": "ec36bba3b0b1d13c",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "method",
+     "value": "reported",
+     "why": "reported by a source; method not named"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "heat_economy_flows:f-sg-income-loss",
+   "sourceHash": "c6715c3797c597ff",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "heat_economy_flows:f-sg-research-fund",
+   "sourceHash": "da134130a1fb41bb",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "heat_economy_flows:f-sindh-care-time",
+   "sourceHash": "8e0a0257aa3253b1",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "method",
+     "value": "reported",
+     "why": "reported by a source; method not named"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "heat_economy_flows:f-th-envfund",
+   "sourceHash": "d99faaa0db84ea73",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "heat_economy_flows:f-th-sugarcane-output",
+   "sourceHash": "fd8d3140f5fdbcaf",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "heat_economy_flows:f-tn-productivity",
+   "sourceHash": "73463589cdb5fc06",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "heat_economy_flows:f-world-adaptation-finance",
+   "sourceHash": "9f690fc85479f3f0",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "channel",
+     "value": "finance",
+     "why": "no T07 concept for the finance system"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "heat_economy_flows:f-world-working-hours",
+   "sourceHash": "b2a2e4929dff1bad",
+   "state": "partial",
+   "answers": {
+    "role_time": false,
+    "geography": true,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "channel",
+     "value": "macro",
+     "why": "the whole economy"
+    }
+   ],
+   "notes": []
+  }
+ ],
+ "assignments": [
+  {
+   "id": "assignment:heat_economy_flows:f-a-asia-hours/CS-C-000090",
+   "record": "heat_economy_flows:f-a-asia-hours",
+   "concept": "CS-C-000090",
+   "field": "channel",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows-wave-a.json",
+     "locator": "flows[id=f-a-asia-hours] channel=\"work\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-a-bd-boiler-insulation/CS-C-000187",
+   "record": "heat_economy_flows:f-a-bd-boiler-insulation",
+   "concept": "CS-C-000187",
+   "field": "method",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows-wave-a.json",
+     "locator": "flows[id=f-a-bd-boiler-insulation] method=\"observed\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-a-bd-rmg-leave-pay/CS-C-000090",
+   "record": "heat_economy_flows:f-a-bd-rmg-leave-pay",
+   "concept": "CS-C-000090",
+   "field": "channel",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows-wave-a.json",
+     "locator": "flows[id=f-a-bd-rmg-leave-pay] channel=\"work\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-a-bd-rmg-no-allowance/CS-C-000090",
+   "record": "heat_economy_flows:f-a-bd-rmg-no-allowance",
+   "concept": "CS-C-000090",
+   "field": "channel",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows-wave-a.json",
+     "locator": "flows[id=f-a-bd-rmg-no-allowance] channel=\"work\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-a-cannot-stop/CS-C-000090",
+   "record": "heat_economy_flows:f-a-cannot-stop",
+   "concept": "CS-C-000090",
+   "field": "channel",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows-wave-a.json",
+     "locator": "flows[id=f-a-cannot-stop] channel=\"work\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-a-exposure-pay-gap/CS-C-000090",
+   "record": "heat_economy_flows:f-a-exposure-pay-gap",
+   "concept": "CS-C-000090",
+   "field": "channel",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows-wave-a.json",
+     "locator": "flows[id=f-a-exposure-pay-gap] channel=\"work\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-a-id-forest-productivity/CS-C-000090",
+   "record": "heat_economy_flows:f-a-id-forest-productivity",
+   "concept": "CS-C-000090",
+   "field": "channel",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows-wave-a.json",
+     "locator": "flows[id=f-a-id-forest-productivity] channel=\"work\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-a-id-forest-productivity/CS-C-000187",
+   "record": "heat_economy_flows:f-a-id-forest-productivity",
+   "concept": "CS-C-000187",
+   "field": "method",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows-wave-a.json",
+     "locator": "flows[id=f-a-id-forest-productivity] method=\"observed\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-a-informal-outside/CS-C-000090",
+   "record": "heat_economy_flows:f-a-informal-outside",
+   "concept": "CS-C-000090",
+   "field": "channel",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows-wave-a.json",
+     "locator": "flows[id=f-a-informal-outside] channel=\"work\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-a-jodhpur-cooling-station/CS-C-000090",
+   "record": "heat_economy_flows:f-a-jodhpur-cooling-station",
+   "concept": "CS-C-000090",
+   "field": "channel",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows-wave-a.json",
+     "locator": "flows[id=f-a-jodhpur-cooling-station] channel=\"work\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-a-jodhpur-cooling-station/CS-C-000189",
+   "record": "heat_economy_flows:f-a-jodhpur-cooling-station",
+   "concept": "CS-C-000189",
+   "field": "method",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows-wave-a.json",
+     "locator": "flows[id=f-a-jodhpur-cooling-station] method=\"administrative\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-a-kiln-wage-loss/CS-C-000090",
+   "record": "heat_economy_flows:f-a-kiln-wage-loss",
+   "concept": "CS-C-000090",
+   "field": "channel",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows-wave-a.json",
+     "locator": "flows[id=f-a-kiln-wage-loss] channel=\"work\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-a-nepal-fluid-restriction/CS-C-000090",
+   "record": "heat_economy_flows:f-a-nepal-fluid-restriction",
+   "concept": "CS-C-000090",
+   "field": "channel",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows-wave-a.json",
+     "locator": "flows[id=f-a-nepal-fluid-restriction] channel=\"work\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-a-nepal-household-income/CS-C-000090",
+   "record": "heat_economy_flows:f-a-nepal-household-income",
+   "concept": "CS-C-000090",
+   "field": "channel",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows-wave-a.json",
+     "locator": "flows[id=f-a-nepal-household-income] channel=\"work\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-a-nepal-remittance-trap/CS-C-000090",
+   "record": "heat_economy_flows:f-a-nepal-remittance-trap",
+   "concept": "CS-C-000090",
+   "field": "channel",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows-wave-a.json",
+     "locator": "flows[id=f-a-nepal-remittance-trap] channel=\"work\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-a-no-income-support/CS-C-000090",
+   "record": "heat_economy_flows:f-a-no-income-support",
+   "concept": "CS-C-000090",
+   "field": "channel",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows-wave-a.json",
+     "locator": "flows[id=f-a-no-income-support] channel=\"work\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-a-sg-paid-rest/CS-C-000090",
+   "record": "heat_economy_flows:f-a-sg-paid-rest",
+   "concept": "CS-C-000090",
+   "field": "channel",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows-wave-a.json",
+     "locator": "flows[id=f-a-sg-paid-rest] channel=\"work\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-b-ahd-cool-roofs/CS-C-000085",
+   "record": "heat_economy_flows:f-b-ahd-cool-roofs",
+   "concept": "CS-C-000085",
+   "field": "channel",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows-wave-b.json",
+     "locator": "flows[id=f-b-ahd-cool-roofs] channel=\"energy\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-b-ahd-cooling-demand/CS-C-000085",
+   "record": "heat_economy_flows:f-b-ahd-cooling-demand",
+   "concept": "CS-C-000085",
+   "field": "channel",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows-wave-b.json",
+     "locator": "flows[id=f-b-ahd-cooling-demand] channel=\"energy\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-b-bd-outages-sleep/CS-C-000090",
+   "record": "heat_economy_flows:f-b-bd-outages-sleep",
+   "concept": "CS-C-000090",
+   "field": "channel",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows-wave-b.json",
+     "locator": "flows[id=f-b-bd-outages-sleep] channel=\"household\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-b-cool-roofs-evidence/CS-C-000187",
+   "record": "heat_economy_flows:f-b-cool-roofs-evidence",
+   "concept": "CS-C-000187",
+   "field": "method",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows-wave-b.json",
+     "locator": "flows[id=f-b-cool-roofs-evidence] method=\"observed\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-b-in-cooling-ownership/CS-C-000090",
+   "record": "heat_economy_flows:f-b-in-cooling-ownership",
+   "concept": "CS-C-000090",
+   "field": "channel",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows-wave-b.json",
+     "locator": "flows[id=f-b-in-cooling-ownership] channel=\"household\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-b-in-cooling-use/CS-C-000085",
+   "record": "heat_economy_flows:f-b-in-cooling-use",
+   "concept": "CS-C-000085",
+   "field": "channel",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows-wave-b.json",
+     "locator": "flows[id=f-b-in-cooling-use] channel=\"energy\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-b-in-cooling-use/CS-C-000187",
+   "record": "heat_economy_flows:f-b-in-cooling-use",
+   "concept": "CS-C-000187",
+   "field": "method",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows-wave-b.json",
+     "locator": "flows[id=f-b-in-cooling-use] method=\"observed\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-b-pk-outages/CS-C-000085",
+   "record": "heat_economy_flows:f-b-pk-outages",
+   "concept": "CS-C-000085",
+   "field": "channel",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows-wave-b.json",
+     "locator": "flows[id=f-b-pk-outages] channel=\"energy\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-b-pk-water-sources/CS-C-000086",
+   "record": "heat_economy_flows:f-b-pk-water-sources",
+   "concept": "CS-C-000086",
+   "field": "channel",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows-wave-b.json",
+     "locator": "flows[id=f-b-pk-water-sources] channel=\"water\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-b-sa-indoor-amenities/CS-C-000090",
+   "record": "heat_economy_flows:f-b-sa-indoor-amenities",
+   "concept": "CS-C-000090",
+   "field": "channel",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows-wave-b.json",
+     "locator": "flows[id=f-b-sa-indoor-amenities] channel=\"household\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-b-sa-loose-buildings/CS-C-000090",
+   "record": "heat_economy_flows:f-b-sa-loose-buildings",
+   "concept": "CS-C-000090",
+   "field": "channel",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows-wave-b.json",
+     "locator": "flows[id=f-b-sa-loose-buildings] channel=\"household\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-b-sa-regressive/CS-C-000085",
+   "record": "heat_economy_flows:f-b-sa-regressive",
+   "concept": "CS-C-000085",
+   "field": "channel",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows-wave-b.json",
+     "locator": "flows[id=f-b-sa-regressive] channel=\"energy\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-b-world-ac-quintiles/CS-C-000090",
+   "record": "heat_economy_flows:f-b-world-ac-quintiles",
+   "concept": "CS-C-000090",
+   "field": "channel",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows-wave-b.json",
+     "locator": "flows[id=f-b-world-ac-quintiles] channel=\"household\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-b-world-ac-warming/CS-C-000085",
+   "record": "heat_economy_flows:f-b-world-ac-warming",
+   "concept": "CS-C-000085",
+   "field": "channel",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows-wave-b.json",
+     "locator": "flows[id=f-b-world-ac-warming] channel=\"energy\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-b-world-lack-ac/CS-C-000090",
+   "record": "heat_economy_flows:f-b-world-lack-ac",
+   "concept": "CS-C-000090",
+   "field": "channel",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows-wave-b.json",
+     "locator": "flows[id=f-b-world-lack-ac] channel=\"household\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-bd-health-adaptation/CS-C-000091",
+   "record": "heat_economy_flows:f-bd-health-adaptation",
+   "concept": "CS-C-000091",
+   "field": "channel",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows.json",
+     "locator": "flows[id=f-bd-health-adaptation] channel=\"public\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-bd-narayanganj/CS-C-000091",
+   "record": "heat_economy_flows:f-bd-narayanganj",
+   "concept": "CS-C-000091",
+   "field": "channel",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows.json",
+     "locator": "flows[id=f-bd-narayanganj] channel=\"public\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-bd-narayanganj/CS-C-000189",
+   "record": "heat_economy_flows:f-bd-narayanganj",
+   "concept": "CS-C-000189",
+   "field": "method",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows.json",
+     "locator": "flows[id=f-bd-narayanganj] method=\"administrative\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-bkk-childcare-power/CS-C-000085",
+   "record": "heat_economy_flows:f-bkk-childcare-power",
+   "concept": "CS-C-000085",
+   "field": "channel",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows.json",
+     "locator": "flows[id=f-bkk-childcare-power] channel=\"energy\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-bkk-plan-cost/CS-C-000091",
+   "record": "heat_economy_flows:f-bkk-plan-cost",
+   "concept": "CS-C-000091",
+   "field": "channel",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows.json",
+     "locator": "flows[id=f-bkk-plan-cost] channel=\"public\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-bkk-public-goods/CS-C-000091",
+   "record": "heat_economy_flows:f-bkk-public-goods",
+   "concept": "CS-C-000091",
+   "field": "channel",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows.json",
+     "locator": "flows[id=f-bkk-public-goods] channel=\"public\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-bkk-public-goods/CS-C-000189",
+   "record": "heat_economy_flows:f-bkk-public-goods",
+   "concept": "CS-C-000189",
+   "field": "method",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows.json",
+     "locator": "flows[id=f-bkk-public-goods] method=\"administrative\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-bkk-running-gap/CS-C-000091",
+   "record": "heat_economy_flows:f-bkk-running-gap",
+   "concept": "CS-C-000091",
+   "field": "channel",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows.json",
+     "locator": "flows[id=f-bkk-running-gap] channel=\"public\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-bkk-running-gap/CS-C-000189",
+   "record": "heat_economy_flows:f-bkk-running-gap",
+   "concept": "CS-C-000189",
+   "field": "method",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows.json",
+     "locator": "flows[id=f-bkk-running-gap] method=\"administrative\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-bkk-unregistered/CS-C-000091",
+   "record": "heat_economy_flows:f-bkk-unregistered",
+   "concept": "CS-C-000091",
+   "field": "channel",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows.json",
+     "locator": "flows[id=f-bkk-unregistered] channel=\"public\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-blr-led/CS-C-000187",
+   "record": "heat_economy_flows:f-blr-led",
+   "concept": "CS-C-000187",
+   "field": "method",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows.json",
+     "locator": "flows[id=f-blr-led] method=\"observed\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-c-asia-rice-labour/CS-C-000089",
+   "record": "heat_economy_flows:f-c-asia-rice-labour",
+   "concept": "CS-C-000089",
+   "field": "channel",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows-wave-c.json",
+     "locator": "flows[id=f-c-asia-rice-labour] channel=\"food\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-c-bd-fish-losses/CS-C-000089",
+   "record": "heat_economy_flows:f-c-bd-fish-losses",
+   "concept": "CS-C-000089",
+   "field": "channel",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows-wave-c.json",
+     "locator": "flows[id=f-c-bd-fish-losses] channel=\"food\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-c-haryana-milk/CS-C-000089",
+   "record": "heat_economy_flows:f-c-haryana-milk",
+   "concept": "CS-C-000089",
+   "field": "channel",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows-wave-c.json",
+     "locator": "flows[id=f-c-haryana-milk] channel=\"food\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-c-haryana-milk/CS-C-000187",
+   "record": "heat_economy_flows:f-c-haryana-milk",
+   "concept": "CS-C-000187",
+   "field": "method",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows-wave-c.json",
+     "locator": "flows[id=f-c-haryana-milk] method=\"observed\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-c-in-heatstroke-stays/CS-C-000087",
+   "record": "heat_economy_flows:f-c-in-heatstroke-stays",
+   "concept": "CS-C-000087",
+   "field": "channel",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows-wave-c.json",
+     "locator": "flows[id=f-c-in-heatstroke-stays] channel=\"health\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-c-in-heatstroke-stays/CS-C-000187",
+   "record": "heat_economy_flows:f-c-in-heatstroke-stays",
+   "concept": "CS-C-000187",
+   "field": "method",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows-wave-c.json",
+     "locator": "flows[id=f-c-in-heatstroke-stays] method=\"observed\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-c-in-psychiatric-admissions/CS-C-000087",
+   "record": "heat_economy_flows:f-c-in-psychiatric-admissions",
+   "concept": "CS-C-000087",
+   "field": "channel",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows-wave-c.json",
+     "locator": "flows[id=f-c-in-psychiatric-admissions] channel=\"health\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-c-in-psychiatric-admissions/CS-C-000187",
+   "record": "heat_economy_flows:f-c-in-psychiatric-admissions",
+   "concept": "CS-C-000187",
+   "field": "method",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows-wave-c.json",
+     "locator": "flows[id=f-c-in-psychiatric-admissions] method=\"observed\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-c-np-dialysis-costs/CS-C-000087",
+   "record": "heat_economy_flows:f-c-np-dialysis-costs",
+   "concept": "CS-C-000087",
+   "field": "channel",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows-wave-c.json",
+     "locator": "flows[id=f-c-np-dialysis-costs] channel=\"health\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-c-np-migrant-compensation/CS-C-000087",
+   "record": "heat_economy_flows:f-c-np-migrant-compensation",
+   "concept": "CS-C-000087",
+   "field": "channel",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows-wave-c.json",
+     "locator": "flows[id=f-c-np-migrant-compensation] channel=\"health\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-c-odisha-kidney/CS-C-000087",
+   "record": "heat_economy_flows:f-c-odisha-kidney",
+   "concept": "CS-C-000087",
+   "field": "channel",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows-wave-c.json",
+     "locator": "flows[id=f-c-odisha-kidney] channel=\"health\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-c-odisha-kidney/CS-C-000187",
+   "record": "heat_economy_flows:f-c-odisha-kidney",
+   "concept": "CS-C-000187",
+   "field": "method",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows-wave-c.json",
+     "locator": "flows[id=f-c-odisha-kidney] method=\"observed\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-c-sasia-age-burden/CS-C-000087",
+   "record": "heat_economy_flows:f-c-sasia-age-burden",
+   "concept": "CS-C-000087",
+   "field": "channel",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows-wave-c.json",
+     "locator": "flows[id=f-c-sasia-age-burden] channel=\"health\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-c-sea-attribution-gap/CS-C-000087",
+   "record": "heat_economy_flows:f-c-sea-attribution-gap",
+   "concept": "CS-C-000087",
+   "field": "channel",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows-wave-c.json",
+     "locator": "flows[id=f-c-sea-attribution-gap] channel=\"health\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-c-th-hospital-admissions/CS-C-000087",
+   "record": "heat_economy_flows:f-c-th-hospital-admissions",
+   "concept": "CS-C-000087",
+   "field": "channel",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows-wave-c.json",
+     "locator": "flows[id=f-c-th-hospital-admissions] channel=\"health\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-c-tn-caregiving/CS-C-000087",
+   "record": "heat_economy_flows:f-c-tn-caregiving",
+   "concept": "CS-C-000087",
+   "field": "channel",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows-wave-c.json",
+     "locator": "flows[id=f-c-tn-caregiving] channel=\"health\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-c-tn-caregiving/CS-C-000187",
+   "record": "heat_economy_flows:f-c-tn-caregiving",
+   "concept": "CS-C-000187",
+   "field": "method",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows-wave-c.json",
+     "locator": "flows[id=f-c-tn-caregiving] method=\"observed\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-c-vn-rice-farmers/CS-C-000087",
+   "record": "heat_economy_flows:f-c-vn-rice-farmers",
+   "concept": "CS-C-000087",
+   "field": "channel",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows-wave-c.json",
+     "locator": "flows[id=f-c-vn-rice-farmers] channel=\"health\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-c-wb-rice-bundles/CS-C-000089",
+   "record": "heat_economy_flows:f-c-wb-rice-bundles",
+   "concept": "CS-C-000089",
+   "field": "channel",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows-wave-c.json",
+     "locator": "flows[id=f-c-wb-rice-bundles] channel=\"food\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-c-wb-rice-bundles/CS-C-000187",
+   "record": "heat_economy_flows:f-c-wb-rice-bundles",
+   "concept": "CS-C-000187",
+   "field": "method",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows-wave-c.json",
+     "locator": "flows[id=f-c-wb-rice-bundles] method=\"observed\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-c-world-health-plans/CS-C-000087",
+   "record": "heat_economy_flows:f-c-world-health-plans",
+   "concept": "CS-C-000087",
+   "field": "channel",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows-wave-c.json",
+     "locator": "flows[id=f-c-world-health-plans] channel=\"health\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-c-world-health-plans/CS-C-000189",
+   "record": "heat_economy_flows:f-c-world-health-plans",
+   "concept": "CS-C-000189",
+   "field": "method",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows-wave-c.json",
+     "locator": "flows[id=f-c-world-health-plans] method=\"administrative\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-care-recovery/CS-C-000087",
+   "record": "heat_economy_flows:f-care-recovery",
+   "concept": "CS-C-000087",
+   "field": "channel",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows.json",
+     "locator": "flows[id=f-care-recovery] channel=\"health\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-cotton-yield/CS-C-000089",
+   "record": "heat_economy_flows:f-cotton-yield",
+   "concept": "CS-C-000089",
+   "field": "channel",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows.json",
+     "locator": "flows[id=f-cotton-yield] channel=\"food\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-cotton-yield/CS-C-000187",
+   "record": "heat_economy_flows:f-cotton-yield",
+   "concept": "CS-C-000187",
+   "field": "method",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows.json",
+     "locator": "flows[id=f-cotton-yield] method=\"observed\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-d-in-heat-finance-architecture/CS-C-000091",
+   "record": "heat_economy_flows:f-d-in-heat-finance-architecture",
+   "concept": "CS-C-000091",
+   "field": "channel",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows-wave-d.json",
+     "locator": "flows[id=f-d-in-heat-finance-architecture] channel=\"public\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-d-in-heat-finance-architecture/CS-C-000189",
+   "record": "heat_economy_flows:f-d-in-heat-finance-architecture",
+   "concept": "CS-C-000189",
+   "field": "method",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows-wave-d.json",
+     "locator": "flows[id=f-d-in-heat-finance-architecture] method=\"administrative\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-d-in-maternal-plans-finance/CS-C-000091",
+   "record": "heat_economy_flows:f-d-in-maternal-plans-finance",
+   "concept": "CS-C-000091",
+   "field": "channel",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows-wave-d.json",
+     "locator": "flows[id=f-d-in-maternal-plans-finance] channel=\"public\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-d-in-maternal-plans-finance/CS-C-000189",
+   "record": "heat_economy_flows:f-d-in-maternal-plans-finance",
+   "concept": "CS-C-000189",
+   "field": "method",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows-wave-d.json",
+     "locator": "flows[id=f-d-in-maternal-plans-finance] method=\"administrative\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-d-in-sdrf-state-disasters/CS-C-000091",
+   "record": "heat_economy_flows:f-d-in-sdrf-state-disasters",
+   "concept": "CS-C-000091",
+   "field": "channel",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows-wave-d.json",
+     "locator": "flows[id=f-d-in-sdrf-state-disasters] channel=\"public\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-d-in-sdrf-state-disasters/CS-C-000189",
+   "record": "heat_economy_flows:f-d-in-sdrf-state-disasters",
+   "concept": "CS-C-000189",
+   "field": "method",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows-wave-d.json",
+     "locator": "flows[id=f-d-in-sdrf-state-disasters] method=\"administrative\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-d-pk-cash-transfers/CS-C-000091",
+   "record": "heat_economy_flows:f-d-pk-cash-transfers",
+   "concept": "CS-C-000091",
+   "field": "channel",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows-wave-d.json",
+     "locator": "flows[id=f-d-pk-cash-transfers] channel=\"public\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-d-pk-work-tools/CS-C-000091",
+   "record": "heat_economy_flows:f-d-pk-work-tools",
+   "concept": "CS-C-000091",
+   "field": "channel",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows-wave-d.json",
+     "locator": "flows[id=f-d-pk-work-tools] channel=\"public\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-d-sewa-2023-no-payout/CS-C-000189",
+   "record": "heat_economy_flows:f-d-sewa-2023-no-payout",
+   "concept": "CS-C-000189",
+   "field": "method",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows-wave-d.json",
+     "locator": "flows[id=f-d-sewa-2023-no-payout] method=\"administrative\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-d-sewa-2024-payouts/CS-C-000189",
+   "record": "heat_economy_flows:f-d-sewa-2024-payouts",
+   "concept": "CS-C-000189",
+   "field": "method",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows-wave-d.json",
+     "locator": "flows[id=f-d-sewa-2024-payouts] method=\"administrative\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-dhaka-quota-water/CS-C-000090",
+   "record": "heat_economy_flows:f-dhaka-quota-water",
+   "concept": "CS-C-000090",
+   "field": "channel",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows.json",
+     "locator": "flows[id=f-dhaka-quota-water] channel=\"work\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-home-recovery/CS-C-000090",
+   "record": "heat_economy_flows:f-home-recovery",
+   "concept": "CS-C-000090",
+   "field": "channel",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows.json",
+     "locator": "flows[id=f-home-recovery] channel=\"household\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-in-disaster-funds/CS-C-000091",
+   "record": "heat_economy_flows:f-in-disaster-funds",
+   "concept": "CS-C-000091",
+   "field": "channel",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows.json",
+     "locator": "flows[id=f-in-disaster-funds] channel=\"public\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-in-disaster-funds/CS-C-000189",
+   "record": "heat_economy_flows:f-in-disaster-funds",
+   "concept": "CS-C-000189",
+   "field": "method",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows.json",
+     "locator": "flows[id=f-in-disaster-funds] method=\"administrative\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-in-plans-finance/CS-C-000091",
+   "record": "heat_economy_flows:f-in-plans-finance",
+   "concept": "CS-C-000091",
+   "field": "channel",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows.json",
+     "locator": "flows[id=f-in-plans-finance] channel=\"public\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-in-plans-finance/CS-C-000189",
+   "record": "heat_economy_flows:f-in-plans-finance",
+   "concept": "CS-C-000189",
+   "field": "method",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows.json",
+     "locator": "flows[id=f-in-plans-finance] method=\"administrative\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-in-salt-kidney/CS-C-000087",
+   "record": "heat_economy_flows:f-in-salt-kidney",
+   "concept": "CS-C-000087",
+   "field": "channel",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows.json",
+     "locator": "flows[id=f-in-salt-kidney] channel=\"health\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-in-salt-kidney/CS-C-000187",
+   "record": "heat_economy_flows:f-in-salt-kidney",
+   "concept": "CS-C-000187",
+   "field": "method",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows.json",
+     "locator": "flows[id=f-in-salt-kidney] method=\"observed\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-in-toilets/CS-C-000087",
+   "record": "heat_economy_flows:f-in-toilets",
+   "concept": "CS-C-000087",
+   "field": "channel",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows.json",
+     "locator": "flows[id=f-in-toilets] channel=\"health\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-manufacturing-productivity/CS-C-000090",
+   "record": "heat_economy_flows:f-manufacturing-productivity",
+   "concept": "CS-C-000090",
+   "field": "channel",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows.json",
+     "locator": "flows[id=f-manufacturing-productivity] channel=\"work\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-mp-cotton-unprotected/CS-C-000090",
+   "record": "heat_economy_flows:f-mp-cotton-unprotected",
+   "concept": "CS-C-000090",
+   "field": "channel",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows.json",
+     "locator": "flows[id=f-mp-cotton-unprotected] channel=\"work\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-pk-health-costs/CS-C-000087",
+   "record": "heat_economy_flows:f-pk-health-costs",
+   "concept": "CS-C-000087",
+   "field": "channel",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows.json",
+     "locator": "flows[id=f-pk-health-costs] channel=\"health\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-pk-weighed-pay/CS-C-000090",
+   "record": "heat_economy_flows:f-pk-weighed-pay",
+   "concept": "CS-C-000090",
+   "field": "channel",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows.json",
+     "locator": "flows[id=f-pk-weighed-pay] channel=\"work\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-sg-income-loss/CS-C-000090",
+   "record": "heat_economy_flows:f-sg-income-loss",
+   "concept": "CS-C-000090",
+   "field": "channel",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows.json",
+     "locator": "flows[id=f-sg-income-loss] channel=\"work\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-sg-research-fund/CS-C-000091",
+   "record": "heat_economy_flows:f-sg-research-fund",
+   "concept": "CS-C-000091",
+   "field": "channel",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows.json",
+     "locator": "flows[id=f-sg-research-fund] channel=\"public\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-sg-research-fund/CS-C-000189",
+   "record": "heat_economy_flows:f-sg-research-fund",
+   "concept": "CS-C-000189",
+   "field": "method",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows.json",
+     "locator": "flows[id=f-sg-research-fund] method=\"administrative\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-sindh-care-time/CS-C-000087",
+   "record": "heat_economy_flows:f-sindh-care-time",
+   "concept": "CS-C-000087",
+   "field": "channel",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows.json",
+     "locator": "flows[id=f-sindh-care-time] channel=\"health\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-th-envfund/CS-C-000091",
+   "record": "heat_economy_flows:f-th-envfund",
+   "concept": "CS-C-000091",
+   "field": "channel",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows.json",
+     "locator": "flows[id=f-th-envfund] channel=\"public\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-th-envfund/CS-C-000189",
+   "record": "heat_economy_flows:f-th-envfund",
+   "concept": "CS-C-000189",
+   "field": "method",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows.json",
+     "locator": "flows[id=f-th-envfund] method=\"administrative\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-th-sugarcane-output/CS-C-000090",
+   "record": "heat_economy_flows:f-th-sugarcane-output",
+   "concept": "CS-C-000090",
+   "field": "channel",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows.json",
+     "locator": "flows[id=f-th-sugarcane-output] channel=\"work\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-th-sugarcane-output/CS-C-000187",
+   "record": "heat_economy_flows:f-th-sugarcane-output",
+   "concept": "CS-C-000187",
+   "field": "method",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows.json",
+     "locator": "flows[id=f-th-sugarcane-output] method=\"observed\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-tn-productivity/CS-C-000090",
+   "record": "heat_economy_flows:f-tn-productivity",
+   "concept": "CS-C-000090",
+   "field": "channel",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows.json",
+     "locator": "flows[id=f-tn-productivity] channel=\"work\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-tn-productivity/CS-C-000187",
+   "record": "heat_economy_flows:f-tn-productivity",
+   "concept": "CS-C-000187",
+   "field": "method",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows.json",
+     "locator": "flows[id=f-tn-productivity] method=\"observed\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-world-adaptation-finance/CS-C-000189",
+   "record": "heat_economy_flows:f-world-adaptation-finance",
+   "concept": "CS-C-000189",
+   "field": "method",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows.json",
+     "locator": "flows[id=f-world-adaptation-finance] method=\"administrative\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  }
+ ]
+}

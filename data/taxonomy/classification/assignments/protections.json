@@ -1,0 +1,276 @@
+{
+ "collection": "protections",
+ "source": "data/heat-economy/protections.json",
+ "version": "0.1.0",
+ "note": "Direct tags from exact controlled values, all drafts under D-0027. Candidates are kept in ../candidates/. A record's state: supported (a direct tag, nothing open), partial (direct tags with an open item, or candidates only), unresolved (no tag).",
+ "records": [
+  {
+   "record": "protections:p-childcare-cooling",
+   "sourceHash": "17c9705c414a4f79",
+   "state": "unresolved",
+   "answers": {
+    "role_time": false,
+    "geography": false,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": true
+   },
+   "links": [
+    "role:acts=providers",
+    "role:benefits=children",
+    "role:decides=providers",
+    "role:maintains=providers",
+    "role:pays_build=providers",
+    "role:pays_running=providers"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "protections:p-cooling-centres",
+   "sourceHash": "34bd7e0485e22410",
+   "state": "unresolved",
+   "answers": {
+    "role_time": false,
+    "geography": false,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": true
+   },
+   "links": [
+    "role:acts=cities",
+    "role:benefits=households",
+    "role:benefits=workers",
+    "role:decides=cities",
+    "role:maintains=cities",
+    "role:pays_build=cities",
+    "role:pays_running=cities"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "protections:p-factory-cooling",
+   "sourceHash": "38eed1053e20a2e6",
+   "state": "unresolved",
+   "answers": {
+    "role_time": false,
+    "geography": false,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": true
+   },
+   "links": [
+    "role:acts=employers",
+    "role:benefits=employers",
+    "role:benefits=workers",
+    "role:decides=employers",
+    "role:maintains=employers",
+    "role:pays_build=employers",
+    "role:pays_running=employers"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "protections:p-health-adaptation",
+   "sourceHash": "f1227bdb17ff3df2",
+   "state": "unresolved",
+   "answers": {
+    "role_time": false,
+    "geography": false,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": true
+   },
+   "links": [
+    "role:acts=national",
+    "role:benefits=households",
+    "role:decides=national",
+    "role:maintains=national",
+    "role:pays_build=funders",
+    "role:pays_build=national",
+    "role:pays_running=national"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "protections:p-heat-alerts",
+   "sourceHash": "b835ca2aa65447da",
+   "state": "unresolved",
+   "answers": {
+    "role_time": false,
+    "geography": false,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": true
+   },
+   "links": [
+    "role:acts=national",
+    "role:acts=workers",
+    "role:benefits=vendors",
+    "role:benefits=workers",
+    "role:decides=national"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "protections:p-heat-plans",
+   "sourceHash": "1caef1efc989681c",
+   "state": "unresolved",
+   "answers": {
+    "role_time": false,
+    "geography": false,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": true
+   },
+   "links": [
+    "role:acts=cities",
+    "role:benefits=households",
+    "role:benefits=workers",
+    "role:decides=cities",
+    "role:decides=national",
+    "role:maintains=cities"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "protections:p-home-cooling",
+   "sourceHash": "edb5b535a9d087dd",
+   "state": "unresolved",
+   "answers": {
+    "role_time": false,
+    "geography": false,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": true
+   },
+   "links": [
+    "role:acts=households",
+    "role:benefits=households",
+    "role:benefits=tenants",
+    "role:decides=households",
+    "role:decides=landlords",
+    "role:maintains=households",
+    "role:pays_build=households",
+    "role:pays_running=households"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "protections:p-market-shade",
+   "sourceHash": "8da70e7050a24838",
+   "state": "partial",
+   "answers": {
+    "role_time": false,
+    "geography": false,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": true
+   },
+   "links": [
+    "role:acts=cities",
+    "role:benefits=vendors",
+    "role:decides=cities",
+    "role:pays_build=cities"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "protections:p-paid-rest",
+   "sourceHash": "f8284c5a8d10689c",
+   "state": "unresolved",
+   "answers": {
+    "role_time": false,
+    "geography": false,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": true
+   },
+   "links": [
+    "role:acts=employers",
+    "role:benefits=workers",
+    "role:decides=employers",
+    "role:maintains=employers",
+    "role:pays_running=employers"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "protections:p-school-cooling",
+   "sourceHash": "054ed6f64b9f70a2",
+   "state": "unresolved",
+   "answers": {
+    "role_time": false,
+    "geography": false,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": true
+   },
+   "links": [
+    "role:acts=cities",
+    "role:acts=national",
+    "role:benefits=children",
+    "role:decides=cities",
+    "role:decides=national",
+    "role:pays_build=cities",
+    "role:pays_build=national"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "protections:p-water-toilets",
+   "sourceHash": "c73eb196a0d02eeb",
+   "state": "unresolved",
+   "answers": {
+    "role_time": false,
+    "geography": false,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": true,
+    "recipient": true
+   },
+   "links": [
+    "role:acts=employers",
+    "role:benefits=women",
+    "role:benefits=workers",
+    "role:decides=employers",
+    "role:maintains=employers",
+    "role:pays_build=employers",
+    "role:pays_running=employers"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  }
+ ],
+ "assignments": []
+}
