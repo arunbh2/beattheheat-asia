@@ -275,6 +275,31 @@ t("legacy records unchanged by a taxonomy build", !mig.changed.length, mig.chang
   t("04A: record nodes reconciled by id and origin", cmp.reconciliation.previewRecordNodes - cmp.reconciliation.eligibleRecords === cmp.reconciliation.extra.length, JSON.stringify(cmp.reconciliation));
 }
 
+// 15. Prompt 04A, work package B: draft evidence statements and the review batch
+{
+  const EV = require("./evidence.js"), X = require("./explore.js"), ex = EV.run();
+  t("04A-B: the evidence tool reports no error", !ex.errors.length, ex.errors.join("; "));
+  t("04A-B: committed drafts, batch and unlock preview match a fresh run", Object.entries(ex.files).every(([f, v]) => fs.existsSync(f) && fs.readFileSync(f, "utf8") === v), "run node tools/taxonomy/evidence.js");
+  const D = ex.drafts, all = D.investigations.flatMap(i => i.statements);
+  t("04A-B: five investigations, two to four statements each", D.investigations.length === 5 && D.investigations.every(i => i.statements.length >= 2 && i.statements.length <= 4), "investigation size");
+  t("04A-B: every statement stays a draft with no reviewRef", all.every(s => s.status === "draft" && s.reviewRef === null), "a statement claims review");
+  t("04A-B: a statement is supported only when every reference passed", all.every(s => (s.gate === "supported (draft)") === s.refs.every(r => r.gate.ok)), "gate and references disagree");
+  t("04A-B: every reference has a precise locator", all.every(s => s.refs.every(r => r.locator && r.locator.length > 4)), "a reference lacks a locator");
+  t("04A-B: a missing term holds a reference", !EV.gateRef({ sourceId: "hi-a-vimosewa-report", terms: ["payout of INR 3500 to every member"] }).ok, "an unfound term passed");
+  t("04A-B: a sensor height is not the record's effect size", !EV.gateRef({ sourceId: "src-mh-jareemit", terms: ["1.6–2.3"] }).ok && D.investigations[0].gaps.some(g => /sensor height/.test(g.note)), "the 1.6 near miss is not recorded");
+  t("04A-B: a site anchor that is not in the field holds the reference", !EV.gateRef({ sourceId: "site:research/2026-10/passive_solutions.json", locator: "id=passive_public_shade_structures; field=effect[0].place", anchor: "Dhaka" }).ok, "a site anchor passed wrongly");
+  t("04A-B: a site field path is read without eval", EV.field({ a: [{ b: "x" }] }, "a[0].b") === "x" && EV.field({ a: 1 }, "constructor.name") === undefined && EV.field({}, "a;b") === undefined, "field reader too permissive");
+  t("04A-B: a gap draws no edge", D.investigations.every(i => i.gaps.every(g => g.edge === null)), "a gap carries an edge");
+  t("04A-B: coverage is not payout: no statement links VimoSEWA to a payout", !all.some(s => /vimosewa/.test(s.subject) && s.object === "CS-C-000178"), "a payout edge was drawn");
+  t("04A-B: the framework readings assign no tier and keep officialClassification null", D.investigations[4].statements.every(s => !/\bis (a )?Tier [12]\b|classified as Tier/i.test(s.claim.replace("No tier is assigned", ""))) && L.readJSON(path.join(L.DATA, "framework-mappings", "india-icft-2026-12.json")).records.every(r => r.officialClassification === null), "a tier was assigned");
+  t("04A-B: draft evidence never reaches the release graph", !X.run().files["graph/edges.json"].includes("ev4a-"), "a draft statement reached release");
+  const B = ex.batch;
+  t("04A-B: the review batch holds about 25 items with direct, ambiguous and control groups", B.items.length >= 20 && B.items.length <= 30 && ["direct", "ambiguous", "control"].every(g => B.items.some(i => i.group === g)), JSON.stringify(B.counts));
+  t("04A-B: every batch item carries id, hash, source, field, concept, fit, near miss, question and consequence", B.items.every(i => i.id && i.sourceHash && i.source && i.field && i.proposed.id && i.whyItFits && i.nearMiss && i.reviewQuestion && i.consequences), "a batch field is empty");
+  t("04A-B: no batch decision or reviewRef is filled", B.items.every(i => i.decision === null && i.reviewRef === null), "a decision was filled by a tool");
+  t("04A-B: the unlock preview adds one record and one tag per item, nothing else", ex.unlock.items.every(u => u.adds.nodes === 1 && u.adds.edges === u.edges.length && u.edges.every(e => /-\[(tag|site)\]->/.test(e))), "an approval would add more than its tag");
+}
+
 console.log(`taxonomy tests: ${pass} passed, ${fails.length} failed`);
 if (fails.length) { console.log(fails.map(f => "  FAIL " + f).join("\n")); process.exit(1); }
 module.exports = {};

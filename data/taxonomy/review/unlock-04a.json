@@ -1,0 +1,994 @@
+{
+ "_meta": {
+  "what": "Local preview of what approving each batch item alone would add to the release graph (graph.js, mode release). Computed on a copy; nothing is approved."
+ },
+ "releaseNow": {
+  "nodes": 232,
+  "nodeTypes": {
+   "concept": 232
+  },
+  "edges": 295,
+  "edgeKinds": {
+   "hierarchy": 211,
+   "related": 84
+  },
+  "rejectedStatements": 0
+ },
+ "items": [
+  {
+   "item": "rb4a-01",
+   "record": "loops:school",
+   "concept": "CS-C-000077",
+   "before": {
+    "nodes": 232,
+    "nodeTypes": {
+     "concept": 232
+    },
+    "edges": 295,
+    "edgeKinds": {
+     "hierarchy": 211,
+     "related": 84
+    },
+    "rejectedStatements": 0
+   },
+   "after": {
+    "nodes": 233,
+    "nodeTypes": {
+     "concept": 232,
+     "record": 1
+    },
+    "edges": 296,
+    "edgeKinds": {
+     "hierarchy": 211,
+     "related": 84,
+     "tag": 1
+    },
+    "rejectedStatements": 0
+   },
+   "adds": {
+    "nodes": 1,
+    "edges": 1
+   },
+   "edges": [
+    "loops:school -[tag]-> CS-C-000077"
+   ],
+   "note": "Approving the item alone; no statement, inherited effect or second hop is added."
+  },
+  {
+   "item": "rb4a-02",
+   "record": "loops:school",
+   "concept": "CS-C-000092",
+   "before": {
+    "nodes": 232,
+    "nodeTypes": {
+     "concept": 232
+    },
+    "edges": 295,
+    "edgeKinds": {
+     "hierarchy": 211,
+     "related": 84
+    },
+    "rejectedStatements": 0
+   },
+   "after": {
+    "nodes": 233,
+    "nodeTypes": {
+     "concept": 232,
+     "record": 1
+    },
+    "edges": 296,
+    "edgeKinds": {
+     "hierarchy": 211,
+     "related": 84,
+     "tag": 1
+    },
+    "rejectedStatements": 0
+   },
+   "adds": {
+    "nodes": 1,
+    "edges": 1
+   },
+   "edges": [
+    "loops:school -[tag]-> CS-C-000092"
+   ],
+   "note": "Approving the item alone; no statement, inherited effect or second hop is added."
+  },
+  {
+   "item": "rb4a-03",
+   "record": "loops:school",
+   "concept": "CS-C-000203",
+   "before": {
+    "nodes": 232,
+    "nodeTypes": {
+     "concept": 232
+    },
+    "edges": 295,
+    "edgeKinds": {
+     "hierarchy": 211,
+     "related": 84
+    },
+    "rejectedStatements": 0
+   },
+   "after": {
+    "nodes": 233,
+    "nodeTypes": {
+     "concept": 232,
+     "record": 1
+    },
+    "edges": 296,
+    "edgeKinds": {
+     "hierarchy": 211,
+     "related": 84,
+     "tag": 1
+    },
+    "rejectedStatements": 0
+   },
+   "adds": {
+    "nodes": 1,
+    "edges": 1
+   },
+   "edges": [
+    "loops:school -[tag]-> CS-C-000203"
+   ],
+   "note": "Approving the item alone; no statement, inherited effect or second hop is added."
+  },
+  {
+   "item": "rb4a-04",
+   "record": "solutions:passive_public_shade_structures",
+   "concept": "CS-C-000040",
+   "before": {
+    "nodes": 232,
+    "nodeTypes": {
+     "concept": 232
+    },
+    "edges": 295,
+    "edgeKinds": {
+     "hierarchy": 211,
+     "related": 84
+    },
+    "rejectedStatements": 0
+   },
+   "after": {
+    "nodes": 233,
+    "nodeTypes": {
+     "concept": 232,
+     "record": 1
+    },
+    "edges": 296,
+    "edgeKinds": {
+     "hierarchy": 211,
+     "related": 84,
+     "tag": 1
+    },
+    "rejectedStatements": 0
+   },
+   "adds": {
+    "nodes": 1,
+    "edges": 1
+   },
+   "edges": [
+    "solutions:passive_public_shade_structures -[tag]-> CS-C-000040"
+   ],
+   "note": "Approving the item alone; no statement, inherited effect or second hop is added."
+  },
+  {
+   "item": "rb4a-05",
+   "record": "insurance_products:prod-vimosewa-heat-v2",
+   "concept": "CS-C-000159",
+   "before": {
+    "nodes": 232,
+    "nodeTypes": {
+     "concept": 232
+    },
+    "edges": 295,
+    "edgeKinds": {
+     "hierarchy": 211,
+     "related": 84
+    },
+    "rejectedStatements": 0
+   },
+   "after": {
+    "nodes": 233,
+    "nodeTypes": {
+     "concept": 232,
+     "record": 1
+    },
+    "edges": 296,
+    "edgeKinds": {
+     "hierarchy": 211,
+     "related": 84,
+     "tag": 1
+    },
+    "rejectedStatements": 0
+   },
+   "adds": {
+    "nodes": 1,
+    "edges": 1
+   },
+   "edges": [
+    "insurance_products:prod-vimosewa-heat-v2 -[tag]-> CS-C-000159"
+   ],
+   "note": "Approving the item alone; no statement, inherited effect or second hop is added."
+  },
+  {
+   "item": "rb4a-06",
+   "record": "insurance_products:prod-vimosewa_heat_2024",
+   "concept": "CS-C-000159",
+   "before": {
+    "nodes": 232,
+    "nodeTypes": {
+     "concept": 232
+    },
+    "edges": 295,
+    "edgeKinds": {
+     "hierarchy": 211,
+     "related": 84
+    },
+    "rejectedStatements": 0
+   },
+   "after": {
+    "nodes": 233,
+    "nodeTypes": {
+     "concept": 232,
+     "record": 1
+    },
+    "edges": 296,
+    "edgeKinds": {
+     "hierarchy": 211,
+     "related": 84,
+     "tag": 1
+    },
+    "rejectedStatements": 0
+   },
+   "adds": {
+    "nodes": 1,
+    "edges": 1
+   },
+   "edges": [
+    "insurance_products:prod-vimosewa_heat_2024 -[tag]-> CS-C-000159"
+   ],
+   "note": "Approving the item alone; no statement, inherited effect or second hop is added."
+  },
+  {
+   "item": "rb4a-07",
+   "record": "insurance_products:prod-vimosewa_heat_2024",
+   "concept": "CS-C-000217",
+   "before": {
+    "nodes": 232,
+    "nodeTypes": {
+     "concept": 232
+    },
+    "edges": 295,
+    "edgeKinds": {
+     "hierarchy": 211,
+     "related": 84
+    },
+    "rejectedStatements": 0
+   },
+   "after": {
+    "nodes": 233,
+    "nodeTypes": {
+     "concept": 232,
+     "record": 1
+    },
+    "edges": 296,
+    "edgeKinds": {
+     "hierarchy": 211,
+     "related": 84,
+     "tag": 1
+    },
+    "rejectedStatements": 0
+   },
+   "adds": {
+    "nodes": 1,
+    "edges": 1
+   },
+   "edges": [
+    "insurance_products:prod-vimosewa_heat_2024 -[tag]-> CS-C-000217"
+   ],
+   "note": "Approving the item alone; no statement, inherited effect or second hop is added."
+  },
+  {
+   "item": "rb4a-08",
+   "record": "glossary:anticipatory",
+   "concept": "CS-C-000136",
+   "before": {
+    "nodes": 232,
+    "nodeTypes": {
+     "concept": 232
+    },
+    "edges": 295,
+    "edgeKinds": {
+     "hierarchy": 211,
+     "related": 84
+    },
+    "rejectedStatements": 0
+   },
+   "after": {
+    "nodes": 233,
+    "nodeTypes": {
+     "concept": 232,
+     "record": 1
+    },
+    "edges": 296,
+    "edgeKinds": {
+     "hierarchy": 211,
+     "related": 84,
+     "tag": 1
+    },
+    "rejectedStatements": 0
+   },
+   "adds": {
+    "nodes": 1,
+    "edges": 1
+   },
+   "edges": [
+    "glossary:anticipatory -[tag]-> CS-C-000136"
+   ],
+   "note": "Approving the item alone; no statement, inherited effect or second hop is added."
+  },
+  {
+   "item": "rb4a-09",
+   "record": "consequences:schoolclose",
+   "concept": "CS-C-000040",
+   "before": {
+    "nodes": 232,
+    "nodeTypes": {
+     "concept": 232
+    },
+    "edges": 295,
+    "edgeKinds": {
+     "hierarchy": 211,
+     "related": 84
+    },
+    "rejectedStatements": 0
+   },
+   "after": {
+    "nodes": 233,
+    "nodeTypes": {
+     "concept": 232,
+     "record": 1
+    },
+    "edges": 296,
+    "edgeKinds": {
+     "tag": 1,
+     "hierarchy": 211,
+     "related": 84
+    },
+    "rejectedStatements": 0
+   },
+   "adds": {
+    "nodes": 1,
+    "edges": 1
+   },
+   "edges": [
+    "consequences:schoolclose -[tag]-> CS-C-000040"
+   ],
+   "note": "Approving the item alone; no statement, inherited effect or second hop is added."
+  },
+  {
+   "item": "rb4a-10",
+   "record": "consequences:schoolclose",
+   "concept": "CS-C-000002",
+   "before": {
+    "nodes": 232,
+    "nodeTypes": {
+     "concept": 232
+    },
+    "edges": 295,
+    "edgeKinds": {
+     "hierarchy": 211,
+     "related": 84
+    },
+    "rejectedStatements": 0
+   },
+   "after": {
+    "nodes": 233,
+    "nodeTypes": {
+     "concept": 232,
+     "record": 1
+    },
+    "edges": 296,
+    "edgeKinds": {
+     "tag": 1,
+     "hierarchy": 211,
+     "related": 84
+    },
+    "rejectedStatements": 0
+   },
+   "adds": {
+    "nodes": 1,
+    "edges": 1
+   },
+   "edges": [
+    "consequences:schoolclose -[tag]-> CS-C-000002"
+   ],
+   "note": "Approving the item alone; no statement, inherited effect or second hop is added."
+  },
+  {
+   "item": "rb4a-11",
+   "record": "levers:keepinschool",
+   "concept": "CS-C-000040",
+   "before": {
+    "nodes": 232,
+    "nodeTypes": {
+     "concept": 232
+    },
+    "edges": 295,
+    "edgeKinds": {
+     "hierarchy": 211,
+     "related": 84
+    },
+    "rejectedStatements": 0
+   },
+   "after": {
+    "nodes": 233,
+    "nodeTypes": {
+     "concept": 232,
+     "record": 1
+    },
+    "edges": 296,
+    "edgeKinds": {
+     "hierarchy": 211,
+     "related": 84,
+     "tag": 1
+    },
+    "rejectedStatements": 0
+   },
+   "adds": {
+    "nodes": 1,
+    "edges": 1
+   },
+   "edges": [
+    "levers:keepinschool -[tag]-> CS-C-000040"
+   ],
+   "note": "Approving the item alone; no statement, inherited effect or second hop is added."
+  },
+  {
+   "item": "rb4a-12",
+   "record": "levers:keepinschool",
+   "concept": "CS-C-000044",
+   "before": {
+    "nodes": 232,
+    "nodeTypes": {
+     "concept": 232
+    },
+    "edges": 295,
+    "edgeKinds": {
+     "hierarchy": 211,
+     "related": 84
+    },
+    "rejectedStatements": 0
+   },
+   "after": {
+    "nodes": 233,
+    "nodeTypes": {
+     "concept": 232,
+     "record": 1
+    },
+    "edges": 296,
+    "edgeKinds": {
+     "hierarchy": 211,
+     "related": 84,
+     "tag": 1
+    },
+    "rejectedStatements": 0
+   },
+   "adds": {
+    "nodes": 1,
+    "edges": 1
+   },
+   "edges": [
+    "levers:keepinschool -[tag]-> CS-C-000044"
+   ],
+   "note": "Approving the item alone; no statement, inherited effect or second hop is added."
+  },
+  {
+   "item": "rb4a-13",
+   "record": "levers:keepinschool",
+   "concept": "CS-C-000203",
+   "before": {
+    "nodes": 232,
+    "nodeTypes": {
+     "concept": 232
+    },
+    "edges": 295,
+    "edgeKinds": {
+     "hierarchy": 211,
+     "related": 84
+    },
+    "rejectedStatements": 0
+   },
+   "after": {
+    "nodes": 233,
+    "nodeTypes": {
+     "concept": 232,
+     "record": 1
+    },
+    "edges": 296,
+    "edgeKinds": {
+     "hierarchy": 211,
+     "related": 84,
+     "tag": 1
+    },
+    "rejectedStatements": 0
+   },
+   "adds": {
+    "nodes": 1,
+    "edges": 1
+   },
+   "edges": [
+    "levers:keepinschool -[tag]-> CS-C-000203"
+   ],
+   "note": "Approving the item alone; no statement, inherited effect or second hop is added."
+  },
+  {
+   "item": "rb4a-14",
+   "record": "city_ecosystem_activities:chennai/che-school-roofs",
+   "concept": "CS-C-000040",
+   "before": {
+    "nodes": 232,
+    "nodeTypes": {
+     "concept": 232
+    },
+    "edges": 295,
+    "edgeKinds": {
+     "hierarchy": 211,
+     "related": 84
+    },
+    "rejectedStatements": 0
+   },
+   "after": {
+    "nodes": 233,
+    "nodeTypes": {
+     "concept": 232,
+     "record": 1
+    },
+    "edges": 296,
+    "edgeKinds": {
+     "tag": 1,
+     "hierarchy": 211,
+     "related": 84
+    },
+    "rejectedStatements": 0
+   },
+   "adds": {
+    "nodes": 1,
+    "edges": 1
+   },
+   "edges": [
+    "city_ecosystem_activities:chennai/che-school-roofs -[tag]-> CS-C-000040"
+   ],
+   "note": "Approving the item alone; no statement, inherited effect or second hop is added."
+  },
+  {
+   "item": "rb4a-15",
+   "record": "insurance_products:prod-vimosewa_heat_2024",
+   "concept": "CS-C-000050",
+   "before": {
+    "nodes": 232,
+    "nodeTypes": {
+     "concept": 232
+    },
+    "edges": 295,
+    "edgeKinds": {
+     "hierarchy": 211,
+     "related": 84
+    },
+    "rejectedStatements": 0
+   },
+   "after": {
+    "nodes": 233,
+    "nodeTypes": {
+     "concept": 232,
+     "record": 1
+    },
+    "edges": 296,
+    "edgeKinds": {
+     "hierarchy": 211,
+     "related": 84,
+     "tag": 1
+    },
+    "rejectedStatements": 0
+   },
+   "adds": {
+    "nodes": 1,
+    "edges": 1
+   },
+   "edges": [
+    "insurance_products:prod-vimosewa_heat_2024 -[tag]-> CS-C-000050"
+   ],
+   "note": "Approving the item alone; no statement, inherited effect or second hop is added."
+  },
+  {
+   "item": "rb4a-16",
+   "record": "insurance_products:prod-vimosewa_heat_2024",
+   "concept": "CS-C-000056",
+   "before": {
+    "nodes": 232,
+    "nodeTypes": {
+     "concept": 232
+    },
+    "edges": 295,
+    "edgeKinds": {
+     "hierarchy": 211,
+     "related": 84
+    },
+    "rejectedStatements": 0
+   },
+   "after": {
+    "nodes": 233,
+    "nodeTypes": {
+     "concept": 232,
+     "record": 1
+    },
+    "edges": 296,
+    "edgeKinds": {
+     "hierarchy": 211,
+     "related": 84,
+     "tag": 1
+    },
+    "rejectedStatements": 0
+   },
+   "adds": {
+    "nodes": 1,
+    "edges": 1
+   },
+   "edges": [
+    "insurance_products:prod-vimosewa_heat_2024 -[tag]-> CS-C-000056"
+   ],
+   "note": "Approving the item alone; no statement, inherited effect or second hop is added."
+  },
+  {
+   "item": "rb4a-17",
+   "record": "insurance_products:prod-vimosewa-heat-v2",
+   "concept": "CS-C-000056",
+   "before": {
+    "nodes": 232,
+    "nodeTypes": {
+     "concept": 232
+    },
+    "edges": 295,
+    "edgeKinds": {
+     "hierarchy": 211,
+     "related": 84
+    },
+    "rejectedStatements": 0
+   },
+   "after": {
+    "nodes": 233,
+    "nodeTypes": {
+     "concept": 232,
+     "record": 1
+    },
+    "edges": 296,
+    "edgeKinds": {
+     "hierarchy": 211,
+     "related": 84,
+     "tag": 1
+    },
+    "rejectedStatements": 0
+   },
+   "adds": {
+    "nodes": 1,
+    "edges": 1
+   },
+   "edges": [
+    "insurance_products:prod-vimosewa-heat-v2 -[tag]-> CS-C-000056"
+   ],
+   "note": "Approving the item alone; no statement, inherited effect or second hop is added."
+  },
+  {
+   "item": "rb4a-18",
+   "record": "insurance_products:prod-vimosewa-heat-v2",
+   "concept": "CS-C-000152",
+   "before": {
+    "nodes": 232,
+    "nodeTypes": {
+     "concept": 232
+    },
+    "edges": 295,
+    "edgeKinds": {
+     "hierarchy": 211,
+     "related": 84
+    },
+    "rejectedStatements": 0
+   },
+   "after": {
+    "nodes": 233,
+    "nodeTypes": {
+     "concept": 232,
+     "record": 1
+    },
+    "edges": 296,
+    "edgeKinds": {
+     "hierarchy": 211,
+     "related": 84,
+     "tag": 1
+    },
+    "rejectedStatements": 0
+   },
+   "adds": {
+    "nodes": 1,
+    "edges": 1
+   },
+   "edges": [
+    "insurance_products:prod-vimosewa-heat-v2 -[tag]-> CS-C-000152"
+   ],
+   "note": "Approving the item alone; no statement, inherited effect or second hop is added."
+  },
+  {
+   "item": "rb4a-19",
+   "record": "solutions:passive_public_shade_structures",
+   "concept": "CS-C-000110",
+   "before": {
+    "nodes": 232,
+    "nodeTypes": {
+     "concept": 232
+    },
+    "edges": 295,
+    "edgeKinds": {
+     "hierarchy": 211,
+     "related": 84
+    },
+    "rejectedStatements": 0
+   },
+   "after": {
+    "nodes": 233,
+    "nodeTypes": {
+     "concept": 232,
+     "record": 1
+    },
+    "edges": 296,
+    "edgeKinds": {
+     "hierarchy": 211,
+     "related": 84,
+     "tag": 1
+    },
+    "rejectedStatements": 0
+   },
+   "adds": {
+    "nodes": 1,
+    "edges": 1
+   },
+   "edges": [
+    "solutions:passive_public_shade_structures -[tag]-> CS-C-000110"
+   ],
+   "note": "Approving the item alone; no statement, inherited effect or second hop is added."
+  },
+  {
+   "item": "rb4a-20",
+   "record": "solutions:passive_public_shade_structures",
+   "concept": "CS-C-000111",
+   "before": {
+    "nodes": 232,
+    "nodeTypes": {
+     "concept": 232
+    },
+    "edges": 295,
+    "edgeKinds": {
+     "hierarchy": 211,
+     "related": 84
+    },
+    "rejectedStatements": 0
+   },
+   "after": {
+    "nodes": 233,
+    "nodeTypes": {
+     "concept": 232,
+     "record": 1
+    },
+    "edges": 296,
+    "edgeKinds": {
+     "hierarchy": 211,
+     "related": 84,
+     "tag": 1
+    },
+    "rejectedStatements": 0
+   },
+   "adds": {
+    "nodes": 1,
+    "edges": 1
+   },
+   "edges": [
+    "solutions:passive_public_shade_structures -[tag]-> CS-C-000111"
+   ],
+   "note": "Approving the item alone; no statement, inherited effect or second hop is added."
+  },
+  {
+   "item": "rb4a-21",
+   "record": "solutions:passive_public_shade_structures",
+   "concept": "CS-C-000112",
+   "before": {
+    "nodes": 232,
+    "nodeTypes": {
+     "concept": 232
+    },
+    "edges": 295,
+    "edgeKinds": {
+     "hierarchy": 211,
+     "related": 84
+    },
+    "rejectedStatements": 0
+   },
+   "after": {
+    "nodes": 233,
+    "nodeTypes": {
+     "concept": 232,
+     "record": 1
+    },
+    "edges": 296,
+    "edgeKinds": {
+     "hierarchy": 211,
+     "related": 84,
+     "tag": 1
+    },
+    "rejectedStatements": 0
+   },
+   "adds": {
+    "nodes": 1,
+    "edges": 1
+   },
+   "edges": [
+    "solutions:passive_public_shade_structures -[tag]-> CS-C-000112"
+   ],
+   "note": "Approving the item alone; no statement, inherited effect or second hop is added."
+  },
+  {
+   "item": "rb4a-22",
+   "record": "levers:keepinschool",
+   "concept": "CS-C-000134",
+   "before": {
+    "nodes": 232,
+    "nodeTypes": {
+     "concept": 232
+    },
+    "edges": 295,
+    "edgeKinds": {
+     "hierarchy": 211,
+     "related": 84
+    },
+    "rejectedStatements": 0
+   },
+   "after": {
+    "nodes": 233,
+    "nodeTypes": {
+     "concept": 232,
+     "record": 1
+    },
+    "edges": 296,
+    "edgeKinds": {
+     "hierarchy": 211,
+     "related": 84,
+     "tag": 1
+    },
+    "rejectedStatements": 0
+   },
+   "adds": {
+    "nodes": 1,
+    "edges": 1
+   },
+   "edges": [
+    "levers:keepinschool -[tag]-> CS-C-000134"
+   ],
+   "note": "Approving the item alone; no statement, inherited effect or second hop is added."
+  },
+  {
+   "item": "rb4a-23",
+   "record": "levers:keepinschool",
+   "concept": "CS-C-000137",
+   "before": {
+    "nodes": 232,
+    "nodeTypes": {
+     "concept": 232
+    },
+    "edges": 295,
+    "edgeKinds": {
+     "hierarchy": 211,
+     "related": 84
+    },
+    "rejectedStatements": 0
+   },
+   "after": {
+    "nodes": 233,
+    "nodeTypes": {
+     "concept": 232,
+     "record": 1
+    },
+    "edges": 296,
+    "edgeKinds": {
+     "hierarchy": 211,
+     "related": 84,
+     "tag": 1
+    },
+    "rejectedStatements": 0
+   },
+   "adds": {
+    "nodes": 1,
+    "edges": 1
+   },
+   "edges": [
+    "levers:keepinschool -[tag]-> CS-C-000137"
+   ],
+   "note": "Approving the item alone; no statement, inherited effect or second hop is added."
+  },
+  {
+   "item": "rb4a-24",
+   "record": "city_ecosystem_activities:chennai/che-school-roofs",
+   "concept": "CS-C-000213",
+   "before": {
+    "nodes": 232,
+    "nodeTypes": {
+     "concept": 232
+    },
+    "edges": 295,
+    "edgeKinds": {
+     "hierarchy": 211,
+     "related": 84
+    },
+    "rejectedStatements": 0
+   },
+   "after": {
+    "nodes": 233,
+    "nodeTypes": {
+     "concept": 232,
+     "record": 1
+    },
+    "edges": 296,
+    "edgeKinds": {
+     "tag": 1,
+     "hierarchy": 211,
+     "related": 84
+    },
+    "rejectedStatements": 0
+   },
+   "adds": {
+    "nodes": 1,
+    "edges": 1
+   },
+   "edges": [
+    "city_ecosystem_activities:chennai/che-school-roofs -[tag]-> CS-C-000213"
+   ],
+   "note": "Approving the item alone; no statement, inherited effect or second hop is added."
+  },
+  {
+   "item": "rb4a-25",
+   "record": "city_ecosystem_activities:chennai/che-school-roofs",
+   "concept": "CS-C-000214",
+   "before": {
+    "nodes": 232,
+    "nodeTypes": {
+     "concept": 232
+    },
+    "edges": 295,
+    "edgeKinds": {
+     "hierarchy": 211,
+     "related": 84
+    },
+    "rejectedStatements": 0
+   },
+   "after": {
+    "nodes": 233,
+    "nodeTypes": {
+     "concept": 232,
+     "record": 1
+    },
+    "edges": 296,
+    "edgeKinds": {
+     "tag": 1,
+     "hierarchy": 211,
+     "related": 84
+    },
+    "rejectedStatements": 0
+   },
+   "adds": {
+    "nodes": 1,
+    "edges": 1
+   },
+   "edges": [
+    "city_ecosystem_activities:chennai/che-school-roofs -[tag]-> CS-C-000214"
+   ],
+   "note": "Approving the item alone; no statement, inherited effect or second hop is added."
+  }
+ ]
+}
