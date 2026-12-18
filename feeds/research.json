@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T05:39:28.868Z",
+ "updated": "2026-12-18T13:03:31.559Z",
  "days": 120,
  "source": "Europe PMC",
  "items": [
@@ -85,6 +85,16 @@
    "firstAuthor": "Jaswal P"
   },
   {
+   "title": "Decoding the carry-over effects of larval heat stress on adult male accessory gland transcripts and reproductive consequences in Spodoptera litura.",
+   "journal": "Comparative biochemistry and physiology. Part D, Genomics & proteomics",
+   "date": "2026-12-08",
+   "doi": "10.1016/j.cbd.2026.102104",
+   "pmid": "43205213",
+   "preprint": false,
+   "url": "https://doi.org/10.1016/j.cbd.2026.102104",
+   "firstAuthor": "Kumar H"
+  },
+  {
    "title": "Heat Force: A new operational 0–10 scale for environmental heat stress",
    "journal": "Temperature: Multidisciplinary Biomedical Journal",
    "date": "2026-12-03",
@@ -113,6 +123,16 @@
    "preprint": false,
    "url": "https://doi.org/10.1007/s10661-026-16260-7",
    "firstAuthor": "Singh M"
+  },
+  {
+   "title": "Heat on the Horizon: Ambient Heat Exposure and Perinatal Mental Health-An Integrative Systematic Review and Agenda for Mental Health Nursing in the Philippines.",
+   "journal": "International journal of mental health nursing",
+   "date": "2026-12-01",
+   "doi": "10.1111/inm.70420",
+   "pmid": "43207343",
+   "preprint": false,
+   "url": "https://doi.org/10.1111/inm.70420",
+   "firstAuthor": "Villarino RT"
   },
   {
    "title": "Depth, Taxon, Heat Stress, and Habitat Heterogeneity Together Shape Coral Bleaching",
@@ -583,26 +603,6 @@
    "preprint": false,
    "url": "https://doi.org/10.1097/ee9.0000000000000533",
    "firstAuthor": "Gunther SH"
-  },
-  {
-   "title": "The association between extreme heat and sperm quality in a chronically heat-exposed population : An observational study in Singapore",
-   "journal": "Environmental epidemiology (Philadelphia, Pa.)",
-   "date": "2026-10-15",
-   "doi": "",
-   "pmid": "",
-   "preprint": false,
-   "url": "https://europepmc.org/article/PMC/PMC13674966",
-   "firstAuthor": "Gunther S"
-  },
-  {
-   "title": "Global expansion of compound drought-heatwave risk.",
-   "journal": "Nature communications",
-   "date": "2026-10-14",
-   "doi": "10.1038/s41467-026-78045-3",
-   "pmid": "43015277",
-   "preprint": false,
-   "url": "https://doi.org/10.1038/s41467-026-78045-3",
-   "firstAuthor": "Sabut A"
   }
  ]
 }

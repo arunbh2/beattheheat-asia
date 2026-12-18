@@ -5,7 +5,7 @@ updated: 2026-12-18
 licence: CC BY 4.0
 ---
 
-> Every paper, report, dataset and organisation cited on Common Shade, in one list you can search: 2684 sources, each with where it is used on the site.
+> Every paper, report, dataset and organisation cited on Common Shade, in one list you can search: 2686 sources, each with where it is used on the site.
 
 Where does every claim come from?
 
@@ -24,7 +24,7 @@ Every claim on Common Shade links to its source. Each entry below shows who publ
 
 Search sources
 
-2,684 sources
+2,686 sources
 
 Browse by source type
 
@@ -32,7 +32,7 @@ Watch the introduction
 
 **Watch: Every claim, linked** · 0:26 · narrated, captions in the picture
 
-## Heat in the news 272
+## Heat in the news 274
 
 Every headline and new paper that has appeared on Heat in the news, newest first. The live page shows the latest two weeks of news and four months of research; this list keeps them all. Headlines are the outlets’ own; listing one is not an endorsement of its framing.
 
@@ -94,6 +94,8 @@ Every headline and new paper that has appeared on Heat in the news, newest first
 
 - [Migrant Worker Protection in the Gulf and Lebanon: A Critical Analysis of Kafala, Extreme Heat, and Sexual Violence](https://doi.org/10.68745/ajqr.2026.015)Yaseer Obady et al. · Asian Journal of Qualitative Research · 8 Dec 2026 · doi.orgUsed on: Heat in the news: new research
 
+- [Decoding the carry-over effects of larval heat stress on adult male accessory gland transcripts and reproductive consequences in Spodoptera litura](https://doi.org/10.1016/j.cbd.2026.102104)Kumar H et al. · Comparative biochemistry and physiology. Part D, Genomics & proteomics · 8 Dec 2026 · doi.orgUsed on: Heat in the news: new research
+
 - [Marine heatwaves fuel Northern European heatwaves via atmospheric blocking](https://doi.org/10.1038/s41467-026-80276-3)Nan Lei et al. · Nature Communications · 7 Dec 2026 · doi.orgUsed on: Heat in the news: new research
 
 - [Marine heatwave-induced stratification promoted subsurface heat storage and supported the rapid intensification of tropical cyclone Winston](https://doi.org/10.1007/s11069-026-08533-8)Matthew Chinappa et al. · Natural Hazards · 5 Dec 2026 · doi.orgUsed on: Heat in the news: new research
@@ -151,6 +153,8 @@ Every headline and new paper that has appeared on Heat in the news, newest first
 - [Using routine Health Information System (HIS) data to examine associations between extreme heat and maternal healthcare utilization in Zambia](https://doi.org/10.1016/j.ssmhs.2026.100350)Chris Mweemba et al. · SSM - Health Systems · 1 Dec 2026 · doi.orgUsed on: Heat in the news: new research
 
 - [Comparative Assessment of Human Thermal Stress during the April 2020 Heatwave in Bangladesh Using BMD Observations, WRF Simulations, and ERA5 Reanalysis](https://doi.org/10.23917/forgeo.20832)Flora Rahman et al. · Forum Geografi · 1 Dec 2026 · doi.orgUsed on: Heat in the news: new research
+
+- [Heat on the Horizon: Ambient Heat Exposure and Perinatal Mental Health-An Integrative Systematic Review and Agenda for Mental Health Nursing in the Philippines](https://doi.org/10.1111/inm.70420)Villarino RT et al. · International journal of mental health nursing · 1 Dec 2026 · doi.orgUsed on: Heat in the news: new research
 
 - [Unequal exposure to sustained extreme heat amplifies life-related urban CO2 emissions worldwide](https://doi.org/10.1016/j.ese.2026.100791)Wu T et al. · Environmental science and ecotechnology · 28 Nov 2026 · doi.orgUsed on: Heat in the news: new research
 
