@@ -12,6 +12,7 @@
    ],
    "b": [],
    "def": "Outdoor weather conditions hotter than people in a place are used to, whether by day, by night or both.",
+   "inc": "The heat comes from the weather and the climate of a place.",
    "status": "approved"
   },
   {
@@ -27,6 +28,7 @@
     "CS-C-000001"
    ],
    "def": "A spell of unusually hot weather lasting at least two to three days with a noticeable effect on people, measured against local thresholds rather than one universal number.",
+   "inc": "Several consecutive days above a locally defined threshold or departure from normal.",
    "status": "approved"
   },
   {
@@ -41,6 +43,7 @@
     "CS-C-000001"
    ],
    "def": "A night when the air does not cool enough for bodies and rooms to recover from the day's heat.",
+   "inc": "The concern is warm night-time conditions as an exposure.",
    "status": "approved"
   },
   {
@@ -54,6 +57,7 @@
     "CS-C-000001"
    ],
    "def": "Heat combined with high humidity, which limits how well sweat can cool the body.",
+   "inc": "Humidity is part of why the heat is dangerous.",
    "status": "approved"
   },
   {
@@ -67,6 +71,7 @@
     "CS-C-000001"
    ],
    "def": "Very high air temperature with low humidity, where hot air and sun are the main load on the body.",
+   "inc": "Temperature, sun and hot wind dominate; humidity is low.",
    "status": "approved"
   },
   {
@@ -80,6 +85,7 @@
     "CS-C-000001"
    ],
    "def": "Extreme heat that arrives during a water shortage, so each makes the other worse.",
+   "inc": "Heat and low water availability overlap in time and place.",
    "status": "approved"
   },
   {
@@ -89,6 +95,7 @@
    "a": [],
    "b": [],
    "def": "A physical condition of a place or building that makes heat worse for the people in it.",
+   "inc": "The condition raises temperatures or heat load locally.",
    "status": "approved"
   },
   {
@@ -103,6 +110,7 @@
     "CS-C-000007"
    ],
    "def": "The way built-up areas stay hotter than their surroundings, especially at night, because surfaces store heat and green cover is scarce.",
+   "inc": "A temperature difference caused by urban form and materials.",
    "status": "approved"
   },
   {
@@ -116,6 +124,7 @@
     "CS-C-000007"
    ],
    "def": "Rooms that become hotter than the air outside or stay hot long after it cools, because of the building, its roof and its use.",
+   "inc": "The heat is inside a dwelling, workplace or facility.",
    "status": "approved"
   },
   {
@@ -130,6 +139,7 @@
     "CS-C-000007"
    ],
    "def": "Heat received from the sun and from hot surfaces such as roofs, walls and paving, on top of the air temperature.",
+   "inc": "Sun or hot surfaces add heat to a person or space.",
    "status": "approved"
   },
   {
@@ -143,6 +153,7 @@
     "CS-C-000007"
    ],
    "def": "Extreme heat at a time when electricity fails, so fans, cooling, water pumps and cold storage stop.",
+   "inc": "Heat and a loss of power overlap.",
    "status": "approved"
   },
   {
@@ -155,6 +166,7 @@
    ],
    "b": [],
    "def": "Heat produced by work itself: furnaces, kilns, boilers, ovens, presses and engines.",
+   "inc": "The heat source is equipment or a process, whatever the weather.",
    "status": "approved"
   },
   {
@@ -164,6 +176,7 @@
    "a": [],
    "b": [],
    "def": "A quantity used to describe heat or how heat affects the body, with its own inputs, units and limits.",
+   "inc": "A defined quantity with a method of measurement or calculation.",
    "status": "approved"
   },
   {
@@ -177,6 +190,7 @@
     "CS-C-000013"
    ],
    "def": "The temperature of the air, measured in shade at a standard height.",
+   "inc": "A thermometer or model reading of air temperature.",
    "status": "approved"
   },
   {
@@ -190,6 +204,7 @@
     "CS-C-000014"
    ],
    "def": "The highest air temperature reached in a day.",
+   "inc": "A daily maximum value or a threshold set on it.",
    "status": "approved"
   },
   {
@@ -204,6 +219,7 @@
     "CS-C-000014"
    ],
    "def": "The lowest air temperature reached overnight, used to judge whether people and rooms can cool down.",
+   "inc": "A nightly minimum value or a threshold set on it.",
    "status": "approved"
   },
   {
@@ -217,6 +233,7 @@
     "CS-C-000013"
    ],
    "def": "How far a temperature is above the long-term normal for that place and date.",
+   "inc": "A difference from a local climatological normal.",
    "status": "approved"
   },
   {
@@ -231,6 +248,7 @@
     "CS-C-000013"
    ],
    "def": "The temperature of the ground, roofs and other surfaces, usually estimated from satellite images.",
+   "inc": "A surface reading, often from satellite thermal bands.",
    "status": "approved"
   },
   {
@@ -244,6 +262,7 @@
     "CS-C-000013"
    ],
    "def": "A single temperature summarising the heat a person receives from the sun and surrounding surfaces.",
+   "inc": "Radiant heat expressed as a temperature, measured or simulated.",
    "status": "approved"
   },
   {
@@ -257,6 +276,7 @@
     "CS-C-000013"
    ],
    "def": "How much water vapour the air holds compared with the most it could hold at that temperature.",
+   "inc": "A humidity reading used alone or as an input to an index.",
    "status": "approved"
   },
   {
@@ -270,6 +290,7 @@
     "CS-C-000013"
    ],
    "def": "A combined measure of how hot conditions are for the body, joining temperature with humidity, sun, wind or work.",
+   "inc": "A formula or standard that combines several inputs.",
    "status": "approved"
   },
   {
@@ -283,6 +304,7 @@
     "CS-C-000021"
    ],
    "def": "The lowest temperature air can reach by evaporating water into it; it rises with both heat and humidity.",
+   "inc": "A psychrometric wet-bulb value, measured or calculated.",
    "status": "approved"
   },
   {
@@ -296,6 +318,7 @@
     "CS-C-000021"
    ],
    "def": "A workplace heat stress index that combines humidity, air temperature, sun and wind, set out in an international standard.",
+   "inc": "WBGT measured with instruments or estimated from weather data.",
    "status": "approved"
   },
   {
@@ -309,6 +332,7 @@
     "CS-C-000021"
    ],
    "def": "An index of how outdoor conditions feel to a human body, built on a model of human heat balance.",
+   "inc": "UTCI values or categories.",
    "status": "approved"
   },
   {
@@ -323,6 +347,7 @@
     "CS-C-000021"
    ],
    "def": "A measure of how hot it feels in the shade, calculated from air temperature and relative humidity.",
+   "inc": "A heat index value or category from temperature and humidity.",
    "status": "approved"
   },
   {
@@ -336,6 +361,7 @@
     "CS-C-000013"
    ],
    "def": "Temperature measured inside a room, as a basis for judging indoor overheating.",
+   "inc": "Indoor air or operative temperature readings.",
    "status": "approved"
   },
   {
@@ -350,6 +376,7 @@
     "CS-C-000013"
    ],
    "def": "How long a person spends in a hot condition, counted in time.",
+   "inc": "Hours or minutes exposed, or person-time.",
    "status": "approved"
   },
   {
@@ -359,6 +386,7 @@
    "a": [],
    "b": [],
    "def": "The kind of place where people meet heat. A setting is a type of place, never a named location.",
+   "inc": "A generic place type.",
    "status": "approved"
   },
   {
@@ -372,6 +400,7 @@
     "CS-C-000029"
    ],
    "def": "A home where people sleep, rest and care for others.",
+   "inc": "Heat inside or around where people live.",
    "status": "approved"
   },
   {
@@ -383,6 +412,7 @@
     "CS-C-000029"
    ],
    "def": "A space where food is cooked, where stoves add heat to the weather.",
+   "inc": "Cooking heat is part of the exposure.",
    "status": "approved"
   },
   {
@@ -394,6 +424,7 @@
     "CS-C-000029"
    ],
    "def": "Any place where people work, paid or unpaid.",
+   "inc": "Heat met while working.",
    "status": "approved"
   },
   {
@@ -408,6 +439,7 @@
     "CS-C-000030"
    ],
    "def": "A dwelling where paid work is also done, such as stitching or food processing.",
+   "inc": "Paid work happens inside the home.",
    "status": "approved"
   },
   {
@@ -423,6 +455,7 @@
     "CS-C-000032"
    ],
    "def": "A place where goods are sold in the open or under light cover, whoever owns it.",
+   "inc": "Trading in a market, street or bazaar.",
    "status": "approved"
   },
   {
@@ -436,6 +469,7 @@
     "CS-C-000029"
    ],
    "def": "Streets, pavements, squares and parks where people walk, wait or work.",
+   "inc": "Open public space without a fixed building.",
    "status": "approved"
   },
   {
@@ -447,6 +481,7 @@
     "CS-C-000032"
    ],
    "def": "A site where buildings or infrastructure are being built.",
+   "inc": "Building or civil works.",
    "status": "approved"
   },
   {
@@ -460,6 +495,7 @@
     "CS-C-000032"
    ],
    "def": "Fields, orchards, pastures and farmyards where crops and animals are raised.",
+   "inc": "Agricultural work outdoors or in farm buildings.",
    "status": "approved"
   },
   {
@@ -471,6 +507,7 @@
     "CS-C-000032"
    ],
    "def": "An indoor industrial workplace such as a garment, food or engineering unit.",
+   "inc": "Production indoors.",
    "status": "approved"
   },
   {
@@ -482,6 +519,7 @@
     "CS-C-000032"
    ],
    "def": "A site where bricks are moulded, dried and fired.",
+   "inc": "Brick making.",
    "status": "approved"
   },
   {
@@ -496,6 +534,7 @@
     "CS-C-000029"
    ],
    "def": "Places where children learn or are cared for.",
+   "inc": "Classrooms, playgrounds, childcare centres.",
    "status": "approved"
   },
   {
@@ -510,6 +549,7 @@
     "CS-C-000029"
    ],
    "def": "A place where health care is given, from a small clinic to a hospital.",
+   "inc": "Facilities giving care.",
    "status": "approved"
   },
   {
@@ -523,6 +563,7 @@
     "CS-C-000029"
    ],
    "def": "Places where people wait for or ride public transport.",
+   "inc": "Bus stops, stations and the wait.",
    "status": "approved"
   },
   {
@@ -532,6 +573,7 @@
    "a": [],
    "b": [],
    "def": "People defined by age, condition or circumstance who may meet heat differently. A label describes; it never ranks groups.",
+   "inc": "A group named by a source or a record.",
    "status": "approved"
   },
   {
@@ -546,6 +588,7 @@
     "CS-C-000043"
    ],
    "def": "Newborns, infants and children.",
+   "inc": "Under-18s, or the age range a source states.",
    "status": "approved"
   },
   {
@@ -560,6 +603,7 @@
     "CS-C-000043"
    ],
    "def": "Older adults, by the age a source uses.",
+   "inc": "Older age is the reason for inclusion.",
    "status": "approved"
   },
   {
@@ -574,6 +618,7 @@
     "CS-C-000043"
    ],
    "def": "People who are pregnant, have recently given birth or are breastfeeding.",
+   "inc": "Pregnancy, birth or breastfeeding is the reason.",
    "status": "approved"
   },
   {
@@ -587,6 +632,7 @@
     "CS-C-000043"
    ],
    "def": "Persons with long-term physical, mental, intellectual or sensory impairments who meet barriers in heat.",
+   "inc": "Disability is named by the source.",
    "status": "approved"
   },
   {
@@ -598,6 +644,7 @@
     "CS-C-000043"
    ],
    "def": "People whose work places them in heat.",
+   "inc": "Work is the route to exposure.",
    "status": "approved"
   },
   {
@@ -609,6 +656,7 @@
     "CS-C-000048"
    ],
    "def": "People who work mainly outdoors.",
+   "inc": "Outdoor work.",
    "status": "approved"
   },
   {
@@ -622,6 +670,7 @@
     "CS-C-000048"
    ],
    "def": "People working without the social protection or legal coverage that formal employment usually brings, including contract and piece-rate work.",
+   "inc": "Informality is stated or implied by the source's definition.",
    "status": "approved"
   },
   {
@@ -636,6 +685,7 @@
     "CS-C-000049"
    ],
    "def": "People selling goods or food in streets, pavements and open markets.",
+   "inc": "Vending in public space.",
    "status": "approved"
   },
   {
@@ -647,6 +697,7 @@
     "CS-C-000050"
    ],
    "def": "People doing paid work in their own homes.",
+   "inc": "Paid work at home.",
    "status": "approved"
   },
   {
@@ -658,6 +709,7 @@
     "CS-C-000048"
    ],
    "def": "People working away from their home district or country.",
+   "inc": "Migration for work is named.",
    "status": "approved"
   },
   {
@@ -671,6 +723,7 @@
     "CS-C-000048"
    ],
    "def": "People who farm small plots or work on farms for wages.",
+   "inc": "Farming livelihoods.",
    "status": "approved"
   },
   {
@@ -685,6 +738,7 @@
     "CS-C-000043"
    ],
    "def": "People who look after children, older persons, persons with disabilities or the sick, paid or unpaid.",
+   "inc": "Care work is named.",
    "status": "approved"
   },
   {
@@ -698,6 +752,7 @@
     "CS-C-000043"
    ],
    "def": "People whose gender shapes their exposure, their say over protection, or their access to it.",
+   "inc": "A source names gender as part of the circumstance.",
    "status": "approved"
   },
   {
@@ -712,6 +767,7 @@
     "CS-C-000043"
    ],
    "def": "People who rent their home or live without secure title, so cannot easily change the building.",
+   "inc": "Tenure limits who can alter the home.",
    "status": "approved"
   },
   {
@@ -723,6 +779,7 @@
    ],
    "b": [],
    "def": "A condition that makes it harder for people to avoid heat, cope with it or recover. It describes a structural constraint, never a fault of the people affected.",
+   "inc": "A condition that raises susceptibility or lowers capacity.",
    "status": "approved"
   },
   {
@@ -736,6 +793,7 @@
     "CS-C-000058"
    ],
    "def": "Too little affordable, reliable energy to run fans, cooling or refrigeration when needed.",
+   "inc": "Cost or access of household energy limits cooling.",
    "status": "approved"
   },
   {
@@ -749,6 +807,7 @@
     "CS-C-000058"
    ],
    "def": "Not enough safe water for drinking, washing and cooling at home or work.",
+   "inc": "Water access at household or workplace level.",
    "status": "approved"
   },
   {
@@ -760,6 +819,7 @@
     "CS-C-000058"
    ],
    "def": "No secure right to stay in or alter a home or workplace.",
+   "inc": "Tenure limits the ability to change the building or stay.",
    "status": "approved"
   },
   {
@@ -771,6 +831,7 @@
     "CS-C-000058"
    ],
    "def": "Unpaid work caring for others that limits a person's own rest, cooling or income.",
+   "inc": "Care demands constrain protection.",
    "status": "approved"
   },
   {
@@ -782,6 +843,7 @@
     "CS-C-000058"
    ],
    "def": "Earnings that stop when people protect themselves, so rest or shelter costs money.",
+   "inc": "Lost pay is the barrier to protection.",
    "status": "approved"
   },
   {
@@ -793,6 +855,7 @@
     "CS-C-000058"
    ],
    "def": "Difficulty reaching cooler places, water or care because of disability, illness, distance, cost or social rules.",
+   "inc": "Movement to protection is limited.",
    "status": "approved"
   },
   {
@@ -806,6 +869,7 @@
     "CS-C-000058"
    ],
    "def": "Little say over work hours, household spending, building changes or plans that set exposure.",
+   "inc": "Someone else controls the decision that would protect the person.",
    "status": "approved"
   },
   {
@@ -819,6 +883,7 @@
     "CS-C-000058"
    ],
    "def": "Housing whose materials, roof, crowding or lack of ventilation keep it hot.",
+   "inc": "The building traps or gains heat.",
    "status": "approved"
   },
   {
@@ -830,6 +895,7 @@
     "CS-C-000058"
    ],
    "def": "Warnings and advice that do not reach people in a language, format or channel they can use, or in time.",
+   "inc": "Access to heat information is limited.",
    "status": "approved"
   },
   {
@@ -841,6 +907,7 @@
     "CS-C-000058"
    ],
    "def": "Work without contracts, rest rights or a safe way to raise concerns about heat.",
+   "inc": "Employment terms block protection.",
    "status": "approved"
   },
   {
@@ -852,6 +919,7 @@
     "CS-C-000058"
    ],
    "def": "A health condition or treatment that reduces the body's ability to cope with heat. Named for planning only; never personal medical advice.",
+   "inc": "A source names a condition affecting heat tolerance.",
    "status": "approved"
   },
   {
@@ -863,6 +931,7 @@
    ],
    "b": [],
    "def": "A harm or loss that heat brings to people, services or livelihoods.",
+   "inc": "A result of heat exposure.",
    "status": "approved"
   },
   {
@@ -877,6 +946,7 @@
     "CS-C-000070"
    ],
    "def": "Illness caused or worsened by heat, from heat rash and exhaustion to heatstroke and worsened chronic disease.",
+   "inc": "A health effect linked to heat by the source.",
    "status": "approved"
   },
   {
@@ -891,6 +961,7 @@
     "CS-C-000070"
    ],
    "def": "Deaths caused or brought forward by heat, including those not recorded as heat deaths.",
+   "inc": "Mortality linked to heat.",
    "status": "approved"
   },
   {
@@ -902,6 +973,7 @@
     "CS-C-000070"
    ],
    "def": "Effects of heat on mood, mental illness, distress and behaviour.",
+   "inc": "A mental health effect is reported.",
    "status": "approved"
   },
   {
@@ -913,6 +985,7 @@
     "CS-C-000070"
    ],
    "def": "Lost or poor sleep because nights and rooms stay hot.",
+   "inc": "Sleep is affected.",
    "status": "approved"
   },
   {
@@ -926,6 +999,7 @@
     "CS-C-000070"
    ],
    "def": "Less work done per hour because bodies slow down or rest is needed in heat.",
+   "inc": "Output or hours fall because of heat.",
    "status": "approved"
   },
   {
@@ -940,6 +1014,7 @@
     "CS-C-000070"
    ],
    "def": "Income that people lose because of heat: fewer hours, lower output, spoiled goods or days off sick.",
+   "inc": "A money loss to a person or household.",
    "status": "approved"
   },
   {
@@ -953,6 +1028,7 @@
     "CS-C-000070"
    ],
    "def": "Lost or poorer learning because of heat: closures, absence or classrooms too hot to concentrate.",
+   "inc": "Education is affected.",
    "status": "approved"
   },
   {
@@ -966,6 +1042,7 @@
     "CS-C-000070"
    ],
    "def": "Extra caring that heat creates, such as tending the sick, fetching water or sitting up with children at night.",
+   "inc": "Care time or effort rises.",
    "status": "approved"
   },
   {
@@ -977,6 +1054,7 @@
     "CS-C-000070"
    ],
    "def": "Lower yield or quality of crops because of heat.",
+   "inc": "Crops are harmed.",
    "status": "approved"
   },
   {
@@ -988,6 +1066,7 @@
     "CS-C-000070"
    ],
    "def": "Animals and fish harmed by heat: lower milk, deaths, lower catch.",
+   "inc": "Animals or fish are harmed.",
    "status": "approved"
   },
   {
@@ -1001,6 +1080,7 @@
     "CS-C-000070"
    ],
    "def": "Essential services failing or slowing in heat: power, water, health, transport, telecoms.",
+   "inc": "A service stops or degrades.",
    "status": "approved"
   },
   {
@@ -1014,6 +1094,7 @@
     "CS-C-000070"
    ],
    "def": "Borrowing to cover costs or losses caused by heat, such as medical bills or lost harvests.",
+   "inc": "Debt is taken on because of heat.",
    "status": "approved"
   },
   {
@@ -1027,6 +1108,7 @@
     "CS-C-000070"
    ],
    "def": "People cut off from others during heat, so illness goes unnoticed and help does not come.",
+   "inc": "Isolation during heat is the concern.",
    "status": "approved"
   },
   {
@@ -1036,6 +1118,7 @@
    "a": [],
    "b": [],
    "def": "A system that heat strains and on which people depend.",
+   "inc": "A shared system or service network.",
    "status": "approved"
   },
   {
@@ -1049,6 +1132,7 @@
     "CS-C-000084"
    ],
    "def": "Generation, grids and distribution that power cooling and services.",
+   "inc": "Power supply as a system.",
    "status": "approved"
   },
   {
@@ -1060,6 +1144,7 @@
     "CS-C-000084"
    ],
    "def": "Water supply, sanitation and drainage systems.",
+   "inc": "Water as a system.",
    "status": "approved"
   },
   {
@@ -1071,6 +1156,7 @@
     "CS-C-000084"
    ],
    "def": "The system of facilities, staff and supplies that care for people.",
+   "inc": "Health care as a system.",
    "status": "approved"
   },
   {
@@ -1082,6 +1168,7 @@
     "CS-C-000084"
    ],
    "def": "Schools, childcare and their calendars, staff and buildings as a system.",
+   "inc": "Education as a system.",
    "status": "approved"
   },
   {
@@ -1095,6 +1182,7 @@
     "CS-C-000084"
    ],
    "def": "Growing, storing, moving and selling food.",
+   "inc": "Food from field to plate as a system.",
    "status": "approved"
   },
   {
@@ -1108,6 +1196,7 @@
     "CS-C-000084"
    ],
    "def": "Jobs, earnings and household budgets as a system that heat strains.",
+   "inc": "Livelihoods and budgets.",
    "status": "approved"
   },
   {
@@ -1121,6 +1210,7 @@
     "CS-C-000084"
    ],
    "def": "How public bodies plan, budget, coordinate and account for heat action.",
+   "inc": "Institutions, budgets and rules as a system.",
    "status": "approved"
   },
   {
@@ -1134,6 +1224,7 @@
     "CS-C-000084"
    ],
    "def": "A cycle where heat causes a response that later makes heat or harm worse. A reading of mechanisms, each with sources, not a demonstrated causal chain.",
+   "inc": "A documented reinforcing cycle.",
    "status": "approved"
   },
   {
@@ -1147,6 +1238,7 @@
     "CS-C-000092"
    ],
    "def": "Heat drives demand for cooling; inefficient cooling releases heat and emissions that raise heat further.",
+   "inc": "The cooling trap cycle.",
    "status": "approved"
   },
   {
@@ -1161,6 +1253,7 @@
     "CS-C-000092"
    ],
    "def": "Heat creates costs or losses that are met by borrowing, and repaying leaves less for protection next season.",
+   "inc": "A debt cycle linked to heat.",
    "status": "approved"
   },
   {
@@ -1170,6 +1263,7 @@
    "a": [],
    "b": [],
    "def": "How an action could reduce harm from heat. A mechanism explains the route; it is not evidence that an action works in a given place.",
+   "inc": "A causal route by which protection may work.",
    "status": "approved"
   },
   {
@@ -1181,6 +1275,7 @@
     "CS-C-000096"
    ],
    "def": "Keeping sun off people, roofs and walls.",
+   "inc": "Shading or reflecting sunlight.",
    "status": "approved"
   },
   {
@@ -1192,6 +1287,7 @@
     "CS-C-000096"
    ],
    "def": "Slowing heat moving through roofs, walls and windows into a space.",
+   "inc": "Insulation, thermal mass, materials.",
    "status": "approved"
   },
   {
@@ -1205,6 +1301,7 @@
     "CS-C-000096"
    ],
    "def": "Moving air over people or through spaces to help cooling.",
+   "inc": "Ventilation or fans.",
    "status": "approved"
   },
   {
@@ -1216,6 +1313,7 @@
     "CS-C-000096"
    ],
    "def": "Cutting heat produced inside a space by stoves, machines, lights or crowding.",
+   "inc": "Lowering heat sources indoors.",
    "status": "approved"
   },
   {
@@ -1229,6 +1327,7 @@
     "CS-C-000096"
    ],
    "def": "Removing heat from the air in a space, by machines or by evaporation.",
+   "inc": "Mechanical or evaporative cooling of air.",
    "status": "approved"
   },
   {
@@ -1240,6 +1339,7 @@
     "CS-C-000096"
    ],
    "def": "Helping bodies recover through rest, water, cooler places and sleep.",
+   "inc": "Rest, hydration, cool spaces, cool nights.",
    "status": "approved"
   },
   {
@@ -1251,6 +1351,7 @@
     "CS-C-000096"
    ],
    "def": "Reducing the time spent in heat, by changing hours, routes or tasks.",
+   "inc": "Time in heat goes down.",
    "status": "approved"
   },
   {
@@ -1262,6 +1363,7 @@
     "CS-C-000096"
    ],
    "def": "Giving people and institutions warning and resources in time to act before harm.",
+   "inc": "Forecasts, warnings, triggers and pre-arranged plans.",
    "status": "approved"
   },
   {
@@ -1275,6 +1377,7 @@
     "CS-C-000096"
    ],
    "def": "Keeping power, water, health care and other services working through heat.",
+   "inc": "Service continuity is the route.",
    "status": "approved"
   },
   {
@@ -1286,6 +1389,7 @@
     "CS-C-000096"
    ],
    "def": "Keeping income steady so that protecting oneself does not cost a day's pay.",
+   "inc": "Payments or rules that replace lost income.",
    "status": "approved"
   },
   {
@@ -1297,6 +1401,7 @@
     "CS-C-000096"
    ],
    "def": "Moving the financial cost of losses that remain to another party, such as an insurer. It pays for loss; it does not reduce exposure.",
+   "inc": "Insurance or risk pools.",
    "status": "approved"
   },
   {
@@ -1309,6 +1414,7 @@
    ],
    "b": [],
    "def": "A type of action intended to protect people from heat. The type says nothing about whether it was done in a place or whether it worked.",
+   "inc": "A generic action type.",
    "status": "approved"
   },
   {
@@ -1322,6 +1428,7 @@
     "CS-C-000108"
    ],
    "def": "Using plants, soil and water to cool places.",
+   "inc": "Living or water features.",
    "status": "approved"
   },
   {
@@ -1335,6 +1442,7 @@
     "CS-C-000109"
    ],
    "def": "Trees, parks and planted areas in towns.",
+   "inc": "Planting or protecting green cover.",
    "status": "approved"
   },
   {
@@ -1346,6 +1454,7 @@
     "CS-C-000108"
    ],
    "def": "Changes to buildings, roofs, streets and public spaces.",
+   "inc": "Physical design or retrofit.",
    "status": "approved"
   },
   {
@@ -1359,6 +1468,7 @@
     "CS-C-000111"
    ],
    "def": "Built cover that blocks sun over people or spaces.",
+   "inc": "Canopies, awnings, shade nets, shelters.",
    "status": "approved"
   },
   {
@@ -1372,6 +1482,7 @@
     "CS-C-000111"
    ],
    "def": "A roof that reflects sunlight and releases heat, often by a light coating.",
+   "inc": "Reflective roof coatings or materials.",
    "status": "approved"
   },
   {
@@ -1383,6 +1494,7 @@
     "CS-C-000111"
    ],
    "def": "Material that slows heat passing through a roof.",
+   "inc": "Insulating layers or false ceilings.",
    "status": "approved"
   },
   {
@@ -1394,6 +1506,7 @@
     "CS-C-000108"
    ],
    "def": "Devices that move or cool air.",
+   "inc": "Fans, coolers, air conditioners.",
    "status": "approved"
   },
   {
@@ -1405,6 +1518,7 @@
     "CS-C-000115"
    ],
    "def": "A device that moves air.",
+   "inc": "Ceiling, wall, pedestal and personal fans.",
    "status": "approved"
   },
   {
@@ -1419,6 +1533,7 @@
     "CS-C-000115"
    ],
    "def": "Compressor-based cooling that removes heat from indoor air.",
+   "inc": "Air conditioners, chillers, heat pumps in cooling mode.",
    "status": "approved"
   },
   {
@@ -1430,6 +1545,7 @@
     "CS-C-000108"
    ],
    "def": "Changes in how and when work is done.",
+   "inc": "Hours, breaks, tasks, pace.",
    "status": "approved"
   },
   {
@@ -1443,6 +1559,7 @@
     "CS-C-000118"
    ],
    "def": "Rest time in heat that does not reduce pay.",
+   "inc": "Rest is paid or counted as working time.",
    "status": "approved"
   },
   {
@@ -1454,6 +1571,7 @@
     "CS-C-000118"
    ],
    "def": "Moving work to cooler times of day.",
+   "inc": "Schedule changes.",
    "status": "approved"
   },
   {
@@ -1465,6 +1583,7 @@
     "CS-C-000108"
    ],
    "def": "Telling people about heat and what to do, in time.",
+   "inc": "Warnings, advice, training.",
    "status": "approved"
   },
   {
@@ -1479,6 +1598,7 @@
     "CS-C-000121"
    ],
    "def": "A standing service that forecasts heat and issues warnings with advice. A single warning issued is an event, recorded separately.",
+   "inc": "The service and its arrangements.",
    "status": "approved"
   },
   {
@@ -1490,6 +1610,7 @@
     "CS-C-000121"
    ],
    "def": "Teaching people to recognise heat illness and act.",
+   "inc": "Training and outreach.",
    "status": "approved"
   },
   {
@@ -1504,6 +1625,7 @@
     "CS-C-000108"
    ],
    "def": "A space opened for people to rest out of the heat, by day or night.",
+   "inc": "A designated cool space.",
    "status": "approved"
   },
   {
@@ -1515,6 +1637,7 @@
     "CS-C-000108"
    ],
    "def": "Making safe drinking water available where people meet heat.",
+   "inc": "Water points, kiosks, supply.",
    "status": "approved"
   },
   {
@@ -1526,6 +1649,7 @@
     "CS-C-000108"
    ],
    "def": "Cash, insurance, benefits or services that protect incomes and access to care.",
+   "inc": "Transfers and protection schemes.",
    "status": "approved"
   },
   {
@@ -1539,6 +1663,7 @@
     "CS-C-000126"
    ],
    "def": "A public programme of cash, insurance or services that can protect households through heat.",
+   "inc": "A named programme type such as pensions, employment guarantees or health insurance.",
    "status": "approved"
   },
   {
@@ -1550,6 +1675,7 @@
     "CS-C-000108"
    ],
    "def": "A binding rule or standard that changes how heat is managed.",
+   "inc": "Laws, codes, standards, licences.",
    "status": "approved"
   },
   {
@@ -1563,6 +1689,7 @@
     "CS-C-000128"
    ],
    "def": "Rules for building design that affect heat, such as roofs, windows and ventilation.",
+   "inc": "Building codes and bylaws.",
    "status": "approved"
   },
   {
@@ -1574,6 +1701,7 @@
     "CS-C-000128"
    ],
    "def": "A rule that sets employer duties on heat, such as limits, breaks or water.",
+   "inc": "Occupational safety rules for heat.",
    "status": "approved"
   },
   {
@@ -1587,6 +1715,7 @@
     "CS-C-000108"
    ],
    "def": "A plan that sets out who does what before, during and after heat. A plan is an instrument; adoption is not proof of delivery.",
+   "inc": "A heat action or management plan.",
    "status": "approved"
   },
   {
@@ -1598,6 +1727,7 @@
     "CS-C-000108"
    ],
    "def": "A farm, livestock or food-chain measure that limits heat damage to crops, animals, produce or the people handling them.",
+   "inc": "Measures on farms or in the food chain.",
    "status": "approved"
   },
   {
@@ -1609,6 +1739,7 @@
     "CS-C-000231"
    ],
    "def": "Seeds bred or selected to yield under higher temperatures.",
+   "inc": "Variety choice for heat.",
    "status": "approved"
   },
   {
@@ -1622,6 +1753,7 @@
     "CS-C-000231"
    ],
    "def": "Cooling and storage near the farm that keeps produce from spoiling in heat, so it need not be sold at once.",
+   "inc": "Packhouses, cold rooms, evaporative chambers near farms.",
    "status": "approved"
   },
   {
@@ -1635,6 +1767,7 @@
     "CS-C-000231"
    ],
    "def": "Shade, water, ventilation and feeding changes that reduce heat stress in animals.",
+   "inc": "Measures for animals.",
    "status": "approved"
   },
   {
@@ -1644,6 +1777,7 @@
    "a": [],
    "b": [],
    "def": "When an action happens in relation to heat: years ahead, before the season, on a forecast, during, overnight or after.",
+   "inc": "The timing of an action.",
    "status": "approved"
   },
   {
@@ -1658,6 +1792,7 @@
     "CS-C-000132"
    ],
    "def": "Action over years that lowers heat risk, such as greening, building codes and housing.",
+   "inc": "Lasting changes over years.",
    "status": "approved"
   },
   {
@@ -1669,6 +1804,7 @@
     "CS-C-000132"
    ],
    "def": "Getting ready before the hot season: plans, stocks, training, repairs.",
+   "inc": "Action in the months before heat.",
    "status": "approved"
   },
   {
@@ -1680,6 +1816,7 @@
     "CS-C-000132"
    ],
    "def": "Having forecasts, triggers, roles and money agreed so action can start when a forecast arrives.",
+   "inc": "Arrangements that wait for a trigger.",
    "status": "approved"
   },
   {
@@ -1693,6 +1830,7 @@
     "CS-C-000132"
    ],
    "def": "Action taken after a forecast and before the heat arrives or harm peaks.",
+   "inc": "Action released by a forecast trigger.",
    "status": "approved"
   },
   {
@@ -1706,6 +1844,7 @@
     "CS-C-000132"
    ],
    "def": "Action while heat is happening.",
+   "inc": "Action during the hot spell.",
    "status": "approved"
   },
   {
@@ -1717,6 +1856,7 @@
     "CS-C-000132"
    ],
    "def": "The hours of night when bodies and buildings can cool, and actions that help them do so.",
+   "inc": "Night-time recovery is the focus.",
    "status": "approved"
   },
   {
@@ -1731,6 +1871,7 @@
     "CS-C-000132"
    ],
    "def": "Help after heat has caused harm: payouts, relief, rebuilding livelihoods.",
+   "inc": "Action after the event.",
    "status": "approved"
   },
   {
@@ -1742,6 +1883,7 @@
     "CS-C-000132"
    ],
    "def": "Regular upkeep that keeps protection working across seasons.",
+   "inc": "Repairs, recoating, replanting, servicing.",
    "status": "approved"
   },
   {
@@ -1751,6 +1893,7 @@
    "a": [],
    "b": [],
    "def": "A part an actor plays in heat protection. A role depends on time and context: the same body can hold different roles in different projects.",
+   "inc": "A role as described in a record.",
    "status": "approved"
   },
   {
@@ -1764,6 +1907,7 @@
     "CS-C-000141"
    ],
    "def": "People entitled to protection, whose needs the action serves.",
+   "inc": "Those protected.",
    "status": "approved"
   },
   {
@@ -1775,6 +1919,7 @@
     "CS-C-000141"
    ],
    "def": "The body that decides whether an action happens.",
+   "inc": "Approval authority.",
    "status": "approved"
   },
   {
@@ -1786,6 +1931,7 @@
     "CS-C-000141"
    ],
    "def": "The body that controls the money for an action.",
+   "inc": "Budget control.",
    "status": "approved"
   },
   {
@@ -1797,6 +1943,7 @@
     "CS-C-000141"
    ],
    "def": "An external body that provides money for an action.",
+   "inc": "Grants, loans or donations from outside the budget holder.",
    "status": "approved"
   },
   {
@@ -1808,6 +1955,7 @@
     "CS-C-000141"
    ],
    "def": "A body that sets and enforces rules.",
+   "inc": "Rule-making or enforcement.",
    "status": "approved"
   },
   {
@@ -1819,6 +1967,7 @@
     "CS-C-000141"
    ],
    "def": "The body that carries out an action.",
+   "inc": "Delivery.",
    "status": "approved"
   },
   {
@@ -1830,6 +1979,7 @@
     "CS-C-000141"
    ],
    "def": "The body that runs a service day to day.",
+   "inc": "Operation.",
    "status": "approved"
   },
   {
@@ -1843,6 +1993,7 @@
     "CS-C-000141"
    ],
    "def": "The body responsible for upkeep and repair.",
+   "inc": "Maintenance responsibility.",
    "status": "approved"
   },
   {
@@ -1856,6 +2007,7 @@
     "CS-C-000141"
    ],
    "def": "A body that produces data, research or evaluation.",
+   "inc": "Research, monitoring, evaluation.",
    "status": "approved"
   },
   {
@@ -1867,6 +2019,7 @@
     "CS-C-000141"
    ],
    "def": "A body that brings others together to coordinate.",
+   "inc": "Coordination.",
    "status": "approved"
   },
   {
@@ -1878,6 +2031,7 @@
     "CS-C-000141"
    ],
    "def": "The party that bears the financial cost of a loss if it happens.",
+   "inc": "Who pays when the loss occurs.",
    "status": "approved"
   },
   {
@@ -1889,6 +2043,7 @@
     "CS-C-000141"
    ],
    "def": "A body that checks whether others did what they committed to.",
+   "inc": "Audit, oversight, ombudsman, courts, public review.",
    "status": "approved"
   },
   {
@@ -1898,6 +2053,7 @@
    "a": [],
    "b": [],
    "def": "The form in which money is provided.",
+   "inc": "Grant, loan, guarantee, equity, insurance.",
    "status": "approved"
   },
   {
@@ -1909,6 +2065,7 @@
     "CS-C-000154"
    ],
    "def": "Money given without repayment.",
+   "inc": "Non-repayable funding.",
    "status": "approved"
   },
   {
@@ -1920,6 +2077,7 @@
     "CS-C-000154"
    ],
    "def": "A loan on terms easier than the market's.",
+   "inc": "Below-market interest or longer terms.",
    "status": "approved"
   },
   {
@@ -1931,6 +2089,7 @@
     "CS-C-000154"
    ],
    "def": "A promise to cover a lender's loss if a borrower fails to repay.",
+   "inc": "Credit enhancement.",
    "status": "approved"
   },
   {
@@ -1944,6 +2103,7 @@
     "CS-C-000154"
    ],
    "def": "Money invested for a share of ownership.",
+   "inc": "Ownership stakes.",
    "status": "approved"
   },
   {
@@ -1955,6 +2115,7 @@
     "CS-C-000154"
    ],
    "def": "A contract that pays for defined losses in return for a premium.",
+   "inc": "Indemnity or index insurance.",
    "status": "approved"
   },
   {
@@ -1968,6 +2129,7 @@
     "CS-C-000159"
    ],
    "def": "Insurance that pays when a measured index, such as temperature, passes a set trigger, not on an assessment of each loss.",
+   "inc": "Payout on an index.",
    "status": "approved"
   },
   {
@@ -1979,6 +2141,7 @@
     "CS-C-000159"
    ],
    "def": "Insurance bought by insurers to pass on part of their risk.",
+   "inc": "Insurer-to-reinsurer cover.",
    "status": "approved"
   },
   {
@@ -1992,6 +2155,7 @@
     "CS-C-000154"
    ],
    "def": "Money set aside in advance and released by a trigger to fund early action.",
+   "inc": "Funds agreed before an event, released on a trigger.",
    "status": "approved"
   },
   {
@@ -2001,6 +2165,7 @@
    "a": [],
    "b": [],
    "def": "Where money comes from.",
+   "inc": "Public budgets, development partners, private and philanthropic sources, households.",
    "status": "approved"
   },
   {
@@ -2014,6 +2179,7 @@
     "CS-C-000163"
    ],
    "def": "Money from government budgets at any level.",
+   "inc": "Appropriated public funds.",
    "status": "approved"
   },
   {
@@ -2025,6 +2191,7 @@
     "CS-C-000163"
    ],
    "def": "Money from bilateral agencies and development banks.",
+   "inc": "Official development finance.",
    "status": "approved"
   },
   {
@@ -2039,6 +2206,7 @@
     "CS-C-000163"
    ],
    "def": "Money from companies, investors, foundations and company giving.",
+   "inc": "Non-government sources.",
    "status": "approved"
   },
   {
@@ -2048,6 +2216,7 @@
    "a": [],
    "b": [],
    "def": "What money pays for.",
+   "inc": "Capital, running and maintenance costs, and transfers.",
    "status": "approved"
   },
   {
@@ -2061,6 +2230,7 @@
     "CS-C-000167"
    ],
    "def": "Spending to build or buy lasting assets.",
+   "inc": "Construction, equipment.",
    "status": "approved"
   },
   {
@@ -2075,6 +2245,7 @@
     "CS-C-000167"
    ],
    "def": "Recurring spending to run, staff and maintain protection.",
+   "inc": "Staff, power, repairs, replacement.",
    "status": "approved"
   },
   {
@@ -2084,6 +2255,7 @@
    "a": [],
    "b": [],
    "def": "The condition that releases money.",
+   "inc": "Index, forecast, declaration or assessed loss.",
    "status": "approved"
   },
   {
@@ -2097,6 +2269,7 @@
     "CS-C-000170"
    ],
    "def": "A trigger based on a measured index, such as temperature over days. A contract term, not a medical limit.",
+   "inc": "Measured index thresholds.",
    "status": "approved"
   },
   {
@@ -2108,6 +2281,7 @@
     "CS-C-000170"
    ],
    "def": "A trigger based on a forecast passing a threshold before the event.",
+   "inc": "Forecast thresholds.",
    "status": "approved"
   },
   {
@@ -2117,6 +2291,7 @@
    "a": [],
    "b": [],
    "def": "What a money figure counts. Figures of different kinds are never added together.",
+   "inc": "Commitment, disbursement, premium, limit, claim, receipt.",
    "status": "approved"
   },
   {
@@ -2128,6 +2303,7 @@
     "CS-C-000173"
    ],
    "def": "Money promised or approved but not yet paid.",
+   "inc": "Approved or pledged amounts.",
    "status": "approved"
   },
   {
@@ -2139,6 +2315,7 @@
     "CS-C-000173"
    ],
    "def": "Money actually paid out by a funder.",
+   "inc": "Paid amounts.",
    "status": "approved"
   },
   {
@@ -2150,6 +2327,7 @@
     "CS-C-000173"
    ],
    "def": "The price paid for insurance cover.",
+   "inc": "Insurance price.",
    "status": "approved"
   },
   {
@@ -2163,6 +2341,7 @@
     "CS-C-000173"
    ],
    "def": "The most an insurance contract can pay.",
+   "inc": "Maximum payout.",
    "status": "approved"
   },
   {
@@ -2176,6 +2355,7 @@
     "CS-C-000173"
    ],
    "def": "Money an insurer or fund pays when a trigger or claim is met.",
+   "inc": "Paid claims.",
    "status": "approved"
   },
   {
@@ -2187,6 +2367,7 @@
     "CS-C-000173"
    ],
    "def": "Money documented as reaching a person or household.",
+   "inc": "Independently documented receipt.",
    "status": "approved"
   },
   {
@@ -2196,6 +2377,7 @@
    "a": [],
    "b": [],
    "def": "How spending relates to heat protection, read on its own axis apart from how strong the evidence is.",
+   "inc": "Direct protection, enabling capability, ancillary benefit or unclear.",
    "status": "approved"
   },
   {
@@ -2209,6 +2391,7 @@
     "CS-C-000180"
    ],
    "def": "Spending whose stated purpose and mechanism reduce heat exposure or harm.",
+   "inc": "Explicit heat purpose and a clear route.",
    "status": "approved"
   },
   {
@@ -2222,6 +2405,7 @@
     "CS-C-000180"
    ],
    "def": "Spending that makes other protection possible, such as data, training or systems.",
+   "inc": "A capability others depend on.",
    "status": "approved"
   },
   {
@@ -2235,6 +2419,7 @@
     "CS-C-000180"
    ],
    "def": "Spending for another purpose that also reduces heat as a side effect.",
+   "inc": "Heat is not the stated aim.",
    "status": "approved"
   },
   {
@@ -2246,6 +2431,7 @@
     "CS-C-000180"
    ],
    "def": "The link between spending and heat protection cannot be read from the sources.",
+   "inc": "The link is not documented.",
    "status": "approved"
   },
   {
@@ -2255,6 +2441,7 @@
    "a": [],
    "b": [],
    "def": "How a finding was produced. The method shapes what a finding can show.",
+   "inc": "A method of study or record.",
    "status": "approved"
   },
   {
@@ -2266,6 +2453,7 @@
     "CS-C-000185"
    ],
    "def": "Measurement from satellites or aircraft.",
+   "inc": "Satellite or aerial data.",
    "status": "approved"
   },
   {
@@ -2279,6 +2467,7 @@
     "CS-C-000185"
    ],
    "def": "Measurements or observations taken on the ground in the setting.",
+   "inc": "Sensors, loggers, site observation.",
    "status": "approved"
   },
   {
@@ -2292,6 +2481,7 @@
     "CS-C-000185"
    ],
    "def": "Estimating conditions with a physical model rather than measuring them.",
+   "inc": "Climate, building or microclimate models.",
    "status": "approved"
   },
   {
@@ -2303,6 +2493,7 @@
     "CS-C-000185"
    ],
    "def": "Data from records kept for running services or budgets.",
+   "inc": "Registers, budgets, programme records.",
    "status": "approved"
   },
   {
@@ -2317,6 +2508,7 @@
     "CS-C-000185"
    ],
    "def": "Knowledge held and reported by people in a place, recorded with its context and credit.",
+   "inc": "Reported practice and experience.",
    "status": "approved"
   },
   {
@@ -2328,6 +2520,7 @@
     "CS-C-000185"
    ],
    "def": "Interviews, focus groups or observation analysed for meaning rather than numbers.",
+   "inc": "Qualitative methods.",
    "status": "approved"
   },
   {
@@ -2339,6 +2532,7 @@
     "CS-C-000185"
    ],
    "def": "Structured questions asked of a sample, reported in numbers.",
+   "inc": "Questionnaires.",
    "status": "approved"
   },
   {
@@ -2353,6 +2547,7 @@
     "CS-C-000185"
    ],
    "def": "A study that assigns an intervention, often at random, and compares with a control.",
+   "inc": "Randomised or controlled trials.",
    "status": "approved"
   },
   {
@@ -2364,6 +2559,7 @@
     "CS-C-000185"
    ],
    "def": "A comparison that estimates an effect without random assignment.",
+   "inc": "Difference-in-differences, matched comparisons, regression discontinuity.",
    "status": "approved"
   },
   {
@@ -2377,6 +2573,7 @@
     "CS-C-000185"
    ],
    "def": "A review that brings together many studies.",
+   "inc": "Systematic reviews, scoping reviews, meta-analyses.",
    "status": "approved"
   },
   {
@@ -2388,6 +2585,7 @@
     "CS-C-000185"
    ],
    "def": "Estimating costs, benefits or losses with an economic model.",
+   "inc": "Cost-benefit, macro or loss models.",
    "status": "approved"
   },
   {
@@ -2397,6 +2595,7 @@
    "a": [],
    "b": [],
    "def": "A change that protection aims for or that a study measures. Intended and observed outcomes are kept apart.",
+   "inc": "An outcome stated or measured.",
    "status": "approved"
   },
   {
@@ -2408,6 +2607,7 @@
     "CS-C-000197"
    ],
    "def": "Less heat reaching people, in intensity or time.",
+   "inc": "Lower temperatures or less time in heat.",
    "status": "approved"
   },
   {
@@ -2419,6 +2619,7 @@
     "CS-C-000197"
    ],
    "def": "How people feel about the heat of a space.",
+   "inc": "Reported comfort or a comfort index.",
    "status": "approved"
   },
   {
@@ -2432,6 +2633,7 @@
     "CS-C-000197"
    ],
    "def": "Fewer people falling ill or dying from heat than otherwise expected.",
+   "inc": "Health outcomes with a comparison.",
    "status": "approved"
   },
   {
@@ -2443,6 +2645,7 @@
     "CS-C-000197"
    ],
    "def": "Earnings that continue through heat.",
+   "inc": "Income measured or reported to continue.",
    "status": "approved"
   },
   {
@@ -2454,6 +2657,7 @@
     "CS-C-000197"
    ],
    "def": "Essential services keep working through heat.",
+   "inc": "Uptime, access, availability.",
    "status": "approved"
   },
   {
@@ -2465,6 +2669,7 @@
     "CS-C-000197"
    ],
    "def": "Classrooms and school days that support learning through heat.",
+   "inc": "Classroom temperature, attendance, school days kept.",
    "status": "approved"
   },
   {
@@ -2478,6 +2683,7 @@
     "CS-C-000197"
    ],
    "def": "Less added care work during heat.",
+   "inc": "Care time or effort falls.",
    "status": "approved"
   },
   {
@@ -2491,6 +2697,7 @@
     "CS-C-000197"
    ],
    "def": "People can reach and pay for cooling that works for them.",
+   "inc": "Access and affordability of cooling.",
    "status": "approved"
   },
   {
@@ -2502,6 +2709,7 @@
     "CS-C-000197"
    ],
    "def": "People affected have a say over decisions on their protection.",
+   "inc": "Participation that changes decisions.",
    "status": "approved"
   },
   {
@@ -2513,6 +2721,7 @@
     "CS-C-000197"
    ],
    "def": "Protection reaches the people who need it, including those often left out.",
+   "inc": "Access across groups.",
    "status": "approved"
   },
   {
@@ -2522,6 +2731,7 @@
    "a": [],
    "b": [],
    "def": "How far an action has gone, as the sources show at a date. Status is separate from how strong the evidence is that it works.",
+   "inc": "A documented stage.",
    "status": "approved"
   },
   {
@@ -2535,6 +2745,7 @@
     "CS-C-000208"
    ],
    "def": "An idea described but not yet designed.",
+   "inc": "A proposal or idea.",
    "status": "approved"
   },
   {
@@ -2546,6 +2757,7 @@
     "CS-C-000208"
    ],
    "def": "Said in public by those responsible. A weak signal on its own.",
+   "inc": "A public announcement.",
    "status": "approved"
   },
   {
@@ -2559,6 +2771,7 @@
     "CS-C-000208"
    ],
    "def": "Plans, specifications or models exist but nothing is built or running.",
+   "inc": "Design or modelled scenario.",
    "status": "approved"
   },
   {
@@ -2570,6 +2783,7 @@
     "CS-C-000208"
    ],
    "def": "Made formal: a plan approved, a rule passed, an office set up.",
+   "inc": "Formal adoption.",
    "status": "approved"
   },
   {
@@ -2581,6 +2795,7 @@
     "CS-C-000208"
    ],
    "def": "Running at small scale to test it.",
+   "inc": "Limited trial.",
    "status": "approved"
   },
   {
@@ -2594,6 +2809,7 @@
     "CS-C-000208"
    ],
    "def": "Running as a regular service or programme.",
+   "inc": "Regular operation.",
    "status": "approved"
   },
   {
@@ -2607,6 +2823,7 @@
     "CS-C-000208"
    ],
    "def": "Extended to more places or people than at first.",
+   "inc": "Expansion documented.",
    "status": "approved"
   },
   {
@@ -2618,6 +2835,7 @@
     "CS-C-000208"
    ],
    "def": "Built into budgets, rules or routine so it continues without project funding.",
+   "inc": "Recurring budget or legal basis.",
    "status": "approved"
   },
   {
@@ -2629,6 +2847,7 @@
     "CS-C-000208"
    ],
    "def": "Stopped for now, with an intention stated to resume.",
+   "inc": "Temporary stop.",
    "status": "approved"
   },
   {
@@ -2643,6 +2862,7 @@
     "CS-C-000208"
    ],
    "def": "Ended or replaced.",
+   "inc": "Closed, cancelled or superseded.",
    "status": "approved"
   },
   {
@@ -2657,6 +2877,7 @@
     "CS-C-000208"
    ],
    "def": "The sources read do not show the status. A missing-data flag, never counted as any stage.",
+   "inc": "No status found.",
    "status": "approved"
   },
   {
@@ -2666,6 +2887,7 @@
    "a": [],
    "b": [],
    "def": "Conditions of a place that shape whether an action fits. Context describes; it never ranks places.",
+   "inc": "A condition of the place.",
    "status": "approved"
   },
   {
@@ -2677,6 +2899,7 @@
     "CS-C-000220"
    ],
    "def": "A climate where heat usually comes with high humidity.",
+   "inc": "As a cited climate class or source statement.",
    "status": "approved"
   },
   {
@@ -2691,6 +2914,7 @@
     "CS-C-000220"
    ],
    "def": "An arid or semi-arid climate where heat is usually dry.",
+   "inc": "As a cited climate class or source statement.",
    "status": "approved"
   },
   {
@@ -2702,6 +2926,7 @@
     "CS-C-000220"
    ],
    "def": "A place on or near a coast, as a source states.",
+   "inc": "Coastal location.",
    "status": "approved"
   },
   {
@@ -2713,6 +2938,7 @@
     "CS-C-000220"
    ],
    "def": "A city or town.",
+   "inc": "Urban by the source's definition.",
    "status": "approved"
   },
   {
@@ -2724,6 +2950,7 @@
     "CS-C-000220"
    ],
    "def": "The fringe where city and countryside mix.",
+   "inc": "Peri-urban by the source.",
    "status": "approved"
   },
   {
@@ -2735,6 +2962,7 @@
     "CS-C-000220"
    ],
    "def": "Villages and countryside.",
+   "inc": "Rural by the source.",
    "status": "approved"
   },
   {
@@ -2748,6 +2976,7 @@
     "CS-C-000220"
    ],
    "def": "Closely packed buildings and people, limiting airflow and green space.",
+   "inc": "High density described by the source.",
    "status": "approved"
   },
   {
@@ -2761,6 +2990,7 @@
     "CS-C-000220"
    ],
    "def": "Housing built without formal planning approval or by residents, often with light roofs.",
+   "inc": "Informal construction.",
    "status": "approved"
   },
   {
@@ -2774,6 +3004,7 @@
     "CS-C-000220"
    ],
    "def": "Water services in the area are intermittent or short in the hot season.",
+   "inc": "Area-level supply reliability.",
    "status": "approved"
   },
   {
@@ -2788,6 +3019,7 @@
     "CS-C-000220"
    ],
    "def": "Power in the area cuts out often, especially at peak demand.",
+   "inc": "Area-level supply reliability.",
    "status": "approved"
   }
  ],

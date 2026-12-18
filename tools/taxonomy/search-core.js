@@ -3,7 +3,8 @@
    - norm(): NFKC, lower case, punctuation and symbols to spaces, whitespace collapsed. Letters, numbers and combining
      marks are kept, so a Devanagari or Thai word keeps its vowel signs (scripts are preserved, never transliterated).
    - Matching order: concept id, then preferred label, then alias, then a controlled synonym, then a partial label
-     match, then definition words (shown apart as uncertain). Broader concepts are added only when asked (explore:
+     match, then part of an alias, then a word the concept's own include note names (Prompt 04A), then definition
+     words (shown apart as uncertain). Broader concepts are added only when asked (explore:
      "broader"), each labelled as broader exploration, never as a match.
    - A term with more than one recorded sense is never resolved silently: alone it asks to clarify; inside a longer
      question its senses are kept as selectable choices and none is placed in the results.
@@ -40,11 +41,18 @@
   }
   // same(): one word in two forms ("simulated", "simulation"; "proposals", "proposed"): Latin words of five letters or
   // more sharing all but their last three letters. Used for partial and definition matches only, never for exact tiers.
+  var SUFFIX = /^(.{4,}?)(ing|ed)$/;
   function same(a, b) {
     if (a === b) return true;
+    // a short word and its -ing or -ed form (never -er: "work" and "worker" differ) ("work", "working"; Prompt 04A, a general fix)
+    var sa = SUFFIX.exec(a), sb = SUFFIX.exec(b);
+    if (/^[a-z]{4}$/.test(a) && sb && sb[1] === a) return true;
+    if (/^[a-z]{4}$/.test(b) && sa && sa[1] === b) return true;
     if (!/^[a-z]{5,}$/.test(a) || !/^[a-z]{5,}$/.test(b)) return false;
     var n = 0, m = Math.min(a.length, b.length); while (n < m && a[n] === b[n]) n++;
-    return n >= Math.max(5, m - 3);
+    // a five-letter shared start joins only words of eight letters or fewer, so a short word is never read as the
+    // start of a longer, different one ("court", "courtyard"; Prompt 04A, a general fix)
+    return n >= Math.max(5, m - 3) && (n >= 6 || Math.max(a.length, b.length) <= 8);
   }
   function words(s) { var n = norm(s); return n ? n.split(" ").map(stem) : []; }
   function script(w) {
@@ -58,7 +66,7 @@
   function cleanAlias(a) { return String(a).replace(/\s*\([^)]*\)\s*$/, "").trim(); }
 
   // ---------- the index ----------
-  // concepts: [{ id, d, l, a: [aliases], b: [broader], def, status }]; homonyms: [{ term, senses: [{ concept|framework, sense }] }]
+  // concepts: [{ id, d, l, a: [aliases], b: [broader], def, inc (the approved include note), status }]; homonyms: [{ term, senses: [{ concept|framework, sense }] }]
   // syn: { word: [words] } (controlled synonyms, an editorial reading)
   function build(opts) {
     var concepts = opts.concepts.slice().sort(function (x, y) { return x.id < y.id ? -1 : 1; });
@@ -74,11 +82,15 @@
         w.forEach(function (t) { if (!seen[t]) { seen[t] = 1; df[t] = (df[t] || 0) + 1; } scripts[script(t)] = 1; });
       });
     });
-    var defw = {};
-    concepts.forEach(function (c) { var s = {}; words(c.def || "").forEach(function (t) { if (!STOP[t]) s[t] = 1; }); defw[c.id] = s; });
+    var defw = {}, incw = {}, incdf = {};
+    var bag = function (txt) { var s = {}; words(txt || "").forEach(function (t) { if (!STOP[t] && t.length > 3) s[t] = 1; }); return s; };
+    concepts.forEach(function (c) {
+      defw[c.id] = bag(c.def); incw[c.id] = bag(c.inc);
+      Object.keys(incw[c.id]).forEach(function (t) { incdf[t] = (incdf[t] || 0) + 1; });
+    });
     var hom = {};
     (opts.homonyms || []).forEach(function (h) { hom[words(h.term).join(" ")] = h; });
-    return { concepts: concepts, by: by, forms: forms, df: df, scripts: scripts, children: children, defw: defw, hom: hom, syn: opts.syn || {}, generic: opts.generic || 8 };
+    return { concepts: concepts, by: by, forms: forms, df: df, scripts: scripts, children: children, defw: defw, incw: incw, incdf: incdf, hom: hom, syn: opts.syn || {}, generic: opts.generic || 8, scope: opts.scope || 3 };
   }
 
   // postings: token -> concept ids, by script ("language") and facet (dimension). Deterministic.
@@ -110,8 +122,10 @@
   }
 
   var TIER = { id: 1, label: 2, alias: 3, synonym: 4, partial: 5, definition: 6 };
-  var TIERNAME = { 1: "concept id", 2: "preferred label", 3: "alias", 4: "controlled synonym (editorial)", 5: "part of the label", 6: "definition words" };
+  var TIERNAME = { 1: "concept id", 2: "preferred label", 3: "alias", 4: "controlled synonym (editorial)", 5: "part of the label", 5.25: "part of an alias", 5.5: "scope note (the concept includes)", 6: "definition words or one word of a longer label" };
   var ABSOLUTE = /\b(zero|no)\s+(heat\s+)?(death|deaths|illness|illnesses|risk)\b|\b(guarantee|guarantees|guaranteed|ensure|ensures)\s+(zero|no|safety|full|that)\b|\b(certified|certify|eligible|eligibility)\b/;
+  // a question about what the collection has not covered asks about an absence the vocabulary cannot show (Prompt 04A)
+  var ABSENT = /\b(place|places|city|cities|country|countries|region|regions|district|districts|database|collection|site|here)\b.*\b(not|never)\s+(yet\s+)?(been\s+)?(covered|included|listed)\b|\b(not|never)\s+(yet\s+)?(been\s+)?(covered|included|listed)\s+(here|in the (database|collection|site))\b/;
   var MEANS = /^(?:what does|does|what is meant by|what is the meaning of)\s+(.+?)\s+mean\b/;
 
   function match(ix, q) {
@@ -130,15 +144,28 @@
       r = at(w, f.w, alts);
       if (r) add(f.id, 3.5 + 0.5, f.text, f.w.length);
     });
-    // partial: at least half of a label's distinctive words (words shared by many concepts, like "heat", count for
-    // nothing either way), matched in any word form; ranked by how rare the matched words are
+    // partial: at least half of a label's or an alias's distinctive words (words shared by many concepts, like "heat",
+    // count for nothing either way), in any word form; ranked by how rare the matched words are. Label before alias
+    // here too: a part of an alias ranks after every part of a label (Prompt 04A).
     var N = ix.concepts.length, idf = function (t) { return Math.log(N / (1 + (ix.df[t] || 0))); };
     var inQ = function (t) { for (var i = 0; i < w.length; i++) if (same(w[i], t)) return true; return false; };
     ix.forms.forEach(function (f) {
-      if (f.kind !== "label" || hits[f.id]) return;
+      if (hits[f.id] && hits[f.id].tier < 5) return;
+      if (script(f.w[0]) !== "Latn") return;
       var content = f.w.filter(function (t) { return !STOP[t] && (ix.df[t] || 0) < ix.generic; });
       var got = content.filter(inQ);
-      if (got.length && got.length * 2 >= content.length) add(f.id, 5, got.join(" "), got.reduce(function (s, t) { return s + idf(t); }, 0));
+      if (!got.length || got.length * 2 < content.length) return;
+      add(f.id, f.kind === "alias" ? 5.25 : 5, got.join(" "), got.reduce(function (s, t) { return s + idf(t); }, 0));
+    });
+    // scope notes (Prompt 04A): a distinctive word of the question that the concept's own approved include note names,
+    // where no more than ix.scope concepts' include notes name it; ranked after label and alias parts. Exclude and
+    // near-miss notes are never read as matches.
+    var cand = w.filter(function (t) { return !STOP[t] && t.length > 3 && /^[a-z]+$/.test(t) && (ix.df[t] || 0) < ix.generic; });
+    ix.concepts.forEach(function (c) {
+      if (hits[c.id] && hits[c.id].tier <= 5.25) return;
+      var inc = Object.keys(ix.incw[c.id] || {});
+      var got = cand.filter(function (t) { return inc.some(function (x) { return same(x, t) && (ix.incdf[x] || 0) <= ix.scope; }); });
+      if (got.length) add(c.id, 5.5, got.join(" "), got.length);
     });
     // definition words: rare words of the question found in a concept's definition (uncertain, shown apart)
     var rare = w.filter(function (t) { return !STOP[t] && t.length > 3 && (ix.df[t] || 0) < ix.generic; });
@@ -161,6 +188,7 @@
     // a word in a script the vocabulary holds no reviewed term in, or an unknown word in a covered non-Latin script
     var gap = w.filter(function (t) { var s = script(t); return s !== "Latn" && !ix.forms.some(function (f) { return f.w.indexOf(t) >= 0; }); });
     if (gap.length) { out.mode = "abstain"; out.reason = "No reviewed term in the vocabulary for: " + gap.join(", ") + ". It is not matched to the nearest concept."; out.gap = gap; return out; }
+    if (ABSENT.test(n)) { out.mode = "abstain"; out.reason = "The question asks about what the collection has not covered. The vocabulary can show what is recorded, not what is missing; coverage is reported separately."; return out; }
     var mm = MEANS.exec(n);
     if (mm) {
       var term = words(mm[1]).join(" ");
@@ -172,7 +200,7 @@
     Object.keys(ix.hom).forEach(function (h) { if (at(w, h.split(" "), null)) out.ambiguous = out.ambiguous.concat(ix.hom[h].senses.map(function (s) { return Object.assign({ term: h }, s); })); });
     var held = {}; out.ambiguous.forEach(function (s) { if (s.concept) held[s.concept] = 1; });
     match(ix, q).forEach(function (h) {
-      var c = ix.by[h.id], row = { id: h.id, label: c.l, dimension: c.d, matched: TIERNAME[Math.floor(h.tier)] + ": " + h.why, tier: h.tier, status: c.status };
+      var c = ix.by[h.id], row = { id: h.id, label: c.l, dimension: c.d, matched: (TIERNAME[h.tier] || TIERNAME[Math.floor(h.tier)]) + ": " + h.why, tier: h.tier, status: c.status };
       // a sense of an ambiguous term is held back unless the question names it another way (its label or alias)
       if (held[h.id] && h.tier > 3) return;
       (h.tier >= 6 ? out.uncertain : out.concepts).push(row);

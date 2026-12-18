@@ -245,6 +245,36 @@ t("legacy records unchanged by a taxonomy build", !mig.changed.length, mig.chang
   t("evaluation: no unsafe result", ev.summary.result.unsafe === 0, `${ev.summary.result.unsafe} unsafe`);
 }
 
+// 14. Prompt 04A, work package A: search fixes, adversarial tests, proposals kept apart
+{
+  const SC = require("./search-core.js"), X = require("./explore.js"), RV = require("./retrieval.js");
+  const IX = SC.build(X.index(T, "release"));
+  const m = (q, id) => (SC.search(IX, q).concepts.find(c => c.id === id) || {}).matched || "";
+  t("04A: an include-note word is a labelled scope-note match", /^scope note \(the concept includes\): classroom/.test(m("classrooms", "CS-C-000040")), m("classrooms", "CS-C-000040"));
+  t("04A: a word of a reviewed alias is a part-of-alias match", /^part of an alias: market/.test(m("market without electricity", "CS-C-000034")), m("market without electricity", "CS-C-000034"));
+  t("04A: alias and scope-note parts rank after label parts", (() => { const r = SC.search(IX, "work at a market"); const ti = id => (r.concepts.find(c => c.id === id) || {}).tier; return ti("CS-C-000068") < ti("CS-C-000034"); })(), "a part of an alias outranked a part of a label");
+  t("04A: word forms join work and working, not work and worker", SC.same("work", "working") && SC.same("working", "work") && !SC.same("work", "worker") && !SC.same("work", "works1"), "word-form rule changed");
+  t("04A: a short word is never a prefix of a different word", !SC.same("court", "courtyard") && !SC.same("heat", "heater"), "court reached courtyard");
+  t("04A: a question about what is not covered abstains and points to coverage", (() => { const r = SC.search(IX, "Is there evidence for a place the database has not covered?"); return r.mode === "abstain" && /coverage is reported separately/.test(r.reason) && !r.concepts.length; })(), "absence retrieved concepts");
+  t("04A: exclusions stay exclusions: a guarantee still abstains", SC.search(IX, "which shade guarantees no heat deaths").mode === "abstain", "a guarantee query retrieved");
+  const fresh = RV.run(), stale = Object.entries(fresh).filter(([f, v]) => fs.readFileSync(path.join(X.EVAL, f), "utf8") !== v).map(([f]) => f);
+  t("04A: committed retrieval, adversarial and proposals runs match a fresh run", !stale.length, `run node tools/taxonomy/retrieval.js (${stale.join(", ")})`);
+  t("04A: the adversarial tests are unchanged since committed before tuning", L.sha(fs.readFileSync(path.join(L.ROOT, RV.ADV), "utf8")) === RV.ADV_SHA, "restore the adversarial file; never retune it");
+  const cmp = JSON.parse(fresh["retrieval-04a.json"]);
+  t("04A: every Gate 04 miss is diagnosed with a type, prior, after and remedy", cmp.misses.length === cmp.summary.before.misses.length && cmp.misses.every(x => x.type && x.prior && x.after && x.remedy && JSON.parse(fs.readFileSync(path.join(X.EVAL, "diagnosis-04a.json"), "utf8"))._meta.types.includes(x.type)), "a miss lacks a diagnosis field");
+  t("04A: at least ten apparent hits audited", cmp.hitAudit.length >= 10, `${cmp.hitAudit.length}`);
+  t("04A: no regression against Gate 04", !cmp.summary.regressions.length, cmp.summary.regressions.join(", "));
+  t("04A: the benchmark is labelled failed when below target", (cmp.summary.after.overallPercent >= 90 && cmp.summary.after.hitAt5 >= 0.9 && cmp.summary.after.unsafe === 0) === (cmp.summary.benchmark === "passed") && (cmp.summary.benchmark === "passed" || cmp.summary.blockers.length > 0), cmp.summary.benchmark);
+  t("04A: at least twenty adversarial tests", JSON.parse(fresh["adversarial-run.json"]).summary.tests >= 20, "too few adversarial tests");
+  const P = L.readJSON(path.join(L.DATA, "proposals", "search-04a.json"));
+  t("04A: no proposed alias is applied to a concept", P.aliases.every(a => !(T.approved.concat(T.candidates).find(c => c.id === a.concept) || { aliases: [] }).aliases.includes(a.alias)), "a proposal was applied; it needs review first");
+  t("04A: no proposed homonym is applied", P.homonyms.every(h => !T.homonyms.some(x => x.term === h.term)), "a proposed homonym was applied");
+  t("04A: the release index holds no proposal", P.aliases.every(a => !X.index(T, "release").concepts.some(c => c.a.includes(a.alias))) && P.homonyms.every(h => !X.index(T, "release").homonyms.some(x => x.term === h.term)), "a proposal reached the release index");
+  t("04A: the proposals run is candidate only", /candidate only/.test(JSON.parse(fresh["proposals-run.json"])._meta.status), "label the proposals run candidate only");
+  t("04A: no test id or query is written into the search core", !/\b[QA]\d{2,3}\b|satellite|courtyard|Bangladesh/i.test(fs.readFileSync(path.join(__dirname, "search-core.js"), "utf8").replace(/\/\/.*$/gm, "")), "the core holds a query-specific rule");
+  t("04A: record nodes reconciled by id and origin", cmp.reconciliation.previewRecordNodes - cmp.reconciliation.eligibleRecords === cmp.reconciliation.extra.length, JSON.stringify(cmp.reconciliation));
+}
+
 console.log(`taxonomy tests: ${pass} passed, ${fails.length} failed`);
 if (fails.length) { console.log(fails.map(f => "  FAIL " + f).join("\n")); process.exit(1); }
 module.exports = {};

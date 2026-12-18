@@ -18,7 +18,7 @@ const LABELS = "research/2026-12/heat-taxonomy/eval/dev-labels.json";
 const LABELS_SHA = "071a397ebb902121d2aa198623d6286e6ee5f080eb7b3026d3001d260b935021";   // frozen before search existed (D-0033)
 const QUESTIONS = "research/2026-12/heat-taxonomy/eval/kit/acceptance-tests/competency-questions.json";   // byte copies of the kit's files
 const SCORER = "research/2026-12/heat-taxonomy/eval/kit/scripts/score.cjs";            // the kit's scorer, unchanged
-const VERSION = "0.3.0";
+const VERSION = "0.4.0";   // 0.4.0: Prompt 04A search fixes (alias parts, scope notes, word forms, absence)
 
 // ---------- electricity: affirmative evidence only ----------
 // independent: the record's own field says it needs none. dependent: it says it needs a supply. partial: it states a
@@ -72,7 +72,7 @@ function index(T, mode) {
   const pub = new Set(T.approved.filter(c => c.status === "approved").map(c => c.id));
   const list = mode === "candidate" ? [...T.approved, ...T.candidates] : T.approved.filter(c => pub.has(c.id));
   const keep = new Set(list.map(c => c.id));
-  const concepts = list.map(c => ({ id: c.id, d: c.dimension, l: c.label, a: c.aliases, b: c.broader.filter(x => keep.has(x)), def: c.definition, status: c.status }));
+  const concepts = list.map(c => ({ id: c.id, d: c.dimension, l: c.label, a: c.aliases, b: c.broader.filter(x => keep.has(x)), def: c.definition, inc: c.include, status: c.status }));
   const homonyms = T.homonyms.map(h => ({ term: h.term, senses: h.senses.filter(s => !s.concept || keep.has(s.concept)) }));
   return { concepts, homonyms, syn: SOL.SYN };
 }
@@ -231,7 +231,7 @@ function run() {
   return { files, evalFile, ev, rows, T, Gr, Gc, ixC, records };
 }
 
-module.exports = { KIT, SCORER, QUESTIONS, LABELS, LABELS_SHA, run, snapshot, index, electricity, evaluate, VERSION, OUT, EVAL, PREVIEW };
+module.exports = { KIT, SCORER, QUESTIONS, LABELS, LABELS_SHA, run, snapshot, index, electricity, evaluate, score, VERSION, OUT, EVAL, PREVIEW };
 
 if (require.main === module) {
   const x = run(), check = process.argv.includes("--check");
