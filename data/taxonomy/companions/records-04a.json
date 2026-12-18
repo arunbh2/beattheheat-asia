@@ -1,0 +1,636 @@
+{
+ "_meta": {
+  "what": "Prompt 04A companion records: qualifiers kept beside immutable statements, keyed to id, version and content hash. All drafts; none active; none in the release graph. Field meanings: FIELDS.md beside this file.",
+  "schema": "data/schema/taxonomy/companion.schema.json"
+ },
+ "records": [
+  {
+   "id": "cmp-s01-evidence",
+   "kind": "evidence",
+   "target": {
+    "statement": "assertion:slice-01",
+    "version": "0.2.0",
+    "contentHash": "e11338065a18754a757e1ab771ad03b4246059ad782bdccdd5e4cd32148a5965"
+   },
+   "status": "draft",
+   "reviewRef": null,
+   "material": false,
+   "validFrom": "2026-12-18",
+   "validUntil": null,
+   "note": "Study demonstration.",
+   "body": {
+    "evidenceKind": "association",
+    "resultKind": "measured",
+    "design": "Field trial in two seasons comparing trial shade structures and tree canopies",
+    "comparator": "Unshaded trial condition"
+   },
+   "refs": [
+    {
+     "sourceId": "tx4a-jareemit-method",
+     "locator": "abstract, methods sentence",
+     "terms": [
+      "sky view factor"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cmp-s01-applicability",
+   "kind": "applicability",
+   "target": {
+    "statement": "assertion:slice-01",
+    "version": "0.2.0",
+    "contentHash": "e11338065a18754a757e1ab771ad03b4246059ad782bdccdd5e4cd32148a5965"
+   },
+   "status": "draft",
+   "reviewRef": null,
+   "material": false,
+   "validFrom": "2026-12-18",
+   "validUntil": null,
+   "note": "Applicability demonstration: the target context is kept apart from the source evidence; no score.",
+   "body": {
+    "sourceContext": "Pathum Thani, Thailand: 2 m by 2 m trial canopies on a parking lot imitating market shelters, winter and summer days",
+    "targetContext": {
+     "label": "A covered vegetable market in Akola, Maharashtra (synthetic target)",
+     "kind": "synthetic"
+    },
+    "facts": [
+     {
+      "dimension": "humidity",
+      "source": "Year-round hot and humid conditions, as the study describes them",
+      "target": "Hot, dry pre-monsoon months, humid in the monsoon (not established from a checked source here)",
+      "judgement": "unresolved",
+      "why": "The target's humidity in the hours of trade is not in the sources read"
+     },
+     {
+      "dimension": "setting",
+      "source": "Trial canopies on a parking lot",
+      "target": "A working market with stalls, goods and crowds",
+      "judgement": "materially different",
+      "why": "Crowding, goods and stall layout change shade and air movement"
+     },
+     {
+      "dimension": "scale",
+      "source": "Single 2 m by 2 m canopies",
+      "target": "Shade over a market street",
+      "judgement": "materially different",
+      "why": "The study did not measure continuous shade over a street"
+     },
+     {
+      "dimension": "population",
+      "source": "No people measured",
+      "target": "Vendors and buyers",
+      "judgement": "outside scope",
+      "why": "The study reports thermal indices, not people's exposure or health"
+     }
+    ]
+   },
+   "refs": [
+    {
+     "sourceId": "src-mh-jareemit",
+     "locator": "abstract",
+     "terms": [
+      "Pathum Thani",
+      "street market"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cmp-s01-time",
+   "kind": "time",
+   "target": {
+    "statement": "assertion:slice-01",
+    "version": "0.2.0",
+    "contentHash": "e11338065a18754a757e1ab771ad03b4246059ad782bdccdd5e4cd32148a5965"
+   },
+   "status": "draft",
+   "reviewRef": null,
+   "material": false,
+   "validFrom": "2026-12-18",
+   "validUntil": null,
+   "note": "Winter 2019 and summer 2020, as the record gives them; month and day not stated.",
+   "body": {
+    "what": "observed",
+    "from": {
+     "year": 2019
+    },
+    "to": {
+     "year": 2020
+    }
+   },
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "id=passive_public_shade_structures; field=effect[0]"
+    }
+   ]
+  },
+  {
+   "id": "cmp-s03-quantity",
+   "kind": "quantity",
+   "target": {
+    "statement": "assertion:slice-03",
+    "version": "0.2.0",
+    "contentHash": "f714ff9c48c90bd75ecc0982b54d10cd9860b9860ceef1bfcd1c36c5b99c6a37"
+   },
+   "status": "draft",
+   "reviewRef": null,
+   "material": true,
+   "validFrom": "2026-12-18",
+   "validUntil": null,
+   "note": "Intervention demonstration. Material: the reduction is in air temperature under a trial canopy; without this the statement reads as a body or health effect. The range is the record's and is not among the checked terms.",
+   "body": {
+    "measure": "air temperature",
+    "value": null,
+    "nullReason": "not reported",
+    "range": [
+     1.6,
+     2.3
+    ],
+    "unit": "°C",
+    "baseline": "Unshaded trial condition",
+    "comparator": "Three roofing materials",
+    "denominator": null,
+    "timeBasis": "Measurement days, winter and summer",
+    "currency": null,
+    "priceYear": null
+   },
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "id=passive_public_shade_structures; field=effect[0]"
+    }
+   ]
+  },
+  {
+   "id": "cmp-s03-conditions",
+   "kind": "conditions",
+   "target": {
+    "statement": "assertion:slice-03",
+    "version": "0.2.0",
+    "contentHash": "f714ff9c48c90bd75ecc0982b54d10cd9860b9860ceef1bfcd1c36c5b99c6a37"
+   },
+   "status": "draft",
+   "reviewRef": null,
+   "material": true,
+   "validFrom": "2026-12-18",
+   "validUntil": null,
+   "note": "Material: the statement holds only under these conditions.",
+   "body": {
+    "items": [
+     {
+      "role": "necessary",
+      "text": "People are under the cover while the sun is on it",
+      "known": "documented"
+     },
+     {
+      "role": "limiting",
+      "text": "Roof material: the polycarbonate shade was warmer than galvanized steel and HDPE tarpaulin",
+      "known": "documented"
+     },
+     {
+      "role": "dependency",
+      "text": "Someone keeps the canopy in place and repaired",
+      "known": "not documented in the sources read"
+     },
+     {
+      "role": "exception",
+      "text": "Shade does not lower humidity",
+      "known": "not documented in the sources read"
+     },
+     {
+      "role": "alternative",
+      "text": "A dense tree canopy",
+      "concept": "CS-C-000111",
+      "known": "documented"
+     }
+    ]
+   },
+   "refs": [
+    {
+     "sourceId": "tx4a-jareemit-method",
+     "locator": "abstract, findings sentence",
+     "terms": [
+      "polycarbonate roofing",
+      "HDPE tarpaulin",
+      "galvanized steel"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cmp-s03-assumption",
+   "kind": "assumption",
+   "target": {
+    "statement": "assertion:slice-03",
+    "version": "0.2.0",
+    "contentHash": "f714ff9c48c90bd75ecc0982b54d10cd9860b9860ceef1bfcd1c36c5b99c6a37"
+   },
+   "status": "draft",
+   "reviewRef": null,
+   "material": false,
+   "validFrom": "2026-12-18",
+   "validUntil": null,
+   "note": "An assumption named, not evidence.",
+   "body": {
+    "text": "Vendors stay under the cover through the hottest hours",
+    "whose": "Common Shade",
+    "sensitivity": "If trade moves people into the sun, the exposure reduction does not follow"
+   },
+   "refs": []
+  },
+  {
+   "id": "cmp-s03-disagreement",
+   "kind": "disagreement",
+   "target": {
+    "statement": "assertion:slice-03",
+    "version": "0.2.0",
+    "contentHash": "f714ff9c48c90bd75ecc0982b54d10cd9860b9860ceef1bfcd1c36c5b99c6a37"
+   },
+   "status": "draft",
+   "reviewRef": null,
+   "material": false,
+   "validFrom": "2026-12-18",
+   "validUntil": null,
+   "note": "Disagreement demonstration: listed beside the statement, never averaged or counted.",
+   "body": {
+    "relation": "qualifies",
+    "other": "passive_public_shade_structures effect[1] (Singapore street shade: mean radiant temperature 10 degrees lower and air temperature 0.8 degrees lower, across shade types)",
+    "reason": "A second effect in the same record, from a different city, structures and measure; it neither replicates nor contradicts the market trial",
+    "comparability": {
+     "judgement": "materially different",
+     "differences": [
+      "mean radiant temperature is a different measure from air temperature",
+      "20 shaded and sunlit site pairs on one afternoon, not a trial canopy",
+      "a different city and climate"
+     ]
+    }
+   },
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "id=passive_public_shade_structures; field=effect[1]"
+    }
+   ]
+  },
+  {
+   "id": "cmp-b01-conditions",
+   "kind": "conditions",
+   "target": {
+    "statement": "ev4a-b01",
+    "version": "0.1.0",
+    "contentHash": "928623c870a985f4c12e3ccea574d841187d68c0bd198d076a397a2d07e5ec72"
+   },
+   "status": "draft",
+   "reviewRef": null,
+   "material": false,
+   "validFrom": "2026-12-18",
+   "validUntil": null,
+   "note": "Institutional dependency demonstration.",
+   "body": {
+    "items": [
+     {
+      "role": "dependency",
+      "text": "Forecasts from the national meteorological service together with ECMWF or GFS",
+      "known": "documented"
+     },
+     {
+      "role": "necessary",
+      "text": "A heat index of 38 or more for two consecutive days with a forecast of at least 38 degrees",
+      "known": "documented"
+     },
+     {
+      "role": "enabling",
+      "text": "Funds agreed before the hazard, in the protocol's budget",
+      "known": "documented"
+     },
+     {
+      "role": "limiting",
+      "text": "The lead time of 5 to 7 days is the protocol's expectation, not a measured warning time",
+      "known": "documented"
+     }
+    ]
+   },
+   "refs": [
+    {
+     "sourceId": "uhr-go-bd032-eap",
+     "locator": "EAP summary, trigger section",
+     "terms": [
+      "2 consecutive days"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cmp-b01-time",
+   "kind": "time",
+   "target": {
+    "statement": "ev4a-b02",
+    "version": "0.1.0",
+    "contentHash": "e990a3b9c242a5231c06dfce57aa0895ae826ed997a3c21d579baaa5ff4676b2"
+   },
+   "status": "draft",
+   "reviewRef": null,
+   "material": false,
+   "validFrom": "2026-12-18",
+   "validUntil": null,
+   "body": {
+    "what": "activation",
+    "at": {
+     "year": 2024,
+     "month": 4,
+     "day": 21
+    }
+   },
+   "refs": [
+    {
+     "sourceId": "uhr-go-bd032-act",
+     "locator": "activation notice, header table",
+     "terms": [
+      "21/04/2024"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cmp-b03-quantity",
+   "kind": "quantity",
+   "target": {
+    "statement": "ev4a-b03",
+    "version": "0.1.0",
+    "contentHash": "87e114d48a23757bed74c2cbaa48ad7cc05ae9d8f8c0d62f1a2699fd77a223f3"
+   },
+   "status": "draft",
+   "reviewRef": null,
+   "material": true,
+   "validFrom": "2026-12-18",
+   "validUntil": null,
+   "note": "Material: households, not people; the report gives 18,000 people for the same households.",
+   "body": {
+    "measure": "households",
+    "value": 4000,
+    "unit": "households",
+    "baseline": null,
+    "comparator": null,
+    "denominator": null,
+    "timeBasis": "Activation period, 2024",
+    "currency": null,
+    "priceYear": null
+   },
+   "refs": [
+    {
+     "sourceId": "uhr-go-bd032-fr",
+     "locator": "final report, key achievements",
+     "terms": [
+      "4,000 slum dwellers"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cmp-v01-evidence",
+   "kind": "evidence",
+   "target": {
+    "statement": "ev4a-v01",
+    "version": "0.1.0",
+    "contentHash": "50f01400927cea00886da5331d3ce480e595849c67d1cc16424bc485186e0769"
+   },
+   "status": "draft",
+   "reviewRef": null,
+   "material": true,
+   "validFrom": "2026-12-18",
+   "validUntil": null,
+   "note": "Finance mechanism demonstration. Material: the trigger is a contract term on reanalysis air temperature, not a medical limit or a workplace measurement.",
+   "body": {
+    "evidenceKind": "formal requirement",
+    "resultKind": "contract term",
+    "design": "Parametric policy terms as reported",
+    "comparator": null
+   },
+   "refs": [
+    {
+     "sourceId": "hi-a-vimosewa-report",
+     "locator": "report, product table",
+     "terms": [
+      "temperatures exceeding 43.2°C over specified days using ERA-5 reanalysis data"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cmp-v01-coverage",
+   "kind": "quantity",
+   "target": {
+    "statement": "ev4a-v02",
+    "version": "0.1.0",
+    "contentHash": "c980a50ca0185cb63d4ffe3dff4575bffacdaf497c23eb402060f8105c484934"
+   },
+   "status": "draft",
+   "reviewRef": null,
+   "material": true,
+   "validFrom": "2026-12-18",
+   "validUntil": null,
+   "note": "Material: members covered, not members paid.",
+   "body": {
+    "measure": "members",
+    "value": 2421,
+    "unit": "members",
+    "baseline": null,
+    "comparator": null,
+    "denominator": null,
+    "timeBasis": "Policy year 2024",
+    "currency": null,
+    "priceYear": null
+   },
+   "refs": [
+    {
+     "sourceId": "hi-a-vimosewa-report",
+     "locator": "report, coverage section",
+     "terms": [
+      "2,421 members under the extreme heat insurance and 492 under the heavy rain insurance"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cmp-v01-payout",
+   "kind": "quantity",
+   "target": {
+    "statement": "ev4a-v02",
+    "version": "0.1.0",
+    "contentHash": "c980a50ca0185cb63d4ffe3dff4575bffacdaf497c23eb402060f8105c484934"
+   },
+   "status": "draft",
+   "reviewRef": null,
+   "material": false,
+   "validFrom": "2026-12-18",
+   "validUntil": null,
+   "note": "No payout amount: the report states no payouts were made in the pilot year.",
+   "body": {
+    "measure": "payout",
+    "value": null,
+    "nullReason": "not applicable",
+    "unit": "INR",
+    "baseline": null,
+    "comparator": null,
+    "denominator": null,
+    "timeBasis": "Pilot year",
+    "currency": "INR",
+    "priceYear": 2024
+   },
+   "refs": [
+    {
+     "sourceId": "hi-a-vimosewa-report",
+     "locator": "report",
+     "terms": [
+      "lack of payouts during the pilot year - because thresholds were not crossed"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cmp-v01-time",
+   "kind": "time",
+   "target": {
+    "statement": "ev4a-v01",
+    "version": "0.1.0",
+    "contentHash": "50f01400927cea00886da5331d3ce480e595849c67d1cc16424bc485186e0769"
+   },
+   "status": "draft",
+   "reviewRef": null,
+   "material": false,
+   "validFrom": "2026-12-18",
+   "validUntil": null,
+   "body": {
+    "what": "risk period",
+    "from": {
+     "year": 2024,
+     "month": 4,
+     "day": 1
+    },
+    "to": {
+     "year": 2024,
+     "month": 7,
+     "day": 31
+    }
+   },
+   "refs": [
+    {
+     "sourceId": "hi-a-vimosewa-report",
+     "locator": "report, product table",
+     "terms": [
+      "Risk period of heat insurance 1st April 2024 to 31st July 2024"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cmp-i02-conditions",
+   "kind": "conditions",
+   "target": {
+    "statement": "ev4a-i02",
+    "version": "0.1.0",
+    "contentHash": "86c81b61879ee386ce2e9ee1b49a7e923799f07dba9c5a5f75780c55b4121662"
+   },
+   "status": "draft",
+   "reviewRef": null,
+   "material": true,
+   "validFrom": "2026-12-18",
+   "validUntil": null,
+   "note": "India mapping demonstration. Material: without the pending criteria the reading could be taken as a classification.",
+   "body": {
+    "items": [
+     {
+      "role": "necessary",
+      "text": "Sectoral technical screening criteria are published",
+      "known": "documented"
+     },
+     {
+      "role": "limiting",
+      "text": "The framework is a voluntary guide",
+      "known": "documented"
+     },
+     {
+      "role": "exception",
+      "text": "Do No Significant Harm applies with no carve-outs",
+      "known": "documented"
+     }
+    ]
+   },
+   "refs": [
+    {
+     "sourceId": "icft-fw-2026",
+     "locator": "section 9.3, printed page 34, PDF page 48",
+     "terms": [
+      "will recommend technical screening criteria where possible"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cmp-i02-evidence",
+   "kind": "evidence",
+   "target": {
+    "statement": "ev4a-i02",
+    "version": "0.1.0",
+    "contentHash": "86c81b61879ee386ce2e9ee1b49a7e923799f07dba9c5a5f75780c55b4121662"
+   },
+   "status": "draft",
+   "reviewRef": null,
+   "material": true,
+   "validFrom": "2026-12-18",
+   "validUntil": null,
+   "note": "Material: Common Shade's reading, not the framework's.",
+   "body": {
+    "evidenceKind": "recommendation",
+    "resultKind": "author interpretation",
+    "design": "Common Shade's proposed reading of the framework text",
+    "comparator": null
+   },
+   "refs": [
+    {
+     "sourceId": "icft-fw-2026",
+     "locator": "section 6.9, printed page 24, PDF page 38",
+     "terms": [
+      "would also be classified as Tier 1 climate supportive activities"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cmp-i02-disagreement",
+   "kind": "disagreement",
+   "target": {
+    "statement": "ev4a-i02",
+    "version": "0.1.0",
+    "contentHash": "86c81b61879ee386ce2e9ee1b49a7e923799f07dba9c5a5f75780c55b4121662"
+   },
+   "status": "draft",
+   "reviewRef": null,
+   "material": false,
+   "validFrom": "2026-12-18",
+   "validUntil": null,
+   "body": {
+    "relation": "qualifies",
+    "other": "icft-pib-2026 (the Ministry of Finance press release)",
+    "reason": "The release describes the framework as voluntary and evolving, with sectoral annexes still to come",
+    "comparability": {
+     "judgement": "comparable",
+     "differences": [
+      "a press release, not the framework text"
+     ]
+    }
+   },
+   "refs": [
+    {
+     "sourceId": "icft-pib-2026",
+     "locator": "press release",
+     "terms": [
+      "voluntary and evolving guide"
+     ]
+    }
+   ]
+  }
+ ]
+}

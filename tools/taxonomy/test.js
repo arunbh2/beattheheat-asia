@@ -297,7 +297,88 @@ t("legacy records unchanged by a taxonomy build", !mig.changed.length, mig.chang
   t("04A-B: the review batch holds about 25 items with direct, ambiguous and control groups", B.items.length >= 20 && B.items.length <= 30 && ["direct", "ambiguous", "control"].every(g => B.items.some(i => i.group === g)), JSON.stringify(B.counts));
   t("04A-B: every batch item carries id, hash, source, field, concept, fit, near miss, question and consequence", B.items.every(i => i.id && i.sourceHash && i.source && i.field && i.proposed.id && i.whyItFits && i.nearMiss && i.reviewQuestion && i.consequences), "a batch field is empty");
   t("04A-B: no batch decision or reviewRef is filled", B.items.every(i => i.decision === null && i.reviewRef === null), "a decision was filled by a tool");
-  t("04A-B: the unlock preview adds one record and one tag per item, nothing else", ex.unlock.items.every(u => u.adds.nodes === 1 && u.adds.edges === u.edges.length && u.edges.every(e => /-\[(tag|site)\]->/.test(e))), "an approval would add more than its tag");
+  t("04A-B: the unlock preview adds one record and one tag per item, nothing else",ex.unlock.items.every(u => u.adds.nodes === 1 && u.adds.edges === u.edges.length && u.edges.every(e => /-\[(tag|site)\]->/.test(e))), "an approval would add more than its tag");
+}
+
+// ---------- 16. Prompt 04A work package C: companion records ----------
+{
+  const C = require("./companion.js"), Xc = require("./explore.js"), cr = C.run(), R = L.readJSON(C.FILE).records, S = C.statements();
+  const clone = o => JSON.parse(JSON.stringify(o)), st = (r, d) => C.stateOf(r, S, d).state;
+  const q = (measure, value, extra = {}) => ({ measure, value, unit: "°C", ...extra });
+  t("04A-C: the companion tool reports no error", !cr.errors.length, cr.errors.join("; "));
+  t("04A-C: committed state report matches a fresh run", fs.readFileSync(C.REPORT, "utf8") === cr.file, "run node tools/taxonomy/companion.js");
+  t("04A-C: every record validates against the companion schema", R.every(r => !L.check("companion", r).length), R.map(r => r.id + ": " + L.check("companion", r).join("; ")).filter(x => !/: $/.test(x)).join(" | "));
+  t("04A-C: every kind is shown", ["applicability", "conditions", "evidence", "disagreement", "quantity", "time", "assumption"].every(k => R.some(r => r.kind === k)), "a kind has no example");
+  t("04A-C: no companion is active (none approved)", cr.report.records.every(r => r.state !== "active") && R.every(r => r.status === "draft" && r.reviewRef === null), "a companion became active");
+  t("04A-C: every target names a known statement, version and hash", R.every(r => { const s = S.get(r.target.statement); return s && s.version === r.target.version && C.hashStatement(s) === r.target.contentHash; }), "a target does not match");
+  const one = R.find(r => r.id === "cmp-s01-evidence");
+  const stale = clone(one); stale.target.contentHash = "0".repeat(64);
+  t("04A-C: a changed statement hash makes a companion stale", st(stale) === "stale", st(stale));
+  const ver = clone(one); ver.target.version = "9.9.9";
+  t("04A-C: a changed statement version makes a companion stale", st(ver) === "stale", st(ver));
+  const exp = clone(one); exp.validUntil = "2026-01-01";
+  t("04A-C: an expired companion is never active", st(exp) === "expired", st(exp));
+  const fut = clone(one); fut.validFrom = "2027-06-01";
+  t("04A-C: a companion not yet valid is never active", st(fut) === "not yet valid", st(fut));
+  const appr = clone(one); appr.status = "approved"; appr.reviewRef = null;
+  t("04A-C: approved without a decision reference is invalid", st(appr) === "invalid", st(appr));
+  const apprStr = clone(one); apprStr.status = "approved"; apprStr.reviewRef = "approved by the owner";
+  t("04A-C: a string alone never confers approval", st(apprStr) === "invalid", st(apprStr));
+  const appl = clone(R.find(r => r.kind === "applicability")); appl.body.facts[0].score = 0.8;
+  t("04A-C: applicability with a score is invalid", st(appl) === "invalid", st(appl));
+  const badJ = clone(R.find(r => r.kind === "applicability")); badJ.body.facts[0].judgement = "mostly comparable";
+  t("04A-C: applicability judgement is one of four words", st(badJ) === "invalid", st(badJ));
+  const nul = clone(R.find(r => r.id === "cmp-s03-quantity")); delete nul.body.nullReason;
+  t("04A-C: a null quantity without a reason is invalid", st(nul) === "invalid", st(nul));
+  const inf = clone(R.find(r => r.id === "cmp-b03-quantity")); inf.body.value = Infinity;
+  t("04A-C: a non-finite value is invalid", st(inf) === "invalid", st(inf));
+  const rng = clone(R.find(r => r.id === "cmp-s03-quantity")); rng.body.range = [2.3, 1.6];
+  t("04A-C: a range with low above high is invalid", st(rng) === "invalid", st(rng));
+  const tm = clone(R.find(r => r.kind === "time")); tm.body.from = { year: 2024, month: 2, day: 30 };
+  t("04A-C: an impossible partial date is invalid", st(tm) === "invalid", st(tm));
+  const orphan = clone(one); orphan.target.statement = "ev4a-x99";
+  t("04A-C: a companion for an unknown statement is invalid", st(orphan) === "invalid", st(orphan));
+  const rel = clone(R.find(r => r.kind === "disagreement")); rel.body.relation = "wins";
+  t("04A-C: a disagreement relation outside the seven is invalid", st(rel) === "invalid", st(rel));
+  // quantities
+  const no = (a, b, op = "compare") => !C.combine(op, a, b).ok;
+  t("04A-C: air temperature and WBGT are never combined", no(q("air temperature", 30), q("WBGT", 28)), "air vs WBGT combined");
+  t("04A-C: air and surface temperature are never combined", no(q("air temperature", 30), q("surface temperature", 45)), "air vs surface combined");
+  t("04A-C: air and wet-bulb temperature are never combined", no(q("air temperature", 30), q("wet-bulb temperature", 26)), "air vs wet-bulb combined");
+  t("04A-C: air and mean radiant temperature are never combined", no(q("air temperature", 0.8), q("mean radiant temperature", 10)), "air vs MRT combined");
+  const m = (measure, value, extra = {}) => ({ measure, value, unit: "INR", currency: "INR", priceYear: 2024, ...extra });
+  t("04A-C: coverage is not payout", no(m("coverage", 3500), m("payout", 0)), "coverage combined with payout");
+  t("04A-C: commitment is not expenditure", no(m("commitment", 100), m("expenditure", 40), "subtract"), "commitment minus expenditure");
+  t("04A-C: unique people are not person-days", no({ measure: "unique people", value: 18000, unit: "people" }, { measure: "person-days", value: 36000, unit: "people" }, "add"), "people added to person-days");
+  t("04A-C: households are not people", no({ measure: "households", value: 4000, unit: "households" }, { measure: "unique people", value: 18000, unit: "people" }, "add"), "households added to people");
+  t("04A-C: different currencies are refused", no(m("payout", 1), m("payout", 1, { currency: "BDT", unit: "INR" }), "add"), "currencies mixed");
+  t("04A-C: different price years are refused", no(m("payout", 1), m("payout", 1, { priceYear: 2020 }), "add"), "price years mixed");
+  t("04A-C: different denominators are refused", no(q("air temperature", 1, { denominator: "per site" }), q("air temperature", 1)), "denominators mixed");
+  t("04A-C: temperatures are never added", no(q("air temperature", 30), q("air temperature", 31), "add"), "temperatures added");
+  t("04A-C: a missing value is refused, with its reason", /not reported/.test(C.combine("compare", q("air temperature", null, { nullReason: "not reported" }), q("air temperature", 30)).why), "missing value combined");
+  t("04A-C: a non-finite value is refused", no(q("air temperature", NaN), q("air temperature", 30)), "NaN combined");
+  t("04A-C: an unknown operation is refused", no(m("payout", 1), m("payout", 2), "multiply"), "multiply allowed");
+  t("04A-C: like with like is allowed", C.combine("add", m("payout", 1), m("payout", 2)).ok && C.combine("add", m("payout", 1), m("payout", 2)).value === 3, "a valid sum failed");
+  // time
+  t("04A-C: a year and a month inside it are 'unknown' order", C.before({ year: 2024 }, { year: 2024, month: 4 }) === "unknown", "partial dates ordered");
+  t("04A-C: partial dates that do not overlap are ordered", C.before({ year: 2023 }, { year: 2024, month: 4, day: 21 }) === true && C.before({ year: 2025 }, { year: 2024 }) === false, "ordering failed");
+  t("04A-C: partial dates keep their precision", R.filter(r => r.kind === "time").every(r => ["from", "to", "at"].every(k => !r.body[k] || Object.keys(r.body[k]).every(x => ["year", "month", "day"].includes(x)))), "a date was widened");
+  // disagreement and withholding
+  const sx = cr.report.statements.find(s => s.id === "assertion:slice-03");
+  t("04A-C: disagreements are listed, with no verdict", sx && sx.disagreements.length >= 1 && sx.disagreements.every(d => d.relation && d.reason && d.comparability) && !("verdict" in sx) && !("majority" in sx), "disagreement list missing or a verdict was drawn");
+  const two = [clone(R.find(r => r.kind === "disagreement")), clone(R.find(r => r.kind === "disagreement"))]; two[1].id = "cmp-x"; two[1].body.relation = "contradicts";
+  t("04A-C: a contradiction is kept beside a qualification, never dropped", C.disagreements(two, two[0].target.statement).map(d => d.relation).sort().join() === ["contradicts", "qualifies"].sort().join() || C.disagreements(two, two[0].target.statement).length === 2, "a disagreement was dropped");
+  t("04A-C: a statement with an inactive material qualifier is withheld", ["assertion:slice-03", "ev4a-b03", "ev4a-i02", "ev4a-v01", "ev4a-v02"].every(id => cr.report.statements.find(s => s.id === id).withheld), "a statement was not withheld");
+  t("04A-C: a statement with no material qualifier is not withheld", ["assertion:slice-01", "ev4a-b01", "ev4a-b02"].every(id => !cr.report.statements.find(s => s.id === id).withheld), "a statement was withheld without reason");
+  const act = R.filter(r => r.target.statement === "ev4a-b03").map(clone); act.forEach(r => { r.status = "approved"; r.reviewRef = "D-9999"; });
+  t("04A-C: an active material qualifier lifts withholding (fixture only)", !C.withheld("ev4a-b03", act, S).withheld, "withholding did not lift");
+  // demonstrations
+  const tg = R.map(r => r.target.statement);
+  t("04A-C: at least one companion qualifies an existing draft statement", tg.some(x => /^assertion:slice-/.test(x)), "no slice statement qualified");
+  t("04A-C: demonstrations cover intervention, study, institutional dependency, finance mechanism and India mapping", ["ev4a-m", "assertion:slice-", "ev4a-b", "ev4a-v", "ev4a-i"].every(p => tg.some(x => x.startsWith(p))) || ["assertion:slice-", "ev4a-b", "ev4a-v", "ev4a-i"].every(p => tg.some(x => x.startsWith(p))), "a demonstration is missing");
+  t("04A-C: the source statements are unchanged by companions", fs.readFileSync(path.join(L.DATA, "evidence", "drafts-04a.json"), "utf8") === require("./evidence.js").run().files[path.join(L.DATA, "evidence", "drafts-04a.json")], "a statement was rewritten");
+  const { T: Tc, records: Rc } = Xc.snapshot(), Gc = require("./graph.js"), relC = Gc.counts(Gc.build(Tc, { mode: "release", records: Rc })), relNow = L.readJSON(path.join(L.DATA, "review", "unlock-04a.json")).releaseNow;
+  t("04A-C: the release graph is unchanged by companions and holds none", JSON.stringify(relC) === JSON.stringify(relNow) && !/cmp-/.test(Xc.run().files["graph/edges.json"]), "release changed: " + JSON.stringify(relC));
 }
 
 console.log(`taxonomy tests: ${pass} passed, ${fails.length} failed`);
