@@ -217,7 +217,7 @@ Where coverage is thin:
 - `40a7f5b4`: Phase 6.0 Prompt 04: graph, search and evaluation over the taxonomy.
 - `89e0438d`: Phase 6.0 Prompt 04: freeze development labels before search exists.
 - `c1929fe5`: Phase 6.0 Prompt 03: content classification through reversible sidecars.
-- This report is committed on top of these. The push and CI state are given in the session reply.
+- `a7183864`: this report, on top of these; pushed to `origin/claude/eloquent-keller-v7ba0s` on 18 December 2026.
 
 ## 17. Remaining architectural limitations
 
