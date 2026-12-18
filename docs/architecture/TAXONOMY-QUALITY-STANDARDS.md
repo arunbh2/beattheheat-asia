@@ -10,7 +10,9 @@ A concept is a **release candidate** only when all of these hold, checked by `re
 6. Aliases are sourced: a local-language alias needs a found term in an original.
 7. Examples are hypothetical unless they name a record; no named place, person or project inside a concept.
 
-A concept is **approved** only when, in addition, a person has reviewed it and its `reviewRef` names a non-personal decision id. An AI pass never sets status to approved and never writes a reviewRef. Unapproved concepts stay out of every public artefact (pages, search, llms files, open data, the API).
+A concept is **approved** only when, in addition, a person has approved it (the record states how deeply it was reviewed) and its `reviewRef` names a non-personal decision id. An AI pass never sets status to approved and never writes a reviewRef. Unapproved concepts stay out of every public artefact (pages, search, llms files, open data, the API).
+
+**How approval is recorded.** A person's decision gets a decision id in `decision-log.csv`; `node research/2026-12/heat-taxonomy/build.js --record-approval D-nnnn <date> <scope>` writes `approvals.json` with each approved concept's content fingerprint. `build.js` marks a concept approved only while its content still matches, and lists lapsed approvals in `review-queue.csv`. The record states the depth of review (for D-0013, owner approval as drafted, not item by item).
 
 **Pilot standard.** Every release concept used in the pilot tags a record whose file and id exist; the pilot fails on a quarantined concept.
 

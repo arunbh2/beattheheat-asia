@@ -58,6 +58,31 @@ for (const c of C) {
   concepts.push(rec);
 }
 
+// ---------- approvals: a person's recorded decision, bound to each concept's exact content ----------
+// approvals.json lists, per concept id, the fingerprint of the content approved and the decision id (D-nnnn).
+// A concept is approved only while its content still matches; any later edit returns it to draft (and to the review queue).
+const contentHash = r => crypto.createHash("sha256").update(JSON.stringify([r.dimension, r.label, r.definition, r.include, r.exclude, r.example, r.nearMiss, r.aliases, r.broader, r.related, r.refs])).digest("hex");
+const apFile = path.join(HERE, "approvals.json");
+const approvals = fs.existsSync(apFile) ? JSON.parse(fs.readFileSync(apFile, "utf8")) : { decisions: {}, concepts: {} };
+for (const c of C) {
+  const x = byKey[c.key], r = x.rec, a = approvals.concepts[r.id];
+  if (!a) continue;
+  if (!approvals.decisions[a.decision]) fail.push(`${r.id}: approval names unknown decision ${a.decision}`);
+  if (x.quarantined) { queue.push({ record_id: r.id, facet: c.facet, proposed_id: c.key, field_locator: "status", method: "approval check", reason: "approved concept is now quarantined; kept as draft", contrary_evidence: "", source_refs: "", state: "approval-lapsed", decision_ref: a.decision, next_check: "re-approve after its references resolve" }); continue; }
+  if (a.hash !== contentHash(r)) { queue.push({ record_id: r.id, facet: c.facet, proposed_id: c.key, field_locator: "status", method: "approval check", reason: "content changed since approval; returned to draft", contrary_evidence: "", source_refs: "", state: "approval-lapsed", decision_ref: a.decision, next_check: "owner re-approves the changed text" }); continue; }
+  r.status = "approved"; r.reviewRef = a.decision;
+}
+if (process.argv.includes("--record-approval")) {
+  // Used only to record a decision a person has made: node build.js --record-approval D-nnnn "<date>" "<scope>"
+  const i = process.argv.indexOf("--record-approval"), [dec, date, scope] = process.argv.slice(i + 1, i + 4);
+  if (!/^D-\d{4}$/.test(dec || "") || !date || !scope) { console.error("usage: --record-approval D-nnnn <date> <scope>"); process.exit(1); }
+  approvals.decisions[dec] = { date, scope, by: "the site owner (non-personal record)" };
+  for (const c of C) { const x = byKey[c.key]; if (!x.quarantined) approvals.concepts[x.rec.id] = { decision: dec, hash: contentHash(x.rec) }; }
+  fs.writeFileSync(apFile, JSON.stringify(approvals, null, 1) + "\n");
+  console.log(`recorded ${dec} for ${Object.values(approvals.concepts).filter(a => a.decision === dec).length} concepts; rerun build.js`);
+  process.exit(0);
+}
+
 // ---------- schema validation (kit concept-schema.json, written out by hand: no dependency) ----------
 const schema = JSON.parse(fs.readFileSync(path.join(KIT, "specifications/concept-schema.json"), "utf8"));
 const req = schema.required, allowed = Object.keys(schema.properties);
@@ -68,7 +93,8 @@ for (const r of concepts) {
   for (const k of ["label", "definition", "include", "exclude", "example", "nearMiss"]) if (!/\S/.test(r[k] || "")) fail.push(`${r.id}: empty ${k}`);
   if (!r.refs.length) fail.push(`${r.id}: no refs`);
   if (r.status === "approved" && !(r.reviewRef || "").trim()) fail.push(`${r.id}: approved without reviewRef`);
-  if (r.status !== "draft") fail.push(`${r.id}: only drafts are written in prompt 01`);
+  if (!["draft", "approved"].includes(r.status)) fail.push(`${r.id}: unexpected status ${r.status}`);
+  if (r.status === "approved" && !/^D-\d{4}$/.test(r.reviewRef)) fail.push(`${r.id}: reviewRef is not a decision id`);
 }
 // graph rules: the kit's own checker, with every cited source id declared
 const check = require(path.join(KIT, "scripts/check-graph.cjs"));
@@ -116,21 +142,22 @@ const csv = (rows, cols) => [cols.join(","), ...rows.map(r => cols.map(k => { co
 const tpl = n => fs.readFileSync(path.join(KIT, "templates", n), "utf8").split("\n")[0].trim().split(",");
 if (fail.length) { console.error("build.js stopped:\n  " + fail.join("\n  ")); process.exit(1); }
 fs.writeFileSync(idsFile, JSON.stringify(ids, null, 1) + "\n");
-fs.writeFileSync(path.join(HERE, "concepts.json"), JSON.stringify({ version: VERSION, status: "draft, unreviewed; not a public artefact", concepts }, null, 1) + "\n");
+fs.writeFileSync(path.join(HERE, "concepts.json"), JSON.stringify({ version: VERSION, status: "approved concepts carry a decision id in reviewRef; drafts are unreviewed; nothing here is yet a public page", concepts }, null, 1) + "\n");
 fs.writeFileSync(path.join(HERE, "dispositions.json"), JSON.stringify({ candidates: disp, added: added.map(c => ({ id: ids.keys[c.key], facet: c.facet, label: c.label })) }, null, 1) + "\n");
 fs.writeFileSync(path.join(HERE, "dispositions.csv"), csv(disp, ["facet", "candidate", "disposition", "concepts", "reason"]));
 fs.writeFileSync(path.join(HERE, "review-queue.csv"), csv(queue, tpl("review-queue.csv")));
 fs.writeFileSync(path.join(HERE, "coverage.csv"), csv(cov, tpl("coverage.csv")));
-let md = `# Heat vocabulary codebook, working edition ${VERSION}\n\nGenerated by \`build.js\` from \`codebook.js\`. Every concept is a draft; none is approved. A concept marked *quarantined* has no reference that resolved and stays out of any release.\n`;
+let md = `# Heat vocabulary codebook, working edition ${VERSION}\n\nGenerated by \`build.js\` from \`codebook.js\`. A concept marked *approved* carries the decision id of a person's approval (D-0013: the site owner, as drafted, 18 December 2026); an edit returns it to draft. A concept marked *quarantined* has no reference that resolved and stays out of any release.\n`;
 for (const d of dims) {
   md += `\n## ${d.id} ${d.name}\n`;
   for (const c of C.filter(x => x.facet === d.id)) {
     const r = byKey[c.key].rec, b = c.b.map(k => C.find(x => x.key === k).label);
-    md += `\n### ${r.label} (${r.id})${byKey[c.key].quarantined ? " *quarantined*" : ""}\n\n${r.definition}\n\n- Include: ${r.include}\n- Exclude: ${r.exclude}\n- Example: ${r.example}\n- Near miss: ${r.nearMiss}\n` + (r.aliases.length ? `- Aliases: ${r.aliases.join("; ")}\n` : "") + (b.length ? `- Broader: ${b.join("; ")}\n` : "") + `- References: ${r.refs.map(x => x.sourceId + " (" + x.locator + ")").join("; ")}\n`;
+    md += `\n### ${r.label} (${r.id})${byKey[c.key].quarantined ? " *quarantined*" : r.status === "approved" ? " *approved, " + r.reviewRef + "*" : ""}\n\n${r.definition}\n\n- Include: ${r.include}\n- Exclude: ${r.exclude}\n- Example: ${r.example}\n- Near miss: ${r.nearMiss}\n` + (r.aliases.length ? `- Aliases: ${r.aliases.join("; ")}\n` : "") + (b.length ? `- Broader: ${b.join("; ")}\n` : "") + `- References: ${r.refs.map(x => x.sourceId + " (" + x.locator + ")").join("; ")}\n`;
   }
 }
 fs.writeFileSync(path.join(HERE, "CODEBOOK.md"), md);
 const nq = Object.values(byKey).filter(x => x.quarantined).length;
 const tally = disp.reduce((a, d) => (a[d.disposition] = (a[d.disposition] || 0) + 1, a), {});
+console.log(`approved ${concepts.filter(r => r.status === "approved").length}, draft ${concepts.filter(r => r.status === "draft").length}`);
 console.log(`concepts ${concepts.length} (release candidates ${concepts.length - nq}, quarantined ${nq}); checked-source refs on ${Object.values(byKey).filter(x => x.checked).length}; structural only ${Object.values(byKey).filter(x => !x.checked && x.structural).length}`);
 console.log(`candidates ${disp.length}/${cands.length}: ${JSON.stringify(tally)}; concepts added beyond the candidates ${added.length}; refs quarantined ${queue.filter(q => q.state === "quarantined-ref").length}`);

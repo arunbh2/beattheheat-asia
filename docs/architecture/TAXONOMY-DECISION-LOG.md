@@ -1,6 +1,6 @@
 # Heat vocabulary: decision log
 
-The decisions are recorded in `research/2026-12/heat-taxonomy/decision-log.csv` (kit columns). All are `proposed`: none has been approved by the owner. Summary of the first twelve (prompt 01, 17 December 2026):
+The decisions are recorded in `research/2026-12/heat-taxonomy/decision-log.csv` (kit columns). D-0001 to D-0012 are `proposed`; D-0013 is the owner's approval. Summary:
 
 | Id | Decision |
 | --- | --- |
@@ -16,5 +16,6 @@ The decisions are recorded in `research/2026-12/heat-taxonomy/decision-log.csv` 
 | D-0010 | Four agricultural intervention concepts added after the pilot. |
 | D-0011 | Independent evaluation pending an assessor chosen by the owner. |
 | D-0012 | Staging the batch changes the counted sources at the next build (read from data); no page text changes. |
+| D-0013 | 18 December 2026: the site owner approved the 232 release candidates as drafted, without an item-by-item review. Bound to each concept's content: an edit returns it to draft. |
 
 Add a decision by appending a row with the next id, then a line here. A decision that replaces another names it in `supersedes`.

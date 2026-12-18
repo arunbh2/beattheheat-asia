@@ -4,4 +4,4 @@ Working files for Common Shade's heat vocabulary. Published as files, never pres
 
 Rebuild in this order: `inventory.js`, `build.js`, `ledger.js`, `pilot.js`, `inventory-report.js`. The scripts read the implementation kit from beside the checkout (`--kit <path>` on `build.js` to change it).
 
-Every concept here is a draft. None is approved, and none reaches a public page, search, llms file, open data or the API until a person approves it.
+232 concepts were approved by the site owner as drafted on 18 December 2026 (decision D-0013, `approvals.json`); 2 remain quarantined drafts. Approval is bound to each concept's text: an edit returns it to draft. Approved concepts still reach no public page until a later prompt builds one.
