@@ -1,0 +1,31 @@
+{
+ "title": "One id used in two registries",
+ "expect": {
+  "rule": "unique",
+  "id": "assignment:slice-01"
+ },
+ "add": {
+  "mappings": [
+   {
+    "id": "assignment:slice-01",
+    "concept": "CS-C-000058",
+    "externalScheme": "IPCC AR6 WGII Annex II: Glossary",
+    "externalVersion": "2022",
+    "externalURI": "https://www.ipcc.ch/report/ar6/wg2/downloads/report/IPCC_AR6_WGII_Annex-II.pdf",
+    "match": "closeMatch",
+    "reason": "Vulnerability: the glossary's definition is broader than heat; the local concept names its heat drivers.",
+    "status": "draft",
+    "refs": [
+     {
+      "sourceId": "tx-ipcc-ar6-wg2-gloss",
+      "locator": "term: The propensity or predisposition to be adversely affected"
+     }
+    ],
+    "version": "0.2.0",
+    "reviewRef": null,
+    "validFrom": "2026-12-18",
+    "validTo": null
+   }
+  ]
+ }
+}

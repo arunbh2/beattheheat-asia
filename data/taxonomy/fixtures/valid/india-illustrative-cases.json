@@ -1,0 +1,1053 @@
+{
+ "title": "The fifteen illustrative India cases (not real projects; never public)",
+ "expect": {
+  "rule": null
+ },
+ "add": {
+  "fmaps": [
+   {
+    "id": "fmap:ill-01-CS-C-000235",
+    "concept": "CS-C-000235",
+    "framework": "icft-2026-12",
+    "frameworkVersion": "First version (framework)",
+    "jurisdiction": "IN",
+    "activities": {
+     "project": [
+      "nic-2025:4330",
+      "isic-rev5:4330"
+     ],
+     "implementer": [
+      "nic-2025:8411"
+     ],
+     "supplier": [
+      "nic-2025:7110"
+     ],
+     "beneficiary": [
+      "nic-2025:8520",
+      "nic-2025:8531"
+     ]
+    },
+    "provisions": [
+     {
+      "id": "icft-p-adaptation-first",
+      "locator": "section 6.2, printed page 23, PDF page 37"
+     },
+     {
+      "id": "icft-p-tier1",
+      "locator": "section 6.9, printed page 24, PDF page 38"
+     },
+     {
+      "id": "icft-p-sectors",
+      "locator": "section 7.1, printed page 30, PDF page 44"
+     }
+    ],
+    "relationship": "hasPotentialFrameworkRelevance",
+    "assessment": "conditional correspondence",
+    "officialClassification": null,
+    "interpretation": "Passive cooling in government schools. Illustrative test case. Not a real project, not an investment and not classified by any government.",
+    "conditions": [
+     "Whether retrofit falls under the buildings committee"
+    ],
+    "evidenceRequired": [
+     "Indoor temperature before and after in comparable rooms",
+     "Who maintains the measure after handover"
+    ],
+    "unresolved": [
+     "Tier: no technical screening criteria are published",
+     "Whether school hours shift instead"
+    ],
+    "reviewerStatus": "not reviewed",
+    "reviewRef": null,
+    "lastReviewed": null,
+    "current": true,
+    "illustrative": true
+   },
+   {
+    "id": "fmap:ill-01-CS-C-000203",
+    "concept": "CS-C-000203",
+    "framework": "icft-2026-12",
+    "frameworkVersion": "First version (framework)",
+    "jurisdiction": "IN",
+    "activities": {
+     "project": [
+      "nic-2025:4330",
+      "isic-rev5:4330"
+     ],
+     "implementer": [
+      "nic-2025:8411"
+     ],
+     "supplier": [
+      "nic-2025:7110"
+     ],
+     "beneficiary": [
+      "nic-2025:8520",
+      "nic-2025:8531"
+     ]
+    },
+    "provisions": [
+     {
+      "id": "icft-p-adaptation-first",
+      "locator": "section 6.2, printed page 23, PDF page 37"
+     },
+     {
+      "id": "icft-p-tier1",
+      "locator": "section 6.9, printed page 24, PDF page 38"
+     },
+     {
+      "id": "icft-p-sectors",
+      "locator": "section 7.1, printed page 30, PDF page 44"
+     }
+    ],
+    "relationship": "hasPotentialFrameworkRelevance",
+    "assessment": "conditional correspondence",
+    "officialClassification": null,
+    "interpretation": "Passive cooling in government schools. Illustrative test case. Not a real project, not an investment and not classified by any government.",
+    "conditions": [
+     "Whether retrofit falls under the buildings committee"
+    ],
+    "evidenceRequired": [
+     "Indoor temperature before and after in comparable rooms",
+     "Who maintains the measure after handover"
+    ],
+    "unresolved": [
+     "Tier: no technical screening criteria are published",
+     "Whether school hours shift instead"
+    ],
+    "reviewerStatus": "not reviewed",
+    "reviewRef": null,
+    "lastReviewed": null,
+    "current": true,
+    "illustrative": true
+   },
+   {
+    "id": "fmap:ill-02-CS-C-000235",
+    "concept": "CS-C-000235",
+    "framework": "icft-2026-12",
+    "frameworkVersion": "First version (framework)",
+    "jurisdiction": "IN",
+    "activities": {
+     "project": [
+      "nic-2025:4100"
+     ],
+     "implementer": [
+      "nic-2025:8411"
+     ],
+     "supplier": [
+      "nic-2025:7110"
+     ],
+     "beneficiary": [
+      "nic-2025:4719",
+      "nic-2025:4721"
+     ]
+    },
+    "provisions": [
+     {
+      "id": "icft-p-adaptation-first",
+      "locator": "section 6.2, printed page 23, PDF page 37"
+     },
+     {
+      "id": "icft-p-tier1",
+      "locator": "section 6.9, printed page 24, PDF page 38"
+     }
+    ],
+    "relationship": "hasPotentialFrameworkRelevance",
+    "assessment": "conditional correspondence",
+    "officialClassification": null,
+    "interpretation": "Shaded municipal markets. Illustrative test case. Not a real project, not an investment and not classified by any government.",
+    "conditions": [
+     "Whether a canopy is a 'building' in the committee's scope"
+    ],
+    "evidenceRequired": [
+     "Who trades under the shade and at what hours",
+     "Fees or relocation linked to the works"
+    ],
+    "unresolved": [
+     "Whether women trading outdoors keep their pitches"
+    ],
+    "reviewerStatus": "not reviewed",
+    "reviewRef": null,
+    "lastReviewed": null,
+    "current": true,
+    "illustrative": true
+   },
+   {
+    "id": "fmap:ill-03-CS-C-000235",
+    "concept": "CS-C-000235",
+    "framework": "icft-2026-12",
+    "frameworkVersion": "First version (framework)",
+    "jurisdiction": "IN",
+    "activities": {
+     "project": [
+      "nic-2025:4321",
+      "nic-2025:4322"
+     ],
+     "implementer": [
+      "nic-2025:8610"
+     ],
+     "supplier": [
+      "nic-2025:3512"
+     ],
+     "beneficiary": [
+      "nic-2025:8610"
+     ]
+    },
+    "provisions": [
+     {
+      "id": "icft-p-adaptation-first",
+      "locator": "section 6.2, printed page 23, PDF page 37"
+     },
+     {
+      "id": "icft-p-resilience-all",
+      "locator": "section 6.12, printed page 25, PDF page 39"
+     },
+     {
+      "id": "icft-p-not-exposed",
+      "locator": "section 6.7, printed page 24, PDF page 38"
+     }
+    ],
+    "relationship": "hasPotentialFrameworkRelevance",
+    "assessment": "further evidence required",
+    "officialClassification": null,
+    "interpretation": "Heat-resilient healthcare facilities. Illustrative test case. Not a real project, not an investment and not classified by any government.",
+    "conditions": [
+     "Health is not a committee sector; buildings and power are"
+    ],
+    "evidenceRequired": [
+     "Power continuity during heat peaks",
+     "Indoor temperature in wards"
+    ],
+    "unresolved": [
+     "Which part counts as adaptation and which as mitigation"
+    ],
+    "reviewerStatus": "not reviewed",
+    "reviewRef": null,
+    "lastReviewed": null,
+    "current": true,
+    "illustrative": true
+   },
+   {
+    "id": "fmap:ill-03-CS-C-000202",
+    "concept": "CS-C-000202",
+    "framework": "icft-2026-12",
+    "frameworkVersion": "First version (framework)",
+    "jurisdiction": "IN",
+    "activities": {
+     "project": [
+      "nic-2025:4321",
+      "nic-2025:4322"
+     ],
+     "implementer": [
+      "nic-2025:8610"
+     ],
+     "supplier": [
+      "nic-2025:3512"
+     ],
+     "beneficiary": [
+      "nic-2025:8610"
+     ]
+    },
+    "provisions": [
+     {
+      "id": "icft-p-adaptation-first",
+      "locator": "section 6.2, printed page 23, PDF page 37"
+     },
+     {
+      "id": "icft-p-resilience-all",
+      "locator": "section 6.12, printed page 25, PDF page 39"
+     },
+     {
+      "id": "icft-p-not-exposed",
+      "locator": "section 6.7, printed page 24, PDF page 38"
+     }
+    ],
+    "relationship": "hasPotentialFrameworkRelevance",
+    "assessment": "further evidence required",
+    "officialClassification": null,
+    "interpretation": "Heat-resilient healthcare facilities. Illustrative test case. Not a real project, not an investment and not classified by any government.",
+    "conditions": [
+     "Health is not a committee sector; buildings and power are"
+    ],
+    "evidenceRequired": [
+     "Power continuity during heat peaks",
+     "Indoor temperature in wards"
+    ],
+    "unresolved": [
+     "Which part counts as adaptation and which as mitigation"
+    ],
+    "reviewerStatus": "not reviewed",
+    "reviewRef": null,
+    "lastReviewed": null,
+    "current": true,
+    "illustrative": true
+   },
+   {
+    "id": "fmap:ill-03-CS-C-000236",
+    "concept": "CS-C-000236",
+    "framework": "icft-2026-12",
+    "frameworkVersion": "First version (framework)",
+    "jurisdiction": "IN",
+    "activities": {
+     "project": [
+      "nic-2025:4321",
+      "nic-2025:4322"
+     ],
+     "implementer": [
+      "nic-2025:8610"
+     ],
+     "supplier": [
+      "nic-2025:3512"
+     ],
+     "beneficiary": [
+      "nic-2025:8610"
+     ]
+    },
+    "provisions": [
+     {
+      "id": "icft-p-adaptation-first",
+      "locator": "section 6.2, printed page 23, PDF page 37"
+     },
+     {
+      "id": "icft-p-resilience-all",
+      "locator": "section 6.12, printed page 25, PDF page 39"
+     },
+     {
+      "id": "icft-p-not-exposed",
+      "locator": "section 6.7, printed page 24, PDF page 38"
+     }
+    ],
+    "relationship": "hasPotentialFrameworkRelevance",
+    "assessment": "further evidence required",
+    "officialClassification": null,
+    "interpretation": "Heat-resilient healthcare facilities. Illustrative test case. Not a real project, not an investment and not classified by any government.",
+    "conditions": [
+     "Health is not a committee sector; buildings and power are"
+    ],
+    "evidenceRequired": [
+     "Power continuity during heat peaks",
+     "Indoor temperature in wards"
+    ],
+    "unresolved": [
+     "Which part counts as adaptation and which as mitigation"
+    ],
+    "reviewerStatus": "not reviewed",
+    "reviewRef": null,
+    "lastReviewed": null,
+    "current": true,
+    "illustrative": true
+   },
+   {
+    "id": "fmap:ill-04-CS-C-000104",
+    "concept": "CS-C-000104",
+    "framework": "icft-2026-12",
+    "frameworkVersion": "First version (framework)",
+    "jurisdiction": "IN",
+    "activities": {
+     "project": [
+      "nic-2025:749902"
+     ],
+     "implementer": [
+      "nic-2025:8423"
+     ],
+     "supplier": [
+      "nic-2025:265104"
+     ],
+     "beneficiary": []
+    },
+    "provisions": [
+     {
+      "id": "icft-p-adaptation-first",
+      "locator": "section 6.2, printed page 23, PDF page 37"
+     },
+     {
+      "id": "icft-p-enabling",
+      "locator": "section 3.1(d), printed page 14, PDF page 28"
+     }
+    ],
+    "relationship": "hasPotentialFrameworkRelevance",
+    "assessment": "sectoral guidance required",
+    "officialClassification": null,
+    "interpretation": "Early warning and anticipatory action. Illustrative test case. Not a real project, not an investment and not classified by any government.",
+    "conditions": [
+     "No committee covers warning services"
+    ],
+    "evidenceRequired": [
+     "Lead time and who acted on the warning",
+     "Whether action reached people outdoors"
+    ],
+    "unresolved": [
+     "Any tier: outside present sectoral coverage",
+     "Beneficiary activity: households have no NIC class"
+    ],
+    "reviewerStatus": "not reviewed",
+    "reviewRef": null,
+    "lastReviewed": null,
+    "current": true,
+    "illustrative": true
+   },
+   {
+    "id": "fmap:ill-05-CS-C-000103",
+    "concept": "CS-C-000103",
+    "framework": "icft-2026-12",
+    "frameworkVersion": "First version (framework)",
+    "jurisdiction": "IN",
+    "activities": {
+     "project": [
+      "nic-2025:7120"
+     ],
+     "implementer": [],
+     "supplier": [
+      "nic-2025:281902"
+     ],
+     "beneficiary": []
+    },
+    "provisions": [
+     {
+      "id": "icft-p-adaptation-first",
+      "locator": "section 6.2, printed page 23, PDF page 37"
+     },
+     {
+      "id": "icft-p-no-social",
+      "locator": "section 2.5, printed page 11, PDF page 25"
+     }
+    ],
+    "relationship": "hasPotentialFrameworkRelevance",
+    "assessment": "outside assessed scope",
+    "officialClassification": null,
+    "interpretation": "Occupational heat protection. Illustrative test case. Not a real project, not an investment and not classified by any government.",
+    "conditions": [
+     "The framework has no labour provisions (2.5)"
+    ],
+    "evidenceRequired": [
+     "Rest, water and shade actually provided",
+     "Pay kept during rest"
+    ],
+    "unresolved": [
+     "Implementer and beneficiary activity depend on the workplace"
+    ],
+    "reviewerStatus": "not reviewed",
+    "reviewRef": null,
+    "lastReviewed": null,
+    "current": true,
+    "illustrative": true
+   },
+   {
+    "id": "fmap:ill-06-CS-C-000160",
+    "concept": "CS-C-000160",
+    "framework": "icft-2026-12",
+    "frameworkVersion": "First version (framework)",
+    "jurisdiction": "IN",
+    "activities": {
+     "project": [
+      "nic-2025:6512"
+     ],
+     "implementer": [],
+     "supplier": [
+      "nic-2025:6520"
+     ],
+     "beneficiary": []
+    },
+    "provisions": [
+     {
+      "id": "icft-p-adaptation",
+      "locator": "section 3.1(b), printed page 14, PDF page 28"
+     }
+    ],
+    "relationship": "hasPotentialFrameworkRelevance",
+    "assessment": "outside assessed scope",
+    "officialClassification": null,
+    "interpretation": "Parametric heat insurance. Illustrative test case. Not a real project, not an investment and not classified by any government.",
+    "conditions": [
+     "Insurance is not named in the framework; it transfers risk and does not lower exposure"
+    ],
+    "evidenceRequired": [
+     "Payouts received by households, with dates",
+     "Basis risk"
+    ],
+    "unresolved": [
+     "Any tier",
+     "Whether premiums count as climate finance"
+    ],
+    "reviewerStatus": "not reviewed",
+    "reviewRef": null,
+    "lastReviewed": null,
+    "current": true,
+    "illustrative": true
+   },
+   {
+    "id": "fmap:ill-06-CS-C-000107",
+    "concept": "CS-C-000107",
+    "framework": "icft-2026-12",
+    "frameworkVersion": "First version (framework)",
+    "jurisdiction": "IN",
+    "activities": {
+     "project": [
+      "nic-2025:6512"
+     ],
+     "implementer": [],
+     "supplier": [
+      "nic-2025:6520"
+     ],
+     "beneficiary": []
+    },
+    "provisions": [
+     {
+      "id": "icft-p-adaptation",
+      "locator": "section 3.1(b), printed page 14, PDF page 28"
+     }
+    ],
+    "relationship": "hasPotentialFrameworkRelevance",
+    "assessment": "outside assessed scope",
+    "officialClassification": null,
+    "interpretation": "Parametric heat insurance. Illustrative test case. Not a real project, not an investment and not classified by any government.",
+    "conditions": [
+     "Insurance is not named in the framework; it transfers risk and does not lower exposure"
+    ],
+    "evidenceRequired": [
+     "Payouts received by households, with dates",
+     "Basis risk"
+    ],
+    "unresolved": [
+     "Any tier",
+     "Whether premiums count as climate finance"
+    ],
+    "reviewerStatus": "not reviewed",
+    "reviewRef": null,
+    "lastReviewed": null,
+    "current": true,
+    "illustrative": true
+   },
+   {
+    "id": "fmap:ill-07-CS-C-000235",
+    "concept": "CS-C-000235",
+    "framework": "icft-2026-12",
+    "frameworkVersion": "First version (framework)",
+    "jurisdiction": "IN",
+    "activities": {
+     "project": [
+      "nic-2025:5210"
+     ],
+     "implementer": [],
+     "supplier": [
+      "nic-2025:2819",
+      "nic-2025:3512"
+     ],
+     "beneficiary": [
+      "nic-2025:0161"
+     ]
+    },
+    "provisions": [
+     {
+      "id": "icft-p-mitigation",
+      "locator": "section 3.1(a), printed page 14, PDF page 28"
+     },
+     {
+      "id": "icft-p-mitigation-resilience",
+      "locator": "section 6.13, printed page 25, PDF page 39"
+     },
+     {
+      "id": "icft-p-sectors",
+      "locator": "section 7.1, printed page 30, PDF page 44"
+     }
+    ],
+    "relationship": "hasPotentialFrameworkRelevance",
+    "assessment": "conditional correspondence",
+    "officialClassification": null,
+    "interpretation": "Solar-powered agricultural cold storage. Illustrative test case. Not a real project, not an investment and not classified by any government.",
+    "conditions": [
+     "Mitigation and adaptation parts read separately"
+    ],
+    "evidenceRequired": [
+     "Spoilage before and after",
+     "Who can afford storage fees"
+    ],
+    "unresolved": [
+     "Tier: no criteria published"
+    ],
+    "reviewerStatus": "not reviewed",
+    "reviewRef": null,
+    "lastReviewed": null,
+    "current": true,
+    "illustrative": true
+   },
+   {
+    "id": "fmap:ill-08-CS-C-000097",
+    "concept": "CS-C-000097",
+    "framework": "icft-2026-12",
+    "frameworkVersion": "First version (framework)",
+    "jurisdiction": "IN",
+    "activities": {
+     "project": [
+      "nic-2025:8130"
+     ],
+     "implementer": [
+      "nic-2025:8411"
+     ],
+     "supplier": [],
+     "beneficiary": []
+    },
+    "provisions": [
+     {
+      "id": "icft-p-adaptation-first",
+      "locator": "section 6.2, printed page 23, PDF page 37"
+     },
+     {
+      "id": "icft-p-tier1",
+      "locator": "section 6.9, printed page 24, PDF page 38"
+     }
+    ],
+    "relationship": "hasPotentialFrameworkRelevance",
+    "assessment": "sectoral guidance required",
+    "officialClassification": null,
+    "interpretation": "Urban trees and blue-green infrastructure. Illustrative test case. Not a real project, not an investment and not classified by any government.",
+    "conditions": [
+     "Urban greening sits outside the five committees"
+    ],
+    "evidenceRequired": [
+     "Survival of trees after three years",
+     "Water for irrigation"
+    ],
+    "unresolved": [
+     "Tier",
+     "Water source"
+    ],
+    "reviewerStatus": "not reviewed",
+    "reviewRef": null,
+    "lastReviewed": null,
+    "current": true,
+    "illustrative": true
+   },
+   {
+    "id": "fmap:ill-09-CS-C-000117",
+    "concept": "CS-C-000117",
+    "framework": "icft-2026-12",
+    "frameworkVersion": "First version (framework)",
+    "jurisdiction": "IN",
+    "activities": {
+     "project": [
+      "nic-2025:2750",
+      "nic-2025:275003"
+     ],
+     "implementer": [],
+     "supplier": [
+      "nic-2025:4322"
+     ],
+     "beneficiary": []
+    },
+    "provisions": [
+     {
+      "id": "icft-p-mitigation",
+      "locator": "section 3.1(a), printed page 14, PDF page 28"
+     },
+     {
+      "id": "icft-p-tier2",
+      "locator": "section 6.10, printed page 24, PDF page 38"
+     },
+     {
+      "id": "icft-p-dnsh",
+      "locator": "section 5.1(b), printed page 18, PDF page 32"
+     }
+    ],
+    "relationship": "hasPotentialFrameworkRelevance",
+    "assessment": "potential significant harm",
+    "officialClassification": null,
+    "interpretation": "Energy-efficient air conditioning. Illustrative test case. Not a real project, not an investment and not classified by any government.",
+    "conditions": [
+     "Efficiency is a mitigation claim; adaptation benefit is not automatic"
+    ],
+    "evidenceRequired": [
+     "Who gains access to cooling",
+     "Refrigerant and heat released outdoors"
+    ],
+    "unresolved": [
+     "Tier: no criteria published"
+    ],
+    "reviewerStatus": "not reviewed",
+    "reviewRef": null,
+    "lastReviewed": null,
+    "current": true,
+    "illustrative": true
+   },
+   {
+    "id": "fmap:ill-09-CS-C-000238",
+    "concept": "CS-C-000238",
+    "framework": "icft-2026-12",
+    "frameworkVersion": "First version (framework)",
+    "jurisdiction": "IN",
+    "activities": {
+     "project": [
+      "nic-2025:2750",
+      "nic-2025:275003"
+     ],
+     "implementer": [],
+     "supplier": [
+      "nic-2025:4322"
+     ],
+     "beneficiary": []
+    },
+    "provisions": [
+     {
+      "id": "icft-p-mitigation",
+      "locator": "section 3.1(a), printed page 14, PDF page 28"
+     },
+     {
+      "id": "icft-p-tier2",
+      "locator": "section 6.10, printed page 24, PDF page 38"
+     },
+     {
+      "id": "icft-p-dnsh",
+      "locator": "section 5.1(b), printed page 18, PDF page 32"
+     }
+    ],
+    "relationship": "hasPotentialFrameworkRelevance",
+    "assessment": "potential significant harm",
+    "officialClassification": null,
+    "interpretation": "Energy-efficient air conditioning. Illustrative test case. Not a real project, not an investment and not classified by any government.",
+    "conditions": [
+     "Efficiency is a mitigation claim; adaptation benefit is not automatic"
+    ],
+    "evidenceRequired": [
+     "Who gains access to cooling",
+     "Refrigerant and heat released outdoors"
+    ],
+    "unresolved": [
+     "Tier: no criteria published"
+    ],
+    "reviewerStatus": "not reviewed",
+    "reviewRef": null,
+    "lastReviewed": null,
+    "current": true,
+    "illustrative": true
+   },
+   {
+    "id": "fmap:ill-10-CS-C-000235",
+    "concept": "CS-C-000235",
+    "framework": "icft-2026-12",
+    "frameworkVersion": "First version (framework)",
+    "jurisdiction": "IN",
+    "activities": {
+     "project": [
+      "nic-2025:4330"
+     ],
+     "implementer": [],
+     "supplier": [
+      "nic-2025:4321"
+     ],
+     "beneficiary": []
+    },
+    "provisions": [
+     {
+      "id": "icft-p-adaptation-first",
+      "locator": "section 6.2, printed page 23, PDF page 37"
+     },
+     {
+      "id": "icft-p-sectors",
+      "locator": "section 7.1, printed page 30, PDF page 44"
+     }
+    ],
+    "relationship": "hasPotentialFrameworkRelevance",
+    "assessment": "further evidence required",
+    "officialClassification": null,
+    "interpretation": "Affordable housing retrofits. Illustrative test case. Not a real project, not an investment and not classified by any government.",
+    "conditions": [
+     "Tenure of residents"
+    ],
+    "evidenceRequired": [
+     "Indoor temperature at night",
+     "Rent after retrofit"
+    ],
+    "unresolved": [
+     "Whether rents rise"
+    ],
+    "reviewerStatus": "not reviewed",
+    "reviewRef": null,
+    "lastReviewed": null,
+    "current": true,
+    "illustrative": true
+   },
+   {
+    "id": "fmap:ill-11-CS-C-000235",
+    "concept": "CS-C-000235",
+    "framework": "icft-2026-12",
+    "frameworkVersion": "First version (framework)",
+    "jurisdiction": "IN",
+    "activities": {
+     "project": [
+      "nic-2025:492203"
+     ],
+     "implementer": [],
+     "supplier": [
+      "nic-2025:2910"
+     ],
+     "beneficiary": []
+    },
+    "provisions": [
+     {
+      "id": "icft-p-mitigation",
+      "locator": "section 3.1(a), printed page 14, PDF page 28"
+     },
+     {
+      "id": "icft-p-mitigation-resilience",
+      "locator": "section 6.13, printed page 25, PDF page 39"
+     },
+     {
+      "id": "icft-p-sectors",
+      "locator": "section 7.1, printed page 30, PDF page 44"
+     }
+    ],
+    "relationship": "hasPotentialFrameworkRelevance",
+    "assessment": "further evidence required",
+    "officialClassification": null,
+    "interpretation": "Electric vehicles used by women drivers. Illustrative test case. Not a real project, not an investment and not classified by any government.",
+    "conditions": [
+     "Adaptation answers are not filled by the mitigation objective"
+    ],
+    "evidenceRequired": [
+     "Cabin temperature and rest stops in heat",
+     "Charging during heat peaks"
+    ],
+    "unresolved": [
+     "Heat exposure of drivers"
+    ],
+    "reviewerStatus": "not reviewed",
+    "reviewRef": null,
+    "lastReviewed": null,
+    "current": true,
+    "illustrative": true
+   },
+   {
+    "id": "fmap:ill-12-CS-C-000235",
+    "concept": "CS-C-000235",
+    "framework": "icft-2026-12",
+    "frameworkVersion": "First version (framework)",
+    "jurisdiction": "IN",
+    "activities": {
+     "project": [
+      "nic-2025:3320"
+     ],
+     "implementer": [],
+     "supplier": [
+      "nic-2025:3312",
+      "nic-2025:281902"
+     ],
+     "beneficiary": []
+    },
+    "provisions": [
+     {
+      "id": "icft-p-mitigation",
+      "locator": "section 3.1(a), printed page 14, PDF page 28"
+     },
+     {
+      "id": "icft-p-mitigation-resilience",
+      "locator": "section 6.13, printed page 25, PDF page 39"
+     },
+     {
+      "id": "icft-p-sectors",
+      "locator": "section 7.1, printed page 30, PDF page 44"
+     }
+    ],
+    "relationship": "hasPotentialFrameworkRelevance",
+    "assessment": "insufficient information",
+    "officialClassification": null,
+    "interpretation": "Industrial energy efficiency improvements. Illustrative test case. Not a real project, not an investment and not classified by any government.",
+    "conditions": [
+     "Whether the plant is in a hard-to-abate sector"
+    ],
+    "evidenceRequired": [
+     "Shop-floor temperature",
+     "Worker protection plan"
+    ],
+    "unresolved": [
+     "Any heat benefit to workers"
+    ],
+    "reviewerStatus": "not reviewed",
+    "reviewRef": null,
+    "lastReviewed": null,
+    "current": true,
+    "illustrative": true
+   },
+   {
+    "id": "fmap:ill-13-CS-C-000187",
+    "concept": "CS-C-000187",
+    "framework": "icft-2026-12",
+    "frameworkVersion": "First version (framework)",
+    "jurisdiction": "IN",
+    "activities": {
+     "project": [
+      "nic-2025:265104"
+     ],
+     "implementer": [
+      "nic-2025:8411"
+     ],
+     "supplier": [
+      "nic-2025:7120"
+     ],
+     "beneficiary": []
+    },
+    "provisions": [
+     {
+      "id": "icft-p-enabling",
+      "locator": "section 3.1(d), printed page 14, PDF page 28"
+     },
+     {
+      "id": "icft-p-rd",
+      "locator": "section 6.6(iv), printed page 23, PDF page 37"
+     }
+    ],
+    "relationship": "hasPotentialFrameworkRelevance",
+    "assessment": "potentially relevant",
+    "officialClassification": null,
+    "interpretation": "Municipal heat monitoring infrastructure. Illustrative test case. Not a real project, not an investment and not classified by any government.",
+    "conditions": [
+     "Enabling activity in the framework is not Common Shade's enabling capability"
+    ],
+    "evidenceRequired": [
+     "Where sensors are and who uses the readings"
+    ],
+    "unresolved": [
+     "Use of the data"
+    ],
+    "reviewerStatus": "not reviewed",
+    "reviewRef": null,
+    "lastReviewed": null,
+    "current": true,
+    "illustrative": true
+   },
+   {
+    "id": "fmap:ill-14-CS-C-000127",
+    "concept": "CS-C-000127",
+    "framework": "icft-2026-12",
+    "frameworkVersion": "First version (framework)",
+    "jurisdiction": "IN",
+    "activities": {
+     "project": [
+      "nic-2025:8430"
+     ],
+     "implementer": [
+      "nic-2025:8411"
+     ],
+     "supplier": [],
+     "beneficiary": [
+      "nic-2025:8810",
+      "nic-2025:8890"
+     ]
+    },
+    "provisions": [
+     {
+      "id": "icft-p-adaptation",
+      "locator": "section 3.1(b), printed page 14, PDF page 28"
+     }
+    ],
+    "relationship": "hasPotentialFrameworkRelevance",
+    "assessment": "outside assessed scope",
+    "officialClassification": null,
+    "interpretation": "Adaptive social protection. Illustrative test case. Not a real project, not an investment and not classified by any government.",
+    "conditions": [
+     "Social protection has no committee"
+    ],
+    "evidenceRequired": [
+     "Receipts by households in a heat season"
+    ],
+    "unresolved": [
+     "Any tier"
+    ],
+    "reviewerStatus": "not reviewed",
+    "reviewRef": null,
+    "lastReviewed": null,
+    "current": true,
+    "illustrative": true
+   },
+   {
+    "id": "fmap:ill-14-CS-C-000106",
+    "concept": "CS-C-000106",
+    "framework": "icft-2026-12",
+    "frameworkVersion": "First version (framework)",
+    "jurisdiction": "IN",
+    "activities": {
+     "project": [
+      "nic-2025:8430"
+     ],
+     "implementer": [
+      "nic-2025:8411"
+     ],
+     "supplier": [],
+     "beneficiary": [
+      "nic-2025:8810",
+      "nic-2025:8890"
+     ]
+    },
+    "provisions": [
+     {
+      "id": "icft-p-adaptation",
+      "locator": "section 3.1(b), printed page 14, PDF page 28"
+     }
+    ],
+    "relationship": "hasPotentialFrameworkRelevance",
+    "assessment": "outside assessed scope",
+    "officialClassification": null,
+    "interpretation": "Adaptive social protection. Illustrative test case. Not a real project, not an investment and not classified by any government.",
+    "conditions": [
+     "Social protection has no committee"
+    ],
+    "evidenceRequired": [
+     "Receipts by households in a heat season"
+    ],
+    "unresolved": [
+     "Any tier"
+    ],
+    "reviewerStatus": "not reviewed",
+    "reviewRef": null,
+    "lastReviewed": null,
+    "current": true,
+    "illustrative": true
+   },
+   {
+    "id": "fmap:ill-15-CS-C-000235",
+    "concept": "CS-C-000235",
+    "framework": "icft-2026-12",
+    "frameworkVersion": "First version (framework)",
+    "jurisdiction": "IN",
+    "activities": {
+     "project": [
+      "nic-2025:016102"
+     ],
+     "implementer": [],
+     "supplier": [
+      "nic-2025:2821"
+     ],
+     "beneficiary": [
+      "nic-2025:0161"
+     ]
+    },
+    "provisions": [
+     {
+      "id": "icft-p-adaptation-first",
+      "locator": "section 6.2, printed page 23, PDF page 37"
+     },
+     {
+      "id": "icft-p-sectors",
+      "locator": "section 7.1, printed page 30, PDF page 44"
+     }
+    ],
+    "relationship": "hasPotentialFrameworkRelevance",
+    "assessment": "conditional correspondence",
+    "officialClassification": null,
+    "interpretation": "Water-efficient agricultural adaptation. Illustrative test case. Not a real project, not an investment and not classified by any government.",
+    "conditions": [
+     "Groundwater effects"
+    ],
+    "evidenceRequired": [
+     "Water used per crop before and after",
+     "Yields in hot seasons"
+    ],
+    "unresolved": [
+     "Tier: no criteria published"
+    ],
+    "reviewerStatus": "not reviewed",
+    "reviewRef": null,
+    "lastReviewed": null,
+    "current": true,
+    "illustrative": true
+   }
+  ]
+ }
+}

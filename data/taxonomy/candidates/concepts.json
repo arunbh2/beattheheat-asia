@@ -1,0 +1,196 @@
+{
+ "_meta": {
+  "what": "Draft, review and quarantined concepts. Kept physically apart from approved ones; never read by a public artefact."
+ },
+ "concepts": [
+  {
+   "id": "CS-C-000027",
+   "dimension": "T02",
+   "label": "Cooling degree days",
+   "definition": "A sum of how far daily temperatures rise above a base level over a period, used to estimate cooling demand.",
+   "include": "A cumulative degree-day figure with its base temperature stated.",
+   "exclude": "Hot days counted; electricity sold.",
+   "example": "Projected change in cooling degree days for a country.",
+   "nearMiss": "Peak electricity demand.",
+   "aliases": [
+    "CDD"
+   ],
+   "broader": [
+    "CS-C-000013"
+   ],
+   "related": [
+    "CS-C-000093"
+   ],
+   "replacedBy": [],
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "id=coolingdemand"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000027/"
+  },
+  {
+   "id": "CS-C-000095",
+   "dimension": "T07",
+   "label": "Heat and care feedback",
+   "definition": "Heat adds care work, which cuts carers' rest and income and leaves them more exposed themselves.",
+   "include": "A care cycle linked to heat.",
+   "exclude": "One night of added care (consequence).",
+   "example": "A carer losing paid work to nurse family through a heatwave.",
+   "nearMiss": "Shared care arrangements that absorb the load.",
+   "aliases": [],
+   "broader": [
+    "CS-C-000092"
+   ],
+   "related": [
+    "CS-C-000062"
+   ],
+   "replacedBy": [],
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "src-ct-bc-women",
+     "locator": "term: \"unpaid domestic/care work\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000095/"
+  },
+  {
+   "id": "CS-C-000235",
+   "dimension": "T09",
+   "label": "Heat-resilience design modification",
+   "definition": "A change to the design of a project whose main purpose is something else, made so that it keeps working and keeps people safe in heat.",
+   "include": "A design change added to a building, vehicle, plant or service project to cope with heat (shade, ventilation, cooler materials, backup power, heat-rated equipment).",
+   "exclude": "A project whose main purpose is protection from heat (record its own intervention type); an efficiency gain claimed only for lower emissions.",
+   "example": "Shaded waiting areas and ventilated cabins added to an electric bus contract.",
+   "nearMiss": "A more efficient air conditioner bought only to cut electricity use.",
+   "aliases": [
+    "climate-proofing for heat",
+    "resilience measure in a mitigation project"
+   ],
+   "broader": [
+    "CS-C-000108"
+   ],
+   "related": [
+    "CS-C-000105"
+   ],
+   "replacedBy": [],
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "icft-fw-2026",
+     "locator": "term: \"The activities will also need to incorporate measures/technologies/actions that enhance\""
+    },
+    {
+     "sourceId": "icft-fw-2026",
+     "locator": "term: \"Adaptation and Resilience building should be included in all mitigation actions\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000235/"
+  },
+  {
+   "id": "CS-C-000236",
+   "dimension": "T13",
+   "label": "Physical heat risk screening",
+   "definition": "A documented check of whether a project or activity is exposed to heat and how it could be affected, done before money is committed.",
+   "include": "A screening or assessment of exposure and vulnerability to heat for a named activity.",
+   "exclude": "A city-wide heat vulnerability map (a study); a statement that a project is resilient without the assessment behind it.",
+   "example": "A hospital extension screened for indoor overheating and power cuts before design.",
+   "nearMiss": "A general climate risk disclosure for a whole company.",
+   "aliases": [
+    "physical climate risk assessment",
+    "heat risk screening"
+   ],
+   "broader": [
+    "CS-C-000185"
+   ],
+   "related": [],
+   "replacedBy": [],
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "icft-fw-2026",
+     "locator": "term: \"not exposed to climate change impacts\""
+    },
+    {
+     "sourceId": "icft-fw-2026",
+     "locator": "term: \"Alternatively, provide information to the financial institution demonstrating\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000236/"
+  },
+  {
+   "id": "CS-C-000237",
+   "dimension": "T13",
+   "label": "Third-party verification",
+   "definition": "A check by an independent, accredited or authorised party that what a project reports is so.",
+   "include": "Verification or assurance by a party other than the one reporting.",
+   "exclude": "Self-reporting; Common Shade's own source check (which checks documents, not projects).",
+   "example": "An accredited verifier confirming the cooling measures in a building were installed as reported.",
+   "nearMiss": "A funder reading the project's own report.",
+   "aliases": [
+    "independent verification",
+    "assurance"
+   ],
+   "broader": [
+    "CS-C-000185"
+   ],
+   "related": [],
+   "replacedBy": [],
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "icft-fw-2026",
+     "locator": "term: \"encourage third-party verification and assurances to avoid greenwashing\""
+    },
+    {
+     "sourceId": "icft-fw-2026",
+     "locator": "term: \"accredited or authorised third-party entities\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000237/"
+  },
+  {
+   "id": "CS-C-000238",
+   "dimension": "T14",
+   "label": "Maladaptive outcome",
+   "definition": "A result of an action meant to help with heat or climate that raises risk or harm for the same or other people, now or later.",
+   "include": "Documented or plausibly expected harm caused by the response itself (more heat outside, higher bills, water drawn away, people moved, care added).",
+   "exclude": "Heat harm the action did not cause; a measure that simply did not work (record as no change).",
+   "example": "Air conditioners that push hot air into a lane where vendors work.",
+   "nearMiss": "A cooling place that stayed empty.",
+   "aliases": [
+    "maladaptation"
+   ],
+   "broader": [
+    "CS-C-000197"
+   ],
+   "related": [
+    "CS-C-000059"
+   ],
+   "replacedBy": [],
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "tx-ipcc-ar6-wg2-gloss",
+     "locator": "term: \"Maladaptation\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000238/"
+  }
+ ]
+}

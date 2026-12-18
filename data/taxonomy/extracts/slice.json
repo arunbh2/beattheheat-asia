@@ -1,0 +1,332 @@
+{
+ "_meta": {
+  "what": "Prompt 02 slice extract. Tags and relationships are drafts; no concept here is published until Prompt 03 builds the reviewed public view.",
+  "version": "0.2.0",
+  "integration": false
+ },
+ "records": [
+  {
+   "id": "insurance-product:prod-vimosewa-heat-v2",
+   "originalId": "prod-vimosewa-heat-v2",
+   "collection": "insurance-product",
+   "label": "VimoSEWA parametric extreme heat insurance, revised policy",
+   "source": {
+    "file": "research/2026-12/heat-insurance/wave-a/records.json",
+    "locator": "products[id=prod-vimosewa-heat-v2]"
+   },
+   "originalUnchanged": true,
+   "tags": [
+    {
+     "concept": {
+      "id": "CS-C-000160",
+      "label": "Parametric insurance",
+      "status": "approved",
+      "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000160/"
+     },
+     "field": "name",
+     "quote": "parametric",
+     "status": "draft"
+    },
+    {
+     "concept": {
+      "id": "CS-C-000056",
+      "label": "Women and gender-excluded groups",
+      "status": "approved",
+      "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000056/"
+     },
+     "field": "target_group",
+     "quote": "Women from the informal sector",
+     "status": "draft"
+    },
+    {
+     "concept": {
+      "id": "CS-C-000050",
+      "label": "Informal workers",
+      "status": "approved",
+      "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000050/"
+     },
+     "field": "target_group",
+     "quote": "informal sector",
+     "status": "draft"
+    }
+   ],
+   "inferredAncestors": [
+    {
+     "id": "CS-C-000043",
+     "label": "Population group",
+     "status": "approved",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000043/"
+    },
+    {
+     "id": "CS-C-000048",
+     "label": "Heat-exposed workers",
+     "status": "approved",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000048/"
+    },
+    {
+     "id": "CS-C-000154",
+     "label": "Finance instrument",
+     "status": "approved",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000154/"
+    },
+    {
+     "id": "CS-C-000159",
+     "label": "Insurance",
+     "status": "approved",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000159/"
+    }
+   ],
+   "relationships": [],
+   "notTagged": [
+    "Trigger: the record says 'not disclosed'.",
+    "Risk carrier: the record says 'not found'."
+   ]
+  },
+  {
+   "id": "solution:passive_public_shade_structures",
+   "originalId": "passive_public_shade_structures",
+   "collection": "solution",
+   "label": "Public shade structures, sails and market/queue canopies",
+   "source": {
+    "file": "research/2026-10/passive_solutions.json",
+    "locator": "id=passive_public_shade_structures"
+   },
+   "originalUnchanged": true,
+   "tags": [
+    {
+     "concept": {
+      "id": "CS-C-000112",
+      "label": "Shade structure",
+      "status": "approved",
+      "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000112/"
+     },
+     "field": "name",
+     "quote": "Public shade structures",
+     "status": "draft"
+    },
+    {
+     "concept": {
+      "id": "CS-C-000097",
+      "label": "Reduce solar exposure",
+      "status": "approved",
+      "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000097/"
+     },
+     "field": "mechanism.text",
+     "quote": "blocks direct solar radiation",
+     "status": "draft"
+    },
+    {
+     "concept": {
+      "id": "CS-C-000034",
+      "label": "Market or vending area",
+      "status": "approved",
+      "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000034/"
+     },
+     "field": "places",
+     "quote": "markets",
+     "status": "draft"
+    },
+    {
+     "concept": {
+      "id": "CS-C-000028",
+      "label": "Exposure duration",
+      "status": "approved",
+      "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000028/"
+     },
+     "field": "suits.reason",
+     "quote": "actual hours of use",
+     "status": "draft"
+    }
+   ],
+   "inferredAncestors": [
+    {
+     "id": "CS-C-000013",
+     "label": "Heat measure",
+     "status": "approved",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000013/"
+    },
+    {
+     "id": "CS-C-000029",
+     "label": "Exposure setting",
+     "status": "approved",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000029/"
+    },
+    {
+     "id": "CS-C-000032",
+     "label": "Workplace",
+     "status": "approved",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000032/"
+    },
+    {
+     "id": "CS-C-000096",
+     "label": "Protection mechanism",
+     "status": "approved",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000096/"
+    },
+    {
+     "id": "CS-C-000108",
+     "label": "Heat intervention",
+     "status": "approved",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000108/"
+    },
+    {
+     "id": "CS-C-000111",
+     "label": "Built-environment measure",
+     "status": "approved",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000111/"
+    }
+   ],
+   "relationships": [
+    {
+     "subject": "solution:passive_public_shade_structures",
+     "predicate": "studiedIn",
+     "object": "study:src-mh-jareemit",
+     "certainty": "documented",
+     "limitation": "One study, one place and season; not a general result.",
+     "status": "draft"
+    },
+    {
+     "subject": "solution:passive_public_shade_structures",
+     "predicate": "usesMechanism",
+     "object": {
+      "id": "CS-C-000097",
+      "label": "Reduce solar exposure",
+      "status": "approved",
+      "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000097/"
+     },
+     "certainty": "documented",
+     "limitation": "How much space stays shaded depends on material, height and sun angle, as the record says.",
+     "status": "draft"
+    },
+    {
+     "subject": "solution:passive_public_shade_structures",
+     "predicate": "reducesExposureTo",
+     "object": {
+      "id": "CS-C-000010",
+      "label": "Radiant heat load",
+      "status": "approved",
+      "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000010/"
+     },
+     "certainty": "documented",
+     "limitation": "Air-temperature reductions in the record are not a health or all-day comfort guarantee.",
+     "status": "draft"
+    }
+   ],
+   "notTagged": []
+  },
+  {
+   "id": "study:src-mh-jareemit",
+   "originalId": "src-mh-jareemit",
+   "collection": "study",
+   "label": "A comparative study of cooling performance and thermal comfort under street market shades and tree canopies in tropical savanna climate",
+   "source": {
+    "file": "data/inbox/2026-11-market-heat/sources.json",
+    "locator": "id=src-mh-jareemit"
+   },
+   "originalUnchanged": true,
+   "tags": [
+    {
+     "concept": {
+      "id": "CS-C-000034",
+      "label": "Market or vending area",
+      "status": "approved",
+      "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000034/"
+     },
+     "field": "terms",
+     "quote": "street market",
+     "status": "draft"
+    }
+   ],
+   "inferredAncestors": [
+    {
+     "id": "CS-C-000029",
+     "label": "Exposure setting",
+     "status": "approved",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000029/"
+    },
+    {
+     "id": "CS-C-000032",
+     "label": "Workplace",
+     "status": "approved",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000032/"
+    }
+   ],
+   "relationships": [
+    {
+     "subject": "solution:passive_public_shade_structures",
+     "predicate": "studiedIn",
+     "object": "study:src-mh-jareemit",
+     "certainty": "documented",
+     "limitation": "One study, one place and season; not a general result.",
+     "status": "draft"
+    }
+   ],
+   "notTagged": []
+  }
+ ],
+ "lookups": [
+  {
+   "term": "trigger",
+   "state": "homonym",
+   "senses": [
+    {
+     "concept": "CS-C-000170",
+     "sense": "Payment trigger: what releases money under a contract or plan"
+    },
+    {
+     "concept": "CS-C-000171",
+     "sense": "Index trigger: a measured index crossing a contract threshold"
+    },
+    {
+     "concept": "CS-C-000136",
+     "sense": "Anticipatory action: a forecast threshold that starts action before the hazard"
+    }
+   ]
+  },
+  {
+   "term": "protection",
+   "state": "homonym",
+   "senses": [
+    {
+     "concept": "CS-C-000126",
+     "sense": "Social and financial protection measure"
+    },
+    {
+     "concept": "CS-C-000096",
+     "sense": "Protection mechanism: how a measure keeps heat from harming a person"
+    }
+   ]
+  },
+  {
+   "term": "enabling",
+   "state": "homonym",
+   "senses": [
+    {
+     "concept": "CS-C-000182",
+     "sense": "Enabling capability (Common Shade)"
+    },
+    {
+     "framework": "icft-2026-12",
+     "sense": "Enabling activities, including R&D, in India's Climate Finance Taxonomy (a framework category, not a concept)"
+    }
+   ]
+  },
+  {
+   "term": "hawkers",
+   "state": "alias",
+   "concept": "CS-C-000051",
+   "status": "approved"
+  },
+  {
+   "term": "UHI",
+   "state": "alias",
+   "concept": "CS-C-000008",
+   "status": "approved"
+  },
+  {
+   "term": "heat dome",
+   "state": "unknown",
+   "note": "Not in the vocabulary. Recorded as not assessed; never mapped to the nearest concept."
+  }
+ ]
+}

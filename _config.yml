@@ -10,3 +10,7 @@ exclude:
   - research/2026-12/csr-100x/translations
 # The partner API Worker's source (deployed to Cloudflare, not served by GitHub Pages).
   - workers
+# The heat taxonomy's working registries (drafts, candidates, framework readings, fixtures): never served until a reviewed
+# public view is built under /evidence/heat-taxonomy/ (Phase 6.0, Prompt 03).
+  - data/taxonomy
+  - data/schema/taxonomy

@@ -1,0 +1,71 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "id",
+  "collection",
+  "type",
+  "label",
+  "originalId",
+  "source"
+ ],
+ "properties": {
+  "id": {
+   "type": "string",
+   "minLength": 1,
+   "pattern": "\\S"
+  },
+  "collection": {
+   "type": "string",
+   "minLength": 1,
+   "pattern": "\\S"
+  },
+  "type": {
+   "enum": [
+    "intervention",
+    "finance",
+    "study",
+    "place",
+    "project",
+    "actor",
+    "source",
+    "claim"
+   ]
+  },
+  "label": {
+   "type": "string",
+   "minLength": 1,
+   "pattern": "\\S"
+  },
+  "originalId": {
+   "type": "string",
+   "minLength": 1,
+   "pattern": "\\S"
+  },
+  "source": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "file",
+    "locator"
+   ],
+   "properties": {
+    "file": {
+     "type": "string",
+     "minLength": 1,
+     "pattern": "\\S"
+    },
+    "locator": {
+     "type": "string",
+     "minLength": 1,
+     "pattern": "\\S"
+    }
+   }
+  },
+  "illustrative": {
+   "type": "boolean"
+  }
+ },
+ "title": "Common Shade taxonomy: entity"
+}

@@ -1,0 +1,159 @@
+{
+ "_meta": {
+  "what": "Explicit tags for the Prompt 02 slice. Drafts; inferred ancestors are computed, never stored."
+ },
+ "records": [
+  {
+   "id": "assignment:slice-01",
+   "record": "solution:passive_public_shade_structures",
+   "concept": "CS-C-000112",
+   "field": "name",
+   "method": "direct",
+   "reason": "The record's name is a shade structure.",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "id=passive_public_shade_structures; field=name"
+    }
+   ],
+   "version": "0.2.0",
+   "reviewRef": null,
+   "quote": "Public shade structures",
+   "collection": "solution"
+  },
+  {
+   "id": "assignment:slice-02",
+   "record": "solution:passive_public_shade_structures",
+   "concept": "CS-C-000097",
+   "field": "mechanism.text",
+   "method": "direct",
+   "reason": "The mechanism the record states.",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "id=passive_public_shade_structures; field=mechanism.text"
+    }
+   ],
+   "version": "0.2.0",
+   "reviewRef": null,
+   "quote": "blocks direct solar radiation",
+   "collection": "solution"
+  },
+  {
+   "id": "assignment:slice-03",
+   "record": "solution:passive_public_shade_structures",
+   "concept": "CS-C-000034",
+   "field": "places",
+   "method": "direct",
+   "reason": "The record lists markets among the places it serves.",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "id=passive_public_shade_structures; field=places"
+    }
+   ],
+   "version": "0.2.0",
+   "reviewRef": null,
+   "quote": "markets",
+   "collection": "solution"
+  },
+  {
+   "id": "assignment:slice-04",
+   "record": "solution:passive_public_shade_structures",
+   "concept": "CS-C-000028",
+   "field": "suits.reason",
+   "method": "direct",
+   "reason": "The record ties protection to the hours people are there.",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "id=passive_public_shade_structures; field=suits.reason"
+    }
+   ],
+   "version": "0.2.0",
+   "reviewRef": null,
+   "quote": "actual hours of use",
+   "collection": "solution"
+  },
+  {
+   "id": "assignment:slice-05",
+   "record": "insurance-product:prod-vimosewa-heat-v2",
+   "concept": "CS-C-000160",
+   "field": "name",
+   "method": "direct",
+   "reason": "The record's name says parametric insurance.",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-insurance/wave-a/records.json",
+     "locator": "id=prod-vimosewa-heat-v2; field=name"
+    }
+   ],
+   "version": "0.2.0",
+   "reviewRef": null,
+   "quote": "parametric",
+   "collection": "insurance-product"
+  },
+  {
+   "id": "assignment:slice-06",
+   "record": "insurance-product:prod-vimosewa-heat-v2",
+   "concept": "CS-C-000056",
+   "field": "target_group",
+   "method": "direct",
+   "reason": "The target group the record names.",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-insurance/wave-a/records.json",
+     "locator": "id=prod-vimosewa-heat-v2; field=target_group"
+    }
+   ],
+   "version": "0.2.0",
+   "reviewRef": null,
+   "quote": "Women from the informal sector",
+   "collection": "insurance-product"
+  },
+  {
+   "id": "assignment:slice-07",
+   "record": "insurance-product:prod-vimosewa-heat-v2",
+   "concept": "CS-C-000050",
+   "field": "target_group",
+   "method": "direct",
+   "reason": "The target group the record names.",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-insurance/wave-a/records.json",
+     "locator": "id=prod-vimosewa-heat-v2; field=target_group"
+    }
+   ],
+   "version": "0.2.0",
+   "reviewRef": null,
+   "quote": "informal sector",
+   "collection": "insurance-product"
+  },
+  {
+   "id": "assignment:slice-08",
+   "record": "study:src-mh-jareemit",
+   "concept": "CS-C-000034",
+   "field": "terms",
+   "method": "direct",
+   "reason": "A term the source check found in the study.",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "src-mh-jareemit",
+     "locator": "checked term: street market"
+    }
+   ],
+   "version": "0.2.0",
+   "reviewRef": null,
+   "quote": "street market",
+   "collection": "study"
+  }
+ ]
+}

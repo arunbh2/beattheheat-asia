@@ -1,0 +1,45 @@
+{
+ "title": "N09 Missing technical guidance read as approval",
+ "expect": {
+  "rule": "state",
+  "id": "fmap:fixture"
+ },
+ "add": {
+  "fmaps": [
+   {
+    "id": "fmap:fixture",
+    "concept": "CS-C-000145",
+    "framework": "icft-2026-12",
+    "frameworkVersion": "First version (framework)",
+    "jurisdiction": "IN",
+    "activities": {},
+    "provisions": [
+     {
+      "id": "icft-p-objectives",
+      "locator": "section 3.1, printed page 14, PDF page 28"
+     },
+     {
+      "id": "icft-p-users",
+      "locator": "section 6.14, printed page 25, PDF page 39"
+     }
+    ],
+    "relationship": "hasPotentialFrameworkRelevance",
+    "assessment": "taxonomy-compliant",
+    "officialClassification": null,
+    "interpretation": "The school retrofit is eligible.",
+    "conditions": [
+     "Record the framework's users in the framework record, not as concepts."
+    ],
+    "evidenceRequired": [],
+    "unresolved": [
+     "The framework lists users; it does not assign them duties."
+    ],
+    "reviewerStatus": "not reviewed",
+    "reviewRef": null,
+    "lastReviewed": null,
+    "current": true,
+    "deltaClass": "E"
+   }
+  ]
+ }
+}

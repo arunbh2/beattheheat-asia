@@ -1,0 +1,206 @@
+{
+ "_meta": {
+  "what": "The kit's eighteen predicates, copied unchanged from data/schema/taxonomy/kit/predicates.json."
+ },
+ "predicates": [
+  {
+   "id": "increasesExposureTo",
+   "from": [
+    "setting",
+    "driver"
+   ],
+   "to": [
+    "hazard"
+   ],
+   "transitive": false
+  },
+  {
+   "id": "contributesTo",
+   "from": [
+    "hazard",
+    "driver",
+    "consequence"
+   ],
+   "to": [
+    "consequence"
+   ],
+   "transitive": false
+  },
+  {
+   "id": "exacerbates",
+   "from": [
+    "consequence",
+    "driver"
+   ],
+   "to": [
+    "driver",
+    "consequence"
+   ],
+   "transitive": false
+  },
+  {
+   "id": "reducesExposureTo",
+   "from": [
+    "intervention",
+    "mechanism"
+   ],
+   "to": [
+    "hazard"
+   ],
+   "transitive": false
+  },
+  {
+   "id": "enables",
+   "from": [
+    "intervention",
+    "finance",
+    "actor"
+   ],
+   "to": [
+    "intervention",
+    "mechanism"
+   ],
+   "transitive": false
+  },
+  {
+   "id": "requires",
+   "from": [
+    "intervention"
+   ],
+   "to": [
+    "resource",
+    "role"
+   ],
+   "transitive": false
+  },
+  {
+   "id": "finances",
+   "from": [
+    "actor",
+    "finance"
+   ],
+   "to": [
+    "project",
+    "intervention"
+   ],
+   "transitive": false
+  },
+  {
+   "id": "implements",
+   "from": [
+    "actor"
+   ],
+   "to": [
+    "project",
+    "intervention"
+   ],
+   "transitive": false
+  },
+  {
+   "id": "maintains",
+   "from": [
+    "actor"
+   ],
+   "to": [
+    "project",
+    "intervention"
+   ],
+   "transitive": false
+  },
+  {
+   "id": "measuredBy",
+   "from": [
+    "hazard",
+    "outcome",
+    "consequence"
+   ],
+   "to": [
+    "measure"
+   ],
+   "transitive": false
+  },
+  {
+   "id": "supportedBy",
+   "from": [
+    "claim"
+   ],
+   "to": [
+    "source"
+   ],
+   "transitive": false
+  },
+  {
+   "id": "mayConflictWith",
+   "from": [
+    "intervention"
+   ],
+   "to": [
+    "intervention",
+    "outcome"
+   ],
+   "transitive": false
+  },
+  {
+   "id": "usesMechanism",
+   "from": [
+    "intervention"
+   ],
+   "to": [
+    "mechanism"
+   ],
+   "transitive": false
+  },
+  {
+   "id": "intendedFor",
+   "from": [
+    "project",
+    "intervention"
+   ],
+   "to": [
+    "population"
+   ],
+   "transitive": false
+  },
+  {
+   "id": "operatesIn",
+   "from": [
+    "actor",
+    "project"
+   ],
+   "to": [
+    "place"
+   ],
+   "transitive": false
+  },
+  {
+   "id": "observedIn",
+   "from": [
+    "outcome"
+   ],
+   "to": [
+    "project"
+   ],
+   "transitive": false
+  },
+  {
+   "id": "hasRole",
+   "from": [
+    "actor"
+   ],
+   "to": [
+    "role"
+   ],
+   "transitive": false
+  },
+  {
+   "id": "studiedIn",
+   "from": [
+    "intervention"
+   ],
+   "to": [
+    "study"
+   ],
+   "transitive": false
+  }
+ ]
+}

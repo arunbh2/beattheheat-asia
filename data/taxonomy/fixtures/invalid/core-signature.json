@@ -1,0 +1,31 @@
+{
+ "title": "A predicate between the wrong kinds",
+ "expect": {
+  "rule": "signature",
+  "id": "assertion:fixture"
+ },
+ "add": {
+  "assertions": [
+   {
+    "id": "assertion:fixture",
+    "subject": "solution:passive_public_shade_structures",
+    "predicate": "usesMechanism",
+    "object": "CS-C-000034",
+    "scope": "The record as published in the solutions research file.",
+    "period": "As of the record's sources",
+    "claim": "The record's mechanism and effect cite the study's address.",
+    "certainty": "documented",
+    "limitation": "One study, one place and season; not a general result.",
+    "status": "draft",
+    "refs": [
+     {
+      "sourceId": "site:research/2026-10/passive_solutions.json",
+      "locator": "id=passive_public_shade_structures; field=mechanism.sources"
+     }
+    ],
+    "version": "0.2.0",
+    "reviewRef": null
+   }
+  ]
+ }
+}

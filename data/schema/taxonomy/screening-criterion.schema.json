@@ -1,0 +1,63 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "id",
+  "label",
+  "origin",
+  "status"
+ ],
+ "properties": {
+  "id": {
+   "type": "string",
+   "minLength": 1,
+   "pattern": "\\S"
+  },
+  "label": {
+   "type": "string",
+   "minLength": 1,
+   "pattern": "\\S"
+  },
+  "origin": {
+   "enum": [
+    "official",
+    "common-shade"
+   ]
+  },
+  "framework": {
+   "type": "string",
+   "minLength": 1,
+   "pattern": "\\S"
+  },
+  "committee": {
+   "type": "string",
+   "minLength": 1,
+   "pattern": "\\S"
+  },
+  "provisions": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "minLength": 1,
+    "pattern": "\\S"
+   },
+   "uniqueItems": true
+  },
+  "status": {
+   "enum": [
+    "not published as read",
+    "published",
+    "Common Shade safeguard"
+   ]
+  },
+  "checked": {
+   "type": "string",
+   "format": "date"
+  },
+  "note": {
+   "type": "string"
+  }
+ },
+ "title": "Common Shade taxonomy: screening-criterion"
+}

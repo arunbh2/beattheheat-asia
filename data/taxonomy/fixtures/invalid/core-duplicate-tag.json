@@ -1,0 +1,45 @@
+{
+ "title": "The same record, concept and field tagged twice",
+ "expect": {
+  "rule": "duplicate",
+  "id": "assignment:fixture-2"
+ },
+ "add": {
+  "assignments": [
+   {
+    "id": "assignment:fixture-1",
+    "record": "solution:passive_public_shade_structures",
+    "concept": "CS-C-000112",
+    "field": "name",
+    "method": "direct",
+    "reason": "Fixture.",
+    "status": "draft",
+    "refs": [
+     {
+      "sourceId": "site:research/2026-10/passive_solutions.json",
+      "locator": "id=passive_public_shade_structures"
+     }
+    ],
+    "version": "0.2.0",
+    "reviewRef": null
+   },
+   {
+    "id": "assignment:fixture-2",
+    "record": "solution:passive_public_shade_structures",
+    "concept": "CS-C-000112",
+    "field": "name",
+    "method": "direct",
+    "reason": "Fixture.",
+    "status": "draft",
+    "refs": [
+     {
+      "sourceId": "site:research/2026-10/passive_solutions.json",
+      "locator": "id=passive_public_shade_structures"
+     }
+    ],
+    "version": "0.2.0",
+    "reviewRef": null
+   }
+  ]
+ }
+}

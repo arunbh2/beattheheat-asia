@@ -1,0 +1,50 @@
+{
+ "_meta": {
+  "what": "Terms with more than one sense. A lookup returns every sense and never picks one."
+ },
+ "terms": [
+  {
+   "term": "trigger",
+   "senses": [
+    {
+     "concept": "CS-C-000170",
+     "sense": "Payment trigger: what releases money under a contract or plan"
+    },
+    {
+     "concept": "CS-C-000171",
+     "sense": "Index trigger: a measured index crossing a contract threshold"
+    },
+    {
+     "concept": "CS-C-000136",
+     "sense": "Anticipatory action: a forecast threshold that starts action before the hazard"
+    }
+   ]
+  },
+  {
+   "term": "protection",
+   "senses": [
+    {
+     "concept": "CS-C-000126",
+     "sense": "Social and financial protection measure"
+    },
+    {
+     "concept": "CS-C-000096",
+     "sense": "Protection mechanism: how a measure keeps heat from harming a person"
+    }
+   ]
+  },
+  {
+   "term": "enabling",
+   "senses": [
+    {
+     "concept": "CS-C-000182",
+     "sense": "Enabling capability (Common Shade)"
+    },
+    {
+     "framework": "icft-2026-12",
+     "sense": "Enabling activities, including R&D, in India's Climate Finance Taxonomy (a framework category, not a concept)"
+    }
+   ]
+  }
+ ]
+}

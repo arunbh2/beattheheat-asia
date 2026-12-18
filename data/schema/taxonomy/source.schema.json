@@ -1,0 +1,63 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "id",
+  "kind",
+  "title",
+  "checked"
+ ],
+ "properties": {
+  "id": {
+   "type": "string",
+   "minLength": 1,
+   "pattern": "\\S"
+  },
+  "kind": {
+   "enum": [
+    "staged",
+    "site-file"
+   ]
+  },
+  "title": {
+   "type": "string",
+   "minLength": 1,
+   "pattern": "\\S"
+  },
+  "publisher": {
+   "type": "string",
+   "minLength": 1,
+   "pattern": "\\S"
+  },
+  "year": {
+   "type": [
+    "integer",
+    "null"
+   ]
+  },
+  "url": {
+   "type": "string",
+   "format": "uri"
+  },
+  "batch": {
+   "type": "string",
+   "minLength": 1,
+   "pattern": "\\S"
+  },
+  "file": {
+   "type": "string",
+   "minLength": 1,
+   "pattern": "\\S"
+  },
+  "checked": {
+   "enum": [
+    "passed",
+    "not passed",
+    "not staged",
+    "site file"
+   ]
+  }
+ },
+ "title": "Common Shade taxonomy: source"
+}

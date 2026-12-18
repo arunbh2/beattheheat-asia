@@ -1,0 +1,40 @@
+{
+ "_meta": {
+  "what": "Records outside the vocabulary that tags and relationships attach to. Ids are <collection>:<original id>; the original records are untouched."
+ },
+ "entities": [
+  {
+   "id": "insurance-product:prod-vimosewa-heat-v2",
+   "collection": "insurance-product",
+   "type": "finance",
+   "label": "VimoSEWA parametric extreme heat insurance, revised policy",
+   "originalId": "prod-vimosewa-heat-v2",
+   "source": {
+    "file": "research/2026-12/heat-insurance/wave-a/records.json",
+    "locator": "products[id=prod-vimosewa-heat-v2]"
+   }
+  },
+  {
+   "id": "solution:passive_public_shade_structures",
+   "collection": "solution",
+   "type": "intervention",
+   "label": "Public shade structures, sails and market/queue canopies",
+   "originalId": "passive_public_shade_structures",
+   "source": {
+    "file": "research/2026-10/passive_solutions.json",
+    "locator": "id=passive_public_shade_structures"
+   }
+  },
+  {
+   "id": "study:src-mh-jareemit",
+   "collection": "study",
+   "type": "study",
+   "label": "A comparative study of cooling performance and thermal comfort under street market shades and tree canopies in tropical savanna climate",
+   "originalId": "src-mh-jareemit",
+   "source": {
+    "file": "data/inbox/2026-11-market-heat/sources.json",
+    "locator": "id=src-mh-jareemit"
+   }
+  }
+ ]
+}

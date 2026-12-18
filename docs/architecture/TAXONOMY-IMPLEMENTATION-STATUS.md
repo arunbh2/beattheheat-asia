@@ -33,10 +33,28 @@ Not a gate; recorded by its own receipt. Details in `INDIA-CLIMATE-FINANCE-TAXON
 | Tests | `cases.json`, `competency-questions-india.json`, `negative-cases.json` | 15 illustrative cases, 24 India questions, 10 negative cases |
 | Decision log | `decision-log.csv` | D-0014 to D-0021 proposed |
 
+## Gate 02: data architecture (18 December 2026)
+
+Built under the 6.0A.1 amendment. Details in `TAXONOMY-DATA-ARCHITECTURE.md` and `TAXONOMY-ID-LIFECYCLE.md`.
+
+| Deliverable | File | State |
+| --- | --- | --- |
+| Contracts | `data/schema/taxonomy/` | 11 repository schemas; 6 kit contracts copied unchanged, hashes match the kit |
+| Registries | `data/taxonomy/` | 232 approved and 6 candidate concepts stored apart; 91 sources; append-only id register with URIs |
+| Frameworks | `frameworks/`, `framework-mappings/`, `screening-criteria/` | India's framework (current) and the May 2025 draft (superseded); 16 framework mappings, all "not reviewed", no official classification; 25 criteria (official apart from Common Shade's) |
+| Slice | `extracts/slice.json` | shade structures, VimoSEWA's revised policy and the Pathum Thani study: 8 draft tags, 3 draft relationships, 6 draft SKOS mappings |
+| Validator and tests | `tools/taxonomy/`, `tools/check-taxonomy.js` | 76 tests: 28 invalid fixtures each failing on its rule, the 15 India cases passing, kit round trip, lifecycle, two identical builds |
+| Switch | `config.json` | `integration: false`; no site builder reads the taxonomy; migration is a dry run |
+| Decision log | `decision-log.csv` | D-0022 to D-0026 proposed |
+
+**Implemented and verified:** the files above, rebuilt by the scripts; `node tools/check-all.js --only taxonomy` passes. **Approved:** nothing new; the 232 concepts approved under D-0013 are unchanged and still hash-bound. **Published:** nothing; the folders are not served.
+
 ## Open
 
 - Restage UNDRR MH0501, ISO 7243, Climate Bonds and the W3C pages through readable copies; rerun `build.js`.
 - Speaker review of Hindi, Marathi and Bangla terms.
 - Owner to name an independent assessor.
 - Owner to decide D-0014 to D-0021 and the four draft concepts and six refinements from the amendment.
-- Prompt 02: data architecture under the amendment (framework registry, mappings, economic activities, screening criteria).
+- Owner to decide D-0022 to D-0026 (Prompt 02).
+- One warning to resolve by decision: approved CS-C-000093 links to draft CS-C-000027; the public view leaves the link out until one of them changes.
+- Prompt 03: the reviewed public view under `/evidence/heat-taxonomy/`.

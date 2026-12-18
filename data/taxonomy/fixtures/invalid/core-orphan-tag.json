@@ -1,0 +1,28 @@
+{
+ "title": "A tag on a record that is not an entity",
+ "expect": {
+  "rule": "orphan",
+  "id": "assignment:fixture"
+ },
+ "add": {
+  "assignments": [
+   {
+    "id": "assignment:fixture",
+    "record": "solution:does-not-exist",
+    "concept": "CS-C-000112",
+    "field": "name",
+    "method": "direct",
+    "reason": "Fixture.",
+    "status": "draft",
+    "refs": [
+     {
+      "sourceId": "site:research/2026-10/passive_solutions.json",
+      "locator": "id=passive_public_shade_structures"
+     }
+    ],
+    "version": "0.2.0",
+    "reviewRef": null
+   }
+  ]
+ }
+}

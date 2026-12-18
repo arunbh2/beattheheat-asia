@@ -1,0 +1,54 @@
+{
+ "title": "A concept related to itself",
+ "expect": {
+  "rule": "self-link",
+  "id": "CS-C-000901"
+ },
+ "add": {
+  "registry": [
+   {
+    "id": "CS-C-000901",
+    "key": "fixture-CS-C-000901",
+    "dimension": "T01",
+    "state": "active",
+    "successors": [],
+    "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000901/",
+    "events": [
+     {
+      "date": "2026-12-18",
+      "kind": "created",
+      "decision": null
+     }
+    ]
+   }
+  ],
+  "candidates": [
+   {
+    "id": "CS-C-000901",
+    "dimension": "T01",
+    "label": "Fixture CS-C-000901",
+    "definition": "Outdoor weather conditions hotter than people in a place are used to, whether by day, by night or both.",
+    "include": "The heat comes from the weather and the climate of a place.",
+    "exclude": "Heat produced by a machine, furnace or fire (process heat); heat trapped by a building alone (indoor overheating).",
+    "example": "A pre-monsoon spell of very hot afternoons across a plain.",
+    "nearMiss": "A single hot afternoon within the normal range for the season.",
+    "aliases": [],
+    "broader": [],
+    "related": [
+     "CS-C-000901"
+    ],
+    "replacedBy": [],
+    "status": "draft",
+    "refs": [
+     {
+      "sourceId": "site:data/core/GLOSSARY.json",
+      "locator": "id=heatwave"
+     }
+    ],
+    "version": "0.1.0",
+    "reviewRef": null,
+    "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000901/"
+   }
+  ]
+ }
+}

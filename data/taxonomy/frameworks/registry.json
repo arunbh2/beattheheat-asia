@@ -1,0 +1,87 @@
+{
+ "_meta": {
+  "what": "External financial frameworks, by jurisdiction and version. A framework is never a Common Shade dimension."
+ },
+ "frameworks": [
+  {
+   "id": "icft-2026-12",
+   "title": "India's Climate Finance Taxonomy: Framework",
+   "jurisdiction": "IN",
+   "authority": "Department of Economic Affairs, Ministry of Finance, Government of India",
+   "published": "2026-12-17",
+   "version": "First version (framework)",
+   "effective": null,
+   "legalStatus": "voluntary guide",
+   "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/dec/doc_10793_20261217_20030301.pdf",
+   "sourceId": "icft-fw-2026",
+   "sectors": [
+    "Power",
+    "Mobility",
+    "Buildings",
+    "Agriculture, food and water security",
+    "Hard-to-abate sectors (iron, steel and cement)"
+   ],
+   "categories": [
+    {
+     "id": "tier-1",
+     "label": "Climate supportive, Tier 1",
+     "provision": "icft-p-tier1"
+    },
+    {
+     "id": "tier-2",
+     "label": "Climate supportive, Tier 2",
+     "provision": "icft-p-tier2"
+    },
+    {
+     "id": "transition-supportive",
+     "label": "Transition supportive",
+     "provision": "icft-p-transition"
+    },
+    {
+     "id": "enabling",
+     "label": "Enabling activities, including R&D",
+     "provision": "icft-p-enabling"
+    }
+   ],
+   "annexStatus": "Sectoral annexes and technical screening criteria not published as read on 2026-12-18",
+   "reviewDue": null,
+   "revisionCycle": "Preferably once in three years (section 8.1(iii))",
+   "supersedes": [
+    "icft-draft-2025-05"
+   ],
+   "supersededBy": null,
+   "currentStatus": "current",
+   "verification": "content check passed",
+   "checked": "2026-12-18",
+   "notes": [
+    "A voluntary guide (section 6.15); it classifies activities, not projects, and Common Shade never states a project's classification.",
+    "Heat appears in the text only as 'waste heat recovery'.",
+    "NIC and ISIC are named without a version (section 6.4); codes here are read from NIC-2025 and ISIC Rev. 5 and the version is always stated."
+   ]
+  },
+  {
+   "id": "icft-draft-2025-05",
+   "title": "Draft Framework of India's Climate Finance Taxonomy (May 2025)",
+   "jurisdiction": "IN",
+   "authority": "Department of Economic Affairs, Ministry of Finance, Government of India",
+   "published": null,
+   "version": "Draft for consultation, May 2025",
+   "effective": null,
+   "legalStatus": "draft for consultation",
+   "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/may/doc202557551101.pdf",
+   "sourceId": "icft-draft-2025",
+   "sectors": [],
+   "categories": [],
+   "annexStatus": "Not applicable: superseded draft",
+   "reviewDue": null,
+   "supersedes": [],
+   "supersededBy": "icft-2026-12",
+   "currentStatus": "superseded",
+   "verification": "content check passed",
+   "checked": "2026-12-18",
+   "notes": [
+    "Kept only to record what changed; never used for a current mapping. Its exact publication day was not read."
+   ]
+  }
+ ]
+}
