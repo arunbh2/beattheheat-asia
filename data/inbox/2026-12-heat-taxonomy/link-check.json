@@ -58,11 +58,11 @@
    "proportional approach": true
   },
   "https://www.climatebonds.net/files/documents/publications/Climate-Bonds_Resilience-Methodology_2024.pdf": {
-   "interim screening criteria": false,
-   "Adapting measure": false,
-   "enabling measure": false,
-   "maladaptation": false,
-   "maintain their essential function": false
+   "interim screening criteria": true,
+   "Adapting measure": true,
+   "enabling measure": true,
+   "maladaptation": true,
+   "maintain their essential function": true
   },
   "https://www.w3.org/TR/skos-reference/": {
    "skos:exactMatch": false,
@@ -113,7 +113,7 @@
  "https://heathealth.info/wp-content/uploads/Assessment-of-Heat-Action-Plans-3.pdf": "OK",
  "https://www.anticipation-hub.org/about/what-is-anticipatory-action": "OK",
  "https://www.adb.org/sites/default/files/institutional-document/913431/mdbs-joint-tracking-climate-change-adaptation-finance.pdf": "OK",
- "https://www.climatebonds.net/files/documents/publications/Climate-Bonds_Resilience-Methodology_2024.pdf": "BLOCKED",
+ "https://www.climatebonds.net/files/documents/publications/Climate-Bonds_Resilience-Methodology_2024.pdf": "OK",
  "https://www.w3.org/TR/skos-reference/": "BLOCKED",
  "https://www.w3.org/TR/json-ld11/": "BLOCKED",
  "https://www.w3.org/TR/prov-o/": "BLOCKED",
