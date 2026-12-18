@@ -1,0 +1,36 @@
+[
+ {
+  "type": "source",
+  "id": "tx4a-jareemit-method",
+  "title": "Shade structures and thermal comfort in a street market, Pathum Thani (method and findings terms)",
+  "publisher": "MDPI Sustainability",
+  "year": 2022,
+  "kind": "Peer-reviewed study",
+  "family": "study",
+  "url": "https://www.mdpi.com/2071-1050/14/8/4653",
+  "expect": [
+   "physiological equivalent temperatures",
+   "RayMan 1.2",
+   "sky view factor",
+   "polycarbonate roofing",
+   "HDPE tarpaulin",
+   "galvanized steel"
+  ],
+  "note": "Phase 6.0 Prompt 04A: the same study as src-mh-jareemit, staged again for the terms its method and findings rest on (taxonomy evidence drafts only).",
+  "archive": "https://web.archive.org/web/2024/https://www.mdpi.com/2071-1050/14/8/4653"
+ },
+ {
+  "type": "source",
+  "id": "tx4a-w3c-jsonld-ed",
+  "title": "JSON-LD 1.1 (editor's draft source in the W3C repository)",
+  "publisher": "W3C JSON-LD Working Group",
+  "year": 2026,
+  "kind": "Specification source (editor's draft, not the Recommendation)",
+  "family": "standard",
+  "url": "https://raw.githubusercontent.com/w3c/json-ld-syntax/main/index.html",
+  "expect": [
+   "lightweight syntax to serialize Linked Data"
+  ],
+  "note": "Phase 6.0 Prompt 04A: second address for tx-w3c-jsonld11, whose Recommendation page refuses the runners. An editor's draft is not the Recommendation; a pass here supports wording only."
+ }
+]
