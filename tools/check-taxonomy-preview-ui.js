@@ -115,6 +115,31 @@ const SECRET = "Zq7privatewords";
     await ctx.close();
   }
 
+  // 4b. What the reader's sentence says (D-0049): the reproduced negation, a clarification, a contradiction
+  {
+    const ctx = await br.newContext({ viewport: { width: 390, height: 844 } }), p = await ctx.newPage(), errs = [], ext = [], posts = [];
+    watch(p, errs, ext, posts);
+    await p.goto(B + "release/classify/index.html", { waitUntil: "load" });
+    await p.fill("#ct", "No cool roofs or air conditioning");
+    await p.fill("#cx", "This project does not provide cash transfers or shade structures.");
+    await p.click("#cs"); await p.waitForTimeout(100);
+    const accs = await p.$$eval("#sl [data-acc]", b => b.map(x => x.closest("li").textContent).join(" | "));
+    ok("classify 05B: the reproduced case offers no positive shade structure or cool roof", !/Shade structure|Cool roof/.test(accs), accs);
+    const sl = await p.textContent("#sl");
+    ok("classify 05B: the denied terms are shown to clarify, with the whole clause", /To clarify/.test(sl) && /does not provide cash transfers or shade structures/.test(sl) && /No cool roofs or air conditioning/.test(sl), sl.slice(0, 300));
+    await p.fill("#ct", "Market shade"); await p.fill("#cx", "The project built shade structures in three markets.");
+    await p.click("#cs"); await p.waitForTimeout(100);
+    const one = await p.$$eval("#sl [data-acc]", b => b.map(x => x.closest("li").textContent));
+    ok("classify 05B: a positive control still suggests the term, as delivered", one.some(t => /Shade structure/.test(t) && /in place or delivered/.test(t)), one.join(" | "));
+    const i = one.findIndex(t => /Shade structure/.test(t));
+    await p.click("#sl [data-acc=\"" + i + "\"]"); await p.waitForTimeout(50);
+    await p.fill("#cx", "This project does not provide shade structures."); await p.click("#cs"); await p.waitForTimeout(100);
+    const fc = await p.textContent("#fc");
+    ok("classify 05B: a kept choice the words now deny is surfaced, and kept", /your words and your choices differ/.test(fc) && /Shade structure/.test(fc) && /kept as they are/.test(fc), fc.slice(0, 200));
+    ok("classify 05B: no script error and nothing sent", !errs.length && !ext.length, errs.concat(ext).join(" / "));
+    await ctx.close();
+  }
+
   // 5. storage blocked: every experience still works and says nothing is kept
   {
     const ctx = await br.newContext({ viewport: { width: 390, height: 844 } }), p = await ctx.newPage(), errs = [];

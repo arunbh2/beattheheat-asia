@@ -64,6 +64,45 @@
     return list.sort(function (a, b) { return b.w.length - a.w.length || (a.id < b.id ? -1 : 1); });
   }
 
+  // ---- What the reader's own sentence says about a term (D-0049, revising D-0046) ----
+  // A phrase is read inside its clause (split at . ; : ! ? new lines, and at but, however, although, though, whereas,
+  // while, yet). Status, in order of precedence:
+  //   absent    a negation earlier in the clause (no, not, without, never, nor, neither, none, except, excluding,
+  //             instead of, rather than, lack) or a removal after it (removed, demolished, dismantled, taken down).
+  //             "not only" is not a negation.
+  //   unclear   a negation far from the phrase (more than eight words before it), or a hedge (may, might, could,
+  //             unless, if, whether): shown as a neutral clarification with the whole clause, never as a suggestion.
+  //   proposed  planned, proposed, will, would, intends, aims, considering, design, future, to be
+  //   delivered provided, built, installed, completed, delivered, operational, running, existing, in place
+  //   stated    none of these: the text names it, and says nothing of whether it exists.
+  // Nothing about identity, circumstances, income or place is inferred from any of this.
+  var NEG = {}; "no not without never nor neither none except excluding exclude instead rather lack lacking doesn don didn isn aren wasn weren won cannot".split(" ").forEach(function (w) { NEG[w] = 1; });
+  var REMOVED = {}; "removed remove removing demolished demolish dismantled dismantle cut felled withdrawn discontinued stopped".split(" ").forEach(function (w) { REMOVED[w] = 1; });
+  var HEDGE = {}; "may might could unless if whether perhaps possibly".split(" ").forEach(function (w) { HEDGE[w] = 1; });
+  var PROPOSED = {}; "plan planned planning propose proposed will would intend intended intends aim aims considering consider design designing future".split(" ").forEach(function (w) { PROPOSED[w] = 1; });
+  var DELIVERED = {}; "provided provide built installed completed complete delivered operational running existing exist in-place".split(" ").forEach(function (w) { DELIVERED[w] = 1; });
+  var BREAK = /[.;:!?\n]|\b(?:but|however|although|though|whereas|while|yet)\b/gi;
+  function clauseOf(text, at, end) {
+    text = String(text || ""); var start = 0, stop = text.length, m; BREAK.lastIndex = 0;
+    while ((m = BREAK.exec(text))) { if (m.index + m[0].length <= at) start = m.index + m[0].length; else if (m.index >= end) { stop = m.index; break; } }
+    return { start: start, end: stop, text: text.slice(start, stop).trim() };
+  }
+  function scopeOf(text, at, end) {
+    var c = clauseOf(text, at, end), before = tokens(String(text).slice(c.start, at)).map(function (x) { return x.w; }), after = tokens(String(text).slice(end, c.end)).map(function (x) { return x.w; });
+    var all = before.concat(after), neg = -1;
+    for (var i = 0; i < before.length; i++) if (NEG[before[i]] && !(before[i] === "not" && before[i + 1] === "only") && !(before[i] === "rather" && before[i + 1] !== "than") && !(before[i] === "instead" && before[i + 1] !== "of")) neg = i;
+    var removed = after.some(function (w) { return REMOVED[w]; }) || (after.indexOf("taken") >= 0 && after.indexOf("down") > after.indexOf("taken"));
+    if (neg >= 0 && before.length - neg > 8) return { status: "unclear", cue: before[neg], clause: c.text };
+    if (neg >= 0) return { status: "absent", cue: before[neg], clause: c.text };
+    if (removed) return { status: "absent", cue: "removed", clause: c.text };
+    var h = all.filter(function (w) { return HEDGE[w]; })[0]; if (h) return { status: "unclear", cue: h, clause: c.text };
+    var p = all.filter(function (w) { return PROPOSED[w]; })[0] || (before.join(" ").match(/\bto be\b/) || after.join(" ").match(/\bto be\b/) ? "to be" : null); if (p) return { status: "proposed", cue: p, clause: c.text };
+    var d = all.filter(function (w) { return DELIVERED[w]; })[0] || (after.join(" ").match(/\bin place\b/) ? "in place" : null); if (d) return { status: "delivered", cue: d, clause: c.text };
+    return { status: "stated", cue: null, clause: c.text };
+  }
+  var STATUS_SAY = { stated: "Your words name it; they do not say whether it exists yet.", proposed: "Your words describe it as planned or proposed.", delivered: "Your words describe it as in place or delivered.",
+    absent: "Your words say it is not part of the project, so it is not suggested.", unclear: "It is not clear from your words whether it is part of the project, so it is not suggested." };
+
   function suggest(text, P) {
     var T = tokens(text), used = {}, out = [], seen = {};
     P.forEach(function (p) {
@@ -76,7 +115,8 @@
         if (seen[key]) continue;
         seen[key] = 1;
         var f = byFacet[p.d], at = T[i].at, end = T[i + p.w.length - 1].end;
-        out.push({ concept: p.id, label: p.label, field: f.id, facet: p.d, phrase: String(text).slice(at, end), at: at, end: end,
+        var sc = scopeOf(text, at, end);
+        out.push({ concept: p.id, label: p.label, field: f.id, facet: p.d, phrase: String(text).slice(at, end), at: at, end: end, status: sc.status, cue: sc.cue, clause: sc.clause, statusSay: STATUS_SAY[sc.status],
           why: "Your words \u201c" + String(text).slice(at, end) + "\u201d spell this term's " + (p.from === "alias" ? "reviewed alias \u201c" + p.phrase + "\u201d" : "name") + ".",
           sensitive: !!SENSITIVE[p.d], needs: SENSITIVE[p.d] ? "Confirm only if the project is meant for or about this, as you wrote it." : null });
       }
@@ -98,7 +138,8 @@
     var skip = {}; (exact || []).forEach(function (s) { skip[s.concept] = 1; });
     var T = tokens(text), out = [], seenWord = {};
     T.forEach(function (t) {
-      if (SMALL[t.w] || GLUE[t.w] || t.w.length < 4 || seenWord[t.w]) return;
+      if (SMALL[t.w] || GLUE[t.w] || NEG[t.w] || PROPOSED[t.w] || DELIVERED[t.w] || REMOVED[t.w] || HEDGE[t.w] || t.w.length < 4 || seenWord[t.w]) return;
+      var sc = scopeOf(text, t.at, t.end); if (sc.status === "absent" || sc.status === "unclear") return;
       seenWord[t.w] = 1;
       var hits = [], ids = {};
       P.forEach(function (p) {
@@ -107,8 +148,47 @@
       });
       if (!hits.length) return;
       hits.sort(function (a, b) { return a.label.localeCompare(b.label); });
-      out.push({ word: String(text).slice(t.at, t.end), at: t.at, terms: hits.slice(0, cap), more: Math.max(0, hits.length - cap),
+      out.push({ word: String(text).slice(t.at, t.end), at: t.at, status: sc.status, cue: sc.cue, statusSay: STATUS_SAY[sc.status], terms: hits.slice(0, cap), more: Math.max(0, hits.length - cap),
         why: "Your word \u201c" + String(text).slice(t.at, t.end) + "\u201d is also a word in these terms' names. A shared word is not a match: choose one only if it is what you mean." });
+    });
+    return out;
+  }
+
+  // Title and description read separately. positive: suggestions the reader may accept; clarify: terms the words name
+  // but say are absent or leave unclear (no accept button: a reader who means it chooses it field by field).
+  function analyse(title, text, P) {
+    var res = { positive: [], clarify: [], possible: [] }, seen = {};
+    [["title", title], ["description", text]].forEach(function (pair) {
+      var where = pair[0], src = String(pair[1] || ""); if (!src.trim()) return;
+      var all = suggest(src, P);
+      all.forEach(function (s) {
+        s.where = where;
+        var key = s.concept;
+        if (s.status === "absent" || s.status === "unclear") { res.clarify.push(s); seen[key] = seen[key] || "clarify"; }
+        else if (!seen[key] || seen[key] === "clarify") { res.positive.push(s); seen[key] = "positive"; }
+        else if (s.status !== "stated") {
+          // the same term named twice: keep the mention that says more (planned or in place) over one that only names it
+          var k = -1; res.positive.forEach(function (x, j) { if (x.concept === key && x.status === "stated") k = j; });
+          if (k >= 0) res.positive[k] = s;
+        }
+      });
+      partial(src, P, all).forEach(function (g) { g.where = where; res.possible.push(g); });
+    });
+    // a term the words both name and deny is shown as a clarification, never as a plain suggestion
+    var denied = {}; res.clarify.forEach(function (c) { denied[c.concept] = 1; });
+    res.positive = res.positive.filter(function (s) { if (!denied[s.concept]) return true; s.mixed = true; res.clarify.push(s); return false; });
+    return res;
+  }
+  // Choices already in the profile that the reader's words now contradict, or no longer mention. Nothing is removed.
+  function contradictions(profile, P) {
+    var a = analyse(profile.title, profile.text, P), out = [], text = (profile.title || "") + "\n" + (profile.text || "");
+    FIELDS.forEach(function (f) {
+      profile.fields[f.id].forEach(function (r) {
+        var c = a.clarify.filter(function (x) { return x.concept === r.concept; })[0];
+        if (c) out.push({ field: f.id, concept: r.concept, origin: r.origin, kind: c.status, clause: c.clause, where: c.where, why: c.status === "absent" ? "You chose this, and your words now say it is not part of the project." : "You chose this, and your words now leave it unclear." });
+        else if ((r.origin === "suggested" || r.origin === "edited") && r.phrase && text.toLowerCase().indexOf(String(r.phrase).toLowerCase()) < 0)
+          out.push({ field: f.id, concept: r.concept, origin: r.origin, kind: "gone", phrase: r.phrase, why: "It was suggested from your words \u201c" + r.phrase + "\u201d, which are no longer in the text." });
+      });
     });
     return out;
   }
@@ -118,11 +198,13 @@
     return { schema: SCHEMA, version: VERSION, title: "", text: "", fields: fields, measured: [], notes: "" };
   }
   // origin: "chosen" (picked from a list), "suggested" (accepted from the text), "edited" (accepted, then changed)
-  function add(profile, field, concept, origin, phrase) {
+  var STATUSES = ["stated", "proposed", "delivered"];
+  function add(profile, field, concept, origin, phrase, status) {
     if (!profile.fields[field]) throw new Error("unknown field " + field);
     if (profile.fields[field].some(function (x) { return x.concept === concept; })) return profile;
     var row = { concept: concept, origin: origin || "chosen" };
     if (phrase) row.phrase = String(phrase).slice(0, 200);
+    if (STATUSES.indexOf(status) >= 0) row.status = status;
     profile.fields[field].push(row);
     return profile;
   }
@@ -149,7 +231,7 @@
       var rows = raw.fields && Array.isArray(raw.fields[f.id]) ? raw.fields[f.id].slice(0, 50) : [];
       rows.forEach(function (r) {
         if (!r || typeof r.concept !== "string" || !/^CS-C-\d{6}$/.test(r.concept) || !known[r.concept]) { dropped++; return; }
-        add(p, f.id, r.concept, ["chosen", "suggested", "edited"].indexOf(r.origin) >= 0 ? r.origin : "chosen", str(r.phrase, 200));
+        add(p, f.id, r.concept, ["chosen", "suggested", "edited"].indexOf(r.origin) >= 0 ? r.origin : "chosen", str(r.phrase, 200), r.status);
       });
     });
     (Array.isArray(raw.measured) ? raw.measured.slice(0, 50) : []).forEach(function (m) {
@@ -164,9 +246,9 @@
   function json(profile) { return JSON.stringify(profile, null, 1) + "\n"; }
   var cell = function (v) { v = String(v == null ? "" : v); if (/^[=+\-@\t\r]/.test(v)) v = "'" + v; return /[",\n]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v; };
   function csv(profile, labels) {
-    var rows = [["field", "concept_id", "concept", "origin", "your_words"]];
-    FIELDS.forEach(function (f) { profile.fields[f.id].forEach(function (r) { rows.push([f.label, r.concept, labels[r.concept] || "", r.origin, r.phrase || ""]); }); });
-    profile.measured.forEach(function (m) { rows.push(["Measured outcome", m.concept, labels[m.concept] || "", "measured", m.source]); });
+    var rows = [["field", "concept_id", "concept", "origin", "your_words", "status_in_your_words"]];
+    FIELDS.forEach(function (f) { profile.fields[f.id].forEach(function (r) { rows.push([f.label, r.concept, labels[r.concept] || "", r.origin, r.phrase || "", r.status || "not stated"]); }); });
+    profile.measured.forEach(function (m) { rows.push(["Measured outcome", m.concept, labels[m.concept] || "", "measured", m.source, "measured"]); });
     return rows.map(function (r) { return r.map(cell).join(","); }).join("\n") + "\n";
   }
   function filename(profile, ext) {
@@ -197,5 +279,5 @@
     });
   }
 
-  return { FIELDS: FIELDS, SENSITIVE: SENSITIVE, SCHEMA: SCHEMA, VERSION: VERSION, MAX_BYTES: MAX_BYTES, tokens: tokens, phrases: phrases, suggest: suggest, partial: partial, blank: blank, add: add, remove: remove, validate: validate, json: json, csv: csv, filename: filename, overlooked: overlooked, OVERLOOK: OVERLOOK };
+  return { FIELDS: FIELDS, SENSITIVE: SENSITIVE, SCHEMA: SCHEMA, VERSION: VERSION, MAX_BYTES: MAX_BYTES, tokens: tokens, phrases: phrases, suggest: suggest, partial: partial, scopeOf: scopeOf, analyse: analyse, contradictions: contradictions, STATUS_SAY: STATUS_SAY, blank: blank, add: add, remove: remove, validate: validate, json: json, csv: csv, filename: filename, overlooked: overlooked, OVERLOOK: OVERLOOK };
 }));

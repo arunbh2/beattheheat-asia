@@ -53,14 +53,14 @@
   if (page === "classify" && window.CS_TXCLASSIFY) (function () {
     var C = CS_TXCLASSIFY, P = C.phrases(D.concepts), app = $("#app"), known = {}; D.concepts.forEach(function (c) { known[c.id] = true; });
     var labels = {}; D.concepts.forEach(function (c) { labels[c.id] = c.l; });
-    var kept = load("profile"), keep = !!kept, prof = kept && C.validate(kept, known).ok ? C.validate(kept, known).profile : C.blank(), sugg = [], poss = [];
+    var kept = load("profile"), keep = !!kept, prof = kept && C.validate(kept, known).ok ? C.validate(kept, known).profile : C.blank(), sugg = [], poss = [], clar = [];
     var EXAMPLE = "A municipality is considering shaded stalls and shared water points in three markets.";
     app.innerHTML =
       '<form id="cf" onsubmit="return false"><label for="ct">Name of the project</label><input id="ct" maxlength="200" style="width:100%">' +
       '<p><label for="cx">Describe the project in your own words</label><textarea id="cx" maxlength="4000" aria-describedby="cxh"></textarea><span id="cxh" class="sec">For example: \u201c' + esc(EXAMPLE) + '\u201d (an example, not a real project). People, places and incomes are never guessed from your words.</span></p>' +
       '<div class="row"><button type="button" class="pri" id="cs">Suggest terms from my words</button><button type="button" id="ce">Use the example</button></div></form>' +
       '<section aria-labelledby="sh"><h2 id="sh">Suggestions</h2><div id="sl" aria-live="polite"><p class="sec">No suggestions yet.</p></div></section>' +
-      '<section aria-labelledby="fh"><h2 id="fh">The profile, field by field</h2><p class="sec">Three fields are open; the rest are folded. Each term can be removed.</p><div id="fl"></div></section>' +
+      '<section aria-labelledby="fh"><h2 id="fh">The profile, field by field</h2><p class="sec">Three fields are open; the rest are folded. Each term can be removed.</p><div id="fc" aria-live="polite"></div><div id="fl"></div></section>' +
       '<section aria-labelledby="mh"><h2 id="mh">Measured results</h2><p class="sec">Intended outcomes are above. A measured result needs the source that measured it.</p><div class="row"><select id="mc" aria-label="Outcome measured">' + facetOptions("T14") + '</select><input id="ms" maxlength="300" placeholder="Source that measured it" aria-label="Source that measured it"><button type="button" id="ma">Add measured result</button></div><ul id="ml"></ul></section>' +
       '<section aria-labelledby="oh"><h2 id="oh">What might we be overlooking?</h2><ul id="ol"></ul></section>' +
       '<section aria-labelledby="gh"><h2 id="gh">Evidence and information gaps</h2><div id="gl"></div></section>' +
@@ -73,10 +73,12 @@
       $("#fl").innerHTML = C.FIELDS.map(function (f, i) {
         var rows = prof.fields[f.id];
         return "<details" + (i < 3 || rows.length ? " open" : "") + '><summary>' + esc(f.label) + " (" + rows.length + ")</summary>" +
-          (rows.length ? "<ul>" + rows.map(function (r) { return '<li><a href="' + cpage(r.concept) + '">' + esc(labels[r.concept]) + '</a> <span class="sec">(' + esc(r.origin) + (r.phrase ? ": your words \u201c" + esc(r.phrase) + "\u201d" : "") + ')</span> <button type="button" data-rm="' + f.id + "|" + r.concept + '" aria-label="Remove ' + esc(labels[r.concept]) + '">Remove</button></li>'; }).join("") + "</ul>" : '<p class="sec">Nothing chosen.</p>') +
+          (rows.length ? "<ul>" + rows.map(function (r) { return '<li><a href="' + cpage(r.concept) + '">' + esc(labels[r.concept]) + '</a> <span class="sec">(' + esc(r.origin) + (r.phrase ? ": your words \u201c" + esc(r.phrase) + "\u201d" : "") + (r.status ? "; " + esc(r.status) + " in your words" : "") + ')</span> <button type="button" data-rm="' + f.id + "|" + r.concept + '" aria-label="Remove ' + esc(labels[r.concept]) + '">Remove</button></li>'; }).join("") + "</ul>" : '<p class="sec">Nothing chosen.</p>') +
           '<div class="row"><select aria-label="Add a term to ' + esc(f.label) + '" data-pick="' + f.id + '"><option value="">Add a term\u2026</option>' + facetOptions(f.facet) + "</select></div>" +
           (C.SENSITIVE[f.facet] ? '<p class="sec">Only what you state. Nothing here is inferred from a place or a name.</p>' : "") + "</details>";
       }).join("");
+      var cx = C.contradictions(prof, P);
+      $("#fc").innerHTML = !cx.length ? "" : '<div class="note note--limit"><span class="lab">To check: your words and your choices differ</span><ul>' + cx.map(function (x) { return "<li><strong>" + esc(labels[x.concept]) + "</strong>: " + esc(x.why) + (x.clause ? ' <span class="sec">(your ' + esc(x.where) + ": \u201c" + esc(x.clause) + "\u201d)</span>" : "") + "</li>"; }).join("") + '</ul><p class="sec">Your choices are kept as they are. Remove a term, or change your words, if one of them is not what you mean.</p></div>';
       $("#ml").innerHTML = prof.measured.map(function (m, i) { return "<li>" + esc(labels[m.concept]) + ' <span class="sec">(measured; source: ' + esc(m.source) + ')</span> <button type="button" data-mrm="' + i + '">Remove</button></li>'; }).join("") || '<li class="sec">None recorded.</li>';
       $("#ol").innerHTML = C.overlooked(prof).map(function (o) { return "<li>" + esc(o.q) + (o.why ? '<br><span class="sec">' + esc(o.why) + "</span>" : '<br><span class="sec">Something is recorded; check that it answers this.</span>') + "</li>"; }).join("");
       var chosen = []; C.FIELDS.forEach(function (f) { prof.fields[f.id].forEach(function (r) { chosen.push(r.concept); }); });
@@ -93,28 +95,29 @@
       $("#sl").innerHTML = (!sugg.length ? '<p class="sec">No term in the vocabulary is spelled out by your words.' + (ph ? " Some share a word with your text:" : " Choose terms field by field below.") + "</p>" :
         "<ul>" + sugg.map(function (s, i) {
           var f = C.FIELDS.filter(function (x) { return x.id === s.field; })[0];
-          return '<li class="card"><strong>' + esc(s.label) + '</strong> <span class="sec">for ' + esc(f.label.toLowerCase()) + "</span><br>" + esc(s.why) + (s.needs ? '<br><span class="sec">' + esc(s.needs) + "</span>" : "") +
+          return '<li class="card"><strong>' + esc(s.label) + '</strong> <span class="sec">for ' + esc(f.label.toLowerCase()) + " (from your " + esc(s.where || "description") + ")</span><br>" + esc(s.why) + '<br><span class="sec">' + esc(s.statusSay) + "</span>" + (s.needs ? '<br><span class="sec">' + esc(s.needs) + "</span>" : "") +
             '<div class="row"><button type="button" data-acc="' + i + '">Accept</button><label>Or choose another <select data-ed="' + i + '"><option value="">\u2026</option>' + facetOptions(s.facet) + '</select></label><button type="button" data-rej="' + i + '">Reject</button></div></li>';
-        }).join("") + "</ul>") + possHtml;
+        }).join("") + "</ul>") + possHtml +
+        (clar.length ? '<h3>To clarify (not suggested)</h3><ul>' + clar.map(function (c) { return '<li class="card"><strong>' + esc(c.label) + "</strong><br>" + esc(c.statusSay) + '<br><span class="sec">Your ' + esc(c.where) + ": \u201c" + esc(c.clause) + '\u201d</span><br><span class="sec">If it is part of the project after all, choose it field by field below.</span></li>'; }).join("") + "</ul>" : "");
     };
     $("#cs").addEventListener("click", function () {
-      persist(); var all = C.suggest(prof.text, P); sugg = all.filter(function (s) { return !prof.fields[s.field].some(function (r) { return r.concept === s.concept; }); }); poss = C.partial(prof.text, P, all); showSugg();
+      persist(); var an = C.analyse(prof.title, prof.text, P); sugg = an.positive.filter(function (s) { return !prof.fields[s.field].some(function (r) { return r.concept === s.concept; }); }); poss = an.possible; clar = an.clarify; showSugg(); render();
     });
     $("#ce").addEventListener("click", function () { $("#cx").value = EXAMPLE; persist(); $("#cs").click(); });
     ["#ct", "#cx", "#cn"].forEach(function (s) { $(s).addEventListener("input", persist); });
     $("#ck").addEventListener("change", function () { keep = this.checked; persist(); $("#dm").textContent = keep ? (store ? "Kept in this browser until you clear it." : "This browser is not keeping anything.") : "Not kept: it goes when you close the page."; });
     app.addEventListener("click", function (e) {
       var t = e.target, v;
-      if ((v = t.getAttribute("data-acc")) != null) { var s = sugg[+v]; C.add(prof, s.field, s.concept, "suggested", s.phrase); sugg.splice(+v, 1); showSugg(); render(); }
+      if ((v = t.getAttribute("data-acc")) != null) { var s = sugg[+v]; C.add(prof, s.field, s.concept, "suggested", s.phrase, s.status); sugg.splice(+v, 1); showSugg(); render(); }
       else if ((v = t.getAttribute("data-rej")) != null) { sugg.splice(+v, 1); showSugg(); $("#sl").focus && $("#sh").focus(); }
-      else if ((v = t.getAttribute("data-pacc")) != null) { var pp = v.split("|"), g = poss[+pp[0]], x = g.terms.filter(function (y) { return y.concept === pp[1]; })[0]; C.add(prof, x.field, x.concept, "chosen", g.word); showSugg(); render(); }
+      else if ((v = t.getAttribute("data-pacc")) != null) { var pp = v.split("|"), g = poss[+pp[0]], x = g.terms.filter(function (y) { return y.concept === pp[1]; })[0]; C.add(prof, x.field, x.concept, "chosen", g.word, g.status); showSugg(); render(); }
       else if ((v = t.getAttribute("data-rm")) != null) { var p = v.split("|"); C.remove(prof, p[0], p[1]); render(); }
       else if ((v = t.getAttribute("data-mrm")) != null) { prof.measured.splice(+v, 1); render(); }
     });
     app.addEventListener("change", function (e) {
       var t = e.target, v;
       if ((v = t.getAttribute("data-pick")) != null && t.value) { C.add(prof, v, t.value, "chosen"); render(); }
-      else if ((v = t.getAttribute("data-ed")) != null && t.value) { var s = sugg[+v]; C.add(prof, s.field, t.value, "edited", s.phrase); sugg.splice(+v, 1); showSugg(); render(); }
+      else if ((v = t.getAttribute("data-ed")) != null && t.value) { var s = sugg[+v]; C.add(prof, s.field, t.value, "edited", s.phrase, s.status); sugg.splice(+v, 1); showSugg(); render(); }
     });
     $("#ma").addEventListener("click", function () { var src = $("#ms").value.trim(); if (!src) { $("#ms").focus(); $("#dm").textContent = "A measured result needs the source that measured it."; return; } prof.measured.push({ concept: $("#mc").value, source: src.slice(0, 300) }); $("#ms").value = ""; render(); });
     $("#dj").addEventListener("click", function () { persist(); download(C.filename(prof, "json"), "application/json", C.json(prof)); });
@@ -123,10 +126,10 @@
       readFile(this, function (text, err) {
         var r = err ? { ok: false, errors: [err] } : C.validate(text, known);
         if (!r.ok) { $("#dm").textContent = r.errors.join(" "); return; }
-        prof = r.profile; sugg = []; poss = []; showSugg(); render(); $("#dm").textContent = "Profile opened." + (r.dropped ? " " + r.dropped + " entries were not recognised and were left out." : "");
+        prof = r.profile; sugg = []; poss = []; clar = []; showSugg(); render(); $("#dm").textContent = "Profile opened." + (r.dropped ? " " + r.dropped + " entries were not recognised and were left out." : "");
       }); this.value = "";
     });
-    $("#dx").addEventListener("click", function () { prof = C.blank(); sugg = []; poss = []; keep = false; save("profile", null, false); showSugg(); render(); $("#dm").textContent = "Cleared."; });
+    $("#dx").addEventListener("click", function () { prof = C.blank(); sugg = []; poss = []; clar = []; keep = false; save("profile", null, false); showSugg(); render(); $("#dm").textContent = "Cleared."; });
     render();
   }());
 
