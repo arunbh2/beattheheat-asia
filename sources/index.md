@@ -1,7 +1,7 @@
 ---
 title: "Sources and references | Common Shade"
 url: https://beattheheat.asia/sources/
-updated: 2026-12-18
+updated: 2026-12-19
 licence: CC BY 4.0
 ---
 
