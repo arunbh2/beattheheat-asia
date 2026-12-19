@@ -5,7 +5,7 @@ Licence: CC BY 4.0
 
 > What makes some people more at risk? 12 terms in A shared language for heat.
 
-[Working edition 0.1.0-beta.2, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.3, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 Facet T05
 

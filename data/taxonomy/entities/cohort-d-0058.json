@@ -1,0 +1,5569 @@
+{
+ "_meta": {
+  "what": "Records and their site files classified under decision D-0058 (cohorts K-019, K-020, K-021, K-022, K-024, K-124, K-125, K-228, K-229, K-230, K-231, K-232, K-233, K-234, K-235, K-236, K-239, K-284, K-285, K-286, K-287, K-288, K-289, packet 01f16fcaa0efa0d0). Written by tools/taxonomy/cohorts-62a.js --apply; never edit by hand."
+ },
+ "entities": [
+  {
+   "id": "businesses:abans",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Abans - fans, air coolers and air conditioning",
+   "originalId": "abans",
+   "source": {
+    "file": "research/2026-12/heat-businesses/wave-a/records.json",
+    "locator": "records[id=abans]"
+   }
+  },
+  {
+   "id": "businesses:acson-my",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Acson Malaysia",
+   "originalId": "acson-my",
+   "source": {
+    "file": "research/2026-12/heat-businesses/wave-b/records.json",
+    "locator": "records[id=acson-my]"
+   }
+  },
+  {
+   "id": "businesses:akzonobel",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "AkzoNobel / Dulux - Singapore roof line",
+   "originalId": "akzonobel",
+   "source": {
+    "file": "research/2026-10/economy/businesses.json",
+    "locator": "[id=akzonobel]"
+   }
+  },
+  {
+   "id": "businesses:arashi",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Arashi - fans",
+   "originalId": "arashi",
+   "source": {
+    "file": "research/2026-12/heat-businesses/wave-b/records.json",
+    "locator": "records[id=arashi]"
+   }
+  },
+  {
+   "id": "businesses:asianpaints",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Asian Paints - SmartCare roof line",
+   "originalId": "asianpaints",
+   "source": {
+    "file": "research/2026-10/economy/businesses.json",
+    "locator": "[id=asianpaints]"
+   }
+  },
+  {
+   "id": "businesses:atomberg",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Atomberg Technologies - fans",
+   "originalId": "atomberg",
+   "source": {
+    "file": "research/2026-10/economy/businesses.json",
+    "locator": "[id=atomberg]"
+   }
+  },
+  {
+   "id": "businesses:bajaj",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Bajaj Electricals",
+   "originalId": "bajaj",
+   "source": {
+    "file": "research/2026-10/economy/businesses.json",
+    "locator": "[id=bajaj]"
+   }
+  },
+  {
+   "id": "businesses:berger",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Berger Paints India - Roof Kool & Seal",
+   "originalId": "berger",
+   "source": {
+    "file": "research/2026-10/economy/businesses.json",
+    "locator": "[id=berger]"
+   }
+  },
+  {
+   "id": "businesses:big-ass-fans",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Big Ass Fans",
+   "originalId": "big-ass-fans",
+   "source": {
+    "file": "research/2026-12/heat-businesses/wave-c/records.json",
+    "locator": "records[id=big-ass-fans]"
+   }
+  },
+  {
+   "id": "businesses:bluestar",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Blue Star",
+   "originalId": "bluestar",
+   "source": {
+    "file": "research/2026-10/economy/businesses.json",
+    "locator": "[id=bluestar]"
+   }
+  },
+  {
+   "id": "businesses:carrier-ph",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Carrier Philippines - air conditioning",
+   "originalId": "carrier-ph",
+   "source": {
+    "file": "research/2026-12/heat-businesses/wave-b/records.json",
+    "locator": "records[id=carrier-ph]"
+   }
+  },
+  {
+   "id": "businesses:climax-fans",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Climax Fans",
+   "originalId": "climax-fans",
+   "source": {
+    "file": "research/2026-12/heat-businesses/wave-a/records.json",
+    "locator": "records[id=climax-fans]"
+   }
+  },
+  {
+   "id": "businesses:coolant",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "CoolAnt / Ant Studio",
+   "originalId": "coolant",
+   "source": {
+    "file": "research/2026-10/economy/businesses.json",
+    "locator": "[id=coolant]"
+   }
+  },
+  {
+   "id": "businesses:cosmos-id",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Cosmos - air coolers",
+   "originalId": "cosmos-id",
+   "source": {
+    "file": "research/2026-12/heat-businesses/wave-b/records.json",
+    "locator": "records[id=cosmos-id]"
+   }
+  },
+  {
+   "id": "businesses:crompton",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Crompton Greaves Consumer Electricals",
+   "originalId": "crompton",
+   "source": {
+    "file": "research/2026-10/economy/businesses.json",
+    "locator": "[id=crompton]"
+   }
+  },
+  {
+   "id": "businesses:daikin",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Daikin - India AC business",
+   "originalId": "daikin",
+   "source": {
+    "file": "research/2026-10/economy/businesses.json",
+    "locator": "[id=daikin]"
+   }
+  },
+  {
+   "id": "businesses:daikin-vn",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Daikin Air Conditioning (Vietnam)",
+   "originalId": "daikin-vn",
+   "source": {
+    "file": "research/2026-12/heat-businesses/wave-b/records.json",
+    "locator": "records[id=daikin-vn]"
+   }
+  },
+  {
+   "id": "businesses:dawlance",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Dawlance - Pakistan air conditioning",
+   "originalId": "dawlance",
+   "source": {
+    "file": "research/2026-10/economy/businesses.json",
+    "locator": "[id=dawlance]"
+   }
+  },
+  {
+   "id": "businesses:dien-quang",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Dien Quang - fans",
+   "originalId": "dien-quang",
+   "source": {
+    "file": "research/2026-12/heat-businesses/wave-b/records.json",
+    "locator": "records[id=dien-quang]"
+   }
+  },
+  {
+   "id": "businesses:dri",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Desiccant Rotors International - evaporative cooling",
+   "originalId": "dri",
+   "source": {
+    "file": "research/2026-12/heat-businesses/wave-c/records.json",
+    "locator": "records[id=dri]"
+   }
+  },
+  {
+   "id": "businesses:environmental-design",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Environmental Design Solutions",
+   "originalId": "environmental-design",
+   "source": {
+    "file": "research/2026-12/heat-businesses/wave-c/records.json",
+    "locator": "records[id=environmental-design]"
+   }
+  },
+  {
+   "id": "businesses:everest-roofing",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Everest Industries - cool roofing",
+   "originalId": "everest-roofing",
+   "source": {
+    "file": "research/2026-12/heat-businesses/wave-c/records.json",
+    "locator": "records[id=everest-roofing]"
+   }
+  },
+  {
+   "id": "businesses:fanco-sg",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Fanco - ceiling fans",
+   "originalId": "fanco-sg",
+   "source": {
+    "file": "research/2026-12/heat-businesses/wave-b/records.json",
+    "locator": "records[id=fanco-sg]"
+   }
+  },
+  {
+   "id": "businesses:funiki",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Funiki - air conditioning",
+   "originalId": "funiki",
+   "source": {
+    "file": "research/2026-12/heat-businesses/wave-b/records.json",
+    "locator": "records[id=funiki]"
+   }
+  },
+  {
+   "id": "businesses:gradient",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Gradient - window heat pump",
+   "originalId": "gradient",
+   "source": {
+    "file": "research/2026-12/heat-businesses/wave-c/records.json",
+    "locator": "records[id=gradient]"
+   }
+  },
+  {
+   "id": "businesses:gree",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Gree Electric Appliances",
+   "originalId": "gree",
+   "source": {
+    "file": "research/2026-10/economy/businesses.json",
+    "locator": "[id=gree]"
+   }
+  },
+  {
+   "id": "businesses:gree-id",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Gree Indonesia",
+   "originalId": "gree-id",
+   "source": {
+    "file": "research/2026-12/heat-businesses/wave-b/records.json",
+    "locator": "records[id=gree-id]"
+   }
+  },
+  {
+   "id": "businesses:greenjams",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "GreenJams",
+   "originalId": "greenjams",
+   "source": {
+    "file": "research/2026-10/economy/businesses.json",
+    "locator": "[id=greenjams]"
+   }
+  },
+  {
+   "id": "businesses:greentech-knowledge",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Greentech Knowledge Solutions",
+   "originalId": "greentech-knowledge",
+   "source": {
+    "file": "research/2026-12/heat-businesses/wave-c/records.json",
+    "locator": "records[id=greentech-knowledge]"
+   }
+  },
+  {
+   "id": "businesses:gush",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Gush",
+   "originalId": "gush",
+   "source": {
+    "file": "research/2026-10/economy/businesses.json",
+    "locator": "[id=gush]"
+   }
+  },
+  {
+   "id": "businesses:haier",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Haier - India cooling business",
+   "originalId": "haier",
+   "source": {
+    "file": "research/2026-10/economy/businesses.json",
+    "locator": "[id=haier]"
+   }
+  },
+  {
+   "id": "businesses:haier-pk",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Haier Pakistan - air conditioning",
+   "originalId": "haier-pk",
+   "source": {
+    "file": "research/2026-12/heat-businesses/wave-a/records.json",
+    "locator": "records[id=haier-pk]"
+   }
+  },
+  {
+   "id": "businesses:haier-th",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Haier Thailand - air conditioning",
+   "originalId": "haier-th",
+   "source": {
+    "file": "research/2026-12/heat-businesses/wave-b/records.json",
+    "locator": "records[id=haier-th]"
+   }
+  },
+  {
+   "id": "businesses:hatari",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Hatari",
+   "originalId": "hatari",
+   "source": {
+    "file": "research/2026-12/heat-businesses/wave-b/records.json",
+    "locator": "records[id=hatari]"
+   }
+  },
+  {
+   "id": "businesses:havells",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Havells India - fans/cooling",
+   "originalId": "havells",
+   "source": {
+    "file": "research/2026-10/economy/businesses.json",
+    "locator": "[id=havells]"
+   }
+  },
+  {
+   "id": "businesses:hayleys-fentons",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Hayleys Fentons - air conditioning and ventilation",
+   "originalId": "hayleys-fentons",
+   "source": {
+    "file": "research/2026-12/heat-businesses/wave-a/records.json",
+    "locator": "records[id=hayleys-fentons]"
+   }
+  },
+  {
+   "id": "businesses:himstar-np",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Himstar - air conditioners",
+   "originalId": "himstar-np",
+   "source": {
+    "file": "research/2026-12/heat-businesses/wave-a/records.json",
+    "locator": "records[id=himstar-np]"
+   }
+  },
+  {
+   "id": "businesses:hindware-coolers",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Hindware - air coolers",
+   "originalId": "hindware-coolers",
+   "source": {
+    "file": "research/2026-12/heat-businesses/wave-c/records.json",
+    "locator": "records[id=hindware-coolers]"
+   }
+  },
+  {
+   "id": "businesses:i2cool",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "i2Cool",
+   "originalId": "i2cool",
+   "source": {
+    "file": "research/2026-10/economy/businesses.json",
+    "locator": "[id=i2cool]"
+   }
+  },
+  {
+   "id": "businesses:indigo-paints",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Indigo Paints - Leakproof Emulsion",
+   "originalId": "indigo-paints",
+   "source": {
+    "file": "research/2026-12/heat-businesses/wave-c/records.json",
+    "locator": "records[id=indigo-paints]"
+   }
+  },
+  {
+   "id": "businesses:kangaroo",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Kangaroo - air coolers",
+   "originalId": "kangaroo",
+   "source": {
+    "file": "research/2026-12/heat-businesses/wave-b/records.json",
+    "locator": "records[id=kangaroo]"
+   }
+  },
+  {
+   "id": "businesses:kansai-nerolac",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Kansai Nerolac - Perma No Heat",
+   "originalId": "kansai-nerolac",
+   "source": {
+    "file": "research/2026-12/heat-businesses/wave-c/records.json",
+    "locator": "records[id=kansai-nerolac]"
+   }
+  },
+  {
+   "id": "businesses:kdk-my",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "KDK Malaysia - fans",
+   "originalId": "kdk-my",
+   "source": {
+    "file": "research/2026-12/heat-businesses/wave-b/records.json",
+    "locator": "records[id=kdk-my]"
+   }
+  },
+  {
+   "id": "businesses:kenstar",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Kenstar - air coolers",
+   "originalId": "kenstar",
+   "source": {
+    "file": "research/2026-12/heat-businesses/wave-c/records.json",
+    "locator": "records[id=kenstar]"
+   }
+  },
+  {
+   "id": "businesses:khind",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "KHIND - Malaysia fans",
+   "originalId": "khind",
+   "source": {
+    "file": "research/2026-10/economy/businesses.json",
+    "locator": "[id=khind]"
+   }
+  },
+  {
+   "id": "businesses:koppel",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Koppel - air conditioning",
+   "originalId": "koppel",
+   "source": {
+    "file": "research/2026-12/heat-businesses/wave-b/records.json",
+    "locator": "records[id=koppel]"
+   }
+  },
+  {
+   "id": "businesses:lg",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "LG Electronics - India AC business",
+   "originalId": "lg",
+   "source": {
+    "file": "research/2026-10/economy/businesses.json",
+    "locator": "[id=lg]"
+   }
+  },
+  {
+   "id": "businesses:llumar",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "LLumar window films",
+   "originalId": "llumar",
+   "source": {
+    "file": "research/2026-12/heat-businesses/wave-c/records.json",
+    "locator": "records[id=llumar]"
+   }
+  },
+  {
+   "id": "businesses:mahila-housing-trust",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Mahila Housing Trust - cool roofs",
+   "originalId": "mahila-housing-trust",
+   "source": {
+    "file": "research/2026-12/heat-businesses/wave-c/records.json",
+    "locator": "records[id=mahila-housing-trust]"
+   }
+  },
+  {
+   "id": "businesses:marcel-bd",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Marcel - air coolers and air conditioning",
+   "originalId": "marcel-bd",
+   "source": {
+    "file": "research/2026-12/heat-businesses/wave-a/records.json",
+    "locator": "records[id=marcel-bd]"
+   }
+  },
+  {
+   "id": "businesses:masterkool",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Masterkool",
+   "originalId": "masterkool",
+   "source": {
+    "file": "research/2026-12/heat-businesses/wave-b/records.json",
+    "locator": "records[id=masterkool]"
+   }
+  },
+  {
+   "id": "businesses:midea",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Midea - air conditioning",
+   "originalId": "midea",
+   "source": {
+    "file": "research/2026-10/economy/businesses.json",
+    "locator": "[id=midea]"
+   }
+  },
+  {
+   "id": "businesses:minister-bd",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Minister Hi-Tech Park - fans and air conditioning",
+   "originalId": "minister-bd",
+   "source": {
+    "file": "research/2026-12/heat-businesses/wave-a/records.json",
+    "locator": "records[id=minister-bd]"
+   }
+  },
+  {
+   "id": "businesses:mitsubishi",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Mitsubishi Electric - India AC business",
+   "originalId": "mitsubishi",
+   "source": {
+    "file": "research/2026-10/economy/businesses.json",
+    "locator": "[id=mitsubishi]"
+   }
+  },
+  {
+   "id": "businesses:miyako",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Miyako - fans",
+   "originalId": "miyako",
+   "source": {
+    "file": "research/2026-12/heat-businesses/wave-b/records.json",
+    "locator": "records[id=miyako]"
+   }
+  },
+  {
+   "id": "businesses:nagakawa",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Nagakawa - air conditioning",
+   "originalId": "nagakawa",
+   "source": {
+    "file": "research/2026-12/heat-businesses/wave-b/records.json",
+    "locator": "records[id=nagakawa]"
+   }
+  },
+  {
+   "id": "businesses:nas-gas",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Nas Gas - air and water coolers",
+   "originalId": "nas-gas",
+   "source": {
+    "file": "research/2026-12/heat-businesses/wave-a/records.json",
+    "locator": "records[id=nas-gas]"
+   }
+  },
+  {
+   "id": "businesses:nippon",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Nippon Paint - India cool-roof line",
+   "originalId": "nippon",
+   "source": {
+    "file": "research/2026-10/economy/businesses.json",
+    "locator": "[id=nippon]"
+   }
+  },
+  {
+   "id": "businesses:onida",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Onida - air conditioning",
+   "originalId": "onida",
+   "source": {
+    "file": "research/2026-12/heat-businesses/wave-c/records.json",
+    "locator": "records[id=onida]"
+   }
+  },
+  {
+   "id": "businesses:orient",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Orient Electric",
+   "originalId": "orient",
+   "source": {
+    "file": "research/2026-10/economy/businesses.json",
+    "locator": "[id=orient]"
+   }
+  },
+  {
+   "id": "businesses:orient-pk",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Orient Electronics - Pakistan air conditioning",
+   "originalId": "orient-pk",
+   "source": {
+    "file": "research/2026-12/heat-businesses/wave-a/records.json",
+    "locator": "records[id=orient-pk]"
+   }
+  },
+  {
+   "id": "businesses:owens-corning",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Owens Corning insulation",
+   "originalId": "owens-corning",
+   "source": {
+    "file": "research/2026-12/heat-businesses/wave-c/records.json",
+    "locator": "records[id=owens-corning]"
+   }
+  },
+  {
+   "id": "businesses:panasonic",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Panasonic - India AC business",
+   "originalId": "panasonic",
+   "source": {
+    "file": "research/2026-10/economy/businesses.json",
+    "locator": "[id=panasonic]"
+   }
+  },
+  {
+   "id": "businesses:pensonic",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Pensonic - fans and air conditioning",
+   "originalId": "pensonic",
+   "source": {
+    "file": "research/2026-12/heat-businesses/wave-b/records.json",
+    "locator": "records[id=pensonic]"
+   }
+  },
+  {
+   "id": "businesses:pidilite",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Pidilite Industries - Dr. Fixit Roofseal",
+   "originalId": "pidilite",
+   "source": {
+    "file": "research/2026-10/economy/businesses.json",
+    "locator": "[id=pidilite]"
+   }
+  },
+  {
+   "id": "businesses:polytron",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Polytron - air conditioning and fans",
+   "originalId": "polytron",
+   "source": {
+    "file": "research/2026-12/heat-businesses/wave-b/records.json",
+    "locator": "records[id=polytron]"
+   }
+  },
+  {
+   "id": "businesses:radi-cool",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Radi-Cool",
+   "originalId": "radi-cool",
+   "source": {
+    "file": "research/2026-12/heat-businesses/wave-c/records.json",
+    "locator": "records[id=radi-cool]"
+   }
+  },
+  {
+   "id": "businesses:ram-coolers",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Ram Coolers",
+   "originalId": "ram-coolers",
+   "source": {
+    "file": "research/2026-12/heat-businesses/wave-c/records.json",
+    "locator": "records[id=ram-coolers]"
+   }
+  },
+  {
+   "id": "businesses:reetech",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Reetech - Vietnam air conditioning",
+   "originalId": "reetech",
+   "source": {
+    "file": "research/2026-10/economy/businesses.json",
+    "locator": "[id=reetech]"
+   }
+  },
+  {
+   "id": "businesses:rockwool",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "ROCKWOOL insulation",
+   "originalId": "rockwool",
+   "source": {
+    "file": "research/2026-12/heat-businesses/wave-c/records.json",
+    "locator": "records[id=rockwool]"
+   }
+  },
+  {
+   "id": "businesses:saijo-denki",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Saijo Denki",
+   "originalId": "saijo-denki",
+   "source": {
+    "file": "research/2026-12/heat-businesses/wave-b/records.json",
+    "locator": "records[id=saijo-denki]"
+   }
+  },
+  {
+   "id": "businesses:saintgobain",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Saint-Gobain - India thermal-comfort materials",
+   "originalId": "saintgobain",
+   "source": {
+    "file": "research/2026-10/economy/businesses.json",
+    "locator": "[id=saintgobain]"
+   }
+  },
+  {
+   "id": "businesses:sharp-id",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Sharp Indonesia - air conditioning",
+   "originalId": "sharp-id",
+   "source": {
+    "file": "research/2026-12/heat-businesses/wave-b/records.json",
+    "locator": "records[id=sharp-id]"
+   }
+  },
+  {
+   "id": "businesses:solar-gard",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Solar Gard window film",
+   "originalId": "solar-gard",
+   "source": {
+    "file": "research/2026-12/heat-businesses/wave-c/records.json",
+    "locator": "records[id=solar-gard]"
+   }
+  },
+  {
+   "id": "businesses:spacecool",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "SPACECOOL",
+   "originalId": "spacecool",
+   "source": {
+    "file": "research/2026-10/economy/businesses.json",
+    "locator": "[id=spacecool]"
+   }
+  },
+  {
+   "id": "businesses:spgroup",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "SP Group - district/centralised cooling",
+   "originalId": "spgroup",
+   "source": {
+    "file": "research/2026-10/economy/businesses.json",
+    "locator": "[id=spgroup]"
+   }
+  },
+  {
+   "id": "businesses:sunhouse",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Sunhouse - fans and air coolers",
+   "originalId": "sunhouse",
+   "source": {
+    "file": "research/2026-12/heat-businesses/wave-b/records.json",
+    "locator": "records[id=sunhouse]"
+   }
+  },
+  {
+   "id": "businesses:superfan",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Versa Drives - Superfan",
+   "originalId": "superfan",
+   "source": {
+    "file": "research/2026-10/economy/businesses.json",
+    "locator": "[id=superfan]"
+   }
+  },
+  {
+   "id": "businesses:symphony",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Symphony",
+   "originalId": "symphony",
+   "source": {
+    "file": "research/2026-10/economy/businesses.json",
+    "locator": "[id=symphony]"
+   }
+  },
+  {
+   "id": "businesses:tamoor-fans",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Tamoor Fans",
+   "originalId": "tamoor-fans",
+   "source": {
+    "file": "research/2026-12/heat-businesses/wave-a/records.json",
+    "locator": "records[id=tamoor-fans]"
+   }
+  },
+  {
+   "id": "businesses:tata-steel-colors",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Tata BlueScope Steel - roofing",
+   "originalId": "tata-steel-colors",
+   "source": {
+    "file": "research/2026-12/heat-businesses/wave-c/records.json",
+    "locator": "records[id=tata-steel-colors]"
+   }
+  },
+  {
+   "id": "businesses:tcl-pk",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "TCL Pakistan - air conditioning",
+   "originalId": "tcl-pk",
+   "source": {
+    "file": "research/2026-12/heat-businesses/wave-a/records.json",
+    "locator": "records[id=tcl-pk]"
+   }
+  },
+  {
+   "id": "businesses:transcom-digital",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Transcom Digital - air conditioners",
+   "originalId": "transcom-digital",
+   "source": {
+    "file": "research/2026-12/heat-businesses/wave-a/records.json",
+    "locator": "records[id=transcom-digital]"
+   }
+  },
+  {
+   "id": "businesses:usha",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Usha International",
+   "originalId": "usha",
+   "source": {
+    "file": "research/2026-10/economy/businesses.json",
+    "locator": "[id=usha]"
+   }
+  },
+  {
+   "id": "businesses:v-kool",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "V-KOOL window films",
+   "originalId": "v-kool",
+   "source": {
+    "file": "research/2026-12/heat-businesses/wave-b/records.json",
+    "locator": "records[id=v-kool]"
+   }
+  },
+  {
+   "id": "businesses:vguard",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "V-Guard Industries",
+   "originalId": "vguard",
+   "source": {
+    "file": "research/2026-10/economy/businesses.json",
+    "locator": "[id=vguard]"
+   }
+  },
+  {
+   "id": "businesses:vision-rfl",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Vision Electronics (RFL) - cooling appliances",
+   "originalId": "vision-rfl",
+   "source": {
+    "file": "research/2026-12/heat-businesses/wave-a/records.json",
+    "locator": "records[id=vision-rfl]"
+   }
+  },
+  {
+   "id": "businesses:voltas",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Voltas",
+   "originalId": "voltas",
+   "source": {
+    "file": "research/2026-10/economy/businesses.json",
+    "locator": "[id=voltas]"
+   }
+  },
+  {
+   "id": "businesses:walton",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Walton - Bangladesh air conditioning",
+   "originalId": "walton",
+   "source": {
+    "file": "research/2026-10/economy/businesses.json",
+    "locator": "[id=walton]"
+   }
+  },
+  {
+   "id": "businesses:windmill",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Windmill - window air conditioners",
+   "originalId": "windmill",
+   "source": {
+    "file": "research/2026-12/heat-businesses/wave-c/records.json",
+    "locator": "records[id=windmill]"
+   }
+  },
+  {
+   "id": "businesses:75f",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "75F",
+   "originalId": "75f",
+   "source": {
+    "file": "research/2026-10/economy/businesses.json",
+    "locator": "[id=75f]"
+   }
+  },
+  {
+   "id": "businesses:a-gas",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "A-Gas",
+   "originalId": "a-gas",
+   "source": {
+    "file": "research/2026-12/heat-businesses/wave-a/records.json",
+    "locator": "records[id=a-gas]"
+   }
+  },
+  {
+   "id": "businesses:airveda",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Airveda - weather stations",
+   "originalId": "airveda",
+   "source": {
+    "file": "research/2026-12/heat-businesses/wave-c/records.json",
+    "locator": "records[id=airveda]"
+   }
+  },
+  {
+   "id": "businesses:ambiator",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Ambiator",
+   "originalId": "ambiator",
+   "source": {
+    "file": "research/2026-10/economy/businesses.json",
+    "locator": "[id=ambiator]"
+   }
+  },
+  {
+   "id": "businesses:arbol",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Arbol",
+   "originalId": "arbol",
+   "source": {
+    "file": "research/2026-12/heat-businesses/wave-b/records.json",
+    "locator": "records[id=arbol]"
+   }
+  },
+  {
+   "id": "businesses:aurassure",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Aurassure",
+   "originalId": "aurassure",
+   "source": {
+    "file": "research/2026-12/heat-businesses/wave-c/records.json",
+    "locator": "records[id=aurassure]"
+   }
+  },
+  {
+   "id": "businesses:axa",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "AXA Climate - parametric heat-risk solutions",
+   "originalId": "axa",
+   "source": {
+    "file": "research/2026-10/economy/businesses.json",
+    "locator": "[id=axa]"
+   }
+  },
+  {
+   "id": "businesses:azendian",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Azendian Solutions",
+   "originalId": "azendian",
+   "source": {
+    "file": "research/2026-10/economy/businesses.json",
+    "locator": "[id=azendian]"
+   }
+  },
+  {
+   "id": "businesses:bajaj-allianz-weather",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Bajaj Allianz - weather-based crop insurance",
+   "originalId": "bajaj-allianz-weather",
+   "source": {
+    "file": "research/2026-12/heat-businesses/wave-a/records.json",
+    "locator": "records[id=bajaj-allianz-weather]"
+   }
+  },
+  {
+   "id": "businesses:bbp",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Barghest Building Performance (bbp)",
+   "originalId": "bbp",
+   "source": {
+    "file": "research/2026-10/economy/businesses.json",
+    "locator": "[id=bbp]"
+   }
+  },
+  {
+   "id": "businesses:beebryte",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "BeeBryte",
+   "originalId": "beebryte",
+   "source": {
+    "file": "research/2026-10/economy/businesses.json",
+    "locator": "[id=beebryte]"
+   }
+  },
+  {
+   "id": "businesses:blue-marble",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Blue Marble",
+   "originalId": "blue-marble",
+   "source": {
+    "file": "research/2026-12/heat-businesses/wave-b/records.json",
+    "locator": "records[id=blue-marble]"
+   }
+  },
+  {
+   "id": "businesses:blue-star-water",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Blue Star - water coolers",
+   "originalId": "blue-star-water",
+   "source": {
+    "file": "research/2026-12/heat-businesses/wave-a/records.json",
+    "locator": "records[id=blue-star-water]"
+   }
+  },
+  {
+   "id": "businesses:bluefrontier",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Blue Frontier",
+   "originalId": "bluefrontier",
+   "source": {
+    "file": "research/2026-10/economy/businesses.json",
+    "locator": "[id=bluefrontier]"
+   }
+  },
+  {
+   "id": "businesses:bodytrak",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Bodytrak",
+   "originalId": "bodytrak",
+   "source": {
+    "file": "research/2026-10/economy/businesses.json",
+    "locator": "[id=bodytrak]"
+   }
+  },
+  {
+   "id": "businesses:carrier",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Carrier - India commercial HVAC",
+   "originalId": "carrier",
+   "source": {
+    "file": "research/2026-10/economy/businesses.json",
+    "locator": "[id=carrier]"
+   }
+  },
+  {
+   "id": "businesses:coldhubs",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "ColdHubs",
+   "originalId": "coldhubs",
+   "source": {
+    "file": "research/2026-10/economy/businesses.json",
+    "locator": "[id=coldhubs]"
+   }
+  },
+  {
+   "id": "businesses:coldspace",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Coldspace",
+   "originalId": "coldspace",
+   "source": {
+    "file": "research/2026-10/economy/businesses.json",
+    "locator": "[id=coldspace]"
+   }
+  },
+  {
+   "id": "businesses:coldstar",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "ColdStar Logistics",
+   "originalId": "coldstar",
+   "source": {
+    "file": "research/2026-12/heat-businesses/wave-c/records.json",
+    "locator": "records[id=coldstar]"
+   }
+  },
+  {
+   "id": "businesses:coolcore",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Coolcore",
+   "originalId": "coolcore",
+   "source": {
+    "file": "research/2026-12/heat-businesses/wave-c/records.json",
+    "locator": "records[id=coolcore]"
+   }
+  },
+  {
+   "id": "businesses:coolcrop",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "CoolCrop Technologies",
+   "originalId": "coolcrop",
+   "source": {
+    "file": "research/2026-10/economy/businesses.json",
+    "locator": "[id=coolcrop]"
+   }
+  },
+  {
+   "id": "businesses:descartes",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Descartes Underwriting",
+   "originalId": "descartes",
+   "source": {
+    "file": "research/2026-12/heat-businesses/wave-b/records.json",
+    "locator": "records[id=descartes]"
+   }
+  },
+  {
+   "id": "businesses:devidayal",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Devidayal Solar Solutions",
+   "originalId": "devidayal",
+   "source": {
+    "file": "research/2026-10/economy/businesses.json",
+    "locator": "[id=devidayal]"
+   }
+  },
+  {
+   "id": "businesses:dimo",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "DIMO - refrigeration solutions",
+   "originalId": "dimo",
+   "source": {
+    "file": "research/2026-12/heat-businesses/wave-a/records.json",
+    "locator": "records[id=dimo]"
+   }
+  },
+  {
+   "id": "businesses:ecozen",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Ecozen - Ecofrost",
+   "originalId": "ecozen",
+   "source": {
+    "file": "research/2026-10/economy/businesses.json",
+    "locator": "[id=ecozen]"
+   }
+  },
+  {
+   "id": "businesses:elanpro",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Elanpro",
+   "originalId": "elanpro",
+   "source": {
+    "file": "research/2026-12/heat-businesses/wave-a/records.json",
+    "locator": "records[id=elanpro]"
+   }
+  },
+  {
+   "id": "businesses:engie",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "ENGIE South East Asia - cooling services",
+   "originalId": "engie",
+   "source": {
+    "file": "research/2026-10/economy/businesses.json",
+    "locator": "[id=engie]"
+   }
+  },
+  {
+   "id": "businesses:epicore",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Epicore Biosystems",
+   "originalId": "epicore",
+   "source": {
+    "file": "research/2026-10/economy/businesses.json",
+    "locator": "[id=epicore]"
+   }
+  },
+  {
+   "id": "businesses:ergodyne",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Ergodyne - Chill-Its cooling",
+   "originalId": "ergodyne",
+   "source": {
+    "file": "research/2026-12/heat-businesses/wave-a/records.json",
+    "locator": "records[id=ergodyne]"
+   }
+  },
+  {
+   "id": "businesses:ezcooldown",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "EZCooldown",
+   "originalId": "ezcooldown",
+   "source": {
+    "file": "research/2026-10/economy/businesses.json",
+    "locator": "[id=ezcooldown]"
+   }
+  },
+  {
+   "id": "businesses:freshbox-ke",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "FreshBox",
+   "originalId": "freshbox-ke",
+   "source": {
+    "file": "research/2026-12/heat-businesses/wave-b/records.json",
+    "locator": "records[id=freshbox-ke]"
+   }
+  },
+  {
+   "id": "businesses:glacier-tek",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Glacier Tek - cooling vests",
+   "originalId": "glacier-tek",
+   "source": {
+    "file": "research/2026-12/heat-businesses/wave-c/records.json",
+    "locator": "records[id=glacier-tek]"
+   }
+  },
+  {
+   "id": "businesses:godrej",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Godrej Enterprises - commercial appliances",
+   "originalId": "godrej",
+   "source": {
+    "file": "research/2026-10/economy/businesses.json",
+    "locator": "[id=godrej]"
+   }
+  },
+  {
+   "id": "businesses:ibisa",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "IBISA",
+   "originalId": "ibisa",
+   "source": {
+    "file": "research/2026-10/economy/businesses.json",
+    "locator": "[id=ibisa]"
+   }
+  },
+  {
+   "id": "businesses:icici",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "ICICI Lombard - Heat Index Cover",
+   "originalId": "icici",
+   "source": {
+    "file": "research/2026-10/economy/businesses.json",
+    "locator": "[id=icici]"
+   }
+  },
+  {
+   "id": "businesses:igloo",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Igloo - weather index insurance",
+   "originalId": "igloo",
+   "source": {
+    "file": "research/2026-12/heat-businesses/wave-b/records.json",
+    "locator": "records[id=igloo]"
+   }
+  },
+  {
+   "id": "businesses:inficold",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Inficold",
+   "originalId": "inficold",
+   "source": {
+    "file": "research/2026-10/economy/businesses.json",
+    "locator": "[id=inficold]"
+   }
+  },
+  {
+   "id": "businesses:inspirafarms",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "InspiraFarms Cooling",
+   "originalId": "inspirafarms",
+   "source": {
+    "file": "research/2026-10/economy/businesses.json",
+    "locator": "[id=inspirafarms]"
+   }
+  },
+  {
+   "id": "businesses:inuteq",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "INUTEQ - cooling vests",
+   "originalId": "inuteq",
+   "source": {
+    "file": "research/2026-12/heat-businesses/wave-c/records.json",
+    "locator": "records[id=inuteq]"
+   }
+  },
+  {
+   "id": "businesses:jci",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Johnson Controls - HVAC equipment",
+   "originalId": "jci",
+   "source": {
+    "file": "research/2026-10/economy/businesses.json",
+    "locator": "[id=jci]"
+   }
+  },
+  {
+   "id": "businesses:kaer",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Kaer",
+   "originalId": "kaer",
+   "source": {
+    "file": "research/2026-10/economy/businesses.json",
+    "locator": "[id=kaer]"
+   }
+  },
+  {
+   "id": "businesses:keepitcool",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Keep IT Cool",
+   "originalId": "keepitcool",
+   "source": {
+    "file": "research/2026-10/economy/businesses.json",
+    "locator": "[id=keepitcool]"
+   }
+  },
+  {
+   "id": "businesses:kenzen",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Kenzen",
+   "originalId": "kenzen",
+   "source": {
+    "file": "research/2026-12/heat-businesses/wave-a/records.json",
+    "locator": "records[id=kenzen]"
+   }
+  },
+  {
+   "id": "businesses:kestrel",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Nielsen-Kellerman - Kestrel heat instruments",
+   "originalId": "kestrel",
+   "source": {
+    "file": "research/2026-10/economy/businesses.json",
+    "locator": "[id=kestrel]"
+   }
+  },
+  {
+   "id": "businesses:kirloskar-chillers",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Kirloskar Chillers",
+   "originalId": "kirloskar-chillers",
+   "source": {
+    "file": "research/2026-12/heat-businesses/wave-c/records.json",
+    "locator": "records[id=kirloskar-chillers]"
+   }
+  },
+  {
+   "id": "businesses:kirloskar-pneumatic",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Kirloskar Pneumatic - refrigeration and air conditioning",
+   "originalId": "kirloskar-pneumatic",
+   "source": {
+    "file": "research/2026-12/heat-businesses/wave-c/records.json",
+    "locator": "records[id=kirloskar-pneumatic]"
+   }
+  },
+  {
+   "id": "businesses:koolboks",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Koolboks",
+   "originalId": "koolboks",
+   "source": {
+    "file": "research/2026-10/economy/businesses.json",
+    "locator": "[id=koolboks]"
+   }
+  },
+  {
+   "id": "businesses:kooltech",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Kooltech Engineering",
+   "originalId": "kooltech",
+   "source": {
+    "file": "research/2026-10/economy/businesses.json",
+    "locator": "[id=kooltech]"
+   }
+  },
+  {
+   "id": "businesses:kuchofuku",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Kuchofuku - fan-cooled clothing",
+   "originalId": "kuchofuku",
+   "source": {
+    "file": "research/2026-12/heat-businesses/wave-c/records.json",
+    "locator": "records[id=kuchofuku]"
+   }
+  },
+  {
+   "id": "businesses:mahyco",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Mahyco",
+   "originalId": "mahyco",
+   "source": {
+    "file": "research/2026-12/heat-businesses/wave-a/records.json",
+    "locator": "records[id=mahyco]"
+   }
+  },
+  {
+   "id": "businesses:munters",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Munters",
+   "originalId": "munters",
+   "source": {
+    "file": "research/2026-10/economy/businesses.json",
+    "locator": "[id=munters]"
+   }
+  },
+  {
+   "id": "businesses:netafim",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Netafim - greenhouse cooling",
+   "originalId": "netafim",
+   "source": {
+    "file": "research/2026-12/heat-businesses/wave-a/records.json",
+    "locator": "records[id=netafim]"
+   }
+  },
+  {
+   "id": "businesses:newleaf",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "New Leaf Dynamic Technologies",
+   "originalId": "newleaf",
+   "source": {
+    "file": "research/2026-10/economy/businesses.json",
+    "locator": "[id=newleaf]"
+   }
+  },
+  {
+   "id": "businesses:oizom",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Oizom - weather monitoring",
+   "originalId": "oizom",
+   "source": {
+    "file": "research/2026-12/heat-businesses/wave-c/records.json",
+    "locator": "records[id=oizom]"
+   }
+  },
+  {
+   "id": "businesses:onkar-crystal",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Crystal Group - cold chain",
+   "originalId": "onkar-crystal",
+   "source": {
+    "file": "research/2026-12/heat-businesses/wave-c/records.json",
+    "locator": "records[id=onkar-crystal]"
+   }
+  },
+  {
+   "id": "businesses:oxycool",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Oxycom",
+   "originalId": "oxycool",
+   "source": {
+    "file": "research/2026-10/economy/businesses.json",
+    "locator": "[id=oxycool]"
+   }
+  },
+  {
+   "id": "businesses:paxel",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Paxel - cold-chain services",
+   "originalId": "paxel",
+   "source": {
+    "file": "research/2026-10/economy/businesses.json",
+    "locator": "[id=paxel]"
+   }
+  },
+  {
+   "id": "businesses:phaesun",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Phaesun - SelfChill/off-grid cooling",
+   "originalId": "phaesun",
+   "source": {
+    "file": "research/2026-10/economy/businesses.json",
+    "locator": "[id=phaesun]"
+   }
+  },
+  {
+   "id": "businesses:polar-products",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Polar Products - body cooling",
+   "originalId": "polar-products",
+   "source": {
+    "file": "research/2026-12/heat-businesses/wave-c/records.json",
+    "locator": "records[id=polar-products]"
+   }
+  },
+  {
+   "id": "businesses:portacool",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Portacool",
+   "originalId": "portacool",
+   "source": {
+    "file": "research/2026-12/heat-businesses/wave-a/records.json",
+    "locator": "records[id=portacool]"
+   }
+  },
+  {
+   "id": "businesses:promethean",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Promethean Power Systems",
+   "originalId": "promethean",
+   "source": {
+    "file": "research/2026-10/economy/businesses.json",
+    "locator": "[id=promethean]"
+   }
+  },
+  {
+   "id": "businesses:qore",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Qore Performance",
+   "originalId": "qore",
+   "source": {
+    "file": "research/2026-10/economy/businesses.json",
+    "locator": "[id=qore]"
+   }
+  },
+  {
+   "id": "businesses:recoolit",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Recoolit",
+   "originalId": "recoolit",
+   "source": {
+    "file": "research/2026-12/heat-businesses/wave-a/records.json",
+    "locator": "records[id=recoolit]"
+   }
+  },
+  {
+   "id": "businesses:rivulis",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Rivulis - greenhouse foggers",
+   "originalId": "rivulis",
+   "source": {
+    "file": "research/2026-12/heat-businesses/wave-a/records.json",
+    "locator": "records[id=rivulis]"
+   }
+  },
+  {
+   "id": "businesses:rockwell",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Rockwell Industries",
+   "originalId": "rockwell",
+   "source": {
+    "file": "research/2026-12/heat-businesses/wave-c/records.json",
+    "locator": "records[id=rockwell]"
+   }
+  },
+  {
+   "id": "businesses:rukart",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Rukart",
+   "originalId": "rukart",
+   "source": {
+    "file": "research/2026-10/economy/businesses.json",
+    "locator": "[id=rukart]"
+   }
+  },
+  {
+   "id": "businesses:scgjwd",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "SCGJWD - cold chain",
+   "originalId": "scgjwd",
+   "source": {
+    "file": "research/2026-12/heat-businesses/wave-b/records.json",
+    "locator": "records[id=scgjwd]"
+   }
+  },
+  {
+   "id": "businesses:seeley",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Seeley International",
+   "originalId": "seeley",
+   "source": {
+    "file": "research/2026-10/economy/businesses.json",
+    "locator": "[id=seeley]"
+   }
+  },
+  {
+   "id": "businesses:sensorflow",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "SensorFlow",
+   "originalId": "sensorflow",
+   "source": {
+    "file": "research/2026-10/economy/businesses.json",
+    "locator": "[id=sensorflow]"
+   }
+  },
+  {
+   "id": "businesses:skycool",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "SkyCool Systems",
+   "originalId": "skycool",
+   "source": {
+    "file": "research/2026-10/economy/businesses.json",
+    "locator": "[id=skycool]"
+   }
+  },
+  {
+   "id": "businesses:smartjoules",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Smart Joules",
+   "originalId": "smartjoules",
+   "source": {
+    "file": "research/2026-10/economy/businesses.json",
+    "locator": "[id=smartjoules]"
+   }
+  },
+  {
+   "id": "businesses:sokofresh",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "SokoFresh",
+   "originalId": "sokofresh",
+   "source": {
+    "file": "research/2026-10/economy/businesses.json",
+    "locator": "[id=sokofresh]"
+   }
+  },
+  {
+   "id": "businesses:stellapps",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Stellapps - cold chain management",
+   "originalId": "stellapps",
+   "source": {
+    "file": "research/2026-12/heat-businesses/wave-c/records.json",
+    "locator": "records[id=stellapps]"
+   }
+  },
+  {
+   "id": "businesses:sundanzer",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "SunDanzer",
+   "originalId": "sundanzer",
+   "source": {
+    "file": "research/2026-10/economy/businesses.json",
+    "locator": "[id=sundanzer]"
+   }
+  },
+  {
+   "id": "businesses:superkul",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Superkul",
+   "originalId": "superkul",
+   "source": {
+    "file": "research/2026-10/economy/businesses.json",
+    "locator": "[id=superkul]"
+   }
+  },
+  {
+   "id": "businesses:swissre",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Swiss Re - India extreme-heat cover",
+   "originalId": "swissre",
+   "source": {
+    "file": "research/2026-10/economy/businesses.json",
+    "locator": "[id=swissre]"
+   }
+  },
+  {
+   "id": "businesses:tabreed",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "National Central Cooling Company (Tabreed)",
+   "originalId": "tabreed",
+   "source": {
+    "file": "research/2026-10/economy/businesses.json",
+    "locator": "[id=tabreed]"
+   }
+  },
+  {
+   "id": "businesses:tan90",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Tan90 Thermal Solutions",
+   "originalId": "tan90",
+   "source": {
+    "file": "research/2026-10/economy/businesses.json",
+    "locator": "[id=tan90]"
+   }
+  },
+  {
+   "id": "businesses:techniche",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "TechNiche",
+   "originalId": "techniche",
+   "source": {
+    "file": "research/2026-10/economy/businesses.json",
+    "locator": "[id=techniche]"
+   }
+  },
+  {
+   "id": "businesses:tessol",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "TESSOL (Thermal Energy Service Solutions)",
+   "originalId": "tessol",
+   "source": {
+    "file": "research/2026-10/economy/businesses.json",
+    "locator": "[id=tessol]"
+   }
+  },
+  {
+   "id": "businesses:tradewater",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Tradewater",
+   "originalId": "tradewater",
+   "source": {
+    "file": "research/2026-12/heat-businesses/wave-a/records.json",
+    "locator": "records[id=tradewater]"
+   }
+  },
+  {
+   "id": "businesses:trane",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Trane - India commercial HVAC",
+   "originalId": "trane",
+   "source": {
+    "file": "research/2026-10/economy/businesses.json",
+    "locator": "[id=trane]"
+   }
+  },
+  {
+   "id": "businesses:transimex",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Transimex - cold storage",
+   "originalId": "transimex",
+   "source": {
+    "file": "research/2026-12/heat-businesses/wave-b/records.json",
+    "locator": "records[id=transimex]"
+   }
+  },
+  {
+   "id": "businesses:tsi",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "TSI - QUESTemp instruments",
+   "originalId": "tsi",
+   "source": {
+    "file": "research/2026-10/economy/businesses.json",
+    "locator": "[id=tsi]"
+   }
+  },
+  {
+   "id": "businesses:western-refrigeration",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Western Refrigeration",
+   "originalId": "western-refrigeration",
+   "source": {
+    "file": "research/2026-12/heat-businesses/wave-c/records.json",
+    "locator": "records[id=western-refrigeration]"
+   }
+  },
+  {
+   "id": "businesses:bmedical",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "B Medical Systems",
+   "originalId": "bmedical",
+   "source": {
+    "file": "research/2026-10/economy/businesses.json",
+    "locator": "[id=bmedical]"
+   }
+  },
+  {
+   "id": "businesses:coolar",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Coolar",
+   "originalId": "coolar",
+   "source": {
+    "file": "research/2026-12/heat-businesses/wave-c/records.json",
+    "locator": "records[id=coolar]"
+   }
+  },
+  {
+   "id": "businesses:coolfinity",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Coolfinity Medical",
+   "originalId": "coolfinity",
+   "source": {
+    "file": "research/2026-10/economy/businesses.json",
+    "locator": "[id=coolfinity]"
+   }
+  },
+  {
+   "id": "businesses:dulas",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Dulas",
+   "originalId": "dulas",
+   "source": {
+    "file": "research/2026-10/economy/businesses.json",
+    "locator": "[id=dulas]"
+   }
+  },
+  {
+   "id": "businesses:haier-biomedical",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Haier Biomedical",
+   "originalId": "haier-biomedical",
+   "source": {
+    "file": "research/2026-12/heat-businesses/wave-c/records.json",
+    "locator": "records[id=haier-biomedical]"
+   }
+  },
+  {
+   "id": "businesses:nexleaf",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Nexleaf Analytics - vaccine cold chain",
+   "originalId": "nexleaf",
+   "source": {
+    "file": "research/2026-12/heat-businesses/wave-c/records.json",
+    "locator": "records[id=nexleaf]"
+   }
+  },
+  {
+   "id": "businesses:pluss",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Pluss Advanced Technologies",
+   "originalId": "pluss",
+   "source": {
+    "file": "research/2026-12/heat-businesses/wave-c/records.json",
+    "locator": "records[id=pluss]"
+   }
+  },
+  {
+   "id": "businesses:vestfrost",
+   "collection": "businesses",
+   "type": "actor",
+   "label": "Vestfrost Solutions - vaccine cold chain",
+   "originalId": "vestfrost",
+   "source": {
+    "file": "research/2026-12/heat-businesses/wave-c/records.json",
+    "locator": "records[id=vestfrost]"
+   }
+  },
+  {
+   "id": "cities:ahmedabad",
+   "collection": "cities",
+   "type": "place",
+   "label": "Ahmedabad",
+   "originalId": "ahmedabad",
+   "source": {
+    "file": "data/core/LIVE_CITIES.json",
+    "locator": "[id=ahmedabad]"
+   }
+  },
+  {
+   "id": "cities:akola",
+   "collection": "cities",
+   "type": "place",
+   "label": "Akola",
+   "originalId": "akola",
+   "source": {
+    "file": "data/core/LIVE_CITIES.json",
+    "locator": "[id=akola]"
+   }
+  },
+  {
+   "id": "cities:bangkok",
+   "collection": "cities",
+   "type": "place",
+   "label": "Bangkok",
+   "originalId": "bangkok",
+   "source": {
+    "file": "data/core/LIVE_CITIES.json",
+    "locator": "[id=bangkok]"
+   }
+  },
+  {
+   "id": "cities:bengaluru",
+   "collection": "cities",
+   "type": "place",
+   "label": "Bengaluru",
+   "originalId": "bengaluru",
+   "source": {
+    "file": "data/core/LIVE_CITIES.json",
+    "locator": "[id=bengaluru]"
+   }
+  },
+  {
+   "id": "cities:bhubaneswar",
+   "collection": "cities",
+   "type": "place",
+   "label": "Bhubaneswar",
+   "originalId": "bhubaneswar",
+   "source": {
+    "file": "data/core/LIVE_CITIES.json",
+    "locator": "[id=bhubaneswar]"
+   }
+  },
+  {
+   "id": "cities:chattogram",
+   "collection": "cities",
+   "type": "place",
+   "label": "Chattogram",
+   "originalId": "chattogram",
+   "source": {
+    "file": "data/core/LIVE_CITIES.json",
+    "locator": "[id=chattogram]"
+   }
+  },
+  {
+   "id": "cities:chennai",
+   "collection": "cities",
+   "type": "place",
+   "label": "Chennai",
+   "originalId": "chennai",
+   "source": {
+    "file": "data/core/LIVE_CITIES.json",
+    "locator": "[id=chennai]"
+   }
+  },
+  {
+   "id": "cities:chiangmai",
+   "collection": "cities",
+   "type": "place",
+   "label": "Chiang Mai",
+   "originalId": "chiangmai",
+   "source": {
+    "file": "data/core/LIVE_CITIES.json",
+    "locator": "[id=chiangmai]"
+   }
+  },
+  {
+   "id": "cities:colombo",
+   "collection": "cities",
+   "type": "place",
+   "label": "Colombo",
+   "originalId": "colombo",
+   "source": {
+    "file": "data/core/LIVE_CITIES.json",
+    "locator": "[id=colombo]"
+   }
+  },
+  {
+   "id": "cities:delhi",
+   "collection": "cities",
+   "type": "place",
+   "label": "Delhi",
+   "originalId": "delhi",
+   "source": {
+    "file": "data/core/LIVE_CITIES.json",
+    "locator": "[id=delhi]"
+   }
+  },
+  {
+   "id": "cities:dhaka",
+   "collection": "cities",
+   "type": "place",
+   "label": "Dhaka",
+   "originalId": "dhaka",
+   "source": {
+    "file": "data/core/LIVE_CITIES.json",
+    "locator": "[id=dhaka]"
+   }
+  },
+  {
+   "id": "cities:hanoi",
+   "collection": "cities",
+   "type": "place",
+   "label": "Hanoi",
+   "originalId": "hanoi",
+   "source": {
+    "file": "data/core/LIVE_CITIES.json",
+    "locator": "[id=hanoi]"
+   }
+  },
+  {
+   "id": "cities:hochiminh",
+   "collection": "cities",
+   "type": "place",
+   "label": "Ho Chi Minh City",
+   "originalId": "hochiminh",
+   "source": {
+    "file": "data/core/LIVE_CITIES.json",
+    "locator": "[id=hochiminh]"
+   }
+  },
+  {
+   "id": "cities:hyderabad",
+   "collection": "cities",
+   "type": "place",
+   "label": "Hyderabad",
+   "originalId": "hyderabad",
+   "source": {
+    "file": "data/core/LIVE_CITIES.json",
+    "locator": "[id=hyderabad]"
+   }
+  },
+  {
+   "id": "cities:jakarta",
+   "collection": "cities",
+   "type": "place",
+   "label": "Jakarta",
+   "originalId": "jakarta",
+   "source": {
+    "file": "data/core/LIVE_CITIES.json",
+    "locator": "[id=jakarta]"
+   }
+  },
+  {
+   "id": "cities:jalgaon",
+   "collection": "cities",
+   "type": "place",
+   "label": "Jalgaon",
+   "originalId": "jalgaon",
+   "source": {
+    "file": "data/core/LIVE_CITIES.json",
+    "locator": "[id=jalgaon]"
+   }
+  },
+  {
+   "id": "cities:kathmandu",
+   "collection": "cities",
+   "type": "place",
+   "label": "Kathmandu",
+   "originalId": "kathmandu",
+   "source": {
+    "file": "data/core/LIVE_CITIES.json",
+    "locator": "[id=kathmandu]"
+   }
+  },
+  {
+   "id": "cities:kolkata",
+   "collection": "cities",
+   "type": "place",
+   "label": "Kolkata",
+   "originalId": "kolkata",
+   "source": {
+    "file": "data/core/LIVE_CITIES.json",
+    "locator": "[id=kolkata]"
+   }
+  },
+  {
+   "id": "cities:manila",
+   "collection": "cities",
+   "type": "place",
+   "label": "Manila",
+   "originalId": "manila",
+   "source": {
+    "file": "data/core/LIVE_CITIES.json",
+    "locator": "[id=manila]"
+   }
+  },
+  {
+   "id": "cities:mumbai",
+   "collection": "cities",
+   "type": "place",
+   "label": "Mumbai",
+   "originalId": "mumbai",
+   "source": {
+    "file": "data/core/LIVE_CITIES.json",
+    "locator": "[id=mumbai]"
+   }
+  },
+  {
+   "id": "cities:nanded",
+   "collection": "cities",
+   "type": "place",
+   "label": "Nanded",
+   "originalId": "nanded",
+   "source": {
+    "file": "data/core/LIVE_CITIES.json",
+    "locator": "[id=nanded]"
+   }
+  },
+  {
+   "id": "cities:phnompenh",
+   "collection": "cities",
+   "type": "place",
+   "label": "Phnom Penh",
+   "originalId": "phnompenh",
+   "source": {
+    "file": "data/core/LIVE_CITIES.json",
+    "locator": "[id=phnompenh]"
+   }
+  },
+  {
+   "id": "cities:quezoncity",
+   "collection": "cities",
+   "type": "place",
+   "label": "Quezon City",
+   "originalId": "quezoncity",
+   "source": {
+    "file": "data/core/LIVE_CITIES.json",
+    "locator": "[id=quezoncity]"
+   }
+  },
+  {
+   "id": "cities:singapore",
+   "collection": "cities",
+   "type": "place",
+   "label": "Singapore",
+   "originalId": "singapore",
+   "source": {
+    "file": "data/core/LIVE_CITIES.json",
+    "locator": "[id=singapore]"
+   }
+  },
+  {
+   "id": "cities:surabaya",
+   "collection": "cities",
+   "type": "place",
+   "label": "Surabaya",
+   "originalId": "surabaya",
+   "source": {
+    "file": "data/core/LIVE_CITIES.json",
+    "locator": "[id=surabaya]"
+   }
+  },
+  {
+   "id": "hap_archive:IN-AP-DISTRICT-ANANTHAPURAMU-2026",
+   "collection": "hap_archive",
+   "type": "project",
+   "label": "Heat Action Plan: Ananthapuramu District",
+   "originalId": "IN-AP-DISTRICT-ANANTHAPURAMU-2026",
+   "source": {
+    "file": "research/india-hap-archive/India_HAP_Combined_Verified.json",
+    "locator": "[id=IN-AP-DISTRICT-ANANTHAPURAMU-2026]"
+   }
+  },
+  {
+   "id": "hap_archive:IN-BR-STATE-BR-2019",
+   "collection": "hap_archive",
+   "type": "project",
+   "label": "Bihar Heat Action Plan",
+   "originalId": "IN-BR-STATE-BR-2019",
+   "source": {
+    "file": "research/india-hap-archive/India_HAP_Combined_Verified.json",
+    "locator": "[id=IN-BR-STATE-BR-2019]"
+   }
+  },
+  {
+   "id": "hap_archive:IN-GJ-CITY-AHMEDABAD-2016",
+   "collection": "hap_archive",
+   "type": "project",
+   "label": "Ahmedabad Heat Action Plan: Easy Read Version",
+   "originalId": "IN-GJ-CITY-AHMEDABAD-2016",
+   "source": {
+    "file": "research/india-hap-archive/India_HAP_Combined_Verified.json",
+    "locator": "[id=IN-GJ-CITY-AHMEDABAD-2016]"
+   }
+  },
+  {
+   "id": "hap_archive:IN-GJ-CITY-AHMEDABAD-2017",
+   "collection": "hap_archive",
+   "type": "project",
+   "label": "Ahmedabad Heat Action Plan: Easy Read Version",
+   "originalId": "IN-GJ-CITY-AHMEDABAD-2017",
+   "source": {
+    "file": "research/india-hap-archive/India_HAP_Combined_Verified.json",
+    "locator": "[id=IN-GJ-CITY-AHMEDABAD-2017]"
+   }
+  },
+  {
+   "id": "hap_archive:IN-GJ-CITY-AHMEDABAD-2019",
+   "collection": "hap_archive",
+   "type": "project",
+   "label": "Ahmedabad Heat Action Plan: Easy Read Version",
+   "originalId": "IN-GJ-CITY-AHMEDABAD-2019",
+   "source": {
+    "file": "research/india-hap-archive/India_HAP_Combined_Verified.json",
+    "locator": "[id=IN-GJ-CITY-AHMEDABAD-2019]"
+   }
+  },
+  {
+   "id": "hap_archive:IN-KL-STATE-KL-2020",
+   "collection": "hap_archive",
+   "type": "project",
+   "label": "Kerala Heat Action Plan",
+   "originalId": "IN-KL-STATE-KL-2020",
+   "source": {
+    "file": "research/india-hap-archive/India_HAP_Combined_Verified.json",
+    "locator": "[id=IN-KL-STATE-KL-2020]"
+   }
+  },
+  {
+   "id": "hap_archive:IN-MH-CITY-PIMPRI-CHINCHWAD-2024",
+   "collection": "hap_archive",
+   "type": "project",
+   "label": "Heat Action Plan: Pimpri-Chinchwad Municipal Corporation",
+   "originalId": "IN-MH-CITY-PIMPRI-CHINCHWAD-2024",
+   "source": {
+    "file": "research/india-hap-archive/India_HAP_Combined_Verified.json",
+    "locator": "[id=IN-MH-CITY-PIMPRI-CHINCHWAD-2024]"
+   }
+  },
+  {
+   "id": "hap_archive:IN-MH-CITY-THANE-2024",
+   "collection": "hap_archive",
+   "type": "project",
+   "label": "Heat Action Plan for Thane City",
+   "originalId": "IN-MH-CITY-THANE-2024",
+   "source": {
+    "file": "research/india-hap-archive/India_HAP_Combined_Verified.json",
+    "locator": "[id=IN-MH-CITY-THANE-2024]"
+   }
+  },
+  {
+   "id": "hap_archive:IN-OD-DISTRICT-DHENKANAL-2026",
+   "collection": "hap_archive",
+   "type": "project",
+   "label": "Heat Action Plan: Dhenkanal",
+   "originalId": "IN-OD-DISTRICT-DHENKANAL-2026",
+   "source": {
+    "file": "research/india-hap-archive/India_HAP_Combined_Verified.json",
+    "locator": "[id=IN-OD-DISTRICT-DHENKANAL-2026]"
+   }
+  },
+  {
+   "id": "hap_archive:IN-OD-STATE-OD-2020",
+   "collection": "hap_archive",
+   "type": "project",
+   "label": "Heat Action Plan for Odisha",
+   "originalId": "IN-OD-STATE-OD-2020",
+   "source": {
+    "file": "research/india-hap-archive/India_HAP_Combined_Verified.json",
+    "locator": "[id=IN-OD-STATE-OD-2020]"
+   }
+  },
+  {
+   "id": "hap_archive:IN-RJ-CITY-CHURU-UNDATED",
+   "collection": "hap_archive",
+   "type": "project",
+   "label": "Churu Heat Action Plan",
+   "originalId": "IN-RJ-CITY-CHURU-UNDATED",
+   "source": {
+    "file": "research/india-hap-archive/India_HAP_Combined_Verified.json",
+    "locator": "[id=IN-RJ-CITY-CHURU-UNDATED]"
+   }
+  },
+  {
+   "id": "hap_archive:IN-RJ-STATE-RJ-2017",
+   "collection": "hap_archive",
+   "type": "project",
+   "label": "Draft Heat Action Plan: India's First Climate Resilience Heat Action Plan for Rural Settings",
+   "originalId": "IN-RJ-STATE-RJ-2017",
+   "source": {
+    "file": "research/india-hap-archive/India_HAP_Combined_Verified.json",
+    "locator": "[id=IN-RJ-STATE-RJ-2017]"
+   }
+  },
+  {
+   "id": "hap_archive:IN-UP-CITY-JHANSI-2025",
+   "collection": "hap_archive",
+   "type": "project",
+   "label": "Jhansi City Heat Action Plan",
+   "originalId": "IN-UP-CITY-JHANSI-2025",
+   "source": {
+    "file": "research/india-hap-archive/India_HAP_Combined_Verified.json",
+    "locator": "[id=IN-UP-CITY-JHANSI-2025]"
+   }
+  },
+  {
+   "id": "hap_archive:IN-UP-CITY-SHAHJAHANPUR-UNDATED",
+   "collection": "hap_archive",
+   "type": "project",
+   "label": "City Heat Action Plan: Shahjahanpur",
+   "originalId": "IN-UP-CITY-SHAHJAHANPUR-UNDATED",
+   "source": {
+    "file": "research/india-hap-archive/India_HAP_Combined_Verified.json",
+    "locator": "[id=IN-UP-CITY-SHAHJAHANPUR-UNDATED]"
+   }
+  },
+  {
+   "id": "hap_archive:IN-UP-CITY-VARANASI-UNDATED",
+   "collection": "hap_archive",
+   "type": "project",
+   "label": "Varanasi Heat Action Plan",
+   "originalId": "IN-UP-CITY-VARANASI-UNDATED",
+   "source": {
+    "file": "research/india-hap-archive/India_HAP_Combined_Verified.json",
+    "locator": "[id=IN-UP-CITY-VARANASI-UNDATED]"
+   }
+  },
+  {
+   "id": "hap_archive:IN-UP-DISTRICT-AMETHI-2024-25",
+   "collection": "hap_archive",
+   "type": "project",
+   "label": "District Level Heat Action Plan",
+   "originalId": "IN-UP-DISTRICT-AMETHI-2024-25",
+   "source": {
+    "file": "research/india-hap-archive/India_HAP_Combined_Verified.json",
+    "locator": "[id=IN-UP-DISTRICT-AMETHI-2024-25]"
+   }
+  },
+  {
+   "id": "hap_archive:IN-UP-DISTRICT-JHANSI-2024",
+   "collection": "hap_archive",
+   "type": "project",
+   "label": "District Level Heat Action Plan",
+   "originalId": "IN-UP-DISTRICT-JHANSI-2024",
+   "source": {
+    "file": "research/india-hap-archive/India_HAP_Combined_Verified.json",
+    "locator": "[id=IN-UP-DISTRICT-JHANSI-2024]"
+   }
+  },
+  {
+   "id": "hap_archive:IN-AP-DISTRICT-ANANTHAPURAMU-2025",
+   "collection": "hap_archive",
+   "type": "project",
+   "label": "District Level Plan for Extreme Heat",
+   "originalId": "IN-AP-DISTRICT-ANANTHAPURAMU-2025",
+   "source": {
+    "file": "research/india-hap-archive/India_HAP_Combined_Verified.json",
+    "locator": "[id=IN-AP-DISTRICT-ANANTHAPURAMU-2025]"
+   }
+  },
+  {
+   "id": "hap_archive:IN-AP-STATE-AP-2016",
+   "collection": "hap_archive",
+   "type": "project",
+   "label": "Heat Wave Action Plan of Andhra Pradesh",
+   "originalId": "IN-AP-STATE-AP-2016",
+   "source": {
+    "file": "research/india-hap-archive/India_HAP_Combined_Verified.json",
+    "locator": "[id=IN-AP-STATE-AP-2016]"
+   }
+  },
+  {
+   "id": "hap_archive:IN-DL-STATE-DL-2025",
+   "collection": "hap_archive",
+   "type": "project",
+   "label": "Heat Wave Action Plan for Delhi",
+   "originalId": "IN-DL-STATE-DL-2025",
+   "source": {
+    "file": "research/india-hap-archive/India_HAP_Combined_Verified.json",
+    "locator": "[id=IN-DL-STATE-DL-2025]"
+   }
+  },
+  {
+   "id": "hap_archive:IN-GJ-CITY-RAJKOT-2020",
+   "collection": "hap_archive",
+   "type": "project",
+   "label": "Heat Wave Action Plan: Rajkot City",
+   "originalId": "IN-GJ-CITY-RAJKOT-2020",
+   "source": {
+    "file": "research/india-hap-archive/India_HAP_Combined_Verified.json",
+    "locator": "[id=IN-GJ-CITY-RAJKOT-2020]"
+   }
+  },
+  {
+   "id": "hap_archive:IN-GJ-CITY-SURAT-2023",
+   "collection": "hap_archive",
+   "type": "project",
+   "label": "Climate Adaptive and Gender Integrated Heat Wave Action Plan of Surat City",
+   "originalId": "IN-GJ-CITY-SURAT-2023",
+   "source": {
+    "file": "research/india-hap-archive/India_HAP_Combined_Verified.json",
+    "locator": "[id=IN-GJ-CITY-SURAT-2023]"
+   }
+  },
+  {
+   "id": "hap_archive:IN-GJ-CITY-VADODARA-2024",
+   "collection": "hap_archive",
+   "type": "project",
+   "label": "Heat Wave Action Plan",
+   "originalId": "IN-GJ-CITY-VADODARA-2024",
+   "source": {
+    "file": "research/india-hap-archive/India_HAP_Combined_Verified.json",
+    "locator": "[id=IN-GJ-CITY-VADODARA-2024]"
+   }
+  },
+  {
+   "id": "hap_archive:IN-GJ-STATE-GJ-2020",
+   "collection": "hap_archive",
+   "type": "project",
+   "label": "Gujarat State Action Plan: Prevention and Mitigation of Impacts of Heat Wave",
+   "originalId": "IN-GJ-STATE-GJ-2020",
+   "source": {
+    "file": "research/india-hap-archive/India_HAP_Combined_Verified.json",
+    "locator": "[id=IN-GJ-STATE-GJ-2020]"
+   }
+  },
+  {
+   "id": "hap_archive:IN-HP-STATE-HP-2024",
+   "collection": "hap_archive",
+   "type": "project",
+   "label": "Heat Wave Action Plan",
+   "originalId": "IN-HP-STATE-HP-2024",
+   "source": {
+    "file": "research/india-hap-archive/India_HAP_Combined_Verified.json",
+    "locator": "[id=IN-HP-STATE-HP-2024]"
+   }
+  },
+  {
+   "id": "hap_archive:IN-HP-STATE-HP-UNDATED",
+   "collection": "hap_archive",
+   "type": "project",
+   "label": "Heat Wave Action Plan (cover prints 2020 and 2023)",
+   "originalId": "IN-HP-STATE-HP-UNDATED",
+   "source": {
+    "file": "research/india-hap-archive/India_HAP_Combined_Verified.json",
+    "locator": "[id=IN-HP-STATE-HP-UNDATED]"
+   }
+  },
+  {
+   "id": "hap_archive:IN-HR-STATE-HR-2017",
+   "collection": "hap_archive",
+   "type": "project",
+   "label": "Heat Wave Action Plan",
+   "originalId": "IN-HR-STATE-HR-2017",
+   "source": {
+    "file": "research/india-hap-archive/India_HAP_Combined_Verified.json",
+    "locator": "[id=IN-HR-STATE-HR-2017]"
+   }
+  },
+  {
+   "id": "hap_archive:IN-HR-STATE-HR-2019",
+   "collection": "hap_archive",
+   "type": "project",
+   "label": "Heat Wave Action Plan",
+   "originalId": "IN-HR-STATE-HR-2019",
+   "source": {
+    "file": "research/india-hap-archive/India_HAP_Combined_Verified.json",
+    "locator": "[id=IN-HR-STATE-HR-2019]"
+   }
+  },
+  {
+   "id": "hap_archive:IN-JK-DISTRICT-DODA-2024-25",
+   "collection": "hap_archive",
+   "type": "project",
+   "label": "Heat Wave Action Plan",
+   "originalId": "IN-JK-DISTRICT-DODA-2024-25",
+   "source": {
+    "file": "research/india-hap-archive/India_HAP_Combined_Verified.json",
+    "locator": "[id=IN-JK-DISTRICT-DODA-2024-25]"
+   }
+  },
+  {
+   "id": "hap_archive:IN-JK-DISTRICT-KATHUA-2024",
+   "collection": "hap_archive",
+   "type": "project",
+   "label": "District Kathua Heat Wave Action Plan",
+   "originalId": "IN-JK-DISTRICT-KATHUA-2024",
+   "source": {
+    "file": "research/india-hap-archive/India_HAP_Combined_Verified.json",
+    "locator": "[id=IN-JK-DISTRICT-KATHUA-2024]"
+   }
+  },
+  {
+   "id": "hap_archive:IN-JK-DISTRICT-PULWAMA-2024-25",
+   "collection": "hap_archive",
+   "type": "project",
+   "label": "Heat Wave Action Plan",
+   "originalId": "IN-JK-DISTRICT-PULWAMA-2024-25",
+   "source": {
+    "file": "research/india-hap-archive/India_HAP_Combined_Verified.json",
+    "locator": "[id=IN-JK-DISTRICT-PULWAMA-2024-25]"
+   }
+  },
+  {
+   "id": "hap_archive:IN-JK-DISTRICT-RAJOURI-2024-2025",
+   "collection": "hap_archive",
+   "type": "project",
+   "label": "Heat Wave Action Plan",
+   "originalId": "IN-JK-DISTRICT-RAJOURI-2024-2025",
+   "source": {
+    "file": "research/india-hap-archive/India_HAP_Combined_Verified.json",
+    "locator": "[id=IN-JK-DISTRICT-RAJOURI-2024-2025]"
+   }
+  },
+  {
+   "id": "hap_archive:IN-JK-DISTRICT-SAMBA-2024",
+   "collection": "hap_archive",
+   "type": "project",
+   "label": "Heat Wave Action Plan",
+   "originalId": "IN-JK-DISTRICT-SAMBA-2024",
+   "source": {
+    "file": "research/india-hap-archive/India_HAP_Combined_Verified.json",
+    "locator": "[id=IN-JK-DISTRICT-SAMBA-2024]"
+   }
+  },
+  {
+   "id": "hap_archive:IN-JK-DISTRICT-SRINAGAR-2024-2025",
+   "collection": "hap_archive",
+   "type": "project",
+   "label": "Srinagar Heat Wave Action Plan",
+   "originalId": "IN-JK-DISTRICT-SRINAGAR-2024-2025",
+   "source": {
+    "file": "research/india-hap-archive/India_HAP_Combined_Verified.json",
+    "locator": "[id=IN-JK-DISTRICT-SRINAGAR-2024-2025]"
+   }
+  },
+  {
+   "id": "hap_archive:IN-JK-DISTRICT-SRINAGAR-2025-2026",
+   "collection": "hap_archive",
+   "type": "project",
+   "label": "Srinagar Heat Wave Action Plan",
+   "originalId": "IN-JK-DISTRICT-SRINAGAR-2025-2026",
+   "source": {
+    "file": "research/india-hap-archive/India_HAP_Combined_Verified.json",
+    "locator": "[id=IN-JK-DISTRICT-SRINAGAR-2025-2026]"
+   }
+  },
+  {
+   "id": "hap_archive:IN-JK-DISTRICT-UDHAMPUR-2026-2027",
+   "collection": "hap_archive",
+   "type": "project",
+   "label": "Heat Wave Action Plan: District Udhampur",
+   "originalId": "IN-JK-DISTRICT-UDHAMPUR-2026-2027",
+   "source": {
+    "file": "research/india-hap-archive/India_HAP_Combined_Verified.json",
+    "locator": "[id=IN-JK-DISTRICT-UDHAMPUR-2026-2027]"
+   }
+  },
+  {
+   "id": "hap_archive:IN-KA-STATE-KA-2022",
+   "collection": "hap_archive",
+   "type": "project",
+   "label": "Karnataka State Heat Wave Action Plan",
+   "originalId": "IN-KA-STATE-KA-2022",
+   "source": {
+    "file": "research/india-hap-archive/India_HAP_Combined_Verified.json",
+    "locator": "[id=IN-KA-STATE-KA-2022]"
+   }
+  },
+  {
+   "id": "hap_archive:IN-KA-STATE-KA-2024-25",
+   "collection": "hap_archive",
+   "type": "project",
+   "label": "Karnataka State Heat Wave Action Plan",
+   "originalId": "IN-KA-STATE-KA-2024-25",
+   "source": {
+    "file": "research/india-hap-archive/India_HAP_Combined_Verified.json",
+    "locator": "[id=IN-KA-STATE-KA-2024-25]"
+   }
+  },
+  {
+   "id": "hap_archive:IN-MH-DISTRICT-NASHIK-2026",
+   "collection": "hap_archive",
+   "type": "project",
+   "label": "Nashik District Heat Wave Action Plan",
+   "originalId": "IN-MH-DISTRICT-NASHIK-2026",
+   "source": {
+    "file": "research/india-hap-archive/India_HAP_Combined_Verified.json",
+    "locator": "[id=IN-MH-DISTRICT-NASHIK-2026]"
+   }
+  },
+  {
+   "id": "hap_archive:IN-MH-DISTRICT-PALGHAR-2026",
+   "collection": "hap_archive",
+   "type": "project",
+   "label": "Heat Wave Action Plan for Palghar",
+   "originalId": "IN-MH-DISTRICT-PALGHAR-2026",
+   "source": {
+    "file": "research/india-hap-archive/India_HAP_Combined_Verified.json",
+    "locator": "[id=IN-MH-DISTRICT-PALGHAR-2026]"
+   }
+  },
+  {
+   "id": "hap_archive:IN-MH-DISTRICT-WARDHA-2026",
+   "collection": "hap_archive",
+   "type": "project",
+   "label": "Heat Wave Action Plan",
+   "originalId": "IN-MH-DISTRICT-WARDHA-2026",
+   "source": {
+    "file": "research/india-hap-archive/India_HAP_Combined_Verified.json",
+    "locator": "[id=IN-MH-DISTRICT-WARDHA-2026]"
+   }
+  },
+  {
+   "id": "hap_archive:IN-MH-STATE-MH-2024",
+   "collection": "hap_archive",
+   "type": "project",
+   "label": "Maharashtra State Heat Wave Action Plan",
+   "originalId": "IN-MH-STATE-MH-2024",
+   "source": {
+    "file": "research/india-hap-archive/India_HAP_Combined_Verified.json",
+    "locator": "[id=IN-MH-STATE-MH-2024]"
+   }
+  },
+  {
+   "id": "hap_archive:IN-OD-CITY-BHUBANESWAR-2020",
+   "collection": "hap_archive",
+   "type": "project",
+   "label": "Heat Wave Action Plan: Bhubaneswar City",
+   "originalId": "IN-OD-CITY-BHUBANESWAR-2020",
+   "source": {
+    "file": "research/india-hap-archive/India_HAP_Combined_Verified.json",
+    "locator": "[id=IN-OD-CITY-BHUBANESWAR-2020]"
+   }
+  },
+  {
+   "id": "hap_archive:IN-OD-DISTRICT-DHENKANAL-2023",
+   "collection": "hap_archive",
+   "type": "project",
+   "label": "Heat Wave Management Action Plan",
+   "originalId": "IN-OD-DISTRICT-DHENKANAL-2023",
+   "source": {
+    "file": "research/india-hap-archive/India_HAP_Combined_Verified.json",
+    "locator": "[id=IN-OD-DISTRICT-DHENKANAL-2023]"
+   }
+  },
+  {
+   "id": "hap_archive:IN-OD-DISTRICT-MAYURBHANJ-2023",
+   "collection": "hap_archive",
+   "type": "project",
+   "label": "Heat Wave Action Plan for Mayurbhanj",
+   "originalId": "IN-OD-DISTRICT-MAYURBHANJ-2023",
+   "source": {
+    "file": "research/india-hap-archive/India_HAP_Combined_Verified.json",
+    "locator": "[id=IN-OD-DISTRICT-MAYURBHANJ-2023]"
+   }
+  },
+  {
+   "id": "hap_archive:IN-OD-DISTRICT-NUAPADA-2023",
+   "collection": "hap_archive",
+   "type": "project",
+   "label": "Heat Wave Action Plan: Nuapada",
+   "originalId": "IN-OD-DISTRICT-NUAPADA-2023",
+   "source": {
+    "file": "research/india-hap-archive/India_HAP_Combined_Verified.json",
+    "locator": "[id=IN-OD-DISTRICT-NUAPADA-2023]"
+   }
+  },
+  {
+   "id": "hap_archive:IN-PB-DISTRICT-FEROZEPUR-2024",
+   "collection": "hap_archive",
+   "type": "project",
+   "label": "Heat Wave Action Plan",
+   "originalId": "IN-PB-DISTRICT-FEROZEPUR-2024",
+   "source": {
+    "file": "research/india-hap-archive/India_HAP_Combined_Verified.json",
+    "locator": "[id=IN-PB-DISTRICT-FEROZEPUR-2024]"
+   }
+  },
+  {
+   "id": "hap_archive:IN-PB-DISTRICT-FEROZEPUR-2025",
+   "collection": "hap_archive",
+   "type": "project",
+   "label": "Heat Wave Action Plan",
+   "originalId": "IN-PB-DISTRICT-FEROZEPUR-2025",
+   "source": {
+    "file": "research/india-hap-archive/India_HAP_Combined_Verified.json",
+    "locator": "[id=IN-PB-DISTRICT-FEROZEPUR-2025]"
+   }
+  },
+  {
+   "id": "hap_archive:IN-PB-DISTRICT-MOGA-2025",
+   "collection": "hap_archive",
+   "type": "project",
+   "label": "Heat Wave Action Plan",
+   "originalId": "IN-PB-DISTRICT-MOGA-2025",
+   "source": {
+    "file": "research/india-hap-archive/India_HAP_Combined_Verified.json",
+    "locator": "[id=IN-PB-DISTRICT-MOGA-2025]"
+   }
+  },
+  {
+   "id": "hap_archive:IN-PB-DISTRICT-PATIALA-2022",
+   "collection": "hap_archive",
+   "type": "project",
+   "label": "Heat Wave Action Plan: Guide to Heat Wave Plan in District Patiala",
+   "originalId": "IN-PB-DISTRICT-PATIALA-2022",
+   "source": {
+    "file": "research/india-hap-archive/India_HAP_Combined_Verified.json",
+    "locator": "[id=IN-PB-DISTRICT-PATIALA-2022]"
+   }
+  },
+  {
+   "id": "hap_archive:IN-RJ-DISTRICT-ALWAR-UNDATED",
+   "collection": "hap_archive",
+   "type": "project",
+   "label": "Heat Wave Action Plan: Alwar",
+   "originalId": "IN-RJ-DISTRICT-ALWAR-UNDATED",
+   "source": {
+    "file": "research/india-hap-archive/India_HAP_Combined_Verified.json",
+    "locator": "[id=IN-RJ-DISTRICT-ALWAR-UNDATED]"
+   }
+  },
+  {
+   "id": "hap_archive:IN-RJ-DISTRICT-BANSWARA-UNDATED",
+   "collection": "hap_archive",
+   "type": "project",
+   "label": "Heat Wave Action Plan: Banswara",
+   "originalId": "IN-RJ-DISTRICT-BANSWARA-UNDATED",
+   "source": {
+    "file": "research/india-hap-archive/India_HAP_Combined_Verified.json",
+    "locator": "[id=IN-RJ-DISTRICT-BANSWARA-UNDATED]"
+   }
+  },
+  {
+   "id": "hap_archive:IN-RJ-DISTRICT-BARMER-2025",
+   "collection": "hap_archive",
+   "type": "project",
+   "label": "Heat Wave Action Plan",
+   "originalId": "IN-RJ-DISTRICT-BARMER-2025",
+   "source": {
+    "file": "research/india-hap-archive/India_HAP_Combined_Verified.json",
+    "locator": "[id=IN-RJ-DISTRICT-BARMER-2025]"
+   }
+  },
+  {
+   "id": "hap_archive:IN-RJ-DISTRICT-DEEG-2025",
+   "collection": "hap_archive",
+   "type": "project",
+   "label": "Heat Wave Action Plan",
+   "originalId": "IN-RJ-DISTRICT-DEEG-2025",
+   "source": {
+    "file": "research/india-hap-archive/India_HAP_Combined_Verified.json",
+    "locator": "[id=IN-RJ-DISTRICT-DEEG-2025]"
+   }
+  },
+  {
+   "id": "hap_archive:IN-RJ-DISTRICT-DHAULPUR-2025-26",
+   "collection": "hap_archive",
+   "type": "project",
+   "label": "Heat Wave Action Plan",
+   "originalId": "IN-RJ-DISTRICT-DHAULPUR-2025-26",
+   "source": {
+    "file": "research/india-hap-archive/India_HAP_Combined_Verified.json",
+    "locator": "[id=IN-RJ-DISTRICT-DHAULPUR-2025-26]"
+   }
+  },
+  {
+   "id": "hap_archive:IN-RJ-DISTRICT-DUNGARPUR-2025",
+   "collection": "hap_archive",
+   "type": "project",
+   "label": "Heat Wave Action Plan",
+   "originalId": "IN-RJ-DISTRICT-DUNGARPUR-2025",
+   "source": {
+    "file": "research/india-hap-archive/India_HAP_Combined_Verified.json",
+    "locator": "[id=IN-RJ-DISTRICT-DUNGARPUR-2025]"
+   }
+  },
+  {
+   "id": "hap_archive:IN-RJ-DISTRICT-HANUMANGARH-2025",
+   "collection": "hap_archive",
+   "type": "project",
+   "label": "Heat Wave Action Plan",
+   "originalId": "IN-RJ-DISTRICT-HANUMANGARH-2025",
+   "source": {
+    "file": "research/india-hap-archive/India_HAP_Combined_Verified.json",
+    "locator": "[id=IN-RJ-DISTRICT-HANUMANGARH-2025]"
+   }
+  },
+  {
+   "id": "hap_archive:IN-RJ-DISTRICT-PALI-2025",
+   "collection": "hap_archive",
+   "type": "project",
+   "label": "Heat Wave Action Plan",
+   "originalId": "IN-RJ-DISTRICT-PALI-2025",
+   "source": {
+    "file": "research/india-hap-archive/India_HAP_Combined_Verified.json",
+    "locator": "[id=IN-RJ-DISTRICT-PALI-2025]"
+   }
+  },
+  {
+   "id": "hap_archive:IN-TG-STATE-TG-2021",
+   "collection": "hap_archive",
+   "type": "project",
+   "label": "Telangana State Heatwave Action Plan",
+   "originalId": "IN-TG-STATE-TG-2021",
+   "source": {
+    "file": "research/india-hap-archive/India_HAP_Combined_Verified.json",
+    "locator": "[id=IN-TG-STATE-TG-2021]"
+   }
+  },
+  {
+   "id": "hap_archive:IN-UP-DISTRICT-ALIGARH-2024-25",
+   "collection": "hap_archive",
+   "type": "project",
+   "label": "Heatwave / Loo Action Plan",
+   "originalId": "IN-UP-DISTRICT-ALIGARH-2024-25",
+   "source": {
+    "file": "research/india-hap-archive/India_HAP_Combined_Verified.json",
+    "locator": "[id=IN-UP-DISTRICT-ALIGARH-2024-25]"
+   }
+  },
+  {
+   "id": "hap_archive:IN-UP-DISTRICT-BAGHPAT-2024",
+   "collection": "hap_archive",
+   "type": "project",
+   "label": "Heat Wave Action Plan",
+   "originalId": "IN-UP-DISTRICT-BAGHPAT-2024",
+   "source": {
+    "file": "research/india-hap-archive/India_HAP_Combined_Verified.json",
+    "locator": "[id=IN-UP-DISTRICT-BAGHPAT-2024]"
+   }
+  },
+  {
+   "id": "hap_archive:IN-UP-DISTRICT-BAGHPAT-2026",
+   "collection": "hap_archive",
+   "type": "project",
+   "label": "Heat Wave Action Plan",
+   "originalId": "IN-UP-DISTRICT-BAGHPAT-2026",
+   "source": {
+    "file": "research/india-hap-archive/India_HAP_Combined_Verified.json",
+    "locator": "[id=IN-UP-DISTRICT-BAGHPAT-2026]"
+   }
+  },
+  {
+   "id": "hap_archive:IN-UP-DISTRICT-BANDA-2024-2025",
+   "collection": "hap_archive",
+   "type": "project",
+   "label": "Heat Wave Management Plan",
+   "originalId": "IN-UP-DISTRICT-BANDA-2024-2025",
+   "source": {
+    "file": "research/india-hap-archive/India_HAP_Combined_Verified.json",
+    "locator": "[id=IN-UP-DISTRICT-BANDA-2024-2025]"
+   }
+  },
+  {
+   "id": "hap_archive:IN-UP-DISTRICT-BANDA-2025-2026",
+   "collection": "hap_archive",
+   "type": "project",
+   "label": "Heat Wave Management Action Plan",
+   "originalId": "IN-UP-DISTRICT-BANDA-2025-2026",
+   "source": {
+    "file": "research/india-hap-archive/India_HAP_Combined_Verified.json",
+    "locator": "[id=IN-UP-DISTRICT-BANDA-2025-2026]"
+   }
+  },
+  {
+   "id": "hap_archive:IN-UP-DISTRICT-BANDA-UNDATED",
+   "collection": "hap_archive",
+   "type": "project",
+   "label": "Heat Wave Action Plan: Banda (repository 2026)",
+   "originalId": "IN-UP-DISTRICT-BANDA-UNDATED",
+   "source": {
+    "file": "research/india-hap-archive/India_HAP_Combined_Verified.json",
+    "locator": "[id=IN-UP-DISTRICT-BANDA-UNDATED]"
+   }
+  },
+  {
+   "id": "hap_archive:IN-UP-DISTRICT-BARABANKI-2025-26",
+   "collection": "hap_archive",
+   "type": "project",
+   "label": "Heatwave (Loo) Management Plan",
+   "originalId": "IN-UP-DISTRICT-BARABANKI-2025-26",
+   "source": {
+    "file": "research/india-hap-archive/India_HAP_Combined_Verified.json",
+    "locator": "[id=IN-UP-DISTRICT-BARABANKI-2025-26]"
+   }
+  },
+  {
+   "id": "hap_archive:IN-UP-DISTRICT-BULANDSHAHR-2025",
+   "collection": "hap_archive",
+   "type": "project",
+   "label": "Loo (Heat Wave) Action Plan",
+   "originalId": "IN-UP-DISTRICT-BULANDSHAHR-2025",
+   "source": {
+    "file": "research/india-hap-archive/India_HAP_Combined_Verified.json",
+    "locator": "[id=IN-UP-DISTRICT-BULANDSHAHR-2025]"
+   }
+  },
+  {
+   "id": "hap_archive:IN-UP-DISTRICT-DEORIA-2025",
+   "collection": "hap_archive",
+   "type": "project",
+   "label": "Heat Wave (Loo) Action Plan",
+   "originalId": "IN-UP-DISTRICT-DEORIA-2025",
+   "source": {
+    "file": "research/india-hap-archive/India_HAP_Combined_Verified.json",
+    "locator": "[id=IN-UP-DISTRICT-DEORIA-2025]"
+   }
+  },
+  {
+   "id": "hap_archive:IN-UP-DISTRICT-FATEHPUR-2025-26",
+   "collection": "hap_archive",
+   "type": "project",
+   "label": "Heatwave Action Plan",
+   "originalId": "IN-UP-DISTRICT-FATEHPUR-2025-26",
+   "source": {
+    "file": "research/india-hap-archive/India_HAP_Combined_Verified.json",
+    "locator": "[id=IN-UP-DISTRICT-FATEHPUR-2025-26]"
+   }
+  },
+  {
+   "id": "hap_archive:IN-UP-DISTRICT-GONDA-2024",
+   "collection": "hap_archive",
+   "type": "project",
+   "label": "Heat Wave Action Plan",
+   "originalId": "IN-UP-DISTRICT-GONDA-2024",
+   "source": {
+    "file": "research/india-hap-archive/India_HAP_Combined_Verified.json",
+    "locator": "[id=IN-UP-DISTRICT-GONDA-2024]"
+   }
+  },
+  {
+   "id": "hap_archive:IN-UP-DISTRICT-GONDA-UNDATED",
+   "collection": "hap_archive",
+   "type": "project",
+   "label": "Heat Wave Action Plan: Gonda (repository 2026)",
+   "originalId": "IN-UP-DISTRICT-GONDA-UNDATED",
+   "source": {
+    "file": "research/india-hap-archive/India_HAP_Combined_Verified.json",
+    "locator": "[id=IN-UP-DISTRICT-GONDA-UNDATED]"
+   }
+  },
+  {
+   "id": "hap_archive:IN-UP-DISTRICT-GORAKHPUR-2019",
+   "collection": "hap_archive",
+   "type": "project",
+   "label": "Standard Operating Procedure for Heat Wave in Gorakhpur",
+   "originalId": "IN-UP-DISTRICT-GORAKHPUR-2019",
+   "source": {
+    "file": "research/india-hap-archive/India_HAP_Combined_Verified.json",
+    "locator": "[id=IN-UP-DISTRICT-GORAKHPUR-2019]"
+   }
+  },
+  {
+   "id": "hap_archive:IN-UP-DISTRICT-KANPUR-NAGAR-2025",
+   "collection": "hap_archive",
+   "type": "project",
+   "label": "Heat Wave Management Plan",
+   "originalId": "IN-UP-DISTRICT-KANPUR-NAGAR-2025",
+   "source": {
+    "file": "research/india-hap-archive/India_HAP_Combined_Verified.json",
+    "locator": "[id=IN-UP-DISTRICT-KANPUR-NAGAR-2025]"
+   }
+  },
+  {
+   "id": "hap_archive:IN-UP-DISTRICT-LAKHIMPUR-KHERI-2024-25",
+   "collection": "hap_archive",
+   "type": "project",
+   "label": "Heat Wave Action Plan",
+   "originalId": "IN-UP-DISTRICT-LAKHIMPUR-KHERI-2024-25",
+   "source": {
+    "file": "research/india-hap-archive/India_HAP_Combined_Verified.json",
+    "locator": "[id=IN-UP-DISTRICT-LAKHIMPUR-KHERI-2024-25]"
+   }
+  },
+  {
+   "id": "hap_archive:IN-UP-DISTRICT-LAKHIMPUR-KHERI-2025",
+   "collection": "hap_archive",
+   "type": "project",
+   "label": "Loo (Heat Wave/Stroke) Control Action Plan",
+   "originalId": "IN-UP-DISTRICT-LAKHIMPUR-KHERI-2025",
+   "source": {
+    "file": "research/india-hap-archive/India_HAP_Combined_Verified.json",
+    "locator": "[id=IN-UP-DISTRICT-LAKHIMPUR-KHERI-2025]"
+   }
+  },
+  {
+   "id": "hap_archive:IN-UP-DISTRICT-LAKHIMPUR-KHERI-2026-27",
+   "collection": "hap_archive",
+   "type": "project",
+   "label": "Heatwave Action Plan",
+   "originalId": "IN-UP-DISTRICT-LAKHIMPUR-KHERI-2026-27",
+   "source": {
+    "file": "research/india-hap-archive/India_HAP_Combined_Verified.json",
+    "locator": "[id=IN-UP-DISTRICT-LAKHIMPUR-KHERI-2026-27]"
+   }
+  },
+  {
+   "id": "hap_archive:IN-UP-DISTRICT-LUCKNOW-2025",
+   "collection": "hap_archive",
+   "type": "project",
+   "label": "Heat Wave (Loo) Action Plan",
+   "originalId": "IN-UP-DISTRICT-LUCKNOW-2025",
+   "source": {
+    "file": "research/india-hap-archive/India_HAP_Combined_Verified.json",
+    "locator": "[id=IN-UP-DISTRICT-LUCKNOW-2025]"
+   }
+  },
+  {
+   "id": "hap_archive:IN-UP-DISTRICT-MATHURA-2024",
+   "collection": "hap_archive",
+   "type": "project",
+   "label": "Heat Wave (Loo) Management Action Plan",
+   "originalId": "IN-UP-DISTRICT-MATHURA-2024",
+   "source": {
+    "file": "research/india-hap-archive/India_HAP_Combined_Verified.json",
+    "locator": "[id=IN-UP-DISTRICT-MATHURA-2024]"
+   }
+  },
+  {
+   "id": "hap_archive:IN-UP-DISTRICT-MIRZAPUR-2025",
+   "collection": "hap_archive",
+   "type": "project",
+   "label": "Heatwave Action Plan: Departmental Plans",
+   "originalId": "IN-UP-DISTRICT-MIRZAPUR-2025",
+   "source": {
+    "file": "research/india-hap-archive/India_HAP_Combined_Verified.json",
+    "locator": "[id=IN-UP-DISTRICT-MIRZAPUR-2025]"
+   }
+  },
+  {
+   "id": "hap_archive:IN-UP-DISTRICT-SHAHJAHANPUR-2023",
+   "collection": "hap_archive",
+   "type": "project",
+   "label": "Heat Wave (Loo) Action Plan",
+   "originalId": "IN-UP-DISTRICT-SHAHJAHANPUR-2023",
+   "source": {
+    "file": "research/india-hap-archive/India_HAP_Combined_Verified.json",
+    "locator": "[id=IN-UP-DISTRICT-SHAHJAHANPUR-2023]"
+   }
+  },
+  {
+   "id": "hap_archive:IN-UP-DISTRICT-SHAHJAHANPUR-2024",
+   "collection": "hap_archive",
+   "type": "project",
+   "label": "Heat Wave (Loo) Action Plan",
+   "originalId": "IN-UP-DISTRICT-SHAHJAHANPUR-2024",
+   "source": {
+    "file": "research/india-hap-archive/India_HAP_Combined_Verified.json",
+    "locator": "[id=IN-UP-DISTRICT-SHAHJAHANPUR-2024]"
+   }
+  },
+  {
+   "id": "hap_archive:IN-UP-DISTRICT-SHAHJAHANPUR-2025",
+   "collection": "hap_archive",
+   "type": "project",
+   "label": "Heat Wave (Loo) Action Plan",
+   "originalId": "IN-UP-DISTRICT-SHAHJAHANPUR-2025",
+   "source": {
+    "file": "research/india-hap-archive/India_HAP_Combined_Verified.json",
+    "locator": "[id=IN-UP-DISTRICT-SHAHJAHANPUR-2025]"
+   }
+  },
+  {
+   "id": "hap_archive:IN-UP-DISTRICT-SHAHJAHANPUR-2026",
+   "collection": "hap_archive",
+   "type": "project",
+   "label": "Heat Wave (Loo) Action Plan",
+   "originalId": "IN-UP-DISTRICT-SHAHJAHANPUR-2026",
+   "source": {
+    "file": "research/india-hap-archive/India_HAP_Combined_Verified.json",
+    "locator": "[id=IN-UP-DISTRICT-SHAHJAHANPUR-2026]"
+   }
+  },
+  {
+   "id": "hap_archive:IN-UP-STATE-UP-2024",
+   "collection": "hap_archive",
+   "type": "project",
+   "label": "Uttar Pradesh Heat Wave Action Plan",
+   "originalId": "IN-UP-STATE-UP-2024",
+   "source": {
+    "file": "research/india-hap-archive/India_HAP_Combined_Verified.json",
+    "locator": "[id=IN-UP-STATE-UP-2024]"
+   }
+  },
+  {
+   "id": "hap_archive:IN-WB-STATE-WB-2023",
+   "collection": "hap_archive",
+   "type": "project",
+   "label": "Action Plan on Heat Wave: West Bengal",
+   "originalId": "IN-WB-STATE-WB-2023",
+   "source": {
+    "file": "research/india-hap-archive/India_HAP_Combined_Verified.json",
+    "locator": "[id=IN-WB-STATE-WB-2023]"
+   }
+  },
+  {
+   "id": "lk_practices:air-well-terrace",
+   "collection": "lk_practices",
+   "type": "intervention",
+   "label": "Air wells in terraced houses",
+   "originalId": "air-well-terrace",
+   "source": {
+    "file": "data/living-knowledge/practices.json",
+    "locator": "records[id=air-well-terrace]"
+   }
+  },
+  {
+   "id": "lk_practices:bahay-kubo-strategies",
+   "collection": "lk_practices",
+   "type": "intervention",
+   "label": "Openings, eaves and stilts of the bahay kubo",
+   "originalId": "bahay-kubo-strategies",
+   "source": {
+    "file": "data/living-knowledge/practices.json",
+    "locator": "records[id=bahay-kubo-strategies]"
+   }
+  },
+  {
+   "id": "lk_practices:brickfield-rest",
+   "collection": "lk_practices",
+   "type": "intervention",
+   "label": "Resting in tree shade at West Bengal brickfields, and who gets to rest after work",
+   "originalId": "brickfield-rest",
+   "source": {
+    "file": "data/living-knowledge/practices.json",
+    "locator": "records[id=brickfield-rest]"
+   }
+  },
+  {
+   "id": "lk_practices:bugis-raised-houses",
+   "collection": "lk_practices",
+   "type": "intervention",
+   "label": "Traditional Bugis raised houses in South Sulawesi",
+   "originalId": "bugis-raised-houses",
+   "source": {
+    "file": "data/living-knowledge/practices.json",
+    "locator": "records[id=bugis-raised-houses]"
+   }
+  },
+  {
+   "id": "lk_practices:central-vn-heat-info",
+   "collection": "lk_practices",
+   "type": "intervention",
+   "label": "Hearing about heat through official channels, social media and local authorities in central Viet Nam",
+   "originalId": "central-vn-heat-info",
+   "source": {
+    "file": "data/living-knowledge/practices.json",
+    "locator": "records[id=central-vn-heat-info]"
+   }
+  },
+  {
+   "id": "lk_practices:colombo-lightwells-privacy",
+   "collection": "lk_practices",
+   "type": "intervention",
+   "label": "Light wells and open windows in Colombo's low-income high-rises, closed for privacy",
+   "originalId": "colombo-lightwells-privacy",
+   "source": {
+    "file": "data/living-knowledge/practices.json",
+    "locator": "records[id=colombo-lightwells-privacy]"
+   }
+  },
+  {
+   "id": "lk_practices:cool-roof-views-africa",
+   "collection": "lk_practices",
+   "type": "intervention",
+   "label": "White roof coatings on metal roofs: what residents in Nouna and Umlazi weigh up",
+   "originalId": "cool-roof-views-africa",
+   "source": {
+    "file": "data/living-knowledge/practices.json",
+    "locator": "records[id=cool-roof-views-africa]"
+   }
+  },
+  {
+   "id": "lk_practices:double-height-mud-house",
+   "collection": "lk_practices",
+   "type": "intervention",
+   "label": "Double-height mud houses",
+   "originalId": "double-height-mud-house",
+   "source": {
+    "file": "data/living-knowledge/practices.json",
+    "locator": "records[id=double-height-mud-house]"
+   }
+  },
+  {
+   "id": "lk_practices:gambia-farm-shade",
+   "collection": "lk_practices",
+   "type": "intervention",
+   "label": "Resting in shade and working in shorter stretches: pregnant women farmers in The Gambia",
+   "originalId": "gambia-farm-shade",
+   "source": {
+    "file": "data/living-knowledge/practices.json",
+    "locator": "records[id=gambia-farm-shade]"
+   }
+  },
+  {
+   "id": "lk_practices:garment-line-water",
+   "collection": "lk_practices",
+   "type": "intervention",
+   "label": "Water bottles and lunch breaks on Bangladesh's garment production lines, and the quotas that decide whether workers drin",
+   "originalId": "garment-line-water",
+   "source": {
+    "file": "data/living-knowledge/practices.json",
+    "locator": "records[id=garment-line-water]"
+   }
+  },
+  {
+   "id": "lk_practices:hoian-alleys-houses",
+   "collection": "lk_practices",
+   "type": "intervention",
+   "label": "River-breeze alleys and old houses in Hoi An",
+   "originalId": "hoian-alleys-houses",
+   "source": {
+    "file": "data/living-knowledge/practices.json",
+    "locator": "records[id=hoian-alleys-houses]"
+   }
+  },
+  {
+   "id": "lk_practices:homestead-shade-chakaria",
+   "collection": "lk_practices",
+   "type": "intervention",
+   "label": "Trees shading tin-roofed homes in coastal Chakaria",
+   "originalId": "homestead-shade-chakaria",
+   "source": {
+    "file": "data/living-knowledge/practices.json",
+    "locator": "records[id=homestead-shade-chakaria]"
+   }
+  },
+  {
+   "id": "lk_practices:infant-feeding-heat",
+   "collection": "lk_practices",
+   "type": "intervention",
+   "label": "Feeding infants in hot weather: water supplements and exclusive breastfeeding",
+   "originalId": "infant-feeding-heat",
+   "source": {
+    "file": "data/living-knowledge/practices.json",
+    "locator": "records[id=infant-feeding-heat]"
+   }
+  },
+  {
+   "id": "lk_practices:isabela-campus",
+   "collection": "lk_practices",
+   "type": "intervention",
+   "label": "Water, tree shade and changed class times on a campus in Isabela",
+   "originalId": "isabela-campus",
+   "source": {
+    "file": "data/living-knowledge/practices.json",
+    "locator": "records[id=isabela-campus]"
+   }
+  },
+  {
+   "id": "lk_practices:joglo-roof-openings",
+   "collection": "lk_practices",
+   "type": "intervention",
+   "label": "Openings in the Javanese joglo roof",
+   "originalId": "joglo-roof-openings",
+   "source": {
+    "file": "data/living-knowledge/practices.json",
+    "locator": "records[id=joglo-roof-openings]"
+   }
+  },
+  {
+   "id": "lk_practices:karachi-lemonade-lassi",
+   "collection": "lk_practices",
+   "type": "intervention",
+   "label": "Lemonade and lassi in a Karachi squatter settlement",
+   "originalId": "karachi-lemonade-lassi",
+   "source": {
+    "file": "data/living-knowledge/practices.json",
+    "locator": "records[id=karachi-lemonade-lassi]"
+   }
+  },
+  {
+   "id": "lk_practices:kilifi-mothers-shade",
+   "collection": "lk_practices",
+   "type": "intervention",
+   "label": "Tree shade, airflow and water for mothers and newborns in coastal Kilifi",
+   "originalId": "kilifi-mothers-shade",
+   "source": {
+    "file": "data/living-knowledge/practices.json",
+    "locator": "records[id=kilifi-mothers-shade]"
+   }
+  },
+  {
+   "id": "lk_practices:kiln-clothing",
+   "collection": "lk_practices",
+   "type": "intervention",
+   "label": "Saris, churidars and a towel on the head at brick kilns near Chennai, and the heat clothing adds",
+   "originalId": "kiln-clothing",
+   "source": {
+    "file": "data/living-knowledge/practices.json",
+    "locator": "records[id=kiln-clothing]"
+   }
+  },
+  {
+   "id": "lk_practices:loose-cotton-clothing",
+   "collection": "lk_practices",
+   "type": "intervention",
+   "label": "Light, loose cotton clothing",
+   "originalId": "loose-cotton-clothing",
+   "source": {
+    "file": "data/living-knowledge/practices.json",
+    "locator": "records[id=loose-cotton-clothing]"
+   }
+  },
+  {
+   "id": "lk_practices:makassar-fans-nights",
+   "collection": "lk_practices",
+   "type": "intervention",
+   "label": "Fans and hot nights indoors in Makassar's informal settlements",
+   "originalId": "makassar-fans-nights",
+   "source": {
+    "file": "data/living-knowledge/practices.json",
+    "locator": "records[id=makassar-fans-nights]"
+   }
+  },
+  {
+   "id": "lk_practices:malay-raised-houses",
+   "collection": "lk_practices",
+   "type": "intervention",
+   "label": "Traditional Malay houses on stilts in Pontian",
+   "originalId": "malay-raised-houses",
+   "source": {
+    "file": "data/living-knowledge/practices.json",
+    "locator": "records[id=malay-raised-houses]"
+   }
+  },
+  {
+   "id": "lk_practices:nepal-worker-shade",
+   "collection": "lk_practices",
+   "type": "intervention",
+   "label": "Shade breaks, water and head cloths among Nepal's outdoor workers",
+   "originalId": "nepal-worker-shade",
+   "source": {
+    "file": "data/living-knowledge/practices.json",
+    "locator": "records[id=nepal-worker-shade]"
+   }
+  },
+  {
+   "id": "lk_practices:phnompenh-garment-relief",
+   "collection": "lk_practices",
+   "type": "intervention",
+   "label": "Water, fans and water over the head among garment workers in Phnom Penh",
+   "originalId": "phnompenh-garment-relief",
+   "source": {
+    "file": "data/living-knowledge/practices.json",
+    "locator": "records[id=phnompenh-garment-relief]"
+   }
+  },
+  {
+   "id": "lk_practices:plan-homemade-drinks",
+   "collection": "lk_practices",
+   "type": "intervention",
+   "label": "Homemade drinks named in state heat advice: lassi, torani, lemon water and buttermilk",
+   "originalId": "plan-homemade-drinks",
+   "source": {
+    "file": "data/living-knowledge/practices.json",
+    "locator": "records[id=plan-homemade-drinks]"
+   }
+  },
+  {
+   "id": "lk_practices:public-water",
+   "collection": "lk_practices",
+   "type": "intervention",
+   "label": "Public water points: pots, taps and reservoirs",
+   "originalId": "public-water",
+   "source": {
+    "file": "data/living-knowledge/practices.json",
+    "locator": "records[id=public-water]"
+   }
+  },
+  {
+   "id": "lk_practices:rest-breaks",
+   "collection": "lk_practices",
+   "type": "intervention",
+   "label": "Regular breaks during work",
+   "originalId": "rest-breaks",
+   "source": {
+    "file": "data/living-knowledge/practices.json",
+    "locator": "records[id=rest-breaks]"
+   }
+  },
+  {
+   "id": "lk_practices:rickshaw-wet-towels",
+   "collection": "lk_practices",
+   "type": "intervention",
+   "label": "Head cover, wet towels and shade among rickshaw pullers in Chattogram",
+   "originalId": "rickshaw-wet-towels",
+   "source": {
+    "file": "data/living-knowledge/practices.json",
+    "locator": "records[id=rickshaw-wet-towels]"
+   }
+  },
+  {
+   "id": "lk_practices:satkhira-water-summer",
+   "collection": "lk_practices",
+   "type": "intervention",
+   "label": "Drinking more water and bathing in ponds through Satkhira's summers, as ponds dry and salinity spreads",
+   "originalId": "satkhira-water-summer",
+   "source": {
+    "file": "data/living-knowledge/practices.json",
+    "locator": "records[id=satkhira-water-summer]"
+   }
+  },
+  {
+   "id": "lk_practices:segamat-school-mapping",
+   "collection": "lk_practices",
+   "type": "intervention",
+   "label": "Students mapping hot and cool spots at a rural school in Segamat",
+   "originalId": "segamat-school-mapping",
+   "source": {
+    "file": "data/living-knowledge/practices.json",
+    "locator": "records[id=segamat-school-mapping]"
+   }
+  },
+  {
+   "id": "lk_practices:sg-rest-ice-ppe",
+   "collection": "lk_practices",
+   "type": "intervention",
+   "label": "Rest areas, PPE off at breaks and ice slurry for hospital workers in Singapore",
+   "originalId": "sg-rest-ice-ppe",
+   "source": {
+    "file": "data/living-knowledge/practices.json",
+    "locator": "records[id=sg-rest-ice-ppe]"
+   }
+  },
+  {
+   "id": "lk_practices:sg-work-rest-cycles",
+   "collection": "lk_practices",
+   "type": "intervention",
+   "label": "Water parades and work-rest cycles in Singapore's military training",
+   "originalId": "sg-work-rest-cycles",
+   "source": {
+    "file": "data/living-knowledge/practices.json",
+    "locator": "records[id=sg-work-rest-cycles]"
+   }
+  },
+  {
+   "id": "lk_practices:siaya-mat-ceilings",
+   "collection": "lk_practices",
+   "type": "intervention",
+   "label": "Papyrus reed mat ceilings and white-painted roofs in rural western Kenya",
+   "originalId": "siaya-mat-ceilings",
+   "source": {
+    "file": "data/living-knowledge/practices.json",
+    "locator": "records[id=siaya-mat-ceilings]"
+   }
+  },
+  {
+   "id": "lk_practices:sleeping-cool",
+   "collection": "lk_practices",
+   "type": "intervention",
+   "label": "Sleeping on the floor or outdoors on hot nights",
+   "originalId": "sleeping-cool",
+   "source": {
+    "file": "data/living-knowledge/practices.json",
+    "locator": "records[id=sleeping-cool]"
+   }
+  },
+  {
+   "id": "lk_practices:straw-roofs",
+   "collection": "lk_practices",
+   "type": "intervention",
+   "label": "Straw spread on roofs in the slums of Bhubaneswar and Cuttack",
+   "originalId": "straw-roofs",
+   "source": {
+    "file": "data/living-knowledge/practices.json",
+    "locator": "records[id=straw-roofs]"
+   }
+  },
+  {
+   "id": "lk_practices:street-shade",
+   "collection": "lk_practices",
+   "type": "intervention",
+   "label": "Shaded streets and covered walkways",
+   "originalId": "street-shade",
+   "source": {
+    "file": "data/living-knowledge/practices.json",
+    "locator": "records[id=street-shade]"
+   }
+  },
+  {
+   "id": "lk_practices:sumba-site-pace",
+   "collection": "lk_practices",
+   "type": "intervention",
+   "label": "Slowing down and seeking shade on building sites in East Sumba",
+   "originalId": "sumba-site-pace",
+   "source": {
+    "file": "data/living-knowledge/practices.json",
+    "locator": "records[id=sumba-site-pace]"
+   }
+  },
+  {
+   "id": "lk_practices:summer-meat-avoidance",
+   "collection": "lk_practices",
+   "type": "intervention",
+   "label": "Avoiding meat during the hottest summers (Kolkata and Angul)",
+   "originalId": "summer-meat-avoidance",
+   "source": {
+    "file": "data/living-knowledge/practices.json",
+    "locator": "records[id=summer-meat-avoidance]"
+   }
+  },
+  {
+   "id": "lk_practices:terai-farm-hours",
+   "collection": "lk_practices",
+   "type": "intervention",
+   "label": "Umbrellas, shade and shifted hours among farmers in Nepal's Terai",
+   "originalId": "terai-farm-hours",
+   "source": {
+    "file": "data/living-knowledge/practices.json",
+    "locator": "records[id=terai-farm-hours]"
+   }
+  },
+  {
+   "id": "lk_practices:trees-shade",
+   "collection": "lk_practices",
+   "type": "intervention",
+   "label": "Trees around homes and shared spaces",
+   "originalId": "trees-shade",
+   "source": {
+    "file": "data/living-knowledge/practices.json",
+    "locator": "records[id=trees-shade]"
+   }
+  },
+  {
+   "id": "lk_practices:village-ponds",
+   "collection": "lk_practices",
+   "type": "intervention",
+   "label": "Cooling off in village ponds, south of Kolkata",
+   "originalId": "village-ponds",
+   "source": {
+    "file": "data/living-knowledge/practices.json",
+    "locator": "records[id=village-ponds]"
+   }
+  },
+  {
+   "id": "lk_practices:west-open-karachi",
+   "collection": "lk_practices",
+   "type": "intervention",
+   "label": "'West open' houses that catch the sea breeze in Karachi",
+   "originalId": "west-open-karachi",
+   "source": {
+    "file": "data/living-knowledge/practices.json",
+    "locator": "records[id=west-open-karachi]"
+   }
+  },
+  {
+   "id": "lk_practices:work-timing",
+   "collection": "lk_practices",
+   "type": "intervention",
+   "label": "Working in cooler hours",
+   "originalId": "work-timing",
+   "source": {
+    "file": "data/living-knowledge/practices.json",
+    "locator": "records[id=work-timing]"
+   }
+  },
+  {
+   "id": "lk_practices:work-water-bottles",
+   "collection": "lk_practices",
+   "type": "intervention",
+   "label": "Carrying water to work, and the toilets that decide whether women drink it",
+   "originalId": "work-water-bottles",
+   "source": {
+    "file": "data/living-knowledge/practices.json",
+    "locator": "records[id=work-water-bottles]"
+   }
+  },
+  {
+   "id": "lk_practices:yogya-water-cover",
+   "collection": "lk_practices",
+   "type": "intervention",
+   "label": "Carrying water and covering skin among young people in Yogyakarta",
+   "originalId": "yogya-water-cover",
+   "source": {
+    "file": "data/living-knowledge/practices.json",
+    "locator": "records[id=yogya-water-cover]"
+   }
+  },
+  {
+   "id": "lk_practices:banco-roofs-burkina",
+   "collection": "lk_practices",
+   "type": "intervention",
+   "label": "Banco earth roofs in rural Burkina Faso, and the move to metal sheets",
+   "originalId": "banco-roofs-burkina",
+   "source": {
+    "file": "data/living-knowledge/practices.json",
+    "locator": "records[id=banco-roofs-burkina]"
+   }
+  },
+  {
+   "id": "lk_practices:bawku-food-cloth",
+   "collection": "lk_practices",
+   "type": "intervention",
+   "label": "Water-rich traditional food, airy cloth and shade breaks among farmers in northern Ghana",
+   "originalId": "bawku-food-cloth",
+   "source": {
+    "file": "data/living-knowledge/practices.json",
+    "locator": "records[id=bawku-food-cloth]"
+   }
+  },
+  {
+   "id": "lk_practices:buffalo-sprinkling",
+   "collection": "lk_practices",
+   "type": "intervention",
+   "label": "Hosing and sprinkling dairy buffaloes in Punjab's summers, as wallowing ponds disappear",
+   "originalId": "buffalo-sprinkling",
+   "source": {
+    "file": "data/living-knowledge/practices.json",
+    "locator": "records[id=buffalo-sprinkling]"
+   }
+  },
+  {
+   "id": "lk_practices:chalivendram",
+   "collection": "lk_practices",
+   "type": "intervention",
+   "label": "Chalivendrams: summer drinking-water booths kept by social organisations",
+   "originalId": "chalivendram",
+   "source": {
+    "file": "data/living-knowledge/practices.json",
+    "locator": "records[id=chalivendram]"
+   }
+  },
+  {
+   "id": "lk_practices:cooking-timing",
+   "collection": "lk_practices",
+   "type": "intervention",
+   "label": "Cooking early and late, and stoves outside",
+   "originalId": "cooking-timing",
+   "source": {
+    "file": "data/living-knowledge/practices.json",
+    "locator": "records[id=cooking-timing]"
+   }
+  },
+  {
+   "id": "lk_practices:courtyards-lanes",
+   "collection": "lk_practices",
+   "type": "intervention",
+   "label": "Courtyards, dense lanes and shaded façades in old Rajasthan towns",
+   "originalId": "courtyards-lanes",
+   "source": {
+    "file": "data/living-knowledge/practices.json",
+    "locator": "records[id=courtyards-lanes]"
+   }
+  },
+  {
+   "id": "lk_practices:delga-shadow-to-shadow",
+   "collection": "lk_practices",
+   "type": "intervention",
+   "label": "Moving from shade to shade through the day: pregnancy in the hot season in rural Burkina Faso",
+   "originalId": "delga-shadow-to-shadow",
+   "source": {
+    "file": "data/living-knowledge/practices.json",
+    "locator": "records[id=delga-shadow-to-shadow]"
+   }
+  },
+  {
+   "id": "lk_practices:egypt-malqaf",
+   "collection": "lk_practices",
+   "type": "intervention",
+   "label": "The malqaf, Egypt's windcatcher, in old Cairene houses",
+   "originalId": "egypt-malqaf",
+   "source": {
+    "file": "data/living-knowledge/practices.json",
+    "locator": "records[id=egypt-malqaf]"
+   }
+  },
+  {
+   "id": "lk_practices:faisalabad-rooftop-nights",
+   "collection": "lk_practices",
+   "type": "intervention",
+   "label": "Summer nights on rooftops and lawns, and tree shade by day, in Faisalabad's low-income neighbourhoods",
+   "originalId": "faisalabad-rooftop-nights",
+   "source": {
+    "file": "data/living-knowledge/practices.json",
+    "locator": "records[id=faisalabad-rooftop-nights]"
+   }
+  },
+  {
+   "id": "lk_practices:home-remedies",
+   "collection": "lk_practices",
+   "type": "intervention",
+   "label": "Reported home remedies for heat illness (documented, not recommended)",
+   "originalId": "home-remedies",
+   "source": {
+    "file": "data/living-knowledge/practices.json",
+    "locator": "records[id=home-remedies]"
+   }
+  },
+  {
+   "id": "lk_practices:jaffna-courtyard",
+   "collection": "lk_practices",
+   "type": "intervention",
+   "label": "Courtyard houses in Jaffna",
+   "originalId": "jaffna-courtyard",
+   "source": {
+    "file": "data/living-knowledge/practices.json",
+    "locator": "records[id=jaffna-courtyard]"
+   }
+  },
+  {
+   "id": "lk_practices:kutcha-roofs",
+   "collection": "lk_practices",
+   "type": "intervention",
+   "label": "Mud, hay and thatch houses, with more openings",
+   "originalId": "kutcha-roofs",
+   "source": {
+    "file": "data/living-knowledge/practices.json",
+    "locator": "records[id=kutcha-roofs]"
+   }
+  },
+  {
+   "id": "lk_practices:lime-coating",
+   "collection": "lk_practices",
+   "type": "intervention",
+   "label": "Lime or alum coating of roofs and floors, and lime plaster",
+   "originalId": "lime-coating",
+   "source": {
+    "file": "data/living-knowledge/practices.json",
+    "locator": "records[id=lime-coating]"
+   }
+  },
+  {
+   "id": "lk_practices:livestock-pot-water",
+   "collection": "lk_practices",
+   "type": "intervention",
+   "label": "Earthen pot water for livestock",
+   "originalId": "livestock-pot-water",
+   "source": {
+    "file": "data/living-knowledge/practices.json",
+    "locator": "records[id=livestock-pot-water]"
+   }
+  },
+  {
+   "id": "lk_practices:livestock-sheds",
+   "collection": "lk_practices",
+   "type": "intervention",
+   "label": "Thatched sheds and water spraying for livestock",
+   "originalId": "livestock-sheds",
+   "source": {
+    "file": "data/living-knowledge/practices.json",
+    "locator": "records[id=livestock-sheds]"
+   }
+  },
+  {
+   "id": "lk_practices:lk-dryzone-water",
+   "collection": "lk_practices",
+   "type": "intervention",
+   "label": "Drinking water through the working day in Sri Lanka's dry-zone farming villages",
+   "originalId": "lk-dryzone-water",
+   "source": {
+    "file": "data/living-knowledge/practices.json",
+    "locator": "records[id=lk-dryzone-water]"
+   }
+  },
+  {
+   "id": "lk_practices:matka",
+   "collection": "lk_practices",
+   "type": "intervention",
+   "label": "Earthen pots (matka) for drinking water",
+   "originalId": "matka",
+   "source": {
+    "file": "data/living-knowledge/practices.json",
+    "locator": "records[id=matka]"
+   }
+  },
+  {
+   "id": "lk_practices:neighbour-warnings",
+   "collection": "lk_practices",
+   "type": "intervention",
+   "label": "Hearing heat warnings through neighbours in Ahmedabad's slums",
+   "originalId": "neighbour-warnings",
+   "source": {
+    "file": "data/living-knowledge/practices.json",
+    "locator": "records[id=neighbour-warnings]"
+   }
+  },
+  {
+   "id": "lk_practices:nubian-vault-burkina",
+   "collection": "lk_practices",
+   "type": "intervention",
+   "label": "Nubian vault earth-brick houses in the Sahel, modelled in Burkina Faso",
+   "originalId": "nubian-vault-burkina",
+   "source": {
+    "file": "data/living-knowledge/practices.json",
+    "locator": "records[id=nubian-vault-burkina]"
+   }
+  },
+  {
+   "id": "lk_practices:plan-light-roofs",
+   "collection": "lk_practices",
+   "type": "intervention",
+   "label": "Light-coloured and lime-washed roofs in Karnataka's and Ahmedabad's heat plans",
+   "originalId": "plan-light-roofs",
+   "source": {
+    "file": "data/living-knowledge/practices.json",
+    "locator": "records[id=plan-light-roofs]"
+   }
+  },
+  {
+   "id": "lk_practices:rajasthani-garments",
+   "collection": "lk_practices",
+   "type": "intervention",
+   "label": "Rajasthani garments and head coverings (as described in the Churu plan)",
+   "originalId": "rajasthani-garments",
+   "source": {
+    "file": "data/living-knowledge/practices.json",
+    "locator": "records[id=rajasthani-garments]"
+   }
+  },
+  {
+   "id": "lk_practices:sindh-vernacular-retrofit",
+   "collection": "lk_practices",
+   "type": "intervention",
+   "label": "Wind catchers, courtyards and thick walls in rural Pakistan, and a trial to retrofit homes in Matiari",
+   "originalId": "sindh-vernacular-retrofit",
+   "source": {
+    "file": "data/living-knowledge/practices.json",
+    "locator": "records[id=sindh-vernacular-retrofit]"
+   }
+  },
+  {
+   "id": "lk_practices:site-water-shade",
+   "collection": "lk_practices",
+   "type": "intervention",
+   "label": "Water on the face and rest in shade on a Gujarat building site",
+   "originalId": "site-water-shade",
+   "source": {
+    "file": "data/living-knowledge/practices.json",
+    "locator": "records[id=site-water-shade]"
+   }
+  },
+  {
+   "id": "lk_practices:summer-foods",
+   "collection": "lk_practices",
+   "type": "intervention",
+   "label": "Summer foods and drinks: buttermilk, curd, millet and desert beans",
+   "originalId": "summer-foods",
+   "source": {
+    "file": "data/living-knowledge/practices.json",
+    "locator": "records[id=summer-foods]"
+   }
+  },
+  {
+   "id": "lk_practices:traffic-police-rest",
+   "collection": "lk_practices",
+   "type": "intervention",
+   "label": "Rest breaks, lassi and buttermilk among Ahmedabad's traffic police, with no extra breaks in the heat season",
+   "originalId": "traffic-police-rest",
+   "source": {
+    "file": "data/living-knowledge/practices.json",
+    "locator": "records[id=traffic-police-rest]"
+   }
+  },
+  {
+   "id": "lk_practices:village-alert-group",
+   "collection": "lk_practices",
+   "type": "intervention",
+   "label": "Village information groups that pass on heat alerts",
+   "originalId": "village-alert-group",
+   "source": {
+    "file": "data/living-knowledge/practices.json",
+    "locator": "records[id=village-alert-group]"
+   }
+  },
+  {
+   "id": "lk_practices:wet-jute-bottle",
+   "collection": "lk_practices",
+   "type": "intervention",
+   "label": "Water bottles wrapped in wet jute",
+   "originalId": "wet-jute-bottle",
+   "source": {
+    "file": "data/living-knowledge/practices.json",
+    "locator": "records[id=wet-jute-bottle]"
+   }
+  },
+  {
+   "id": "lk_practices:wet-screens",
+   "collection": "lk_practices",
+   "type": "intervention",
+   "label": "Wet sacks or cloths over doors and windows",
+   "originalId": "wet-screens",
+   "source": {
+    "file": "data/living-knowledge/practices.json",
+    "locator": "records[id=wet-screens]"
+   }
+  },
+  {
+   "id": "lk_practices:floor-wetting",
+   "collection": "lk_practices",
+   "type": "intervention",
+   "label": "Wetting floors with water or mud in a Delhi resettlement colony",
+   "originalId": "floor-wetting",
+   "source": {
+    "file": "data/living-knowledge/practices.json",
+    "locator": "records[id=floor-wetting]"
+   }
+  },
+  {
+   "id": "lk_practices:khmer-eaves-roofs",
+   "collection": "lk_practices",
+   "type": "intervention",
+   "label": "Steep roofs and deep eaves from traditional Khmer houses",
+   "originalId": "khmer-eaves-roofs",
+   "source": {
+    "file": "data/living-knowledge/practices.json",
+    "locator": "records[id=khmer-eaves-roofs]"
+   }
+  },
+  {
+   "id": "lk_practices:simalungun-house",
+   "collection": "lk_practices",
+   "type": "intervention",
+   "label": "Simalungun traditional houses",
+   "originalId": "simalungun-house",
+   "source": {
+    "file": "data/living-knowledge/practices.json",
+    "locator": "records[id=simalungun-house]"
+   }
+  },
+  {
+   "id": "lk_practices:stilt-house",
+   "collection": "lk_practices",
+   "type": "intervention",
+   "label": "Vernacular stilt houses",
+   "originalId": "stilt-house",
+   "source": {
+    "file": "data/living-knowledge/practices.json",
+    "locator": "records[id=stilt-house]"
+   }
+  },
+  {
+   "id": "lk_practices:sugarcane-shade-layers",
+   "collection": "lk_practices",
+   "type": "intervention",
+   "label": "Cane shade and layered clothing in Thai sugarcane fields",
+   "originalId": "sugarcane-shade-layers",
+   "source": {
+    "file": "data/living-knowledge/practices.json",
+    "locator": "records[id=sugarcane-shade-layers]"
+   }
+  },
+  {
+   "id": "lk_practices:taidam-thatch-houses",
+   "collection": "lk_practices",
+   "type": "intervention",
+   "label": "Thatched stilt houses of the Tai Dam in Houaphanh, built with mutual help",
+   "originalId": "taidam-thatch-houses",
+   "source": {
+    "file": "data/living-knowledge/practices.json",
+    "locator": "records[id=taidam-thatch-houses]"
+   }
+  },
+  {
+   "id": "lk_practices:tak-night-work",
+   "collection": "lk_practices",
+   "type": "intervention",
+   "label": "Working at night on farms in Tak, among migrants from Myanmar",
+   "originalId": "tak-night-work",
+   "source": {
+    "file": "data/living-knowledge/practices.json",
+    "locator": "records[id=tak-night-work]"
+   }
+  },
+  {
+   "id": "lk_practices:injera-bakers-rest",
+   "collection": "lk_practices",
+   "type": "intervention",
+   "label": "Cold drinking water and rest for women baking injera on clay griddles in Addis Ababa",
+   "originalId": "injera-bakers-rest",
+   "source": {
+    "file": "data/living-knowledge/practices.json",
+    "locator": "records[id=injera-bakers-rest]"
+   }
+  },
+  {
+   "id": "loops:clinic",
+   "collection": "loops",
+   "type": "record",
+   "label": "The overwhelmed-clinic loop",
+   "originalId": "clinic",
+   "source": {
+    "file": "data/core/LOOPS.json",
+    "locator": "[id=clinic]"
+   }
+  },
+  {
+   "id": "loops:coldgap",
+   "collection": "loops",
+   "type": "record",
+   "label": "The storage gap",
+   "originalId": "coldgap",
+   "source": {
+    "file": "data/core/LOOPS.json",
+    "locator": "[id=coldgap]"
+   }
+  },
+  {
+   "id": "loops:deadgreen",
+   "collection": "loops",
+   "type": "record",
+   "label": "The dying-green loop",
+   "originalId": "deadgreen",
+   "source": {
+    "file": "data/core/LOOPS.json",
+    "locator": "[id=deadgreen]"
+   }
+  },
+  {
+   "id": "loops:displacement",
+   "collection": "loops",
+   "type": "record",
+   "label": "The displacement loop",
+   "originalId": "displacement",
+   "source": {
+    "file": "data/core/LOOPS.json",
+    "locator": "[id=displacement]"
+   }
+  },
+  {
+   "id": "loops:energypoverty",
+   "collection": "loops",
+   "type": "record",
+   "label": "The energy-poverty trap",
+   "originalId": "energypoverty",
+   "source": {
+    "file": "data/core/LOOPS.json",
+    "locator": "[id=energypoverty]"
+   }
+  },
+  {
+   "id": "loops:energywater",
+   "collection": "loops",
+   "type": "record",
+   "label": "The energy–water loop",
+   "originalId": "energywater",
+   "source": {
+    "file": "data/core/LOOPS.json",
+    "locator": "[id=energywater]"
+   }
+  },
+  {
+   "id": "loops:fire",
+   "collection": "loops",
+   "type": "record",
+   "label": "The wildfire loop",
+   "originalId": "fire",
+   "source": {
+    "file": "data/core/LOOPS.json",
+    "locator": "[id=fire]"
+   }
+  },
+  {
+   "id": "loops:global",
+   "collection": "loops",
+   "type": "record",
+   "label": "The global cooling loop",
+   "originalId": "global",
+   "source": {
+    "file": "data/core/LOOPS.json",
+    "locator": "[id=global]"
+   }
+  },
+  {
+   "id": "loops:greendisplace",
+   "collection": "loops",
+   "type": "record",
+   "label": "The green-displacement loop",
+   "originalId": "greendisplace",
+   "source": {
+    "file": "data/core/LOOPS.json",
+    "locator": "[id=greendisplace]"
+   }
+  },
+  {
+   "id": "loops:ice",
+   "collection": "loops",
+   "type": "record",
+   "label": "The melting-ice loop",
+   "originalId": "ice",
+   "source": {
+    "file": "data/core/LOOPS.json",
+    "locator": "[id=ice]"
+   }
+  },
+  {
+   "id": "loops:invisible",
+   "collection": "loops",
+   "type": "record",
+   "label": "The invisible-deaths loop",
+   "originalId": "invisible",
+   "source": {
+    "file": "data/core/LOOPS.json",
+    "locator": "[id=invisible]"
+   }
+  },
+  {
+   "id": "loops:poverty",
+   "collection": "loops",
+   "type": "record",
+   "label": "The poverty–heat trap",
+   "originalId": "poverty",
+   "source": {
+    "file": "data/core/LOOPS.json",
+    "locator": "[id=poverty]"
+   }
+  },
+  {
+   "id": "loops:protection",
+   "collection": "loops",
+   "type": "record",
+   "label": "The protection-gap loop",
+   "originalId": "protection",
+   "source": {
+    "file": "data/core/LOOPS.json",
+    "locator": "[id=protection]"
+   }
+  },
+  {
+   "id": "loops:pumping",
+   "collection": "loops",
+   "type": "record",
+   "label": "The groundwater loop",
+   "originalId": "pumping",
+   "source": {
+    "file": "data/core/LOOPS.json",
+    "locator": "[id=pumping]"
+   }
+  },
+  {
+   "id": "loops:reactive",
+   "collection": "loops",
+   "type": "record",
+   "label": "The reactive-spending loop",
+   "originalId": "reactive",
+   "source": {
+    "file": "data/core/LOOPS.json",
+    "locator": "[id=reactive]"
+   }
+  },
+  {
+   "id": "loops:school",
+   "collection": "loops",
+   "type": "record",
+   "label": "The lost-schooling loop",
+   "originalId": "school",
+   "source": {
+    "file": "data/core/LOOPS.json",
+    "locator": "[id=school]"
+   }
+  },
+  {
+   "id": "loops:sleep",
+   "collection": "loops",
+   "type": "record",
+   "label": "The sleepless-nights loop",
+   "originalId": "sleep",
+   "source": {
+    "file": "data/core/LOOPS.json",
+    "locator": "[id=sleep]"
+   }
+  },
+  {
+   "id": "loops:soil",
+   "collection": "loops",
+   "type": "record",
+   "label": "The dry-soil loop",
+   "originalId": "soil",
+   "source": {
+    "file": "data/core/LOOPS.json",
+    "locator": "[id=soil]"
+   }
+  },
+  {
+   "id": "loops:squeeze",
+   "collection": "loops",
+   "type": "record",
+   "label": "The heat credit squeeze",
+   "originalId": "squeeze",
+   "source": {
+    "file": "data/core/LOOPS.json",
+    "locator": "[id=squeeze]"
+   }
+  },
+  {
+   "id": "solutions:active_bldc_ceiling_fan",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "Efficient BLDC ceiling fans",
+   "originalId": "active_bldc_ceiling_fan",
+   "source": {
+    "file": "research/2026-10/active_solutions.json",
+    "locator": "active_solutions[id=active_bldc_ceiling_fan]"
+   }
+  },
+  {
+   "id": "solutions:active_dc_table_pedestal_fan",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "Efficient DC table/pedestal fans, including solar-home-system operation",
+   "originalId": "active_dc_table_pedestal_fan",
+   "source": {
+    "file": "research/2026-10/active_solutions.json",
+    "locator": "active_solutions[id=active_dc_table_pedestal_fan]"
+   }
+  },
+  {
+   "id": "solutions:active_decoupled_latent_sensible_cooling",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "Integrated dehumidification with separate sensible cooling",
+   "originalId": "active_decoupled_latent_sensible_cooling",
+   "source": {
+    "file": "research/2026-10/active_solutions.json",
+    "locator": "active_solutions[id=active_decoupled_latent_sensible_cooling]"
+   }
+  },
+  {
+   "id": "solutions:active_direct_evaporative_cooler",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "Powered direct evaporative air cooler",
+   "originalId": "active_direct_evaporative_cooler",
+   "source": {
+    "file": "research/2026-10/active_solutions.json",
+    "locator": "active_solutions[id=active_direct_evaporative_cooler]"
+   }
+  },
+  {
+   "id": "solutions:active_efficient_inverter_room_ac",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "Efficient variable-speed/inverter room air conditioner",
+   "originalId": "active_efficient_inverter_room_ac",
+   "source": {
+    "file": "research/2026-10/active_solutions.json",
+    "locator": "active_solutions[id=active_efficient_inverter_room_ac]"
+   }
+  },
+  {
+   "id": "solutions:active_fan_assisted_ac_control",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "Coordinated fans and higher-setpoint air conditioning",
+   "originalId": "active_fan_assisted_ac_control",
+   "source": {
+    "file": "research/2026-10/active_solutions.json",
+    "locator": "active_solutions[id=active_fan_assisted_ac_control]"
+   }
+  },
+  {
+   "id": "solutions:active_indirect_evaporative_cooler",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "Indirect/dew-point evaporative cooling",
+   "originalId": "active_indirect_evaporative_cooler",
+   "source": {
+    "file": "research/2026-10/active_solutions.json",
+    "locator": "active_solutions[id=active_indirect_evaporative_cooler]"
+   }
+  },
+  {
+   "id": "solutions:active_pv_powered_ac",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "Solar-PV-supported compressor air conditioning",
+   "originalId": "active_pv_powered_ac",
+   "source": {
+    "file": "research/2026-10/active_solutions.json",
+    "locator": "active_solutions[id=active_pv_powered_ac]"
+   }
+  },
+  {
+   "id": "solutions:active_solar_thermal_absorption",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "Solar-thermal absorption cooling",
+   "originalId": "active_solar_thermal_absorption",
+   "source": {
+    "file": "research/2026-10/active_solutions.json",
+    "locator": "active_solutions[id=active_solar_thermal_absorption]"
+   }
+  },
+  {
+   "id": "solutions:active_wetted_garment_cooling",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "Wetted garments or towels, including fan-assisted clothing",
+   "originalId": "active_wetted_garment_cooling",
+   "source": {
+    "file": "research/2026-10/active_solutions.json",
+    "locator": "active_solutions[id=active_wetted_garment_cooling]"
+   }
+  },
+  {
+   "id": "solutions:nonphysical_basis_risk_fallback",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "A fallback funding layer when an index misses real harm",
+   "originalId": "nonphysical_basis_risk_fallback",
+   "source": {
+    "file": "research/2026-10/policy_and_finance_solutions.json",
+    "locator": "policy_and_finance_solutions[id=nonphysical_basis_risk_fallback]"
+   }
+  },
+  {
+   "id": "solutions:nonphysical_community_heat_education",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "Community-health-worker heat education and referral",
+   "originalId": "nonphysical_community_heat_education",
+   "source": {
+    "file": "research/2026-10/policy_and_finance_solutions.json",
+    "locator": "policy_and_finance_solutions[id=nonphysical_community_heat_education]"
+   }
+  },
+  {
+   "id": "solutions:nonphysical_disability_access",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "Disability-inclusive outreach, communication and referral",
+   "originalId": "nonphysical_disability_access",
+   "source": {
+    "file": "research/2026-10/policy_and_finance_solutions.json",
+    "locator": "policy_and_finance_solutions[id=nonphysical_disability_access]"
+   }
+  },
+  {
+   "id": "solutions:nonphysical_financial_access_to_care",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "Reduce financial barriers to heat-related care",
+   "originalId": "nonphysical_financial_access_to_care",
+   "source": {
+    "file": "research/2026-10/policy_and_finance_solutions.json",
+    "locator": "policy_and_finance_solutions[id=nonphysical_financial_access_to_care]"
+   }
+  },
+  {
+   "id": "solutions:nonphysical_heat_smart_lending",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "Heat-relevant housing and cooling credit with technical appraisal",
+   "originalId": "nonphysical_heat_smart_lending",
+   "source": {
+    "file": "research/2026-10/policy_and_finance_solutions.json",
+    "locator": "policy_and_finance_solutions[id=nonphysical_heat_smart_lending]"
+   }
+  },
+  {
+   "id": "solutions:nonphysical_isolated_people_registers",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "Consent-based registers and check-ins for isolated people",
+   "originalId": "nonphysical_isolated_people_registers",
+   "source": {
+    "file": "research/2026-10/policy_and_finance_solutions.json",
+    "locator": "policy_and_finance_solutions[id=nonphysical_isolated_people_registers]"
+   }
+  },
+  {
+   "id": "solutions:nonphysical_learning_continuity",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "Closure decisions with offline learning continuity",
+   "originalId": "nonphysical_learning_continuity",
+   "source": {
+    "file": "research/2026-10/policy_and_finance_solutions.json",
+    "locator": "policy_and_finance_solutions[id=nonphysical_learning_continuity]"
+   }
+  },
+  {
+   "id": "solutions:nonphysical_night_outreach",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "Night-time and round-the-clock outreach with heat escalation",
+   "originalId": "nonphysical_night_outreach",
+   "source": {
+    "file": "research/2026-10/policy_and_finance_solutions.json",
+    "locator": "policy_and_finance_solutions[id=nonphysical_night_outreach]"
+   }
+  },
+  {
+   "id": "solutions:nonphysical_noninsurance_cash",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "Heat-triggered cash outside an insurance contract",
+   "originalId": "nonphysical_noninsurance_cash",
+   "source": {
+    "file": "research/2026-10/policy_and_finance_solutions.json",
+    "locator": "policy_and_finance_solutions[id=nonphysical_noninsurance_cash]"
+   }
+  },
+  {
+   "id": "solutions:nonphysical_offline_warning",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "Warning delivery without a smartphone",
+   "originalId": "nonphysical_offline_warning",
+   "source": {
+    "file": "research/2026-10/policy_and_finance_solutions.json",
+    "locator": "policy_and_finance_solutions[id=nonphysical_offline_warning]"
+   }
+  },
+  {
+   "id": "solutions:nonphysical_parametric_heat_insurance",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "Parametric heat insurance for income shocks",
+   "originalId": "nonphysical_parametric_heat_insurance",
+   "source": {
+    "file": "research/2026-10/policy_and_finance_solutions.json",
+    "locator": "policy_and_finance_solutions[id=nonphysical_parametric_heat_insurance]"
+   }
+  },
+  {
+   "id": "solutions:nonphysical_premium_support",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "Targeted premium support and renewal finance",
+   "originalId": "nonphysical_premium_support",
+   "source": {
+    "file": "research/2026-10/policy_and_finance_solutions.json",
+    "locator": "policy_and_finance_solutions[id=nonphysical_premium_support]"
+   }
+  },
+  {
+   "id": "solutions:nonphysical_shock_responsive_social_protection",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "Scale up existing social protection for heat risk",
+   "originalId": "nonphysical_shock_responsive_social_protection",
+   "source": {
+    "file": "research/2026-10/policy_and_finance_solutions.json",
+    "locator": "policy_and_finance_solutions[id=nonphysical_shock_responsive_social_protection]"
+   }
+  },
+  {
+   "id": "solutions:nonphysical_utility_heat_protection",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "Prevent heat-period electricity/water disconnection for inability to pay",
+   "originalId": "nonphysical_utility_heat_protection",
+   "source": {
+    "file": "research/2026-10/policy_and_finance_solutions.json",
+    "locator": "policy_and_finance_solutions[id=nonphysical_utility_heat_protection]"
+   }
+  },
+  {
+   "id": "solutions:nonphysical_vulnerability_targeting",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "Heat-vulnerability mapping linked to beneficiary targeting",
+   "originalId": "nonphysical_vulnerability_targeting",
+   "source": {
+    "file": "research/2026-10/policy_and_finance_solutions.json",
+    "locator": "policy_and_finance_solutions[id=nonphysical_vulnerability_targeting]"
+   }
+  },
+  {
+   "id": "solutions:nonphysical_women_led_codesign",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "Women-led co-design and worker governance",
+   "originalId": "nonphysical_women_led_codesign",
+   "source": {
+    "file": "research/2026-10/policy_and_finance_solutions.json",
+    "locator": "policy_and_finance_solutions[id=nonphysical_women_led_codesign]"
+   }
+  },
+  {
+   "id": "solutions:passive_bamboo_wall",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "Engineered or plastered bamboo wall assembly",
+   "originalId": "passive_bamboo_wall",
+   "source": {
+    "file": "research/2026-10/passive_solutions.json",
+    "locator": "passive_solutions[id=passive_bamboo_wall]"
+   }
+  },
+  {
+   "id": "solutions:passive_bio_pcm_wall",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "Bio-based phase-change thermal storage in wall panels (emerging)",
+   "originalId": "passive_bio_pcm_wall",
+   "source": {
+    "file": "research/2026-10/passive_solutions.json",
+    "locator": "passive_solutions[id=passive_bio_pcm_wall]"
+   }
+  },
+  {
+   "id": "solutions:passive_clay_pot_produce",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "Clay pot-in-pot or pot-in-dish produce cooler",
+   "originalId": "passive_clay_pot_produce",
+   "source": {
+    "file": "research/2026-10/passive_solutions.json",
+    "locator": "passive_solutions[id=passive_clay_pot_produce]"
+   }
+  },
+  {
+   "id": "solutions:passive_climbing_green_facades",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "Climbing-plant green facades and trellises",
+   "originalId": "passive_climbing_green_facades",
+   "source": {
+    "file": "research/2026-10/passive_solutions.json",
+    "locator": "passive_solutions[id=passive_climbing_green_facades]"
+   }
+  },
+  {
+   "id": "solutions:passive_compressed_earth_envelope",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "Compressed-earth block envelope with designed insulation and heat release",
+   "originalId": "passive_compressed_earth_envelope",
+   "source": {
+    "file": "research/2026-10/passive_solutions.json",
+    "locator": "passive_solutions[id=passive_compressed_earth_envelope]"
+   }
+  },
+  {
+   "id": "solutions:passive_cool_roof_coating",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "Solar-reflective roof coatings",
+   "originalId": "passive_cool_roof_coating",
+   "source": {
+    "file": "research/2026-10/passive_solutions.json",
+    "locator": "passive_solutions[id=passive_cool_roof_coating]"
+   }
+  },
+  {
+   "id": "solutions:passive_cool_roof_membrane",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "Reflective single-ply roof membranes",
+   "originalId": "passive_cool_roof_membrane",
+   "source": {
+    "file": "research/2026-10/passive_solutions.json",
+    "locator": "passive_solutions[id=passive_cool_roof_membrane]"
+   }
+  },
+  {
+   "id": "solutions:passive_courtyard_airwell",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "Courtyards and open air wells",
+   "originalId": "passive_courtyard_airwell",
+   "source": {
+    "file": "research/2026-10/passive_solutions.json",
+    "locator": "passive_solutions[id=passive_courtyard_airwell]"
+   }
+  },
+  {
+   "id": "solutions:passive_cross_ventilation",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "Cross ventilation through connected openings",
+   "originalId": "passive_cross_ventilation",
+   "source": {
+    "file": "research/2026-10/passive_solutions.json",
+    "locator": "passive_solutions[id=passive_cross_ventilation]"
+   }
+  },
+  {
+   "id": "solutions:passive_earth_air_tunnel",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "Earth–air tunnels / buried-air heat exchangers",
+   "originalId": "passive_earth_air_tunnel",
+   "source": {
+    "file": "research/2026-10/passive_solutions.json",
+    "locator": "passive_solutions[id=passive_earth_air_tunnel]"
+   }
+  },
+  {
+   "id": "solutions:passive_elevated_breezeway",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "Raised-floor buildings and open breezeways",
+   "originalId": "passive_elevated_breezeway",
+   "source": {
+    "file": "research/2026-10/passive_solutions.json",
+    "locator": "passive_solutions[id=passive_elevated_breezeway]"
+   }
+  },
+  {
+   "id": "solutions:passive_external_awnings",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "External fabric awnings",
+   "originalId": "passive_external_awnings",
+   "source": {
+    "file": "research/2026-10/passive_solutions.json",
+    "locator": "passive_solutions[id=passive_external_awnings]"
+   }
+  },
+  {
+   "id": "solutions:passive_external_fabric_screens",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "Exterior fabric roller screens",
+   "originalId": "passive_external_fabric_screens",
+   "source": {
+    "file": "research/2026-10/passive_solutions.json",
+    "locator": "passive_solutions[id=passive_external_fabric_screens]"
+   }
+  },
+  {
+   "id": "solutions:passive_external_louvers",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "External louvers, including manually adjustable systems",
+   "originalId": "passive_external_louvers",
+   "source": {
+    "file": "research/2026-10/passive_solutions.json",
+    "locator": "passive_solutions[id=passive_external_louvers]"
+   }
+  },
+  {
+   "id": "solutions:passive_external_shutters",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "Operable exterior shutters",
+   "originalId": "passive_external_shutters",
+   "source": {
+    "file": "research/2026-10/passive_solutions.json",
+    "locator": "passive_solutions[id=passive_external_shutters]"
+   }
+  },
+  {
+   "id": "solutions:passive_false_ceiling",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "Secondary or false ceiling with an air gap",
+   "originalId": "passive_false_ceiling",
+   "source": {
+    "file": "research/2026-10/passive_solutions.json",
+    "locator": "passive_solutions[id=passive_false_ceiling]"
+   }
+  },
+  {
+   "id": "solutions:passive_fixed_window_overhangs",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "Fixed window overhangs/chajjas and side fins",
+   "originalId": "passive_fixed_window_overhangs",
+   "source": {
+    "file": "research/2026-10/passive_solutions.json",
+    "locator": "passive_solutions[id=passive_fixed_window_overhangs]"
+   }
+  },
+  {
+   "id": "solutions:passive_green_roof",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "Vegetated or green roof",
+   "originalId": "passive_green_roof",
+   "source": {
+    "file": "research/2026-10/passive_solutions.json",
+    "locator": "passive_solutions[id=passive_green_roof]"
+   }
+  },
+  {
+   "id": "solutions:passive_independent_roof_shade",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "Independent over-roof shade, including ventilated PV shade",
+   "originalId": "passive_independent_roof_shade",
+   "source": {
+    "file": "research/2026-10/passive_solutions.json",
+    "locator": "passive_solutions[id=passive_independent_roof_shade]"
+   }
+  },
+  {
+   "id": "solutions:passive_jaali_perforated_screens",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "External jaali/perforated screens",
+   "originalId": "passive_jaali_perforated_screens",
+   "source": {
+    "file": "research/2026-10/passive_solutions.json",
+    "locator": "passive_solutions[id=passive_jaali_perforated_screens]"
+   }
+  },
+  {
+   "id": "solutions:passive_low_e_secondary_glazing",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "Solar-control low-e glazing and secondary-glazing retrofits",
+   "originalId": "passive_low_e_secondary_glazing",
+   "source": {
+    "file": "research/2026-10/passive_solutions.json",
+    "locator": "passive_solutions[id=passive_low_e_secondary_glazing]"
+   }
+  },
+  {
+   "id": "solutions:passive_low_energy_roof_pond",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "Roof pond with intermittent water refresh (low-energy hybrid)",
+   "originalId": "passive_low_energy_roof_pond",
+   "source": {
+    "file": "research/2026-10/passive_solutions.json",
+    "locator": "passive_solutions[id=passive_low_energy_roof_pond]"
+   }
+  },
+  {
+   "id": "solutions:passive_night_flushing",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "Night flushing / night-purge ventilation",
+   "originalId": "passive_night_flushing",
+   "source": {
+    "file": "research/2026-10/passive_solutions.json",
+    "locator": "passive_solutions[id=passive_night_flushing]"
+   }
+  },
+  {
+   "id": "solutions:passive_radiant_barrier",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "Low-emissivity radiant barrier beneath roof or ceiling",
+   "originalId": "passive_radiant_barrier",
+   "source": {
+    "file": "research/2026-10/passive_solutions.json",
+    "locator": "passive_solutions[id=passive_radiant_barrier]"
+   }
+  },
+  {
+   "id": "solutions:passive_radiative_film",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "Passive radiative-cooling film or laminate (emerging)",
+   "originalId": "passive_radiative_film",
+   "source": {
+    "file": "research/2026-10/passive_solutions.json",
+    "locator": "passive_solutions[id=passive_radiative_film]"
+   }
+  },
+  {
+   "id": "solutions:passive_radiative_paint",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "Spectrally engineered daytime radiative-cooling paint (emerging)",
+   "originalId": "passive_radiative_paint",
+   "source": {
+    "file": "research/2026-10/passive_solutions.json",
+    "locator": "passive_solutions[id=passive_radiative_paint]"
+   }
+  },
+  {
+   "id": "solutions:passive_reflective_roof_tiles",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "White reflective tiles or china-mosaic roof finish",
+   "originalId": "passive_reflective_roof_tiles",
+   "source": {
+    "file": "research/2026-10/passive_solutions.json",
+    "locator": "passive_solutions[id=passive_reflective_roof_tiles]"
+   }
+  },
+  {
+   "id": "solutions:passive_reflective_walls",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "Solar-reflective/light-coloured exterior walls",
+   "originalId": "passive_reflective_walls",
+   "source": {
+    "file": "research/2026-10/passive_solutions.json",
+    "locator": "passive_solutions[id=passive_reflective_walls]"
+   }
+  },
+  {
+   "id": "solutions:passive_roof_bulk_insulation",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "Bulk roof insulation, including beneath metal sheets",
+   "originalId": "passive_roof_bulk_insulation",
+   "source": {
+    "file": "research/2026-10/passive_solutions.json",
+    "locator": "passive_solutions[id=passive_roof_bulk_insulation]"
+   }
+  },
+  {
+   "id": "solutions:passive_solar_control_window_films",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "Solar-control retrofit window films",
+   "originalId": "passive_solar_control_window_films",
+   "source": {
+    "file": "research/2026-10/passive_solutions.json",
+    "locator": "passive_solutions[id=passive_solar_control_window_films]"
+   }
+  },
+  {
+   "id": "solutions:passive_stack_ventilation",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "Stack ventilation with high and low openings",
+   "originalId": "passive_stack_ventilation",
+   "source": {
+    "file": "research/2026-10/passive_solutions.json",
+    "locator": "passive_solutions[id=passive_stack_ventilation]"
+   }
+  },
+  {
+   "id": "solutions:passive_terracotta_evaporative_screen",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "Wetted terracotta screen or water-wall module",
+   "originalId": "passive_terracotta_evaporative_screen",
+   "source": {
+    "file": "research/2026-10/passive_solutions.json",
+    "locator": "passive_solutions[id=passive_terracotta_evaporative_screen]"
+   }
+  },
+  {
+   "id": "solutions:passive_thermal_mass",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "Shaded thermal mass with a heat-rejection strategy",
+   "originalId": "passive_thermal_mass",
+   "source": {
+    "file": "research/2026-10/passive_solutions.json",
+    "locator": "passive_solutions[id=passive_thermal_mass]"
+   }
+  },
+  {
+   "id": "solutions:passive_ventilated_double_roof",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "Ventilated double-skin roof",
+   "originalId": "passive_ventilated_double_roof",
+   "source": {
+    "file": "research/2026-10/passive_solutions.json",
+    "locator": "passive_solutions[id=passive_ventilated_double_roof]"
+   }
+  },
+  {
+   "id": "solutions:passive_windcatcher",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "Windcatchers / badgirs / barjeel",
+   "originalId": "passive_windcatcher",
+   "source": {
+    "file": "research/2026-10/passive_solutions.json",
+    "locator": "passive_solutions[id=passive_windcatcher]"
+   }
+  },
+  {
+   "id": "solutions:passive_window_area_orientation",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "Climate-responsive window area and placement",
+   "originalId": "passive_window_area_orientation",
+   "source": {
+    "file": "research/2026-10/passive_solutions.json",
+    "locator": "passive_solutions[id=passive_window_area_orientation]"
+   }
+  },
+  {
+   "id": "solutions:system_ac_commissioning_controls",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "AC sizing, commissioning and operational controls",
+   "originalId": "system_ac_commissioning_controls",
+   "source": {
+    "file": "research/2026-10/active_solutions.json",
+    "locator": "active_solutions[id=system_ac_commissioning_controls]"
+   }
+  },
+  {
+   "id": "solutions:system_appliance_energy_labels",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "Comparable appliance energy labels and product registries",
+   "originalId": "system_appliance_energy_labels",
+   "source": {
+    "file": "research/2026-10/active_solutions.json",
+    "locator": "active_solutions[id=system_appliance_energy_labels]"
+   }
+  },
+  {
+   "id": "solutions:system_building_energy_codes",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "Building energy and environmental sustainability codes",
+   "originalId": "system_building_energy_codes",
+   "source": {
+    "file": "research/2026-10/active_solutions.json",
+    "locator": "active_solutions[id=system_building_energy_codes]"
+   }
+  },
+  {
+   "id": "solutions:system_bulk_procurement",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "Demand aggregation and bulk procurement of efficient cooling",
+   "originalId": "system_bulk_procurement",
+   "source": {
+    "file": "research/2026-10/active_solutions.json",
+    "locator": "active_solutions[id=system_bulk_procurement]"
+   }
+  },
+  {
+   "id": "solutions:system_chilled_water_storage",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "Stratified chilled-water thermal storage",
+   "originalId": "system_chilled_water_storage",
+   "source": {
+    "file": "research/2026-10/active_solutions.json",
+    "locator": "active_solutions[id=system_chilled_water_storage]"
+   }
+  },
+  {
+   "id": "solutions:system_cool_roof_policy",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "Cool-roof policies linked to building permissions and product performance",
+   "originalId": "system_cool_roof_policy",
+   "source": {
+    "file": "research/2026-10/active_solutions.json",
+    "locator": "active_solutions[id=system_cool_roof_policy]"
+   }
+  },
+  {
+   "id": "solutions:system_cooling_as_service",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "Cooling as a Service contracts",
+   "originalId": "system_cooling_as_service",
+   "source": {
+    "file": "research/2026-10/active_solutions.json",
+    "locator": "active_solutions[id=system_cooling_as_service]"
+   }
+  },
+  {
+   "id": "solutions:system_district_cooling",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "District cooling networks",
+   "originalId": "system_district_cooling",
+   "source": {
+    "file": "research/2026-10/active_solutions.json",
+    "locator": "active_solutions[id=system_district_cooling]"
+   }
+  },
+  {
+   "id": "solutions:system_ice_thermal_storage",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "Ice thermal storage for cooling",
+   "originalId": "system_ice_thermal_storage",
+   "source": {
+    "file": "research/2026-10/active_solutions.json",
+    "locator": "active_solutions[id=system_ice_thermal_storage]"
+   }
+  },
+  {
+   "id": "solutions:system_indoor_heat_monitoring_action",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "Indoor temperature and humidity monitoring linked to an action protocol",
+   "originalId": "system_indoor_heat_monitoring_action",
+   "source": {
+    "file": "research/2026-10/active_solutions.json",
+    "locator": "active_solutions[id=system_indoor_heat_monitoring_action]"
+   }
+  },
+  {
+   "id": "solutions:system_low_gwp_room_ac_transition",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "Transition to purpose-designed low-GWP room AC",
+   "originalId": "system_low_gwp_room_ac_transition",
+   "source": {
+    "file": "research/2026-10/active_solutions.json",
+    "locator": "active_solutions[id=system_low_gwp_room_ac_transition]"
+   }
+  },
+  {
+   "id": "solutions:system_minimum_energy_performance_standards",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "Minimum energy performance standards for cooling appliances",
+   "originalId": "system_minimum_energy_performance_standards",
+   "source": {
+    "file": "research/2026-10/active_solutions.json",
+    "locator": "active_solutions[id=system_minimum_energy_performance_standards]"
+   }
+  },
+  {
+   "id": "solutions:system_national_cooling_action_plans",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "National cooling action plans and cross-sector implementation roadmaps",
+   "originalId": "system_national_cooling_action_plans",
+   "source": {
+    "file": "research/2026-10/active_solutions.json",
+    "locator": "active_solutions[id=system_national_cooling_action_plans]"
+   }
+  },
+  {
+   "id": "solutions:system_on_bill_finance",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "On-bill financing and tariff-based cost recovery for efficient cooling",
+   "originalId": "system_on_bill_finance",
+   "source": {
+    "file": "research/2026-10/active_solutions.json",
+    "locator": "active_solutions[id=system_on_bill_finance]"
+   }
+  },
+  {
+   "id": "solutions:system_refrigerant_service_recovery",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "Leak prevention, refrigerant recovery and end-of-life management",
+   "originalId": "system_refrigerant_service_recovery",
+   "source": {
+    "file": "research/2026-10/active_solutions.json",
+    "locator": "active_solutions[id=system_refrigerant_service_recovery]"
+   }
+  },
+  {
+   "id": "solutions:active_circulating_liquid_vest",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "Circulating-liquid personal cooling vest",
+   "originalId": "active_circulating_liquid_vest",
+   "source": {
+    "file": "research/2026-10/active_solutions.json",
+    "locator": "active_solutions[id=active_circulating_liquid_vest]"
+   }
+  },
+  {
+   "id": "solutions:active_pcm_ice_vest",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "PCM or ice-pack cooling vest",
+   "originalId": "active_pcm_ice_vest",
+   "source": {
+    "file": "research/2026-10/active_solutions.json",
+    "locator": "active_solutions[id=active_pcm_ice_vest]"
+   }
+  },
+  {
+   "id": "solutions:nonphysical_acclimatisation",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "Gradual heat acclimatisation with protected work organisation",
+   "originalId": "nonphysical_acclimatisation",
+   "source": {
+    "file": "research/2026-10/policy_and_finance_solutions.json",
+    "locator": "policy_and_finance_solutions[id=nonphysical_acclimatisation]"
+   }
+  },
+  {
+   "id": "solutions:nonphysical_heat_death_certification",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "Heat-death investigation and consistent certification",
+   "originalId": "nonphysical_heat_death_certification",
+   "source": {
+    "file": "research/2026-10/policy_and_finance_solutions.json",
+    "locator": "policy_and_finance_solutions[id=nonphysical_heat_death_certification]"
+   }
+  },
+  {
+   "id": "solutions:nonphysical_heat_inspections",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "Heat-focused inspections and compliance follow-up",
+   "originalId": "nonphysical_heat_inspections",
+   "source": {
+    "file": "research/2026-10/policy_and_finance_solutions.json",
+    "locator": "policy_and_finance_solutions[id=nonphysical_heat_inspections]"
+   }
+  },
+  {
+   "id": "solutions:nonphysical_impact_based_warning",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "Locally calibrated impact-based heat-warning triggers",
+   "originalId": "nonphysical_impact_based_warning",
+   "source": {
+    "file": "research/2026-10/policy_and_finance_solutions.json",
+    "locator": "policy_and_finance_solutions[id=nonphysical_impact_based_warning]"
+   }
+  },
+  {
+   "id": "solutions:nonphysical_multilingual_migrant_access",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "Multilingual heat information and routes for migrant workers",
+   "originalId": "nonphysical_multilingual_migrant_access",
+   "source": {
+    "file": "research/2026-10/policy_and_finance_solutions.json",
+    "locator": "policy_and_finance_solutions[id=nonphysical_multilingual_migrant_access]"
+   }
+  },
+  {
+   "id": "solutions:nonphysical_occupational_standard",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "Enforceable occupational heat-protection duties",
+   "originalId": "nonphysical_occupational_standard",
+   "source": {
+    "file": "research/2026-10/policy_and_finance_solutions.json",
+    "locator": "policy_and_finance_solutions[id=nonphysical_occupational_standard]"
+   }
+  },
+  {
+   "id": "solutions:nonphysical_paid_recovery",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "Paid rest, shade and drinking-water protocols",
+   "originalId": "nonphysical_paid_recovery",
+   "source": {
+    "file": "research/2026-10/policy_and_finance_solutions.json",
+    "locator": "policy_and_finance_solutions[id=nonphysical_paid_recovery]"
+   }
+  },
+  {
+   "id": "solutions:nonphysical_service_procurement",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "Procure and verify an operating protection service",
+   "originalId": "nonphysical_service_procurement",
+   "source": {
+    "file": "research/2026-10/policy_and_finance_solutions.json",
+    "locator": "policy_and_finance_solutions[id=nonphysical_service_procurement]"
+   }
+  },
+  {
+   "id": "solutions:nonphysical_stopwork_grievance",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "Worker stop-work rights and heat grievance channels",
+   "originalId": "nonphysical_stopwork_grievance",
+   "source": {
+    "file": "research/2026-10/policy_and_finance_solutions.json",
+    "locator": "policy_and_finance_solutions[id=nonphysical_stopwork_grievance]"
+   }
+  },
+  {
+   "id": "solutions:nonphysical_worker_training",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "Worker and supervisor training linked to action",
+   "originalId": "nonphysical_worker_training",
+   "source": {
+    "file": "research/2026-10/policy_and_finance_solutions.json",
+    "locator": "policy_and_finance_solutions[id=nonphysical_worker_training]"
+   }
+  },
+  {
+   "id": "solutions:nonphysical_workhour_changes",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "Reschedule work and reduce peak-heat task exposure",
+   "originalId": "nonphysical_workhour_changes",
+   "source": {
+    "file": "research/2026-10/policy_and_finance_solutions.json",
+    "locator": "policy_and_finance_solutions[id=nonphysical_workhour_changes]"
+   }
+  },
+  {
+   "id": "solutions:passive_crop_agroforestry",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "Shade-tree agroforestry for crops",
+   "originalId": "passive_crop_agroforestry",
+   "source": {
+    "file": "research/2026-10/passive_solutions.json",
+    "locator": "passive_solutions[id=passive_crop_agroforestry]"
+   }
+  },
+  {
+   "id": "solutions:passive_crop_shade_nets",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "Shade-net structures for crop microclimate protection",
+   "originalId": "passive_crop_shade_nets",
+   "source": {
+    "file": "research/2026-10/passive_solutions.json",
+    "locator": "passive_solutions[id=passive_crop_shade_nets]"
+   }
+  },
+  {
+   "id": "solutions:passive_livestock_shade_structures",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "Artificial shade shelters for livestock",
+   "originalId": "passive_livestock_shade_structures",
+   "source": {
+    "file": "research/2026-10/passive_solutions.json",
+    "locator": "passive_solutions[id=passive_livestock_shade_structures]"
+   }
+  },
+  {
+   "id": "solutions:passive_organic_soil_mulch",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "Organic residue mulch for cooler crop root zones",
+   "originalId": "passive_organic_soil_mulch",
+   "source": {
+    "file": "research/2026-10/passive_solutions.json",
+    "locator": "passive_solutions[id=passive_organic_soil_mulch]"
+   }
+  },
+  {
+   "id": "solutions:passive_silvopasture",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "Silvopasture: trees integrated with grazing livestock",
+   "originalId": "passive_silvopasture",
+   "source": {
+    "file": "research/2026-10/passive_solutions.json",
+    "locator": "passive_solutions[id=passive_silvopasture]"
+   }
+  },
+  {
+   "id": "solutions:passive_permeable_pavements",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "Permeable pavements retaining rainfall for evaporative surface cooling",
+   "originalId": "passive_permeable_pavements",
+   "source": {
+    "file": "research/2026-10/passive_solutions.json",
+    "locator": "passive_solutions[id=passive_permeable_pavements]"
+   }
+  },
+  {
+   "id": "solutions:passive_schoolyard_greening",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "Schoolyard greening, depaving and shade as a coordinated retrofit",
+   "originalId": "passive_schoolyard_greening",
+   "source": {
+    "file": "research/2026-10/passive_solutions.json",
+    "locator": "passive_solutions[id=passive_schoolyard_greening]"
+   }
+  },
+  {
+   "id": "solutions:passive_street_trees",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "Street trees and retained mature canopy",
+   "originalId": "passive_street_trees",
+   "source": {
+    "file": "research/2026-10/passive_solutions.json",
+    "locator": "passive_solutions[id=passive_street_trees]"
+   }
+  },
+  {
+   "id": "solutions:nonphysical_school_heat_operations",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "School heat operating plans, water access and escalation",
+   "originalId": "nonphysical_school_heat_operations",
+   "source": {
+    "file": "research/2026-10/policy_and_finance_solutions.json",
+    "locator": "policy_and_finance_solutions[id=nonphysical_school_heat_operations]"
+   }
+  },
+  {
+   "id": "solutions:nonphysical_school_timetables",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "Heat-responsive school timetables and activity changes",
+   "originalId": "nonphysical_school_timetables",
+   "source": {
+    "file": "research/2026-10/policy_and_finance_solutions.json",
+    "locator": "policy_and_finance_solutions[id=nonphysical_school_timetables]"
+   }
+  },
+  {
+   "id": "solutions:active_solar_direct_vaccine_fridge",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "Solar-direct-drive vaccine refrigeration",
+   "originalId": "active_solar_direct_vaccine_fridge",
+   "source": {
+    "file": "research/2026-10/active_solutions.json",
+    "locator": "active_solutions[id=active_solar_direct_vaccine_fridge]"
+   }
+  },
+  {
+   "id": "solutions:nonphysical_heat_illness_surveillance",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "Timely heat-illness and death surveillance",
+   "originalId": "nonphysical_heat_illness_surveillance",
+   "source": {
+    "file": "research/2026-10/policy_and_finance_solutions.json",
+    "locator": "policy_and_finance_solutions[id=nonphysical_heat_illness_surveillance]"
+   }
+  },
+  {
+   "id": "solutions:nonphysical_readiness_drills",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "Pre-season drills and operational handovers",
+   "originalId": "nonphysical_readiness_drills",
+   "source": {
+    "file": "research/2026-10/policy_and_finance_solutions.json",
+    "locator": "policy_and_finance_solutions[id=nonphysical_readiness_drills]"
+   }
+  },
+  {
+   "id": "solutions:nonphysical_surge_referral",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "Heat surge staffing, triage and referral coordination",
+   "originalId": "nonphysical_surge_referral",
+   "source": {
+    "file": "research/2026-10/policy_and_finance_solutions.json",
+    "locator": "policy_and_finance_solutions[id=nonphysical_surge_referral]"
+   }
+  },
+  {
+   "id": "solutions:system_demand_flexibility",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "Demand response and scheduled flexible loads to relieve heat-period peaks",
+   "originalId": "system_demand_flexibility",
+   "source": {
+    "file": "research/2026-10/active_solutions.json",
+    "locator": "active_solutions[id=system_demand_flexibility]"
+   }
+  },
+  {
+   "id": "solutions:system_freeze_preventive_transport",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "Validated cold transport: freeze-preventive vaccine carriers",
+   "originalId": "system_freeze_preventive_transport",
+   "source": {
+    "file": "research/2026-10/active_solutions.json",
+    "locator": "active_solutions[id=system_freeze_preventive_transport]"
+   }
+  },
+  {
+   "id": "solutions:system_health_critical_power",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "Resilient power for health-facility cooling and cold-chain loads",
+   "originalId": "system_health_critical_power",
+   "source": {
+    "file": "research/2026-10/active_solutions.json",
+    "locator": "active_solutions[id=system_health_critical_power]"
+   }
+  },
+  {
+   "id": "solutions:system_water_power_resilience",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "Solar/hybrid pumping with water storage for resilient water service",
+   "originalId": "system_water_power_resilience",
+   "source": {
+    "file": "research/2026-10/active_solutions.json",
+    "locator": "active_solutions[id=system_water_power_resilience]"
+   }
+  },
+  {
+   "id": "solutions:nonphysical_clinic_readiness",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "Heat-ready clinic protocols and staff capability",
+   "originalId": "nonphysical_clinic_readiness",
+   "source": {
+    "file": "research/2026-10/policy_and_finance_solutions.json",
+    "locator": "policy_and_finance_solutions[id=nonphysical_clinic_readiness]"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "site:research/2026-12/heat-businesses/wave-a/records.json",
+   "kind": "site-file",
+   "title": "research/2026-12/heat-businesses/wave-a/records.json",
+   "file": "research/2026-12/heat-businesses/wave-a/records.json",
+   "checked": "site file"
+  },
+  {
+   "id": "site:research/2026-12/heat-businesses/wave-b/records.json",
+   "kind": "site-file",
+   "title": "research/2026-12/heat-businesses/wave-b/records.json",
+   "file": "research/2026-12/heat-businesses/wave-b/records.json",
+   "checked": "site file"
+  },
+  {
+   "id": "site:research/2026-10/economy/businesses.json",
+   "kind": "site-file",
+   "title": "research/2026-10/economy/businesses.json",
+   "file": "research/2026-10/economy/businesses.json",
+   "checked": "site file"
+  },
+  {
+   "id": "site:research/2026-12/heat-businesses/wave-c/records.json",
+   "kind": "site-file",
+   "title": "research/2026-12/heat-businesses/wave-c/records.json",
+   "file": "research/2026-12/heat-businesses/wave-c/records.json",
+   "checked": "site file"
+  },
+  {
+   "id": "site:data/core/LIVE_CITIES.json",
+   "kind": "site-file",
+   "title": "data/core/LIVE_CITIES.json",
+   "file": "data/core/LIVE_CITIES.json",
+   "checked": "site file"
+  },
+  {
+   "id": "site:research/india-hap-archive/India_HAP_Combined_Verified.json",
+   "kind": "site-file",
+   "title": "research/india-hap-archive/India_HAP_Combined_Verified.json",
+   "file": "research/india-hap-archive/India_HAP_Combined_Verified.json",
+   "checked": "site file"
+  },
+  {
+   "id": "site:research/2026-10/policy_and_finance_solutions.json",
+   "kind": "site-file",
+   "title": "research/2026-10/policy_and_finance_solutions.json",
+   "file": "research/2026-10/policy_and_finance_solutions.json",
+   "checked": "site file"
+  }
+ ]
+}

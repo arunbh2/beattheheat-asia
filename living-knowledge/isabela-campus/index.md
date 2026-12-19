@@ -147,6 +147,8 @@ Cross-sectional survey of students, with school managers as key informants. Isab
 - How does care continue through a heatwave?[Read care through heat](https://beattheheat.asia/care-through-heat/)
 - What else is documented for heat in the Philippines?[Read the Philippines heat snapshot](https://beattheheat.asia/countries/philippines/)
 
+Terms used for this record in the shared language for heat: [Humid climate](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000221/) (what the record describes); [Humid heat](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000004/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
+
 A documented local practice is described as its sources report it; a link here is a place to read further, not evidence that the practice works elsewhere.
 
 ---

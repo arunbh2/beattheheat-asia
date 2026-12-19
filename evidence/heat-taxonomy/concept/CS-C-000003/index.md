@@ -5,7 +5,7 @@ Licence: CC BY 4.0
 
 > Hot night: A night when the air does not cool enough for bodies and rooms to recover from the day's heat.
 
-[Working edition 0.1.0-beta.2, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.3, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 Kinds of heat
 
@@ -21,7 +21,18 @@ Kinds of heat
 
 ## Where this term is used
 
-No record in this edition is classified with this term yet. That means not yet reviewed, not none.
+Records classified with this term by a recorded decision: 4 in all. A classification says what a record describes; it is not evidence that anything was delivered or worked.
+
+### Local practices (4)
+
+- [Summer nights on rooftops and lawns, and tree shade by day, in Faisalabad's low-income neighbourhoods](https://beattheheat.asia/living-knowledge/faisalabad-rooftop-nights/)
+The record's own heat_type field reads "hot-nights", which the lookup maps to Hot night. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Wetting floors with water or mud in a Delhi resettlement colony](https://beattheheat.asia/living-knowledge/floor-wetting/)
+The record's own heat_type field reads "hot-nights", which the lookup maps to Hot night. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Fans and hot nights indoors in Makassar's informal settlements](https://beattheheat.asia/living-knowledge/makassar-fans-nights/)
+The record's own heat_type field reads "hot-nights", which the lookup maps to Hot night. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Sleeping on the floor or outdoors on hot nights](https://beattheheat.asia/living-knowledge/sleeping-cool/)
+The record's own heat_type field reads "hot-nights", which the lookup maps to Hot night. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
 
 ## Connections
 
@@ -81,7 +92,7 @@ Working on one of these for a project? [Name what you still need to know](https:
 
 **Also called**: warm night; tropical night
 
-**Version**: Term version 0.1.0, in working edition 0.1.0-beta.2.
+**Version**: Term version 0.1.0, in working edition 0.1.0-beta.3.
 
 **Permanent address**: [https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000003/](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000003/), identifier CS-C-000003
 

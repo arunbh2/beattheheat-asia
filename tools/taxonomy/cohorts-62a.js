@@ -39,8 +39,12 @@ function load() {
 function run() {
   const { T, snap, pub, reg, cb, side } = load();
   const controls = (() => { const f = path.join(L.DATA, "review", "batch-04a.json"); return fs.existsSync(f) ? L.readJSON(f).items.filter(i => i.group === "control").map(i => ({ id: i.id, record: String(i.record), concept: i.proposed && i.proposed.id })) : []; })();
-  const published = new Map(); for (const a of snap.assignments || []) published.set(a.record.replace(/^solution:/, "solutions:"), (published.get(a.record) || 0) + 1);
-  const pubPairs = new Set((snap.assignments || []).map(a => a.record + "→" + a.concept));
+  // one spelling for record keys (D-0057 wrote solution:, the collections write solutions:)
+  const rk = k => String(k).replace(/^solution:/, "solutions:");
+  const published = new Map(); for (const a of snap.assignments || []) published.set(rk(a.record), (published.get(rk(a.record)) || 0) + 1);
+  const refOf = new Map(T.assignments.map(a => [a.id, a.reviewRef || ""]));
+  const pubPairs = new Map((snap.assignments || []).map(a => [rk(a.record) + "→" + a.concept, refOf.get(a.id) || ""]));
+  const pubTags = new Map(); for (const a of snap.assignments || []) { const c = rk(a.record).split(":")[0]; pubTags.set(c, (pubTags.get(c) || 0) + 1); }
   const cohorts = new Map(), report = [];
   for (const col of CL.COLLECTIONS) {
     const s = side[col.name] || { records: [], direct: [], candidates: [] };
@@ -50,12 +54,11 @@ function run() {
     const changed = now.filter(r => stored.has(r.key) && stored.get(r.key).sourceHash !== r.sourceHash).map(r => r.key);
     const label = r => require("./assign-61.js").labelOf(col, r);
     const labels = new Map(rows.map(r => [col.name + ":" + r.id, label(r)]));
-    const tally = { collection: col.name, name: NAMED[col.name] || col.name, eligible: rows.length, processed: now.length, approved: 0, exact: 0, exactPublicTerm: 0,
+    const tally = { collection: col.name, name: NAMED[col.name] || col.name, eligible: rows.length, processed: now.length, approved: pubTags.get(col.name) || 0, exact: 0, exactPublicTerm: 0,
       ambiguous: 0, unsupported: 0, awaiting: 0, connected: 0, changedSinceSidecar: changed.length, unmatched: 0, excluded: ex.size };
     const awaiting = new Set();
     for (const r of now) {
       const dir = r.assignments.filter(a => a.method === "direct"), inf = r.assignments.filter(a => a.method !== "direct");
-      if (dir.some(a => a.status === "approved")) tally.approved++;
       if (published.has(r.key)) tally.connected++;
       if (dir.length) tally.exact++;
       if (inf.length || r.open.length) tally.ambiguous++;
@@ -67,12 +70,13 @@ function run() {
         const field = String(a.field), key = [col.name, field, vals.join(" | "), a.concept].join("§");
         const c = pub.get(a.concept), held = !c;
         const ctl = controls.find(x => x.record.replace(/^solutions:/, "solution:") === r.key.replace(/^solutions:/, "solution:") && x.concept === a.concept);
-        if (!held && !ctl) { anyPublic = true; awaiting.add(r.key); }
+        const done = pubPairs.has(rk(r.key) + "→" + a.concept);
+        if (!held && !ctl) { anyPublic = true; if (!done) awaiting.add(r.key); }
         if (!cohorts.has(key)) cohorts.set(key, { collection: col.name, field, values: vals, kind: field === "(collection)" ? "collection membership" : "controlled field value", concept: a.concept,
           term: c ? c.prefLabel || c.label : (reg.get(a.concept) || {}).prefLabel || null, definition: c ? c.definition || "" : null,
           state: held ? "blocked: the term is not in the public edition" : "ready for a decision", rule: a.reason, members: [], controls: [] });
         const k = cohorts.get(key);
-        if (ctl) k.controls.push({ record: r.key, control: ctl.id }); else k.members.push(Object.assign({ record: r.key, label: labels.get(r.key) || r.key, sourceHash: r.sourceHash }, pubPairs.has(r.key.replace(/^solutions:/, "solution:") + "→" + a.concept) ? { alreadyPublic: true } : {}));
+        if (ctl) k.controls.push({ record: r.key, control: ctl.id }); else k.members.push(Object.assign({ record: r.key, label: labels.get(r.key) || r.key, sourceHash: r.sourceHash }, done ? { alreadyPublic: true, decision: pubPairs.get(rk(r.key) + "→" + a.concept) } : {}));
       }
       if (anyPublic) tally.exactPublicTerm++;
     }
@@ -81,8 +85,14 @@ function run() {
   }
   // near misses: other values of the same field, in the same collection, that the lookup does not map to this term
   const all = [...cohorts.values()].sort((a, b) => a.collection < b.collection ? -1 : a.collection > b.collection ? 1 : a.field < b.field ? -1 : a.field > b.field ? 1 : a.concept < b.concept ? -1 : 1);
-  all.forEach((k, i) => {
-    k.id = "K-" + String(i + 1).padStart(3, "0");
+  // stable ids: a cohort keeps the id it had in the first packet (01f16fcaa0efa0d0, frozen beside the cohorts); a new
+  // cohort takes the next free number, so an owner instruction that names K-nnn never points at another group later
+  const frozen = (() => { const f = path.join(OUT, "packet-01f16fcaa0efa0d0.json"); return fs.existsSync(f) ? L.readJSON(f).cohorts : []; })();
+  const keyOf = k => [k.collection, k.field, k.values.join(" | "), k.concept].join("§"), oldId = new Map(frozen.map(k => [keyOf(k), k.id]));
+  let next = frozen.reduce((n, k) => Math.max(n, +k.id.slice(2)), 0);
+  all.forEach(k => { k.id = oldId.get(keyOf(k)) || "K-" + String(++next).padStart(3, "0"); });
+  all.sort((a, b) => a.id < b.id ? -1 : 1);
+  all.forEach(k => {
     k.members.sort((a, b) => a.record < b.record ? -1 : 1);
     k.count = k.members.length;
     k.examples = k.members.slice(0, 3).map(m => m.label);
@@ -91,10 +101,12 @@ function run() {
       ? `Every record in this collection is a kind of ${k.term || k.concept}. The tag says what the record is; it does not report delivery, effectiveness or measured outcomes.`
       : `The record's own ${k.field} field reads ${k.values.map(v => '"' + v + '"').join(" and ")}, which the lookup maps to ${k.term || k.concept}. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.`;
     k.hash = sha16([k.collection, k.field, k.values, k.concept, k.members]);
+    k.open = k.members.filter(m => !m.alreadyPublic).length;
+    if (k.count && !k.open) k.state = "decided: every member is published (" + [...new Set(k.members.map(m => m.decision))].join(", ") + ")";
   });
-  const ready = all.filter(k => k.state.startsWith("ready") && k.count);
+  const ready = all.filter(k => k.state.startsWith("ready") && k.open);
   const totals = report.reduce((t, r) => { for (const [k, v] of Object.entries(r)) if (typeof v === "number") t[k] = (t[k] || 0) + v; return t; }, {});
-  const packet = { version: "6.2A-1", cohorts: ready.length, members: ready.reduce((n, k) => n + k.count, 0), records: new Set(ready.flatMap(k => k.members.map(m => m.record))).size, hash: sha16(ready.map(k => [k.id, k.hash])) };
+  const packet = { version: "6.2A-2", cohorts: ready.length, members: ready.reduce((n, k) => n + k.open, 0), records: new Set(ready.flatMap(k => k.members.filter(m => !m.alreadyPublic).map(m => m.record))).size, hash: sha16(ready.map(k => [k.id, k.hash])) };
   return { report, totals, cohorts: all, ready, packet, publishedRecords: published.size };
 }
 

@@ -115,6 +115,14 @@ function landing(rel, n, e) {
 function explorer(D, rel) {
   const by = new Map(D.concepts.map(c => [c.id, c]));
   const used = AS.targets(D.assignments), doors = DW.manifest().on;
+  // records grouped by the collection they come from, so one large collection never hides another; up to USED_EACH per group
+  const COLL = [["solution", "Solutions"], ["lk_practices", "Local practices"], ["cities", "Cities"], ["hap_archive", "India heat action plans"], ["loops", "Vicious cycles"], ["businesses", "Businesses"]];
+  const USED_EACH = 12, USED_SHOWN = USED_EACH;
+  const collOf = r => { const k = r.split(":")[0].replace(/^solutions$/, "solution"); return COLL.find(x => x[0] === k) ? k : "other"; };
+  const usedGroups = rows => [...COLL, ["other", "Other records"]].map(([k, name]) => {
+    const g = rows.filter(u => collOf(u.record) === k).sort((a, b) => (b.record.startsWith("solution:") ? 1 : 0) - (a.record.startsWith("solution:") ? 1 : 0)); if (!g.length) return "";
+    return `<h3>${esc(name)} (${g.length})</h3><ul>${g.slice(0, USED_EACH).map(u => `<li>${u.page ? `<a href="${esc(u.page)}">${esc(u.label)}</a>` : esc(u.label)}<br><span class="tx-sec">${esc(u.meaning)}</span></li>`).join("")}</ul>${g.length > USED_EACH ? `<p class="tx-sec">${g.length - USED_EACH} more in this group.</p>` : ""}`;
+  }).join("");
   const reads = c => doors ? DW.termLinks({ refs: c.refs.map(r => ({ sourceId: r.s, locator: r.at })) }) : [];
   const readsHtml = (list, say) => list.length ? `<h2>Read it on Common Shade</h2><p class="tx-sec">${esc(say)}</p><ul class="tx-chips">${list.map(l => `<li><a href="${esc(l.url)}">${esc(l.say.charAt(0).toUpperCase() + l.say.slice(1))}</a></li>`).join("")}</ul>` : "";
   const GR = WALK.build({ concepts: D.concepts, statements: [] });
@@ -143,7 +151,7 @@ function explorer(D, rel) {
     const m = D.meta.get(c.id);
     if (!m) throw new Error(`heat taxonomy: no version or address for ${c.id}`);
     const answered = rows.filter(r => !r.empty), open = rows.filter(r => r.empty);
-    const usedHtml = (used[c.id] || []).length ? `<p class="tx-sec">Records classified with this term by a recorded decision. A classification says what a record describes; it is not evidence that anything was delivered or worked.</p><ul>${used[c.id].slice(0, 40).map(u => `<li>${u.page ? `<a href="${esc(u.page)}">${esc(u.label)}</a>` : esc(u.label)}<br><span class="tx-sec">${esc(u.meaning)}</span></li>`).join("")}</ul>${used[c.id].length > 40 ? `<p class="tx-sec">${used[c.id].length - 40} more records carry this term. Every one is listed in the <a href="${H.BASE}connections/record-index.json">record index</a>.</p>` : ""}` : `<p class="tx-sec">No record in this edition is classified with this term yet. That means not yet reviewed, not none.</p>`;
+    const usedHtml = (used[c.id] || []).length ? `<p class="tx-sec">Records classified with this term by a recorded decision: ${used[c.id].length} in all. A classification says what a record describes; it is not evidence that anything was delivered or worked.</p>${usedGroups(used[c.id])}${used[c.id].length > USED_SHOWN ? `<p class="tx-sec">Every record is listed in the <a href="${H.BASE}connections/record-index.json">record index</a>.</p>` : ""}` : `<p class="tx-sec">No record in this edition is classified with this term yet. That means not yet reviewed, not none.</p>`;
     out[`concept/${c.id}`] = { title: c.l, desc: `${c.l}: ${c.def}`, page: "concept",
       body: wrap(rel, [top, [H.BASE + "facet/" + c.d + "/", W.FACETS[c.d].name], [null, c.l]], `<p class="tx-kick">${esc(W.FACETS[c.d].name)}</p><h1>${esc(c.l)}</h1>
 ${answered.map(q).join("")}
@@ -162,7 +170,7 @@ ${open.length ? `<details><summary>The ${open.length} open questions</summary><u
   }
   // A to Z
   const az = WALK.alphabetic(GR);
-  const azHtml = Object.keys(az).map(k => `<h3>${esc(k)}</h3><ul class="tx-chips">${az[k].map(c => `<li>${link(c.id)}</li>`).join("")}</ul>`).join("");
+  const azHtml = Object.keys(az).map(k => `<h3>${esc(k)}</h3><ul class="tx-chips">${az[k].map(c => `<li>${link(c.id)}${(used[c.id] || []).length ? ` <span class="tx-sec">(${used[c.id].length} record${used[c.id].length === 1 ? "" : "s"})</span>` : ""}</li>`).join("")}</ul>`).join("");
   out.concept = { title: "Every term, A to Z", desc: `Every term in ${H.TITLE}, from A to Z.`, page: "terms",
     body: wrap(rel, [top, [null, "Every term"]], `<h1>Every term, A to Z</h1><p class="tx-sec">${D.concepts.length} terms. Each has its own page with a definition and its connections.</p>${azHtml}`) };
   out.facet = { title: "Sixteen ways of looking", desc: `The sixteen facets of ${H.TITLE}.`, page: "facets",
@@ -175,7 +183,7 @@ ${open.length ? `<details><summary>The ${open.length} open questions</summary><u
 <h2>Where would you like to start?</h2><ul class="tx-doors">${W.START.map(s => `<li><a href="${H.BASE}facet/${s.id}/"><strong>${esc(s.label)}</strong><span>${esc(W.FACETS[s.id].ask)}</span></a></li>`).join("")}</ul>
 <details><summary>More ways in</summary><ul class="tx-chips">${Object.keys(W.FACETS).filter(d => !W.START.some(s => s.id === d)).map(d => `<li><a href="${H.BASE}facet/${d}/">${esc(W.FACETS[d].name)}</a></li>`).join("")}</ul></details>
 <h2>How terms connect, in plain words</h2><dl class="tx-rel">${H.RELATIONS.map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join("")}</dl>
-<details><summary>Every term from A to Z</summary>${azHtml}</details>`) };
+<details><summary>Every term from A to Z</summary><p class="tx-sec">A number beside a term counts the records classified with it by a recorded decision; it is not evidence that anything was delivered or worked.</p>${azHtml}</details>`) };
   return out;
 }
 
@@ -237,8 +245,24 @@ function recordIndex(snap, rel) {
     edition: rel.version, releaseDate: rel.releaseDate, contentVersion: rel.contentVersion, schema: "application-schema.json",
     meaning: "Which records the public edition classifies with which terms, and the way back from a term to its records. A classification says what a record describes; it is not evidence that anything was delivered or worked. A collection marked not yet classified has not been reviewed; that is not the same as no match.",
     counts: { records: records.length, classifications: records.reduce((n, r) => n + r.concepts.length, 0), assertions: snap.assertions.length, mappings: snap.mappings.length },
-    collections, records, concepts };
+    collections, records, concepts, assertions: statements(snap, { records }) };
 }
+// evidence statements the edition publishes, read for people: each end named, the study as cited, the decision behind it
+function statements(snap, ix) {
+  const SG = require("./source-gate.js"), sc = GS.schema();
+  let reg = {}; try { reg = L.readJSON(path.join(L.DATA, "registry", "approvals.json")).records || {}; } catch (e) { /* none */ }
+  const byRec = new Map((ix ? ix.records : []).map(r => [r.record, r]));
+  return snap.assertions.map(a => {
+    const subj = byRec.get(a.subject), p = sc.predicates.find(x => x.id === a.predicate);
+    const sid = String(a.object).replace(/^study:/, ""), st = /^study:/.test(a.object) ? SG.get(sid) : null;
+    return { id: a.id, uri: a.uri, subject: a.subject, subjectLabel: subj ? subj.label : a.subject, subjectPage: subj ? subj.page : null,
+      predicate: a.predicate, reads: p ? p.meaning : a.predicate, object: a.object,
+      study: st && st.ok ? { title: st.title, publisher: st.publisher, year: st.year, url: st.url } : null,
+      claim: a.claim, scope: a.scope, period: a.period, certainty: a.certainty, limitation: a.limitation, decision: (reg[a.id] || {}).decision || null };
+  });
+}
+const statementHtml = s => `<li><p><strong>${s.subjectPage ? `<a href="${esc(s.subjectPage)}">${esc(s.subjectLabel)}</a>` : esc(s.subjectLabel)}</strong> ${esc(s.reads)} ${s.study ? `<a href="${esc(s.study.url)}" rel="noopener">${esc(s.study.title)}</a> (${esc(s.study.publisher)}, ${esc(s.study.year)})` : `<code>${esc(s.object)}</code>`}.</p>
+<p>${esc(s.claim)}</p><dl class="tx-dl"><dt>Where and what</dt><dd>${esc(s.scope)}</dd><dt>When</dt><dd>${esc(s.period)}</dd><dt>Certainty</dt><dd>${esc(s.certainty)}</dd><dt>Limitation</dt><dd>${esc(s.limitation)}</dd>${s.decision ? `<dt>Recorded decision</dt><dd>${esc(s.decision)}</dd>` : ""}</dl></li>`;
 function connections(snap, rel, n) {
   const sc = GS.schema(), ix = recordIndex(snap, rel);
   const files = { "application-schema.json": JSON.stringify(Object.assign({ edition: rel.version }, sc), null, 1) + "\n", "data-dictionary.csv": GS.dictionaryCsv(sc), "record-index.json": JSON.stringify(ix, null, 1) + "\n" };
@@ -247,6 +271,7 @@ function connections(snap, rel, n) {
   const body = wrap(rel, [top, [null, C.title]], `<h1>${esc(C.title)}</h1><p class="tx-lede">${esc(C.lede)}</p>
 <section aria-labelledby="k-h"><h2 id="k-h">${esc(C.kindsH)}</h2><div class="tx-lanes">${C.kinds.map(([k, h, say]) => `<div class="tx-lane"><p class="tx-kind">${esc(h)}</p><p><strong>${k === "navigation" ? esc(C.navCount) : k === "assignment" ? esc(C.count(ix.counts.classifications, ix.counts.records)) : k === "assertion" ? esc(C.none(ix.counts.assertions, "evidence statements")) : esc(C.none(ix.counts.mappings, "external mappings"))}</strong></p><p class="tx-sec">${esc(say)}</p></div>`).join("")}</div></section>
 <section aria-labelledby="rt-h"><h2 id="rt-h">${esc(C.roundH)}</h2>${ex ? `<ol><li>${esc(C.round[0])} <a href="${esc(ex.page || "#")}">${esc(ex.label)}</a> (<code>${esc(ex.record)}</code>).</li><li>${esc(C.round[1])} ${ex.concepts.map(c => `<a href="${conceptUrl(c.id)}">${esc(c.label)}</a> (${esc(c.field)}: "${esc(c.quote)}")`).join("; ")}.</li><li>${esc(C.round[2])}</li></ol><p class="tx-sec">${esc(ex.concepts[0].meaning)}</p>` : `<p>${esc(C.noRound)}</p>`}</section>
+${ix.assertions.length ? `<section aria-labelledby="st-h"><h2 id="st-h">${esc(C.stH)}</h2><p class="tx-sec">${esc(C.stSay)}</p><ul class="tx-st">${ix.assertions.map(statementHtml).join("")}</ul></section>` : ""}
 <section aria-labelledby="col-h"><h2 id="col-h">${esc(C.colH)}</h2><p class="tx-sec">${esc(C.colSay(notYet.length, ix.collections.length))}</p>
 <div class="w" role="region" aria-label="${esc(C.colH)}" tabindex="0"><table><thead><tr><th scope="col">Collection</th><th scope="col">Records read</th><th scope="col">Classified in this edition</th><th scope="col">State</th></tr></thead><tbody>${ix.collections.map(c => `<tr><td>${esc(c.name)}</td><td>${c.recordsRead}</td><td>${c.classified}</td><td>${esc(c.state)}</td></tr>`).join("")}</tbody></table></div></section>
 <section aria-labelledby="p-h"><h2 id="p-h">${esc(C.predH)}</h2><p class="tx-sec">${esc(C.predSay)}</p>

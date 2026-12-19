@@ -5,7 +5,7 @@ Licence: CC BY 4.0
 
 > Urban setting: A city or town.
 
-[Working edition 0.1.0-beta.2, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.3, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 Place and conditions
 
@@ -21,7 +21,38 @@ Place and conditions
 
 ## Where this term is used
 
-No record in this edition is classified with this term yet. That means not yet reviewed, not none.
+Records classified with this term by a recorded decision: 25 in all. A classification says what a record describes; it is not evidence that anything was delivered or worked.
+
+### Cities (25)
+
+- [Ahmedabad](https://beattheheat.asia/cities/ahmedabad/)
+Every record in this collection is a kind of Urban setting. The tag says what the record is; it does not report delivery, effectiveness or measured outcomes.
+- [Akola](https://beattheheat.asia/cities/akola/)
+Every record in this collection is a kind of Urban setting. The tag says what the record is; it does not report delivery, effectiveness or measured outcomes.
+- [Bangkok](https://beattheheat.asia/cities/bangkok/)
+Every record in this collection is a kind of Urban setting. The tag says what the record is; it does not report delivery, effectiveness or measured outcomes.
+- [Bengaluru](https://beattheheat.asia/cities/bengaluru/)
+Every record in this collection is a kind of Urban setting. The tag says what the record is; it does not report delivery, effectiveness or measured outcomes.
+- [Bhubaneswar](https://beattheheat.asia/cities/bhubaneswar/)
+Every record in this collection is a kind of Urban setting. The tag says what the record is; it does not report delivery, effectiveness or measured outcomes.
+- [Chattogram](https://beattheheat.asia/cities/chattogram/)
+Every record in this collection is a kind of Urban setting. The tag says what the record is; it does not report delivery, effectiveness or measured outcomes.
+- [Chennai](https://beattheheat.asia/cities/chennai/)
+Every record in this collection is a kind of Urban setting. The tag says what the record is; it does not report delivery, effectiveness or measured outcomes.
+- [Chiang Mai](https://beattheheat.asia/cities/chiangmai/)
+Every record in this collection is a kind of Urban setting. The tag says what the record is; it does not report delivery, effectiveness or measured outcomes.
+- [Colombo](https://beattheheat.asia/cities/colombo/)
+Every record in this collection is a kind of Urban setting. The tag says what the record is; it does not report delivery, effectiveness or measured outcomes.
+- [Delhi](https://beattheheat.asia/cities/delhi/)
+Every record in this collection is a kind of Urban setting. The tag says what the record is; it does not report delivery, effectiveness or measured outcomes.
+- [Dhaka](https://beattheheat.asia/cities/dhaka/)
+Every record in this collection is a kind of Urban setting. The tag says what the record is; it does not report delivery, effectiveness or measured outcomes.
+- [Hanoi](https://beattheheat.asia/cities/hanoi/)
+Every record in this collection is a kind of Urban setting. The tag says what the record is; it does not report delivery, effectiveness or measured outcomes.
+
+13 more in this group.
+
+Every record is listed in the [record index](https://beattheheat.asia/evidence/heat-taxonomy/connections/record-index.json).
 
 ## Connections
 
@@ -78,7 +109,7 @@ Working on one of these for a project? [Name what you still need to know](https:
 
 **Also called**: No other names recorded.
 
-**Version**: Term version 0.1.0, in working edition 0.1.0-beta.2.
+**Version**: Term version 0.1.0, in working edition 0.1.0-beta.3.
 
 **Permanent address**: [https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000224/](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000224/), identifier CS-C-000224
 

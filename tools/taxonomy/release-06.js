@@ -80,7 +80,7 @@ function publicSnapshot(T, cfg = config()) {
     return Object.assign({}, c, { aliases: keep, refs, broader: (c.broader || []).filter(x => ids.has(x)), related: (c.related || []).filter(x => ids.has(x)), status: "approved" });
   });
   const blocks = qualifierBlocks();
-  const approvedLike = r => { const a = (A.records || {})[r.id]; return a && (A.decisions || {})[a.decision] && a.hash === L.contentHash(r) ? r : null; };
+  const approvedLike = r => { const a = (A.records || {})[r.id]; return a && (A.decisions || {})[a.decision] && a.decision === r.reviewRef && (a.kind === "statement" ? a.hash === L.statementHash(r) : a.hash === L.contentHash(r)) ? r : null; };
   // an assignment is checked against its decision, its record's fields and its concept (tools/taxonomy/assign-61.js);
   // assertions and mappings keep the record-hash rule until one of them has an approval of its own
   const AS = require("./assign-61.js");
@@ -137,7 +137,10 @@ function forbidden(T, audit) {
   (audit ? audit.concepts.held.map(h => h.id) : (T.candidates || []).map(c => c.id)).forEach(x => ids.add(x));
   (T.assignments || []).concat(T.assertions || []).forEach(r => { if (!audit || !(r.status === "approved")) ids.add(r.id); });
   (T.fmaps || []).forEach(m => ids.add(m.id));
-  try { L.readJSON(path.join(L.DATA, "evidence", "drafts-04a.json")).investigations.forEach(i => i.statements.forEach(s => ids.add(s.id))); } catch (e) { /* none */ }
+  // a review-batch statement stays forbidden unless an owner decision published it (as assertion:<id>) and the snapshot kept it
+  const heldA = new Set(audit ? (audit.assertions || []).map(h => h.id) : []);
+  const publicA = new Set(audit ? (T.assertions || []).filter(r => r.status === "approved" && !heldA.has(r.id)).map(r => r.id) : []);
+  try { L.readJSON(path.join(L.DATA, "evidence", "drafts-04a.json")).investigations.forEach(i => i.statements.forEach(s => { if (!publicA.has("assertion:" + s.id)) ids.add(s.id); })); } catch (e) { /* none */ }
   try { L.readJSON(path.join(L.DATA, "companions", "state-04a.json")).records.forEach(r => ids.add(r.id)); } catch (e) { /* none */ }
   const words = ["withheldLinks", "draftConcepts", "assignmentsNotApproved", "assertionsNotApproved", "mappingsNotApproved", "\"excluded\"", "phase6-state", "/home/user", "/root/", "/tmp/claude",
     "taxonomy-preview", "fixtures-06", "synthetic-05", "FX-C-", "Fictional heat taxonomy", "reviewRef", "contentHash", "CANARY-TAXONOMY-DRAFT"];

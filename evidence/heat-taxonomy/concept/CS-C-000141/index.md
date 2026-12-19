@@ -5,7 +5,7 @@ Licence: CC BY 4.0
 
 > Institutional role: A part an actor plays in heat protection. A role depends on time and context: the same body can hold different roles in different projects.
 
-[Working edition 0.1.0-beta.2, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.3, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 Who decides, pays and acts
 
@@ -89,7 +89,7 @@ Working on one of these for a project? [Name what you still need to know](https:
 
 **Also called**: No other names recorded.
 
-**Version**: Term version 0.1.0, in working edition 0.1.0-beta.2.
+**Version**: Term version 0.1.0, in working edition 0.1.0-beta.3.
 
 **Permanent address**: [https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000141/](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000141/), identifier CS-C-000141
 

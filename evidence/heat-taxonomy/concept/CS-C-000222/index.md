@@ -5,7 +5,7 @@ Licence: CC BY 4.0
 
 > Dry climate: An arid or semi-arid climate where heat is usually dry.
 
-[Working edition 0.1.0-beta.2, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.3, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 Place and conditions
 
@@ -21,7 +21,38 @@ Place and conditions
 
 ## Where this term is used
 
-No record in this edition is classified with this term yet. That means not yet reviewed, not none.
+Records classified with this term by a recorded decision: 36 in all. A classification says what a record describes; it is not evidence that anything was delivered or worked.
+
+### Local practices (36)
+
+- [Banco earth roofs in rural Burkina Faso, and the move to metal sheets](https://beattheheat.asia/living-knowledge/banco-roofs-burkina/)
+The record's own climates field reads "hot-dry", which the lookup maps to Dry climate. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Water-rich traditional food, airy cloth and shade breaks among farmers in northern Ghana](https://beattheheat.asia/living-knowledge/bawku-food-cloth/)
+The record's own climates field reads "hot-dry", which the lookup maps to Dry climate. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Hosing and sprinkling dairy buffaloes in Punjab's summers, as wallowing ponds disappear](https://beattheheat.asia/living-knowledge/buffalo-sprinkling/)
+The record's own climates field reads "hot-dry", which the lookup maps to Dry climate. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Chalivendrams: summer drinking-water booths kept by social organisations](https://beattheheat.asia/living-knowledge/chalivendram/)
+The record's own climates field reads "hot-dry", which the lookup maps to Dry climate. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Cooking early and late, and stoves outside](https://beattheheat.asia/living-knowledge/cooking-timing/)
+The record's own climates field reads "hot-dry", which the lookup maps to Dry climate. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [White roof coatings on metal roofs: what residents in Nouna and Umlazi weigh up](https://beattheheat.asia/living-knowledge/cool-roof-views-africa/)
+The record's own climates field reads "hot-dry", which the lookup maps to Dry climate. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Courtyards, dense lanes and shaded façades in old Rajasthan towns](https://beattheheat.asia/living-knowledge/courtyards-lanes/)
+The record's own climates field reads "hot-dry", which the lookup maps to Dry climate. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Moving from shade to shade through the day: pregnancy in the hot season in rural Burkina Faso](https://beattheheat.asia/living-knowledge/delga-shadow-to-shadow/)
+The record's own climates field reads "hot-dry", which the lookup maps to Dry climate. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [The malqaf, Egypt's windcatcher, in old Cairene houses](https://beattheheat.asia/living-knowledge/egypt-malqaf/)
+The record's own climates field reads "hot-dry", which the lookup maps to Dry climate. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Summer nights on rooftops and lawns, and tree shade by day, in Faisalabad's low-income neighbourhoods](https://beattheheat.asia/living-knowledge/faisalabad-rooftop-nights/)
+The record's own climates field reads "hot-dry", which the lookup maps to Dry climate. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Resting in shade and working in shorter stretches: pregnant women farmers in The Gambia](https://beattheheat.asia/living-knowledge/gambia-farm-shade/)
+The record's own climates field reads "hot-dry", which the lookup maps to Dry climate. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Reported home remedies for heat illness (documented, not recommended)](https://beattheheat.asia/living-knowledge/home-remedies/)
+The record's own climates field reads "hot-dry", which the lookup maps to Dry climate. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+
+24 more in this group.
+
+Every record is listed in the [record index](https://beattheheat.asia/evidence/heat-taxonomy/connections/record-index.json).
 
 ## Connections
 
@@ -78,7 +109,7 @@ Working on one of these for a project? [Name what you still need to know](https:
 
 **Also called**: arid; semi-arid
 
-**Version**: Term version 0.1.0, in working edition 0.1.0-beta.2.
+**Version**: Term version 0.1.0, in working edition 0.1.0-beta.3.
 
 **Permanent address**: [https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000222/](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000222/), identifier CS-C-000222
 

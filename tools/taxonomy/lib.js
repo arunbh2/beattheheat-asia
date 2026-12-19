@@ -33,6 +33,8 @@ const kindOf = dim => KINDS[+String(dim).slice(1) - 1];
 const sha = s => crypto.createHash("sha256").update(s).digest("hex");
 // The same fingerprint research/2026-12/heat-taxonomy/build.js binds an approval to.
 const contentHash = r => sha(JSON.stringify([r.dimension, r.label, r.definition, r.include, r.exclude, r.example, r.nearMiss, r.aliases, r.broader, r.related, r.refs]));
+// a relationship (assertion) is bound by every field that carries meaning, so a changed claim, limit or source is held
+const statementHash = r => sha(JSON.stringify([r.subject, r.predicate, r.object, r.scope, r.period, r.claim, r.certainty, r.limitation, r.refs, r.reviewRef]));
 const stable = v => Array.isArray(v) ? v.map(stable) : v && typeof v === "object" ? Object.fromEntries(Object.keys(v).sort().map(k => [k, stable(v[k])])) : v;
 const ser = v => JSON.stringify(v, null, 1) + "\n";
 
@@ -302,6 +304,6 @@ const extras = (kind, r) => Object.fromEntries(Object.entries(r).filter(([k]) =>
 const fromKit = (kind, k, x) => { const o = { ...k, ...x }; return Object.fromEntries(Object.keys(o).sort((a, b) => order(kind, a) - order(kind, b)).map(f => [f, o[f]])); };
 const order = (kind, f) => { const i = KIT_FIELDS[kind].indexOf(f); return i < 0 ? 100 : i; };
 
-module.exports = { ROOT, DATA, SCHEMA, ORIGIN, ROOT_PATH, conceptUri, CONCEPT_ID, COLLECTIONS, collectionOf, KINDS, kindOf, sha, contentHash, stable, ser, readJSON,
+module.exports = { ROOT, DATA, SCHEMA, ORIGIN, ROOT_PATH, conceptUri, CONCEPT_ID, COLLECTIONS, collectionOf, KINDS, kindOf, sha, contentHash, statementHash, stable, ser, readJSON,
   schema, check, loadSchema, load, validateAll, publicView, STATES, FORBIDDEN, allocate, relabel, move, merge, split, resolve, reconcileAssignments, expand, lookup,
   KIT_FIELDS, toKit, extras, fromKit, ancestors };

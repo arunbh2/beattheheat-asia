@@ -13585,9 +13585,9 @@ https://beattheheat.asia/evidence/heat-taxonomy/
 
 How does a hot market stall connect to a city budget? Explore how heat affects people, compare ways to protect them and identify what you still need to know about a project.
 
-Working edition 0.1.0-beta.2, published 2026-12-19. 232 terms in 16 facets, with 211 broader links and 118 related pairs. Each term has a definition, what it includes and leaves out, an example and a near miss.
+Working edition 0.1.0-beta.3, published 2026-12-19. 232 terms in 16 facets, with 211 broader links and 118 related pairs. Each term has a definition, what it includes and leaves out, an example and a near miss.
 
-Not in this edition: records tagged with terms, findings linked to terms, and readings of external frameworks such as India's Climate Finance Taxonomy. Their tables are published empty, with their schemas, so tools can rely on their shape. This edition defines terms and how they connect. It does not yet link records, findings or readings of frameworks to them, so where a page shows none, the answer is unknown, not none.
+In this edition: 994 record classifications and 1 evidence statement, each resting on a recorded owner decision. A classification says what a record describes; it is not evidence of delivery or effectiveness. Not in this edition yet: readings of external frameworks such as India's Climate Finance Taxonomy, and matches to other vocabularies; those tables are published empty, with their schemas, so tools can rely on their shape. Where a page shows no classified record, finding or reading of a framework for a term, the answer is unknown, not none: it has not been reviewed yet.
 
 Each term is written from pages and sources Common Shade had already checked, and its sources are listed on its page. A term appears here only once it carries a recorded approval that matches its current words; a term whose words change waits until it is approved again. Names in other scripts wait until a speaker confirms them. Labels are in English in this edition.
 
@@ -13603,7 +13603,7 @@ How terms connect, in plain words: Broader: A wider idea this term sits inside. 
 
 No match means the vocabulary has no term for those words yet. It is different from no evidence.
 
-Cite as: Common Shade (2026). Common Shade heat taxonomy, working edition 0.1.0-beta.2 (2026-12-19). https://beattheheat.asia/evidence/heat-taxonomy/
+Cite as: Common Shade (2026). Common Shade heat taxonomy, working edition 0.1.0-beta.3 (2026-12-19). https://beattheheat.asia/evidence/heat-taxonomy/
 
 CC BY 4.0 for Common Shade's original words (definitions, notes, examples and structure). Source titles, publishers and any words quoted from a source keep their owners' rights; they are cited here, not relicensed.
 

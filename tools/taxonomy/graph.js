@@ -57,6 +57,8 @@ function build(T, opts = {}) {
   for (const a of T.assertions) {
     if (!cand && a.status !== "approved") continue;
     const p = pred.get(a.predicate);
+    // a statement whose subject or object this graph does not hold (a study, in the concept graph) lies outside it, not rejected
+    if (p && !cand && (!nodes.has(a.subject) || !nodes.has(a.object))) continue;
     const sig = p && p.from.includes(kindOfNode(a.subject)) && p.to.includes(kindOfNode(a.object));
     if (!sig) { rejected.push({ id: a.id, why: p ? "subject or object is not of the kind the predicate allows" : "unknown predicate" }); continue; }
     edge({ from: a.subject, to: a.object, kind: "statement", predicate: a.predicate, label: a.predicate, status: a.status, statement: statement(a) });

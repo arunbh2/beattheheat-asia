@@ -5,7 +5,7 @@ Licence: CC BY 4.0
 
 > Heat feedback loop: A cycle where heat causes a response that later makes heat or harm worse. A reading of mechanisms, each with sources, not a demonstrated causal chain.
 
-[Working edition 0.1.0-beta.2, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.3, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 Systems heat runs through
 
@@ -21,7 +21,38 @@ Systems heat runs through
 
 ## Where this term is used
 
-No record in this edition is classified with this term yet. That means not yet reviewed, not none.
+Records classified with this term by a recorded decision: 19 in all. A classification says what a record describes; it is not evidence that anything was delivered or worked.
+
+### Vicious cycles (19)
+
+- [The overwhelmed-clinic loop](https://beattheheat.asia/loops/#clinic)
+Every record in this collection is a kind of Heat feedback loop. The tag says what the record is; it does not report delivery, effectiveness or measured outcomes.
+- [The storage gap](https://beattheheat.asia/loops/#coldgap)
+Every record in this collection is a kind of Heat feedback loop. The tag says what the record is; it does not report delivery, effectiveness or measured outcomes.
+- [The dying-green loop](https://beattheheat.asia/loops/#deadgreen)
+Every record in this collection is a kind of Heat feedback loop. The tag says what the record is; it does not report delivery, effectiveness or measured outcomes.
+- [The displacement loop](https://beattheheat.asia/loops/#displacement)
+Every record in this collection is a kind of Heat feedback loop. The tag says what the record is; it does not report delivery, effectiveness or measured outcomes.
+- [The energy-poverty trap](https://beattheheat.asia/loops/#energypoverty)
+Every record in this collection is a kind of Heat feedback loop. The tag says what the record is; it does not report delivery, effectiveness or measured outcomes.
+- [The energy–water loop](https://beattheheat.asia/loops/#energywater)
+Every record in this collection is a kind of Heat feedback loop. The tag says what the record is; it does not report delivery, effectiveness or measured outcomes.
+- [The wildfire loop](https://beattheheat.asia/loops/#fire)
+Every record in this collection is a kind of Heat feedback loop. The tag says what the record is; it does not report delivery, effectiveness or measured outcomes.
+- [The global cooling loop](https://beattheheat.asia/loops/#global)
+Every record in this collection is a kind of Heat feedback loop. The tag says what the record is; it does not report delivery, effectiveness or measured outcomes.
+- [The green-displacement loop](https://beattheheat.asia/loops/#greendisplace)
+Every record in this collection is a kind of Heat feedback loop. The tag says what the record is; it does not report delivery, effectiveness or measured outcomes.
+- [The melting-ice loop](https://beattheheat.asia/loops/#ice)
+Every record in this collection is a kind of Heat feedback loop. The tag says what the record is; it does not report delivery, effectiveness or measured outcomes.
+- [The invisible-deaths loop](https://beattheheat.asia/loops/#invisible)
+Every record in this collection is a kind of Heat feedback loop. The tag says what the record is; it does not report delivery, effectiveness or measured outcomes.
+- [The poverty–heat trap](https://beattheheat.asia/loops/#poverty)
+Every record in this collection is a kind of Heat feedback loop. The tag says what the record is; it does not report delivery, effectiveness or measured outcomes.
+
+7 more in this group.
+
+Every record is listed in the [record index](https://beattheheat.asia/evidence/heat-taxonomy/connections/record-index.json).
 
 ## Connections
 
@@ -81,7 +112,7 @@ Working on one of these for a project? [Name what you still need to know](https:
 
 **Also called**: vicious cycle
 
-**Version**: Term version 0.1.0, in working edition 0.1.0-beta.2.
+**Version**: Term version 0.1.0, in working edition 0.1.0-beta.3.
 
 **Permanent address**: [https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000092/](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000092/), identifier CS-C-000092
 

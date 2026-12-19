@@ -5,7 +5,7 @@ Licence: CC BY 4.0
 
 > Coastal setting: A place on or near a coast, as a source states.
 
-[Working edition 0.1.0-beta.2, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.3, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 Place and conditions
 
@@ -21,7 +21,18 @@ Place and conditions
 
 ## Where this term is used
 
-No record in this edition is classified with this term yet. That means not yet reviewed, not none.
+Records classified with this term by a recorded decision: 4 in all. A classification says what a record describes; it is not evidence that anything was delivered or worked.
+
+### Local practices (4)
+
+- [Trees shading tin-roofed homes in coastal Chakaria](https://beattheheat.asia/living-knowledge/homestead-shade-chakaria/)
+The record's own heat_type field reads "coastal-humid", which the lookup maps to Coastal setting. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Tree shade, airflow and water for mothers and newborns in coastal Kilifi](https://beattheheat.asia/living-knowledge/kilifi-mothers-shade/)
+The record's own heat_type field reads "coastal-humid", which the lookup maps to Coastal setting. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Drinking more water and bathing in ponds through Satkhira's summers, as ponds dry and salinity spreads](https://beattheheat.asia/living-knowledge/satkhira-water-summer/)
+The record's own heat_type field reads "coastal-humid", which the lookup maps to Coastal setting. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Slowing down and seeking shade on building sites in East Sumba](https://beattheheat.asia/living-knowledge/sumba-site-pace/)
+The record's own heat_type field reads "coastal-humid", which the lookup maps to Coastal setting. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
 
 ## Connections
 
@@ -78,7 +89,7 @@ Working on one of these for a project? [Name what you still need to know](https:
 
 **Also called**: No other names recorded.
 
-**Version**: Term version 0.1.0, in working edition 0.1.0-beta.2.
+**Version**: Term version 0.1.0, in working edition 0.1.0-beta.3.
 
 **Permanent address**: [https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000223/](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000223/), identifier CS-C-000223
 

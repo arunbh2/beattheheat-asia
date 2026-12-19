@@ -5,7 +5,7 @@ Licence: CC BY 4.0
 
 > Heat action plan: A plan that sets out who does what before, during and after heat. A plan is an instrument; adoption is not proof of delivery.
 
-[Working edition 0.1.0-beta.2, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.3, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 Kinds of action
 
@@ -21,7 +21,38 @@ Kinds of action
 
 ## Where this term is used
 
-No record in this edition is classified with this term yet. That means not yet reviewed, not none.
+Records classified with this term by a recorded decision: 85 in all. A classification says what a record describes; it is not evidence that anything was delivered or worked.
+
+### India heat action plans (85)
+
+- [Heat Action Plan: Ananthapuramu District](https://beattheheat.asia/resources/heat-action-plans/india/#IN-AP-DISTRICT-ANANTHAPURAMU-2026)
+The record's own document_type field reads "HAP" and "heat action plan", which the lookup maps to Heat action plan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Bihar Heat Action Plan](https://beattheheat.asia/resources/heat-action-plans/india/#IN-BR-STATE-BR-2019)
+The record's own document_type field reads "HAP" and "heat action plan", which the lookup maps to Heat action plan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Ahmedabad Heat Action Plan: Easy Read Version](https://beattheheat.asia/resources/heat-action-plans/india/#IN-GJ-CITY-AHMEDABAD-2016)
+The record's own document_type field reads "HAP" and "heat action plan", which the lookup maps to Heat action plan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Ahmedabad Heat Action Plan: Easy Read Version](https://beattheheat.asia/resources/heat-action-plans/india/#IN-GJ-CITY-AHMEDABAD-2017)
+The record's own document_type field reads "HAP" and "heat action plan", which the lookup maps to Heat action plan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Ahmedabad Heat Action Plan: Easy Read Version](https://beattheheat.asia/resources/heat-action-plans/india/#IN-GJ-CITY-AHMEDABAD-2019)
+The record's own document_type field reads "HAP" and "heat action plan", which the lookup maps to Heat action plan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Kerala Heat Action Plan](https://beattheheat.asia/resources/heat-action-plans/india/#IN-KL-STATE-KL-2020)
+The record's own document_type field reads "HAP" and "heat action plan", which the lookup maps to Heat action plan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Heat Action Plan: Pimpri-Chinchwad Municipal Corporation](https://beattheheat.asia/resources/heat-action-plans/india/#IN-MH-CITY-PIMPRI-CHINCHWAD-2024)
+The record's own document_type field reads "HAP" and "heat action plan", which the lookup maps to Heat action plan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Heat Action Plan for Thane City](https://beattheheat.asia/resources/heat-action-plans/india/#IN-MH-CITY-THANE-2024)
+The record's own document_type field reads "HAP" and "heat action plan", which the lookup maps to Heat action plan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Heat Action Plan: Dhenkanal](https://beattheheat.asia/resources/heat-action-plans/india/#IN-OD-DISTRICT-DHENKANAL-2026)
+The record's own document_type field reads "HAP" and "heat action plan", which the lookup maps to Heat action plan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Heat Action Plan for Odisha](https://beattheheat.asia/resources/heat-action-plans/india/#IN-OD-STATE-OD-2020)
+The record's own document_type field reads "HAP" and "heat action plan", which the lookup maps to Heat action plan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Churu Heat Action Plan](https://beattheheat.asia/resources/heat-action-plans/india/#IN-RJ-CITY-CHURU-UNDATED)
+The record's own document_type field reads "HAP" and "heat action plan", which the lookup maps to Heat action plan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Draft Heat Action Plan: India's First Climate Resilience Heat Action Plan for Rural Settings](https://beattheheat.asia/resources/heat-action-plans/india/#IN-RJ-STATE-RJ-2017)
+The record's own document_type field reads "HAP" and "heat action plan", which the lookup maps to Heat action plan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+
+73 more in this group.
+
+Every record is listed in the [record index](https://beattheheat.asia/evidence/heat-taxonomy/connections/record-index.json).
 
 ## Connections
 
@@ -79,7 +110,7 @@ Working on one of these for a project? [Name what you still need to know](https:
 
 **Also called**: HAP
 
-**Version**: Term version 0.1.0, in working edition 0.1.0-beta.2.
+**Version**: Term version 0.1.0, in working edition 0.1.0-beta.3.
 
 **Permanent address**: [https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000131/](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000131/), identifier CS-C-000131
 

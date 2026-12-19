@@ -7,6 +7,10 @@
 //      and a tampered copy is held: a quote changed after binding, and an assignment whose decision is missing
 //   4. the published record index matches the public snapshot, links back from every term, and holds no held id
 //   5. the connections files exist and keep editorial links apart from classifications
+//   7. the owner's decisions of 19 December 2026: D-0058's 23 cohorts (993 rows, 502 records in the frozen packet) are
+//      public exactly once each, K-023 and K-290 stay rejected, cohort ids keep the first packet's numbers, the second
+//      packet's screen covers every ready cohort once, and the one statement approved under D-0059 is public, bound to its
+//      whole content and held when any of it changes; a D-0058 tag is held when its quote or its term changes
 // Nothing is written.
 const fs = require("fs"), path = require("path"), { execFileSync } = require("child_process");
 const ROOT = path.join(__dirname, ".."), fail = [], ok = m => console.log("  ok  " + m), bad = m => { fail.push(m); console.log("  FAIL " + m); };
@@ -73,6 +77,49 @@ mx.language.mixed && mx.positive.length ? ok(`mixed text: the English words stil
 const cp = path.join(ROOT, "evidence", "heat-taxonomy", "concept", "CS-C-000112", "index.html");
 if (fs.existsSync(cp)) { const links = (fs.readFileSync(cp, "utf8").match(/href="\/corrections\/[^"]*"/g) || []); const q = links.map(h => h.replace(/^href="\/corrections\/\??|"$/g, "")).filter(Boolean);
   q.length && q.every(x => /^concept=CS-C-\d{6}&amp;version=[0-9][0-9A-Za-z.\-]*$/.test(x)) ? ok("the term page's corrections link carries only the term id and version") : bad("corrections link on a term page: " + (q.join(" ") || "none with a query")); }
+
+// 7. the decisions of 19 December 2026
+{
+  const FZ = path.join(ROOT, "docs", "architecture", "phase-6.2a", "packet-01f16fcaa0efa0d0", "cohort-members.csv");
+  const dec = (T.approvals.decisions || {})["D-0058"], d59 = (T.approvals.decisions || {})["D-0059"];
+  if (!dec || dec.packet !== "01f16fcaa0efa0d0" || (dec.cohorts || []).length !== 23) bad("D-0058 is not recorded with packet 01f16fcaa0efa0d0 and 23 cohorts");
+  else if (!fs.existsSync(FZ)) bad("the frozen first packet's member list is missing");
+  else {
+    const want = new Set(dec.cohorts), rows = fs.readFileSync(FZ, "utf8").trim().split("\n").slice(1).map(l => l.split(",")).filter(c => want.has(c[0]));
+    const recs = new Set(rows.map(c => c[7])), pairs = new Set(rows.map(c => c[7].replace(/^solution:/, "solutions:") + " " + c[5]));
+    rows.length === 993 && recs.size === 502 ? ok("the 23 approved cohorts hold 993 membership rows on 502 records in the frozen packet") : bad(`approved cohorts: ${rows.length} rows on ${recs.size} records, not 993 on 502`);
+    const pub = new Map(); for (const a of snap.assignments) { const k = a.record.replace(/^solution:/, "solutions:") + " " + a.concept; pub.set(k, (pub.get(k) || 0) + 1); }
+    const gone = [...pairs].filter(k => !pub.has(k)), dup = [...pub].filter(([, n]) => n > 1).map(([k]) => k);
+    !gone.length && !dup.length ? ok(`every approved membership is public once (${pairs.size} distinct record-term pairs; the K-286 overlap with D-0057 kept once)`) : bad(`approved memberships: ${gone.length} not public, ${dup.length} public twice (${[...gone, ...dup].slice(0, 3).join("; ")})`);
+    const rej = r.cohorts.filter(k => ["K-023", "K-290"].includes(k.id) || (k.field === "settings" && k.values.includes("summer")));
+    !rej.length && (dec.rejected || []).join() === "K-023,K-290" ? ok("K-023 and K-290 stay rejected: no cohort reads a summer setting") : bad("a summer setting cohort is back: " + rej.map(k => k.id).join(", "));
+    const real = snap.assignments.find(a => /^assignment:d-0058-/.test(a.id)), raw = real && T.assignments.find(a => a.id === real.id);
+    if (raw) {
+      AS.check(Object.assign({}, raw, { quote: raw.quote + " (edited)" }), T, T.approvals, null) ? ok("a D-0058 tag whose quote changes is held") : bad("a D-0058 tag whose quote changed was not held");
+      const A3 = JSON.parse(JSON.stringify(T.approvals)); A3.records[raw.id].hash = "0000000000000000";
+      AS.check(raw, T, A3, null) ? ok("a D-0058 tag whose bound fingerprint no longer matches is held") : bad("a D-0058 tag with a stale fingerprint was not held");
+    } else bad("no D-0058 assignment in the snapshot");
+  }
+  const fp = path.join(ROOT, "data", "taxonomy", "cohorts", "packet-01f16fcaa0efa0d0.json");
+  if (fs.existsSync(fp)) { const old = new Map(JSON.parse(fs.readFileSync(fp, "utf8")).cohorts.map(k => [k.id, [k.collection, k.field, k.values.join("|"), k.concept].join("§")]));
+    const moved = r.cohorts.filter(k => old.has(k.id) && old.get(k.id) !== [k.collection, k.field, k.values.join("|"), k.concept].join("§")).map(k => k.id);
+    !moved.length ? ok(`cohort ids keep the first packet's numbers (${r.cohorts.filter(k => old.has(k.id)).length} checked)`) : bad("cohort ids renumbered: " + moved.slice(0, 5).join(", ")); }
+  const SC = require("./taxonomy/screen-62a2.js").screen(r.ready);
+  !SC.missing.length && !SC.stale.length ? ok(`the second packet's screen places all ${r.ready.length} ready cohorts once`) : bad(`screen: missing ${SC.missing.join(", ")}; not ready ${SC.stale.join(", ")}`);
+  r.ready.some(k => dec && dec.cohorts.includes(k.id)) ? bad("an approved cohort is still in the second packet") : ok("no approved cohort is in the second packet");
+  const st = snap.assertions || [], m01 = st.find(a => a.id === "assertion:ev4a-m01"), raw01 = T.assertions.find(a => a.id === "assertion:ev4a-m01");
+  if (!d59 || !m01 || !raw01) bad("assertion:ev4a-m01 is not public under D-0059");
+  else {
+    st.length === 1 ? ok("one statement is public: assertion:ev4a-m01 (D-0059)") : bad(`${st.length} statements are public; D-0059 approved one`);
+    ["Pathum Thani", "parking", "not an operating street market"].every(w => JSON.stringify(m01).includes(w)) && m01.limitation ? ok("the statement keeps its location, the parking-area setting and its limitation") : bad("the statement lost its setting or limitation");
+    const Gt = require("./source-gate.js"), terms = (JSON.parse(fs.readFileSync(path.join(ROOT, "data", "taxonomy", "assertions", "owner-d0059.json"), "utf8"))._meta || {}).terms || {};
+    Object.entries(terms).every(([id, t]) => Gt.found(id, t)) && Object.keys(terms).length ? ok("its source passed with every term it rests on") : bad("its source terms are not all found");
+    for (const [k, v] of [["claim", raw01.claim + " (edited)"], ["limitation", ""], ["scope", "An operating street market."]]) {
+      const T3 = Object.assign({}, T, { assertions: T.assertions.map(a => a.id === raw01.id ? Object.assign({}, a, { [k]: v }) : a) });
+      R.publicSnapshot(T3, R.config()).snap.assertions.some(a => a.id === raw01.id) ? bad(`a statement whose ${k} changed stays public`) : ok(`a statement whose ${k} changes is held`);
+    }
+  }
+}
 
 console.log(fail.length ? `\ngraph 62a: ${fail.length} failing` : "\ngraph 62a: all passed");
 process.exit(fail.length ? 1 : 0);

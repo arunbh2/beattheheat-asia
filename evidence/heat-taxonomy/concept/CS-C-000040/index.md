@@ -5,7 +5,7 @@ Licence: CC BY 4.0
 
 > School and childcare: Places where children learn or are cared for.
 
-[Working edition 0.1.0-beta.2, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.3, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 Places where people meet heat
 
@@ -21,10 +21,67 @@ Places where people meet heat
 
 ## Where this term is used
 
-Records classified with this term by a recorded decision. A classification says what a record describes; it is not evidence that anything was delivered or worked.
+Records classified with this term by a recorded decision: 121 in all. A classification says what a record describes; it is not evidence that anything was delivered or worked.
+
+### Solutions (63)
 
 - [Public shade structures, sails and market/queue canopies](https://beattheheat.asia/solutions/passive_public_shade_structures/)
 A setting the record names as possible. It does not report delivery, use there, effectiveness or measured outcomes, and says nothing about childcare provision.
+- [Efficient BLDC ceiling fans](https://beattheheat.asia/solutions/active_bldc_ceiling_fan/)
+The record's own settings field reads "schools", which the lookup maps to School and childcare. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Efficient DC table/pedestal fans, including solar-home-system operation](https://beattheheat.asia/solutions/active_dc_table_pedestal_fan/)
+The record's own settings field reads "schools", which the lookup maps to School and childcare. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Integrated dehumidification with separate sensible cooling](https://beattheheat.asia/solutions/active_decoupled_latent_sensible_cooling/)
+The record's own settings field reads "schools", which the lookup maps to School and childcare. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Powered direct evaporative air cooler](https://beattheheat.asia/solutions/active_direct_evaporative_cooler/)
+The record's own settings field reads "schools", which the lookup maps to School and childcare. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Efficient variable-speed/inverter room air conditioner](https://beattheheat.asia/solutions/active_efficient_inverter_room_ac/)
+The record's own settings field reads "schools", which the lookup maps to School and childcare. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Coordinated fans and higher-setpoint air conditioning](https://beattheheat.asia/solutions/active_fan_assisted_ac_control/)
+The record's own settings field reads "schools", which the lookup maps to School and childcare. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Indirect/dew-point evaporative cooling](https://beattheheat.asia/solutions/active_indirect_evaporative_cooler/)
+The record's own settings field reads "schools", which the lookup maps to School and childcare. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Solar-PV-supported compressor air conditioning](https://beattheheat.asia/solutions/active_pv_powered_ac/)
+The record's own settings field reads "schools", which the lookup maps to School and childcare. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Solar-thermal absorption cooling](https://beattheheat.asia/solutions/active_solar_thermal_absorption/)
+The record's own settings field reads "schools", which the lookup maps to School and childcare. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Closure decisions with offline learning continuity](https://beattheheat.asia/solutions/nonphysical_learning_continuity/)
+The record's own settings field reads "schools", which the lookup maps to School and childcare. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Engineered or plastered bamboo wall assembly](https://beattheheat.asia/solutions/passive_bamboo_wall/)
+The record's own settings field reads "schools", which the lookup maps to School and childcare. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+
+51 more in this group.
+
+### Businesses (58)
+
+- [Abans - fans, air coolers and air conditioning](https://beattheheat.asia/heat-economy/businesses/abans/)
+The record's own settings field reads "schools", which the lookup maps to School and childcare. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [AkzoNobel / Dulux - Singapore roof line](https://beattheheat.asia/heat-economy/businesses/akzonobel/)
+The record's own settings field reads "schools", which the lookup maps to School and childcare. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Arashi - fans](https://beattheheat.asia/heat-economy/businesses/arashi/)
+The record's own settings field reads "schools", which the lookup maps to School and childcare. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Asian Paints - SmartCare roof line](https://beattheheat.asia/heat-economy/businesses/asianpaints/)
+The record's own settings field reads "schools", which the lookup maps to School and childcare. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Atomberg Technologies - fans](https://beattheheat.asia/heat-economy/businesses/atomberg/)
+The record's own settings field reads "schools", which the lookup maps to School and childcare. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Bajaj Electricals](https://beattheheat.asia/heat-economy/businesses/bajaj/)
+The record's own settings field reads "schools", which the lookup maps to School and childcare. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Berger Paints India - Roof Kool & Seal](https://beattheheat.asia/heat-economy/businesses/berger/)
+The record's own settings field reads "schools", which the lookup maps to School and childcare. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Big Ass Fans](https://beattheheat.asia/heat-economy/businesses/big-ass-fans/)
+The record's own settings field reads "schools", which the lookup maps to School and childcare. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Blue Star - water coolers](https://beattheheat.asia/heat-economy/businesses/blue-star-water/)
+The record's own settings field reads "schools", which the lookup maps to School and childcare. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Climax Fans](https://beattheheat.asia/heat-economy/businesses/climax-fans/)
+The record's own settings field reads "schools", which the lookup maps to School and childcare. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [CoolAnt / Ant Studio](https://beattheheat.asia/heat-economy/businesses/coolant/)
+The record's own settings field reads "schools", which the lookup maps to School and childcare. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Cosmos - air coolers](https://beattheheat.asia/heat-economy/businesses/cosmos-id/)
+The record's own settings field reads "schools", which the lookup maps to School and childcare. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+
+46 more in this group.
+
+Every record is listed in the [record index](https://beattheheat.asia/evidence/heat-taxonomy/connections/record-index.json).
 
 ## Connections
 
@@ -83,7 +140,7 @@ Working on one of these for a project? [Name what you still need to know](https:
 
 **Also called**: school; anganwadi (India, childcare centre)
 
-**Version**: Term version 0.1.0, in working edition 0.1.0-beta.2.
+**Version**: Term version 0.1.0, in working edition 0.1.0-beta.3.
 
 **Permanent address**: [https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000040/](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000040/), identifier CS-C-000040
 

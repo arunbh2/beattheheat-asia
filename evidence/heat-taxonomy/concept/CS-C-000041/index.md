@@ -5,7 +5,7 @@ Licence: CC BY 4.0
 
 > Health facility: A place where health care is given, from a small clinic to a hospital.
 
-[Working edition 0.1.0-beta.2, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.3, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 Places where people meet heat
 
@@ -21,7 +21,67 @@ Places where people meet heat
 
 ## Where this term is used
 
-No record in this edition is classified with this term yet. That means not yet reviewed, not none.
+Records classified with this term by a recorded decision: 90 in all. A classification says what a record describes; it is not evidence that anything was delivered or worked.
+
+### Solutions (52)
+
+- [Integrated dehumidification with separate sensible cooling](https://beattheheat.asia/solutions/active_decoupled_latent_sensible_cooling/)
+The record's own settings field reads "clinics", which the lookup maps to Health facility. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Powered direct evaporative air cooler](https://beattheheat.asia/solutions/active_direct_evaporative_cooler/)
+The record's own settings field reads "clinics", which the lookup maps to Health facility. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Efficient variable-speed/inverter room air conditioner](https://beattheheat.asia/solutions/active_efficient_inverter_room_ac/)
+The record's own settings field reads "clinics", which the lookup maps to Health facility. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Indirect/dew-point evaporative cooling](https://beattheheat.asia/solutions/active_indirect_evaporative_cooler/)
+The record's own settings field reads "clinics", which the lookup maps to Health facility. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Solar-PV-supported compressor air conditioning](https://beattheheat.asia/solutions/active_pv_powered_ac/)
+The record's own settings field reads "clinics", which the lookup maps to Health facility. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Solar-direct-drive vaccine refrigeration](https://beattheheat.asia/solutions/active_solar_direct_vaccine_fridge/)
+The record's own settings field reads "clinics", which the lookup maps to Health facility. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Solar-thermal absorption cooling](https://beattheheat.asia/solutions/active_solar_thermal_absorption/)
+The record's own settings field reads "clinics", which the lookup maps to Health facility. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Disability-inclusive outreach, communication and referral](https://beattheheat.asia/solutions/nonphysical_disability_access/)
+The record's own settings field reads "clinics", which the lookup maps to Health facility. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Reduce financial barriers to heat-related care](https://beattheheat.asia/solutions/nonphysical_financial_access_to_care/)
+The record's own settings field reads "clinics", which the lookup maps to Health facility. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Heat-death investigation and consistent certification](https://beattheheat.asia/solutions/nonphysical_heat_death_certification/)
+The record's own settings field reads "clinics", which the lookup maps to Health facility. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Timely heat-illness and death surveillance](https://beattheheat.asia/solutions/nonphysical_heat_illness_surveillance/)
+The record's own settings field reads "clinics", which the lookup maps to Health facility. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Pre-season drills and operational handovers](https://beattheheat.asia/solutions/nonphysical_readiness_drills/)
+The record's own settings field reads "clinics", which the lookup maps to Health facility. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+
+40 more in this group.
+
+### Businesses (38)
+
+- [AkzoNobel / Dulux - Singapore roof line](https://beattheheat.asia/heat-economy/businesses/akzonobel/)
+The record's own settings field reads "clinics", which the lookup maps to Health facility. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Asian Paints - SmartCare roof line](https://beattheheat.asia/heat-economy/businesses/asianpaints/)
+The record's own settings field reads "clinics", which the lookup maps to Health facility. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Berger Paints India - Roof Kool & Seal](https://beattheheat.asia/heat-economy/businesses/berger/)
+The record's own settings field reads "clinics", which the lookup maps to Health facility. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [B Medical Systems](https://beattheheat.asia/heat-economy/businesses/bmedical/)
+The record's own settings field reads "clinics", which the lookup maps to Health facility. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Coldspace](https://beattheheat.asia/heat-economy/businesses/coldspace/)
+The record's own settings field reads "clinics", which the lookup maps to Health facility. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Coolar](https://beattheheat.asia/heat-economy/businesses/coolar/)
+The record's own settings field reads "clinics", which the lookup maps to Health facility. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Coolfinity Medical](https://beattheheat.asia/heat-economy/businesses/coolfinity/)
+The record's own settings field reads "clinics", which the lookup maps to Health facility. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Dulas](https://beattheheat.asia/heat-economy/businesses/dulas/)
+The record's own settings field reads "clinics", which the lookup maps to Health facility. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Environmental Design Solutions](https://beattheheat.asia/heat-economy/businesses/environmental-design/)
+The record's own settings field reads "clinics", which the lookup maps to Health facility. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Everest Industries - cool roofing](https://beattheheat.asia/heat-economy/businesses/everest-roofing/)
+The record's own settings field reads "clinics", which the lookup maps to Health facility. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [GreenJams](https://beattheheat.asia/heat-economy/businesses/greenjams/)
+The record's own settings field reads "clinics", which the lookup maps to Health facility. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Greentech Knowledge Solutions](https://beattheheat.asia/heat-economy/businesses/greentech-knowledge/)
+The record's own settings field reads "clinics", which the lookup maps to Health facility. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+
+26 more in this group.
+
+Every record is listed in the [record index](https://beattheheat.asia/evidence/heat-taxonomy/connections/record-index.json).
 
 ## Connections
 
@@ -78,7 +138,7 @@ Working on one of these for a project? [Name what you still need to know](https:
 
 **Also called**: clinic; hospital
 
-**Version**: Term version 0.1.0, in working edition 0.1.0-beta.2.
+**Version**: Term version 0.1.0, in working edition 0.1.0-beta.3.
 
 **Permanent address**: [https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000041/](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000041/), identifier CS-C-000041
 

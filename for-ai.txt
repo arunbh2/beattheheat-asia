@@ -98,12 +98,12 @@ ENDPOINTS
 - https://beattheheat.asia/v1/water/pulse.json (JSON): the water pulse: modelled rain, drying power, soil moisture and river flow for every covered city, read daily, with local reports and data credits; figures only, never ranked
 - https://beattheheat.asia/evidence/heat-taxonomy/ (HTML): A shared language for heat: the Heat Taxonomy's working edition, with a page per term and facet
 - https://beattheheat.asia/evidence/heat-taxonomy/downloads/manifest.json (JSON): the Heat Taxonomy's release manifest: edition, date, every download with its hash
-- https://beattheheat.asia/evidence/heat-taxonomy/downloads/snapshot.json (JSON): the Heat Taxonomy's approved terms with definitions, includes, excludes, examples, near misses, sources and recorded classifications
+- https://beattheheat.asia/evidence/heat-taxonomy/downloads/snapshot.json (JSON): the Heat Taxonomy's approved terms with definitions, includes, excludes, examples, near misses, sources, recorded classifications and approved evidence statements
 - https://beattheheat.asia/evidence/heat-taxonomy/downloads/scheme.jsonld (JSON-LD): the Heat Taxonomy as SKOS in JSON-LD
 - https://beattheheat.asia/evidence/heat-taxonomy/downloads/scheme.ttl (Turtle): the Heat Taxonomy as SKOS in Turtle
 - https://beattheheat.asia/evidence/heat-taxonomy/downloads/concepts.csv (CSV): the Heat Taxonomy's terms as a table (CSV, with tables.schema.json beside it)
 - https://beattheheat.asia/evidence/heat-taxonomy/connections/application-schema.json (JSON): the application schema for connections: record classifications, evidence statements and external mappings kept apart, with the eighteen typed predicates (domain, range, evidence, time, provenance); separate from the SKOS files, no OWL
-- https://beattheheat.asia/evidence/heat-taxonomy/connections/record-index.json (JSON): which records the Heat Taxonomy classifies with which terms, the way back from each term, and every collection read with its state (classified or not yet classified)
+- https://beattheheat.asia/evidence/heat-taxonomy/connections/record-index.json (JSON): which records the Heat Taxonomy classifies with which terms, the way back from each term, every collection read with its state (classified or not yet classified), and the approved evidence statements with their limitations
 - https://beattheheat.asia/evidence/heat-taxonomy/connections/data-dictionary.csv (CSV): every field of every connection table and every predicate, one row each
 - https://beattheheat.asia/data/core/LOOPS.json (JSON): the vicious cycles
 - https://beattheheat.asia/data/core/CONSEQUENCES.json (JSON): the consequences of heat

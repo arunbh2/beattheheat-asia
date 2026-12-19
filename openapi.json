@@ -742,15 +742,15 @@
                   },
                   "counts": {
                     "altLabels": 157,
-                    "assertions": 0,
-                    "assignments": 2,
+                    "assertions": 1,
+                    "assignments": 994,
                     "concepts": 232,
                     "facets": 16,
                     "hierarchy": 211,
                     "mappings": 0,
                     "related": 118,
-                    "sources": 86,
-                    "triples": 2891
+                    "sources": 89,
+                    "triples": 8857
                   },
                   "idsHash": "ea3758c1585017fcea43a4ce7223ee90e7886fc7b7de7c3f597abf1b565a42b1",
                   "licence": "CC BY 4.0 for Common Shade's original words (definitions, notes, examples and structure)"
@@ -764,8 +764,8 @@
     "/evidence/heat-taxonomy/downloads/snapshot.json": {
       "get": {
         "operationId": "getEvidenceHeatTaxonomyDownloadsSnapshotJson",
-        "summary": "the Heat Taxonomy's approved terms with definitions, includes, excludes, examples, near misses, sources and recorded classifications",
-        "description": "the Heat Taxonomy's approved terms with definitions, includes, excludes, examples, near misses, sources and recorded classifications. A plain static file: no key, no login.",
+        "summary": "the Heat Taxonomy's approved terms with definitions, includes, excludes, examples, near misses, sources, recorded classifications and approved evidence statements",
+        "description": "the Heat Taxonomy's approved terms with definitions, includes, excludes, examples, near misses, sources, recorded classifications and approved evidence statements. A plain static file: no key, no login.",
         "tags": [
           "data"
         ],
@@ -781,9 +781,8 @@
                   ]
                 },
                 "example": {
-                  "assertions": [],
                   "mappings": [],
-                  "snapshotHash": "4401361c1db89a9f2f1035970c7c2971dd43f071075ce34c9ccd113746b27f20"
+                  "snapshotHash": "8ee57558f99c0cfa1392e3cc6fb88822a04ef342c12391f2c5d032d296cf08df"
                 }
               }
             }
@@ -833,7 +832,7 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "# Common Shade heat taxonomy. working edition 0.1.0-beta.2, published 2026-12-19. Snapshot 4401361c1db89a9f2f1035970c7c2971dd43f071075ce34c9ccd113746b27f20.\n@prefix skos: <http://www.w3.org/2004/02/skos/core#> .\n@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .\n@prefix dct: <http://purl.org/dc/terms/> .\n@prefix prov: <http://www.w3.org/ns/prov#> .\n"
+                "example": "# Common Shade heat taxonomy. working edition 0.1.0-beta.3, published 2026-12-19. Snapshot 8ee57558f99c0cfa1392e3cc6fb88822a04ef342c12391f2c5d032d296cf08df.\n@prefix skos: <http://www.w3.org/2004/02/skos/core#> .\n@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .\n@prefix dct: <http://purl.org/dc/terms/> .\n@prefix prov: <http://www.w3.org/ns/prov#> .\n"
               }
             }
           }
@@ -883,7 +882,7 @@
                   ]
                 },
                 "example": {
-                  "edition": "0.1.0-beta.2",
+                  "edition": "0.1.0-beta.3",
                   "@context": {
                     "skos": "http://www.w3.org/2004/02/skos/core#",
                     "cs": "https://beattheheat.asia/evidence/heat-taxonomy/schema/#"
@@ -900,8 +899,8 @@
     "/evidence/heat-taxonomy/connections/record-index.json": {
       "get": {
         "operationId": "getEvidenceHeatTaxonomyConnectionsRecordIndexJson",
-        "summary": "which records the Heat Taxonomy classifies with which terms, the way back from each term, and every collection read with its state (classified or not yet classified)",
-        "description": "which records the Heat Taxonomy classifies with which terms, the way back from each term, and every collection read with its state (classified or not yet classified). A plain static file: no key, no login.",
+        "summary": "which records the Heat Taxonomy classifies with which terms, the way back from each term, every collection read with its state (classified or not yet classified), and the approved evidence statements with their limitations",
+        "description": "which records the Heat Taxonomy classifies with which terms, the way back from each term, every collection read with its state (classified or not yet classified), and the approved evidence statements with their limitations. A plain static file: no key, no login.",
         "tags": [
           "data"
         ],
@@ -921,7 +920,7 @@
                     "cs": "https://beattheheat.asia/evidence/heat-taxonomy/schema/#"
                   },
                   "title": "Heat Taxonomy: record index",
-                  "edition": "0.1.0-beta.2",
+                  "edition": "0.1.0-beta.3",
                   "releaseDate": "2026-12-19"
                 }
               }

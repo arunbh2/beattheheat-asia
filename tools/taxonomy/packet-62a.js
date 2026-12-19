@@ -3,13 +3,18 @@
 // Phase 6.2A: one decision-ready approval packet for the owner. It covers every ready cohort of exact classifications
 // (tools/taxonomy/cohorts-62a.js) and every evidence statement of the five investigations (data/taxonomy/evidence/
 // drafts-04a.json), each statement read against the public application schema (tools/taxonomy/graph-schema-62a.js).
-// It writes docs/architecture/phase-6.2a/ (kept off the site by _config.yml): approval-packet.md, cohort-members.csv
-// (every member id with its content fingerprint) and evidence-statements.csv. It approves nothing.
+// The first packet (01f16fcaa0efa0d0) is frozen in docs/architecture/phase-6.2a/packet-01f16fcaa0efa0d0/; the owner
+// decided it as D-0058 and D-0059. This script now writes the compact second packet to docs/architecture/phase-6.2a/
+// packet-2/ (kept off the site by _config.yml): only what is still undecided, grouped by meaning through the screen in
+// tools/taxonomy/screen-62a2.js, with corrected forms of the four evidence statements D-0059 left as drafts. It approves
+// nothing.
 //   node tools/taxonomy/packet-62a.js          write the packet
 //   node tools/taxonomy/packet-62a.js --check  exit 1 when the written packet differs from a fresh run
 const fs = require("fs"), path = require("path");
 const L = require("./lib.js"), K = require("./cohorts-62a.js"), G = require("./graph-schema-62a.js"), R = require("./release-06.js");
-const OUT = path.join(L.ROOT, "docs", "architecture", "phase-6.2a");
+const OUT = path.join(L.ROOT, "docs", "architecture", "phase-6.2a", "packet-2");
+const FROZEN = path.join(L.ROOT, "docs", "architecture", "phase-6.2a", "packet-01f16fcaa0efa0d0");
+const SC = require("./screen-62a2.js");
 const csvCell = v => /[",\n]/.test(String(v)) ? `"${String(v).replace(/"/g, '""')}"` : String(v);
 const csv = rows => rows.map(r => r.map(csvCell).join(",")).join("\n") + "\n";
 const md = s => String(s == null ? "" : s).replace(/\|/g, "\\|").replace(/\n/g, " ");
@@ -43,6 +48,34 @@ const DISPOSITION = {
   "ev4a-i04": { state: "framework layer, not the graph", note: "As ev4a-i01." }
 };
 
+// D-0059 approved ev4a-m01 and left m04, b01, b02 and b03 as drafts, asking for corrected versions for the next packet.
+// Each correction is read only from words the source check already holds (no new research); a term the corrected text
+// relies on that the check has not yet confirmed is named in `recheck`, and the statement cannot be applied until a
+// re-run of verify-sources.yml finds it.
+const CORRECTED = {
+  "ev4a-m01": { state: "approved (D-0059)", note: "Published as assertion:ev4a-m01 with its setting, location, measurement conditions and limitations." },
+  "ev4a-m04": { state: "corrected: fold into ev4a-m01 as a finding", note: "Same article as ev4a-m01 (one MDPI paper, staged twice). The checked words show what was measured: roof sheet surface temperature by a sensor attached to each roofing material, air temperature and mean radiant temperature beneath each shade, and physiological equivalent temperature calculated with RayMan 1.2 (a modelled comfort index). They do not say which of these the finding \"cooler\" refers to. Reading it as reduced exposure to Radiant heat load would overstate it. Proposed: no reducesExposureTo edge; record the materials comparison as a finding of ev4a-m01, naming the variable once a re-check of the same source confirms the findings sentence's own words.",
+    form: { subject: "solution:passive_public_shade_structures", predicate: "studiedIn", object: "study:src-mh-jareemit" },
+    claim: "In the same field trial, flat shades of three roofing materials (polycarbonate, galvanized steel and HDPE tarpaulin) and two tree canopies were compared; the study reports the polycarbonate shade warmer than the other two materials and the space under a sparse canopy the warmest, for the variable its findings sentence names.",
+    limitation: "One trial on a parking area built to imitate market shelters. Roof surface temperature, air temperature, mean radiant temperature and a modelled comfort index are different variables; none is a health outcome.",
+    recheck: ["the findings sentence's variable (surface temperature, air temperature, mean radiant temperature or physiological equivalent temperature)"] },
+  "ev4a-b01": { state: "corrected: a protocol requirement, kept apart from implementation", note: "A protocol states when action would start; it is neither an activation nor delivery, and implements would read it as implementation. The checked words also show two triggers, not one, and that the activation trigger needs the national meteorological department's forecast. Proposed: keep it as the trigger qualifier of the protocol (the form ev4a-v01 took), not a graph edge; ev4a-b02 carries the implementation.",
+    form: null,
+    claim: "Early action protocol EAP2023BD05 for heatwaves in Dhaka sets a pre-activation trigger (a forecast from ECMWF and/or GFS of at least 38 degrees Celsius for 2 consecutive days or more, with a heat index of 38 or more) and an activation trigger (a forecast from the Bangladesh Meteorological Department and either ECMWF or GFS of 38 degrees Celsius for 2 consecutive days or more, with a heat index of 38), with an expected lead time of 2-3 days for activation.",
+    limitation: "A documented requirement of the protocol: when action is set to start. It is not an activation, not delivery and not a measured warning time.",
+    recheck: ["5-7 days (the pre-activation lead time, in the checked text but not a checked term)"] },
+  "ev4a-b02": { state: "corrected: event, date, actor and source confirmed from the checked document", note: "Event: activation of early action protocol EAP2023BD05 for Dhaka city. Date: trigger date 21/04/2024 (a checked term). Actor: the Bangladesh Red Crescent Society, which the activation document says has activated its protocol (the document also names IFRC support in the protocol). Source: the IFRC operation MDRBD032 activation document, with a news item that gives the same date. The object becomes Anticipatory action (an intervention), which implements allows; Enable early action is a mechanism.",
+    form: { subject: "organisations:bdrcs", predicate: "implements", object: "CS-C-000136" },
+    claim: "The Bangladesh Red Crescent Society activated its heatwave early action protocol (EAP2023BD05) for Dhaka city; the IFRC operation document MDRBD032 records the trigger date as 21 April 2024.",
+    limitation: "An activation on one date. It does not report what was delivered, to whom or with what effect; the lead time in the document is the protocol's, not a measured warning time.",
+    recheck: ["has activated its Early Action Protocol (the actor sentence, in the checked text but not a checked term)"] },
+  "ev4a-b03": { state: "corrected: roles, units, amount and period kept apart", note: "The final report presents the grants as the society's key achievements under the protocol (delivery), paid through a financial service provider by mobile money transfer (the payment channel). Who financed them is not established in the checked words: the activation document gives the operation's budget (CHF 499,930), not its source, so no finances edge is proposed. Units: the report counts 4,000 slum dwellers (18,000 people) and says each household received BDT 5,000, about 50 per cent of the minimum expenditure basket; 243 households received a further BDT 2,500. Proposed: no separate edge; a delivery qualifier of ev4a-b02 with these figures as the report states them, and Household receipt as receipt the report records, not verified independently.",
+    form: { subject: "organisations:bdrcs", predicate: "implements", object: "CS-C-000136" },
+    claim: "The final report of operation MDRBD032 records multipurpose cash grants in Dhaka after the 21 April 2024 activation: 4,000 slum dwellers (18,000 people) received support, each household BDT 5,000 (about 50 per cent of the minimum expenditure basket), and 243 households a further BDT 2,500, paid through a financial service provider by mobile money transfer.",
+    limitation: "Receipt as the society's own report records it. The report counts slum dwellers and people for the same grants and pays per household, so the unit is the report's; no payment date is given in the checked words; it does not show how the money was used or what it changed.",
+    recheck: ["Each household received BDT 5,000", "243 households", "mobile money transfers"] }
+};
+
 function run() {
   const r = K.run(), { snap } = R.publicSnapshot(L.load(), R.config());
   const con = new Map(snap.concepts.map(c => [c.id, c])), fo = id => (con.get(id) || {}).facet;
@@ -51,82 +84,87 @@ function run() {
   const check = (st, ov = {}) => { const s = Object.assign({}, st, ov); return G.validate({ subject: { id: s.subject, classes: G.classesOf(s.subject, fo) }, predicate: s.predicate, object: { id: s.object, classes: G.classesOf(s.object, fo) }, refs: s.refs, evidenceKind: s.evidenceKind, certainty: s.certainty, limitation: s.limitation }); };
   const rows = stmts.map(s => { const d = DISPOSITION[s.id] || { state: "not read", note: "" }; const now = check(s); const re = d.restate ? check(s, d.restate) : null;
     return { id: s.id, investigation: s.investigation, subject: s.subject, predicate: s.predicate, object: s.object, objectLabel: (con.get(s.object) || {}).prefLabel || "", claim: s.claim, evidenceKind: s.evidenceKind, certainty: s.certainty, limitation: s.limitation,
-      sourcesPassed: s.refs.every(x => x.gate && x.gate.ok), asWritten: now.length ? now.join("; ") : "valid", state: d.state, note: d.note, restate: d.restate || null, restateCheck: re ? (re.length ? re.join("; ") : "valid") : "" }; });
+      sourcesPassed: s.refs.every(x => x.gate && x.gate.ok), asWritten: now.length ? now.join("; ") : "valid", state: d.state, note: d.note, restate: d.restate || null, restateCheck: re ? (re.length ? re.join("; ") : "valid") : "", correctedCheck: CORRECTED[s.id] && CORRECTED[s.id].form ? ((v => v.length ? v.join("; ") : "valid")(check(s, CORRECTED[s.id].form))) : "" }; });
+  const badC = rows.filter(x => x.correctedCheck && x.correctedCheck !== "valid"); if (badC.length) throw new Error("packet: a corrected form does not validate: " + badC.map(x => x.id + " " + x.correctedCheck).join(" | "));
   const missing = stmts.filter(s => !DISPOSITION[s.id]); if (missing.length) throw new Error("packet: no disposition for " + missing.map(s => s.id).join(", "));
   const badRe = rows.filter(x => x.restate && x.restateCheck !== "valid"); if (badRe.length) throw new Error("packet: a proposed restatement does not validate: " + badRe.map(x => x.id + " " + x.restateCheck).join(" | "));
   return { r, rows, con };
 }
 
 function render({ r, rows, con }) {
-  const P = r.packet, ready = r.ready, all = r.cohorts;
-  const tot = r.report.reduce((t, c) => { for (const k of ["eligible", "processed", "approved", "exact", "exactPublicTerm", "ambiguous", "unsupported", "awaiting", "connected"]) t[k] = (t[k] || 0) + c[k]; return t; }, {});
-  const byCol = {}; for (const k of ready) (byCol[k.collection] = byCol[k.collection] || []).push(k);
+  const P = r.packet, ready = r.ready, S = SC.screen(ready);
+  if (S.missing.length || S.stale.length) throw new Error(`packet: the screen does not match the ready cohorts (missing ${S.missing.join(", ") || "none"}; not ready ${S.stale.join(", ") || "none"})`);
+  const tot = r.report.reduce((t, c) => { for (const k of ["eligible", "approved", "awaiting", "connected"]) t[k] = (t[k] || 0) + c[k]; return t; }, {});
+  const sum = scr => S.groups.filter(g => g.screen === scr).reduce((a, g) => ({ cohorts: a.cohorts + g.meets.cohorts, tags: a.tags + g.meets.tags }), { cohorts: 0, tags: 0 });
+  const meets = sum("meets"), sep = sum("separate"), held = S.groups.reduce((a, g) => ({ cohorts: a.cohorts + g.held.cohorts, tags: a.tags + g.held.tags }), { cohorts: 0, tags: 0 });
+  const list = ks => ks.map(k => k.id).join(", ");
+  const ex = k => md(k.examples.slice(0, 2).join("; "));
   const L1 = [];
-  L1.push(`# Phase 6.2A approval packet ${P.hash}`, "",
-    `One packet for every decision this phase leaves open: ${P.cohorts} ready cohorts of exact classifications (${P.members} tags on ${P.records} records) and ${rows.length} evidence statements from the five investigations. Nothing here is approved. Packet version ${P.version}; written by \`node tools/taxonomy/packet-62a.js\` from \`tools/taxonomy/cohorts-62a.js\`, never by hand.`, "",
+  L1.push(`# Phase 6.2A second approval packet ${P.hash}`, "",
+    `What is still undecided after D-0058 and D-0059, and nothing else: ${P.cohorts} ready cohorts (${P.members} tags on ${P.records} records), grouped by what a tag would mean, and corrected forms of the four evidence statements D-0059 left as drafts. Nothing here is approved. Packet version ${P.version}; written by \`node tools/taxonomy/packet-62a.js\` from \`tools/taxonomy/cohorts-62a.js\` and the screen in \`tools/taxonomy/screen-62a2.js\`, never by hand. Cohort identifiers are those of the first packet (01f16fcaa0efa0d0, kept unchanged in \`../packet-01f16fcaa0efa0d0/\`).`, "",
+    "## What D-0058 and D-0059 changed", "",
+    `- ${tot.approved} tags are public on ${r.publishedRecords} of ${tot.eligible} eligible records. The 23 approved cohorts are decided and left out; ${P.records} records have at least one tag waiting in this packet.`,
+    "- K-023 and K-290 were rejected and are gone: a settings value of summer is a season of use, and the lookup now leaves it unmapped. The same settings table serves solutions and businesses, so one correction covers both; the one other season lookup, an action's when field (season), is a candidate on a timing field, never a direct tag, so it was left as it is.",
+    "- ev4a-m01 is published as a statement. m04, b01, b02 and b03 have corrected forms below.", "",
+    "## The screen, in one table", "",
+    "Every ready cohort was read against the conditions set on 19 December 2026: an explicit controlled field with an exact semantic match, stable fingerprints, no causal inference, inferred mandate, implementation status, financial eligibility or sensitive demographic inference, no promotion of a control record, and no conflict with the term's exclusions or near misses. Common Shade's reading, for the owner's decision.", "",
+    "| Group | Screen | Cohorts | Tags | Records | Held inside the group |", "|---|---|---:|---:|---:|---|");
+  const word = { meets: "meets the conditions", separate: "meets them; decide separately", held: "held" };
+  for (const g of S.groups) L1.push(`| ${md(g.title)} | ${word[g.screen]} | ${g.count.cohorts} | ${g.count.tags} | ${g.count.records} | ${g.screen === "held" ? "all" : g.exc.length ? `${g.exc.length} (${g.held.tags} tags)` : "none"} |`);
+  L1.push("", `Meets the conditions: **${meets.cohorts} cohorts, ${meets.tags} tags**. Meets them, decide separately: **${sep.cohorts} cohorts, ${sep.tags} tags**. Held: **${held.cohorts} cohorts, ${held.tags} tags**. Fingerprints: every member carries its record's content fingerprint (\`cohort-members.csv\`), and \`--apply\` refuses any that changed.`, "",
     "## How to decide in one instruction", "",
-    "Reply with one sentence in any of these forms. A string alone never confers approval: the decision is recorded with this packet's hash, and `--apply` refuses if any cohort, member or fingerprint has changed since.", "",
-    `- **All ready cohorts except the flagged one:** "I approve every ready cohort in packet ${P.hash} except K-290, as decision D-0058."`,
-    `- **By collection:** "I approve the ready cohorts for consequences, loops, levers and cities in packet ${P.hash}, as decision D-0058."`,
-    `- **By list:** "I approve cohorts K-001, K-020 and K-206 in packet ${P.hash}, as decision D-0058."`,
-    `- **Evidence statements:** "I approve evidence statements ev4a-m01, ev4a-m04, ev4a-b01 and ev4a-b02 as written, and the restatements of ev4a-b03, as decision D-0059."`,
-    `- **Reject or hold:** "Reject K-290 and correct the lookup", "Hold every systems-field cohort", or "Hold everything in packet ${P.hash}".`, "",
-    "What happens next, with no further question to you: the decision is recorded in the approvals registry with the cohort list and this packet hash; `node tools/taxonomy/cohorts-62a.js --apply D-0058` writes one entity and one assignment per member and binds each to its record's fingerprint, the term's content hash and the decision; the site is rebuilt and every check runs; the edition, the record index and every term page then list the records. A member whose record changed since this packet is refused by name and stays unclassified.", "",
-    "## Where things stand, collection by collection", "",
-    "Records and tags are counted apart. *Exact*: records with at least one tag read straight from a controlled field value or the collection itself. *Public term*: those whose tag names a term in the public edition and repeats no negative control. *Ambiguous*: records with an inferred tag or an open question. *Unsupported*: records with a field whose value the lookup does not map. *Awaiting*: records waiting on this decision. *Connected*: records the public edition classifies today.", "",
-    "| Collection | Eligible | Processed | Approved | Exact | Public term | Ambiguous | Unsupported | Awaiting | Connected | Ready cohorts |", "|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|");
-  for (const c of r.report) L1.push(`| ${md(c.name)} (\`${c.collection}\`) | ${c.eligible} | ${c.processed} | ${c.approved} | ${c.exact} | ${c.exactPublicTerm} | ${c.ambiguous} | ${c.unsupported} | ${c.awaiting} | ${c.connected} | ${(byCol[c.collection] || []).length} |`);
-  L1.push(`| **All** | ${tot.eligible} | ${tot.processed} | ${tot.approved} | ${tot.exact} | ${tot.exactPublicTerm} | ${tot.ambiguous} | ${tot.unsupported} | ${tot.awaiting} | ${r.publishedRecords} | ${ready.length} |`, "",
-    `Today ${r.publishedRecords} record is publicly classified. Broad semantic integration is **partial**: approving every ready cohort would classify ${P.records} records; the ambiguous and unsupported records stay unclassified until their lookups or a person's review settle them.`, "",
-    "## Cohorts to look at first", "");
-  for (const k of all) { const f = FLAGS[k.id] || (k.state.startsWith("blocked") ? `Blocked: ${k.state.replace(/^blocked: /, "")}. Not in the packet hash; nothing to decide.` : null) || flagSystems(k); if (f && (FLAGS[k.id] || k.state.startsWith("blocked"))) L1.push(`- **${k.id}** (${k.collection}, ${md(k.field)} = ${md(k.values.join(" | "))} → ${k.concept} ${md(k.term || "")}, ${k.count} records): ${f}`); }
-  const sys = ready.filter(k => k.field === "systems"); if (sys.length) L1.push(`- **Systems-field cohorts** (${sys.map(k => k.id).join(", ")}; ${sys.reduce((n, k) => n + k.count, 0)} tags): ${flagSystems(sys[0])}`);
-  L1.push("", "## Every ready cohort", "", "Each row is one rule: one collection, one source field, one set of allowed values, one target term. The full member list, with each record's content fingerprint, is in `cohort-members.csv`.", "",
-    "| Cohort | Collection | Source field = allowed values | Target term | Records | Cohort hash |", "|---|---|---|---|---:|---|");
-  for (const k of ready) L1.push(`| ${k.id} | ${k.collection} | ${md(k.field)} = ${md(k.values.join(" \\| "))} | ${k.concept} ${md(k.term)} | ${k.count} | \`${k.hash}\` |`);
-  L1.push("", "Each cohort's rule, target definition, examples, near misses, negative controls and meaning are in `cohort-details.md`.", "");
-  const D = [`# Cohort details, packet ${P.hash}`, "", "One section per ready cohort. Written by `node tools/taxonomy/packet-62a.js`; members with fingerprints are in `cohort-members.csv`.", ""];
-  for (const k of ready) {
-    const c = con.get(k.concept) || {};
-    D.push(`## ${k.id}: ${md(k.collection)} → ${md(k.term)} (${k.count})`, "",
-      `- **Rule:** ${md(k.kind === "collection membership" ? `every record of the ${k.collection} collection` : `the record's \`${k.field}\` field holds ${k.values.map(v => `"${v}"`).join(" or ")}`)} → \`${k.concept}\`. Classifier reason: ${md(k.rule)}`,
-      `- **Target:** ${md(k.term)} (\`${k.concept}\`, facet ${md(c.facet || "")}): ${md(c.definition || "")}${c.include ? ` Includes: ${md([].concat(c.include).join("; "))}.` : ""}${c.exclude ? ` Excludes: ${md([].concat(c.exclude).join("; "))}.` : ""}`,
-      `- **Examples:** ${md(k.examples.join("; "))}`,
-      `- **Near misses (other values of the same field, sent elsewhere):** ${k.nearMisses.length ? md(k.nearMisses.join("; ")) : "none in this field"}`,
-      `- **Negative controls held back:** ${k.controls.length ? k.controls.map(x => `${x.record} (${x.control})`).join("; ") : "none"}`,
-      `- **What approval means:** ${md(k.meaning)}`,
-      `- **Members (${k.count}):** ${md(k.members.slice(0, 6).map(m => m.record).join(", "))}${k.count > 6 ? `, and ${k.count - 6} more in cohort-members.csv` : ""}. Cohort hash \`${k.hash}\`.`, "");
+    `- "I approve the cohorts that meet the conditions in packet ${P.hash}, as decision D-0060." (${meets.cohorts} cohorts; the held exceptions inside those groups are not included)`,
+    `- "I also approve the population groups" or "the financial instruments" in packet ${P.hash}, as part of the same decision or a later one.`,
+    `- "I approve the corrected forms of ev4a-b02 and ev4a-b03 once their re-check passes, as decision D-0061." A corrected statement is applied only after the re-check confirms the terms it names.`,
+    "- Or hold any group, or reject a cohort and name the lookup to correct.", "",
+    "## Groups that meet the conditions", "");
+  for (const g of S.groups.filter(g => g.screen !== "held")) {
+    L1.push(`### ${md(g.title)}${g.screen === "separate" ? " (decide separately)" : ""}`, "", md(g.why), "",
+      `- **Cohorts (${g.inn.length}, ${g.meets.tags} tags on ${g.meets.records} records):** ${list(g.inn)}`,
+      `- **Examples:** ${g.inn.slice(0, 3).map(k => `${k.id} ${md(k.values.join(" | "))} → ${md(k.term)} (${ex(k)})`).join("; ")}`);
+    if (g.watch) L1.push(`- **Watch:** ${md(g.watch)}`);
+    if (g.exc.length) { L1.push(`- **Held inside this group (${g.exc.length}):**`); for (const k of g.exc) L1.push(`  - ${k.id} ${md(k.values.join(" | "))} → ${md(k.term)}: ${md(g.except[k.id])}`); }
+    L1.push("");
   }
-  L1.push("## Evidence statements from the five investigations", "",
-    `Each statement was read against the application schema (the eighteen predicates' domains and ranges, evidence kind, certainty and limitation). Every source behind them passed its check. ${rows.filter(x => x.state === "ready for a decision").length} are ready as written; the others need a restatement, a move to another layer or a decision on the vocabulary or schema. Each proposed restatement below has been validated. The full table is \`evidence-statements.csv\`.`, "",
-    "| Statement | Claim | As written | State | What it needs |", "|---|---|---|---|---|");
-  for (const x of rows) L1.push(`| ${x.id} | ${md(x.claim)} | ${md(x.asWritten)} | ${md(x.state)} | ${md(x.note)}${x.restate ? ` Proposed: \`${x.restate.subject} ${x.restate.predicate} ${x.restate.object}\` (${x.restateCheck}).` : ""} |`);
-  L1.push("", "Material limitations travel with every statement unchanged (see the CSV). The ten documented gaps across the investigations stay gaps: no edge is drawn for income, health outcomes, payouts in the pilot year, roof surface temperature or occupied-hours indoor temperature.", "",
-    "## Consequences of approval", "",
-    "- Each approved member becomes one assignment in the public edition, listed on its term's page (\"Where this term is used\"), in the record index and in every download; the edition's content version changes.",
-    "- A classification says what a record describes. It never reports delivery, effectiveness or measured outcomes, and the page says so beside every one.",
-    "- A tag is held automatically the moment its record, the field value, the lookup or the term changes; nothing silently stays public on stale words.",
-    "- Approving is reversible: removing a cohort from the decision, or the decision itself, holds its tags at the next build. Downloads of earlier versions stay as they were.",
-    "- Evidence statements approved as written appear in the assertions table and on the connections page with their evidence kind, certainty and limitation; none is inferred from another.", "",
-    "## Reject options", "",
-    "- Reject a cohort, a collection or the whole packet; nothing changes on the site.",
-    "- Ask for a rule to be narrowed (for example, a field value dropped); the packet is regenerated with a new hash and asked again.",
-    "- Hold a cohort for a person's review of each member; it stays in the review queue.", "");
-  return { packet: L1.join("\n"), details: D.join("\n") };
+  L1.push("## Held groups, and what would settle each", "");
+  for (const g of S.groups.filter(g => g.screen === "held")) L1.push(`### ${md(g.title)} (${g.count.cohorts} cohorts, ${g.count.tags} tags)`, "", md(g.why), "", `- **Cohorts:** ${list(g.ks)}`, `- **Would settle it:** ${md(g.settle)}`, "");
+  L1.push("## Evidence statements left as drafts by D-0059, corrected", "",
+    "Each corrected form uses only words the source check already holds; nothing new was researched. A term a correction relies on that the check has not yet confirmed is listed, and the statement waits for a re-run of the check before it can be applied. Every limitation of the drafts is kept.", "",
+    "| Statement | State | Proposed form | Corrected claim | Limitation | Waits for |", "|---|---|---|---|---|---|");
+  for (const x of rows.filter(x => CORRECTED[x.id] && x.id !== "ev4a-m01")) { const c = CORRECTED[x.id]; L1.push(`| ${x.id} | ${md(c.state)} | ${c.form ? `\`${c.form.subject} ${c.form.predicate} ${c.form.object}\` (${x.correctedCheck})` : "no edge: a qualifier"} | ${md(c.claim)} | ${md(c.limitation)} | ${md((c.recheck || []).join("; ")) || "nothing"} |`); }
+  L1.push("", "Why each changed:", "");
+  for (const x of rows.filter(x => CORRECTED[x.id] && x.id !== "ev4a-m01")) L1.push(`- **${x.id}:** ${md(CORRECTED[x.id].note)}`);
+  L1.push("", `The other ${rows.filter(x => !CORRECTED[x.id]).length} statements keep the state the first packet gave them (\`evidence-statements.csv\`).`, "",
+    "## What approval would and would not mean", "",
+    "- A classification says what a record describes: a setting, a climate, a measure, a kind of measure, a method, a group or an instrument. It never reports delivery, effectiveness, measured outcomes, endorsement or eligibility, and the page says so beside every one.",
+    "- A tag is held the moment its record, field value, lookup or term changes. Navigation links are never counted as evidence.",
+    "- Approving is reversible: removing a cohort from the decision holds its tags at the next build; earlier editions stay downloadable as they were.", "");
+  const D = [`# Cohort details, packet ${P.hash}`, "", "One section per ready cohort, with its screen group. Members with fingerprints are in `cohort-members.csv`.", ""];
+  const gOf = new Map(); for (const g of S.groups) for (const k of g.ks) gOf.set(k.id, g);
+  for (const k of ready) {
+    const c = con.get(k.concept) || {}, g = gOf.get(k.id), held = g.screen === "held" || (g.except && g.except[k.id]);
+    D.push(`## ${k.id}: ${md(k.collection)} → ${md(k.term)} (${k.open})`, "",
+      `- **Screen:** ${md(g.title)}; ${held ? `held: ${md((g.except && g.except[k.id]) || g.settle)}` : word[g.screen]}`,
+      `- **Rule:** ${md(k.kind === "collection membership" ? `every record of the ${k.collection} collection` : `the record's \`${k.field}\` field holds ${k.values.map(v => `"${v}"`).join(" or ")}`)} → \`${k.concept}\``,
+      `- **Target:** ${md(k.term)}: ${md(c.definition || "")}${c.exclude ? ` Excludes: ${md([].concat(c.exclude).join("; "))}.` : ""}`,
+      `- **Examples:** ${md(k.examples.join("; "))}`,
+      `- **Near misses:** ${k.nearMisses.length ? md(k.nearMisses.join("; ")) : "none in this field"}`,
+      `- **Negative controls held back:** ${k.controls.length ? k.controls.map(x => `${x.record} (${x.control})`).join("; ") : "none"}`,
+      `- **Cohort hash:** \`${k.hash}\``, "");
+  }
+  return { packet: L1.join("\n"), details: D.join("\n"), screen: S };
 }
 
 function write(x) {
-  fs.mkdirSync(OUT, { recursive: true });
-  const members = [["cohort", "cohort_hash", "collection", "field", "values", "concept", "term", "record", "label", "source_hash", "already_public"]];
-  for (const k of x.r.ready) for (const m of k.members) members.push([k.id, k.hash, k.collection, k.field, k.values.join(" | "), k.concept, k.term, m.record, m.label, m.sourceHash, m.alreadyPublic ? "yes" : ""]);
-  const ev = [["id", "investigation", "subject", "predicate", "object", "object_label", "claim", "evidence_kind", "certainty", "limitation", "sources_passed", "as_written", "state", "what_it_needs", "proposed_subject", "proposed_predicate", "proposed_object", "proposed_check"]];
-  for (const s of x.rows) ev.push([s.id, s.investigation, s.subject, s.predicate, s.object, s.objectLabel, s.claim, s.evidenceKind, s.certainty, s.limitation, s.sourcesPassed ? "yes" : "no", s.asWritten, s.state, s.note, ...(s.restate ? [s.restate.subject, s.restate.predicate, s.restate.object, s.restateCheck] : ["", "", "", ""])]);
-  const doc = render(x);
-  const files = { "approval-packet.md": doc.packet, "cohort-details.md": doc.details, "cohort-members.csv": csv(members), "evidence-statements.csv": csv(ev) };
-  return files;
+  const doc = render(x), gOf = new Map(); for (const g of doc.screen.groups) for (const k of g.ks) gOf.set(k.id, g);
+  const members = [["cohort", "cohort_hash", "screen_group", "screen", "collection", "field", "values", "concept", "term", "record", "label", "source_hash"]];
+  for (const k of x.r.ready) { const g = gOf.get(k.id), sc = g.screen === "held" || (g.except && g.except[k.id]) ? "held" : g.screen; for (const m of k.members.filter(m => !m.alreadyPublic)) members.push([k.id, k.hash, g.key, sc, k.collection, k.field, k.values.join(" | "), k.concept, k.term, m.record, m.label, m.sourceHash]); }
+  const ev = [["id", "investigation", "subject", "predicate", "object", "claim", "evidence_kind", "certainty", "limitation", "sources_passed", "state", "what_it_needs", "corrected_subject", "corrected_predicate", "corrected_object", "corrected_check", "corrected_claim", "corrected_limitation", "waits_for"]];
+  for (const s of x.rows) { const c = CORRECTED[s.id]; ev.push([s.id, s.investigation, s.subject, s.predicate, s.object, s.claim, s.evidenceKind, s.certainty, s.limitation, s.sourcesPassed ? "yes" : "no", c ? c.state : s.state, c ? c.note : s.note, ...(c && c.form ? [c.form.subject, c.form.predicate, c.form.object, s.correctedCheck] : ["", "", "", ""]), c && c.claim || "", c && c.limitation || "", c ? (c.recheck || []).join("; ") : ""]); }
+  return { "approval-packet.md": doc.packet, "cohort-details.md": doc.details, "cohort-members.csv": csv(members), "evidence-statements.csv": csv(ev) };
 }
 
-module.exports = { run, write, DISPOSITION, OUT };
+module.exports = { run, write, DISPOSITION, CORRECTED, OUT, FROZEN };
 
 if (require.main === module) {
   const files = write(run());
@@ -135,6 +173,7 @@ if (require.main === module) {
     if (stale.length) { console.log(`approval packet out of date (${stale.join(", ")}); rerun node tools/taxonomy/packet-62a.js`); process.exit(1); }
     console.log("approval packet up to date"); process.exit(0);
   }
+  fs.mkdirSync(OUT, { recursive: true });
   for (const [f, s] of Object.entries(files)) fs.writeFileSync(path.join(OUT, f), s);
   console.log(`approval packet written to ${path.relative(L.ROOT, OUT)}/ (${Object.keys(files).join(", ")})`);
 }

@@ -5,7 +5,7 @@ Licence: CC BY 4.0
 
 > Start with a person, a place, a kind of heat, a way to protect people, an institution, a way to pay or an outcome, and move one connection at a time.
 
-[Working edition 0.1.0-beta.2, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.3, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 # Explore the connections
 
@@ -45,6 +45,8 @@ More ways in
 
 Every term from A to Z
 
+A number beside a term counts the records classified with it by a recorded decision; it is not evidence that anything was delivered or worked.
+
 ### A
 
 - [Accountability body](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000153/)
@@ -74,7 +76,7 @@ Every term from A to Z
 - [Carers](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000055/)
 - [Children](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000044/)
 - [Claim payout](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000178/)
-- [Coastal setting](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000223/)
+- [Coastal setting](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000223/) (4 records)
 - [Commitment](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000174/)
 - [Community and local knowledge](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000190/)
 - [Concept](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000209/)
@@ -105,10 +107,10 @@ Every term from A to Z
 - [Discontinued](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000218/)
 - [Drinking water provision](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000125/)
 - [Driver of heat vulnerability](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000058/)
-- [Dry climate](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000222/)
-- [Dry heat](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000005/)
+- [Dry climate](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000222/) (36 records)
+- [Dry heat](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000005/) (40 records)
 - [During-event response](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000137/)
-- [Dwelling](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000030/)
+- [Dwelling](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000030/) (215 records)
 
 ### E
 
@@ -147,16 +149,16 @@ Every term from A to Z
 
 ### H
 
-- [Health facility](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000041/)
+- [Health facility](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000041/) (90 records)
 - [Health services](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000087/)
-- [Heat action plan](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000131/)
+- [Heat action plan](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000131/) (85 records)
 - [Heat and debt feedback](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000094/)
 - [Heat awareness and training](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000123/)
 - [Heat consequence](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000070/)
 - [Heat contribution of spending](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000180/)
 - [Heat during power outage](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000011/)
 - [Heat early warning service](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000122/)
-- [Heat feedback loop](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000092/)
+- [Heat feedback loop](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000092/) (19 records)
 - [Heat index](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000025/)
 - [Heat intervention](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000108/)
 - [Heat measure](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000013/)
@@ -172,11 +174,11 @@ Every term from A to Z
 - [Heatwave](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000002/)
 - [Home-based workers](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000052/)
 - [Home-based workplace](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000033/)
-- [Hot night](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000003/)
+- [Hot night](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000003/) (4 records)
 - [Household receipt](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000179/)
 - [Household water insecurity](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000060/)
-- [Humid climate](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000221/)
-- [Humid heat](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000004/)
+- [Humid climate](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000221/) (44 records)
+- [Humid heat](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000004/) (53 records)
 
 ### I
 
@@ -288,11 +290,11 @@ Every term from A to Z
 ### S
 
 - [Scaled up](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000215/)
-- [School and childcare](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000040/)
+- [School and childcare](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000040/) (121 records)
 - [Service continuity](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000202/)
 - [Service interruption](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000081/)
 - [Service operator](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000148/)
-- [Shade structure](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000112/)
+- [Shade structure](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000112/) (1 record)
 - [Shifted working hours](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000120/)
 - [Shorten exposure](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000103/)
 - [Simulation modelling](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000188/)
@@ -326,7 +328,7 @@ Every term from A to Z
 - [Unreliable electricity supply](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000230/)
 - [Unreliable water supply](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000229/)
 - [Urban heat island](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000008/)
-- [Urban setting](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000224/)
+- [Urban setting](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000224/) (25 records)
 - [Urban trees and green cover](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000110/)
 
 ### W
@@ -337,7 +339,7 @@ Every term from A to Z
 - [Women and gender-excluded groups](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000056/)
 - [Work and household economy](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000090/)
 - [Work arrangement](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000118/)
-- [Workplace](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000032/)
+- [Workplace](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000032/) (257 records)
 - [Workplace heat rule](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000130/)
 
 ## Where to go next

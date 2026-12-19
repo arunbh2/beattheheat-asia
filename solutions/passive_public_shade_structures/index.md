@@ -121,7 +121,9 @@ Related practical actions: [Outdoor and hot workplaces](https://beattheheat.asia
 - Where does the shade fall during trading hours?[Walk the market with the field worksheet](https://beattheheat.asia/market-heat/worksheet/)
 - Who will pay for upkeep next summer?[Work through an illustrative market case](https://beattheheat.asia/fund/heat-finance-lab/cases/market/)
 
-Terms used for this record in the shared language for heat: [Shade structure](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000112/) (what the record describes); [School and childcare](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000040/) (a setting the record names as possible). A term says what a record describes; it does not report delivery, use or results.
+Terms used for this record in the shared language for heat: [School and childcare](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000040/) (a setting the record names as possible); [Shade structure](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000112/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
+
+Evidence statement in the shared language for heat: The record's evidence rests on one field trial in Pathum Thani, Thailand, comparing trial shade structures built to imitate street market shelters with tree canopies. Limitation: One place, two seasons, 2 m by 2 m trial canopies on a parking lot (the record's own limitation), not a working market; not a general result. [How this statement is recorded](https://beattheheat.asia/evidence/heat-taxonomy/connections/#st-h).
 
 The measured results above come from trial canopies and paired street sites, as each source describes. They report air or radiant temperature, not health, income or results in another city's market. A question about upkeep does not say who is responsible.
 

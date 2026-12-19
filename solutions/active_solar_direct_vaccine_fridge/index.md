@@ -136,5 +136,9 @@ Related practical actions: [Health facilities](https://beattheheat.asia/practica
 
 [Back to the solutions library](https://beattheheat.asia/solutions/) · [Every solution, page by page](https://beattheheat.asia/solutions/all/) · [Your shortlist](https://beattheheat.asia/solutions/#compare)
 
+## Where to go next
+
+Terms used for this record in the shared language for heat: [Health facility](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000041/) (a setting the record names as possible). A term says what a record describes; it does not report delivery, use or results.
+
 ---
 Human edition: https://beattheheat.asia/solutions/active_solar_direct_vaccine_fridge/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

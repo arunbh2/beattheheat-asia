@@ -5,7 +5,7 @@ Licence: CC BY 4.0
 
 > Shade structure: Built cover that blocks sun over people or spaces.
 
-[Working edition 0.1.0-beta.2, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.3, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 Kinds of action
 
@@ -21,7 +21,9 @@ Kinds of action
 
 ## Where this term is used
 
-Records classified with this term by a recorded decision. A classification says what a record describes; it is not evidence that anything was delivered or worked.
+Records classified with this term by a recorded decision: 1 in all. A classification says what a record describes; it is not evidence that anything was delivered or worked.
+
+### Solutions (1)
 
 - [Public shade structures, sails and market/queue canopies](https://beattheheat.asia/solutions/passive_public_shade_structures/)
 Classifies the intervention the record describes. It does not report delivery, effectiveness or measured outcomes.
@@ -83,7 +85,7 @@ Working on one of these for a project? [Name what you still need to know](https:
 
 **Also called**: shade
 
-**Version**: Term version 0.1.0, in working edition 0.1.0-beta.2.
+**Version**: Term version 0.1.0, in working edition 0.1.0-beta.3.
 
 **Permanent address**: [https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000112/](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000112/), identifier CS-C-000112
 

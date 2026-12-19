@@ -5,7 +5,7 @@ Licence: CC BY 4.0
 
 > Community and local knowledge: Knowledge held and reported by people in a place, recorded with its context and credit.
 
-[Working edition 0.1.0-beta.2, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.3, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 How we know
 
@@ -78,7 +78,7 @@ Working on one of these for a project? [Name what you still need to know](https:
 
 **Also called**: local knowledge; traditional knowledge
 
-**Version**: Term version 0.1.0, in working edition 0.1.0-beta.2.
+**Version**: Term version 0.1.0, in working edition 0.1.0-beta.3.
 
 **Permanent address**: [https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000190/](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000190/), identifier CS-C-000190
 

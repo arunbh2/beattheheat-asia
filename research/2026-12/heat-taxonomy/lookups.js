@@ -24,7 +24,7 @@ const LOOKUPS = {
     work: D(32), workplaces: D(32), homes: D(30), schools: D(40), clinics: D(41), farms: D(37),
     outdoors: C([35, 37], "outdoors may be streets and public space or fields"),
     neighbourhoods: C([35, 42, 34], "ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts"),
-    summer: D(134, "ACTION_SETTINGS 'Before summer: for municipalities' is the season's preparation, a timing, not a place")
+    summer: N("a season of use, not a place and not a phase of action: Pre-season preparedness (CS-C-000134) describes when protective action happens, which this value does not say (D-0058 rejected cohorts K-023 and K-290)")
   },
   // Where a measure is documented (solutions `places`, the COOL_PLACES ids)
   place: {

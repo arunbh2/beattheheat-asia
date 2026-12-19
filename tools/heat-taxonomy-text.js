@@ -23,7 +23,7 @@ const RELATIONS = [
 ];
 const NO_MATCH = "No match means the vocabulary has no term for those words yet. It is different from no evidence.";
 const NOT_EVIDENCE = "Broader, narrower and related terms help you move around the vocabulary. They are not evidence that one thing causes or changes another.";
-const UNKNOWN = "This edition defines terms and how they connect. It does not yet link records, findings or readings of frameworks to them, so where a page shows none, the answer is unknown, not none.";
+const UNKNOWN = "Where a page shows no classified record, finding or reading of a framework for a term, the answer is unknown, not none: it has not been reviewed yet.";
 const NOT_ADVICE = "A self-assessment from your own answers. Not advice, not a rating, not a tier, not an eligibility or suitability finding and not a certification.";
 
 // the working edition label and what it explains; n holds the snapshot's own counts
@@ -32,7 +32,9 @@ function edition(rel, n) {
     label: rel.label,
     summary: `${rel.label} ${rel.version}, published ${rel.releaseDate}.`,
     scope: `${n.concepts} terms in ${n.facets} facets, with ${n.hierarchy} broader links and ${n.related} related pairs. Each term has a definition, what it includes and leaves out, an example and a near miss.`,
-    notYet: `Not in this edition: records tagged with terms, findings linked to terms, and readings of external frameworks such as India's Climate Finance Taxonomy. Their tables are published empty, with their schemas, so tools can rely on their shape.`,
+    notYet: n.assignments || n.assertions
+      ? `In this edition: ${n.assignments} record classification${n.assignments === 1 ? "" : "s"} and ${n.assertions} evidence statement${n.assertions === 1 ? "" : "s"}, each resting on a recorded owner decision. A classification says what a record describes; it is not evidence of delivery or effectiveness. Not in this edition yet: readings of external frameworks such as India's Climate Finance Taxonomy, and matches to other vocabularies; those tables are published empty, with their schemas, so tools can rely on their shape.`
+      : `Not in this edition: records tagged with terms, findings linked to terms, and readings of external frameworks such as India's Climate Finance Taxonomy. Their tables are published empty, with their schemas, so tools can rely on their shape.`,
     method: `Each term is written from pages and sources Common Shade had already checked, and its sources are listed on its page. A term appears here only once it carries a recorded approval that matches its current words; a term whose words change waits until it is approved again. Names in other scripts wait until a speaker confirms them.`,
     english: "Labels are in English in this edition.",
     licence: rel.licence + ".",
@@ -66,7 +68,9 @@ const CONNECT = {
     ["mapping", "External mappings", "A match to a term in another published vocabulary, each with its justification."]],
   navCount: "Not counted",
   count: (t, r) => `${t} classification${t === 1 ? "" : "s"} on ${r} record${r === 1 ? "" : "s"}`,
-  none: (k, what) => k ? `${k} ${what}` : `None yet: no ${what} have been reviewed`,
+  none: (k, what) => k ? `${k} ${k === 1 ? what.replace(/s$/, "") : what}` : `None yet: no ${what} have been reviewed`,
+  stH: "Evidence statements in this edition",
+  stSay: "Each statement rests on a checked source and a recorded owner decision. It says what that source shows, where and when, and keeps its limitation beside it; it is not a general result, and it does not report delivery elsewhere, health benefits or income protection.",
   roundH: "From a record to its terms and back",
   round: ["Start from a record:", "It carries these terms, each resting on a field of the record:", "Each term's page lists the records that carry it, so the way back leads to the same record."],
   noRound: "No record is classified in this edition yet.",
@@ -77,7 +81,7 @@ const CONNECT = {
   filesH: "Open files",
   files: [["application-schema.json", "the application schema: the four kinds, the classes at each end, every predicate with its meaning, inverse, domain, range, evidence, time and provenance fields"],
     ["data-dictionary.csv", "every field of every table and every predicate, one row each"],
-    ["record-index.json", "every record classified in this edition with its terms, the way back from each term, and every collection read with its state"]],
+    ["record-index.json", "every record classified in this edition with its terms, the way back from each term, every collection read with its state, and the evidence statements with their sources, scope and limitations"]],
   filesSay: "The schema is published apart from the vocabulary's SKOS files, which stay as they are. It has no OWL and draws no inference."
 };
 const gapLine = (n, t) => n ? `Not yet documented in the content reviewed so far for ${n} of the ${t} questions this vocabulary asks of a term.` : "Every question this vocabulary asks of a term has an answer here.";

@@ -13,7 +13,7 @@ function extract() {
   if (E.length) throw new Error("validator: " + E.length + " errors; the slice is not extracted\n" + E.join("\n"));
   const by = new Map([...T.approved, ...T.candidates].map(c => [c.id, c])), pub = new Set(T.approved.map(c => c.id));
   const name = id => by.has(id) ? { id, label: by.get(id).label, status: pub.has(id) ? "approved" : "draft (not public)", uri: L.conceptUri(id) } : { id };
-  const records = T.entities.map(e => {
+  const records = T.entities.filter(e => A.ADAPTERS[e.collection]).map(e => {  // the pilot slice: records read through an adapter (cohort records are classified, not part of the slice)
     const original = A.denormalise(e);
     const tags = T.assignments.filter(a => a.record === e.id);
     const explicit = tags.map(a => a.concept);

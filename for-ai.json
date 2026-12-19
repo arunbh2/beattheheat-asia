@@ -308,7 +308,7 @@
     {
       "url": "https://beattheheat.asia/evidence/heat-taxonomy/downloads/snapshot.json",
       "path": "/evidence/heat-taxonomy/downloads/snapshot.json",
-      "what": "the Heat Taxonomy's approved terms with definitions, includes, excludes, examples, near misses, sources and recorded classifications",
+      "what": "the Heat Taxonomy's approved terms with definitions, includes, excludes, examples, near misses, sources, recorded classifications and approved evidence statements",
       "format": "JSON"
     },
     {
@@ -338,7 +338,7 @@
     {
       "url": "https://beattheheat.asia/evidence/heat-taxonomy/connections/record-index.json",
       "path": "/evidence/heat-taxonomy/connections/record-index.json",
-      "what": "which records the Heat Taxonomy classifies with which terms, the way back from each term, and every collection read with its state (classified or not yet classified)",
+      "what": "which records the Heat Taxonomy classifies with which terms, the way back from each term, every collection read with its state (classified or not yet classified), and the approved evidence statements with their limitations",
       "format": "JSON"
     },
     {
