@@ -38,9 +38,31 @@
       "Tree02 had the lowest temperature reduction",
       "ISO 7726",
       "iButton",
-      "acceptable thermal comfort"
+      "acceptable thermal comfort",
+      "4.6–8.5",
+      "globe temperature at 1.1 m in height were then used to calculate the mean radiant temperature",
+      "One iButton (DS1922L) was attached to the roof sheet materials"
     ],
     "note": "Phase 6.2B (D-0061): the same study as tx4a-jareemit-method, staged again for the words that name the outcome variable (mean radiant temperature), so a qualified finding names it. Taxonomy evidence only.",
     "archive": "https://web.archive.org/web/2024/https://www.mdpi.com/2071-1050/14/8/4653"
+  },
+  {
+    "type": "source",
+    "id": "tx62b-bd032-eap",
+    "title": "Bangladesh: Heatwave Early Action Protocol (EAP2023BD05, MDRBD032), trigger conditions",
+    "publisher": "IFRC and Bangladesh Red Crescent Society",
+    "year": 2023,
+    "kind": "Early action protocol",
+    "family": "report",
+    "url": "https://go-api.ifrc.org/api/DownloadFile/85142/EAP2023BD05_MDRBD032",
+    "expect": [
+      "forecast temperature of at least 38°C (1 in 7-year return period)",
+      "the heat index is 38 or more for 2 consecutive days",
+      "When BMD and either ECMWF or GFS",
+      "The expected lead time is 5-7 days",
+      "in the range of 2-3 days",
+      "start the readiness actions"
+    ],
+    "note": "Phase 6.2B (D-0061): the same protocol as uhr-go-bd032-eap, staged again for the exact words of its two triggers, the forecast authorities and the lead times, so a qualifier names them as written. Taxonomy evidence only."
   }
 ]
