@@ -1,0 +1,138 @@
+{
+ "population": [
+  "CS-C-000043"
+ ],
+ "group": [
+  "CS-C-000043",
+  "CS-C-000056"
+ ],
+ "child": [
+  "CS-C-000044"
+ ],
+ "newborn": [
+  "CS-C-000044"
+ ],
+ "infant": [
+  "CS-C-000044"
+ ],
+ "older": [
+  "CS-C-000045"
+ ],
+ "person": [
+  "CS-C-000045",
+  "CS-C-000046",
+  "CS-C-000047"
+ ],
+ "elderly": [
+  "CS-C-000045"
+ ],
+ "pregnant": [
+  "CS-C-000046"
+ ],
+ "and": [
+  "CS-C-000046",
+  "CS-C-000054",
+  "CS-C-000056",
+  "CS-C-000057"
+ ],
+ "postpartum": [
+  "CS-C-000046"
+ ],
+ "woman": [
+  "CS-C-000046",
+  "CS-C-000056"
+ ],
+ "maternal": [
+  "CS-C-000046"
+ ],
+ "with": [
+  "CS-C-000047"
+ ],
+ "disability": [
+  "CS-C-000047"
+ ],
+ "disabled": [
+  "CS-C-000047"
+ ],
+ "heat": [
+  "CS-C-000048"
+ ],
+ "exposed": [
+  "CS-C-000048"
+ ],
+ "worker": [
+  "CS-C-000048",
+  "CS-C-000049",
+  "CS-C-000050",
+  "CS-C-000052",
+  "CS-C-000053",
+  "CS-C-000054"
+ ],
+ "outdoor": [
+  "CS-C-000049"
+ ],
+ "informal": [
+  "CS-C-000050",
+  "CS-C-000057"
+ ],
+ "economy": [
+  "CS-C-000050"
+ ],
+ "street": [
+  "CS-C-000051"
+ ],
+ "vendor": [
+  "CS-C-000051"
+ ],
+ "hawker": [
+  "CS-C-000051"
+ ],
+ "home": [
+  "CS-C-000052"
+ ],
+ "based": [
+  "CS-C-000052"
+ ],
+ "migrant": [
+  "CS-C-000053"
+ ],
+ "smallholder": [
+  "CS-C-000054"
+ ],
+ "farmer": [
+  "CS-C-000054"
+ ],
+ "farm": [
+  "CS-C-000054"
+ ],
+ "carer": [
+  "CS-C-000055"
+ ],
+ "unpaid": [
+  "CS-C-000055"
+ ],
+ "caregiver": [
+  "CS-C-000055"
+ ],
+ "gender": [
+  "CS-C-000056"
+ ],
+ "excluded": [
+  "CS-C-000056"
+ ],
+ "tenant": [
+  "CS-C-000057"
+ ],
+ "settlement": [
+  "CS-C-000057"
+ ],
+ "resident": [
+  "CS-C-000057"
+ ],
+ "renter": [
+  "CS-C-000057"
+ ],
+ "slum": [
+  "CS-C-000057"
+ ]
+}

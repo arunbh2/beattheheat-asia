@@ -1,0 +1,97 @@
+{
+ "_meta": {
+  "what": "The six framework relationships (D-0020), apart from the kit's eighteen graph predicates. None is a SKOS equivalence."
+ },
+ "predicates": [
+  {
+   "id": "hasPotentialFrameworkRelevance",
+   "note": "A concept or record touches a framework provision; no classification follows.",
+   "from": [
+    "concept",
+    "record"
+   ],
+   "to": [
+    "provision",
+    "activity",
+    "criterion"
+   ],
+   "decision": "D-0020",
+   "skos": false
+  },
+  {
+   "id": "supportedByOfficialProvision",
+   "note": "A provision's own words support the concept's scope, partly or wholly.",
+   "from": [
+    "concept",
+    "record"
+   ],
+   "to": [
+    "provision",
+    "activity",
+    "criterion"
+   ],
+   "decision": "D-0020",
+   "skos": false
+  },
+  {
+   "id": "requiresTechnicalScreening",
+   "note": "The framework leaves the answer to technical screening criteria not yet published.",
+   "from": [
+    "concept",
+    "record"
+   ],
+   "to": [
+    "provision",
+    "activity",
+    "criterion"
+   ],
+   "decision": "D-0020",
+   "skos": false
+  },
+  {
+   "id": "hasEconomicActivity",
+   "note": "A project, implementer, supplier or beneficiary role links to an official NIC or ISIC code, version stated.",
+   "from": [
+    "concept",
+    "record"
+   ],
+   "to": [
+    "provision",
+    "activity",
+    "criterion"
+   ],
+   "decision": "D-0020",
+   "skos": false
+  },
+  {
+   "id": "subjectToSafeguard",
+   "note": "A record is read against an official DNSH objective or a Common Shade safeguard, kept apart.",
+   "from": [
+    "concept",
+    "record"
+   ],
+   "to": [
+    "provision",
+    "activity",
+    "criterion"
+   ],
+   "decision": "D-0020",
+   "skos": false
+  },
+  {
+   "id": "mayCreateMaladaptationRisk",
+   "note": "A measure could raise risk elsewhere, for others or later; a reading, not a finding.",
+   "from": [
+    "concept",
+    "record"
+   ],
+   "to": [
+    "provision",
+    "activity",
+    "criterion"
+   ],
+   "decision": "D-0020",
+   "skos": false
+  }
+ ]
+}

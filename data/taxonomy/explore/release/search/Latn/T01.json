@@ -1,0 +1,119 @@
+{
+ "ambient": [
+  "CS-C-000001"
+ ],
+ "extreme": [
+  "CS-C-000001"
+ ],
+ "heat": [
+  "CS-C-000001",
+  "CS-C-000002",
+  "CS-C-000004",
+  "CS-C-000005",
+  "CS-C-000006",
+  "CS-C-000007",
+  "CS-C-000008",
+  "CS-C-000009",
+  "CS-C-000010",
+  "CS-C-000011",
+  "CS-C-000012"
+ ],
+ "heatwave": [
+  "CS-C-000002"
+ ],
+ "wave": [
+  "CS-C-000002"
+ ],
+ "hot": [
+  "CS-C-000003",
+  "CS-C-000005"
+ ],
+ "night": [
+  "CS-C-000003"
+ ],
+ "warm": [
+  "CS-C-000003"
+ ],
+ "tropical": [
+  "CS-C-000003"
+ ],
+ "humid": [
+  "CS-C-000004"
+ ],
+ "moist": [
+  "CS-C-000004"
+ ],
+ "dry": [
+  "CS-C-000005"
+ ],
+ "wind": [
+  "CS-C-000005"
+ ],
+ "concurrent": [
+  "CS-C-000006"
+ ],
+ "and": [
+  "CS-C-000006",
+  "CS-C-000011"
+ ],
+ "drought": [
+  "CS-C-000006"
+ ],
+ "compound": [
+  "CS-C-000006"
+ ],
+ "amplifying": [
+  "CS-C-000007"
+ ],
+ "condition": [
+  "CS-C-000007"
+ ],
+ "urban": [
+  "CS-C-000008"
+ ],
+ "island": [
+  "CS-C-000008"
+ ],
+ "uhi": [
+  "CS-C-000008"
+ ],
+ "effect": [
+  "CS-C-000008"
+ ],
+ "indoor": [
+  "CS-C-000009"
+ ],
+ "overheating": [
+  "CS-C-000009"
+ ],
+ "radiant": [
+  "CS-C-000010"
+ ],
+ "load": [
+  "CS-C-000010"
+ ],
+ "solar": [
+  "CS-C-000010"
+ ],
+ "during": [
+  "CS-C-000011"
+ ],
+ "power": [
+  "CS-C-000011"
+ ],
+ "outage": [
+  "CS-C-000011"
+ ],
+ "blackout": [
+  "CS-C-000011"
+ ],
+ "occupational": [
+  "CS-C-000012"
+ ],
+ "process": [
+  "CS-C-000012"
+ ],
+ "industrial": [
+  "CS-C-000012"
+ ]
+}

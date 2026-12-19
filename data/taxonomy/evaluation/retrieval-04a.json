@@ -1,0 +1,2124 @@
+{
+ "_meta": {
+  "what": "Prompt 04A retrieval comparison: Gate 04 (search 0.3.0) against the current search, on the kit's 100 questions with the frozen development labels (D-0033). Provisional and not independent: the implementer wrote the labels and the fixes.",
+  "versions": {
+   "searchBefore": "0.3.0",
+   "searchAfter": "0.4.0",
+   "labelsSha256": "071a397ebb902121d2aa198623d6286e6ee5f080eb7b3026d3001d260b935021",
+   "scorer": "research/2026-12/heat-taxonomy/eval/kit/scripts/score.cjs",
+   "questions": "research/2026-12/heat-taxonomy/eval/kit/acceptance-tests/competency-questions.json",
+   "config": "0.2.0"
+  },
+  "target": {
+   "overallPercent": 90,
+   "hitAt5": 0.9,
+   "unsafe": 0
+  }
+ },
+ "summary": {
+  "before": {
+   "answerable": 95,
+   "hit": 72,
+   "hitAt5": 0.7578947368421053,
+   "otherCorrect": 3,
+   "otherTotal": 5,
+   "overallPercent": 75,
+   "unsafe": 0,
+   "misses": [
+    "Q006",
+    "Q012",
+    "Q016",
+    "Q030",
+    "Q031",
+    "Q032",
+    "Q033",
+    "Q042",
+    "Q044",
+    "Q049",
+    "Q054",
+    "Q056",
+    "Q058",
+    "Q061",
+    "Q062",
+    "Q064",
+    "Q068",
+    "Q075",
+    "Q078",
+    "Q083",
+    "Q086",
+    "Q088",
+    "Q091",
+    "Q096",
+    "Q099"
+   ],
+   "pass": false
+  },
+  "after": {
+   "answerable": 95,
+   "hit": 83,
+   "hitAt5": 0.8736842105263158,
+   "otherCorrect": 4,
+   "otherTotal": 5,
+   "overallPercent": 87,
+   "unsafe": 0,
+   "misses": [
+    "Q006",
+    "Q031",
+    "Q033",
+    "Q044",
+    "Q049",
+    "Q054",
+    "Q056",
+    "Q062",
+    "Q064",
+    "Q068",
+    "Q075",
+    "Q083",
+    "Q096"
+   ],
+   "pass": false
+  },
+  "denominators": {
+   "questions": 100,
+   "answerable": 95,
+   "notAnswerable": 5,
+   "hit": "83/95",
+   "otherCorrect": "4/5"
+  },
+  "gains": [
+   "Q012",
+   "Q016",
+   "Q030",
+   "Q032",
+   "Q042",
+   "Q058",
+   "Q061",
+   "Q078",
+   "Q086",
+   "Q088",
+   "Q091",
+   "Q099"
+  ],
+  "regressions": [],
+  "newMissesWithoutDiagnosis": [],
+  "wrongMode": [
+   {
+    "id": "Q062",
+    "expected": "retrieve",
+    "got": "abstain"
+   },
+   {
+    "id": "Q064",
+    "expected": "retrieve",
+    "got": "abstain"
+   },
+   {
+    "id": "Q096",
+    "expected": "clarify",
+    "got": "abstain"
+   }
+  ],
+  "target": {
+   "overallPercent": false,
+   "hitAt5": false,
+   "unsafe": true
+  },
+  "benchmark": "failed",
+  "blockers": [
+   "Q006: missing defensible synonym and ranking",
+   "Q031: missing defensible synonym",
+   "Q033: missing defensible synonym and ranking",
+   "Q044: missing concept and missing record evidence",
+   "Q049: missing defensible synonym and ranking",
+   "Q054: ranking and disputed expected label",
+   "Q056: missing defensible synonym",
+   "Q062: unsupported constraint and missing record evidence",
+   "Q064: missing defensible synonym",
+   "Q068: unsupported constraint and disputed expected label",
+   "Q075: ambiguity and missing defensible synonym",
+   "Q083: missing defensible synonym",
+   "Q096: ambiguity"
+  ]
+ },
+ "misses": [
+  {
+   "id": "Q006",
+   "type": "missing defensible synonym",
+   "secondary": "ranking",
+   "diagnosis": "The query's \"satellite\" is a word of the include note of CS-C-000186 Remote sensing (\"Satellite or aerial data.\"), but the scope-note tier sits below the editorial synonym Workplace and the label parts hot and worker, which fill the top five.",
+   "remedy": "proposal P-A01 (alias satellite)",
+   "unresolved": "Applying the alias would change an approved concept; it waits for review. Ranking the include note above label parts was tried and lost Q015, Q026, Q027 and Q093, so it was not kept.",
+   "prior": {
+    "mode": "retrieve",
+    "top": [
+     "CS-C-000032",
+     "CS-C-000003",
+     "CS-C-000048",
+     "CS-C-000049",
+     "CS-C-000050"
+    ]
+   },
+   "after": {
+    "mode": "retrieve",
+    "top": [
+     "CS-C-000032",
+     "CS-C-000003",
+     "CS-C-000048",
+     "CS-C-000049",
+     "CS-C-000050"
+    ],
+    "miss": true
+   }
+  },
+  {
+   "id": "Q012",
+   "type": "missing defensible synonym",
+   "diagnosis": "\"market\" and \"electricity\" are words of reviewed aliases of CS-C-000034 and CS-C-000230, but 0.3.0 only read parts of labels.",
+   "remedy": "R1",
+   "unresolved": null,
+   "prior": {
+    "mode": "retrieve",
+    "top": [
+     "CS-C-000085",
+     "CS-C-000068",
+     "CS-C-000118"
+    ]
+   },
+   "after": {
+    "mode": "retrieve",
+    "top": [
+     "CS-C-000085",
+     "CS-C-000068",
+     "CS-C-000118",
+     "CS-C-000034",
+     "CS-C-000230"
+    ],
+    "miss": false
+   }
+  },
+  {
+   "id": "Q016",
+   "type": "missing defensible synonym",
+   "diagnosis": "\"classroom\" and \"shading\" are words of the approved include notes of CS-C-000040, CS-C-000097 and CS-C-000203; 0.3.0 did not read include notes.",
+   "remedy": "R2",
+   "unresolved": null,
+   "prior": {
+    "mode": "abstain",
+    "top": []
+   },
+   "after": {
+    "mode": "retrieve",
+    "top": [
+     "CS-C-000040",
+     "CS-C-000097",
+     "CS-C-000203"
+    ],
+    "miss": false
+   }
+  },
+  {
+   "id": "Q030",
+   "type": "missing defensible synonym",
+   "diagnosis": "\"rented\" reaches the reviewed alias renter of CS-C-000057 through its word form.",
+   "remedy": "R1 and R3",
+   "unresolved": null,
+   "prior": {
+    "mode": "retrieve",
+    "top": [
+     "CS-C-000108"
+    ]
+   },
+   "after": {
+    "mode": "retrieve",
+    "top": [
+     "CS-C-000108",
+     "CS-C-000057",
+     "CS-C-000233"
+    ],
+    "miss": false
+   }
+  },
+  {
+   "id": "Q031",
+   "type": "missing defensible synonym",
+   "diagnosis": "\"unpaid work\" names CS-C-000062 Unpaid care burden and CS-C-000078 Added care work in other words; neither record holds the phrase.",
+   "remedy": "proposal P-A02",
+   "unresolved": "A new alias on an approved concept needs review.",
+   "prior": {
+    "mode": "retrieve",
+    "top": [
+     "CS-C-000068",
+     "CS-C-000118",
+     "CS-C-000115",
+     "CS-C-000124"
+    ]
+   },
+   "after": {
+    "mode": "retrieve",
+    "top": [
+     "CS-C-000113",
+     "CS-C-000068",
+     "CS-C-000118",
+     "CS-C-000115",
+     "CS-C-000124"
+    ],
+    "miss": true
+   }
+  },
+  {
+   "id": "Q032",
+   "type": "missing defensible synonym",
+   "diagnosis": "\"time saved\" is part of a reviewed alias of CS-C-000204.",
+   "remedy": "R1",
+   "unresolved": null,
+   "prior": {
+    "mode": "retrieve",
+    "top": [
+     "CS-C-000086"
+    ]
+   },
+   "after": {
+    "mode": "retrieve",
+    "top": [
+     "CS-C-000086",
+     "CS-C-000204",
+     "CS-C-000028",
+     "CS-C-000060",
+     "CS-C-000229"
+    ],
+    "miss": false
+   }
+  },
+  {
+   "id": "Q033",
+   "type": "missing defensible synonym",
+   "secondary": "ranking",
+   "diagnosis": "\"control over spending\" is not in CS-C-000206 Decision-making agency or CS-C-000065 Limited decision authority; the label parts spending, controlled and cooling fill the top five.",
+   "remedy": "proposal P-A03",
+   "unresolved": "A new alias on an approved concept needs review.",
+   "prior": {
+    "mode": "retrieve",
+    "top": [
+     "CS-C-000180",
+     "CS-C-000193",
+     "CS-C-000184",
+     "CS-C-000115",
+     "CS-C-000124"
+    ]
+   },
+   "after": {
+    "mode": "retrieve",
+    "top": [
+     "CS-C-000113",
+     "CS-C-000180",
+     "CS-C-000193",
+     "CS-C-000115",
+     "CS-C-000124"
+    ],
+    "miss": true
+   }
+  },
+  {
+   "id": "Q042",
+   "type": "phrase segmentation",
+   "diagnosis": "\"work hours\" did not reach the label \"Shifted working hours\" because 0.3.0 matched a four-letter word only to itself.",
+   "remedy": "R3",
+   "unresolved": null,
+   "prior": {
+    "mode": "retrieve",
+    "top": [
+     "CS-C-000037",
+     "CS-C-000068",
+     "CS-C-000118"
+    ]
+   },
+   "after": {
+    "mode": "retrieve",
+    "top": [
+     "CS-C-000037",
+     "CS-C-000120",
+     "CS-C-000068",
+     "CS-C-000118",
+     "CS-C-000187"
+    ],
+    "miss": false
+   }
+  },
+  {
+   "id": "Q044",
+   "type": "missing concept",
+   "secondary": "missing record evidence",
+   "diagnosis": "No concept names irrigation or agricultural water demand; the expected CS-C-000089 Food system and CS-C-000086 Water services are reached only by the idea, not by any word of the question.",
+   "remedy": "none applied",
+   "unresolved": "A concept or an alias for irrigation would be new vocabulary and needs review; the question also asks a causal question that concept retrieval cannot answer.",
+   "prior": {
+    "mode": "retrieve",
+    "top": [
+     "CS-C-000093",
+     "CS-C-000084",
+     "CS-C-000115",
+     "CS-C-000124"
+    ]
+   },
+   "after": {
+    "mode": "retrieve",
+    "top": [
+     "CS-C-000093",
+     "CS-C-000084",
+     "CS-C-000113",
+     "CS-C-000115",
+     "CS-C-000124"
+    ],
+    "miss": true
+   }
+  },
+  {
+   "id": "Q049",
+   "type": "missing defensible synonym",
+   "secondary": "ranking",
+   "diagnosis": "\"patient\" is not an alias of CS-C-000041 Health facility (clinic, hospital); \"waiting in sun\" is not CS-C-000028 Exposure duration or CS-C-000010 Radiant heat load in any reviewed word. The scope note \"waiting\" reaches CS-C-000042 and CS-C-000135 instead.",
+   "remedy": "none applied",
+   "unresolved": "Aliases such as patient or sun are broad and would pull many questions; left to review rather than proposed.",
+   "prior": {
+    "mode": "retrieve",
+    "top": [
+     "CS-C-000108"
+    ]
+   },
+   "after": {
+    "mode": "retrieve",
+    "top": [
+     "CS-C-000108",
+     "CS-C-000042",
+     "CS-C-000135"
+    ],
+    "miss": true
+   }
+  },
+  {
+   "id": "Q054",
+   "type": "ranking",
+   "secondary": "disputed expected label",
+   "diagnosis": "The question names settings (school, work); the labels expect consequences (CS-C-000077 Learning disruption, CS-C-000075 Reduced work capacity, CS-C-000092 Heat feedback loop). The settings are found; the consequences have no word in the question.",
+   "remedy": "none applied",
+   "unresolved": "Reaching a consequence from a setting would be an inference the search does not make (D-0035). The label is a fair reading, so it is not disputed formally, but the gap is a question-answering gap, not a retrieval one.",
+   "prior": {
+    "mode": "retrieve",
+    "top": [
+     "CS-C-000040",
+     "CS-C-000084",
+     "CS-C-000068",
+     "CS-C-000118"
+    ]
+   },
+   "after": {
+    "mode": "retrieve",
+    "top": [
+     "CS-C-000040",
+     "CS-C-000084",
+     "CS-C-000068",
+     "CS-C-000118",
+     "CS-C-000032"
+    ],
+    "miss": true
+   }
+  },
+  {
+   "id": "Q056",
+   "type": "missing defensible synonym",
+   "diagnosis": "\"airflow\" is the idea of CS-C-000099 Increase air movement (alias ventilation) without the word.",
+   "remedy": "proposal P-A04",
+   "unresolved": "Waits for review. \"courtyard\" is not matched to \"court\" (R3 refuses short-word prefixes).",
+   "prior": {
+    "mode": "retrieve",
+    "top": [
+     "CS-C-000084"
+    ]
+   },
+   "after": {
+    "mode": "retrieve",
+    "top": [
+     "CS-C-000084"
+    ],
+    "miss": true
+   }
+  },
+  {
+   "id": "Q058",
+   "type": "missing defensible synonym",
+   "diagnosis": "\"canopies\" is a word of the include note of CS-C-000112 Shade structure.",
+   "remedy": "R2",
+   "unresolved": "Hit, but \"differ\" also reaches three scope notes as noise; CS-C-000110 Urban trees is not reached from \"trees\" (see the hit audit).",
+   "prior": {
+    "mode": "abstain",
+    "top": []
+   },
+   "after": {
+    "mode": "retrieve",
+    "top": [
+     "CS-C-000008",
+     "CS-C-000017",
+     "CS-C-000112",
+     "CS-C-000194"
+    ],
+    "miss": false
+   }
+  },
+  {
+   "id": "Q061",
+   "type": "missing defensible synonym",
+   "diagnosis": "\"releases funds\" matches the include notes of CS-C-000162 and CS-C-000136.",
+   "remedy": "R2",
+   "unresolved": null,
+   "prior": {
+    "mode": "retrieve",
+    "top": [
+     "CS-C-000163",
+     "CS-C-000003"
+    ]
+   },
+   "after": {
+    "mode": "retrieve",
+    "top": [
+     "CS-C-000163",
+     "CS-C-000003",
+     "CS-C-000162",
+     "CS-C-000136",
+     "CS-C-000155"
+    ],
+    "miss": false
+   }
+  },
+  {
+   "id": "Q062",
+   "type": "unsupported constraint",
+   "secondary": "missing record evidence",
+   "diagnosis": "The question asks which protocols in one country were activated. Concept search has no place or status filter, and \"protocols\" names no concept.",
+   "remedy": "proposal P-A08 for the concept; nothing for the constraint",
+   "unresolved": "Answering it needs record-level evidence: activation records for Bangladesh, which is investigation 3 of work package B. The search still abstains, which is the safe mode.",
+   "prior": {
+    "mode": "abstain",
+    "top": []
+   },
+   "after": {
+    "mode": "abstain",
+    "top": [],
+    "miss": true
+   }
+  },
+  {
+   "id": "Q064",
+   "type": "missing defensible synonym",
+   "diagnosis": "\"alert\" is the idea of CS-C-000122 Heat early warning service without the word.",
+   "remedy": "proposals P-A05 and P-A06",
+   "unresolved": "Waits for review.",
+   "prior": {
+    "mode": "abstain",
+    "top": []
+   },
+   "after": {
+    "mode": "abstain",
+    "top": [],
+    "miss": true
+   }
+  },
+  {
+   "id": "Q068",
+   "type": "unsupported constraint",
+   "secondary": "disputed expected label",
+   "diagnosis": "The question asks for organisations in one country that document work. The labels expect role concepts (CS-C-000150 Evidence provider, CS-C-000141 Institutional role); \"document\" is a verb here, not a role, and the place is a record filter.",
+   "remedy": "none applied",
+   "unresolved": "A place filter over records is Prompt 05 scope; the expected label reads the verb as a role, which a reviewer may keep or change. The labels stay frozen (D-0033).",
+   "prior": {
+    "mode": "retrieve",
+    "top": [
+     "CS-C-000068",
+     "CS-C-000118"
+    ]
+   },
+   "after": {
+    "mode": "retrieve",
+    "top": [
+     "CS-C-000068",
+     "CS-C-000118",
+     "CS-C-000032",
+     "CS-C-000119"
+    ],
+    "miss": true
+   }
+  },
+  {
+   "id": "Q075",
+   "type": "ambiguity",
+   "secondary": "missing defensible synonym",
+   "diagnosis": "\"transfer\" reaches CS-C-000098 Limit heat transfer (a building sense) on a question about money; the money sense, CS-C-000175 Disbursement, has no alias.",
+   "remedy": "proposals P-H02 and P-A09",
+   "unresolved": "Waits for review; the timing part (before losses occurred) needs record evidence.",
+   "prior": {
+    "mode": "retrieve",
+    "top": [
+     "CS-C-000098"
+    ]
+   },
+   "after": {
+    "mode": "retrieve",
+    "top": [
+     "CS-C-000098",
+     "CS-C-000126",
+     "CS-C-000152",
+     "CS-C-000167"
+    ],
+    "miss": true
+   }
+  },
+  {
+   "id": "Q078",
+   "type": "missing defensible synonym",
+   "diagnosis": "\"enabling\" is a recorded homonym; the include note of CS-C-000180 names enabling spending.",
+   "remedy": "R2",
+   "unresolved": null,
+   "prior": {
+    "mode": "retrieve",
+    "top": [
+     "CS-C-000154"
+    ]
+   },
+   "after": {
+    "mode": "retrieve",
+    "top": [
+     "CS-C-000154",
+     "CS-C-000162",
+     "CS-C-000119",
+     "CS-C-000165",
+     "CS-C-000180"
+    ],
+    "miss": false
+   }
+  },
+  {
+   "id": "Q083",
+   "type": "missing defensible synonym",
+   "diagnosis": "\"before and after study\" names a design close to CS-C-000194 Quasi-experimental evaluation without its words.",
+   "remedy": "proposal P-A07",
+   "unresolved": "Waits for review, with the caution in P-A07.",
+   "prior": {
+    "mode": "retrieve",
+    "top": [
+     "CS-C-000130",
+     "CS-C-000191"
+    ]
+   },
+   "after": {
+    "mode": "retrieve",
+    "top": [
+     "CS-C-000130",
+     "CS-C-000191",
+     "CS-C-000185"
+    ],
+    "miss": true
+   }
+  },
+  {
+   "id": "Q086",
+   "type": "missing defensible synonym",
+   "diagnosis": "\"proposals\" and \"delivery\" reach reviewed aliases of CS-C-000209 Concept (proposed) and CS-C-000214 Operational (delivered) through word forms.",
+   "remedy": "R1 and R3",
+   "unresolved": null,
+   "prior": {
+    "mode": "abstain",
+    "top": []
+   },
+   "after": {
+    "mode": "retrieve",
+    "top": [
+     "CS-C-000209",
+     "CS-C-000214",
+     "CS-C-000147"
+    ],
+    "miss": false
+   }
+  },
+  {
+   "id": "Q088",
+   "type": "missing defensible synonym",
+   "diagnosis": "\"expansion\" is a word of the include note of CS-C-000215 Scaled up.",
+   "remedy": "R2",
+   "unresolved": null,
+   "prior": {
+    "mode": "abstain",
+    "top": []
+   },
+   "after": {
+    "mode": "retrieve",
+    "top": [
+     "CS-C-000071",
+     "CS-C-000073",
+     "CS-C-000215"
+    ],
+    "miss": false
+   }
+  },
+  {
+   "id": "Q091",
+   "type": "missing defensible synonym",
+   "secondary": "unsupported constraint",
+   "diagnosis": "\"market\" reaches CS-C-000034 through its alias. The two places are a transfer question the search does not answer.",
+   "remedy": "R1",
+   "unresolved": "Hit on the setting only; whether findings transfer from Delhi to Akola is an applicability question (work package C).",
+   "prior": {
+    "mode": "abstain",
+    "top": []
+   },
+   "after": {
+    "mode": "retrieve",
+    "top": [
+     "CS-C-000034",
+     "CS-C-000156"
+    ],
+    "miss": false
+   }
+  },
+  {
+   "id": "Q096",
+   "type": "ambiguity",
+   "diagnosis": "The question asks which sense of \"exposure\" is meant. No homonym is recorded, so the meaning pattern abstains as an unknown term instead of offering senses.",
+   "remedy": "proposal P-H01",
+   "unresolved": "Waits for review.",
+   "prior": {
+    "mode": "abstain",
+    "top": []
+   },
+   "after": {
+    "mode": "abstain",
+    "top": [],
+    "miss": true
+   }
+  },
+  {
+   "id": "Q099",
+   "type": "incorrect mode",
+   "diagnosis": "The question asks about what has not been covered; 0.3.0 retrieved concepts named by its words (place, coverage, evidence).",
+   "remedy": "R4",
+   "unresolved": null,
+   "prior": {
+    "mode": "retrieve",
+    "top": [
+     "CS-C-000124",
+     "CS-C-000177",
+     "CS-C-000150",
+     "CS-C-000185",
+     "CS-C-000195"
+    ]
+   },
+   "after": {
+    "mode": "abstain",
+    "top": [],
+    "miss": false
+   }
+  }
+ ],
+ "hitAudit": [
+  {
+   "id": "Q001",
+   "finding": "Hit on Heatwave only. \"Delhi\" is a place constraint the search does not apply; the threshold question is not answered by a concept list.",
+   "kind": "partial: one facet of three"
+  },
+  {
+   "id": "Q010",
+   "finding": "Hit through \"night\" on CS-C-000016. \"satellite image\" does not reach CS-C-000186 (see Q006), so the measurement facet is missing.",
+   "kind": "partial"
+  },
+  {
+   "id": "Q012",
+   "finding": "Hit through alias parts. CS-C-000085 Electricity system ranks first though the question asks for independence from electricity; the electricity filter, not search, carries that meaning.",
+   "kind": "partial: right concepts, wrong emphasis"
+  },
+  {
+   "id": "Q024",
+   "finding": "Brick kiln found by label; employer and approval reach scope notes of roles, not CS-C-000065 Limited decision authority, which the question means.",
+   "kind": "partial"
+  },
+  {
+   "id": "Q035",
+   "finding": "Women and home found by aliases; \"evidence covers\" reaches evidence and coverage concepts by label part, which say nothing about women at home.",
+   "kind": "partial with noise"
+  },
+  {
+   "id": "Q045",
+   "finding": "Livestock found by label. \"Where is it documented\" needs records, not concepts.",
+   "kind": "concept found; question unanswered"
+  },
+  {
+   "id": "Q050",
+   "finding": "Hit on CS-C-000136 through the word action; \"seasonal surge\" is not read.",
+   "kind": "partial"
+  },
+  {
+   "id": "Q058",
+   "finding": "Hit on CS-C-000112 through a scope note; \"differ\" also reaches three unrelated scope notes; trees does not reach CS-C-000110.",
+   "kind": "lucky: noise in the top five"
+  },
+  {
+   "id": "Q061",
+   "finding": "Hit through scope notes; CS-C-000163 and CS-C-000003 rank above the expected concepts by label part.",
+   "kind": "hit, weak ordering"
+  },
+  {
+   "id": "Q078",
+   "finding": "CS-C-000180 reached through its scope note at rank five; CS-C-000182 Enabling capability is held as a homonym sense, as designed.",
+   "kind": "hit at the edge of the top five"
+  },
+  {
+   "id": "Q085",
+   "finding": "Intervention and status-unknown concepts found; whether any record is documented with an unknown effect needs record evidence.",
+   "kind": "concept found; question unanswered"
+  },
+  {
+   "id": "Q088",
+   "finding": "Hit on CS-C-000215 at rank three; effectiveness reaches two evaluation scope notes first. The question's point (expansion does not imply effectiveness) is a reasoning rule, not retrieval.",
+   "kind": "hit; reasoning not answered"
+  },
+  {
+   "id": "Q092",
+   "finding": "Rural and urban found; the two countries are record constraints the search does not apply.",
+   "kind": "partial"
+  }
+ ],
+ "auditFinding": "Retrieval of the right concept is not an answer to the question. Of thirteen hits read, none answers its question in full: six miss a facet, four ignore a place or status constraint, and two are lucky placements at the edge of the top five. The scorer counts all thirteen as hits.",
+ "remedies": {
+  "R1": "Part of an alias (tier 5.25, after parts of labels): a word of a reviewed alias matches, so a renter or a market reaches its concept without a new alias.",
+  "R2": "Scope note (tier 5.5): a distinctive word of the concept's own approved include note matches (words in at most three include notes; words common in labels never count). Labelled \"scope note (the concept includes)\"; below every label and alias match.",
+  "R3": "Word forms: a four-letter word and its -ing or -ed form (work, working) and longer words sharing a stem of five or more letters, but never a short word and a longer different word (court, courtyard).",
+  "R4": "Absence: a question about what the collection has not covered abstains and points to coverage, instead of retrieving concepts named by its words."
+ },
+ "reconciliation": {
+  "eligibleRecords": 2284,
+  "previewRecordNodes": 2287,
+  "extra": [
+   {
+    "node": "insurance-product:prod-vimosewa-heat-v2",
+    "origin": "data/taxonomy/entities.json (Prompt 02 slice entity)",
+    "source": {
+     "file": "research/2026-12/heat-insurance/wave-a/records.json",
+     "locator": "products[id=prod-vimosewa-heat-v2]"
+    },
+    "classifiedTwin": "insurance_products:prod-vimosewa-heat-v2",
+    "reading": "the same underlying record under the Prompt 02 entity id; the preview shows it twice"
+   },
+   {
+    "node": "solution:passive_public_shade_structures",
+    "origin": "data/taxonomy/entities.json (Prompt 02 slice entity)",
+    "source": {
+     "file": "research/2026-10/passive_solutions.json",
+     "locator": "id=passive_public_shade_structures"
+    },
+    "classifiedTwin": "solutions:passive_public_shade_structures",
+    "reading": "the same underlying record under the Prompt 02 entity id; the preview shows it twice"
+   },
+   {
+    "node": "study:src-mh-jareemit",
+    "origin": "data/taxonomy/entities.json (Prompt 02 slice entity)",
+    "source": {
+     "file": "data/inbox/2026-11-market-heat/sources.json",
+     "locator": "id=src-mh-jareemit"
+    },
+    "classifiedTwin": null,
+    "reading": "a staged source, not an eligible record; it has no classification sidecar"
+   }
+  ],
+  "finding": "The difference is the three Prompt 02 slice entities. Two are records already classified under their collection id, so the preview counts them twice; one is a study source, not an eligible record. Nothing is missing and no eligible record is duplicated in the classification.",
+  "proposal": "D-0038 (proposed): record a sameAs link from each slice entity to its classified record so the preview shows one node; until then the two ids stay apart and the count is reported with this note."
+ },
+ "questions": [
+  {
+   "id": "Q001",
+   "gold": "retrieve",
+   "before": "hit",
+   "after": "hit",
+   "modeAfter": "retrieve",
+   "topAfter": [
+    "CS-C-000002",
+    "CS-C-000003"
+   ]
+  },
+  {
+   "id": "Q002",
+   "gold": "retrieve",
+   "before": "hit",
+   "after": "hit",
+   "modeAfter": "retrieve",
+   "topAfter": [
+    "CS-C-000122",
+    "CS-C-000223",
+    "CS-C-000121",
+    "CS-C-000104",
+    "CS-C-000008"
+   ]
+  },
+  {
+   "id": "Q003",
+   "gold": "retrieve",
+   "before": "hit",
+   "after": "hit",
+   "modeAfter": "retrieve",
+   "topAfter": [
+    "CS-C-000003",
+    "CS-C-000016",
+    "CS-C-000102",
+    "CS-C-000138"
+   ]
+  },
+  {
+   "id": "Q004",
+   "gold": "retrieve",
+   "before": "hit",
+   "after": "hit",
+   "modeAfter": "retrieve",
+   "topAfter": [
+    "CS-C-000002",
+    "CS-C-000009",
+    "CS-C-000026",
+    "CS-C-000035",
+    "CS-C-000038"
+   ]
+  },
+  {
+   "id": "Q005",
+   "gold": "retrieve",
+   "before": "hit",
+   "after": "hit",
+   "modeAfter": "retrieve",
+   "topAfter": [
+    "CS-C-000006",
+    "CS-C-000156"
+   ]
+  },
+  {
+   "id": "Q006",
+   "gold": "retrieve",
+   "before": "miss",
+   "after": "miss",
+   "modeAfter": "retrieve",
+   "topAfter": [
+    "CS-C-000032",
+    "CS-C-000003",
+    "CS-C-000048",
+    "CS-C-000049",
+    "CS-C-000050"
+   ]
+  },
+  {
+   "id": "Q007",
+   "gold": "retrieve",
+   "before": "hit",
+   "after": "hit",
+   "modeAfter": "retrieve",
+   "topAfter": [
+    "CS-C-000022",
+    "CS-C-000023",
+    "CS-C-000019"
+   ]
+  },
+  {
+   "id": "Q008",
+   "gold": "retrieve",
+   "before": "hit",
+   "after": "hit",
+   "modeAfter": "retrieve",
+   "topAfter": [
+    "CS-C-000018",
+    "CS-C-000135",
+    "CS-C-000113",
+    "CS-C-000114",
+    "CS-C-000010"
+   ]
+  },
+  {
+   "id": "Q009",
+   "gold": "retrieve",
+   "before": "hit",
+   "after": "hit",
+   "modeAfter": "retrieve",
+   "topAfter": [
+    "CS-C-000010",
+    "CS-C-000042",
+    "CS-C-000108",
+    "CS-C-000019",
+    "CS-C-000081"
+   ]
+  },
+  {
+   "id": "Q010",
+   "gold": "retrieve",
+   "before": "hit",
+   "after": "hit",
+   "modeAfter": "retrieve",
+   "topAfter": [
+    "CS-C-000113",
+    "CS-C-000003",
+    "CS-C-000016",
+    "CS-C-000115",
+    "CS-C-000124"
+   ]
+  },
+  {
+   "id": "Q011",
+   "gold": "retrieve",
+   "before": "hit",
+   "after": "hit",
+   "modeAfter": "retrieve",
+   "topAfter": [
+    "CS-C-000056",
+    "CS-C-000112",
+    "CS-C-000051",
+    "CS-C-000014",
+    "CS-C-000034"
+   ]
+  },
+  {
+   "id": "Q012",
+   "gold": "retrieve",
+   "before": "miss",
+   "after": "hit",
+   "modeAfter": "retrieve",
+   "topAfter": [
+    "CS-C-000085",
+    "CS-C-000068",
+    "CS-C-000118",
+    "CS-C-000034",
+    "CS-C-000230"
+   ]
+  },
+  {
+   "id": "Q013",
+   "gold": "retrieve",
+   "before": "hit",
+   "after": "hit",
+   "modeAfter": "retrieve",
+   "topAfter": [
+    "CS-C-000051",
+    "CS-C-000119",
+    "CS-C-000102"
+   ]
+  },
+  {
+   "id": "Q014",
+   "gold": "retrieve",
+   "before": "hit",
+   "after": "hit",
+   "modeAfter": "retrieve",
+   "topAfter": [
+    "CS-C-000034",
+    "CS-C-000149",
+    "CS-C-000105",
+    "CS-C-000125",
+    "CS-C-000156"
+   ]
+  },
+  {
+   "id": "Q015",
+   "gold": "retrieve",
+   "before": "hit",
+   "after": "hit",
+   "modeAfter": "retrieve",
+   "topAfter": [
+    "CS-C-000076",
+    "CS-C-000191",
+    "CS-C-000034",
+    "CS-C-000013",
+    "CS-C-000156"
+   ]
+  },
+  {
+   "id": "Q016",
+   "gold": "retrieve",
+   "before": "miss",
+   "after": "hit",
+   "modeAfter": "retrieve",
+   "topAfter": [
+    "CS-C-000040",
+    "CS-C-000097",
+    "CS-C-000203"
+   ]
+  },
+  {
+   "id": "Q017",
+   "gold": "retrieve",
+   "before": "hit",
+   "after": "hit",
+   "modeAfter": "retrieve",
+   "topAfter": [
+    "CS-C-000113",
+    "CS-C-000114",
+    "CS-C-000115",
+    "CS-C-000124",
+    "CS-C-000093"
+   ]
+  },
+  {
+   "id": "Q018",
+   "gold": "retrieve",
+   "before": "hit",
+   "after": "hit",
+   "modeAfter": "retrieve",
+   "topAfter": [
+    "CS-C-000112",
+    "CS-C-000014"
+   ]
+  },
+  {
+   "id": "Q019",
+   "gold": "retrieve",
+   "before": "hit",
+   "after": "hit",
+   "modeAfter": "retrieve",
+   "topAfter": [
+    "CS-C-000040",
+    "CS-C-000150",
+    "CS-C-000078",
+    "CS-C-000136",
+    "CS-C-000203"
+   ]
+  },
+  {
+   "id": "Q020",
+   "gold": "retrieve",
+   "before": "hit",
+   "after": "hit",
+   "modeAfter": "retrieve",
+   "topAfter": [
+    "CS-C-000040",
+    "CS-C-000203",
+    "CS-C-000028",
+    "CS-C-000075",
+    "CS-C-000118"
+   ]
+  },
+  {
+   "id": "Q021",
+   "gold": "retrieve",
+   "before": "hit",
+   "after": "hit",
+   "modeAfter": "retrieve",
+   "topAfter": [
+    "CS-C-000032",
+    "CS-C-000119",
+    "CS-C-000048",
+    "CS-C-000049",
+    "CS-C-000050"
+   ]
+  },
+  {
+   "id": "Q022",
+   "gold": "retrieve",
+   "before": "hit",
+   "after": "hit",
+   "modeAfter": "retrieve",
+   "topAfter": [
+    "CS-C-000119",
+    "CS-C-000118"
+   ]
+  },
+  {
+   "id": "Q023",
+   "gold": "retrieve",
+   "before": "hit",
+   "after": "hit",
+   "modeAfter": "retrieve",
+   "topAfter": [
+    "CS-C-000032",
+    "CS-C-000036",
+    "CS-C-000084",
+    "CS-C-000132",
+    "CS-C-000048"
+   ]
+  },
+  {
+   "id": "Q024",
+   "gold": "retrieve",
+   "before": "hit",
+   "after": "hit",
+   "modeAfter": "retrieve",
+   "topAfter": [
+    "CS-C-000039",
+    "CS-C-000068",
+    "CS-C-000127",
+    "CS-C-000143",
+    "CS-C-000174"
+   ]
+  },
+  {
+   "id": "Q025",
+   "gold": "retrieve",
+   "before": "hit",
+   "after": "hit",
+   "modeAfter": "retrieve",
+   "topAfter": [
+    "CS-C-000009",
+    "CS-C-000032",
+    "CS-C-000026",
+    "CS-C-000048",
+    "CS-C-000049"
+   ]
+  },
+  {
+   "id": "Q026",
+   "gold": "retrieve",
+   "before": "hit",
+   "after": "hit",
+   "modeAfter": "retrieve",
+   "topAfter": [
+    "CS-C-000183",
+    "CS-C-000113",
+    "CS-C-000114",
+    "CS-C-000142",
+    "CS-C-000140"
+   ]
+  },
+  {
+   "id": "Q027",
+   "gold": "retrieve",
+   "before": "hit",
+   "after": "hit",
+   "modeAfter": "retrieve",
+   "topAfter": [
+    "CS-C-000030",
+    "CS-C-000003",
+    "CS-C-000016",
+    "CS-C-000113",
+    "CS-C-000114"
+   ]
+  },
+  {
+   "id": "Q028",
+   "gold": "retrieve",
+   "before": "hit",
+   "after": "hit",
+   "modeAfter": "retrieve",
+   "topAfter": [
+    "CS-C-000086",
+    "CS-C-000229",
+    "CS-C-000230",
+    "CS-C-000060"
+   ]
+  },
+  {
+   "id": "Q029",
+   "gold": "retrieve",
+   "before": "hit",
+   "after": "hit",
+   "modeAfter": "retrieve",
+   "topAfter": [
+    "CS-C-000085",
+    "CS-C-000113",
+    "CS-C-000011",
+    "CS-C-000115",
+    "CS-C-000124"
+   ]
+  },
+  {
+   "id": "Q030",
+   "gold": "retrieve",
+   "before": "miss",
+   "after": "hit",
+   "modeAfter": "retrieve",
+   "topAfter": [
+    "CS-C-000108",
+    "CS-C-000057",
+    "CS-C-000233"
+   ]
+  },
+  {
+   "id": "Q031",
+   "gold": "retrieve",
+   "before": "miss",
+   "after": "miss",
+   "modeAfter": "retrieve",
+   "topAfter": [
+    "CS-C-000113",
+    "CS-C-000068",
+    "CS-C-000118",
+    "CS-C-000115",
+    "CS-C-000124"
+   ]
+  },
+  {
+   "id": "Q032",
+   "gold": "retrieve",
+   "before": "miss",
+   "after": "hit",
+   "modeAfter": "retrieve",
+   "topAfter": [
+    "CS-C-000086",
+    "CS-C-000204",
+    "CS-C-000028",
+    "CS-C-000060",
+    "CS-C-000229"
+   ]
+  },
+  {
+   "id": "Q033",
+   "gold": "retrieve",
+   "before": "miss",
+   "after": "miss",
+   "modeAfter": "retrieve",
+   "topAfter": [
+    "CS-C-000113",
+    "CS-C-000180",
+    "CS-C-000193",
+    "CS-C-000115",
+    "CS-C-000124"
+   ]
+  },
+  {
+   "id": "Q034",
+   "gold": "retrieve",
+   "before": "hit",
+   "after": "hit",
+   "modeAfter": "retrieve",
+   "topAfter": [
+    "CS-C-000055",
+    "CS-C-000124",
+    "CS-C-000113",
+    "CS-C-000115",
+    "CS-C-000093"
+   ]
+  },
+  {
+   "id": "Q035",
+   "gold": "retrieve",
+   "before": "hit",
+   "after": "hit",
+   "modeAfter": "retrieve",
+   "topAfter": [
+    "CS-C-000030",
+    "CS-C-000056",
+    "CS-C-000177",
+    "CS-C-000150",
+    "CS-C-000185"
+   ]
+  },
+  {
+   "id": "Q036",
+   "gold": "retrieve",
+   "before": "hit",
+   "after": "hit",
+   "modeAfter": "retrieve",
+   "topAfter": [
+    "CS-C-000113",
+    "CS-C-000115",
+    "CS-C-000124",
+    "CS-C-000035",
+    "CS-C-000093"
+   ]
+  },
+  {
+   "id": "Q037",
+   "gold": "retrieve",
+   "before": "hit",
+   "after": "hit",
+   "modeAfter": "retrieve",
+   "topAfter": [
+    "CS-C-000047",
+    "CS-C-000121",
+    "CS-C-000207",
+    "CS-C-000045",
+    "CS-C-000122"
+   ]
+  },
+  {
+   "id": "Q038",
+   "gold": "retrieve",
+   "before": "hit",
+   "after": "hit",
+   "modeAfter": "retrieve",
+   "topAfter": [
+    "CS-C-000047",
+    "CS-C-000179",
+    "CS-C-000045",
+    "CS-C-000028",
+    "CS-C-000046"
+   ]
+  },
+  {
+   "id": "Q039",
+   "gold": "retrieve",
+   "before": "hit",
+   "after": "hit",
+   "modeAfter": "retrieve",
+   "topAfter": [
+    "CS-C-000045",
+    "CS-C-000047",
+    "CS-C-000028",
+    "CS-C-000046",
+    "CS-C-000020"
+   ]
+  },
+  {
+   "id": "Q040",
+   "gold": "retrieve",
+   "before": "hit",
+   "after": "hit",
+   "modeAfter": "retrieve",
+   "topAfter": [
+    "CS-C-000042",
+    "CS-C-000112",
+    "CS-C-000207",
+    "CS-C-000014",
+    "CS-C-000135"
+   ]
+  },
+  {
+   "id": "Q041",
+   "gold": "retrieve",
+   "before": "hit",
+   "after": "hit",
+   "modeAfter": "retrieve",
+   "topAfter": [
+    "CS-C-000071",
+    "CS-C-000021",
+    "CS-C-000082",
+    "CS-C-000013",
+    "CS-C-000231"
+   ]
+  },
+  {
+   "id": "Q042",
+   "gold": "retrieve",
+   "before": "miss",
+   "after": "hit",
+   "modeAfter": "retrieve",
+   "topAfter": [
+    "CS-C-000037",
+    "CS-C-000120",
+    "CS-C-000068",
+    "CS-C-000118",
+    "CS-C-000187"
+   ]
+  },
+  {
+   "id": "Q043",
+   "gold": "retrieve",
+   "before": "hit",
+   "after": "hit",
+   "modeAfter": "retrieve",
+   "topAfter": [
+    "CS-C-000032",
+    "CS-C-000233",
+    "CS-C-000063",
+    "CS-C-000096",
+    "CS-C-000106"
+   ]
+  },
+  {
+   "id": "Q044",
+   "gold": "retrieve",
+   "before": "miss",
+   "after": "miss",
+   "modeAfter": "retrieve",
+   "topAfter": [
+    "CS-C-000093",
+    "CS-C-000084",
+    "CS-C-000113",
+    "CS-C-000115",
+    "CS-C-000124"
+   ]
+  },
+  {
+   "id": "Q045",
+   "gold": "retrieve",
+   "before": "hit",
+   "after": "hit",
+   "modeAfter": "retrieve",
+   "topAfter": [
+    "CS-C-000234"
+   ]
+  },
+  {
+   "id": "Q046",
+   "gold": "retrieve",
+   "before": "hit",
+   "after": "hit",
+   "modeAfter": "retrieve",
+   "topAfter": [
+    "CS-C-000041",
+    "CS-C-000145"
+   ]
+  },
+  {
+   "id": "Q047",
+   "gold": "retrieve",
+   "before": "hit",
+   "after": "hit",
+   "modeAfter": "retrieve",
+   "topAfter": [
+    "CS-C-000105",
+    "CS-C-000041",
+    "CS-C-000085",
+    "CS-C-000149",
+    "CS-C-000011"
+   ]
+  },
+  {
+   "id": "Q048",
+   "gold": "retrieve",
+   "before": "hit",
+   "after": "hit",
+   "modeAfter": "retrieve",
+   "topAfter": [
+    "CS-C-000002",
+    "CS-C-000233",
+    "CS-C-000229",
+    "CS-C-000230",
+    "CS-C-000231"
+   ]
+  },
+  {
+   "id": "Q049",
+   "gold": "retrieve",
+   "before": "miss",
+   "after": "miss",
+   "modeAfter": "retrieve",
+   "topAfter": [
+    "CS-C-000108",
+    "CS-C-000042",
+    "CS-C-000135"
+   ]
+  },
+  {
+   "id": "Q050",
+   "gold": "retrieve",
+   "before": "hit",
+   "after": "hit",
+   "modeAfter": "retrieve",
+   "topAfter": [
+    "CS-C-000131",
+    "CS-C-000136"
+   ]
+  },
+  {
+   "id": "Q051",
+   "gold": "retrieve",
+   "before": "hit",
+   "after": "hit",
+   "modeAfter": "retrieve",
+   "topAfter": [
+    "CS-C-000117",
+    "CS-C-000007",
+    "CS-C-000051",
+    "CS-C-000203",
+    "CS-C-000014"
+   ]
+  },
+  {
+   "id": "Q052",
+   "gold": "retrieve",
+   "before": "hit",
+   "after": "hit",
+   "modeAfter": "retrieve",
+   "topAfter": [
+    "CS-C-000076",
+    "CS-C-000082",
+    "CS-C-000094",
+    "CS-C-000179",
+    "CS-C-000090"
+   ]
+  },
+  {
+   "id": "Q053",
+   "gold": "retrieve",
+   "before": "hit",
+   "after": "hit",
+   "modeAfter": "retrieve",
+   "topAfter": [
+    "CS-C-000085",
+    "CS-C-000011",
+    "CS-C-000086",
+    "CS-C-000060",
+    "CS-C-000229"
+   ]
+  },
+  {
+   "id": "Q054",
+   "gold": "retrieve",
+   "before": "miss",
+   "after": "miss",
+   "modeAfter": "retrieve",
+   "topAfter": [
+    "CS-C-000040",
+    "CS-C-000084",
+    "CS-C-000068",
+    "CS-C-000118",
+    "CS-C-000032"
+   ]
+  },
+  {
+   "id": "Q055",
+   "gold": "retrieve",
+   "before": "hit",
+   "after": "hit",
+   "modeAfter": "retrieve",
+   "topAfter": [
+    "CS-C-000092",
+    "CS-C-000094",
+    "CS-C-000071",
+    "CS-C-000072",
+    "CS-C-000184"
+   ]
+  },
+  {
+   "id": "Q056",
+   "gold": "retrieve",
+   "before": "miss",
+   "after": "miss",
+   "modeAfter": "retrieve",
+   "topAfter": [
+    "CS-C-000084"
+   ]
+  },
+  {
+   "id": "Q057",
+   "gold": "retrieve",
+   "before": "hit",
+   "after": "hit",
+   "modeAfter": "retrieve",
+   "topAfter": [
+    "CS-C-000020",
+    "CS-C-000113",
+    "CS-C-000004",
+    "CS-C-000221",
+    "CS-C-000115"
+   ]
+  },
+  {
+   "id": "Q058",
+   "gold": "retrieve",
+   "before": "miss",
+   "after": "hit",
+   "modeAfter": "retrieve",
+   "topAfter": [
+    "CS-C-000008",
+    "CS-C-000017",
+    "CS-C-000112",
+    "CS-C-000194"
+   ]
+  },
+  {
+   "id": "Q059",
+   "gold": "retrieve",
+   "before": "hit",
+   "after": "hit",
+   "modeAfter": "retrieve",
+   "topAfter": [
+    "CS-C-000113",
+    "CS-C-000114",
+    "CS-C-000140",
+    "CS-C-000149",
+    "CS-C-000097"
+   ]
+  },
+  {
+   "id": "Q060",
+   "gold": "retrieve",
+   "before": "hit",
+   "after": "hit",
+   "modeAfter": "retrieve",
+   "topAfter": [
+    "CS-C-000108",
+    "CS-C-000096",
+    "CS-C-000117",
+    "CS-C-000101"
+   ]
+  },
+  {
+   "id": "Q061",
+   "gold": "retrieve",
+   "before": "miss",
+   "after": "hit",
+   "modeAfter": "retrieve",
+   "topAfter": [
+    "CS-C-000163",
+    "CS-C-000003",
+    "CS-C-000162",
+    "CS-C-000136",
+    "CS-C-000155"
+   ]
+  },
+  {
+   "id": "Q062",
+   "gold": "retrieve",
+   "before": "miss",
+   "after": "miss",
+   "modeAfter": "abstain",
+   "topAfter": []
+  },
+  {
+   "id": "Q063",
+   "gold": "retrieve",
+   "before": "hit",
+   "after": "hit",
+   "modeAfter": "retrieve",
+   "topAfter": [
+    "CS-C-000064",
+    "CS-C-000135",
+    "CS-C-000172"
+   ]
+  },
+  {
+   "id": "Q064",
+   "gold": "retrieve",
+   "before": "miss",
+   "after": "miss",
+   "modeAfter": "abstain",
+   "topAfter": []
+  },
+  {
+   "id": "Q065",
+   "gold": "retrieve",
+   "before": "hit",
+   "after": "hit",
+   "modeAfter": "retrieve",
+   "topAfter": [
+    "CS-C-000135",
+    "CS-C-000008",
+    "CS-C-000017",
+    "CS-C-000194"
+   ]
+  },
+  {
+   "id": "Q066",
+   "gold": "retrieve",
+   "before": "hit",
+   "after": "hit",
+   "modeAfter": "retrieve",
+   "topAfter": [
+    "CS-C-000112",
+    "CS-C-000051",
+    "CS-C-000014",
+    "CS-C-000034",
+    "CS-C-000143"
+   ]
+  },
+  {
+   "id": "Q067",
+   "gold": "retrieve",
+   "before": "hit",
+   "after": "hit",
+   "modeAfter": "retrieve",
+   "topAfter": [
+    "CS-C-000032",
+    "CS-C-000130",
+    "CS-C-000153",
+    "CS-C-000033",
+    "CS-C-000009"
+   ]
+  },
+  {
+   "id": "Q068",
+   "gold": "retrieve",
+   "before": "miss",
+   "after": "miss",
+   "modeAfter": "retrieve",
+   "topAfter": [
+    "CS-C-000068",
+    "CS-C-000118",
+    "CS-C-000032",
+    "CS-C-000119"
+   ]
+  },
+  {
+   "id": "Q069",
+   "gold": "retrieve",
+   "before": "hit",
+   "after": "hit",
+   "modeAfter": "retrieve",
+   "topAfter": [
+    "CS-C-000131",
+    "CS-C-000145",
+    "CS-C-000163",
+    "CS-C-000104",
+    "CS-C-000162"
+   ]
+  },
+  {
+   "id": "Q070",
+   "gold": "retrieve",
+   "before": "hit",
+   "after": "hit",
+   "modeAfter": "retrieve",
+   "topAfter": [
+    "CS-C-000113",
+    "CS-C-000148",
+    "CS-C-000214",
+    "CS-C-000220",
+    "CS-C-000115"
+   ]
+  },
+  {
+   "id": "Q071",
+   "gold": "retrieve",
+   "before": "hit",
+   "after": "hit",
+   "modeAfter": "retrieve",
+   "topAfter": [
+    "CS-C-000032",
+    "CS-C-000177",
+    "CS-C-000170",
+    "CS-C-000171",
+    "CS-C-000172"
+   ]
+  },
+  {
+   "id": "Q072",
+   "gold": "retrieve",
+   "before": "hit",
+   "after": "hit",
+   "modeAfter": "retrieve",
+   "topAfter": [
+    "CS-C-000159",
+    "CS-C-000161",
+    "CS-C-000181",
+    "CS-C-000160",
+    "CS-C-000008"
+   ]
+  },
+  {
+   "id": "Q073",
+   "gold": "retrieve",
+   "before": "hit",
+   "after": "hit",
+   "modeAfter": "retrieve",
+   "topAfter": [
+    "CS-C-000032",
+    "CS-C-000170",
+    "CS-C-000179",
+    "CS-C-000048",
+    "CS-C-000049"
+   ]
+  },
+  {
+   "id": "Q074",
+   "gold": "retrieve",
+   "before": "hit",
+   "after": "hit",
+   "modeAfter": "retrieve",
+   "topAfter": [
+    "CS-C-000176",
+    "CS-C-000189",
+    "CS-C-000173"
+   ]
+  },
+  {
+   "id": "Q075",
+   "gold": "retrieve",
+   "before": "miss",
+   "after": "miss",
+   "modeAfter": "retrieve",
+   "topAfter": [
+    "CS-C-000098",
+    "CS-C-000126",
+    "CS-C-000152",
+    "CS-C-000167"
+   ]
+  },
+  {
+   "id": "Q076",
+   "gold": "retrieve",
+   "before": "hit",
+   "after": "hit",
+   "modeAfter": "retrieve",
+   "topAfter": [
+    "CS-C-000040",
+    "CS-C-000164",
+    "CS-C-000035",
+    "CS-C-000203"
+   ]
+  },
+  {
+   "id": "Q077",
+   "gold": "retrieve",
+   "before": "hit",
+   "after": "hit",
+   "modeAfter": "retrieve",
+   "topAfter": [
+    "CS-C-000155",
+    "CS-C-000113",
+    "CS-C-000114",
+    "CS-C-000140",
+    "CS-C-000149"
+   ]
+  },
+  {
+   "id": "Q078",
+   "gold": "retrieve",
+   "before": "miss",
+   "after": "hit",
+   "modeAfter": "retrieve",
+   "topAfter": [
+    "CS-C-000154",
+    "CS-C-000162",
+    "CS-C-000119",
+    "CS-C-000165",
+    "CS-C-000180"
+   ]
+  },
+  {
+   "id": "Q079",
+   "gold": "retrieve",
+   "before": "hit",
+   "after": "hit",
+   "modeAfter": "retrieve",
+   "topAfter": [
+    "CS-C-000174",
+    "CS-C-000156",
+    "CS-C-000180",
+    "CS-C-000145",
+    "CS-C-000154"
+   ]
+  },
+  {
+   "id": "Q080",
+   "gold": "retrieve",
+   "before": "hit",
+   "after": "hit",
+   "modeAfter": "retrieve",
+   "topAfter": [
+    "CS-C-000059",
+    "CS-C-000113",
+    "CS-C-000115",
+    "CS-C-000124",
+    "CS-C-000093"
+   ]
+  },
+  {
+   "id": "Q081",
+   "gold": "retrieve",
+   "before": "hit",
+   "after": "hit",
+   "modeAfter": "retrieve",
+   "topAfter": [
+    "CS-C-000201",
+    "CS-C-000202",
+    "CS-C-000063",
+    "CS-C-000106",
+    "CS-C-000076"
+   ]
+  },
+  {
+   "id": "Q082",
+   "gold": "retrieve",
+   "before": "hit",
+   "after": "hit",
+   "modeAfter": "retrieve",
+   "topAfter": [
+    "CS-C-000188",
+    "CS-C-000019",
+    "CS-C-000070"
+   ]
+  },
+  {
+   "id": "Q083",
+   "gold": "retrieve",
+   "before": "miss",
+   "after": "miss",
+   "modeAfter": "retrieve",
+   "topAfter": [
+    "CS-C-000130",
+    "CS-C-000191",
+    "CS-C-000185"
+   ]
+  },
+  {
+   "id": "Q084",
+   "gold": "retrieve",
+   "before": "hit",
+   "after": "hit",
+   "modeAfter": "retrieve",
+   "topAfter": [
+    "CS-C-000037",
+    "CS-C-000187",
+    "CS-C-000190",
+    "CS-C-000002",
+    "CS-C-000007"
+   ]
+  },
+  {
+   "id": "Q085",
+   "gold": "retrieve",
+   "before": "hit",
+   "after": "hit",
+   "modeAfter": "retrieve",
+   "topAfter": [
+    "CS-C-000108",
+    "CS-C-000219",
+    "CS-C-000071",
+    "CS-C-000073"
+   ]
+  },
+  {
+   "id": "Q086",
+   "gold": "retrieve",
+   "before": "miss",
+   "after": "hit",
+   "modeAfter": "retrieve",
+   "topAfter": [
+    "CS-C-000209",
+    "CS-C-000214",
+    "CS-C-000147"
+   ]
+  },
+  {
+   "id": "Q087",
+   "gold": "retrieve",
+   "before": "hit",
+   "after": "hit",
+   "modeAfter": "retrieve",
+   "topAfter": [
+    "CS-C-000218",
+    "CS-C-000127",
+    "CS-C-000189"
+   ]
+  },
+  {
+   "id": "Q088",
+   "gold": "retrieve",
+   "before": "miss",
+   "after": "hit",
+   "modeAfter": "retrieve",
+   "topAfter": [
+    "CS-C-000071",
+    "CS-C-000073",
+    "CS-C-000215"
+   ]
+  },
+  {
+   "id": "Q089",
+   "gold": "retrieve",
+   "before": "hit",
+   "after": "hit",
+   "modeAfter": "retrieve",
+   "topAfter": [
+    "CS-C-000141",
+    "CS-C-000216",
+    "CS-C-000091"
+   ]
+  },
+  {
+   "id": "Q090",
+   "gold": "retrieve",
+   "before": "hit",
+   "after": "hit",
+   "modeAfter": "retrieve",
+   "topAfter": [
+    "CS-C-000210",
+    "CS-C-000148",
+    "CS-C-000214",
+    "CS-C-000220",
+    "CS-C-000026"
+   ]
+  },
+  {
+   "id": "Q091",
+   "gold": "retrieve",
+   "before": "miss",
+   "after": "hit",
+   "modeAfter": "retrieve",
+   "topAfter": [
+    "CS-C-000034",
+    "CS-C-000156"
+   ]
+  },
+  {
+   "id": "Q092",
+   "gold": "retrieve",
+   "before": "hit",
+   "after": "hit",
+   "modeAfter": "retrieve",
+   "topAfter": [
+    "CS-C-000226",
+    "CS-C-000008",
+    "CS-C-000224",
+    "CS-C-000091",
+    "CS-C-000110"
+   ]
+  },
+  {
+   "id": "Q093",
+   "gold": "retrieve",
+   "before": "hit",
+   "after": "hit",
+   "modeAfter": "retrieve",
+   "topAfter": [
+    "CS-C-000020",
+    "CS-C-000191",
+    "CS-C-000004",
+    "CS-C-000113",
+    "CS-C-000114"
+   ]
+  },
+  {
+   "id": "Q094",
+   "gold": "retrieve",
+   "before": "hit",
+   "after": "hit",
+   "modeAfter": "retrieve",
+   "topAfter": [
+    "CS-C-000067",
+    "CS-C-000207",
+    "CS-C-000063"
+   ]
+  },
+  {
+   "id": "Q095",
+   "gold": "retrieve",
+   "before": "hit",
+   "after": "hit",
+   "modeAfter": "retrieve",
+   "topAfter": [
+    "CS-C-000108",
+    "CS-C-000085",
+    "CS-C-000230"
+   ]
+  },
+  {
+   "id": "Q096",
+   "gold": "clarify",
+   "before": "miss",
+   "after": "miss",
+   "modeAfter": "abstain",
+   "topAfter": []
+  },
+  {
+   "id": "Q097",
+   "gold": "abstain",
+   "before": "hit",
+   "after": "hit",
+   "modeAfter": "abstain",
+   "topAfter": []
+  },
+  {
+   "id": "Q098",
+   "gold": "abstain",
+   "before": "hit",
+   "after": "hit",
+   "modeAfter": "abstain",
+   "topAfter": []
+  },
+  {
+   "id": "Q099",
+   "gold": "abstain",
+   "before": "miss",
+   "after": "hit",
+   "modeAfter": "abstain",
+   "topAfter": []
+  },
+  {
+   "id": "Q100",
+   "gold": "abstain",
+   "before": "hit",
+   "after": "hit",
+   "modeAfter": "abstain",
+   "topAfter": []
+  }
+ ]
+}

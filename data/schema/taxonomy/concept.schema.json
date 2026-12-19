@@ -1,0 +1,192 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "type": "object",
+ "properties": {
+  "id": {
+   "type": "string",
+   "minLength": 1,
+   "pattern": "^CS-C-[0-9]{6}$"
+  },
+  "dimension": {
+   "enum": [
+    "T01",
+    "T02",
+    "T03",
+    "T04",
+    "T05",
+    "T06",
+    "T07",
+    "T08",
+    "T09",
+    "T10",
+    "T11",
+    "T12",
+    "T13",
+    "T14",
+    "T15",
+    "T16"
+   ]
+  },
+  "label": {
+   "type": "string",
+   "minLength": 1,
+   "pattern": "\\S"
+  },
+  "definition": {
+   "type": "string",
+   "minLength": 1,
+   "pattern": "\\S"
+  },
+  "include": {
+   "type": "string",
+   "minLength": 1,
+   "pattern": "\\S"
+  },
+  "exclude": {
+   "type": "string",
+   "minLength": 1,
+   "pattern": "\\S"
+  },
+  "example": {
+   "type": "string",
+   "minLength": 1,
+   "pattern": "\\S"
+  },
+  "nearMiss": {
+   "type": "string",
+   "minLength": 1,
+   "pattern": "\\S"
+  },
+  "aliases": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "minLength": 1,
+    "pattern": "\\S"
+   },
+   "uniqueItems": true,
+   "minItems": 0
+  },
+  "broader": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "minLength": 1,
+    "pattern": "^CS-C-[0-9]{6}$"
+   },
+   "uniqueItems": true,
+   "minItems": 0
+  },
+  "related": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "minLength": 1,
+    "pattern": "^CS-C-[0-9]{6}$"
+   },
+   "uniqueItems": true,
+   "minItems": 0
+  },
+  "replacedBy": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "minLength": 1,
+    "pattern": "^CS-C-[0-9]{6}$"
+   },
+   "uniqueItems": true,
+   "minItems": 0
+  },
+  "status": {
+   "enum": [
+    "draft",
+    "review",
+    "approved",
+    "retired"
+   ]
+  },
+  "refs": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "sourceId": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+     },
+     "locator": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+     }
+    },
+    "required": [
+     "sourceId",
+     "locator"
+    ],
+    "additionalProperties": false
+   },
+   "uniqueItems": true,
+   "minItems": 1
+  },
+  "version": {
+   "type": "string",
+   "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+  },
+  "reviewRef": {
+   "type": [
+    "string",
+    "null"
+   ]
+  },
+  "uri": {
+   "type": "string",
+   "format": "uri"
+  },
+  "labels": {
+   "type": "object",
+   "additionalProperties": {
+    "type": "string",
+    "minLength": 1,
+    "pattern": "\\S"
+   }
+  }
+ },
+ "required": [
+  "id",
+  "dimension",
+  "label",
+  "definition",
+  "include",
+  "exclude",
+  "example",
+  "nearMiss",
+  "aliases",
+  "broader",
+  "related",
+  "replacedBy",
+  "status",
+  "refs",
+  "version",
+  "reviewRef"
+ ],
+ "additionalProperties": false,
+ "if": {
+  "properties": {
+   "status": {
+    "const": "approved"
+   }
+  }
+ },
+ "then": {
+  "properties": {
+   "reviewRef": {
+    "type": "string",
+    "minLength": 1,
+    "pattern": "\\S"
+   }
+  }
+ },
+ "title": "Common Shade taxonomy: concept"
+}

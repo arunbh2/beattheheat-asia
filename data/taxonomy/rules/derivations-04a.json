@@ -1,0 +1,1971 @@
+{
+ "_meta": {
+  "what": "Deterministic derivation records for the five synthetic paired scenarios of Prompt 04A. Each record's hash covers everything in it except the hash; run details are kept apart in _run.",
+  "rules": "0.1.0",
+  "scenarios": "0.1.0"
+ },
+ "derivations": [
+  {
+   "scenario": "akola-markets",
+   "variant": "complete",
+   "synthetic": true,
+   "label": "Shade and misting fans in a synthetic Akola market (complete)",
+   "inputs": {
+    "inputTypes": [
+     "intervention"
+    ],
+    "facts": {
+     "coolingPowered": {
+      "value": true,
+      "source": "synthetic scenario"
+     },
+     "powerReliableInHeat": {
+      "value": false,
+      "source": "synthetic scenario"
+     },
+     "backupPower": {
+      "value": false,
+      "source": "synthetic scenario"
+     },
+     "coolingNeedsWater": {
+      "value": true,
+      "source": "synthetic scenario"
+     },
+     "waterReliableInHeat": {
+      "value": true,
+      "source": "synthetic scenario"
+     },
+     "respiteRequiresLeavingWork": {
+      "value": false,
+      "source": "synthetic scenario"
+     },
+     "incomeProtectedDuringRespite": {
+      "state": "not applicable",
+      "why": "vendors stay at their stalls"
+     },
+     "setting": {
+      "value": "market",
+      "source": "synthetic scenario"
+     },
+     "evidenceDuringOccupiedHours": {
+      "value": true,
+      "source": "synthetic scenario"
+     },
+     "assetNeedsMaintenance": {
+      "value": true,
+      "source": "synthetic scenario"
+     },
+     "maintenanceResponsibleNamed": {
+      "value": true,
+      "source": "synthetic scenario"
+     },
+     "announced": {
+      "value": true,
+      "source": "synthetic scenario"
+     },
+     "implementationObserved": {
+      "value": true,
+      "source": "synthetic scenario"
+     },
+     "claimsObservedHealthEffect": {
+      "value": false,
+      "source": "synthetic scenario"
+     },
+     "strongestEvidenceKind": {
+      "value": "simulation",
+      "source": "synthetic scenario",
+      "claims": [
+       "ev4a-m03"
+      ]
+     },
+     "sourceClimate": {
+      "value": "hot-humid",
+      "source": "synthetic scenario",
+      "claims": [
+       "ev4a-m01"
+      ]
+     },
+     "targetClimate": {
+      "value": "hot-dry",
+      "source": "synthetic scenario"
+     },
+     "humidEvidenceCited": {
+      "state": "not applicable",
+      "why": "the transfer is humid to dry"
+     },
+     "householdBearsCost": {
+      "value": true,
+      "source": "synthetic scenario"
+     },
+     "householdCostsResolved": {
+      "value": false,
+      "source": "synthetic scenario"
+     },
+     "reliesOnHouseholdCare": {
+      "value": false,
+      "source": "synthetic scenario"
+     },
+     "careBurdenAssessed": {
+      "state": "not applicable",
+      "why": "no care at home relied on"
+     },
+     "peakDemandAssessed": {
+      "value": false,
+      "source": "synthetic scenario"
+     }
+    }
+   },
+   "claims": [
+    {
+     "id": "ev4a-m01",
+     "version": "0.1.0",
+     "contentHash": "95d2ba5d77264386e1dc36251efc88c9a773d8b70a02d291a0f5a64e765d6b70",
+     "withheld": false
+    },
+    {
+     "id": "ev4a-m03",
+     "version": "0.1.0",
+     "contentHash": "a032830e36f3d3894f6e02cba271469606f987ab7e38c6eb107a7073aebe387a",
+     "withheld": false
+    }
+   ],
+   "sources": [
+    "synthetic scenario"
+   ],
+   "checks": {
+    "factsRead": 23,
+    "claimsWithheld": [],
+    "rulesInScope": 11
+   },
+   "rules": [
+    {
+     "id": "R-01",
+     "version": "0.1.0",
+     "result": "raised",
+     "missing": [],
+     "conflicts": [],
+     "text": "Powered cooling with electricity not documented as reliable during heat."
+    },
+    {
+     "id": "R-02",
+     "version": "0.1.0",
+     "result": "not raised",
+     "missing": [],
+     "conflicts": []
+    },
+    {
+     "id": "R-03",
+     "version": "0.1.0",
+     "result": "not raised",
+     "missing": [],
+     "conflicts": []
+    },
+    {
+     "id": "R-04",
+     "version": "0.1.0",
+     "result": "not raised",
+     "missing": [],
+     "conflicts": []
+    },
+    {
+     "id": "R-05",
+     "version": "0.1.0",
+     "result": "not raised",
+     "missing": [],
+     "conflicts": []
+    },
+    {
+     "id": "R-11",
+     "version": "0.1.0",
+     "result": "not raised",
+     "missing": [],
+     "conflicts": []
+    },
+    {
+     "id": "R-12",
+     "version": "0.1.0",
+     "result": "not raised",
+     "missing": [],
+     "conflicts": []
+    },
+    {
+     "id": "R-13",
+     "version": "0.1.0",
+     "result": "not raised",
+     "missing": [],
+     "conflicts": []
+    },
+    {
+     "id": "R-14",
+     "version": "0.1.0",
+     "result": "raised",
+     "missing": [],
+     "conflicts": [],
+     "text": "Households carry part of the cost, and that cost is not documented."
+    },
+    {
+     "id": "R-15",
+     "version": "0.1.0",
+     "result": "not raised",
+     "missing": [],
+     "conflicts": []
+    },
+    {
+     "id": "R-19",
+     "version": "0.1.0",
+     "result": "raised",
+     "missing": [],
+     "conflicts": [],
+     "text": "Powered cooling with its added peak demand not assessed."
+    }
+   ],
+   "assumptions": [
+    "The market, its vendors and its fans are invented for the exercise.",
+    "Akola's hot season is read as hot-dry; the shade evidence comes from a hot-humid trial."
+   ],
+   "exceptions": [],
+   "missingFacts": [],
+   "conflicts": [],
+   "finding": {
+    "raised": [
+     "R-01",
+     "R-14",
+     "R-19"
+    ],
+    "qualified": [],
+    "cannotConclude": [],
+    "contested": [],
+    "notRaised": [
+     "R-02",
+     "R-03",
+     "R-04",
+     "R-05",
+     "R-11",
+     "R-12",
+     "R-13",
+     "R-15"
+    ],
+    "excepted": [],
+    "notApplicable": []
+   },
+   "limits": [
+    "Synthetic scenario: not evidence about any real place, programme or person.",
+    "Rules and claims are drafts with no review; nothing here is a conclusion of Common Shade.",
+    "Not raised means the rule's condition is false on the facts given, not that the protection works."
+   ],
+   "whatCouldChange": [],
+   "explanation": "Shade and misting fans in a synthetic Akola market (complete): Raised: power reliability for powered cooling; unresolved household costs; peak power unresolved. Synthetic scenario; draft rules.",
+   "hash": "4bf099ddd400d56748c8b1c4520544b6d3acfa7a2f7465cbd5d13f32ed3c2f65"
+  },
+  {
+   "scenario": "akola-markets",
+   "variant": "incomplete",
+   "synthetic": true,
+   "label": "Shade and misting fans in a synthetic Akola market (incomplete)",
+   "inputs": {
+    "inputTypes": [
+     "intervention"
+    ],
+    "facts": {
+     "coolingPowered": {
+      "value": true,
+      "source": "synthetic scenario"
+     },
+     "powerReliableInHeat": {
+      "state": "unknown"
+     },
+     "backupPower": {
+      "value": false,
+      "source": "synthetic scenario"
+     },
+     "coolingNeedsWater": {
+      "value": true,
+      "source": "synthetic scenario"
+     },
+     "waterReliableInHeat": {
+      "state": "contested",
+      "values": [
+       {
+        "value": true,
+        "source": "synthetic account A"
+       },
+       {
+        "value": false,
+        "source": "synthetic account B"
+       }
+      ]
+     },
+     "respiteRequiresLeavingWork": {
+      "value": false,
+      "source": "synthetic scenario"
+     },
+     "incomeProtectedDuringRespite": {
+      "state": "not applicable",
+      "why": "vendors stay at their stalls"
+     },
+     "setting": {
+      "value": "market",
+      "source": "synthetic scenario"
+     },
+     "evidenceDuringOccupiedHours": {
+      "value": true,
+      "source": "synthetic scenario"
+     },
+     "assetNeedsMaintenance": {
+      "value": true,
+      "source": "synthetic scenario"
+     },
+     "maintenanceResponsibleNamed": {
+      "state": "unknown"
+     },
+     "announced": {
+      "value": true,
+      "source": "synthetic scenario"
+     },
+     "implementationObserved": {
+      "value": true,
+      "source": "synthetic scenario"
+     },
+     "claimsObservedHealthEffect": {
+      "value": false,
+      "source": "synthetic scenario"
+     },
+     "strongestEvidenceKind": {
+      "value": "simulation",
+      "source": "synthetic scenario",
+      "claims": [
+       "ev4a-m03"
+      ]
+     },
+     "sourceClimate": {
+      "value": "hot-humid",
+      "source": "synthetic scenario",
+      "claims": [
+       "ev4a-m01"
+      ]
+     },
+     "targetClimate": {
+      "value": "hot-dry",
+      "source": "synthetic scenario"
+     },
+     "humidEvidenceCited": {
+      "state": "not applicable",
+      "why": "the transfer is humid to dry"
+     },
+     "householdBearsCost": {
+      "value": true,
+      "source": "synthetic scenario"
+     },
+     "householdCostsResolved": {
+      "value": false,
+      "source": "synthetic scenario"
+     },
+     "reliesOnHouseholdCare": {
+      "value": false,
+      "source": "synthetic scenario"
+     },
+     "careBurdenAssessed": {
+      "state": "not applicable",
+      "why": "no care at home relied on"
+     },
+     "peakDemandAssessed": {
+      "value": false,
+      "source": "synthetic scenario"
+     }
+    }
+   },
+   "claims": [
+    {
+     "id": "ev4a-m01",
+     "version": "0.1.0",
+     "contentHash": "95d2ba5d77264386e1dc36251efc88c9a773d8b70a02d291a0f5a64e765d6b70",
+     "withheld": false
+    },
+    {
+     "id": "ev4a-m03",
+     "version": "0.1.0",
+     "contentHash": "a032830e36f3d3894f6e02cba271469606f987ab7e38c6eb107a7073aebe387a",
+     "withheld": false
+    }
+   ],
+   "sources": [
+    "synthetic account A",
+    "synthetic account B",
+    "synthetic scenario"
+   ],
+   "checks": {
+    "factsRead": 23,
+    "claimsWithheld": [],
+    "rulesInScope": 11
+   },
+   "rules": [
+    {
+     "id": "R-01",
+     "version": "0.1.0",
+     "result": "cannot conclude",
+     "missing": [
+      "powerReliableInHeat"
+     ],
+     "conflicts": []
+    },
+    {
+     "id": "R-02",
+     "version": "0.1.0",
+     "result": "contested",
+     "missing": [],
+     "conflicts": [
+      "waterReliableInHeat"
+     ]
+    },
+    {
+     "id": "R-03",
+     "version": "0.1.0",
+     "result": "not raised",
+     "missing": [],
+     "conflicts": []
+    },
+    {
+     "id": "R-04",
+     "version": "0.1.0",
+     "result": "not raised",
+     "missing": [],
+     "conflicts": []
+    },
+    {
+     "id": "R-05",
+     "version": "0.1.0",
+     "result": "cannot conclude",
+     "missing": [
+      "maintenanceResponsibleNamed"
+     ],
+     "conflicts": []
+    },
+    {
+     "id": "R-11",
+     "version": "0.1.0",
+     "result": "not raised",
+     "missing": [],
+     "conflicts": []
+    },
+    {
+     "id": "R-12",
+     "version": "0.1.0",
+     "result": "not raised",
+     "missing": [],
+     "conflicts": []
+    },
+    {
+     "id": "R-13",
+     "version": "0.1.0",
+     "result": "not raised",
+     "missing": [],
+     "conflicts": []
+    },
+    {
+     "id": "R-14",
+     "version": "0.1.0",
+     "result": "raised",
+     "missing": [],
+     "conflicts": [],
+     "text": "Households carry part of the cost, and that cost is not documented."
+    },
+    {
+     "id": "R-15",
+     "version": "0.1.0",
+     "result": "not raised",
+     "missing": [],
+     "conflicts": []
+    },
+    {
+     "id": "R-19",
+     "version": "0.1.0",
+     "result": "raised",
+     "missing": [],
+     "conflicts": [],
+     "text": "Powered cooling with its added peak demand not assessed."
+    }
+   ],
+   "assumptions": [
+    "The market, its vendors and its fans are invented for the exercise.",
+    "Akola's hot season is read as hot-dry; the shade evidence comes from a hot-humid trial."
+   ],
+   "exceptions": [],
+   "missingFacts": [
+    "maintenanceResponsibleNamed",
+    "powerReliableInHeat"
+   ],
+   "conflicts": [
+    "waterReliableInHeat"
+   ],
+   "finding": {
+    "raised": [
+     "R-14",
+     "R-19"
+    ],
+    "qualified": [],
+    "cannotConclude": [
+     "R-01",
+     "R-05"
+    ],
+    "contested": [
+     "R-02"
+    ],
+    "notRaised": [
+     "R-03",
+     "R-04",
+     "R-11",
+     "R-12",
+     "R-13",
+     "R-15"
+    ],
+    "excepted": [],
+    "notApplicable": []
+   },
+   "limits": [
+    "Synthetic scenario: not evidence about any real place, programme or person.",
+    "Rules and claims are drafts with no review; nothing here is a conclusion of Common Shade.",
+    "Not raised means the rule's condition is false on the facts given, not that the protection works."
+   ],
+   "whatCouldChange": [
+    "knowing maintenanceResponsibleNamed",
+    "knowing powerReliableInHeat",
+    "resolving the disagreement on waterReliableInHeat"
+   ],
+   "explanation": "Shade and misting fans in a synthetic Akola market (incomplete): Raised: unresolved household costs; peak power unresolved. Sources disagree, so no conclusion: water-dependent cooling. Cannot conclude for lack of facts: power reliability for powered cooling; no maintenance responsibility. Synthetic scenario; draft rules.",
+   "hash": "a049997104d13cb3d49a2ebea7f147c45b9e4bd72b82a211d54275b49e71aee2"
+  },
+  {
+   "scenario": "government-schools",
+   "variant": "complete",
+   "synthetic": true,
+   "label": "Cool roofs on synthetic government schools (complete)",
+   "inputs": {
+    "inputTypes": [
+     "intervention"
+    ],
+    "facts": {
+     "coolingPowered": {
+      "value": false,
+      "source": "synthetic scenario"
+     },
+     "coolingNeedsWater": {
+      "value": false,
+      "source": "synthetic scenario"
+     },
+     "respiteRequiresLeavingWork": {
+      "value": false,
+      "source": "synthetic scenario"
+     },
+     "incomeProtectedDuringRespite": {
+      "state": "not applicable",
+      "why": "children do not leave paid work"
+     },
+     "setting": {
+      "value": "school",
+      "source": "synthetic scenario"
+     },
+     "evidenceDuringOccupiedHours": {
+      "value": false,
+      "source": "synthetic scenario",
+      "claims": [
+       "ev4a-s01"
+      ]
+     },
+     "assetNeedsMaintenance": {
+      "value": true,
+      "source": "synthetic scenario"
+     },
+     "maintenanceResponsibleNamed": {
+      "value": true,
+      "source": "synthetic scenario"
+     },
+     "announced": {
+      "value": true,
+      "source": "synthetic scenario"
+     },
+     "implementationObserved": {
+      "value": true,
+      "source": "synthetic scenario"
+     },
+     "claimsObservedHealthEffect": {
+      "value": false,
+      "source": "synthetic scenario"
+     },
+     "strongestEvidenceKind": {
+      "value": "implementation record",
+      "source": "synthetic scenario"
+     },
+     "sourceClimate": {
+      "value": "hot-humid",
+      "source": "synthetic scenario"
+     },
+     "targetClimate": {
+      "value": "hot-humid",
+      "source": "synthetic scenario"
+     },
+     "humidEvidenceCited": {
+      "value": true,
+      "source": "synthetic scenario"
+     },
+     "householdBearsCost": {
+      "value": false,
+      "source": "synthetic scenario"
+     },
+     "householdCostsResolved": {
+      "state": "not applicable",
+      "why": "no household cost"
+     },
+     "reliesOnHouseholdCare": {
+      "value": false,
+      "source": "synthetic scenario"
+     },
+     "careBurdenAssessed": {
+      "state": "not applicable",
+      "why": "no care at home relied on"
+     },
+     "powerReliableInHeat": {
+      "state": "not applicable",
+      "why": "nothing powered"
+     },
+     "waterReliableInHeat": {
+      "state": "not applicable",
+      "why": "no water used"
+     },
+     "peakDemandAssessed": {
+      "state": "not applicable",
+      "why": "nothing powered"
+     },
+     "backupPower": {
+      "state": "not applicable",
+      "why": "nothing powered"
+     }
+    }
+   },
+   "claims": [
+    {
+     "id": "ev4a-s01",
+     "version": "0.1.0",
+     "contentHash": "76e1e37e57a3d2e706e8fb7a564f085f9c1a5bf1011a72285a319fe9f5fc0c09",
+     "withheld": false
+    }
+   ],
+   "sources": [
+    "synthetic scenario"
+   ],
+   "checks": {
+    "factsRead": 23,
+    "claimsWithheld": [],
+    "rulesInScope": 11
+   },
+   "rules": [
+    {
+     "id": "R-01",
+     "version": "0.1.0",
+     "result": "not raised",
+     "missing": [],
+     "conflicts": []
+    },
+    {
+     "id": "R-02",
+     "version": "0.1.0",
+     "result": "not raised",
+     "missing": [],
+     "conflicts": []
+    },
+    {
+     "id": "R-03",
+     "version": "0.1.0",
+     "result": "not raised",
+     "missing": [],
+     "conflicts": []
+    },
+    {
+     "id": "R-04",
+     "version": "0.1.0",
+     "result": "raised",
+     "missing": [],
+     "conflicts": [],
+     "text": "School evidence was not measured during occupied hours."
+    },
+    {
+     "id": "R-05",
+     "version": "0.1.0",
+     "result": "not raised",
+     "missing": [],
+     "conflicts": []
+    },
+    {
+     "id": "R-11",
+     "version": "0.1.0",
+     "result": "not raised",
+     "missing": [],
+     "conflicts": []
+    },
+    {
+     "id": "R-12",
+     "version": "0.1.0",
+     "result": "not raised",
+     "missing": [],
+     "conflicts": []
+    },
+    {
+     "id": "R-13",
+     "version": "0.1.0",
+     "result": "not raised",
+     "missing": [],
+     "conflicts": []
+    },
+    {
+     "id": "R-14",
+     "version": "0.1.0",
+     "result": "not raised",
+     "missing": [],
+     "conflicts": []
+    },
+    {
+     "id": "R-15",
+     "version": "0.1.0",
+     "result": "not raised",
+     "missing": [],
+     "conflicts": []
+    },
+    {
+     "id": "R-19",
+     "version": "0.1.0",
+     "result": "not raised",
+     "missing": [],
+     "conflicts": []
+    }
+   ],
+   "assumptions": [
+    "The schools and their roofs are invented.",
+    "Occupied hours are read from the evidence's own description."
+   ],
+   "exceptions": [],
+   "missingFacts": [],
+   "conflicts": [],
+   "finding": {
+    "raised": [
+     "R-04"
+    ],
+    "qualified": [],
+    "cannotConclude": [],
+    "contested": [],
+    "notRaised": [
+     "R-01",
+     "R-02",
+     "R-03",
+     "R-05",
+     "R-11",
+     "R-12",
+     "R-13",
+     "R-14",
+     "R-15",
+     "R-19"
+    ],
+    "excepted": [],
+    "notApplicable": []
+   },
+   "limits": [
+    "Synthetic scenario: not evidence about any real place, programme or person.",
+    "Rules and claims are drafts with no review; nothing here is a conclusion of Common Shade.",
+    "Not raised means the rule's condition is false on the facts given, not that the protection works."
+   ],
+   "whatCouldChange": [],
+   "explanation": "Cool roofs on synthetic government schools (complete): Raised: school evidence omits occupied hours. Synthetic scenario; draft rules.",
+   "hash": "0194a99e518f0a433c7a91b0c1325a4d2e43852c664d190b05acc0455a8bada9"
+  },
+  {
+   "scenario": "government-schools",
+   "variant": "incomplete",
+   "synthetic": true,
+   "label": "Cool roofs on synthetic government schools (incomplete)",
+   "inputs": {
+    "inputTypes": [
+     "intervention"
+    ],
+    "facts": {
+     "coolingPowered": {
+      "value": false,
+      "source": "synthetic scenario"
+     },
+     "coolingNeedsWater": {
+      "value": false,
+      "source": "synthetic scenario"
+     },
+     "respiteRequiresLeavingWork": {
+      "value": false,
+      "source": "synthetic scenario"
+     },
+     "incomeProtectedDuringRespite": {
+      "state": "not applicable",
+      "why": "children do not leave paid work"
+     },
+     "setting": {
+      "value": "school",
+      "source": "synthetic scenario"
+     },
+     "evidenceDuringOccupiedHours": {
+      "state": "unknown"
+     },
+     "assetNeedsMaintenance": {
+      "value": true,
+      "source": "synthetic scenario"
+     },
+     "maintenanceResponsibleNamed": {
+      "state": "contested",
+      "values": [
+       {
+        "value": true,
+        "source": "synthetic account A"
+       },
+       {
+        "value": false,
+        "source": "synthetic account B"
+       }
+      ]
+     },
+     "announced": {
+      "value": true,
+      "source": "synthetic scenario"
+     },
+     "implementationObserved": {
+      "value": true,
+      "source": "synthetic scenario"
+     },
+     "claimsObservedHealthEffect": {
+      "value": false,
+      "source": "synthetic scenario"
+     },
+     "strongestEvidenceKind": {
+      "value": "implementation record",
+      "source": "synthetic scenario"
+     },
+     "sourceClimate": {
+      "value": "hot-humid",
+      "source": "synthetic scenario"
+     },
+     "targetClimate": {
+      "value": "hot-humid",
+      "source": "synthetic scenario"
+     },
+     "humidEvidenceCited": {
+      "value": true,
+      "source": "synthetic scenario"
+     },
+     "householdBearsCost": {
+      "value": false,
+      "source": "synthetic scenario"
+     },
+     "householdCostsResolved": {
+      "state": "not applicable",
+      "why": "no household cost"
+     },
+     "reliesOnHouseholdCare": {
+      "value": false,
+      "source": "synthetic scenario"
+     },
+     "careBurdenAssessed": {
+      "state": "not applicable",
+      "why": "no care at home relied on"
+     },
+     "powerReliableInHeat": {
+      "state": "not applicable",
+      "why": "nothing powered"
+     },
+     "waterReliableInHeat": {
+      "state": "not applicable",
+      "why": "no water used"
+     },
+     "peakDemandAssessed": {
+      "state": "not applicable",
+      "why": "nothing powered"
+     },
+     "backupPower": {
+      "state": "not applicable",
+      "why": "nothing powered"
+     }
+    }
+   },
+   "claims": [],
+   "sources": [
+    "synthetic account A",
+    "synthetic account B",
+    "synthetic scenario"
+   ],
+   "checks": {
+    "factsRead": 23,
+    "claimsWithheld": [],
+    "rulesInScope": 11
+   },
+   "rules": [
+    {
+     "id": "R-01",
+     "version": "0.1.0",
+     "result": "not raised",
+     "missing": [],
+     "conflicts": []
+    },
+    {
+     "id": "R-02",
+     "version": "0.1.0",
+     "result": "not raised",
+     "missing": [],
+     "conflicts": []
+    },
+    {
+     "id": "R-03",
+     "version": "0.1.0",
+     "result": "not raised",
+     "missing": [],
+     "conflicts": []
+    },
+    {
+     "id": "R-04",
+     "version": "0.1.0",
+     "result": "cannot conclude",
+     "missing": [
+      "evidenceDuringOccupiedHours"
+     ],
+     "conflicts": []
+    },
+    {
+     "id": "R-05",
+     "version": "0.1.0",
+     "result": "contested",
+     "missing": [],
+     "conflicts": [
+      "maintenanceResponsibleNamed"
+     ]
+    },
+    {
+     "id": "R-11",
+     "version": "0.1.0",
+     "result": "not raised",
+     "missing": [],
+     "conflicts": []
+    },
+    {
+     "id": "R-12",
+     "version": "0.1.0",
+     "result": "not raised",
+     "missing": [],
+     "conflicts": []
+    },
+    {
+     "id": "R-13",
+     "version": "0.1.0",
+     "result": "not raised",
+     "missing": [],
+     "conflicts": []
+    },
+    {
+     "id": "R-14",
+     "version": "0.1.0",
+     "result": "not raised",
+     "missing": [],
+     "conflicts": []
+    },
+    {
+     "id": "R-15",
+     "version": "0.1.0",
+     "result": "not raised",
+     "missing": [],
+     "conflicts": []
+    },
+    {
+     "id": "R-19",
+     "version": "0.1.0",
+     "result": "not raised",
+     "missing": [],
+     "conflicts": []
+    }
+   ],
+   "assumptions": [
+    "The schools and their roofs are invented.",
+    "Occupied hours are read from the evidence's own description."
+   ],
+   "exceptions": [],
+   "missingFacts": [
+    "evidenceDuringOccupiedHours"
+   ],
+   "conflicts": [
+    "maintenanceResponsibleNamed"
+   ],
+   "finding": {
+    "raised": [],
+    "qualified": [],
+    "cannotConclude": [
+     "R-04"
+    ],
+    "contested": [
+     "R-05"
+    ],
+    "notRaised": [
+     "R-01",
+     "R-02",
+     "R-03",
+     "R-11",
+     "R-12",
+     "R-13",
+     "R-14",
+     "R-15",
+     "R-19"
+    ],
+    "excepted": [],
+    "notApplicable": []
+   },
+   "limits": [
+    "Synthetic scenario: not evidence about any real place, programme or person.",
+    "Rules and claims are drafts with no review; nothing here is a conclusion of Common Shade.",
+    "Not raised means the rule's condition is false on the facts given, not that the protection works."
+   ],
+   "whatCouldChange": [
+    "knowing evidenceDuringOccupiedHours",
+    "resolving the disagreement on maintenanceResponsibleNamed"
+   ],
+   "explanation": "Cool roofs on synthetic government schools (incomplete): Sources disagree, so no conclusion: no maintenance responsibility. Cannot conclude for lack of facts: school evidence omits occupied hours. Synthetic scenario; draft rules.",
+   "hash": "431888774c8c533ec54c912bbd54beb9b93bf8edfc8e08ff450aa54a1456bc94"
+  },
+  {
+   "scenario": "bangladesh-warning",
+   "variant": "complete",
+   "synthetic": true,
+   "label": "A synthetic heat warning with cash for slum households in Bangladesh (complete)",
+   "inputs": {
+    "inputTypes": [
+     "warning"
+    ],
+    "facts": {
+     "warningIssued": {
+      "value": true,
+      "source": "synthetic scenario",
+      "claims": [
+       "ev4a-b01"
+      ]
+     },
+     "authorityToActNamed": {
+      "value": true,
+      "source": "synthetic scenario",
+      "claims": [
+       "ev4a-b01"
+      ]
+     },
+     "warningLeadHours": {
+      "value": 48,
+      "source": "synthetic scenario",
+      "unit": "hours"
+     },
+     "deliveryHours": {
+      "value": 24,
+      "source": "synthetic scenario",
+      "unit": "hours"
+     },
+     "respiteRequiresLeavingWork": {
+      "value": true,
+      "source": "synthetic scenario"
+     },
+     "incomeProtectedDuringRespite": {
+      "value": true,
+      "source": "synthetic scenario"
+     },
+     "reliesOnHouseholdCare": {
+      "value": true,
+      "source": "synthetic scenario"
+     },
+     "careBurdenAssessed": {
+      "value": false,
+      "source": "synthetic scenario"
+     }
+    }
+   },
+   "claims": [
+    {
+     "id": "ev4a-b01",
+     "version": "0.1.0",
+     "contentHash": "928623c870a985f4c12e3ccea574d841187d68c0bd198d076a397a2d07e5ec72",
+     "withheld": false
+    }
+   ],
+   "sources": [
+    "synthetic scenario"
+   ],
+   "checks": {
+    "factsRead": 8,
+    "claimsWithheld": [],
+    "rulesInScope": 4
+   },
+   "rules": [
+    {
+     "id": "R-03",
+     "version": "0.1.0",
+     "result": "not raised",
+     "missing": [],
+     "conflicts": []
+    },
+    {
+     "id": "R-06",
+     "version": "0.1.0",
+     "result": "not raised",
+     "missing": [],
+     "conflicts": []
+    },
+    {
+     "id": "R-07",
+     "version": "0.1.0",
+     "result": "not raised",
+     "missing": [],
+     "conflicts": []
+    },
+    {
+     "id": "R-15",
+     "version": "0.1.0",
+     "result": "raised",
+     "missing": [],
+     "conflicts": [],
+     "text": "The protection relies on household care whose burden is not documented."
+    }
+   ],
+   "assumptions": [
+    "The lead and delivery times are invented for the exercise.",
+    "Cash is read as protecting the income of a day off work."
+   ],
+   "exceptions": [],
+   "missingFacts": [],
+   "conflicts": [],
+   "finding": {
+    "raised": [
+     "R-15"
+    ],
+    "qualified": [],
+    "cannotConclude": [],
+    "contested": [],
+    "notRaised": [
+     "R-03",
+     "R-06",
+     "R-07"
+    ],
+    "excepted": [],
+    "notApplicable": []
+   },
+   "limits": [
+    "Synthetic scenario: not evidence about any real place, programme or person.",
+    "Rules and claims are drafts with no review; nothing here is a conclusion of Common Shade.",
+    "Not raised means the rule's condition is false on the facts given, not that the protection works."
+   ],
+   "whatCouldChange": [],
+   "explanation": "A synthetic heat warning with cash for slum households in Bangladesh (complete): Raised: unpaid care burden. Synthetic scenario; draft rules.",
+   "hash": "f66101a59fb6656dbfac87adcd735e7e877fe2b9f1474369753963c9f71f43c6"
+  },
+  {
+   "scenario": "bangladesh-warning",
+   "variant": "incomplete",
+   "synthetic": true,
+   "label": "A synthetic heat warning with cash for slum households in Bangladesh (incomplete)",
+   "inputs": {
+    "inputTypes": [
+     "warning"
+    ],
+    "facts": {
+     "warningIssued": {
+      "value": true,
+      "source": "synthetic scenario",
+      "claims": [
+       "ev4a-b01"
+      ]
+     },
+     "authorityToActNamed": {
+      "state": "contested",
+      "values": [
+       {
+        "value": true,
+        "source": "synthetic account A"
+       },
+       {
+        "value": false,
+        "source": "synthetic account B"
+       }
+      ]
+     },
+     "warningLeadHours": {
+      "value": 48,
+      "source": "synthetic scenario",
+      "unit": "hours"
+     },
+     "deliveryHours": {
+      "state": "unknown"
+     },
+     "respiteRequiresLeavingWork": {
+      "value": true,
+      "source": "synthetic scenario"
+     },
+     "incomeProtectedDuringRespite": {
+      "value": true,
+      "source": "synthetic scenario"
+     },
+     "reliesOnHouseholdCare": {
+      "value": true,
+      "source": "synthetic scenario"
+     },
+     "careBurdenAssessed": {
+      "value": false,
+      "source": "synthetic scenario"
+     }
+    }
+   },
+   "claims": [
+    {
+     "id": "ev4a-b01",
+     "version": "0.1.0",
+     "contentHash": "928623c870a985f4c12e3ccea574d841187d68c0bd198d076a397a2d07e5ec72",
+     "withheld": false
+    }
+   ],
+   "sources": [
+    "synthetic account A",
+    "synthetic account B",
+    "synthetic scenario"
+   ],
+   "checks": {
+    "factsRead": 8,
+    "claimsWithheld": [],
+    "rulesInScope": 4
+   },
+   "rules": [
+    {
+     "id": "R-03",
+     "version": "0.1.0",
+     "result": "not raised",
+     "missing": [],
+     "conflicts": []
+    },
+    {
+     "id": "R-06",
+     "version": "0.1.0",
+     "result": "contested",
+     "missing": [],
+     "conflicts": [
+      "authorityToActNamed"
+     ]
+    },
+    {
+     "id": "R-07",
+     "version": "0.1.0",
+     "result": "cannot conclude",
+     "missing": [
+      "deliveryHours"
+     ],
+     "conflicts": []
+    },
+    {
+     "id": "R-15",
+     "version": "0.1.0",
+     "result": "raised",
+     "missing": [],
+     "conflicts": [],
+     "text": "The protection relies on household care whose burden is not documented."
+    }
+   ],
+   "assumptions": [
+    "The lead and delivery times are invented for the exercise.",
+    "Cash is read as protecting the income of a day off work."
+   ],
+   "exceptions": [],
+   "missingFacts": [
+    "deliveryHours"
+   ],
+   "conflicts": [
+    "authorityToActNamed"
+   ],
+   "finding": {
+    "raised": [
+     "R-15"
+    ],
+    "qualified": [],
+    "cannotConclude": [
+     "R-07"
+    ],
+    "contested": [
+     "R-06"
+    ],
+    "notRaised": [
+     "R-03"
+    ],
+    "excepted": [],
+    "notApplicable": []
+   },
+   "limits": [
+    "Synthetic scenario: not evidence about any real place, programme or person.",
+    "Rules and claims are drafts with no review; nothing here is a conclusion of Common Shade.",
+    "Not raised means the rule's condition is false on the facts given, not that the protection works."
+   ],
+   "whatCouldChange": [
+    "knowing deliveryHours",
+    "resolving the disagreement on authorityToActNamed"
+   ],
+   "explanation": "A synthetic heat warning with cash for slum households in Bangladesh (incomplete): Raised: unpaid care burden. Sources disagree, so no conclusion: warning without authority to act. Cannot conclude for lack of facts: lead time shorter than delivery. Synthetic scenario; draft rules.",
+   "hash": "8b866ff57ba78d640308b8cec5118e55441534845d368d7f5c2e82d8b91d964d"
+  },
+  {
+   "scenario": "informal-insurance",
+   "variant": "complete",
+   "synthetic": true,
+   "label": "Synthetic heat insurance for women informal workers (complete)",
+   "inputs": {
+    "inputTypes": [
+     "insurance"
+    ],
+    "facts": {
+     "coverInPlace": {
+      "value": true,
+      "source": "synthetic scenario"
+     },
+     "payoutRecorded": {
+      "value": false,
+      "source": "synthetic scenario"
+     },
+     "triggerCrossed": {
+      "value": false,
+      "source": "synthetic scenario"
+     },
+     "recoveryEvidence": {
+      "state": "not applicable",
+      "why": "no payout to recover from"
+     },
+     "householdBearsCost": {
+      "value": true,
+      "source": "synthetic scenario"
+     },
+     "householdCostsResolved": {
+      "value": true,
+      "source": "synthetic scenario"
+     }
+    }
+   },
+   "claims": [],
+   "sources": [
+    "synthetic scenario"
+   ],
+   "checks": {
+    "factsRead": 6,
+    "claimsWithheld": [],
+    "rulesInScope": 3
+   },
+   "rules": [
+    {
+     "id": "R-08",
+     "version": "0.1.0",
+     "result": "excepted",
+     "missing": [],
+     "conflicts": []
+    },
+    {
+     "id": "R-09",
+     "version": "0.1.0",
+     "result": "not raised",
+     "missing": [],
+     "conflicts": []
+    },
+    {
+     "id": "R-14",
+     "version": "0.1.0",
+     "result": "not raised",
+     "missing": [],
+     "conflicts": []
+    }
+   ],
+   "assumptions": [
+    "The scheme and its members are invented.",
+    "In the incomplete variant the trigger fact rests on a statement that is withheld until its material qualifier is approved."
+   ],
+   "exceptions": [
+    "R-08"
+   ],
+   "missingFacts": [],
+   "conflicts": [],
+   "finding": {
+    "raised": [],
+    "qualified": [],
+    "cannotConclude": [],
+    "contested": [],
+    "notRaised": [
+     "R-09",
+     "R-14"
+    ],
+    "excepted": [
+     "R-08"
+    ],
+    "notApplicable": []
+   },
+   "limits": [
+    "Synthetic scenario: not evidence about any real place, programme or person.",
+    "Rules and claims are drafts with no review; nothing here is a conclusion of Common Shade.",
+    "Not raised means the rule's condition is false on the facts given, not that the protection works."
+   ],
+   "whatCouldChange": [],
+   "explanation": "Synthetic heat insurance for women informal workers (complete): Not raised because a documented exception holds: cover without payment. Synthetic scenario; draft rules.",
+   "hash": "cc3257e73f61daeb45d74b944abab7e9aea923c87c06a66fb4f8acee84590e07"
+  },
+  {
+   "scenario": "informal-insurance",
+   "variant": "incomplete",
+   "synthetic": true,
+   "label": "Synthetic heat insurance for women informal workers (incomplete)",
+   "inputs": {
+    "inputTypes": [
+     "insurance"
+    ],
+    "facts": {
+     "coverInPlace": {
+      "value": true,
+      "source": "synthetic scenario"
+     },
+     "payoutRecorded": {
+      "value": false,
+      "source": "synthetic scenario"
+     },
+     "triggerCrossed": {
+      "value": false,
+      "source": "synthetic scenario",
+      "claims": [
+       "ev4a-v01"
+      ]
+     },
+     "recoveryEvidence": {
+      "state": "not applicable",
+      "why": "no payout to recover from"
+     },
+     "householdBearsCost": {
+      "value": true,
+      "source": "synthetic scenario"
+     },
+     "householdCostsResolved": {
+      "state": "unknown"
+     }
+    }
+   },
+   "claims": [
+    {
+     "id": "ev4a-v01",
+     "version": "0.1.0",
+     "contentHash": "50f01400927cea00886da5331d3ce480e595849c67d1cc16424bc485186e0769",
+     "withheld": true
+    }
+   ],
+   "sources": [
+    "synthetic scenario"
+   ],
+   "checks": {
+    "factsRead": 6,
+    "claimsWithheld": [
+     "ev4a-v01"
+    ],
+    "rulesInScope": 3
+   },
+   "rules": [
+    {
+     "id": "R-08",
+     "version": "0.1.0",
+     "result": "raised (qualified)",
+     "missing": [
+      "triggerCrossed"
+     ],
+     "conflicts": [],
+     "text": "People are covered and no payout is recorded in the sources read."
+    },
+    {
+     "id": "R-09",
+     "version": "0.1.0",
+     "result": "not raised",
+     "missing": [],
+     "conflicts": []
+    },
+    {
+     "id": "R-14",
+     "version": "0.1.0",
+     "result": "cannot conclude",
+     "missing": [
+      "householdCostsResolved"
+     ],
+     "conflicts": []
+    }
+   ],
+   "assumptions": [
+    "The scheme and its members are invented.",
+    "In the incomplete variant the trigger fact rests on a statement that is withheld until its material qualifier is approved."
+   ],
+   "exceptions": [],
+   "missingFacts": [
+    "householdCostsResolved",
+    "triggerCrossed"
+   ],
+   "conflicts": [],
+   "finding": {
+    "raised": [],
+    "qualified": [
+     "R-08"
+    ],
+    "cannotConclude": [
+     "R-14"
+    ],
+    "contested": [],
+    "notRaised": [
+     "R-09"
+    ],
+    "excepted": [],
+    "notApplicable": []
+   },
+   "limits": [
+    "Synthetic scenario: not evidence about any real place, programme or person.",
+    "Rules and claims are drafts with no review; nothing here is a conclusion of Common Shade.",
+    "Not raised means the rule's condition is false on the facts given, not that the protection works."
+   ],
+   "whatCouldChange": [
+    "knowing householdCostsResolved",
+    "knowing triggerCrossed"
+   ],
+   "explanation": "Synthetic heat insurance for women informal workers (incomplete): Raised with an open exception: cover without payment. Cannot conclude for lack of facts: unresolved household costs. Synthetic scenario; draft rules.",
+   "hash": "48ecea2514410b2c166bf18c8b6c6f6dea1c933a9727b6ad60c50f70c45d0649"
+  },
+  {
+   "scenario": "women-ev-drivers",
+   "variant": "complete",
+   "synthetic": true,
+   "label": "Synthetic loans for women electric-vehicle drivers in India (complete)",
+   "inputs": {
+    "inputTypes": [
+     "finance",
+     "mapping"
+    ],
+    "facts": {
+     "projectKind": {
+      "value": "both",
+      "source": "synthetic scenario"
+     },
+     "heatExposureAssessed": {
+      "value": false,
+      "source": "synthetic scenario"
+     },
+     "climateRationaleDocumented": {
+      "value": true,
+      "source": "synthetic scenario"
+     },
+     "mappedToIcft": {
+      "value": true,
+      "source": "synthetic scenario"
+     },
+     "technicalScreeningCriteriaPublished": {
+      "value": false,
+      "source": "synthetic scenario",
+      "claims": [
+       "ev4a-i04"
+      ]
+     },
+     "economicValueClaimed": {
+      "value": true,
+      "source": "synthetic scenario"
+     },
+     "repaymentSourceIdentified": {
+      "value": true,
+      "source": "synthetic scenario"
+     },
+     "coolingPowered": {
+      "value": true,
+      "source": "synthetic scenario"
+     },
+     "peakDemandAssessed": {
+      "value": false,
+      "source": "synthetic scenario"
+     },
+     "commitmentRecorded": {
+      "value": true,
+      "source": "synthetic scenario"
+     },
+     "expenditureRecorded": {
+      "value": false,
+      "source": "synthetic scenario"
+     },
+     "announced": {
+      "value": true,
+      "source": "synthetic scenario"
+     },
+     "implementationObserved": {
+      "value": false,
+      "source": "synthetic scenario"
+     },
+     "assetNeedsMaintenance": {
+      "value": true,
+      "source": "synthetic scenario"
+     },
+     "maintenanceResponsibleNamed": {
+      "value": true,
+      "source": "synthetic scenario"
+     },
+     "payoutRecorded": {
+      "state": "not applicable",
+      "why": "a loan, not insurance"
+     },
+     "recoveryEvidence": {
+      "state": "not applicable",
+      "why": "a loan, not insurance"
+     }
+    }
+   },
+   "claims": [
+    {
+     "id": "ev4a-i04",
+     "version": "0.1.0",
+     "contentHash": "89d13ef3cb6247198dd6f95081c4e3aebe160b71f346d8be9b5407bce96740d6",
+     "withheld": false
+    }
+   ],
+   "sources": [
+    "synthetic scenario"
+   ],
+   "checks": {
+    "factsRead": 17,
+    "claimsWithheld": [],
+    "rulesInScope": 9
+   },
+   "rules": [
+    {
+     "id": "R-05",
+     "version": "0.1.0",
+     "result": "not raised",
+     "missing": [],
+     "conflicts": []
+    },
+    {
+     "id": "R-09",
+     "version": "0.1.0",
+     "result": "not applicable",
+     "missing": [],
+     "conflicts": []
+    },
+    {
+     "id": "R-10",
+     "version": "0.1.0",
+     "result": "raised",
+     "missing": [],
+     "conflicts": [],
+     "text": "Money is committed and no spending is recorded in the sources read."
+    },
+    {
+     "id": "R-11",
+     "version": "0.1.0",
+     "result": "raised",
+     "missing": [],
+     "conflicts": [],
+     "text": "The measure is announced, with no implementation observed in the sources read."
+    },
+    {
+     "id": "R-16",
+     "version": "0.1.0",
+     "result": "raised",
+     "missing": [],
+     "conflicts": [],
+     "text": "A mitigation project's own exposure to heat is not assessed in the sources read."
+    },
+    {
+     "id": "R-17",
+     "version": "0.1.0",
+     "result": "not raised",
+     "missing": [],
+     "conflicts": []
+    },
+    {
+     "id": "R-18",
+     "version": "0.1.0",
+     "result": "raised",
+     "missing": [],
+     "conflicts": [],
+     "text": "The reading against India's Climate Finance Taxonomy awaits technical screening criteria; no tier is assigned."
+    },
+    {
+     "id": "R-19",
+     "version": "0.1.0",
+     "result": "raised",
+     "missing": [],
+     "conflicts": [],
+     "text": "Powered cooling with its added peak demand not assessed."
+    },
+    {
+     "id": "R-20",
+     "version": "0.1.0",
+     "result": "not raised",
+     "missing": [],
+     "conflicts": []
+    }
+   ],
+   "assumptions": [
+    "The drivers, lender and loans are invented.",
+    "Fare income is read as the repayment source; no figure is given."
+   ],
+   "exceptions": [],
+   "missingFacts": [],
+   "conflicts": [],
+   "finding": {
+    "raised": [
+     "R-10",
+     "R-11",
+     "R-16",
+     "R-18",
+     "R-19"
+    ],
+    "qualified": [],
+    "cannotConclude": [],
+    "contested": [],
+    "notRaised": [
+     "R-05",
+     "R-17",
+     "R-20"
+    ],
+    "excepted": [],
+    "notApplicable": [
+     "R-09"
+    ]
+   },
+   "limits": [
+    "Synthetic scenario: not evidence about any real place, programme or person.",
+    "Rules and claims are drafts with no review; nothing here is a conclusion of Common Shade.",
+    "Not raised means the rule's condition is false on the facts given, not that the protection works."
+   ],
+   "whatCouldChange": [],
+   "explanation": "Synthetic loans for women electric-vehicle drivers in India (complete): Raised: commitment without expenditure; announced without implementation; physical heat exposure of a mitigation project; india mapping awaiting technical criteria; peak power unresolved. Synthetic scenario; draft rules.",
+   "hash": "2e4603aceed1fa7dd5b01d8c394786c40a38aa9dbfe1c11c441743443c559821"
+  },
+  {
+   "scenario": "women-ev-drivers",
+   "variant": "incomplete",
+   "synthetic": true,
+   "label": "Synthetic loans for women electric-vehicle drivers in India (incomplete)",
+   "inputs": {
+    "inputTypes": [
+     "finance",
+     "mapping"
+    ],
+    "facts": {
+     "projectKind": {
+      "value": "both",
+      "source": "synthetic scenario"
+     },
+     "heatExposureAssessed": {
+      "state": "contested",
+      "values": [
+       {
+        "value": false,
+        "source": "synthetic account A"
+       },
+       {
+        "value": true,
+        "source": "synthetic account B"
+       }
+      ]
+     },
+     "climateRationaleDocumented": {
+      "value": true,
+      "source": "synthetic scenario"
+     },
+     "mappedToIcft": {
+      "value": true,
+      "source": "synthetic scenario"
+     },
+     "technicalScreeningCriteriaPublished": {
+      "value": false,
+      "source": "synthetic scenario",
+      "claims": [
+       "ev4a-i04"
+      ]
+     },
+     "economicValueClaimed": {
+      "value": true,
+      "source": "synthetic scenario"
+     },
+     "repaymentSourceIdentified": {
+      "state": "unknown"
+     },
+     "coolingPowered": {
+      "value": true,
+      "source": "synthetic scenario"
+     },
+     "peakDemandAssessed": {
+      "value": false,
+      "source": "synthetic scenario"
+     },
+     "commitmentRecorded": {
+      "value": true,
+      "source": "synthetic scenario"
+     },
+     "expenditureRecorded": {
+      "value": false,
+      "source": "synthetic scenario"
+     },
+     "announced": {
+      "value": true,
+      "source": "synthetic scenario"
+     },
+     "implementationObserved": {
+      "value": false,
+      "source": "synthetic scenario"
+     },
+     "assetNeedsMaintenance": {
+      "value": true,
+      "source": "synthetic scenario"
+     },
+     "maintenanceResponsibleNamed": {
+      "value": true,
+      "source": "synthetic scenario"
+     },
+     "payoutRecorded": {
+      "state": "not applicable",
+      "why": "a loan, not insurance"
+     },
+     "recoveryEvidence": {
+      "state": "not applicable",
+      "why": "a loan, not insurance"
+     }
+    }
+   },
+   "claims": [
+    {
+     "id": "ev4a-i04",
+     "version": "0.1.0",
+     "contentHash": "89d13ef3cb6247198dd6f95081c4e3aebe160b71f346d8be9b5407bce96740d6",
+     "withheld": false
+    }
+   ],
+   "sources": [
+    "synthetic account A",
+    "synthetic account B",
+    "synthetic scenario"
+   ],
+   "checks": {
+    "factsRead": 17,
+    "claimsWithheld": [],
+    "rulesInScope": 9
+   },
+   "rules": [
+    {
+     "id": "R-05",
+     "version": "0.1.0",
+     "result": "not raised",
+     "missing": [],
+     "conflicts": []
+    },
+    {
+     "id": "R-09",
+     "version": "0.1.0",
+     "result": "not applicable",
+     "missing": [],
+     "conflicts": []
+    },
+    {
+     "id": "R-10",
+     "version": "0.1.0",
+     "result": "raised",
+     "missing": [],
+     "conflicts": [],
+     "text": "Money is committed and no spending is recorded in the sources read."
+    },
+    {
+     "id": "R-11",
+     "version": "0.1.0",
+     "result": "raised",
+     "missing": [],
+     "conflicts": [],
+     "text": "The measure is announced, with no implementation observed in the sources read."
+    },
+    {
+     "id": "R-16",
+     "version": "0.1.0",
+     "result": "contested",
+     "missing": [],
+     "conflicts": [
+      "heatExposureAssessed"
+     ]
+    },
+    {
+     "id": "R-17",
+     "version": "0.1.0",
+     "result": "not raised",
+     "missing": [],
+     "conflicts": []
+    },
+    {
+     "id": "R-18",
+     "version": "0.1.0",
+     "result": "raised",
+     "missing": [],
+     "conflicts": [],
+     "text": "The reading against India's Climate Finance Taxonomy awaits technical screening criteria; no tier is assigned."
+    },
+    {
+     "id": "R-19",
+     "version": "0.1.0",
+     "result": "raised",
+     "missing": [],
+     "conflicts": [],
+     "text": "Powered cooling with its added peak demand not assessed."
+    },
+    {
+     "id": "R-20",
+     "version": "0.1.0",
+     "result": "cannot conclude",
+     "missing": [
+      "repaymentSourceIdentified"
+     ],
+     "conflicts": []
+    }
+   ],
+   "assumptions": [
+    "The drivers, lender and loans are invented.",
+    "Fare income is read as the repayment source; no figure is given."
+   ],
+   "exceptions": [],
+   "missingFacts": [
+    "repaymentSourceIdentified"
+   ],
+   "conflicts": [
+    "heatExposureAssessed"
+   ],
+   "finding": {
+    "raised": [
+     "R-10",
+     "R-11",
+     "R-18",
+     "R-19"
+    ],
+    "qualified": [],
+    "cannotConclude": [
+     "R-20"
+    ],
+    "contested": [
+     "R-16"
+    ],
+    "notRaised": [
+     "R-05",
+     "R-17"
+    ],
+    "excepted": [],
+    "notApplicable": [
+     "R-09"
+    ]
+   },
+   "limits": [
+    "Synthetic scenario: not evidence about any real place, programme or person.",
+    "Rules and claims are drafts with no review; nothing here is a conclusion of Common Shade.",
+    "Not raised means the rule's condition is false on the facts given, not that the protection works."
+   ],
+   "whatCouldChange": [
+    "knowing repaymentSourceIdentified",
+    "resolving the disagreement on heatExposureAssessed"
+   ],
+   "explanation": "Synthetic loans for women electric-vehicle drivers in India (incomplete): Raised: commitment without expenditure; announced without implementation; india mapping awaiting technical criteria; peak power unresolved. Sources disagree, so no conclusion: physical heat exposure of a mitigation project. Cannot conclude for lack of facts: economic value does not establish debt repayment capacity. Synthetic scenario; draft rules.",
+   "hash": "5e1b49d4400e97af0e42b4c969c2a4f617d9af8c35271dc8359920b739994a5e"
+  }
+ ],
+ "_run": {
+  "tool": "tools/taxonomy/rules.js",
+  "asOf": "2026-12-18"
+ }
+}

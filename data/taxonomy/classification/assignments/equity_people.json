@@ -1,0 +1,352 @@
+{
+ "collection": "equity_people",
+ "source": "data/site/equity-taxonomy.json",
+ "version": "0.1.0",
+ "note": "Direct tags from exact controlled values, all drafts under D-0027. Candidates are kept in ../candidates/. A record's state: supported (a direct tag, nothing open), partial (direct tags with an open item, or candidates only), unresolved (no tag).",
+ "records": [
+  {
+   "record": "equity_people:p-carers",
+   "sourceHash": "43301e9379103f42",
+   "state": "supported",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "equity_people:p-children",
+   "sourceHash": "13bab550c17ff70f",
+   "state": "supported",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "equity_people:p-disability",
+   "sourceHash": "088492299e805994",
+   "state": "supported",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "equity_people:p-gender",
+   "sourceHash": "8740c7d8f0addfb8",
+   "state": "supported",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "equity_people:p-homebased",
+   "sourceHash": "1042cd0baf2e734a",
+   "state": "supported",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "equity_people:p-informal",
+   "sourceHash": "eb4507d8b3852873",
+   "state": "supported",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "equity_people:p-migrant",
+   "sourceHash": "56ebcf634ae98bd0",
+   "state": "supported",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "equity_people:p-older",
+   "sourceHash": "204f69b8d51c48ad",
+   "state": "supported",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "equity_people:p-pregnancy",
+   "sourceHash": "435801d3d6a83c82",
+   "state": "supported",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "equity_people:p-tenants",
+   "sourceHash": "66e10dc4d7f270b2",
+   "state": "supported",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  }
+ ],
+ "assignments": [
+  {
+   "id": "assignment:equity_people:p-carers/CS-C-000055",
+   "record": "equity_people:p-carers",
+   "concept": "CS-C-000055",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/site/equity-taxonomy.json, id=p-carers)",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/site/equity-taxonomy.json",
+     "locator": "people[id=p-carers] id=\"p-carers\""
+    },
+    {
+     "sourceId": "site:data/site/equity-taxonomy.json",
+     "locator": "people[id=p-carers] label=\"caregivers\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "equity_people"
+  },
+  {
+   "id": "assignment:equity_people:p-children/CS-C-000044",
+   "record": "equity_people:p-children",
+   "concept": "CS-C-000044",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/site/equity-taxonomy.json, id=p-children)",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/site/equity-taxonomy.json",
+     "locator": "people[id=p-children] id=\"p-children\""
+    },
+    {
+     "sourceId": "site:data/site/equity-taxonomy.json",
+     "locator": "people[id=p-children] label=\"children\""
+    },
+    {
+     "sourceId": "site:data/site/equity-taxonomy.json",
+     "locator": "people[id=p-children] label=\"newborns\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "equity_people"
+  },
+  {
+   "id": "assignment:equity_people:p-disability/CS-C-000047",
+   "record": "equity_people:p-disability",
+   "concept": "CS-C-000047",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/site/equity-taxonomy.json, id=p-disability)",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/site/equity-taxonomy.json",
+     "locator": "people[id=p-disability] id=\"p-disability\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "equity_people"
+  },
+  {
+   "id": "assignment:equity_people:p-gender/CS-C-000056",
+   "record": "equity_people:p-gender",
+   "concept": "CS-C-000056",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/site/equity-taxonomy.json, id=p-gender)",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/site/equity-taxonomy.json",
+     "locator": "people[id=p-gender] id=\"p-gender\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "equity_people"
+  },
+  {
+   "id": "assignment:equity_people:p-homebased/CS-C-000033",
+   "record": "equity_people:p-homebased",
+   "concept": "CS-C-000033",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/site/equity-taxonomy.json, id=p-homebased)",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/site/equity-taxonomy.json",
+     "locator": "people[id=p-homebased] id=\"p-homebased\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "equity_people"
+  },
+  {
+   "id": "assignment:equity_people:p-homebased/CS-C-000052",
+   "record": "equity_people:p-homebased",
+   "concept": "CS-C-000052",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/site/equity-taxonomy.json, id=p-homebased)",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/site/equity-taxonomy.json",
+     "locator": "people[id=p-homebased] id=\"p-homebased\""
+    },
+    {
+     "sourceId": "site:data/site/equity-taxonomy.json",
+     "locator": "people[id=p-homebased] label=\"home-based workers\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "equity_people"
+  },
+  {
+   "id": "assignment:equity_people:p-informal/CS-C-000050",
+   "record": "equity_people:p-informal",
+   "concept": "CS-C-000050",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/site/equity-taxonomy.json, id=p-informal)",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/site/equity-taxonomy.json",
+     "locator": "people[id=p-informal] id=\"p-informal\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "equity_people"
+  },
+  {
+   "id": "assignment:equity_people:p-migrant/CS-C-000053",
+   "record": "equity_people:p-migrant",
+   "concept": "CS-C-000053",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/site/equity-taxonomy.json, id=p-migrant)",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/site/equity-taxonomy.json",
+     "locator": "people[id=p-migrant] id=\"p-migrant\""
+    },
+    {
+     "sourceId": "site:data/site/equity-taxonomy.json",
+     "locator": "people[id=p-migrant] label=\"migrant workers\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "equity_people"
+  },
+  {
+   "id": "assignment:equity_people:p-older/CS-C-000045",
+   "record": "equity_people:p-older",
+   "concept": "CS-C-000045",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/site/equity-taxonomy.json, id=p-older)",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/site/equity-taxonomy.json",
+     "locator": "people[id=p-older] id=\"p-older\""
+    },
+    {
+     "sourceId": "site:data/site/equity-taxonomy.json",
+     "locator": "people[id=p-older] label=\"older people\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "equity_people"
+  },
+  {
+   "id": "assignment:equity_people:p-pregnancy/CS-C-000046",
+   "record": "equity_people:p-pregnancy",
+   "concept": "CS-C-000046",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/site/equity-taxonomy.json, id=p-pregnancy)",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/site/equity-taxonomy.json",
+     "locator": "people[id=p-pregnancy] id=\"p-pregnancy\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "equity_people"
+  },
+  {
+   "id": "assignment:equity_people:p-tenants/CS-C-000057",
+   "record": "equity_people:p-tenants",
+   "concept": "CS-C-000057",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/site/equity-taxonomy.json, id=p-tenants)",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/site/equity-taxonomy.json",
+     "locator": "people[id=p-tenants] id=\"p-tenants\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "equity_people"
+  }
+ ]
+}

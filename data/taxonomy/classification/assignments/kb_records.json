@@ -1,0 +1,758 @@
+{
+ "collection": "kb_records",
+ "source": "data/kb/*.json",
+ "version": "0.1.0",
+ "note": "Direct tags from exact controlled values, all drafts under D-0027. Candidates are kept in ../candidates/. A record's state: supported (a direct tag, nothing open), partial (direct tags with an open item, or candidates only), unresolved (no tag).",
+ "records": [
+  {
+   "record": "kb_records:fund-paa-ghhin-sea-hub-2026",
+   "sourceHash": "613f8781beb7c6a6",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": false,
+    "population": false,
+    "place": true,
+    "endpoint": false
+   },
+   "links": [
+    "levers:hap",
+    "levers:readyclinics",
+    "loops:clinic"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "kb_records:fund-rockefeller-wellcome-south-asia-heat-2026",
+   "sourceHash": "33826d131725fa50",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": false,
+    "population": false,
+    "place": true,
+    "endpoint": false
+   },
+   "links": [
+    "levers:anticipatory",
+    "levers:hap",
+    "loops:clinic",
+    "loops:invisible"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "kb_records:ms-global-heat-forum-2026",
+   "sourceHash": "d89f5c196dc50889",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": false
+   },
+   "links": [
+    "levers:anticipatory",
+    "levers:hap"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "kb_records:ms-narayanganj-heat-plan-2026",
+   "sourceHash": "58cd4d0a98c8f74f",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": false
+   },
+   "links": [
+    "levers:hap",
+    "loops:clinic"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "kb_records:q-pilots-after-funding",
+   "sourceHash": "e1c6ba2702192c28",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": false,
+    "population": false,
+    "place": false,
+    "endpoint": false
+   },
+   "links": [
+    "levers:heatbudget",
+    "loops:reactive"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "kb_records:src-climateworks-global-heat-forum-2026",
+   "sourceHash": "cdc918841ed69282",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "kb_records:src-ecobusiness-paa-sea-heat-hub-2026",
+   "sourceHash": "7383a87046bf3ab8",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "kb_records:src-prothomalo-narayanganj-heat-plan-2026",
+   "sourceHash": "36a870e17bdee54d",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "kb_records:src-s1-ipcc-1995",
+   "sourceHash": "4073511fdc1eefdd",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "kb_records:src-s12-ipcc-2014",
+   "sourceHash": "92c7623c4c8412bc",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "kb_records:src-s14-unfccc",
+   "sourceHash": "2280845121274b63",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "kb_records:src-s2-wmo-1992",
+   "sourceHash": "3c2377553fb9bcef",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "kb_records:src-s20-unfccc-2018",
+   "sourceHash": "68c2adc31069d552",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "kb_records:src-s21-ipcc-2019",
+   "sourceHash": "41352d608d53e04e",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "kb_records:src-s22-ilo-2019",
+   "sourceHash": "851a6adf9c173432",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "kb_records:src-s24-ipcc-2021",
+   "sourceHash": "560facafd47cba70",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "kb_records:src-s29-unfccc-2022",
+   "sourceHash": "637311af20fb7f5e",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "kb_records:src-s3-united-1992",
+   "sourceHash": "f0b1d7bd7bf7b91e",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "kb_records:src-s30-ipcc-2022",
+   "sourceHash": "769b35d83b69a426",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "kb_records:src-s31-wmo-2022",
+   "sourceHash": "7f7a5992251e2f40",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "kb_records:src-s35-who-2023",
+   "sourceHash": "a08fd9800e0ffb4b",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "kb_records:src-s36-unfccc-2024",
+   "sourceHash": "8123873737edad63",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "kb_records:src-s37-unicef-2024",
+   "sourceHash": "cfedf088c557d993",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "kb_records:src-s38-who-2024",
+   "sourceHash": "14a4d2b417527030",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "kb_records:src-s39-ilo-2024",
+   "sourceHash": "a1957333badbe832",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "kb_records:src-s41-who-2025",
+   "sourceHash": "eaa9db4077b278fd",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "kb_records:src-s43-unep-2025",
+   "sourceHash": "472b2696140b3ff3",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "kb_records:src-s44-who-2025",
+   "sourceHash": "55e5d2192e6a5581",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "kb_records:src-s47-wmo-2026",
+   "sourceHash": "4d90f550481176ea",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "kb_records:src-s48-who-2026",
+   "sourceHash": "449ef2f16e8927a2",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "kb_records:src-s5-ipcc-2001",
+   "sourceHash": "a8226d9e61a81035",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "kb_records:src-s52-who",
+   "sourceHash": "84e8abf72a7e81a8",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "kb_records:src-s54-unccd-2023",
+   "sourceHash": "c2c084fd811aa27b",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "kb_records:src-s59-unccd-2022",
+   "sourceHash": "9162cc1a9ddca3a9",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "kb_records:src-s6-ipcc-2001",
+   "sourceHash": "bbf19864be57d116",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "kb_records:src-s61-ipcc-2013",
+   "sourceHash": "cf5abcc4d1409722",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "kb_records:src-s62-ipcc-1992",
+   "sourceHash": "cbca1b9a796fdf53",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "kb_records:src-s63-ipcc-2000",
+   "sourceHash": "b7b8ba326e20d0b2",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "kb_records:src-s64-unfccc-2023",
+   "sourceHash": "b69c6ac58d85a5e7",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "kb_records:src-s7-who-2008",
+   "sourceHash": "9bfcdee78cc3ac75",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "kb_records:src-s8-wmo-2015",
+   "sourceHash": "8a07b50b5b7c8731",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "kb_records:src-s9-who-2018",
+   "sourceHash": "802b76f2eac92cb9",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "kb_records:src-wmo-south-asia-heat-initiatives-2026",
+   "sourceHash": "0ac964b483fb8b1a",
+   "state": "unresolved",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": false,
+    "endpoint": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  }
+ ],
+ "assignments": []
+}

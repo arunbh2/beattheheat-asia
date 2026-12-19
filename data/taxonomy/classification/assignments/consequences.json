@@ -1,0 +1,2798 @@
+{
+ "collection": "consequences",
+ "source": "data/core/CONSEQUENCES.json",
+ "version": "0.1.0",
+ "note": "Direct tags from exact controlled values, all drafts under D-0027. Candidates are kept in ../candidates/. A record's state: supported (a direct tag, nothing open), partial (direct tags with an open item, or candidates only), unresolved (no tag).",
+ "records": [
+  {
+   "record": "consequences:abroad",
+   "sourceHash": "b1a93352f0f95680",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "consequences:biodiversity",
+   "sourceHash": "19085dda75f19630",
+   "state": "unresolved",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "sys",
+     "value": "nature",
+     "why": "no T07 concept for nature and ecosystems in this release"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "consequences:budgets",
+   "sourceHash": "a139cd2677eb410f",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "consequences:business",
+   "sourceHash": "094f285476c8da2a",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "consequences:camps",
+   "sourceHash": "db71c11857622c10",
+   "state": "unresolved",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "sys",
+     "value": "society",
+     "why": "no T07 concept for society as a system in this release"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "consequences:care",
+   "sourceHash": "7f6cb02c82ec7512",
+   "state": "partial",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "sys",
+     "value": "society",
+     "why": "no T07 concept for society as a system in this release"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "consequences:childdiarrhoea",
+   "sourceHash": "480b00815ad93143",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "consequences:cohesion",
+   "sourceHash": "f83f2fb6b3cdd0a4",
+   "state": "unresolved",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "sys",
+     "value": "society",
+     "why": "no T07 concept for society as a system in this release"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "consequences:coldchain",
+   "sourceHash": "473d6285e3441ef8",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "consequences:competition",
+   "sourceHash": "32884261d031a18e",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "consequences:conflict",
+   "sourceHash": "921bb5d6d8d3a682",
+   "state": "unresolved",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "sys",
+     "value": "society",
+     "why": "no T07 concept for society as a system in this release"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "consequences:credit",
+   "sourceHash": "cd11710820a86c8f",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "consequences:customers",
+   "sourceHash": "2c5c376b3fad0675",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "consequences:deaths",
+   "sourceHash": "12ba034b47b3fec6",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "consequences:debt",
+   "sourceHash": "8621a69cafd4c0ad",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "consequences:demand",
+   "sourceHash": "3c5b210bb16ac5bb",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "consequences:distress",
+   "sourceHash": "732843f112b00c2c",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "consequences:dropout",
+   "sourceHash": "5dec3d369540cfee",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "consequences:droughts",
+   "sourceHash": "cb2543288ff21222",
+   "state": "unresolved",
+   "answers": {
+    "drivers": false,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "sys",
+     "value": "nature",
+     "why": "no T07 concept for nature and ecosystems in this release"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "consequences:drysoil",
+   "sourceHash": "a0d3f6ed7dd04b01",
+   "state": "unresolved",
+   "answers": {
+    "drivers": false,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "sys",
+     "value": "nature",
+     "why": "no T07 concept for nature and ecosystems in this release"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "consequences:elections",
+   "sourceHash": "2a505e19a964eceb",
+   "state": "supported",
+   "answers": {
+    "drivers": false,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "consequences:emergency",
+   "sourceHash": "05b6398907c5c7b7",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "consequences:emissions",
+   "sourceHash": "a636ed0f69d1fe91",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "consequences:energypoverty",
+   "sourceHash": "1876716ab47be3fe",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "consequences:farmdebt",
+   "sourceHash": "725d67b9981c6b8e",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "consequences:farmwork",
+   "sourceHash": "f2f4f92786879c78",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "consequences:fetching",
+   "sourceHash": "50afd9f21a780eba",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "consequences:fisheries",
+   "sourceHash": "0aed9759416e38bb",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "consequences:forest",
+   "sourceHash": "58af23ddcc3c2a97",
+   "state": "unresolved",
+   "answers": {
+    "drivers": false,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "sys",
+     "value": "nature",
+     "why": "no T07 concept for nature and ecosystems in this release"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "consequences:gatherings",
+   "sourceHash": "95f602a4eebd8d76",
+   "state": "unresolved",
+   "answers": {
+    "drivers": false,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "sys",
+     "value": "society",
+     "why": "no T07 concept for society as a system in this release"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "consequences:gbv",
+   "sourceHash": "838a6925abd3a3eb",
+   "state": "partial",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "sys",
+     "value": "society",
+     "why": "no T07 concept for society as a system in this release"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "consequences:generators",
+   "sourceHash": "7ea8f2639589a53d",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "consequences:glacier",
+   "sourceHash": "42397fe322bf600f",
+   "state": "unresolved",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "sys",
+     "value": "nature",
+     "why": "no T07 concept for nature and ecosystems in this release"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "consequences:glof",
+   "sourceHash": "ea71951f9a460a40",
+   "state": "unresolved",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "sys",
+     "value": "nature",
+     "why": "no T07 concept for nature and ecosystems in this release"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "consequences:greengap",
+   "sourceHash": "2aa570845e001e67",
+   "state": "unresolved",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "sys",
+     "value": "cities",
+     "why": "no T07 concept for cities as a system; T16 urban setting describes a place"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "consequences:greengent",
+   "sourceHash": "6358086fa323441e",
+   "state": "unresolved",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "sys",
+     "value": "society",
+     "why": "no T07 concept for society as a system in this release"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "consequences:groundwater",
+   "sourceHash": "34204a7a3ff8fb6f",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "consequences:harvests",
+   "sourceHash": "93c8c2590d741fb1",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "consequences:heatstroke",
+   "sourceHash": "c2b546bf6f69fcd2",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "consequences:homes",
+   "sourceHash": "cfdbb4626ce4a86c",
+   "state": "unresolved",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "sys",
+     "value": "cities",
+     "why": "no T07 concept for cities as a system; T16 urban setting describes a place"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "consequences:hsys",
+   "sourceHash": "393a1d883b8bfbd7",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "consequences:hunger",
+   "sourceHash": "873a7766cb8a660d",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "consequences:hydro",
+   "sourceHash": "077b44fb8f122e4c",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "consequences:inefficientac",
+   "sourceHash": "2e595d3369cf308e",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "consequences:inequality",
+   "sourceHash": "72ba7f7be42119d7",
+   "state": "unresolved",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "sys",
+     "value": "society",
+     "why": "no T07 concept for society as a system in this release"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "consequences:infectious",
+   "sourceHash": "8dbeeb71ee86cd4b",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "consequences:informal",
+   "sourceHash": "872be84a2771018b",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "consequences:infrastructure",
+   "sourceHash": "ef7e6e46052561e1",
+   "state": "unresolved",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "sys",
+     "value": "cities",
+     "why": "no T07 concept for cities as a system; T16 urban setting describes a place"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "consequences:injuries",
+   "sourceHash": "51cfaa1c1a769047",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "consequences:insurance",
+   "sourceHash": "d87ef247631fdff1",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "consequences:irrigation",
+   "sourceHash": "457f609bb25ea4fd",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "consequences:isolation",
+   "sourceHash": "fb94bbccdcf69feb",
+   "state": "partial",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "sys",
+     "value": "society",
+     "why": "no T07 concept for society as a system in this release"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "consequences:kidney",
+   "sourceHash": "ea22fce38efef1c4",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "consequences:learning",
+   "sourceHash": "7ffa56fa9648a923",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "consequences:livestock",
+   "sourceHash": "9041089e04bc96b2",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "consequences:lost",
+   "sourceHash": "ad8201a02f52f48c",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "consequences:marine",
+   "sourceHash": "c78d196304f90236",
+   "state": "partial",
+   "answers": {
+    "drivers": false,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "sys",
+     "value": "nature",
+     "why": "no T07 concept for nature and ecosystems in this release"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "consequences:mental",
+   "sourceHash": "6938e6f5cbfd18d1",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "consequences:migration",
+   "sourceHash": "56de28800dbbe6fa",
+   "state": "unresolved",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "sys",
+     "value": "society",
+     "why": "no T07 concept for society as a system in this release"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "consequences:newborns",
+   "sourceHash": "1d64aca0db9f095e",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "consequences:pests",
+   "sourceHash": "567cd09438faab83",
+   "state": "supported",
+   "answers": {
+    "drivers": false,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "consequences:power",
+   "sourceHash": "0a1e0ad3bb4c9ae4",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "consequences:pregnancy",
+   "sourceHash": "4f3b1ad5b7ff7ba6",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "consequences:prices",
+   "sourceHash": "904f4fced387de69",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "consequences:productivity",
+   "sourceHash": "42a7b7f8d0fab88d",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "consequences:publicspace",
+   "sourceHash": "b4ad1a0580306398",
+   "state": "unresolved",
+   "answers": {
+    "drivers": false,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "sys",
+     "value": "cities",
+     "why": "no T07 concept for cities as a system; T16 urban setting describes a place"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "consequences:quality",
+   "sourceHash": "9142e14805ba2404",
+   "state": "supported",
+   "answers": {
+    "drivers": false,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "consequences:remote",
+   "sourceHash": "fcb23f389443ae3e",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "consequences:repayments",
+   "sourceHash": "4faa4eafd8a26b4c",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "consequences:respiratory",
+   "sourceHash": "69c7fdd812185c7a",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "consequences:sanitation",
+   "sourceHash": "88ed87b4838a326d",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "consequences:scarcity",
+   "sourceHash": "98c8d9f7f74e8e9a",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "consequences:schoolclose",
+   "sourceHash": "703ae1e37885976a",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "consequences:sleepless",
+   "sourceHash": "52501ec4cbe863e9",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "consequences:smog",
+   "sourceHash": "de93b5f1f2218cad",
+   "state": "unresolved",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "sys",
+     "value": "cities",
+     "why": "no T07 concept for cities as a system; T16 urban setting describes a place"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "consequences:spoilage",
+   "sourceHash": "8b1205a6cc612a81",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "consequences:suicide",
+   "sourceHash": "69de9ee47c80cc39",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": false,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "consequences:supply",
+   "sourceHash": "c1738565c9da6d64",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "consequences:tankers",
+   "sourceHash": "c2336710d1b11569",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "consequences:telecom",
+   "sourceHash": "90d28b0d5970b0ca",
+   "state": "unresolved",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "sys",
+     "value": "cities",
+     "why": "no T07 concept for cities as a system; T16 urban setting describes a place"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "consequences:thermal",
+   "sourceHash": "c8ba79ab67fa4940",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "consequences:tourism",
+   "sourceHash": "e7d35c3ee1879cc7",
+   "state": "supported",
+   "answers": {
+    "drivers": false,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "consequences:transport",
+   "sourceHash": "8a85c8eb667e9e1e",
+   "state": "unresolved",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "sys",
+     "value": "cities",
+     "why": "no T07 concept for cities as a system; T16 urban setting describes a place"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "consequences:treeloss",
+   "sourceHash": "1817c080b5a3db7c",
+   "state": "unresolved",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "sys",
+     "value": "cities",
+     "why": "no T07 concept for cities as a system; T16 urban setting describes a place"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "consequences:uhi",
+   "sourceHash": "68e2a7a29b8c8685",
+   "state": "unresolved",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "sys",
+     "value": "cities",
+     "why": "no T07 concept for cities as a system; T16 urban setting describes a place"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "consequences:underfund",
+   "sourceHash": "2efbef758b1da2ce",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "consequences:underreport",
+   "sourceHash": "315a3bb3c8b1f71e",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "consequences:violence",
+   "sourceHash": "1349760e686f9580",
+   "state": "unresolved",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "sys",
+     "value": "society",
+     "why": "no T07 concept for society as a system in this release"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "consequences:wildfires",
+   "sourceHash": "98f2b92cf579ea3b",
+   "state": "unresolved",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "sys",
+     "value": "nature",
+     "why": "no T07 concept for nature and ecosystems in this release"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "consequences:wildlife",
+   "sourceHash": "0fdf47a5b9984863",
+   "state": "partial",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "sys",
+     "value": "nature",
+     "why": "no T07 concept for nature and ecosystems in this release"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "consequences:womenwater",
+   "sourceHash": "c573b9c2896cc4ca",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "consequences:youth",
+   "sourceHash": "d7bf939c25723395",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  }
+ ],
+ "assignments": [
+  {
+   "id": "assignment:consequences:abroad/CS-C-000090",
+   "record": "consequences:abroad",
+   "concept": "CS-C-000090",
+   "field": "sys",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/CONSEQUENCES.json",
+     "locator": "[id=abroad] sys=\"work\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "consequences"
+  },
+  {
+   "id": "assignment:consequences:budgets/CS-C-000091",
+   "record": "consequences:budgets",
+   "concept": "CS-C-000091",
+   "field": "sys",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/CONSEQUENCES.json",
+     "locator": "[id=budgets] sys=\"gov\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "consequences"
+  },
+  {
+   "id": "assignment:consequences:business/CS-C-000090",
+   "record": "consequences:business",
+   "concept": "CS-C-000090",
+   "field": "sys",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/CONSEQUENCES.json",
+     "locator": "[id=business] sys=\"work\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "consequences"
+  },
+  {
+   "id": "assignment:consequences:childdiarrhoea/CS-C-000087",
+   "record": "consequences:childdiarrhoea",
+   "concept": "CS-C-000087",
+   "field": "sys",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/CONSEQUENCES.json",
+     "locator": "[id=childdiarrhoea] sys=\"health\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "consequences"
+  },
+  {
+   "id": "assignment:consequences:coldchain/CS-C-000085",
+   "record": "consequences:coldchain",
+   "concept": "CS-C-000085",
+   "field": "sys",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/CONSEQUENCES.json",
+     "locator": "[id=coldchain] sys=\"energy\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "consequences"
+  },
+  {
+   "id": "assignment:consequences:competition/CS-C-000086",
+   "record": "consequences:competition",
+   "concept": "CS-C-000086",
+   "field": "sys",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/CONSEQUENCES.json",
+     "locator": "[id=competition] sys=\"water\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "consequences"
+  },
+  {
+   "id": "assignment:consequences:credit/CS-C-000091",
+   "record": "consequences:credit",
+   "concept": "CS-C-000091",
+   "field": "sys",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/CONSEQUENCES.json",
+     "locator": "[id=credit] sys=\"gov\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "consequences"
+  },
+  {
+   "id": "assignment:consequences:customers/CS-C-000090",
+   "record": "consequences:customers",
+   "concept": "CS-C-000090",
+   "field": "sys",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/CONSEQUENCES.json",
+     "locator": "[id=customers] sys=\"work\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "consequences"
+  },
+  {
+   "id": "assignment:consequences:deaths/CS-C-000087",
+   "record": "consequences:deaths",
+   "concept": "CS-C-000087",
+   "field": "sys",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/CONSEQUENCES.json",
+     "locator": "[id=deaths] sys=\"health\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "consequences"
+  },
+  {
+   "id": "assignment:consequences:debt/CS-C-000090",
+   "record": "consequences:debt",
+   "concept": "CS-C-000090",
+   "field": "sys",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/CONSEQUENCES.json",
+     "locator": "[id=debt] sys=\"work\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "consequences"
+  },
+  {
+   "id": "assignment:consequences:demand/CS-C-000085",
+   "record": "consequences:demand",
+   "concept": "CS-C-000085",
+   "field": "sys",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/CONSEQUENCES.json",
+     "locator": "[id=demand] sys=\"energy\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "consequences"
+  },
+  {
+   "id": "assignment:consequences:distress/CS-C-000089",
+   "record": "consequences:distress",
+   "concept": "CS-C-000089",
+   "field": "sys",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/CONSEQUENCES.json",
+     "locator": "[id=distress] sys=\"food\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "consequences"
+  },
+  {
+   "id": "assignment:consequences:dropout/CS-C-000088",
+   "record": "consequences:dropout",
+   "concept": "CS-C-000088",
+   "field": "sys",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/CONSEQUENCES.json",
+     "locator": "[id=dropout] sys=\"education\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "consequences"
+  },
+  {
+   "id": "assignment:consequences:elections/CS-C-000091",
+   "record": "consequences:elections",
+   "concept": "CS-C-000091",
+   "field": "sys",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/CONSEQUENCES.json",
+     "locator": "[id=elections] sys=\"gov\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "consequences"
+  },
+  {
+   "id": "assignment:consequences:emergency/CS-C-000091",
+   "record": "consequences:emergency",
+   "concept": "CS-C-000091",
+   "field": "sys",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/CONSEQUENCES.json",
+     "locator": "[id=emergency] sys=\"gov\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "consequences"
+  },
+  {
+   "id": "assignment:consequences:emissions/CS-C-000085",
+   "record": "consequences:emissions",
+   "concept": "CS-C-000085",
+   "field": "sys",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/CONSEQUENCES.json",
+     "locator": "[id=emissions] sys=\"energy\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "consequences"
+  },
+  {
+   "id": "assignment:consequences:energypoverty/CS-C-000085",
+   "record": "consequences:energypoverty",
+   "concept": "CS-C-000085",
+   "field": "sys",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/CONSEQUENCES.json",
+     "locator": "[id=energypoverty] sys=\"energy\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "consequences"
+  },
+  {
+   "id": "assignment:consequences:farmdebt/CS-C-000089",
+   "record": "consequences:farmdebt",
+   "concept": "CS-C-000089",
+   "field": "sys",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/CONSEQUENCES.json",
+     "locator": "[id=farmdebt] sys=\"food\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "consequences"
+  },
+  {
+   "id": "assignment:consequences:farmwork/CS-C-000089",
+   "record": "consequences:farmwork",
+   "concept": "CS-C-000089",
+   "field": "sys",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/CONSEQUENCES.json",
+     "locator": "[id=farmwork] sys=\"food\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "consequences"
+  },
+  {
+   "id": "assignment:consequences:fetching/CS-C-000086",
+   "record": "consequences:fetching",
+   "concept": "CS-C-000086",
+   "field": "sys",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/CONSEQUENCES.json",
+     "locator": "[id=fetching] sys=\"water\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "consequences"
+  },
+  {
+   "id": "assignment:consequences:fisheries/CS-C-000089",
+   "record": "consequences:fisheries",
+   "concept": "CS-C-000089",
+   "field": "sys",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/CONSEQUENCES.json",
+     "locator": "[id=fisheries] sys=\"food\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "consequences"
+  },
+  {
+   "id": "assignment:consequences:generators/CS-C-000085",
+   "record": "consequences:generators",
+   "concept": "CS-C-000085",
+   "field": "sys",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/CONSEQUENCES.json",
+     "locator": "[id=generators] sys=\"energy\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "consequences"
+  },
+  {
+   "id": "assignment:consequences:groundwater/CS-C-000086",
+   "record": "consequences:groundwater",
+   "concept": "CS-C-000086",
+   "field": "sys",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/CONSEQUENCES.json",
+     "locator": "[id=groundwater] sys=\"water\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "consequences"
+  },
+  {
+   "id": "assignment:consequences:harvests/CS-C-000089",
+   "record": "consequences:harvests",
+   "concept": "CS-C-000089",
+   "field": "sys",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/CONSEQUENCES.json",
+     "locator": "[id=harvests] sys=\"food\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "consequences"
+  },
+  {
+   "id": "assignment:consequences:heatstroke/CS-C-000087",
+   "record": "consequences:heatstroke",
+   "concept": "CS-C-000087",
+   "field": "sys",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/CONSEQUENCES.json",
+     "locator": "[id=heatstroke] sys=\"health\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "consequences"
+  },
+  {
+   "id": "assignment:consequences:hsys/CS-C-000087",
+   "record": "consequences:hsys",
+   "concept": "CS-C-000087",
+   "field": "sys",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/CONSEQUENCES.json",
+     "locator": "[id=hsys] sys=\"health\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "consequences"
+  },
+  {
+   "id": "assignment:consequences:hunger/CS-C-000089",
+   "record": "consequences:hunger",
+   "concept": "CS-C-000089",
+   "field": "sys",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/CONSEQUENCES.json",
+     "locator": "[id=hunger] sys=\"food\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "consequences"
+  },
+  {
+   "id": "assignment:consequences:hydro/CS-C-000085",
+   "record": "consequences:hydro",
+   "concept": "CS-C-000085",
+   "field": "sys",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/CONSEQUENCES.json",
+     "locator": "[id=hydro] sys=\"energy\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "consequences"
+  },
+  {
+   "id": "assignment:consequences:inefficientac/CS-C-000085",
+   "record": "consequences:inefficientac",
+   "concept": "CS-C-000085",
+   "field": "sys",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/CONSEQUENCES.json",
+     "locator": "[id=inefficientac] sys=\"energy\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "consequences"
+  },
+  {
+   "id": "assignment:consequences:infectious/CS-C-000087",
+   "record": "consequences:infectious",
+   "concept": "CS-C-000087",
+   "field": "sys",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/CONSEQUENCES.json",
+     "locator": "[id=infectious] sys=\"health\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "consequences"
+  },
+  {
+   "id": "assignment:consequences:informal/CS-C-000090",
+   "record": "consequences:informal",
+   "concept": "CS-C-000090",
+   "field": "sys",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/CONSEQUENCES.json",
+     "locator": "[id=informal] sys=\"work\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "consequences"
+  },
+  {
+   "id": "assignment:consequences:injuries/CS-C-000087",
+   "record": "consequences:injuries",
+   "concept": "CS-C-000087",
+   "field": "sys",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/CONSEQUENCES.json",
+     "locator": "[id=injuries] sys=\"health\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "consequences"
+  },
+  {
+   "id": "assignment:consequences:insurance/CS-C-000091",
+   "record": "consequences:insurance",
+   "concept": "CS-C-000091",
+   "field": "sys",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/CONSEQUENCES.json",
+     "locator": "[id=insurance] sys=\"gov\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "consequences"
+  },
+  {
+   "id": "assignment:consequences:irrigation/CS-C-000086",
+   "record": "consequences:irrigation",
+   "concept": "CS-C-000086",
+   "field": "sys",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/CONSEQUENCES.json",
+     "locator": "[id=irrigation] sys=\"water\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "consequences"
+  },
+  {
+   "id": "assignment:consequences:kidney/CS-C-000087",
+   "record": "consequences:kidney",
+   "concept": "CS-C-000087",
+   "field": "sys",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/CONSEQUENCES.json",
+     "locator": "[id=kidney] sys=\"health\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "consequences"
+  },
+  {
+   "id": "assignment:consequences:learning/CS-C-000088",
+   "record": "consequences:learning",
+   "concept": "CS-C-000088",
+   "field": "sys",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/CONSEQUENCES.json",
+     "locator": "[id=learning] sys=\"education\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "consequences"
+  },
+  {
+   "id": "assignment:consequences:livestock/CS-C-000089",
+   "record": "consequences:livestock",
+   "concept": "CS-C-000089",
+   "field": "sys",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/CONSEQUENCES.json",
+     "locator": "[id=livestock] sys=\"food\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "consequences"
+  },
+  {
+   "id": "assignment:consequences:lost/CS-C-000090",
+   "record": "consequences:lost",
+   "concept": "CS-C-000090",
+   "field": "sys",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/CONSEQUENCES.json",
+     "locator": "[id=lost] sys=\"work\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "consequences"
+  },
+  {
+   "id": "assignment:consequences:mental/CS-C-000087",
+   "record": "consequences:mental",
+   "concept": "CS-C-000087",
+   "field": "sys",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/CONSEQUENCES.json",
+     "locator": "[id=mental] sys=\"health\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "consequences"
+  },
+  {
+   "id": "assignment:consequences:newborns/CS-C-000087",
+   "record": "consequences:newborns",
+   "concept": "CS-C-000087",
+   "field": "sys",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/CONSEQUENCES.json",
+     "locator": "[id=newborns] sys=\"health\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "consequences"
+  },
+  {
+   "id": "assignment:consequences:pests/CS-C-000089",
+   "record": "consequences:pests",
+   "concept": "CS-C-000089",
+   "field": "sys",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/CONSEQUENCES.json",
+     "locator": "[id=pests] sys=\"food\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "consequences"
+  },
+  {
+   "id": "assignment:consequences:power/CS-C-000085",
+   "record": "consequences:power",
+   "concept": "CS-C-000085",
+   "field": "sys",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/CONSEQUENCES.json",
+     "locator": "[id=power] sys=\"energy\""
+    },
+    {
+     "sourceId": "site:data/core/CONSEQUENCES.json",
+     "locator": "[id=power] label=\"power\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "consequences"
+  },
+  {
+   "id": "assignment:consequences:pregnancy/CS-C-000087",
+   "record": "consequences:pregnancy",
+   "concept": "CS-C-000087",
+   "field": "sys",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/CONSEQUENCES.json",
+     "locator": "[id=pregnancy] sys=\"health\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "consequences"
+  },
+  {
+   "id": "assignment:consequences:prices/CS-C-000089",
+   "record": "consequences:prices",
+   "concept": "CS-C-000089",
+   "field": "sys",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/CONSEQUENCES.json",
+     "locator": "[id=prices] sys=\"food\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "consequences"
+  },
+  {
+   "id": "assignment:consequences:productivity/CS-C-000090",
+   "record": "consequences:productivity",
+   "concept": "CS-C-000090",
+   "field": "sys",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/CONSEQUENCES.json",
+     "locator": "[id=productivity] sys=\"work\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "consequences"
+  },
+  {
+   "id": "assignment:consequences:quality/CS-C-000086",
+   "record": "consequences:quality",
+   "concept": "CS-C-000086",
+   "field": "sys",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/CONSEQUENCES.json",
+     "locator": "[id=quality] sys=\"water\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "consequences"
+  },
+  {
+   "id": "assignment:consequences:remote/CS-C-000091",
+   "record": "consequences:remote",
+   "concept": "CS-C-000091",
+   "field": "sys",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/CONSEQUENCES.json",
+     "locator": "[id=remote] sys=\"gov\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "consequences"
+  },
+  {
+   "id": "assignment:consequences:repayments/CS-C-000091",
+   "record": "consequences:repayments",
+   "concept": "CS-C-000091",
+   "field": "sys",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/CONSEQUENCES.json",
+     "locator": "[id=repayments] sys=\"gov\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "consequences"
+  },
+  {
+   "id": "assignment:consequences:respiratory/CS-C-000087",
+   "record": "consequences:respiratory",
+   "concept": "CS-C-000087",
+   "field": "sys",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/CONSEQUENCES.json",
+     "locator": "[id=respiratory] sys=\"health\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "consequences"
+  },
+  {
+   "id": "assignment:consequences:sanitation/CS-C-000086",
+   "record": "consequences:sanitation",
+   "concept": "CS-C-000086",
+   "field": "sys",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/CONSEQUENCES.json",
+     "locator": "[id=sanitation] sys=\"water\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "consequences"
+  },
+  {
+   "id": "assignment:consequences:scarcity/CS-C-000086",
+   "record": "consequences:scarcity",
+   "concept": "CS-C-000086",
+   "field": "sys",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/CONSEQUENCES.json",
+     "locator": "[id=scarcity] sys=\"water\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "consequences"
+  },
+  {
+   "id": "assignment:consequences:schoolclose/CS-C-000088",
+   "record": "consequences:schoolclose",
+   "concept": "CS-C-000088",
+   "field": "sys",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/CONSEQUENCES.json",
+     "locator": "[id=schoolclose] sys=\"education\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "consequences"
+  },
+  {
+   "id": "assignment:consequences:sleepless/CS-C-000087",
+   "record": "consequences:sleepless",
+   "concept": "CS-C-000087",
+   "field": "sys",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/CONSEQUENCES.json",
+     "locator": "[id=sleepless] sys=\"health\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "consequences"
+  },
+  {
+   "id": "assignment:consequences:spoilage/CS-C-000089",
+   "record": "consequences:spoilage",
+   "concept": "CS-C-000089",
+   "field": "sys",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/CONSEQUENCES.json",
+     "locator": "[id=spoilage] sys=\"food\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "consequences"
+  },
+  {
+   "id": "assignment:consequences:suicide/CS-C-000087",
+   "record": "consequences:suicide",
+   "concept": "CS-C-000087",
+   "field": "sys",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/CONSEQUENCES.json",
+     "locator": "[id=suicide] sys=\"health\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "consequences"
+  },
+  {
+   "id": "assignment:consequences:supply/CS-C-000090",
+   "record": "consequences:supply",
+   "concept": "CS-C-000090",
+   "field": "sys",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/CONSEQUENCES.json",
+     "locator": "[id=supply] sys=\"work\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "consequences"
+  },
+  {
+   "id": "assignment:consequences:tankers/CS-C-000086",
+   "record": "consequences:tankers",
+   "concept": "CS-C-000086",
+   "field": "sys",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/CONSEQUENCES.json",
+     "locator": "[id=tankers] sys=\"water\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "consequences"
+  },
+  {
+   "id": "assignment:consequences:thermal/CS-C-000085",
+   "record": "consequences:thermal",
+   "concept": "CS-C-000085",
+   "field": "sys",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/CONSEQUENCES.json",
+     "locator": "[id=thermal] sys=\"energy\""
+    },
+    {
+     "sourceId": "site:data/core/CONSEQUENCES.json",
+     "locator": "[id=thermal] label=\"power\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "consequences"
+  },
+  {
+   "id": "assignment:consequences:tourism/CS-C-000090",
+   "record": "consequences:tourism",
+   "concept": "CS-C-000090",
+   "field": "sys",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/CONSEQUENCES.json",
+     "locator": "[id=tourism] sys=\"work\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "consequences"
+  },
+  {
+   "id": "assignment:consequences:underfund/CS-C-000091",
+   "record": "consequences:underfund",
+   "concept": "CS-C-000091",
+   "field": "sys",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/CONSEQUENCES.json",
+     "locator": "[id=underfund] sys=\"gov\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "consequences"
+  },
+  {
+   "id": "assignment:consequences:underreport/CS-C-000091",
+   "record": "consequences:underreport",
+   "concept": "CS-C-000091",
+   "field": "sys",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/CONSEQUENCES.json",
+     "locator": "[id=underreport] sys=\"gov\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "consequences"
+  },
+  {
+   "id": "assignment:consequences:womenwater/CS-C-000090",
+   "record": "consequences:womenwater",
+   "concept": "CS-C-000090",
+   "field": "sys",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/CONSEQUENCES.json",
+     "locator": "[id=womenwater] sys=\"work\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "consequences"
+  },
+  {
+   "id": "assignment:consequences:youth/CS-C-000088",
+   "record": "consequences:youth",
+   "concept": "CS-C-000088",
+   "field": "sys",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/CONSEQUENCES.json",
+     "locator": "[id=youth] sys=\"education\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "consequences"
+  }
+ ]
+}

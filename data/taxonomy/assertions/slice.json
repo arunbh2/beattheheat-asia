@@ -1,0 +1,67 @@
+{
+ "_meta": {
+  "what": "Relationships for the Prompt 02 slice, with the kit's predicate signatures. Drafts."
+ },
+ "records": [
+  {
+   "id": "assertion:slice-01",
+   "subject": "solution:passive_public_shade_structures",
+   "predicate": "studiedIn",
+   "object": "study:src-mh-jareemit",
+   "scope": "The record as published in the solutions research file.",
+   "period": "As of the record's sources",
+   "claim": "The record's mechanism and effect cite the study's address.",
+   "certainty": "documented",
+   "limitation": "One study, one place and season; not a general result.",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "id=passive_public_shade_structures; field=mechanism.sources"
+    }
+   ],
+   "version": "0.2.0",
+   "reviewRef": null
+  },
+  {
+   "id": "assertion:slice-02",
+   "subject": "solution:passive_public_shade_structures",
+   "predicate": "usesMechanism",
+   "object": "CS-C-000097",
+   "scope": "The record as published in the solutions research file.",
+   "period": "As of the record's sources",
+   "claim": "Blocks direct solar radiation.",
+   "certainty": "documented",
+   "limitation": "How much space stays shaded depends on material, height and sun angle, as the record says.",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "id=passive_public_shade_structures; field=mechanism.text"
+    }
+   ],
+   "version": "0.2.0",
+   "reviewRef": null
+  },
+  {
+   "id": "assertion:slice-03",
+   "subject": "solution:passive_public_shade_structures",
+   "predicate": "reducesExposureTo",
+   "object": "CS-C-000010",
+   "scope": "The record as published in the solutions research file.",
+   "period": "As of the record's sources",
+   "claim": "Cover blocks direct sun on people under it.",
+   "certainty": "documented",
+   "limitation": "Air-temperature reductions in the record are not a health or all-day comfort guarantee.",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "id=passive_public_shade_structures; field=effect[0].result"
+    }
+   ],
+   "version": "0.2.0",
+   "reviewRef": null
+  }
+ ]
+}

@@ -1,0 +1,95 @@
+{
+ "evidence": [
+  "CS-C-000185",
+  "CS-C-000195"
+ ],
+ "method": [
+  "CS-C-000185"
+ ],
+ "remote": [
+  "CS-C-000186"
+ ],
+ "sensing": [
+  "CS-C-000186"
+ ],
+ "field": [
+  "CS-C-000187"
+ ],
+ "measurement": [
+  "CS-C-000187"
+ ],
+ "and": [
+  "CS-C-000187",
+  "CS-C-000190"
+ ],
+ "observation": [
+  "CS-C-000187"
+ ],
+ "simulation": [
+  "CS-C-000188"
+ ],
+ "modelling": [
+  "CS-C-000188",
+  "CS-C-000196"
+ ],
+ "administrative": [
+  "CS-C-000189"
+ ],
+ "record": [
+  "CS-C-000189"
+ ],
+ "community": [
+  "CS-C-000190"
+ ],
+ "local": [
+  "CS-C-000190"
+ ],
+ "knowledge": [
+  "CS-C-000190"
+ ],
+ "traditional": [
+  "CS-C-000190"
+ ],
+ "qualitative": [
+  "CS-C-000191"
+ ],
+ "study": [
+  "CS-C-000191"
+ ],
+ "survey": [
+  "CS-C-000192"
+ ],
+ "controlled": [
+  "CS-C-000193"
+ ],
+ "experiment": [
+  "CS-C-000193"
+ ],
+ "randomised": [
+  "CS-C-000193"
+ ],
+ "trial": [
+  "CS-C-000193"
+ ],
+ "quasi": [
+  "CS-C-000194"
+ ],
+ "experimental": [
+  "CS-C-000194"
+ ],
+ "evaluation": [
+  "CS-C-000194"
+ ],
+ "synthesis": [
+  "CS-C-000195"
+ ],
+ "systematic": [
+  "CS-C-000195"
+ ],
+ "review": [
+  "CS-C-000195"
+ ],
+ "economic": [
+  "CS-C-000196"
+ ]
+}

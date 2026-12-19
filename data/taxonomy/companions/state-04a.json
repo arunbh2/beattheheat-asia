@@ -1,0 +1,286 @@
+{
+ "_meta": {
+  "what": "State of each Prompt 04A companion record on the fixed reading date. No companion is approved, so none is active; a statement with a material qualifier that is not active is withheld. Nothing here enters the release graph.",
+  "asOf": "2026-12-18"
+ },
+ "counts": {
+  "records": 17,
+  "byState": {
+   "inactive": 17
+  },
+  "byKind": {
+   "evidence": 3,
+   "applicability": 1,
+   "time": 3,
+   "quantity": 4,
+   "conditions": 3,
+   "assumption": 1,
+   "disagreement": 2
+  }
+ },
+ "records": [
+  {
+   "id": "cmp-s01-evidence",
+   "kind": "evidence",
+   "statement": "assertion:slice-01",
+   "material": false,
+   "fixture": false,
+   "state": "inactive",
+   "why": [
+    "not approved"
+   ]
+  },
+  {
+   "id": "cmp-s01-applicability",
+   "kind": "applicability",
+   "statement": "assertion:slice-01",
+   "material": false,
+   "fixture": false,
+   "state": "inactive",
+   "why": [
+    "not approved"
+   ]
+  },
+  {
+   "id": "cmp-s01-time",
+   "kind": "time",
+   "statement": "assertion:slice-01",
+   "material": false,
+   "fixture": false,
+   "state": "inactive",
+   "why": [
+    "not approved"
+   ]
+  },
+  {
+   "id": "cmp-s03-quantity",
+   "kind": "quantity",
+   "statement": "assertion:slice-03",
+   "material": true,
+   "fixture": false,
+   "state": "inactive",
+   "why": [
+    "not approved"
+   ]
+  },
+  {
+   "id": "cmp-s03-conditions",
+   "kind": "conditions",
+   "statement": "assertion:slice-03",
+   "material": true,
+   "fixture": false,
+   "state": "inactive",
+   "why": [
+    "not approved"
+   ]
+  },
+  {
+   "id": "cmp-s03-assumption",
+   "kind": "assumption",
+   "statement": "assertion:slice-03",
+   "material": false,
+   "fixture": false,
+   "state": "inactive",
+   "why": [
+    "not approved"
+   ]
+  },
+  {
+   "id": "cmp-s03-disagreement",
+   "kind": "disagreement",
+   "statement": "assertion:slice-03",
+   "material": false,
+   "fixture": false,
+   "state": "inactive",
+   "why": [
+    "not approved"
+   ]
+  },
+  {
+   "id": "cmp-b01-conditions",
+   "kind": "conditions",
+   "statement": "ev4a-b01",
+   "material": false,
+   "fixture": false,
+   "state": "inactive",
+   "why": [
+    "not approved"
+   ]
+  },
+  {
+   "id": "cmp-b01-time",
+   "kind": "time",
+   "statement": "ev4a-b02",
+   "material": false,
+   "fixture": false,
+   "state": "inactive",
+   "why": [
+    "not approved"
+   ]
+  },
+  {
+   "id": "cmp-b03-quantity",
+   "kind": "quantity",
+   "statement": "ev4a-b03",
+   "material": true,
+   "fixture": false,
+   "state": "inactive",
+   "why": [
+    "not approved"
+   ]
+  },
+  {
+   "id": "cmp-v01-evidence",
+   "kind": "evidence",
+   "statement": "ev4a-v01",
+   "material": true,
+   "fixture": false,
+   "state": "inactive",
+   "why": [
+    "not approved"
+   ]
+  },
+  {
+   "id": "cmp-v01-coverage",
+   "kind": "quantity",
+   "statement": "ev4a-v02",
+   "material": true,
+   "fixture": false,
+   "state": "inactive",
+   "why": [
+    "not approved"
+   ]
+  },
+  {
+   "id": "cmp-v01-payout",
+   "kind": "quantity",
+   "statement": "ev4a-v02",
+   "material": false,
+   "fixture": false,
+   "state": "inactive",
+   "why": [
+    "not approved"
+   ]
+  },
+  {
+   "id": "cmp-v01-time",
+   "kind": "time",
+   "statement": "ev4a-v01",
+   "material": false,
+   "fixture": false,
+   "state": "inactive",
+   "why": [
+    "not approved"
+   ]
+  },
+  {
+   "id": "cmp-i02-conditions",
+   "kind": "conditions",
+   "statement": "ev4a-i02",
+   "material": true,
+   "fixture": false,
+   "state": "inactive",
+   "why": [
+    "not approved"
+   ]
+  },
+  {
+   "id": "cmp-i02-evidence",
+   "kind": "evidence",
+   "statement": "ev4a-i02",
+   "material": true,
+   "fixture": false,
+   "state": "inactive",
+   "why": [
+    "not approved"
+   ]
+  },
+  {
+   "id": "cmp-i02-disagreement",
+   "kind": "disagreement",
+   "statement": "ev4a-i02",
+   "material": false,
+   "fixture": false,
+   "state": "inactive",
+   "why": [
+    "not approved"
+   ]
+  }
+ ],
+ "statements": [
+  {
+   "id": "assertion:slice-01",
+   "withheld": false,
+   "because": [],
+   "disagreements": []
+  },
+  {
+   "id": "assertion:slice-03",
+   "withheld": true,
+   "because": [
+    "cmp-s03-quantity",
+    "cmp-s03-conditions"
+   ],
+   "disagreements": [
+    {
+     "relation": "qualifies",
+     "other": "passive_public_shade_structures effect[1] (Singapore street shade: mean radiant temperature 10 degrees lower and air temperature 0.8 degrees lower, across shade types)",
+     "reason": "A second effect in the same record, from a different city, structures and measure; it neither replicates nor contradicts the market trial",
+     "comparability": "materially different"
+    }
+   ]
+  },
+  {
+   "id": "ev4a-b01",
+   "withheld": false,
+   "because": [],
+   "disagreements": []
+  },
+  {
+   "id": "ev4a-b02",
+   "withheld": false,
+   "because": [],
+   "disagreements": []
+  },
+  {
+   "id": "ev4a-b03",
+   "withheld": true,
+   "because": [
+    "cmp-b03-quantity"
+   ],
+   "disagreements": []
+  },
+  {
+   "id": "ev4a-i02",
+   "withheld": true,
+   "because": [
+    "cmp-i02-conditions",
+    "cmp-i02-evidence"
+   ],
+   "disagreements": [
+    {
+     "relation": "qualifies",
+     "other": "icft-pib-2026 (the Ministry of Finance press release)",
+     "reason": "The release describes the framework as voluntary and evolving, with sectoral annexes still to come",
+     "comparability": "comparable"
+    }
+   ]
+  },
+  {
+   "id": "ev4a-v01",
+   "withheld": true,
+   "because": [
+    "cmp-v01-evidence"
+   ],
+   "disagreements": []
+  },
+  {
+   "id": "ev4a-v02",
+   "withheld": true,
+   "because": [
+    "cmp-v01-coverage"
+   ],
+   "disagreements": []
+  }
+ ]
+}

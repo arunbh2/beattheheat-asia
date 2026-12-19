@@ -1,0 +1,385 @@
+{
+ "collection": "signals",
+ "version": "0.1.0",
+ "note": "Inferred tags: unapproved suggestions for a person to read. Never counted as support and never in a public artefact.",
+ "assignments": [
+  {
+   "id": "assignment:signals:sig-accord-heat-stress-pilot-2026/CS-C-000048",
+   "record": "signals:sig-accord-heat-stress-pilot-2026",
+   "concept": "CS-C-000048",
+   "field": "populations",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: workers named; heat exposure is not stated by the field",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/site/signals.json",
+     "locator": "signals[id=sig-accord-heat-stress-pilot-2026] populations=\"workers\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "signals"
+  },
+  {
+   "id": "assignment:signals:sig-bangladesh-heat-illness-guideline-2024/CS-C-000071",
+   "record": "signals:sig-bangladesh-heat-illness-guideline-2024",
+   "concept": "CS-C-000071",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'heat-related illness'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/site/signals.json",
+     "locator": "signals[id=sig-bangladesh-heat-illness-guideline-2024] title=\"heat-related illness\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "signals"
+  },
+  {
+   "id": "assignment:signals:sig-cop31-adaptation-fund-2026/CS-C-000034",
+   "record": "signals:sig-cop31-adaptation-fund-2026",
+   "concept": "CS-C-000034",
+   "field": "title",
+   "method": "inferred",
+   "reason": "cue word in title: 'market' (a market may be a place where people trade or a trade itself (the air-conditioner market))",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/site/signals.json",
+     "locator": "signals[id=sig-cop31-adaptation-fund-2026] title=\"market\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "signals"
+  },
+  {
+   "id": "assignment:signals:sig-ifrc-heat-warnings-2026/CS-C-000071",
+   "record": "signals:sig-ifrc-heat-warnings-2026",
+   "concept": "CS-C-000071",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'heat-related illness'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/site/signals.json",
+     "locator": "signals[id=sig-ifrc-heat-warnings-2026] title=\"heat-related illness\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "signals"
+  },
+  {
+   "id": "assignment:signals:sig-iied-heat-wages-kidney-2026/CS-C-000050",
+   "record": "signals:sig-iied-heat-wages-kidney-2026",
+   "concept": "CS-C-000050",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'informal workers'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/site/signals.json",
+     "locator": "signals[id=sig-iied-heat-wages-kidney-2026] title=\"informal workers\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "signals"
+  },
+  {
+   "id": "assignment:signals:sig-iied-heat-wages-kidney-2026/CS-C-000076",
+   "record": "signals:sig-iied-heat-wages-kidney-2026",
+   "concept": "CS-C-000076",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'lost wages'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/site/signals.json",
+     "locator": "signals[id=sig-iied-heat-wages-kidney-2026] title=\"lost wages\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "signals"
+  },
+  {
+   "id": "assignment:signals:sig-ilo-osh-extreme-weather-2026/CS-C-000048",
+   "record": "signals:sig-ilo-osh-extreme-weather-2026",
+   "concept": "CS-C-000048",
+   "field": "populations",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: workers named; heat exposure is not stated by the field",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/site/signals.json",
+     "locator": "signals[id=sig-ilo-osh-extreme-weather-2026] populations=\"workers\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "signals"
+  },
+  {
+   "id": "assignment:signals:sig-india-heatwave-calamity-2026/CS-C-000002",
+   "record": "signals:sig-india-heatwave-calamity-2026",
+   "concept": "CS-C-000002",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'heatwaves'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/site/signals.json",
+     "locator": "signals[id=sig-india-heatwave-calamity-2026] title=\"heatwaves\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "signals"
+  },
+  {
+   "id": "assignment:signals:sig-india-heatwave-notified-disaster-2026/CS-C-000002",
+   "record": "signals:sig-india-heatwave-notified-disaster-2026",
+   "concept": "CS-C-000002",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'heatwaves'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/site/signals.json",
+     "locator": "signals[id=sig-india-heatwave-notified-disaster-2026] title=\"heatwaves\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "signals"
+  },
+  {
+   "id": "assignment:signals:sig-india-labour-heatwave-advisory-2026/CS-C-000002",
+   "record": "signals:sig-india-labour-heatwave-advisory-2026",
+   "concept": "CS-C-000002",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'heatwave'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/site/signals.json",
+     "locator": "signals[id=sig-india-labour-heatwave-advisory-2026] title=\"heatwave\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "signals"
+  },
+  {
+   "id": "assignment:signals:sig-korea-heat-emergency-warning-2026/CS-C-000002",
+   "record": "signals:sig-korea-heat-emergency-warning-2026",
+   "concept": "CS-C-000002",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'heatwave'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/site/signals.json",
+     "locator": "signals[id=sig-korea-heat-emergency-warning-2026] title=\"heatwave\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "signals"
+  },
+  {
+   "id": "assignment:signals:sig-korea-heat-emergency-warning-2026/CS-C-000048",
+   "record": "signals:sig-korea-heat-emergency-warning-2026",
+   "concept": "CS-C-000048",
+   "field": "populations",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: workers named; heat exposure is not stated by the field",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/site/signals.json",
+     "locator": "signals[id=sig-korea-heat-emergency-warning-2026] populations=\"workers\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "signals"
+  },
+  {
+   "id": "assignment:signals:sig-lancet-countdown-2026/CS-C-000048",
+   "record": "signals:sig-lancet-countdown-2026",
+   "concept": "CS-C-000048",
+   "field": "populations",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: workers named; heat exposure is not stated by the field",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/site/signals.json",
+     "locator": "signals[id=sig-lancet-countdown-2026] populations=\"workers\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "signals"
+  },
+  {
+   "id": "assignment:signals:sig-narayanganj-hap/CS-C-000002",
+   "record": "signals:sig-narayanganj-hap",
+   "concept": "CS-C-000002",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'heatwave'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/site/signals.json",
+     "locator": "signals[id=sig-narayanganj-hap] title=\"heatwave\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "signals"
+  },
+  {
+   "id": "assignment:signals:sig-philippines-heat-stress-advisories-2026/CS-C-000048",
+   "record": "signals:sig-philippines-heat-stress-advisories-2026",
+   "concept": "CS-C-000048",
+   "field": "populations",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: workers named; heat exposure is not stated by the field",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/site/signals.json",
+     "locator": "signals[id=sig-philippines-heat-stress-advisories-2026] populations=\"workers\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "signals"
+  },
+  {
+   "id": "assignment:signals:sig-philippines-heat-stress-advisories-2026/CS-C-000071",
+   "record": "signals:sig-philippines-heat-stress-advisories-2026",
+   "concept": "CS-C-000071",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'heat illness'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/site/signals.json",
+     "locator": "signals[id=sig-philippines-heat-stress-advisories-2026] title=\"heat illness\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "signals"
+  },
+  {
+   "id": "assignment:signals:sig-singapore-mandatory-heat-measures-2026/CS-C-000048",
+   "record": "signals:sig-singapore-mandatory-heat-measures-2026",
+   "concept": "CS-C-000048",
+   "field": "populations",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: workers named; heat exposure is not stated by the field",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/site/signals.json",
+     "locator": "signals[id=sig-singapore-mandatory-heat-measures-2026] populations=\"workers\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "signals"
+  },
+  {
+   "id": "assignment:signals:sig-south-asia-pre-monsoon-2026/CS-C-000002",
+   "record": "signals:sig-south-asia-pre-monsoon-2026",
+   "concept": "CS-C-000002",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'heatwave'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/site/signals.json",
+     "locator": "signals[id=sig-south-asia-pre-monsoon-2026] title=\"heatwave\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "signals"
+  },
+  {
+   "id": "assignment:signals:sig-viet-nam-outdoor-workers-2026/CS-C-000048",
+   "record": "signals:sig-viet-nam-outdoor-workers-2026",
+   "concept": "CS-C-000048",
+   "field": "populations",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: workers named; heat exposure is not stated by the field",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/site/signals.json",
+     "locator": "signals[id=sig-viet-nam-outdoor-workers-2026] populations=\"workers\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "signals"
+  },
+  {
+   "id": "assignment:signals:sig-viet-nam-outdoor-workers-2026/CS-C-000049",
+   "record": "signals:sig-viet-nam-outdoor-workers-2026",
+   "concept": "CS-C-000049",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'outdoor workers'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/site/signals.json",
+     "locator": "signals[id=sig-viet-nam-outdoor-workers-2026] title=\"outdoor workers\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "signals"
+  },
+  {
+   "id": "assignment:signals:sig-world-bank-livable-future-2026/CS-C-000048",
+   "record": "signals:sig-world-bank-livable-future-2026",
+   "concept": "CS-C-000048",
+   "field": "populations",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: workers named; heat exposure is not stated by the field",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/site/signals.json",
+     "locator": "signals[id=sig-world-bank-livable-future-2026] populations=\"workers\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "signals"
+  }
+ ]
+}

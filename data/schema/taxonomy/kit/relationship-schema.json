@@ -1,0 +1,146 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "subject": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "predicate": {
+      "enum": [
+        "increasesExposureTo",
+        "contributesTo",
+        "exacerbates",
+        "reducesExposureTo",
+        "enables",
+        "requires",
+        "finances",
+        "implements",
+        "maintains",
+        "measuredBy",
+        "supportedBy",
+        "mayConflictWith",
+        "usesMechanism",
+        "intendedFor",
+        "operatesIn",
+        "observedIn",
+        "hasRole",
+        "studiedIn"
+      ]
+    },
+    "object": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "scope": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "period": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "claim": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "certainty": {
+      "enum": [
+        "documented",
+        "inferred",
+        "uncertain",
+        "contested"
+      ]
+    },
+    "limitation": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "status": {
+      "enum": [
+        "draft",
+        "review",
+        "approved",
+        "retired"
+      ]
+    },
+    "refs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "sourceId": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "locator": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          }
+        },
+        "required": [
+          "sourceId",
+          "locator"
+        ],
+        "additionalProperties": false
+      },
+      "uniqueItems": true,
+      "minItems": 1
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+    },
+    "reviewRef": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "required": [
+    "id",
+    "subject",
+    "predicate",
+    "object",
+    "scope",
+    "period",
+    "claim",
+    "certainty",
+    "limitation",
+    "status",
+    "refs",
+    "version",
+    "reviewRef"
+  ],
+  "additionalProperties": false,
+  "if": {
+    "properties": {
+      "status": {
+        "const": "approved"
+      }
+    }
+  },
+  "then": {
+    "properties": {
+      "reviewRef": {
+        "type": "string",
+        "minLength": 1,
+        "pattern": "\\S"
+      }
+    }
+  }
+}

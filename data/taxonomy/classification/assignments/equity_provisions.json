@@ -1,0 +1,346 @@
+{
+ "collection": "equity_provisions",
+ "source": "data/site/equity-taxonomy.json",
+ "version": "0.1.0",
+ "note": "Direct tags from exact controlled values, all drafts under D-0027. Candidates are kept in ../candidates/. A record's state: supported (a direct tag, nothing open), partial (direct tags with an open item, or candidates only), unresolved (no tag).",
+ "records": [
+  {
+   "record": "equity_provisions:v-access",
+   "sourceHash": "d72fc2e8838c5eda",
+   "state": "supported",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "equity_provisions:v-care",
+   "sourceHash": "c29c7e11438aaa05",
+   "state": "supported",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "equity_provisions:v-earnings",
+   "sourceHash": "c2489be0a90ea8ac",
+   "state": "supported",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "equity_provisions:v-funding",
+   "sourceHash": "73774e0ede982b3b",
+   "state": "supported",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "equity_provisions:v-maternal",
+   "sourceHash": "f0eeb3c89760827d",
+   "state": "partial",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "equity_provisions:v-participation",
+   "sourceHash": "69889a7d58a9109a",
+   "state": "supported",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "equity_provisions:v-reporting",
+   "sourceHash": "b514ef562b0300a8",
+   "state": "unresolved",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "equity_provisions:v-sanitation",
+   "sourceHash": "05ae981f6abffb66",
+   "state": "supported",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "equity_provisions:v-tenure",
+   "sourceHash": "426b90f9fb33962a",
+   "state": "supported",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "equity_provisions:v-workrest",
+   "sourceHash": "1b2585e03cbe7e9f",
+   "state": "supported",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  }
+ ],
+ "assignments": [
+  {
+   "id": "assignment:equity_provisions:v-access/CS-C-000064",
+   "record": "equity_provisions:v-access",
+   "concept": "CS-C-000064",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/site/equity-taxonomy.json, id=v-access)",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/site/equity-taxonomy.json",
+     "locator": "provisions[id=v-access] id=\"v-access\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "equity_provisions"
+  },
+  {
+   "id": "assignment:equity_provisions:v-access/CS-C-000207",
+   "record": "equity_provisions:v-access",
+   "concept": "CS-C-000207",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/site/equity-taxonomy.json, id=v-access)",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/site/equity-taxonomy.json",
+     "locator": "provisions[id=v-access] id=\"v-access\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "equity_provisions"
+  },
+  {
+   "id": "assignment:equity_provisions:v-care/CS-C-000204",
+   "record": "equity_provisions:v-care",
+   "concept": "CS-C-000204",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/site/equity-taxonomy.json, id=v-care)",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/site/equity-taxonomy.json",
+     "locator": "provisions[id=v-care] id=\"v-care\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "equity_provisions"
+  },
+  {
+   "id": "assignment:equity_provisions:v-earnings/CS-C-000063",
+   "record": "equity_provisions:v-earnings",
+   "concept": "CS-C-000063",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/site/equity-taxonomy.json, id=v-earnings)",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/site/equity-taxonomy.json",
+     "locator": "provisions[id=v-earnings] id=\"v-earnings\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "equity_provisions"
+  },
+  {
+   "id": "assignment:equity_provisions:v-earnings/CS-C-000106",
+   "record": "equity_provisions:v-earnings",
+   "concept": "CS-C-000106",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/site/equity-taxonomy.json, id=v-earnings)",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/site/equity-taxonomy.json",
+     "locator": "provisions[id=v-earnings] id=\"v-earnings\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "equity_provisions"
+  },
+  {
+   "id": "assignment:equity_provisions:v-earnings/CS-C-000201",
+   "record": "equity_provisions:v-earnings",
+   "concept": "CS-C-000201",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/site/equity-taxonomy.json, id=v-earnings)",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/site/equity-taxonomy.json",
+     "locator": "provisions[id=v-earnings] id=\"v-earnings\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "equity_provisions"
+  },
+  {
+   "id": "assignment:equity_provisions:v-funding/CS-C-000216",
+   "record": "equity_provisions:v-funding",
+   "concept": "CS-C-000216",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/site/equity-taxonomy.json, id=v-funding)",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/site/equity-taxonomy.json",
+     "locator": "provisions[id=v-funding] id=\"v-funding\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "equity_provisions"
+  },
+  {
+   "id": "assignment:equity_provisions:v-participation/CS-C-000065",
+   "record": "equity_provisions:v-participation",
+   "concept": "CS-C-000065",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/site/equity-taxonomy.json, id=v-participation)",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/site/equity-taxonomy.json",
+     "locator": "provisions[id=v-participation] id=\"v-participation\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "equity_provisions"
+  },
+  {
+   "id": "assignment:equity_provisions:v-participation/CS-C-000206",
+   "record": "equity_provisions:v-participation",
+   "concept": "CS-C-000206",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/site/equity-taxonomy.json, id=v-participation)",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/site/equity-taxonomy.json",
+     "locator": "provisions[id=v-participation] id=\"v-participation\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "equity_provisions"
+  },
+  {
+   "id": "assignment:equity_provisions:v-sanitation/CS-C-000060",
+   "record": "equity_provisions:v-sanitation",
+   "concept": "CS-C-000060",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/site/equity-taxonomy.json, id=v-sanitation)",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/site/equity-taxonomy.json",
+     "locator": "provisions[id=v-sanitation] id=\"v-sanitation\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "equity_provisions"
+  },
+  {
+   "id": "assignment:equity_provisions:v-tenure/CS-C-000061",
+   "record": "equity_provisions:v-tenure",
+   "concept": "CS-C-000061",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/site/equity-taxonomy.json, id=v-tenure)",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/site/equity-taxonomy.json",
+     "locator": "provisions[id=v-tenure] id=\"v-tenure\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "equity_provisions"
+  },
+  {
+   "id": "assignment:equity_provisions:v-workrest/CS-C-000068",
+   "record": "equity_provisions:v-workrest",
+   "concept": "CS-C-000068",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/site/equity-taxonomy.json, id=v-workrest)",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/site/equity-taxonomy.json",
+     "locator": "provisions[id=v-workrest] id=\"v-workrest\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "equity_provisions"
+  }
+ ]
+}

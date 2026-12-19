@@ -1,0 +1,817 @@
+{
+ "collection": "heat_economy_flows",
+ "version": "0.1.0",
+ "note": "Inferred tags: unapproved suggestions for a person to read. Never counted as support and never in a public artefact.",
+ "assignments": [
+  {
+   "id": "assignment:heat_economy_flows:f-a-asia-hours/CS-C-000188",
+   "record": "heat_economy_flows:f-a-asia-hours",
+   "concept": "CS-C-000188",
+   "field": "method",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: physical or economic modelling",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows-wave-a.json",
+     "locator": "flows[id=f-a-asia-hours] method=\"modelled\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-a-asia-hours/CS-C-000196",
+   "record": "heat_economy_flows:f-a-asia-hours",
+   "concept": "CS-C-000196",
+   "field": "method",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: physical or economic modelling",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows-wave-a.json",
+     "locator": "flows[id=f-a-asia-hours] method=\"modelled\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-a-exposure-pay-gap/CS-C-000196",
+   "record": "heat_economy_flows:f-a-exposure-pay-gap",
+   "concept": "CS-C-000196",
+   "field": "method",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an estimate, method not named by the field",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows-wave-a.json",
+     "locator": "flows[id=f-a-exposure-pay-gap] method=\"estimate\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-b-ahd-cool-roofs/CS-C-000188",
+   "record": "heat_economy_flows:f-b-ahd-cool-roofs",
+   "concept": "CS-C-000188",
+   "field": "method",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: physical or economic modelling",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows-wave-b.json",
+     "locator": "flows[id=f-b-ahd-cool-roofs] method=\"modelled\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-b-ahd-cool-roofs/CS-C-000196",
+   "record": "heat_economy_flows:f-b-ahd-cool-roofs",
+   "concept": "CS-C-000196",
+   "field": "method",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: physical or economic modelling",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows-wave-b.json",
+     "locator": "flows[id=f-b-ahd-cool-roofs] method=\"modelled\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-b-ahd-cooling-demand/CS-C-000188",
+   "record": "heat_economy_flows:f-b-ahd-cooling-demand",
+   "concept": "CS-C-000188",
+   "field": "method",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: physical or economic modelling",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows-wave-b.json",
+     "locator": "flows[id=f-b-ahd-cooling-demand] method=\"modelled\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-b-ahd-cooling-demand/CS-C-000196",
+   "record": "heat_economy_flows:f-b-ahd-cooling-demand",
+   "concept": "CS-C-000196",
+   "field": "method",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: physical or economic modelling",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows-wave-b.json",
+     "locator": "flows[id=f-b-ahd-cooling-demand] method=\"modelled\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-b-in-cooling-ownership/CS-C-000188",
+   "record": "heat_economy_flows:f-b-in-cooling-ownership",
+   "concept": "CS-C-000188",
+   "field": "method",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: physical or economic modelling",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows-wave-b.json",
+     "locator": "flows[id=f-b-in-cooling-ownership] method=\"modelled\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-b-in-cooling-ownership/CS-C-000196",
+   "record": "heat_economy_flows:f-b-in-cooling-ownership",
+   "concept": "CS-C-000196",
+   "field": "method",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: physical or economic modelling",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows-wave-b.json",
+     "locator": "flows[id=f-b-in-cooling-ownership] method=\"modelled\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-b-sa-loose-buildings/CS-C-000188",
+   "record": "heat_economy_flows:f-b-sa-loose-buildings",
+   "concept": "CS-C-000188",
+   "field": "method",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: physical or economic modelling",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows-wave-b.json",
+     "locator": "flows[id=f-b-sa-loose-buildings] method=\"modelled\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-b-sa-loose-buildings/CS-C-000196",
+   "record": "heat_economy_flows:f-b-sa-loose-buildings",
+   "concept": "CS-C-000196",
+   "field": "method",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: physical or economic modelling",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows-wave-b.json",
+     "locator": "flows[id=f-b-sa-loose-buildings] method=\"modelled\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-b-sa-regressive/CS-C-000188",
+   "record": "heat_economy_flows:f-b-sa-regressive",
+   "concept": "CS-C-000188",
+   "field": "method",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: physical or economic modelling",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows-wave-b.json",
+     "locator": "flows[id=f-b-sa-regressive] method=\"modelled\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-b-sa-regressive/CS-C-000196",
+   "record": "heat_economy_flows:f-b-sa-regressive",
+   "concept": "CS-C-000196",
+   "field": "method",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: physical or economic modelling",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows-wave-b.json",
+     "locator": "flows[id=f-b-sa-regressive] method=\"modelled\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-b-world-ac-quintiles/CS-C-000188",
+   "record": "heat_economy_flows:f-b-world-ac-quintiles",
+   "concept": "CS-C-000188",
+   "field": "method",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: physical or economic modelling",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows-wave-b.json",
+     "locator": "flows[id=f-b-world-ac-quintiles] method=\"modelled\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-b-world-ac-quintiles/CS-C-000196",
+   "record": "heat_economy_flows:f-b-world-ac-quintiles",
+   "concept": "CS-C-000196",
+   "field": "method",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: physical or economic modelling",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows-wave-b.json",
+     "locator": "flows[id=f-b-world-ac-quintiles] method=\"modelled\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-b-world-ac-warming/CS-C-000188",
+   "record": "heat_economy_flows:f-b-world-ac-warming",
+   "concept": "CS-C-000188",
+   "field": "method",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: physical or economic modelling",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows-wave-b.json",
+     "locator": "flows[id=f-b-world-ac-warming] method=\"modelled\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-b-world-ac-warming/CS-C-000196",
+   "record": "heat_economy_flows:f-b-world-ac-warming",
+   "concept": "CS-C-000196",
+   "field": "method",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: physical or economic modelling",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows-wave-b.json",
+     "locator": "flows[id=f-b-world-ac-warming] method=\"modelled\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-b-world-lack-ac/CS-C-000188",
+   "record": "heat_economy_flows:f-b-world-lack-ac",
+   "concept": "CS-C-000188",
+   "field": "method",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: physical or economic modelling",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows-wave-b.json",
+     "locator": "flows[id=f-b-world-lack-ac] method=\"modelled\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-b-world-lack-ac/CS-C-000196",
+   "record": "heat_economy_flows:f-b-world-lack-ac",
+   "concept": "CS-C-000196",
+   "field": "method",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: physical or economic modelling",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows-wave-b.json",
+     "locator": "flows[id=f-b-world-lack-ac] method=\"modelled\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-bd-health-adaptation/CS-C-000196",
+   "record": "heat_economy_flows:f-bd-health-adaptation",
+   "concept": "CS-C-000196",
+   "field": "method",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an estimate, method not named by the field",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows.json",
+     "locator": "flows[id=f-bd-health-adaptation] method=\"estimate\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-bkk-plan-cost/CS-C-000196",
+   "record": "heat_economy_flows:f-bkk-plan-cost",
+   "concept": "CS-C-000196",
+   "field": "method",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an estimate, method not named by the field",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows.json",
+     "locator": "flows[id=f-bkk-plan-cost] method=\"estimate\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-c-asia-rice-labour/CS-C-000188",
+   "record": "heat_economy_flows:f-c-asia-rice-labour",
+   "concept": "CS-C-000188",
+   "field": "method",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: physical or economic modelling",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows-wave-c.json",
+     "locator": "flows[id=f-c-asia-rice-labour] method=\"modelled\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-c-asia-rice-labour/CS-C-000196",
+   "record": "heat_economy_flows:f-c-asia-rice-labour",
+   "concept": "CS-C-000196",
+   "field": "method",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: physical or economic modelling",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows-wave-c.json",
+     "locator": "flows[id=f-c-asia-rice-labour] method=\"modelled\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-c-np-dialysis-costs/CS-C-000196",
+   "record": "heat_economy_flows:f-c-np-dialysis-costs",
+   "concept": "CS-C-000196",
+   "field": "method",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an estimate, method not named by the field",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows-wave-c.json",
+     "locator": "flows[id=f-c-np-dialysis-costs] method=\"estimate\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-c-sasia-age-burden/CS-C-000188",
+   "record": "heat_economy_flows:f-c-sasia-age-burden",
+   "concept": "CS-C-000188",
+   "field": "method",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: physical or economic modelling",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows-wave-c.json",
+     "locator": "flows[id=f-c-sasia-age-burden] method=\"modelled\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-c-sasia-age-burden/CS-C-000196",
+   "record": "heat_economy_flows:f-c-sasia-age-burden",
+   "concept": "CS-C-000196",
+   "field": "method",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: physical or economic modelling",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows-wave-c.json",
+     "locator": "flows[id=f-c-sasia-age-burden] method=\"modelled\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-c-sea-attribution-gap/CS-C-000188",
+   "record": "heat_economy_flows:f-c-sea-attribution-gap",
+   "concept": "CS-C-000188",
+   "field": "method",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: physical or economic modelling",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows-wave-c.json",
+     "locator": "flows[id=f-c-sea-attribution-gap] method=\"modelled\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-c-sea-attribution-gap/CS-C-000196",
+   "record": "heat_economy_flows:f-c-sea-attribution-gap",
+   "concept": "CS-C-000196",
+   "field": "method",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: physical or economic modelling",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows-wave-c.json",
+     "locator": "flows[id=f-c-sea-attribution-gap] method=\"modelled\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-c-th-hospital-admissions/CS-C-000188",
+   "record": "heat_economy_flows:f-c-th-hospital-admissions",
+   "concept": "CS-C-000188",
+   "field": "method",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: physical or economic modelling",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows-wave-c.json",
+     "locator": "flows[id=f-c-th-hospital-admissions] method=\"modelled\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-c-th-hospital-admissions/CS-C-000196",
+   "record": "heat_economy_flows:f-c-th-hospital-admissions",
+   "concept": "CS-C-000196",
+   "field": "method",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: physical or economic modelling",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows-wave-c.json",
+     "locator": "flows[id=f-c-th-hospital-admissions] method=\"modelled\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-d-agriculture-hours/CS-C-000188",
+   "record": "heat_economy_flows:f-d-agriculture-hours",
+   "concept": "CS-C-000188",
+   "field": "method",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: physical or economic modelling",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows-wave-d.json",
+     "locator": "flows[id=f-d-agriculture-hours] method=\"modelled\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-d-agriculture-hours/CS-C-000196",
+   "record": "heat_economy_flows:f-d-agriculture-hours",
+   "concept": "CS-C-000196",
+   "field": "method",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: physical or economic modelling",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows-wave-d.json",
+     "locator": "flows[id=f-d-agriculture-hours] method=\"modelled\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-d-sea-labour-productivity/CS-C-000188",
+   "record": "heat_economy_flows:f-d-sea-labour-productivity",
+   "concept": "CS-C-000188",
+   "field": "method",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: physical or economic modelling",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows-wave-d.json",
+     "locator": "flows[id=f-d-sea-labour-productivity] method=\"modelled\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-d-sea-labour-productivity/CS-C-000196",
+   "record": "heat_economy_flows:f-d-sea-labour-productivity",
+   "concept": "CS-C-000196",
+   "field": "method",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: physical or economic modelling",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows-wave-d.json",
+     "locator": "flows[id=f-d-sea-labour-productivity] method=\"modelled\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-d-south-asia-hours/CS-C-000188",
+   "record": "heat_economy_flows:f-d-south-asia-hours",
+   "concept": "CS-C-000188",
+   "field": "method",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: physical or economic modelling",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows-wave-d.json",
+     "locator": "flows[id=f-d-south-asia-hours] method=\"modelled\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-d-south-asia-hours/CS-C-000196",
+   "record": "heat_economy_flows:f-d-south-asia-hours",
+   "concept": "CS-C-000196",
+   "field": "method",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: physical or economic modelling",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows-wave-d.json",
+     "locator": "flows[id=f-d-south-asia-hours] method=\"modelled\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-d-world-gdp-2060/CS-C-000188",
+   "record": "heat_economy_flows:f-d-world-gdp-2060",
+   "concept": "CS-C-000188",
+   "field": "method",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: physical or economic modelling",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows-wave-d.json",
+     "locator": "flows[id=f-d-world-gdp-2060] method=\"modelled\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-d-world-gdp-2060/CS-C-000196",
+   "record": "heat_economy_flows:f-d-world-gdp-2060",
+   "concept": "CS-C-000196",
+   "field": "method",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: physical or economic modelling",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows-wave-d.json",
+     "locator": "flows[id=f-d-world-gdp-2060] method=\"modelled\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-d-world-labour-losses-2020/CS-C-000188",
+   "record": "heat_economy_flows:f-d-world-labour-losses-2020",
+   "concept": "CS-C-000188",
+   "field": "method",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: physical or economic modelling",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows-wave-d.json",
+     "locator": "flows[id=f-d-world-labour-losses-2020] method=\"modelled\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-d-world-labour-losses-2020/CS-C-000196",
+   "record": "heat_economy_flows:f-d-world-labour-losses-2020",
+   "concept": "CS-C-000196",
+   "field": "method",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: physical or economic modelling",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows-wave-d.json",
+     "locator": "flows[id=f-d-world-labour-losses-2020] method=\"modelled\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-manufacturing-productivity/CS-C-000188",
+   "record": "heat_economy_flows:f-manufacturing-productivity",
+   "concept": "CS-C-000188",
+   "field": "method",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: physical or economic modelling",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows.json",
+     "locator": "flows[id=f-manufacturing-productivity] method=\"modelled\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-manufacturing-productivity/CS-C-000196",
+   "record": "heat_economy_flows:f-manufacturing-productivity",
+   "concept": "CS-C-000196",
+   "field": "method",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: physical or economic modelling",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows.json",
+     "locator": "flows[id=f-manufacturing-productivity] method=\"modelled\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-sg-income-loss/CS-C-000196",
+   "record": "heat_economy_flows:f-sg-income-loss",
+   "concept": "CS-C-000196",
+   "field": "method",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an estimate, method not named by the field",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows.json",
+     "locator": "flows[id=f-sg-income-loss] method=\"estimate\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-world-working-hours/CS-C-000188",
+   "record": "heat_economy_flows:f-world-working-hours",
+   "concept": "CS-C-000188",
+   "field": "method",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: physical or economic modelling",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows.json",
+     "locator": "flows[id=f-world-working-hours] method=\"modelled\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:heat_economy_flows:f-world-working-hours/CS-C-000196",
+   "record": "heat_economy_flows:f-world-working-hours",
+   "concept": "CS-C-000196",
+   "field": "method",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: physical or economic modelling",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows.json",
+     "locator": "flows[id=f-world-working-hours] method=\"modelled\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_economy_flows"
+  }
+ ]
+}

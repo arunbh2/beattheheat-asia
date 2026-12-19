@@ -1,0 +1,83 @@
+{
+ "collection": "at_risk",
+ "version": "0.1.0",
+ "note": "Inferred tags: unapproved suggestions for a person to read. Never counted as support and never in a public artefact.",
+ "assignments": [
+  {
+   "id": "assignment:at_risk:excluded/CS-C-000053",
+   "record": "at_risk:excluded",
+   "concept": "CS-C-000053",
+   "field": "id",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: migrants, prisoners and other excluded groups",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/AT_RISK.json",
+     "locator": "[id=excluded] id=\"excluded\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "at_risk"
+  },
+  {
+   "id": "assignment:at_risk:mothers/CS-C-000044",
+   "record": "at_risk:mothers",
+   "concept": "CS-C-000044",
+   "field": "id",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: pregnant women, babies and young children",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/AT_RISK.json",
+     "locator": "[id=mothers] id=\"mothers\""
+    },
+    {
+     "sourceId": "site:data/core/AT_RISK.json",
+     "locator": "[id=mothers] name=\"children\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "at_risk"
+  },
+  {
+   "id": "assignment:at_risk:mothers/CS-C-000046",
+   "record": "at_risk:mothers",
+   "concept": "CS-C-000046",
+   "field": "id",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: pregnant women, babies and young children",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/AT_RISK.json",
+     "locator": "[id=mothers] id=\"mothers\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "at_risk"
+  },
+  {
+   "id": "assignment:at_risk:mothers/CS-C-000056",
+   "record": "at_risk:mothers",
+   "concept": "CS-C-000056",
+   "field": "name",
+   "method": "inferred",
+   "reason": "label match in name: 'women'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/AT_RISK.json",
+     "locator": "[id=mothers] name=\"women\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "at_risk"
+  }
+ ]
+}

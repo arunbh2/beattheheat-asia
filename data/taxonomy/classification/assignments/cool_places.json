@@ -1,0 +1,239 @@
+{
+ "collection": "cool_places",
+ "source": "data/core/COOL_PLACES.json",
+ "version": "0.1.0",
+ "note": "Direct tags from exact controlled values, all drafts under D-0027. Candidates are kept in ../candidates/. A record's state: supported (a direct tag, nothing open), partial (direct tags with an open item, or candidates only), unresolved (no tag).",
+ "records": [
+  {
+   "record": "cool_places:dry",
+   "sourceHash": "1fa2536f3f801c69",
+   "state": "partial",
+   "answers": {
+    "definition": true
+   },
+   "links": [
+    "levers:greencity",
+    "levers:keepgreen",
+    "levers:soilwater"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "cool_places:flood",
+   "sourceHash": "940ed776e076e233",
+   "state": "unresolved",
+   "answers": {
+    "definition": true
+   },
+   "links": [
+    "levers:fairgreen",
+    "levers:greencity",
+    "levers:heatbudget"
+   ],
+   "flags": [],
+   "none": [
+    {
+     "field": "id",
+     "value": "flood",
+     "why": "heat and waterlogging: a second hazard outside this release; kept on the record"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "cool_places:homes",
+   "sourceHash": "1dfe3ef214ae871c",
+   "state": "supported",
+   "answers": {
+    "definition": true
+   },
+   "links": [
+    "levers:affordablecool",
+    "levers:coolbydesign",
+    "levers:coolhousing"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "cool_places:markets",
+   "sourceHash": "4a678d613b1116db",
+   "state": "supported",
+   "answers": {
+    "definition": true
+   },
+   "links": [
+    "levers:fairgreen",
+    "levers:greencity",
+    "levers:heatrules",
+    "levers:socialprotection"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "cool_places:schools",
+   "sourceHash": "90006aecc4b7a8ee",
+   "state": "supported",
+   "answers": {
+    "definition": true
+   },
+   "links": [
+    "levers:coolbydesign",
+    "levers:greencity",
+    "levers:keepinschool"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "cool_places:system",
+   "sourceHash": "7464020ad7a9f660",
+   "state": "unresolved",
+   "answers": {
+    "definition": true
+   },
+   "links": [
+    "levers:hap",
+    "levers:heatbudget"
+   ],
+   "flags": [],
+   "none": [
+    {
+     "field": "id",
+     "value": "system",
+     "why": "COOL_PLACES 'Making it last' is about upkeep across every setting, not one setting"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "cool_places:waiting",
+   "sourceHash": "4a9366aaa6da097b",
+   "state": "supported",
+   "answers": {
+    "definition": true
+   },
+   "links": [
+    "levers:coolingcentres",
+    "levers:greencity"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "cool_places:work",
+   "sourceHash": "6f7d11034a3231e0",
+   "state": "supported",
+   "answers": {
+    "definition": true
+   },
+   "links": [
+    "levers:coolingcentres",
+    "levers:greencity",
+    "levers:heatrules"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  }
+ ],
+ "assignments": [
+  {
+   "id": "assignment:cool_places:homes/CS-C-000030",
+   "record": "cool_places:homes",
+   "concept": "CS-C-000030",
+   "field": "id",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/COOL_PLACES.json",
+     "locator": "[id=homes] id=\"homes\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "cool_places"
+  },
+  {
+   "id": "assignment:cool_places:markets/CS-C-000034",
+   "record": "cool_places:markets",
+   "concept": "CS-C-000034",
+   "field": "id",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/COOL_PLACES.json",
+     "locator": "[id=markets] id=\"markets\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "cool_places"
+  },
+  {
+   "id": "assignment:cool_places:schools/CS-C-000040",
+   "record": "cool_places:schools",
+   "concept": "CS-C-000040",
+   "field": "id",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/COOL_PLACES.json",
+     "locator": "[id=schools] id=\"schools\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "cool_places"
+  },
+  {
+   "id": "assignment:cool_places:waiting/CS-C-000042",
+   "record": "cool_places:waiting",
+   "concept": "CS-C-000042",
+   "field": "id",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/COOL_PLACES.json",
+     "locator": "[id=waiting] id=\"waiting\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "cool_places"
+  },
+  {
+   "id": "assignment:cool_places:work/CS-C-000032",
+   "record": "cool_places:work",
+   "concept": "CS-C-000032",
+   "field": "id",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/COOL_PLACES.json",
+     "locator": "[id=work] id=\"work\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "cool_places"
+  }
+ ]
+}

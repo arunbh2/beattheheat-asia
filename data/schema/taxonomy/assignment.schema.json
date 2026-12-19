@@ -1,0 +1,120 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "type": "object",
+ "properties": {
+  "id": {
+   "type": "string",
+   "minLength": 1,
+   "pattern": "\\S"
+  },
+  "record": {
+   "type": "string",
+   "minLength": 1,
+   "pattern": "\\S"
+  },
+  "concept": {
+   "type": "string",
+   "minLength": 1,
+   "pattern": "^CS-C-[0-9]{6}$"
+  },
+  "field": {
+   "type": "string",
+   "minLength": 1,
+   "pattern": "\\S"
+  },
+  "method": {
+   "enum": [
+    "direct",
+    "inferred"
+   ]
+  },
+  "reason": {
+   "type": "string",
+   "minLength": 1,
+   "pattern": "\\S"
+  },
+  "status": {
+   "enum": [
+    "draft",
+    "review",
+    "approved",
+    "retired"
+   ]
+  },
+  "refs": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "sourceId": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+     },
+     "locator": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+     }
+    },
+    "required": [
+     "sourceId",
+     "locator"
+    ],
+    "additionalProperties": false
+   },
+   "uniqueItems": true,
+   "minItems": 1
+  },
+  "version": {
+   "type": "string",
+   "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+  },
+  "reviewRef": {
+   "type": [
+    "string",
+    "null"
+   ]
+  },
+  "quote": {
+   "type": "string",
+   "minLength": 1,
+   "pattern": "\\S"
+  },
+  "collection": {
+   "type": "string",
+   "minLength": 1,
+   "pattern": "\\S"
+  }
+ },
+ "required": [
+  "id",
+  "record",
+  "concept",
+  "field",
+  "method",
+  "reason",
+  "status",
+  "refs",
+  "version",
+  "reviewRef"
+ ],
+ "additionalProperties": false,
+ "if": {
+  "properties": {
+   "status": {
+    "const": "approved"
+   }
+  }
+ },
+ "then": {
+  "properties": {
+   "reviewRef": {
+    "type": "string",
+    "minLength": 1,
+    "pattern": "\\S"
+   }
+  }
+ },
+ "title": "Common Shade taxonomy: assignment"
+}

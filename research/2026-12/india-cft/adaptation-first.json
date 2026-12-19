@@ -1,0 +1,56 @@
+{
+ "contexts": {
+  "A": "The project's primary objective is adaptation to heat.",
+  "B": "The project pursues another objective (mitigation, service delivery, growth) and needs protection from heat."
+ },
+ "questions": [
+  {
+   "id": "af-risk",
+   "question": "What climate risk exists?"
+  },
+  {
+   "id": "af-exposed",
+   "question": "Who or what is exposed?"
+  },
+  {
+   "id": "af-vulnerability",
+   "question": "What vulnerability exists?"
+  },
+  {
+   "id": "af-design",
+   "question": "What design modification is proposed?"
+  },
+  {
+   "id": "af-reduction",
+   "question": "What risk reduction is expected?"
+  },
+  {
+   "id": "af-evidence",
+   "question": "What evidence supports that expectation?"
+  },
+  {
+   "id": "af-residual",
+   "question": "What residual risk remains?"
+  },
+  {
+   "id": "af-new-risk",
+   "question": "What new risk could be created?"
+  }
+ ],
+ "rule": "Every answer starts 'Not stated'. A mitigation objective never fills an adaptation answer. Answers are the team's own, never evidence.",
+ "provisions": [
+  "icft-p-adaptation-first",
+  "icft-p-resilience-all",
+  "icft-p-mitigation-resilience"
+ ],
+ "examples": [
+  "Electric mobility and occupational heat",
+  "Solar installations and extreme operating temperatures",
+  "Agricultural value chains and heat-related spoilage",
+  "Affordable housing and indoor overheating",
+  "Public transport and passenger heat exposure",
+  "Industrial decarbonisation and worker protection",
+  "Healthcare facilities and power interruptions",
+  "Water infrastructure and peak seasonal demand"
+ ]
+}

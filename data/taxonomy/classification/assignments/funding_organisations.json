@@ -1,0 +1,1340 @@
+{
+ "collection": "funding_organisations",
+ "source": "data/funding/organisations.json",
+ "version": "0.1.0",
+ "note": "Direct tags from exact controlled values, all drafts under D-0027. Candidates are kept in ../candidates/. A record's state: supported (a direct tag, nothing open), partial (direct tags with an open item, or candidates only), unresolved (no tag).",
+ "records": [
+  {
+   "record": "funding_organisations:org-adb",
+   "sourceHash": "bcc6e395de6bb70a",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": false,
+    "instrument": true,
+    "stage": false,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "funding_organisations:org-af",
+   "sourceHash": "e4ce16b0de0661a5",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": false,
+    "instrument": true,
+    "stage": false,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "funding_organisations:org-apcrda",
+   "sourceHash": "fc059b88e383e8c1",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": false,
+    "instrument": true,
+    "stage": false,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "funding_organisations:org-apn",
+   "sourceHash": "81281f1e85e5e36c",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": false,
+    "instrument": true,
+    "stage": false,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "funding_organisations:org-avpn",
+   "sourceHash": "edeafe175258c86e",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": false,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "funding_organisations:org-cerf",
+   "sourceHash": "c62e28cf29b13497",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": false,
+    "instrument": true,
+    "stage": false,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "funding_organisations:org-cjrf",
+   "sourceHash": "4ab1c02b661186a5",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": false,
+    "instrument": true,
+    "stage": false,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "funding_organisations:org-climateworks",
+   "sourceHash": "dd549bb2d73b6555",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": false,
+    "instrument": true,
+    "stage": false,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "funding_organisations:org-convergence",
+   "sourceHash": "d77dc4a4f5b99c76",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": false,
+    "instrument": true,
+    "stage": false,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "funding_organisations:org-cool-coalition",
+   "sourceHash": "a965c29f3fa346ce",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": false,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "funding_organisations:org-ctcn",
+   "sourceHash": "deacbb343cca9c1d",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": false,
+    "instrument": true,
+    "stage": false,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "funding_organisations:org-cwf",
+   "sourceHash": "cc6d193085763794",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": false,
+    "instrument": true,
+    "stage": false,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "funding_organisations:org-ec",
+   "sourceHash": "3a0413e61709c6da",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": false,
+    "instrument": true,
+    "stage": false,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "funding_organisations:org-fcdo",
+   "sourceHash": "0f2c6f208c1d67d8",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": false,
+    "instrument": true,
+    "stage": false,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "funding_organisations:org-gapfund",
+   "sourceHash": "0e7e700da9c17c73",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": false,
+    "instrument": true,
+    "stage": false,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "funding_organisations:org-gates",
+   "sourceHash": "327120462353378f",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": false,
+    "instrument": true,
+    "stage": false,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "funding_organisations:org-gcc",
+   "sourceHash": "d37493d92eb55548",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": false,
+    "instrument": true,
+    "stage": false,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "funding_organisations:org-gcf",
+   "sourceHash": "aff2fa6542382ef1",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": false,
+    "instrument": true,
+    "stage": false,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "funding_organisations:org-gef-sgp",
+   "sourceHash": "aae2de40809248cb",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": false,
+    "instrument": true,
+    "stage": false,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "funding_organisations:org-giz",
+   "sourceHash": "058c79390c665a5b",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": false,
+    "instrument": true,
+    "stage": false,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "funding_organisations:org-grp",
+   "sourceHash": "6951fcc1a154c518",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": false,
+    "instrument": true,
+    "stage": false,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "funding_organisations:org-harvard-hghi",
+   "sourceHash": "9bbbae3ee76dbbf6",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": false,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "funding_organisations:org-idrc",
+   "sourceHash": "205c966f20aae8f5",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": false,
+    "instrument": true,
+    "stage": false,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "funding_organisations:org-ifrc",
+   "sourceHash": "7ea19965c319d760",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": false,
+    "instrument": true,
+    "stage": false,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "funding_organisations:org-iki",
+   "sourceHash": "cb29ce610920eae2",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": false,
+    "instrument": true,
+    "stage": false,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "funding_organisations:org-ilo",
+   "sourceHash": "cd14616ee6c3fee0",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": false,
+    "instrument": true,
+    "stage": false,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "funding_organisations:org-iucn",
+   "sourceHash": "b5e3afea78e01544",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": false,
+    "instrument": true,
+    "stage": false,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "funding_organisations:org-nus",
+   "sourceHash": "0220c5c4878f2490",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": false,
+    "instrument": false,
+    "stage": false,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "funding_organisations:org-start",
+   "sourceHash": "bd71653e528572a1",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": false,
+    "instrument": true,
+    "stage": false,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "funding_organisations:org-temasek-foundation",
+   "sourceHash": "54efd89e7ee589f1",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": false,
+    "instrument": true,
+    "stage": false,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "funding_organisations:org-toyota",
+   "sourceHash": "454c19613499f0d0",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": false,
+    "instrument": true,
+    "stage": false,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "funding_organisations:org-undp",
+   "sourceHash": "8a09f41873a12334",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": false,
+    "instrument": true,
+    "stage": false,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "funding_organisations:org-unep",
+   "sourceHash": "abff74d909734d5c",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": false,
+    "instrument": true,
+    "stage": false,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "funding_organisations:org-unicef",
+   "sourceHash": "4a343924212df8c6",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": false,
+    "instrument": true,
+    "stage": false,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "funding_organisations:org-wellcome",
+   "sourceHash": "8cd480c189d8b17b",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": false,
+    "instrument": true,
+    "stage": false,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "funding_organisations:org-who",
+   "sourceHash": "bfbb82950b24f3bd",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": false,
+    "instrument": true,
+    "stage": false,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "funding_organisations:org-worldbank",
+   "sourceHash": "40d73c2dff1483e7",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": false,
+    "instrument": true,
+    "stage": false,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "funding_organisations:org-zurich",
+   "sourceHash": "57aea6113521321e",
+   "state": "supported",
+   "answers": {
+    "role_time": false,
+    "geography": false,
+    "instrument": true,
+    "stage": false,
+    "risk_bearer": false,
+    "recipient": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  }
+ ],
+ "assignments": [
+  {
+   "id": "assignment:funding_organisations:org-adb/CS-C-000145",
+   "record": "funding_organisations:org-adb",
+   "concept": "CS-C-000145",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a record in the funder list (a funder is not a call); undated",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/funding/organisations.json",
+     "locator": "records[id=org-adb] (collection)=\"funding_organisations\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "funding_organisations"
+  },
+  {
+   "id": "assignment:funding_organisations:org-af/CS-C-000145",
+   "record": "funding_organisations:org-af",
+   "concept": "CS-C-000145",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a record in the funder list (a funder is not a call); undated",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/funding/organisations.json",
+     "locator": "records[id=org-af] (collection)=\"funding_organisations\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "funding_organisations"
+  },
+  {
+   "id": "assignment:funding_organisations:org-apcrda/CS-C-000145",
+   "record": "funding_organisations:org-apcrda",
+   "concept": "CS-C-000145",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a record in the funder list (a funder is not a call); undated",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/funding/organisations.json",
+     "locator": "records[id=org-apcrda] (collection)=\"funding_organisations\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "funding_organisations"
+  },
+  {
+   "id": "assignment:funding_organisations:org-apn/CS-C-000145",
+   "record": "funding_organisations:org-apn",
+   "concept": "CS-C-000145",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a record in the funder list (a funder is not a call); undated",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/funding/organisations.json",
+     "locator": "records[id=org-apn] (collection)=\"funding_organisations\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "funding_organisations"
+  },
+  {
+   "id": "assignment:funding_organisations:org-avpn/CS-C-000145",
+   "record": "funding_organisations:org-avpn",
+   "concept": "CS-C-000145",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a record in the funder list (a funder is not a call); undated",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/funding/organisations.json",
+     "locator": "records[id=org-avpn] (collection)=\"funding_organisations\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "funding_organisations"
+  },
+  {
+   "id": "assignment:funding_organisations:org-cerf/CS-C-000145",
+   "record": "funding_organisations:org-cerf",
+   "concept": "CS-C-000145",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a record in the funder list (a funder is not a call); undated",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/funding/organisations.json",
+     "locator": "records[id=org-cerf] (collection)=\"funding_organisations\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "funding_organisations"
+  },
+  {
+   "id": "assignment:funding_organisations:org-cjrf/CS-C-000145",
+   "record": "funding_organisations:org-cjrf",
+   "concept": "CS-C-000145",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a record in the funder list (a funder is not a call); undated",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/funding/organisations.json",
+     "locator": "records[id=org-cjrf] (collection)=\"funding_organisations\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "funding_organisations"
+  },
+  {
+   "id": "assignment:funding_organisations:org-climateworks/CS-C-000145",
+   "record": "funding_organisations:org-climateworks",
+   "concept": "CS-C-000145",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a record in the funder list (a funder is not a call); undated",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/funding/organisations.json",
+     "locator": "records[id=org-climateworks] (collection)=\"funding_organisations\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "funding_organisations"
+  },
+  {
+   "id": "assignment:funding_organisations:org-convergence/CS-C-000145",
+   "record": "funding_organisations:org-convergence",
+   "concept": "CS-C-000145",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a record in the funder list (a funder is not a call); undated",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/funding/organisations.json",
+     "locator": "records[id=org-convergence] (collection)=\"funding_organisations\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "funding_organisations"
+  },
+  {
+   "id": "assignment:funding_organisations:org-cool-coalition/CS-C-000145",
+   "record": "funding_organisations:org-cool-coalition",
+   "concept": "CS-C-000145",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a record in the funder list (a funder is not a call); undated",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/funding/organisations.json",
+     "locator": "records[id=org-cool-coalition] (collection)=\"funding_organisations\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "funding_organisations"
+  },
+  {
+   "id": "assignment:funding_organisations:org-ctcn/CS-C-000145",
+   "record": "funding_organisations:org-ctcn",
+   "concept": "CS-C-000145",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a record in the funder list (a funder is not a call); undated",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/funding/organisations.json",
+     "locator": "records[id=org-ctcn] (collection)=\"funding_organisations\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "funding_organisations"
+  },
+  {
+   "id": "assignment:funding_organisations:org-cwf/CS-C-000145",
+   "record": "funding_organisations:org-cwf",
+   "concept": "CS-C-000145",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a record in the funder list (a funder is not a call); undated",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/funding/organisations.json",
+     "locator": "records[id=org-cwf] (collection)=\"funding_organisations\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "funding_organisations"
+  },
+  {
+   "id": "assignment:funding_organisations:org-ec/CS-C-000145",
+   "record": "funding_organisations:org-ec",
+   "concept": "CS-C-000145",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a record in the funder list (a funder is not a call); undated",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/funding/organisations.json",
+     "locator": "records[id=org-ec] (collection)=\"funding_organisations\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "funding_organisations"
+  },
+  {
+   "id": "assignment:funding_organisations:org-fcdo/CS-C-000145",
+   "record": "funding_organisations:org-fcdo",
+   "concept": "CS-C-000145",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a record in the funder list (a funder is not a call); undated",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/funding/organisations.json",
+     "locator": "records[id=org-fcdo] (collection)=\"funding_organisations\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "funding_organisations"
+  },
+  {
+   "id": "assignment:funding_organisations:org-gapfund/CS-C-000145",
+   "record": "funding_organisations:org-gapfund",
+   "concept": "CS-C-000145",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a record in the funder list (a funder is not a call); undated",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/funding/organisations.json",
+     "locator": "records[id=org-gapfund] (collection)=\"funding_organisations\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "funding_organisations"
+  },
+  {
+   "id": "assignment:funding_organisations:org-gates/CS-C-000145",
+   "record": "funding_organisations:org-gates",
+   "concept": "CS-C-000145",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a record in the funder list (a funder is not a call); undated",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/funding/organisations.json",
+     "locator": "records[id=org-gates] (collection)=\"funding_organisations\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "funding_organisations"
+  },
+  {
+   "id": "assignment:funding_organisations:org-gcc/CS-C-000145",
+   "record": "funding_organisations:org-gcc",
+   "concept": "CS-C-000145",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a record in the funder list (a funder is not a call); undated",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/funding/organisations.json",
+     "locator": "records[id=org-gcc] (collection)=\"funding_organisations\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "funding_organisations"
+  },
+  {
+   "id": "assignment:funding_organisations:org-gcf/CS-C-000145",
+   "record": "funding_organisations:org-gcf",
+   "concept": "CS-C-000145",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a record in the funder list (a funder is not a call); undated",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/funding/organisations.json",
+     "locator": "records[id=org-gcf] (collection)=\"funding_organisations\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "funding_organisations"
+  },
+  {
+   "id": "assignment:funding_organisations:org-gef-sgp/CS-C-000145",
+   "record": "funding_organisations:org-gef-sgp",
+   "concept": "CS-C-000145",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a record in the funder list (a funder is not a call); undated",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/funding/organisations.json",
+     "locator": "records[id=org-gef-sgp] (collection)=\"funding_organisations\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "funding_organisations"
+  },
+  {
+   "id": "assignment:funding_organisations:org-giz/CS-C-000145",
+   "record": "funding_organisations:org-giz",
+   "concept": "CS-C-000145",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a record in the funder list (a funder is not a call); undated",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/funding/organisations.json",
+     "locator": "records[id=org-giz] (collection)=\"funding_organisations\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "funding_organisations"
+  },
+  {
+   "id": "assignment:funding_organisations:org-grp/CS-C-000145",
+   "record": "funding_organisations:org-grp",
+   "concept": "CS-C-000145",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a record in the funder list (a funder is not a call); undated",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/funding/organisations.json",
+     "locator": "records[id=org-grp] (collection)=\"funding_organisations\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "funding_organisations"
+  },
+  {
+   "id": "assignment:funding_organisations:org-harvard-hghi/CS-C-000145",
+   "record": "funding_organisations:org-harvard-hghi",
+   "concept": "CS-C-000145",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a record in the funder list (a funder is not a call); undated",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/funding/organisations.json",
+     "locator": "records[id=org-harvard-hghi] (collection)=\"funding_organisations\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "funding_organisations"
+  },
+  {
+   "id": "assignment:funding_organisations:org-idrc/CS-C-000145",
+   "record": "funding_organisations:org-idrc",
+   "concept": "CS-C-000145",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a record in the funder list (a funder is not a call); undated",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/funding/organisations.json",
+     "locator": "records[id=org-idrc] (collection)=\"funding_organisations\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "funding_organisations"
+  },
+  {
+   "id": "assignment:funding_organisations:org-ifrc/CS-C-000145",
+   "record": "funding_organisations:org-ifrc",
+   "concept": "CS-C-000145",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a record in the funder list (a funder is not a call); undated",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/funding/organisations.json",
+     "locator": "records[id=org-ifrc] (collection)=\"funding_organisations\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "funding_organisations"
+  },
+  {
+   "id": "assignment:funding_organisations:org-iki/CS-C-000145",
+   "record": "funding_organisations:org-iki",
+   "concept": "CS-C-000145",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a record in the funder list (a funder is not a call); undated",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/funding/organisations.json",
+     "locator": "records[id=org-iki] (collection)=\"funding_organisations\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "funding_organisations"
+  },
+  {
+   "id": "assignment:funding_organisations:org-ilo/CS-C-000145",
+   "record": "funding_organisations:org-ilo",
+   "concept": "CS-C-000145",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a record in the funder list (a funder is not a call); undated",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/funding/organisations.json",
+     "locator": "records[id=org-ilo] (collection)=\"funding_organisations\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "funding_organisations"
+  },
+  {
+   "id": "assignment:funding_organisations:org-iucn/CS-C-000145",
+   "record": "funding_organisations:org-iucn",
+   "concept": "CS-C-000145",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a record in the funder list (a funder is not a call); undated",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/funding/organisations.json",
+     "locator": "records[id=org-iucn] (collection)=\"funding_organisations\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "funding_organisations"
+  },
+  {
+   "id": "assignment:funding_organisations:org-nus/CS-C-000145",
+   "record": "funding_organisations:org-nus",
+   "concept": "CS-C-000145",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a record in the funder list (a funder is not a call); undated",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/funding/organisations.json",
+     "locator": "records[id=org-nus] (collection)=\"funding_organisations\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "funding_organisations"
+  },
+  {
+   "id": "assignment:funding_organisations:org-start/CS-C-000145",
+   "record": "funding_organisations:org-start",
+   "concept": "CS-C-000145",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a record in the funder list (a funder is not a call); undated",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/funding/organisations.json",
+     "locator": "records[id=org-start] (collection)=\"funding_organisations\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "funding_organisations"
+  },
+  {
+   "id": "assignment:funding_organisations:org-temasek-foundation/CS-C-000145",
+   "record": "funding_organisations:org-temasek-foundation",
+   "concept": "CS-C-000145",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a record in the funder list (a funder is not a call); undated",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/funding/organisations.json",
+     "locator": "records[id=org-temasek-foundation] (collection)=\"funding_organisations\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "funding_organisations"
+  },
+  {
+   "id": "assignment:funding_organisations:org-toyota/CS-C-000145",
+   "record": "funding_organisations:org-toyota",
+   "concept": "CS-C-000145",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a record in the funder list (a funder is not a call); undated",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/funding/organisations.json",
+     "locator": "records[id=org-toyota] (collection)=\"funding_organisations\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "funding_organisations"
+  },
+  {
+   "id": "assignment:funding_organisations:org-undp/CS-C-000145",
+   "record": "funding_organisations:org-undp",
+   "concept": "CS-C-000145",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a record in the funder list (a funder is not a call); undated",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/funding/organisations.json",
+     "locator": "records[id=org-undp] (collection)=\"funding_organisations\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "funding_organisations"
+  },
+  {
+   "id": "assignment:funding_organisations:org-unep/CS-C-000145",
+   "record": "funding_organisations:org-unep",
+   "concept": "CS-C-000145",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a record in the funder list (a funder is not a call); undated",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/funding/organisations.json",
+     "locator": "records[id=org-unep] (collection)=\"funding_organisations\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "funding_organisations"
+  },
+  {
+   "id": "assignment:funding_organisations:org-unicef/CS-C-000145",
+   "record": "funding_organisations:org-unicef",
+   "concept": "CS-C-000145",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a record in the funder list (a funder is not a call); undated",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/funding/organisations.json",
+     "locator": "records[id=org-unicef] (collection)=\"funding_organisations\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "funding_organisations"
+  },
+  {
+   "id": "assignment:funding_organisations:org-wellcome/CS-C-000145",
+   "record": "funding_organisations:org-wellcome",
+   "concept": "CS-C-000145",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a record in the funder list (a funder is not a call); undated",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/funding/organisations.json",
+     "locator": "records[id=org-wellcome] (collection)=\"funding_organisations\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "funding_organisations"
+  },
+  {
+   "id": "assignment:funding_organisations:org-who/CS-C-000145",
+   "record": "funding_organisations:org-who",
+   "concept": "CS-C-000145",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a record in the funder list (a funder is not a call); undated",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/funding/organisations.json",
+     "locator": "records[id=org-who] (collection)=\"funding_organisations\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "funding_organisations"
+  },
+  {
+   "id": "assignment:funding_organisations:org-worldbank/CS-C-000145",
+   "record": "funding_organisations:org-worldbank",
+   "concept": "CS-C-000145",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a record in the funder list (a funder is not a call); undated",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/funding/organisations.json",
+     "locator": "records[id=org-worldbank] (collection)=\"funding_organisations\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "funding_organisations"
+  },
+  {
+   "id": "assignment:funding_organisations:org-zurich/CS-C-000145",
+   "record": "funding_organisations:org-zurich",
+   "concept": "CS-C-000145",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a record in the funder list (a funder is not a call); undated",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/funding/organisations.json",
+     "locator": "records[id=org-zurich] (collection)=\"funding_organisations\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "funding_organisations"
+  }
+ ]
+}

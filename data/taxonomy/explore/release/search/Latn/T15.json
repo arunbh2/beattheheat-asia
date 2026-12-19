@@ -1,0 +1,72 @@
+{
+ "implementation": [
+  "CS-C-000208"
+ ],
+ "status": [
+  "CS-C-000208",
+  "CS-C-000219"
+ ],
+ "concept": [
+  "CS-C-000209"
+ ],
+ "proposed": [
+  "CS-C-000209"
+ ],
+ "announced": [
+  "CS-C-000210"
+ ],
+ "designed": [
+  "CS-C-000211"
+ ],
+ "modelled": [
+  "CS-C-000211"
+ ],
+ "adopted": [
+  "CS-C-000212"
+ ],
+ "pilot": [
+  "CS-C-000213"
+ ],
+ "operational": [
+  "CS-C-000214"
+ ],
+ "delivered": [
+  "CS-C-000214"
+ ],
+ "scaled": [
+  "CS-C-000215"
+ ],
+ "up": [
+  "CS-C-000215"
+ ],
+ "expanded": [
+  "CS-C-000215"
+ ],
+ "institutionalised": [
+  "CS-C-000216"
+ ],
+ "paused": [
+  "CS-C-000217"
+ ],
+ "discontinued": [
+  "CS-C-000218"
+ ],
+ "ended": [
+  "CS-C-000218"
+ ],
+ "superseded": [
+  "CS-C-000218"
+ ],
+ "not": [
+  "CS-C-000219"
+ ],
+ "documented": [
+  "CS-C-000219"
+ ],
+ "unknown": [
+  "CS-C-000219"
+ ],
+ "assessed": [
+  "CS-C-000219"
+ ]
+}

@@ -1,0 +1,1292 @@
+{
+ "collection": "solutions_sx",
+ "source": "data/solutions/sx500.json",
+ "version": "0.1.0",
+ "note": "Direct tags from exact controlled values, all drafts under D-0027. Candidates are kept in ../candidates/. A record's state: supported (a direct tag, nothing open), partial (direct tags with an open item, or candidates only), unresolved (no tag).",
+ "records": [
+  {
+   "record": "solutions_sx:sx_crop_particle_film",
+   "sourceHash": "bc0bd7dead7ab107",
+   "state": "supported",
+   "answers": {
+    "mechanism": true,
+    "type": true,
+    "setting": true,
+    "enabling": true,
+    "exclusions": true,
+    "rights": false,
+    "transfer": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "solutions_sx:sx_dairy_rumen_bolus_monitoring",
+   "sourceHash": "59c4e9c0c7555c89",
+   "state": "supported",
+   "answers": {
+    "mechanism": true,
+    "type": true,
+    "setting": true,
+    "enabling": true,
+    "exclusions": true,
+    "rights": false,
+    "transfer": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "solutions_sx:sx_dairy_sprinkler_fan_cooling",
+   "sourceHash": "12e23f7e5c6e7f61",
+   "state": "supported",
+   "answers": {
+    "mechanism": true,
+    "type": true,
+    "setting": true,
+    "enabling": true,
+    "exclusions": true,
+    "rights": false,
+    "transfer": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "solutions_sx:sx_doorstep_rations_heat_closure",
+   "sourceHash": "c4c67dbdf62a3c4d",
+   "state": "supported",
+   "answers": {
+    "mechanism": true,
+    "type": true,
+    "setting": true,
+    "enabling": true,
+    "exclusions": true,
+    "rights": false,
+    "transfer": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "solutions_sx:sx_field_refrigerant_cooling_device",
+   "sourceHash": "b299b4ab92498548",
+   "state": "supported",
+   "answers": {
+    "mechanism": true,
+    "type": true,
+    "setting": true,
+    "enabling": true,
+    "exclusions": true,
+    "rights": false,
+    "transfer": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "solutions_sx:sx_household_task_sharing_pregnancy",
+   "sourceHash": "84399bfed5e5ed1d",
+   "state": "supported",
+   "answers": {
+    "mechanism": true,
+    "type": true,
+    "setting": true,
+    "enabling": true,
+    "exclusions": true,
+    "rights": false,
+    "transfer": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "solutions_sx:sx_kitchen_electric_cooking",
+   "sourceHash": "d3b9dd5822898a35",
+   "state": "supported",
+   "answers": {
+    "mechanism": true,
+    "type": true,
+    "setting": true,
+    "enabling": true,
+    "exclusions": true,
+    "rights": false,
+    "transfer": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "solutions_sx:sx_livestock_feeding_time",
+   "sourceHash": "302e933f856a386a",
+   "state": "supported",
+   "answers": {
+    "mechanism": true,
+    "type": true,
+    "setting": true,
+    "enabling": true,
+    "exclusions": true,
+    "rights": false,
+    "transfer": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "solutions_sx:sx_onsite_cold_water_immersion",
+   "sourceHash": "e0c5af636c8cc223",
+   "state": "supported",
+   "answers": {
+    "mechanism": true,
+    "type": true,
+    "setting": true,
+    "enabling": true,
+    "exclusions": true,
+    "rights": false,
+    "transfer": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "solutions_sx:sx_orchard_canopy_cooling",
+   "sourceHash": "d1b774d9558e786e",
+   "state": "supported",
+   "answers": {
+    "mechanism": true,
+    "type": true,
+    "setting": true,
+    "enabling": true,
+    "exclusions": true,
+    "rights": false,
+    "transfer": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "solutions_sx:sx_poultry_betaine_feed",
+   "sourceHash": "6f9cae65ab1b9485",
+   "state": "supported",
+   "answers": {
+    "mechanism": true,
+    "type": true,
+    "setting": true,
+    "enabling": true,
+    "exclusions": true,
+    "rights": false,
+    "transfer": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "solutions_sx:sx_ppe_recovery_cooling",
+   "sourceHash": "efa8e80861140fbf",
+   "state": "supported",
+   "answers": {
+    "mechanism": true,
+    "type": true,
+    "setting": true,
+    "enabling": true,
+    "exclusions": true,
+    "rights": false,
+    "transfer": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "solutions_sx:sx_produce_ice_pack_shipping",
+   "sourceHash": "004baa4679b9ee0c",
+   "state": "supported",
+   "answers": {
+    "mechanism": true,
+    "type": true,
+    "setting": true,
+    "enabling": true,
+    "exclusions": true,
+    "rights": false,
+    "transfer": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "solutions_sx:sx_produce_precooling",
+   "sourceHash": "c4d049987e168744",
+   "state": "supported",
+   "answers": {
+    "mechanism": true,
+    "type": true,
+    "setting": true,
+    "enabling": true,
+    "exclusions": true,
+    "rights": false,
+    "transfer": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "solutions_sx:sx_produce_thermal_camera_check",
+   "sourceHash": "3e0f16e8af6fcda2",
+   "state": "supported",
+   "answers": {
+    "mechanism": true,
+    "type": true,
+    "setting": true,
+    "enabling": true,
+    "exclusions": true,
+    "rights": false,
+    "transfer": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "solutions_sx:sx_public_drinking_water_points",
+   "sourceHash": "dc2040d49841e15d",
+   "state": "supported",
+   "answers": {
+    "mechanism": true,
+    "type": true,
+    "setting": true,
+    "enabling": true,
+    "exclusions": true,
+    "rights": false,
+    "transfer": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "solutions_sx:sx_seed_priming_heat_stage",
+   "sourceHash": "07615c8de275c8ed",
+   "state": "supported",
+   "answers": {
+    "mechanism": true,
+    "type": true,
+    "setting": true,
+    "enabling": true,
+    "exclusions": true,
+    "rights": false,
+    "transfer": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "solutions_sx:sx_skin_wetting_dry_heat",
+   "sourceHash": "b50be7c45e578d4b",
+   "state": "supported",
+   "answers": {
+    "mechanism": true,
+    "type": true,
+    "setting": true,
+    "enabling": true,
+    "exclusions": true,
+    "rights": false,
+    "transfer": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "solutions_sx:sx_sowing_date_shift",
+   "sourceHash": "39555ce7c2d1e300",
+   "state": "supported",
+   "answers": {
+    "mechanism": true,
+    "type": true,
+    "setting": true,
+    "enabling": true,
+    "exclusions": true,
+    "rights": false,
+    "transfer": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "solutions_sx:sx_worker_cold_drink_ice_slurry",
+   "sourceHash": "7d8c6d7d7d3f8da6",
+   "state": "supported",
+   "answers": {
+    "mechanism": true,
+    "type": true,
+    "setting": true,
+    "enabling": true,
+    "exclusions": true,
+    "rights": false,
+    "transfer": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  }
+ ],
+ "assignments": [
+  {
+   "id": "assignment:solutions_sx:sx_crop_particle_film/CS-C-000037",
+   "record": "solutions_sx:sx_crop_particle_film",
+   "concept": "CS-C-000037",
+   "field": "setting",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_crop_particle_film] setting=\"farms\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions_sx"
+  },
+  {
+   "id": "assignment:solutions_sx:sx_crop_particle_film/CS-C-000222",
+   "record": "solutions_sx:sx_crop_particle_film",
+   "concept": "CS-C-000222",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_crop_particle_film] climates=\"hot-dry\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions_sx"
+  },
+  {
+   "id": "assignment:solutions_sx:sx_dairy_rumen_bolus_monitoring/CS-C-000037",
+   "record": "solutions_sx:sx_dairy_rumen_bolus_monitoring",
+   "concept": "CS-C-000037",
+   "field": "setting",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_dairy_rumen_bolus_monitoring] setting=\"farms\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions_sx"
+  },
+  {
+   "id": "assignment:solutions_sx:sx_dairy_rumen_bolus_monitoring/CS-C-000221",
+   "record": "solutions_sx:sx_dairy_rumen_bolus_monitoring",
+   "concept": "CS-C-000221",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_dairy_rumen_bolus_monitoring] climates=\"hot-humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions_sx"
+  },
+  {
+   "id": "assignment:solutions_sx:sx_dairy_rumen_bolus_monitoring/CS-C-000222",
+   "record": "solutions_sx:sx_dairy_rumen_bolus_monitoring",
+   "concept": "CS-C-000222",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_dairy_rumen_bolus_monitoring] climates=\"hot-dry\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions_sx"
+  },
+  {
+   "id": "assignment:solutions_sx:sx_dairy_sprinkler_fan_cooling/CS-C-000037",
+   "record": "solutions_sx:sx_dairy_sprinkler_fan_cooling",
+   "concept": "CS-C-000037",
+   "field": "setting",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_dairy_sprinkler_fan_cooling] setting=\"farms\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions_sx"
+  },
+  {
+   "id": "assignment:solutions_sx:sx_dairy_sprinkler_fan_cooling/CS-C-000221",
+   "record": "solutions_sx:sx_dairy_sprinkler_fan_cooling",
+   "concept": "CS-C-000221",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_dairy_sprinkler_fan_cooling] climates=\"hot-humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions_sx"
+  },
+  {
+   "id": "assignment:solutions_sx:sx_dairy_sprinkler_fan_cooling/CS-C-000222",
+   "record": "solutions_sx:sx_dairy_sprinkler_fan_cooling",
+   "concept": "CS-C-000222",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_dairy_sprinkler_fan_cooling] climates=\"hot-dry\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions_sx"
+  },
+  {
+   "id": "assignment:solutions_sx:sx_doorstep_rations_heat_closure/CS-C-000030",
+   "record": "solutions_sx:sx_doorstep_rations_heat_closure",
+   "concept": "CS-C-000030",
+   "field": "setting",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_doorstep_rations_heat_closure] setting=\"homes\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions_sx"
+  },
+  {
+   "id": "assignment:solutions_sx:sx_doorstep_rations_heat_closure/CS-C-000040",
+   "record": "solutions_sx:sx_doorstep_rations_heat_closure",
+   "concept": "CS-C-000040",
+   "field": "setting",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_doorstep_rations_heat_closure] setting=\"schools\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions_sx"
+  },
+  {
+   "id": "assignment:solutions_sx:sx_doorstep_rations_heat_closure/CS-C-000222",
+   "record": "solutions_sx:sx_doorstep_rations_heat_closure",
+   "concept": "CS-C-000222",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_doorstep_rations_heat_closure] climates=\"hot-dry\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions_sx"
+  },
+  {
+   "id": "assignment:solutions_sx:sx_field_refrigerant_cooling_device/CS-C-000032",
+   "record": "solutions_sx:sx_field_refrigerant_cooling_device",
+   "concept": "CS-C-000032",
+   "field": "setting",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_field_refrigerant_cooling_device] setting=\"work\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions_sx"
+  },
+  {
+   "id": "assignment:solutions_sx:sx_field_refrigerant_cooling_device/CS-C-000221",
+   "record": "solutions_sx:sx_field_refrigerant_cooling_device",
+   "concept": "CS-C-000221",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_field_refrigerant_cooling_device] climates=\"hot-humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions_sx"
+  },
+  {
+   "id": "assignment:solutions_sx:sx_field_refrigerant_cooling_device/CS-C-000222",
+   "record": "solutions_sx:sx_field_refrigerant_cooling_device",
+   "concept": "CS-C-000222",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_field_refrigerant_cooling_device] climates=\"hot-dry\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions_sx"
+  },
+  {
+   "id": "assignment:solutions_sx:sx_household_task_sharing_pregnancy/CS-C-000030",
+   "record": "solutions_sx:sx_household_task_sharing_pregnancy",
+   "concept": "CS-C-000030",
+   "field": "setting",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_household_task_sharing_pregnancy] setting=\"homes\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions_sx"
+  },
+  {
+   "id": "assignment:solutions_sx:sx_household_task_sharing_pregnancy/CS-C-000221",
+   "record": "solutions_sx:sx_household_task_sharing_pregnancy",
+   "concept": "CS-C-000221",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_household_task_sharing_pregnancy] climates=\"hot-humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions_sx"
+  },
+  {
+   "id": "assignment:solutions_sx:sx_kitchen_electric_cooking/CS-C-000032",
+   "record": "solutions_sx:sx_kitchen_electric_cooking",
+   "concept": "CS-C-000032",
+   "field": "setting",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_kitchen_electric_cooking] setting=\"work\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions_sx"
+  },
+  {
+   "id": "assignment:solutions_sx:sx_kitchen_electric_cooking/CS-C-000221",
+   "record": "solutions_sx:sx_kitchen_electric_cooking",
+   "concept": "CS-C-000221",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_kitchen_electric_cooking] climates=\"hot-humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions_sx"
+  },
+  {
+   "id": "assignment:solutions_sx:sx_livestock_feeding_time/CS-C-000037",
+   "record": "solutions_sx:sx_livestock_feeding_time",
+   "concept": "CS-C-000037",
+   "field": "setting",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_livestock_feeding_time] setting=\"farms\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions_sx"
+  },
+  {
+   "id": "assignment:solutions_sx:sx_livestock_feeding_time/CS-C-000221",
+   "record": "solutions_sx:sx_livestock_feeding_time",
+   "concept": "CS-C-000221",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_livestock_feeding_time] climates=\"hot-humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions_sx"
+  },
+  {
+   "id": "assignment:solutions_sx:sx_onsite_cold_water_immersion/CS-C-000032",
+   "record": "solutions_sx:sx_onsite_cold_water_immersion",
+   "concept": "CS-C-000032",
+   "field": "setting",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_onsite_cold_water_immersion] setting=\"work\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions_sx"
+  },
+  {
+   "id": "assignment:solutions_sx:sx_onsite_cold_water_immersion/CS-C-000221",
+   "record": "solutions_sx:sx_onsite_cold_water_immersion",
+   "concept": "CS-C-000221",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_onsite_cold_water_immersion] climates=\"hot-humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions_sx"
+  },
+  {
+   "id": "assignment:solutions_sx:sx_onsite_cold_water_immersion/CS-C-000222",
+   "record": "solutions_sx:sx_onsite_cold_water_immersion",
+   "concept": "CS-C-000222",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_onsite_cold_water_immersion] climates=\"hot-dry\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions_sx"
+  },
+  {
+   "id": "assignment:solutions_sx:sx_orchard_canopy_cooling/CS-C-000037",
+   "record": "solutions_sx:sx_orchard_canopy_cooling",
+   "concept": "CS-C-000037",
+   "field": "setting",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_orchard_canopy_cooling] setting=\"farms\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions_sx"
+  },
+  {
+   "id": "assignment:solutions_sx:sx_orchard_canopy_cooling/CS-C-000222",
+   "record": "solutions_sx:sx_orchard_canopy_cooling",
+   "concept": "CS-C-000222",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_orchard_canopy_cooling] climates=\"hot-dry\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions_sx"
+  },
+  {
+   "id": "assignment:solutions_sx:sx_poultry_betaine_feed/CS-C-000037",
+   "record": "solutions_sx:sx_poultry_betaine_feed",
+   "concept": "CS-C-000037",
+   "field": "setting",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_poultry_betaine_feed] setting=\"farms\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions_sx"
+  },
+  {
+   "id": "assignment:solutions_sx:sx_poultry_betaine_feed/CS-C-000221",
+   "record": "solutions_sx:sx_poultry_betaine_feed",
+   "concept": "CS-C-000221",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_poultry_betaine_feed] climates=\"hot-humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions_sx"
+  },
+  {
+   "id": "assignment:solutions_sx:sx_poultry_betaine_feed/CS-C-000222",
+   "record": "solutions_sx:sx_poultry_betaine_feed",
+   "concept": "CS-C-000222",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_poultry_betaine_feed] climates=\"hot-dry\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions_sx"
+  },
+  {
+   "id": "assignment:solutions_sx:sx_ppe_recovery_cooling/CS-C-000032",
+   "record": "solutions_sx:sx_ppe_recovery_cooling",
+   "concept": "CS-C-000032",
+   "field": "setting",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_ppe_recovery_cooling] setting=\"workplaces\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions_sx"
+  },
+  {
+   "id": "assignment:solutions_sx:sx_ppe_recovery_cooling/CS-C-000221",
+   "record": "solutions_sx:sx_ppe_recovery_cooling",
+   "concept": "CS-C-000221",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_ppe_recovery_cooling] climates=\"hot-humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions_sx"
+  },
+  {
+   "id": "assignment:solutions_sx:sx_ppe_recovery_cooling/CS-C-000222",
+   "record": "solutions_sx:sx_ppe_recovery_cooling",
+   "concept": "CS-C-000222",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_ppe_recovery_cooling] climates=\"hot-dry\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions_sx"
+  },
+  {
+   "id": "assignment:solutions_sx:sx_produce_ice_pack_shipping/CS-C-000037",
+   "record": "solutions_sx:sx_produce_ice_pack_shipping",
+   "concept": "CS-C-000037",
+   "field": "setting",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_produce_ice_pack_shipping] setting=\"farms\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions_sx"
+  },
+  {
+   "id": "assignment:solutions_sx:sx_produce_ice_pack_shipping/CS-C-000221",
+   "record": "solutions_sx:sx_produce_ice_pack_shipping",
+   "concept": "CS-C-000221",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_produce_ice_pack_shipping] climates=\"hot-humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions_sx"
+  },
+  {
+   "id": "assignment:solutions_sx:sx_produce_precooling/CS-C-000037",
+   "record": "solutions_sx:sx_produce_precooling",
+   "concept": "CS-C-000037",
+   "field": "setting",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_produce_precooling] setting=\"farms\""
+    },
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_produce_precooling] name=\"field\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions_sx"
+  },
+  {
+   "id": "assignment:solutions_sx:sx_produce_precooling/CS-C-000221",
+   "record": "solutions_sx:sx_produce_precooling",
+   "concept": "CS-C-000221",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_produce_precooling] climates=\"hot-humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions_sx"
+  },
+  {
+   "id": "assignment:solutions_sx:sx_produce_precooling/CS-C-000222",
+   "record": "solutions_sx:sx_produce_precooling",
+   "concept": "CS-C-000222",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_produce_precooling] climates=\"hot-dry\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions_sx"
+  },
+  {
+   "id": "assignment:solutions_sx:sx_produce_thermal_camera_check/CS-C-000037",
+   "record": "solutions_sx:sx_produce_thermal_camera_check",
+   "concept": "CS-C-000037",
+   "field": "setting",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_produce_thermal_camera_check] setting=\"farms\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions_sx"
+  },
+  {
+   "id": "assignment:solutions_sx:sx_produce_thermal_camera_check/CS-C-000221",
+   "record": "solutions_sx:sx_produce_thermal_camera_check",
+   "concept": "CS-C-000221",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_produce_thermal_camera_check] climates=\"hot-humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions_sx"
+  },
+  {
+   "id": "assignment:solutions_sx:sx_produce_thermal_camera_check/CS-C-000222",
+   "record": "solutions_sx:sx_produce_thermal_camera_check",
+   "concept": "CS-C-000222",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_produce_thermal_camera_check] climates=\"hot-dry\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions_sx"
+  },
+  {
+   "id": "assignment:solutions_sx:sx_public_drinking_water_points/CS-C-000221",
+   "record": "solutions_sx:sx_public_drinking_water_points",
+   "concept": "CS-C-000221",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_public_drinking_water_points] climates=\"hot-humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions_sx"
+  },
+  {
+   "id": "assignment:solutions_sx:sx_public_drinking_water_points/CS-C-000222",
+   "record": "solutions_sx:sx_public_drinking_water_points",
+   "concept": "CS-C-000222",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_public_drinking_water_points] climates=\"hot-dry\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions_sx"
+  },
+  {
+   "id": "assignment:solutions_sx:sx_seed_priming_heat_stage/CS-C-000037",
+   "record": "solutions_sx:sx_seed_priming_heat_stage",
+   "concept": "CS-C-000037",
+   "field": "setting",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_seed_priming_heat_stage] setting=\"farms\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions_sx"
+  },
+  {
+   "id": "assignment:solutions_sx:sx_seed_priming_heat_stage/CS-C-000222",
+   "record": "solutions_sx:sx_seed_priming_heat_stage",
+   "concept": "CS-C-000222",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_seed_priming_heat_stage] climates=\"hot-dry\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions_sx"
+  },
+  {
+   "id": "assignment:solutions_sx:sx_skin_wetting_dry_heat/CS-C-000030",
+   "record": "solutions_sx:sx_skin_wetting_dry_heat",
+   "concept": "CS-C-000030",
+   "field": "setting",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_skin_wetting_dry_heat] setting=\"homes\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions_sx"
+  },
+  {
+   "id": "assignment:solutions_sx:sx_skin_wetting_dry_heat/CS-C-000222",
+   "record": "solutions_sx:sx_skin_wetting_dry_heat",
+   "concept": "CS-C-000222",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_skin_wetting_dry_heat] climates=\"hot-dry\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions_sx"
+  },
+  {
+   "id": "assignment:solutions_sx:sx_sowing_date_shift/CS-C-000037",
+   "record": "solutions_sx:sx_sowing_date_shift",
+   "concept": "CS-C-000037",
+   "field": "setting",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_sowing_date_shift] setting=\"farms\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions_sx"
+  },
+  {
+   "id": "assignment:solutions_sx:sx_sowing_date_shift/CS-C-000221",
+   "record": "solutions_sx:sx_sowing_date_shift",
+   "concept": "CS-C-000221",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_sowing_date_shift] climates=\"hot-humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions_sx"
+  },
+  {
+   "id": "assignment:solutions_sx:sx_sowing_date_shift/CS-C-000222",
+   "record": "solutions_sx:sx_sowing_date_shift",
+   "concept": "CS-C-000222",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_sowing_date_shift] climates=\"hot-dry\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions_sx"
+  },
+  {
+   "id": "assignment:solutions_sx:sx_worker_cold_drink_ice_slurry/CS-C-000032",
+   "record": "solutions_sx:sx_worker_cold_drink_ice_slurry",
+   "concept": "CS-C-000032",
+   "field": "setting",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_worker_cold_drink_ice_slurry] setting=\"workplaces\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions_sx"
+  },
+  {
+   "id": "assignment:solutions_sx:sx_worker_cold_drink_ice_slurry/CS-C-000221",
+   "record": "solutions_sx:sx_worker_cold_drink_ice_slurry",
+   "concept": "CS-C-000221",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_worker_cold_drink_ice_slurry] climates=\"hot-humid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions_sx"
+  },
+  {
+   "id": "assignment:solutions_sx:sx_worker_cold_drink_ice_slurry/CS-C-000222",
+   "record": "solutions_sx:sx_worker_cold_drink_ice_slurry",
+   "concept": "CS-C-000222",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_worker_cold_drink_ice_slurry] climates=\"hot-dry\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions_sx"
+  }
+ ]
+}

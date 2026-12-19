@@ -1,0 +1,212 @@
+{
+ "finance": [
+  "CS-C-000154",
+  "CS-C-000162",
+  "CS-C-000165",
+  "CS-C-000166"
+ ],
+ "instrument": [
+  "CS-C-000154"
+ ],
+ "grant": [
+  "CS-C-000155"
+ ],
+ "concessional": [
+  "CS-C-000156"
+ ],
+ "loan": [
+  "CS-C-000156"
+ ],
+ "guarantee": [
+  "CS-C-000157"
+ ],
+ "equity": [
+  "CS-C-000158"
+ ],
+ "investment": [
+  "CS-C-000158"
+ ],
+ "insurance": [
+  "CS-C-000159",
+  "CS-C-000160"
+ ],
+ "parametric": [
+  "CS-C-000160",
+  "CS-C-000171"
+ ],
+ "index": [
+  "CS-C-000160",
+  "CS-C-000171"
+ ],
+ "reinsurance": [
+  "CS-C-000161"
+ ],
+ "pre": [
+  "CS-C-000162"
+ ],
+ "arranged": [
+  "CS-C-000162"
+ ],
+ "anticipatory": [
+  "CS-C-000162"
+ ],
+ "source": [
+  "CS-C-000163"
+ ],
+ "of": [
+  "CS-C-000163",
+  "CS-C-000173",
+  "CS-C-000180"
+ ],
+ "fund": [
+  "CS-C-000163"
+ ],
+ "public": [
+  "CS-C-000164"
+ ],
+ "budget": [
+  "CS-C-000164"
+ ],
+ "expenditure": [
+  "CS-C-000164",
+  "CS-C-000168",
+  "CS-C-000169"
+ ],
+ "development": [
+  "CS-C-000165"
+ ],
+ "partner": [
+  "CS-C-000165"
+ ],
+ "private": [
+  "CS-C-000166"
+ ],
+ "and": [
+  "CS-C-000166",
+  "CS-C-000169"
+ ],
+ "philanthropic": [
+  "CS-C-000166"
+ ],
+ "csr": [
+  "CS-C-000166"
+ ],
+ "philanthropy": [
+  "CS-C-000166"
+ ],
+ "cost": [
+  "CS-C-000167"
+ ],
+ "purpose": [
+  "CS-C-000167"
+ ],
+ "capital": [
+  "CS-C-000168"
+ ],
+ "capex": [
+  "CS-C-000168"
+ ],
+ "operating": [
+  "CS-C-000169"
+ ],
+ "maintenance": [
+  "CS-C-000169"
+ ],
+ "recurring": [
+  "CS-C-000169"
+ ],
+ "opex": [
+  "CS-C-000169"
+ ],
+ "payment": [
+  "CS-C-000170"
+ ],
+ "trigger": [
+  "CS-C-000170",
+  "CS-C-000171",
+  "CS-C-000172"
+ ],
+ "forecast": [
+  "CS-C-000172"
+ ],
+ "kind": [
+  "CS-C-000173"
+ ],
+ "amount": [
+  "CS-C-000173"
+ ],
+ "commitment": [
+  "CS-C-000174"
+ ],
+ "disbursement": [
+  "CS-C-000175"
+ ],
+ "premium": [
+  "CS-C-000176"
+ ],
+ "coverage": [
+  "CS-C-000177"
+ ],
+ "limit": [
+  "CS-C-000177"
+ ],
+ "sum": [
+  "CS-C-000177"
+ ],
+ "insured": [
+  "CS-C-000177"
+ ],
+ "claim": [
+  "CS-C-000178"
+ ],
+ "payout": [
+  "CS-C-000178"
+ ],
+ "household": [
+  "CS-C-000179"
+ ],
+ "receipt": [
+  "CS-C-000179"
+ ],
+ "heat": [
+  "CS-C-000180"
+ ],
+ "contribution": [
+  "CS-C-000180",
+  "CS-C-000184"
+ ],
+ "spending": [
+  "CS-C-000180"
+ ],
+ "direct": [
+  "CS-C-000181"
+ ],
+ "protection": [
+  "CS-C-000181"
+ ],
+ "adapting": [
+  "CS-C-000181"
+ ],
+ "measure": [
+  "CS-C-000181",
+  "CS-C-000182"
+ ],
+ "enabling": [
+  "CS-C-000182"
+ ],
+ "capability": [
+  "CS-C-000182"
+ ],
+ "ancillary": [
+  "CS-C-000183"
+ ],
+ "benefit": [
+  "CS-C-000183"
+ ],
+ "co": [
+  "CS-C-000183"
+ ],
+ "unclear": [
+  "CS-C-000184"
+ ]
+}

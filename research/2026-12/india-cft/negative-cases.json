@@ -1,0 +1,67 @@
+{
+ "_meta": {
+  "what": "Negative cases. Each is an invalid fixture that the taxonomy validator (tools/taxonomy/validate.js) rejects."
+ },
+ "cases": [
+  {
+   "id": "N01",
+   "title": "Fabricated NIC code",
+   "rejects": "an activity code that is not in the official files",
+   "fixture": "data/taxonomy/fixtures/invalid/neg-01-fabricated-code.json"
+  },
+  {
+   "id": "N02",
+   "title": "Unsupported official classification",
+   "rejects": "officialClassification set on a Common Shade record",
+   "fixture": "data/taxonomy/fixtures/invalid/neg-02-official-classification.json"
+  },
+  {
+   "id": "N03",
+   "title": "Unverified external reference",
+   "rejects": "a mapping citing a provision whose term the source check did not find",
+   "fixture": "data/taxonomy/fixtures/invalid/neg-03-unverified-provision.json"
+  },
+  {
+   "id": "N04",
+   "title": "Superseded framework version",
+   "rejects": "a current mapping to the May 2025 draft",
+   "fixture": "data/taxonomy/fixtures/invalid/neg-04-superseded.json"
+  },
+  {
+   "id": "N05",
+   "title": "Incorrect equivalence mapping",
+   "rejects": "an exactMatch from a Common Shade concept to a framework tier",
+   "fixture": "data/taxonomy/fixtures/invalid/neg-05-exact-tier.json"
+  },
+  {
+   "id": "N06",
+   "title": "Missing source locator",
+   "rejects": "a mapping reference with no locator",
+   "fixture": "data/taxonomy/fixtures/invalid/neg-06-no-locator.json"
+  },
+  {
+   "id": "N07",
+   "title": "Indian requirement in another jurisdiction",
+   "rejects": "an India framework mapping on a Bangladesh assessment",
+   "fixture": "data/taxonomy/fixtures/invalid/neg-07-jurisdiction.json"
+  },
+  {
+   "id": "N08",
+   "title": "Illustrative case as a real investment",
+   "rejects": "an illustrative case marked public or given an official classification",
+   "fixture": "data/taxonomy/fixtures/invalid/neg-08-illustrative-public.json"
+  },
+  {
+   "id": "N09",
+   "title": "Missing technical guidance read as approval",
+   "rejects": "a 'compliant' or 'eligible' state where criteria are not published",
+   "fixture": "data/taxonomy/fixtures/invalid/neg-09-missing-guidance.json"
+  },
+  {
+   "id": "N10",
+   "title": "Common Shade safeguard as a government requirement",
+   "rejects": "a Common Shade safeguard labelled official",
+   "fixture": "data/taxonomy/fixtures/invalid/neg-10-safeguard-origin.json"
+  }
+ ]
+}

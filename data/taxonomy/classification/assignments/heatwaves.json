@@ -1,0 +1,376 @@
+{
+ "collection": "heatwaves",
+ "source": "data/core/HEATWAVES.json",
+ "version": "0.1.0",
+ "note": "Direct tags from exact controlled values, all drafts under D-0027. Candidates are kept in ../candidates/. A record's state: supported (a direct tag, nothing open), partial (direct tags with an open item, or candidates only), unresolved (no tag).",
+ "records": [
+  {
+   "record": "heatwaves:ahmedabad2010",
+   "sourceHash": "4f7f44d60455f5cc",
+   "state": "supported",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": true,
+    "implementation": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "heatwaves:ap2003",
+   "sourceHash": "ca22bc341b45ad62",
+   "state": "supported",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": true,
+    "implementation": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "heatwaves:asia2023",
+   "sourceHash": "d1f91982a8e2e750",
+   "state": "supported",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": true,
+    "implementation": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "heatwaves:asia2024",
+   "sourceHash": "a2f26e37fdd20132",
+   "state": "supported",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": true,
+    "implementation": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "heatwaves:india2024",
+   "sourceHash": "1c9005a846e120c1",
+   "state": "supported",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": true,
+    "implementation": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "heatwaves:odisha1998",
+   "sourceHash": "a1ec348422cce785",
+   "state": "supported",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": true,
+    "implementation": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "heatwaves:sea2016",
+   "sourceHash": "9029c2d06e62a138",
+   "state": "supported",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": true,
+    "implementation": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "heatwaves:southasia2015",
+   "sourceHash": "bd06dbe9dc7723bb",
+   "state": "supported",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": true,
+    "implementation": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "heatwaves:southasia2022",
+   "sourceHash": "d978ef6b6abf8030",
+   "state": "supported",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": true,
+    "implementation": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "heatwaves:southasia2026",
+   "sourceHash": "12f4c7b8a670d470",
+   "state": "supported",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": true,
+    "implementation": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  }
+ ],
+ "assignments": [
+  {
+   "id": "assignment:heatwaves:ahmedabad2010/CS-C-000002",
+   "record": "heatwaves:ahmedabad2010",
+   "concept": "CS-C-000002",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a record in the site's list of heatwaves",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/HEATWAVES.json",
+     "locator": "[id=ahmedabad2010] (collection)=\"heatwaves\""
+    },
+    {
+     "sourceId": "site:data/core/HEATWAVES.json",
+     "locator": "[id=ahmedabad2010] title=\"heatwave\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heatwaves"
+  },
+  {
+   "id": "assignment:heatwaves:ap2003/CS-C-000002",
+   "record": "heatwaves:ap2003",
+   "concept": "CS-C-000002",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a record in the site's list of heatwaves",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/HEATWAVES.json",
+     "locator": "[id=ap2003] (collection)=\"heatwaves\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heatwaves"
+  },
+  {
+   "id": "assignment:heatwaves:asia2023/CS-C-000002",
+   "record": "heatwaves:asia2023",
+   "concept": "CS-C-000002",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a record in the site's list of heatwaves",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/HEATWAVES.json",
+     "locator": "[id=asia2023] (collection)=\"heatwaves\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heatwaves"
+  },
+  {
+   "id": "assignment:heatwaves:asia2024/CS-C-000002",
+   "record": "heatwaves:asia2024",
+   "concept": "CS-C-000002",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a record in the site's list of heatwaves",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/HEATWAVES.json",
+     "locator": "[id=asia2024] (collection)=\"heatwaves\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heatwaves"
+  },
+  {
+   "id": "assignment:heatwaves:india2024/CS-C-000002",
+   "record": "heatwaves:india2024",
+   "concept": "CS-C-000002",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a record in the site's list of heatwaves",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/HEATWAVES.json",
+     "locator": "[id=india2024] (collection)=\"heatwaves\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heatwaves"
+  },
+  {
+   "id": "assignment:heatwaves:odisha1998/CS-C-000002",
+   "record": "heatwaves:odisha1998",
+   "concept": "CS-C-000002",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a record in the site's list of heatwaves",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/HEATWAVES.json",
+     "locator": "[id=odisha1998] (collection)=\"heatwaves\""
+    },
+    {
+     "sourceId": "site:data/core/HEATWAVES.json",
+     "locator": "[id=odisha1998] title=\"heatwave\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heatwaves"
+  },
+  {
+   "id": "assignment:heatwaves:sea2016/CS-C-000002",
+   "record": "heatwaves:sea2016",
+   "concept": "CS-C-000002",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a record in the site's list of heatwaves",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/HEATWAVES.json",
+     "locator": "[id=sea2016] (collection)=\"heatwaves\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heatwaves"
+  },
+  {
+   "id": "assignment:heatwaves:southasia2015/CS-C-000002",
+   "record": "heatwaves:southasia2015",
+   "concept": "CS-C-000002",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a record in the site's list of heatwaves",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/HEATWAVES.json",
+     "locator": "[id=southasia2015] (collection)=\"heatwaves\""
+    },
+    {
+     "sourceId": "site:data/core/HEATWAVES.json",
+     "locator": "[id=southasia2015] title=\"heatwave\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heatwaves"
+  },
+  {
+   "id": "assignment:heatwaves:southasia2022/CS-C-000002",
+   "record": "heatwaves:southasia2022",
+   "concept": "CS-C-000002",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a record in the site's list of heatwaves",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/HEATWAVES.json",
+     "locator": "[id=southasia2022] (collection)=\"heatwaves\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heatwaves"
+  },
+  {
+   "id": "assignment:heatwaves:southasia2026/CS-C-000002",
+   "record": "heatwaves:southasia2026",
+   "concept": "CS-C-000002",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a record in the site's list of heatwaves",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/HEATWAVES.json",
+     "locator": "[id=southasia2026] (collection)=\"heatwaves\""
+    },
+    {
+     "sourceId": "site:data/core/HEATWAVES.json",
+     "locator": "[id=southasia2026] title=\"heatwave\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heatwaves"
+  }
+ ]
+}

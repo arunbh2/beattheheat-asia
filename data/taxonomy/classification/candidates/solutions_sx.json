@@ -1,0 +1,205 @@
+{
+ "collection": "solutions_sx",
+ "version": "0.1.0",
+ "note": "Inferred tags: unapproved suggestions for a person to read. Never counted as support and never in a public artefact.",
+ "assignments": [
+  {
+   "id": "assignment:solutions_sx:sx_orchard_canopy_cooling/CS-C-000002",
+   "record": "solutions_sx:sx_orchard_canopy_cooling",
+   "concept": "CS-C-000002",
+   "field": "name",
+   "method": "inferred",
+   "reason": "label match in name: 'heatwaves'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_orchard_canopy_cooling] name=\"heatwaves\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions_sx"
+  },
+  {
+   "id": "assignment:solutions_sx:sx_produce_precooling/CS-C-000034",
+   "record": "solutions_sx:sx_produce_precooling",
+   "concept": "CS-C-000034",
+   "field": "setting",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_produce_precooling] setting=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions_sx"
+  },
+  {
+   "id": "assignment:solutions_sx:sx_produce_precooling/CS-C-000035",
+   "record": "solutions_sx:sx_produce_precooling",
+   "concept": "CS-C-000035",
+   "field": "setting",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_produce_precooling] setting=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions_sx"
+  },
+  {
+   "id": "assignment:solutions_sx:sx_produce_precooling/CS-C-000042",
+   "record": "solutions_sx:sx_produce_precooling",
+   "concept": "CS-C-000042",
+   "field": "setting",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_produce_precooling] setting=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions_sx"
+  },
+  {
+   "id": "assignment:solutions_sx:sx_public_drinking_water_points/CS-C-000002",
+   "record": "solutions_sx:sx_public_drinking_water_points",
+   "concept": "CS-C-000002",
+   "field": "name",
+   "method": "inferred",
+   "reason": "label match in name: 'heatwaves'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_public_drinking_water_points] name=\"heatwaves\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions_sx"
+  },
+  {
+   "id": "assignment:solutions_sx:sx_public_drinking_water_points/CS-C-000034",
+   "record": "solutions_sx:sx_public_drinking_water_points",
+   "concept": "CS-C-000034",
+   "field": "setting",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_public_drinking_water_points] setting=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions_sx"
+  },
+  {
+   "id": "assignment:solutions_sx:sx_public_drinking_water_points/CS-C-000035",
+   "record": "solutions_sx:sx_public_drinking_water_points",
+   "concept": "CS-C-000035",
+   "field": "setting",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_public_drinking_water_points] setting=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions_sx"
+  },
+  {
+   "id": "assignment:solutions_sx:sx_public_drinking_water_points/CS-C-000042",
+   "record": "solutions_sx:sx_public_drinking_water_points",
+   "concept": "CS-C-000042",
+   "field": "setting",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_public_drinking_water_points] setting=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions_sx"
+  },
+  {
+   "id": "assignment:solutions_sx:sx_skin_wetting_dry_heat/CS-C-000005",
+   "record": "solutions_sx:sx_skin_wetting_dry_heat",
+   "concept": "CS-C-000005",
+   "field": "name",
+   "method": "inferred",
+   "reason": "label match in name: 'dry heat'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_skin_wetting_dry_heat] name=\"dry heat\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions_sx"
+  },
+  {
+   "id": "assignment:solutions_sx:sx_worker_cold_drink_ice_slurry/CS-C-000035",
+   "record": "solutions_sx:sx_worker_cold_drink_ice_slurry",
+   "concept": "CS-C-000035",
+   "field": "setting",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: outdoors may be streets and public space or fields",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_worker_cold_drink_ice_slurry] setting=\"outdoors\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions_sx"
+  },
+  {
+   "id": "assignment:solutions_sx:sx_worker_cold_drink_ice_slurry/CS-C-000037",
+   "record": "solutions_sx:sx_worker_cold_drink_ice_slurry",
+   "concept": "CS-C-000037",
+   "field": "setting",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: outdoors may be streets and public space or fields",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_worker_cold_drink_ice_slurry] setting=\"outdoors\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions_sx"
+  }
+ ]
+}

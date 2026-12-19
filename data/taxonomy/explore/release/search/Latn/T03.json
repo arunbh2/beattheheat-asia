@@ -1,0 +1,125 @@
+{
+ "exposure": [
+  "CS-C-000029"
+ ],
+ "setting": [
+  "CS-C-000029"
+ ],
+ "dwelling": [
+  "CS-C-000030"
+ ],
+ "home": [
+  "CS-C-000030",
+  "CS-C-000033"
+ ],
+ "kitchen": [
+  "CS-C-000031"
+ ],
+ "and": [
+  "CS-C-000031",
+  "CS-C-000035",
+  "CS-C-000037",
+  "CS-C-000040",
+  "CS-C-000042"
+ ],
+ "cooking": [
+  "CS-C-000031"
+ ],
+ "space": [
+  "CS-C-000031",
+  "CS-C-000035"
+ ],
+ "workplace": [
+  "CS-C-000032",
+  "CS-C-000033"
+ ],
+ "based": [
+  "CS-C-000033"
+ ],
+ "as": [
+  "CS-C-000033"
+ ],
+ "market": [
+  "CS-C-000034"
+ ],
+ "or": [
+  "CS-C-000034"
+ ],
+ "vending": [
+  "CS-C-000034"
+ ],
+ "area": [
+  "CS-C-000034",
+  "CS-C-000042"
+ ],
+ "municipal": [
+  "CS-C-000034"
+ ],
+ "bazaar": [
+  "CS-C-000034"
+ ],
+ "street": [
+  "CS-C-000034",
+  "CS-C-000035"
+ ],
+ "open": [
+  "CS-C-000035"
+ ],
+ "public": [
+  "CS-C-000035"
+ ],
+ "construction": [
+  "CS-C-000036"
+ ],
+ "site": [
+  "CS-C-000036"
+ ],
+ "farm": [
+  "CS-C-000037"
+ ],
+ "field": [
+  "CS-C-000037"
+ ],
+ "factory": [
+  "CS-C-000038"
+ ],
+ "brick": [
+  "CS-C-000039"
+ ],
+ "kiln": [
+  "CS-C-000039"
+ ],
+ "school": [
+  "CS-C-000040"
+ ],
+ "childcare": [
+  "CS-C-000040"
+ ],
+ "anganwadi": [
+  "CS-C-000040"
+ ],
+ "health": [
+  "CS-C-000041"
+ ],
+ "facility": [
+  "CS-C-000041"
+ ],
+ "clinic": [
+  "CS-C-000041"
+ ],
+ "hospital": [
+  "CS-C-000041"
+ ],
+ "transit": [
+  "CS-C-000042"
+ ],
+ "stop": [
+  "CS-C-000042"
+ ],
+ "waiting": [
+  "CS-C-000042"
+ ],
+ "bus": [
+  "CS-C-000042"
+ ]
+}

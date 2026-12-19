@@ -1,0 +1,339 @@
+{
+ "collection": "glossary",
+ "version": "0.1.0",
+ "note": "Inferred tags: unapproved suggestions for a person to read. Never counted as support and never in a public artefact.",
+ "assignments": [
+  {
+   "id": "assignment:glossary:babyheat/CS-C-000044",
+   "record": "glossary:babyheat",
+   "concept": "CS-C-000044",
+   "field": "term",
+   "method": "inferred",
+   "reason": "label match in term: 'children'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=babyheat] term=\"children\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "glossary"
+  },
+  {
+   "id": "assignment:glossary:checkins/CS-C-000078",
+   "record": "glossary:checkins",
+   "concept": "CS-C-000078",
+   "field": "id",
+   "method": "inferred",
+   "reason": "the codebook cites this record for several concepts in one facet",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=checkins] id=\"checkins\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "glossary"
+  },
+  {
+   "id": "assignment:glossary:checkins/CS-C-000083",
+   "record": "glossary:checkins",
+   "concept": "CS-C-000083",
+   "field": "id",
+   "method": "inferred",
+   "reason": "the codebook cites this record for several concepts in one facet",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=checkins] id=\"checkins\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "glossary"
+  },
+  {
+   "id": "assignment:glossary:clinicheat/CS-C-000002",
+   "record": "glossary:clinicheat",
+   "concept": "CS-C-000002",
+   "field": "term",
+   "method": "inferred",
+   "reason": "label match in term: 'heatwave'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=clinicheat] term=\"heatwave\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "glossary"
+  },
+  {
+   "id": "assignment:glossary:clinicheat/CS-C-000041",
+   "record": "glossary:clinicheat",
+   "concept": "CS-C-000041",
+   "field": "term",
+   "method": "inferred",
+   "reason": "cue word in term: 'clinics' (health facilities)",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=clinicheat] term=\"clinics\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "glossary"
+  },
+  {
+   "id": "assignment:glossary:dryhumid/CS-C-000004",
+   "record": "glossary:dryhumid",
+   "concept": "CS-C-000004",
+   "field": "id",
+   "method": "inferred",
+   "reason": "the codebook cites this record for several concepts in one facet",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=dryhumid] id=\"dryhumid\""
+    },
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=dryhumid] term=\"humid heat\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "glossary"
+  },
+  {
+   "id": "assignment:glossary:dryhumid/CS-C-000005",
+   "record": "glossary:dryhumid",
+   "concept": "CS-C-000005",
+   "field": "id",
+   "method": "inferred",
+   "reason": "the codebook cites this record for several concepts in one facet",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=dryhumid] id=\"dryhumid\""
+    },
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=dryhumid] term=\"dry heat\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "glossary"
+  },
+  {
+   "id": "assignment:glossary:firstaid/CS-C-000071",
+   "record": "glossary:firstaid",
+   "concept": "CS-C-000071",
+   "field": "term",
+   "method": "inferred",
+   "reason": "label match in term: 'heat illness'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=firstaid] term=\"heat illness\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "glossary"
+  },
+  {
+   "id": "assignment:glossary:gridheat/CS-C-000002",
+   "record": "glossary:gridheat",
+   "concept": "CS-C-000002",
+   "field": "term",
+   "method": "inferred",
+   "reason": "label match in term: 'heatwave'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=gridheat] term=\"heatwave\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "glossary"
+  },
+  {
+   "id": "assignment:glossary:gridheat/CS-C-000085",
+   "record": "glossary:gridheat",
+   "concept": "CS-C-000085",
+   "field": "term",
+   "method": "inferred",
+   "reason": "label match in term: 'power'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=gridheat] term=\"power\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "glossary"
+  },
+  {
+   "id": "assignment:glossary:healthalert/CS-C-000041",
+   "record": "glossary:healthalert",
+   "concept": "CS-C-000041",
+   "field": "term",
+   "method": "inferred",
+   "reason": "cue word in term: 'hospitals' (health facilities)",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=healthalert] term=\"hospitals\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "glossary"
+  },
+  {
+   "id": "assignment:glossary:labourloss/CS-C-000075",
+   "record": "glossary:labourloss",
+   "concept": "CS-C-000075",
+   "field": "id",
+   "method": "inferred",
+   "reason": "the codebook cites this record for several concepts in one facet",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=labourloss] id=\"labourloss\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "glossary"
+  },
+  {
+   "id": "assignment:glossary:labourloss/CS-C-000076",
+   "record": "glossary:labourloss",
+   "concept": "CS-C-000076",
+   "field": "id",
+   "method": "inferred",
+   "reason": "the codebook cites this record for several concepts in one facet",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=labourloss] id=\"labourloss\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "glossary"
+  },
+  {
+   "id": "assignment:glossary:maladaptation/CS-C-000238",
+   "record": "glossary:maladaptation",
+   "concept": "CS-C-000238",
+   "field": "term",
+   "method": "inferred",
+   "reason": "label match in term: 'maladaptation'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=maladaptation] term=\"maladaptation\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "glossary"
+  },
+  {
+   "id": "assignment:glossary:olderheat/CS-C-000045",
+   "record": "glossary:olderheat",
+   "concept": "CS-C-000045",
+   "field": "term",
+   "method": "inferred",
+   "reason": "label match in term: 'older people'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=olderheat] term=\"older people\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "glossary"
+  },
+  {
+   "id": "assignment:glossary:passivecooling/CS-C-000098",
+   "record": "glossary:passivecooling",
+   "concept": "CS-C-000098",
+   "field": "id",
+   "method": "inferred",
+   "reason": "the codebook cites this record for several concepts in one facet",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=passivecooling] id=\"passivecooling\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "glossary"
+  },
+  {
+   "id": "assignment:glossary:passivecooling/CS-C-000099",
+   "record": "glossary:passivecooling",
+   "concept": "CS-C-000099",
+   "field": "id",
+   "method": "inferred",
+   "reason": "the codebook cites this record for several concepts in one facet",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=passivecooling] id=\"passivecooling\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "glossary"
+  },
+  {
+   "id": "assignment:glossary:waterpower/CS-C-000085",
+   "record": "glossary:waterpower",
+   "concept": "CS-C-000085",
+   "field": "term",
+   "method": "inferred",
+   "reason": "label match in term: 'power'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=waterpower] term=\"power\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "glossary"
+  }
+ ]
+}

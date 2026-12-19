@@ -1,0 +1,770 @@
+{
+ "_meta": {
+  "what": "Every source a taxonomy record cites: staged batches (with their content check) and named site files."
+ },
+ "sources": [
+  {
+   "id": "c2c-adb-economic",
+   "kind": "staged",
+   "title": "Guidelines for the Economic Analysis of Projects",
+   "publisher": "Asian Development Bank",
+   "year": 2017,
+   "url": "https://www.adb.org/sites/default/files/institutional-document/32256/economic-analysis-projects.pdf",
+   "batch": "2026-12-climate-to-capital",
+   "checked": "passed"
+  },
+  {
+   "id": "ccs-iied-indoor",
+   "kind": "staged",
+   "title": "Heat inside informal settlement dwellings (pilot study)",
+   "publisher": "IIED",
+   "year": 2026,
+   "url": "https://www.iied.org/sites/default/files/pdfs/2026-02/22697iied.pdf",
+   "batch": "2026-12-cooling-spaces",
+   "checked": "passed"
+  },
+  {
+   "id": "ccs-wiego-pb34",
+   "kind": "staged",
+   "title": "Policy Brief 34: street vendors and extreme heat in Delhi",
+   "publisher": "WIEGO",
+   "year": 2026,
+   "url": "https://www.wiego.org/wp-content/uploads/2026/02/WIEGO-Policy-Brief-34.pdf",
+   "batch": "2026-12-cooling-spaces",
+   "checked": "passed"
+  },
+  {
+   "id": "ch-bom-wbgt",
+   "kind": "staged",
+   "title": "Thermal comfort observations: about the approximation to the WBGT",
+   "publisher": "Australian Bureau of Meteorology",
+   "year": 2010,
+   "url": "http://www.bom.gov.au/info/thermal_stress/",
+   "batch": "2026-11-city-heat",
+   "checked": "passed"
+  },
+  {
+   "id": "ch-imd-heat",
+   "kind": "staged",
+   "title": "Heat wave warnings",
+   "publisher": "India Meteorological Department",
+   "year": 2026,
+   "url": "https://mausam.imd.gov.in/",
+   "batch": "2026-11-city-heat",
+   "checked": "passed"
+  },
+  {
+   "id": "ch-mh-plan",
+   "kind": "staged",
+   "title": "Maharashtra State Heat Action Plan 2024 (Marathi)",
+   "publisher": "Government of Maharashtra",
+   "year": 2024,
+   "url": "https://cdnbbsr.s3waas.gov.in/s36143cc48107351648de16d8367dc5db4/uploads/2025/03/20250313742462885.pdf",
+   "batch": "2026-11-city-heat",
+   "checked": "passed"
+  },
+  {
+   "id": "csd9-ilo-2019",
+   "kind": "staged",
+   "title": "Increase in heat stress predicted to bring productivity loss equivalent to 80 million jobs",
+   "publisher": "International Labour Organization",
+   "year": 2019,
+   "url": "https://www.ilo.org/resource/news/increase-heat-stress-predicted-bring-productivity-loss-equivalent-80",
+   "batch": "2026-11-csd9-heat",
+   "checked": "passed"
+  },
+  {
+   "id": "csd9-ilo-informal",
+   "kind": "staged",
+   "title": "More than 60 per cent of the world's employed population are in the informal economy",
+   "publisher": "International Labour Organization",
+   "year": 2018,
+   "url": "https://www.ilo.org/resource/news/more-60-cent-worlds-employed-population-are-informal-economy",
+   "batch": "2026-11-csd9-heat",
+   "checked": "passed"
+  },
+  {
+   "id": "dh-pwd-sysreview",
+   "kind": "staged",
+   "title": "Adverse health effects of climate change and air pollution in people with disabilities: a systematic review",
+   "publisher": "Epidemiology and Health",
+   "year": 2024,
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11832245/fullTextXML",
+   "batch": "2026-12-disability-heat",
+   "checked": "passed"
+  },
+  {
+   "id": "fin-2015-ph-ic-cl53-microagri",
+   "kind": "staged",
+   "title": "Circular Letter No. 2015-53: Parametric MicroAgri Insurance Rules",
+   "publisher": "Insurance Commission (Republic of the Philippines)",
+   "year": 2015,
+   "url": "https://www.insurance.gov.ph/wp-content/uploads/2022/11/CL2015_53.pdf",
+   "batch": "2026-12-fund-lenses",
+   "checked": "passed"
+  },
+  {
+   "id": "fin-2025-adb-ventures-fund-2",
+   "kind": "staged",
+   "title": "ADB Ventures Investment Fund 2 (VIF2, $47M first close)",
+   "publisher": "Asian Development Bank (ADB Ventures)",
+   "year": 2025,
+   "url": "https://www.adb.org/what-we-do/funds/adb-ventures-investment-fund-2",
+   "batch": "2026-12-fund-lenses",
+   "checked": "passed"
+  },
+  {
+   "id": "fin-2026-ilo-sewa-resilience",
+   "kind": "staged",
+   "title": "SEWA's Journey Towards Climate Resilience (2025-26 Multi-Peril Parametric Review)",
+   "publisher": "International Labour Organization (ILO) & SEWA",
+   "year": 2026,
+   "url": "https://www.ilo.org/sites/default/files/2026-06/SEWAs%20journey%20towards%20climate%20resilience%20final_1.pdf",
+   "batch": "2026-12-fund-lenses",
+   "checked": "passed"
+  },
+  {
+   "id": "gc-r136",
+   "kind": "staged",
+   "title": "An introduction to the Universal Thermal Climate Index (UTCI)",
+   "publisher": "cited in C5",
+   "year": 2013,
+   "url": "https://api.crossref.org/works/10.7163/gpol.2013.1",
+   "batch": "2026-12-ground-check",
+   "checked": "passed"
+  },
+  {
+   "id": "icft-draft-2025",
+   "kind": "staged",
+   "title": "Draft Framework of India's Climate Finance Taxonomy (May 2025)",
+   "publisher": "Department of Economic Affairs, Ministry of Finance (via PIB)",
+   "year": 2025,
+   "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/may/doc202557551101.pdf",
+   "batch": "2026-12-india-cft",
+   "checked": "passed"
+  },
+  {
+   "id": "icft-fw-2026",
+   "kind": "staged",
+   "title": "India's Climate Finance Taxonomy: Framework",
+   "publisher": "Department of Economic Affairs, Ministry of Finance, Government of India (via PIB)",
+   "year": 2026,
+   "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/dec/doc_10793_20261217_20030301.pdf",
+   "batch": "2026-12-india-cft",
+   "checked": "passed"
+  },
+  {
+   "id": "icft-pib-2026",
+   "kind": "staged",
+   "title": "Release of the framework of India's Climate Finance Taxonomy (press release PRID 2351143)",
+   "publisher": "Press Information Bureau, Ministry of Finance",
+   "year": 2026,
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351143&lang=2&reg=3",
+   "batch": "2026-12-india-cft",
+   "checked": "passed"
+  },
+  {
+   "id": "ir-imm",
+   "kind": "staged",
+   "title": "The Climate Impact Investing IMM Playbook",
+   "publisher": "Prime Coalition, commissioned by Climate SMILE",
+   "year": 2026,
+   "url": "https://rfcatalytic.org/wp-content/uploads/2026/05/Climate-Impact-Investing-IMM-Playbook_Update-May-2026.pdf",
+   "batch": "2026-12-investment-review",
+   "checked": "passed"
+  },
+  {
+   "id": "site:act/workplace-heat-law/index.html",
+   "kind": "site-file",
+   "title": "act/workplace-heat-law/index.html",
+   "file": "act/workplace-heat-law/index.html",
+   "checked": "site file"
+  },
+  {
+   "id": "site:construction-heat/index.html",
+   "kind": "site-file",
+   "title": "construction-heat/index.html",
+   "file": "construction-heat/index.html",
+   "checked": "site file"
+  },
+  {
+   "id": "site:cotton-and-heat/index.html",
+   "kind": "site-file",
+   "title": "cotton-and-heat/index.html",
+   "file": "cotton-and-heat/index.html",
+   "checked": "site file"
+  },
+  {
+   "id": "site:data/core/ACTION_HORIZONS.json",
+   "kind": "site-file",
+   "title": "data/core/ACTION_HORIZONS.json",
+   "file": "data/core/ACTION_HORIZONS.json",
+   "checked": "site file"
+  },
+  {
+   "id": "site:data/core/ACTION_SETTINGS.json",
+   "kind": "site-file",
+   "title": "data/core/ACTION_SETTINGS.json",
+   "file": "data/core/ACTION_SETTINGS.json",
+   "checked": "site file"
+  },
+  {
+   "id": "site:data/core/AT_RISK.json",
+   "kind": "site-file",
+   "title": "data/core/AT_RISK.json",
+   "file": "data/core/AT_RISK.json",
+   "checked": "site file"
+  },
+  {
+   "id": "site:data/core/AT_RISK_BARRIERS.json",
+   "kind": "site-file",
+   "title": "data/core/AT_RISK_BARRIERS.json",
+   "file": "data/core/AT_RISK_BARRIERS.json",
+   "checked": "site file"
+  },
+  {
+   "id": "site:data/core/CONSEQUENCES.json",
+   "kind": "site-file",
+   "title": "data/core/CONSEQUENCES.json",
+   "file": "data/core/CONSEQUENCES.json",
+   "checked": "site file"
+  },
+  {
+   "id": "site:data/core/GLOSSARY.json",
+   "kind": "site-file",
+   "title": "data/core/GLOSSARY.json",
+   "file": "data/core/GLOSSARY.json",
+   "checked": "site file"
+  },
+  {
+   "id": "site:data/core/LEVERS.json",
+   "kind": "site-file",
+   "title": "data/core/LEVERS.json",
+   "file": "data/core/LEVERS.json",
+   "checked": "site file"
+  },
+  {
+   "id": "site:data/core/LIVE_LEVELS.json",
+   "kind": "site-file",
+   "title": "data/core/LIVE_LEVELS.json",
+   "file": "data/core/LIVE_LEVELS.json",
+   "checked": "site file"
+  },
+  {
+   "id": "site:data/core/LOOPS.json",
+   "kind": "site-file",
+   "title": "data/core/LOOPS.json",
+   "file": "data/core/LOOPS.json",
+   "checked": "site file"
+  },
+  {
+   "id": "site:data/core/ORG_ROLES.json",
+   "kind": "site-file",
+   "title": "data/core/ORG_ROLES.json",
+   "file": "data/core/ORG_ROLES.json",
+   "checked": "site file"
+  },
+  {
+   "id": "site:data/core/PLAN_CONTINUITY.json",
+   "kind": "site-file",
+   "title": "data/core/PLAN_CONTINUITY.json",
+   "file": "data/core/PLAN_CONTINUITY.json",
+   "checked": "site file"
+  },
+  {
+   "id": "site:data/core/PLAN_MECHANISMS.json",
+   "kind": "site-file",
+   "title": "data/core/PLAN_MECHANISMS.json",
+   "file": "data/core/PLAN_MECHANISMS.json",
+   "checked": "site file"
+  },
+  {
+   "id": "site:data/core/PLAN_PHASES.json",
+   "kind": "site-file",
+   "title": "data/core/PLAN_PHASES.json",
+   "file": "data/core/PLAN_PHASES.json",
+   "checked": "site file"
+  },
+  {
+   "id": "site:data/core/SYSTEMS.json",
+   "kind": "site-file",
+   "title": "data/core/SYSTEMS.json",
+   "file": "data/core/SYSTEMS.json",
+   "checked": "site file"
+  },
+  {
+   "id": "site:data/evidence/README.md",
+   "kind": "site-file",
+   "title": "data/evidence/README.md",
+   "file": "data/evidence/README.md",
+   "checked": "site file"
+  },
+  {
+   "id": "site:data/funding/README.md",
+   "kind": "site-file",
+   "title": "data/funding/README.md",
+   "file": "data/funding/README.md",
+   "checked": "site file"
+  },
+  {
+   "id": "site:data/heat-economy/protections.json",
+   "kind": "site-file",
+   "title": "data/heat-economy/protections.json",
+   "file": "data/heat-economy/protections.json",
+   "checked": "site file"
+  },
+  {
+   "id": "site:data/living-knowledge/practices.json",
+   "kind": "site-file",
+   "title": "data/living-knowledge/practices.json",
+   "file": "data/living-knowledge/practices.json",
+   "checked": "site file"
+  },
+  {
+   "id": "site:data/national/money.json",
+   "kind": "site-file",
+   "title": "data/national/money.json",
+   "file": "data/national/money.json",
+   "checked": "site file"
+  },
+  {
+   "id": "site:data/site/equity-taxonomy.json",
+   "kind": "site-file",
+   "title": "data/site/equity-taxonomy.json",
+   "file": "data/site/equity-taxonomy.json",
+   "checked": "site file"
+  },
+  {
+   "id": "site:data/site/heat-futures.json",
+   "kind": "site-file",
+   "title": "data/site/heat-futures.json",
+   "file": "data/site/heat-futures.json",
+   "checked": "site file"
+  },
+  {
+   "id": "site:data/site/heat-indices-cities.json",
+   "kind": "site-file",
+   "title": "data/site/heat-indices-cities.json",
+   "file": "data/site/heat-indices-cities.json",
+   "checked": "site file"
+  },
+  {
+   "id": "site:data/site/signals.json",
+   "kind": "site-file",
+   "title": "data/site/signals.json",
+   "file": "data/site/signals.json",
+   "checked": "site file"
+  },
+  {
+   "id": "site:factory-heat/index.html",
+   "kind": "site-file",
+   "title": "factory-heat/index.html",
+   "file": "factory-heat/index.html",
+   "checked": "site file"
+  },
+  {
+   "id": "site:fund/heat-finance-lab/index.html",
+   "kind": "site-file",
+   "title": "fund/heat-finance-lab/index.html",
+   "file": "fund/heat-finance-lab/index.html",
+   "checked": "site file"
+  },
+  {
+   "id": "site:fund/private-capital/index.html",
+   "kind": "site-file",
+   "title": "fund/private-capital/index.html",
+   "file": "fund/private-capital/index.html",
+   "checked": "site file"
+  },
+  {
+   "id": "site:fund/public-finance/index.html",
+   "kind": "site-file",
+   "title": "fund/public-finance/index.html",
+   "file": "fund/public-finance/index.html",
+   "checked": "site file"
+  },
+  {
+   "id": "site:home-is-also-the-workplace/index.html",
+   "kind": "site-file",
+   "title": "home-is-also-the-workplace/index.html",
+   "file": "home-is-also-the-workplace/index.html",
+   "checked": "site file"
+  },
+  {
+   "id": "site:kiln-heat/index.html",
+   "kind": "site-file",
+   "title": "kiln-heat/index.html",
+   "file": "kiln-heat/index.html",
+   "checked": "site file"
+  },
+  {
+   "id": "site:living-knowledge/index.html",
+   "kind": "site-file",
+   "title": "living-knowledge/index.html",
+   "file": "living-knowledge/index.html",
+   "checked": "site file"
+  },
+  {
+   "id": "site:living-knowledge/lk-core.js",
+   "kind": "site-file",
+   "title": "living-knowledge/lk-core.js",
+   "file": "living-knowledge/lk-core.js",
+   "checked": "site file"
+  },
+  {
+   "id": "site:market-heat/index.html",
+   "kind": "site-file",
+   "title": "market-heat/index.html",
+   "file": "market-heat/index.html",
+   "checked": "site file"
+  },
+  {
+   "id": "site:paying-when-heat-strikes/insurance/index.html",
+   "kind": "site-file",
+   "title": "paying-when-heat-strikes/insurance/index.html",
+   "file": "paying-when-heat-strikes/insurance/index.html",
+   "checked": "site file"
+  },
+  {
+   "id": "site:plan/investment/index.html",
+   "kind": "site-file",
+   "title": "plan/investment/index.html",
+   "file": "plan/investment/index.html",
+   "checked": "site file"
+  },
+  {
+   "id": "site:research/2026-10/active_solutions.json",
+   "kind": "site-file",
+   "title": "research/2026-10/active_solutions.json",
+   "file": "research/2026-10/active_solutions.json",
+   "checked": "site file"
+  },
+  {
+   "id": "site:research/2026-10/passive_solutions.json",
+   "kind": "site-file",
+   "title": "research/2026-10/passive_solutions.json",
+   "file": "research/2026-10/passive_solutions.json",
+   "checked": "site file"
+  },
+  {
+   "id": "site:research/2026-12/heat-insurance/wave-a/records.json",
+   "kind": "site-file",
+   "title": "research/2026-12/heat-insurance/wave-a/records.json",
+   "file": "research/2026-12/heat-insurance/wave-a/records.json",
+   "checked": "site file"
+  },
+  {
+   "id": "site:research/2026-12/kiln-heat/claims.json",
+   "kind": "site-file",
+   "title": "research/2026-12/kiln-heat/claims.json",
+   "file": "research/2026-12/kiln-heat/claims.json",
+   "checked": "site file"
+  },
+  {
+   "id": "site:research/2026-12/urban-heat-risk/README.md",
+   "kind": "site-file",
+   "title": "research/2026-12/urban-heat-risk/README.md",
+   "file": "research/2026-12/urban-heat-risk/README.md",
+   "checked": "site file"
+  },
+  {
+   "id": "site:social-protection/index.html",
+   "kind": "site-file",
+   "title": "social-protection/index.html",
+   "file": "social-protection/index.html",
+   "checked": "site file"
+  },
+  {
+   "id": "site:solutions/library-core.js",
+   "kind": "site-file",
+   "title": "solutions/library-core.js",
+   "file": "solutions/library-core.js",
+   "checked": "site file"
+  },
+  {
+   "id": "site:tools/gap-words.js",
+   "kind": "site-file",
+   "title": "tools/gap-words.js",
+   "file": "tools/gap-words.js",
+   "checked": "site file"
+  },
+  {
+   "id": "site:tools/heat-economy.js",
+   "kind": "site-file",
+   "title": "tools/heat-economy.js",
+   "file": "tools/heat-economy.js",
+   "checked": "site file"
+  },
+  {
+   "id": "site:understand/csr/index.html",
+   "kind": "site-file",
+   "title": "understand/csr/index.html",
+   "file": "understand/csr/index.html",
+   "checked": "site file"
+  },
+  {
+   "id": "site:urban-heat-risk/uhr-core.js",
+   "kind": "site-file",
+   "title": "urban-heat-risk/uhr-core.js",
+   "file": "urban-heat-risk/uhr-core.js",
+   "checked": "site file"
+  },
+  {
+   "id": "site:wet-bulb-wall/wetbulb-core.js",
+   "kind": "site-file",
+   "title": "wet-bulb-wall/wetbulb-core.js",
+   "file": "wet-bulb-wall/wetbulb-core.js",
+   "checked": "site file"
+  },
+  {
+   "id": "src-ct-bc-women",
+   "kind": "staged",
+   "title": "Co-creating sustainable futures with women cotton farmers in Pakistan: insights on time use, support structures and farm-level programming",
+   "publisher": "Better Cotton Initiative (study by Ardis Research & Consultancy)",
+   "year": 2025,
+   "url": "https://bettercotton.org/wp-content/uploads/2026/01/Co-Creating-Sustainable-Futures-With-Women-Farmers-in-Pakistan.pdf",
+   "batch": "2026-11-cotton-heat",
+   "checked": "passed"
+  },
+  {
+   "id": "src-ct-ilo-mp",
+   "kind": "staged",
+   "title": "Cotton farming communities trained on safe work practices amid extreme heat in India",
+   "publisher": "International Labour Organization",
+   "year": 2026,
+   "url": "https://www.ilo.org/resource/news/cotton-farming-communities-trained-safe-work-practices-amid-extreme-heat",
+   "batch": "2026-11-cotton-heat",
+   "checked": "passed"
+  },
+  {
+   "id": "src-enc-hess",
+   "kind": "staged",
+   "title": "Building Resilience to Climate Change: Pilot Evaluation of the Impact of India's First Heat Action Plan on All-Cause Mortality",
+   "publisher": "Journal of Environmental and Public Health (Hess et al.)",
+   "year": 2018,
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6236972/fullTextXML",
+   "batch": "2026-11-el-nino-cities",
+   "checked": "passed"
+  },
+  {
+   "id": "src-enc-ncdc26",
+   "kind": "staged",
+   "title": "Advisory for State Health Departments for Summer 2026",
+   "publisher": "National Centre for Disease Control, Ministry of Health and Family Welfare",
+   "year": 2026,
+   "url": "https://ncdc.mohfw.gov.in/uploads/pdf/4.%20Heat%20wave%20advisory%20for%20State%20Health%20department_2026.pdf",
+   "batch": "2026-11-el-nino-cities",
+   "checked": "passed"
+  },
+  {
+   "id": "src-enc-ndma-cc",
+   "kind": "staged",
+   "title": "Guidelines for Cooling Centers",
+   "publisher": "National Disaster Management Authority, India (in the GHHIN library)",
+   "year": 2025,
+   "url": "https://heathealth.info/wp-content/uploads/NDMA-Cooling-centre-guidelines.pdf",
+   "batch": "2026-11-el-nino-cities",
+   "checked": "passed"
+  },
+  {
+   "id": "src-fh-c183",
+   "kind": "staged",
+   "title": "C183: Maternity Protection Convention, 2000 (No. 183)",
+   "publisher": "International Labour Organization (NORMLEX)",
+   "year": 2000,
+   "url": "https://normlex.ilo.org/dyn/nrmlx_en/f?p=NORMLEXPUB:12100:0::NO::P12100_ILO_CODE:C183",
+   "batch": "2026-11-factory-heat",
+   "checked": "passed"
+  },
+  {
+   "id": "src-fh-niosh-crit",
+   "kind": "staged",
+   "title": "Criteria for a recommended standard: occupational exposure to heat and hot environments",
+   "publisher": "US National Institute for Occupational Safety and Health (NIOSH)",
+   "year": 2016,
+   "url": "https://stacks.cdc.gov/view/cdc/37911",
+   "batch": "2026-11-factory-heat",
+   "checked": "passed"
+  },
+  {
+   "id": "src-fo-af-lla",
+   "kind": "staged",
+   "title": "LLA Single Country Grants",
+   "publisher": "Adaptation Fund",
+   "year": 2026,
+   "url": "https://www.adaptation-fund.org/apply-funding/locally-led-adaptation/lla-single-country-grants/",
+   "batch": "2026-11-funding-opps",
+   "checked": "passed"
+  },
+  {
+   "id": "src-fo-ifrc-dref",
+   "kind": "staged",
+   "title": "Disaster Response Emergency Fund (DREF)",
+   "publisher": "IFRC",
+   "year": 2026,
+   "url": "https://www.ifrc.org/happening-now/emergency-appeals/disaster-response-emergency-fund-dref",
+   "batch": "2026-11-funding-opps",
+   "checked": "passed"
+  },
+  {
+   "id": "src-gl-l1-s1",
+   "kind": "staged",
+   "title": "Heatwaves as Invisible Disasters: Disability, Climate Justice, and Urban and Peri-Urban Risk Reduction in Bangladesh",
+   "publisher": "Kibria et al.",
+   "year": 2026,
+   "url": "https://link.springer.com/article/10.1007/s13753-026-00778-y",
+   "batch": "2026-11-gap-lenses",
+   "checked": "passed"
+  },
+  {
+   "id": "src-hv-s8",
+   "kind": "staged",
+   "title": "Heatwaves and Health: Guidance on Warning-System Development",
+   "publisher": "WMO and WHO",
+   "year": 2015,
+   "url": "https://cdn.who.int/media/docs/default-source/climate-change/heat-waves-and-health---guidance-on-warning-system-development.pdf?download=true&sfvrsn=e4813084_2",
+   "batch": "2026-11-heat-visibility",
+   "checked": "passed"
+  },
+  {
+   "id": "src-lk-wb-unlivable",
+   "kind": "staged",
+   "title": "Unlivable: What the Urban Heat Island Effect Means for East Asia's Cities",
+   "publisher": "World Bank",
+   "year": 2026,
+   "url": "https://www.worldbank.org/en/region/eap/publication/unlivable-what-the-urban-heat-island-effect-means-for-east-asia-s-cities",
+   "batch": "2026-11-living-knowledge",
+   "checked": "passed"
+  },
+  {
+   "id": "src-mh-jareemit",
+   "kind": "staged",
+   "title": "A comparative study of cooling performance and thermal comfort under street market shades and tree canopies in tropical savanna climate",
+   "publisher": "Sustainability (MDPI)",
+   "year": 2022,
+   "url": "https://www.mdpi.com/2071-1050/14/8/4653",
+   "batch": "2026-11-market-heat",
+   "checked": "passed"
+  },
+  {
+   "id": "src-mh-wiego-bkk",
+   "kind": "staged",
+   "title": "Climate change and heat stress: impacts on informal workers in Bangkok, Thailand (Policy Brief 33)",
+   "publisher": "WIEGO and HomeNet Thailand",
+   "year": 2025,
+   "url": "https://www.wiego.org/wp-content/uploads/2025/10/WIEGO-Policy-Brief-33-Climate-Change-and-Heat-Stress.pdf",
+   "batch": "2026-11-market-heat",
+   "checked": "passed"
+  },
+  {
+   "id": "tx-ah-what-is-aa",
+   "kind": "staged",
+   "title": "What Is Anticipatory Action?",
+   "publisher": "Anticipation Hub",
+   "year": 2026,
+   "url": "https://www.anticipation-hub.org/about/what-is-anticipatory-action",
+   "batch": "2026-12-heat-taxonomy",
+   "checked": "passed"
+  },
+  {
+   "id": "tx-ghhin-hap-assess",
+   "kind": "staged",
+   "title": "An Assessment of Heat Action Plans: Global standards, good practices and partnerships",
+   "publisher": "ClimaHealth (on the GHHIN library)",
+   "year": 2025,
+   "url": "https://heathealth.info/wp-content/uploads/Assessment-of-Heat-Action-Plans-3.pdf",
+   "batch": "2026-12-heat-taxonomy",
+   "checked": "passed"
+  },
+  {
+   "id": "tx-ipcc-ar6-wg2-gloss",
+   "kind": "staged",
+   "title": "Annex II: Glossary, Climate Change 2022: Impacts, Adaptation and Vulnerability",
+   "publisher": "IPCC Working Group II",
+   "year": 2022,
+   "url": "https://www.ipcc.ch/report/ar6/wg2/downloads/report/IPCC_AR6_WGII_Annex-II.pdf",
+   "batch": "2026-12-heat-taxonomy",
+   "checked": "passed"
+  },
+  {
+   "id": "tx-mdb-adapt-method",
+   "kind": "staged",
+   "title": "Joint Methodology for Tracking Climate Change Adaptation Finance (extract of the 2021 Joint Report on MDBs' Climate Finance)",
+   "publisher": "Multilateral development banks (ADB copy)",
+   "year": 2023,
+   "url": "https://www.adb.org/sites/default/files/institutional-document/913431/mdbs-joint-tracking-climate-change-adaptation-finance.pdf",
+   "batch": "2026-12-heat-taxonomy",
+   "checked": "passed"
+  },
+  {
+   "id": "uhr-cse-delhi",
+   "kind": "staged",
+   "title": "Making Delhi Heat-Resilient: A roadmap with the focus on vulnerable groups",
+   "publisher": "Centre for Science and Environment",
+   "year": 2026,
+   "url": "https://www.cseindia.org/content/downloadreports/13109",
+   "batch": "2026-12-urban-heat-risk",
+   "checked": "passed"
+  },
+  {
+   "id": "uhr-cse-toolkit",
+   "kind": "staged",
+   "title": "Reclaiming Heat-Resilient Public Spaces: A Simulation Toolkit for Urban Heat Mitigation",
+   "publisher": "Centre for Science and Environment",
+   "year": 2026,
+   "url": "https://www.cseindia.org/content/downloadreports/13135",
+   "batch": "2026-12-urban-heat-risk",
+   "checked": "passed"
+  },
+  {
+   "id": "uhr-go-bd032-act",
+   "kind": "staged",
+   "title": "Bangladesh: Heatwave Early Action Protocol activation (MDRBD032), 21 April 2024",
+   "publisher": "IFRC and Bangladesh Red Crescent Society",
+   "year": 2024,
+   "url": "https://go-api.ifrc.org/api/DownloadFile/87645/MDRBD032eapa",
+   "batch": "2026-12-urban-heat-risk",
+   "checked": "passed"
+  },
+  {
+   "id": "uhr-go-bd032-eap",
+   "kind": "staged",
+   "title": "Bangladesh: Heatwave Early Action Protocol (EAP2023BD05, MDRBD032)",
+   "publisher": "IFRC and Bangladesh Red Crescent Society",
+   "year": 2023,
+   "url": "https://go-api.ifrc.org/api/DownloadFile/85142/EAP2023BD05_MDRBD032",
+   "batch": "2026-12-urban-heat-risk",
+   "checked": "passed"
+  },
+  {
+   "id": "uhr-go-bd032-fr",
+   "kind": "staged",
+   "title": "Bangladesh: Heatwave Early Action Protocol activation, final report (MDRBD032)",
+   "publisher": "IFRC and Bangladesh Red Crescent Society",
+   "year": 2025,
+   "url": "https://go-api.ifrc.org/api/DownloadFile/87646/MDRBD032eapafr",
+   "batch": "2026-12-urban-heat-risk",
+   "checked": "passed"
+  },
+  {
+   "id": "uhr-ij-ambest",
+   "kind": "staged",
+   "title": "Munich Re, Lloyd's Top List of 50 Largest Global Reinsurers: AM Best",
+   "publisher": "Insurance Journal",
+   "year": 2026,
+   "url": "https://www.insurancejournal.com/magazines/mag-features/2026/09/07/883948.htm",
+   "batch": "2026-12-urban-heat-risk",
+   "checked": "passed"
+  },
+  {
+   "id": "w3a-pagasa",
+   "kind": "staged",
+   "title": "DOST-PAGASA Launches iHeatMap: An Online Heat Index Monitoring Platform",
+   "publisher": "PAGASA (Department of Science and Technology), Philippines",
+   "year": 2025,
+   "url": "https://pagasa.dost.gov.ph/press-release/174",
+   "batch": "2026-12-heat-orgs-3a",
+   "checked": "passed"
+  }
+ ]
+}

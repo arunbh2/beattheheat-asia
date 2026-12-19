@@ -1,0 +1,53 @@
+{
+ "title": "N03 Unverified external reference",
+ "expect": {
+  "rule": "unverified",
+  "id": "fmap:fixture"
+ },
+ "add": {
+  "provisions": [
+   {
+    "id": "icft-p-fixture",
+    "framework": "icft-2026-12",
+    "sourceId": "icft-fw-2026",
+    "section": "0",
+    "printedPage": 1,
+    "pdfPage": 15,
+    "term": "words the source check never found in the framework",
+    "kind": "framework text"
+   }
+  ],
+  "fmaps": [
+   {
+    "id": "fmap:fixture",
+    "concept": "CS-C-000145",
+    "framework": "icft-2026-12",
+    "frameworkVersion": "First version (framework)",
+    "jurisdiction": "IN",
+    "activities": {},
+    "provisions": [
+     {
+      "id": "icft-p-fixture",
+      "locator": "section 0"
+     }
+    ],
+    "relationship": "hasPotentialFrameworkRelevance",
+    "assessment": "potentially relevant",
+    "officialClassification": null,
+    "interpretation": "Funder and Regulator roles stay Common Shade's; a framework user is a field on the framework record.",
+    "conditions": [
+     "Record the framework's users in the framework record, not as concepts."
+    ],
+    "evidenceRequired": [],
+    "unresolved": [
+     "The framework lists users; it does not assign them duties."
+    ],
+    "reviewerStatus": "not reviewed",
+    "reviewRef": null,
+    "lastReviewed": null,
+    "current": true,
+    "deltaClass": "E"
+   }
+  ]
+ }
+}

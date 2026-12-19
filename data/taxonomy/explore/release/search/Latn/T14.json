@@ -1,0 +1,86 @@
+{
+ "outcome": [
+  "CS-C-000197"
+ ],
+ "reduced": [
+  "CS-C-000198",
+  "CS-C-000204"
+ ],
+ "exposure": [
+  "CS-C-000198"
+ ],
+ "thermal": [
+  "CS-C-000199"
+ ],
+ "comfort": [
+  "CS-C-000199"
+ ],
+ "avoided": [
+  "CS-C-000200"
+ ],
+ "heat": [
+  "CS-C-000200"
+ ],
+ "illness": [
+  "CS-C-000200"
+ ],
+ "and": [
+  "CS-C-000200"
+ ],
+ "death": [
+  "CS-C-000200"
+ ],
+ "income": [
+  "CS-C-000201"
+ ],
+ "continuity": [
+  "CS-C-000201",
+  "CS-C-000202"
+ ],
+ "service": [
+  "CS-C-000202"
+ ],
+ "learning": [
+  "CS-C-000203"
+ ],
+ "condition": [
+  "CS-C-000203"
+ ],
+ "care": [
+  "CS-C-000204"
+ ],
+ "burden": [
+  "CS-C-000204"
+ ],
+ "time": [
+  "CS-C-000204"
+ ],
+ "saved": [
+  "CS-C-000204"
+ ],
+ "affordable": [
+  "CS-C-000205"
+ ],
+ "access": [
+  "CS-C-000205",
+  "CS-C-000207"
+ ],
+ "to": [
+  "CS-C-000205"
+ ],
+ "cooling": [
+  "CS-C-000205"
+ ],
+ "decision": [
+  "CS-C-000206"
+ ],
+ "making": [
+  "CS-C-000206"
+ ],
+ "agency": [
+  "CS-C-000206"
+ ],
+ "equitable": [
+  "CS-C-000207"
+ ]
+}

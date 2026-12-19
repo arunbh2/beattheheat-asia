@@ -1,0 +1,74 @@
+{
+ "_meta": {
+  "what": "Refinements the India framework delta suggests for approved concepts. Not applied: the approved text stays as approved under D-0013 until the owner re-approves.",
+  "decision": "D-0016 (proposed)"
+ },
+ "revisions": [
+  {
+   "id": "PR-001",
+   "concept": "CS-C-000181",
+   "field": "exclude",
+   "add": "A national taxonomy's adaptation objective or tier (a separate field, never this axis).",
+   "label": "Direct protection",
+   "status": "proposed",
+   "reason": "Phase 6.0A.1 delta (India's Climate Finance Taxonomy)",
+   "decision": "D-0016",
+   "applied": false
+  },
+  {
+   "id": "PR-002",
+   "concept": "CS-C-000182",
+   "field": "exclude",
+   "add": "The 'Enabling Activities' category of India's Climate Finance Taxonomy (an external category, mapped as related).",
+   "label": "Enabling capability",
+   "status": "proposed",
+   "reason": "Phase 6.0A.1 delta (India's Climate Finance Taxonomy)",
+   "decision": "D-0016",
+   "applied": false
+  },
+  {
+   "id": "PR-003",
+   "concept": "CS-C-000190",
+   "field": "exclude",
+   "add": "Technologies developed in the country through research and development.",
+   "label": "Community and local knowledge",
+   "status": "proposed",
+   "reason": "Phase 6.0A.1 delta (India's Climate Finance Taxonomy)",
+   "decision": "D-0016",
+   "applied": false
+  },
+  {
+   "id": "PR-004",
+   "concept": "CS-C-000105",
+   "field": "related",
+   "add": "CS-C-000235",
+   "label": "Keep services running",
+   "status": "proposed",
+   "reason": "Phase 6.0A.1 delta (India's Climate Finance Taxonomy)",
+   "decision": "D-0016",
+   "applied": false
+  },
+  {
+   "id": "PR-005",
+   "concept": "CS-C-000107",
+   "field": "exclude",
+   "add": "A lower physical exposure to heat (insurance and transfers do not lower exposure).",
+   "label": "Transfer residual risk",
+   "status": "proposed",
+   "reason": "Phase 6.0A.1 delta (India's Climate Finance Taxonomy)",
+   "decision": "D-0016",
+   "applied": false
+  },
+  {
+   "id": "PR-006",
+   "concept": "CS-C-000012",
+   "field": "nearMiss",
+   "add": "Waste heat recovery in energy-efficiency finance (an energy measure, not a heat hazard).",
+   "label": "Occupational process heat",
+   "status": "proposed",
+   "reason": "Phase 6.0A.1 delta (India's Climate Finance Taxonomy)",
+   "decision": "D-0016",
+   "applied": false
+  }
+ ]
+}

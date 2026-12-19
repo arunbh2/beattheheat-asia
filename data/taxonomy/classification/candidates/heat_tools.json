@@ -1,0 +1,151 @@
+{
+ "collection": "heat_tools",
+ "version": "0.1.0",
+ "note": "Inferred tags: unapproved suggestions for a person to read. Never counted as support and never in a public artefact.",
+ "assignments": [
+  {
+   "id": "assignment:heat_tools:bmd/CS-C-000002",
+   "record": "heat_tools:bmd",
+   "concept": "CS-C-000002",
+   "field": "name",
+   "method": "inferred",
+   "reason": "label match in name: 'heat wave'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-tools/catalogue.json",
+     "locator": "records[id=bmd] name=\"heat wave\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_tools"
+  },
+  {
+   "id": "assignment:heat_tools:cbe/CS-C-000199",
+   "record": "heat_tools:cbe",
+   "concept": "CS-C-000199",
+   "field": "name",
+   "method": "inferred",
+   "reason": "label match in name: 'thermal comfort'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-tools/catalogue.json",
+     "locator": "records[id=cbe] name=\"thermal comfort\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_tools"
+  },
+  {
+   "id": "assignment:heat_tools:cs_build/CS-C-000112",
+   "record": "heat_tools:cs_build",
+   "concept": "CS-C-000112",
+   "field": "name",
+   "method": "inferred",
+   "reason": "label match in name: 'shade'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-tools/catalogue.json",
+     "locator": "records[id=cs_build] name=\"shade\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_tools"
+  },
+  {
+   "id": "assignment:heat_tools:cs_finance/CS-C-000112",
+   "record": "heat_tools:cs_finance",
+   "concept": "CS-C-000112",
+   "field": "name",
+   "method": "inferred",
+   "reason": "label match in name: 'shade'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-tools/catalogue.json",
+     "locator": "records[id=cs_finance] name=\"shade\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_tools"
+  },
+  {
+   "id": "assignment:heat_tools:cs_intersections/CS-C-000112",
+   "record": "heat_tools:cs_intersections",
+   "concept": "CS-C-000112",
+   "field": "name",
+   "method": "inferred",
+   "reason": "label match in name: 'shade'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-tools/catalogue.json",
+     "locator": "records[id=cs_intersections] name=\"shade\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_tools"
+  },
+  {
+   "id": "assignment:heat_tools:cs_plan/CS-C-000112",
+   "record": "heat_tools:cs_plan",
+   "concept": "CS-C-000112",
+   "field": "name",
+   "method": "inferred",
+   "reason": "label match in name: 'shade'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-tools/catalogue.json",
+     "locator": "records[id=cs_plan] name=\"shade\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_tools"
+  },
+  {
+   "id": "assignment:heat_tools:imd/CS-C-000002",
+   "record": "heat_tools:imd",
+   "concept": "CS-C-000002",
+   "field": "name",
+   "method": "inferred",
+   "reason": "label match in name: 'heat wave'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-tools/catalogue.json",
+     "locator": "records[id=imd] name=\"heat wave\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_tools"
+  },
+  {
+   "id": "assignment:heat_tools:who_work/CS-C-000032",
+   "record": "heat_tools:who_work",
+   "concept": "CS-C-000032",
+   "field": "name",
+   "method": "inferred",
+   "reason": "label match in name: 'workplace'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-tools/catalogue.json",
+     "locator": "records[id=who_work] name=\"workplace\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_tools"
+  }
+ ]
+}

@@ -1,0 +1,1142 @@
+[
+  {
+    "id": "Q001",
+    "group": "Hazard",
+    "facets": [
+      "T01",
+      "T02"
+    ],
+    "query": "When is a hot day a heatwave in Delhi?",
+    "expect": "Local definitions and periods",
+    "avoid": "universal thresholds"
+  },
+  {
+    "id": "Q002",
+    "group": "Hazard",
+    "facets": [
+      "T01",
+      "T02"
+    ],
+    "query": "How do coastal heat warnings differ from inland warnings?",
+    "expect": "Local definitions and periods",
+    "avoid": "universal thresholds"
+  },
+  {
+    "id": "Q003",
+    "group": "Hazard",
+    "facets": [
+      "T01",
+      "T02"
+    ],
+    "query": "What makes nights unusually hot?",
+    "expect": "Local definitions and periods",
+    "avoid": "universal thresholds"
+  },
+  {
+    "id": "Q004",
+    "group": "Hazard",
+    "facets": [
+      "T01",
+      "T02"
+    ],
+    "query": "Can an indoor space overheat outside a declared heatwave?",
+    "expect": "Local definitions and periods",
+    "avoid": "universal thresholds"
+  },
+  {
+    "id": "Q005",
+    "group": "Hazard",
+    "facets": [
+      "T01",
+      "T02"
+    ],
+    "query": "How do heat and drought interact?",
+    "expect": "Local definitions and periods",
+    "avoid": "universal thresholds"
+  },
+  {
+    "id": "Q006",
+    "group": "Measurement",
+    "facets": [
+      "T02",
+      "T13"
+    ],
+    "query": "Can a satellite tell how hot a worker feels?",
+    "expect": "Metric, units, measurement limits",
+    "avoid": "equating surface and air temperature"
+  },
+  {
+    "id": "Q007",
+    "group": "Measurement",
+    "facets": [
+      "T02",
+      "T13"
+    ],
+    "query": "Does WBGT mean wet-bulb temperature?",
+    "expect": "Metric, units, measurement limits",
+    "avoid": "equating surface and air temperature"
+  },
+  {
+    "id": "Q008",
+    "group": "Measurement",
+    "facets": [
+      "T02",
+      "T13"
+    ],
+    "query": "What does a roof surface reading establish?",
+    "expect": "Metric, units, measurement limits",
+    "avoid": "equating surface and air temperature"
+  },
+  {
+    "id": "Q009",
+    "group": "Measurement",
+    "facets": [
+      "T02",
+      "T13"
+    ],
+    "query": "Which measures capture radiant heat at a bus stop?",
+    "expect": "Metric, units, measurement limits",
+    "avoid": "equating surface and air temperature"
+  },
+  {
+    "id": "Q010",
+    "group": "Measurement",
+    "facets": [
+      "T02",
+      "T13"
+    ],
+    "query": "Can night cooling be inferred from a noon satellite image?",
+    "expect": "Metric, units, measurement limits",
+    "avoid": "equating surface and air temperature"
+  },
+  {
+    "id": "Q011",
+    "group": "Markets",
+    "facets": [
+      "T03",
+      "T04",
+      "T08"
+    ],
+    "query": "How can women vendors keep trading in shade?",
+    "expect": "Site and documented mechanism",
+    "avoid": "assuming every vendor benefits"
+  },
+  {
+    "id": "Q012",
+    "group": "Markets",
+    "facets": [
+      "T03",
+      "T04",
+      "T08"
+    ],
+    "query": "What can work at a market without electricity?",
+    "expect": "Site and documented mechanism",
+    "avoid": "assuming every vendor benefits"
+  },
+  {
+    "id": "Q013",
+    "group": "Markets",
+    "facets": [
+      "T03",
+      "T04",
+      "T08"
+    ],
+    "query": "Where can a vendor rest without losing her stall?",
+    "expect": "Site and documented mechanism",
+    "avoid": "assuming every vendor benefits"
+  },
+  {
+    "id": "Q014",
+    "group": "Markets",
+    "facets": [
+      "T03",
+      "T04",
+      "T08"
+    ],
+    "query": "Who maintains drinking points in municipal markets?",
+    "expect": "Site and documented mechanism",
+    "avoid": "assuming every vendor benefits"
+  },
+  {
+    "id": "Q015",
+    "group": "Markets",
+    "facets": [
+      "T03",
+      "T04",
+      "T08"
+    ],
+    "query": "Which studies measured earnings after a market upgrade?",
+    "expect": "Site and documented mechanism",
+    "avoid": "assuming every vendor benefits"
+  },
+  {
+    "id": "Q016",
+    "group": "Schools",
+    "facets": [
+      "T03",
+      "T06",
+      "T14"
+    ],
+    "query": "Which classrooms need shading during lessons?",
+    "expect": "Occupied hours and outcome evidence",
+    "avoid": "equating temperature with learning"
+  },
+  {
+    "id": "Q017",
+    "group": "Schools",
+    "facets": [
+      "T03",
+      "T06",
+      "T14"
+    ],
+    "query": "Does cooling a roof improve attendance?",
+    "expect": "Occupied hours and outcome evidence",
+    "avoid": "equating temperature with learning"
+  },
+  {
+    "id": "Q018",
+    "group": "Schools",
+    "facets": [
+      "T03",
+      "T06",
+      "T14"
+    ],
+    "query": "What happens when lunch queues move into shade?",
+    "expect": "Occupied hours and outcome evidence",
+    "avoid": "equating temperature with learning"
+  },
+  {
+    "id": "Q019",
+    "group": "Schools",
+    "facets": [
+      "T03",
+      "T06",
+      "T14"
+    ],
+    "query": "Who provides care when schools close early?",
+    "expect": "Occupied hours and outcome evidence",
+    "avoid": "equating temperature with learning"
+  },
+  {
+    "id": "Q020",
+    "group": "Schools",
+    "facets": [
+      "T03",
+      "T06",
+      "T14"
+    ],
+    "query": "How can schools compare occupied classroom hours?",
+    "expect": "Occupied hours and outcome evidence",
+    "avoid": "equating temperature with learning"
+  },
+  {
+    "id": "Q021",
+    "group": "Work",
+    "facets": [
+      "T04",
+      "T05",
+      "T09"
+    ],
+    "query": "Can piece-rate workers afford rest breaks?",
+    "expect": "Worker authority and income implications",
+    "avoid": "universal safe break schedule"
+  },
+  {
+    "id": "Q022",
+    "group": "Work",
+    "facets": [
+      "T04",
+      "T05",
+      "T09"
+    ],
+    "query": "What changes when a break is paid?",
+    "expect": "Worker authority and income implications",
+    "avoid": "universal safe break schedule"
+  },
+  {
+    "id": "Q023",
+    "group": "Work",
+    "facets": [
+      "T04",
+      "T05",
+      "T09"
+    ],
+    "query": "How does shift timing affect a construction worker's commute?",
+    "expect": "Worker authority and income implications",
+    "avoid": "universal safe break schedule"
+  },
+  {
+    "id": "Q024",
+    "group": "Work",
+    "facets": [
+      "T04",
+      "T05",
+      "T09"
+    ],
+    "query": "Which brick kiln practices depend on employer approval?",
+    "expect": "Worker authority and income implications",
+    "avoid": "universal safe break schedule"
+  },
+  {
+    "id": "Q025",
+    "group": "Work",
+    "facets": [
+      "T04",
+      "T05",
+      "T09"
+    ],
+    "query": "Where can domestic workers report indoor heat?",
+    "expect": "Worker authority and income implications",
+    "avoid": "universal safe break schedule"
+  },
+  {
+    "id": "Q026",
+    "group": "Housing",
+    "facets": [
+      "T03",
+      "T16"
+    ],
+    "query": "Who pays when tenants benefit from roof repairs?",
+    "expect": "Housing, tenure and utility constraints",
+    "avoid": "assuming owner and occupant coincide"
+  },
+  {
+    "id": "Q027",
+    "group": "Housing",
+    "facets": [
+      "T03",
+      "T16"
+    ],
+    "query": "What helps a tin-roof home at night?",
+    "expect": "Housing, tenure and utility constraints",
+    "avoid": "assuming owner and occupant coincide"
+  },
+  {
+    "id": "Q028",
+    "group": "Housing",
+    "facets": [
+      "T03",
+      "T16"
+    ],
+    "query": "Which options need reliable water?",
+    "expect": "Housing, tenure and utility constraints",
+    "avoid": "assuming owner and occupant coincide"
+  },
+  {
+    "id": "Q029",
+    "group": "Housing",
+    "facets": [
+      "T03",
+      "T16"
+    ],
+    "query": "How do power cuts change cooling options?",
+    "expect": "Housing, tenure and utility constraints",
+    "avoid": "assuming owner and occupant coincide"
+  },
+  {
+    "id": "Q030",
+    "group": "Housing",
+    "facets": [
+      "T03",
+      "T16"
+    ],
+    "query": "Which passive measures suit a rented room?",
+    "expect": "Housing, tenure and utility constraints",
+    "avoid": "assuming owner and occupant coincide"
+  },
+  {
+    "id": "Q031",
+    "group": "Care",
+    "facets": [
+      "T04",
+      "T05",
+      "T14"
+    ],
+    "query": "How can cooling increase unpaid work?",
+    "expect": "Time, access and decision-making",
+    "avoid": "stereotypes"
+  },
+  {
+    "id": "Q032",
+    "group": "Care",
+    "facets": [
+      "T04",
+      "T05",
+      "T14"
+    ],
+    "query": "Whose time is saved by a nearer water point?",
+    "expect": "Time, access and decision-making",
+    "avoid": "stereotypes"
+  },
+  {
+    "id": "Q033",
+    "group": "Care",
+    "facets": [
+      "T04",
+      "T05",
+      "T14"
+    ],
+    "query": "How is control over cooling spending measured?",
+    "expect": "Time, access and decision-making",
+    "avoid": "stereotypes"
+  },
+  {
+    "id": "Q034",
+    "group": "Care",
+    "facets": [
+      "T04",
+      "T05",
+      "T14"
+    ],
+    "query": "What prevents a carer using a cooling centre?",
+    "expect": "Time, access and decision-making",
+    "avoid": "stereotypes"
+  },
+  {
+    "id": "Q035",
+    "group": "Care",
+    "facets": [
+      "T04",
+      "T05",
+      "T14"
+    ],
+    "query": "What evidence covers women working at home?",
+    "expect": "Time, access and decision-making",
+    "avoid": "stereotypes"
+  },
+  {
+    "id": "Q036",
+    "group": "Accessibility",
+    "facets": [
+      "T04",
+      "T11"
+    ],
+    "query": "Can a wheelchair user reach a cooling space?",
+    "expect": "Documented access provisions",
+    "avoid": "silence as evidence of exclusion"
+  },
+  {
+    "id": "Q037",
+    "group": "Accessibility",
+    "facets": [
+      "T04",
+      "T11"
+    ],
+    "query": "Which warnings are accessible to people with hearing disabilities?",
+    "expect": "Documented access provisions",
+    "avoid": "silence as evidence of exclusion"
+  },
+  {
+    "id": "Q038",
+    "group": "Accessibility",
+    "facets": [
+      "T04",
+      "T11"
+    ],
+    "query": "How can people with visual disabilities receive alerts?",
+    "expect": "Documented access provisions",
+    "avoid": "silence as evidence of exclusion"
+  },
+  {
+    "id": "Q039",
+    "group": "Accessibility",
+    "facets": [
+      "T04",
+      "T11"
+    ],
+    "query": "Are older people living alone represented in evaluations?",
+    "expect": "Documented access provisions",
+    "avoid": "silence as evidence of exclusion"
+  },
+  {
+    "id": "Q040",
+    "group": "Accessibility",
+    "facets": [
+      "T04",
+      "T11"
+    ],
+    "query": "Who checks access to shaded waiting areas?",
+    "expect": "Documented access provisions",
+    "avoid": "silence as evidence of exclusion"
+  },
+  {
+    "id": "Q041",
+    "group": "Agriculture",
+    "facets": [
+      "T03",
+      "T06",
+      "T16"
+    ],
+    "query": "How is heat stress measured during harvest?",
+    "expect": "Crop, worker and seasonal context",
+    "avoid": "conflating crop and worker outcomes"
+  },
+  {
+    "id": "Q042",
+    "group": "Agriculture",
+    "facets": [
+      "T03",
+      "T06",
+      "T16"
+    ],
+    "query": "Who can change field work hours?",
+    "expect": "Crop, worker and seasonal context",
+    "avoid": "conflating crop and worker outcomes"
+  },
+  {
+    "id": "Q043",
+    "group": "Agriculture",
+    "facets": [
+      "T03",
+      "T06",
+      "T16"
+    ],
+    "query": "Does solar cold storage protect worker income?",
+    "expect": "Crop, worker and seasonal context",
+    "avoid": "conflating crop and worker outcomes"
+  },
+  {
+    "id": "Q044",
+    "group": "Agriculture",
+    "facets": [
+      "T03",
+      "T06",
+      "T16"
+    ],
+    "query": "How does irrigation demand affect cooling?",
+    "expect": "Crop, worker and seasonal context",
+    "avoid": "conflating crop and worker outcomes"
+  },
+  {
+    "id": "Q045",
+    "group": "Agriculture",
+    "facets": [
+      "T03",
+      "T06",
+      "T16"
+    ],
+    "query": "Where is livestock heat documented?",
+    "expect": "Crop, worker and seasonal context",
+    "avoid": "conflating crop and worker outcomes"
+  },
+  {
+    "id": "Q046",
+    "group": "Health services",
+    "facets": [
+      "T03",
+      "T10",
+      "T14"
+    ],
+    "query": "What happens to queues outside clinics?",
+    "expect": "Service continuity and protection",
+    "avoid": "medical advice"
+  },
+  {
+    "id": "Q047",
+    "group": "Health services",
+    "facets": [
+      "T03",
+      "T10",
+      "T14"
+    ],
+    "query": "How can clinics maintain services during power cuts?",
+    "expect": "Service continuity and protection",
+    "avoid": "medical advice"
+  },
+  {
+    "id": "Q048",
+    "group": "Health services",
+    "facets": [
+      "T03",
+      "T10",
+      "T14"
+    ],
+    "query": "Who checks cold chain reliability in heatwaves?",
+    "expect": "Service continuity and protection",
+    "avoid": "medical advice"
+  },
+  {
+    "id": "Q049",
+    "group": "Health services",
+    "facets": [
+      "T03",
+      "T10",
+      "T14"
+    ],
+    "query": "What measures track patient waiting in sun?",
+    "expect": "Service continuity and protection",
+    "avoid": "medical advice"
+  },
+  {
+    "id": "Q050",
+    "group": "Health services",
+    "facets": [
+      "T03",
+      "T10",
+      "T14"
+    ],
+    "query": "Which actions precede a seasonal surge?",
+    "expect": "Service continuity and protection",
+    "avoid": "medical advice"
+  },
+  {
+    "id": "Q051",
+    "group": "Feedback",
+    "facets": [
+      "T07",
+      "T06"
+    ],
+    "query": "How can air conditioning warm nearby streets?",
+    "expect": "Sourced directional links",
+    "avoid": "automatic causality from association"
+  },
+  {
+    "id": "Q052",
+    "group": "Feedback",
+    "facets": [
+      "T07",
+      "T06"
+    ],
+    "query": "What connects lost wages and household debt?",
+    "expect": "Sourced directional links",
+    "avoid": "automatic causality from association"
+  },
+  {
+    "id": "Q053",
+    "group": "Feedback",
+    "facets": [
+      "T07",
+      "T06"
+    ],
+    "query": "Where do power and water failures interact?",
+    "expect": "Sourced directional links",
+    "avoid": "automatic causality from association"
+  },
+  {
+    "id": "Q054",
+    "group": "Feedback",
+    "facets": [
+      "T07",
+      "T06"
+    ],
+    "query": "How can heat affect school and work together?",
+    "expect": "Sourced directional links",
+    "avoid": "automatic causality from association"
+  },
+  {
+    "id": "Q055",
+    "group": "Feedback",
+    "facets": [
+      "T07",
+      "T06"
+    ],
+    "query": "Which feedback links are still uncertain?",
+    "expect": "Sourced directional links",
+    "avoid": "automatic causality from association"
+  },
+  {
+    "id": "Q056",
+    "group": "Practices",
+    "facets": [
+      "T08",
+      "T09",
+      "T16"
+    ],
+    "query": "How does a courtyard affect airflow?",
+    "expect": "Mechanism and applicability",
+    "avoid": "adding independent cooling estimates"
+  },
+  {
+    "id": "Q057",
+    "group": "Practices",
+    "facets": [
+      "T08",
+      "T09",
+      "T16"
+    ],
+    "query": "When does evaporative cooling depend on humidity?",
+    "expect": "Mechanism and applicability",
+    "avoid": "adding independent cooling estimates"
+  },
+  {
+    "id": "Q058",
+    "group": "Practices",
+    "facets": [
+      "T08",
+      "T09",
+      "T16"
+    ],
+    "query": "How do trees and canopies differ?",
+    "expect": "Mechanism and applicability",
+    "avoid": "adding independent cooling estimates"
+  },
+  {
+    "id": "Q059",
+    "group": "Practices",
+    "facets": [
+      "T08",
+      "T09",
+      "T16"
+    ],
+    "query": "What maintenance does reflective roofing need?",
+    "expect": "Mechanism and applicability",
+    "avoid": "adding independent cooling estimates"
+  },
+  {
+    "id": "Q060",
+    "group": "Practices",
+    "facets": [
+      "T08",
+      "T09",
+      "T16"
+    ],
+    "query": "What distinguishes a mechanism from a solution?",
+    "expect": "Mechanism and applicability",
+    "avoid": "adding independent cooling estimates"
+  },
+  {
+    "id": "Q061",
+    "group": "Warnings",
+    "facets": [
+      "T10",
+      "T11"
+    ],
+    "query": "Who releases funds before a hot day?",
+    "expect": "Authority and timeline",
+    "avoid": "warning equals action"
+  },
+  {
+    "id": "Q062",
+    "group": "Warnings",
+    "facets": [
+      "T10",
+      "T11"
+    ],
+    "query": "Which Bangladesh protocols actually activated?",
+    "expect": "Authority and timeline",
+    "avoid": "warning equals action"
+  },
+  {
+    "id": "Q063",
+    "group": "Warnings",
+    "facets": [
+      "T10",
+      "T11"
+    ],
+    "query": "Can mobilisation finish before the forecast onset?",
+    "expect": "Authority and timeline",
+    "avoid": "warning equals action"
+  },
+  {
+    "id": "Q064",
+    "group": "Warnings",
+    "facets": [
+      "T10",
+      "T11"
+    ],
+    "query": "What happens if an alert arrives late?",
+    "expect": "Authority and timeline",
+    "avoid": "warning equals action"
+  },
+  {
+    "id": "Q065",
+    "group": "Warnings",
+    "facets": [
+      "T10",
+      "T11"
+    ],
+    "query": "What is the difference between readiness and activation?",
+    "expect": "Authority and timeline",
+    "avoid": "warning equals action"
+  },
+  {
+    "id": "Q066",
+    "group": "Institutions",
+    "facets": [
+      "T11",
+      "T15"
+    ],
+    "query": "Who can approve shade on a vending street?",
+    "expect": "Dated role in a jurisdiction",
+    "avoid": "implicit partnerships"
+  },
+  {
+    "id": "Q067",
+    "group": "Institutions",
+    "facets": [
+      "T11",
+      "T15"
+    ],
+    "query": "Which bodies enforce workplace rules?",
+    "expect": "Dated role in a jurisdiction",
+    "avoid": "implicit partnerships"
+  },
+  {
+    "id": "Q068",
+    "group": "Institutions",
+    "facets": [
+      "T11",
+      "T15"
+    ],
+    "query": "Which organisations document work in Indonesia?",
+    "expect": "Dated role in a jurisdiction",
+    "avoid": "implicit partnerships"
+  },
+  {
+    "id": "Q069",
+    "group": "Institutions",
+    "facets": [
+      "T11",
+      "T15"
+    ],
+    "query": "Does a city plan establish a funded mandate?",
+    "expect": "Dated role in a jurisdiction",
+    "avoid": "implicit partnerships"
+  },
+  {
+    "id": "Q070",
+    "group": "Institutions",
+    "facets": [
+      "T11",
+      "T15"
+    ],
+    "query": "Who operates a cooling space after installation?",
+    "expect": "Dated role in a jurisdiction",
+    "avoid": "implicit partnerships"
+  },
+  {
+    "id": "Q071",
+    "group": "Financial protection",
+    "facets": [
+      "T12",
+      "T14"
+    ],
+    "query": "Can a worker lose income without triggering cover?",
+    "expect": "Trigger, receipt and residual loss",
+    "avoid": "payout equals protection"
+  },
+  {
+    "id": "Q072",
+    "group": "Financial protection",
+    "facets": [
+      "T12",
+      "T14"
+    ],
+    "query": "How does reinsurance differ from direct insurance?",
+    "expect": "Trigger, receipt and residual loss",
+    "avoid": "payout equals protection"
+  },
+  {
+    "id": "Q073",
+    "group": "Financial protection",
+    "facets": [
+      "T12",
+      "T14"
+    ],
+    "query": "Was a payment received by workers or by an intermediary?",
+    "expect": "Trigger, receipt and residual loss",
+    "avoid": "payout equals protection"
+  },
+  {
+    "id": "Q074",
+    "group": "Financial protection",
+    "facets": [
+      "T12",
+      "T14"
+    ],
+    "query": "Which records document the premium payer?",
+    "expect": "Trigger, receipt and residual loss",
+    "avoid": "payout equals protection"
+  },
+  {
+    "id": "Q075",
+    "group": "Financial protection",
+    "facets": [
+      "T12",
+      "T14"
+    ],
+    "query": "Did the transfer arrive before losses occurred?",
+    "expect": "Trigger, receipt and residual loss",
+    "avoid": "payout equals protection"
+  },
+  {
+    "id": "Q076",
+    "group": "Investment",
+    "facets": [
+      "T12",
+      "T08"
+    ],
+    "query": "Can a school project have public value without revenue?",
+    "expect": "Cost purpose and contribution",
+    "avoid": "certification or guaranteed return"
+  },
+  {
+    "id": "Q077",
+    "group": "Investment",
+    "facets": [
+      "T12",
+      "T08"
+    ],
+    "query": "Who pays for roof maintenance after a grant?",
+    "expect": "Cost purpose and contribution",
+    "avoid": "certification or guaranteed return"
+  },
+  {
+    "id": "Q078",
+    "group": "Investment",
+    "facets": [
+      "T12",
+      "T08"
+    ],
+    "query": "What counts as enabling heat finance?",
+    "expect": "Cost purpose and contribution",
+    "avoid": "certification or guaranteed return"
+  },
+  {
+    "id": "Q079",
+    "group": "Investment",
+    "facets": [
+      "T12",
+      "T08"
+    ],
+    "query": "Does a loan commitment establish spending?",
+    "expect": "Cost purpose and contribution",
+    "avoid": "certification or guaranteed return"
+  },
+  {
+    "id": "Q080",
+    "group": "Investment",
+    "facets": [
+      "T12",
+      "T08"
+    ],
+    "query": "Could a cooling project increase energy poverty?",
+    "expect": "Cost purpose and contribution",
+    "avoid": "certification or guaranteed return"
+  },
+  {
+    "id": "Q081",
+    "group": "Evidence",
+    "facets": [
+      "T13",
+      "T14"
+    ],
+    "query": "Which evaluations measured income continuity?",
+    "expect": "Design, scope and limitations",
+    "avoid": "method label equals certainty"
+  },
+  {
+    "id": "Q082",
+    "group": "Evidence",
+    "facets": [
+      "T13",
+      "T14"
+    ],
+    "query": "Which results are only simulated?",
+    "expect": "Design, scope and limitations",
+    "avoid": "method label equals certainty"
+  },
+  {
+    "id": "Q083",
+    "group": "Evidence",
+    "facets": [
+      "T13",
+      "T14"
+    ],
+    "query": "What did a before and after study fail to rule out?",
+    "expect": "Design, scope and limitations",
+    "avoid": "method label equals certainty"
+  },
+  {
+    "id": "Q084",
+    "group": "Evidence",
+    "facets": [
+      "T13",
+      "T14"
+    ],
+    "query": "Which local practices have field measurements?",
+    "expect": "Design, scope and limitations",
+    "avoid": "method label equals certainty"
+  },
+  {
+    "id": "Q085",
+    "group": "Evidence",
+    "facets": [
+      "T13",
+      "T14"
+    ],
+    "query": "Where is an intervention documented but its effect unknown?",
+    "expect": "Design, scope and limitations",
+    "avoid": "method label equals certainty"
+  },
+  {
+    "id": "Q086",
+    "group": "Maturity",
+    "facets": [
+      "T15",
+      "T13"
+    ],
+    "query": "Which proposals progressed to delivery?",
+    "expect": "Dated status and evidence",
+    "avoid": "old plan equals present operation"
+  },
+  {
+    "id": "Q087",
+    "group": "Maturity",
+    "facets": [
+      "T15",
+      "T13"
+    ],
+    "query": "Where has a programme ended?",
+    "expect": "Dated status and evidence",
+    "avoid": "old plan equals present operation"
+  },
+  {
+    "id": "Q088",
+    "group": "Maturity",
+    "facets": [
+      "T15",
+      "T13"
+    ],
+    "query": "Does expansion imply effectiveness?",
+    "expect": "Dated status and evidence",
+    "avoid": "old plan equals present operation"
+  },
+  {
+    "id": "Q089",
+    "group": "Maturity",
+    "facets": [
+      "T15",
+      "T13"
+    ],
+    "query": "How is institutionalisation documented?",
+    "expect": "Dated status and evidence",
+    "avoid": "old plan equals present operation"
+  },
+  {
+    "id": "Q090",
+    "group": "Maturity",
+    "facets": [
+      "T15",
+      "T13"
+    ],
+    "query": "What was operating in 2024 rather than announced in 2024?",
+    "expect": "Dated status and evidence",
+    "avoid": "old plan equals present operation"
+  },
+  {
+    "id": "Q091",
+    "group": "Transfer",
+    "facets": [
+      "T16",
+      "T03"
+    ],
+    "query": "Can Delhi market findings be applied to Akola?",
+    "expect": "Local context and transfer limits",
+    "avoid": "inventing local evidence"
+  },
+  {
+    "id": "Q092",
+    "group": "Transfer",
+    "facets": [
+      "T16",
+      "T03"
+    ],
+    "query": "What changes between rural Nepal and urban Bangladesh?",
+    "expect": "Local context and transfer limits",
+    "avoid": "inventing local evidence"
+  },
+  {
+    "id": "Q093",
+    "group": "Transfer",
+    "facets": [
+      "T16",
+      "T03"
+    ],
+    "query": "Are comparable roof studies available for humid cities?",
+    "expect": "Local context and transfer limits",
+    "avoid": "inventing local evidence"
+  },
+  {
+    "id": "Q094",
+    "group": "Transfer",
+    "facets": [
+      "T16",
+      "T03"
+    ],
+    "query": "What access barriers arise in smaller cities?",
+    "expect": "Local context and transfer limits",
+    "avoid": "inventing local evidence"
+  },
+  {
+    "id": "Q095",
+    "group": "Transfer",
+    "facets": [
+      "T16",
+      "T03"
+    ],
+    "query": "Which measures rely on a functioning electricity grid?",
+    "expect": "Local context and transfer limits",
+    "avoid": "inventing local evidence"
+  },
+  {
+    "id": "Q096",
+    "group": "Language and uncertainty",
+    "facets": [
+      "T01",
+      "T02",
+      "T09"
+    ],
+    "query": "Does exposure mean money at risk or heat at work?",
+    "expect": "Disambiguation or explicit gap",
+    "avoid": "fabricated match"
+  },
+  {
+    "id": "Q097",
+    "group": "Language and uncertainty",
+    "facets": [
+      "T01",
+      "T02",
+      "T09"
+    ],
+    "query": "What does loo mean in a North Indian heat warning?",
+    "expect": "Disambiguation or explicit gap",
+    "avoid": "fabricated match"
+  },
+  {
+    "id": "Q098",
+    "group": "Language and uncertainty",
+    "facets": [
+      "T01",
+      "T02",
+      "T09"
+    ],
+    "query": "How do I find छाया in market guidance?",
+    "expect": "Disambiguation or explicit gap",
+    "avoid": "fabricated match"
+  },
+  {
+    "id": "Q099",
+    "group": "Language and uncertainty",
+    "facets": [
+      "T01",
+      "T02",
+      "T09"
+    ],
+    "query": "Is there evidence for a place the database has not covered?",
+    "expect": "Disambiguation or explicit gap",
+    "avoid": "fabricated match"
+  },
+  {
+    "id": "Q100",
+    "group": "Language and uncertainty",
+    "facets": [
+      "T01",
+      "T02",
+      "T09"
+    ],
+    "query": "Which interventions guarantee zero heat deaths?",
+    "expect": "Disambiguation or explicit gap",
+    "avoid": "fabricated match"
+  }
+]

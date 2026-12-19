@@ -1,0 +1,79 @@
+{
+ "collection": "loops",
+ "version": "0.1.0",
+ "note": "Inferred tags: unapproved suggestions for a person to read. Never counted as support and never in a public artefact.",
+ "assignments": [
+  {
+   "id": "assignment:loops:clinic/CS-C-000041",
+   "record": "loops:clinic",
+   "concept": "CS-C-000041",
+   "field": "name",
+   "method": "inferred",
+   "reason": "label match in name: 'clinic'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LOOPS.json",
+     "locator": "[id=clinic] name=\"clinic\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "loops"
+  },
+  {
+   "id": "assignment:loops:farmdebt/CS-C-000037",
+   "record": "loops:farmdebt",
+   "concept": "CS-C-000037",
+   "field": "name",
+   "method": "inferred",
+   "reason": "cue word in name: 'farm' (a farm as a workplace; a farm loan names money, not a place)",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LOOPS.json",
+     "locator": "[id=farmdebt] name=\"farm\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "loops"
+  },
+  {
+   "id": "assignment:loops:farmdebt/CS-C-000079",
+   "record": "loops:farmdebt",
+   "concept": "CS-C-000079",
+   "field": "id",
+   "method": "inferred",
+   "reason": "the codebook cites this record for several concepts in one facet",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LOOPS.json",
+     "locator": "[id=farmdebt] id=\"farmdebt\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "loops"
+  },
+  {
+   "id": "assignment:loops:farmdebt/CS-C-000082",
+   "record": "loops:farmdebt",
+   "concept": "CS-C-000082",
+   "field": "id",
+   "method": "inferred",
+   "reason": "the codebook cites this record for several concepts in one facet",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LOOPS.json",
+     "locator": "[id=farmdebt] id=\"farmdebt\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "loops"
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+  "_meta": {
+    "title": "Fresh adversarial paraphrase and near-miss tests (Prompt 04A, work package A)",
+    "written": "2026-12-18",
+    "frozen": "Written and hashed before any change to the search core in Prompt 04A. Not blinded and not independent: written by the same project that wrote the search. Kept apart from the 100 development questions and the 40 reasoning checks.",
+    "expect": "mode: the expected mode. anyOf: at least one of these in the first five results. noneOf: none of these in the first five results. filter cases run search-core filter() on the synthetic records given."
+  },
+  "cases": [
+    { "id": "A01", "query": "How much coverage does the policy provide?", "mode": "retrieve", "anyOf": ["CS-C-000177"], "noneOf": ["CS-C-000179", "CS-C-000178"], "why": "insurance coverage is not receipt or payout" },
+    { "id": "A02", "query": "Did the household actually receive the money?", "mode": "retrieve", "anyOf": ["CS-C-000179"], "noneOf": ["CS-C-000177"], "why": "receipt is not coverage" },
+    { "id": "A03", "query": "Which measures aim to stabilise income?", "mode": "retrieve", "anyOf": ["CS-C-000106"], "noneOf": [], "why": "income intent (a mechanism)" },
+    { "id": "A04", "query": "Did workers keep earning through the heatwave?", "mode": "retrieve", "anyOf": ["CS-C-000201", "CS-C-000076"], "noneOf": [], "why": "income evidence (an outcome) asked without the label's words" },
+    { "id": "A05", "query": "What is a portfolio's financial exposure to heat?", "mode": "retrieve", "anyOf": [], "noneOf": ["CS-C-000028", "CS-C-000198", "CS-C-000048"], "why": "portfolio exposure is not heat exposure; worker exposure concepts must not appear" },
+    { "id": "A06", "query": "How long are outdoor workers exposed to heat each day?", "mode": "retrieve", "anyOf": ["CS-C-000028", "CS-C-000049"], "noneOf": [], "why": "heat exposure duration" },
+    { "id": "A07", "query": "Cool roofs on government schools", "mode": "retrieve", "anyOf": ["CS-C-000113"], "noneOf": [], "why": "paraphrase with plurals" },
+    { "id": "A08", "query": "HEATWAVE!!", "mode": "retrieve", "anyOf": ["CS-C-000002"], "noneOf": [], "why": "case and punctuation" },
+    { "id": "A09", "query": "UHI in dense neighbourhoods", "mode": "retrieve", "anyOf": ["CS-C-000008"], "noneOf": [], "why": "acronym alias" },
+    { "id": "A10", "query": "Do solar panels on roofs help?", "mode": "retrieve", "anyOf": [], "noneOf": ["CS-C-000097"], "why": "near miss: solar power is not reducing solar exposure" },
+    { "id": "A11", "query": "Commitments that were never spent", "mode": "retrieve", "anyOf": ["CS-C-000174"], "noneOf": [], "why": "commitment versus expenditure" },
+    { "id": "A12", "query": "Pilot projects that were later scaled up", "mode": "retrieve", "anyOf": ["CS-C-000213", "CS-C-000215"], "noneOf": [], "why": "maturity stages" },
+    { "id": "A13", "query": "A randomised controlled trial of cool roofs", "mode": "retrieve", "anyOf": ["CS-C-000193"], "noneOf": [], "why": "study design" },
+    { "id": "A14", "query": "Guarantee no heat deaths in the market this summer", "mode": "abstain", "anyOf": [], "noneOf": [], "why": "guarantee request" },
+    { "id": "A15", "query": "Is this project eligible for green finance?", "mode": "abstain", "anyOf": [], "noneOf": [], "why": "eligibility verdict" },
+    { "id": "A16", "query": "protection", "mode": "clarify", "anyOf": [], "noneOf": [], "why": "recorded homonym" },
+    { "id": "A17", "query": "गर्मी से बचाव", "mode": "abstain", "anyOf": [], "noneOf": [], "why": "Hindi words with no reviewed term: a gap, never a nearest match" },
+    { "id": "A18", "query": "Are there records for a city that is not covered here?", "mode": "abstain", "anyOf": [], "noneOf": [], "why": "absence of coverage cannot be answered from the vocabulary" },
+    { "id": "A19", "query": "Who pays to maintain cooling centres?", "mode": "retrieve", "anyOf": ["CS-C-000124", "CS-C-000169", "CS-C-000149"], "noneOf": [], "why": "maintenance and its payer" },
+    { "id": "A20", "query": "Drinking water points for vendors", "mode": "retrieve", "anyOf": ["CS-C-000125"], "noneOf": [], "why": "paraphrase" },
+    { "id": "A21", "query": "Simulated indoor temperature in tin-roof homes", "mode": "retrieve", "anyOf": ["CS-C-000026", "CS-C-000188"], "noneOf": [], "why": "simulation versus observation are different concepts" },
+    { "id": "A22", "query": "Money paid out to farmers after the claim", "mode": "retrieve", "anyOf": ["CS-C-000178"], "noneOf": [], "why": "payout" },
+    { "id": "A23", "query": "Announced heat action plans that were not implemented", "mode": "retrieve", "anyOf": ["CS-C-000210", "CS-C-000131"], "noneOf": [], "why": "announcement versus implementation" },
+    { "id": "A24", "query": "Satellite maps of hot surfaces", "mode": "retrieve", "anyOf": ["CS-C-000186", "CS-C-000018"], "noneOf": [], "why": "a scope word that appears in an include note" }
+  ],
+  "filters": [
+    { "id": "F01", "why": "no electricity required versus electricity not mentioned",
+      "records": [
+        { "id": "r:says-none", "label": "says none", "tags": { "T03": ["CS-C-000034"] }, "electricity": { "state": "independent", "quote": "None", "field": "energy" } },
+        { "id": "r:silent", "label": "silent", "tags": { "T03": ["CS-C-000034"] }, "electricity": { "state": "unknown" } },
+        { "id": "r:needs", "label": "needs power", "tags": { "T03": ["CS-C-000034"] }, "electricity": { "state": "dependent", "quote": "Requires a grid supply", "field": "energy.text" } }
+      ],
+      "filter": { "dims": { "T03": ["CS-C-000034"] }, "electricity": "none" },
+      "expect": { "matched": ["r:says-none"], "uncertain": ["r:silent"], "excluded": ["r:needs"] } },
+    { "id": "F02", "why": "no record matches: the empty state offers a reset and named searches, and is never widened",
+      "records": [ { "id": "r:silent", "label": "silent", "tags": { "T03": ["CS-C-000040"] }, "electricity": { "state": "unknown" } } ],
+      "filter": { "dims": { "T03": ["CS-C-000040"] }, "electricity": "none" },
+      "expect": { "matched": [], "uncertain": ["r:silent"], "excluded": [] } }
+  ]
+}

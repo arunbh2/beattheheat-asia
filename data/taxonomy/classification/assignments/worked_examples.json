@@ -1,0 +1,94 @@
+{
+ "collection": "worked_examples",
+ "source": "data/core/WORKED_EXAMPLES.json",
+ "version": "0.1.0",
+ "note": "Direct tags from exact controlled values, all drafts under D-0027. Candidates are kept in ../candidates/. A record's state: supported (a direct tag, nothing open), partial (direct tags with an open item, or candidates only), unresolved (no tag).",
+ "records": [
+  {
+   "record": "worked_examples:ahmedabad",
+   "sourceHash": "7d7dd07a3da39347",
+   "state": "partial",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": true,
+    "thresholds": true,
+    "implementation": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "worked_examples:dhaka",
+   "sourceHash": "a6abd2c315075e60",
+   "state": "unresolved",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": true,
+    "thresholds": true,
+    "implementation": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "worked_examples:singapore",
+   "sourceHash": "dd0c5e01613cdc31",
+   "state": "unresolved",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": true,
+    "thresholds": true,
+    "implementation": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "worked_examples:tamilnadu",
+   "sourceHash": "a11a139461e849c9",
+   "state": "unresolved",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": true,
+    "thresholds": true,
+    "implementation": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "worked_examples:thane",
+   "sourceHash": "e8ac7ff385564b7d",
+   "state": "partial",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": true,
+    "thresholds": true,
+    "implementation": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  }
+ ],
+ "assignments": []
+}

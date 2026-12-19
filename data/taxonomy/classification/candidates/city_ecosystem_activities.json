@@ -1,0 +1,2131 @@
+{
+ "collection": "city_ecosystem_activities",
+ "version": "0.1.0",
+ "note": "Inferred tags: unapproved suggestions for a person to read. Never counted as support and never in a public artefact.",
+ "assignments": [
+  {
+   "id": "assignment:city_ecosystem_activities:ahmedabad/ahm-bus-stop/CS-C-000042",
+   "record": "city_ecosystem_activities:ahmedabad/ahm-bus-stop",
+   "concept": "CS-C-000042",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'bus stop'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/ahmedabad.json",
+     "locator": "activities[id=ahm-bus-stop] title=\"bus stop\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:ahmedabad/ahm-bus-stop/CS-C-000214",
+   "record": "city_ecosystem_activities:ahmedabad/ahm-bus-stop",
+   "concept": "CS-C-000214",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a completed activity may be a finished study or plan, not a running service",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/ahmedabad.json",
+     "locator": "activities[id=ahm-bus-stop] status=\"completed\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:ahmedabad/ahm-cool-roofs/CS-C-000213",
+   "record": "city_ecosystem_activities:ahmedabad/ahm-cool-roofs",
+   "concept": "CS-C-000213",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: underway may be a pilot or an operating service",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/ahmedabad.json",
+     "locator": "activities[id=ahm-cool-roofs] status=\"underway\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:ahmedabad/ahm-cool-roofs/CS-C-000214",
+   "record": "city_ecosystem_activities:ahmedabad/ahm-cool-roofs",
+   "concept": "CS-C-000214",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: underway may be a pilot or an operating service",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/ahmedabad.json",
+     "locator": "activities[id=ahm-cool-roofs] status=\"underway\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:ahmedabad/ahm-hap/CS-C-000131",
+   "record": "city_ecosystem_activities:ahmedabad/ahm-hap",
+   "concept": "CS-C-000131",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'heat action plan'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/ahmedabad.json",
+     "locator": "activities[id=ahm-hap] title=\"heat action plan\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:ahmedabad/ahm-hap/CS-C-000213",
+   "record": "city_ecosystem_activities:ahmedabad/ahm-hap",
+   "concept": "CS-C-000213",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: underway may be a pilot or an operating service",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/ahmedabad.json",
+     "locator": "activities[id=ahm-hap] status=\"underway\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:ahmedabad/ahm-hap/CS-C-000214",
+   "record": "city_ecosystem_activities:ahmedabad/ahm-hap",
+   "concept": "CS-C-000214",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: underway may be a pilot or an operating service",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/ahmedabad.json",
+     "locator": "activities[id=ahm-hap] status=\"underway\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:ahmedabad/ahm-insurance/CS-C-000056",
+   "record": "city_ecosystem_activities:ahmedabad/ahm-insurance",
+   "concept": "CS-C-000056",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'women'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/ahmedabad.json",
+     "locator": "activities[id=ahm-insurance] title=\"women\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:ahmedabad/ahm-insurance/CS-C-000213",
+   "record": "city_ecosystem_activities:ahmedabad/ahm-insurance",
+   "concept": "CS-C-000213",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: underway may be a pilot or an operating service",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/ahmedabad.json",
+     "locator": "activities[id=ahm-insurance] status=\"underway\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:ahmedabad/ahm-insurance/CS-C-000214",
+   "record": "city_ecosystem_activities:ahmedabad/ahm-insurance",
+   "concept": "CS-C-000214",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: underway may be a pilot or an operating service",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/ahmedabad.json",
+     "locator": "activities[id=ahm-insurance] status=\"underway\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:ahmedabad/ahm-roof-pilot/CS-C-000113",
+   "record": "city_ecosystem_activities:ahmedabad/ahm-roof-pilot",
+   "concept": "CS-C-000113",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'cool roof'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/ahmedabad.json",
+     "locator": "activities[id=ahm-roof-pilot] title=\"cool roof\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:ahmedabad/ahm-roof-pilot/CS-C-000214",
+   "record": "city_ecosystem_activities:ahmedabad/ahm-roof-pilot",
+   "concept": "CS-C-000214",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a completed activity may be a finished study or plan, not a running service",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/ahmedabad.json",
+     "locator": "activities[id=ahm-roof-pilot] status=\"completed\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:bangkok/bk-centres/CS-C-000213",
+   "record": "city_ecosystem_activities:bangkok/bk-centres",
+   "concept": "CS-C-000213",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: underway may be a pilot or an operating service",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/bangkok.json",
+     "locator": "activities[id=bk-centres] status=\"underway\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:bangkok/bk-centres/CS-C-000214",
+   "record": "city_ecosystem_activities:bangkok/bk-centres",
+   "concept": "CS-C-000214",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: underway may be a pilot or an operating service",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/bangkok.json",
+     "locator": "activities[id=bk-centres] status=\"underway\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:bangkok/bk-cost/CS-C-000214",
+   "record": "city_ecosystem_activities:bangkok/bk-cost",
+   "concept": "CS-C-000214",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a completed activity may be a finished study or plan, not a running service",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/bangkok.json",
+     "locator": "activities[id=bk-cost] status=\"completed\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:bangkok/bk-insure/CS-C-000049",
+   "record": "city_ecosystem_activities:bangkok/bk-insure",
+   "concept": "CS-C-000049",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'outdoor workers'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/bangkok.json",
+     "locator": "activities[id=bk-insure] title=\"outdoor workers\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:bangkok/bk-trees/CS-C-000213",
+   "record": "city_ecosystem_activities:bangkok/bk-trees",
+   "concept": "CS-C-000213",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: underway may be a pilot or an operating service",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/bangkok.json",
+     "locator": "activities[id=bk-trees] status=\"underway\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:bangkok/bk-trees/CS-C-000214",
+   "record": "city_ecosystem_activities:bangkok/bk-trees",
+   "concept": "CS-C-000214",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: underway may be a pilot or an operating service",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/bangkok.json",
+     "locator": "activities[id=bk-trees] status=\"underway\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:bangkok/bk-wb/CS-C-000214",
+   "record": "city_ecosystem_activities:bangkok/bk-wb",
+   "concept": "CS-C-000214",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a completed activity may be a finished study or plan, not a running service",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/bangkok.json",
+     "locator": "activities[id=bk-wb] status=\"completed\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:bangkok/bk-workers/CS-C-000050",
+   "record": "city_ecosystem_activities:bangkok/bk-workers",
+   "concept": "CS-C-000050",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'informal workers'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/bangkok.json",
+     "locator": "activities[id=bk-workers] title=\"informal workers\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:bangkok/bk-workers/CS-C-000192",
+   "record": "city_ecosystem_activities:bangkok/bk-workers",
+   "concept": "CS-C-000192",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'survey'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/bangkok.json",
+     "locator": "activities[id=bk-workers] title=\"survey\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:bangkok/bk-workers/CS-C-000214",
+   "record": "city_ecosystem_activities:bangkok/bk-workers",
+   "concept": "CS-C-000214",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a completed activity may be a finished study or plan, not a running service",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/bangkok.json",
+     "locator": "activities[id=bk-workers] status=\"completed\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:bengaluru/blr-apartment-charter/CS-C-000214",
+   "record": "city_ecosystem_activities:bengaluru/blr-apartment-charter",
+   "concept": "CS-C-000214",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a completed activity may be a finished study or plan, not a running service",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/bengaluru.json",
+     "locator": "activities[id=blr-apartment-charter] status=\"completed\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:bengaluru/blr-c40-hia/CS-C-000209",
+   "record": "city_ecosystem_activities:bengaluru/blr-c40-hia",
+   "concept": "CS-C-000209",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: planned may be a concept or a design",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/bengaluru.json",
+     "locator": "activities[id=blr-c40-hia] status=\"planned\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:bengaluru/blr-c40-hia/CS-C-000211",
+   "record": "city_ecosystem_activities:bengaluru/blr-c40-hia",
+   "concept": "CS-C-000211",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: planned may be a concept or a design",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/bengaluru.json",
+     "locator": "activities[id=blr-c40-hia] status=\"planned\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:bengaluru/blr-climate-charche/CS-C-000214",
+   "record": "city_ecosystem_activities:bengaluru/blr-climate-charche",
+   "concept": "CS-C-000214",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a completed activity may be a finished study or plan, not a running service",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/bengaluru.json",
+     "locator": "activities[id=blr-climate-charche] status=\"completed\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:bengaluru/blr-cooling-centres/CS-C-000049",
+   "record": "city_ecosystem_activities:bengaluru/blr-cooling-centres",
+   "concept": "CS-C-000049",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'outdoor workers'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/bengaluru.json",
+     "locator": "activities[id=blr-cooling-centres] title=\"outdoor workers\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:bengaluru/blr-cooling-centres/CS-C-000214",
+   "record": "city_ecosystem_activities:bengaluru/blr-cooling-centres",
+   "concept": "CS-C-000214",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a completed activity may be a finished study or plan, not a running service",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/bengaluru.json",
+     "locator": "activities[id=blr-cooling-centres] status=\"completed\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:bengaluru/blr-cooling-kits/CS-C-000214",
+   "record": "city_ecosystem_activities:bengaluru/blr-cooling-kits",
+   "concept": "CS-C-000214",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a completed activity may be a finished study or plan, not a running service",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/bengaluru.json",
+     "locator": "activities[id=blr-cooling-kits] status=\"completed\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:bengaluru/blr-deft/CS-C-000213",
+   "record": "city_ecosystem_activities:bengaluru/blr-deft",
+   "concept": "CS-C-000213",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: underway may be a pilot or an operating service",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/bengaluru.json",
+     "locator": "activities[id=blr-deft] status=\"underway\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:bengaluru/blr-deft/CS-C-000214",
+   "record": "city_ecosystem_activities:bengaluru/blr-deft",
+   "concept": "CS-C-000214",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: underway may be a pilot or an operating service",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/bengaluru.json",
+     "locator": "activities[id=blr-deft] status=\"underway\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:bengaluru/blr-domestic-workers/CS-C-000213",
+   "record": "city_ecosystem_activities:bengaluru/blr-domestic-workers",
+   "concept": "CS-C-000213",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: underway may be a pilot or an operating service",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/bengaluru.json",
+     "locator": "activities[id=blr-domestic-workers] status=\"underway\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:bengaluru/blr-domestic-workers/CS-C-000214",
+   "record": "city_ecosystem_activities:bengaluru/blr-domestic-workers",
+   "concept": "CS-C-000214",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: underway may be a pilot or an operating service",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/bengaluru.json",
+     "locator": "activities[id=blr-domestic-workers] status=\"underway\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:bengaluru/blr-niua-pilot/CS-C-000209",
+   "record": "city_ecosystem_activities:bengaluru/blr-niua-pilot",
+   "concept": "CS-C-000209",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: planned may be a concept or a design",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/bengaluru.json",
+     "locator": "activities[id=blr-niua-pilot] status=\"planned\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:bengaluru/blr-niua-pilot/CS-C-000211",
+   "record": "city_ecosystem_activities:bengaluru/blr-niua-pilot",
+   "concept": "CS-C-000211",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: planned may be a concept or a design",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/bengaluru.json",
+     "locator": "activities[id=blr-niua-pilot] status=\"planned\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:bengaluru/blr-ward-plans/CS-C-000213",
+   "record": "city_ecosystem_activities:bengaluru/blr-ward-plans",
+   "concept": "CS-C-000213",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: underway may be a pilot or an operating service",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/bengaluru.json",
+     "locator": "activities[id=blr-ward-plans] status=\"underway\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:bengaluru/blr-ward-plans/CS-C-000214",
+   "record": "city_ecosystem_activities:bengaluru/blr-ward-plans",
+   "concept": "CS-C-000214",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: underway may be a pilot or an operating service",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/bengaluru.json",
+     "locator": "activities[id=blr-ward-plans] status=\"underway\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:bengaluru/blr-waste-report/CS-C-000214",
+   "record": "city_ecosystem_activities:bengaluru/blr-waste-report",
+   "concept": "CS-C-000214",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a completed activity may be a finished study or plan, not a running service",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/bengaluru.json",
+     "locator": "activities[id=blr-waste-report] status=\"completed\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:bhubaneswar/bbs-hap/CS-C-000131",
+   "record": "city_ecosystem_activities:bhubaneswar/bbs-hap",
+   "concept": "CS-C-000131",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'heat action plan'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/bhubaneswar.json",
+     "locator": "activities[id=bbs-hap] title=\"heat action plan\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:bhubaneswar/bbs-hap/CS-C-000214",
+   "record": "city_ecosystem_activities:bhubaneswar/bbs-hap",
+   "concept": "CS-C-000214",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a completed activity may be a finished study or plan, not a running service",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/bhubaneswar.json",
+     "locator": "activities[id=bbs-hap] status=\"completed\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:bhubaneswar/bbs-ihcap/CS-C-000209",
+   "record": "city_ecosystem_activities:bhubaneswar/bbs-ihcap",
+   "concept": "CS-C-000209",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: planned may be a concept or a design",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/bhubaneswar.json",
+     "locator": "activities[id=bbs-ihcap] status=\"planned\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:bhubaneswar/bbs-ihcap/CS-C-000211",
+   "record": "city_ecosystem_activities:bhubaneswar/bbs-ihcap",
+   "concept": "CS-C-000211",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: planned may be a concept or a design",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/bhubaneswar.json",
+     "locator": "activities[id=bbs-ihcap] status=\"planned\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:chennai/che-ceew-pmu/CS-C-000209",
+   "record": "city_ecosystem_activities:chennai/che-ceew-pmu",
+   "concept": "CS-C-000209",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: planned may be a concept or a design",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/chennai.json",
+     "locator": "activities[id=che-ceew-pmu] status=\"planned\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:chennai/che-ceew-pmu/CS-C-000211",
+   "record": "city_ecosystem_activities:chennai/che-ceew-pmu",
+   "concept": "CS-C-000211",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: planned may be a concept or a design",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/chennai.json",
+     "locator": "activities[id=che-ceew-pmu] status=\"planned\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:chennai/che-heat-map/CS-C-000213",
+   "record": "city_ecosystem_activities:chennai/che-heat-map",
+   "concept": "CS-C-000213",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: underway may be a pilot or an operating service",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/chennai.json",
+     "locator": "activities[id=che-heat-map] status=\"underway\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:chennai/che-heat-map/CS-C-000214",
+   "record": "city_ecosystem_activities:chennai/che-heat-map",
+   "concept": "CS-C-000214",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: underway may be a pilot or an operating service",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/chennai.json",
+     "locator": "activities[id=che-heat-map] status=\"underway\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:chennai/che-school-roofs/CS-C-000040",
+   "record": "city_ecosystem_activities:chennai/che-school-roofs",
+   "concept": "CS-C-000040",
+   "field": "title",
+   "method": "inferred",
+   "reason": "cue word in title: 'schools' (schools as places)",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/chennai.json",
+     "locator": "activities[id=che-school-roofs] title=\"schools\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:chennai/che-school-roofs/CS-C-000213",
+   "record": "city_ecosystem_activities:chennai/che-school-roofs",
+   "concept": "CS-C-000213",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: underway may be a pilot or an operating service",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/chennai.json",
+     "locator": "activities[id=che-school-roofs] status=\"underway\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:chennai/che-school-roofs/CS-C-000214",
+   "record": "city_ecosystem_activities:chennai/che-school-roofs",
+   "concept": "CS-C-000214",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: underway may be a pilot or an operating service",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/chennai.json",
+     "locator": "activities[id=che-school-roofs] status=\"underway\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:delhi/del-audit/CS-C-000131",
+   "record": "city_ecosystem_activities:delhi/del-audit",
+   "concept": "CS-C-000131",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'heat action plan'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/delhi.json",
+     "locator": "activities[id=del-audit] title=\"heat action plan\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:delhi/del-audit/CS-C-000214",
+   "record": "city_ecosystem_activities:delhi/del-audit",
+   "concept": "CS-C-000214",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a completed activity may be a finished study or plan, not a running service",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/delhi.json",
+     "locator": "activities[id=del-audit] status=\"completed\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:delhi/del-cool-roofs/CS-C-000113",
+   "record": "city_ecosystem_activities:delhi/del-cool-roofs",
+   "concept": "CS-C-000113",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'cool roof'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/delhi.json",
+     "locator": "activities[id=del-cool-roofs] title=\"cool roof\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:delhi/del-cse-wards/CS-C-000214",
+   "record": "city_ecosystem_activities:delhi/del-cse-wards",
+   "concept": "CS-C-000214",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a completed activity may be a finished study or plan, not a running service",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/delhi.json",
+     "locator": "activities[id=del-cse-wards] status=\"completed\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:delhi/del-gp-survey/CS-C-000002",
+   "record": "city_ecosystem_activities:delhi/del-gp-survey",
+   "concept": "CS-C-000002",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'heatwave'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/delhi.json",
+     "locator": "activities[id=del-gp-survey] title=\"heatwave\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:delhi/del-gp-survey/CS-C-000192",
+   "record": "city_ecosystem_activities:delhi/del-gp-survey",
+   "concept": "CS-C-000192",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'survey'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/delhi.json",
+     "locator": "activities[id=del-gp-survey] title=\"survey\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:delhi/del-gp-survey/CS-C-000214",
+   "record": "city_ecosystem_activities:delhi/del-gp-survey",
+   "concept": "CS-C-000214",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a completed activity may be a finished study or plan, not a running service",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/delhi.json",
+     "locator": "activities[id=del-gp-survey] status=\"completed\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:delhi/del-hap/CS-C-000041",
+   "record": "city_ecosystem_activities:delhi/del-hap",
+   "concept": "CS-C-000041",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'hospital'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/delhi.json",
+     "locator": "activities[id=del-hap] title=\"hospital\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:delhi/del-hap/CS-C-000131",
+   "record": "city_ecosystem_activities:delhi/del-hap",
+   "concept": "CS-C-000131",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'heat action plan'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/delhi.json",
+     "locator": "activities[id=del-hap] title=\"heat action plan\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:delhi/del-hap26/CS-C-000131",
+   "record": "city_ecosystem_activities:delhi/del-hap26",
+   "concept": "CS-C-000131",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'heat action plan'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/delhi.json",
+     "locator": "activities[id=del-hap26] title=\"heat action plan\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:delhi/del-igsss-panels/CS-C-000214",
+   "record": "city_ecosystem_activities:delhi/del-igsss-panels",
+   "concept": "CS-C-000214",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a completed activity may be a finished study or plan, not a running service",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/delhi.json",
+     "locator": "activities[id=del-igsss-panels] status=\"completed\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:delhi/del-roof-paint-study/CS-C-000113",
+   "record": "city_ecosystem_activities:delhi/del-roof-paint-study",
+   "concept": "CS-C-000113",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'reflective roof'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/delhi.json",
+     "locator": "activities[id=del-roof-paint-study] title=\"reflective roof\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:delhi/del-wiego-survey/CS-C-000002",
+   "record": "city_ecosystem_activities:delhi/del-wiego-survey",
+   "concept": "CS-C-000002",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'heatwave'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/delhi.json",
+     "locator": "activities[id=del-wiego-survey] title=\"heatwave\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:delhi/del-wiego-survey/CS-C-000192",
+   "record": "city_ecosystem_activities:delhi/del-wiego-survey",
+   "concept": "CS-C-000192",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'survey'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/delhi.json",
+     "locator": "activities[id=del-wiego-survey] title=\"survey\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:delhi/del-wiego-survey/CS-C-000214",
+   "record": "city_ecosystem_activities:delhi/del-wiego-survey",
+   "concept": "CS-C-000214",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a completed activity may be a finished study or plan, not a running service",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/delhi.json",
+     "locator": "activities[id=del-wiego-survey] status=\"completed\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:dhaka/dha-cho/CS-C-000213",
+   "record": "city_ecosystem_activities:dhaka/dha-cho",
+   "concept": "CS-C-000213",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: underway may be a pilot or an operating service",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/dhaka.json",
+     "locator": "activities[id=dha-cho] status=\"underway\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:dhaka/dha-cho/CS-C-000214",
+   "record": "city_ecosystem_activities:dhaka/dha-cho",
+   "concept": "CS-C-000214",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: underway may be a pilot or an operating service",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/dhaka.json",
+     "locator": "activities[id=dha-cho] status=\"underway\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:dhaka/dha-eap/CS-C-000002",
+   "record": "city_ecosystem_activities:dhaka/dha-eap",
+   "concept": "CS-C-000002",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'heatwaves'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/dhaka.json",
+     "locator": "activities[id=dha-eap] title=\"heatwaves\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:dhaka/dha-eap/CS-C-000136",
+   "record": "city_ecosystem_activities:dhaka/dha-eap",
+   "concept": "CS-C-000136",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'early action'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/dhaka.json",
+     "locator": "activities[id=dha-eap] title=\"early action\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:dhaka/dha-eap/CS-C-000214",
+   "record": "city_ecosystem_activities:dhaka/dha-eap",
+   "concept": "CS-C-000214",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a completed activity may be a finished study or plan, not a running service",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/dhaka.json",
+     "locator": "activities[id=dha-eap] status=\"completed\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:dhaka/dha-heat-map/CS-C-000131",
+   "record": "city_ecosystem_activities:dhaka/dha-heat-map",
+   "concept": "CS-C-000131",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'heat action plan'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/dhaka.json",
+     "locator": "activities[id=dha-heat-map] title=\"heat action plan\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:dhaka/dha-heat-map/CS-C-000213",
+   "record": "city_ecosystem_activities:dhaka/dha-heat-map",
+   "concept": "CS-C-000213",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: underway may be a pilot or an operating service",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/dhaka.json",
+     "locator": "activities[id=dha-heat-map] status=\"underway\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:dhaka/dha-heat-map/CS-C-000214",
+   "record": "city_ecosystem_activities:dhaka/dha-heat-map",
+   "concept": "CS-C-000214",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: underway may be a pilot or an operating service",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/dhaka.json",
+     "locator": "activities[id=dha-heat-map] status=\"underway\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:dhaka/dha-iclei/CS-C-000213",
+   "record": "city_ecosystem_activities:dhaka/dha-iclei",
+   "concept": "CS-C-000213",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: underway may be a pilot or an operating service",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/dhaka.json",
+     "locator": "activities[id=dha-iclei] status=\"underway\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:dhaka/dha-iclei/CS-C-000214",
+   "record": "city_ecosystem_activities:dhaka/dha-iclei",
+   "concept": "CS-C-000214",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: underway may be a pilot or an operating service",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/dhaka.json",
+     "locator": "activities[id=dha-iclei] status=\"underway\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:dhaka/dha-urban-rc/CS-C-000209",
+   "record": "city_ecosystem_activities:dhaka/dha-urban-rc",
+   "concept": "CS-C-000209",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: planned may be a concept or a design",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/dhaka.json",
+     "locator": "activities[id=dha-urban-rc] status=\"planned\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:dhaka/dha-urban-rc/CS-C-000211",
+   "record": "city_ecosystem_activities:dhaka/dha-urban-rc",
+   "concept": "CS-C-000211",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: planned may be a concept or a design",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/dhaka.json",
+     "locator": "activities[id=dha-urban-rc] status=\"planned\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:hyderabad/hyd-ghmc-summer/CS-C-000213",
+   "record": "city_ecosystem_activities:hyderabad/hyd-ghmc-summer",
+   "concept": "CS-C-000213",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: underway may be a pilot or an operating service",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/hyderabad.json",
+     "locator": "activities[id=hyd-ghmc-summer] status=\"underway\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:hyderabad/hyd-ghmc-summer/CS-C-000214",
+   "record": "city_ecosystem_activities:hyderabad/hyd-ghmc-summer",
+   "concept": "CS-C-000214",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: underway may be a pilot or an operating service",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/hyderabad.json",
+     "locator": "activities[id=hyd-ghmc-summer] status=\"underway\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:hyderabad/hyd-materials/CS-C-000213",
+   "record": "city_ecosystem_activities:hyderabad/hyd-materials",
+   "concept": "CS-C-000213",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: underway may be a pilot or an operating service",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/hyderabad.json",
+     "locator": "activities[id=hyd-materials] status=\"underway\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:hyderabad/hyd-materials/CS-C-000214",
+   "record": "city_ecosystem_activities:hyderabad/hyd-materials",
+   "concept": "CS-C-000214",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: underway may be a pilot or an operating service",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/hyderabad.json",
+     "locator": "activities[id=hyd-materials] status=\"underway\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:hyderabad/hyd-pilot/CS-C-000113",
+   "record": "city_ecosystem_activities:hyderabad/hyd-pilot",
+   "concept": "CS-C-000113",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'cool roof'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/hyderabad.json",
+     "locator": "activities[id=hyd-pilot] title=\"cool roof\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:hyderabad/hyd-policy/CS-C-000213",
+   "record": "city_ecosystem_activities:hyderabad/hyd-policy",
+   "concept": "CS-C-000213",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: underway may be a pilot or an operating service",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/hyderabad.json",
+     "locator": "activities[id=hyd-policy] status=\"underway\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:hyderabad/hyd-policy/CS-C-000214",
+   "record": "city_ecosystem_activities:hyderabad/hyd-policy",
+   "concept": "CS-C-000214",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: underway may be a pilot or an operating service",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/hyderabad.json",
+     "locator": "activities[id=hyd-policy] status=\"underway\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:hyderabad/hyd-state-hap/CS-C-000002",
+   "record": "city_ecosystem_activities:hyderabad/hyd-state-hap",
+   "concept": "CS-C-000002",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'heatwave'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/hyderabad.json",
+     "locator": "activities[id=hyd-state-hap] title=\"heatwave\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:jakarta/jk-informal/CS-C-000214",
+   "record": "city_ecosystem_activities:jakarta/jk-informal",
+   "concept": "CS-C-000214",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a completed activity may be a finished study or plan, not a running service",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/jakarta.json",
+     "locator": "activities[id=jk-informal] status=\"completed\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:jakarta/jk-justice/CS-C-000214",
+   "record": "city_ecosystem_activities:jakarta/jk-justice",
+   "concept": "CS-C-000214",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a completed activity may be a finished study or plan, not a running service",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/jakarta.json",
+     "locator": "activities[id=jk-justice] status=\"completed\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:jakarta/jk-ojol/CS-C-000049",
+   "record": "city_ecosystem_activities:jakarta/jk-ojol",
+   "concept": "CS-C-000049",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'outdoor workers'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/jakarta.json",
+     "locator": "activities[id=jk-ojol] title=\"outdoor workers\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:jakarta/jk-omc26/CS-C-000214",
+   "record": "city_ecosystem_activities:jakarta/jk-omc26",
+   "concept": "CS-C-000214",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a completed activity may be a finished study or plan, not a running service",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/jakarta.json",
+     "locator": "activities[id=jk-omc26] status=\"completed\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:jakarta/jk-schools/CS-C-000040",
+   "record": "city_ecosystem_activities:jakarta/jk-schools",
+   "concept": "CS-C-000040",
+   "field": "title",
+   "method": "inferred",
+   "reason": "cue word in title: 'schools' (schools as places)",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/jakarta.json",
+     "locator": "activities[id=jk-schools] title=\"schools\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:jakarta/jk-standby26/CS-C-000041",
+   "record": "city_ecosystem_activities:jakarta/jk-standby26",
+   "concept": "CS-C-000041",
+   "field": "title",
+   "method": "inferred",
+   "reason": "cue word in title: 'hospitals' (health facilities)",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/jakarta.json",
+     "locator": "activities[id=jk-standby26] title=\"hospitals\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:jakarta/jk-uhi/CS-C-000008",
+   "record": "city_ecosystem_activities:jakarta/jk-uhi",
+   "concept": "CS-C-000008",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'urban heat island'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/jakarta.json",
+     "locator": "activities[id=jk-uhi] title=\"urban heat island\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:jakarta/jk-uhi/CS-C-000214",
+   "record": "city_ecosystem_activities:jakarta/jk-uhi",
+   "concept": "CS-C-000214",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a completed activity may be a finished study or plan, not a running service",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/jakarta.json",
+     "locator": "activities[id=jk-uhi] status=\"completed\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:kathmandu/ktm-greening/CS-C-000213",
+   "record": "city_ecosystem_activities:kathmandu/ktm-greening",
+   "concept": "CS-C-000213",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: underway may be a pilot or an operating service",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/kathmandu.json",
+     "locator": "activities[id=ktm-greening] status=\"underway\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:kathmandu/ktm-greening/CS-C-000214",
+   "record": "city_ecosystem_activities:kathmandu/ktm-greening",
+   "concept": "CS-C-000214",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: underway may be a pilot or an operating service",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/kathmandu.json",
+     "locator": "activities[id=ktm-greening] status=\"underway\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:kathmandu/ktm-pavements/CS-C-000214",
+   "record": "city_ecosystem_activities:kathmandu/ktm-pavements",
+   "concept": "CS-C-000214",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a completed activity may be a finished study or plan, not a running service",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/kathmandu.json",
+     "locator": "activities[id=ktm-pavements] status=\"completed\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:kathmandu/ktm-pci-study/CS-C-000053",
+   "record": "city_ecosystem_activities:kathmandu/ktm-pci-study",
+   "concept": "CS-C-000053",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'migrant workers'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/kathmandu.json",
+     "locator": "activities[id=ktm-pci-study] title=\"migrant workers\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:kathmandu/ktm-pci-study/CS-C-000192",
+   "record": "city_ecosystem_activities:kathmandu/ktm-pci-study",
+   "concept": "CS-C-000192",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'survey'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/kathmandu.json",
+     "locator": "activities[id=ktm-pci-study] title=\"survey\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:kathmandu/ktm-pci-study/CS-C-000214",
+   "record": "city_ecosystem_activities:kathmandu/ktm-pci-study",
+   "concept": "CS-C-000214",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a completed activity may be a finished study or plan, not a running service",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/kathmandu.json",
+     "locator": "activities[id=ktm-pci-study] status=\"completed\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:kathmandu/ktm-wb-report/CS-C-000214",
+   "record": "city_ecosystem_activities:kathmandu/ktm-wb-report",
+   "concept": "CS-C-000214",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a completed activity may be a finished study or plan, not a running service",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/kathmandu.json",
+     "locator": "activities[id=ktm-wb-report] status=\"completed\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:kolkata/kol-cse-zones/CS-C-000214",
+   "record": "city_ecosystem_activities:kolkata/kol-cse-zones",
+   "concept": "CS-C-000214",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a completed activity may be a finished study or plan, not a running service",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/kolkata.json",
+     "locator": "activities[id=kol-cse-zones] status=\"completed\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:kolkata/kol-wb-hap/CS-C-000002",
+   "record": "city_ecosystem_activities:kolkata/kol-wb-hap",
+   "concept": "CS-C-000002",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'heat wave'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/kolkata.json",
+     "locator": "activities[id=kol-wb-hap] title=\"heat wave\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:mumbai/mum-coolroof/CS-C-000113",
+   "record": "city_ecosystem_activities:mumbai/mum-coolroof",
+   "concept": "CS-C-000113",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'cool roof'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/mumbai.json",
+     "locator": "activities[id=mum-coolroof] title=\"cool roof\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:mumbai/mum-coolroof/CS-C-000209",
+   "record": "city_ecosystem_activities:mumbai/mum-coolroof",
+   "concept": "CS-C-000209",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: planned may be a concept or a design",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/mumbai.json",
+     "locator": "activities[id=mum-coolroof] status=\"planned\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:mumbai/mum-coolroof/CS-C-000211",
+   "record": "city_ecosystem_activities:mumbai/mum-coolroof",
+   "concept": "CS-C-000211",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: planned may be a concept or a design",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/mumbai.json",
+     "locator": "activities[id=mum-coolroof] status=\"planned\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:mumbai/mum-hap-call/CS-C-000131",
+   "record": "city_ecosystem_activities:mumbai/mum-hap-call",
+   "concept": "CS-C-000131",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'heat action plan'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/mumbai.json",
+     "locator": "activities[id=mum-hap-call] title=\"heat action plan\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:mumbai/mum-mcap/CS-C-000213",
+   "record": "city_ecosystem_activities:mumbai/mum-mcap",
+   "concept": "CS-C-000213",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: underway may be a pilot or an operating service",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/mumbai.json",
+     "locator": "activities[id=mum-mcap] status=\"underway\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:mumbai/mum-mcap/CS-C-000214",
+   "record": "city_ecosystem_activities:mumbai/mum-mcap",
+   "concept": "CS-C-000214",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: underway may be a pilot or an operating service",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/mumbai.json",
+     "locator": "activities[id=mum-mcap] status=\"underway\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:singapore/sg-green/CS-C-000213",
+   "record": "city_ecosystem_activities:singapore/sg-green",
+   "concept": "CS-C-000213",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: underway may be a pilot or an operating service",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/singapore.json",
+     "locator": "activities[id=sg-green] status=\"underway\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:singapore/sg-green/CS-C-000214",
+   "record": "city_ecosystem_activities:singapore/sg-green",
+   "concept": "CS-C-000214",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: underway may be a pilot or an operating service",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/singapore.json",
+     "locator": "activities[id=sg-green] status=\"underway\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:singapore/sg-heatwave/CS-C-000002",
+   "record": "city_ecosystem_activities:singapore/sg-heatwave",
+   "concept": "CS-C-000002",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'heatwave'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/singapore.json",
+     "locator": "activities[id=sg-heatwave] title=\"heatwave\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:singapore/sg-heatwave/CS-C-000209",
+   "record": "city_ecosystem_activities:singapore/sg-heatwave",
+   "concept": "CS-C-000209",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: planned may be a concept or a design",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/singapore.json",
+     "locator": "activities[id=sg-heatwave] status=\"planned\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:singapore/sg-heatwave/CS-C-000211",
+   "record": "city_ecosystem_activities:singapore/sg-heatwave",
+   "concept": "CS-C-000211",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: planned may be a concept or a design",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/singapore.json",
+     "locator": "activities[id=sg-heatwave] status=\"planned\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:singapore/sg-hsa/CS-C-000213",
+   "record": "city_ecosystem_activities:singapore/sg-hsa",
+   "concept": "CS-C-000213",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: underway may be a pilot or an operating service",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/singapore.json",
+     "locator": "activities[id=sg-hsa] status=\"underway\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:singapore/sg-hsa/CS-C-000214",
+   "record": "city_ecosystem_activities:singapore/sg-hsa",
+   "concept": "CS-C-000214",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: underway may be a pilot or an operating service",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/singapore.json",
+     "locator": "activities[id=sg-hsa] status=\"underway\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:singapore/sg-strategy/CS-C-000213",
+   "record": "city_ecosystem_activities:singapore/sg-strategy",
+   "concept": "CS-C-000213",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: underway may be a pilot or an operating service",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/singapore.json",
+     "locator": "activities[id=sg-strategy] status=\"underway\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:singapore/sg-strategy/CS-C-000214",
+   "record": "city_ecosystem_activities:singapore/sg-strategy",
+   "concept": "CS-C-000214",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: underway may be a pilot or an operating service",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/singapore.json",
+     "locator": "activities[id=sg-strategy] status=\"underway\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:singapore/sg-work/CS-C-000213",
+   "record": "city_ecosystem_activities:singapore/sg-work",
+   "concept": "CS-C-000213",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: underway may be a pilot or an operating service",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/singapore.json",
+     "locator": "activities[id=sg-work] status=\"underway\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  },
+  {
+   "id": "assignment:city_ecosystem_activities:singapore/sg-work/CS-C-000214",
+   "record": "city_ecosystem_activities:singapore/sg-work",
+   "concept": "CS-C-000214",
+   "field": "status",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: underway may be a pilot or an operating service",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/city-ecosystems/singapore.json",
+     "locator": "activities[id=sg-work] status=\"underway\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "city_ecosystem_activities"
+  }
+ ]
+}

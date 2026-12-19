@@ -1,0 +1,925 @@
+{
+ "collection": "organisations",
+ "version": "0.1.0",
+ "note": "Inferred tags: unapproved suggestions for a person to read. Never counted as support and never in a public artefact.",
+ "assignments": [
+  {
+   "id": "assignment:organisations:adra/CS-C-000147",
+   "record": "organisations:adra",
+   "concept": "CS-C-000147",
+   "field": "role",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: listed as working on the ground",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/ORGANISATIONS.json",
+     "locator": "[id=adra] role=\"ground\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "organisations"
+  },
+  {
+   "id": "assignment:organisations:aidmi/CS-C-000147",
+   "record": "organisations:aidmi",
+   "concept": "CS-C-000147",
+   "field": "role",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: listed as working on the ground",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/ORGANISATIONS.json",
+     "locator": "[id=aidmi] role=\"ground\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "organisations"
+  },
+  {
+   "id": "assignment:organisations:americanredcross/CS-C-000147",
+   "record": "organisations:americanredcross",
+   "concept": "CS-C-000147",
+   "field": "role",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: listed as working on the ground",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/ORGANISATIONS.json",
+     "locator": "[id=americanredcross] role=\"ground\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "organisations"
+  },
+  {
+   "id": "assignment:organisations:baf/CS-C-000147",
+   "record": "organisations:baf",
+   "concept": "CS-C-000147",
+   "field": "role",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: listed as working on the ground",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/ORGANISATIONS.json",
+     "locator": "[id=baf] role=\"ground\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "organisations"
+  },
+  {
+   "id": "assignment:organisations:bengaluruheatcollective/CS-C-000147",
+   "record": "organisations:bengaluruheatcollective",
+   "concept": "CS-C-000147",
+   "field": "role",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: listed as working on the ground",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/ORGANISATIONS.json",
+     "locator": "[id=bengaluruheatcollective] role=\"ground\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "organisations"
+  },
+  {
+   "id": "assignment:organisations:bengalurusustainabilityf/CS-C-000147",
+   "record": "organisations:bengalurusustainabilityf",
+   "concept": "CS-C-000147",
+   "field": "role",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: listed as working on the ground",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/ORGANISATIONS.json",
+     "locator": "[id=bengalurusustainabilityf] role=\"ground\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "organisations"
+  },
+  {
+   "id": "assignment:organisations:bracngo/CS-C-000147",
+   "record": "organisations:bracngo",
+   "concept": "CS-C-000147",
+   "field": "role",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: listed as working on the ground",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/ORGANISATIONS.json",
+     "locator": "[id=bracngo] role=\"ground\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "organisations"
+  },
+  {
+   "id": "assignment:organisations:britishredcross/CS-C-000147",
+   "record": "organisations:britishredcross",
+   "concept": "CS-C-000147",
+   "field": "role",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: listed as working on the ground",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/ORGANISATIONS.json",
+     "locator": "[id=britishredcross] role=\"ground\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "organisations"
+  },
+  {
+   "id": "assignment:organisations:buildchange/CS-C-000147",
+   "record": "organisations:buildchange",
+   "concept": "CS-C-000147",
+   "field": "role",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: listed as working on the ground",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/ORGANISATIONS.json",
+     "locator": "[id=buildchange] role=\"ground\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "organisations"
+  },
+  {
+   "id": "assignment:organisations:cdd/CS-C-000147",
+   "record": "organisations:cdd",
+   "concept": "CS-C-000147",
+   "field": "role",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: listed as working on the ground",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/ORGANISATIONS.json",
+     "locator": "[id=cdd] role=\"ground\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "organisations"
+  },
+  {
+   "id": "assignment:organisations:chintan/CS-C-000147",
+   "record": "organisations:chintan",
+   "concept": "CS-C-000147",
+   "field": "role",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: listed as working on the ground",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/ORGANISATIONS.json",
+     "locator": "[id=chintan] role=\"ground\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "organisations"
+  },
+  {
+   "id": "assignment:organisations:communityselfreliancecen/CS-C-000147",
+   "record": "organisations:communityselfreliancecen",
+   "concept": "CS-C-000147",
+   "field": "role",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: listed as working on the ground",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/ORGANISATIONS.json",
+     "locator": "[id=communityselfreliancecen] role=\"ground\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "organisations"
+  },
+  {
+   "id": "assignment:organisations:danchurchaid/CS-C-000147",
+   "record": "organisations:danchurchaid",
+   "concept": "CS-C-000147",
+   "field": "role",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: listed as working on the ground",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/ORGANISATIONS.json",
+     "locator": "[id=danchurchaid] role=\"ground\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "organisations"
+  },
+  {
+   "id": "assignment:organisations:dawateislamifgrf/CS-C-000147",
+   "record": "organisations:dawateislamifgrf",
+   "concept": "CS-C-000147",
+   "field": "role",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: listed as working on the ground",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/ORGANISATIONS.json",
+     "locator": "[id=dawateislamifgrf] role=\"ground\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "organisations"
+  },
+  {
+   "id": "assignment:organisations:disabilityrightsuk/CS-C-000147",
+   "record": "organisations:disabilityrightsuk",
+   "concept": "CS-C-000147",
+   "field": "role",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: listed as working on the ground",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/ORGANISATIONS.json",
+     "locator": "[id=disabilityrightsuk] role=\"ground\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "organisations"
+  },
+  {
+   "id": "assignment:organisations:greenpeaceindia/CS-C-000147",
+   "record": "organisations:greenpeaceindia",
+   "concept": "CS-C-000147",
+   "field": "role",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: listed as working on the ground",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/ORGANISATIONS.json",
+     "locator": "[id=greenpeaceindia] role=\"ground\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "organisations"
+  },
+  {
+   "id": "assignment:organisations:haqdarshak/CS-C-000147",
+   "record": "organisations:haqdarshak",
+   "concept": "CS-C-000147",
+   "field": "role",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: listed as working on the ground",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/ORGANISATIONS.json",
+     "locator": "[id=haqdarshak] role=\"ground\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "organisations"
+  },
+  {
+   "id": "assignment:organisations:hasirudala/CS-C-000147",
+   "record": "organisations:hasirudala",
+   "concept": "CS-C-000147",
+   "field": "role",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: listed as working on the ground",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/ORGANISATIONS.json",
+     "locator": "[id=hasirudala] role=\"ground\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "organisations"
+  },
+  {
+   "id": "assignment:organisations:healthserve/CS-C-000147",
+   "record": "organisations:healthserve",
+   "concept": "CS-C-000147",
+   "field": "role",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: listed as working on the ground",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/ORGANISATIONS.json",
+     "locator": "[id=healthserve] role=\"ground\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "organisations"
+  },
+  {
+   "id": "assignment:organisations:heatwatch/CS-C-000147",
+   "record": "organisations:heatwatch",
+   "concept": "CS-C-000147",
+   "field": "role",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: listed as working on the ground",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/ORGANISATIONS.json",
+     "locator": "[id=heatwatch] role=\"ground\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "organisations"
+  },
+  {
+   "id": "assignment:organisations:heatwatchfoundation/CS-C-000147",
+   "record": "organisations:heatwatchfoundation",
+   "concept": "CS-C-000147",
+   "field": "role",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: listed as working on the ground",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/ORGANISATIONS.json",
+     "locator": "[id=heatwatchfoundation] role=\"ground\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "organisations"
+  },
+  {
+   "id": "assignment:organisations:helpage/CS-C-000147",
+   "record": "organisations:helpage",
+   "concept": "CS-C-000147",
+   "field": "role",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: listed as working on the ground",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/ORGANISATIONS.json",
+     "locator": "[id=helpage] role=\"ground\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "organisations"
+  },
+  {
+   "id": "assignment:organisations:helpageindia/CS-C-000147",
+   "record": "organisations:helpageindia",
+   "concept": "CS-C-000147",
+   "field": "role",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: listed as working on the ground",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/ORGANISATIONS.json",
+     "locator": "[id=helpageindia] role=\"ground\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "organisations"
+  },
+  {
+   "id": "assignment:organisations:homenet/CS-C-000147",
+   "record": "organisations:homenet",
+   "concept": "CS-C-000147",
+   "field": "role",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: listed as working on the ground",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/ORGANISATIONS.json",
+     "locator": "[id=homenet] role=\"ground\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "organisations"
+  },
+  {
+   "id": "assignment:organisations:homenetsouthasia/CS-C-000147",
+   "record": "organisations:homenetsouthasia",
+   "concept": "CS-C-000147",
+   "field": "role",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: listed as working on the ground",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/ORGANISATIONS.json",
+     "locator": "[id=homenetsouthasia] role=\"ground\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "organisations"
+  },
+  {
+   "id": "assignment:organisations:igsss/CS-C-000147",
+   "record": "organisations:igsss",
+   "concept": "CS-C-000147",
+   "field": "role",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: listed as working on the ground",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/ORGANISATIONS.json",
+     "locator": "[id=igsss] role=\"ground\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "organisations"
+  },
+  {
+   "id": "assignment:organisations:janpahal/CS-C-000147",
+   "record": "organisations:janpahal",
+   "concept": "CS-C-000147",
+   "field": "role",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: listed as working on the ground",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/ORGANISATIONS.json",
+     "locator": "[id=janpahal] role=\"ground\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "organisations"
+  },
+  {
+   "id": "assignment:organisations:jansahas/CS-C-000147",
+   "record": "organisations:jansahas",
+   "concept": "CS-C-000147",
+   "field": "role",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: listed as working on the ground",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/ORGANISATIONS.json",
+     "locator": "[id=jansahas] role=\"ground\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "organisations"
+  },
+  {
+   "id": "assignment:organisations:khpt/CS-C-000147",
+   "record": "organisations:khpt",
+   "concept": "CS-C-000147",
+   "field": "role",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: listed as working on the ground",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/ORGANISATIONS.json",
+     "locator": "[id=khpt] role=\"ground\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "organisations"
+  },
+  {
+   "id": "assignment:organisations:kotakitafoundation/CS-C-000147",
+   "record": "organisations:kotakitafoundation",
+   "concept": "CS-C-000147",
+   "field": "role",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: listed as working on the ground",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/ORGANISATIONS.json",
+     "locator": "[id=kotakitafoundation] role=\"ground\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "organisations"
+  },
+  {
+   "id": "assignment:organisations:krushivikas/CS-C-000147",
+   "record": "organisations:krushivikas",
+   "concept": "CS-C-000147",
+   "field": "role",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: listed as working on the ground",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/ORGANISATIONS.json",
+     "locator": "[id=krushivikas] role=\"ground\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "organisations"
+  },
+  {
+   "id": "assignment:organisations:localinitiativesforbiodi/CS-C-000147",
+   "record": "organisations:localinitiativesforbiodi",
+   "concept": "CS-C-000147",
+   "field": "role",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: listed as working on the ground",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/ORGANISATIONS.json",
+     "locator": "[id=localinitiativesforbiodi] role=\"ground\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "organisations"
+  },
+  {
+   "id": "assignment:organisations:mdecinssansfrontiressout/CS-C-000147",
+   "record": "organisations:mdecinssansfrontiressout",
+   "concept": "CS-C-000147",
+   "field": "role",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: listed as working on the ground",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/ORGANISATIONS.json",
+     "locator": "[id=mdecinssansfrontiressout] role=\"ground\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "organisations"
+  },
+  {
+   "id": "assignment:organisations:mht/CS-C-000147",
+   "record": "organisations:mht",
+   "concept": "CS-C-000147",
+   "field": "role",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: listed as working on the ground",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/ORGANISATIONS.json",
+     "locator": "[id=mht] role=\"ground\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "organisations"
+  },
+  {
+   "id": "assignment:organisations:nationalhawkersfed/CS-C-000147",
+   "record": "organisations:nationalhawkersfed",
+   "concept": "CS-C-000147",
+   "field": "role",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: listed as working on the ground",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/ORGANISATIONS.json",
+     "locator": "[id=nationalhawkersfed] role=\"ground\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "organisations"
+  },
+  {
+   "id": "assignment:organisations:peopleinneed/CS-C-000147",
+   "record": "organisations:peopleinneed",
+   "concept": "CS-C-000147",
+   "field": "role",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: listed as working on the ground",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/ORGANISATIONS.json",
+     "locator": "[id=peopleinneed] role=\"ground\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "organisations"
+  },
+  {
+   "id": "assignment:organisations:rujakcenterforurbanstudi/CS-C-000147",
+   "record": "organisations:rujakcenterforurbanstudi",
+   "concept": "CS-C-000147",
+   "field": "role",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: listed as working on the ground",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/ORGANISATIONS.json",
+     "locator": "[id=rujakcenterforurbanstudi] role=\"ground\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "organisations"
+  },
+  {
+   "id": "assignment:organisations:savechildren/CS-C-000147",
+   "record": "organisations:savechildren",
+   "concept": "CS-C-000147",
+   "field": "role",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: listed as working on the ground",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/ORGANISATIONS.json",
+     "locator": "[id=savechildren] role=\"ground\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "organisations"
+  },
+  {
+   "id": "assignment:organisations:seeds/CS-C-000147",
+   "record": "organisations:seeds",
+   "concept": "CS-C-000147",
+   "field": "role",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: listed as working on the ground",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/ORGANISATIONS.json",
+     "locator": "[id=seeds] role=\"ground\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "organisations"
+  },
+  {
+   "id": "assignment:organisations:selco/CS-C-000147",
+   "record": "organisations:selco",
+   "concept": "CS-C-000147",
+   "field": "role",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: listed as working on the ground",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/ORGANISATIONS.json",
+     "locator": "[id=selco] role=\"ground\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "organisations"
+  },
+  {
+   "id": "assignment:organisations:sewa/CS-C-000147",
+   "record": "organisations:sewa",
+   "concept": "CS-C-000147",
+   "field": "role",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: listed as working on the ground",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/ORGANISATIONS.json",
+     "locator": "[id=sewa] role=\"ground\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "organisations"
+  },
+  {
+   "id": "assignment:organisations:shaktifoundation/CS-C-000147",
+   "record": "organisations:shaktifoundation",
+   "concept": "CS-C-000147",
+   "field": "role",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: listed as working on the ground",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/ORGANISATIONS.json",
+     "locator": "[id=shaktifoundation] role=\"ground\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "organisations"
+  },
+  {
+   "id": "assignment:organisations:shrikashivishwanathtempl/CS-C-000147",
+   "record": "organisations:shrikashivishwanathtempl",
+   "concept": "CS-C-000147",
+   "field": "role",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: listed as working on the ground",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/ORGANISATIONS.json",
+     "locator": "[id=shrikashivishwanathtempl] role=\"ground\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "organisations"
+  },
+  {
+   "id": "assignment:organisations:sindhintegratedemergency/CS-C-000147",
+   "record": "organisations:sindhintegratedemergency",
+   "concept": "CS-C-000147",
+   "field": "role",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: listed as working on the ground",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/ORGANISATIONS.json",
+     "locator": "[id=sindhintegratedemergency] role=\"ground\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "organisations"
+  },
+  {
+   "id": "assignment:organisations:socratus/CS-C-000147",
+   "record": "organisations:socratus",
+   "concept": "CS-C-000147",
+   "field": "role",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: listed as working on the ground",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/ORGANISATIONS.json",
+     "locator": "[id=socratus] role=\"ground\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "organisations"
+  },
+  {
+   "id": "assignment:organisations:srilankaredcrosssociety/CS-C-000147",
+   "record": "organisations:srilankaredcrosssociety",
+   "concept": "CS-C-000147",
+   "field": "role",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: listed as working on the ground",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/ORGANISATIONS.json",
+     "locator": "[id=srilankaredcrosssociety] role=\"ground\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "organisations"
+  },
+  {
+   "id": "assignment:organisations:ssm/CS-C-000147",
+   "record": "organisations:ssm",
+   "concept": "CS-C-000147",
+   "field": "role",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: listed as working on the ground",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/ORGANISATIONS.json",
+     "locator": "[id=ssm] role=\"ground\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "organisations"
+  },
+  {
+   "id": "assignment:organisations:streetnetinternational/CS-C-000147",
+   "record": "organisations:streetnetinternational",
+   "concept": "CS-C-000147",
+   "field": "role",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: listed as working on the ground",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/ORGANISATIONS.json",
+     "locator": "[id=streetnetinternational] role=\"ground\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "organisations"
+  },
+  {
+   "id": "assignment:organisations:twc2/CS-C-000147",
+   "record": "organisations:twc2",
+   "concept": "CS-C-000147",
+   "field": "role",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: listed as working on the ground",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/ORGANISATIONS.json",
+     "locator": "[id=twc2] role=\"ground\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "organisations"
+  },
+  {
+   "id": "assignment:organisations:wotr/CS-C-000147",
+   "record": "organisations:wotr",
+   "concept": "CS-C-000147",
+   "field": "role",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: listed as working on the ground",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/ORGANISATIONS.json",
+     "locator": "[id=wotr] role=\"ground\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "organisations"
+  },
+  {
+   "id": "assignment:organisations:youthinnovationlab/CS-C-000147",
+   "record": "organisations:youthinnovationlab",
+   "concept": "CS-C-000147",
+   "field": "role",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: listed as working on the ground",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/ORGANISATIONS.json",
+     "locator": "[id=youthinnovationlab] role=\"ground\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "organisations"
+  }
+ ]
+}

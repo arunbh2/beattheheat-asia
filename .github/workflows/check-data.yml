@@ -21,6 +21,10 @@ jobs:
         with: { persist-credentials: false }
       - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
         with: { node-version: 22 }
+      # the heat taxonomy's RDF check (dev only, D-0054): RDFLib pinned by hash, so the Turtle and JSON-LD downloads are
+      # read by a real parser; without it check-heat-taxonomy.js notes that it ran no RDF check
+      - name: RDFLib for the heat taxonomy check
+        run: python3 -m venv tools/taxonomy/rdf/.venv && tools/taxonomy/rdf/.venv/bin/pip install --require-hashes -r tools/taxonomy/rdf/requirements.txt
       # every check in tools/checks.js except the three browser checks (contrast, targets, site), which run locally;
       # each check gets its own folded log group, failures and notes become annotations, and the run summary has a table
       - name: Every check except the browser ones (node tools/check-all.js --fast)

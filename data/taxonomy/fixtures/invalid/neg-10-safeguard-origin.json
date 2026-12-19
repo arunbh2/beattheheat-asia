@@ -1,0 +1,19 @@
+{
+ "title": "N10 Common Shade safeguard as a government requirement",
+ "expect": {
+  "rule": "origin",
+  "id": "criteria:fixture"
+ },
+ "add": {
+  "criteria": [
+   {
+    "id": "criteria:fixture",
+    "label": "Shade for outdoor workers",
+    "origin": "official",
+    "framework": "icft-2026-12",
+    "provisions": [],
+    "status": "published"
+   }
+  ]
+ }
+}

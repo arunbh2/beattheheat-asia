@@ -1,0 +1,43 @@
+{
+ "collection": "protections",
+ "version": "0.1.0",
+ "note": "Inferred tags: unapproved suggestions for a person to read. Never counted as support and never in a public artefact.",
+ "assignments": [
+  {
+   "id": "assignment:protections:p-market-shade/CS-C-000034",
+   "record": "protections:p-market-shade",
+   "concept": "CS-C-000034",
+   "field": "label",
+   "method": "inferred",
+   "reason": "cue word in label: 'markets' (a place where people trade, or a trade)",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/protections.json",
+     "locator": "protections[id=p-market-shade] label=\"markets\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "protections"
+  },
+  {
+   "id": "assignment:protections:p-market-shade/CS-C-000112",
+   "record": "protections:p-market-shade",
+   "concept": "CS-C-000112",
+   "field": "label",
+   "method": "inferred",
+   "reason": "label match in label: 'shade'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/protections.json",
+     "locator": "protections[id=p-market-shade] label=\"shade\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "protections"
+  }
+ ]
+}

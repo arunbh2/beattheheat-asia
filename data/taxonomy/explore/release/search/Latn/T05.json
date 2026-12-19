@@ -1,0 +1,97 @@
+{
+ "driver": [
+  "CS-C-000058"
+ ],
+ "of": [
+  "CS-C-000058"
+ ],
+ "heat": [
+  "CS-C-000058",
+  "CS-C-000066",
+  "CS-C-000069"
+ ],
+ "vulnerability": [
+  "CS-C-000058"
+ ],
+ "energy": [
+  "CS-C-000059"
+ ],
+ "poverty": [
+  "CS-C-000059"
+ ],
+ "insecurity": [
+  "CS-C-000059",
+  "CS-C-000060",
+  "CS-C-000063"
+ ],
+ "household": [
+  "CS-C-000060"
+ ],
+ "water": [
+  "CS-C-000060"
+ ],
+ "insecure": [
+  "CS-C-000061",
+  "CS-C-000068"
+ ],
+ "tenure": [
+  "CS-C-000061"
+ ],
+ "unpaid": [
+  "CS-C-000062"
+ ],
+ "care": [
+  "CS-C-000062"
+ ],
+ "burden": [
+  "CS-C-000062"
+ ],
+ "income": [
+  "CS-C-000063"
+ ],
+ "restricted": [
+  "CS-C-000064"
+ ],
+ "mobility": [
+  "CS-C-000064"
+ ],
+ "limited": [
+  "CS-C-000065"
+ ],
+ "decision": [
+  "CS-C-000065"
+ ],
+ "authority": [
+  "CS-C-000065"
+ ],
+ "voice": [
+  "CS-C-000065"
+ ],
+ "trapping": [
+  "CS-C-000066"
+ ],
+ "housing": [
+  "CS-C-000066"
+ ],
+ "unsafe": [
+  "CS-C-000066"
+ ],
+ "information": [
+  "CS-C-000067"
+ ],
+ "barrier": [
+  "CS-C-000067"
+ ],
+ "work": [
+  "CS-C-000068"
+ ],
+ "sensitive": [
+  "CS-C-000069"
+ ],
+ "health": [
+  "CS-C-000069"
+ ],
+ "condition": [
+  "CS-C-000069"
+ ]
+}

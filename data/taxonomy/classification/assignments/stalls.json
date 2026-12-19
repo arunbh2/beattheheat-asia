@@ -1,0 +1,119 @@
+{
+ "collection": "stalls",
+ "source": "data/core/STALLS.json",
+ "version": "0.1.0",
+ "note": "Direct tags from exact controlled values, all drafts under D-0027. Candidates are kept in ../candidates/. A record's state: supported (a direct tag, nothing open), partial (direct tags with an open item, or candidates only), unresolved (no tag).",
+ "records": [
+  {
+   "record": "stalls:invisible",
+   "sourceHash": "df555b4b7f6eca01",
+   "state": "unresolved",
+   "answers": {
+    "definition": true
+   },
+   "links": [
+    "levers:countdeaths",
+    "loops:invisible"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "stalls:money",
+   "sourceHash": "76667b6d3d324bfd",
+   "state": "unresolved",
+   "answers": {
+    "definition": true
+   },
+   "links": [
+    "levers:anticipatory",
+    "levers:heatbudget",
+    "loops:reactive"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "stalls:owner",
+   "sourceHash": "2539bf87ef3c868e",
+   "state": "unresolved",
+   "answers": {
+    "definition": true
+   },
+   "links": [
+    "levers:hap",
+    "levers:heatbudget"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "stalls:room",
+   "sourceHash": "0d07a2193c687653",
+   "state": "unresolved",
+   "answers": {
+    "definition": true
+   },
+   "links": [
+    "levers:coolingcentres",
+    "levers:hap"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "stalls:rules",
+   "sourceHash": "1f4d6922d751c512",
+   "state": "unresolved",
+   "answers": {
+    "definition": true
+   },
+   "links": [
+    "levers:coolbydesign",
+    "levers:heatrules",
+    "loops:poverty"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "stalls:scale",
+   "sourceHash": "0cc7a3cfb0cfc4fe",
+   "state": "unresolved",
+   "answers": {
+    "definition": true
+   },
+   "links": [
+    "levers:cleancool",
+    "levers:coolhousing",
+    "levers:riskpools",
+    "loops:protection"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "stalls:skills",
+   "sourceHash": "d6728571410aa8a2",
+   "state": "unresolved",
+   "answers": {
+    "definition": true
+   },
+   "links": [
+    "levers:hap",
+    "levers:readyclinics",
+    "loops:clinic"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  }
+ ],
+ "assignments": []
+}

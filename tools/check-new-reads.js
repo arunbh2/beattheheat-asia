@@ -13,7 +13,7 @@ const BUILD = "node tools/build-static.js";
 const M = N.model(), all = M.flatMap(s => s.items);
 ok(all.length > 0, "the list has documents");
 const R = N.recent(), first = JSON.parse(read("data/site/page-firsts.json")).first;
-ok(M.every(s => s.pages.every(u => first[u] > R.from)), `only pages first published in the ${N.WINDOW} days to ${R.newest} are read`);
+ok(M.every(s => s.pages.every(u => first[u] > R.from && first[u] <= R.newest)), `only pages first published in the ${N.WINDOW} days to ${R.newest} are read`);
 const bad = all.filter(d => { const g = G.get(d.id); return !g || !g.opened || !Object.values(g.terms).some(Boolean) || d.year < N.recent().since; });
 ok(!bad.length, `every document opened with a word found and is dated ${N.recent().since} or later${bad.length ? `; not: ${bad[0].id}` : ""}`, "keep model() in tools/new-reads.js going through the source gate");
 ok(new Set(all.map(d => d.url)).size === all.length, "each document is listed once");

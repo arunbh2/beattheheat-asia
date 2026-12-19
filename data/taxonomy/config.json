@@ -1,0 +1,5 @@
+{
+ "integration": false,
+ "version": "0.2.0",
+ "note": "The reversible switch. With integration: false no site builder reads data/taxonomy/ and every page is exactly as before. Turning it on is a Prompt 03 decision with its own review; nothing here publishes a concept."
+}

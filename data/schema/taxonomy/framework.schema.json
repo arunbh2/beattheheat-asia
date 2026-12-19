@@ -1,0 +1,193 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "id",
+  "title",
+  "jurisdiction",
+  "authority",
+  "published",
+  "version",
+  "effective",
+  "legalStatus",
+  "url",
+  "sourceId",
+  "sectors",
+  "categories",
+  "annexStatus",
+  "reviewDue",
+  "supersedes",
+  "currentStatus",
+  "verification",
+  "checked"
+ ],
+ "properties": {
+  "id": {
+   "type": "string",
+   "minLength": 1,
+   "pattern": "\\S"
+  },
+  "title": {
+   "type": "string",
+   "minLength": 1,
+   "pattern": "\\S"
+  },
+  "jurisdiction": {
+   "type": "string",
+   "pattern": "^[A-Z]{2}$|^[A-Z]{2,}(-[A-Z]+)?$"
+  },
+  "authority": {
+   "type": "string",
+   "minLength": 1,
+   "pattern": "\\S"
+  },
+  "published": {
+   "anyOf": [
+    {
+     "type": "string",
+     "format": "date"
+    },
+    {
+     "type": "null"
+    }
+   ]
+  },
+  "version": {
+   "type": "string",
+   "minLength": 1,
+   "pattern": "\\S"
+  },
+  "effective": {
+   "anyOf": [
+    {
+     "type": "string",
+     "format": "date"
+    },
+    {
+     "type": "null"
+    }
+   ]
+  },
+  "legalStatus": {
+   "enum": [
+    "voluntary guide",
+    "regulation",
+    "guideline",
+    "draft for consultation",
+    "methodology"
+   ]
+  },
+  "url": {
+   "type": "string",
+   "format": "uri"
+  },
+  "sourceId": {
+   "type": "string",
+   "minLength": 1,
+   "pattern": "\\S"
+  },
+  "sectors": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "minLength": 1,
+    "pattern": "\\S"
+   },
+   "uniqueItems": true
+  },
+  "categories": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "id",
+     "label",
+     "provision"
+    ],
+    "properties": {
+     "id": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+     },
+     "label": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+     },
+     "provision": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+     }
+    }
+   }
+  },
+  "annexStatus": {
+   "type": "string",
+   "minLength": 1,
+   "pattern": "\\S"
+  },
+  "reviewDue": {
+   "anyOf": [
+    {
+     "type": "string",
+     "format": "date"
+    },
+    {
+     "type": "null"
+    }
+   ]
+  },
+  "revisionCycle": {
+   "type": "string",
+   "minLength": 1,
+   "pattern": "\\S"
+  },
+  "supersedes": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "minLength": 1,
+    "pattern": "\\S"
+   },
+   "uniqueItems": true
+  },
+  "supersededBy": {
+   "type": [
+    "string",
+    "null"
+   ]
+  },
+  "currentStatus": {
+   "enum": [
+    "current",
+    "superseded",
+    "withdrawn"
+   ]
+  },
+  "verification": {
+   "enum": [
+    "content check passed",
+    "content check not passed",
+    "not checked"
+   ]
+  },
+  "checked": {
+   "type": "string",
+   "format": "date"
+  },
+  "notes": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "minLength": 1,
+    "pattern": "\\S"
+   },
+   "uniqueItems": true
+  }
+ },
+ "title": "Common Shade taxonomy: framework"
+}

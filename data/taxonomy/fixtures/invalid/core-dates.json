@@ -1,0 +1,31 @@
+{
+ "title": "A mapping that ends before it starts",
+ "expect": {
+  "rule": "dates",
+  "id": "mapping:fixture"
+ },
+ "add": {
+  "mappings": [
+   {
+    "id": "mapping:fixture",
+    "concept": "CS-C-000058",
+    "externalScheme": "IPCC AR6 WGII Annex II: Glossary",
+    "externalVersion": "2022",
+    "externalURI": "https://www.ipcc.ch/report/ar6/wg2/downloads/report/IPCC_AR6_WGII_Annex-II.pdf",
+    "match": "closeMatch",
+    "reason": "Vulnerability: the glossary's definition is broader than heat; the local concept names its heat drivers.",
+    "status": "draft",
+    "refs": [
+     {
+      "sourceId": "tx-ipcc-ar6-wg2-gloss",
+      "locator": "term: The propensity or predisposition to be adversely affected"
+     }
+    ],
+    "version": "0.2.0",
+    "reviewRef": null,
+    "validFrom": "2026-12-18",
+    "validTo": "2026-01-01"
+   }
+  ]
+ }
+}

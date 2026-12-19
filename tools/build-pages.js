@@ -698,6 +698,8 @@ require("./build-national-scaffold.js").page({ page, write });
 require("./build-heat-investment.js").page({ page, write });
 // ---- What to check on the ground. The field check tool (tools/build-field-check.js); its blocks on other pages run at the end of build-static.js ----
 require("./build-field-check.js").page({ page, write });
+// ---- A shared language for heat: the heat taxonomy's working edition, fed by one public snapshot (tools/build-heat-taxonomy.js; closed when data/taxonomy/release.json is) ----
+require("./build-heat-taxonomy.js").page({ page, write });
 // ---- The Heat Finance Lab: a learning course on financing climate projects (tools/build-heat-finance-lab.js) ----
 require("./build-heat-finance-lab.js").page({ page, write });
 // ---- India's heat, district by district: the atlas pages for the country and each state (tools/build-atlas-india.js) ----
@@ -752,6 +754,7 @@ function family(u) {
   const m = u.split("/").filter(Boolean);
   if (m[0] === "heat-economy" && m[1] === "businesses" && m.length === 3) return ["Businesses", 1, "business company"];
   if (m[0] === "heat-tools" && m.length === 2) return ["Tools", 1.5, "tool"];
+  if (m[0] === "evidence" && m[1] === "heat-taxonomy" && (m[2] === "concept" || m[2] === "facet") && m.length === 4) return ["Heat taxonomy terms", 1, "term definition taxonomy"];
   if (m[0] === "opportunities" && m.length === 2) return ["Opportunities", 1, "opportunity job call"];
   if (m[0] === "living-knowledge" && ((m.length === 2 && !LK_PAGES.has(m[1])) || (m[1] === "family" && m.length === 3))) return ["Local practices", 1.5, "practice local"];
   return null;
@@ -779,6 +782,10 @@ function searchIndex() {
     add(HI.BASE, HI.OPEN.title, HI.OPEN.lede, "Pages", 3.25, "heat investment assessment appraisal investment note " + HI.CAPS.flatMap(c => c.aliases).join(" "));
     HI.ROUTES.filter(r => byKey[r.key]).forEach(r => add(r.path, r.title, byKey[r.key].question + " " + byKey[r.key].output, "Pages", 3, byKey[r.key].aliases.join(" ")));
     add(HI.BASE + "review/", HI.REVIEW.h1, HI.REVIEW.intro, "Pages", 3, HI.REVIEW.aliases.join(" ")); }
+  // A shared language for heat: the landing and its four routes, when the edition is open
+  { const HT = require("./heat-taxonomy-text.js"); if (require("./build-heat-taxonomy.js").publicState().cfg.open) {
+    add(HT.BASE, HT.TITLE, HT.INTRO, "Pages", 3.25, "heat taxonomy vocabulary glossary of terms controlled vocabulary SKOS definitions shared language classification facets concepts open data");
+    HT.ROUTES.forEach(r => add(HT.BASE + r.path, r.label, r.say, "Pages", 3, { explore: "explore terms connections broader narrower related", classify: "classify a project tag tagging terms", invest: "investment checklist climate finance taxonomy India screening", gaps: "evidence gap question what we still need to know measurement" }[r.id])); } }
   // the field check and the Heat Finance Lab, found by the words the homepage and readers use for them (Phase 5A.1);
   // title and description are each page's own
   [["plan/field-check", "field visit field sheet site visit ground check what to check on the ground printable sheet questions to check locally"],

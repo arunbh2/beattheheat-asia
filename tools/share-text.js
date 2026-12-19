@@ -38,6 +38,14 @@ function parentOf(p) {
 // families: one sentence pattern each, filled from the page's own record
 function family(p, title) {
   let m;
+  // A shared language for heat (the heat taxonomy's working edition): one message per kind of page
+  { const T = String(title || "").replace(/ · A shared language for heat · Common Shade$/, "").replace(/ · Common Shade$/, "");
+    if (/^\/evidence\/heat-taxonomy\/concept\/CS-C-\d{6}\/$/.test(p) && T) return `${T}: one term in Common Shade's shared language for heat, with its definition, what it includes and leaves out, and how it connects to other terms. A working edition, open for reuse under CC BY 4.0.`;
+    if (/^\/evidence\/heat-taxonomy\/facet\/T\d{2}\/$/.test(p) && T) return `${T}: one of sixteen ways of looking at heat in Common Shade's shared language, with every term it holds and how each connects to others. A working edition, open for reuse under CC BY 4.0.`;
+    if (p === "/evidence/heat-taxonomy/concept/") return "Every term in Common Shade's shared language for heat, A to Z, each with its definition and connections, so a hot market stall, a clinic and a city budget can be described in the same words.";
+    if (p === "/evidence/heat-taxonomy/facet/") return "Sixteen ways of looking at heat, from hazards and people to services, money and evidence: the facets that organise Common Shade's shared language for heat, each with the terms it holds.";
+    if (p === "/evidence/heat-taxonomy/downloads/") return "Download Common Shade's shared language for heat as CSV, JSON, JSON-LD, Turtle or a spreadsheet, each with its checksum, under CC BY 4.0, so other tools can describe heat in the same terms.";
+  }
   if ((m = p.match(/^\/solutions\/all\/(?:(\d+)\/)?$/))) return `Page ${m[1] || 1} of every solution in the Common Shade library: each with its kind, the heat it suits, its evidence label and what it does, linking to its full record with sources and limits.`;
   if ((m = p.match(/^\/solutions\/([a-z0-9_]+)\/$/))) {
     const name = String(title || "").replace(/ · Common Shade$/, ""); if (!name) return null;

@@ -1,0 +1,320 @@
+{
+ "_meta": {
+  "what": "Prompt 04A draft evidence statements across five investigations, hand-written. tools/taxonomy/evidence.js gates every reference through tools/source-gate.js found() (or, for a site file, the exact anchor in the named field) and writes drafts-04a.json. Drafts: status draft, reviewRef null, never in the release graph. A gap is recorded where the sources read do not carry a fact; no edge is drawn for it.",
+  "version": "0.1.0",
+  "evidenceKinds": ["association", "causal estimate", "mechanistic hypothesis", "implementation record", "simulation", "projection", "recommendation", "formal requirement"]
+ },
+ "investigations": [
+  {
+   "id": "inv-market-shade",
+   "title": "Market shade and the Pathum Thani study",
+   "question": "What did the study behind the market shade record measure, and what did it not measure?",
+   "records": ["solutions:passive_public_shade_structures"],
+   "statements": [
+    {
+     "id": "ev4a-m01",
+     "subject": "solutions:passive_public_shade_structures",
+     "predicate": "studiedIn",
+     "object": "study:src-mh-jareemit",
+     "claim": "The record's evidence rests on one field trial in Pathum Thani, Thailand, comparing trial shade structures built to imitate street market shelters with tree canopies.",
+     "evidenceKind": "association",
+     "certainty": "documented",
+     "limitation": "One place, two seasons, 2 m by 2 m trial canopies on a parking lot (the record's own limitation), not a working market; not a general result.",
+     "refs": [
+      { "sourceId": "src-mh-jareemit", "locator": "abstract", "terms": ["Pathum Thani", "street market", "canopy"] },
+      { "sourceId": "site:research/2026-10/passive_solutions.json", "locator": "id=passive_public_shade_structures; field=effect[0].place", "anchor": "Pathum Thani" },
+      { "sourceId": "site:research/2026-10/passive_solutions.json", "locator": "id=passive_public_shade_structures; field=effect[0].limitations", "anchor": "parking-lot setup imitating market shelters" }
+     ]
+    },
+    {
+     "id": "ev4a-m02",
+     "subject": "solutions:passive_public_shade_structures",
+     "predicate": "measuredBy",
+     "object": "CS-C-000014",
+     "claim": "The study measured vertical air temperature and sky view factor profiles beneath each shade structure on winter and summer days.",
+     "evidenceKind": "association",
+     "certainty": "documented",
+     "limitation": "Air temperature under a structure is not body heat strain and not exposure over a working day.",
+     "refs": [
+      { "sourceId": "tx4a-jareemit-method", "locator": "abstract, methods sentence", "terms": ["sky view factor"] }
+     ]
+    },
+    {
+     "id": "ev4a-m03",
+     "subject": "solutions:passive_public_shade_structures",
+     "predicate": "measuredBy",
+     "object": "CS-C-000199",
+     "claim": "Thermal comfort was assessed as physiological equivalent temperature calculated with RayMan 1.2 from the measured inputs.",
+     "evidenceKind": "simulation",
+     "certainty": "documented",
+     "limitation": "PET is a calculated index, not a measured body response; it carries the model's assumptions.",
+     "refs": [
+      { "sourceId": "tx4a-jareemit-method", "locator": "abstract, methods sentence", "terms": ["physiological equivalent temperatures", "RayMan 1.2"] }
+     ]
+    },
+    {
+     "id": "ev4a-m04",
+     "subject": "solutions:passive_public_shade_structures",
+     "predicate": "reducesExposureTo",
+     "object": "CS-C-000010",
+     "claim": "Under the study's conditions, the galvanized steel and HDPE tarpaulin shades were cooler than the polycarbonate shade, and the space under a sparse tree canopy was the warmest.",
+     "evidenceKind": "association",
+     "certainty": "documented",
+     "limitation": "A comparison between materials at one site; it does not say any shade lowers health risk.",
+     "refs": [
+      { "sourceId": "tx4a-jareemit-method", "locator": "abstract, findings sentence", "terms": ["polycarbonate roofing", "HDPE tarpaulin", "galvanized steel"] }
+     ]
+    }
+   ],
+   "gaps": [
+    { "id": "gap-m-income", "about": "Worker income, sales or hours of trade under shade", "concepts": ["CS-C-000063", "CS-C-000106", "CS-C-000201"], "searched": ["src-mh-jareemit", "tx4a-jareemit-method", "site:research/2026-10/passive_solutions.json"], "note": "No income or trading endpoint in the study's abstract or the record. No edge to an income concept is drawn." },
+    { "id": "gap-m-health", "about": "Heat illness or physiological strain among people under the shade", "concepts": ["CS-C-000102"], "searched": ["src-mh-jareemit", "tx4a-jareemit-method"], "note": "The study reports air temperature, sky view factor and calculated PET; no health endpoint." },
+    { "id": "gap-m-figure", "about": "The record's 1.6 to 2.3 degree air temperature reduction", "concepts": ["CS-C-000101"], "searched": ["src-mh-jareemit"], "note": "The figure is in the record (effect[0].result) but is not among the terms the source check found. A '1.6' in the paper's text is a sensor height (1.6 m above the ground), a near miss that a string match would wrongly confirm. The figure stays the record's until a term check finds it." }
+   ]
+  },
+  {
+   "id": "inv-school-cooling",
+   "title": "School cooling",
+   "question": "What does the record of cool roofs on Chennai schools establish about surface temperature, occupied indoor hours and learning?",
+   "records": ["city_ecosystem_activities:chennai/che-school-roofs"],
+   "statements": [
+    {
+     "id": "ev4a-s01",
+     "subject": "city_ecosystem_activities:chennai/che-school-roofs",
+     "predicate": "implements",
+     "object": "CS-C-000113",
+     "claim": "In June 2026, Chennai announced plans to extend cool roofs to 55 schools.",
+     "revisions": [
+      {
+       "claim": "The city corporation's cool roof initiative was reported as extended to 55 schools: 49 Corporation schools and six government schools.",
+       "until": "2026-12-19",
+       "why": "Prompt 06 section 4: the source says the project will be expanded to 55 schools (future tense), in a report updated on 20 June 2026. Reworded as an announced plan; the rewording does not clear the statement for publication."
+      }
+     ],
+     "sourceReading": "DT Next, updated 20 June 2026: the Greater Chennai Corporation held a training on Friday; the project, implemented through TN Green Climate Company with UNEP, will be expanded to 55 schools (49 Corporation and six government schools). The same report says work has already been completed in five government schools, a separate fact tied to that report's date. Nothing here says the programme was completed, gives a ratio, measured indoor cooling or learning.",
+     "evidenceKind": "implementation record",
+     "certainty": "reported",
+     "limitation": "A news report of an announced plan; planned is not delivered. Completion at five government schools is a separate report of that date, not a share of the 55.",
+     "refs": [
+      { "sourceId": "src-ce-che-roofs", "locator": "news report, opening paragraphs", "terms": ["55 schools", "49 Corporation schools and six government schools"] }
+     ]
+    },
+    {
+     "id": "ev4a-s02",
+     "subject": "city_ecosystem_activities:chennai/che-school-roofs",
+     "predicate": "implements",
+     "object": "CS-C-000113",
+     "claim": "At the time of the report, work had been completed in five government schools.",
+     "evidenceKind": "implementation record",
+     "certainty": "reported",
+     "limitation": "Completion of works; no measurement after installation is reported.",
+     "refs": [
+      { "sourceId": "src-ce-che-roofs", "locator": "news report, status sentence", "terms": ["Work has already been completed in five government schools"] }
+     ]
+    },
+    {
+     "id": "ev4a-s03",
+     "subject": "city_ecosystem_activities:chennai/che-school-roofs",
+     "predicate": "intendedFor",
+     "object": "CS-C-000040",
+     "claim": "The report names schools as the setting and describes the schools as vulnerable to high temperatures.",
+     "evidenceKind": "implementation record",
+     "certainty": "reported",
+     "limitation": "Vulnerable is the report's word; no indoor temperature is given.",
+     "refs": [
+      { "sourceId": "src-ce-che-roofs", "locator": "news report", "terms": ["vulnerable to high temperatures", "55 schools"] }
+     ]
+    }
+   ],
+   "gaps": [
+    { "id": "gap-s-surface", "about": "Roof surface temperature before and after", "concepts": ["CS-C-000018"], "searched": ["src-ce-che-roofs"], "note": "Not found in the source read. Land surface temperature is not roof surface temperature and neither is indoor air temperature." },
+    { "id": "gap-s-occupied", "about": "Indoor temperature during occupied school hours", "concepts": ["CS-C-000014", "CS-C-000203"], "searched": ["src-ce-che-roofs"], "note": "Not found. A daily maximum outside school hours would not describe the hours children are in class." },
+    { "id": "gap-s-learning", "about": "Learning outcomes or attendance", "concepts": ["CS-C-000077"], "searched": ["src-ce-che-roofs", "wb-wargocki-2019"], "note": "Not found for this record. The classroom-temperature review (wb-wargocki-2019) opened but its terms were not found, so it supports nothing here." }
+   ]
+  },
+  {
+   "id": "inv-bangladesh-early-action",
+   "title": "Bangladesh early action for heatwaves",
+   "question": "Protocol, activation, delivery and outcomes: which of these do the checked documents show, and how far?",
+   "records": ["organisations:bdrcs", "cities:dhaka", "levers:anticipatory"],
+   "statements": [
+    {
+     "id": "ev4a-b01",
+     "subject": "organisations:bdrcs",
+     "predicate": "implements",
+     "object": "CS-C-000136",
+     "claim": "An early action protocol for heatwaves (EAP2023BD05) sets its activation on a forecast of at least 38 degrees for two consecutive days together with a heat index of 38.",
+     "evidenceKind": "formal requirement",
+     "certainty": "documented",
+     "limitation": "A protocol says when action starts; it is not an activation and not delivery.",
+     "refs": [
+      { "sourceId": "uhr-go-bd032-eap", "locator": "EAP summary, trigger section", "terms": ["EAP2023BD05", "2 consecutive days"] }
+     ]
+    },
+    {
+     "id": "ev4a-b02",
+     "subject": "organisations:bdrcs",
+     "predicate": "implements",
+     "object": "CS-C-000104",
+     "claim": "The protocol was activated for Dhaka on 21 April 2024.",
+     "evidenceKind": "implementation record",
+     "certainty": "documented",
+     "limitation": "An activation date; the lead time recorded is the protocol's, not a measured warning time.",
+     "refs": [
+      { "sourceId": "uhr-go-bd032-act", "locator": "activation notice, header table", "terms": ["MDRBD032", "21/04/2024"] },
+      { "sourceId": "src-ce-dha-ah", "locator": "news item", "terms": ["21 April 2024"] }
+     ]
+    },
+    {
+     "id": "ev4a-b03",
+     "subject": "organisations:bdrcs",
+     "predicate": "implements",
+     "object": "CS-C-000179",
+     "claim": "The final report records multipurpose cash grants to 4,000 slum-dwelling households in Dhaka, BDT 5,000 each.",
+     "evidenceKind": "implementation record",
+     "certainty": "documented",
+     "limitation": "Households, not people (the report gives 18,000 people for the same households); a reported transfer, not a measured use of money.",
+     "refs": [
+      { "sourceId": "uhr-go-bd032-fr", "locator": "final report, key achievements", "terms": ["4,000 slum dwellers", "BDT 5,000"] },
+      { "sourceId": "src-ce-dha-ah", "locator": "news item", "terms": ["multipurpose cash grants"] }
+     ]
+    },
+    {
+     "id": "ev4a-b04",
+     "subject": "organisations:bdrcs",
+     "predicate": "contributesTo",
+     "object": "CS-C-000104",
+     "claim": "In the final report's survey, 94 per cent of households said they took action to protect themselves after the warning messages.",
+     "evidenceKind": "association",
+     "certainty": "reported",
+     "limitation": "Participant-reported, among survey respondents; it is not a health outcome and has no comparison group.",
+     "refs": [
+      { "sourceId": "uhr-go-bd032-fr", "locator": "final report, survey findings", "terms": ["94 per cent of households"] }
+     ]
+    }
+   ],
+   "gaps": [
+    { "id": "gap-b-health", "about": "Health outcomes (illness, deaths, hospital visits)", "concepts": ["CS-C-000102"], "searched": ["uhr-go-bd032-fr", "uhr-go-bd034-fr", "src-ce-dha-ah", "src-ce-dha-cc"], "note": "Not found in the documents read." },
+    { "id": "gap-b-budgets", "about": "Which budget figure applies", "concepts": [], "searched": ["uhr-go-bd032-eap", "uhr-go-bd032-fr", "src-ce-dha-ah"], "note": "The protocol's CHF 249,271 and the activation's 499,930 Swiss francs come from different documents and stages; they stay apart and are never added." }
+   ]
+  },
+  {
+   "id": "inv-vimosewa",
+   "title": "VimoSEWA heat insurance",
+   "question": "Policy year, trigger, payouts, transfers, receipt and income recovery: what does the checked report show?",
+   "records": ["insurance_products:prod-vimosewa_heat_2024", "insurance_products:prod-vimosewa-heat-v2"],
+   "statements": [
+    {
+     "id": "ev4a-v01",
+     "subject": "insurance_products:prod-vimosewa_heat_2024",
+     "predicate": "measuredBy",
+     "object": "CS-C-000171",
+     "claim": "The 2024 heat policy's trigger was temperatures exceeding 43.2 degrees over specified days, read from ERA-5 reanalysis data, with a risk period from 1 April to 31 July 2024.",
+     "evidenceKind": "formal requirement",
+     "certainty": "documented",
+     "limitation": "A contract term read from reanalysis air temperature; not a measured workplace temperature and not a medical limit.",
+     "refs": [
+      { "sourceId": "hi-a-vimosewa-report", "locator": "report, product table", "terms": ["temperatures exceeding 43.2°C over specified days using ERA-5 reanalysis data", "Risk period of heat insurance 1st April 2024 to 31st July 2024"] }
+     ]
+    },
+    {
+     "id": "ev4a-v02",
+     "subject": "insurance_products:prod-vimosewa_heat_2024",
+     "predicate": "intendedFor",
+     "object": "CS-C-000050",
+     "claim": "The report records 2,421 members under the extreme heat insurance, women from the informal sector.",
+     "evidenceKind": "implementation record",
+     "certainty": "documented",
+     "limitation": "Members covered, not members paid; coverage is not payout.",
+     "refs": [
+      { "sourceId": "hi-a-vimosewa-report", "locator": "report, coverage section", "terms": ["2,421 members under the extreme heat insurance and 492 under the heavy rain insurance", "Women from the informal sector"] }
+     ]
+    },
+    {
+     "id": "ev4a-v03",
+     "subject": "insurance_products:prod-vimosewa-heat-v2",
+     "predicate": "intendedFor",
+     "object": "CS-C-000050",
+     "claim": "The revised policy raised the age limit to 75 years, with a maximum coverage of INR 3500.",
+     "evidenceKind": "formal requirement",
+     "certainty": "documented",
+     "limitation": "Policy design; the report does not show payouts under this version.",
+     "refs": [
+      { "sourceId": "hi-a-vimosewa-report", "locator": "report, revised policy", "terms": ["The new policy has increased the age limit to 75 years, with a maximum coverage of INR 3500"] }
+     ]
+    }
+   ],
+   "gaps": [
+    { "id": "gap-v-payout", "about": "Payouts in the pilot year", "concepts": ["CS-C-000178"], "searched": ["hi-a-vimosewa-report"], "kind": "documented absence", "terms": ["lack of payouts during the pilot year - because thresholds were not crossed"], "note": "The report states that no payouts were made in the pilot year because thresholds were not crossed. Recorded as a documented absence on the product; no payout edge." },
+    { "id": "gap-v-receipt", "about": "Transfers, household receipt and income recovery", "concepts": ["CS-C-000179", "CS-C-000106", "CS-C-000201"], "searched": ["hi-a-vimosewa-report"], "note": "Not found. The HERInsura evaluation (w3f-hera-eval) concerns a different product and is not merged with this one." }
+   ]
+  },
+  {
+   "id": "inv-india-framework",
+   "title": "India's Climate Finance Taxonomy",
+   "question": "Official provision, Common Shade's proposed mapping, potential harm and pending guidance, kept apart.",
+   "records": ["fmap:icft-2026-12-d07-CS-C-000181", "fmap:icft-2026-12-d13-CS-C-000238"],
+   "statements": [
+    {
+     "id": "ev4a-i01",
+     "subject": "framework:icft-2026-12",
+     "predicate": "statesProvision",
+     "object": "icft-p-voluntary",
+     "claim": "The framework describes itself as a voluntary guide for users.",
+     "evidenceKind": "recommendation",
+     "certainty": "documented",
+     "limitation": "Official text; a voluntary guide creates no obligation and no classification of any project.",
+     "edgeFamily": "framework-provision",
+     "refs": [
+      { "sourceId": "icft-fw-2026", "locator": "section 6.15, printed page 25, PDF page 39", "terms": ["intended to be a voluntary guide for users"] }
+     ]
+    },
+    {
+     "id": "ev4a-i02",
+     "subject": "fmap:icft-2026-12-d07-CS-C-000181",
+     "predicate": "conditional correspondence",
+     "object": "icft-p-tier1",
+     "claim": "Common Shade's proposed reading: direct protection from heat may correspond to the framework's adaptation-focused activities, on the condition that sectoral criteria are published. No tier is assigned; officialClassification stays null.",
+     "evidenceKind": "recommendation",
+     "certainty": "proposed",
+     "limitation": "A proposed mapping by Common Shade, not the framework's classification.",
+     "edgeFamily": "framework-mapping",
+     "refs": [
+      { "sourceId": "icft-fw-2026", "locator": "section 6.9, printed page 24, PDF page 38", "terms": ["would also be classified as Tier 1 climate supportive activities"] }
+     ]
+    },
+    {
+     "id": "ev4a-i03",
+     "subject": "fmap:icft-2026-12-d13-CS-C-000238",
+     "predicate": "potential significant harm",
+     "object": "icft-p-dnsh",
+     "claim": "The framework's Do No Significant Harm provision admits no carve-outs and leaves the threshold for significant harm to the sectoral context.",
+     "evidenceKind": "formal requirement",
+     "certainty": "documented",
+     "limitation": "Whether a heat measure causes significant harm cannot be read until sectoral thresholds exist.",
+     "edgeFamily": "framework-mapping",
+     "refs": [
+      { "sourceId": "icft-fw-2026", "locator": "section 5.1(b) and footnote 67, printed page 18, PDF page 32", "terms": ["does not intend to introduce carve-outs from these", "This will be determined more specifically in the sectoral context"] }
+     ]
+    },
+    {
+     "id": "ev4a-i04",
+     "subject": "framework:icft-2026-12",
+     "predicate": "statesProvision",
+     "object": "icft-p-future-tsc",
+     "claim": "Technical screening criteria and quantitative thresholds are to come from the sectoral committees; the framework says they will be recommended where possible.",
+     "evidenceKind": "formal requirement",
+     "certainty": "documented",
+     "limitation": "Pending guidance: no criteria were published in the version read.",
+     "edgeFamily": "framework-provision",
+     "refs": [
+      { "sourceId": "icft-fw-2026", "locator": "section 9.3, printed page 34, PDF page 48", "terms": ["will recommend technical screening criteria where possible", "Quantitative thresholds and benchmarks will be incorporated into the sectoral"] }
+     ]
+    }
+   ],
+   "gaps": [
+    { "id": "gap-i-heat", "about": "A heat-specific activity list or criterion", "concepts": ["CS-C-000181"], "searched": ["icft-fw-2026", "icft-pib-2026"], "note": "Not found in the version read. No tier, compliance or funding determination is made." }
+   ]
+  }
+ ]
+}

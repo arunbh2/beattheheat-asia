@@ -1,0 +1,88 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "id",
+  "system",
+  "version",
+  "level",
+  "code",
+  "title",
+  "locator"
+ ],
+ "properties": {
+  "id": {
+   "type": "string",
+   "pattern": "^(nic-2025|isic-rev5):[0-9]{4,6}$"
+  },
+  "system": {
+   "enum": [
+    "nic",
+    "isic"
+   ]
+  },
+  "version": {
+   "type": "string",
+   "minLength": 1,
+   "pattern": "\\S"
+  },
+  "level": {
+   "enum": [
+    "class",
+    "subclass"
+   ]
+  },
+  "code": {
+   "type": "string",
+   "pattern": "^[0-9]{4,6}$"
+  },
+  "section": {
+   "type": "string",
+   "minLength": 1,
+   "pattern": "\\S"
+  },
+  "division": {
+   "type": "string",
+   "minLength": 1,
+   "pattern": "\\S"
+  },
+  "group": {
+   "type": "string",
+   "minLength": 1,
+   "pattern": "\\S"
+  },
+  "title": {
+   "type": "string",
+   "minLength": 1,
+   "pattern": "\\S"
+  },
+  "locator": {
+   "type": "string",
+   "minLength": 1,
+   "pattern": "\\S"
+  },
+  "isic": {
+   "type": "string",
+   "minLength": 1,
+   "pattern": "\\S"
+  },
+  "class": {
+   "type": "string",
+   "minLength": 1,
+   "pattern": "\\S"
+  },
+  "nic2008": {
+   "type": [
+    "object",
+    "null"
+   ]
+  },
+  "parent": {
+   "type": "string",
+   "minLength": 1,
+   "pattern": "\\S"
+  }
+ },
+ "title": "Common Shade taxonomy: economic-activity"
+}

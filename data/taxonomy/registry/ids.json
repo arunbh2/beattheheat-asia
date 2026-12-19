@@ -1,0 +1,3579 @@
+{
+ "_meta": {
+  "what": "Append-only register of Common Shade concept ids. An id is allocated once and never reused or renumbered; a retired id stays as a tombstone naming its successors. Dimension is stored here as well as on the concept, and the two must agree.",
+  "uriPattern": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-{id}/"
+ },
+ "next": 239,
+ "ids": [
+  {
+   "id": "CS-C-000001",
+   "key": "t01-ambient",
+   "dimension": "T01",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000001/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000002",
+   "key": "t01-heatwave",
+   "dimension": "T01",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000002/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000003",
+   "key": "t01-hotnight",
+   "dimension": "T01",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000003/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000004",
+   "key": "t01-humid",
+   "dimension": "T01",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000004/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000005",
+   "key": "t01-dry",
+   "dimension": "T01",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000005/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000006",
+   "key": "t01-drought",
+   "dimension": "T01",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000006/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000007",
+   "key": "t01-amplify",
+   "dimension": "T01",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000007/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000008",
+   "key": "t01-uhi",
+   "dimension": "T01",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000008/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000009",
+   "key": "t01-indoor",
+   "dimension": "T01",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000009/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000010",
+   "key": "t01-radiant",
+   "dimension": "T01",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000010/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000011",
+   "key": "t01-outage",
+   "dimension": "T01",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000011/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000012",
+   "key": "t01-process",
+   "dimension": "T01",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000012/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000013",
+   "key": "t02-root",
+   "dimension": "T02",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000013/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000014",
+   "key": "t02-air",
+   "dimension": "T02",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000014/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000015",
+   "key": "t02-tmax",
+   "dimension": "T02",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000015/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000016",
+   "key": "t02-tmin",
+   "dimension": "T02",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000016/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000017",
+   "key": "t02-departure",
+   "dimension": "T02",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000017/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000018",
+   "key": "t02-lst",
+   "dimension": "T02",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000018/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000019",
+   "key": "t02-mrt",
+   "dimension": "T02",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000019/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000020",
+   "key": "t02-humidity",
+   "dimension": "T02",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000020/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000021",
+   "key": "t02-index",
+   "dimension": "T02",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000021/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000022",
+   "key": "t02-wetbulb",
+   "dimension": "T02",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000022/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000023",
+   "key": "t02-wbgt",
+   "dimension": "T02",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000023/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000024",
+   "key": "t02-utci",
+   "dimension": "T02",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000024/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000025",
+   "key": "t02-heatindex",
+   "dimension": "T02",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000025/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000026",
+   "key": "t02-indoor",
+   "dimension": "T02",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000026/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000027",
+   "key": "t02-cdd",
+   "dimension": "T02",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000027/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000028",
+   "key": "t02-duration",
+   "dimension": "T02",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000028/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000029",
+   "key": "t03-root",
+   "dimension": "T03",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000029/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000030",
+   "key": "t03-dwelling",
+   "dimension": "T03",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000030/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000031",
+   "key": "t03-kitchen",
+   "dimension": "T03",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000031/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000032",
+   "key": "t03-workplace",
+   "dimension": "T03",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000032/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000033",
+   "key": "t03-homework",
+   "dimension": "T03",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000033/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000034",
+   "key": "t03-market",
+   "dimension": "T03",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000034/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000035",
+   "key": "t03-street",
+   "dimension": "T03",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000035/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000036",
+   "key": "t03-construction",
+   "dimension": "T03",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000036/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000037",
+   "key": "t03-farm",
+   "dimension": "T03",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000037/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000038",
+   "key": "t03-factory",
+   "dimension": "T03",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000038/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000039",
+   "key": "t03-kiln",
+   "dimension": "T03",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000039/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000040",
+   "key": "t03-school",
+   "dimension": "T03",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000040/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000041",
+   "key": "t03-health",
+   "dimension": "T03",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000041/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000042",
+   "key": "t03-transit",
+   "dimension": "T03",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000042/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000043",
+   "key": "t04-root",
+   "dimension": "T04",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000043/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000044",
+   "key": "t04-children",
+   "dimension": "T04",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000044/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000045",
+   "key": "t04-older",
+   "dimension": "T04",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000045/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000046",
+   "key": "t04-pregnant",
+   "dimension": "T04",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000046/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000047",
+   "key": "t04-disability",
+   "dimension": "T04",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000047/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000048",
+   "key": "t04-workers",
+   "dimension": "T04",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000048/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000049",
+   "key": "t04-outdoor",
+   "dimension": "T04",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000049/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000050",
+   "key": "t04-informal",
+   "dimension": "T04",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000050/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000051",
+   "key": "t04-vendors",
+   "dimension": "T04",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000051/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000052",
+   "key": "t04-homebased",
+   "dimension": "T04",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000052/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000053",
+   "key": "t04-migrant",
+   "dimension": "T04",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000053/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000054",
+   "key": "t04-farmers",
+   "dimension": "T04",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000054/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000055",
+   "key": "t04-carers",
+   "dimension": "T04",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000055/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000056",
+   "key": "t04-gender",
+   "dimension": "T04",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000056/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000057",
+   "key": "t04-tenants",
+   "dimension": "T04",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000057/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000058",
+   "key": "t05-root",
+   "dimension": "T05",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000058/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000059",
+   "key": "t05-energy",
+   "dimension": "T05",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000059/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000060",
+   "key": "t05-water",
+   "dimension": "T05",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000060/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000061",
+   "key": "t05-tenure",
+   "dimension": "T05",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000061/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000062",
+   "key": "t05-care",
+   "dimension": "T05",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000062/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000063",
+   "key": "t05-income",
+   "dimension": "T05",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000063/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000064",
+   "key": "t05-mobility",
+   "dimension": "T05",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000064/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000065",
+   "key": "t05-authority",
+   "dimension": "T05",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000065/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000066",
+   "key": "t05-housing",
+   "dimension": "T05",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000066/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000067",
+   "key": "t05-information",
+   "dimension": "T05",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000067/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000068",
+   "key": "t05-work",
+   "dimension": "T05",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000068/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000069",
+   "key": "t05-physiology",
+   "dimension": "T05",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000069/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000070",
+   "key": "t06-root",
+   "dimension": "T06",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000070/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000071",
+   "key": "t06-illness",
+   "dimension": "T06",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000071/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000072",
+   "key": "t06-death",
+   "dimension": "T06",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000072/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000073",
+   "key": "t06-mental",
+   "dimension": "T06",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000073/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000074",
+   "key": "t06-sleep",
+   "dimension": "T06",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000074/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000075",
+   "key": "t06-capacity",
+   "dimension": "T06",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000075/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000076",
+   "key": "t06-earnings",
+   "dimension": "T06",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000076/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000077",
+   "key": "t06-learning",
+   "dimension": "T06",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000077/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000078",
+   "key": "t06-care",
+   "dimension": "T06",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000078/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000079",
+   "key": "t06-crop",
+   "dimension": "T06",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000079/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000080",
+   "key": "t06-livestock",
+   "dimension": "T06",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000080/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000081",
+   "key": "t06-service",
+   "dimension": "T06",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000081/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000082",
+   "key": "t06-debt",
+   "dimension": "T06",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000082/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000083",
+   "key": "t06-isolation",
+   "dimension": "T06",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000083/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000084",
+   "key": "t07-root",
+   "dimension": "T07",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000084/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000085",
+   "key": "t07-electricity",
+   "dimension": "T07",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000085/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000086",
+   "key": "t07-water",
+   "dimension": "T07",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000086/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000087",
+   "key": "t07-health",
+   "dimension": "T07",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000087/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000088",
+   "key": "t07-education",
+   "dimension": "T07",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000088/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000089",
+   "key": "t07-food",
+   "dimension": "T07",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000089/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000090",
+   "key": "t07-work",
+   "dimension": "T07",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000090/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000091",
+   "key": "t07-governance",
+   "dimension": "T07",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000091/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000092",
+   "key": "t07-feedback",
+   "dimension": "T07",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000092/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000093",
+   "key": "t07-cooling-loop",
+   "dimension": "T07",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000093/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000094",
+   "key": "t07-debt-loop",
+   "dimension": "T07",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000094/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000095",
+   "key": "t07-care-loop",
+   "dimension": "T07",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000095/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000096",
+   "key": "t08-root",
+   "dimension": "T08",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000096/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000097",
+   "key": "t08-solar",
+   "dimension": "T08",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000097/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000098",
+   "key": "t08-transfer",
+   "dimension": "T08",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000098/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000099",
+   "key": "t08-air",
+   "dimension": "T08",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000099/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000100",
+   "key": "t08-internal",
+   "dimension": "T08",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000100/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000101",
+   "key": "t08-cool-air",
+   "dimension": "T08",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000101/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000102",
+   "key": "t08-recovery",
+   "dimension": "T08",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000102/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000103",
+   "key": "t08-shorten",
+   "dimension": "T08",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000103/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000104",
+   "key": "t08-early",
+   "dimension": "T08",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000104/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000105",
+   "key": "t08-services",
+   "dimension": "T08",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000105/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000106",
+   "key": "t08-income",
+   "dimension": "T08",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000106/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000107",
+   "key": "t08-transfer-risk",
+   "dimension": "T08",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000107/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000108",
+   "key": "t09-root",
+   "dimension": "T09",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000108/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000109",
+   "key": "t09-nature",
+   "dimension": "T09",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000109/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000110",
+   "key": "t09-trees",
+   "dimension": "T09",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000110/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000111",
+   "key": "t09-built",
+   "dimension": "T09",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000111/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000112",
+   "key": "t09-shade",
+   "dimension": "T09",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000112/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000113",
+   "key": "t09-coolroof",
+   "dimension": "T09",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000113/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000114",
+   "key": "t09-insulation",
+   "dimension": "T09",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000114/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000115",
+   "key": "t09-equipment",
+   "dimension": "T09",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000115/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000116",
+   "key": "t09-fan",
+   "dimension": "T09",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000116/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000117",
+   "key": "t09-mechanical",
+   "dimension": "T09",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000117/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000118",
+   "key": "t09-work",
+   "dimension": "T09",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000118/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000119",
+   "key": "t09-rest",
+   "dimension": "T09",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000119/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000120",
+   "key": "t09-hours",
+   "dimension": "T09",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000120/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000121",
+   "key": "t09-info",
+   "dimension": "T09",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000121/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000122",
+   "key": "t09-warning",
+   "dimension": "T09",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000122/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000123",
+   "key": "t09-training",
+   "dimension": "T09",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000123/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000124",
+   "key": "t09-place",
+   "dimension": "T09",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000124/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000125",
+   "key": "t09-water",
+   "dimension": "T09",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000125/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000126",
+   "key": "t09-social",
+   "dimension": "T09",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000126/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000127",
+   "key": "t09-socialprotection",
+   "dimension": "T09",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000127/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000235",
+   "key": "t09-resilience-design",
+   "dimension": "T09",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000235/",
+   "events": [
+    {
+     "date": "2026-12-18",
+     "kind": "created",
+     "decision": "D-0015"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000128",
+   "key": "t09-rule",
+   "dimension": "T09",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000128/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000129",
+   "key": "t09-building-code",
+   "dimension": "T09",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000129/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000130",
+   "key": "t09-workplace-rule",
+   "dimension": "T09",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000130/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000131",
+   "key": "t09-plan",
+   "dimension": "T09",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000131/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000231",
+   "key": "t09-agri",
+   "dimension": "T09",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000231/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000232",
+   "key": "t09-seed",
+   "dimension": "T09",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000232/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000233",
+   "key": "t09-coldchain",
+   "dimension": "T09",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000233/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000234",
+   "key": "t09-livestock",
+   "dimension": "T09",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000234/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000132",
+   "key": "t10-root",
+   "dimension": "T10",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000132/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000133",
+   "key": "t10-long",
+   "dimension": "T10",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000133/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000134",
+   "key": "t10-preseason",
+   "dimension": "T10",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000134/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000135",
+   "key": "t10-readiness",
+   "dimension": "T10",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000135/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000136",
+   "key": "t10-anticipatory",
+   "dimension": "T10",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000136/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000137",
+   "key": "t10-response",
+   "dimension": "T10",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000137/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000138",
+   "key": "t10-overnight",
+   "dimension": "T10",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000138/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000139",
+   "key": "t10-after",
+   "dimension": "T10",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000139/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000140",
+   "key": "t10-maintenance",
+   "dimension": "T10",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000140/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000141",
+   "key": "t11-root",
+   "dimension": "T11",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000141/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000142",
+   "key": "t11-rights",
+   "dimension": "T11",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000142/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000143",
+   "key": "t11-decider",
+   "dimension": "T11",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000143/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000144",
+   "key": "t11-budget",
+   "dimension": "T11",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000144/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000145",
+   "key": "t11-funder",
+   "dimension": "T11",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000145/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000146",
+   "key": "t11-regulator",
+   "dimension": "T11",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000146/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000147",
+   "key": "t11-implementer",
+   "dimension": "T11",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000147/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000148",
+   "key": "t11-operator",
+   "dimension": "T11",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000148/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000149",
+   "key": "t11-maintainer",
+   "dimension": "T11",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000149/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000150",
+   "key": "t11-evidence",
+   "dimension": "T11",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000150/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000151",
+   "key": "t11-convenor",
+   "dimension": "T11",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000151/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000152",
+   "key": "t11-riskcarrier",
+   "dimension": "T11",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000152/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000153",
+   "key": "t11-accountability",
+   "dimension": "T11",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000153/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000154",
+   "key": "t12-instrument",
+   "dimension": "T12",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000154/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000155",
+   "key": "t12-grant",
+   "dimension": "T12",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000155/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000156",
+   "key": "t12-loan",
+   "dimension": "T12",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000156/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000157",
+   "key": "t12-guarantee",
+   "dimension": "T12",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000157/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000158",
+   "key": "t12-equity",
+   "dimension": "T12",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000158/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000159",
+   "key": "t12-insurance",
+   "dimension": "T12",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000159/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000160",
+   "key": "t12-parametric",
+   "dimension": "T12",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000160/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000161",
+   "key": "t12-reinsurance",
+   "dimension": "T12",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000161/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000162",
+   "key": "t12-pooled",
+   "dimension": "T12",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000162/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000163",
+   "key": "t12-source",
+   "dimension": "T12",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000163/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000164",
+   "key": "t12-public",
+   "dimension": "T12",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000164/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000165",
+   "key": "t12-dev",
+   "dimension": "T12",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000165/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000166",
+   "key": "t12-private",
+   "dimension": "T12",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000166/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000167",
+   "key": "t12-purpose",
+   "dimension": "T12",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000167/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000168",
+   "key": "t12-capex",
+   "dimension": "T12",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000168/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000169",
+   "key": "t12-opex",
+   "dimension": "T12",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000169/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000170",
+   "key": "t12-trigger",
+   "dimension": "T12",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000170/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000171",
+   "key": "t12-index-trigger",
+   "dimension": "T12",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000171/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000172",
+   "key": "t12-forecast-trigger",
+   "dimension": "T12",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000172/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000173",
+   "key": "t12-amount",
+   "dimension": "T12",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000173/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000174",
+   "key": "t12-commitment",
+   "dimension": "T12",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000174/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000175",
+   "key": "t12-disbursement",
+   "dimension": "T12",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000175/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000176",
+   "key": "t12-premium",
+   "dimension": "T12",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000176/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000177",
+   "key": "t12-limit",
+   "dimension": "T12",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000177/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000178",
+   "key": "t12-payout",
+   "dimension": "T12",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000178/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000179",
+   "key": "t12-receipt",
+   "dimension": "T12",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000179/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000180",
+   "key": "t12-contribution",
+   "dimension": "T12",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000180/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000181",
+   "key": "t12-direct",
+   "dimension": "T12",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000181/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000182",
+   "key": "t12-enabling",
+   "dimension": "T12",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000182/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000183",
+   "key": "t12-ancillary",
+   "dimension": "T12",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000183/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000184",
+   "key": "t12-unclear",
+   "dimension": "T12",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000184/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000185",
+   "key": "t13-root",
+   "dimension": "T13",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000185/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000186",
+   "key": "t13-remote",
+   "dimension": "T13",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000186/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000187",
+   "key": "t13-field",
+   "dimension": "T13",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000187/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000188",
+   "key": "t13-simulation",
+   "dimension": "T13",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000188/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000189",
+   "key": "t13-admin",
+   "dimension": "T13",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000189/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000190",
+   "key": "t13-community",
+   "dimension": "T13",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000190/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000191",
+   "key": "t13-qual",
+   "dimension": "T13",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000191/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000192",
+   "key": "t13-survey",
+   "dimension": "T13",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000192/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000193",
+   "key": "t13-experiment",
+   "dimension": "T13",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000193/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000194",
+   "key": "t13-quasi",
+   "dimension": "T13",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000194/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000195",
+   "key": "t13-synthesis",
+   "dimension": "T13",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000195/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000236",
+   "key": "t13-risk-screening",
+   "dimension": "T13",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000236/",
+   "events": [
+    {
+     "date": "2026-12-18",
+     "kind": "created",
+     "decision": "D-0015"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000237",
+   "key": "t13-verification",
+   "dimension": "T13",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000237/",
+   "events": [
+    {
+     "date": "2026-12-18",
+     "kind": "created",
+     "decision": "D-0015"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000196",
+   "key": "t13-econ",
+   "dimension": "T13",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000196/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000197",
+   "key": "t14-root",
+   "dimension": "T14",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000197/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000198",
+   "key": "t14-exposure",
+   "dimension": "T14",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000198/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000199",
+   "key": "t14-comfort",
+   "dimension": "T14",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000199/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000200",
+   "key": "t14-illness",
+   "dimension": "T14",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000200/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000201",
+   "key": "t14-income",
+   "dimension": "T14",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000201/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000202",
+   "key": "t14-service",
+   "dimension": "T14",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000202/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000203",
+   "key": "t14-learning",
+   "dimension": "T14",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000203/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000204",
+   "key": "t14-care",
+   "dimension": "T14",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000204/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000205",
+   "key": "t14-cooling",
+   "dimension": "T14",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000205/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000206",
+   "key": "t14-agency",
+   "dimension": "T14",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000206/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000238",
+   "key": "t14-maladaptive",
+   "dimension": "T14",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000238/",
+   "events": [
+    {
+     "date": "2026-12-18",
+     "kind": "created",
+     "decision": "D-0015"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000207",
+   "key": "t14-equitable",
+   "dimension": "T14",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000207/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000208",
+   "key": "t15-root",
+   "dimension": "T15",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000208/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000209",
+   "key": "t15-concept",
+   "dimension": "T15",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000209/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000210",
+   "key": "t15-announced",
+   "dimension": "T15",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000210/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000211",
+   "key": "t15-designed",
+   "dimension": "T15",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000211/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000212",
+   "key": "t15-adopted",
+   "dimension": "T15",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000212/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000213",
+   "key": "t15-pilot",
+   "dimension": "T15",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000213/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000214",
+   "key": "t15-operational",
+   "dimension": "T15",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000214/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000215",
+   "key": "t15-scaled",
+   "dimension": "T15",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000215/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000216",
+   "key": "t15-institutionalised",
+   "dimension": "T15",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000216/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000217",
+   "key": "t15-paused",
+   "dimension": "T15",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000217/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000218",
+   "key": "t15-discontinued",
+   "dimension": "T15",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000218/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000219",
+   "key": "t15-unknown",
+   "dimension": "T15",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000219/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000220",
+   "key": "t16-root",
+   "dimension": "T16",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000220/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000221",
+   "key": "t16-humid",
+   "dimension": "T16",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000221/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000222",
+   "key": "t16-dry",
+   "dimension": "T16",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000222/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000223",
+   "key": "t16-coastal",
+   "dimension": "T16",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000223/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000224",
+   "key": "t16-urban",
+   "dimension": "T16",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000224/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000225",
+   "key": "t16-periurban",
+   "dimension": "T16",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000225/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000226",
+   "key": "t16-rural",
+   "dimension": "T16",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000226/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000227",
+   "key": "t16-dense",
+   "dimension": "T16",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000227/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000228",
+   "key": "t16-informal",
+   "dimension": "T16",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000228/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000229",
+   "key": "t16-water",
+   "dimension": "T16",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000229/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000230",
+   "key": "t16-electricity",
+   "dimension": "T16",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000230/",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "kind": "created",
+     "decision": "D-0002"
+    }
+   ]
+  }
+ ]
+}

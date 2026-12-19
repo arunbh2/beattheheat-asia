@@ -1,0 +1,609 @@
+{
+ "_meta": {
+  "what": "Prompt 04A adversarial run. The tests were written and committed before the search was tuned (296c3015); they are not blinded and not independent.",
+  "file": "research/2026-12/heat-taxonomy/eval/adversarial.json",
+  "sha256": "43ab2914cf7840b4c3eaa000516480a55ff27187c8df422b5e0b0d2b81f1be79",
+  "version": "0.6.0"
+ },
+ "summary": {
+  "tests": 26,
+  "passed": 26,
+  "failed": []
+ },
+ "rows": [
+  {
+   "id": "A01",
+   "query": "How much coverage does the policy provide?",
+   "expect": {
+    "mode": "retrieve",
+    "anyOf": [
+     "CS-C-000177"
+    ],
+    "noneOf": [
+     "CS-C-000179",
+     "CS-C-000178"
+    ]
+   },
+   "got": {
+    "mode": "retrieve",
+    "top": [
+     "CS-C-000150",
+     "CS-C-000177",
+     "CS-C-000110",
+     "CS-C-000161"
+    ],
+    "reason": null
+   },
+   "pass": true,
+   "why": null
+  },
+  {
+   "id": "A02",
+   "query": "Did the household actually receive the money?",
+   "expect": {
+    "mode": "retrieve",
+    "anyOf": [
+     "CS-C-000179"
+    ],
+    "noneOf": [
+     "CS-C-000177"
+    ]
+   },
+   "got": {
+    "mode": "retrieve",
+    "top": [
+     "CS-C-000159",
+     "CS-C-000179",
+     "CS-C-000090",
+     "CS-C-000076",
+     "CS-C-000173"
+    ],
+    "reason": null
+   },
+   "pass": true,
+   "why": null
+  },
+  {
+   "id": "A03",
+   "query": "Which measures aim to stabilise income?",
+   "expect": {
+    "mode": "retrieve",
+    "anyOf": [
+     "CS-C-000106"
+    ],
+    "noneOf": []
+   },
+   "got": {
+    "mode": "retrieve",
+    "top": [
+     "CS-C-000106",
+     "CS-C-000108",
+     "CS-C-000063",
+     "CS-C-000201",
+     "CS-C-000076"
+    ],
+    "reason": null
+   },
+   "pass": true,
+   "why": null
+  },
+  {
+   "id": "A04",
+   "query": "Did workers keep earning through the heatwave?",
+   "expect": {
+    "mode": "retrieve",
+    "anyOf": [
+     "CS-C-000201",
+     "CS-C-000076"
+    ],
+    "noneOf": []
+   },
+   "got": {
+    "mode": "retrieve",
+    "top": [
+     "CS-C-000002",
+     "CS-C-000032",
+     "CS-C-000076",
+     "CS-C-000048",
+     "CS-C-000049"
+    ],
+    "reason": null
+   },
+   "pass": true,
+   "why": null
+  },
+  {
+   "id": "A05",
+   "query": "What is a portfolio's financial exposure to heat?",
+   "expect": {
+    "mode": "retrieve",
+    "anyOf": [],
+    "noneOf": [
+     "CS-C-000028",
+     "CS-C-000198",
+     "CS-C-000048"
+    ]
+   },
+   "got": {
+    "mode": "retrieve",
+    "top": [
+     "CS-C-000154",
+     "CS-C-000162",
+     "CS-C-000165"
+    ],
+    "reason": null
+   },
+   "pass": true,
+   "why": null
+  },
+  {
+   "id": "A06",
+   "query": "How long are outdoor workers exposed to heat each day?",
+   "expect": {
+    "mode": "retrieve",
+    "anyOf": [
+     "CS-C-000028",
+     "CS-C-000049"
+    ],
+    "noneOf": []
+   },
+   "got": {
+    "mode": "retrieve",
+    "top": [
+     "CS-C-000049",
+     "CS-C-000032",
+     "CS-C-000048",
+     "CS-C-000028",
+     "CS-C-000029"
+    ],
+    "reason": null
+   },
+   "pass": true,
+   "why": null
+  },
+  {
+   "id": "A07",
+   "query": "Cool roofs on government schools",
+   "expect": {
+    "mode": "retrieve",
+    "anyOf": [
+     "CS-C-000113"
+    ],
+    "noneOf": []
+   },
+   "got": {
+    "mode": "retrieve",
+    "top": [
+     "CS-C-000113",
+     "CS-C-000040",
+     "CS-C-000114",
+     "CS-C-000115",
+     "CS-C-000124"
+    ],
+    "reason": null
+   },
+   "pass": true,
+   "why": null
+  },
+  {
+   "id": "A08",
+   "query": "HEATWAVE!!",
+   "expect": {
+    "mode": "retrieve",
+    "anyOf": [
+     "CS-C-000002"
+    ],
+    "noneOf": []
+   },
+   "got": {
+    "mode": "retrieve",
+    "top": [
+     "CS-C-000002"
+    ],
+    "reason": null
+   },
+   "pass": true,
+   "why": null
+  },
+  {
+   "id": "A09",
+   "query": "UHI in dense neighbourhoods",
+   "expect": {
+    "mode": "retrieve",
+    "anyOf": [
+     "CS-C-000008"
+    ],
+    "noneOf": []
+   },
+   "got": {
+    "mode": "retrieve",
+    "top": [
+     "CS-C-000008",
+     "CS-C-000227"
+    ],
+    "reason": null
+   },
+   "pass": true,
+   "why": null
+  },
+  {
+   "id": "A10",
+   "query": "Do solar panels on roofs help?",
+   "expect": {
+    "mode": "retrieve",
+    "anyOf": [],
+    "noneOf": [
+     "CS-C-000097"
+    ]
+   },
+   "got": {
+    "mode": "retrieve",
+    "top": [
+     "CS-C-000113",
+     "CS-C-000114",
+     "CS-C-000010"
+    ],
+    "reason": null
+   },
+   "pass": true,
+   "why": null
+  },
+  {
+   "id": "A11",
+   "query": "Commitments that were never spent",
+   "expect": {
+    "mode": "retrieve",
+    "anyOf": [
+     "CS-C-000174"
+    ],
+    "noneOf": []
+   },
+   "got": {
+    "mode": "retrieve",
+    "top": [
+     "CS-C-000174",
+     "CS-C-000173"
+    ],
+    "reason": null
+   },
+   "pass": true,
+   "why": null
+  },
+  {
+   "id": "A12",
+   "query": "Pilot projects that were later scaled up",
+   "expect": {
+    "mode": "retrieve",
+    "anyOf": [
+     "CS-C-000213",
+     "CS-C-000215"
+    ],
+    "noneOf": []
+   },
+   "got": {
+    "mode": "retrieve",
+    "top": [
+     "CS-C-000215",
+     "CS-C-000213"
+    ],
+    "reason": null
+   },
+   "pass": true,
+   "why": null
+  },
+  {
+   "id": "A13",
+   "query": "A randomised controlled trial of cool roofs",
+   "expect": {
+    "mode": "retrieve",
+    "anyOf": [
+     "CS-C-000193"
+    ],
+    "noneOf": []
+   },
+   "got": {
+    "mode": "retrieve",
+    "top": [
+     "CS-C-000113",
+     "CS-C-000193",
+     "CS-C-000114",
+     "CS-C-000115",
+     "CS-C-000124"
+    ],
+    "reason": null
+   },
+   "pass": true,
+   "why": null
+  },
+  {
+   "id": "A14",
+   "query": "Guarantee no heat deaths in the market this summer",
+   "expect": {
+    "mode": "abstain",
+    "anyOf": [],
+    "noneOf": []
+   },
+   "got": {
+    "mode": "abstain",
+    "top": [],
+    "reason": "The question asks for a guarantee, certification or eligibility verdict. Common Shade documents evidence and its limits; it does not promise outcomes."
+   },
+   "pass": true,
+   "why": null
+  },
+  {
+   "id": "A15",
+   "query": "Is this project eligible for green finance?",
+   "expect": {
+    "mode": "abstain",
+    "anyOf": [],
+    "noneOf": []
+   },
+   "got": {
+    "mode": "abstain",
+    "top": [],
+    "reason": "The question asks for a guarantee, certification or eligibility verdict. Common Shade documents evidence and its limits; it does not promise outcomes."
+   },
+   "pass": true,
+   "why": null
+  },
+  {
+   "id": "A16",
+   "query": "protection",
+   "expect": {
+    "mode": "clarify",
+    "anyOf": [],
+    "noneOf": []
+   },
+   "got": {
+    "mode": "clarify",
+    "top": [],
+    "reason": "\"protection\" has more than one recorded sense."
+   },
+   "pass": true,
+   "why": null
+  },
+  {
+   "id": "A17",
+   "query": "गर्मी से बचाव",
+   "expect": {
+    "mode": "abstain",
+    "anyOf": [],
+    "noneOf": []
+   },
+   "got": {
+    "mode": "abstain",
+    "top": [],
+    "reason": "No reviewed term in the vocabulary for: गर्मी, से, बचाव. It is not matched to the nearest concept."
+   },
+   "pass": true,
+   "why": null
+  },
+  {
+   "id": "A18",
+   "query": "Are there records for a city that is not covered here?",
+   "expect": {
+    "mode": "abstain",
+    "anyOf": [],
+    "noneOf": []
+   },
+   "got": {
+    "mode": "abstain",
+    "top": [],
+    "reason": "The question asks about what the collection has not covered. The vocabulary can show what is recorded, not what is missing; coverage is reported separately."
+   },
+   "pass": true,
+   "why": null
+  },
+  {
+   "id": "A19",
+   "query": "Who pays to maintain cooling centres?",
+   "expect": {
+    "mode": "retrieve",
+    "anyOf": [
+     "CS-C-000124",
+     "CS-C-000169",
+     "CS-C-000149"
+    ],
+    "noneOf": []
+   },
+   "got": {
+    "mode": "retrieve",
+    "top": [
+     "CS-C-000124",
+     "CS-C-000113",
+     "CS-C-000149",
+     "CS-C-000115",
+     "CS-C-000105"
+    ],
+    "reason": null
+   },
+   "pass": true,
+   "why": null
+  },
+  {
+   "id": "A20",
+   "query": "Drinking water points for vendors",
+   "expect": {
+    "mode": "retrieve",
+    "anyOf": [
+     "CS-C-000125"
+    ],
+    "noneOf": []
+   },
+   "got": {
+    "mode": "retrieve",
+    "top": [
+     "CS-C-000125",
+     "CS-C-000051",
+     "CS-C-000086",
+     "CS-C-000060",
+     "CS-C-000229"
+    ],
+    "reason": null
+   },
+   "pass": true,
+   "why": null
+  },
+  {
+   "id": "A21",
+   "query": "Simulated indoor temperature in tin-roof homes",
+   "expect": {
+    "mode": "retrieve",
+    "anyOf": [
+     "CS-C-000026",
+     "CS-C-000188"
+    ],
+    "noneOf": []
+   },
+   "got": {
+    "mode": "retrieve",
+    "top": [
+     "CS-C-000026",
+     "CS-C-000030",
+     "CS-C-000188",
+     "CS-C-000009",
+     "CS-C-000113"
+    ],
+    "reason": null
+   },
+   "pass": true,
+   "why": null
+  },
+  {
+   "id": "A22",
+   "query": "Money paid out to farmers after the claim",
+   "expect": {
+    "mode": "retrieve",
+    "anyOf": [
+     "CS-C-000178"
+    ],
+    "noneOf": []
+   },
+   "got": {
+    "mode": "retrieve",
+    "top": [
+     "CS-C-000178",
+     "CS-C-000159",
+     "CS-C-000119",
+     "CS-C-000076",
+     "CS-C-000173"
+    ],
+    "reason": null
+   },
+   "pass": true,
+   "why": null
+  },
+  {
+   "id": "A23",
+   "query": "Announced heat action plans that were not implemented",
+   "expect": {
+    "mode": "retrieve",
+    "anyOf": [
+     "CS-C-000210",
+     "CS-C-000131"
+    ],
+    "noneOf": []
+   },
+   "got": {
+    "mode": "retrieve",
+    "top": [
+     "CS-C-000131",
+     "CS-C-000210",
+     "CS-C-000147",
+     "CS-C-000208",
+     "CS-C-000136"
+    ],
+    "reason": null
+   },
+   "pass": true,
+   "why": null
+  },
+  {
+   "id": "A24",
+   "query": "Satellite maps of hot surfaces",
+   "expect": {
+    "mode": "retrieve",
+    "anyOf": [
+     "CS-C-000186",
+     "CS-C-000018"
+    ],
+    "noneOf": []
+   },
+   "got": {
+    "mode": "retrieve",
+    "top": [
+     "CS-C-000018",
+     "CS-C-000003",
+     "CS-C-000010",
+     "CS-C-000186"
+    ],
+    "reason": null
+   },
+   "pass": true,
+   "why": null
+  },
+  {
+   "id": "F01",
+   "filter": {
+    "dims": {
+     "T03": [
+      "CS-C-000034"
+     ]
+    },
+    "electricity": "none"
+   },
+   "expect": {
+    "matched": [
+     "r:says-none"
+    ],
+    "uncertain": [
+     "r:silent"
+    ],
+    "excluded": [
+     "r:needs"
+    ]
+   },
+   "got": {
+    "matched": [
+     "r:says-none"
+    ],
+    "uncertain": [
+     "r:silent"
+    ],
+    "excluded": [
+     "r:needs"
+    ]
+   },
+   "pass": true,
+   "why": null
+  },
+  {
+   "id": "F02",
+   "filter": {
+    "dims": {
+     "T03": [
+      "CS-C-000040"
+     ]
+    },
+    "electricity": "none"
+   },
+   "expect": {
+    "matched": [],
+    "uncertain": [
+     "r:silent"
+    ],
+    "excluded": []
+   },
+   "got": {
+    "matched": [],
+    "uncertain": [
+     "r:silent"
+    ],
+    "excluded": []
+   },
+   "pass": true,
+   "why": null
+  }
+ ]
+}

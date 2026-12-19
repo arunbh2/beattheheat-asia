@@ -1,0 +1,1093 @@
+{
+ "collection": "funding_programmes",
+ "source": "data/funding/programmes.json",
+ "version": "0.1.0",
+ "note": "Direct tags from exact controlled values, all drafts under D-0027. Candidates are kept in ../candidates/. A record's state: supported (a direct tag, nothing open), partial (direct tags with an open item, or candidates only), unresolved (no tag).",
+ "records": [
+  {
+   "record": "funding_programmes:prog-acs",
+   "sourceHash": "350c7def4d4b4ba0",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": false,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "funding_programmes:prog-adb-crpp",
+   "sourceHash": "f92a5e2a92aed62c",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": false,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "instruments",
+     "value": "technical-assistance",
+     "why": "technical help, not money"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "funding_programmes:prog-adb-heat-ta",
+   "sourceHash": "d6f6b20175aac732",
+   "state": "unresolved",
+   "answers": {
+    "role_time": true,
+    "geography": false,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "instruments",
+     "value": "technical-assistance",
+     "why": "technical help, not money"
+    },
+    {
+     "field": "instruments",
+     "value": "contract",
+     "why": "procurement, not a grant"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "funding_programmes:prog-af-innovation",
+   "sourceHash": "5d5f4297eee31b0e",
+   "state": "unresolved",
+   "answers": {
+    "role_time": true,
+    "geography": false,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "instruments",
+     "value": "technical-assistance",
+     "why": "technical help, not money"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "funding_programmes:prog-af-lla",
+   "sourceHash": "2f01ae76408b1aaf",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": false,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "funding_programmes:prog-apn",
+   "sourceHash": "5e4f2778df708e9a",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": false,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "funding_programmes:prog-ccc",
+   "sourceHash": "0620dabd941dc9b0",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": false,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "funding_programmes:prog-cerf-aa",
+   "sourceHash": "3250f93d7f7aaf8b",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": false,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "funding_programmes:prog-cjrf",
+   "sourceHash": "49712f73b4446c69",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": false,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "funding_programmes:prog-cool-bth",
+   "sourceHash": "1449a9b39cd35801",
+   "state": "unresolved",
+   "answers": {
+    "role_time": true,
+    "geography": false,
+    "instrument": false,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "funding_programmes:prog-cw-arf",
+   "sourceHash": "1c7e290b452c4ad5",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": false,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "funding_programmes:prog-cwf",
+   "sourceHash": "25f976ed171d52ed",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": false,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "funding_programmes:prog-gapfund",
+   "sourceHash": "782b74e27378bfb6",
+   "state": "unresolved",
+   "answers": {
+    "role_time": true,
+    "geography": false,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "instruments",
+     "value": "technical-assistance",
+     "why": "technical help, not money"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "funding_programmes:prog-gates-gc-climate",
+   "sourceHash": "2b6f8551de4d1979",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": false,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "funding_programmes:prog-gcc-nexa",
+   "sourceHash": "b2a328a377ad1e33",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": false,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "funding_programmes:prog-gcc-nexa-lighthouse",
+   "sourceHash": "70a4acf5b242a83e",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "funding_programmes:prog-gcf-accredited",
+   "sourceHash": "e158299db1bebfad",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": false,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "funding_programmes:prog-gcf-readiness",
+   "sourceHash": "6fcc612078f9e85e",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": false,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "funding_programmes:prog-gef-sgp",
+   "sourceHash": "305b6b8a38f2a2e1",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": false,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "funding_programmes:prog-global-eba",
+   "sourceHash": "9bf2834c98812e01",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": false,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "funding_programmes:prog-grp-challenge",
+   "sourceHash": "403c92a8d25bc85f",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": false,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "funding_programmes:prog-horizon-health",
+   "sourceHash": "697cf7ee8b9e8e44",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": false,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "funding_programmes:prog-idrc-arch",
+   "sourceHash": "c97c8df8f30b6f97",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": false,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "funding_programmes:prog-idrc-clare",
+   "sourceHash": "406fe55c67167474",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": false,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "funding_programmes:prog-ifrc-dref",
+   "sourceHash": "4bf1ba2730aa1ddc",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": false,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "funding_programmes:prog-iki-medium",
+   "sourceHash": "fdae3553c0cedf58",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": false,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "funding_programmes:prog-iki-small",
+   "sourceHash": "c36efa549b39b1bf",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": false,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "funding_programmes:prog-start-fund",
+   "sourceHash": "02f4f2d9f9060ba3",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": false,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "funding_programmes:prog-toyota-intl",
+   "sourceHash": "53727b45d5050d36",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": false,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "funding_programmes:prog-unicef-venture",
+   "sourceHash": "31fc781bac908bc2",
+   "state": "unresolved",
+   "answers": {
+    "role_time": true,
+    "geography": false,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "instruments",
+     "value": "equity-free",
+     "why": "funding without equity: the record's own term"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "funding_programmes:prog-wellcome-cia",
+   "sourceHash": "a4437e250f1912eb",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": false,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "funding_programmes:prog-zurich-gcrp",
+   "sourceHash": "d967e6d500f42aa5",
+   "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": false,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  }
+ ],
+ "assignments": [
+  {
+   "id": "assignment:funding_programmes:prog-acs/CS-C-000155",
+   "record": "funding_programmes:prog-acs",
+   "concept": "CS-C-000155",
+   "field": "instruments",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/funding/programmes.json",
+     "locator": "records[id=prog-acs] instruments=\"grant\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "funding_programmes"
+  },
+  {
+   "id": "assignment:funding_programmes:prog-adb-crpp/CS-C-000155",
+   "record": "funding_programmes:prog-adb-crpp",
+   "concept": "CS-C-000155",
+   "field": "instruments",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/funding/programmes.json",
+     "locator": "records[id=prog-adb-crpp] instruments=\"grant\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "funding_programmes"
+  },
+  {
+   "id": "assignment:funding_programmes:prog-af-lla/CS-C-000155",
+   "record": "funding_programmes:prog-af-lla",
+   "concept": "CS-C-000155",
+   "field": "instruments",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/funding/programmes.json",
+     "locator": "records[id=prog-af-lla] instruments=\"grant\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "funding_programmes"
+  },
+  {
+   "id": "assignment:funding_programmes:prog-apn/CS-C-000155",
+   "record": "funding_programmes:prog-apn",
+   "concept": "CS-C-000155",
+   "field": "instruments",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/funding/programmes.json",
+     "locator": "records[id=prog-apn] instruments=\"grant\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "funding_programmes"
+  },
+  {
+   "id": "assignment:funding_programmes:prog-ccc/CS-C-000155",
+   "record": "funding_programmes:prog-ccc",
+   "concept": "CS-C-000155",
+   "field": "instruments",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/funding/programmes.json",
+     "locator": "records[id=prog-ccc] instruments=\"grant\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "funding_programmes"
+  },
+  {
+   "id": "assignment:funding_programmes:prog-cerf-aa/CS-C-000155",
+   "record": "funding_programmes:prog-cerf-aa",
+   "concept": "CS-C-000155",
+   "field": "instruments",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/funding/programmes.json",
+     "locator": "records[id=prog-cerf-aa] instruments=\"grant\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "funding_programmes"
+  },
+  {
+   "id": "assignment:funding_programmes:prog-cjrf/CS-C-000155",
+   "record": "funding_programmes:prog-cjrf",
+   "concept": "CS-C-000155",
+   "field": "instruments",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/funding/programmes.json",
+     "locator": "records[id=prog-cjrf] instruments=\"grant\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "funding_programmes"
+  },
+  {
+   "id": "assignment:funding_programmes:prog-cw-arf/CS-C-000155",
+   "record": "funding_programmes:prog-cw-arf",
+   "concept": "CS-C-000155",
+   "field": "instruments",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/funding/programmes.json",
+     "locator": "records[id=prog-cw-arf] instruments=\"grant\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "funding_programmes"
+  },
+  {
+   "id": "assignment:funding_programmes:prog-cwf/CS-C-000155",
+   "record": "funding_programmes:prog-cwf",
+   "concept": "CS-C-000155",
+   "field": "instruments",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/funding/programmes.json",
+     "locator": "records[id=prog-cwf] instruments=\"grant\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "funding_programmes"
+  },
+  {
+   "id": "assignment:funding_programmes:prog-gates-gc-climate/CS-C-000155",
+   "record": "funding_programmes:prog-gates-gc-climate",
+   "concept": "CS-C-000155",
+   "field": "instruments",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/funding/programmes.json",
+     "locator": "records[id=prog-gates-gc-climate] instruments=\"grant\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "funding_programmes"
+  },
+  {
+   "id": "assignment:funding_programmes:prog-gcc-nexa/CS-C-000155",
+   "record": "funding_programmes:prog-gcc-nexa",
+   "concept": "CS-C-000155",
+   "field": "instruments",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/funding/programmes.json",
+     "locator": "records[id=prog-gcc-nexa] instruments=\"grant\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "funding_programmes"
+  },
+  {
+   "id": "assignment:funding_programmes:prog-gcc-nexa-lighthouse/CS-C-000155",
+   "record": "funding_programmes:prog-gcc-nexa-lighthouse",
+   "concept": "CS-C-000155",
+   "field": "instruments",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/funding/programmes.json",
+     "locator": "records[id=prog-gcc-nexa-lighthouse] instruments=\"grant\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "funding_programmes"
+  },
+  {
+   "id": "assignment:funding_programmes:prog-gcf-accredited/CS-C-000155",
+   "record": "funding_programmes:prog-gcf-accredited",
+   "concept": "CS-C-000155",
+   "field": "instruments",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/funding/programmes.json",
+     "locator": "records[id=prog-gcf-accredited] instruments=\"grant\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "funding_programmes"
+  },
+  {
+   "id": "assignment:funding_programmes:prog-gcf-accredited/CS-C-000158",
+   "record": "funding_programmes:prog-gcf-accredited",
+   "concept": "CS-C-000158",
+   "field": "instruments",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/funding/programmes.json",
+     "locator": "records[id=prog-gcf-accredited] instruments=\"equity\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "funding_programmes"
+  },
+  {
+   "id": "assignment:funding_programmes:prog-gcf-readiness/CS-C-000155",
+   "record": "funding_programmes:prog-gcf-readiness",
+   "concept": "CS-C-000155",
+   "field": "instruments",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/funding/programmes.json",
+     "locator": "records[id=prog-gcf-readiness] instruments=\"grant\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "funding_programmes"
+  },
+  {
+   "id": "assignment:funding_programmes:prog-gef-sgp/CS-C-000155",
+   "record": "funding_programmes:prog-gef-sgp",
+   "concept": "CS-C-000155",
+   "field": "instruments",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/funding/programmes.json",
+     "locator": "records[id=prog-gef-sgp] instruments=\"grant\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "funding_programmes"
+  },
+  {
+   "id": "assignment:funding_programmes:prog-global-eba/CS-C-000155",
+   "record": "funding_programmes:prog-global-eba",
+   "concept": "CS-C-000155",
+   "field": "instruments",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/funding/programmes.json",
+     "locator": "records[id=prog-global-eba] instruments=\"grant\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "funding_programmes"
+  },
+  {
+   "id": "assignment:funding_programmes:prog-grp-challenge/CS-C-000155",
+   "record": "funding_programmes:prog-grp-challenge",
+   "concept": "CS-C-000155",
+   "field": "instruments",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/funding/programmes.json",
+     "locator": "records[id=prog-grp-challenge] instruments=\"grant\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "funding_programmes"
+  },
+  {
+   "id": "assignment:funding_programmes:prog-horizon-health/CS-C-000155",
+   "record": "funding_programmes:prog-horizon-health",
+   "concept": "CS-C-000155",
+   "field": "instruments",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/funding/programmes.json",
+     "locator": "records[id=prog-horizon-health] instruments=\"grant\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "funding_programmes"
+  },
+  {
+   "id": "assignment:funding_programmes:prog-idrc-arch/CS-C-000155",
+   "record": "funding_programmes:prog-idrc-arch",
+   "concept": "CS-C-000155",
+   "field": "instruments",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/funding/programmes.json",
+     "locator": "records[id=prog-idrc-arch] instruments=\"grant\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "funding_programmes"
+  },
+  {
+   "id": "assignment:funding_programmes:prog-idrc-clare/CS-C-000155",
+   "record": "funding_programmes:prog-idrc-clare",
+   "concept": "CS-C-000155",
+   "field": "instruments",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/funding/programmes.json",
+     "locator": "records[id=prog-idrc-clare] instruments=\"grant\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "funding_programmes"
+  },
+  {
+   "id": "assignment:funding_programmes:prog-ifrc-dref/CS-C-000155",
+   "record": "funding_programmes:prog-ifrc-dref",
+   "concept": "CS-C-000155",
+   "field": "instruments",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/funding/programmes.json",
+     "locator": "records[id=prog-ifrc-dref] instruments=\"grant\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "funding_programmes"
+  },
+  {
+   "id": "assignment:funding_programmes:prog-iki-medium/CS-C-000155",
+   "record": "funding_programmes:prog-iki-medium",
+   "concept": "CS-C-000155",
+   "field": "instruments",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/funding/programmes.json",
+     "locator": "records[id=prog-iki-medium] instruments=\"grant\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "funding_programmes"
+  },
+  {
+   "id": "assignment:funding_programmes:prog-iki-small/CS-C-000155",
+   "record": "funding_programmes:prog-iki-small",
+   "concept": "CS-C-000155",
+   "field": "instruments",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/funding/programmes.json",
+     "locator": "records[id=prog-iki-small] instruments=\"grant\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "funding_programmes"
+  },
+  {
+   "id": "assignment:funding_programmes:prog-start-fund/CS-C-000155",
+   "record": "funding_programmes:prog-start-fund",
+   "concept": "CS-C-000155",
+   "field": "instruments",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/funding/programmes.json",
+     "locator": "records[id=prog-start-fund] instruments=\"grant\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "funding_programmes"
+  },
+  {
+   "id": "assignment:funding_programmes:prog-toyota-intl/CS-C-000155",
+   "record": "funding_programmes:prog-toyota-intl",
+   "concept": "CS-C-000155",
+   "field": "instruments",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/funding/programmes.json",
+     "locator": "records[id=prog-toyota-intl] instruments=\"grant\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "funding_programmes"
+  },
+  {
+   "id": "assignment:funding_programmes:prog-wellcome-cia/CS-C-000155",
+   "record": "funding_programmes:prog-wellcome-cia",
+   "concept": "CS-C-000155",
+   "field": "instruments",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/funding/programmes.json",
+     "locator": "records[id=prog-wellcome-cia] instruments=\"grant\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "funding_programmes"
+  },
+  {
+   "id": "assignment:funding_programmes:prog-zurich-gcrp/CS-C-000155",
+   "record": "funding_programmes:prog-zurich-gcrp",
+   "concept": "CS-C-000155",
+   "field": "instruments",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/funding/programmes.json",
+     "locator": "records[id=prog-zurich-gcrp] instruments=\"grant\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "funding_programmes"
+  }
+ ]
+}

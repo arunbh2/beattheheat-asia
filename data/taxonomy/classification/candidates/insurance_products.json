@@ -1,0 +1,847 @@
+{
+ "collection": "insurance_products",
+ "version": "0.1.0",
+ "note": "Inferred tags: unapproved suggestions for a person to read. Never counted as support and never in a public artefact.",
+ "assignments": [
+  {
+   "id": "assignment:insurance_products:prod-aic-laghu-fasal-kawach/CS-C-000159",
+   "record": "insurance_products:prod-aic-laghu-fasal-kawach",
+   "concept": "CS-C-000159",
+   "field": "category",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: insurance whose cover may touch heat",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-insurance/wave-b/records.json",
+     "locator": "product version prod-aic-laghu-fasal-kawach category=\"adjacent\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-arc/CS-C-000159",
+   "record": "insurance_products:prod-arc",
+   "concept": "CS-C-000159",
+   "field": "category",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: insurance whose cover may touch heat",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/riskfin/R3.json",
+     "locator": "product version prod-arc category=\"adjacent\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-axa_hk_2024/CS-C-000002",
+   "record": "insurance_products:prod-axa_hk_2024",
+   "concept": "CS-C-000002",
+   "field": "name",
+   "method": "inferred",
+   "reason": "label match in name: 'heatwave'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/riskfin/R1.json",
+     "locator": "product version prod-axa_hk_2024 name=\"heatwave\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-ccrif/CS-C-000159",
+   "record": "insurance_products:prod-ccrif",
+   "concept": "CS-C-000159",
+   "field": "category",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: insurance whose cover may touch heat",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/riskfin/R3.json",
+     "locator": "product version prod-ccrif category=\"adjacent\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-esewa-heat-2025/CS-C-000159",
+   "record": "insurance_products:prod-esewa-heat-2025",
+   "concept": "CS-C-000159",
+   "field": "category",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: insurance whose cover may touch heat",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-insurance/wave-a/records.json",
+     "locator": "product version prod-esewa-heat-2025 category=\"adjacent\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-hera-india-2026/CS-C-000056",
+   "record": "insurance_products:prod-hera-india-2026",
+   "concept": "CS-C-000056",
+   "field": "name",
+   "method": "inferred",
+   "reason": "label match in name: 'women'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-insurance/wave-a/records.json",
+     "locator": "product version prod-hera-india-2026 name=\"women\""
+    },
+    {
+     "sourceId": "site:research/2026-12/heat-insurance/wave-a/records.json",
+     "locator": "product version prod-hera-india-2026 target_group=\"women\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-hera-india-2026/CS-C-000145",
+   "record": "insurance_products:prod-hera-india-2026",
+   "concept": "CS-C-000145",
+   "field": "partners[].role",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: co-funds the premium",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-insurance/wave-a/records.json",
+     "locator": "product version prod-hera-india-2026 partners[].role=\"programme and premium co-funder\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-homenet-th-2026/CS-C-000034",
+   "record": "insurance_products:prod-homenet-th-2026",
+   "concept": "CS-C-000034",
+   "field": "target_group",
+   "method": "inferred",
+   "reason": "label match in the intended beneficiaries (target_group): a target, not observed participants",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-insurance/wave-a/records.json",
+     "locator": "product version prod-homenet-th-2026 target_group=\"market\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-homenet-th-2026/CS-C-000050",
+   "record": "insurance_products:prod-homenet-th-2026",
+   "concept": "CS-C-000050",
+   "field": "name",
+   "method": "inferred",
+   "reason": "label match in name: 'informal economy workers'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-insurance/wave-a/records.json",
+     "locator": "product version prod-homenet-th-2026 name=\"informal economy workers\""
+    },
+    {
+     "sourceId": "site:research/2026-12/heat-insurance/wave-a/records.json",
+     "locator": "product version prod-homenet-th-2026 target_group=\"informal economy workers\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-homenet-th-2026/CS-C-000052",
+   "record": "insurance_products:prod-homenet-th-2026",
+   "concept": "CS-C-000052",
+   "field": "target_group",
+   "method": "inferred",
+   "reason": "label match in the intended beneficiaries (target_group): a target, not observed participants",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-insurance/wave-a/records.json",
+     "locator": "product version prod-homenet-th-2026 target_group=\"home-based workers\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-jamaica_bond_2024/CS-C-000159",
+   "record": "insurance_products:prod-jamaica_bond_2024",
+   "concept": "CS-C-000159",
+   "field": "category",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: insurance whose cover may touch heat",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/riskfin/R1.json",
+     "locator": "product version prod-jamaica_bond_2024 category=\"adjacent\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-jansahas_digit_2025/CS-C-000053",
+   "record": "insurance_products:prod-jansahas_digit_2025",
+   "concept": "CS-C-000053",
+   "field": "target_group",
+   "method": "inferred",
+   "reason": "label match in the intended beneficiaries (target_group): a target, not observed participants",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/riskfin/R2.json",
+     "locator": "product version prod-jansahas_digit_2025 target_group=\"migrant workers\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-jpal-gig-heat/CS-C-000145",
+   "record": "insurance_products:prod-jpal-gig-heat",
+   "concept": "CS-C-000145",
+   "field": "partners[].role",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: two roles named together",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-insurance/wave-a/records.json",
+     "locator": "product version prod-jpal-gig-heat partners[].role=\"research funder and evaluator\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-jpal-gig-heat/CS-C-000150",
+   "record": "insurance_products:prod-jpal-gig-heat",
+   "concept": "CS-C-000150",
+   "field": "partners[].role",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: two roles named together",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-insurance/wave-a/records.json",
+     "locator": "product version prod-jpal-gig-heat partners[].role=\"research funder and evaluator\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-lao_people/CS-C-000159",
+   "record": "insurance_products:prod-lao_people",
+   "concept": "CS-C-000159",
+   "field": "category",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: insurance whose cover may touch heat",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/riskfin/R3.json",
+     "locator": "product version prod-lao_people category=\"adjacent\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-lao_seadrif_2025/CS-C-000159",
+   "record": "insurance_products:prod-lao_seadrif_2025",
+   "concept": "CS-C-000159",
+   "field": "category",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: insurance whose cover may touch heat",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/riskfin/R1.json",
+     "locator": "product version prod-lao_seadrif_2025 category=\"adjacent\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-lao_wfp/CS-C-000159",
+   "record": "insurance_products:prod-lao_wfp",
+   "concept": "CS-C-000159",
+   "field": "category",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: insurance whose cover may touch heat",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/riskfin/R3.json",
+     "locator": "product version prod-lao_wfp category=\"adjacent\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-mht-heat-2026/CS-C-000050",
+   "record": "insurance_products:prod-mht-heat-2026",
+   "concept": "CS-C-000050",
+   "field": "target_group",
+   "method": "inferred",
+   "reason": "label match in the intended beneficiaries (target_group): a target, not observed participants",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-insurance/wave-a/records.json",
+     "locator": "product version prod-mht-heat-2026 target_group=\"informal workers\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-mht-heat-2026/CS-C-000051",
+   "record": "insurance_products:prod-mht-heat-2026",
+   "concept": "CS-C-000051",
+   "field": "target_group",
+   "method": "inferred",
+   "reason": "label match in the intended beneficiaries (target_group): a target, not observed participants",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-insurance/wave-a/records.json",
+     "locator": "product version prod-mht-heat-2026 target_group=\"street vendors\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-mht-heat-2026/CS-C-000052",
+   "record": "insurance_products:prod-mht-heat-2026",
+   "concept": "CS-C-000052",
+   "field": "target_group",
+   "method": "inferred",
+   "reason": "label match in the intended beneficiaries (target_group): a target, not observed participants",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-insurance/wave-a/records.json",
+     "locator": "product version prod-mht-heat-2026 target_group=\"home-based workers\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-mht-heat-2026/CS-C-000056",
+   "record": "insurance_products:prod-mht-heat-2026",
+   "concept": "CS-C-000056",
+   "field": "target_group",
+   "method": "inferred",
+   "reason": "label match in the intended beneficiaries (target_group): a target, not observed participants",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-insurance/wave-a/records.json",
+     "locator": "product version prod-mht-heat-2026 target_group=\"women\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-mht_heat_2024/CS-C-000056",
+   "record": "insurance_products:prod-mht_heat_2024",
+   "concept": "CS-C-000056",
+   "field": "target_group",
+   "method": "inferred",
+   "reason": "label match in the intended beneficiaries (target_group): a target, not observed participants",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/riskfin/R2.json",
+     "locator": "product version prod-mht_heat_2024 target_group=\"women\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-nagaland_rain/CS-C-000159",
+   "record": "insurance_products:prod-nagaland_rain",
+   "concept": "CS-C-000159",
+   "field": "category",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: insurance whose cover may touch heat",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/riskfin/R3.json",
+     "locator": "product version prod-nagaland_rain category=\"adjacent\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-pcric/CS-C-000159",
+   "record": "insurance_products:prod-pcric",
+   "concept": "CS-C-000159",
+   "field": "category",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: insurance whose cover may touch heat",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/riskfin/R3.json",
+     "locator": "product version prod-pcric category=\"adjacent\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-ph_catbond2019/CS-C-000159",
+   "record": "insurance_products:prod-ph_catbond2019",
+   "concept": "CS-C-000159",
+   "field": "category",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: insurance whose cover may touch heat",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/riskfin/R3.json",
+     "locator": "product version prod-ph_catbond2019 category=\"adjacent\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-ph_parametric_pilot/CS-C-000159",
+   "record": "insurance_products:prod-ph_parametric_pilot",
+   "concept": "CS-C-000159",
+   "field": "category",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: insurance whose cover may touch heat",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/riskfin/R3.json",
+     "locator": "product version prod-ph_parametric_pilot category=\"adjacent\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-seadrif/CS-C-000159",
+   "record": "insurance_products:prod-seadrif",
+   "concept": "CS-C-000159",
+   "field": "category",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: insurance whose cover may touch heat",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/riskfin/R3.json",
+     "locator": "product version prod-seadrif category=\"adjacent\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-sewa_heat_2023/CS-C-000050",
+   "record": "insurance_products:prod-sewa_heat_2023",
+   "concept": "CS-C-000050",
+   "field": "target_group",
+   "method": "inferred",
+   "reason": "label match in the intended beneficiaries (target_group): a target, not observed participants",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/riskfin/R2.json",
+     "locator": "product version prod-sewa_heat_2023 target_group=\"informal workers\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-sewa_heat_2023/CS-C-000056",
+   "record": "insurance_products:prod-sewa_heat_2023",
+   "concept": "CS-C-000056",
+   "field": "target_group",
+   "method": "inferred",
+   "reason": "label match in the intended beneficiaries (target_group): a target, not observed participants",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/riskfin/R2.json",
+     "locator": "product version prod-sewa_heat_2023 target_group=\"women\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-sewa_heat_cyclone_2025/CS-C-000050",
+   "record": "insurance_products:prod-sewa_heat_cyclone_2025",
+   "concept": "CS-C-000050",
+   "field": "target_group",
+   "method": "inferred",
+   "reason": "label match in the intended beneficiaries (target_group): a target, not observed participants",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/riskfin/R2.json",
+     "locator": "product version prod-sewa_heat_cyclone_2025 target_group=\"informal workers\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-sewa_heat_cyclone_2025/CS-C-000056",
+   "record": "insurance_products:prod-sewa_heat_cyclone_2025",
+   "concept": "CS-C-000056",
+   "field": "target_group",
+   "method": "inferred",
+   "reason": "label match in the intended beneficiaries (target_group): a target, not observed participants",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/riskfin/R2.json",
+     "locator": "product version prod-sewa_heat_cyclone_2025 target_group=\"women\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-sewa_heat_rain_2025/CS-C-000050",
+   "record": "insurance_products:prod-sewa_heat_rain_2025",
+   "concept": "CS-C-000050",
+   "field": "target_group",
+   "method": "inferred",
+   "reason": "label match in the intended beneficiaries (target_group): a target, not observed participants",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/riskfin/R2.json",
+     "locator": "product version prod-sewa_heat_rain_2025 target_group=\"informal workers\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-sewa_heat_rain_2025/CS-C-000056",
+   "record": "insurance_products:prod-sewa_heat_rain_2025",
+   "concept": "CS-C-000056",
+   "field": "target_group",
+   "method": "inferred",
+   "reason": "label match in the intended beneficiaries (target_group): a target, not observed participants",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/riskfin/R2.json",
+     "locator": "product version prod-sewa_heat_rain_2025 target_group=\"women\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-sewa_wcs_2024/CS-C-000050",
+   "record": "insurance_products:prod-sewa_wcs_2024",
+   "concept": "CS-C-000050",
+   "field": "target_group",
+   "method": "inferred",
+   "reason": "label match in the intended beneficiaries (target_group): a target, not observed participants",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/riskfin/R2.json",
+     "locator": "product version prod-sewa_wcs_2024 target_group=\"informal workers\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-sewa_wcs_2024/CS-C-000056",
+   "record": "insurance_products:prod-sewa_wcs_2024",
+   "concept": "CS-C-000056",
+   "field": "name",
+   "method": "inferred",
+   "reason": "label match in name: 'women'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/riskfin/R2.json",
+     "locator": "product version prod-sewa_wcs_2024 name=\"women\""
+    },
+    {
+     "sourceId": "site:research/2026-10/riskfin/R2.json",
+     "locator": "product version prod-sewa_wcs_2024 target_group=\"women\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-sl_nndis/CS-C-000159",
+   "record": "insurance_products:prod-sl_nndis",
+   "concept": "CS-C-000159",
+   "field": "category",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: insurance whose cover may touch heat",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/riskfin/R3.json",
+     "locator": "product version prod-sl_nndis category=\"adjacent\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-tokio_heatstroke/CS-C-000159",
+   "record": "insurance_products:prod-tokio_heatstroke",
+   "concept": "CS-C-000159",
+   "field": "category",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: insurance whose cover may touch heat",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/riskfin/R1.json",
+     "locator": "product version prod-tokio_heatstroke category=\"adjacent\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-uk_dairy_heat_2023/CS-C-000037",
+   "record": "insurance_products:prod-uk_dairy_heat_2023",
+   "concept": "CS-C-000037",
+   "field": "target_group",
+   "method": "inferred",
+   "reason": "label match in the intended beneficiaries (target_group): a target, not observed participants",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/riskfin/R2.json",
+     "locator": "product version prod-uk_dairy_heat_2023 target_group=\"farms\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-ushma_kavach/CS-C-000025",
+   "record": "insurance_products:prod-ushma_kavach",
+   "concept": "CS-C-000025",
+   "field": "name",
+   "method": "inferred",
+   "reason": "label match in name: 'heat index'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/riskfin/R1.json",
+     "locator": "product version prod-ushma_kavach name=\"heat index\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-vimosewa-heat-v2/CS-C-000056",
+   "record": "insurance_products:prod-vimosewa-heat-v2",
+   "concept": "CS-C-000056",
+   "field": "target_group",
+   "method": "inferred",
+   "reason": "label match in the intended beneficiaries (target_group): a target, not observed participants",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-insurance/wave-a/records.json",
+     "locator": "product version prod-vimosewa-heat-v2 target_group=\"women\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-vimosewa-heat-v2/CS-C-000152",
+   "record": "insurance_products:prod-vimosewa-heat-v2",
+   "concept": "CS-C-000152",
+   "field": "partners[].role",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: insurer or distributor",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-insurance/wave-a/records.json",
+     "locator": "product version prod-vimosewa-heat-v2 partners[].role=\"cooperative insurer or distributor\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-vimosewa-rain-2024/CS-C-000056",
+   "record": "insurance_products:prod-vimosewa-rain-2024",
+   "concept": "CS-C-000056",
+   "field": "target_group",
+   "method": "inferred",
+   "reason": "label match in the intended beneficiaries (target_group): a target, not observed participants",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-insurance/wave-a/records.json",
+     "locator": "product version prod-vimosewa-rain-2024 target_group=\"women\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-vimosewa-rain-2024/CS-C-000152",
+   "record": "insurance_products:prod-vimosewa-rain-2024",
+   "concept": "CS-C-000152",
+   "field": "partners[].role",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: insurer or distributor",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-insurance/wave-a/records.json",
+     "locator": "product version prod-vimosewa-rain-2024 partners[].role=\"cooperative insurer or distributor\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-vimosewa-rain-2024/CS-C-000159",
+   "record": "insurance_products:prod-vimosewa-rain-2024",
+   "concept": "CS-C-000159",
+   "field": "category",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: insurance whose cover may touch heat",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-insurance/wave-a/records.json",
+     "locator": "product version prod-vimosewa-rain-2024 category=\"adjacent\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-vimosewa_heat_2024/CS-C-000050",
+   "record": "insurance_products:prod-vimosewa_heat_2024",
+   "concept": "CS-C-000050",
+   "field": "target_group",
+   "method": "inferred",
+   "reason": "label match in the intended beneficiaries (target_group): a target, not observed participants",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/riskfin/R2.json",
+     "locator": "product version prod-vimosewa_heat_2024 target_group=\"informal workers\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  },
+  {
+   "id": "assignment:insurance_products:prod-vimosewa_heat_2024/CS-C-000056",
+   "record": "insurance_products:prod-vimosewa_heat_2024",
+   "concept": "CS-C-000056",
+   "field": "target_group",
+   "method": "inferred",
+   "reason": "label match in the intended beneficiaries (target_group): a target, not observed participants",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/riskfin/R2.json",
+     "locator": "product version prod-vimosewa_heat_2024 target_group=\"women\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "insurance_products"
+  }
+ ]
+}

@@ -1,0 +1,523 @@
+{
+ "_meta": {
+  "what": "How Common Shade concepts sit against India's Climate Finance Taxonomy, from the 6.0A.1 delta. Contextual readings, not classifications: officialClassification stays null and nothing here says a project is approved, certified, compliant, eligible, guaranteed or verified."
+ },
+ "records": [
+  {
+   "id": "fmap:icft-2026-12-d01-CS-C-000145",
+   "concept": "CS-C-000145",
+   "framework": "icft-2026-12",
+   "frameworkVersion": "First version (framework)",
+   "jurisdiction": "IN",
+   "activities": {},
+   "provisions": [
+    {
+     "id": "icft-p-objectives",
+     "locator": "section 3.1, printed page 14, PDF page 28"
+    },
+    {
+     "id": "icft-p-users",
+     "locator": "section 6.14, printed page 25, PDF page 39"
+    }
+   ],
+   "relationship": "hasPotentialFrameworkRelevance",
+   "assessment": "potentially relevant",
+   "officialClassification": null,
+   "interpretation": "Funder and Regulator roles stay Common Shade's; a framework user is a field on the framework record.",
+   "conditions": [
+    "Record the framework's users in the framework record, not as concepts."
+   ],
+   "evidenceRequired": [],
+   "unresolved": [
+    "The framework lists users; it does not assign them duties."
+   ],
+   "reviewerStatus": "not reviewed",
+   "reviewRef": null,
+   "lastReviewed": null,
+   "current": true,
+   "deltaClass": "E"
+  },
+  {
+   "id": "fmap:icft-2026-12-d01-CS-C-000146",
+   "concept": "CS-C-000146",
+   "framework": "icft-2026-12",
+   "frameworkVersion": "First version (framework)",
+   "jurisdiction": "IN",
+   "activities": {},
+   "provisions": [
+    {
+     "id": "icft-p-objectives",
+     "locator": "section 3.1, printed page 14, PDF page 28"
+    },
+    {
+     "id": "icft-p-users",
+     "locator": "section 6.14, printed page 25, PDF page 39"
+    }
+   ],
+   "relationship": "hasPotentialFrameworkRelevance",
+   "assessment": "potentially relevant",
+   "officialClassification": null,
+   "interpretation": "Funder and Regulator roles stay Common Shade's; a framework user is a field on the framework record.",
+   "conditions": [
+    "Record the framework's users in the framework record, not as concepts."
+   ],
+   "evidenceRequired": [],
+   "unresolved": [
+    "The framework lists users; it does not assign them duties."
+   ],
+   "reviewerStatus": "not reviewed",
+   "reviewRef": null,
+   "lastReviewed": null,
+   "current": true,
+   "deltaClass": "E"
+  },
+  {
+   "id": "fmap:icft-2026-12-d02-CS-C-000235",
+   "concept": "CS-C-000235",
+   "framework": "icft-2026-12",
+   "frameworkVersion": "First version (framework)",
+   "jurisdiction": "IN",
+   "activities": {},
+   "provisions": [
+    {
+     "id": "icft-p-adaptation-first",
+     "locator": "section 6.2, printed page 23, PDF page 37"
+    },
+    {
+     "id": "icft-p-pib-adaptation-first",
+     "locator": "section Press release"
+    }
+   ],
+   "relationship": "supportedByOfficialProvision",
+   "assessment": "apparent correspondence with framework principles",
+   "officialClassification": null,
+   "interpretation": "A project of any purpose can carry the eight Adaptation First answers; a mitigation purpose never fills them.",
+   "conditions": [
+    "Draft concept Heat-resilience design modification (T09) and the cross-cutting Adaptation First question set on assessments."
+   ],
+   "evidenceRequired": [],
+   "unresolved": [
+    "Adaptation First is a principle; the framework gives no heat-specific design list."
+   ],
+   "reviewerStatus": "not reviewed",
+   "reviewRef": null,
+   "lastReviewed": null,
+   "current": true,
+   "deltaClass": "D"
+  },
+  {
+   "id": "fmap:icft-2026-12-d04-CS-C-000181",
+   "concept": "CS-C-000181",
+   "framework": "icft-2026-12",
+   "frameworkVersion": "First version (framework)",
+   "jurisdiction": "IN",
+   "activities": {},
+   "provisions": [
+    {
+     "id": "icft-p-adaptation",
+     "locator": "section 3.1(b), printed page 14, PDF page 28"
+    },
+    {
+     "id": "icft-p-adaptation-primary",
+     "locator": "section 6.3, printed page 23, PDF page 37"
+    },
+    {
+     "id": "icft-p-adaptation-def",
+     "locator": "section Glossary, printed page iii, PDF page 13"
+    }
+   ],
+   "relationship": "hasPotentialFrameworkRelevance",
+   "assessment": "apparent correspondence with framework principles",
+   "officialClassification": null,
+   "interpretation": "Vocabulary reading: relatedMatch (a contextual reading, never an equivalence). Objective and contribution are stored apart; neither fills the other.",
+   "conditions": [
+    "Proposed scope note on Direct protection: a national taxonomy's adaptation objective or tier is not this contribution axis."
+   ],
+   "evidenceRequired": [],
+   "unresolved": [
+    "The framework's 'primary objective' is a statement of intent; Common Shade's contribution axis reads what the spending does."
+   ],
+   "reviewerStatus": "not reviewed",
+   "reviewRef": null,
+   "lastReviewed": null,
+   "current": true,
+   "deltaClass": "C"
+  },
+  {
+   "id": "fmap:icft-2026-12-d05-CS-C-000105",
+   "concept": "CS-C-000105",
+   "framework": "icft-2026-12",
+   "frameworkVersion": "First version (framework)",
+   "jurisdiction": "IN",
+   "activities": {},
+   "provisions": [
+    {
+     "id": "icft-p-resilience-def",
+     "locator": "section Glossary, printed page iv, PDF page 14"
+    }
+   ],
+   "relationship": "hasPotentialFrameworkRelevance",
+   "assessment": "apparent correspondence with framework principles",
+   "officialClassification": null,
+   "interpretation": "Vocabulary reading: relatedMatch (a contextual reading, never an equivalence). Mapped as related, never exact.",
+   "conditions": [
+    "None; Keep services running and the T14 outcomes already carry it."
+   ],
+   "evidenceRequired": [],
+   "unresolved": [
+    "The IPCC-derived definition is broader than heat."
+   ],
+   "reviewerStatus": "not reviewed",
+   "reviewRef": null,
+   "lastReviewed": null,
+   "current": true,
+   "deltaClass": "A"
+  },
+  {
+   "id": "fmap:icft-2026-12-d07-CS-C-000181",
+   "concept": "CS-C-000181",
+   "framework": "icft-2026-12",
+   "frameworkVersion": "First version (framework)",
+   "jurisdiction": "IN",
+   "activities": {},
+   "provisions": [
+    {
+     "id": "icft-p-tier1",
+     "locator": "section 6.9, printed page 24, PDF page 38"
+    }
+   ],
+   "relationship": "hasPotentialFrameworkRelevance",
+   "assessment": "conditional correspondence",
+   "officialClassification": null,
+   "interpretation": "Never assign Tier 1 because a project names adaptation (negative case N09).",
+   "conditions": [
+    "Mapping only, analytical state at most 'conditional correspondence'."
+   ],
+   "evidenceRequired": [],
+   "unresolved": [
+    "No technical screening criteria are published; a stated adaptation objective is not a tier."
+   ],
+   "reviewerStatus": "not reviewed",
+   "reviewRef": null,
+   "lastReviewed": null,
+   "current": true,
+   "deltaClass": "E"
+  },
+  {
+   "id": "fmap:icft-2026-12-d10-CS-C-000182",
+   "concept": "CS-C-000182",
+   "framework": "icft-2026-12",
+   "frameworkVersion": "First version (framework)",
+   "jurisdiction": "IN",
+   "activities": {},
+   "provisions": [
+    {
+     "id": "icft-p-enabling",
+     "locator": "section 3.1(d), printed page 14, PDF page 28"
+    }
+   ],
+   "relationship": "hasPotentialFrameworkRelevance",
+   "assessment": "apparent correspondence with framework principles",
+   "officialClassification": null,
+   "interpretation": "Vocabulary reading: relatedMatch (a contextual reading, never an equivalence). Mapped related, never exact; listed in the homonym register.",
+   "conditions": [
+    "Homonym note: the framework's 'Enabling Activities' and Common Shade's 'Enabling capability' are kept apart (proposed exclude note)."
+   ],
+   "evidenceRequired": [],
+   "unresolved": [
+    "Same word, different scheme."
+   ],
+   "reviewerStatus": "not reviewed",
+   "reviewRef": null,
+   "lastReviewed": null,
+   "current": true,
+   "deltaClass": "B"
+  },
+  {
+   "id": "fmap:icft-2026-12-d11-CS-C-000185",
+   "concept": "CS-C-000185",
+   "framework": "icft-2026-12",
+   "frameworkVersion": "First version (framework)",
+   "jurisdiction": "IN",
+   "activities": {},
+   "provisions": [
+    {
+     "id": "icft-p-rd",
+     "locator": "section 6.6(iv), printed page 23, PDF page 37"
+    }
+   ],
+   "relationship": "hasPotentialFrameworkRelevance",
+   "assessment": "apparent correspondence with framework principles",
+   "officialClassification": null,
+   "interpretation": "A study's method is not the framework's R&D activity.",
+   "conditions": [
+    "Mapping only."
+   ],
+   "evidenceRequired": [],
+   "unresolved": [
+    "R&D is an activity; Common Shade's T13 holds methods of evidence."
+   ],
+   "reviewerStatus": "not reviewed",
+   "reviewRef": null,
+   "lastReviewed": null,
+   "current": true,
+   "deltaClass": "E"
+  },
+  {
+   "id": "fmap:icft-2026-12-d12-CS-C-000190",
+   "concept": "CS-C-000190",
+   "framework": "icft-2026-12",
+   "frameworkVersion": "First version (framework)",
+   "jurisdiction": "IN",
+   "activities": {},
+   "provisions": [
+    {
+     "id": "icft-p-indigenous",
+     "locator": "section 5.1(f), printed page 19, PDF page 33"
+    }
+   ],
+   "relationship": "hasPotentialFrameworkRelevance",
+   "assessment": "insufficient information",
+   "officialClassification": null,
+   "interpretation": "Vocabulary reading: relatedMatch (a contextual reading, never an equivalence). No mapping beyond the note.",
+   "conditions": [
+    "Proposed exclude note on Community and local knowledge: domestic R&D technology is not community knowledge."
+   ],
+   "evidenceRequired": [],
+   "unresolved": [
+    "Wording risks a false equivalence."
+   ],
+   "reviewerStatus": "not reviewed",
+   "reviewRef": null,
+   "lastReviewed": null,
+   "current": true,
+   "deltaClass": "C"
+  },
+  {
+   "id": "fmap:icft-2026-12-d13-CS-C-000238",
+   "concept": "CS-C-000238",
+   "framework": "icft-2026-12",
+   "frameworkVersion": "First version (framework)",
+   "jurisdiction": "IN",
+   "activities": {},
+   "provisions": [
+    {
+     "id": "icft-p-dnsh",
+     "locator": "section 5.1(b), printed page 18, PDF page 32"
+    }
+   ],
+   "relationship": "mayCreateMaladaptationRisk",
+   "assessment": "potential significant harm",
+   "officialClassification": null,
+   "interpretation": "A Common Shade safeguard is never shown as government-mandated (negative case N10).",
+   "conditions": [
+    "Draft concept Maladaptive outcome (T14) and a screening-criteria registry that separates official DNSH from Common Shade safeguards."
+   ],
+   "evidenceRequired": [],
+   "unresolved": [
+    "Official DNSH covers other climate objectives only, with no carve-outs; thresholds are sectoral."
+   ],
+   "reviewerStatus": "not reviewed",
+   "reviewRef": null,
+   "lastReviewed": null,
+   "current": true,
+   "deltaClass": "D"
+  },
+  {
+   "id": "fmap:icft-2026-12-d16-CS-C-000147",
+   "concept": "CS-C-000147",
+   "framework": "icft-2026-12",
+   "frameworkVersion": "First version (framework)",
+   "jurisdiction": "IN",
+   "activities": {},
+   "provisions": [
+    {
+     "id": "icft-p-proportionality-def",
+     "locator": "section Glossary, printed page iv, PDF page 14"
+    },
+    {
+     "id": "icft-p-msme",
+     "locator": "section 5.1(h), printed page 19, PDF page 33"
+    }
+   ],
+   "relationship": "hasPotentialFrameworkRelevance",
+   "assessment": "potentially relevant",
+   "officialClassification": null,
+   "interpretation": "Size is never guessed.",
+   "conditions": [
+    "Entity metadata: enterprise size where a source states it."
+   ],
+   "evidenceRequired": [],
+   "unresolved": [
+    "Simplified MSME criteria are not yet published."
+   ],
+   "reviewerStatus": "not reviewed",
+   "reviewRef": null,
+   "lastReviewed": null,
+   "current": true,
+   "deltaClass": "B"
+  },
+  {
+   "id": "fmap:icft-2026-12-d17-CS-C-000147",
+   "concept": "CS-C-000147",
+   "framework": "icft-2026-12",
+   "frameworkVersion": "First version (framework)",
+   "jurisdiction": "IN",
+   "activities": {},
+   "provisions": [
+    {
+     "id": "icft-p-principal-entity",
+     "locator": "section 6.8, printed page 24, PDF page 38"
+    }
+   ],
+   "relationship": "hasEconomicActivity",
+   "assessment": "potentially relevant",
+   "officialClassification": null,
+   "interpretation": "Four activity roles on each assessment.",
+   "conditions": [
+    "Economic activity recorded separately for project, implementer, supplier and beneficiary."
+   ],
+   "evidenceRequired": [],
+   "unresolved": [
+    "The framework's principal-entity rule is general."
+   ],
+   "reviewerStatus": "not reviewed",
+   "reviewRef": null,
+   "lastReviewed": null,
+   "current": true,
+   "deltaClass": "B"
+  },
+  {
+   "id": "fmap:icft-2026-12-d17-CS-C-000148",
+   "concept": "CS-C-000148",
+   "framework": "icft-2026-12",
+   "frameworkVersion": "First version (framework)",
+   "jurisdiction": "IN",
+   "activities": {},
+   "provisions": [
+    {
+     "id": "icft-p-principal-entity",
+     "locator": "section 6.8, printed page 24, PDF page 38"
+    }
+   ],
+   "relationship": "hasEconomicActivity",
+   "assessment": "potentially relevant",
+   "officialClassification": null,
+   "interpretation": "Four activity roles on each assessment.",
+   "conditions": [
+    "Economic activity recorded separately for project, implementer, supplier and beneficiary."
+   ],
+   "evidenceRequired": [],
+   "unresolved": [
+    "The framework's principal-entity rule is general."
+   ],
+   "reviewerStatus": "not reviewed",
+   "reviewRef": null,
+   "lastReviewed": null,
+   "current": true,
+   "deltaClass": "B"
+  },
+  {
+   "id": "fmap:icft-2026-12-d19-CS-C-000236",
+   "concept": "CS-C-000236",
+   "framework": "icft-2026-12",
+   "frameworkVersion": "First version (framework)",
+   "jurisdiction": "IN",
+   "activities": {},
+   "provisions": [
+    {
+     "id": "icft-p-not-exposed",
+     "locator": "section 6.7, printed page 24, PDF page 38"
+    },
+    {
+     "id": "icft-p-resilience-all",
+     "locator": "section 6.12, printed page 25, PDF page 39"
+    }
+   ],
+   "relationship": "supportedByOfficialProvision",
+   "assessment": "apparent correspondence with framework principles",
+   "officialClassification": null,
+   "interpretation": "A screening is evidence to record, never a pass.",
+   "conditions": [
+    "Draft concept Physical heat risk screening (T13)."
+   ],
+   "evidenceRequired": [],
+   "unresolved": [
+    "The framework does not say how exposure is to be shown."
+   ],
+   "reviewerStatus": "not reviewed",
+   "reviewRef": null,
+   "lastReviewed": null,
+   "current": true,
+   "deltaClass": "D"
+  },
+  {
+   "id": "fmap:icft-2026-12-d20-CS-C-000105",
+   "concept": "CS-C-000105",
+   "framework": "icft-2026-12",
+   "frameworkVersion": "First version (framework)",
+   "jurisdiction": "IN",
+   "activities": {},
+   "provisions": [
+    {
+     "id": "icft-p-resilience-table",
+     "locator": "section Table 2, printed page 26, PDF page 40"
+    },
+    {
+     "id": "icft-p-mitigation-resilience",
+     "locator": "section 6.13, printed page 25, PDF page 39"
+    }
+   ],
+   "relationship": "hasPotentialFrameworkRelevance",
+   "assessment": "apparent correspondence with framework principles",
+   "officialClassification": null,
+   "interpretation": "Vocabulary reading: relatedMatch (a contextual reading, never an equivalence). Mitigation projects are read with the Adaptation First questions.",
+   "conditions": [
+    "Proposed related link from Keep services running to Heat-resilience design modification."
+   ],
+   "evidenceRequired": [],
+   "unresolved": [
+    "Table 2 lists generic measures, none heat-specific."
+   ],
+   "reviewerStatus": "not reviewed",
+   "reviewRef": null,
+   "lastReviewed": null,
+   "current": true,
+   "deltaClass": "C"
+  },
+  {
+   "id": "fmap:icft-2026-12-d25-CS-C-000237",
+   "concept": "CS-C-000237",
+   "framework": "icft-2026-12",
+   "frameworkVersion": "First version (framework)",
+   "jurisdiction": "IN",
+   "activities": {},
+   "provisions": [
+    {
+     "id": "icft-p-verification",
+     "locator": "section 6.10, printed page 24, PDF page 38"
+    },
+    {
+     "id": "icft-p-verification-fn",
+     "locator": "section 6.10 footnote 72, printed page 24, PDF page 38"
+    }
+   ],
+   "relationship": "supportedByOfficialProvision",
+   "assessment": "apparent correspondence with framework principles",
+   "officialClassification": null,
+   "interpretation": "Common Shade never says a project is verified.",
+   "conditions": [
+    "Draft concept Third-party verification (T13)."
+   ],
+   "evidenceRequired": [],
+   "unresolved": [
+    "Verification is encouraged, not required; accreditation rules are not published."
+   ],
+   "reviewerStatus": "not reviewed",
+   "reviewRef": null,
+   "lastReviewed": null,
+   "current": true,
+   "deltaClass": "D"
+  }
+ ]
+}

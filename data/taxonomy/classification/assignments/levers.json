@@ -1,0 +1,1454 @@
+{
+ "collection": "levers",
+ "source": "data/core/LEVERS.json",
+ "version": "0.1.0",
+ "note": "Direct tags from exact controlled values, all drafts under D-0027. Candidates are kept in ../candidates/. A record's state: supported (a direct tag, nothing open), partial (direct tags with an open item, or candidates only), unresolved (no tag).",
+ "records": [
+  {
+   "record": "levers:affordablecool",
+   "sourceHash": "f23bee674d03c56d",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "levers:animalcool",
+   "sourceHash": "3916a8c632f7529d",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "levers:anticipatory",
+   "sourceHash": "6cc1dd5d315b2c95",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "levers:blackcarbon",
+   "sourceHash": "f8649530944b88e4",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "id",
+     "value": "blackcarbon",
+     "why": "mitigation: outside this release"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "levers:childwater",
+   "sourceHash": "cbb094156a43fbf6",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "levers:cleancool",
+   "sourceHash": "cab00dadf38e7f4a",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "levers:coolbydesign",
+   "sourceHash": "7b88661cfdb529e8",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "levers:coolhousing",
+   "sourceHash": "5ca25d3ca49478b3",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "levers:coolingcentres",
+   "sourceHash": "17f3aec2147724e1",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "levers:coolnights",
+   "sourceHash": "c9078b9dd1ddd801",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "levers:countdeaths",
+   "sourceHash": "db814fd01ef52c77",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "levers:drypower",
+   "sourceHash": "9925d06ec3dfd170",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "id",
+     "value": "drypower",
+     "why": "power generation design"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "levers:efficientac",
+   "sourceHash": "7da6ea679c202b7e",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "levers:emissions",
+   "sourceHash": "4f236bbf195c77d0",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "id",
+     "value": "emissions",
+     "why": "mitigation: outside this release"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "levers:fairgreen",
+   "sourceHash": "be716bbd8050c716",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "levers:farmcredit",
+   "sourceHash": "fbe055b7298b5b24",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "levers:farmgatecold",
+   "sourceHash": "d913a11760ad1fd6",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "levers:firesmart",
+   "sourceHash": "5c56b5967865161c",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "id",
+     "value": "firesmart",
+     "why": "fire: outside this release"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "levers:freecare",
+   "sourceHash": "ecb3beebf2410c40",
+   "state": "partial",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "levers:greencity",
+   "sourceHash": "64a493f4ea284bd5",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "levers:hap",
+   "sourceHash": "2c3564b4d717c1c2",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "levers:heatbudget",
+   "sourceHash": "5c428ea331576c6d",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "levers:heatcash",
+   "sourceHash": "a50b52a36dc11fe5",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "levers:heatlending",
+   "sourceHash": "1894ffaab2670310",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "id",
+     "value": "heatlending",
+     "why": "lending practice; no concept"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "levers:heatrules",
+   "sourceHash": "e8fe13765f0a6594",
+   "state": "partial",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "levers:heatseed",
+   "sourceHash": "d4d7a841689359f6",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "levers:irrigate",
+   "sourceHash": "52940db456e3c716",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "id",
+     "value": "irrigate",
+     "why": "irrigation: no concept in this release"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "levers:keepgreen",
+   "sourceHash": "eb09636359d674ac",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "levers:keepinschool",
+   "sourceHash": "62e4bd283bd7ffff",
+   "state": "partial",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "levers:maternalheat",
+   "sourceHash": "05cab749ac116c18",
+   "state": "partial",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "levers:mindheat",
+   "sourceHash": "c5068e08a0ad5246",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "levers:pumpbackup",
+   "sourceHash": "c82296040223344e",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "levers:readyclinics",
+   "sourceHash": "93b205f1bd29930b",
+   "state": "partial",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "levers:riskpools",
+   "sourceHash": "62a4b69f9edcfb14",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "levers:safeathome",
+   "sourceHash": "bbc517dba066e22a",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "id",
+     "value": "safeathome",
+     "why": "violence prevention: no concept in this release"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "levers:socialprotection",
+   "sourceHash": "176cdc3123815e99",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "levers:soilwater",
+   "sourceHash": "2c3d941d9e2852bd",
+   "state": "supported",
+   "answers": {
+    "drivers": true,
+    "outcomes": true,
+    "mechanism": true,
+    "direction": true,
+    "uncertainty": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "id",
+     "value": "soilwater",
+     "why": "soil water: no concept in this release"
+    }
+   ],
+   "notes": []
+  }
+ ],
+ "assignments": [
+  {
+   "id": "assignment:levers:affordablecool/CS-C-000133",
+   "record": "levers:affordablecool",
+   "concept": "CS-C-000133",
+   "field": "when",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LEVERS.json",
+     "locator": "[id=affordablecool] when=\"years\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "levers"
+  },
+  {
+   "id": "assignment:levers:affordablecool/CS-C-000205",
+   "record": "levers:affordablecool",
+   "concept": "CS-C-000205",
+   "field": "id",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LEVERS.json",
+     "locator": "[id=affordablecool] id=\"affordablecool\""
+    },
+    {
+     "sourceId": "site:data/core/LEVERS.json",
+     "locator": "[id=affordablecool] title=\"affordable cooling\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "levers"
+  },
+  {
+   "id": "assignment:levers:animalcool/CS-C-000080",
+   "record": "levers:animalcool",
+   "concept": "CS-C-000080",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/core/LEVERS.json, id=animalcool)",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LEVERS.json",
+     "locator": "[id=animalcool] id=\"animalcool\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "levers"
+  },
+  {
+   "id": "assignment:levers:animalcool/CS-C-000234",
+   "record": "levers:animalcool",
+   "concept": "CS-C-000234",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/core/LEVERS.json, id=animalcool)",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LEVERS.json",
+     "locator": "[id=animalcool] id=\"animalcool\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "levers"
+  },
+  {
+   "id": "assignment:levers:anticipatory/CS-C-000133",
+   "record": "levers:anticipatory",
+   "concept": "CS-C-000133",
+   "field": "when",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LEVERS.json",
+     "locator": "[id=anticipatory] when=\"years\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "levers"
+  },
+  {
+   "id": "assignment:levers:anticipatory/CS-C-000136",
+   "record": "levers:anticipatory",
+   "concept": "CS-C-000136",
+   "field": "id",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LEVERS.json",
+     "locator": "[id=anticipatory] id=\"anticipatory\""
+    },
+    {
+     "sourceId": "site:data/core/LEVERS.json",
+     "locator": "[id=anticipatory] title=\"anticipatory action\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "levers"
+  },
+  {
+   "id": "assignment:levers:blackcarbon/CS-C-000133",
+   "record": "levers:blackcarbon",
+   "concept": "CS-C-000133",
+   "field": "when",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LEVERS.json",
+     "locator": "[id=blackcarbon] when=\"years\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "levers"
+  },
+  {
+   "id": "assignment:levers:childwater/CS-C-000044",
+   "record": "levers:childwater",
+   "concept": "CS-C-000044",
+   "field": "id",
+   "method": "direct",
+   "reason": "drinking water for young children",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LEVERS.json",
+     "locator": "[id=childwater] id=\"childwater\""
+    },
+    {
+     "sourceId": "site:data/core/LEVERS.json",
+     "locator": "[id=childwater] title=\"children\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "levers"
+  },
+  {
+   "id": "assignment:levers:childwater/CS-C-000125",
+   "record": "levers:childwater",
+   "concept": "CS-C-000125",
+   "field": "id",
+   "method": "direct",
+   "reason": "drinking water for young children",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LEVERS.json",
+     "locator": "[id=childwater] id=\"childwater\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "levers"
+  },
+  {
+   "id": "assignment:levers:cleancool/CS-C-000133",
+   "record": "levers:cleancool",
+   "concept": "CS-C-000133",
+   "field": "when",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LEVERS.json",
+     "locator": "[id=cleancool] when=\"years\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "levers"
+  },
+  {
+   "id": "assignment:levers:coolbydesign/CS-C-000111",
+   "record": "levers:coolbydesign",
+   "concept": "CS-C-000111",
+   "field": "id",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LEVERS.json",
+     "locator": "[id=coolbydesign] id=\"coolbydesign\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "levers"
+  },
+  {
+   "id": "assignment:levers:coolbydesign/CS-C-000133",
+   "record": "levers:coolbydesign",
+   "concept": "CS-C-000133",
+   "field": "when",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LEVERS.json",
+     "locator": "[id=coolbydesign] when=\"decade\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "levers"
+  },
+  {
+   "id": "assignment:levers:coolhousing/CS-C-000129",
+   "record": "levers:coolhousing",
+   "concept": "CS-C-000129",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/core/LEVERS.json, id=coolhousing)",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LEVERS.json",
+     "locator": "[id=coolhousing] id=\"coolhousing\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "levers"
+  },
+  {
+   "id": "assignment:levers:coolhousing/CS-C-000133",
+   "record": "levers:coolhousing",
+   "concept": "CS-C-000133",
+   "field": "when",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LEVERS.json",
+     "locator": "[id=coolhousing] when=\"decade\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "levers"
+  },
+  {
+   "id": "assignment:levers:coolingcentres/CS-C-000124",
+   "record": "levers:coolingcentres",
+   "concept": "CS-C-000124",
+   "field": "id",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LEVERS.json",
+     "locator": "[id=coolingcentres] id=\"coolingcentres\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "levers"
+  },
+  {
+   "id": "assignment:levers:coolnights/CS-C-000138",
+   "record": "levers:coolnights",
+   "concept": "CS-C-000138",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/core/LEVERS.json, id=coolnights)",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LEVERS.json",
+     "locator": "[id=coolnights] id=\"coolnights\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "levers"
+  },
+  {
+   "id": "assignment:levers:countdeaths/CS-C-000133",
+   "record": "levers:countdeaths",
+   "concept": "CS-C-000133",
+   "field": "when",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LEVERS.json",
+     "locator": "[id=countdeaths] when=\"years\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "levers"
+  },
+  {
+   "id": "assignment:levers:drypower/CS-C-000133",
+   "record": "levers:drypower",
+   "concept": "CS-C-000133",
+   "field": "when",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LEVERS.json",
+     "locator": "[id=drypower] when=\"decade\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "levers"
+  },
+  {
+   "id": "assignment:levers:efficientac/CS-C-000117",
+   "record": "levers:efficientac",
+   "concept": "CS-C-000117",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/core/LEVERS.json, id=efficientac)",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LEVERS.json",
+     "locator": "[id=efficientac] id=\"efficientac\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "levers"
+  },
+  {
+   "id": "assignment:levers:efficientac/CS-C-000133",
+   "record": "levers:efficientac",
+   "concept": "CS-C-000133",
+   "field": "when",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LEVERS.json",
+     "locator": "[id=efficientac] when=\"years\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "levers"
+  },
+  {
+   "id": "assignment:levers:emissions/CS-C-000133",
+   "record": "levers:emissions",
+   "concept": "CS-C-000133",
+   "field": "when",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LEVERS.json",
+     "locator": "[id=emissions] when=\"decade\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "levers"
+  },
+  {
+   "id": "assignment:levers:fairgreen/CS-C-000133",
+   "record": "levers:fairgreen",
+   "concept": "CS-C-000133",
+   "field": "when",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LEVERS.json",
+     "locator": "[id=fairgreen] when=\"years\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "levers"
+  },
+  {
+   "id": "assignment:levers:farmcredit/CS-C-000133",
+   "record": "levers:farmcredit",
+   "concept": "CS-C-000133",
+   "field": "when",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LEVERS.json",
+     "locator": "[id=farmcredit] when=\"years\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "levers"
+  },
+  {
+   "id": "assignment:levers:farmgatecold/CS-C-000133",
+   "record": "levers:farmgatecold",
+   "concept": "CS-C-000133",
+   "field": "when",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LEVERS.json",
+     "locator": "[id=farmgatecold] when=\"years\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "levers"
+  },
+  {
+   "id": "assignment:levers:farmgatecold/CS-C-000233",
+   "record": "levers:farmgatecold",
+   "concept": "CS-C-000233",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/core/LEVERS.json, id=farmgatecold)",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LEVERS.json",
+     "locator": "[id=farmgatecold] id=\"farmgatecold\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "levers"
+  },
+  {
+   "id": "assignment:levers:firesmart/CS-C-000133",
+   "record": "levers:firesmart",
+   "concept": "CS-C-000133",
+   "field": "when",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LEVERS.json",
+     "locator": "[id=firesmart] when=\"years\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "levers"
+  },
+  {
+   "id": "assignment:levers:greencity/CS-C-000110",
+   "record": "levers:greencity",
+   "concept": "CS-C-000110",
+   "field": "id",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LEVERS.json",
+     "locator": "[id=greencity] id=\"greencity\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "levers"
+  },
+  {
+   "id": "assignment:levers:greencity/CS-C-000133",
+   "record": "levers:greencity",
+   "concept": "CS-C-000133",
+   "field": "when",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LEVERS.json",
+     "locator": "[id=greencity] when=\"years\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "levers"
+  },
+  {
+   "id": "assignment:levers:hap/CS-C-000131",
+   "record": "levers:hap",
+   "concept": "CS-C-000131",
+   "field": "id",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LEVERS.json",
+     "locator": "[id=hap] id=\"hap\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "levers"
+  },
+  {
+   "id": "assignment:levers:heatbudget/CS-C-000133",
+   "record": "levers:heatbudget",
+   "concept": "CS-C-000133",
+   "field": "when",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LEVERS.json",
+     "locator": "[id=heatbudget] when=\"years\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "levers"
+  },
+  {
+   "id": "assignment:levers:heatbudget/CS-C-000164",
+   "record": "levers:heatbudget",
+   "concept": "CS-C-000164",
+   "field": "id",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LEVERS.json",
+     "locator": "[id=heatbudget] id=\"heatbudget\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "levers"
+  },
+  {
+   "id": "assignment:levers:heatcash/CS-C-000133",
+   "record": "levers:heatcash",
+   "concept": "CS-C-000133",
+   "field": "when",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LEVERS.json",
+     "locator": "[id=heatcash] when=\"years\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "levers"
+  },
+  {
+   "id": "assignment:levers:heatlending/CS-C-000133",
+   "record": "levers:heatlending",
+   "concept": "CS-C-000133",
+   "field": "when",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LEVERS.json",
+     "locator": "[id=heatlending] when=\"years\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "levers"
+  },
+  {
+   "id": "assignment:levers:heatseed/CS-C-000133",
+   "record": "levers:heatseed",
+   "concept": "CS-C-000133",
+   "field": "when",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LEVERS.json",
+     "locator": "[id=heatseed] when=\"years\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "levers"
+  },
+  {
+   "id": "assignment:levers:heatseed/CS-C-000232",
+   "record": "levers:heatseed",
+   "concept": "CS-C-000232",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/core/LEVERS.json, id=heatseed)",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LEVERS.json",
+     "locator": "[id=heatseed] id=\"heatseed\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "levers"
+  },
+  {
+   "id": "assignment:levers:irrigate/CS-C-000133",
+   "record": "levers:irrigate",
+   "concept": "CS-C-000133",
+   "field": "when",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LEVERS.json",
+     "locator": "[id=irrigate] when=\"years\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "levers"
+  },
+  {
+   "id": "assignment:levers:keepgreen/CS-C-000133",
+   "record": "levers:keepgreen",
+   "concept": "CS-C-000133",
+   "field": "when",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LEVERS.json",
+     "locator": "[id=keepgreen] when=\"years\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "levers"
+  },
+  {
+   "id": "assignment:levers:mindheat/CS-C-000133",
+   "record": "levers:mindheat",
+   "concept": "CS-C-000133",
+   "field": "when",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LEVERS.json",
+     "locator": "[id=mindheat] when=\"years\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "levers"
+  },
+  {
+   "id": "assignment:levers:pumpbackup/CS-C-000133",
+   "record": "levers:pumpbackup",
+   "concept": "CS-C-000133",
+   "field": "when",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LEVERS.json",
+     "locator": "[id=pumpbackup] when=\"years\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "levers"
+  },
+  {
+   "id": "assignment:levers:riskpools/CS-C-000133",
+   "record": "levers:riskpools",
+   "concept": "CS-C-000133",
+   "field": "when",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LEVERS.json",
+     "locator": "[id=riskpools] when=\"years\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "levers"
+  },
+  {
+   "id": "assignment:levers:safeathome/CS-C-000133",
+   "record": "levers:safeathome",
+   "concept": "CS-C-000133",
+   "field": "when",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LEVERS.json",
+     "locator": "[id=safeathome] when=\"years\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "levers"
+  },
+  {
+   "id": "assignment:levers:socialprotection/CS-C-000127",
+   "record": "levers:socialprotection",
+   "concept": "CS-C-000127",
+   "field": "id",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LEVERS.json",
+     "locator": "[id=socialprotection] id=\"socialprotection\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "levers"
+  },
+  {
+   "id": "assignment:levers:socialprotection/CS-C-000133",
+   "record": "levers:socialprotection",
+   "concept": "CS-C-000133",
+   "field": "when",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LEVERS.json",
+     "locator": "[id=socialprotection] when=\"years\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "levers"
+  },
+  {
+   "id": "assignment:levers:soilwater/CS-C-000133",
+   "record": "levers:soilwater",
+   "concept": "CS-C-000133",
+   "field": "when",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LEVERS.json",
+     "locator": "[id=soilwater] when=\"years\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "levers"
+  }
+ ]
+}

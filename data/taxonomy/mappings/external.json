@@ -1,0 +1,127 @@
+{
+ "_meta": {
+  "what": "Candidate SKOS mappings to external vocabularies whose terms passed the source check. Each has a validity period so a later change keeps the history."
+ },
+ "records": [
+  {
+   "id": "mapping:CS-C-000058-tx-ipcc-ar6-wg2-gloss",
+   "concept": "CS-C-000058",
+   "externalScheme": "IPCC AR6 WGII Annex II: Glossary",
+   "externalVersion": "2022",
+   "externalURI": "https://www.ipcc.ch/report/ar6/wg2/downloads/report/IPCC_AR6_WGII_Annex-II.pdf",
+   "match": "closeMatch",
+   "reason": "Vulnerability: the glossary's definition is broader than heat; the local concept names its heat drivers.",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "tx-ipcc-ar6-wg2-gloss",
+     "locator": "term: The propensity or predisposition to be adversely affected"
+    }
+   ],
+   "version": "0.2.0",
+   "reviewRef": null,
+   "validFrom": "2026-12-18",
+   "validTo": null
+  },
+  {
+   "id": "mapping:CS-C-000008-tx-ipcc-ar6-wg2-gloss",
+   "concept": "CS-C-000008",
+   "externalScheme": "IPCC AR6 WGII Annex II: Glossary",
+   "externalVersion": "2022",
+   "externalURI": "https://www.ipcc.ch/report/ar6/wg2/downloads/report/IPCC_AR6_WGII_Annex-II.pdf",
+   "match": "closeMatch",
+   "reason": "Same phenomenon; the local concept adds how it reaches people.",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "tx-ipcc-ar6-wg2-gloss",
+     "locator": "term: Urban heat island"
+    }
+   ],
+   "version": "0.2.0",
+   "reviewRef": null,
+   "validFrom": "2026-12-18",
+   "validTo": null
+  },
+  {
+   "id": "mapping:CS-C-000107-tx-ipcc-ar6-wg2-gloss",
+   "concept": "CS-C-000107",
+   "externalScheme": "IPCC AR6 WGII Annex II: Glossary",
+   "externalVersion": "2022",
+   "externalURI": "https://www.ipcc.ch/report/ar6/wg2/downloads/report/IPCC_AR6_WGII_Annex-II.pdf",
+   "match": "relatedMatch",
+   "reason": "Transferring residual risk is an action on what the glossary calls residual risk, not the risk itself.",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "tx-ipcc-ar6-wg2-gloss",
+     "locator": "term: Residual risk"
+    }
+   ],
+   "version": "0.2.0",
+   "reviewRef": null,
+   "validFrom": "2026-12-18",
+   "validTo": null
+  },
+  {
+   "id": "mapping:CS-C-000122-tx-ipcc-ar6-wg2-gloss",
+   "concept": "CS-C-000122",
+   "externalScheme": "IPCC AR6 WGII Annex II: Glossary",
+   "externalVersion": "2022",
+   "externalURI": "https://www.ipcc.ch/report/ar6/wg2/downloads/report/IPCC_AR6_WGII_Annex-II.pdf",
+   "match": "broadMatch",
+   "reason": "The glossary's term covers every hazard; the local concept is the heat service.",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "tx-ipcc-ar6-wg2-gloss",
+     "locator": "term: Early warning system"
+    }
+   ],
+   "version": "0.2.0",
+   "reviewRef": null,
+   "validFrom": "2026-12-18",
+   "validTo": null
+  },
+  {
+   "id": "mapping:CS-C-000238-tx-ipcc-ar6-wg2-gloss",
+   "concept": "CS-C-000238",
+   "externalScheme": "IPCC AR6 WGII Annex II: Glossary",
+   "externalVersion": "2022",
+   "externalURI": "https://www.ipcc.ch/report/ar6/wg2/downloads/report/IPCC_AR6_WGII_Annex-II.pdf",
+   "match": "closeMatch",
+   "reason": "Draft concept under 6.0A.1; the mapping is a candidate with it.",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "tx-ipcc-ar6-wg2-gloss",
+     "locator": "term: Maladaptation"
+    }
+   ],
+   "version": "0.2.0",
+   "reviewRef": null,
+   "validFrom": "2026-12-18",
+   "validTo": null
+  },
+  {
+   "id": "mapping:CS-C-000136-tx-ah-what-is-aa",
+   "concept": "CS-C-000136",
+   "externalScheme": "Anticipation Hub: What is anticipatory action",
+   "externalVersion": "2026",
+   "externalURI": "https://www.anticipation-hub.org/about/what-is-anticipatory-action",
+   "match": "closeMatch",
+   "reason": "The checked page also says it is no substitute for other measures.",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "tx-ah-what-is-aa",
+     "locator": "term: acting ahead of a predicted hazardous event"
+    }
+   ],
+   "version": "0.2.0",
+   "reviewRef": null,
+   "validFrom": "2026-12-18",
+   "validTo": null
+  }
+ ]
+}

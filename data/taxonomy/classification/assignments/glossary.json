@@ -1,0 +1,2242 @@
+{
+ "collection": "glossary",
+ "source": "data/core/GLOSSARY.json",
+ "version": "0.1.0",
+ "note": "Direct tags from exact controlled values, all drafts under D-0027. Candidates are kept in ../candidates/. A record's state: supported (a direct tag, nothing open), partial (direct tags with an open item, or candidates only), unresolved (no tag).",
+ "records": [
+  {
+   "record": "glossary:acclimatisation",
+   "sourceHash": "cebbf942e8a9d0a3",
+   "state": "unresolved",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "glossary:adaptfinance",
+   "sourceHash": "59f9de22ce7dd85d",
+   "state": "unresolved",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "glossary:adaptlimits",
+   "sourceHash": "4135f2c7a01f66f9",
+   "state": "unresolved",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "glossary:agroforestry",
+   "sourceHash": "daa51d6df99056c3",
+   "state": "unresolved",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "glossary:airtemp",
+   "sourceHash": "e1056b690e9a1381",
+   "state": "supported",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "glossary:albedo",
+   "sourceHash": "f65f456c4d32ae11",
+   "state": "unresolved",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "glossary:anticipatory",
+   "sourceHash": "05d65bd2c31701e1",
+   "state": "supported",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "glossary:aquifer",
+   "sourceHash": "aab327cc602e1e3f",
+   "state": "unresolved",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "glossary:attribution",
+   "sourceHash": "802d01b25cc2375d",
+   "state": "unresolved",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "glossary:babyheat",
+   "sourceHash": "2523bbcdaabb4062",
+   "state": "partial",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "glossary:basisrisk",
+   "sourceHash": "595aa74ea78f50e8",
+   "state": "unresolved",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "glossary:blackcarbon",
+   "sourceHash": "4b2cadfe0515d92b",
+   "state": "unresolved",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "glossary:bluegreen",
+   "sourceHash": "77c9fa738834eb2b",
+   "state": "unresolved",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "glossary:checkins",
+   "sourceHash": "628ea9080bd53570",
+   "state": "partial",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "glossary:chiefheatofficer",
+   "sourceHash": "45167d91ad13df92",
+   "state": "supported",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "glossary:clinicheat",
+   "sourceHash": "96f53566025d0040",
+   "state": "partial",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "glossary:closedplaces",
+   "sourceHash": "c3e656236a6ee5a3",
+   "state": "unresolved",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "glossary:cobenefits",
+   "sourceHash": "928a23e48b878d79",
+   "state": "supported",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "glossary:coldchainheat",
+   "sourceHash": "9ad664a8335b1dc7",
+   "state": "unresolved",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "glossary:communityoffate",
+   "sourceHash": "924aaeffeb3a7109",
+   "state": "unresolved",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "glossary:coolingcentre",
+   "sourceHash": "e406b8e0c149500e",
+   "state": "supported",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "glossary:coolingdemand",
+   "sourceHash": "8f96d3d56ed9954a",
+   "state": "supported",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "glossary:coolinggap",
+   "sourceHash": "0ab80c6d6c8e538f",
+   "state": "supported",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "glossary:coolroof",
+   "sourceHash": "f566f1b384054e30",
+   "state": "supported",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "glossary:coolschools",
+   "sourceHash": "3eedade766b42cd1",
+   "state": "unresolved",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "glossary:dieselheat",
+   "sourceHash": "91780778a3982e1c",
+   "state": "unresolved",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "glossary:dryhumid",
+   "sourceHash": "ff2a3480ac5b7b57",
+   "state": "partial",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "glossary:drysoilloop",
+   "sourceHash": "5742429cbb5593d7",
+   "state": "unresolved",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "glossary:eba",
+   "sourceHash": "1d834c3d44dac0d5",
+   "state": "unresolved",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "glossary:ecosystemservices",
+   "sourceHash": "78f5e39ed5609dea",
+   "state": "unresolved",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "glossary:envjustice",
+   "sourceHash": "92513deba754b326",
+   "state": "unresolved",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "glossary:evapotranspiration",
+   "sourceHash": "300ddee5ae136c3b",
+   "state": "unresolved",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "glossary:ews",
+   "sourceHash": "80c8ed0cefcd933c",
+   "state": "supported",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "glossary:excessdeaths",
+   "sourceHash": "d11c4ddfa304751f",
+   "state": "supported",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "glossary:firstaid",
+   "sourceHash": "0aa91c95cbc0f249",
+   "state": "supported",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "glossary:glacierloss",
+   "sourceHash": "d7a12b38a25ed8a3",
+   "state": "unresolved",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "glossary:greengentrification",
+   "sourceHash": "c8b7c2bc14937a44",
+   "state": "unresolved",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "glossary:greyinfra",
+   "sourceHash": "1b2aa37e7e58b8e4",
+   "state": "unresolved",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "glossary:gridheat",
+   "sourceHash": "87d159ca481162d6",
+   "state": "supported",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "glossary:hap",
+   "sourceHash": "7fa2e4018cf07213",
+   "state": "supported",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "glossary:healthalert",
+   "sourceHash": "3ba01b18905c5e10",
+   "state": "partial",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "glossary:heatalert",
+   "sourceHash": "c2e949635a3fd0c0",
+   "state": "unresolved",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "glossary:heatcredit",
+   "sourceHash": "384ed25bbb88066b",
+   "state": "unresolved",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "glossary:heatexhaustion",
+   "sourceHash": "c620e65ee7314416",
+   "state": "supported",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "glossary:heatindex",
+   "sourceHash": "5a692cbfe07c05a8",
+   "state": "supported",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "glossary:heatresilienceplan",
+   "sourceHash": "883a6546ee05bdb8",
+   "state": "unresolved",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "glossary:heatresilientcity",
+   "sourceHash": "7bd367147041b053",
+   "state": "unresolved",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "glossary:heatstress",
+   "sourceHash": "2248e0ce016c873b",
+   "state": "supported",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "glossary:heatstroke",
+   "sourceHash": "e8c0f8c0c67a4a93",
+   "state": "supported",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "glossary:heatwave",
+   "sourceHash": "86f0358c132db8e1",
+   "state": "supported",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "glossary:homeheat",
+   "sourceHash": "08ca7b7c39f45cfa",
+   "state": "supported",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "glossary:hotnights",
+   "sourceHash": "46cebd6355576699",
+   "state": "supported",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "glossary:hotspot",
+   "sourceHash": "e959e7e427050c92",
+   "state": "unresolved",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "glossary:informalwork",
+   "sourceHash": "401237eda77e549b",
+   "state": "unresolved",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "glossary:kidneyheat",
+   "sourceHash": "bb682aeaf3d3c5c2",
+   "state": "supported",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "glossary:kitchenheat",
+   "sourceHash": "1a2804d5a980d0ca",
+   "state": "supported",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "glossary:labourloss",
+   "sourceHash": "2428294964c0ac67",
+   "state": "partial",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "glossary:lastmilegap",
+   "sourceHash": "08e841e17c9cc3ef",
+   "state": "unresolved",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "glossary:learningloss",
+   "sourceHash": "46ba11d725227a57",
+   "state": "supported",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "glossary:lst",
+   "sourceHash": "5a6c520c0c4adb10",
+   "state": "supported",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "glossary:maladaptation",
+   "sourceHash": "e41f37e16e132d3c",
+   "state": "partial",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "glossary:mindheat",
+   "sourceHash": "d41ed6d6a9a7eeff",
+   "state": "supported",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "glossary:mrt",
+   "sourceHash": "549b402323bc9caf",
+   "state": "supported",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "glossary:nbs",
+   "sourceHash": "14a0c42f9d2c1561",
+   "state": "supported",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "glossary:nightcrops",
+   "sourceHash": "2bfc0fc81407079a",
+   "state": "unresolved",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "glossary:olderheat",
+   "sourceHash": "4ef95e6d06a5ddb1",
+   "state": "partial",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "glossary:parametric",
+   "sourceHash": "119cccd3b396af50",
+   "state": "supported",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "glossary:passivecooling",
+   "sourceHash": "b47d55d662364936",
+   "state": "supported",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "glossary:peakdemand",
+   "sourceHash": "d485c4a6d0e46668",
+   "state": "supported",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "glossary:peatfire",
+   "sourceHash": "96deec88cc009c17",
+   "state": "unresolved",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "glossary:pregnancyheat",
+   "sourceHash": "08ab08cfd9517278",
+   "state": "unresolved",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "glossary:railsheat",
+   "sourceHash": "5df09727a750c2ea",
+   "state": "unresolved",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "glossary:refrigerant",
+   "sourceHash": "7b9a61882d4e9846",
+   "state": "unresolved",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "glossary:resilience",
+   "sourceHash": "7fb37cab0cf97a6a",
+   "state": "unresolved",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "glossary:riskcarrier",
+   "sourceHash": "28e3f2dfada47f0f",
+   "state": "supported",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "glossary:riskpool",
+   "sourceHash": "a6a58586a5ba82c7",
+   "state": "unresolved",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "glossary:saltwater",
+   "sourceHash": "6663762769935dbf",
+   "state": "unresolved",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "glossary:shadegap",
+   "sourceHash": "8c6eb051f7b5ddbb",
+   "state": "supported",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "glossary:shockresponsive",
+   "sourceHash": "ff24daf1418b602e",
+   "state": "supported",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "glossary:sleepheat",
+   "sourceHash": "dcc3c868fb351f6f",
+   "state": "supported",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "glossary:socialprotection",
+   "sourceHash": "5ac0c488e74ed85a",
+   "state": "supported",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "glossary:spongecity",
+   "sourceHash": "e633389e5cfb3872",
+   "state": "unresolved",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "glossary:telecomheat",
+   "sourceHash": "262893a2ad114f42",
+   "state": "supported",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "glossary:thermalcomfort",
+   "sourceHash": "5e0a113e3a3796cb",
+   "state": "supported",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "glossary:trigger",
+   "sourceHash": "7d7bcada0c2289e5",
+   "state": "supported",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "glossary:tropicalice",
+   "sourceHash": "ac67a2411d240d99",
+   "state": "unresolved",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "glossary:uhi",
+   "sourceHash": "026e076be0a5d20b",
+   "state": "supported",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "glossary:undercount",
+   "sourceHash": "1af1b14812beafaa",
+   "state": "unresolved",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "glossary:urbantrees",
+   "sourceHash": "5427aac41c06f382",
+   "state": "supported",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "glossary:viciouscycle",
+   "sourceHash": "8500ad8cd9f1f848",
+   "state": "supported",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "glossary:wardplan",
+   "sourceHash": "513bd47fd7272982",
+   "state": "unresolved",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "glossary:waterpower",
+   "sourceHash": "18d94ddfa5684808",
+   "state": "partial",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "glossary:wbgt",
+   "sourceHash": "c399a37a6fdc1ea6",
+   "state": "supported",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "glossary:wetbulb",
+   "sourceHash": "60a74dc1dd37b3fc",
+   "state": "supported",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "glossary:whoelements",
+   "sourceHash": "1b635678e091d101",
+   "state": "unresolved",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "glossary:workrest",
+   "sourceHash": "9d92113efc99a963",
+   "state": "supported",
+   "answers": {
+    "definition": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  }
+ ],
+ "assignments": [
+  {
+   "id": "assignment:glossary:airtemp/CS-C-000014",
+   "record": "glossary:airtemp",
+   "concept": "CS-C-000014",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/core/GLOSSARY.json, id=airtemp)",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=airtemp] id=\"airtemp\""
+    },
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=airtemp] term=\"air temperature\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "glossary"
+  },
+  {
+   "id": "assignment:glossary:anticipatory/CS-C-000136",
+   "record": "glossary:anticipatory",
+   "concept": "CS-C-000136",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/core/GLOSSARY.json, id=anticipatory)",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=anticipatory] id=\"anticipatory\""
+    },
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=anticipatory] term=\"anticipatory action\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "glossary"
+  },
+  {
+   "id": "assignment:glossary:chiefheatofficer/CS-C-000151",
+   "record": "glossary:chiefheatofficer",
+   "concept": "CS-C-000151",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/core/GLOSSARY.json, id=chiefheatofficer)",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=chiefheatofficer] id=\"chiefheatofficer\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "glossary"
+  },
+  {
+   "id": "assignment:glossary:cobenefits/CS-C-000183",
+   "record": "glossary:cobenefits",
+   "concept": "CS-C-000183",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/core/GLOSSARY.json, id=cobenefits)",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=cobenefits] id=\"cobenefits\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "glossary"
+  },
+  {
+   "id": "assignment:glossary:coolingcentre/CS-C-000124",
+   "record": "glossary:coolingcentre",
+   "concept": "CS-C-000124",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/core/GLOSSARY.json, id=coolingcentre)",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=coolingcentre] id=\"coolingcentre\""
+    },
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=coolingcentre] term=\"cooling centre\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "glossary"
+  },
+  {
+   "id": "assignment:glossary:coolingdemand/CS-C-000027",
+   "record": "glossary:coolingdemand",
+   "concept": "CS-C-000027",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/core/GLOSSARY.json, id=coolingdemand)",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=coolingdemand] id=\"coolingdemand\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "glossary"
+  },
+  {
+   "id": "assignment:glossary:coolinggap/CS-C-000205",
+   "record": "glossary:coolinggap",
+   "concept": "CS-C-000205",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/core/GLOSSARY.json, id=coolinggap)",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=coolinggap] id=\"coolinggap\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "glossary"
+  },
+  {
+   "id": "assignment:glossary:coolroof/CS-C-000113",
+   "record": "glossary:coolroof",
+   "concept": "CS-C-000113",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/core/GLOSSARY.json, id=coolroof)",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=coolroof] id=\"coolroof\""
+    },
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=coolroof] term=\"cool roof\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "glossary"
+  },
+  {
+   "id": "assignment:glossary:ews/CS-C-000104",
+   "record": "glossary:ews",
+   "concept": "CS-C-000104",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/core/GLOSSARY.json, id=ews)",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=ews] id=\"ews\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "glossary"
+  },
+  {
+   "id": "assignment:glossary:ews/CS-C-000121",
+   "record": "glossary:ews",
+   "concept": "CS-C-000121",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/core/GLOSSARY.json, id=ews)",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=ews] id=\"ews\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "glossary"
+  },
+  {
+   "id": "assignment:glossary:excessdeaths/CS-C-000072",
+   "record": "glossary:excessdeaths",
+   "concept": "CS-C-000072",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/core/GLOSSARY.json, id=excessdeaths)",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=excessdeaths] id=\"excessdeaths\""
+    },
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=excessdeaths] term=\"excess deaths\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "glossary"
+  },
+  {
+   "id": "assignment:glossary:excessdeaths/CS-C-000200",
+   "record": "glossary:excessdeaths",
+   "concept": "CS-C-000200",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/core/GLOSSARY.json, id=excessdeaths)",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=excessdeaths] id=\"excessdeaths\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "glossary"
+  },
+  {
+   "id": "assignment:glossary:firstaid/CS-C-000123",
+   "record": "glossary:firstaid",
+   "concept": "CS-C-000123",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/core/GLOSSARY.json, id=firstaid)",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=firstaid] id=\"firstaid\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "glossary"
+  },
+  {
+   "id": "assignment:glossary:gridheat/CS-C-000011",
+   "record": "glossary:gridheat",
+   "concept": "CS-C-000011",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/core/GLOSSARY.json, id=gridheat)",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=gridheat] id=\"gridheat\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "glossary"
+  },
+  {
+   "id": "assignment:glossary:gridheat/CS-C-000081",
+   "record": "glossary:gridheat",
+   "concept": "CS-C-000081",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/core/GLOSSARY.json, id=gridheat)",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=gridheat] id=\"gridheat\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "glossary"
+  },
+  {
+   "id": "assignment:glossary:gridheat/CS-C-000230",
+   "record": "glossary:gridheat",
+   "concept": "CS-C-000230",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/core/GLOSSARY.json, id=gridheat)",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=gridheat] id=\"gridheat\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "glossary"
+  },
+  {
+   "id": "assignment:glossary:hap/CS-C-000131",
+   "record": "glossary:hap",
+   "concept": "CS-C-000131",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/core/GLOSSARY.json, id=hap)",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=hap] id=\"hap\""
+    },
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=hap] term=\"heat action plan\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "glossary"
+  },
+  {
+   "id": "assignment:glossary:heatexhaustion/CS-C-000071",
+   "record": "glossary:heatexhaustion",
+   "concept": "CS-C-000071",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/core/GLOSSARY.json, id=heatexhaustion)",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=heatexhaustion] id=\"heatexhaustion\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "glossary"
+  },
+  {
+   "id": "assignment:glossary:heatindex/CS-C-000025",
+   "record": "glossary:heatindex",
+   "concept": "CS-C-000025",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/core/GLOSSARY.json, id=heatindex)",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=heatindex] id=\"heatindex\""
+    },
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=heatindex] term=\"heat index\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "glossary"
+  },
+  {
+   "id": "assignment:glossary:heatstress/CS-C-000021",
+   "record": "glossary:heatstress",
+   "concept": "CS-C-000021",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/core/GLOSSARY.json, id=heatstress)",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=heatstress] id=\"heatstress\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "glossary"
+  },
+  {
+   "id": "assignment:glossary:heatstroke/CS-C-000071",
+   "record": "glossary:heatstroke",
+   "concept": "CS-C-000071",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/core/GLOSSARY.json, id=heatstroke)",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=heatstroke] id=\"heatstroke\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "glossary"
+  },
+  {
+   "id": "assignment:glossary:heatwave/CS-C-000002",
+   "record": "glossary:heatwave",
+   "concept": "CS-C-000002",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/core/GLOSSARY.json, id=heatwave)",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=heatwave] id=\"heatwave\""
+    },
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=heatwave] term=\"heatwave\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "glossary"
+  },
+  {
+   "id": "assignment:glossary:heatwave/CS-C-000017",
+   "record": "glossary:heatwave",
+   "concept": "CS-C-000017",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/core/GLOSSARY.json, id=heatwave)",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=heatwave] id=\"heatwave\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "glossary"
+  },
+  {
+   "id": "assignment:glossary:homeheat/CS-C-000009",
+   "record": "glossary:homeheat",
+   "concept": "CS-C-000009",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/core/GLOSSARY.json, id=homeheat)",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=homeheat] id=\"homeheat\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "glossary"
+  },
+  {
+   "id": "assignment:glossary:hotnights/CS-C-000003",
+   "record": "glossary:hotnights",
+   "concept": "CS-C-000003",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/core/GLOSSARY.json, id=hotnights)",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=hotnights] id=\"hotnights\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "glossary"
+  },
+  {
+   "id": "assignment:glossary:kidneyheat/CS-C-000069",
+   "record": "glossary:kidneyheat",
+   "concept": "CS-C-000069",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/core/GLOSSARY.json, id=kidneyheat)",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=kidneyheat] id=\"kidneyheat\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "glossary"
+  },
+  {
+   "id": "assignment:glossary:kitchenheat/CS-C-000031",
+   "record": "glossary:kitchenheat",
+   "concept": "CS-C-000031",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/core/GLOSSARY.json, id=kitchenheat)",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=kitchenheat] id=\"kitchenheat\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "glossary"
+  },
+  {
+   "id": "assignment:glossary:kitchenheat/CS-C-000100",
+   "record": "glossary:kitchenheat",
+   "concept": "CS-C-000100",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/core/GLOSSARY.json, id=kitchenheat)",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=kitchenheat] id=\"kitchenheat\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "glossary"
+  },
+  {
+   "id": "assignment:glossary:learningloss/CS-C-000077",
+   "record": "glossary:learningloss",
+   "concept": "CS-C-000077",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/core/GLOSSARY.json, id=learningloss)",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=learningloss] id=\"learningloss\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "glossary"
+  },
+  {
+   "id": "assignment:glossary:lst/CS-C-000018",
+   "record": "glossary:lst",
+   "concept": "CS-C-000018",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/core/GLOSSARY.json, id=lst)",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=lst] id=\"lst\""
+    },
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=lst] term=\"land surface temperature\""
+    },
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=lst] term=\"surface temperature\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "glossary"
+  },
+  {
+   "id": "assignment:glossary:mindheat/CS-C-000073",
+   "record": "glossary:mindheat",
+   "concept": "CS-C-000073",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/core/GLOSSARY.json, id=mindheat)",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=mindheat] id=\"mindheat\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "glossary"
+  },
+  {
+   "id": "assignment:glossary:mrt/CS-C-000010",
+   "record": "glossary:mrt",
+   "concept": "CS-C-000010",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/core/GLOSSARY.json, id=mrt)",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=mrt] id=\"mrt\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "glossary"
+  },
+  {
+   "id": "assignment:glossary:mrt/CS-C-000019",
+   "record": "glossary:mrt",
+   "concept": "CS-C-000019",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/core/GLOSSARY.json, id=mrt)",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=mrt] id=\"mrt\""
+    },
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=mrt] term=\"mean radiant temperature\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "glossary"
+  },
+  {
+   "id": "assignment:glossary:nbs/CS-C-000109",
+   "record": "glossary:nbs",
+   "concept": "CS-C-000109",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/core/GLOSSARY.json, id=nbs)",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=nbs] id=\"nbs\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "glossary"
+  },
+  {
+   "id": "assignment:glossary:parametric/CS-C-000160",
+   "record": "glossary:parametric",
+   "concept": "CS-C-000160",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/core/GLOSSARY.json, id=parametric)",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=parametric] id=\"parametric\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "glossary"
+  },
+  {
+   "id": "assignment:glossary:passivecooling/CS-C-000114",
+   "record": "glossary:passivecooling",
+   "concept": "CS-C-000114",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/core/GLOSSARY.json, id=passivecooling)",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=passivecooling] id=\"passivecooling\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "glossary"
+  },
+  {
+   "id": "assignment:glossary:peakdemand/CS-C-000085",
+   "record": "glossary:peakdemand",
+   "concept": "CS-C-000085",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/core/GLOSSARY.json, id=peakdemand)",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=peakdemand] id=\"peakdemand\""
+    },
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=peakdemand] term=\"power\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "glossary"
+  },
+  {
+   "id": "assignment:glossary:riskcarrier/CS-C-000107",
+   "record": "glossary:riskcarrier",
+   "concept": "CS-C-000107",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/core/GLOSSARY.json, id=riskcarrier)",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=riskcarrier] id=\"riskcarrier\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "glossary"
+  },
+  {
+   "id": "assignment:glossary:riskcarrier/CS-C-000152",
+   "record": "glossary:riskcarrier",
+   "concept": "CS-C-000152",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/core/GLOSSARY.json, id=riskcarrier)",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=riskcarrier] id=\"riskcarrier\""
+    },
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=riskcarrier] term=\"risk carrier\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "glossary"
+  },
+  {
+   "id": "assignment:glossary:riskcarrier/CS-C-000161",
+   "record": "glossary:riskcarrier",
+   "concept": "CS-C-000161",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/core/GLOSSARY.json, id=riskcarrier)",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=riskcarrier] id=\"riskcarrier\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "glossary"
+  },
+  {
+   "id": "assignment:glossary:shadegap/CS-C-000112",
+   "record": "glossary:shadegap",
+   "concept": "CS-C-000112",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/core/GLOSSARY.json, id=shadegap)",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=shadegap] id=\"shadegap\""
+    },
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=shadegap] term=\"shade\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "glossary"
+  },
+  {
+   "id": "assignment:glossary:shockresponsive/CS-C-000127",
+   "record": "glossary:shockresponsive",
+   "concept": "CS-C-000127",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/core/GLOSSARY.json, id=shockresponsive)",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=shockresponsive] id=\"shockresponsive\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "glossary"
+  },
+  {
+   "id": "assignment:glossary:sleepheat/CS-C-000074",
+   "record": "glossary:sleepheat",
+   "concept": "CS-C-000074",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/core/GLOSSARY.json, id=sleepheat)",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=sleepheat] id=\"sleepheat\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "glossary"
+  },
+  {
+   "id": "assignment:glossary:socialprotection/CS-C-000126",
+   "record": "glossary:socialprotection",
+   "concept": "CS-C-000126",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/core/GLOSSARY.json, id=socialprotection)",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=socialprotection] id=\"socialprotection\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "glossary"
+  },
+  {
+   "id": "assignment:glossary:telecomheat/CS-C-000081",
+   "record": "glossary:telecomheat",
+   "concept": "CS-C-000081",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/core/GLOSSARY.json, id=telecomheat)",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=telecomheat] id=\"telecomheat\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "glossary"
+  },
+  {
+   "id": "assignment:glossary:thermalcomfort/CS-C-000199",
+   "record": "glossary:thermalcomfort",
+   "concept": "CS-C-000199",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/core/GLOSSARY.json, id=thermalcomfort)",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=thermalcomfort] id=\"thermalcomfort\""
+    },
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=thermalcomfort] term=\"thermal comfort\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "glossary"
+  },
+  {
+   "id": "assignment:glossary:trigger/CS-C-000171",
+   "record": "glossary:trigger",
+   "concept": "CS-C-000171",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/core/GLOSSARY.json, id=trigger)",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=trigger] id=\"trigger\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "glossary"
+  },
+  {
+   "id": "assignment:glossary:uhi/CS-C-000008",
+   "record": "glossary:uhi",
+   "concept": "CS-C-000008",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/core/GLOSSARY.json, id=uhi)",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=uhi] id=\"uhi\""
+    },
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=uhi] term=\"urban heat island\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "glossary"
+  },
+  {
+   "id": "assignment:glossary:uhi/CS-C-000227",
+   "record": "glossary:uhi",
+   "concept": "CS-C-000227",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/core/GLOSSARY.json, id=uhi)",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=uhi] id=\"uhi\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "glossary"
+  },
+  {
+   "id": "assignment:glossary:urbantrees/CS-C-000110",
+   "record": "glossary:urbantrees",
+   "concept": "CS-C-000110",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/core/GLOSSARY.json, id=urbantrees)",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=urbantrees] id=\"urbantrees\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "glossary"
+  },
+  {
+   "id": "assignment:glossary:viciouscycle/CS-C-000092",
+   "record": "glossary:viciouscycle",
+   "concept": "CS-C-000092",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/core/GLOSSARY.json, id=viciouscycle)",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=viciouscycle] id=\"viciouscycle\""
+    },
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=viciouscycle] term=\"vicious cycle\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "glossary"
+  },
+  {
+   "id": "assignment:glossary:wbgt/CS-C-000023",
+   "record": "glossary:wbgt",
+   "concept": "CS-C-000023",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/core/GLOSSARY.json, id=wbgt)",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=wbgt] id=\"wbgt\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "glossary"
+  },
+  {
+   "id": "assignment:glossary:wetbulb/CS-C-000004",
+   "record": "glossary:wetbulb",
+   "concept": "CS-C-000004",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/core/GLOSSARY.json, id=wetbulb)",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=wetbulb] id=\"wetbulb\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "glossary"
+  },
+  {
+   "id": "assignment:glossary:wetbulb/CS-C-000022",
+   "record": "glossary:wetbulb",
+   "concept": "CS-C-000022",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/core/GLOSSARY.json, id=wetbulb)",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=wetbulb] id=\"wetbulb\""
+    },
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=wetbulb] term=\"wet-bulb temperature\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "glossary"
+  },
+  {
+   "id": "assignment:glossary:workrest/CS-C-000102",
+   "record": "glossary:workrest",
+   "concept": "CS-C-000102",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/core/GLOSSARY.json, id=workrest)",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=workrest] id=\"workrest\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "glossary"
+  },
+  {
+   "id": "assignment:glossary:workrest/CS-C-000119",
+   "record": "glossary:workrest",
+   "concept": "CS-C-000119",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/core/GLOSSARY.json, id=workrest)",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=workrest] id=\"workrest\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "glossary"
+  }
+ ]
+}

@@ -10,3 +10,18 @@ exclude:
   - research/2026-12/csr-100x/translations
 # The partner API Worker's source (deployed to Cloudflare, not served by GitHub Pages).
   - workers
+# The heat taxonomy's working registries (drafts, candidates, framework readings, fixtures): never served until a reviewed
+# public view is built under /evidence/heat-taxonomy/ (Phase 6.0, Prompt 03).
+  - data/taxonomy
+  - data/schema/taxonomy
+# The taxonomy's working research, tools and architecture notes hold draft ids and held links: never served. The public
+# edition is /evidence/heat-taxonomy/, built from one release snapshot (tools/build-heat-taxonomy.js, D-0054).
+  - research/2026-12/heat-taxonomy
+  - research/2026-12/india-cft
+  - tools/taxonomy
+  - docs/architecture
+# Phase 6.0 handover reports for the owner: working documents, not site pages.
+  - PHASE-6-PROMPT-04-COMPLETION-REPORT.md
+  - PHASE-6-PROMPT-04A-COMPLETION-REPORT.md
+  - PHASE-6-PROMPT-05-COMPLETION-REPORT.md
+  - PHASE-6-PROMPT-05B-COMPLETION-REPORT.md

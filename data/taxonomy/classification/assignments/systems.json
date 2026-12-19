@@ -1,0 +1,318 @@
+{
+ "collection": "systems",
+ "source": "data/core/SYSTEMS.json",
+ "version": "0.1.0",
+ "note": "Direct tags from exact controlled values, all drafts under D-0027. Candidates are kept in ../candidates/. A record's state: supported (a direct tag, nothing open), partial (direct tags with an open item, or candidates only), unresolved (no tag).",
+ "records": [
+  {
+   "record": "systems:cities",
+   "sourceHash": "c310fd3eee2c4384",
+   "state": "unresolved",
+   "answers": {
+    "drivers": false,
+    "outcomes": false,
+    "mechanism": true,
+    "direction": false,
+    "uncertainty": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "id",
+     "value": "cities",
+     "why": "no T07 concept for cities as a system; T16 urban setting describes a place"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "systems:education",
+   "sourceHash": "8e780f86ff87405f",
+   "state": "supported",
+   "answers": {
+    "drivers": false,
+    "outcomes": false,
+    "mechanism": true,
+    "direction": false,
+    "uncertainty": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "systems:energy",
+   "sourceHash": "2479bac5b168d6fa",
+   "state": "supported",
+   "answers": {
+    "drivers": false,
+    "outcomes": false,
+    "mechanism": true,
+    "direction": false,
+    "uncertainty": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "systems:food",
+   "sourceHash": "d1b0434bd5912a66",
+   "state": "supported",
+   "answers": {
+    "drivers": false,
+    "outcomes": false,
+    "mechanism": true,
+    "direction": false,
+    "uncertainty": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "systems:gov",
+   "sourceHash": "3f31d9ee17caf1be",
+   "state": "supported",
+   "answers": {
+    "drivers": false,
+    "outcomes": false,
+    "mechanism": true,
+    "direction": false,
+    "uncertainty": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "systems:health",
+   "sourceHash": "0a140545e7274648",
+   "state": "supported",
+   "answers": {
+    "drivers": false,
+    "outcomes": false,
+    "mechanism": true,
+    "direction": false,
+    "uncertainty": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "systems:nature",
+   "sourceHash": "f5c624acc7e56d2b",
+   "state": "unresolved",
+   "answers": {
+    "drivers": false,
+    "outcomes": false,
+    "mechanism": true,
+    "direction": false,
+    "uncertainty": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "id",
+     "value": "nature",
+     "why": "no T07 concept for nature and ecosystems in this release"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "systems:society",
+   "sourceHash": "71b3781b47f44fc9",
+   "state": "unresolved",
+   "answers": {
+    "drivers": false,
+    "outcomes": false,
+    "mechanism": true,
+    "direction": false,
+    "uncertainty": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "id",
+     "value": "society",
+     "why": "no T07 concept for society as a system in this release"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "systems:water",
+   "sourceHash": "0fc6e83216be1e98",
+   "state": "supported",
+   "answers": {
+    "drivers": false,
+    "outcomes": false,
+    "mechanism": true,
+    "direction": false,
+    "uncertainty": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "systems:work",
+   "sourceHash": "e8083db830bb8422",
+   "state": "supported",
+   "answers": {
+    "drivers": false,
+    "outcomes": false,
+    "mechanism": true,
+    "direction": false,
+    "uncertainty": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  }
+ ],
+ "assignments": [
+  {
+   "id": "assignment:systems:education/CS-C-000088",
+   "record": "systems:education",
+   "concept": "CS-C-000088",
+   "field": "id",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/SYSTEMS.json",
+     "locator": "[id=education] id=\"education\""
+    },
+    {
+     "sourceId": "site:data/core/SYSTEMS.json",
+     "locator": "[id=education] label=\"education\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "systems"
+  },
+  {
+   "id": "assignment:systems:energy/CS-C-000085",
+   "record": "systems:energy",
+   "concept": "CS-C-000085",
+   "field": "id",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/SYSTEMS.json",
+     "locator": "[id=energy] id=\"energy\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "systems"
+  },
+  {
+   "id": "assignment:systems:food/CS-C-000089",
+   "record": "systems:food",
+   "concept": "CS-C-000089",
+   "field": "id",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/SYSTEMS.json",
+     "locator": "[id=food] id=\"food\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "systems"
+  },
+  {
+   "id": "assignment:systems:gov/CS-C-000091",
+   "record": "systems:gov",
+   "concept": "CS-C-000091",
+   "field": "id",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/SYSTEMS.json",
+     "locator": "[id=gov] id=\"gov\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "systems"
+  },
+  {
+   "id": "assignment:systems:health/CS-C-000087",
+   "record": "systems:health",
+   "concept": "CS-C-000087",
+   "field": "id",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/SYSTEMS.json",
+     "locator": "[id=health] id=\"health\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "systems"
+  },
+  {
+   "id": "assignment:systems:water/CS-C-000086",
+   "record": "systems:water",
+   "concept": "CS-C-000086",
+   "field": "id",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/SYSTEMS.json",
+     "locator": "[id=water] id=\"water\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "systems"
+  },
+  {
+   "id": "assignment:systems:work/CS-C-000090",
+   "record": "systems:work",
+   "concept": "CS-C-000090",
+   "field": "id",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/core/SYSTEMS.json",
+     "locator": "[id=work] id=\"work\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "systems"
+  }
+ ]
+}

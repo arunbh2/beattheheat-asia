@@ -1,0 +1,31 @@
+{
+ "title": "N05 Incorrect equivalence mapping",
+ "expect": {
+  "rule": "equivalence",
+  "id": "mapping:fixture"
+ },
+ "add": {
+  "mappings": [
+   {
+    "id": "mapping:fixture",
+    "concept": "CS-C-000181",
+    "externalScheme": "India's Climate Finance Taxonomy: Framework",
+    "externalVersion": "First version (framework)",
+    "externalURI": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/dec/doc_10793_20261217_20030301.pdf",
+    "match": "exactMatch",
+    "reason": "Tier 1 is the same as adaptation.",
+    "status": "draft",
+    "refs": [
+     {
+      "sourceId": "icft-fw-2026",
+      "locator": "section 6.9"
+     }
+    ],
+    "version": "0.2.0",
+    "reviewRef": null,
+    "validFrom": "2026-12-18",
+    "validTo": null
+   }
+  ]
+ }
+}

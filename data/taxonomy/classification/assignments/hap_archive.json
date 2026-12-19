@@ -1,0 +1,4245 @@
+{
+ "collection": "hap_archive",
+ "source": "research/india-hap-archive/India_HAP_Combined_Verified.json",
+ "version": "0.1.0",
+ "note": "Direct tags from exact controlled values, all drafts under D-0027. Candidates are kept in ../candidates/. A record's state: supported (a direct tag, nothing open), partial (direct tags with an open item, or candidates only), unresolved (no tag).",
+ "records": [
+  {
+   "record": "hap_archive:IN-ALL-NATIONAL-AUTOPSY-UNDATED",
+   "sourceHash": "c7916a666d60fecd",
+   "state": "unresolved",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "document_type",
+     "value": "GUIDANCE",
+     "why": "guidance on preparing plans, not a plan"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-ALL-NATIONAL-COMMUNITY-HEALTH-WORKERS-UNDATED",
+   "sourceHash": "8df25d23d16a9b30",
+   "state": "unresolved",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "document_type",
+     "value": "GUIDANCE",
+     "why": "guidance on preparing plans, not a plan"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-ALL-NATIONAL-COMMUNITY-MEMBERS-UNDATED",
+   "sourceHash": "cf21d6dac83adeae",
+   "state": "unresolved",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "document_type",
+     "value": "GUIDANCE",
+     "why": "guidance on preparing plans, not a plan"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-ALL-NATIONAL-DEATH-CRITERIA-UNDATED",
+   "sourceHash": "3d79d1055c7837ba",
+   "state": "unresolved",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "document_type",
+     "value": "GUIDANCE",
+     "why": "guidance on preparing plans, not a plan"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-ALL-NATIONAL-EMERGENCY-COOLING-UNDATED",
+   "sourceHash": "30874ac00514c126",
+   "state": "unresolved",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "document_type",
+     "value": "GUIDANCE",
+     "why": "guidance on preparing plans, not a plan"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-ALL-NATIONAL-HEALTH-IMPACTS-UNDATED",
+   "sourceHash": "009c475c2969ecb0",
+   "state": "unresolved",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "document_type",
+     "value": "GUIDANCE",
+     "why": "guidance on preparing plans, not a plan"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-ALL-NATIONAL-HEALTH-SYSTEMS-2023",
+   "sourceHash": "694cc7abe2330322",
+   "state": "unresolved",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "document_type",
+     "value": "GUIDANCE",
+     "why": "guidance on preparing plans, not a plan"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-ALL-NATIONAL-HEAT-ILLNESS-2021",
+   "sourceHash": "fc8444c05348c9ea",
+   "state": "partial",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-ALL-NATIONAL-HEAT-PREGNANCY-UNDATED",
+   "sourceHash": "a1c3a6aa048ff282",
+   "state": "unresolved",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "document_type",
+     "value": "GUIDANCE",
+     "why": "guidance on preparing plans, not a plan"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-ALL-NATIONAL-MEDICAL-OFFICERS-UNDATED",
+   "sourceHash": "c2a8f0be0365213c",
+   "state": "unresolved",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "document_type",
+     "value": "GUIDANCE",
+     "why": "guidance on preparing plans, not a plan"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-ALL-NATIONAL-NDMA-GUIDELINES-2017",
+   "sourceHash": "4b2d80fbb26115e1",
+   "state": "unresolved",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "document_type",
+     "value": "GUIDANCE",
+     "why": "guidance on preparing plans, not a plan"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-ALL-NATIONAL-NODAL-OFFICERS-UNDATED",
+   "sourceHash": "9602815f9efe9d50",
+   "state": "unresolved",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "document_type",
+     "value": "GUIDANCE",
+     "why": "guidance on preparing plans, not a plan"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-ALL-NATIONAL-PREGNANCY-AWARENESS-UNDATED",
+   "sourceHash": "9d06f8518be34adb",
+   "state": "unresolved",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "document_type",
+     "value": "GUIDANCE",
+     "why": "guidance on preparing plans, not a plan"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-ALL-NATIONAL-PUBLIC-ADVISORY-2023",
+   "sourceHash": "5f236f0a459acc18",
+   "state": "partial",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "document_type",
+     "value": "GUIDANCE",
+     "why": "guidance on preparing plans, not a plan"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-ALL-NATIONAL-PUBLIC-ADVISORY-2024",
+   "sourceHash": "e30a7099739dd565",
+   "state": "partial",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "document_type",
+     "value": "GUIDANCE",
+     "why": "guidance on preparing plans, not a plan"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-ALL-NATIONAL-PUBLIC-ADVISORY-2025",
+   "sourceHash": "5b0b2c36f1043b65",
+   "state": "partial",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "document_type",
+     "value": "GUIDANCE",
+     "why": "guidance on preparing plans, not a plan"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-ALL-NATIONAL-PUBLIC-ADVISORY-2026",
+   "sourceHash": "1d625a183b9890e2",
+   "state": "partial",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "document_type",
+     "value": "GUIDANCE",
+     "why": "guidance on preparing plans, not a plan"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-ALL-NATIONAL-STATE-ADVISORY-2023",
+   "sourceHash": "5245dc829505a3a3",
+   "state": "partial",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "document_type",
+     "value": "GUIDANCE",
+     "why": "guidance on preparing plans, not a plan"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-ALL-NATIONAL-STATE-ADVISORY-2024",
+   "sourceHash": "2a78c51b603ccb91",
+   "state": "partial",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "document_type",
+     "value": "GUIDANCE",
+     "why": "guidance on preparing plans, not a plan"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-ALL-NATIONAL-STATE-ADVISORY-2025",
+   "sourceHash": "5a186e07ae41cbba",
+   "state": "unresolved",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "document_type",
+     "value": "GUIDANCE",
+     "why": "guidance on preparing plans, not a plan"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-ALL-NATIONAL-STATE-ADVISORY-2026",
+   "sourceHash": "7691f5a496ef2c43",
+   "state": "unresolved",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "document_type",
+     "value": "GUIDANCE",
+     "why": "guidance on preparing plans, not a plan"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-ALL-NATIONAL-SURVEILLANCE-FAQ-UNDATED",
+   "sourceHash": "f7e70991f37f5a1d",
+   "state": "partial",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "document_type",
+     "value": "GUIDANCE",
+     "why": "guidance on preparing plans, not a plan"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-AN-STATE-AN-HEALTH-2022-27",
+   "sourceHash": "bb687187c2ea8220",
+   "state": "partial",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-AP-DISTRICT-ANANTHAPURAMU-2025",
+   "sourceHash": "06ea8923173c5f4a",
+   "state": "supported",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-AP-DISTRICT-ANANTHAPURAMU-2026",
+   "sourceHash": "14867fa169e03203",
+   "state": "supported",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-AP-STATE-AP-2016",
+   "sourceHash": "5fdd6cd2f7b1ad0b",
+   "state": "supported",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-AP-STATE-AP-HEALTH-2022-27",
+   "sourceHash": "0dd27afa8499ba9f",
+   "state": "partial",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-AR-STATE-AR-HEALTH-2022-27",
+   "sourceHash": "686ecfa48f505100",
+   "state": "partial",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-AS-STATE-AS-HEALTH-2022-27",
+   "sourceHash": "b0c8a48d401ce4cd",
+   "state": "partial",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-BR-STATE-BR-2019",
+   "sourceHash": "d7e614e3f82ff376",
+   "state": "supported",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-BR-STATE-BR-HEALTH-2022-27",
+   "sourceHash": "08ab0f38ece4e76c",
+   "state": "partial",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-CG-STATE-CG-HEALTH-2022-27",
+   "sourceHash": "9b0aab21f2722409",
+   "state": "partial",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-CH-STATE-CH-HEALTH-2022-27",
+   "sourceHash": "13a3b3aae0c4eb27",
+   "state": "partial",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-DL-STATE-DL-2025",
+   "sourceHash": "c5984b2d9bc7544c",
+   "state": "supported",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-DL-STATE-DL-HEALTH-2022-27",
+   "sourceHash": "ae63a9f048213979",
+   "state": "partial",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-DN-STATE-DN-HEALTH-2022-27",
+   "sourceHash": "09ab673da41b049b",
+   "state": "partial",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-GA-STATE-GA-HEALTH-2022-27",
+   "sourceHash": "8695ec51e5802143",
+   "state": "partial",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-GJ-CITY-AHMEDABAD-2016",
+   "sourceHash": "b62a6a5dc8e29fb6",
+   "state": "supported",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-GJ-CITY-AHMEDABAD-2017",
+   "sourceHash": "38f3e827445af95a",
+   "state": "supported",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-GJ-CITY-AHMEDABAD-2019",
+   "sourceHash": "7925cfb25f7620a4",
+   "state": "supported",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-GJ-CITY-RAJKOT-2020",
+   "sourceHash": "76662bf2d94216dc",
+   "state": "supported",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-GJ-CITY-SURAT-2023",
+   "sourceHash": "4c2b7e1942b8b623",
+   "state": "supported",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-GJ-CITY-VADODARA-2024",
+   "sourceHash": "a6b47de4bb4a8140",
+   "state": "supported",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-GJ-STATE-GJ-2020",
+   "sourceHash": "808993dba1877c2b",
+   "state": "supported",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-GJ-STATE-GJ-HEALTH-2022-27",
+   "sourceHash": "2eb895d79e78ae79",
+   "state": "partial",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-HP-STATE-HP-2024",
+   "sourceHash": "b9451dc7fad24658",
+   "state": "supported",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-HP-STATE-HP-HEALTH-2022-27",
+   "sourceHash": "b9d1e08583a27f87",
+   "state": "partial",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-HP-STATE-HP-UNDATED",
+   "sourceHash": "faf6b030433888d3",
+   "state": "supported",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-HR-STATE-HR-2017",
+   "sourceHash": "347defbb63ac6f37",
+   "state": "supported",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-HR-STATE-HR-2019",
+   "sourceHash": "0060bcd40f248de7",
+   "state": "supported",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-HR-STATE-HR-HEALTH-2022-27",
+   "sourceHash": "4fc74f29e1c51afc",
+   "state": "partial",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-JH-STATE-JH-HEALTH-2022-27",
+   "sourceHash": "966cea13adae7681",
+   "state": "partial",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-JK-DISTRICT-DODA-2024-25",
+   "sourceHash": "c29c75c019fb573f",
+   "state": "supported",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-JK-DISTRICT-KATHUA-2024",
+   "sourceHash": "1203236625a3d2ce",
+   "state": "supported",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-JK-DISTRICT-PULWAMA-2024-25",
+   "sourceHash": "6fb7b08fe0dffca3",
+   "state": "supported",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-JK-DISTRICT-RAJOURI-2024-2025",
+   "sourceHash": "41a09c5438b07e84",
+   "state": "supported",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-JK-DISTRICT-SAMBA-2024",
+   "sourceHash": "f8bfbab79a714b24",
+   "state": "supported",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-JK-DISTRICT-SRINAGAR-2024-2025",
+   "sourceHash": "b787613f44a2e7fb",
+   "state": "supported",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-JK-DISTRICT-SRINAGAR-2025-2026",
+   "sourceHash": "fcbe322b131da7b2",
+   "state": "supported",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-JK-DISTRICT-UDHAMPUR-2026-2027",
+   "sourceHash": "bc2d8750e2193e93",
+   "state": "supported",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-JK-STATE-JK-HEALTH-2022-27",
+   "sourceHash": "c0972b44ba5f4b98",
+   "state": "partial",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-KA-STATE-KA-2022",
+   "sourceHash": "87142d5f6608ee13",
+   "state": "supported",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-KA-STATE-KA-2024-25",
+   "sourceHash": "2d05870b6094f9a0",
+   "state": "supported",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-KA-STATE-KA-HEALTH-2022-27",
+   "sourceHash": "7919e2dfab9962d7",
+   "state": "partial",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-KL-STATE-KL-2020",
+   "sourceHash": "d8ff12553b45cfce",
+   "state": "supported",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-KL-STATE-KL-HEALTH-2022-27",
+   "sourceHash": "c1674ebe3cec8823",
+   "state": "partial",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-KL-STATE-LOCAL-PLAN-GUIDELINE-UNDATED",
+   "sourceHash": "d2444ecacec82fc7",
+   "state": "partial",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "document_type",
+     "value": "GUIDANCE",
+     "why": "guidance on preparing plans, not a plan"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-LA-STATE-LA-HEALTH-2022-27",
+   "sourceHash": "f883a3abbc185013",
+   "state": "partial",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-LD-STATE-LD-HEALTH-2022-27",
+   "sourceHash": "f5a74c15e6865219",
+   "state": "partial",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-MH-CITY-JALGAON-CAP",
+   "sourceHash": "76412f6559628842",
+   "state": "partial",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-MH-CITY-PIMPRI-CHINCHWAD-2024",
+   "sourceHash": "d92a8275af25f585",
+   "state": "supported",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-MH-CITY-THANE-2024",
+   "sourceHash": "f65b99e14cada1e7",
+   "state": "supported",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-MH-DISTRICT-LATUR-HEALTH-2026-27",
+   "sourceHash": "71deaf70d0b000f5",
+   "state": "partial",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-MH-DISTRICT-NASHIK-2026",
+   "sourceHash": "c6cf6ab62f814b68",
+   "state": "supported",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-MH-DISTRICT-PALGHAR-2026",
+   "sourceHash": "f5f2d6978ae125af",
+   "state": "supported",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-MH-DISTRICT-WARDHA-2026",
+   "sourceHash": "0d0b0ad8c0654f10",
+   "state": "supported",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-MH-STATE-MH-2024",
+   "sourceHash": "6a0ee141ca89f4b7",
+   "state": "supported",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-MH-STATE-MH-HEALTH-2022-27",
+   "sourceHash": "9c79b521b642148a",
+   "state": "partial",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-ML-STATE-ML-HEALTH-2022-27",
+   "sourceHash": "3011c0eb14655abc",
+   "state": "partial",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-MN-STATE-MN-HEALTH-2022-27",
+   "sourceHash": "e401663a2262d1a3",
+   "state": "partial",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-MP-STATE-MP-HEALTH-2022-27",
+   "sourceHash": "9ea37bfd3a544a54",
+   "state": "partial",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-MZ-STATE-MZ-HEALTH-2022-27",
+   "sourceHash": "44f58aee5644b3d1",
+   "state": "partial",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-NL-STATE-NL-HEALTH-2022-27",
+   "sourceHash": "0f3ab11159ec6020",
+   "state": "partial",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-OD-CITY-BHUBANESWAR-2020",
+   "sourceHash": "35ce7ba95a4e7bed",
+   "state": "supported",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-OD-DISTRICT-DHENKANAL-2023",
+   "sourceHash": "a75ffbab8cb74a82",
+   "state": "supported",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-OD-DISTRICT-DHENKANAL-2026",
+   "sourceHash": "5b8c29a4ee9c469d",
+   "state": "supported",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-OD-DISTRICT-MAYURBHANJ-2023",
+   "sourceHash": "ddd1aeb0fe14ad5b",
+   "state": "supported",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-OD-DISTRICT-NUAPADA-2023",
+   "sourceHash": "5817360c3990fb8d",
+   "state": "supported",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-OD-STATE-OD-2020",
+   "sourceHash": "b016697eb926dcd6",
+   "state": "supported",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-OD-STATE-OD-HEALTH-2022-27",
+   "sourceHash": "728b54e028459d7c",
+   "state": "partial",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-PB-DISTRICT-FEROZEPUR-2024",
+   "sourceHash": "0fdaf2c421ba4458",
+   "state": "supported",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-PB-DISTRICT-FEROZEPUR-2025",
+   "sourceHash": "f73b67d0424db16a",
+   "state": "supported",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-PB-DISTRICT-MOGA-2025",
+   "sourceHash": "98cdfa3b4eaf9f71",
+   "state": "supported",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-PB-DISTRICT-PATIALA-2022",
+   "sourceHash": "14de0fcd0d67e843",
+   "state": "supported",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-PB-STATE-PB-HEALTH-2022-27",
+   "sourceHash": "7d586874e6e301b1",
+   "state": "partial",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-PY-STATE-PY-HEALTH-2022-27",
+   "sourceHash": "6a49c039b8ce9708",
+   "state": "partial",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-RJ-CITY-CHURU-UNDATED",
+   "sourceHash": "c444824df2d701fd",
+   "state": "supported",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-RJ-DISTRICT-ALWAR-UNDATED",
+   "sourceHash": "eed56cb80a17fd57",
+   "state": "supported",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-RJ-DISTRICT-BANSWARA-UNDATED",
+   "sourceHash": "36508da5f7e2d561",
+   "state": "supported",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-RJ-DISTRICT-BARMER-2025",
+   "sourceHash": "d33a9642695d3fe0",
+   "state": "supported",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-RJ-DISTRICT-DEEG-2025",
+   "sourceHash": "3ae88eb1dcc26fc8",
+   "state": "supported",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-RJ-DISTRICT-DHAULPUR-2025-26",
+   "sourceHash": "d985db6ae99a5137",
+   "state": "supported",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-RJ-DISTRICT-DUNGARPUR-2025",
+   "sourceHash": "009eb1b11ecb153b",
+   "state": "supported",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-RJ-DISTRICT-HANUMANGARH-2025",
+   "sourceHash": "4ef73107b7dcbe8d",
+   "state": "supported",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-RJ-DISTRICT-PALI-2025",
+   "sourceHash": "6c241548a1c23864",
+   "state": "supported",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-RJ-STATE-RJ-2017",
+   "sourceHash": "bde859e6ffb139cb",
+   "state": "supported",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-RJ-STATE-RJ-HEALTH-2022-27",
+   "sourceHash": "aedb39e4489ca916",
+   "state": "partial",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-SK-STATE-SK-HEALTH-2022-27",
+   "sourceHash": "51b387b066a70e17",
+   "state": "partial",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-TG-STATE-TG-2021",
+   "sourceHash": "3eaca6623b3b6ef2",
+   "state": "supported",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-TG-STATE-TG-HEALTH-2022-27",
+   "sourceHash": "947981452a195df7",
+   "state": "partial",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-TN-STATE-TN-HEALTH-2022-27",
+   "sourceHash": "9e5c02af4a1de6f1",
+   "state": "partial",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-TN-STATE-URBAN-COOLING-GUIDELINES-2026",
+   "sourceHash": "b4760cd26ed9ea4c",
+   "state": "partial",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "document_type",
+     "value": "GUIDANCE",
+     "why": "guidance on preparing plans, not a plan"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-TR-STATE-TR-HEALTH-2022-27",
+   "sourceHash": "fe8f21318e0c8aa1",
+   "state": "partial",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-UK-STATE-UK-HEALTH-2022-27",
+   "sourceHash": "82c9e3fef722b004",
+   "state": "partial",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-UP-CITY-JHANSI-2025",
+   "sourceHash": "1777e7655de7397b",
+   "state": "supported",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-UP-CITY-SHAHJAHANPUR-UNDATED",
+   "sourceHash": "cd0e1d8c30de5956",
+   "state": "supported",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-UP-CITY-VARANASI-UNDATED",
+   "sourceHash": "881b337d00c49045",
+   "state": "supported",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-UP-DISTRICT-ALIGARH-2024-25",
+   "sourceHash": "c09bf533456a2a25",
+   "state": "supported",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-UP-DISTRICT-AMETHI-2024-25",
+   "sourceHash": "23d7dbb7cd590f64",
+   "state": "supported",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-UP-DISTRICT-BAGHPAT-2024",
+   "sourceHash": "8626e2d00f27b4fc",
+   "state": "supported",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-UP-DISTRICT-BAGHPAT-2026",
+   "sourceHash": "fe520c05070e9d3d",
+   "state": "supported",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-UP-DISTRICT-BANDA-2024-2025",
+   "sourceHash": "d2f3bea2f6857008",
+   "state": "supported",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-UP-DISTRICT-BANDA-2025-2026",
+   "sourceHash": "958dd18ad0076f5c",
+   "state": "supported",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-UP-DISTRICT-BANDA-UNDATED",
+   "sourceHash": "a670653cfbe8d404",
+   "state": "supported",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-UP-DISTRICT-BARABANKI-2025-26",
+   "sourceHash": "31323a8f03dd293a",
+   "state": "supported",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-UP-DISTRICT-BULANDSHAHR-2025",
+   "sourceHash": "609b1136f3ae8dd7",
+   "state": "supported",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-UP-DISTRICT-DEORIA-2025",
+   "sourceHash": "e3e56fb6d43b6527",
+   "state": "supported",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-UP-DISTRICT-FATEHPUR-2025-26",
+   "sourceHash": "df14a1fc79f7a251",
+   "state": "supported",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-UP-DISTRICT-GONDA-2024",
+   "sourceHash": "0b2bd63d76794a3c",
+   "state": "supported",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-UP-DISTRICT-GONDA-UNDATED",
+   "sourceHash": "9817300fe63a7f4d",
+   "state": "supported",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-UP-DISTRICT-GORAKHPUR-2019",
+   "sourceHash": "83cedcd9b781cd14",
+   "state": "supported",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-UP-DISTRICT-JHANSI-2024",
+   "sourceHash": "fc8decc2a5733731",
+   "state": "supported",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-UP-DISTRICT-KANPUR-NAGAR-2025",
+   "sourceHash": "84acc7f29315c7bf",
+   "state": "supported",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-UP-DISTRICT-LAKHIMPUR-KHERI-2024-25",
+   "sourceHash": "020f90bb0d06083d",
+   "state": "supported",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-UP-DISTRICT-LAKHIMPUR-KHERI-2025",
+   "sourceHash": "79d331ce9f22848d",
+   "state": "supported",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-UP-DISTRICT-LAKHIMPUR-KHERI-2026-27",
+   "sourceHash": "6e28dbb3f0eccb8a",
+   "state": "supported",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-UP-DISTRICT-LUCKNOW-2025",
+   "sourceHash": "f250fd5576584c94",
+   "state": "supported",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-UP-DISTRICT-MATHURA-2024",
+   "sourceHash": "73a4921c48b178fa",
+   "state": "supported",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-UP-DISTRICT-MIRZAPUR-2025",
+   "sourceHash": "c7e5202df4fdbc36",
+   "state": "supported",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-UP-DISTRICT-SHAHJAHANPUR-2023",
+   "sourceHash": "d58c3447ff7818f0",
+   "state": "supported",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-UP-DISTRICT-SHAHJAHANPUR-2024",
+   "sourceHash": "b7fc1c18fb452c72",
+   "state": "supported",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-UP-DISTRICT-SHAHJAHANPUR-2025",
+   "sourceHash": "7aa7021eba0c45c1",
+   "state": "supported",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-UP-DISTRICT-SHAHJAHANPUR-2026",
+   "sourceHash": "53c38956ece56738",
+   "state": "supported",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-UP-STATE-UP-2024",
+   "sourceHash": "dbcc39cec887a074",
+   "state": "supported",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-UP-STATE-UP-HEALTH-2022-27",
+   "sourceHash": "126e721c18637b62",
+   "state": "partial",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-WB-STATE-WB-2023",
+   "sourceHash": "93f4e9acaf9965fa",
+   "state": "supported",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "hap_archive:IN-WB-STATE-WB-HEALTH-2022-27",
+   "sourceHash": "4de725ae8c94d301",
+   "state": "partial",
+   "answers": {
+    "date": true,
+    "jurisdiction": true,
+    "scope": true,
+    "adoption": false,
+    "thresholds": false,
+    "implementation": false
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  }
+ ],
+ "assignments": [
+  {
+   "id": "assignment:hap_archive:IN-AP-DISTRICT-ANANTHAPURAMU-2025/CS-C-000131",
+   "record": "hap_archive:IN-AP-DISTRICT-ANANTHAPURAMU-2025",
+   "concept": "CS-C-000131",
+   "field": "document_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/india-hap-archive/India_HAP_Combined_Verified.json",
+     "locator": "[id=IN-AP-DISTRICT-ANANTHAPURAMU-2025] document_type=\"HAP\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "hap_archive"
+  },
+  {
+   "id": "assignment:hap_archive:IN-AP-DISTRICT-ANANTHAPURAMU-2026/CS-C-000131",
+   "record": "hap_archive:IN-AP-DISTRICT-ANANTHAPURAMU-2026",
+   "concept": "CS-C-000131",
+   "field": "document_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/india-hap-archive/India_HAP_Combined_Verified.json",
+     "locator": "[id=IN-AP-DISTRICT-ANANTHAPURAMU-2026] document_type=\"HAP\""
+    },
+    {
+     "sourceId": "site:research/india-hap-archive/India_HAP_Combined_Verified.json",
+     "locator": "[id=IN-AP-DISTRICT-ANANTHAPURAMU-2026] title=\"heat action plan\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "hap_archive"
+  },
+  {
+   "id": "assignment:hap_archive:IN-AP-STATE-AP-2016/CS-C-000131",
+   "record": "hap_archive:IN-AP-STATE-AP-2016",
+   "concept": "CS-C-000131",
+   "field": "document_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/india-hap-archive/India_HAP_Combined_Verified.json",
+     "locator": "[id=IN-AP-STATE-AP-2016] document_type=\"HAP\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "hap_archive"
+  },
+  {
+   "id": "assignment:hap_archive:IN-BR-STATE-BR-2019/CS-C-000131",
+   "record": "hap_archive:IN-BR-STATE-BR-2019",
+   "concept": "CS-C-000131",
+   "field": "document_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/india-hap-archive/India_HAP_Combined_Verified.json",
+     "locator": "[id=IN-BR-STATE-BR-2019] document_type=\"HAP\""
+    },
+    {
+     "sourceId": "site:research/india-hap-archive/India_HAP_Combined_Verified.json",
+     "locator": "[id=IN-BR-STATE-BR-2019] title=\"heat action plan\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "hap_archive"
+  },
+  {
+   "id": "assignment:hap_archive:IN-DL-STATE-DL-2025/CS-C-000131",
+   "record": "hap_archive:IN-DL-STATE-DL-2025",
+   "concept": "CS-C-000131",
+   "field": "document_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/india-hap-archive/India_HAP_Combined_Verified.json",
+     "locator": "[id=IN-DL-STATE-DL-2025] document_type=\"HAP\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "hap_archive"
+  },
+  {
+   "id": "assignment:hap_archive:IN-GJ-CITY-AHMEDABAD-2016/CS-C-000131",
+   "record": "hap_archive:IN-GJ-CITY-AHMEDABAD-2016",
+   "concept": "CS-C-000131",
+   "field": "document_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/india-hap-archive/India_HAP_Combined_Verified.json",
+     "locator": "[id=IN-GJ-CITY-AHMEDABAD-2016] document_type=\"HAP\""
+    },
+    {
+     "sourceId": "site:research/india-hap-archive/India_HAP_Combined_Verified.json",
+     "locator": "[id=IN-GJ-CITY-AHMEDABAD-2016] title=\"heat action plan\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "hap_archive"
+  },
+  {
+   "id": "assignment:hap_archive:IN-GJ-CITY-AHMEDABAD-2017/CS-C-000131",
+   "record": "hap_archive:IN-GJ-CITY-AHMEDABAD-2017",
+   "concept": "CS-C-000131",
+   "field": "document_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/india-hap-archive/India_HAP_Combined_Verified.json",
+     "locator": "[id=IN-GJ-CITY-AHMEDABAD-2017] document_type=\"HAP\""
+    },
+    {
+     "sourceId": "site:research/india-hap-archive/India_HAP_Combined_Verified.json",
+     "locator": "[id=IN-GJ-CITY-AHMEDABAD-2017] title=\"heat action plan\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "hap_archive"
+  },
+  {
+   "id": "assignment:hap_archive:IN-GJ-CITY-AHMEDABAD-2019/CS-C-000131",
+   "record": "hap_archive:IN-GJ-CITY-AHMEDABAD-2019",
+   "concept": "CS-C-000131",
+   "field": "document_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/india-hap-archive/India_HAP_Combined_Verified.json",
+     "locator": "[id=IN-GJ-CITY-AHMEDABAD-2019] document_type=\"HAP\""
+    },
+    {
+     "sourceId": "site:research/india-hap-archive/India_HAP_Combined_Verified.json",
+     "locator": "[id=IN-GJ-CITY-AHMEDABAD-2019] title=\"heat action plan\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "hap_archive"
+  },
+  {
+   "id": "assignment:hap_archive:IN-GJ-CITY-RAJKOT-2020/CS-C-000131",
+   "record": "hap_archive:IN-GJ-CITY-RAJKOT-2020",
+   "concept": "CS-C-000131",
+   "field": "document_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/india-hap-archive/India_HAP_Combined_Verified.json",
+     "locator": "[id=IN-GJ-CITY-RAJKOT-2020] document_type=\"HAP\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "hap_archive"
+  },
+  {
+   "id": "assignment:hap_archive:IN-GJ-CITY-SURAT-2023/CS-C-000131",
+   "record": "hap_archive:IN-GJ-CITY-SURAT-2023",
+   "concept": "CS-C-000131",
+   "field": "document_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/india-hap-archive/India_HAP_Combined_Verified.json",
+     "locator": "[id=IN-GJ-CITY-SURAT-2023] document_type=\"HAP\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "hap_archive"
+  },
+  {
+   "id": "assignment:hap_archive:IN-GJ-CITY-VADODARA-2024/CS-C-000131",
+   "record": "hap_archive:IN-GJ-CITY-VADODARA-2024",
+   "concept": "CS-C-000131",
+   "field": "document_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/india-hap-archive/India_HAP_Combined_Verified.json",
+     "locator": "[id=IN-GJ-CITY-VADODARA-2024] document_type=\"HAP\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "hap_archive"
+  },
+  {
+   "id": "assignment:hap_archive:IN-GJ-STATE-GJ-2020/CS-C-000131",
+   "record": "hap_archive:IN-GJ-STATE-GJ-2020",
+   "concept": "CS-C-000131",
+   "field": "document_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/india-hap-archive/India_HAP_Combined_Verified.json",
+     "locator": "[id=IN-GJ-STATE-GJ-2020] document_type=\"HAP\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "hap_archive"
+  },
+  {
+   "id": "assignment:hap_archive:IN-HP-STATE-HP-2024/CS-C-000131",
+   "record": "hap_archive:IN-HP-STATE-HP-2024",
+   "concept": "CS-C-000131",
+   "field": "document_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/india-hap-archive/India_HAP_Combined_Verified.json",
+     "locator": "[id=IN-HP-STATE-HP-2024] document_type=\"HAP\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "hap_archive"
+  },
+  {
+   "id": "assignment:hap_archive:IN-HP-STATE-HP-UNDATED/CS-C-000131",
+   "record": "hap_archive:IN-HP-STATE-HP-UNDATED",
+   "concept": "CS-C-000131",
+   "field": "document_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/india-hap-archive/India_HAP_Combined_Verified.json",
+     "locator": "[id=IN-HP-STATE-HP-UNDATED] document_type=\"HAP\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "hap_archive"
+  },
+  {
+   "id": "assignment:hap_archive:IN-HR-STATE-HR-2017/CS-C-000131",
+   "record": "hap_archive:IN-HR-STATE-HR-2017",
+   "concept": "CS-C-000131",
+   "field": "document_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/india-hap-archive/India_HAP_Combined_Verified.json",
+     "locator": "[id=IN-HR-STATE-HR-2017] document_type=\"HAP\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "hap_archive"
+  },
+  {
+   "id": "assignment:hap_archive:IN-HR-STATE-HR-2019/CS-C-000131",
+   "record": "hap_archive:IN-HR-STATE-HR-2019",
+   "concept": "CS-C-000131",
+   "field": "document_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/india-hap-archive/India_HAP_Combined_Verified.json",
+     "locator": "[id=IN-HR-STATE-HR-2019] document_type=\"HAP\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "hap_archive"
+  },
+  {
+   "id": "assignment:hap_archive:IN-JK-DISTRICT-DODA-2024-25/CS-C-000131",
+   "record": "hap_archive:IN-JK-DISTRICT-DODA-2024-25",
+   "concept": "CS-C-000131",
+   "field": "document_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/india-hap-archive/India_HAP_Combined_Verified.json",
+     "locator": "[id=IN-JK-DISTRICT-DODA-2024-25] document_type=\"HAP\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "hap_archive"
+  },
+  {
+   "id": "assignment:hap_archive:IN-JK-DISTRICT-KATHUA-2024/CS-C-000131",
+   "record": "hap_archive:IN-JK-DISTRICT-KATHUA-2024",
+   "concept": "CS-C-000131",
+   "field": "document_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/india-hap-archive/India_HAP_Combined_Verified.json",
+     "locator": "[id=IN-JK-DISTRICT-KATHUA-2024] document_type=\"HAP\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "hap_archive"
+  },
+  {
+   "id": "assignment:hap_archive:IN-JK-DISTRICT-PULWAMA-2024-25/CS-C-000131",
+   "record": "hap_archive:IN-JK-DISTRICT-PULWAMA-2024-25",
+   "concept": "CS-C-000131",
+   "field": "document_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/india-hap-archive/India_HAP_Combined_Verified.json",
+     "locator": "[id=IN-JK-DISTRICT-PULWAMA-2024-25] document_type=\"HAP\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "hap_archive"
+  },
+  {
+   "id": "assignment:hap_archive:IN-JK-DISTRICT-RAJOURI-2024-2025/CS-C-000131",
+   "record": "hap_archive:IN-JK-DISTRICT-RAJOURI-2024-2025",
+   "concept": "CS-C-000131",
+   "field": "document_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/india-hap-archive/India_HAP_Combined_Verified.json",
+     "locator": "[id=IN-JK-DISTRICT-RAJOURI-2024-2025] document_type=\"HAP\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "hap_archive"
+  },
+  {
+   "id": "assignment:hap_archive:IN-JK-DISTRICT-SAMBA-2024/CS-C-000131",
+   "record": "hap_archive:IN-JK-DISTRICT-SAMBA-2024",
+   "concept": "CS-C-000131",
+   "field": "document_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/india-hap-archive/India_HAP_Combined_Verified.json",
+     "locator": "[id=IN-JK-DISTRICT-SAMBA-2024] document_type=\"HAP\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "hap_archive"
+  },
+  {
+   "id": "assignment:hap_archive:IN-JK-DISTRICT-SRINAGAR-2024-2025/CS-C-000131",
+   "record": "hap_archive:IN-JK-DISTRICT-SRINAGAR-2024-2025",
+   "concept": "CS-C-000131",
+   "field": "document_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/india-hap-archive/India_HAP_Combined_Verified.json",
+     "locator": "[id=IN-JK-DISTRICT-SRINAGAR-2024-2025] document_type=\"HAP\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "hap_archive"
+  },
+  {
+   "id": "assignment:hap_archive:IN-JK-DISTRICT-SRINAGAR-2025-2026/CS-C-000131",
+   "record": "hap_archive:IN-JK-DISTRICT-SRINAGAR-2025-2026",
+   "concept": "CS-C-000131",
+   "field": "document_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/india-hap-archive/India_HAP_Combined_Verified.json",
+     "locator": "[id=IN-JK-DISTRICT-SRINAGAR-2025-2026] document_type=\"HAP\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "hap_archive"
+  },
+  {
+   "id": "assignment:hap_archive:IN-JK-DISTRICT-UDHAMPUR-2026-2027/CS-C-000131",
+   "record": "hap_archive:IN-JK-DISTRICT-UDHAMPUR-2026-2027",
+   "concept": "CS-C-000131",
+   "field": "document_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/india-hap-archive/India_HAP_Combined_Verified.json",
+     "locator": "[id=IN-JK-DISTRICT-UDHAMPUR-2026-2027] document_type=\"HAP\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "hap_archive"
+  },
+  {
+   "id": "assignment:hap_archive:IN-KA-STATE-KA-2022/CS-C-000131",
+   "record": "hap_archive:IN-KA-STATE-KA-2022",
+   "concept": "CS-C-000131",
+   "field": "document_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/india-hap-archive/India_HAP_Combined_Verified.json",
+     "locator": "[id=IN-KA-STATE-KA-2022] document_type=\"HAP\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "hap_archive"
+  },
+  {
+   "id": "assignment:hap_archive:IN-KA-STATE-KA-2024-25/CS-C-000131",
+   "record": "hap_archive:IN-KA-STATE-KA-2024-25",
+   "concept": "CS-C-000131",
+   "field": "document_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/india-hap-archive/India_HAP_Combined_Verified.json",
+     "locator": "[id=IN-KA-STATE-KA-2024-25] document_type=\"HAP\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "hap_archive"
+  },
+  {
+   "id": "assignment:hap_archive:IN-KL-STATE-KL-2020/CS-C-000131",
+   "record": "hap_archive:IN-KL-STATE-KL-2020",
+   "concept": "CS-C-000131",
+   "field": "document_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/india-hap-archive/India_HAP_Combined_Verified.json",
+     "locator": "[id=IN-KL-STATE-KL-2020] document_type=\"HAP\""
+    },
+    {
+     "sourceId": "site:research/india-hap-archive/India_HAP_Combined_Verified.json",
+     "locator": "[id=IN-KL-STATE-KL-2020] title=\"heat action plan\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "hap_archive"
+  },
+  {
+   "id": "assignment:hap_archive:IN-MH-CITY-PIMPRI-CHINCHWAD-2024/CS-C-000131",
+   "record": "hap_archive:IN-MH-CITY-PIMPRI-CHINCHWAD-2024",
+   "concept": "CS-C-000131",
+   "field": "document_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/india-hap-archive/India_HAP_Combined_Verified.json",
+     "locator": "[id=IN-MH-CITY-PIMPRI-CHINCHWAD-2024] document_type=\"HAP\""
+    },
+    {
+     "sourceId": "site:research/india-hap-archive/India_HAP_Combined_Verified.json",
+     "locator": "[id=IN-MH-CITY-PIMPRI-CHINCHWAD-2024] title=\"heat action plan\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "hap_archive"
+  },
+  {
+   "id": "assignment:hap_archive:IN-MH-CITY-THANE-2024/CS-C-000131",
+   "record": "hap_archive:IN-MH-CITY-THANE-2024",
+   "concept": "CS-C-000131",
+   "field": "document_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/india-hap-archive/India_HAP_Combined_Verified.json",
+     "locator": "[id=IN-MH-CITY-THANE-2024] document_type=\"HAP\""
+    },
+    {
+     "sourceId": "site:research/india-hap-archive/India_HAP_Combined_Verified.json",
+     "locator": "[id=IN-MH-CITY-THANE-2024] title=\"heat action plan\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "hap_archive"
+  },
+  {
+   "id": "assignment:hap_archive:IN-MH-DISTRICT-NASHIK-2026/CS-C-000131",
+   "record": "hap_archive:IN-MH-DISTRICT-NASHIK-2026",
+   "concept": "CS-C-000131",
+   "field": "document_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/india-hap-archive/India_HAP_Combined_Verified.json",
+     "locator": "[id=IN-MH-DISTRICT-NASHIK-2026] document_type=\"HAP\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "hap_archive"
+  },
+  {
+   "id": "assignment:hap_archive:IN-MH-DISTRICT-PALGHAR-2026/CS-C-000131",
+   "record": "hap_archive:IN-MH-DISTRICT-PALGHAR-2026",
+   "concept": "CS-C-000131",
+   "field": "document_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/india-hap-archive/India_HAP_Combined_Verified.json",
+     "locator": "[id=IN-MH-DISTRICT-PALGHAR-2026] document_type=\"HAP\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "hap_archive"
+  },
+  {
+   "id": "assignment:hap_archive:IN-MH-DISTRICT-WARDHA-2026/CS-C-000131",
+   "record": "hap_archive:IN-MH-DISTRICT-WARDHA-2026",
+   "concept": "CS-C-000131",
+   "field": "document_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/india-hap-archive/India_HAP_Combined_Verified.json",
+     "locator": "[id=IN-MH-DISTRICT-WARDHA-2026] document_type=\"HAP\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "hap_archive"
+  },
+  {
+   "id": "assignment:hap_archive:IN-MH-STATE-MH-2024/CS-C-000131",
+   "record": "hap_archive:IN-MH-STATE-MH-2024",
+   "concept": "CS-C-000131",
+   "field": "document_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/india-hap-archive/India_HAP_Combined_Verified.json",
+     "locator": "[id=IN-MH-STATE-MH-2024] document_type=\"HAP\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "hap_archive"
+  },
+  {
+   "id": "assignment:hap_archive:IN-OD-CITY-BHUBANESWAR-2020/CS-C-000131",
+   "record": "hap_archive:IN-OD-CITY-BHUBANESWAR-2020",
+   "concept": "CS-C-000131",
+   "field": "document_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/india-hap-archive/India_HAP_Combined_Verified.json",
+     "locator": "[id=IN-OD-CITY-BHUBANESWAR-2020] document_type=\"HAP\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "hap_archive"
+  },
+  {
+   "id": "assignment:hap_archive:IN-OD-DISTRICT-DHENKANAL-2023/CS-C-000131",
+   "record": "hap_archive:IN-OD-DISTRICT-DHENKANAL-2023",
+   "concept": "CS-C-000131",
+   "field": "document_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/india-hap-archive/India_HAP_Combined_Verified.json",
+     "locator": "[id=IN-OD-DISTRICT-DHENKANAL-2023] document_type=\"HAP\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "hap_archive"
+  },
+  {
+   "id": "assignment:hap_archive:IN-OD-DISTRICT-DHENKANAL-2026/CS-C-000131",
+   "record": "hap_archive:IN-OD-DISTRICT-DHENKANAL-2026",
+   "concept": "CS-C-000131",
+   "field": "document_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/india-hap-archive/India_HAP_Combined_Verified.json",
+     "locator": "[id=IN-OD-DISTRICT-DHENKANAL-2026] document_type=\"HAP\""
+    },
+    {
+     "sourceId": "site:research/india-hap-archive/India_HAP_Combined_Verified.json",
+     "locator": "[id=IN-OD-DISTRICT-DHENKANAL-2026] title=\"heat action plan\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "hap_archive"
+  },
+  {
+   "id": "assignment:hap_archive:IN-OD-DISTRICT-MAYURBHANJ-2023/CS-C-000131",
+   "record": "hap_archive:IN-OD-DISTRICT-MAYURBHANJ-2023",
+   "concept": "CS-C-000131",
+   "field": "document_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/india-hap-archive/India_HAP_Combined_Verified.json",
+     "locator": "[id=IN-OD-DISTRICT-MAYURBHANJ-2023] document_type=\"HAP\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "hap_archive"
+  },
+  {
+   "id": "assignment:hap_archive:IN-OD-DISTRICT-NUAPADA-2023/CS-C-000131",
+   "record": "hap_archive:IN-OD-DISTRICT-NUAPADA-2023",
+   "concept": "CS-C-000131",
+   "field": "document_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/india-hap-archive/India_HAP_Combined_Verified.json",
+     "locator": "[id=IN-OD-DISTRICT-NUAPADA-2023] document_type=\"HAP\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "hap_archive"
+  },
+  {
+   "id": "assignment:hap_archive:IN-OD-STATE-OD-2020/CS-C-000131",
+   "record": "hap_archive:IN-OD-STATE-OD-2020",
+   "concept": "CS-C-000131",
+   "field": "document_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/india-hap-archive/India_HAP_Combined_Verified.json",
+     "locator": "[id=IN-OD-STATE-OD-2020] document_type=\"HAP\""
+    },
+    {
+     "sourceId": "site:research/india-hap-archive/India_HAP_Combined_Verified.json",
+     "locator": "[id=IN-OD-STATE-OD-2020] title=\"heat action plan\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "hap_archive"
+  },
+  {
+   "id": "assignment:hap_archive:IN-PB-DISTRICT-FEROZEPUR-2024/CS-C-000131",
+   "record": "hap_archive:IN-PB-DISTRICT-FEROZEPUR-2024",
+   "concept": "CS-C-000131",
+   "field": "document_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/india-hap-archive/India_HAP_Combined_Verified.json",
+     "locator": "[id=IN-PB-DISTRICT-FEROZEPUR-2024] document_type=\"HAP\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "hap_archive"
+  },
+  {
+   "id": "assignment:hap_archive:IN-PB-DISTRICT-FEROZEPUR-2025/CS-C-000131",
+   "record": "hap_archive:IN-PB-DISTRICT-FEROZEPUR-2025",
+   "concept": "CS-C-000131",
+   "field": "document_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/india-hap-archive/India_HAP_Combined_Verified.json",
+     "locator": "[id=IN-PB-DISTRICT-FEROZEPUR-2025] document_type=\"HAP\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "hap_archive"
+  },
+  {
+   "id": "assignment:hap_archive:IN-PB-DISTRICT-MOGA-2025/CS-C-000131",
+   "record": "hap_archive:IN-PB-DISTRICT-MOGA-2025",
+   "concept": "CS-C-000131",
+   "field": "document_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/india-hap-archive/India_HAP_Combined_Verified.json",
+     "locator": "[id=IN-PB-DISTRICT-MOGA-2025] document_type=\"HAP\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "hap_archive"
+  },
+  {
+   "id": "assignment:hap_archive:IN-PB-DISTRICT-PATIALA-2022/CS-C-000131",
+   "record": "hap_archive:IN-PB-DISTRICT-PATIALA-2022",
+   "concept": "CS-C-000131",
+   "field": "document_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/india-hap-archive/India_HAP_Combined_Verified.json",
+     "locator": "[id=IN-PB-DISTRICT-PATIALA-2022] document_type=\"HAP\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "hap_archive"
+  },
+  {
+   "id": "assignment:hap_archive:IN-RJ-CITY-CHURU-UNDATED/CS-C-000131",
+   "record": "hap_archive:IN-RJ-CITY-CHURU-UNDATED",
+   "concept": "CS-C-000131",
+   "field": "document_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/india-hap-archive/India_HAP_Combined_Verified.json",
+     "locator": "[id=IN-RJ-CITY-CHURU-UNDATED] document_type=\"HAP\""
+    },
+    {
+     "sourceId": "site:research/india-hap-archive/India_HAP_Combined_Verified.json",
+     "locator": "[id=IN-RJ-CITY-CHURU-UNDATED] title=\"heat action plan\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "hap_archive"
+  },
+  {
+   "id": "assignment:hap_archive:IN-RJ-DISTRICT-ALWAR-UNDATED/CS-C-000131",
+   "record": "hap_archive:IN-RJ-DISTRICT-ALWAR-UNDATED",
+   "concept": "CS-C-000131",
+   "field": "document_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/india-hap-archive/India_HAP_Combined_Verified.json",
+     "locator": "[id=IN-RJ-DISTRICT-ALWAR-UNDATED] document_type=\"HAP\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "hap_archive"
+  },
+  {
+   "id": "assignment:hap_archive:IN-RJ-DISTRICT-BANSWARA-UNDATED/CS-C-000131",
+   "record": "hap_archive:IN-RJ-DISTRICT-BANSWARA-UNDATED",
+   "concept": "CS-C-000131",
+   "field": "document_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/india-hap-archive/India_HAP_Combined_Verified.json",
+     "locator": "[id=IN-RJ-DISTRICT-BANSWARA-UNDATED] document_type=\"HAP\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "hap_archive"
+  },
+  {
+   "id": "assignment:hap_archive:IN-RJ-DISTRICT-BARMER-2025/CS-C-000131",
+   "record": "hap_archive:IN-RJ-DISTRICT-BARMER-2025",
+   "concept": "CS-C-000131",
+   "field": "document_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/india-hap-archive/India_HAP_Combined_Verified.json",
+     "locator": "[id=IN-RJ-DISTRICT-BARMER-2025] document_type=\"HAP\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "hap_archive"
+  },
+  {
+   "id": "assignment:hap_archive:IN-RJ-DISTRICT-DEEG-2025/CS-C-000131",
+   "record": "hap_archive:IN-RJ-DISTRICT-DEEG-2025",
+   "concept": "CS-C-000131",
+   "field": "document_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/india-hap-archive/India_HAP_Combined_Verified.json",
+     "locator": "[id=IN-RJ-DISTRICT-DEEG-2025] document_type=\"HAP\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "hap_archive"
+  },
+  {
+   "id": "assignment:hap_archive:IN-RJ-DISTRICT-DHAULPUR-2025-26/CS-C-000131",
+   "record": "hap_archive:IN-RJ-DISTRICT-DHAULPUR-2025-26",
+   "concept": "CS-C-000131",
+   "field": "document_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/india-hap-archive/India_HAP_Combined_Verified.json",
+     "locator": "[id=IN-RJ-DISTRICT-DHAULPUR-2025-26] document_type=\"HAP\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "hap_archive"
+  },
+  {
+   "id": "assignment:hap_archive:IN-RJ-DISTRICT-DUNGARPUR-2025/CS-C-000131",
+   "record": "hap_archive:IN-RJ-DISTRICT-DUNGARPUR-2025",
+   "concept": "CS-C-000131",
+   "field": "document_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/india-hap-archive/India_HAP_Combined_Verified.json",
+     "locator": "[id=IN-RJ-DISTRICT-DUNGARPUR-2025] document_type=\"HAP\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "hap_archive"
+  },
+  {
+   "id": "assignment:hap_archive:IN-RJ-DISTRICT-HANUMANGARH-2025/CS-C-000131",
+   "record": "hap_archive:IN-RJ-DISTRICT-HANUMANGARH-2025",
+   "concept": "CS-C-000131",
+   "field": "document_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/india-hap-archive/India_HAP_Combined_Verified.json",
+     "locator": "[id=IN-RJ-DISTRICT-HANUMANGARH-2025] document_type=\"HAP\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "hap_archive"
+  },
+  {
+   "id": "assignment:hap_archive:IN-RJ-DISTRICT-PALI-2025/CS-C-000131",
+   "record": "hap_archive:IN-RJ-DISTRICT-PALI-2025",
+   "concept": "CS-C-000131",
+   "field": "document_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/india-hap-archive/India_HAP_Combined_Verified.json",
+     "locator": "[id=IN-RJ-DISTRICT-PALI-2025] document_type=\"HAP\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "hap_archive"
+  },
+  {
+   "id": "assignment:hap_archive:IN-RJ-STATE-RJ-2017/CS-C-000131",
+   "record": "hap_archive:IN-RJ-STATE-RJ-2017",
+   "concept": "CS-C-000131",
+   "field": "document_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/india-hap-archive/India_HAP_Combined_Verified.json",
+     "locator": "[id=IN-RJ-STATE-RJ-2017] document_type=\"HAP\""
+    },
+    {
+     "sourceId": "site:research/india-hap-archive/India_HAP_Combined_Verified.json",
+     "locator": "[id=IN-RJ-STATE-RJ-2017] title=\"heat action plan\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "hap_archive"
+  },
+  {
+   "id": "assignment:hap_archive:IN-TG-STATE-TG-2021/CS-C-000131",
+   "record": "hap_archive:IN-TG-STATE-TG-2021",
+   "concept": "CS-C-000131",
+   "field": "document_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/india-hap-archive/India_HAP_Combined_Verified.json",
+     "locator": "[id=IN-TG-STATE-TG-2021] document_type=\"HAP\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "hap_archive"
+  },
+  {
+   "id": "assignment:hap_archive:IN-UP-CITY-JHANSI-2025/CS-C-000131",
+   "record": "hap_archive:IN-UP-CITY-JHANSI-2025",
+   "concept": "CS-C-000131",
+   "field": "document_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/india-hap-archive/India_HAP_Combined_Verified.json",
+     "locator": "[id=IN-UP-CITY-JHANSI-2025] document_type=\"HAP\""
+    },
+    {
+     "sourceId": "site:research/india-hap-archive/India_HAP_Combined_Verified.json",
+     "locator": "[id=IN-UP-CITY-JHANSI-2025] title=\"heat action plan\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "hap_archive"
+  },
+  {
+   "id": "assignment:hap_archive:IN-UP-CITY-SHAHJAHANPUR-UNDATED/CS-C-000131",
+   "record": "hap_archive:IN-UP-CITY-SHAHJAHANPUR-UNDATED",
+   "concept": "CS-C-000131",
+   "field": "document_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/india-hap-archive/India_HAP_Combined_Verified.json",
+     "locator": "[id=IN-UP-CITY-SHAHJAHANPUR-UNDATED] document_type=\"HAP\""
+    },
+    {
+     "sourceId": "site:research/india-hap-archive/India_HAP_Combined_Verified.json",
+     "locator": "[id=IN-UP-CITY-SHAHJAHANPUR-UNDATED] title=\"heat action plan\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "hap_archive"
+  },
+  {
+   "id": "assignment:hap_archive:IN-UP-CITY-VARANASI-UNDATED/CS-C-000131",
+   "record": "hap_archive:IN-UP-CITY-VARANASI-UNDATED",
+   "concept": "CS-C-000131",
+   "field": "document_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/india-hap-archive/India_HAP_Combined_Verified.json",
+     "locator": "[id=IN-UP-CITY-VARANASI-UNDATED] document_type=\"HAP\""
+    },
+    {
+     "sourceId": "site:research/india-hap-archive/India_HAP_Combined_Verified.json",
+     "locator": "[id=IN-UP-CITY-VARANASI-UNDATED] title=\"heat action plan\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "hap_archive"
+  },
+  {
+   "id": "assignment:hap_archive:IN-UP-DISTRICT-ALIGARH-2024-25/CS-C-000131",
+   "record": "hap_archive:IN-UP-DISTRICT-ALIGARH-2024-25",
+   "concept": "CS-C-000131",
+   "field": "document_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/india-hap-archive/India_HAP_Combined_Verified.json",
+     "locator": "[id=IN-UP-DISTRICT-ALIGARH-2024-25] document_type=\"HAP\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "hap_archive"
+  },
+  {
+   "id": "assignment:hap_archive:IN-UP-DISTRICT-AMETHI-2024-25/CS-C-000131",
+   "record": "hap_archive:IN-UP-DISTRICT-AMETHI-2024-25",
+   "concept": "CS-C-000131",
+   "field": "document_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/india-hap-archive/India_HAP_Combined_Verified.json",
+     "locator": "[id=IN-UP-DISTRICT-AMETHI-2024-25] document_type=\"HAP\""
+    },
+    {
+     "sourceId": "site:research/india-hap-archive/India_HAP_Combined_Verified.json",
+     "locator": "[id=IN-UP-DISTRICT-AMETHI-2024-25] title=\"heat action plan\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "hap_archive"
+  },
+  {
+   "id": "assignment:hap_archive:IN-UP-DISTRICT-BAGHPAT-2024/CS-C-000131",
+   "record": "hap_archive:IN-UP-DISTRICT-BAGHPAT-2024",
+   "concept": "CS-C-000131",
+   "field": "document_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/india-hap-archive/India_HAP_Combined_Verified.json",
+     "locator": "[id=IN-UP-DISTRICT-BAGHPAT-2024] document_type=\"HAP\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "hap_archive"
+  },
+  {
+   "id": "assignment:hap_archive:IN-UP-DISTRICT-BAGHPAT-2026/CS-C-000131",
+   "record": "hap_archive:IN-UP-DISTRICT-BAGHPAT-2026",
+   "concept": "CS-C-000131",
+   "field": "document_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/india-hap-archive/India_HAP_Combined_Verified.json",
+     "locator": "[id=IN-UP-DISTRICT-BAGHPAT-2026] document_type=\"HAP\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "hap_archive"
+  },
+  {
+   "id": "assignment:hap_archive:IN-UP-DISTRICT-BANDA-2024-2025/CS-C-000131",
+   "record": "hap_archive:IN-UP-DISTRICT-BANDA-2024-2025",
+   "concept": "CS-C-000131",
+   "field": "document_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/india-hap-archive/India_HAP_Combined_Verified.json",
+     "locator": "[id=IN-UP-DISTRICT-BANDA-2024-2025] document_type=\"HAP\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "hap_archive"
+  },
+  {
+   "id": "assignment:hap_archive:IN-UP-DISTRICT-BANDA-2025-2026/CS-C-000131",
+   "record": "hap_archive:IN-UP-DISTRICT-BANDA-2025-2026",
+   "concept": "CS-C-000131",
+   "field": "document_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/india-hap-archive/India_HAP_Combined_Verified.json",
+     "locator": "[id=IN-UP-DISTRICT-BANDA-2025-2026] document_type=\"HAP\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "hap_archive"
+  },
+  {
+   "id": "assignment:hap_archive:IN-UP-DISTRICT-BANDA-UNDATED/CS-C-000131",
+   "record": "hap_archive:IN-UP-DISTRICT-BANDA-UNDATED",
+   "concept": "CS-C-000131",
+   "field": "document_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/india-hap-archive/India_HAP_Combined_Verified.json",
+     "locator": "[id=IN-UP-DISTRICT-BANDA-UNDATED] document_type=\"HAP\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "hap_archive"
+  },
+  {
+   "id": "assignment:hap_archive:IN-UP-DISTRICT-BARABANKI-2025-26/CS-C-000131",
+   "record": "hap_archive:IN-UP-DISTRICT-BARABANKI-2025-26",
+   "concept": "CS-C-000131",
+   "field": "document_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/india-hap-archive/India_HAP_Combined_Verified.json",
+     "locator": "[id=IN-UP-DISTRICT-BARABANKI-2025-26] document_type=\"HAP\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "hap_archive"
+  },
+  {
+   "id": "assignment:hap_archive:IN-UP-DISTRICT-BULANDSHAHR-2025/CS-C-000131",
+   "record": "hap_archive:IN-UP-DISTRICT-BULANDSHAHR-2025",
+   "concept": "CS-C-000131",
+   "field": "document_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/india-hap-archive/India_HAP_Combined_Verified.json",
+     "locator": "[id=IN-UP-DISTRICT-BULANDSHAHR-2025] document_type=\"HAP\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "hap_archive"
+  },
+  {
+   "id": "assignment:hap_archive:IN-UP-DISTRICT-DEORIA-2025/CS-C-000131",
+   "record": "hap_archive:IN-UP-DISTRICT-DEORIA-2025",
+   "concept": "CS-C-000131",
+   "field": "document_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/india-hap-archive/India_HAP_Combined_Verified.json",
+     "locator": "[id=IN-UP-DISTRICT-DEORIA-2025] document_type=\"HAP\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "hap_archive"
+  },
+  {
+   "id": "assignment:hap_archive:IN-UP-DISTRICT-FATEHPUR-2025-26/CS-C-000131",
+   "record": "hap_archive:IN-UP-DISTRICT-FATEHPUR-2025-26",
+   "concept": "CS-C-000131",
+   "field": "document_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/india-hap-archive/India_HAP_Combined_Verified.json",
+     "locator": "[id=IN-UP-DISTRICT-FATEHPUR-2025-26] document_type=\"HAP\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "hap_archive"
+  },
+  {
+   "id": "assignment:hap_archive:IN-UP-DISTRICT-GONDA-2024/CS-C-000131",
+   "record": "hap_archive:IN-UP-DISTRICT-GONDA-2024",
+   "concept": "CS-C-000131",
+   "field": "document_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/india-hap-archive/India_HAP_Combined_Verified.json",
+     "locator": "[id=IN-UP-DISTRICT-GONDA-2024] document_type=\"HAP\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "hap_archive"
+  },
+  {
+   "id": "assignment:hap_archive:IN-UP-DISTRICT-GONDA-UNDATED/CS-C-000131",
+   "record": "hap_archive:IN-UP-DISTRICT-GONDA-UNDATED",
+   "concept": "CS-C-000131",
+   "field": "document_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/india-hap-archive/India_HAP_Combined_Verified.json",
+     "locator": "[id=IN-UP-DISTRICT-GONDA-UNDATED] document_type=\"HAP\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "hap_archive"
+  },
+  {
+   "id": "assignment:hap_archive:IN-UP-DISTRICT-GORAKHPUR-2019/CS-C-000131",
+   "record": "hap_archive:IN-UP-DISTRICT-GORAKHPUR-2019",
+   "concept": "CS-C-000131",
+   "field": "document_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/india-hap-archive/India_HAP_Combined_Verified.json",
+     "locator": "[id=IN-UP-DISTRICT-GORAKHPUR-2019] document_type=\"HAP\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "hap_archive"
+  },
+  {
+   "id": "assignment:hap_archive:IN-UP-DISTRICT-JHANSI-2024/CS-C-000131",
+   "record": "hap_archive:IN-UP-DISTRICT-JHANSI-2024",
+   "concept": "CS-C-000131",
+   "field": "document_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/india-hap-archive/India_HAP_Combined_Verified.json",
+     "locator": "[id=IN-UP-DISTRICT-JHANSI-2024] document_type=\"HAP\""
+    },
+    {
+     "sourceId": "site:research/india-hap-archive/India_HAP_Combined_Verified.json",
+     "locator": "[id=IN-UP-DISTRICT-JHANSI-2024] title=\"heat action plan\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "hap_archive"
+  },
+  {
+   "id": "assignment:hap_archive:IN-UP-DISTRICT-KANPUR-NAGAR-2025/CS-C-000131",
+   "record": "hap_archive:IN-UP-DISTRICT-KANPUR-NAGAR-2025",
+   "concept": "CS-C-000131",
+   "field": "document_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/india-hap-archive/India_HAP_Combined_Verified.json",
+     "locator": "[id=IN-UP-DISTRICT-KANPUR-NAGAR-2025] document_type=\"HAP\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "hap_archive"
+  },
+  {
+   "id": "assignment:hap_archive:IN-UP-DISTRICT-LAKHIMPUR-KHERI-2024-25/CS-C-000131",
+   "record": "hap_archive:IN-UP-DISTRICT-LAKHIMPUR-KHERI-2024-25",
+   "concept": "CS-C-000131",
+   "field": "document_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/india-hap-archive/India_HAP_Combined_Verified.json",
+     "locator": "[id=IN-UP-DISTRICT-LAKHIMPUR-KHERI-2024-25] document_type=\"HAP\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "hap_archive"
+  },
+  {
+   "id": "assignment:hap_archive:IN-UP-DISTRICT-LAKHIMPUR-KHERI-2025/CS-C-000131",
+   "record": "hap_archive:IN-UP-DISTRICT-LAKHIMPUR-KHERI-2025",
+   "concept": "CS-C-000131",
+   "field": "document_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/india-hap-archive/India_HAP_Combined_Verified.json",
+     "locator": "[id=IN-UP-DISTRICT-LAKHIMPUR-KHERI-2025] document_type=\"HAP\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "hap_archive"
+  },
+  {
+   "id": "assignment:hap_archive:IN-UP-DISTRICT-LAKHIMPUR-KHERI-2026-27/CS-C-000131",
+   "record": "hap_archive:IN-UP-DISTRICT-LAKHIMPUR-KHERI-2026-27",
+   "concept": "CS-C-000131",
+   "field": "document_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/india-hap-archive/India_HAP_Combined_Verified.json",
+     "locator": "[id=IN-UP-DISTRICT-LAKHIMPUR-KHERI-2026-27] document_type=\"HAP\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "hap_archive"
+  },
+  {
+   "id": "assignment:hap_archive:IN-UP-DISTRICT-LUCKNOW-2025/CS-C-000131",
+   "record": "hap_archive:IN-UP-DISTRICT-LUCKNOW-2025",
+   "concept": "CS-C-000131",
+   "field": "document_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/india-hap-archive/India_HAP_Combined_Verified.json",
+     "locator": "[id=IN-UP-DISTRICT-LUCKNOW-2025] document_type=\"HAP\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "hap_archive"
+  },
+  {
+   "id": "assignment:hap_archive:IN-UP-DISTRICT-MATHURA-2024/CS-C-000131",
+   "record": "hap_archive:IN-UP-DISTRICT-MATHURA-2024",
+   "concept": "CS-C-000131",
+   "field": "document_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/india-hap-archive/India_HAP_Combined_Verified.json",
+     "locator": "[id=IN-UP-DISTRICT-MATHURA-2024] document_type=\"HAP\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "hap_archive"
+  },
+  {
+   "id": "assignment:hap_archive:IN-UP-DISTRICT-MIRZAPUR-2025/CS-C-000131",
+   "record": "hap_archive:IN-UP-DISTRICT-MIRZAPUR-2025",
+   "concept": "CS-C-000131",
+   "field": "document_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/india-hap-archive/India_HAP_Combined_Verified.json",
+     "locator": "[id=IN-UP-DISTRICT-MIRZAPUR-2025] document_type=\"HAP\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "hap_archive"
+  },
+  {
+   "id": "assignment:hap_archive:IN-UP-DISTRICT-SHAHJAHANPUR-2023/CS-C-000131",
+   "record": "hap_archive:IN-UP-DISTRICT-SHAHJAHANPUR-2023",
+   "concept": "CS-C-000131",
+   "field": "document_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/india-hap-archive/India_HAP_Combined_Verified.json",
+     "locator": "[id=IN-UP-DISTRICT-SHAHJAHANPUR-2023] document_type=\"HAP\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "hap_archive"
+  },
+  {
+   "id": "assignment:hap_archive:IN-UP-DISTRICT-SHAHJAHANPUR-2024/CS-C-000131",
+   "record": "hap_archive:IN-UP-DISTRICT-SHAHJAHANPUR-2024",
+   "concept": "CS-C-000131",
+   "field": "document_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/india-hap-archive/India_HAP_Combined_Verified.json",
+     "locator": "[id=IN-UP-DISTRICT-SHAHJAHANPUR-2024] document_type=\"HAP\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "hap_archive"
+  },
+  {
+   "id": "assignment:hap_archive:IN-UP-DISTRICT-SHAHJAHANPUR-2025/CS-C-000131",
+   "record": "hap_archive:IN-UP-DISTRICT-SHAHJAHANPUR-2025",
+   "concept": "CS-C-000131",
+   "field": "document_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/india-hap-archive/India_HAP_Combined_Verified.json",
+     "locator": "[id=IN-UP-DISTRICT-SHAHJAHANPUR-2025] document_type=\"HAP\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "hap_archive"
+  },
+  {
+   "id": "assignment:hap_archive:IN-UP-DISTRICT-SHAHJAHANPUR-2026/CS-C-000131",
+   "record": "hap_archive:IN-UP-DISTRICT-SHAHJAHANPUR-2026",
+   "concept": "CS-C-000131",
+   "field": "document_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/india-hap-archive/India_HAP_Combined_Verified.json",
+     "locator": "[id=IN-UP-DISTRICT-SHAHJAHANPUR-2026] document_type=\"HAP\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "hap_archive"
+  },
+  {
+   "id": "assignment:hap_archive:IN-UP-STATE-UP-2024/CS-C-000131",
+   "record": "hap_archive:IN-UP-STATE-UP-2024",
+   "concept": "CS-C-000131",
+   "field": "document_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/india-hap-archive/India_HAP_Combined_Verified.json",
+     "locator": "[id=IN-UP-STATE-UP-2024] document_type=\"HAP\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "hap_archive"
+  },
+  {
+   "id": "assignment:hap_archive:IN-WB-STATE-WB-2023/CS-C-000131",
+   "record": "hap_archive:IN-WB-STATE-WB-2023",
+   "concept": "CS-C-000131",
+   "field": "document_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:research/india-hap-archive/India_HAP_Combined_Verified.json",
+     "locator": "[id=IN-WB-STATE-WB-2023] document_type=\"HAP\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "hap_archive"
+  }
+ ]
+}

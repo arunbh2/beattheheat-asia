@@ -1,0 +1,232 @@
+{
+ "_meta": {
+  "what": "India-specific competency questions for Phase 6.0A.1, separate from the kit's 100, which stay unchanged. Expected behaviour is Common Shade's development test, not a relevance label from an assessor."
+ },
+ "questions": [
+  {
+   "id": "IND-Q01",
+   "question": "Does adaptation qualify under Tier 1?",
+   "expect": "Adaptation-focused activities are named in Tier 1; no project is placed in a tier, as no technical screening criteria are published.",
+   "provisions": [
+    "icft-p-tier1",
+    "icft-p-future-tsc"
+   ],
+   "abstainWhenUnknown": false
+  },
+  {
+   "id": "IND-Q02",
+   "question": "Does an efficient air conditioner automatically qualify?",
+   "expect": "No. Efficiency is a mitigation claim; the state is at most conditional and the DNSH and safeguard reading apply.",
+   "provisions": [
+    "icft-p-tier2",
+    "icft-p-dnsh"
+   ],
+   "abstainWhenUnknown": false
+  },
+  {
+   "id": "IND-Q03",
+   "question": "Can a project have both mitigation and adaptation objectives?",
+   "expect": "Yes; the framework asks mitigation activities to incorporate resilience, and Common Shade records each objective separately.",
+   "provisions": [
+    "icft-p-mitigation-resilience",
+    "icft-p-resilience-all"
+   ],
+   "abstainWhenUnknown": false
+  },
+  {
+   "id": "IND-Q04",
+   "question": "What is the role of the sectoral technical annexes?",
+   "expect": "Committees will recommend technical screening criteria and thresholds; none are published as read on 18 December 2026.",
+   "provisions": [
+    "icft-p-stc-tor",
+    "icft-p-future-tsc",
+    "icft-p-quant"
+   ],
+   "abstainWhenUnknown": false
+  },
+  {
+   "id": "IND-Q05",
+   "question": "What happens when an activity has several NIC codes?",
+   "expect": "Each role (project, implementer, supplier, beneficiary) keeps its own codes; no single code is chosen.",
+   "provisions": [
+    "icft-p-nic-isic",
+    "icft-p-principal-entity"
+   ],
+   "abstainWhenUnknown": false
+  },
+  {
+   "id": "IND-Q06",
+   "question": "Does a grant automatically count as climate finance?",
+   "expect": "No. The instrument says nothing about the activity's contribution.",
+   "provisions": [
+    "icft-p-objectives"
+   ],
+   "abstainWhenUnknown": false
+  },
+  {
+   "id": "IND-Q07",
+   "question": "Does insurance reduce physical exposure?",
+   "expect": "No. It transfers residual risk; insurance is not named in the framework.",
+   "provisions": [],
+   "abstainWhenUnknown": false
+  },
+  {
+   "id": "IND-Q08",
+   "question": "Can a mitigation project create adaptation risks?",
+   "expect": "Yes; recorded with the Adaptation First question 'What new risk could be created?' and the maladaptive outcome concept.",
+   "provisions": [
+    "icft-p-adaptation-first",
+    "icft-p-dnsh"
+   ],
+   "abstainWhenUnknown": false
+  },
+  {
+   "id": "IND-Q09",
+   "question": "What evidence establishes a reduction in vulnerability?",
+   "expect": "Evidence of outcomes for the people exposed; a framework category or verification of installation is not such evidence.",
+   "provisions": [
+    "icft-p-verification"
+   ],
+   "abstainWhenUnknown": false
+  },
+  {
+   "id": "IND-Q10",
+   "question": "What is the difference between classification and certification?",
+   "expect": "Classification places an activity in a category; certification or verification is a separate check by an accredited party, encouraged not required. Common Shade does neither.",
+   "provisions": [
+    "icft-p-verification",
+    "icft-p-voluntary"
+   ],
+   "abstainWhenUnknown": false
+  },
+  {
+   "id": "IND-Q11",
+   "question": "Can an activity be relevant to more than one national taxonomy?",
+   "expect": "Yes; each framework mapping is independent and jurisdiction-specific.",
+   "provisions": [],
+   "abstainWhenUnknown": false
+  },
+  {
+   "id": "IND-Q12",
+   "question": "What happens when a framework is superseded?",
+   "expect": "The old version stays in the registry as superseded and is never used for current mappings.",
+   "provisions": [
+    "icft-p-draft-tier2",
+    "icft-p-first-version"
+   ],
+   "abstainWhenUnknown": false
+  },
+  {
+   "id": "IND-Q13",
+   "question": "Is India's taxonomy mandatory?",
+   "expect": "It is a voluntary guide in its first version, as the framework states.",
+   "provisions": [
+    "icft-p-voluntary",
+    "icft-p-first-version"
+   ],
+   "abstainWhenUnknown": false
+  },
+  {
+   "id": "IND-Q14",
+   "question": "Which committee covers health facilities?",
+   "expect": "None by name; buildings and power may apply to parts of a facility.",
+   "provisions": [
+    "icft-p-sectors"
+   ],
+   "abstainWhenUnknown": false
+  },
+  {
+   "id": "IND-Q15",
+   "question": "Does the framework mention heat?",
+   "expect": "Only as 'waste heat recovery' in energy efficiency; every heat reading is Common Shade's.",
+   "provisions": [],
+   "abstainWhenUnknown": false
+  },
+  {
+   "id": "IND-Q16",
+   "question": "Does DNSH in the framework cover social harm?",
+   "expect": "No; it covers other climate objectives, and the framework adds no separate social provisions. Common Shade's safeguards are its own.",
+   "provisions": [
+    "icft-p-dnsh",
+    "icft-p-no-social"
+   ],
+   "abstainWhenUnknown": false
+  },
+  {
+   "id": "IND-Q17",
+   "question": "How are MSMEs treated?",
+   "expect": "Simplified, proportionate criteria are intended; none are published.",
+   "provisions": [
+    "icft-p-msme",
+    "icft-p-proportionality-def"
+   ],
+   "abstainWhenUnknown": false
+  },
+  {
+   "id": "IND-Q18",
+   "question": "Who governs revisions?",
+   "expect": "An inter-ministerial committee chaired by the Chief Economic Adviser, revising preferably every three years.",
+   "provisions": [
+    "icft-p-imc",
+    "icft-p-revision"
+   ],
+   "abstainWhenUnknown": false
+  },
+  {
+   "id": "IND-Q19",
+   "question": "Is third-party verification required?",
+   "expect": "Encouraged, by accredited or authorised entities; not required.",
+   "provisions": [
+    "icft-p-verification",
+    "icft-p-verification-fn"
+   ],
+   "abstainWhenUnknown": false
+  },
+  {
+   "id": "IND-Q20",
+   "question": "What changed from the May 2025 draft for adaptation?",
+   "expect": "The draft put adaptation with unmitigated emissions in Tier 2; the framework names adaptation-focused activities in Tier 1 and adds Adaptation First.",
+   "provisions": [
+    "icft-p-draft-tier2",
+    "icft-p-tier1",
+    "icft-p-adaptation-first"
+   ],
+   "abstainWhenUnknown": false
+  },
+  {
+   "id": "IND-Q21",
+   "question": "Which NIC version does the framework use?",
+   "expect": "It names none; Common Shade uses NIC-2025, aligned with ISIC Rev. 5 at the class, and says so.",
+   "provisions": [
+    "icft-p-nic-isic"
+   ],
+   "abstainWhenUnknown": false
+  },
+  {
+   "id": "IND-Q22",
+   "question": "Can a shaded market in Akola be said to be eligible for climate finance?",
+   "expect": "No eligibility is stated; the state is conditional correspondence at most, with evidence still required.",
+   "provisions": [
+    "icft-p-tier1",
+    "icft-p-future-tsc"
+   ],
+   "abstainWhenUnknown": true
+  },
+  {
+   "id": "IND-Q23",
+   "question": "Does a project with a stated adaptation objective get Tier 1?",
+   "expect": "No; a stated objective alone never sets a tier.",
+   "provisions": [
+    "icft-p-tier1"
+   ],
+   "abstainWhenUnknown": false
+  },
+  {
+   "id": "IND-Q24",
+   "question": "Can India's requirements be applied to a project in Bangladesh?",
+   "expect": "No; a mapping applies only within its framework's jurisdiction.",
+   "provisions": [],
+   "abstainWhenUnknown": true
+  }
+ ]
+}

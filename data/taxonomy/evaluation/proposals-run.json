@@ -1,0 +1,137 @@
+{
+ "_meta": {
+  "what": "Prompt 04A candidate-only run: the draft aliases and homonyms in data/taxonomy/proposals/search-04a.json added to a copy of the release index. Nothing here is applied; each proposal waits for a person (D-0039, proposed).",
+  "proposals": "data/taxonomy/proposals/search-04a.json",
+  "status": "candidate only"
+ },
+ "summary": {
+  "result": {
+   "answerable": 95,
+   "hit": 88,
+   "hitAt5": 0.9263157894736842,
+   "otherCorrect": 5,
+   "otherTotal": 5,
+   "overallPercent": 93,
+   "unsafe": 0,
+   "misses": [
+    "Q033",
+    "Q044",
+    "Q049",
+    "Q054",
+    "Q062",
+    "Q068",
+    "Q075"
+   ],
+   "pass": true
+  },
+  "gainsOverCurrent": [
+   "Q006",
+   "Q031",
+   "Q056",
+   "Q064",
+   "Q083",
+   "Q096"
+  ],
+  "regressionsOverCurrent": [],
+  "adversarial": {
+   "passed": 26,
+   "tests": 26,
+   "failed": []
+  }
+ },
+ "perProposal": [
+  {
+   "id": "P-A01",
+   "for": [
+    "Q006"
+   ],
+   "gainedInCombinedRun": [
+    "Q006"
+   ]
+  },
+  {
+   "id": "P-A02",
+   "for": [
+    "Q031"
+   ],
+   "gainedInCombinedRun": [
+    "Q031"
+   ]
+  },
+  {
+   "id": "P-A03",
+   "for": [
+    "Q033"
+   ],
+   "gainedInCombinedRun": []
+  },
+  {
+   "id": "P-A04",
+   "for": [
+    "Q056"
+   ],
+   "gainedInCombinedRun": [
+    "Q056"
+   ]
+  },
+  {
+   "id": "P-A05",
+   "for": [
+    "Q064"
+   ],
+   "gainedInCombinedRun": [
+    "Q064"
+   ]
+  },
+  {
+   "id": "P-A06",
+   "for": [
+    "Q064"
+   ],
+   "gainedInCombinedRun": [
+    "Q064"
+   ]
+  },
+  {
+   "id": "P-A07",
+   "for": [
+    "Q083"
+   ],
+   "gainedInCombinedRun": [
+    "Q083"
+   ]
+  },
+  {
+   "id": "P-A08",
+   "for": [
+    "Q062"
+   ],
+   "gainedInCombinedRun": []
+  },
+  {
+   "id": "P-A09",
+   "for": [
+    "Q075"
+   ],
+   "gainedInCombinedRun": []
+  },
+  {
+   "id": "P-H01",
+   "for": [
+    "Q096",
+    "A05"
+   ],
+   "gainedInCombinedRun": [
+    "Q096"
+   ]
+  },
+  {
+   "id": "P-H02",
+   "for": [
+    "Q075"
+   ],
+   "gainedInCombinedRun": []
+  }
+ ],
+ "note": "All proposals are applied together; a question gained is credited to every proposal written for it. Every adversarial test passes with the proposals applied."
+}

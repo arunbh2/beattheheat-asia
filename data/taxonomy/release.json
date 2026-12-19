@@ -1,0 +1,11 @@
+{
+ "_what": "The switch for the public working edition of the heat taxonomy (Prompt 06, D-0052 to D-0056). Read by tools/taxonomy/release-06.js. Closed unless every field below is valid: a missing, unreadable or invalid file builds nothing and removes /evidence/heat-taxonomy/ and the links to it. To withdraw the edition, set publish to false and rebuild.",
+ "publish": true,
+ "label": "Working edition",
+ "version": "0.1.0-beta.1",
+ "releaseDate": "2026-12-19",
+ "decision": "D-0054",
+ "licence": "CC BY 4.0 for Common Shade's original words (definitions, notes, examples and structure)",
+ "rights": "Source titles, publishers and any words quoted from a source keep their owners' rights; they are cited here, not relicensed.",
+ "corrections": "https://beattheheat.asia/corrections/"
+}

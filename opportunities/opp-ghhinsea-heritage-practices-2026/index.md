@@ -1,7 +1,7 @@
 ---
 title: "Open call: share traditional and cultural heat management practices (Southeast Asia) (Global Heat Health Information Network (GHHIN) Southeast Asia Hub)"
 url: https://beattheheat.asia/opportunities/opp-ghhinsea-heritage-practices-2026/
-updated: 2026-12-17
+updated: 2026-12-19
 licence: CC BY 4.0
 ---
 
@@ -13,7 +13,9 @@ licence: CC BY 4.0
 
 [Global Heat Health Information Network (GHHIN) Southeast Asia Hub](https://beattheheat.asia/heat-network/#org-ghhinsea) · Southeast Asia.
 
-Unpaid contributions Deadline day Verified Verified open
+Unpaid contributions Deadline passed Verified
+
+Not openThe deadline day has ended everywhere. This listing is kept in the archive for the record.
 
 **Issued by**: [Global Heat Health Information Network (GHHIN) Southeast Asia Hub](https://beattheheat.asia/heat-network/#org-ghhinsea) Round: 2026
 
@@ -31,7 +33,7 @@ Unpaid contributions Deadline day Verified Verified open
 
 **First deadline for a new applicant**: 18 December 2026 (cut-off time not published)As published: “by 18 December 2026”
 
-**Status and check**: Deadline day: Today is the deadline day somewhere; the cut-off time is not published, so check the source.Verification: Verified. Source checked 13 December 2026. Added to Common Shade 28 November 2026; posted by the source 1 July 2026.
+**Status and check**: Deadline passed: The deadline day has ended everywhere.Verification: Verified. Source checked 13 December 2026. Added to Common Shade 28 November 2026; posted by the source 1 July 2026.
 
 **Heat relevance and its limits**: Direct heat relevance. Heat prevention and management practices are the subject of the call.From the listing: “heat management practices”
 
@@ -39,9 +41,8 @@ Unpaid contributions Deadline day Verified Verified open
 
 **Programme**: No programme is recorded for this listing.
 
-[Contribute through the official form](https://forms.cloud.microsoft/r/CHczauxS7j)
+[View the official listing (closed)](https://heathealth.info/news/new-regional-initiative-documenting-traditional-cultural-practices-of-heat-management-in-southeast-asia/)
 
-[View official listing](https://heathealth.info/news/new-regional-initiative-documenting-traditional-cultural-practices-of-heat-management-in-southeast-asia/)
 [Add to funding review](https://beattheheat.asia/plan/#review-funding?ids=opp-ghhinsea-heritage-practices-2026)
 
 [Share on WhatsApp](https://wa.me/?text=Open%20call%3A%20share%20traditional%20and%20cultural%20heat%20management%20practices%20(Southeast%20Asia)%2C%20Global%20Heat%20Health%20Information%20Network%20(GHHIN)%20Southeast%20Asia%20Hub%0ALocation%3A%20Southeast%20Asia.%0ADeadline%3A%2018%20December%202026%20(cut-off%20time%20not%20published)%0ADetails%3A%20https%3A%2F%2Fbeattheheat.asia%2Fopportunities%2Fopp-ghhinsea-heritage-practices-2026%2F)

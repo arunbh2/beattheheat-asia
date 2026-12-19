@@ -1,0 +1,108 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Companion record (Prompt 04A)",
+ "description": "A qualifier kept beside an immutable statement, keyed to its id, version and content hash. The statement itself never changes. Kinds: applicability, conditions, evidence, disagreement, quantity, time, assumption, scenario. Field meanings are in data/taxonomy/companions/FIELDS.md.",
+ "type": "object",
+ "additionalProperties": false,
+ "required": ["id", "kind", "target", "status", "reviewRef", "material", "validFrom", "validUntil", "body", "refs"],
+ "properties": {
+  "id": { "type": "string", "pattern": "^cmp-[a-z0-9-]+$" },
+  "kind": { "enum": ["applicability", "conditions", "evidence", "disagreement", "quantity", "time", "assumption", "scenario"] },
+  "target": { "$ref": "#/$defs/target" },
+  "status": { "enum": ["draft", "approved", "retired"] },
+  "reviewRef": { "type": ["string", "null"] },
+  "material": { "type": "boolean", "description": "true when the statement would mislead without this qualifier" },
+  "validFrom": { "type": "string", "format": "date" },
+  "validUntil": { "type": ["string", "null"], "format": "date" },
+  "fixture": { "type": "boolean" },
+  "note": { "type": "string" },
+  "body": { "type": "object" },
+  "refs": { "type": "array", "items": { "$ref": "#/$defs/ref" } }
+ },
+ "allOf": [
+  { "if": { "properties": { "kind": { "const": "applicability" } } }, "then": { "properties": { "body": { "$ref": "#/$defs/applicability" } } } },
+  { "if": { "properties": { "kind": { "const": "conditions" } } }, "then": { "properties": { "body": { "$ref": "#/$defs/conditions" } } } },
+  { "if": { "properties": { "kind": { "const": "evidence" } } }, "then": { "properties": { "body": { "$ref": "#/$defs/evidence" } } } },
+  { "if": { "properties": { "kind": { "const": "disagreement" } } }, "then": { "properties": { "body": { "$ref": "#/$defs/disagreement" } } } },
+  { "if": { "properties": { "kind": { "const": "quantity" } } }, "then": { "properties": { "body": { "$ref": "#/$defs/quantity" } } } },
+  { "if": { "properties": { "kind": { "const": "time" } } }, "then": { "properties": { "body": { "$ref": "#/$defs/time" } } } },
+  { "if": { "properties": { "kind": { "const": "assumption" } } }, "then": { "properties": { "body": { "$ref": "#/$defs/assumption" } } } },
+  { "if": { "properties": { "kind": { "const": "scenario" } } }, "then": { "properties": { "body": { "$ref": "#/$defs/scenario" } } } },
+  { "if": { "properties": { "status": { "const": "approved" } } }, "then": { "properties": { "reviewRef": { "type": "string", "pattern": "^D-[0-9]{4}$" } } } }
+ ],
+ "$defs": {
+  "target": {
+   "type": "object", "additionalProperties": false, "required": ["statement", "version", "contentHash"],
+   "properties": {
+    "statement": { "type": "string", "pattern": "^(assertion:slice-[0-9]{2}|ev4a-[a-z][0-9]{2}|fixture:[a-z0-9-]+)$" },
+    "version": { "type": "string", "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$" },
+    "contentHash": { "type": "string", "pattern": "^[0-9a-f]{64}$" }
+   }
+  },
+  "ref": { "type": "object", "additionalProperties": false, "required": ["sourceId", "locator"], "properties": { "sourceId": { "type": "string", "minLength": 3 }, "locator": { "type": "string", "minLength": 3 }, "terms": { "type": "array", "items": { "type": "string" } } } },
+  "fact": {
+   "type": "object", "additionalProperties": false, "required": ["dimension", "source", "target", "judgement", "why"],
+   "properties": {
+    "dimension": { "enum": ["climate", "humidity", "setting", "population", "institution", "season", "scale", "cost", "infrastructure"] },
+    "source": { "type": "string", "minLength": 1 },
+    "target": { "type": "string", "minLength": 1 },
+    "judgement": { "enum": ["comparable", "materially different", "unresolved", "outside scope"] },
+    "why": { "type": "string", "minLength": 3 }
+   }
+  },
+  "applicability": {
+   "type": "object", "additionalProperties": false, "required": ["sourceContext", "targetContext", "facts"],
+   "properties": {
+    "sourceContext": { "type": "string", "minLength": 3 },
+    "targetContext": { "type": "object", "additionalProperties": false, "required": ["label", "kind"], "properties": { "label": { "type": "string" }, "kind": { "enum": ["synthetic", "record"] }, "record": { "type": "string" } } },
+    "facts": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/fact" } }
+   }
+  },
+  "conditions": {
+   "type": "object", "additionalProperties": false, "required": ["items"],
+   "properties": { "items": { "type": "array", "minItems": 1, "items": { "type": "object", "additionalProperties": false, "required": ["role", "text"], "properties": { "role": { "enum": ["necessary", "enabling", "limiting", "exception", "dependency", "alternative"] }, "text": { "type": "string", "minLength": 3 }, "concept": { "type": "string", "pattern": "^CS-C-[0-9]{6}$" }, "known": { "enum": ["documented", "not documented in the sources read"] } } } } }
+  },
+  "evidence": {
+   "type": "object", "additionalProperties": false, "required": ["evidenceKind", "resultKind"],
+   "properties": {
+    "evidenceKind": { "enum": ["association", "causal estimate", "mechanistic hypothesis", "implementation record", "simulation", "projection", "recommendation", "formal requirement"] },
+    "resultKind": { "enum": ["measured", "modelled", "observational association", "participant-reported", "author interpretation", "contract term", "official text"] },
+    "design": { "type": "string" },
+    "comparator": { "type": ["string", "null"] }
+   }
+  },
+  "disagreement": {
+   "type": "object", "additionalProperties": false, "required": ["relation", "other", "reason", "comparability"],
+   "properties": {
+    "relation": { "enum": ["supports", "qualifies", "challenges", "contradicts", "replicates", "updates", "supersedes"] },
+    "other": { "type": "string", "minLength": 3 },
+    "reason": { "type": "string", "minLength": 3 },
+    "comparability": { "type": "object", "additionalProperties": false, "required": ["judgement", "differences"], "properties": { "judgement": { "enum": ["comparable", "materially different", "unresolved"] }, "differences": { "type": "array", "items": { "type": "string" } } } }
+   }
+  },
+  "quantity": {
+   "type": "object", "additionalProperties": false, "required": ["measure", "value", "unit"],
+   "properties": {
+    "measure": { "type": "string", "description": "measurement identity, e.g. air temperature, surface temperature, WBGT, wet-bulb temperature, coverage, payout, commitment, expenditure, unique people, person-days, households" },
+    "value": { "anyOf": [{ "type": "number" }, { "type": "null" }] },
+    "nullReason": { "enum": ["not reported", "not applicable", "withheld", "not measured"] },
+    "range": { "type": "array", "items": { "type": "number" } },
+    "unit": { "type": "string", "minLength": 1 },
+    "baseline": { "type": ["string", "null"] },
+    "comparator": { "type": ["string", "null"] },
+    "denominator": { "type": ["string", "null"] },
+    "timeBasis": { "type": ["string", "null"] },
+    "currency": { "type": ["string", "null"], "pattern": "^[A-Z]{3}$" },
+    "priceYear": { "type": ["integer", "null"] }
+   },
+   "if": { "properties": { "value": { "type": "null" } } }, "then": { "required": ["nullReason"] }
+  },
+  "partialDate": { "type": "object", "additionalProperties": false, "required": ["year"], "properties": { "year": { "type": "integer" }, "month": { "type": "integer" }, "day": { "type": "integer" } } },
+  "time": {
+   "type": "object", "additionalProperties": false, "required": ["what"],
+   "properties": { "what": { "enum": ["observed", "effective", "published", "risk period", "activation", "valid"] }, "from": { "$ref": "#/$defs/partialDate" }, "to": { "$ref": "#/$defs/partialDate" }, "at": { "$ref": "#/$defs/partialDate" } }
+  },
+  "assumption": { "type": "object", "additionalProperties": false, "required": ["text", "whose", "sensitivity"], "properties": { "text": { "type": "string", "minLength": 3 }, "whose": { "enum": ["source", "Common Shade", "reader"] }, "sensitivity": { "type": "string" } } },
+  "scenario": { "type": "object", "additionalProperties": false, "required": ["label", "kind", "settings"], "properties": { "label": { "type": "string" }, "kind": { "enum": ["synthetic", "source scenario"] }, "settings": { "type": "object" } } }
+ }
+}

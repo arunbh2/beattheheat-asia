@@ -1,11 +1,11 @@
 ---
 title: "Heat Opportunities"
 url: https://beattheheat.asia/opportunities/
-updated: 2026-12-17
+updated: 2026-12-19
 licence: CC BY 4.0
 ---
 
-> Find work, research and funding opportunities to help protect people from extreme heat. 17 open with direct or related heat relevance, each checked against its official listing.
+> Find work, research and funding opportunities to help protect people from extreme heat. 16 open with direct or related heat relevance, each checked against its official listing.
 
 Opportunities
 
@@ -16,36 +16,6 @@ Find work, research and funding opportunities to help protect people from extrem
 Checked 116 of 389 network organisations in the latest review cycle (9 December 2026 to 15 December 2026). [How complete is this?](https://beattheheat.asia/opportunities/coverage/)
 
 FundingEligibilityGeographyDeadline
-
-Opportunity
-
-### [Open call: share traditional and cultural heat management practices (Southeast Asia)](https://beattheheat.asia/opportunities/opp-ghhinsea-heritage-practices-2026/)
-
-[Global Heat Health Information Network (GHHIN) Southeast Asia Hub](https://beattheheat.asia/heat-network/#org-ghhinsea) · Call for contributions (unpaid)
-
-Unpaid contributions Deadline day Verified Verified open
-
-Funding
-
-No payment
-
-No payment, as the listing states
-
-Eligibility
-
-Community members, practitioners and knowledge-holders.
-
-Geography
-
-Southeast Asia.
-
-Deadline
-
-18 December 2026 (cut-off time not published)
-
-Direct heat relevance Source checked 13 December 2026
-
-[Review details](https://beattheheat.asia/opportunities/opp-ghhinsea-heritage-practices-2026/)
 
 JobFor individualsHeat-network organisationOpenVerified
 
@@ -86,7 +56,7 @@ FellowshipFor individualsRelated to heat resilienceStatus unclearVerified
 
 Harvard Global Health Institute
 
-**Deadline**: 3 January 2027, 23:59 ET · 17 days leftAs published: “January 3, 2027”
+**Deadline**: 3 January 2027, 23:59 ET · 15 days leftAs published: “January 3, 2027”
 
 **Location**: Harvard University; applicants need a Harvard faculty mentor whose department hosts the fellow.
 
@@ -109,7 +79,7 @@ Eligibility and source details
 **Sources**: [Harvard Global Health Institute: HGHI Burke Fellowship](https://globalhealth.harvard.edu/fellowships/hghi-burke-fellowship/)
 
 [View official listing](https://globalhealth.harvard.edu/fellowships/hghi-burke-fellowship/)
-[Share on WhatsApp](https://wa.me/?text=HGHI-Salata%20Burke%20Climate%20and%20Health%20Research%20Fellowship%2C%202027%20to%202028%20cohort%2C%20Harvard%20Global%20Health%20Institute%0ALocation%3A%20Harvard%20University%3B%20applicants%20need%20a%20Harvard%20faculty%20mentor%20whose%20department%20hosts%20the%20fellow.%0ADeadline%3A%203%20January%202027%2C%2023%3A59%20ET%20%C2%B7%2017%20days%20left%0ADetails%3A%20https%3A%2F%2Fbeattheheat.asia%2Fopportunities%2Fcar-hghi-burke-climate-2027%2F)
+[Share on WhatsApp](https://wa.me/?text=HGHI-Salata%20Burke%20Climate%20and%20Health%20Research%20Fellowship%2C%202027%20to%202028%20cohort%2C%20Harvard%20Global%20Health%20Institute%0ALocation%3A%20Harvard%20University%3B%20applicants%20need%20a%20Harvard%20faculty%20mentor%20whose%20department%20hosts%20the%20fellow.%0ADeadline%3A%203%20January%202027%2C%2023%3A59%20ET%20%C2%B7%2015%20days%20left%0ADetails%3A%20https%3A%2F%2Fbeattheheat.asia%2Fopportunities%2Fcar-hghi-burke-climate-2027%2F)
 
 Opportunity
 
@@ -686,13 +656,43 @@ Eligibility and source details
 
 Jobs, individual consultancies, fellowships and research posts for people; grants, research calls, tenders and challenges for organisations. Each links to the official listing, says why it matters for heat, and shows when its source was last checked.
 
-[Jobs and consultancies5 current · Paid roles and individual consultancies, each linked to the employer's own listing.](?view=jobs)[For organisations5 current · Grants, research calls, tenders, readiness support, challenges and unpaid calls for contributions, each with what kind of support it offers.](?view=funding)[Fellowships and research7 current · Fellowships, studentships, internships, research posts and research funding calls.](?view=research)
+[Jobs and consultancies5 current · Paid roles and individual consultancies, each linked to the employer's own listing.](?view=jobs)[For organisations4 current · Grants, research calls, tenders, readiness support, challenges and unpaid calls for contributions, each with what kind of support it offers.](?view=funding)[Fellowships and research7 current · Fellowships, studentships, internships, research posts and research funding calls.](?view=research)
 
 Checked 116 of 389 network organisations in the latest review cycle (9 December 2026 to 15 December 2026). [How complete is this?](https://beattheheat.asia/opportunities/coverage/)
 
 ## Archive
 
 Listings whose deadline has passed, or that the provider closed or withdrew. Kept for the record; not open.
+
+Opportunity
+
+### [Open call: share traditional and cultural heat management practices (Southeast Asia)](https://beattheheat.asia/opportunities/opp-ghhinsea-heritage-practices-2026/)
+
+[Global Heat Health Information Network (GHHIN) Southeast Asia Hub](https://beattheheat.asia/heat-network/#org-ghhinsea) · Call for contributions (unpaid)
+
+Unpaid contributions Deadline passed Verified
+
+Funding
+
+No payment
+
+No payment, as the listing states
+
+Eligibility
+
+Community members, practitioners and knowledge-holders.
+
+Geography
+
+Southeast Asia.
+
+Deadline
+
+18 December 2026 (cut-off time not published)
+
+Direct heat relevance Source checked 13 December 2026
+
+[Review details](https://beattheheat.asia/opportunities/opp-ghhinsea-heritage-practices-2026/)
 
 Opportunity
 

@@ -1,0 +1,29 @@
+{
+ "title": "An inferred ancestor stored as a tag",
+ "expect": {
+  "rule": "expansion",
+  "id": "assignment:fixture"
+ },
+ "add": {
+  "assignments": [
+   {
+    "id": "assignment:fixture",
+    "record": "solution:passive_public_shade_structures",
+    "concept": "CS-C-000112",
+    "field": "name",
+    "method": "direct",
+    "reason": "Fixture.",
+    "status": "draft",
+    "refs": [
+     {
+      "sourceId": "site:research/2026-10/passive_solutions.json",
+      "locator": "id=passive_public_shade_structures"
+     }
+    ],
+    "version": "0.2.0",
+    "reviewRef": null,
+    "expanded": true
+   }
+  ]
+ }
+}

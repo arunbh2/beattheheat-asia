@@ -1,0 +1,2130 @@
+{
+ "collection": "signals",
+ "source": "data/site/signals.json",
+ "version": "0.1.0",
+ "note": "Direct tags from exact controlled values, all drafts under D-0027. Candidates are kept in ../candidates/. A record's state: supported (a direct tag, nothing open), partial (direct tags with an open item, or candidates only), unresolved (no tag).",
+ "records": [
+  {
+   "record": "signals:sig-accord-heat-stress-pilot-2026",
+   "sourceHash": "87b2ff5d8e634dc1",
+   "state": "supported",
+   "answers": {
+    "event_date": true,
+    "publication_date": false,
+    "claim_status": true,
+    "source_family": true
+   },
+   "links": [
+    "levers:heatrules"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "signals:sig-ace-asean-ac-green-procurement-2026",
+   "sourceHash": "9cec05ca62c39968",
+   "state": "unresolved",
+   "answers": {
+    "event_date": true,
+    "publication_date": false,
+    "claim_status": true,
+    "source_family": true
+   },
+   "links": [
+    "levers:cleancool",
+    "levers:efficientac"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "signals:sig-adaptation-gap-2026",
+   "sourceHash": "f4392bf30c0344b1",
+   "state": "unresolved",
+   "answers": {
+    "event_date": true,
+    "publication_date": false,
+    "claim_status": true,
+    "source_family": true
+   },
+   "links": [
+    "levers:anticipatory",
+    "levers:heatbudget"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "signals:sig-bangkok-heat-plan-2026",
+   "sourceHash": "716872a0d480e81a",
+   "state": "supported",
+   "answers": {
+    "event_date": true,
+    "publication_date": false,
+    "claim_status": true,
+    "source_family": true
+   },
+   "links": [
+    "levers:coolingcentres",
+    "levers:hap",
+    "levers:heatbudget"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "signals:sig-bangladesh-climate-budget-2025",
+   "sourceHash": "32780dd36257125a",
+   "state": "unresolved",
+   "answers": {
+    "event_date": true,
+    "publication_date": false,
+    "claim_status": true,
+    "source_family": true
+   },
+   "links": [
+    "levers:heatcash"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "signals:sig-bangladesh-heat-illness-guideline-2024",
+   "sourceHash": "d299245c7ed91190",
+   "state": "partial",
+   "answers": {
+    "event_date": true,
+    "publication_date": false,
+    "claim_status": true,
+    "source_family": true
+   },
+   "links": [
+    "levers:readyclinics"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "signals:sig-bangladesh-hnap-2026",
+   "sourceHash": "ebb0337874ed3f25",
+   "state": "supported",
+   "answers": {
+    "event_date": true,
+    "publication_date": false,
+    "claim_status": true,
+    "source_family": true
+   },
+   "links": [
+    "levers:heatbudget",
+    "levers:readyclinics"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "signals:sig-bd-bank-csr-budget-2025",
+   "sourceHash": "31c1ea7964c0da36",
+   "state": "supported",
+   "answers": {
+    "event_date": true,
+    "publication_date": false,
+    "claim_status": true,
+    "source_family": true
+   },
+   "links": [
+    "levers:heatcash"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "signals:sig-bee-district-cooling-roadmap-2025",
+   "sourceHash": "c8b35b15d63843a9",
+   "state": "unresolved",
+   "answers": {
+    "event_date": true,
+    "publication_date": false,
+    "claim_status": true,
+    "source_family": true
+   },
+   "links": [
+    "levers:cleancool",
+    "levers:efficientac"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "signals:sig-belem-adaptation-indicators-2025",
+   "sourceHash": "6e9661b30a4e9ab4",
+   "state": "supported",
+   "answers": {
+    "event_date": true,
+    "publication_date": false,
+    "claim_status": true,
+    "source_family": true
+   },
+   "links": [
+    "levers:countdeaths",
+    "levers:hap"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "signals:sig-bengaluru-heat-resilience-2026",
+   "sourceHash": "0c1739a06ace1bfa",
+   "state": "unresolved",
+   "answers": {
+    "event_date": true,
+    "publication_date": false,
+    "claim_status": true,
+    "source_family": true
+   },
+   "links": [
+    "levers:coolbydesign",
+    "levers:hap",
+    "levers:heatbudget"
+   ],
+   "flags": [],
+   "none": [
+    {
+     "field": "stage",
+     "value": "funded",
+     "why": "money committed or disbursed is a kind of amount (T12), not an implementation status"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "signals:sig-cetex-india-food-inflation-2026",
+   "sourceHash": "a4ba05f9a5361bf8",
+   "state": "unresolved",
+   "answers": {
+    "event_date": true,
+    "publication_date": false,
+    "claim_status": true,
+    "source_family": true
+   },
+   "links": [
+    "levers:socialprotection"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "signals:sig-clasp-india-ac-standards-2025",
+   "sourceHash": "792b780d4ea483ca",
+   "state": "unresolved",
+   "answers": {
+    "event_date": true,
+    "publication_date": false,
+    "claim_status": true,
+    "source_family": true
+   },
+   "links": [
+    "levers:efficientac"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "signals:sig-climate-health-funders-coalition-2025",
+   "sourceHash": "1c642589dbfca3de",
+   "state": "unresolved",
+   "answers": {
+    "event_date": true,
+    "publication_date": false,
+    "claim_status": true,
+    "source_family": true
+   },
+   "links": [
+    "levers:countdeaths",
+    "levers:hap"
+   ],
+   "flags": [],
+   "none": [
+    {
+     "field": "stage",
+     "value": "funded",
+     "why": "money committed or disbursed is a kind of amount (T12), not an implementation status"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "signals:sig-clinicians-heat-pregnancy-2026",
+   "sourceHash": "2938405f9748105c",
+   "state": "unresolved",
+   "answers": {
+    "event_date": true,
+    "publication_date": false,
+    "claim_status": true,
+    "source_family": true
+   },
+   "links": [
+    "levers:maternalheat",
+    "levers:readyclinics"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "signals:sig-cop31-2026",
+   "sourceHash": "01d6cc249c48bef2",
+   "state": "unresolved",
+   "answers": {
+    "event_date": true,
+    "publication_date": false,
+    "claim_status": true,
+    "source_family": true
+   },
+   "links": [
+    "levers:anticipatory",
+    "levers:hap",
+    "levers:heatbudget"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "signals:sig-cop31-adaptation-fund-2026",
+   "sourceHash": "36068db1921994dd",
+   "state": "supported",
+   "answers": {
+    "event_date": true,
+    "publication_date": false,
+    "claim_status": true,
+    "source_family": true
+   },
+   "links": [
+    "levers:hap",
+    "levers:heatbudget"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "signals:sig-cop31-air-2026",
+   "sourceHash": "7a5b098bc6062211",
+   "state": "supported",
+   "answers": {
+    "event_date": true,
+    "publication_date": false,
+    "claim_status": true,
+    "source_family": true
+   },
+   "links": [
+    "levers:hap",
+    "levers:readyclinics"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "signals:sig-cop31-antalya-compact-2026",
+   "sourceHash": "bc5565808256fbe8",
+   "state": "supported",
+   "answers": {
+    "event_date": true,
+    "publication_date": false,
+    "claim_status": true,
+    "source_family": true
+   },
+   "links": [
+    "levers:cleancool",
+    "levers:coolbydesign"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "signals:sig-cop31-cooling-ministerial-2026",
+   "sourceHash": "6fefe418ddb81894",
+   "state": "unresolved",
+   "answers": {
+    "event_date": true,
+    "publication_date": false,
+    "claim_status": true,
+    "source_family": true
+   },
+   "links": [
+    "levers:cleancool",
+    "levers:coolbydesign",
+    "levers:hap"
+   ],
+   "flags": [],
+   "none": [
+    {
+     "field": "stage",
+     "value": "funded",
+     "why": "money committed or disbursed is a kind of amount (T12), not an implementation status"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "signals:sig-cop31-health-theme-2026",
+   "sourceHash": "9acd4037e3940523",
+   "state": "supported",
+   "answers": {
+    "event_date": true,
+    "publication_date": false,
+    "claim_status": true,
+    "source_family": true
+   },
+   "links": [
+    "levers:countdeaths",
+    "levers:readyclinics"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "signals:sig-delhi-ac-rebate-2025",
+   "sourceHash": "50bffd51b291215a",
+   "state": "supported",
+   "answers": {
+    "event_date": true,
+    "publication_date": false,
+    "claim_status": true,
+    "source_family": true
+   },
+   "links": [
+    "levers:affordablecool",
+    "levers:efficientac"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "signals:sig-eesl-efficient-appliances-2026",
+   "sourceHash": "3387b2140936469d",
+   "state": "supported",
+   "answers": {
+    "event_date": true,
+    "publication_date": false,
+    "claim_status": true,
+    "source_family": true
+   },
+   "links": [
+    "levers:affordablecool",
+    "levers:efficientac"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "signals:sig-el-nino-2026-2027",
+   "sourceHash": "1961b632d9ed27bf",
+   "state": "unresolved",
+   "answers": {
+    "event_date": true,
+    "publication_date": false,
+    "claim_status": true,
+    "source_family": true
+   },
+   "links": [
+    "levers:anticipatory",
+    "levers:hap"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "signals:sig-emissions-gap-2026",
+   "sourceHash": "51919c68ecb1e52c",
+   "state": "unresolved",
+   "answers": {
+    "event_date": true,
+    "publication_date": false,
+    "claim_status": true,
+    "source_family": true
+   },
+   "links": [
+    "levers:hap",
+    "levers:heatbudget"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "signals:sig-eu-omnibus-csddd-2026",
+   "sourceHash": "0377ea8290bdd325",
+   "state": "supported",
+   "answers": {
+    "event_date": true,
+    "publication_date": false,
+    "claim_status": true,
+    "source_family": true
+   },
+   "links": [
+    "levers:heatrules"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "signals:sig-fao-cambodia-drought-advisories-2026",
+   "sourceHash": "987c1b10794e0935",
+   "state": "supported",
+   "answers": {
+    "event_date": true,
+    "publication_date": false,
+    "claim_status": true,
+    "source_family": true
+   },
+   "links": [
+    "levers:anticipatory",
+    "levers:heatseed"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "signals:sig-fao-wmo-extreme-heat-agriculture-2026",
+   "sourceHash": "79cf4d411c0307b6",
+   "state": "unresolved",
+   "answers": {
+    "event_date": true,
+    "publication_date": false,
+    "claim_status": true,
+    "source_family": true
+   },
+   "links": [
+    "levers:animalcool",
+    "levers:anticipatory",
+    "levers:heatseed"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "signals:sig-gfdrr-annual-report-2025",
+   "sourceHash": "6d73dc0fc5b9e489",
+   "state": "unresolved",
+   "answers": {
+    "event_date": true,
+    "publication_date": false,
+    "claim_status": true,
+    "source_family": true
+   },
+   "links": [
+    "levers:coolbydesign",
+    "levers:hap"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "signals:sig-global-heat-forum-2026",
+   "sourceHash": "a1fca10af262e382",
+   "state": "unresolved",
+   "answers": {
+    "event_date": true,
+    "publication_date": false,
+    "claim_status": true,
+    "source_family": true
+   },
+   "links": [
+    "levers:anticipatory",
+    "levers:hap"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "signals:sig-haryana-cold-chain-policy-2026",
+   "sourceHash": "dcbb42ebc93e16e5",
+   "state": "supported",
+   "answers": {
+    "event_date": true,
+    "publication_date": false,
+    "claim_status": true,
+    "source_family": true
+   },
+   "links": [
+    "levers:cleancool",
+    "levers:farmgatecold"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "signals:sig-heat-governance-pilots-2026",
+   "sourceHash": "ae77abd91de0f35f",
+   "state": "supported",
+   "answers": {
+    "event_date": true,
+    "publication_date": false,
+    "claim_status": true,
+    "source_family": true
+   },
+   "links": [
+    "levers:anticipatory",
+    "levers:hap"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "signals:sig-hera-materna-heat-pregnancy-insurance-2026",
+   "sourceHash": "ab77332b06a88950",
+   "state": "supported",
+   "answers": {
+    "event_date": true,
+    "publication_date": false,
+    "claim_status": true,
+    "source_family": true
+   },
+   "links": [
+    "levers:heatcash"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "signals:sig-hera-seadrif-heat-insurance-accelerator-2026",
+   "sourceHash": "3a1726cbb93ca940",
+   "state": "supported",
+   "answers": {
+    "event_date": true,
+    "publication_date": false,
+    "claim_status": true,
+    "source_family": true
+   },
+   "links": [
+    "levers:heatcash",
+    "levers:riskpools"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "signals:sig-iecc-india-ac-peak-2026",
+   "sourceHash": "00ad1d4488ec5225",
+   "state": "unresolved",
+   "answers": {
+    "event_date": true,
+    "publication_date": false,
+    "claim_status": true,
+    "source_family": true
+   },
+   "links": [
+    "levers:efficientac"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "signals:sig-ifrc-heat-warnings-2026",
+   "sourceHash": "256dfca165c23f74",
+   "state": "partial",
+   "answers": {
+    "event_date": true,
+    "publication_date": false,
+    "claim_status": true,
+    "source_family": true
+   },
+   "links": [
+    "levers:anticipatory",
+    "levers:hap",
+    "levers:socialprotection"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "signals:sig-iied-heat-wages-kidney-2026",
+   "sourceHash": "c686b8fa2d68b61e",
+   "state": "partial",
+   "answers": {
+    "event_date": true,
+    "publication_date": false,
+    "claim_status": true,
+    "source_family": true
+   },
+   "links": [
+    "levers:heatrules",
+    "levers:socialprotection"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "signals:sig-ilo-osh-extreme-weather-2026",
+   "sourceHash": "1d2dcfd00b148170",
+   "state": "partial",
+   "answers": {
+    "event_date": true,
+    "publication_date": false,
+    "claim_status": true,
+    "source_family": true
+   },
+   "links": [
+    "levers:heatrules"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "signals:sig-ilo-platform-economy-convention-2026",
+   "sourceHash": "40430ec85d9230d2",
+   "state": "supported",
+   "answers": {
+    "event_date": true,
+    "publication_date": false,
+    "claim_status": true,
+    "source_family": true
+   },
+   "links": [
+    "levers:heatrules"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "signals:sig-india-heatwave-calamity-2026",
+   "sourceHash": "6851265cf0da28bb",
+   "state": "supported",
+   "answers": {
+    "event_date": true,
+    "publication_date": false,
+    "claim_status": true,
+    "source_family": true
+   },
+   "links": [
+    "levers:anticipatory",
+    "levers:heatbudget"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "signals:sig-india-heatwave-notified-disaster-2026",
+   "sourceHash": "6d9b320984097870",
+   "state": "supported",
+   "answers": {
+    "event_date": true,
+    "publication_date": false,
+    "claim_status": true,
+    "source_family": true
+   },
+   "links": [
+    "levers:heatcash"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "signals:sig-india-labour-heatwave-advisory-2026",
+   "sourceHash": "fd3dad29c606454c",
+   "state": "partial",
+   "answers": {
+    "event_date": true,
+    "publication_date": false,
+    "claim_status": true,
+    "source_family": true
+   },
+   "links": [
+    "levers:heatrules"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "signals:sig-indonesia-ac-meps-2023",
+   "sourceHash": "ec5a179436d831fb",
+   "state": "supported",
+   "answers": {
+    "event_date": true,
+    "publication_date": false,
+    "claim_status": true,
+    "source_family": true
+   },
+   "links": [
+    "levers:efficientac"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "signals:sig-indonesia-health-climate-action-plan-2025",
+   "sourceHash": "cb2075e91e7d305c",
+   "state": "supported",
+   "answers": {
+    "event_date": true,
+    "publication_date": false,
+    "claim_status": true,
+    "source_family": true
+   },
+   "links": [
+    "levers:readyclinics"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "signals:sig-irri-heat-tolerant-hybrid-rice-2026",
+   "sourceHash": "a2f6d4d1cb26c605",
+   "state": "unresolved",
+   "answers": {
+    "event_date": true,
+    "publication_date": false,
+    "claim_status": true,
+    "source_family": true
+   },
+   "links": [
+    "levers:anticipatory",
+    "levers:heatseed"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "signals:sig-korea-heat-emergency-warning-2026",
+   "sourceHash": "3a1eaca1ca962ece",
+   "state": "supported",
+   "answers": {
+    "event_date": true,
+    "publication_date": false,
+    "claim_status": true,
+    "source_family": true
+   },
+   "links": [
+    "levers:coolnights",
+    "levers:heatrules"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "signals:sig-lancet-countdown-2026",
+   "sourceHash": "6f8057d831836505",
+   "state": "partial",
+   "answers": {
+    "event_date": true,
+    "publication_date": false,
+    "claim_status": true,
+    "source_family": true
+   },
+   "links": [
+    "levers:hap",
+    "levers:heatrules"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "signals:sig-maharashtra-heat-coe",
+   "sourceHash": "d8b8555151f84d5c",
+   "state": "supported",
+   "answers": {
+    "event_date": true,
+    "publication_date": false,
+    "claim_status": true,
+    "source_family": true
+   },
+   "links": [
+    "levers:cleancool",
+    "levers:hap"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "signals:sig-mumbai-climate-budget-2026",
+   "sourceHash": "5b51b7dbe1ded50c",
+   "state": "unresolved",
+   "answers": {
+    "event_date": true,
+    "publication_date": false,
+    "claim_status": true,
+    "source_family": true
+   },
+   "links": [
+    "levers:heatcash"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "signals:sig-my-heat-stress-employer-liability-2026",
+   "sourceHash": "6ff24d89bca1ccd7",
+   "state": "unresolved",
+   "answers": {
+    "event_date": true,
+    "publication_date": false,
+    "claim_status": true,
+    "source_family": true
+   },
+   "links": [
+    "levers:heatrules"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "signals:sig-narayanganj-hap",
+   "sourceHash": "a3479c8baaed4f08",
+   "state": "supported",
+   "answers": {
+    "event_date": true,
+    "publication_date": false,
+    "claim_status": true,
+    "source_family": true
+   },
+   "links": [
+    "levers:coolingcentres",
+    "levers:hap"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "signals:sig-niua-heat-resilient-cities-2026",
+   "sourceHash": "eec165f6acfa4459",
+   "state": "unresolved",
+   "answers": {
+    "event_date": true,
+    "publication_date": false,
+    "claim_status": true,
+    "source_family": true
+   },
+   "links": [
+    "levers:coolbydesign",
+    "levers:hap"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "signals:sig-np-csr-centralise-2026",
+   "sourceHash": "c6a3542d11b85ec3",
+   "state": "supported",
+   "answers": {
+    "event_date": true,
+    "publication_date": false,
+    "claim_status": true,
+    "source_family": true
+   },
+   "links": [
+    "levers:heatcash"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "signals:sig-odisha-midday-outdoor-work-2026",
+   "sourceHash": "980103995736d1b8",
+   "state": "supported",
+   "answers": {
+    "event_date": true,
+    "publication_date": false,
+    "claim_status": true,
+    "source_family": true
+   },
+   "links": [
+    "levers:heatrules"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "signals:sig-ojk-climate-risk-banking-2026",
+   "sourceHash": "2bd2dcedddfe4b09",
+   "state": "unresolved",
+   "answers": {
+    "event_date": true,
+    "publication_date": false,
+    "claim_status": true,
+    "source_family": true
+   },
+   "links": [
+    "levers:heatcash"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "signals:sig-ph-sec-sustainability-2025",
+   "sourceHash": "ef0ad0473daa6eeb",
+   "state": "supported",
+   "answers": {
+    "event_date": true,
+    "publication_date": false,
+    "claim_status": true,
+    "source_family": true
+   },
+   "links": [
+    "levers:heatcash"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "signals:sig-philippines-heat-stress-advisories-2026",
+   "sourceHash": "6259200742072425",
+   "state": "supported",
+   "answers": {
+    "event_date": true,
+    "publication_date": false,
+    "claim_status": true,
+    "source_family": true
+   },
+   "links": [
+    "levers:heatcash",
+    "levers:heatrules"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "signals:sig-pmfby-pending-claims-2026",
+   "sourceHash": "e4b9152427ee8749",
+   "state": "unresolved",
+   "answers": {
+    "event_date": true,
+    "publication_date": false,
+    "claim_status": true,
+    "source_family": true
+   },
+   "links": [
+    "levers:farmcredit"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "signals:sig-rbi-vegetable-prices-2025",
+   "sourceHash": "e927473bcb72968d",
+   "state": "unresolved",
+   "answers": {
+    "event_date": true,
+    "publication_date": false,
+    "claim_status": true,
+    "source_family": true
+   },
+   "links": [
+    "levers:farmgatecold",
+    "levers:socialprotection"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "signals:sig-sea-heat-health-hub-2026",
+   "sourceHash": "587fd48a56e5179d",
+   "state": "unresolved",
+   "answers": {
+    "event_date": true,
+    "publication_date": false,
+    "claim_status": true,
+    "source_family": true
+   },
+   "links": [
+    "levers:hap",
+    "levers:readyclinics"
+   ],
+   "flags": [],
+   "none": [
+    {
+     "field": "stage",
+     "value": "funded",
+     "why": "money committed or disbursed is a kind of amount (T12), not an implementation status"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "signals:sig-sebi-brsr-core-value-chain-2025",
+   "sourceHash": "0c7d8c9db38b4c3c",
+   "state": "supported",
+   "answers": {
+    "event_date": true,
+    "publication_date": false,
+    "claim_status": true,
+    "source_family": true
+   },
+   "links": [
+    "levers:heatrules"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "signals:sig-singapore-bca-efficiency-2026",
+   "sourceHash": "fb19064fb31fa73d",
+   "state": "unresolved",
+   "answers": {
+    "event_date": true,
+    "publication_date": false,
+    "claim_status": true,
+    "source_family": true
+   },
+   "links": [
+    "levers:coolbydesign",
+    "levers:efficientac"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "signals:sig-singapore-climate-reporting-timelines-2025",
+   "sourceHash": "fd8426c56a5d43d1",
+   "state": "supported",
+   "answers": {
+    "event_date": true,
+    "publication_date": false,
+    "claim_status": true,
+    "source_family": true
+   },
+   "links": [
+    "levers:heatrules"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "signals:sig-singapore-heat-office-2026",
+   "sourceHash": "c05846eb9e67cc47",
+   "state": "unresolved",
+   "answers": {
+    "event_date": true,
+    "publication_date": false,
+    "claim_status": true,
+    "source_family": true
+   },
+   "links": [
+    "levers:hap"
+   ],
+   "flags": [],
+   "none": [
+    {
+     "field": "stage",
+     "value": "funded",
+     "why": "money committed or disbursed is a kind of amount (T12), not an implementation status"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "signals:sig-singapore-mandatory-heat-measures-2026",
+   "sourceHash": "2eaa059230d53102",
+   "state": "supported",
+   "answers": {
+    "event_date": true,
+    "publication_date": false,
+    "claim_status": true,
+    "source_family": true
+   },
+   "links": [
+    "levers:heatrules"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "signals:sig-singapore-platform-workers-act-2025",
+   "sourceHash": "5fde54c6c81c3489",
+   "state": "unresolved",
+   "answers": {
+    "event_date": true,
+    "publication_date": false,
+    "claim_status": true,
+    "source_family": true
+   },
+   "links": [
+    "levers:heatrules"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "signals:sig-south-asia-climate-health-desk-2026",
+   "sourceHash": "7106c581946edcde",
+   "state": "unresolved",
+   "answers": {
+    "event_date": true,
+    "publication_date": false,
+    "claim_status": true,
+    "source_family": true
+   },
+   "links": [
+    "levers:anticipatory",
+    "levers:hap"
+   ],
+   "flags": [],
+   "none": [
+    {
+     "field": "stage",
+     "value": "funded",
+     "why": "money committed or disbursed is a kind of amount (T12), not an implementation status"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "signals:sig-south-asia-pre-monsoon-2026",
+   "sourceHash": "f835a9777543687a",
+   "state": "partial",
+   "answers": {
+    "event_date": true,
+    "publication_date": false,
+    "claim_status": true,
+    "source_family": true
+   },
+   "links": [
+    "levers:anticipatory",
+    "levers:hap"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "signals:sig-sri-lanka-ac-test-lab-2024",
+   "sourceHash": "157a09c55a36e3ff",
+   "state": "supported",
+   "answers": {
+    "event_date": true,
+    "publication_date": false,
+    "claim_status": true,
+    "source_family": true
+   },
+   "links": [
+    "levers:efficientac"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "signals:sig-tamil-nadu-heat-resilience-centre",
+   "sourceHash": "04aed748ee108117",
+   "state": "supported",
+   "answers": {
+    "event_date": true,
+    "publication_date": false,
+    "claim_status": true,
+    "source_family": true
+   },
+   "links": [
+    "levers:hap",
+    "levers:heatbudget"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "signals:sig-thailand-label-no5-merged-2026",
+   "sourceHash": "da84ba46c533ad1d",
+   "state": "supported",
+   "answers": {
+    "event_date": true,
+    "publication_date": false,
+    "claim_status": true,
+    "source_family": true
+   },
+   "links": [
+    "levers:efficientac"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "signals:sig-uk-climate-security-five-eyes-2026",
+   "sourceHash": "e0ba0c861f180488",
+   "state": "supported",
+   "answers": {
+    "event_date": true,
+    "publication_date": false,
+    "claim_status": true,
+    "source_family": true
+   },
+   "links": [
+    "levers:anticipatory"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "signals:sig-unep-global-cooling-watch-2025",
+   "sourceHash": "9599602ba62950cc",
+   "state": "unresolved",
+   "answers": {
+    "event_date": true,
+    "publication_date": false,
+    "claim_status": true,
+    "source_family": true
+   },
+   "links": [
+    "levers:cleancool",
+    "levers:coolbydesign"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "signals:sig-viet-nam-outdoor-workers-2026",
+   "sourceHash": "225771f724612a77",
+   "state": "partial",
+   "answers": {
+    "event_date": true,
+    "publication_date": false,
+    "claim_status": true,
+    "source_family": true
+   },
+   "links": [
+    "levers:heatcash",
+    "levers:socialprotection"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "signals:sig-vn-cooling-plan-2025",
+   "sourceHash": "7c07074aea83e1ff",
+   "state": "supported",
+   "answers": {
+    "event_date": true,
+    "publication_date": false,
+    "claim_status": true,
+    "source_family": true
+   },
+   "links": [
+    "levers:cleancool",
+    "levers:efficientac"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "signals:sig-wheat-distress-sales-2025",
+   "sourceHash": "a189ed343749b46a",
+   "state": "unresolved",
+   "answers": {
+    "event_date": true,
+    "publication_date": false,
+    "claim_status": true,
+    "source_family": true
+   },
+   "links": [
+    "levers:farmcredit",
+    "levers:farmgatecold"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "signals:sig-who-el-nino-response-2026",
+   "sourceHash": "086767d861fb9252",
+   "state": "supported",
+   "answers": {
+    "event_date": true,
+    "publication_date": false,
+    "claim_status": true,
+    "source_family": true
+   },
+   "links": [
+    "levers:anticipatory",
+    "levers:hap",
+    "levers:readyclinics"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "signals:sig-wmo-state-of-climate-2026",
+   "sourceHash": "4cc0e61ec8bea48a",
+   "state": "unresolved",
+   "answers": {
+    "event_date": true,
+    "publication_date": false,
+    "claim_status": true,
+    "source_family": true
+   },
+   "links": [
+    "levers:anticipatory",
+    "levers:hap"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "signals:sig-world-bank-livable-future-2026",
+   "sourceHash": "427ac5a1072d502e",
+   "state": "partial",
+   "answers": {
+    "event_date": true,
+    "publication_date": false,
+    "claim_status": true,
+    "source_family": true
+   },
+   "links": [
+    "levers:greencity",
+    "levers:hap",
+    "levers:heatrules"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  }
+ ],
+ "assignments": [
+  {
+   "id": "assignment:signals:sig-accord-heat-stress-pilot-2026/CS-C-000214",
+   "record": "signals:sig-accord-heat-stress-pilot-2026",
+   "concept": "CS-C-000214",
+   "field": "stage",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/site/signals.json",
+     "locator": "signals[id=sig-accord-heat-stress-pilot-2026] stage=\"delivered\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "signals"
+  },
+  {
+   "id": "assignment:signals:sig-bangkok-heat-plan-2026/CS-C-000214",
+   "record": "signals:sig-bangkok-heat-plan-2026",
+   "concept": "CS-C-000214",
+   "field": "stage",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/site/signals.json",
+     "locator": "signals[id=sig-bangkok-heat-plan-2026] stage=\"delivered\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "signals"
+  },
+  {
+   "id": "assignment:signals:sig-bangladesh-hnap-2026/CS-C-000212",
+   "record": "signals:sig-bangladesh-hnap-2026",
+   "concept": "CS-C-000212",
+   "field": "stage",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/site/signals.json",
+     "locator": "signals[id=sig-bangladesh-hnap-2026] stage=\"adopted\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "signals"
+  },
+  {
+   "id": "assignment:signals:sig-bd-bank-csr-budget-2025/CS-C-000212",
+   "record": "signals:sig-bd-bank-csr-budget-2025",
+   "concept": "CS-C-000212",
+   "field": "stage",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/site/signals.json",
+     "locator": "signals[id=sig-bd-bank-csr-budget-2025] stage=\"adopted\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "signals"
+  },
+  {
+   "id": "assignment:signals:sig-belem-adaptation-indicators-2025/CS-C-000212",
+   "record": "signals:sig-belem-adaptation-indicators-2025",
+   "concept": "CS-C-000212",
+   "field": "stage",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/site/signals.json",
+     "locator": "signals[id=sig-belem-adaptation-indicators-2025] stage=\"adopted\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "signals"
+  },
+  {
+   "id": "assignment:signals:sig-cop31-adaptation-fund-2026/CS-C-000212",
+   "record": "signals:sig-cop31-adaptation-fund-2026",
+   "concept": "CS-C-000212",
+   "field": "stage",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/site/signals.json",
+     "locator": "signals[id=sig-cop31-adaptation-fund-2026] stage=\"adopted\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "signals"
+  },
+  {
+   "id": "assignment:signals:sig-cop31-air-2026/CS-C-000210",
+   "record": "signals:sig-cop31-air-2026",
+   "concept": "CS-C-000210",
+   "field": "stage",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/site/signals.json",
+     "locator": "signals[id=sig-cop31-air-2026] stage=\"announced\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "signals"
+  },
+  {
+   "id": "assignment:signals:sig-cop31-antalya-compact-2026/CS-C-000210",
+   "record": "signals:sig-cop31-antalya-compact-2026",
+   "concept": "CS-C-000210",
+   "field": "stage",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/site/signals.json",
+     "locator": "signals[id=sig-cop31-antalya-compact-2026] stage=\"announced\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "signals"
+  },
+  {
+   "id": "assignment:signals:sig-cop31-health-theme-2026/CS-C-000210",
+   "record": "signals:sig-cop31-health-theme-2026",
+   "concept": "CS-C-000210",
+   "field": "stage",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/site/signals.json",
+     "locator": "signals[id=sig-cop31-health-theme-2026] stage=\"announced\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "signals"
+  },
+  {
+   "id": "assignment:signals:sig-delhi-ac-rebate-2025/CS-C-000212",
+   "record": "signals:sig-delhi-ac-rebate-2025",
+   "concept": "CS-C-000212",
+   "field": "stage",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/site/signals.json",
+     "locator": "signals[id=sig-delhi-ac-rebate-2025] stage=\"adopted\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "signals"
+  },
+  {
+   "id": "assignment:signals:sig-eesl-efficient-appliances-2026/CS-C-000214",
+   "record": "signals:sig-eesl-efficient-appliances-2026",
+   "concept": "CS-C-000214",
+   "field": "stage",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/site/signals.json",
+     "locator": "signals[id=sig-eesl-efficient-appliances-2026] stage=\"delivered\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "signals"
+  },
+  {
+   "id": "assignment:signals:sig-eu-omnibus-csddd-2026/CS-C-000212",
+   "record": "signals:sig-eu-omnibus-csddd-2026",
+   "concept": "CS-C-000212",
+   "field": "stage",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/site/signals.json",
+     "locator": "signals[id=sig-eu-omnibus-csddd-2026] stage=\"adopted\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "signals"
+  },
+  {
+   "id": "assignment:signals:sig-fao-cambodia-drought-advisories-2026/CS-C-000214",
+   "record": "signals:sig-fao-cambodia-drought-advisories-2026",
+   "concept": "CS-C-000214",
+   "field": "stage",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/site/signals.json",
+     "locator": "signals[id=sig-fao-cambodia-drought-advisories-2026] stage=\"delivered\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "signals"
+  },
+  {
+   "id": "assignment:signals:sig-haryana-cold-chain-policy-2026/CS-C-000212",
+   "record": "signals:sig-haryana-cold-chain-policy-2026",
+   "concept": "CS-C-000212",
+   "field": "stage",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/site/signals.json",
+     "locator": "signals[id=sig-haryana-cold-chain-policy-2026] stage=\"adopted\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "signals"
+  },
+  {
+   "id": "assignment:signals:sig-heat-governance-pilots-2026/CS-C-000214",
+   "record": "signals:sig-heat-governance-pilots-2026",
+   "concept": "CS-C-000214",
+   "field": "stage",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/site/signals.json",
+     "locator": "signals[id=sig-heat-governance-pilots-2026] stage=\"delivered\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "signals"
+  },
+  {
+   "id": "assignment:signals:sig-hera-materna-heat-pregnancy-insurance-2026/CS-C-000210",
+   "record": "signals:sig-hera-materna-heat-pregnancy-insurance-2026",
+   "concept": "CS-C-000210",
+   "field": "stage",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/site/signals.json",
+     "locator": "signals[id=sig-hera-materna-heat-pregnancy-insurance-2026] stage=\"announced\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "signals"
+  },
+  {
+   "id": "assignment:signals:sig-hera-seadrif-heat-insurance-accelerator-2026/CS-C-000210",
+   "record": "signals:sig-hera-seadrif-heat-insurance-accelerator-2026",
+   "concept": "CS-C-000210",
+   "field": "stage",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/site/signals.json",
+     "locator": "signals[id=sig-hera-seadrif-heat-insurance-accelerator-2026] stage=\"announced\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "signals"
+  },
+  {
+   "id": "assignment:signals:sig-ilo-platform-economy-convention-2026/CS-C-000212",
+   "record": "signals:sig-ilo-platform-economy-convention-2026",
+   "concept": "CS-C-000212",
+   "field": "stage",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/site/signals.json",
+     "locator": "signals[id=sig-ilo-platform-economy-convention-2026] stage=\"adopted\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "signals"
+  },
+  {
+   "id": "assignment:signals:sig-india-heatwave-calamity-2026/CS-C-000212",
+   "record": "signals:sig-india-heatwave-calamity-2026",
+   "concept": "CS-C-000212",
+   "field": "stage",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/site/signals.json",
+     "locator": "signals[id=sig-india-heatwave-calamity-2026] stage=\"adopted\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "signals"
+  },
+  {
+   "id": "assignment:signals:sig-india-heatwave-notified-disaster-2026/CS-C-000212",
+   "record": "signals:sig-india-heatwave-notified-disaster-2026",
+   "concept": "CS-C-000212",
+   "field": "stage",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/site/signals.json",
+     "locator": "signals[id=sig-india-heatwave-notified-disaster-2026] stage=\"adopted\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "signals"
+  },
+  {
+   "id": "assignment:signals:sig-indonesia-ac-meps-2023/CS-C-000212",
+   "record": "signals:sig-indonesia-ac-meps-2023",
+   "concept": "CS-C-000212",
+   "field": "stage",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/site/signals.json",
+     "locator": "signals[id=sig-indonesia-ac-meps-2023] stage=\"adopted\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "signals"
+  },
+  {
+   "id": "assignment:signals:sig-indonesia-health-climate-action-plan-2025/CS-C-000212",
+   "record": "signals:sig-indonesia-health-climate-action-plan-2025",
+   "concept": "CS-C-000212",
+   "field": "stage",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/site/signals.json",
+     "locator": "signals[id=sig-indonesia-health-climate-action-plan-2025] stage=\"adopted\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "signals"
+  },
+  {
+   "id": "assignment:signals:sig-korea-heat-emergency-warning-2026/CS-C-000214",
+   "record": "signals:sig-korea-heat-emergency-warning-2026",
+   "concept": "CS-C-000214",
+   "field": "stage",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/site/signals.json",
+     "locator": "signals[id=sig-korea-heat-emergency-warning-2026] stage=\"delivered\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "signals"
+  },
+  {
+   "id": "assignment:signals:sig-maharashtra-heat-coe/CS-C-000212",
+   "record": "signals:sig-maharashtra-heat-coe",
+   "concept": "CS-C-000212",
+   "field": "stage",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/site/signals.json",
+     "locator": "signals[id=sig-maharashtra-heat-coe] stage=\"adopted\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "signals"
+  },
+  {
+   "id": "assignment:signals:sig-narayanganj-hap/CS-C-000212",
+   "record": "signals:sig-narayanganj-hap",
+   "concept": "CS-C-000212",
+   "field": "stage",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/site/signals.json",
+     "locator": "signals[id=sig-narayanganj-hap] stage=\"adopted\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "signals"
+  },
+  {
+   "id": "assignment:signals:sig-np-csr-centralise-2026/CS-C-000210",
+   "record": "signals:sig-np-csr-centralise-2026",
+   "concept": "CS-C-000210",
+   "field": "stage",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/site/signals.json",
+     "locator": "signals[id=sig-np-csr-centralise-2026] stage=\"announced\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "signals"
+  },
+  {
+   "id": "assignment:signals:sig-odisha-midday-outdoor-work-2026/CS-C-000212",
+   "record": "signals:sig-odisha-midday-outdoor-work-2026",
+   "concept": "CS-C-000212",
+   "field": "stage",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/site/signals.json",
+     "locator": "signals[id=sig-odisha-midday-outdoor-work-2026] stage=\"adopted\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "signals"
+  },
+  {
+   "id": "assignment:signals:sig-ph-sec-sustainability-2025/CS-C-000212",
+   "record": "signals:sig-ph-sec-sustainability-2025",
+   "concept": "CS-C-000212",
+   "field": "stage",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/site/signals.json",
+     "locator": "signals[id=sig-ph-sec-sustainability-2025] stage=\"adopted\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "signals"
+  },
+  {
+   "id": "assignment:signals:sig-philippines-heat-stress-advisories-2026/CS-C-000212",
+   "record": "signals:sig-philippines-heat-stress-advisories-2026",
+   "concept": "CS-C-000212",
+   "field": "stage",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/site/signals.json",
+     "locator": "signals[id=sig-philippines-heat-stress-advisories-2026] stage=\"adopted\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "signals"
+  },
+  {
+   "id": "assignment:signals:sig-sebi-brsr-core-value-chain-2025/CS-C-000212",
+   "record": "signals:sig-sebi-brsr-core-value-chain-2025",
+   "concept": "CS-C-000212",
+   "field": "stage",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/site/signals.json",
+     "locator": "signals[id=sig-sebi-brsr-core-value-chain-2025] stage=\"adopted\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "signals"
+  },
+  {
+   "id": "assignment:signals:sig-singapore-climate-reporting-timelines-2025/CS-C-000212",
+   "record": "signals:sig-singapore-climate-reporting-timelines-2025",
+   "concept": "CS-C-000212",
+   "field": "stage",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/site/signals.json",
+     "locator": "signals[id=sig-singapore-climate-reporting-timelines-2025] stage=\"adopted\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "signals"
+  },
+  {
+   "id": "assignment:signals:sig-singapore-mandatory-heat-measures-2026/CS-C-000212",
+   "record": "signals:sig-singapore-mandatory-heat-measures-2026",
+   "concept": "CS-C-000212",
+   "field": "stage",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/site/signals.json",
+     "locator": "signals[id=sig-singapore-mandatory-heat-measures-2026] stage=\"adopted\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "signals"
+  },
+  {
+   "id": "assignment:signals:sig-sri-lanka-ac-test-lab-2024/CS-C-000214",
+   "record": "signals:sig-sri-lanka-ac-test-lab-2024",
+   "concept": "CS-C-000214",
+   "field": "stage",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/site/signals.json",
+     "locator": "signals[id=sig-sri-lanka-ac-test-lab-2024] stage=\"delivered\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "signals"
+  },
+  {
+   "id": "assignment:signals:sig-tamil-nadu-heat-resilience-centre/CS-C-000210",
+   "record": "signals:sig-tamil-nadu-heat-resilience-centre",
+   "concept": "CS-C-000210",
+   "field": "stage",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/site/signals.json",
+     "locator": "signals[id=sig-tamil-nadu-heat-resilience-centre] stage=\"announced\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "signals"
+  },
+  {
+   "id": "assignment:signals:sig-thailand-label-no5-merged-2026/CS-C-000212",
+   "record": "signals:sig-thailand-label-no5-merged-2026",
+   "concept": "CS-C-000212",
+   "field": "stage",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/site/signals.json",
+     "locator": "signals[id=sig-thailand-label-no5-merged-2026] stage=\"adopted\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "signals"
+  },
+  {
+   "id": "assignment:signals:sig-uk-climate-security-five-eyes-2026/CS-C-000210",
+   "record": "signals:sig-uk-climate-security-five-eyes-2026",
+   "concept": "CS-C-000210",
+   "field": "stage",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/site/signals.json",
+     "locator": "signals[id=sig-uk-climate-security-five-eyes-2026] stage=\"announced\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "signals"
+  },
+  {
+   "id": "assignment:signals:sig-vn-cooling-plan-2025/CS-C-000210",
+   "record": "signals:sig-vn-cooling-plan-2025",
+   "concept": "CS-C-000210",
+   "field": "stage",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/site/signals.json",
+     "locator": "signals[id=sig-vn-cooling-plan-2025] stage=\"announced\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "signals"
+  },
+  {
+   "id": "assignment:signals:sig-who-el-nino-response-2026/CS-C-000212",
+   "record": "signals:sig-who-el-nino-response-2026",
+   "concept": "CS-C-000212",
+   "field": "stage",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/site/signals.json",
+     "locator": "signals[id=sig-who-el-nino-response-2026] stage=\"adopted\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "signals"
+  }
+ ]
+}

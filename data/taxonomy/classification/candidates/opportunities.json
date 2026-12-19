@@ -1,0 +1,97 @@
+{
+ "collection": "opportunities",
+ "version": "0.1.0",
+ "note": "Inferred tags: unapproved suggestions for a person to read. Never counted as support and never in a public artefact.",
+ "assignments": [
+  {
+   "id": "assignment:opportunities:opp-c40-mumbai-heat-health-2026/CS-C-000124",
+   "record": "opportunities:opp-c40-mumbai-heat-health-2026",
+   "concept": "CS-C-000124",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'cooling centre'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/funding/opportunities.json",
+     "locator": "records[id=opp-c40-mumbai-heat-health-2026] title=\"cooling centre\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "opportunities"
+  },
+  {
+   "id": "assignment:opportunities:opp-undp-brc-women-heat-2026/CS-C-000050",
+   "record": "opportunities:opp-undp-brc-women-heat-2026",
+   "concept": "CS-C-000050",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'informal workers'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/funding/opportunities.json",
+     "locator": "records[id=opp-undp-brc-women-heat-2026] title=\"informal workers\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "opportunities"
+  },
+  {
+   "id": "assignment:opportunities:opp-undp-brc-women-heat-2026/CS-C-000056",
+   "record": "opportunities:opp-undp-brc-women-heat-2026",
+   "concept": "CS-C-000056",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'women'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/funding/opportunities.json",
+     "locator": "records[id=opp-undp-brc-women-heat-2026] title=\"women\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "opportunities"
+  },
+  {
+   "id": "assignment:opportunities:opp-undp-brc-women-heat-2026/CS-C-000091",
+   "record": "opportunities:opp-undp-brc-women-heat-2026",
+   "concept": "CS-C-000091",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'urban governance'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/funding/opportunities.json",
+     "locator": "records[id=opp-undp-brc-women-heat-2026] title=\"urban governance\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "opportunities"
+  },
+  {
+   "id": "assignment:opportunities:opp-unicef-climate-health-2026/CS-C-000044",
+   "record": "opportunities:opp-unicef-climate-health-2026",
+   "concept": "CS-C-000044",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'children'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/funding/opportunities.json",
+     "locator": "records[id=opp-unicef-climate-health-2026] title=\"children\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "opportunities"
+  }
+ ]
+}

@@ -1,0 +1,3979 @@
+{
+ "collection": "solutions",
+ "version": "0.1.0",
+ "note": "Inferred tags: unapproved suggestions for a person to read. Never counted as support and never in a public artefact.",
+ "assignments": [
+  {
+   "id": "assignment:solutions:active_bldc_ceiling_fan/CS-C-000035",
+   "record": "solutions:active_bldc_ceiling_fan",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/active_solutions.json",
+     "locator": "active_solutions[id=active_bldc_ceiling_fan] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:active_cooled_worker_rest_shelter/CS-C-000035",
+   "record": "solutions:active_cooled_worker_rest_shelter",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/active_solutions.json",
+     "locator": "active_solutions[id=active_cooled_worker_rest_shelter] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:active_cooled_worker_rest_shelter/CS-C-000042",
+   "record": "solutions:active_cooled_worker_rest_shelter",
+   "concept": "CS-C-000042",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/active_solutions.json",
+     "locator": "active_solutions[id=active_cooled_worker_rest_shelter] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:active_dc_table_pedestal_fan/CS-C-000035",
+   "record": "solutions:active_dc_table_pedestal_fan",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/active_solutions.json",
+     "locator": "active_solutions[id=active_dc_table_pedestal_fan] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:active_decoupled_latent_sensible_cooling/CS-C-000035",
+   "record": "solutions:active_decoupled_latent_sensible_cooling",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/active_solutions.json",
+     "locator": "active_solutions[id=active_decoupled_latent_sensible_cooling] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:active_decoupled_latent_sensible_cooling/CS-C-000042",
+   "record": "solutions:active_decoupled_latent_sensible_cooling",
+   "concept": "CS-C-000042",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/active_solutions.json",
+     "locator": "active_solutions[id=active_decoupled_latent_sensible_cooling] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:active_direct_evaporative_cooler/CS-C-000035",
+   "record": "solutions:active_direct_evaporative_cooler",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/active_solutions.json",
+     "locator": "active_solutions[id=active_direct_evaporative_cooler] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:active_direct_evaporative_cooler/CS-C-000042",
+   "record": "solutions:active_direct_evaporative_cooler",
+   "concept": "CS-C-000042",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/active_solutions.json",
+     "locator": "active_solutions[id=active_direct_evaporative_cooler] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:active_efficient_inverter_room_ac/CS-C-000035",
+   "record": "solutions:active_efficient_inverter_room_ac",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/active_solutions.json",
+     "locator": "active_solutions[id=active_efficient_inverter_room_ac] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:active_efficient_inverter_room_ac/CS-C-000042",
+   "record": "solutions:active_efficient_inverter_room_ac",
+   "concept": "CS-C-000042",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/active_solutions.json",
+     "locator": "active_solutions[id=active_efficient_inverter_room_ac] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:active_fan_assisted_ac_control/CS-C-000035",
+   "record": "solutions:active_fan_assisted_ac_control",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/active_solutions.json",
+     "locator": "active_solutions[id=active_fan_assisted_ac_control] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:active_indirect_evaporative_cooler/CS-C-000035",
+   "record": "solutions:active_indirect_evaporative_cooler",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/active_solutions.json",
+     "locator": "active_solutions[id=active_indirect_evaporative_cooler] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:active_indirect_evaporative_cooler/CS-C-000042",
+   "record": "solutions:active_indirect_evaporative_cooler",
+   "concept": "CS-C-000042",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/active_solutions.json",
+     "locator": "active_solutions[id=active_indirect_evaporative_cooler] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:active_public_cooling_centre/CS-C-000035",
+   "record": "solutions:active_public_cooling_centre",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/active_solutions.json",
+     "locator": "active_solutions[id=active_public_cooling_centre] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:active_pv_powered_ac/CS-C-000117",
+   "record": "solutions:active_pv_powered_ac",
+   "concept": "CS-C-000117",
+   "field": "family",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: district cooling, solar supply and cold storage sit together",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/active_solutions.json",
+     "locator": "active_solutions[id=active_pv_powered_ac] family=\"Shared cooling infrastructure, solar supply, storage and service delivery\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:active_pv_powered_ac/CS-C-000233",
+   "record": "solutions:active_pv_powered_ac",
+   "concept": "CS-C-000233",
+   "field": "family",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: district cooling, solar supply and cold storage sit together",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/active_solutions.json",
+     "locator": "active_solutions[id=active_pv_powered_ac] family=\"Shared cooling infrastructure, solar supply, storage and service delivery\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:active_solar_community_cold_room/CS-C-000035",
+   "record": "solutions:active_solar_community_cold_room",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/active_solutions.json",
+     "locator": "active_solutions[id=active_solar_community_cold_room] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:active_solar_community_cold_room/CS-C-000042",
+   "record": "solutions:active_solar_community_cold_room",
+   "concept": "CS-C-000042",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/active_solutions.json",
+     "locator": "active_solutions[id=active_solar_community_cold_room] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:active_solar_community_cold_room/CS-C-000233",
+   "record": "solutions:active_solar_community_cold_room",
+   "concept": "CS-C-000233",
+   "field": "family",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: cold rooms sit beside power systems in this family",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/active_solutions.json",
+     "locator": "active_solutions[id=active_solar_community_cold_room] family=\"Cold chains and resilient energy systems\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:active_solar_direct_vaccine_fridge/CS-C-000233",
+   "record": "solutions:active_solar_direct_vaccine_fridge",
+   "concept": "CS-C-000233",
+   "field": "family",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: cold rooms sit beside power systems in this family",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/active_solutions.json",
+     "locator": "active_solutions[id=active_solar_direct_vaccine_fridge] family=\"Cold chains and resilient energy systems\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:active_solar_thermal_absorption/CS-C-000117",
+   "record": "solutions:active_solar_thermal_absorption",
+   "concept": "CS-C-000117",
+   "field": "family",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: district cooling, solar supply and cold storage sit together",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/active_solutions.json",
+     "locator": "active_solutions[id=active_solar_thermal_absorption] family=\"Shared cooling infrastructure, solar supply, storage and service delivery\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:active_solar_thermal_absorption/CS-C-000233",
+   "record": "solutions:active_solar_thermal_absorption",
+   "concept": "CS-C-000233",
+   "field": "family",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: district cooling, solar supply and cold storage sit together",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/active_solutions.json",
+     "locator": "active_solutions[id=active_solar_thermal_absorption] family=\"Shared cooling infrastructure, solar supply, storage and service delivery\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:nonphysical_basis_risk_fallback/CS-C-000126",
+   "record": "solutions:nonphysical_basis_risk_fallback",
+   "concept": "CS-C-000126",
+   "field": "family",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: the Money family holds budgets as well as protection",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/policy_and_finance_solutions.json",
+     "locator": "policy_and_finance_solutions[id=nonphysical_basis_risk_fallback] family=\"Money\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:nonphysical_community_heat_education/CS-C-000034",
+   "record": "solutions:nonphysical_community_heat_education",
+   "concept": "CS-C-000034",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/policy_and_finance_solutions.json",
+     "locator": "policy_and_finance_solutions[id=nonphysical_community_heat_education] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:nonphysical_community_heat_education/CS-C-000035",
+   "record": "solutions:nonphysical_community_heat_education",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/policy_and_finance_solutions.json",
+     "locator": "policy_and_finance_solutions[id=nonphysical_community_heat_education] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:nonphysical_community_heat_education/CS-C-000042",
+   "record": "solutions:nonphysical_community_heat_education",
+   "concept": "CS-C-000042",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/policy_and_finance_solutions.json",
+     "locator": "policy_and_finance_solutions[id=nonphysical_community_heat_education] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:nonphysical_community_heat_education/CS-C-000088",
+   "record": "solutions:nonphysical_community_heat_education",
+   "concept": "CS-C-000088",
+   "field": "name",
+   "method": "inferred",
+   "reason": "label match in name: 'education'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/policy_and_finance_solutions.json",
+     "locator": "policy_and_finance_solutions[id=nonphysical_community_heat_education] name=\"education\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:nonphysical_community_maintenance/CS-C-000034",
+   "record": "solutions:nonphysical_community_maintenance",
+   "concept": "CS-C-000034",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/policy_and_finance_solutions.json",
+     "locator": "policy_and_finance_solutions[id=nonphysical_community_maintenance] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:nonphysical_community_maintenance/CS-C-000035",
+   "record": "solutions:nonphysical_community_maintenance",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/policy_and_finance_solutions.json",
+     "locator": "policy_and_finance_solutions[id=nonphysical_community_maintenance] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:nonphysical_community_maintenance/CS-C-000042",
+   "record": "solutions:nonphysical_community_maintenance",
+   "concept": "CS-C-000042",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/policy_and_finance_solutions.json",
+     "locator": "policy_and_finance_solutions[id=nonphysical_community_maintenance] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:nonphysical_dedicated_heat_budgets/CS-C-000126",
+   "record": "solutions:nonphysical_dedicated_heat_budgets",
+   "concept": "CS-C-000126",
+   "field": "family",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: the Money family holds budgets as well as protection",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/policy_and_finance_solutions.json",
+     "locator": "policy_and_finance_solutions[id=nonphysical_dedicated_heat_budgets] family=\"Money\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:nonphysical_disability_access/CS-C-000034",
+   "record": "solutions:nonphysical_disability_access",
+   "concept": "CS-C-000034",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/policy_and_finance_solutions.json",
+     "locator": "policy_and_finance_solutions[id=nonphysical_disability_access] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:nonphysical_disability_access/CS-C-000035",
+   "record": "solutions:nonphysical_disability_access",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/policy_and_finance_solutions.json",
+     "locator": "policy_and_finance_solutions[id=nonphysical_disability_access] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:nonphysical_disability_access/CS-C-000042",
+   "record": "solutions:nonphysical_disability_access",
+   "concept": "CS-C-000042",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/policy_and_finance_solutions.json",
+     "locator": "policy_and_finance_solutions[id=nonphysical_disability_access] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:nonphysical_disaster_law_fund_access/CS-C-000126",
+   "record": "solutions:nonphysical_disaster_law_fund_access",
+   "concept": "CS-C-000126",
+   "field": "family",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: the Money family holds budgets as well as protection",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/policy_and_finance_solutions.json",
+     "locator": "policy_and_finance_solutions[id=nonphysical_disaster_law_fund_access] family=\"Money\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:nonphysical_excess_mortality/CS-C-000072",
+   "record": "solutions:nonphysical_excess_mortality",
+   "concept": "CS-C-000072",
+   "field": "name",
+   "method": "inferred",
+   "reason": "label match in name: 'mortality'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/policy_and_finance_solutions.json",
+     "locator": "policy_and_finance_solutions[id=nonphysical_excess_mortality] name=\"mortality\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:nonphysical_forecast_based_finance/CS-C-000034",
+   "record": "solutions:nonphysical_forecast_based_finance",
+   "concept": "CS-C-000034",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/policy_and_finance_solutions.json",
+     "locator": "policy_and_finance_solutions[id=nonphysical_forecast_based_finance] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:nonphysical_forecast_based_finance/CS-C-000035",
+   "record": "solutions:nonphysical_forecast_based_finance",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/policy_and_finance_solutions.json",
+     "locator": "policy_and_finance_solutions[id=nonphysical_forecast_based_finance] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:nonphysical_forecast_based_finance/CS-C-000042",
+   "record": "solutions:nonphysical_forecast_based_finance",
+   "concept": "CS-C-000042",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/policy_and_finance_solutions.json",
+     "locator": "policy_and_finance_solutions[id=nonphysical_forecast_based_finance] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:nonphysical_forecast_based_finance/CS-C-000126",
+   "record": "solutions:nonphysical_forecast_based_finance",
+   "concept": "CS-C-000126",
+   "field": "family",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: the Money family holds budgets as well as protection",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/policy_and_finance_solutions.json",
+     "locator": "policy_and_finance_solutions[id=nonphysical_forecast_based_finance] family=\"Money\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:nonphysical_forecast_based_finance/CS-C-000136",
+   "record": "solutions:nonphysical_forecast_based_finance",
+   "concept": "CS-C-000136",
+   "field": "name",
+   "method": "inferred",
+   "reason": "label match in name: 'anticipatory action'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/policy_and_finance_solutions.json",
+     "locator": "policy_and_finance_solutions[id=nonphysical_forecast_based_finance] name=\"anticipatory action\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:nonphysical_heat_action_plan/CS-C-000034",
+   "record": "solutions:nonphysical_heat_action_plan",
+   "concept": "CS-C-000034",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/policy_and_finance_solutions.json",
+     "locator": "policy_and_finance_solutions[id=nonphysical_heat_action_plan] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:nonphysical_heat_action_plan/CS-C-000035",
+   "record": "solutions:nonphysical_heat_action_plan",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/policy_and_finance_solutions.json",
+     "locator": "policy_and_finance_solutions[id=nonphysical_heat_action_plan] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:nonphysical_heat_action_plan/CS-C-000042",
+   "record": "solutions:nonphysical_heat_action_plan",
+   "concept": "CS-C-000042",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/policy_and_finance_solutions.json",
+     "locator": "policy_and_finance_solutions[id=nonphysical_heat_action_plan] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:nonphysical_heat_action_plan/CS-C-000121",
+   "record": "solutions:nonphysical_heat_action_plan",
+   "concept": "CS-C-000121",
+   "field": "family",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: plans and warnings sit together",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/policy_and_finance_solutions.json",
+     "locator": "policy_and_finance_solutions[id=nonphysical_heat_action_plan] family=\"Plans and warnings\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:nonphysical_heat_action_plan/CS-C-000131",
+   "record": "solutions:nonphysical_heat_action_plan",
+   "concept": "CS-C-000131",
+   "field": "family",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: plans and warnings sit together",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/policy_and_finance_solutions.json",
+     "locator": "policy_and_finance_solutions[id=nonphysical_heat_action_plan] family=\"Plans and warnings\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:nonphysical_heat_coordinator/CS-C-000121",
+   "record": "solutions:nonphysical_heat_coordinator",
+   "concept": "CS-C-000121",
+   "field": "family",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: plans and warnings sit together",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/policy_and_finance_solutions.json",
+     "locator": "policy_and_finance_solutions[id=nonphysical_heat_coordinator] family=\"Plans and warnings\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:nonphysical_heat_coordinator/CS-C-000131",
+   "record": "solutions:nonphysical_heat_coordinator",
+   "concept": "CS-C-000131",
+   "field": "family",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: plans and warnings sit together",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/policy_and_finance_solutions.json",
+     "locator": "policy_and_finance_solutions[id=nonphysical_heat_coordinator] family=\"Plans and warnings\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:nonphysical_heat_smart_lending/CS-C-000126",
+   "record": "solutions:nonphysical_heat_smart_lending",
+   "concept": "CS-C-000126",
+   "field": "family",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: the Money family holds budgets as well as protection",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/policy_and_finance_solutions.json",
+     "locator": "policy_and_finance_solutions[id=nonphysical_heat_smart_lending] family=\"Money\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:nonphysical_impact_based_warning/CS-C-000121",
+   "record": "solutions:nonphysical_impact_based_warning",
+   "concept": "CS-C-000121",
+   "field": "family",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: plans and warnings sit together",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/policy_and_finance_solutions.json",
+     "locator": "policy_and_finance_solutions[id=nonphysical_impact_based_warning] family=\"Plans and warnings\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:nonphysical_impact_based_warning/CS-C-000131",
+   "record": "solutions:nonphysical_impact_based_warning",
+   "concept": "CS-C-000131",
+   "field": "family",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: plans and warnings sit together",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/policy_and_finance_solutions.json",
+     "locator": "policy_and_finance_solutions[id=nonphysical_impact_based_warning] family=\"Plans and warnings\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:nonphysical_independent_service_audit/CS-C-000034",
+   "record": "solutions:nonphysical_independent_service_audit",
+   "concept": "CS-C-000034",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/policy_and_finance_solutions.json",
+     "locator": "policy_and_finance_solutions[id=nonphysical_independent_service_audit] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:nonphysical_independent_service_audit/CS-C-000035",
+   "record": "solutions:nonphysical_independent_service_audit",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/policy_and_finance_solutions.json",
+     "locator": "policy_and_finance_solutions[id=nonphysical_independent_service_audit] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:nonphysical_independent_service_audit/CS-C-000042",
+   "record": "solutions:nonphysical_independent_service_audit",
+   "concept": "CS-C-000042",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/policy_and_finance_solutions.json",
+     "locator": "policy_and_finance_solutions[id=nonphysical_independent_service_audit] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:nonphysical_independent_service_audit/CS-C-000121",
+   "record": "solutions:nonphysical_independent_service_audit",
+   "concept": "CS-C-000121",
+   "field": "family",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: plans and warnings sit together",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/policy_and_finance_solutions.json",
+     "locator": "policy_and_finance_solutions[id=nonphysical_independent_service_audit] family=\"Plans and warnings\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:nonphysical_independent_service_audit/CS-C-000131",
+   "record": "solutions:nonphysical_independent_service_audit",
+   "concept": "CS-C-000131",
+   "field": "family",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: plans and warnings sit together",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/policy_and_finance_solutions.json",
+     "locator": "policy_and_finance_solutions[id=nonphysical_independent_service_audit] family=\"Plans and warnings\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:nonphysical_multilingual_migrant_access/CS-C-000034",
+   "record": "solutions:nonphysical_multilingual_migrant_access",
+   "concept": "CS-C-000034",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/policy_and_finance_solutions.json",
+     "locator": "policy_and_finance_solutions[id=nonphysical_multilingual_migrant_access] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:nonphysical_multilingual_migrant_access/CS-C-000035",
+   "record": "solutions:nonphysical_multilingual_migrant_access",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/policy_and_finance_solutions.json",
+     "locator": "policy_and_finance_solutions[id=nonphysical_multilingual_migrant_access] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:nonphysical_multilingual_migrant_access/CS-C-000042",
+   "record": "solutions:nonphysical_multilingual_migrant_access",
+   "concept": "CS-C-000042",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/policy_and_finance_solutions.json",
+     "locator": "policy_and_finance_solutions[id=nonphysical_multilingual_migrant_access] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:nonphysical_multilingual_migrant_access/CS-C-000053",
+   "record": "solutions:nonphysical_multilingual_migrant_access",
+   "concept": "CS-C-000053",
+   "field": "name",
+   "method": "inferred",
+   "reason": "label match in name: 'migrant workers'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/policy_and_finance_solutions.json",
+     "locator": "policy_and_finance_solutions[id=nonphysical_multilingual_migrant_access] name=\"migrant workers\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:nonphysical_night_outreach/CS-C-000034",
+   "record": "solutions:nonphysical_night_outreach",
+   "concept": "CS-C-000034",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/policy_and_finance_solutions.json",
+     "locator": "policy_and_finance_solutions[id=nonphysical_night_outreach] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:nonphysical_night_outreach/CS-C-000035",
+   "record": "solutions:nonphysical_night_outreach",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/policy_and_finance_solutions.json",
+     "locator": "policy_and_finance_solutions[id=nonphysical_night_outreach] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:nonphysical_night_outreach/CS-C-000042",
+   "record": "solutions:nonphysical_night_outreach",
+   "concept": "CS-C-000042",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/policy_and_finance_solutions.json",
+     "locator": "policy_and_finance_solutions[id=nonphysical_night_outreach] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:nonphysical_noninsurance_cash/CS-C-000126",
+   "record": "solutions:nonphysical_noninsurance_cash",
+   "concept": "CS-C-000126",
+   "field": "family",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: the Money family holds budgets as well as protection",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/policy_and_finance_solutions.json",
+     "locator": "policy_and_finance_solutions[id=nonphysical_noninsurance_cash] family=\"Money\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:nonphysical_offline_warning/CS-C-000034",
+   "record": "solutions:nonphysical_offline_warning",
+   "concept": "CS-C-000034",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/policy_and_finance_solutions.json",
+     "locator": "policy_and_finance_solutions[id=nonphysical_offline_warning] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:nonphysical_offline_warning/CS-C-000035",
+   "record": "solutions:nonphysical_offline_warning",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/policy_and_finance_solutions.json",
+     "locator": "policy_and_finance_solutions[id=nonphysical_offline_warning] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:nonphysical_offline_warning/CS-C-000042",
+   "record": "solutions:nonphysical_offline_warning",
+   "concept": "CS-C-000042",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/policy_and_finance_solutions.json",
+     "locator": "policy_and_finance_solutions[id=nonphysical_offline_warning] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:nonphysical_offline_warning/CS-C-000121",
+   "record": "solutions:nonphysical_offline_warning",
+   "concept": "CS-C-000121",
+   "field": "family",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: plans and warnings sit together",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/policy_and_finance_solutions.json",
+     "locator": "policy_and_finance_solutions[id=nonphysical_offline_warning] family=\"Plans and warnings\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:nonphysical_offline_warning/CS-C-000131",
+   "record": "solutions:nonphysical_offline_warning",
+   "concept": "CS-C-000131",
+   "field": "family",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: plans and warnings sit together",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/policy_and_finance_solutions.json",
+     "locator": "policy_and_finance_solutions[id=nonphysical_offline_warning] family=\"Plans and warnings\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:nonphysical_paid_recovery/CS-C-000112",
+   "record": "solutions:nonphysical_paid_recovery",
+   "concept": "CS-C-000112",
+   "field": "name",
+   "method": "inferred",
+   "reason": "label match in name: 'shade'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/policy_and_finance_solutions.json",
+     "locator": "policy_and_finance_solutions[id=nonphysical_paid_recovery] name=\"shade\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:nonphysical_paid_recovery/CS-C-000119",
+   "record": "solutions:nonphysical_paid_recovery",
+   "concept": "CS-C-000119",
+   "field": "name",
+   "method": "inferred",
+   "reason": "label match in name: 'paid rest'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/policy_and_finance_solutions.json",
+     "locator": "policy_and_finance_solutions[id=nonphysical_paid_recovery] name=\"paid rest\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:nonphysical_parametric_heat_insurance/CS-C-000126",
+   "record": "solutions:nonphysical_parametric_heat_insurance",
+   "concept": "CS-C-000126",
+   "field": "family",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: the Money family holds budgets as well as protection",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/policy_and_finance_solutions.json",
+     "locator": "policy_and_finance_solutions[id=nonphysical_parametric_heat_insurance] family=\"Money\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:nonphysical_pooled_risk_finance/CS-C-000126",
+   "record": "solutions:nonphysical_pooled_risk_finance",
+   "concept": "CS-C-000126",
+   "field": "family",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: the Money family holds budgets as well as protection",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/policy_and_finance_solutions.json",
+     "locator": "policy_and_finance_solutions[id=nonphysical_pooled_risk_finance] family=\"Money\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:nonphysical_premium_support/CS-C-000126",
+   "record": "solutions:nonphysical_premium_support",
+   "concept": "CS-C-000126",
+   "field": "family",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: the Money family holds budgets as well as protection",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/policy_and_finance_solutions.json",
+     "locator": "policy_and_finance_solutions[id=nonphysical_premium_support] family=\"Money\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:nonphysical_readiness_drills/CS-C-000121",
+   "record": "solutions:nonphysical_readiness_drills",
+   "concept": "CS-C-000121",
+   "field": "family",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: plans and warnings sit together",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/policy_and_finance_solutions.json",
+     "locator": "policy_and_finance_solutions[id=nonphysical_readiness_drills] family=\"Plans and warnings\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:nonphysical_readiness_drills/CS-C-000131",
+   "record": "solutions:nonphysical_readiness_drills",
+   "concept": "CS-C-000131",
+   "field": "family",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: plans and warnings sit together",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/policy_and_finance_solutions.json",
+     "locator": "policy_and_finance_solutions[id=nonphysical_readiness_drills] family=\"Plans and warnings\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:nonphysical_service_procurement/CS-C-000034",
+   "record": "solutions:nonphysical_service_procurement",
+   "concept": "CS-C-000034",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/policy_and_finance_solutions.json",
+     "locator": "policy_and_finance_solutions[id=nonphysical_service_procurement] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:nonphysical_service_procurement/CS-C-000035",
+   "record": "solutions:nonphysical_service_procurement",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/policy_and_finance_solutions.json",
+     "locator": "policy_and_finance_solutions[id=nonphysical_service_procurement] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:nonphysical_service_procurement/CS-C-000042",
+   "record": "solutions:nonphysical_service_procurement",
+   "concept": "CS-C-000042",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/policy_and_finance_solutions.json",
+     "locator": "policy_and_finance_solutions[id=nonphysical_service_procurement] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:nonphysical_shock_responsive_social_protection/CS-C-000126",
+   "record": "solutions:nonphysical_shock_responsive_social_protection",
+   "concept": "CS-C-000126",
+   "field": "family",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: the Money family holds budgets as well as protection",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/policy_and_finance_solutions.json",
+     "locator": "policy_and_finance_solutions[id=nonphysical_shock_responsive_social_protection] family=\"Money\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:nonphysical_vulnerability_targeting/CS-C-000121",
+   "record": "solutions:nonphysical_vulnerability_targeting",
+   "concept": "CS-C-000121",
+   "field": "family",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: plans and warnings sit together",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/policy_and_finance_solutions.json",
+     "locator": "policy_and_finance_solutions[id=nonphysical_vulnerability_targeting] family=\"Plans and warnings\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:nonphysical_vulnerability_targeting/CS-C-000131",
+   "record": "solutions:nonphysical_vulnerability_targeting",
+   "concept": "CS-C-000131",
+   "field": "family",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: plans and warnings sit together",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/policy_and_finance_solutions.json",
+     "locator": "policy_and_finance_solutions[id=nonphysical_vulnerability_targeting] family=\"Plans and warnings\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:nonphysical_women_led_codesign/CS-C-000034",
+   "record": "solutions:nonphysical_women_led_codesign",
+   "concept": "CS-C-000034",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/policy_and_finance_solutions.json",
+     "locator": "policy_and_finance_solutions[id=nonphysical_women_led_codesign] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:nonphysical_women_led_codesign/CS-C-000035",
+   "record": "solutions:nonphysical_women_led_codesign",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/policy_and_finance_solutions.json",
+     "locator": "policy_and_finance_solutions[id=nonphysical_women_led_codesign] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:nonphysical_women_led_codesign/CS-C-000042",
+   "record": "solutions:nonphysical_women_led_codesign",
+   "concept": "CS-C-000042",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/policy_and_finance_solutions.json",
+     "locator": "policy_and_finance_solutions[id=nonphysical_women_led_codesign] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:nonphysical_women_led_codesign/CS-C-000056",
+   "record": "solutions:nonphysical_women_led_codesign",
+   "concept": "CS-C-000056",
+   "field": "name",
+   "method": "inferred",
+   "reason": "label match in name: 'women'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/policy_and_finance_solutions.json",
+     "locator": "policy_and_finance_solutions[id=nonphysical_women_led_codesign] name=\"women\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:passive_bluegreen_corridors/CS-C-000035",
+   "record": "solutions:passive_bluegreen_corridors",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_bluegreen_corridors] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:passive_bluegreen_corridors/CS-C-000042",
+   "record": "solutions:passive_bluegreen_corridors",
+   "concept": "CS-C-000042",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_bluegreen_corridors] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:passive_bluegreen_corridors/CS-C-000110",
+   "record": "solutions:passive_bluegreen_corridors",
+   "concept": "CS-C-000110",
+   "field": "family",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a family that holds trees, shade and street design together",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_bluegreen_corridors] family=\"Urban scale and public space\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:passive_bluegreen_corridors/CS-C-000111",
+   "record": "solutions:passive_bluegreen_corridors",
+   "concept": "CS-C-000111",
+   "field": "family",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a family that holds trees, shade and street design together",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_bluegreen_corridors] family=\"Urban scale and public space\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:passive_bluegreen_corridors/CS-C-000112",
+   "record": "solutions:passive_bluegreen_corridors",
+   "concept": "CS-C-000112",
+   "field": "family",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a family that holds trees, shade and street design together",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_bluegreen_corridors] family=\"Urban scale and public space\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:passive_brick_evaporative_chamber/CS-C-000035",
+   "record": "solutions:passive_brick_evaporative_chamber",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_brick_evaporative_chamber] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:passive_brick_evaporative_chamber/CS-C-000042",
+   "record": "solutions:passive_brick_evaporative_chamber",
+   "concept": "CS-C-000042",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_brick_evaporative_chamber] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:passive_brick_evaporative_chamber/CS-C-000111",
+   "record": "solutions:passive_brick_evaporative_chamber",
+   "concept": "CS-C-000111",
+   "field": "family",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: vernacular buildings and evaporative devices sit together",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_brick_evaporative_chamber] family=\"evaporative and vernacular\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:passive_brick_evaporative_chamber/CS-C-000222",
+   "record": "solutions:passive_brick_evaporative_chamber",
+   "concept": "CS-C-000222",
+   "field": "places",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: COOL_PLACES 'Greening where water is short' describes water scarcity, which may or may not be a dry climate",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_brick_evaporative_chamber] places=\"dry\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:passive_clay_pot_produce/CS-C-000035",
+   "record": "solutions:passive_clay_pot_produce",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_clay_pot_produce] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:passive_clay_pot_produce/CS-C-000042",
+   "record": "solutions:passive_clay_pot_produce",
+   "concept": "CS-C-000042",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_clay_pot_produce] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:passive_clay_pot_produce/CS-C-000111",
+   "record": "solutions:passive_clay_pot_produce",
+   "concept": "CS-C-000111",
+   "field": "family",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: vernacular buildings and evaporative devices sit together",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_clay_pot_produce] family=\"evaporative and vernacular\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:passive_clay_pot_produce/CS-C-000222",
+   "record": "solutions:passive_clay_pot_produce",
+   "concept": "CS-C-000222",
+   "field": "places",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: COOL_PLACES 'Greening where water is short' describes water scarcity, which may or may not be a dry climate",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_clay_pot_produce] places=\"dry\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:passive_compressed_earth_envelope/CS-C-000222",
+   "record": "solutions:passive_compressed_earth_envelope",
+   "concept": "CS-C-000222",
+   "field": "places",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: COOL_PLACES 'Greening where water is short' describes water scarcity, which may or may not be a dry climate",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_compressed_earth_envelope] places=\"dry\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:passive_cool_roof_coating/CS-C-000035",
+   "record": "solutions:passive_cool_roof_coating",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_cool_roof_coating] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:passive_cool_roof_coating/CS-C-000042",
+   "record": "solutions:passive_cool_roof_coating",
+   "concept": "CS-C-000042",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_cool_roof_coating] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:passive_cool_roof_coating/CS-C-000113",
+   "record": "solutions:passive_cool_roof_coating",
+   "concept": "CS-C-000113",
+   "field": "name",
+   "method": "inferred",
+   "reason": "label match in name: 'reflective roof'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_cool_roof_coating] name=\"reflective roof\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:passive_cool_roof_membrane/CS-C-000035",
+   "record": "solutions:passive_cool_roof_membrane",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_cool_roof_membrane] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:passive_cool_roof_membrane/CS-C-000042",
+   "record": "solutions:passive_cool_roof_membrane",
+   "concept": "CS-C-000042",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_cool_roof_membrane] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:passive_crop_agroforestry/CS-C-000112",
+   "record": "solutions:passive_crop_agroforestry",
+   "concept": "CS-C-000112",
+   "field": "name",
+   "method": "inferred",
+   "reason": "label match in name: 'shade'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_crop_agroforestry] name=\"shade\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:passive_crop_agroforestry/CS-C-000222",
+   "record": "solutions:passive_crop_agroforestry",
+   "concept": "CS-C-000222",
+   "field": "places",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: COOL_PLACES 'Greening where water is short' describes water scarcity, which may or may not be a dry climate",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_crop_agroforestry] places=\"dry\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:passive_crop_shade_nets/CS-C-000112",
+   "record": "solutions:passive_crop_shade_nets",
+   "concept": "CS-C-000112",
+   "field": "name",
+   "method": "inferred",
+   "reason": "label match in name: 'shade'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_crop_shade_nets] name=\"shade\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:passive_crop_shade_nets/CS-C-000222",
+   "record": "solutions:passive_crop_shade_nets",
+   "concept": "CS-C-000222",
+   "field": "places",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: COOL_PLACES 'Greening where water is short' describes water scarcity, which may or may not be a dry climate",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_crop_shade_nets] places=\"dry\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:passive_cross_ventilation/CS-C-000099",
+   "record": "solutions:passive_cross_ventilation",
+   "concept": "CS-C-000099",
+   "field": "name",
+   "method": "inferred",
+   "reason": "label match in name: 'ventilation'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_cross_ventilation] name=\"ventilation\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:passive_external_awnings/CS-C-000035",
+   "record": "solutions:passive_external_awnings",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_external_awnings] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:passive_false_ceiling/CS-C-000035",
+   "record": "solutions:passive_false_ceiling",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_false_ceiling] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:passive_false_ceiling/CS-C-000042",
+   "record": "solutions:passive_false_ceiling",
+   "concept": "CS-C-000042",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_false_ceiling] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:passive_green_roof/CS-C-000035",
+   "record": "solutions:passive_green_roof",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_green_roof] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:passive_green_roof/CS-C-000042",
+   "record": "solutions:passive_green_roof",
+   "concept": "CS-C-000042",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_green_roof] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:passive_green_roof/CS-C-000222",
+   "record": "solutions:passive_green_roof",
+   "concept": "CS-C-000222",
+   "field": "places",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: COOL_PLACES 'Greening where water is short' describes water scarcity, which may or may not be a dry climate",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_green_roof] places=\"dry\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:passive_independent_roof_shade/CS-C-000035",
+   "record": "solutions:passive_independent_roof_shade",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_independent_roof_shade] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:passive_independent_roof_shade/CS-C-000042",
+   "record": "solutions:passive_independent_roof_shade",
+   "concept": "CS-C-000042",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_independent_roof_shade] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:passive_independent_roof_shade/CS-C-000112",
+   "record": "solutions:passive_independent_roof_shade",
+   "concept": "CS-C-000112",
+   "field": "name",
+   "method": "inferred",
+   "reason": "label match in name: 'shade'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_independent_roof_shade] name=\"shade\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:passive_livestock_shade_structures/CS-C-000112",
+   "record": "solutions:passive_livestock_shade_structures",
+   "concept": "CS-C-000112",
+   "field": "name",
+   "method": "inferred",
+   "reason": "label match in name: 'shade'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_livestock_shade_structures] name=\"shade\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:passive_livestock_shade_structures/CS-C-000222",
+   "record": "solutions:passive_livestock_shade_structures",
+   "concept": "CS-C-000222",
+   "field": "places",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: COOL_PLACES 'Greening where water is short' describes water scarcity, which may or may not be a dry climate",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_livestock_shade_structures] places=\"dry\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:passive_low_energy_roof_pond/CS-C-000111",
+   "record": "solutions:passive_low_energy_roof_pond",
+   "concept": "CS-C-000111",
+   "field": "family",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: vernacular buildings and evaporative devices sit together",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_low_energy_roof_pond] family=\"evaporative and vernacular\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:passive_mobile_farmworker_shade/CS-C-000222",
+   "record": "solutions:passive_mobile_farmworker_shade",
+   "concept": "CS-C-000222",
+   "field": "places",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: COOL_PLACES 'Greening where water is short' describes water scarcity, which may or may not be a dry climate",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_mobile_farmworker_shade] places=\"dry\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:passive_night_flushing/CS-C-000099",
+   "record": "solutions:passive_night_flushing",
+   "concept": "CS-C-000099",
+   "field": "name",
+   "method": "inferred",
+   "reason": "label match in name: 'ventilation'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_night_flushing] name=\"ventilation\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:passive_organic_soil_mulch/CS-C-000222",
+   "record": "solutions:passive_organic_soil_mulch",
+   "concept": "CS-C-000222",
+   "field": "places",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: COOL_PLACES 'Greening where water is short' describes water scarcity, which may or may not be a dry climate",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_organic_soil_mulch] places=\"dry\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:passive_permeable_pavements/CS-C-000035",
+   "record": "solutions:passive_permeable_pavements",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_permeable_pavements] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:passive_permeable_pavements/CS-C-000110",
+   "record": "solutions:passive_permeable_pavements",
+   "concept": "CS-C-000110",
+   "field": "family",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a family that holds trees, shade and street design together",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_permeable_pavements] family=\"Urban scale and public space\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:passive_permeable_pavements/CS-C-000111",
+   "record": "solutions:passive_permeable_pavements",
+   "concept": "CS-C-000111",
+   "field": "family",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a family that holds trees, shade and street design together",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_permeable_pavements] family=\"Urban scale and public space\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:passive_permeable_pavements/CS-C-000112",
+   "record": "solutions:passive_permeable_pavements",
+   "concept": "CS-C-000112",
+   "field": "family",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a family that holds trees, shade and street design together",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_permeable_pavements] family=\"Urban scale and public space\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:passive_public_shade_structures/CS-C-000035",
+   "record": "solutions:passive_public_shade_structures",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_public_shade_structures] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:passive_public_shade_structures/CS-C-000110",
+   "record": "solutions:passive_public_shade_structures",
+   "concept": "CS-C-000110",
+   "field": "family",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a family that holds trees, shade and street design together",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_public_shade_structures] family=\"Urban scale and public space\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:passive_public_shade_structures/CS-C-000111",
+   "record": "solutions:passive_public_shade_structures",
+   "concept": "CS-C-000111",
+   "field": "family",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a family that holds trees, shade and street design together",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_public_shade_structures] family=\"Urban scale and public space\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:passive_public_shade_structures/CS-C-000112",
+   "record": "solutions:passive_public_shade_structures",
+   "concept": "CS-C-000112",
+   "field": "family",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a family that holds trees, shade and street design together",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_public_shade_structures] family=\"Urban scale and public space\""
+    },
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_public_shade_structures] name=\"shade\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:passive_radiant_barrier/CS-C-000035",
+   "record": "solutions:passive_radiant_barrier",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_radiant_barrier] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:passive_radiant_barrier/CS-C-000042",
+   "record": "solutions:passive_radiant_barrier",
+   "concept": "CS-C-000042",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_radiant_barrier] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:passive_reflective_pavements/CS-C-000035",
+   "record": "solutions:passive_reflective_pavements",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_reflective_pavements] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:passive_reflective_pavements/CS-C-000110",
+   "record": "solutions:passive_reflective_pavements",
+   "concept": "CS-C-000110",
+   "field": "family",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a family that holds trees, shade and street design together",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_reflective_pavements] family=\"Urban scale and public space\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:passive_reflective_pavements/CS-C-000111",
+   "record": "solutions:passive_reflective_pavements",
+   "concept": "CS-C-000111",
+   "field": "family",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a family that holds trees, shade and street design together",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_reflective_pavements] family=\"Urban scale and public space\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:passive_reflective_pavements/CS-C-000112",
+   "record": "solutions:passive_reflective_pavements",
+   "concept": "CS-C-000112",
+   "field": "family",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a family that holds trees, shade and street design together",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_reflective_pavements] family=\"Urban scale and public space\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:passive_reflective_roof_tiles/CS-C-000035",
+   "record": "solutions:passive_reflective_roof_tiles",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_reflective_roof_tiles] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:passive_reflective_roof_tiles/CS-C-000042",
+   "record": "solutions:passive_reflective_roof_tiles",
+   "concept": "CS-C-000042",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_reflective_roof_tiles] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:passive_roof_bulk_insulation/CS-C-000035",
+   "record": "solutions:passive_roof_bulk_insulation",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_roof_bulk_insulation] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:passive_roof_bulk_insulation/CS-C-000042",
+   "record": "solutions:passive_roof_bulk_insulation",
+   "concept": "CS-C-000042",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_roof_bulk_insulation] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:passive_roof_bulk_insulation/CS-C-000114",
+   "record": "solutions:passive_roof_bulk_insulation",
+   "concept": "CS-C-000114",
+   "field": "name",
+   "method": "inferred",
+   "reason": "label match in name: 'roof insulation'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_roof_bulk_insulation] name=\"roof insulation\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:passive_schoolyard_greening/CS-C-000034",
+   "record": "solutions:passive_schoolyard_greening",
+   "concept": "CS-C-000034",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_schoolyard_greening] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:passive_schoolyard_greening/CS-C-000035",
+   "record": "solutions:passive_schoolyard_greening",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_schoolyard_greening] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:passive_schoolyard_greening/CS-C-000042",
+   "record": "solutions:passive_schoolyard_greening",
+   "concept": "CS-C-000042",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_schoolyard_greening] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:passive_schoolyard_greening/CS-C-000110",
+   "record": "solutions:passive_schoolyard_greening",
+   "concept": "CS-C-000110",
+   "field": "family",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a family that holds trees, shade and street design together",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_schoolyard_greening] family=\"Urban scale and public space\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:passive_schoolyard_greening/CS-C-000111",
+   "record": "solutions:passive_schoolyard_greening",
+   "concept": "CS-C-000111",
+   "field": "family",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a family that holds trees, shade and street design together",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_schoolyard_greening] family=\"Urban scale and public space\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:passive_schoolyard_greening/CS-C-000112",
+   "record": "solutions:passive_schoolyard_greening",
+   "concept": "CS-C-000112",
+   "field": "family",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a family that holds trees, shade and street design together",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_schoolyard_greening] family=\"Urban scale and public space\""
+    },
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_schoolyard_greening] name=\"shade\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:passive_silvopasture/CS-C-000222",
+   "record": "solutions:passive_silvopasture",
+   "concept": "CS-C-000222",
+   "field": "places",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: COOL_PLACES 'Greening where water is short' describes water scarcity, which may or may not be a dry climate",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_silvopasture] places=\"dry\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:passive_stack_ventilation/CS-C-000099",
+   "record": "solutions:passive_stack_ventilation",
+   "concept": "CS-C-000099",
+   "field": "name",
+   "method": "inferred",
+   "reason": "label match in name: 'ventilation'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_stack_ventilation] name=\"ventilation\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:passive_street_geometry/CS-C-000035",
+   "record": "solutions:passive_street_geometry",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_street_geometry] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:passive_street_geometry/CS-C-000110",
+   "record": "solutions:passive_street_geometry",
+   "concept": "CS-C-000110",
+   "field": "family",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a family that holds trees, shade and street design together",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_street_geometry] family=\"Urban scale and public space\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:passive_street_geometry/CS-C-000111",
+   "record": "solutions:passive_street_geometry",
+   "concept": "CS-C-000111",
+   "field": "family",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a family that holds trees, shade and street design together",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_street_geometry] family=\"Urban scale and public space\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:passive_street_geometry/CS-C-000112",
+   "record": "solutions:passive_street_geometry",
+   "concept": "CS-C-000112",
+   "field": "family",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a family that holds trees, shade and street design together",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_street_geometry] family=\"Urban scale and public space\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:passive_street_trees/CS-C-000035",
+   "record": "solutions:passive_street_trees",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_street_trees] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:passive_street_trees/CS-C-000110",
+   "record": "solutions:passive_street_trees",
+   "concept": "CS-C-000110",
+   "field": "family",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a family that holds trees, shade and street design together",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_street_trees] family=\"Urban scale and public space\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:passive_street_trees/CS-C-000111",
+   "record": "solutions:passive_street_trees",
+   "concept": "CS-C-000111",
+   "field": "family",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a family that holds trees, shade and street design together",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_street_trees] family=\"Urban scale and public space\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:passive_street_trees/CS-C-000112",
+   "record": "solutions:passive_street_trees",
+   "concept": "CS-C-000112",
+   "field": "family",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a family that holds trees, shade and street design together",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_street_trees] family=\"Urban scale and public space\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:passive_street_trees/CS-C-000222",
+   "record": "solutions:passive_street_trees",
+   "concept": "CS-C-000222",
+   "field": "places",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: COOL_PLACES 'Greening where water is short' describes water scarcity, which may or may not be a dry climate",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_street_trees] places=\"dry\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:passive_terracotta_evaporative_screen/CS-C-000035",
+   "record": "solutions:passive_terracotta_evaporative_screen",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_terracotta_evaporative_screen] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:passive_terracotta_evaporative_screen/CS-C-000111",
+   "record": "solutions:passive_terracotta_evaporative_screen",
+   "concept": "CS-C-000111",
+   "field": "family",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: vernacular buildings and evaporative devices sit together",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_terracotta_evaporative_screen] family=\"evaporative and vernacular\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:passive_terracotta_evaporative_screen/CS-C-000222",
+   "record": "solutions:passive_terracotta_evaporative_screen",
+   "concept": "CS-C-000222",
+   "field": "places",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: COOL_PLACES 'Greening where water is short' describes water scarcity, which may or may not be a dry climate",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_terracotta_evaporative_screen] places=\"dry\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:passive_urban_parks/CS-C-000035",
+   "record": "solutions:passive_urban_parks",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_urban_parks] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:passive_urban_parks/CS-C-000042",
+   "record": "solutions:passive_urban_parks",
+   "concept": "CS-C-000042",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_urban_parks] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:passive_urban_parks/CS-C-000110",
+   "record": "solutions:passive_urban_parks",
+   "concept": "CS-C-000110",
+   "field": "family",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a family that holds trees, shade and street design together",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_urban_parks] family=\"Urban scale and public space\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:passive_urban_parks/CS-C-000111",
+   "record": "solutions:passive_urban_parks",
+   "concept": "CS-C-000111",
+   "field": "family",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a family that holds trees, shade and street design together",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_urban_parks] family=\"Urban scale and public space\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:passive_urban_parks/CS-C-000112",
+   "record": "solutions:passive_urban_parks",
+   "concept": "CS-C-000112",
+   "field": "family",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a family that holds trees, shade and street design together",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_urban_parks] family=\"Urban scale and public space\""
+    },
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_urban_parks] name=\"shade\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:passive_urban_waterbodies/CS-C-000035",
+   "record": "solutions:passive_urban_waterbodies",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_urban_waterbodies] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:passive_urban_waterbodies/CS-C-000042",
+   "record": "solutions:passive_urban_waterbodies",
+   "concept": "CS-C-000042",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_urban_waterbodies] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:passive_urban_waterbodies/CS-C-000110",
+   "record": "solutions:passive_urban_waterbodies",
+   "concept": "CS-C-000110",
+   "field": "family",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a family that holds trees, shade and street design together",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_urban_waterbodies] family=\"Urban scale and public space\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:passive_urban_waterbodies/CS-C-000111",
+   "record": "solutions:passive_urban_waterbodies",
+   "concept": "CS-C-000111",
+   "field": "family",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a family that holds trees, shade and street design together",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_urban_waterbodies] family=\"Urban scale and public space\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:passive_urban_waterbodies/CS-C-000112",
+   "record": "solutions:passive_urban_waterbodies",
+   "concept": "CS-C-000112",
+   "field": "family",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a family that holds trees, shade and street design together",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_urban_waterbodies] family=\"Urban scale and public space\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:passive_ventilated_double_roof/CS-C-000035",
+   "record": "solutions:passive_ventilated_double_roof",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_ventilated_double_roof] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:passive_ventilated_double_roof/CS-C-000042",
+   "record": "solutions:passive_ventilated_double_roof",
+   "concept": "CS-C-000042",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_ventilated_double_roof] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:system_ac_commissioning_controls/CS-C-000035",
+   "record": "solutions:system_ac_commissioning_controls",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/active_solutions.json",
+     "locator": "active_solutions[id=system_ac_commissioning_controls] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:system_ac_commissioning_controls/CS-C-000042",
+   "record": "solutions:system_ac_commissioning_controls",
+   "concept": "CS-C-000042",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/active_solutions.json",
+     "locator": "active_solutions[id=system_ac_commissioning_controls] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:system_appliance_energy_labels/CS-C-000035",
+   "record": "solutions:system_appliance_energy_labels",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/active_solutions.json",
+     "locator": "active_solutions[id=system_appliance_energy_labels] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:system_appliance_energy_labels/CS-C-000042",
+   "record": "solutions:system_appliance_energy_labels",
+   "concept": "CS-C-000042",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/active_solutions.json",
+     "locator": "active_solutions[id=system_appliance_energy_labels] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:system_building_energy_codes/CS-C-000035",
+   "record": "solutions:system_building_energy_codes",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/active_solutions.json",
+     "locator": "active_solutions[id=system_building_energy_codes] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:system_building_energy_codes/CS-C-000042",
+   "record": "solutions:system_building_energy_codes",
+   "concept": "CS-C-000042",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/active_solutions.json",
+     "locator": "active_solutions[id=system_building_energy_codes] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:system_bulk_procurement/CS-C-000035",
+   "record": "solutions:system_bulk_procurement",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/active_solutions.json",
+     "locator": "active_solutions[id=system_bulk_procurement] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:system_bulk_procurement/CS-C-000042",
+   "record": "solutions:system_bulk_procurement",
+   "concept": "CS-C-000042",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/active_solutions.json",
+     "locator": "active_solutions[id=system_bulk_procurement] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:system_chilled_water_storage/CS-C-000117",
+   "record": "solutions:system_chilled_water_storage",
+   "concept": "CS-C-000117",
+   "field": "family",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: district cooling, solar supply and cold storage sit together",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/active_solutions.json",
+     "locator": "active_solutions[id=system_chilled_water_storage] family=\"Shared cooling infrastructure, solar supply, storage and service delivery\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:system_chilled_water_storage/CS-C-000233",
+   "record": "solutions:system_chilled_water_storage",
+   "concept": "CS-C-000233",
+   "field": "family",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: district cooling, solar supply and cold storage sit together",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/active_solutions.json",
+     "locator": "active_solutions[id=system_chilled_water_storage] family=\"Shared cooling infrastructure, solar supply, storage and service delivery\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:system_cool_roof_policy/CS-C-000035",
+   "record": "solutions:system_cool_roof_policy",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/active_solutions.json",
+     "locator": "active_solutions[id=system_cool_roof_policy] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:system_cool_roof_policy/CS-C-000042",
+   "record": "solutions:system_cool_roof_policy",
+   "concept": "CS-C-000042",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/active_solutions.json",
+     "locator": "active_solutions[id=system_cool_roof_policy] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:system_cooling_as_service/CS-C-000117",
+   "record": "solutions:system_cooling_as_service",
+   "concept": "CS-C-000117",
+   "field": "family",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: district cooling, solar supply and cold storage sit together",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/active_solutions.json",
+     "locator": "active_solutions[id=system_cooling_as_service] family=\"Shared cooling infrastructure, solar supply, storage and service delivery\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:system_cooling_as_service/CS-C-000233",
+   "record": "solutions:system_cooling_as_service",
+   "concept": "CS-C-000233",
+   "field": "family",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: district cooling, solar supply and cold storage sit together",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/active_solutions.json",
+     "locator": "active_solutions[id=system_cooling_as_service] family=\"Shared cooling infrastructure, solar supply, storage and service delivery\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:system_demand_flexibility/CS-C-000034",
+   "record": "solutions:system_demand_flexibility",
+   "concept": "CS-C-000034",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/active_solutions.json",
+     "locator": "active_solutions[id=system_demand_flexibility] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:system_demand_flexibility/CS-C-000035",
+   "record": "solutions:system_demand_flexibility",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/active_solutions.json",
+     "locator": "active_solutions[id=system_demand_flexibility] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:system_demand_flexibility/CS-C-000042",
+   "record": "solutions:system_demand_flexibility",
+   "concept": "CS-C-000042",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/active_solutions.json",
+     "locator": "active_solutions[id=system_demand_flexibility] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:system_demand_flexibility/CS-C-000233",
+   "record": "solutions:system_demand_flexibility",
+   "concept": "CS-C-000233",
+   "field": "family",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: cold rooms sit beside power systems in this family",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/active_solutions.json",
+     "locator": "active_solutions[id=system_demand_flexibility] family=\"Cold chains and resilient energy systems\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:system_district_cooling/CS-C-000117",
+   "record": "solutions:system_district_cooling",
+   "concept": "CS-C-000117",
+   "field": "family",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: district cooling, solar supply and cold storage sit together",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/active_solutions.json",
+     "locator": "active_solutions[id=system_district_cooling] family=\"Shared cooling infrastructure, solar supply, storage and service delivery\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:system_district_cooling/CS-C-000233",
+   "record": "solutions:system_district_cooling",
+   "concept": "CS-C-000233",
+   "field": "family",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: district cooling, solar supply and cold storage sit together",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/active_solutions.json",
+     "locator": "active_solutions[id=system_district_cooling] family=\"Shared cooling infrastructure, solar supply, storage and service delivery\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:system_freeze_preventive_transport/CS-C-000233",
+   "record": "solutions:system_freeze_preventive_transport",
+   "concept": "CS-C-000233",
+   "field": "family",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: cold rooms sit beside power systems in this family",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/active_solutions.json",
+     "locator": "active_solutions[id=system_freeze_preventive_transport] family=\"Cold chains and resilient energy systems\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:system_health_critical_power/CS-C-000233",
+   "record": "solutions:system_health_critical_power",
+   "concept": "CS-C-000233",
+   "field": "family",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: cold rooms sit beside power systems in this family",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/active_solutions.json",
+     "locator": "active_solutions[id=system_health_critical_power] family=\"Cold chains and resilient energy systems\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:system_heatwave_grid_readiness/CS-C-000002",
+   "record": "solutions:system_heatwave_grid_readiness",
+   "concept": "CS-C-000002",
+   "field": "name",
+   "method": "inferred",
+   "reason": "label match in name: 'heatwave'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/active_solutions.json",
+     "locator": "active_solutions[id=system_heatwave_grid_readiness] name=\"heatwave\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:system_heatwave_grid_readiness/CS-C-000233",
+   "record": "solutions:system_heatwave_grid_readiness",
+   "concept": "CS-C-000233",
+   "field": "family",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: cold rooms sit beside power systems in this family",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/active_solutions.json",
+     "locator": "active_solutions[id=system_heatwave_grid_readiness] family=\"Cold chains and resilient energy systems\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:system_ice_thermal_storage/CS-C-000117",
+   "record": "solutions:system_ice_thermal_storage",
+   "concept": "CS-C-000117",
+   "field": "family",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: district cooling, solar supply and cold storage sit together",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/active_solutions.json",
+     "locator": "active_solutions[id=system_ice_thermal_storage] family=\"Shared cooling infrastructure, solar supply, storage and service delivery\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:system_ice_thermal_storage/CS-C-000233",
+   "record": "solutions:system_ice_thermal_storage",
+   "concept": "CS-C-000233",
+   "field": "family",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: district cooling, solar supply and cold storage sit together",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/active_solutions.json",
+     "locator": "active_solutions[id=system_ice_thermal_storage] family=\"Shared cooling infrastructure, solar supply, storage and service delivery\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:system_indoor_heat_monitoring_action/CS-C-000026",
+   "record": "solutions:system_indoor_heat_monitoring_action",
+   "concept": "CS-C-000026",
+   "field": "name",
+   "method": "inferred",
+   "reason": "label match in name: 'indoor temperature'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/active_solutions.json",
+     "locator": "active_solutions[id=system_indoor_heat_monitoring_action] name=\"indoor temperature\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:system_indoor_heat_monitoring_action/CS-C-000121",
+   "record": "solutions:system_indoor_heat_monitoring_action",
+   "concept": "CS-C-000121",
+   "field": "family",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: monitoring may or may not reach people as a warning",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/active_solutions.json",
+     "locator": "active_solutions[id=system_indoor_heat_monitoring_action] family=\"monitoring_and_action_protocols\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:system_low_gwp_room_ac_transition/CS-C-000035",
+   "record": "solutions:system_low_gwp_room_ac_transition",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/active_solutions.json",
+     "locator": "active_solutions[id=system_low_gwp_room_ac_transition] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:system_low_gwp_room_ac_transition/CS-C-000042",
+   "record": "solutions:system_low_gwp_room_ac_transition",
+   "concept": "CS-C-000042",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/active_solutions.json",
+     "locator": "active_solutions[id=system_low_gwp_room_ac_transition] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:system_minimum_energy_performance_standards/CS-C-000035",
+   "record": "solutions:system_minimum_energy_performance_standards",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/active_solutions.json",
+     "locator": "active_solutions[id=system_minimum_energy_performance_standards] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:system_minimum_energy_performance_standards/CS-C-000042",
+   "record": "solutions:system_minimum_energy_performance_standards",
+   "concept": "CS-C-000042",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/active_solutions.json",
+     "locator": "active_solutions[id=system_minimum_energy_performance_standards] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:system_national_cooling_action_plans/CS-C-000035",
+   "record": "solutions:system_national_cooling_action_plans",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/active_solutions.json",
+     "locator": "active_solutions[id=system_national_cooling_action_plans] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:system_national_cooling_action_plans/CS-C-000042",
+   "record": "solutions:system_national_cooling_action_plans",
+   "concept": "CS-C-000042",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/active_solutions.json",
+     "locator": "active_solutions[id=system_national_cooling_action_plans] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:system_on_bill_finance/CS-C-000035",
+   "record": "solutions:system_on_bill_finance",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/active_solutions.json",
+     "locator": "active_solutions[id=system_on_bill_finance] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:system_on_bill_finance/CS-C-000042",
+   "record": "solutions:system_on_bill_finance",
+   "concept": "CS-C-000042",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/active_solutions.json",
+     "locator": "active_solutions[id=system_on_bill_finance] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:system_refrigerant_service_recovery/CS-C-000035",
+   "record": "solutions:system_refrigerant_service_recovery",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/active_solutions.json",
+     "locator": "active_solutions[id=system_refrigerant_service_recovery] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:system_refrigerant_service_recovery/CS-C-000042",
+   "record": "solutions:system_refrigerant_service_recovery",
+   "concept": "CS-C-000042",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/active_solutions.json",
+     "locator": "active_solutions[id=system_refrigerant_service_recovery] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:system_water_power_resilience/CS-C-000034",
+   "record": "solutions:system_water_power_resilience",
+   "concept": "CS-C-000034",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/active_solutions.json",
+     "locator": "active_solutions[id=system_water_power_resilience] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:system_water_power_resilience/CS-C-000035",
+   "record": "solutions:system_water_power_resilience",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/active_solutions.json",
+     "locator": "active_solutions[id=system_water_power_resilience] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:system_water_power_resilience/CS-C-000042",
+   "record": "solutions:system_water_power_resilience",
+   "concept": "CS-C-000042",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/active_solutions.json",
+     "locator": "active_solutions[id=system_water_power_resilience] settings=\"neighbourhoods\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:system_water_power_resilience/CS-C-000222",
+   "record": "solutions:system_water_power_resilience",
+   "concept": "CS-C-000222",
+   "field": "places",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: COOL_PLACES 'Greening where water is short' describes water scarcity, which may or may not be a dry climate",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/active_solutions.json",
+     "locator": "active_solutions[id=system_water_power_resilience] places=\"dry\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:system_water_power_resilience/CS-C-000233",
+   "record": "solutions:system_water_power_resilience",
+   "concept": "CS-C-000233",
+   "field": "family",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: cold rooms sit beside power systems in this family",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/active_solutions.json",
+     "locator": "active_solutions[id=system_water_power_resilience] family=\"Cold chains and resilient energy systems\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:solutions:system_worksite_wbgt_action/CS-C-000121",
+   "record": "solutions:system_worksite_wbgt_action",
+   "concept": "CS-C-000121",
+   "field": "family",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: monitoring may or may not reach people as a warning",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/active_solutions.json",
+     "locator": "active_solutions[id=system_worksite_wbgt_action] family=\"monitoring_and_action_protocols\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  }
+ ]
+}

@@ -79,6 +79,7 @@ const ROUTES = {
 
 // families, in order: the first that matches wins; a second match is reported as an overlap
 const FAMILIES = [
+  { name: "heat taxonomy", re: /^\/evidence\/heat-taxonomy\/(?:[a-z]+\/(?:[A-Z0-9-]+\/)?)?$/, template: "database", variant: "vocabulary", status: "planned", builder: "tools/build-heat-taxonomy.js", first: "main h1" },
   { name: "The Heat Finance Lab", re: /^\/fund\/heat-finance-lab\/(?:[a-z0-9-]+\/){0,2}$/, template: "tool", variant: "course", status: "migrated", builder: "tools/build-heat-finance-lab.js", first: "main h1" },
   { name: "field check", re: /^\/plan\/field-check\/$/, template: "tool", variant: "assessment", status: "planned", builder: "tools/build-field-check.js", first: "main h1" },
   { name: "heat investment assessment", re: /^\/plan\/investment\/(?:[a-z-]+\/){0,2}$/, template: "tool", variant: "assessment", status: "planned", builder: "tools/build-heat-investment.js", first: "main h1" },

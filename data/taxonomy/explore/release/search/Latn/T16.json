@@ -1,0 +1,97 @@
+{
+ "operating": [
+  "CS-C-000220"
+ ],
+ "context": [
+  "CS-C-000220"
+ ],
+ "humid": [
+  "CS-C-000221"
+ ],
+ "climate": [
+  "CS-C-000221",
+  "CS-C-000222"
+ ],
+ "dry": [
+  "CS-C-000222"
+ ],
+ "arid": [
+  "CS-C-000222"
+ ],
+ "semi": [
+  "CS-C-000222"
+ ],
+ "coastal": [
+  "CS-C-000223"
+ ],
+ "setting": [
+  "CS-C-000223",
+  "CS-C-000224",
+  "CS-C-000225",
+  "CS-C-000226"
+ ],
+ "urban": [
+  "CS-C-000224",
+  "CS-C-000225"
+ ],
+ "peri": [
+  "CS-C-000225"
+ ],
+ "rural": [
+  "CS-C-000226"
+ ],
+ "dense": [
+  "CS-C-000227"
+ ],
+ "settlement": [
+  "CS-C-000227"
+ ],
+ "density": [
+  "CS-C-000227"
+ ],
+ "informal": [
+  "CS-C-000228"
+ ],
+ "or": [
+  "CS-C-000228"
+ ],
+ "self": [
+  "CS-C-000228"
+ ],
+ "built": [
+  "CS-C-000228"
+ ],
+ "housing": [
+  "CS-C-000228"
+ ],
+ "building": [
+  "CS-C-000228"
+ ],
+ "typology": [
+  "CS-C-000228"
+ ],
+ "unreliable": [
+  "CS-C-000229",
+  "CS-C-000230"
+ ],
+ "water": [
+  "CS-C-000229"
+ ],
+ "supply": [
+  "CS-C-000229",
+  "CS-C-000230"
+ ],
+ "reliability": [
+  "CS-C-000229",
+  "CS-C-000230"
+ ],
+ "electricity": [
+  "CS-C-000230"
+ ],
+ "off": [
+  "CS-C-000230"
+ ],
+ "grid": [
+  "CS-C-000230"
+ ]
+}

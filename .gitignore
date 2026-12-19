@@ -12,6 +12,8 @@ media/mapguide/*.music.wav
 
 # State of the field draft previews (tools/build-sof.js): never published
 research/sof-preview/
+# Heat taxonomy slice preview (tools/taxonomy/slice.js): local only, never published
+research/taxonomy-preview/
 
 # AIDMI PDFs downloaded by kg/harvest (copyright AIDMI; never committed)
 kg/raw_pdfs/
@@ -26,3 +28,4 @@ research/2026-12/solutions-500/.cache/
 # MotionSites skill: examples and media are (c) MotionSites and may not be redistributed (see its LICENSE), so they stay out of this public repository
 .claude/skills/motionsites-web-builder/examples/
 .claude/skills/motionsites-web-builder/media/
+tools/taxonomy/rdf/.venv/

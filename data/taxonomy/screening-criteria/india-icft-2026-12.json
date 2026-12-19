@@ -1,0 +1,228 @@
+{
+ "_meta": {
+  "what": "Official screening (sectoral criteria not published as read; DNSH on other climate objectives) kept apart from Common Shade safeguards."
+ },
+ "records": [
+  {
+   "id": "criteria:icft-stc-1",
+   "label": "Power: technical screening criteria",
+   "origin": "official",
+   "framework": "icft-2026-12",
+   "committee": "Power",
+   "provisions": [
+    "icft-p-sectors",
+    "icft-p-stc-tor"
+   ],
+   "status": "not published as read",
+   "checked": "2026-12-18",
+   "note": "The committee is named in the framework; its criteria were not in the documents read. Until they are, no activity in this sector carries a tier here."
+  },
+  {
+   "id": "criteria:icft-stc-2",
+   "label": "Mobility: technical screening criteria",
+   "origin": "official",
+   "framework": "icft-2026-12",
+   "committee": "Mobility",
+   "provisions": [
+    "icft-p-sectors",
+    "icft-p-stc-tor"
+   ],
+   "status": "not published as read",
+   "checked": "2026-12-18",
+   "note": "The committee is named in the framework; its criteria were not in the documents read. Until they are, no activity in this sector carries a tier here."
+  },
+  {
+   "id": "criteria:icft-stc-3",
+   "label": "Buildings: technical screening criteria",
+   "origin": "official",
+   "framework": "icft-2026-12",
+   "committee": "Buildings",
+   "provisions": [
+    "icft-p-sectors",
+    "icft-p-stc-tor"
+   ],
+   "status": "not published as read",
+   "checked": "2026-12-18",
+   "note": "The committee is named in the framework; its criteria were not in the documents read. Until they are, no activity in this sector carries a tier here."
+  },
+  {
+   "id": "criteria:icft-stc-4",
+   "label": "Agriculture, food and water security: technical screening criteria",
+   "origin": "official",
+   "framework": "icft-2026-12",
+   "committee": "Agriculture, food and water security",
+   "provisions": [
+    "icft-p-sectors",
+    "icft-p-stc-tor"
+   ],
+   "status": "not published as read",
+   "checked": "2026-12-18",
+   "note": "The committee is named in the framework; its criteria were not in the documents read. Until they are, no activity in this sector carries a tier here."
+  },
+  {
+   "id": "criteria:icft-stc-5",
+   "label": "Hard-to-abate sectors (iron, steel and cement): technical screening criteria",
+   "origin": "official",
+   "framework": "icft-2026-12",
+   "committee": "Hard-to-abate sectors (iron, steel and cement)",
+   "provisions": [
+    "icft-p-sectors",
+    "icft-p-stc-tor"
+   ],
+   "status": "not published as read",
+   "checked": "2026-12-18",
+   "note": "The committee is named in the framework; its criteria were not in the documents read. Until they are, no activity in this sector carries a tier here."
+  },
+  {
+   "id": "criteria:sg-ghg",
+   "label": "Greenhouse gas emissions",
+   "origin": "official",
+   "framework": "icft-2026-12",
+   "provisions": [
+    "icft-p-dnsh"
+   ],
+   "status": "not published as read",
+   "checked": "2026-12-18",
+   "note": "An adaptation activity is read against the mitigation objective. Thresholds are set in the sectoral context and are not published (icft-p-dnsh-threshold)."
+  },
+  {
+   "id": "criteria:sg-resilience",
+   "label": "Physical climate risk to the activity itself",
+   "origin": "official",
+   "framework": "icft-2026-12",
+   "provisions": [
+    "icft-p-dnsh",
+    "icft-p-resilience-all"
+   ],
+   "status": "not published as read",
+   "checked": "2026-12-18",
+   "note": "A mitigation activity is read against the adaptation objective (resilient or not exposed)."
+  },
+  {
+   "id": "criteria:sg-electricity",
+   "label": "Electricity consumption",
+   "origin": "common-shade",
+   "status": "Common Shade safeguard",
+   "note": "Read with sg-ghg where the grid is fossil-heavy; Common Shade's reading."
+  },
+  {
+   "id": "criteria:sg-peak",
+   "label": "Peak electricity demand",
+   "origin": "common-shade",
+   "status": "Common Shade safeguard",
+   "note": "Cooling loads coincide with heat peaks."
+  },
+  {
+   "id": "criteria:sg-refrigerant",
+   "label": "Refrigerant impacts",
+   "origin": "common-shade",
+   "status": "Common Shade safeguard",
+   "note": "Leakage and end of life; regulated by other rules than this framework."
+  },
+  {
+   "id": "criteria:sg-water-demand",
+   "label": "Additional water demand",
+   "origin": "common-shade",
+   "status": "Common Shade safeguard",
+   "note": ""
+  },
+  {
+   "id": "criteria:sg-water-stress",
+   "label": "Water stress",
+   "origin": "common-shade",
+   "status": "Common Shade safeguard",
+   "note": ""
+  },
+  {
+   "id": "criteria:sg-waste-heat",
+   "label": "Waste heat released to surroundings",
+   "origin": "common-shade",
+   "status": "Common Shade safeguard",
+   "note": "Not the framework's 'waste heat recovery' (an energy measure)."
+  },
+  {
+   "id": "criteria:sg-pollution",
+   "label": "Pollution",
+   "origin": "common-shade",
+   "status": "Common Shade safeguard",
+   "note": ""
+  },
+  {
+   "id": "criteria:sg-biodiversity",
+   "label": "Biodiversity impacts",
+   "origin": "common-shade",
+   "status": "Common Shade safeguard",
+   "note": ""
+  },
+  {
+   "id": "criteria:sg-materials",
+   "label": "Material demand",
+   "origin": "common-shade",
+   "status": "Common Shade safeguard",
+   "note": ""
+  },
+  {
+   "id": "criteria:sg-affordability",
+   "label": "Affordability",
+   "origin": "common-shade",
+   "status": "Common Shade safeguard",
+   "note": ""
+  },
+  {
+   "id": "criteria:sg-household",
+   "label": "Household expenditure",
+   "origin": "common-shade",
+   "status": "Common Shade safeguard",
+   "note": ""
+  },
+  {
+   "id": "criteria:sg-displacement",
+   "label": "Displacement",
+   "origin": "common-shade",
+   "status": "Common Shade safeguard",
+   "note": ""
+  },
+  {
+   "id": "criteria:sg-access",
+   "label": "Unequal access",
+   "origin": "common-shade",
+   "status": "Common Shade safeguard",
+   "note": ""
+  },
+  {
+   "id": "criteria:sg-gender",
+   "label": "Gendered impacts",
+   "origin": "common-shade",
+   "status": "Common Shade safeguard",
+   "note": ""
+  },
+  {
+   "id": "criteria:sg-care",
+   "label": "Unpaid care burdens",
+   "origin": "common-shade",
+   "status": "Common Shade safeguard",
+   "note": ""
+  },
+  {
+   "id": "criteria:sg-worker",
+   "label": "Worker safety",
+   "origin": "common-shade",
+   "status": "Common Shade safeguard",
+   "note": ""
+  },
+  {
+   "id": "criteria:sg-dependency",
+   "label": "Institutional dependency",
+   "origin": "common-shade",
+   "status": "Common Shade safeguard",
+   "note": ""
+  },
+  {
+   "id": "criteria:sg-maintenance",
+   "label": "Maintenance requirements",
+   "origin": "common-shade",
+   "status": "Common Shade safeguard",
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,1855 @@
+{
+ "candidates": [
+  {
+   "facet": "T01",
+   "candidate": "Heatwave",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000002"
+   ],
+   "reason": "Kept as proposed."
+  },
+  {
+   "facet": "T01",
+   "candidate": "Hot night",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000003"
+   ],
+   "reason": "Kept as proposed."
+  },
+  {
+   "facet": "T01",
+   "candidate": "Humid heat",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000004"
+   ],
+   "reason": "Kept as proposed."
+  },
+  {
+   "facet": "T01",
+   "candidate": "Dry heat",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000005"
+   ],
+   "reason": "Kept as proposed."
+  },
+  {
+   "facet": "T01",
+   "candidate": "Radiant heat",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000010"
+   ],
+   "reason": "Relabelled \"Radiant heat load\" (aliases keep the candidate wording where used): label follows site and source usage."
+  },
+  {
+   "facet": "T01",
+   "candidate": "Occupational process heat",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000012"
+   ],
+   "reason": "Kept as proposed."
+  },
+  {
+   "facet": "T01",
+   "candidate": "Urban heat island",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000008"
+   ],
+   "reason": "Kept as proposed."
+  },
+  {
+   "facet": "T01",
+   "candidate": "Indoor overheating",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000009"
+   ],
+   "reason": "Kept as proposed."
+  },
+  {
+   "facet": "T01",
+   "candidate": "Concurrent heat and drought",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000006"
+   ],
+   "reason": "Kept as proposed."
+  },
+  {
+   "facet": "T01",
+   "candidate": "Heat during power failure",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000011"
+   ],
+   "reason": "Relabelled \"Heat during power outage\" (aliases keep the candidate wording where used): label follows site and source usage."
+  },
+  {
+   "facet": "T02",
+   "candidate": "Air temperature",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000014"
+   ],
+   "reason": "Kept as proposed. Narrower terms: Daily maximum temperature; Night minimum temperature."
+  },
+  {
+   "facet": "T02",
+   "candidate": "Land surface temperature",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000018"
+   ],
+   "reason": "Kept as proposed."
+  },
+  {
+   "facet": "T02",
+   "candidate": "Mean radiant temperature",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000019"
+   ],
+   "reason": "Kept as proposed."
+  },
+  {
+   "facet": "T02",
+   "candidate": "Wet-bulb temperature",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000022"
+   ],
+   "reason": "Kept as proposed."
+  },
+  {
+   "facet": "T02",
+   "candidate": "WBGT",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000023"
+   ],
+   "reason": "Relabelled \"Wet bulb globe temperature (WBGT)\" (aliases keep the candidate wording where used): label follows site and source usage."
+  },
+  {
+   "facet": "T02",
+   "candidate": "UTCI",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000024"
+   ],
+   "reason": "Relabelled \"Universal Thermal Climate Index (UTCI)\" (aliases keep the candidate wording where used): label follows site and source usage."
+  },
+  {
+   "facet": "T02",
+   "candidate": "Heat index",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000025"
+   ],
+   "reason": "Kept as proposed."
+  },
+  {
+   "facet": "T02",
+   "candidate": "Indoor operative temperature",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000026"
+   ],
+   "reason": "Relabelled \"Indoor temperature\" (aliases keep the candidate wording where used): label follows site and source usage."
+  },
+  {
+   "facet": "T02",
+   "candidate": "Cooling degree days",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000027"
+   ],
+   "reason": "Kept as proposed. Concept quarantined until a reference resolves."
+  },
+  {
+   "facet": "T02",
+   "candidate": "Exposure duration",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000028"
+   ],
+   "reason": "Kept as proposed."
+  },
+  {
+   "facet": "T03",
+   "candidate": "Home",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000030"
+   ],
+   "reason": "Relabelled \"Dwelling\" (aliases keep the candidate wording where used): label follows site and source usage. Narrower terms: Home-based workplace."
+  },
+  {
+   "facet": "T03",
+   "candidate": "School",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000040"
+   ],
+   "reason": "Relabelled \"School and childcare\" (aliases keep the candidate wording where used): label follows site and source usage."
+  },
+  {
+   "facet": "T03",
+   "candidate": "Municipal market",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000034"
+   ],
+   "reason": "Relabelled \"Market or vending area\" (aliases keep the candidate wording where used): label follows site and source usage."
+  },
+  {
+   "facet": "T03",
+   "candidate": "Construction site",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000036"
+   ],
+   "reason": "Kept as proposed."
+  },
+  {
+   "facet": "T03",
+   "candidate": "Farm",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000037"
+   ],
+   "reason": "Relabelled \"Farm and field\" (aliases keep the candidate wording where used): label follows site and source usage."
+  },
+  {
+   "facet": "T03",
+   "candidate": "Factory",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000038"
+   ],
+   "reason": "Kept as proposed."
+  },
+  {
+   "facet": "T03",
+   "candidate": "Brick kiln",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000039"
+   ],
+   "reason": "Kept as proposed."
+  },
+  {
+   "facet": "T03",
+   "candidate": "Clinic",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000041"
+   ],
+   "reason": "Relabelled \"Health facility\" (aliases keep the candidate wording where used): label follows site and source usage."
+  },
+  {
+   "facet": "T03",
+   "candidate": "Bus stop",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000042"
+   ],
+   "reason": "Relabelled \"Transit stop and waiting area\" (aliases keep the candidate wording where used): label follows site and source usage."
+  },
+  {
+   "facet": "T03",
+   "candidate": "Kitchen",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000031"
+   ],
+   "reason": "Relabelled \"Kitchen and cooking space\" (aliases keep the candidate wording where used): clearer plain-language label."
+  },
+  {
+   "facet": "T04",
+   "candidate": "Children",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000044"
+   ],
+   "reason": "Kept as proposed."
+  },
+  {
+   "facet": "T04",
+   "candidate": "Older persons",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000045"
+   ],
+   "reason": "Kept as proposed."
+  },
+  {
+   "facet": "T04",
+   "candidate": "Pregnant people",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000046"
+   ],
+   "reason": "Relabelled \"Pregnant and postpartum women\" (aliases keep the candidate wording where used): label follows site and source usage."
+  },
+  {
+   "facet": "T04",
+   "candidate": "Persons with disabilities",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000047"
+   ],
+   "reason": "Kept as proposed."
+  },
+  {
+   "facet": "T04",
+   "candidate": "Outdoor workers",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000049"
+   ],
+   "reason": "Kept as proposed. Narrower terms: Street vendors."
+  },
+  {
+   "facet": "T04",
+   "candidate": "Informal workers",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000050"
+   ],
+   "reason": "Kept as proposed. Narrower terms: Street vendors; Home-based workers."
+  },
+  {
+   "facet": "T04",
+   "candidate": "Street vendors",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000051"
+   ],
+   "reason": "Kept as proposed."
+  },
+  {
+   "facet": "T04",
+   "candidate": "Migrant workers",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000053"
+   ],
+   "reason": "Kept as proposed."
+  },
+  {
+   "facet": "T04",
+   "candidate": "Smallholder farmers",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000054"
+   ],
+   "reason": "Relabelled \"Smallholder farmers and farm workers\" (aliases keep the candidate wording where used): label follows site and source usage."
+  },
+  {
+   "facet": "T04",
+   "candidate": "Unpaid carers",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000055"
+   ],
+   "reason": "Relabelled \"Carers\" (aliases keep the candidate wording where used): label follows site and source usage."
+  },
+  {
+   "facet": "T05",
+   "candidate": "Energy poverty",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000059"
+   ],
+   "reason": "Kept as proposed."
+  },
+  {
+   "facet": "T05",
+   "candidate": "Water insecurity",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000060"
+   ],
+   "reason": "Relabelled \"Household water insecurity\" (aliases keep the candidate wording where used): label follows site and source usage."
+  },
+  {
+   "facet": "T05",
+   "candidate": "Insecure tenure",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000061"
+   ],
+   "reason": "Kept as proposed."
+  },
+  {
+   "facet": "T05",
+   "candidate": "Unpaid care burden",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000062"
+   ],
+   "reason": "Kept as proposed."
+  },
+  {
+   "facet": "T05",
+   "candidate": "Income insecurity",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000063"
+   ],
+   "reason": "Kept as proposed."
+  },
+  {
+   "facet": "T05",
+   "candidate": "Restricted mobility",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000064"
+   ],
+   "reason": "Kept as proposed."
+  },
+  {
+   "facet": "T05",
+   "candidate": "Limited decision authority",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000065"
+   ],
+   "reason": "Kept as proposed."
+  },
+  {
+   "facet": "T05",
+   "candidate": "Unsafe housing",
+   "disposition": "split",
+   "concepts": [
+    "CS-C-000066",
+    "CS-C-000228"
+   ],
+   "reason": "Split: heat-trapping housing is kept here (T05); structural danger is outside the heat vocabulary; informal or self-built housing is context (T16)."
+  },
+  {
+   "facet": "T05",
+   "candidate": "Information barriers",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000067"
+   ],
+   "reason": "Kept as proposed."
+  },
+  {
+   "facet": "T05",
+   "candidate": "Insecure work",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000068"
+   ],
+   "reason": "Kept as proposed."
+  },
+  {
+   "facet": "T06",
+   "candidate": "Illness",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000071"
+   ],
+   "reason": "Relabelled \"Heat-related illness\" (aliases keep the candidate wording where used): label follows site and source usage."
+  },
+  {
+   "facet": "T06",
+   "candidate": "Mortality",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000072"
+   ],
+   "reason": "Relabelled \"Heat-related death\" (aliases keep the candidate wording where used): label follows site and source usage."
+  },
+  {
+   "facet": "T06",
+   "candidate": "Sleep disruption",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000074"
+   ],
+   "reason": "Kept as proposed."
+  },
+  {
+   "facet": "T06",
+   "candidate": "Lost earnings",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000076"
+   ],
+   "reason": "Kept as proposed."
+  },
+  {
+   "facet": "T06",
+   "candidate": "Learning disruption",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000077"
+   ],
+   "reason": "Kept as proposed."
+  },
+  {
+   "facet": "T06",
+   "candidate": "Additional care",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000078"
+   ],
+   "reason": "Relabelled \"Added care work\" (aliases keep the candidate wording where used): label follows site and source usage."
+  },
+  {
+   "facet": "T06",
+   "candidate": "Crop loss",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000079"
+   ],
+   "reason": "Kept as proposed."
+  },
+  {
+   "facet": "T06",
+   "candidate": "Service interruption",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000081"
+   ],
+   "reason": "Kept as proposed."
+  },
+  {
+   "facet": "T06",
+   "candidate": "Debt stress",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000082"
+   ],
+   "reason": "Relabelled \"Heat-related debt\" (aliases keep the candidate wording where used): label follows site and source usage."
+  },
+  {
+   "facet": "T06",
+   "candidate": "Social isolation",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000083"
+   ],
+   "reason": "Relabelled \"Social isolation in heat\" (aliases keep the candidate wording where used): label follows site and source usage."
+  },
+  {
+   "facet": "T07",
+   "candidate": "Electricity supply",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000085"
+   ],
+   "reason": "Kept as proposed."
+  },
+  {
+   "facet": "T07",
+   "candidate": "Water services",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000086"
+   ],
+   "reason": "Kept as proposed."
+  },
+  {
+   "facet": "T07",
+   "candidate": "Health services",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000087"
+   ],
+   "reason": "Kept as proposed."
+  },
+  {
+   "facet": "T07",
+   "candidate": "Education",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000088"
+   ],
+   "reason": "Kept as proposed."
+  },
+  {
+   "facet": "T07",
+   "candidate": "Food systems",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000089"
+   ],
+   "reason": "Relabelled \"Food system\" (aliases keep the candidate wording where used): label follows site and source usage."
+  },
+  {
+   "facet": "T07",
+   "candidate": "Household economy",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000090"
+   ],
+   "reason": "Relabelled \"Work and household economy\" (aliases keep the candidate wording where used): label follows site and source usage."
+  },
+  {
+   "facet": "T07",
+   "candidate": "Urban governance",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000091"
+   ],
+   "reason": "Relabelled \"Governance and public finance\" (aliases keep the candidate wording where used): label follows site and source usage."
+  },
+  {
+   "facet": "T07",
+   "candidate": "Cooling demand feedback",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000093"
+   ],
+   "reason": "Kept as proposed."
+  },
+  {
+   "facet": "T07",
+   "candidate": "Heat and debt feedback",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000094"
+   ],
+   "reason": "Kept as proposed."
+  },
+  {
+   "facet": "T07",
+   "candidate": "Heat and care feedback",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000095"
+   ],
+   "reason": "Kept as proposed. Concept quarantined until a reference resolves."
+  },
+  {
+   "facet": "T08",
+   "candidate": "Reduce solar exposure",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000097"
+   ],
+   "reason": "Kept as proposed."
+  },
+  {
+   "facet": "T08",
+   "candidate": "Limit heat transfer",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000098"
+   ],
+   "reason": "Kept as proposed."
+  },
+  {
+   "facet": "T08",
+   "candidate": "Increase air movement",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000099"
+   ],
+   "reason": "Kept as proposed."
+  },
+  {
+   "facet": "T08",
+   "candidate": "Reduce internal heat gains",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000100"
+   ],
+   "reason": "Kept as proposed."
+  },
+  {
+   "facet": "T08",
+   "candidate": "Support recovery",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000102"
+   ],
+   "reason": "Relabelled \"Support body recovery\" (aliases keep the candidate wording where used): clearer plain-language label."
+  },
+  {
+   "facet": "T08",
+   "candidate": "Shorten exposure",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000103"
+   ],
+   "reason": "Kept as proposed."
+  },
+  {
+   "facet": "T08",
+   "candidate": "Enable early action",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000104"
+   ],
+   "reason": "Kept as proposed."
+  },
+  {
+   "facet": "T08",
+   "candidate": "Maintain services",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000105"
+   ],
+   "reason": "Relabelled \"Keep services running\" (aliases keep the candidate wording where used): label follows site and source usage."
+  },
+  {
+   "facet": "T08",
+   "candidate": "Stabilise income",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000106"
+   ],
+   "reason": "Kept as proposed."
+  },
+  {
+   "facet": "T08",
+   "candidate": "Transfer residual risk",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000107"
+   ],
+   "reason": "Kept as proposed."
+  },
+  {
+   "facet": "T09",
+   "candidate": "Urban trees",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000110"
+   ],
+   "reason": "Relabelled \"Urban trees and green cover\" (aliases keep the candidate wording where used): label follows site and source usage."
+  },
+  {
+   "facet": "T09",
+   "candidate": "Shade structure",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000112"
+   ],
+   "reason": "Kept as proposed."
+  },
+  {
+   "facet": "T09",
+   "candidate": "Cool roof",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000113"
+   ],
+   "reason": "Kept as proposed."
+  },
+  {
+   "facet": "T09",
+   "candidate": "Roof insulation",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000114"
+   ],
+   "reason": "Kept as proposed."
+  },
+  {
+   "facet": "T09",
+   "candidate": "Fan",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000116"
+   ],
+   "reason": "Kept as proposed."
+  },
+  {
+   "facet": "T09",
+   "candidate": "Mechanical cooling",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000117"
+   ],
+   "reason": "Relabelled \"Air conditioning and mechanical cooling\" (aliases keep the candidate wording where used): label follows site and source usage."
+  },
+  {
+   "facet": "T09",
+   "candidate": "Paid rest",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000119"
+   ],
+   "reason": "Relabelled \"Paid rest break\" (aliases keep the candidate wording where used): label follows site and source usage."
+  },
+  {
+   "facet": "T09",
+   "candidate": "Heat warning",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000122"
+   ],
+   "reason": "Relabelled \"Heat early warning service\" (aliases keep the candidate wording where used): label follows site and source usage."
+  },
+  {
+   "facet": "T09",
+   "candidate": "Social protection programme",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000127"
+   ],
+   "reason": "Kept as proposed."
+  },
+  {
+   "facet": "T09",
+   "candidate": "Building regulation",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000129"
+   ],
+   "reason": "Kept as proposed."
+  },
+  {
+   "facet": "T10",
+   "candidate": "Long-term prevention",
+   "disposition": "merge",
+   "concepts": [
+    "CS-C-000133"
+   ],
+   "reason": "Merged with Long-term adaptation: the site and the sources read do not separate them in a way a reader could apply consistently."
+  },
+  {
+   "facet": "T10",
+   "candidate": "Pre-season preparedness",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000134"
+   ],
+   "reason": "Kept as proposed."
+  },
+  {
+   "facet": "T10",
+   "candidate": "Forecast readiness",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000135"
+   ],
+   "reason": "Kept as proposed."
+  },
+  {
+   "facet": "T10",
+   "candidate": "Anticipatory action",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000136"
+   ],
+   "reason": "Kept as proposed."
+  },
+  {
+   "facet": "T10",
+   "candidate": "Immediate response",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000137"
+   ],
+   "reason": "Relabelled \"During-event response\" (aliases keep the candidate wording where used): label follows site and source usage."
+  },
+  {
+   "facet": "T10",
+   "candidate": "Overnight recovery",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000138"
+   ],
+   "reason": "Kept as proposed."
+  },
+  {
+   "facet": "T10",
+   "candidate": "Post-event assistance",
+   "disposition": "merge",
+   "concepts": [
+    "CS-C-000139"
+   ],
+   "reason": "Merged with Rehabilitation: the site and the sources read do not separate them in a way a reader could apply consistently."
+  },
+  {
+   "facet": "T10",
+   "candidate": "Rehabilitation",
+   "disposition": "merge",
+   "concepts": [
+    "CS-C-000139"
+   ],
+   "reason": "Merged with Post-event assistance: the site and the sources read do not separate them in a way a reader could apply consistently."
+  },
+  {
+   "facet": "T10",
+   "candidate": "Maintenance cycle",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000140"
+   ],
+   "reason": "Kept as proposed."
+  },
+  {
+   "facet": "T10",
+   "candidate": "Long-term adaptation",
+   "disposition": "merge",
+   "concepts": [
+    "CS-C-000133"
+   ],
+   "reason": "Merged with Long-term prevention: the site and the sources read do not separate them in a way a reader could apply consistently."
+  },
+  {
+   "facet": "T11",
+   "candidate": "Rights holder",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000142"
+   ],
+   "reason": "Kept as proposed."
+  },
+  {
+   "facet": "T11",
+   "candidate": "Budget holder",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000144"
+   ],
+   "reason": "Kept as proposed."
+  },
+  {
+   "facet": "T11",
+   "candidate": "Regulator",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000146"
+   ],
+   "reason": "Kept as proposed."
+  },
+  {
+   "facet": "T11",
+   "candidate": "Implementer",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000147"
+   ],
+   "reason": "Kept as proposed."
+  },
+  {
+   "facet": "T11",
+   "candidate": "Research provider",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000150"
+   ],
+   "reason": "Relabelled \"Evidence provider\" (aliases keep the candidate wording where used): label follows site and source usage."
+  },
+  {
+   "facet": "T11",
+   "candidate": "Convenor",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000151"
+   ],
+   "reason": "Kept as proposed."
+  },
+  {
+   "facet": "T11",
+   "candidate": "Risk carrier",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000152"
+   ],
+   "reason": "Kept as proposed."
+  },
+  {
+   "facet": "T11",
+   "candidate": "Maintenance authority",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000149"
+   ],
+   "reason": "Relabelled \"Maintainer\" (aliases keep the candidate wording where used): label follows site and source usage."
+  },
+  {
+   "facet": "T11",
+   "candidate": "Service operator",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000148"
+   ],
+   "reason": "Kept as proposed."
+  },
+  {
+   "facet": "T11",
+   "candidate": "Accountability body",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000153"
+   ],
+   "reason": "Kept as proposed."
+  },
+  {
+   "facet": "T12",
+   "candidate": "Public expenditure",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000164"
+   ],
+   "reason": "Relabelled \"Public budget\" (aliases keep the candidate wording where used): label follows site and source usage."
+  },
+  {
+   "facet": "T12",
+   "candidate": "Grant",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000155"
+   ],
+   "reason": "Kept as proposed."
+  },
+  {
+   "facet": "T12",
+   "candidate": "Concessional loan",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000156"
+   ],
+   "reason": "Kept as proposed."
+  },
+  {
+   "facet": "T12",
+   "candidate": "Guarantee",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000157"
+   ],
+   "reason": "Kept as proposed."
+  },
+  {
+   "facet": "T12",
+   "candidate": "Equity",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000158"
+   ],
+   "reason": "Relabelled \"Equity investment\" (aliases keep the candidate wording where used): label follows site and source usage."
+  },
+  {
+   "facet": "T12",
+   "candidate": "Parametric insurance",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000160"
+   ],
+   "reason": "Kept as proposed."
+  },
+  {
+   "facet": "T12",
+   "candidate": "Reinsurance",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000161"
+   ],
+   "reason": "Kept as proposed."
+  },
+  {
+   "facet": "T12",
+   "candidate": "Anticipatory finance",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000162"
+   ],
+   "reason": "Relabelled \"Pre-arranged anticipatory finance\" (aliases keep the candidate wording where used): label follows site and source usage."
+  },
+  {
+   "facet": "T12",
+   "candidate": "Capital expenditure",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000168"
+   ],
+   "reason": "Kept as proposed."
+  },
+  {
+   "facet": "T12",
+   "candidate": "Recurring expenditure",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000169"
+   ],
+   "reason": "Relabelled \"Operating and maintenance expenditure\" (aliases keep the candidate wording where used): label follows site and source usage."
+  },
+  {
+   "facet": "T13",
+   "candidate": "Remote sensing",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000186"
+   ],
+   "reason": "Kept as proposed."
+  },
+  {
+   "facet": "T13",
+   "candidate": "Field observation",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000187"
+   ],
+   "reason": "Relabelled \"Field measurement and observation\" (aliases keep the candidate wording where used): label follows site and source usage."
+  },
+  {
+   "facet": "T13",
+   "candidate": "Simulation",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000188"
+   ],
+   "reason": "Relabelled \"Simulation modelling\" (aliases keep the candidate wording where used): label follows site and source usage."
+  },
+  {
+   "facet": "T13",
+   "candidate": "Administrative record",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000189"
+   ],
+   "reason": "Kept as proposed."
+  },
+  {
+   "facet": "T13",
+   "candidate": "Community knowledge",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000190"
+   ],
+   "reason": "Relabelled \"Community and local knowledge\" (aliases keep the candidate wording where used): label follows site and source usage."
+  },
+  {
+   "facet": "T13",
+   "candidate": "Qualitative study",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000191"
+   ],
+   "reason": "Kept as proposed."
+  },
+  {
+   "facet": "T13",
+   "candidate": "Experiment",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000193"
+   ],
+   "reason": "Relabelled \"Controlled experiment\" (aliases keep the candidate wording where used): label follows site and source usage."
+  },
+  {
+   "facet": "T13",
+   "candidate": "Quasi-experimental evaluation",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000194"
+   ],
+   "reason": "Kept as proposed."
+  },
+  {
+   "facet": "T13",
+   "candidate": "Systematic review",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000195"
+   ],
+   "reason": "Relabelled \"Evidence synthesis\" (aliases keep the candidate wording where used): label follows site and source usage."
+  },
+  {
+   "facet": "T13",
+   "candidate": "Economic modelling",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000196"
+   ],
+   "reason": "Kept as proposed."
+  },
+  {
+   "facet": "T14",
+   "candidate": "Reduced exposure",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000198"
+   ],
+   "reason": "Kept as proposed."
+  },
+  {
+   "facet": "T14",
+   "candidate": "Thermal comfort",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000199"
+   ],
+   "reason": "Kept as proposed."
+  },
+  {
+   "facet": "T14",
+   "candidate": "Avoided illness",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000200"
+   ],
+   "reason": "Relabelled \"Avoided heat illness and death\" (aliases keep the candidate wording where used): label follows site and source usage."
+  },
+  {
+   "facet": "T14",
+   "candidate": "Income continuity",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000201"
+   ],
+   "reason": "Kept as proposed."
+  },
+  {
+   "facet": "T14",
+   "candidate": "Service continuity",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000202"
+   ],
+   "reason": "Kept as proposed."
+  },
+  {
+   "facet": "T14",
+   "candidate": "Learning conditions",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000203"
+   ],
+   "reason": "Kept as proposed."
+  },
+  {
+   "facet": "T14",
+   "candidate": "Care time saved",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000204"
+   ],
+   "reason": "Relabelled \"Reduced care burden\" (aliases keep the candidate wording where used): label follows site and source usage."
+  },
+  {
+   "facet": "T14",
+   "candidate": "Affordable cooling",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000205"
+   ],
+   "reason": "Relabelled \"Affordable access to cooling\" (aliases keep the candidate wording where used): label follows site and source usage."
+  },
+  {
+   "facet": "T14",
+   "candidate": "Decision-making agency",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000206"
+   ],
+   "reason": "Kept as proposed."
+  },
+  {
+   "facet": "T14",
+   "candidate": "Equitable access",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000207"
+   ],
+   "reason": "Kept as proposed."
+  },
+  {
+   "facet": "T15",
+   "candidate": "Concept",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000209"
+   ],
+   "reason": "Kept as proposed."
+  },
+  {
+   "facet": "T15",
+   "candidate": "Designed",
+   "disposition": "merge",
+   "concepts": [
+    "CS-C-000211"
+   ],
+   "reason": "Merged with Modelled: the site and the sources read do not separate them in a way a reader could apply consistently."
+  },
+  {
+   "facet": "T15",
+   "candidate": "Modelled",
+   "disposition": "merge",
+   "concepts": [
+    "CS-C-000211"
+   ],
+   "reason": "Rejected as a status (a method, T13 simulation or economic modelling); a modelled scenario that is not built is merged into Designed."
+  },
+  {
+   "facet": "T15",
+   "candidate": "Pilot",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000213"
+   ],
+   "reason": "Kept as proposed."
+  },
+  {
+   "facet": "T15",
+   "candidate": "Operational",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000214"
+   ],
+   "reason": "Kept as proposed."
+  },
+  {
+   "facet": "T15",
+   "candidate": "Expanded",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000215"
+   ],
+   "reason": "Relabelled \"Scaled up\" (aliases keep the candidate wording where used): label follows site and source usage."
+  },
+  {
+   "facet": "T15",
+   "candidate": "Institutionalised",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000216"
+   ],
+   "reason": "Kept as proposed."
+  },
+  {
+   "facet": "T15",
+   "candidate": "Paused",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000217"
+   ],
+   "reason": "Kept as proposed."
+  },
+  {
+   "facet": "T15",
+   "candidate": "Discontinued",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000218"
+   ],
+   "reason": "Kept as proposed."
+  },
+  {
+   "facet": "T15",
+   "candidate": "Status unknown",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000219"
+   ],
+   "reason": "Kept as a missing-data flag: never counted as any stage (classification rules)."
+  },
+  {
+   "facet": "T16",
+   "candidate": "Humid climate",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000221"
+   ],
+   "reason": "Kept as proposed."
+  },
+  {
+   "facet": "T16",
+   "candidate": "Dry climate",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000222"
+   ],
+   "reason": "Kept as proposed."
+  },
+  {
+   "facet": "T16",
+   "candidate": "Rural setting",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000226"
+   ],
+   "reason": "Kept as proposed."
+  },
+  {
+   "facet": "T16",
+   "candidate": "Peri-urban setting",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000225"
+   ],
+   "reason": "Kept as proposed."
+  },
+  {
+   "facet": "T16",
+   "candidate": "Urban setting",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000224"
+   ],
+   "reason": "Kept as proposed."
+  },
+  {
+   "facet": "T16",
+   "candidate": "Settlement density",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000227"
+   ],
+   "reason": "Relabelled \"Dense settlement\" (aliases keep the candidate wording where used): label follows site and source usage."
+  },
+  {
+   "facet": "T16",
+   "candidate": "Building typology",
+   "disposition": "split",
+   "concepts": [
+    "CS-C-000228"
+   ],
+   "reason": "Split: building type is an attribute of an entity; the one value the site acts on, informal or self-built housing, is kept as context."
+  },
+  {
+   "facet": "T16",
+   "candidate": "Water reliability",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000229"
+   ],
+   "reason": "Relabelled \"Unreliable water supply\" (aliases keep the candidate wording where used): label follows site and source usage."
+  },
+  {
+   "facet": "T16",
+   "candidate": "Electricity reliability",
+   "disposition": "map",
+   "concepts": [
+    "CS-C-000230"
+   ],
+   "reason": "Relabelled \"Unreliable electricity supply\" (aliases keep the candidate wording where used): label follows site and source usage."
+  },
+  {
+   "facet": "T16",
+   "candidate": "Local governance context",
+   "disposition": "reject",
+   "concepts": [],
+   "reason": "Too broad to tag consistently: every place has one. The parts a decision turns on are kept as entity attributes (who holds the budget, which tier of government) and as T11 roles."
+  }
+ ],
+ "added": [
+  {
+   "id": "CS-C-000001",
+   "facet": "T01",
+   "label": "Ambient extreme heat"
+  },
+  {
+   "id": "CS-C-000007",
+   "facet": "T01",
+   "label": "Heat-amplifying condition"
+  },
+  {
+   "id": "CS-C-000013",
+   "facet": "T02",
+   "label": "Heat measure"
+  },
+  {
+   "id": "CS-C-000015",
+   "facet": "T02",
+   "label": "Daily maximum temperature"
+  },
+  {
+   "id": "CS-C-000016",
+   "facet": "T02",
+   "label": "Night minimum temperature"
+  },
+  {
+   "id": "CS-C-000017",
+   "facet": "T02",
+   "label": "Departure from normal temperature"
+  },
+  {
+   "id": "CS-C-000020",
+   "facet": "T02",
+   "label": "Relative humidity"
+  },
+  {
+   "id": "CS-C-000021",
+   "facet": "T02",
+   "label": "Heat stress index"
+  },
+  {
+   "id": "CS-C-000029",
+   "facet": "T03",
+   "label": "Exposure setting"
+  },
+  {
+   "id": "CS-C-000032",
+   "facet": "T03",
+   "label": "Workplace"
+  },
+  {
+   "id": "CS-C-000033",
+   "facet": "T03",
+   "label": "Home-based workplace"
+  },
+  {
+   "id": "CS-C-000035",
+   "facet": "T03",
+   "label": "Street and open public space"
+  },
+  {
+   "id": "CS-C-000043",
+   "facet": "T04",
+   "label": "Population group"
+  },
+  {
+   "id": "CS-C-000048",
+   "facet": "T04",
+   "label": "Heat-exposed workers"
+  },
+  {
+   "id": "CS-C-000052",
+   "facet": "T04",
+   "label": "Home-based workers"
+  },
+  {
+   "id": "CS-C-000056",
+   "facet": "T04",
+   "label": "Women and gender-excluded groups"
+  },
+  {
+   "id": "CS-C-000057",
+   "facet": "T04",
+   "label": "Tenants and informal settlement residents"
+  },
+  {
+   "id": "CS-C-000058",
+   "facet": "T05",
+   "label": "Driver of heat vulnerability"
+  },
+  {
+   "id": "CS-C-000069",
+   "facet": "T05",
+   "label": "Heat-sensitive health condition"
+  },
+  {
+   "id": "CS-C-000070",
+   "facet": "T06",
+   "label": "Heat consequence"
+  },
+  {
+   "id": "CS-C-000073",
+   "facet": "T06",
+   "label": "Mental health effects"
+  },
+  {
+   "id": "CS-C-000075",
+   "facet": "T06",
+   "label": "Reduced work capacity"
+  },
+  {
+   "id": "CS-C-000080",
+   "facet": "T06",
+   "label": "Livestock and fishery loss"
+  },
+  {
+   "id": "CS-C-000084",
+   "facet": "T07",
+   "label": "System affected by heat"
+  },
+  {
+   "id": "CS-C-000092",
+   "facet": "T07",
+   "label": "Heat feedback loop"
+  },
+  {
+   "id": "CS-C-000096",
+   "facet": "T08",
+   "label": "Protection mechanism"
+  },
+  {
+   "id": "CS-C-000101",
+   "facet": "T08",
+   "label": "Lower air temperature"
+  },
+  {
+   "id": "CS-C-000108",
+   "facet": "T09",
+   "label": "Heat intervention"
+  },
+  {
+   "id": "CS-C-000109",
+   "facet": "T09",
+   "label": "Nature-based measure"
+  },
+  {
+   "id": "CS-C-000111",
+   "facet": "T09",
+   "label": "Built-environment measure"
+  },
+  {
+   "id": "CS-C-000115",
+   "facet": "T09",
+   "label": "Cooling equipment"
+  },
+  {
+   "id": "CS-C-000118",
+   "facet": "T09",
+   "label": "Work arrangement"
+  },
+  {
+   "id": "CS-C-000120",
+   "facet": "T09",
+   "label": "Shifted working hours"
+  },
+  {
+   "id": "CS-C-000121",
+   "facet": "T09",
+   "label": "Information and warning"
+  },
+  {
+   "id": "CS-C-000123",
+   "facet": "T09",
+   "label": "Heat awareness and training"
+  },
+  {
+   "id": "CS-C-000124",
+   "facet": "T09",
+   "label": "Cooling place"
+  },
+  {
+   "id": "CS-C-000125",
+   "facet": "T09",
+   "label": "Drinking water provision"
+  },
+  {
+   "id": "CS-C-000126",
+   "facet": "T09",
+   "label": "Social and financial protection measure"
+  },
+  {
+   "id": "CS-C-000235",
+   "facet": "T09",
+   "label": "Heat-resilience design modification"
+  },
+  {
+   "id": "CS-C-000128",
+   "facet": "T09",
+   "label": "Regulation and standard"
+  },
+  {
+   "id": "CS-C-000130",
+   "facet": "T09",
+   "label": "Workplace heat rule"
+  },
+  {
+   "id": "CS-C-000131",
+   "facet": "T09",
+   "label": "Heat action plan"
+  },
+  {
+   "id": "CS-C-000231",
+   "facet": "T09",
+   "label": "Agricultural heat measure"
+  },
+  {
+   "id": "CS-C-000232",
+   "facet": "T09",
+   "label": "Heat-tolerant crop variety"
+  },
+  {
+   "id": "CS-C-000233",
+   "facet": "T09",
+   "label": "Farm-gate cold storage"
+  },
+  {
+   "id": "CS-C-000234",
+   "facet": "T09",
+   "label": "Livestock heat measure"
+  },
+  {
+   "id": "CS-C-000132",
+   "facet": "T10",
+   "label": "Timing relative to heat"
+  },
+  {
+   "id": "CS-C-000141",
+   "facet": "T11",
+   "label": "Institutional role"
+  },
+  {
+   "id": "CS-C-000143",
+   "facet": "T11",
+   "label": "Decision maker"
+  },
+  {
+   "id": "CS-C-000145",
+   "facet": "T11",
+   "label": "Funder"
+  },
+  {
+   "id": "CS-C-000154",
+   "facet": "T12",
+   "label": "Finance instrument"
+  },
+  {
+   "id": "CS-C-000159",
+   "facet": "T12",
+   "label": "Insurance"
+  },
+  {
+   "id": "CS-C-000163",
+   "facet": "T12",
+   "label": "Source of funds"
+  },
+  {
+   "id": "CS-C-000165",
+   "facet": "T12",
+   "label": "Development partner finance"
+  },
+  {
+   "id": "CS-C-000166",
+   "facet": "T12",
+   "label": "Private and philanthropic finance"
+  },
+  {
+   "id": "CS-C-000167",
+   "facet": "T12",
+   "label": "Cost purpose"
+  },
+  {
+   "id": "CS-C-000170",
+   "facet": "T12",
+   "label": "Payment trigger"
+  },
+  {
+   "id": "CS-C-000171",
+   "facet": "T12",
+   "label": "Index trigger"
+  },
+  {
+   "id": "CS-C-000172",
+   "facet": "T12",
+   "label": "Forecast trigger"
+  },
+  {
+   "id": "CS-C-000173",
+   "facet": "T12",
+   "label": "Kind of amount"
+  },
+  {
+   "id": "CS-C-000174",
+   "facet": "T12",
+   "label": "Commitment"
+  },
+  {
+   "id": "CS-C-000175",
+   "facet": "T12",
+   "label": "Disbursement"
+  },
+  {
+   "id": "CS-C-000176",
+   "facet": "T12",
+   "label": "Premium"
+  },
+  {
+   "id": "CS-C-000177",
+   "facet": "T12",
+   "label": "Coverage limit"
+  },
+  {
+   "id": "CS-C-000178",
+   "facet": "T12",
+   "label": "Claim payout"
+  },
+  {
+   "id": "CS-C-000179",
+   "facet": "T12",
+   "label": "Household receipt"
+  },
+  {
+   "id": "CS-C-000180",
+   "facet": "T12",
+   "label": "Heat contribution of spending"
+  },
+  {
+   "id": "CS-C-000181",
+   "facet": "T12",
+   "label": "Direct protection"
+  },
+  {
+   "id": "CS-C-000182",
+   "facet": "T12",
+   "label": "Enabling capability"
+  },
+  {
+   "id": "CS-C-000183",
+   "facet": "T12",
+   "label": "Ancillary benefit"
+  },
+  {
+   "id": "CS-C-000184",
+   "facet": "T12",
+   "label": "Unclear contribution"
+  },
+  {
+   "id": "CS-C-000185",
+   "facet": "T13",
+   "label": "Evidence method"
+  },
+  {
+   "id": "CS-C-000192",
+   "facet": "T13",
+   "label": "Survey"
+  },
+  {
+   "id": "CS-C-000236",
+   "facet": "T13",
+   "label": "Physical heat risk screening"
+  },
+  {
+   "id": "CS-C-000237",
+   "facet": "T13",
+   "label": "Third-party verification"
+  },
+  {
+   "id": "CS-C-000197",
+   "facet": "T14",
+   "label": "Outcome"
+  },
+  {
+   "id": "CS-C-000238",
+   "facet": "T14",
+   "label": "Maladaptive outcome"
+  },
+  {
+   "id": "CS-C-000208",
+   "facet": "T15",
+   "label": "Implementation status"
+  },
+  {
+   "id": "CS-C-000210",
+   "facet": "T15",
+   "label": "Announced"
+  },
+  {
+   "id": "CS-C-000212",
+   "facet": "T15",
+   "label": "Adopted"
+  },
+  {
+   "id": "CS-C-000220",
+   "facet": "T16",
+   "label": "Operating context"
+  },
+  {
+   "id": "CS-C-000223",
+   "facet": "T16",
+   "label": "Coastal setting"
+  }
+ ]
+}

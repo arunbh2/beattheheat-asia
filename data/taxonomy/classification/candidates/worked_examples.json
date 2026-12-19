@@ -1,0 +1,43 @@
+{
+ "collection": "worked_examples",
+ "version": "0.1.0",
+ "note": "Inferred tags: unapproved suggestions for a person to read. Never counted as support and never in a public artefact.",
+ "assignments": [
+  {
+   "id": "assignment:worked_examples:ahmedabad/CS-C-000131",
+   "record": "worked_examples:ahmedabad",
+   "concept": "CS-C-000131",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'heat action plan'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/WORKED_EXAMPLES.json",
+     "locator": "[id=ahmedabad] title=\"heat action plan\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "worked_examples"
+  },
+  {
+   "id": "assignment:worked_examples:thane/CS-C-000131",
+   "record": "worked_examples:thane",
+   "concept": "CS-C-000131",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'heat action plan'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/WORKED_EXAMPLES.json",
+     "locator": "[id=thane] title=\"heat action plan\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "worked_examples"
+  }
+ ]
+}

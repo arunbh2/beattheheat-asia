@@ -1,0 +1,6389 @@
+{
+ "generated_from": {
+  "data/core/SYSTEMS.json": "31e0bb3e57477107",
+  "data/core/CONSEQUENCES.json": "2ebe6d89dbee14fc",
+  "data/core/LOOPS.json": "e25bfd8eb35ac110",
+  "data/core/LEVERS.json": "f2f548859827ee1c",
+  "data/core/AT_RISK.json": "a7dcf9737b64726e",
+  "data/core/GLOSSARY.json": "79a540a05d2f5a86",
+  "data/core/HEATWAVES.json": "4e0dcdc220a77212",
+  "data/core/CITY_PROFILES.json": "10f47280518c35fc",
+  "data/core/LIVE_CITIES.json": "a84df951c1b842f2",
+  "data/core/ORGANISATIONS.json": "89e1133d1d606f8b",
+  "data/core/INSTITUTIONS.json": "c504f479bdc13bdd",
+  "data/core/WORKED_EXAMPLES.json": "65648090b42d3ecf",
+  "data/core/STALLS.json": "32a79941023dcbe5",
+  "data/core/COOL_PLACES.json": "a55a7816a3405348",
+  "research/2026-10/passive_solutions.json": "d9bda101ddcd573e",
+  "research/2026-10/active_solutions.json": "1002337e365058c2",
+  "research/2026-10/policy_and_finance_solutions.json": "3a8447b3aa4a2cfd",
+  "data/living-knowledge/practices.json": "f1664b7dd7153b1f",
+  "data/living-knowledge/claims.json": "fb9d726d09ac679a",
+  "data/funding/programmes.json": "475541de36d36bdf",
+  "data/funding/opportunities.json": "dff58753f23959ef",
+  "data/funding/careers.json": "6c5030a8565dce52",
+  "data/site/signals.json": "22b9bb299a6435c2",
+  "data/site/learning.json": "586c41c489429e34",
+  "data/kb/source.json": "a0ca3cc8c6ef69fd",
+  "data/heat-economy/flows.json": "d6fbfe54ea1f99c9",
+  "data/heat-economy/protections.json": "9afecc8aff70de34",
+  "research/2026-10/economy/businesses.json": "077c8dd07df6c5f6",
+  "data/site/equity-taxonomy.json": "323a805bbecd238c",
+  "data/solutions/sx500.json": "8a9428f84f62ffc9"
+ },
+ "collections": {
+  "systems": {
+   "file": "data/core/SYSTEMS.json",
+   "key": "",
+   "id_field": "id",
+   "route": "/story/#explore",
+   "n": 10,
+   "unique_ids": 10,
+   "missing_ids": 0,
+   "fields": {
+    "id": {
+     "present": 10,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 10
+     }
+    },
+    "label": {
+     "present": 10,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 10
+     }
+    },
+    "color": {
+     "present": 10,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 10
+     }
+    },
+    "desc": {
+     "present": 10,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 10
+     }
+    },
+    "space": {
+     "present": 2,
+     "empty": 0,
+     "missing": 8,
+     "types": {
+      "number": 2
+     }
+    },
+    "rings": {
+     "present": 1,
+     "empty": 0,
+     "missing": 9,
+     "types": {
+      "number": 1
+     }
+    }
+   }
+  },
+  "consequences": {
+   "file": "data/core/CONSEQUENCES.json",
+   "key": "",
+   "id_field": "id",
+   "route": "/story/#explore",
+   "n": 92,
+   "unique_ids": 92,
+   "missing_ids": 0,
+   "fields": {
+    "id": {
+     "present": 92,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 92
+     }
+    },
+    "sys": {
+     "present": 92,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 92
+     },
+     "vocabulary": {
+      "health": 13,
+      "society": 11,
+      "food": 10,
+      "work": 10,
+      "nature": 9,
+      "energy": 9,
+      "cities": 9,
+      "gov": 9,
+      "water": 8,
+      "education": 4
+     }
+    },
+    "label": {
+     "present": 92,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 92
+     }
+    },
+    "desc": {
+     "present": 92,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 92
+     }
+    },
+    "sources": {
+     "present": 92,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "array": 92
+     },
+     "cardinality": {
+      "min": 1,
+      "median": 2,
+      "max": 5
+     }
+    },
+    "labelAt": {
+     "present": 1,
+     "empty": 0,
+     "missing": 91,
+     "types": {
+      "string": 1
+     }
+    }
+   }
+  },
+  "loops": {
+   "file": "data/core/LOOPS.json",
+   "key": "",
+   "id_field": "id",
+   "route": "/loops/",
+   "n": 22,
+   "unique_ids": 22,
+   "missing_ids": 0,
+   "fields": {
+    "id": {
+     "present": 22,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 22
+     }
+    },
+    "group": {
+     "present": 22,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 22
+     },
+     "vocabulary": {
+      "people": 10,
+      "systems": 5,
+      "heat": 4,
+      "inst": 3
+     }
+    },
+    "name": {
+     "present": 22,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 22
+     }
+    },
+    "evidence": {
+     "present": 22,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 22
+     },
+     "vocabulary": {
+      "emerging": 13,
+      "established": 9
+     }
+    },
+    "video": {
+     "present": 21,
+     "empty": 0,
+     "missing": 1,
+     "types": {
+      "string": 21
+     }
+    },
+    "length": {
+     "present": 21,
+     "empty": 0,
+     "missing": 1,
+     "types": {
+      "string": 21
+     }
+    },
+    "path": {
+     "present": 22,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "array": 22
+     },
+     "cardinality": {
+      "min": 2,
+      "median": 3,
+      "max": 5
+     }
+    },
+    "summary": {
+     "present": 22,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 22
+     }
+    },
+    "film": {
+     "present": 1,
+     "empty": 0,
+     "missing": 21,
+     "types": {
+      "string": 1
+     }
+    }
+   }
+  },
+  "levers": {
+   "file": "data/core/LEVERS.json",
+   "key": "",
+   "id_field": "id",
+   "route": "/actions/",
+   "n": 37,
+   "unique_ids": 37,
+   "missing_ids": 0,
+   "fields": {
+    "id": {
+     "present": 37,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 37
+     }
+    },
+    "edge": {
+     "present": 37,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "array": 37
+     },
+     "cardinality": {
+      "min": 2,
+      "median": 2,
+      "max": 2
+     },
+     "vocabulary": {
+      "heatstroke": 6,
+      "heat": 4,
+      "demand": 3,
+      "uhi": 3,
+      "farmdebt": 3,
+      "lost": 3,
+      "underfund": 3,
+      "inefficientac": 2,
+      "scarcity": 2,
+      "harvests": 2,
+      "hsys": 2,
+      "informal": 2,
+      "mental": 2,
+      "deaths": 2,
+      "budgets": 2,
+      "nature": 1,
+      "emissions": 1,
+      "drysoil": 1,
+      "glacier": 1,
+      "wildfires": 1,
+      "treeloss": 1,
+      "greengap": 1,
+      "greengent": 1,
+      "thermal": 1,
+      "power": 1,
+      "irrigation": 1,
+      "groundwater": 1,
+      "debt": 1,
+      "energypoverty": 1,
+      "migration": 1,
+      "homes": 1,
+      "inequality": 1,
+      "dropout": 1,
+      "sleepless": 1,
+      "underreport": 1,
+      "emergency": 1,
+      "repayments": 1,
+      "credit": 1,
+      "insurance": 1,
+      "pregnancy": 1,
+      "newborns": 1,
+      "suicide": 1,
+      "gbv": 1,
+      "sanitation": 1,
+      "childdiarrhoea": 1,
+      "distress": 1,
+      "livestock": 1,
+      "hunger": 1
+     }
+    },
+    "title": {
+     "present": 37,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 37
+     }
+    },
+    "who": {
+     "present": 37,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "array": 37
+     },
+     "cardinality": {
+      "min": 2,
+      "median": 3,
+      "max": 3
+     },
+     "vocabulary": {
+      "nat": 23,
+      "community": 13,
+      "funders": 11,
+      "city": 11,
+      "health": 10,
+      "agri": 6,
+      "utilities": 5,
+      "intl": 4,
+      "water": 4,
+      "insurers": 4,
+      "met": 3,
+      "employers": 2,
+      "workers": 2,
+      "schools": 1
+     }
+    },
+    "when": {
+     "present": 37,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 37
+     },
+     "vocabulary": {
+      "years": 23,
+      "season": 10,
+      "decade": 4
+     }
+    },
+    "measure": {
+     "present": 37,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 37
+     }
+    },
+    "text": {
+     "present": 37,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 37
+     }
+    },
+    "example": {
+     "present": 26,
+     "empty": 0,
+     "missing": 11,
+     "types": {
+      "string": 26
+     }
+    },
+    "exampleSources": {
+     "present": 26,
+     "empty": 0,
+     "missing": 11,
+     "types": {
+      "array": 26
+     },
+     "cardinality": {
+      "min": 1,
+      "median": 1,
+      "max": 5
+     }
+    },
+    "guides": {
+     "present": 29,
+     "empty": 0,
+     "missing": 8,
+     "types": {
+      "array": 29
+     },
+     "cardinality": {
+      "min": 1,
+      "median": 2,
+      "max": 9
+     }
+    },
+    "watch": {
+     "present": 12,
+     "empty": 0,
+     "missing": 25,
+     "types": {
+      "array": 12
+     },
+     "cardinality": {
+      "min": 1,
+      "median": 1,
+      "max": 2
+     }
+    }
+   }
+  },
+  "at_risk": {
+   "file": "data/core/AT_RISK.json",
+   "key": "",
+   "id_field": "id",
+   "route": "/who-is-at-risk/",
+   "n": 10,
+   "unique_ids": 10,
+   "missing_ids": 0,
+   "fields": {
+    "id": {
+     "present": 10,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 10
+     }
+    },
+    "name": {
+     "present": 10,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 10
+     }
+    },
+    "exposure": {
+     "present": 10,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 10
+     }
+    },
+    "barriers": {
+     "present": 10,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 10
+     }
+    },
+    "fact": {
+     "present": 9,
+     "empty": 0,
+     "missing": 1,
+     "types": {
+      "string": 9
+     }
+    },
+    "source": {
+     "present": 9,
+     "empty": 0,
+     "missing": 1,
+     "types": {
+      "object": 9
+     }
+    },
+    "nodes": {
+     "present": 10,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "array": 10
+     },
+     "cardinality": {
+      "min": 3,
+      "median": 4,
+      "max": 5
+     }
+    },
+    "levers": {
+     "present": 10,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "array": 10
+     },
+     "cardinality": {
+      "min": 4,
+      "median": 4,
+      "max": 6
+     },
+     "vocabulary": {
+      "socialprotection": 6,
+      "hap": 6,
+      "readyclinics": 4,
+      "freecare": 4,
+      "coolhousing": 3,
+      "coolingcentres": 3,
+      "mindheat": 2,
+      "anticipatory": 2,
+      "countdeaths": 2,
+      "affordablecool": 2,
+      "heatrules": 2,
+      "heatcash": 2,
+      "farmcredit": 1,
+      "soilwater": 1,
+      "irrigate": 1,
+      "coolnights": 1,
+      "safeathome": 1,
+      "maternalheat": 1,
+      "childwater": 1
+     }
+    },
+    "more": {
+     "present": 8,
+     "empty": 0,
+     "missing": 2,
+     "types": {
+      "array": 8
+     },
+     "cardinality": {
+      "min": 1,
+      "median": 5,
+      "max": 6
+     }
+    }
+   }
+  },
+  "glossary": {
+   "file": "data/core/GLOSSARY.json",
+   "key": "",
+   "id_field": "id",
+   "route": "/glossary/",
+   "n": 96,
+   "unique_ids": 96,
+   "missing_ids": 0,
+   "fields": {
+    "id": {
+     "present": 96,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 96
+     }
+    },
+    "group": {
+     "present": 96,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 96
+     },
+     "vocabulary": {
+      "act": 20,
+      "cooling": 19,
+      "nature": 17,
+      "body": 14,
+      "measure": 14,
+      "money": 12
+     }
+    },
+    "term": {
+     "present": 96,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 96
+     }
+    },
+    "match": {
+     "present": 96,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 96
+     }
+    },
+    "video": {
+     "present": 85,
+     "empty": 0,
+     "missing": 11,
+     "types": {
+      "string": 85
+     }
+    },
+    "length": {
+     "present": 85,
+     "empty": 0,
+     "missing": 11,
+     "types": {
+      "string": 85
+     }
+    },
+    "text": {
+     "present": 96,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 96
+     }
+    },
+    "source": {
+     "present": 67,
+     "empty": 0,
+     "missing": 29,
+     "types": {
+      "object": 67
+     }
+    },
+    "auto": {
+     "present": 54,
+     "empty": 0,
+     "missing": 42,
+     "types": {
+      "boolean": 54
+     }
+    }
+   }
+  },
+  "heatwaves": {
+   "file": "data/core/HEATWAVES.json",
+   "key": "",
+   "id_field": "id",
+   "route": "/heatwaves/",
+   "n": 10,
+   "unique_ids": 10,
+   "missing_ids": 0,
+   "fields": {
+    "id": {
+     "present": 10,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 10
+     }
+    },
+    "year": {
+     "present": 10,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "number": 10
+     }
+    },
+    "when": {
+     "present": 10,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 10
+     },
+     "vocabulary": {
+      "May 1998": 1,
+      "May–June 2003": 1,
+      "May 2010": 1,
+      "May–June 2015": 1,
+      "April 2016": 1,
+      "March–April 2022": 1,
+      "April 2023": 1,
+      "April 2024": 1,
+      "May–June 2024": 1,
+      "April 2026": 1
+     }
+    },
+    "place": {
+     "present": 10,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 10
+     }
+    },
+    "title": {
+     "present": 10,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 10
+     }
+    },
+    "peak": {
+     "present": 10,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 10
+     }
+    },
+    "deaths": {
+     "present": 10,
+     "empty": 3,
+     "missing": 0,
+     "types": {
+      "number": 7,
+      "null": 3
+     }
+    },
+    "toll": {
+     "present": 10,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 10
+     }
+    },
+    "what": {
+     "present": 10,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 10
+     }
+    },
+    "changed": {
+     "present": 10,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 10
+     }
+    },
+    "nodes": {
+     "present": 10,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "array": 10
+     },
+     "cardinality": {
+      "min": 2,
+      "median": 2,
+      "max": 3
+     }
+    },
+    "sources": {
+     "present": 10,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "array": 10
+     },
+     "cardinality": {
+      "min": 1,
+      "median": 2,
+      "max": 3
+     }
+    },
+    "atLeast": {
+     "present": 3,
+     "empty": 0,
+     "missing": 7,
+     "types": {
+      "boolean": 3
+     }
+    }
+   }
+  },
+  "city_profiles": {
+   "file": "data/core/CITY_PROFILES.json",
+   "key": "",
+   "id_field": "id",
+   "route": "/cities/<id>/",
+   "n": 25,
+   "unique_ids": 25,
+   "missing_ids": 0,
+   "fields": {
+    "id": {
+     "present": 25,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 25
+     }
+    },
+    "tagline": {
+     "present": 25,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 25
+     }
+    },
+    "heat": {
+     "present": 25,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 25
+     }
+    },
+    "hap": {
+     "present": 25,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "object": 25
+     }
+    },
+    "loops": {
+     "present": 25,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "array": 25
+     },
+     "cardinality": {
+      "min": 1,
+      "median": 2,
+      "max": 4
+     },
+     "distinct": 0
+    },
+    "orgs": {
+     "present": 25,
+     "empty": 3,
+     "missing": 0,
+     "types": {
+      "array": 25
+     },
+     "cardinality": {
+      "min": 0,
+      "median": 4,
+      "max": 16
+     }
+    },
+    "examples": {
+     "present": 25,
+     "empty": 19,
+     "missing": 0,
+     "types": {
+      "array": 25
+     },
+     "cardinality": {
+      "min": 0,
+      "median": 0,
+      "max": 1
+     }
+    },
+    "risk": {
+     "present": 25,
+     "empty": 1,
+     "missing": 0,
+     "types": {
+      "array": 25
+     },
+     "cardinality": {
+      "min": 0,
+      "median": 2,
+      "max": 3
+     }
+    },
+    "cost": {
+     "present": 1,
+     "empty": 0,
+     "missing": 24,
+     "types": {
+      "string": 1
+     }
+    },
+    "work": {
+     "present": 3,
+     "empty": 0,
+     "missing": 22,
+     "types": {
+      "object": 3
+     }
+    }
+   }
+  },
+  "live_cities": {
+   "file": "data/core/LIVE_CITIES.json",
+   "key": "",
+   "id_field": "id",
+   "route": "/cities/<id>/",
+   "n": 25,
+   "unique_ids": 25,
+   "missing_ids": 0,
+   "fields": {
+    "id": {
+     "present": 25,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 25
+     }
+    },
+    "name": {
+     "present": 25,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 25
+     }
+    },
+    "country": {
+     "present": 25,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 25
+     }
+    },
+    "lat": {
+     "present": 25,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "number": 25
+     }
+    },
+    "lon": {
+     "present": 25,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "number": 25
+     }
+    },
+    "wbgt": {
+     "present": 1,
+     "empty": 0,
+     "missing": 24,
+     "types": {
+      "boolean": 1
+     }
+    },
+    "warn": {
+     "present": 25,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "object": 25
+     }
+    },
+    "state": {
+     "present": 11,
+     "empty": 0,
+     "missing": 14,
+     "types": {
+      "string": 11
+     }
+    }
+   }
+  },
+  "organisations": {
+   "file": "data/core/ORGANISATIONS.json",
+   "key": "",
+   "id_field": "id",
+   "route": "/heat-network/",
+   "n": 389,
+   "unique_ids": 389,
+   "missing_ids": 0,
+   "fields": {
+    "id": {
+     "present": 389,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 389
+     }
+    },
+    "role": {
+     "present": 389,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 389
+     },
+     "vocabulary": {
+      "research": 79,
+      "asia": 74,
+      "funders": 69,
+      "ground": 51,
+      "global": 46,
+      "finance": 39,
+      "cooling": 19,
+      "lending": 12
+     }
+    },
+    "name": {
+     "present": 389,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 389
+     }
+    },
+    "url": {
+     "present": 389,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 389
+     }
+    },
+    "does": {
+     "present": 389,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 389
+     }
+    },
+    "levers": {
+     "present": 389,
+     "empty": 44,
+     "missing": 0,
+     "types": {
+      "array": 389
+     },
+     "cardinality": {
+      "min": 0,
+      "median": 2,
+      "max": 5
+     },
+     "vocabulary": {
+      "hap": 130,
+      "coolbydesign": 69,
+      "greencity": 50,
+      "heatrules": 45,
+      "affordablecool": 40,
+      "anticipatory": 34,
+      "readyclinics": 32,
+      "cleancool": 30,
+      "coolhousing": 29,
+      "heatbudget": 26,
+      "heatcash": 22,
+      "heatlending": 17,
+      "farmcredit": 14,
+      "coolnights": 14,
+      "coolingcentres": 12,
+      "socialprotection": 12,
+      "riskpools": 11,
+      "soilwater": 11,
+      "keepinschool": 7,
+      "irrigate": 7,
+      "countdeaths": 5,
+      "pumpbackup": 2,
+      "keepgreen": 2,
+      "blackcarbon": 1,
+      "drypower": 1,
+      "freecare": 1
+     }
+    }
+   }
+  },
+  "institutions": {
+   "file": "data/core/INSTITUTIONS.json",
+   "key": "",
+   "id_field": "id",
+   "route": "/story/",
+   "n": 14,
+   "unique_ids": 14,
+   "missing_ids": 0,
+   "fields": {
+    "id": {
+     "present": 14,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 14
+     }
+    },
+    "name": {
+     "present": 14,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 14
+     }
+    },
+    "desc": {
+     "present": 14,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 14
+     }
+    }
+   }
+  },
+  "worked_examples": {
+   "file": "data/core/WORKED_EXAMPLES.json",
+   "key": "",
+   "id_field": "id",
+   "route": "/plan/",
+   "n": 5,
+   "unique_ids": 5,
+   "missing_ids": 0,
+   "fields": {
+    "id": {
+     "present": 5,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 5
+     }
+    },
+    "place": {
+     "present": 5,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 5
+     }
+    },
+    "group": {
+     "present": 5,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 5
+     },
+     "vocabulary": {
+      "city": 4,
+      "workers": 1
+     }
+    },
+    "year": {
+     "present": 5,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 5
+     }
+    },
+    "title": {
+     "present": 5,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 5
+     }
+    },
+    "trigger": {
+     "present": 5,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 5
+     }
+    },
+    "decision": {
+     "present": 5,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 5
+     }
+    },
+    "result": {
+     "present": 5,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 5
+     }
+    },
+    "actions": {
+     "present": 5,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "array": 5
+     },
+     "cardinality": {
+      "min": 3,
+      "median": 3,
+      "max": 4
+     }
+    },
+    "sources": {
+     "present": 5,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "array": 5
+     },
+     "cardinality": {
+      "min": 2,
+      "median": 3,
+      "max": 7
+     }
+    },
+    "triggers": {
+     "present": 3,
+     "empty": 0,
+     "missing": 2,
+     "types": {
+      "object": 3
+     }
+    },
+    "note": {
+     "present": 5,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 5
+     }
+    }
+   }
+  },
+  "stalls": {
+   "file": "data/core/STALLS.json",
+   "key": "",
+   "id_field": "id",
+   "route": "/stalls/",
+   "n": 7,
+   "unique_ids": 7,
+   "missing_ids": 0,
+   "fields": {
+    "id": {
+     "present": 7,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 7
+     }
+    },
+    "video": {
+     "present": 7,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 7
+     }
+    },
+    "length": {
+     "present": 7,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 7
+     }
+    },
+    "name": {
+     "present": 7,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 7
+     }
+    },
+    "sign": {
+     "present": 7,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 7
+     }
+    },
+    "moves": {
+     "present": 7,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "array": 7
+     },
+     "cardinality": {
+      "min": 3,
+      "median": 3,
+      "max": 4
+     }
+    },
+    "more": {
+     "present": 5,
+     "empty": 0,
+     "missing": 2,
+     "types": {
+      "array": 5
+     },
+     "cardinality": {
+      "min": 1,
+      "median": 1,
+      "max": 2
+     }
+    },
+    "fact": {
+     "present": 6,
+     "empty": 0,
+     "missing": 1,
+     "types": {
+      "string": 6
+     }
+    },
+    "source": {
+     "present": 6,
+     "empty": 0,
+     "missing": 1,
+     "types": {
+      "object": 6
+     }
+    },
+    "levers": {
+     "present": 7,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "array": 7
+     },
+     "cardinality": {
+      "min": 1,
+      "median": 2,
+      "max": 3
+     },
+     "vocabulary": {
+      "hap": 3,
+      "heatbudget": 2,
+      "anticipatory": 1,
+      "countdeaths": 1,
+      "readyclinics": 1,
+      "heatrules": 1,
+      "coolbydesign": 1,
+      "coolingcentres": 1,
+      "coolhousing": 1,
+      "cleancool": 1,
+      "riskpools": 1
+     }
+    },
+    "loops": {
+     "present": 7,
+     "empty": 2,
+     "missing": 0,
+     "types": {
+      "array": 7
+     },
+     "cardinality": {
+      "min": 0,
+      "median": 1,
+      "max": 1
+     },
+     "vocabulary": {
+      "reactive": 1,
+      "invisible": 1,
+      "clinic": 1,
+      "poverty": 1,
+      "protection": 1
+     }
+    }
+   }
+  },
+  "cool_places": {
+   "file": "data/core/COOL_PLACES.json",
+   "key": "",
+   "id_field": "id",
+   "route": "/cooling/",
+   "n": 8,
+   "unique_ids": 8,
+   "missing_ids": 0,
+   "fields": {
+    "id": {
+     "present": 8,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 8
+     }
+    },
+    "name": {
+     "present": 8,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 8
+     }
+    },
+    "protects": {
+     "present": 8,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 8
+     }
+    },
+    "kitchen": {
+     "present": 1,
+     "empty": 0,
+     "missing": 7,
+     "types": {
+      "object": 1
+     }
+    },
+    "caution": {
+     "present": 8,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 8
+     }
+    },
+    "measure": {
+     "present": 8,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 8
+     }
+    },
+    "levers": {
+     "present": 8,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "array": 8
+     },
+     "cardinality": {
+      "min": 2,
+      "median": 3,
+      "max": 4
+     },
+     "vocabulary": {
+      "greencity": 6,
+      "coolbydesign": 2,
+      "heatrules": 2,
+      "coolingcentres": 2,
+      "fairgreen": 2,
+      "heatbudget": 2,
+      "coolhousing": 1,
+      "affordablecool": 1,
+      "keepinschool": 1,
+      "socialprotection": 1,
+      "keepgreen": 1,
+      "soilwater": 1,
+      "hap": 1
+     }
+    },
+    "options": {
+     "present": 8,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "array": 8
+     },
+     "cardinality": {
+      "min": 4,
+      "median": 5,
+      "max": 6
+     }
+    },
+    "facts": {
+     "present": 8,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "array": 8
+     },
+     "cardinality": {
+      "min": 1,
+      "median": 2,
+      "max": 4
+     }
+    }
+   }
+  },
+  "solutions_passive": {
+   "file": "research/2026-10/passive_solutions.json",
+   "key": "passive_solutions",
+   "id_field": "id",
+   "route": "/solutions/<id>/",
+   "n": 52,
+   "unique_ids": 52,
+   "missing_ids": 0,
+   "fields": {
+    "id": {
+     "present": 52,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 52
+     }
+    },
+    "name": {
+     "present": 52,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 52
+     }
+    },
+    "type": {
+     "present": 52,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 52
+     },
+     "vocabulary": {
+      "passive": 52
+     }
+    },
+    "family": {
+     "present": 52,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 52
+     },
+     "vocabulary": {
+      "Building envelope: facades, windows and external shading": 11,
+      "building_envelope_roofs": 9,
+      "Urban scale and public space": 9,
+      "ventilation_and_thermal_storage": 8,
+      "Nature-based and rural cooling": 6,
+      "materials": 5,
+      "evaporative and vernacular": 4
+     }
+    },
+    "places": {
+     "present": 52,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "array": 52
+     },
+     "cardinality": {
+      "min": 2,
+      "median": 4,
+      "max": 7
+     },
+     "vocabulary": {
+      "work": 47,
+      "homes": 39,
+      "schools": 37,
+      "system": 34,
+      "markets": 22,
+      "dry": 12,
+      "waiting": 7,
+      "flood": 6
+     }
+    },
+    "settings": {
+     "present": 52,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "array": 52
+     },
+     "cardinality": {
+      "min": 2,
+      "median": 3,
+      "max": 6
+     },
+     "vocabulary": {
+      "work": 44,
+      "homes": 36,
+      "schools": 36,
+      "summer": 24,
+      "neighbourhoods": 22,
+      "clinics": 19
+     }
+    },
+    "systems": {
+     "present": 52,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "array": 52
+     },
+     "cardinality": {
+      "min": 2,
+      "median": 4,
+      "max": 8
+     },
+     "vocabulary": {
+      "energy": 47,
+      "cities": 44,
+      "health": 38,
+      "society": 30,
+      "work": 25,
+      "water": 19,
+      "nature": 15,
+      "gov": 9,
+      "food": 8
+     }
+    },
+    "levers": {
+     "present": 52,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "array": 52
+     },
+     "cardinality": {
+      "min": 1,
+      "median": 3,
+      "max": 7
+     },
+     "vocabulary": {
+      "coolbydesign": 41,
+      "coolhousing": 34,
+      "affordablecool": 31,
+      "cleancool": 12,
+      "keepgreen": 8,
+      "greencity": 7,
+      "soilwater": 7,
+      "fairgreen": 6,
+      "heatrules": 2,
+      "farmcredit": 1,
+      "coolingcentres": 1,
+      "coolnights": 1,
+      "keepinschool": 1,
+      "heatcash": 1,
+      "anticipatory": 1,
+      "irrigate": 1
+     }
+    },
+    "loops": {
+     "present": 52,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "array": 52
+     },
+     "cardinality": {
+      "min": 1,
+      "median": 3,
+      "max": 7
+     },
+     "vocabulary": {
+      "cooling": 39,
+      "energypoverty": 34,
+      "sleep": 32,
+      "poverty": 14,
+      "farmdebt": 7,
+      "deadgreen": 6,
+      "greendisplace": 6,
+      "energywater": 6,
+      "soil": 4,
+      "school": 2,
+      "pumping": 2,
+      "clinic": 1,
+      "debt": 1
+     }
+    },
+    "mechanism": {
+     "present": 52,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "object": 52
+     }
+    },
+    "suits": {
+     "present": 52,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "object": 52
+     }
+    },
+    "effect": {
+     "present": 52,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "array": 52
+     },
+     "cardinality": {
+      "min": 1,
+      "median": 1,
+      "max": 2
+     }
+    },
+    "evidence": {
+     "present": 52,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "array": 52
+     },
+     "cardinality": {
+      "min": 1,
+      "median": 2,
+      "max": 4
+     },
+     "distinct": 0
+    },
+    "cost": {
+     "present": 52,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "object": 52
+     }
+    },
+    "lifespan_and_upkeep": {
+     "present": 52,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "object": 52
+     }
+    },
+    "who_acts": {
+     "present": 52,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "array": 52
+     },
+     "cardinality": {
+      "min": 2,
+      "median": 4,
+      "max": 5
+     }
+    },
+    "who_pays": {
+     "present": 52,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "object": 52
+     }
+    },
+    "works_if": {
+     "present": 52,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "object": 52
+     }
+    },
+    "stops_it": {
+     "present": 52,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "object": 52
+     }
+    },
+    "equity_and_risks": {
+     "present": 52,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "object": 52
+     }
+    },
+    "examples": {
+     "present": 52,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "array": 52
+     },
+     "cardinality": {
+      "min": 1,
+      "median": 2,
+      "max": 3
+     }
+    },
+    "transferability": {
+     "present": 52,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "object": 52
+     }
+    },
+    "uncertainty": {
+     "present": 52,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "object": 52
+     }
+    },
+    "sources": {
+     "present": 52,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "array": 52
+     },
+     "cardinality": {
+      "min": 1,
+      "median": 2,
+      "max": 5
+     }
+    },
+    "verification": {
+     "present": 52,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "object": 52
+     }
+    },
+    "research_domain": {
+     "present": 52,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 52
+     },
+     "vocabulary": {
+      "facades": 11,
+      "roofs": 9,
+      "materials": 9,
+      "urban": 9,
+      "ventilation": 8,
+      "rural": 6
+     }
+    },
+    "last_checked": {
+     "present": 52,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 52
+     }
+    },
+    "taxonomy_interpretation": {
+     "present": 52,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 52
+     }
+    },
+    "who_acts_interpretation": {
+     "present": 52,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 52
+     }
+    },
+    "tradeoff_screening": {
+     "present": 52,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "object": 52
+     }
+    },
+    "evidence_note": {
+     "present": 8,
+     "empty": 0,
+     "missing": 44,
+     "types": {
+      "string": 8
+     }
+    },
+    "last_verified": {
+     "present": 8,
+     "empty": 0,
+     "missing": 44,
+     "types": {
+      "string": 8
+     }
+    },
+    "taxonomy_mapping_basis": {
+     "present": 15,
+     "empty": 0,
+     "missing": 37,
+     "types": {
+      "string": 15
+     }
+    },
+    "maturity_note": {
+     "present": 3,
+     "empty": 0,
+     "missing": 49,
+     "types": {
+      "string": 3
+     }
+    }
+   }
+  },
+  "solutions_active": {
+   "file": "research/2026-10/active_solutions.json",
+   "key": "active_solutions",
+   "id_field": "id",
+   "route": "/solutions/<id>/",
+   "n": 37,
+   "unique_ids": 37,
+   "missing_ids": 0,
+   "fields": {
+    "id": {
+     "present": 37,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 37
+     }
+    },
+    "name": {
+     "present": 37,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 37
+     }
+    },
+    "type": {
+     "present": 37,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 37
+     },
+     "vocabulary": {
+      "system": 24,
+      "active": 13
+     }
+    },
+    "family": {
+     "present": 37,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 37
+     },
+     "vocabulary": {
+      "Cold chains and resilient energy systems": 7,
+      "Policy, procurement and access finance": 7,
+      "Fans and fan-assisted cooling": 3,
+      "personal cooling": 3,
+      "evaporative_air_cooling": 2,
+      "refrigerant_lifecycle_and_transition": 2,
+      "cooled places": 2,
+      "monitoring_and_action_protocols": 2,
+      "vapour_compression_cooling": 1,
+      "cooling_delivery_and_maintenance": 1,
+      "humidity_managed_cooling": 1
+     }
+    },
+    "places": {
+     "present": 37,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "array": 37
+     },
+     "cardinality": {
+      "min": 1,
+      "median": 4,
+      "max": 6
+     },
+     "vocabulary": {
+      "system": 37,
+      "work": 31,
+      "homes": 26,
+      "schools": 24,
+      "markets": 21,
+      "waiting": 4,
+      "flood": 4,
+      "dry": 1
+     }
+    },
+    "settings": {
+     "present": 37,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "array": 37
+     },
+     "cardinality": {
+      "min": 1,
+      "median": 5,
+      "max": 6
+     },
+     "vocabulary": {
+      "work": 30,
+      "clinics": 26,
+      "homes": 25,
+      "summer": 25,
+      "schools": 24,
+      "neighbourhoods": 22
+     }
+    },
+    "systems": {
+     "present": 37,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "array": 37
+     },
+     "cardinality": {
+      "min": 2,
+      "median": 6,
+      "max": 7
+     },
+     "vocabulary": {
+      "energy": 37,
+      "health": 35,
+      "society": 26,
+      "work": 24,
+      "cities": 24,
+      "gov": 24,
+      "water": 17,
+      "food": 1
+     }
+    },
+    "levers": {
+     "present": 37,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "array": 37
+     },
+     "cardinality": {
+      "min": 1,
+      "median": 3,
+      "max": 4
+     },
+     "vocabulary": {
+      "cleancool": 27,
+      "affordablecool": 26,
+      "coolhousing": 12,
+      "heatbudget": 12,
+      "coolbydesign": 10,
+      "heatrules": 6,
+      "coolnights": 5,
+      "readyclinics": 4,
+      "anticipatory": 3,
+      "heatlending": 2,
+      "coolingcentres": 2,
+      "hap": 2,
+      "pumpbackup": 1,
+      "soilwater": 1
+     }
+    },
+    "loops": {
+     "present": 37,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "array": 37
+     },
+     "cardinality": {
+      "min": 2,
+      "median": 3,
+      "max": 5
+     },
+     "vocabulary": {
+      "cooling": 32,
+      "energypoverty": 24,
+      "energywater": 18,
+      "poverty": 17,
+      "sleep": 12,
+      "reactive": 8,
+      "clinic": 6,
+      "protection": 5,
+      "global": 2,
+      "farmdebt": 1,
+      "pumping": 1,
+      "squeeze": 1,
+      "debt": 1,
+      "invisible": 1
+     }
+    },
+    "mechanism": {
+     "present": 37,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "object": 37
+     }
+    },
+    "suits": {
+     "present": 37,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "object": 37
+     }
+    },
+    "effect": {
+     "present": 37,
+     "empty": 1,
+     "missing": 0,
+     "types": {
+      "array": 37
+     },
+     "cardinality": {
+      "min": 0,
+      "median": 1,
+      "max": 2
+     }
+    },
+    "evidence": {
+     "present": 37,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "array": 37
+     },
+     "cardinality": {
+      "min": 2,
+      "median": 3,
+      "max": 3
+     },
+     "distinct": 0
+    },
+    "cost": {
+     "present": 37,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "object": 37
+     }
+    },
+    "lifespan_and_upkeep": {
+     "present": 37,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "object": 37
+     }
+    },
+    "who_acts": {
+     "present": 37,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "array": 37
+     },
+     "cardinality": {
+      "min": 3,
+      "median": 5,
+      "max": 8
+     }
+    },
+    "who_pays": {
+     "present": 37,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "object": 37
+     }
+    },
+    "works_if": {
+     "present": 37,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "object": 37
+     }
+    },
+    "stops_it": {
+     "present": 37,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "object": 37
+     }
+    },
+    "equity_and_risks": {
+     "present": 37,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "object": 37
+     }
+    },
+    "examples": {
+     "present": 37,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "array": 37
+     },
+     "cardinality": {
+      "min": 1,
+      "median": 2,
+      "max": 3
+     }
+    },
+    "transferability": {
+     "present": 37,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "object": 37
+     }
+    },
+    "uncertainty": {
+     "present": 37,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "object": 37
+     }
+    },
+    "sources": {
+     "present": 37,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "array": 37
+     },
+     "cardinality": {
+      "min": 2,
+      "median": 3,
+      "max": 8
+     }
+    },
+    "verification": {
+     "present": 37,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "object": 37
+     }
+    },
+    "energy": {
+     "present": 37,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "object": 37
+     }
+    },
+    "emissions_and_refrigerant": {
+     "present": 37,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "object": 37
+     }
+    },
+    "affordability_for_poorest": {
+     "present": 37,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "object": 37
+     }
+    },
+    "grid_dependence": {
+     "present": 37,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "object": 37
+     }
+    },
+    "cooling_trap": {
+     "present": 37,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "object": 37
+     }
+    },
+    "research_domain": {
+     "present": 37,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 37
+     },
+     "vocabulary": {
+      "ac_evap": 7,
+      "cold_power": 7,
+      "policy": 7,
+      "district_solar": 6,
+      "personal_places": 5,
+      "fans": 3,
+      "monitoring": 2
+     }
+    },
+    "last_checked": {
+     "present": 37,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 37
+     }
+    },
+    "taxonomy_interpretation": {
+     "present": 37,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 37
+     }
+    },
+    "publication_review_required": {
+     "present": 37,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "boolean": 37
+     }
+    },
+    "energy_mode": {
+     "present": 37,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 37
+     }
+    },
+    "equity_screening": {
+     "present": 37,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "object": 37
+     }
+    },
+    "counting_unit_note": {
+     "present": 6,
+     "empty": 0,
+     "missing": 31,
+     "types": {
+      "string": 6
+     }
+    },
+    "taxonomy_mapping_basis": {
+     "present": 12,
+     "empty": 0,
+     "missing": 25,
+     "types": {
+      "string": 12
+     }
+    },
+    "last_verified": {
+     "present": 2,
+     "empty": 0,
+     "missing": 35,
+     "types": {
+      "string": 2
+     }
+    }
+   }
+  },
+  "solutions_policy": {
+   "file": "research/2026-10/policy_and_finance_solutions.json",
+   "key": "policy_and_finance_solutions",
+   "id_field": "id",
+   "route": "/solutions/<id>/",
+   "n": 42,
+   "unique_ids": 42,
+   "missing_ids": 0,
+   "fields": {
+    "id": {
+     "present": 42,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 42
+     }
+    },
+    "name": {
+     "present": 42,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 42
+     }
+    },
+    "type": {
+     "present": 42,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 42
+     },
+     "vocabulary": {
+      "nonphysical": 42
+     }
+    },
+    "family": {
+     "present": 42,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 42
+     },
+     "vocabulary": {
+      "Money": 10,
+      "Communities": 9,
+      "Plans and warnings": 7,
+      "Work": 7,
+      "Health": 6,
+      "Schools": 3
+     }
+    },
+    "places": {
+     "present": 42,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "array": 42
+     },
+     "cardinality": {
+      "min": 1,
+      "median": 2,
+      "max": 3
+     },
+     "vocabulary": {
+      "system": 42,
+      "work": 16,
+      "homes": 16,
+      "schools": 3
+     }
+    },
+    "settings": {
+     "present": 42,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "array": 42
+     },
+     "cardinality": {
+      "min": 1,
+      "median": 2,
+      "max": 3
+     },
+     "vocabulary": {
+      "summer": 18,
+      "work": 16,
+      "homes": 16,
+      "neighbourhoods": 11,
+      "clinics": 7,
+      "schools": 3
+     }
+    },
+    "systems": {
+     "present": 42,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "array": 42
+     },
+     "cardinality": {
+      "min": 3,
+      "median": 3,
+      "max": 5
+     },
+     "vocabulary": {
+      "health": 42,
+      "society": 42,
+      "gov": 42,
+      "water": 2,
+      "cities": 1,
+      "work": 1,
+      "nature": 1,
+      "energy": 1
+     }
+    },
+    "organisation_roles": {
+     "present": 42,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "array": 42
+     },
+     "cardinality": {
+      "min": 2,
+      "median": 3,
+      "max": 4
+     }
+    },
+    "levers": {
+     "present": 42,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "array": 42
+     },
+     "cardinality": {
+      "min": 1,
+      "median": 2,
+      "max": 3
+     },
+     "vocabulary": {
+      "hap": 24,
+      "heatrules": 10,
+      "socialprotection": 10,
+      "heatcash": 8,
+      "heatbudget": 7,
+      "anticipatory": 6,
+      "readyclinics": 6,
+      "coolingcentres": 5,
+      "riskpools": 4,
+      "affordablecool": 3,
+      "countdeaths": 3,
+      "keepinschool": 3,
+      "coolhousing": 2,
+      "freecare": 2,
+      "coolnights": 2,
+      "heatlending": 1,
+      "keepgreen": 1
+     }
+    },
+    "loops": {
+     "present": 42,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "array": 42
+     },
+     "cardinality": {
+      "min": 2,
+      "median": 2,
+      "max": 3
+     },
+     "vocabulary": {
+      "protection": 26,
+      "poverty": 20,
+      "clinic": 17,
+      "reactive": 14,
+      "invisible": 8,
+      "debt": 7,
+      "sleep": 3,
+      "school": 3,
+      "energypoverty": 2,
+      "squeeze": 1,
+      "displacement": 1,
+      "deadgreen": 1,
+      "energywater": 1
+     }
+    },
+    "mechanism": {
+     "present": 42,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 42
+     }
+    },
+    "suits": {
+     "present": 42,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "object": 42
+     }
+    },
+    "effect": {
+     "present": 42,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "array": 42
+     },
+     "cardinality": {
+      "min": 1,
+      "median": 1,
+      "max": 1
+     }
+    },
+    "evidence": {
+     "present": 42,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "array": 42
+     },
+     "cardinality": {
+      "min": 1,
+      "median": 2,
+      "max": 3
+     },
+     "distinct": 0
+    },
+    "cost": {
+     "present": 42,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "object": 42
+     }
+    },
+    "lifespan_and_upkeep": {
+     "present": 42,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "object": 42
+     }
+    },
+    "who_acts": {
+     "present": 42,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "array": 42
+     },
+     "cardinality": {
+      "min": 3,
+      "median": 4,
+      "max": 5
+     }
+    },
+    "who_pays": {
+     "present": 42,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "object": 42
+     }
+    },
+    "institutional_owner": {
+     "present": 42,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "object": 42
+     }
+    },
+    "legal_basis": {
+     "present": 42,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "array": 42
+     },
+     "cardinality": {
+      "min": 2,
+      "median": 2,
+      "max": 3
+     }
+    },
+    "money_source": {
+     "present": 42,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "array": 42
+     },
+     "cardinality": {
+      "min": 2,
+      "median": 2,
+      "max": 3
+     }
+    },
+    "trigger": {
+     "present": 42,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "object": 42
+     }
+    },
+    "reach": {
+     "present": 42,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "object": 42
+     }
+    },
+    "works_if": {
+     "present": 42,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 42
+     }
+    },
+    "stops_it": {
+     "present": 42,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 42
+     }
+    },
+    "equity_and_risks": {
+     "present": 42,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "object": 42
+     }
+    },
+    "examples": {
+     "present": 42,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "array": 42
+     },
+     "cardinality": {
+      "min": 2,
+      "median": 2,
+      "max": 3
+     }
+    },
+    "transferability": {
+     "present": 42,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 42
+     }
+    },
+    "uncertainty": {
+     "present": 42,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "object": 42
+     }
+    },
+    "sources": {
+     "present": 42,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "array": 42
+     },
+     "cardinality": {
+      "min": 1,
+      "median": 2,
+      "max": 3
+     }
+    },
+    "verification": {
+     "present": 42,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "object": 42
+     }
+    },
+    "last_checked": {
+     "present": 42,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 42
+     }
+    },
+    "financial_flows": {
+     "present": 42,
+     "empty": 40,
+     "missing": 0,
+     "types": {
+      "array": 42
+     },
+     "cardinality": {
+      "min": 0,
+      "median": 0,
+      "max": 2
+     }
+    },
+    "module_relationship": {
+     "present": 42,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 42
+     }
+    },
+    "taxonomy_basis": {
+     "present": 42,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 42
+     }
+    },
+    "source_ids": {
+     "present": 42,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "array": 42
+     },
+     "cardinality": {
+      "min": 1,
+      "median": 2,
+      "max": 3
+     }
+    },
+    "related_source_ids": {
+     "present": 1,
+     "empty": 0,
+     "missing": 41,
+     "types": {
+      "array": 1
+     },
+     "cardinality": {
+      "min": 1,
+      "median": 1,
+      "max": 1
+     }
+    }
+   }
+  },
+  "lk_practices": {
+   "file": "data/living-knowledge/practices.json",
+   "key": "records",
+   "id_field": "id",
+   "route": "/living-knowledge/<id>/",
+   "n": 82,
+   "unique_ids": 82,
+   "missing_ids": 0,
+   "fields": {
+    "id": {
+     "present": 82,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 82
+     }
+    },
+    "title": {
+     "present": 82,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 82
+     }
+    },
+    "domain": {
+     "present": 82,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 82
+     },
+     "vocabulary": {
+      "buildings": 29,
+      "work": 18,
+      "neighbourhood": 9,
+      "care": 8,
+      "water": 6,
+      "food": 5,
+      "agriculture": 4,
+      "clothing": 3
+     }
+    },
+    "category": {
+     "present": 82,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 82
+     },
+     "vocabulary": {
+      "local": 49,
+      "vernacular": 17,
+      "traditional": 16
+     }
+    },
+    "category_basis": {
+     "present": 82,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 82
+     },
+     "vocabulary": {
+      "Reported by villagers as a current household practice.": 1,
+      "Reported household practice.": 1,
+      "Described in older parts of Bikaner and in the Churu plan.": 1,
+      "The study calls them vernacular courtyard houses.": 1,
+      "Remedies described by participants as traditional.": 1,
+      "Reported adaptive behaviour among workers.": 1
+     }
+    },
+    "local_names": {
+     "present": 82,
+     "empty": 56,
+     "missing": 0,
+     "types": {
+      "array": 82
+     },
+     "cardinality": {
+      "min": 0,
+      "median": 0,
+      "max": 4
+     }
+    },
+    "places": {
+     "present": 82,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "array": 82
+     },
+     "cardinality": {
+      "min": 1,
+      "median": 1,
+      "max": 4
+     },
+     "distinct": 0
+    },
+    "climates": {
+     "present": 82,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "array": 82
+     },
+     "cardinality": {
+      "min": 1,
+      "median": 1,
+      "max": 2
+     },
+     "vocabulary": {
+      "hot-humid": 45,
+      "hot-dry": 37,
+      "tropical": 7,
+      "composite": 4
+     }
+    },
+    "settings": {
+     "present": 82,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "array": 82
+     },
+     "cardinality": {
+      "min": 1,
+      "median": 1,
+      "max": 3
+     },
+     "vocabulary": {
+      "home": 50,
+      "work": 27,
+      "public": 15,
+      "neighbourhood": 7,
+      "care": 3,
+      "livestock": 3
+     }
+    },
+    "summary": {
+     "present": 82,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 82
+     }
+    },
+    "description": {
+     "present": 82,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 82
+     }
+    },
+    "mechanism": {
+     "present": 82,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 82
+     }
+    },
+    "benefits": {
+     "present": 82,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 82
+     }
+    },
+    "uncertain": {
+     "present": 82,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 82
+     }
+    },
+    "fails_when": {
+     "present": 82,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 82
+     }
+    },
+    "contraindications": {
+     "present": 82,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 82
+     }
+    },
+    "requires": {
+     "present": 82,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "object": 82
+     }
+    },
+    "cost": {
+     "present": 82,
+     "empty": 81,
+     "missing": 0,
+     "types": {
+      "null": 81,
+      "string": 1
+     }
+    },
+    "labour": {
+     "present": 82,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 82
+     }
+    },
+    "water": {
+     "present": 82,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 82
+     }
+    },
+    "energy": {
+     "present": 82,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 82
+     }
+    },
+    "equity": {
+     "present": 82,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 82
+     }
+    },
+    "who": {
+     "present": 82,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "object": 82
+     },
+     "distinct": 0
+    },
+    "evaluation": {
+     "present": 82,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "array": 82
+     },
+     "cardinality": {
+      "min": 1,
+      "median": 1,
+      "max": 2
+     }
+    },
+    "links": {
+     "present": 82,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "object": 82
+     }
+    },
+    "fit": {
+     "present": 82,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "object": 82
+     }
+    },
+    "claims": {
+     "present": 82,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "array": 82
+     },
+     "cardinality": {
+      "min": 1,
+      "median": 3,
+      "max": 8
+     }
+    },
+    "family": {
+     "present": 82,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 82
+     },
+     "vocabulary": {
+      "rest-breaks": 12,
+      "earth-lime-thatch": 10,
+      "courtyards-air-wells": 7,
+      "evaporative-cooling": 6,
+      "raised-houses": 6,
+      "shared-shade": 6,
+      "keeping-hydrated": 6,
+      "seasonal-food": 5,
+      "shifting-time": 4,
+      "catching-breeze": 4,
+      "light-clothing": 3,
+      "shared-water": 3,
+      "local-warning": 3,
+      "cool-sleeping": 3,
+      "animal-shelter": 2,
+      "home-remedies": 1,
+      "infant-feeding": 1
+     }
+    },
+    "heat_type": {
+     "present": 82,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "array": 82
+     },
+     "cardinality": {
+      "min": 1,
+      "median": 1,
+      "max": 3
+     },
+     "vocabulary": {
+      "humid": 49,
+      "dry": 41,
+      "coastal-humid": 5,
+      "hot-nights": 4,
+      "compound": 3
+     }
+    },
+    "region": {
+     "present": 82,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 82
+     },
+     "vocabulary": {
+      "Asia": 70,
+      "Elsewhere": 12
+     }
+    },
+    "access": {
+     "present": 82,
+     "empty": 44,
+     "missing": 0,
+     "types": {
+      "array": 82
+     },
+     "cardinality": {
+      "min": 0,
+      "median": 0,
+      "max": 4
+     },
+     "distinct": 0
+    },
+    "status": {
+     "present": 82,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 82
+     },
+     "vocabulary": {
+      "published": 82
+     }
+    },
+    "review": {
+     "present": 82,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "object": 82
+     }
+    },
+    "rights": {
+     "present": 82,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "object": 82
+     }
+    },
+    "restricted_advice": {
+     "present": 2,
+     "empty": 0,
+     "missing": 80,
+     "types": {
+      "boolean": 2
+     }
+    }
+   }
+  },
+  "lk_claims": {
+   "file": "data/living-knowledge/claims.json",
+   "key": "records",
+   "id_field": "id",
+   "route": "/living-knowledge/<practice>/",
+   "n": 260,
+   "unique_ids": 260,
+   "missing_ids": 0,
+   "fields": {
+    "practice": {
+     "present": 260,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 260
+     }
+    },
+    "sources": {
+     "present": 260,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "array": 260
+     },
+     "cardinality": {
+      "min": 1,
+      "median": 1,
+      "max": 1
+     }
+    },
+    "id": {
+     "present": 260,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 260
+     }
+    },
+    "text": {
+     "present": 260,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 260
+     }
+    },
+    "status": {
+     "present": 260,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 260
+     },
+     "vocabulary": {
+      "reported": 101,
+      "interpretation": 49,
+      "observed": 37,
+      "measured": 33,
+      "policy": 20,
+      "guidance": 10,
+      "modelled": 10
+     }
+    },
+    "outcome": {
+     "present": 260,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 260
+     }
+    },
+    "terms": {
+     "present": 260,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "array": 260
+     },
+     "cardinality": {
+      "min": 1,
+      "median": 1,
+      "max": 5
+     }
+    },
+    "locator": {
+     "present": 260,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 260
+     }
+    },
+    "restriction": {
+     "present": 5,
+     "empty": 0,
+     "missing": 255,
+     "types": {
+      "string": 5
+     }
+    },
+    "quant": {
+     "present": 14,
+     "empty": 0,
+     "missing": 246,
+     "types": {
+      "object": 14
+     }
+    },
+    "note": {
+     "present": 1,
+     "empty": 0,
+     "missing": 259,
+     "types": {
+      "string": 1
+     }
+    }
+   }
+  },
+  "funding_programmes": {
+   "file": "data/funding/programmes.json",
+   "key": "records",
+   "id_field": "id",
+   "route": "/heat-economy/money/#programmes",
+   "n": 32,
+   "unique_ids": 32,
+   "missing_ids": 0,
+   "fields": {
+    "instruments": {
+     "present": 32,
+     "empty": 1,
+     "missing": 0,
+     "types": {
+      "array": 32
+     },
+     "cardinality": {
+      "min": 0,
+      "median": 1,
+      "max": 3
+     },
+     "vocabulary": {
+      "grant": 27,
+      "technical-assistance": 4,
+      "debt": 1,
+      "equity": 1,
+      "contract": 1,
+      "equity-free": 1
+     }
+    },
+    "operational": {
+     "present": 32,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 32
+     }
+    },
+    "topics": {
+     "present": 32,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "array": 32
+     },
+     "cardinality": {
+      "min": 1,
+      "median": 2,
+      "max": 4
+     },
+     "vocabulary": {
+      "municipal": 13,
+      "health": 12,
+      "warning": 9,
+      "inclusion": 9,
+      "nature": 8,
+      "cooling": 6,
+      "work": 2,
+      "value-chain": 2,
+      "homes": 1,
+      "schools-care": 1
+     }
+    },
+    "activities": {
+     "present": 32,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "array": 32
+     },
+     "cardinality": {
+      "min": 1,
+      "median": 2,
+      "max": 3
+     },
+     "vocabulary": {
+      "pilots": 14,
+      "policy": 11,
+      "organising": 8,
+      "research": 7,
+      "scaling": 6,
+      "recurring": 4,
+      "infrastructure": 3
+     }
+    },
+    "past_support": {
+     "present": 32,
+     "empty": 30,
+     "missing": 0,
+     "types": {
+      "array": 32
+     },
+     "cardinality": {
+      "min": 0,
+      "median": 0,
+      "max": 1
+     }
+    },
+    "links": {
+     "present": 32,
+     "empty": 30,
+     "missing": 0,
+     "types": {
+      "object": 32
+     }
+    },
+    "id": {
+     "present": 32,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 32
+     }
+    },
+    "org": {
+     "present": 32,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 32
+     }
+    },
+    "donors": {
+     "present": 4,
+     "empty": 0,
+     "missing": 28,
+     "types": {
+      "array": 4
+     },
+     "cardinality": {
+      "min": 1,
+      "median": 1,
+      "max": 1
+     }
+    },
+    "name": {
+     "present": 32,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 32
+     }
+    },
+    "url": {
+     "present": 32,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 32
+     }
+    },
+    "category": {
+     "present": 32,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 32
+     },
+     "vocabulary": {
+      "research": 7,
+      "innovation": 4,
+      "humanitarian": 4,
+      "lla": 3,
+      "multilateral": 3,
+      "philanthropy": 3,
+      "civil": 2,
+      "urban": 2,
+      "bilateral": 1,
+      "adaptation": 1,
+      "cooling": 1,
+      "nature": 1
+     }
+    },
+    "remit": {
+     "present": 32,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "object": 32
+     }
+    },
+    "relevance": {
+     "present": 32,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "object": 32
+     },
+     "distinct": 0
+    },
+    "access": {
+     "present": 32,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "array": 32
+     },
+     "cardinality": {
+      "min": 1,
+      "median": 1,
+      "max": 2
+     },
+     "vocabulary": {
+      "periodic-call": 18,
+      "government": 6,
+      "none-found": 6,
+      "consortium": 5,
+      "accredited": 3,
+      "invitation": 1,
+      "procurement": 1,
+      "open-call": 1
+     }
+    },
+    "access_note": {
+     "present": 18,
+     "empty": 0,
+     "missing": 14,
+     "types": {
+      "object": 18
+     }
+    },
+    "recipients": {
+     "present": 32,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "object": 32
+     }
+    },
+    "geography": {
+     "present": 1,
+     "empty": 0,
+     "missing": 31,
+     "types": {
+      "object": 1
+     },
+     "distinct": 0
+    },
+    "core": {
+     "present": 32,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "array": 32
+     },
+     "cardinality": {
+      "min": 1,
+      "median": 1,
+      "max": 2
+     }
+    }
+   }
+  },
+  "opportunities": {
+   "file": "data/funding/opportunities.json",
+   "key": "records",
+   "id_field": "id",
+   "route": "/opportunities/<id>/",
+   "n": 21,
+   "unique_ids": 21,
+   "missing_ids": 0,
+   "fields": {
+    "asia": {
+     "present": 21,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "boolean": 21
+     }
+    },
+    "deadline_history": {
+     "present": 21,
+     "empty": 20,
+     "missing": 0,
+     "types": {
+      "array": 21
+     },
+     "cardinality": {
+      "min": 0,
+      "median": 0,
+      "max": 1
+     }
+    },
+    "topics": {
+     "present": 21,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "array": 21
+     },
+     "cardinality": {
+      "min": 1,
+      "median": 2,
+      "max": 3
+     },
+     "vocabulary": {
+      "health": 7,
+      "municipal": 7,
+      "work": 5,
+      "warning": 4,
+      "nature": 4,
+      "cooling": 4,
+      "inclusion": 4,
+      "schools-care": 1,
+      "homes": 1,
+      "insurance": 1
+     }
+    },
+    "activities": {
+     "present": 21,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "array": 21
+     },
+     "cardinality": {
+      "min": 1,
+      "median": 1,
+      "max": 2
+     },
+     "vocabulary": {
+      "pilots": 9,
+      "policy": 6,
+      "research": 6,
+      "organising": 2,
+      "scaling": 1,
+      "infrastructure": 1,
+      "finance": 1
+     }
+    },
+    "id": {
+     "present": 21,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 21
+     }
+    },
+    "title": {
+     "present": 21,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 21
+     }
+    },
+    "org": {
+     "present": 21,
+     "empty": 5,
+     "missing": 0,
+     "types": {
+      "string": 16,
+      "null": 5
+     }
+    },
+    "co_orgs": {
+     "present": 3,
+     "empty": 0,
+     "missing": 18,
+     "types": {
+      "array": 3
+     },
+     "cardinality": {
+      "min": 1,
+      "median": 1,
+      "max": 1
+     }
+    },
+    "programme": {
+     "present": 15,
+     "empty": 3,
+     "missing": 6,
+     "types": {
+      "string": 12,
+      "null": 3
+     }
+    },
+    "round": {
+     "present": 21,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 21
+     }
+    },
+    "type": {
+     "present": 21,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 21
+     },
+     "vocabulary": {
+      "grant-call": 8,
+      "rfp": 4,
+      "ta-call": 2,
+      "prize": 2,
+      "contribution-call": 2,
+      "readiness-window": 1,
+      "rfq": 1,
+      "tender": 1
+     }
+    },
+    "instrument": {
+     "present": 21,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 21
+     }
+    },
+    "purpose": {
+     "present": 21,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "object": 21
+     },
+     "distinct": 0
+    },
+    "relevance": {
+     "present": 21,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "object": 21
+     },
+     "distinct": 0
+    },
+    "eligibility": {
+     "present": 21,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "object": 21
+     }
+    },
+    "geography": {
+     "present": 21,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "object": 21
+     },
+     "distinct": 0
+    },
+    "amount": {
+     "present": 6,
+     "empty": 0,
+     "missing": 15,
+     "types": {
+      "object": 6
+     }
+    },
+    "deadlines": {
+     "present": 21,
+     "empty": 5,
+     "missing": 0,
+     "types": {
+      "array": 21
+     },
+     "cardinality": {
+      "min": 0,
+      "median": 1,
+      "max": 1
+     }
+    },
+    "stated_status": {
+     "present": 21,
+     "empty": 1,
+     "missing": 0,
+     "types": {
+      "string": 21
+     }
+    },
+    "official_url": {
+     "present": 21,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 21
+     }
+    },
+    "application_url": {
+     "present": 2,
+     "empty": 0,
+     "missing": 19,
+     "types": {
+      "string": 2
+     }
+    },
+    "access": {
+     "present": 21,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "array": 21
+     },
+     "cardinality": {
+      "min": 1,
+      "median": 1,
+      "max": 2
+     },
+     "vocabulary": {
+      "periodic-call": 10,
+      "procurement": 6,
+      "consortium": 3,
+      "government": 2,
+      "open-call": 2,
+      "accredited": 1
+     }
+    },
+    "core": {
+     "present": 21,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "array": 21
+     },
+     "cardinality": {
+      "min": 1,
+      "median": 2,
+      "max": 4
+     }
+    },
+    "conflict": {
+     "present": 3,
+     "empty": 0,
+     "missing": 18,
+     "types": {
+      "string": 3
+     }
+    },
+    "note": {
+     "present": 5,
+     "empty": 0,
+     "missing": 16,
+     "types": {
+      "string": 5
+     }
+    },
+    "rolling": {
+     "present": 1,
+     "empty": 0,
+     "missing": 20,
+     "types": {
+      "boolean": 1
+     }
+    },
+    "rolling_src": {
+     "present": 1,
+     "empty": 0,
+     "missing": 20,
+     "types": {
+      "string": 1
+     }
+    },
+    "reference": {
+     "present": 5,
+     "empty": 0,
+     "missing": 16,
+     "types": {
+      "string": 5
+     }
+    },
+    "employer": {
+     "present": 5,
+     "empty": 0,
+     "missing": 16,
+     "types": {
+      "string": 5
+     }
+    },
+    "network_id": {
+     "present": 5,
+     "empty": 0,
+     "missing": 16,
+     "types": {
+      "string": 5
+     }
+    },
+    "relevance_evidence": {
+     "present": 4,
+     "empty": 0,
+     "missing": 17,
+     "types": {
+      "object": 4
+     }
+    },
+    "first_seen": {
+     "present": 4,
+     "empty": 0,
+     "missing": 17,
+     "types": {
+      "string": 4
+     }
+    },
+    "published": {
+     "present": 2,
+     "empty": 0,
+     "missing": 19,
+     "types": {
+      "string": 2
+     }
+    },
+    "sources": {
+     "present": 3,
+     "empty": 0,
+     "missing": 18,
+     "types": {
+      "array": 3
+     },
+     "cardinality": {
+      "min": 1,
+      "median": 1,
+      "max": 2
+     }
+    },
+    "countries": {
+     "present": 1,
+     "empty": 0,
+     "missing": 20,
+     "types": {
+      "array": 1
+     },
+     "cardinality": {
+      "min": 1,
+      "median": 1,
+      "max": 1
+     }
+    },
+    "cities": {
+     "present": 1,
+     "empty": 0,
+     "missing": 20,
+     "types": {
+      "array": 1
+     },
+     "cardinality": {
+      "min": 1,
+      "median": 1,
+      "max": 1
+     }
+    },
+    "work_mode": {
+     "present": 1,
+     "empty": 0,
+     "missing": 20,
+     "types": {
+      "string": 1
+     }
+    }
+   }
+  },
+  "careers": {
+   "file": "data/funding/careers.json",
+   "key": "records",
+   "id_field": "id",
+   "route": "/opportunities/<id>/",
+   "n": 23,
+   "unique_ids": 23,
+   "missing_ids": 0,
+   "fields": {
+    "id": {
+     "present": 23,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 23
+     }
+    },
+    "title": {
+     "present": 23,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 23
+     }
+    },
+    "org": {
+     "present": 15,
+     "empty": 0,
+     "missing": 8,
+     "types": {
+      "string": 15
+     }
+    },
+    "employer": {
+     "present": 23,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 23
+     }
+    },
+    "role": {
+     "present": 23,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 23
+     },
+     "vocabulary": {
+      "job": 9,
+      "consultancy-individual": 7,
+      "research-position": 6,
+      "fellowship": 1
+     }
+    },
+    "discipline": {
+     "present": 23,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 23
+     }
+    },
+    "contribution": {
+     "present": 23,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 23
+     }
+    },
+    "seniority": {
+     "present": 23,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 23
+     }
+    },
+    "location": {
+     "present": 23,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "object": 23
+     }
+    },
+    "remote": {
+     "present": 23,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "boolean": 23
+     }
+    },
+    "contract": {
+     "present": 23,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "object": 23
+     }
+    },
+    "pay": {
+     "present": 23,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 23
+     }
+    },
+    "deadlines": {
+     "present": 23,
+     "empty": 13,
+     "missing": 0,
+     "types": {
+      "array": 23
+     },
+     "cardinality": {
+      "min": 0,
+      "median": 0,
+      "max": 1
+     }
+    },
+    "stated_status": {
+     "present": 23,
+     "empty": 4,
+     "missing": 0,
+     "types": {
+      "string": 23
+     }
+    },
+    "official_url": {
+     "present": 23,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 23
+     }
+    },
+    "relevance_strength": {
+     "present": 23,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 23
+     }
+    },
+    "relevance_why": {
+     "present": 23,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 23
+     }
+    },
+    "asia": {
+     "present": 23,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "boolean": 23
+     }
+    },
+    "core": {
+     "present": 23,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "array": 23
+     },
+     "cardinality": {
+      "min": 2,
+      "median": 3,
+      "max": 4
+     }
+    },
+    "work_authorisation": {
+     "present": 1,
+     "empty": 1,
+     "missing": 22,
+     "types": {
+      "null": 1
+     }
+    },
+    "countries": {
+     "present": 21,
+     "empty": 1,
+     "missing": 2,
+     "types": {
+      "array": 21
+     },
+     "cardinality": {
+      "min": 0,
+      "median": 1,
+      "max": 1
+     }
+    },
+    "reference": {
+     "present": 8,
+     "empty": 0,
+     "missing": 15,
+     "types": {
+      "string": 8
+     }
+    },
+    "remote_text": {
+     "present": 16,
+     "empty": 0,
+     "missing": 7,
+     "types": {
+      "string": 16
+     }
+    },
+    "sources": {
+     "present": 15,
+     "empty": 0,
+     "missing": 8,
+     "types": {
+      "array": 15
+     },
+     "cardinality": {
+      "min": 1,
+      "median": 1,
+      "max": 2
+     }
+    },
+    "aliases": {
+     "present": 8,
+     "empty": 5,
+     "missing": 15,
+     "types": {
+      "array": 8
+     },
+     "cardinality": {
+      "min": 0,
+      "median": 0,
+      "max": 2
+     }
+    },
+    "network_id": {
+     "present": 8,
+     "empty": 0,
+     "missing": 15,
+     "types": {
+      "string": 8
+     }
+    },
+    "level": {
+     "present": 8,
+     "empty": 0,
+     "missing": 15,
+     "types": {
+      "string": 8
+     }
+    },
+    "summary": {
+     "present": 4,
+     "empty": 0,
+     "missing": 19,
+     "types": {
+      "object": 4
+     }
+    },
+    "cities": {
+     "present": 8,
+     "empty": 1,
+     "missing": 15,
+     "types": {
+      "array": 8
+     },
+     "cardinality": {
+      "min": 0,
+      "median": 1,
+      "max": 1
+     }
+    },
+    "work_mode": {
+     "present": 9,
+     "empty": 0,
+     "missing": 14,
+     "types": {
+      "string": 9
+     }
+    },
+    "experience": {
+     "present": 7,
+     "empty": 0,
+     "missing": 16,
+     "types": {
+      "object": 7
+     }
+    },
+    "qualifications": {
+     "present": 4,
+     "empty": 0,
+     "missing": 19,
+     "types": {
+      "object": 4
+     }
+    },
+    "compensation": {
+     "present": 8,
+     "empty": 0,
+     "missing": 15,
+     "types": {
+      "object": 8
+     }
+    },
+    "application_url": {
+     "present": 8,
+     "empty": 8,
+     "missing": 15,
+     "types": {
+      "null": 8
+     }
+    },
+    "apply": {
+     "present": 6,
+     "empty": 0,
+     "missing": 17,
+     "types": {
+      "object": 6
+     }
+    },
+    "relevance_evidence": {
+     "present": 4,
+     "empty": 0,
+     "missing": 19,
+     "types": {
+      "object": 4
+     }
+    },
+    "themes": {
+     "present": 8,
+     "empty": 4,
+     "missing": 15,
+     "types": {
+      "array": 8
+     },
+     "cardinality": {
+      "min": 0,
+      "median": 2,
+      "max": 4
+     }
+    },
+    "first_seen": {
+     "present": 13,
+     "empty": 0,
+     "missing": 10,
+     "types": {
+      "string": 13
+     }
+    },
+    "published": {
+     "present": 12,
+     "empty": 8,
+     "missing": 11,
+     "types": {
+      "null": 8,
+      "string": 4
+     }
+    },
+    "note": {
+     "present": 2,
+     "empty": 0,
+     "missing": 21,
+     "types": {
+      "string": 2
+     }
+    },
+    "until_filled": {
+     "present": 1,
+     "empty": 0,
+     "missing": 22,
+     "types": {
+      "boolean": 1
+     }
+    }
+   }
+  },
+  "signals": {
+   "file": "data/site/signals.json",
+   "key": "signals",
+   "id_field": "id",
+   "route": "/signals/#<id>",
+   "n": 79,
+   "unique_ids": 79,
+   "missing_ids": 0,
+   "fields": {
+    "id": {
+     "present": 79,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 79
+     }
+    },
+    "group": {
+     "present": 79,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 79
+     },
+     "vocabulary": {
+      "year": 65,
+      "cop31": 14
+     }
+    },
+    "kind": {
+     "present": 79,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 79
+     },
+     "vocabulary": {
+      "commitment": 44,
+      "finding": 24,
+      "guidance": 9,
+      "gathering": 2
+     }
+    },
+    "date": {
+     "present": 79,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 79
+     }
+    },
+    "title": {
+     "present": 79,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 79
+     }
+    },
+    "summary": {
+     "present": 79,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 79
+     }
+    },
+    "who": {
+     "present": 79,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 79
+     },
+     "distinct": 65
+    },
+    "places": {
+     "present": 79,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "array": 79
+     },
+     "cardinality": {
+      "min": 1,
+      "median": 1,
+      "max": 2
+     },
+     "vocabulary": {
+      "india": 25,
+      "region": 24,
+      "global": 7,
+      "thailand": 6,
+      "bangladesh": 6,
+      "singapore": 5,
+      "indonesia": 4,
+      "philippines": 3,
+      "cambodia": 2,
+      "viet-nam": 1,
+      "malaysia": 1,
+      "nepal": 1,
+      "sri-lanka": 1
+     }
+    },
+    "levers": {
+     "present": 79,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "array": 79
+     },
+     "cardinality": {
+      "min": 1,
+      "median": 2,
+      "max": 3
+     },
+     "vocabulary": {
+      "hap": 26,
+      "heatrules": 16,
+      "anticipatory": 15,
+      "heatcash": 11,
+      "efficientac": 11,
+      "heatbudget": 9,
+      "readyclinics": 8,
+      "cleancool": 8,
+      "coolbydesign": 7,
+      "socialprotection": 5,
+      "countdeaths": 3,
+      "heatseed": 3,
+      "farmgatecold": 3,
+      "coolingcentres": 2,
+      "affordablecool": 2,
+      "farmcredit": 2,
+      "maternalheat": 1,
+      "coolnights": 1,
+      "greencity": 1,
+      "animalcool": 1,
+      "riskpools": 1
+     }
+    },
+    "next": {
+     "present": 79,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 79
+     }
+    },
+    "sources": {
+     "present": 79,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "array": 79
+     },
+     "cardinality": {
+      "min": 1,
+      "median": 1,
+      "max": 6
+     }
+    },
+    "where": {
+     "present": 79,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 79
+     }
+    },
+    "relevance": {
+     "present": 79,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "object": 79
+     },
+     "distinct": 0
+    },
+    "review": {
+     "present": 79,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "object": 79
+     }
+    },
+    "corrections": {
+     "present": 1,
+     "empty": 0,
+     "missing": 78,
+     "types": {
+      "array": 1
+     },
+     "cardinality": {
+      "min": 1,
+      "median": 1,
+      "max": 1
+     }
+    },
+    "stage": {
+     "present": 44,
+     "empty": 0,
+     "missing": 35,
+     "types": {
+      "string": 44
+     },
+     "vocabulary": {
+      "adopted": 22,
+      "announced": 9,
+      "delivered": 7,
+      "funded": 6
+     }
+    },
+    "history": {
+     "present": 44,
+     "empty": 0,
+     "missing": 35,
+     "types": {
+      "array": 44
+     },
+     "cardinality": {
+      "min": 1,
+      "median": 1,
+      "max": 3
+     }
+    },
+    "deliverables": {
+     "present": 44,
+     "empty": 0,
+     "missing": 35,
+     "types": {
+      "array": 44
+     },
+     "cardinality": {
+      "min": 1,
+      "median": 1,
+      "max": 3
+     }
+    },
+    "reading": {
+     "present": 5,
+     "empty": 0,
+     "missing": 74,
+     "types": {
+      "object": 5
+     }
+    },
+    "populations": {
+     "present": 8,
+     "empty": 0,
+     "missing": 71,
+     "types": {
+      "array": 8
+     },
+     "cardinality": {
+      "min": 1,
+      "median": 1,
+      "max": 1
+     }
+    },
+    "topics": {
+     "present": 39,
+     "empty": 0,
+     "missing": 40,
+     "types": {
+      "array": 39
+     },
+     "cardinality": {
+      "min": 1,
+      "median": 1,
+      "max": 2
+     },
+     "vocabulary": {
+      "cooling": 13,
+      "labour": 11,
+      "food": 9,
+      "esg": 4,
+      "csr": 3
+     }
+    },
+    "read": {
+     "present": 43,
+     "empty": 0,
+     "missing": 36,
+     "types": {
+      "string": 43
+     }
+    }
+   }
+  },
+  "learning_questions": {
+   "file": "data/site/learning.json",
+   "key": "questions",
+   "id_field": "id",
+   "route": "/learning/",
+   "n": 62,
+   "unique_ids": 62,
+   "missing_ids": 0,
+   "fields": {
+    "id": {
+     "present": 62,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 62
+     }
+    },
+    "loop": {
+     "present": 62,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 62
+     }
+    },
+    "status": {
+     "present": 62,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 62
+     },
+     "vocabulary": {
+      "open": 47,
+      "advanced": 15
+     }
+    },
+    "history": {
+     "present": 62,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "array": 62
+     },
+     "cardinality": {
+      "min": 1,
+      "median": 1,
+      "max": 3
+     }
+    },
+    "underway": {
+     "present": 3,
+     "empty": 0,
+     "missing": 59,
+     "types": {
+      "array": 3
+     },
+     "cardinality": {
+      "min": 1,
+      "median": 1,
+      "max": 1
+     }
+    },
+    "q": {
+     "present": 62,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 62
+     }
+    },
+    "have": {
+     "present": 62,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 62
+     }
+    },
+    "could": {
+     "present": 62,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 62
+     }
+    },
+    "scale": {
+     "present": 62,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 62
+     },
+     "vocabulary": {
+      "Two countries, one season": 2,
+      "Illustrative: a few hundred households over one hot season": 2,
+      "Two countries, one hot season": 2,
+      "Two or three cities, two seasons": 1,
+      "A few districts, one or two seasons": 1,
+      "One or two cities, three seasons": 1,
+      "Two or three lenders, two seasons": 1,
+      "One country, one survey round": 1,
+      "One country, one school year": 1,
+      "Two regions, three seasons": 1,
+      "Two cities, three years": 1,
+      "Two cities, three seasons": 1,
+      "One or two countries": 1,
+      "One sector, one country": 1,
+      "Two or three districts, two to three years": 1,
+      "Twenty to thirty facilities, one season": 1,
+      "Two or three countries, existing records": 1,
+      "Three to five towns, three seasons": 1,
+      "Illustrative: a few dormitories over six weeks": 1,
+      "Illustrative: twenty schools over one hot season": 1,
+      "Illustrative: a few hundred mothers over two hot seasons": 1,
+      "Illustrative: two cities over one hot season": 1,
+      "Illustrative: a few hundred workers over two hot seasons": 1,
+      "Illustrative: a few hundred households over two years": 1,
+      "Illustrative: a few hundred workers over six weeks": 1,
+      "Illustrative: two hundred households": 1,
+      "Illustrative: a few hundred families over two years": 1,
+      "Illustrative: two dozen communities over one hot season": 1,
+      "Illustrative: twenty learning centres over a year": 1,
+      "Illustrative: about eighty health workers in four facilities": 1,
+      "Illustrative: four health facilities for six months": 1,
+      "Illustrative: about 150 people over six hot weeks": 1,
+      "Illustrative: one city and its utility, one hot season": 1,
+      "Illustrative: one or two districts, one season": 1,
+      "Illustrative: three to five cities, five summers of records": 1,
+      "Illustrative: three cities, one hot season": 1,
+      "Two or three cities, three seasons": 1,
+      "One country, a sample of servicing visits": 1,
+      "Two or three countries, three seasons": 1,
+      "Three states or cities, two budget years": 1,
+      "Three lenders, two hot seasons": 1,
+      "Two or three sites, two summers": 1,
+      "Three cities, one hot season": 1,
+      "A few workplaces in two sectors": 1,
+      "Two states, two plan editions each": 1,
+      "Two countries, three budget years": 1,
+      "Several city teams, one budget round": 1,
+      "One district, two hot seasons": 1
+     }
+    }
+   }
+  },
+  "kb_sources": {
+   "file": "data/kb/source.json",
+   "key": "",
+   "id_field": "id",
+   "route": "/sources/",
+   "n": 38,
+   "unique_ids": 38,
+   "missing_ids": 0,
+   "fields": {
+    "id": {
+     "present": 38,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 38
+     }
+    },
+    "type": {
+     "present": 38,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 38
+     },
+     "vocabulary": {
+      "source": 38
+     }
+    },
+    "title": {
+     "present": 38,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 38
+     }
+    },
+    "summary": {
+     "present": 38,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 38
+     }
+    },
+    "publisher": {
+     "present": 38,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 38
+     }
+    },
+    "url": {
+     "present": 38,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 38
+     }
+    },
+    "archive": {
+     "present": 38,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 38
+     }
+    },
+    "kind": {
+     "present": 38,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 38
+     },
+     "vocabulary": {
+      "report": 32,
+      "official": 3,
+      "organisation": 2,
+      "news": 1
+     }
+    },
+    "expect": {
+     "present": 38,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "array": 38
+     },
+     "cardinality": {
+      "min": 2,
+      "median": 3,
+      "max": 3
+     }
+    },
+    "evidence": {
+     "present": 38,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 38
+     },
+     "vocabulary": {
+      "known": 37,
+      "inferred": 1
+     }
+    },
+    "sources": {
+     "present": 38,
+     "empty": 38,
+     "missing": 0,
+     "types": {
+      "array": 38
+     },
+     "cardinality": {
+      "min": 0,
+      "median": 0,
+      "max": 0
+     }
+    },
+    "as_of": {
+     "present": 38,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 38
+     }
+    },
+    "checked": {
+     "present": 38,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 38
+     }
+    },
+    "status": {
+     "present": 38,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 38
+     },
+     "vocabulary": {
+      "current": 38
+     }
+    },
+    "added": {
+     "present": 38,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 38
+     }
+    },
+    "changed": {
+     "present": 38,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 38
+     }
+    }
+   }
+  },
+  "heat_economy_flows": {
+   "file": "data/heat-economy/flows.json",
+   "key": "flows",
+   "id_field": "id",
+   "route": "/heat-economy/where-costs-land/",
+   "n": 31,
+   "unique_ids": 31,
+   "missing_ids": 0,
+   "fields": {
+    "id": {
+     "present": 31,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 31
+     }
+    },
+    "channel": {
+     "present": 31,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 31
+     },
+     "vocabulary": {
+      "public": 10,
+      "work": 7,
+      "health": 5,
+      "firms": 2,
+      "household": 1,
+      "energy": 1,
+      "finance": 1,
+      "food": 1,
+      "markets": 1,
+      "infrastructure": 1,
+      "macro": 1
+     }
+    },
+    "place": {
+     "present": 31,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "object": 31
+     }
+    },
+    "first": {
+     "present": 31,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 31
+     }
+    },
+    "lands": {
+     "present": 31,
+     "empty": 4,
+     "missing": 0,
+     "types": {
+      "null": 4,
+      "string": 27
+     }
+    },
+    "ref": {
+     "present": 31,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "object": 31
+     }
+    },
+    "figures": {
+     "present": 16,
+     "empty": 0,
+     "missing": 15,
+     "types": {
+      "array": 16
+     },
+     "cardinality": {
+      "min": 1,
+      "median": 1,
+      "max": 3
+     }
+    },
+    "method": {
+     "present": 31,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 31
+     },
+     "vocabulary": {
+      "reported": 12,
+      "administrative": 8,
+      "observed": 5,
+      "estimate": 3,
+      "modelled": 2,
+      "guidance": 1
+     }
+    },
+    "visibility": {
+     "present": 31,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 31
+     },
+     "vocabulary": {
+      "studied": 16,
+      "uncovered": 8,
+      "routine": 7
+     }
+    },
+    "reading": {
+     "present": 31,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 31
+     }
+    }
+   }
+  },
+  "heat_economy_protections": {
+   "file": "data/heat-economy/protections.json",
+   "key": "protections",
+   "id_field": "id",
+   "route": "/heat-economy/who-keeps-it-running/",
+   "n": 11,
+   "unique_ids": 11,
+   "missing_ids": 0,
+   "fields": {
+    "id": {
+     "present": 11,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 11
+     }
+    },
+    "label": {
+     "present": 11,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 11
+     }
+    },
+    "recurring": {
+     "present": 11,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "boolean": 11
+     }
+    },
+    "roles": {
+     "present": 11,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "object": 11
+     }
+    },
+    "running_payer": {
+     "present": 11,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 11
+     }
+    },
+    "split": {
+     "present": 11,
+     "empty": 5,
+     "missing": 0,
+     "types": {
+      "null": 5,
+      "string": 6
+     }
+    },
+    "evidence": {
+     "present": 11,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "array": 11
+     },
+     "cardinality": {
+      "min": 1,
+      "median": 3,
+      "max": 5
+     },
+     "distinct": 0
+    },
+    "reading": {
+     "present": 11,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 11
+     }
+    },
+    "na": {
+     "present": 1,
+     "empty": 0,
+     "missing": 10,
+     "types": {
+      "array": 1
+     },
+     "cardinality": {
+      "min": 1,
+      "median": 1,
+      "max": 1
+     }
+    }
+   }
+  },
+  "businesses_oct": {
+   "file": "research/2026-10/economy/businesses.json",
+   "key": "",
+   "id_field": "id",
+   "route": "/heat-economy/businesses/<id>/",
+   "n": 91,
+   "unique_ids": 91,
+   "missing_ids": 0,
+   "fields": {
+    "id": {
+     "present": 91,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 91
+     }
+    },
+    "name": {
+     "present": 91,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 91
+     }
+    },
+    "url": {
+     "present": 91,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 91
+     }
+    },
+    "hq_country": {
+     "present": 91,
+     "empty": 61,
+     "missing": 0,
+     "types": {
+      "string": 30,
+      "null": 61
+     }
+    },
+    "countries": {
+     "present": 91,
+     "empty": 19,
+     "missing": 0,
+     "types": {
+      "array": 91
+     },
+     "cardinality": {
+      "min": 0,
+      "median": 1,
+      "max": 5
+     }
+    },
+    "segment": {
+     "present": 91,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 91
+     },
+     "vocabulary": {
+      "cold-chains": 21,
+      "efficient-ac": 16,
+      "efficient-fans": 9,
+      "cool-roofs": 7,
+      "evaporative-cooling": 6,
+      "cooling-power-flexibility": 6,
+      "district-cooling": 5,
+      "heat-sensing": 4,
+      "heat-data-warnings": 4,
+      "heat-insurance": 4,
+      "passive-buildings": 3,
+      "heat-ready-healthcare": 3,
+      "personal-cooling": 3
+     }
+    },
+    "founded": {
+     "present": 91,
+     "empty": 63,
+     "missing": 0,
+     "types": {
+      "string": 28,
+      "null": 63
+     }
+    },
+    "stage": {
+     "present": 91,
+     "empty": 47,
+     "missing": 0,
+     "types": {
+      "null": 47,
+      "string": 44
+     },
+     "vocabulary": {
+      "established": 44
+     }
+    },
+    "kind": {
+     "present": 91,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 91
+     },
+     "vocabulary": {
+      "corporate-line": 44,
+      "sme": 37,
+      "startup": 6,
+      "social-enterprise": 4
+     }
+    },
+    "side": {
+     "present": 91,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 91
+     },
+     "vocabulary": {
+      "supply": 91
+     }
+    },
+    "problem": {
+     "present": 91,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 91
+     }
+    },
+    "loops": {
+     "present": 91,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "array": 91
+     },
+     "cardinality": {
+      "min": 1,
+      "median": 3,
+      "max": 4
+     },
+     "vocabulary": {
+      "cooling": 43,
+      "energypoverty": 41,
+      "sleep": 35,
+      "global": 27,
+      "farmdebt": 22,
+      "squeeze": 22,
+      "poverty": 18,
+      "clinic": 15,
+      "energywater": 11,
+      "protection": 8,
+      "reactive": 4,
+      "debt": 2
+     }
+    },
+    "levers": {
+     "present": 91,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "array": 91
+     },
+     "cardinality": {
+      "min": 1,
+      "median": 2,
+      "max": 3
+     },
+     "vocabulary": {
+      "cleancool": 66,
+      "coolnights": 25,
+      "coolhousing": 10,
+      "coolbydesign": 10,
+      "readyclinics": 8,
+      "heatrules": 7,
+      "hap": 4,
+      "anticipatory": 4,
+      "heatbudget": 4,
+      "riskpools": 4,
+      "heatcash": 2,
+      "farmcredit": 1
+     }
+    },
+    "settings": {
+     "present": 91,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "array": 91
+     },
+     "cardinality": {
+      "min": 1,
+      "median": 2,
+      "max": 4
+     },
+     "vocabulary": {
+      "work": 84,
+      "homes": 34,
+      "neighbourhoods": 23,
+      "schools": 21,
+      "clinics": 19,
+      "summer": 5
+     }
+    },
+    "link_it_cuts": {
+     "present": 91,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 91
+     }
+    },
+    "product": {
+     "present": 91,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 91
+     }
+    },
+    "business_model": {
+     "present": 91,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 91
+     }
+    },
+    "customer": {
+     "present": 91,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 91
+     }
+    },
+    "user": {
+     "present": 91,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 91
+     }
+    },
+    "price": {
+     "present": 91,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "object": 91
+     }
+    },
+    "reach": {
+     "present": 91,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "object": 91
+     }
+    },
+    "suits": {
+     "present": 91,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 91
+     }
+    },
+    "suits_why": {
+     "present": 91,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 91
+     }
+    },
+    "tradeoffs": {
+     "present": 91,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "object": 91
+     }
+    },
+    "evidence": {
+     "present": 91,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "array": 91
+     },
+     "cardinality": {
+      "min": 1,
+      "median": 1,
+      "max": 2
+     },
+     "distinct": 0
+    },
+    "partners": {
+     "present": 91,
+     "empty": 87,
+     "missing": 0,
+     "types": {
+      "array": 91
+     },
+     "cardinality": {
+      "min": 0,
+      "median": 0,
+      "max": 3
+     }
+    },
+    "reaches_poorest": {
+     "present": 91,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 91
+     }
+    },
+    "reaches_poorest_why": {
+     "present": 91,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 91
+     }
+    },
+    "risks": {
+     "present": 91,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 91
+     }
+    },
+    "operating_status": {
+     "present": 91,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 91
+     },
+     "vocabulary": {
+      "operating": 91
+     }
+    },
+    "last_checked": {
+     "present": 91,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 91
+     }
+    }
+   }
+  },
+  "equity_people": {
+   "file": "data/site/equity-taxonomy.json",
+   "key": "people",
+   "id_field": "id",
+   "route": "/heat-health-and-equity/#taxonomy",
+   "n": 10,
+   "unique_ids": 10,
+   "missing_ids": 0,
+   "fields": {
+    "id": {
+     "present": 10,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 10
+     }
+    },
+    "label": {
+     "present": 10,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 10
+     }
+    },
+    "definition": {
+     "present": 10,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 10
+     }
+    },
+    "include": {
+     "present": 10,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 10
+     }
+    },
+    "exclude": {
+     "present": 10,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 10
+     }
+    },
+    "examples": {
+     "present": 10,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "array": 10
+     },
+     "cardinality": {
+      "min": 1,
+      "median": 1,
+      "max": 2
+     }
+    },
+    "evidence": {
+     "present": 10,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 10
+     },
+     "vocabulary": {
+      "The record's own words name the group.": 10
+     }
+    }
+   }
+  },
+  "equity_provisions": {
+   "file": "data/site/equity-taxonomy.json",
+   "key": "provisions",
+   "id_field": "id",
+   "route": "/heat-health-and-equity/#taxonomy",
+   "n": 10,
+   "unique_ids": 10,
+   "missing_ids": 0,
+   "fields": {
+    "id": {
+     "present": 10,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 10
+     }
+    },
+    "label": {
+     "present": 10,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 10
+     }
+    },
+    "definition": {
+     "present": 10,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 10
+     }
+    },
+    "include": {
+     "present": 10,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 10
+     }
+    },
+    "exclude": {
+     "present": 10,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 10
+     }
+    },
+    "examples": {
+     "present": 10,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "array": 10
+     },
+     "cardinality": {
+      "min": 1,
+      "median": 1,
+      "max": 2
+     }
+    },
+    "evidence": {
+     "present": 10,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 10
+     },
+     "vocabulary": {
+      "A passage describing the provision.": 2,
+      "A passage describing the rule or arrangement.": 1,
+      "A passage describing the access arrangement.": 1,
+      "A passage describing continuity arrangements.": 1,
+      "A passage describing the protection.": 1,
+      "A passage describing the channel and its protection.": 1,
+      "A passage describing the role and what it can change.": 1,
+      "A passage or source naming the funding.": 1
+     }
+    },
+    "match": {
+     "present": 10,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "array": 10
+     },
+     "cardinality": {
+      "min": 6,
+      "median": 7,
+      "max": 10
+     }
+    }
+   }
+  },
+  "equity_status": {
+   "file": "data/site/equity-taxonomy.json",
+   "key": "status",
+   "id_field": "id",
+   "route": "/heat-health-and-equity/#taxonomy",
+   "n": 7,
+   "unique_ids": 7,
+   "missing_ids": 0,
+   "fields": {
+    "id": {
+     "present": 7,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 7
+     }
+    },
+    "label": {
+     "present": 7,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 7
+     }
+    },
+    "definition": {
+     "present": 7,
+     "empty": 0,
+     "missing": 0,
+     "types": {
+      "string": 7
+     }
+    }
+   }
+  },
+  "solutions_sx500": {
+   "file": "data/solutions/sx500.json",
+   "n": 20,
+   "route": "/solutions/<id>/",
+   "note": "batch additions; a record shows only the claims found() confirms"
+  },
+  "businesses_waves": {
+   "files": [
+    "research/2026-12/heat-businesses/wave-a/records.json",
+    "research/2026-12/heat-businesses/wave-b/records.json",
+    "research/2026-12/heat-businesses/wave-c/records.json"
+   ],
+   "route": "/heat-economy/businesses/<id>/",
+   "n": 105
+  },
+  "insurance_waves": {
+   "files": [
+    "research/2026-12/heat-insurance/wave-a/records.json",
+    "research/2026-12/heat-insurance/wave-b/records.json",
+    "research/2026-12/heat-insurance/wave-c/records.json"
+   ],
+   "route": "/paying-when-heat-strikes/insurance/products/",
+   "n": 11
+  },
+  "city_ecosystems": {
+   "files": [
+    "data/city-ecosystems/ahmedabad.json",
+    "data/city-ecosystems/bangkok.json",
+    "data/city-ecosystems/bengaluru.json",
+    "data/city-ecosystems/bhubaneswar.json",
+    "data/city-ecosystems/chennai.json",
+    "data/city-ecosystems/delhi.json",
+    "data/city-ecosystems/dhaka.json",
+    "data/city-ecosystems/hyderabad.json",
+    "data/city-ecosystems/jakarta.json",
+    "data/city-ecosystems/kathmandu.json",
+    "data/city-ecosystems/kolkata.json",
+    "data/city-ecosystems/mumbai.json",
+    "data/city-ecosystems/singapore.json"
+   ],
+   "route": "/cities/<id>/who-is-doing-what/",
+   "n": 13
+  },
+  "national": {
+   "files": [
+    "data/national/bangladesh.json",
+    "data/national/india.json"
+   ],
+   "route": "/<country>/#stage-by-stage",
+   "n": 2
+  },
+  "evidence_candidates": {
+   "n": 132,
+   "accepted": 122,
+   "route": "/evidence-map/"
+  },
+  "staged_sources": {
+   "n": 3351,
+   "passed": 2157,
+   "opened": 2399,
+   "route": "none (cited by id)"
+  }
+ },
+ "totals": {
+  "systems": 10,
+  "consequences": 92,
+  "loops": 22,
+  "levers": 37,
+  "at_risk": 10,
+  "glossary": 96,
+  "heatwaves": 10,
+  "city_profiles": 25,
+  "live_cities": 25,
+  "organisations": 389,
+  "institutions": 14,
+  "worked_examples": 5,
+  "stalls": 7,
+  "cool_places": 8,
+  "solutions_passive": 52,
+  "solutions_active": 37,
+  "solutions_policy": 42,
+  "lk_practices": 82,
+  "lk_claims": 260,
+  "funding_programmes": 32,
+  "opportunities": 21,
+  "careers": 23,
+  "signals": 79,
+  "learning_questions": 62,
+  "kb_sources": 38,
+  "heat_economy_flows": 31,
+  "heat_economy_protections": 11,
+  "businesses_oct": 91,
+  "equity_people": 10,
+  "equity_provisions": 10,
+  "equity_status": 7,
+  "solutions_sx500": 20,
+  "businesses_waves": 105,
+  "insurance_waves": 11,
+  "city_ecosystems": 13,
+  "national": 2,
+  "evidence_candidates": 132,
+  "staged_sources": 3351
+ },
+ "homonyms": {
+  "exposure": {
+   "senses": [
+    "physical exposure to heat (T01/T03)",
+    "financial exposure of a lender or insurer (T12)"
+   ],
+   "occurrences": 999,
+   "files": 92,
+   "top": [
+    [
+     "research/2026-10/policy_and_finance_solutions.json",
+     98
+    ],
+    [
+     "research/2026-10/economy/businesses.json",
+     61
+    ],
+    [
+     "research/2026-10/sri_lanka_snapshot.json",
+     53
+    ],
+    [
+     "research/2026-10/passive_solutions.json",
+     49
+    ],
+    [
+     "research/2026-10/thailand_snapshot.json",
+     40
+    ]
+   ]
+  },
+  "protection": {
+   "senses": [
+    "social protection programme (T09)",
+    "physical protection such as shade (T08)",
+    "financial protection, insurance (T12)"
+   ],
+   "occurrences": 2490,
+   "files": 136,
+   "top": [
+    [
+     "research/2026-10/riskfin/R2.json",
+     200
+    ],
+    [
+     "research/2026-10/riskfin/R3.json",
+     179
+    ],
+    [
+     "research/2026-10/stakeholders.json",
+     177
+    ],
+    [
+     "research/2026-10/policy_and_finance_solutions.json",
+     117
+    ],
+    [
+     "research/2026-10/riskfin/R7.json",
+     103
+    ]
+   ]
+  },
+  "heat index": {
+   "senses": [
+    "a measure combining temperature and humidity (T02)",
+    "used loosely for a warning level (T09)"
+   ],
+   "occurrences": 165,
+   "files": 49,
+   "top": [
+    [
+     "research/2026-10/thailand_snapshot.json",
+     14
+    ],
+    [
+     "research/2026-10/riskfin/R4.json",
+     12
+    ],
+    [
+     "research/2026-10/india_snapshot.json",
+     8
+    ],
+    [
+     "research/2026-10/riskfin/R1.json",
+     8
+    ],
+    [
+     "tools/esg-workplace-text.js",
+     8
+    ]
+   ]
+  },
+  "heat warning": {
+   "senses": [
+    "an issued warning, an event (entity)",
+    "a warning service as an intervention type (T09)"
+   ],
+   "occurrences": 22,
+   "files": 16,
+   "top": [
+    [
+     "research/2026-10/riskfin/R3.json",
+     5
+    ],
+    [
+     "data/core/HOME_HEATS.json",
+     2
+    ],
+    [
+     "data/site/share.json",
+     2
+    ],
+    [
+     "data/core/ACTION_SETTINGS.json",
+     1
+    ],
+    [
+     "data/core/GLOSSARY.json",
+     1
+    ]
+   ]
+  },
+  "trigger": {
+   "senses": [
+    "parametric contract term (T12)",
+    "action threshold in a heat action plan (T10)"
+   ],
+   "occurrences": 637,
+   "files": 64,
+   "top": [
+    [
+     "research/2026-10/riskfin/R3.json",
+     167
+    ],
+    [
+     "research/2026-10/policy_and_finance_solutions.json",
+     53
+    ],
+    [
+     "research/2026-10/riskfin/R5.json",
+     47
+    ],
+    [
+     "research/2026-10/riskfin/R4.json",
+     40
+    ],
+    [
+     "research/2026-10/riskfin/R1.json",
+     32
+    ]
+   ]
+  },
+  "risk": {
+   "senses": [
+    "IPCC risk = hazard x exposure x vulnerability",
+    "credit or underwriting risk (T12)"
+   ],
+   "occurrences": 2300,
+   "files": 136,
+   "top": [
+    [
+     "research/2026-10/riskfin/R3.json",
+     172
+    ],
+    [
+     "data/funding/candidates/sweep-2026-11-28.json",
+     152
+    ],
+    [
+     "research/2026-10/riskfin/R2.json",
+     143
+    ],
+    [
+     "research/2026-10/economy/businesses.json",
+     138
+    ],
+    [
+     "research/2026-10/policy_and_finance_solutions.json",
+     75
+    ]
+   ]
+  },
+  "resilience": {
+   "senses": [
+    "capacity of a system to keep working",
+    "a finance label (resilience bonds)"
+   ],
+   "occurrences": 1047,
+   "files": 87,
+   "top": [
+    [
+     "research/2026-10/riskfin/R3.json",
+     93
+    ],
+    [
+     "data/site/growth-dates.json",
+     81
+    ],
+    [
+     "research/2026-10/stakeholders.json",
+     68
+    ],
+    [
+     "data/site/signals-checks.json",
+     66
+    ],
+    [
+     "data/funding/candidates/sweep-2026-11-28.json",
+     58
+    ]
+   ]
+  },
+  "shelter": {
+   "senses": [
+    "a cooling place people go to",
+    "housing"
+   ],
+   "occurrences": 110,
+   "files": 32,
+   "top": [
+    [
+     "research/2026-10/economy/opportunities.json",
+     16
+    ],
+    [
+     "tools/cooling-spaces-text.js",
+     12
+    ],
+    [
+     "data/site/page-versions.json",
+     11
+    ],
+    [
+     "research/2026-10/active_solutions.json",
+     10
+    ],
+    [
+     "data/site/growth-dates.json",
+     7
+    ]
+   ]
+  },
+  "cooling": {
+   "senses": [
+    "active mechanical cooling (T09)",
+    "passive design (T08)",
+    "body cooling (T08 support recovery)"
+   ],
+   "occurrences": 4747,
+   "files": 156,
+   "top": [
+    [
+     "research/2026-10/active_solutions.json",
+     601
+    ],
+    [
+     "research/2026-10/economy/businesses.json",
+     580
+    ],
+    [
+     "research/2026-10/stakeholders.json",
+     285
+    ],
+    [
+     "research/2026-10/passive_solutions.json",
+     279
+    ],
+    [
+     "data/site/growth-dates.json",
+     160
+    ]
+   ]
+  },
+  "status": {
+   "senses": [
+    "implementation status (T15)",
+    "evidence strength (EVIDENCE_STATUS)",
+    "application status of a funding call"
+   ],
+   "occurrences": 4704,
+   "files": 76,
+   "top": [
+    [
+     "data/funding/coverage.json",
+     998
+    ],
+    [
+     "research/2026-10/riskfin/R3.json",
+     349
+    ],
+    [
+     "data/living-knowledge/claims.json",
+     261
+    ],
+    [
+     "research/2026-10/riskfin/link-status.json",
+     257
+    ],
+    [
+     "research/2026-10/policy_and_finance_solutions.json",
+     217
+    ]
+   ]
+  },
+  "vulnerability": {
+   "senses": [
+    "IPCC propensity to be adversely affected (T05)",
+    "vulnerable groups as a population label (T04)"
+   ],
+   "occurrences": 142,
+   "files": 38,
+   "top": [
+    [
+     "data/core/HEAT_VISIBILITY.json",
+     16
+    ],
+    [
+     "data/funding/candidates/sweep-2026-12-07.json",
+     15
+    ],
+    [
+     "data/funding/candidates/sweep-2026-11-28.json",
+     14
+    ],
+    [
+     "research/2026-10/policy_and_finance_solutions.json",
+     9
+    ],
+    [
+     "data/site/growth-dates.json",
+     7
+    ]
+   ]
+  }
+ },
+ "vocabularies": {
+  "glossary_groups": [
+   "body",
+   "measure",
+   "act",
+   "money",
+   "cooling",
+   "nature"
+  ],
+  "loop_groups": [
+   "heat",
+   "systems",
+   "people",
+   "inst"
+  ],
+  "org_roles": [
+   "global",
+   "asia",
+   "research",
+   "ground",
+   "cooling",
+   "finance",
+   "lending",
+   "funders"
+  ],
+  "org_sides": [
+   "demand",
+   "supply",
+   "platform"
+  ],
+  "systems": [
+   "nature",
+   "food",
+   "water",
+   "energy",
+   "cities",
+   "health",
+   "work",
+   "education",
+   "society",
+   "gov"
+  ],
+  "evidence_status": [
+   "concept",
+   "test",
+   "reported",
+   "guidance",
+   "measured",
+   "evaluated"
+  ],
+  "plan_phases": [
+   "before",
+   "yellow",
+   "orange",
+   "red",
+   "after",
+   "year"
+  ],
+  "action_horizons": [
+   "during",
+   "before",
+   "years"
+  ],
+  "action_settings": [
+   "work",
+   "homes",
+   "schools",
+   "clinics",
+   "neighbourhoods",
+   "summer"
+  ],
+  "plan_groups": [
+   "workers",
+   "women",
+   "older",
+   "children",
+   "settlements",
+   "farmers",
+   "coastal",
+   "remote",
+   "mothers",
+   "disability",
+   "migrants",
+   "city"
+  ],
+  "plan_trigger_bases": [
+   "temp",
+   "index",
+   "wbgt",
+   "local"
+  ],
+  "equity_people": [
+   "p-pregnancy",
+   "p-children",
+   "p-older",
+   "p-disability",
+   "p-informal",
+   "p-homebased",
+   "p-tenants",
+   "p-migrant",
+   "p-carers",
+   "p-gender"
+  ],
+  "equity_provisions": [
+   "v-earnings",
+   "v-workrest",
+   "v-sanitation",
+   "v-access",
+   "v-care",
+   "v-tenure",
+   "v-reporting",
+   "v-participation",
+   "v-funding",
+   "v-maternal"
+  ],
+  "equity_status": [
+   "s-explicit",
+   "s-partial",
+   "s-notfound",
+   "s-notassessed",
+   "s-inaccessible",
+   "s-reported",
+   "s-evaluated"
+  ],
+  "signals_ladder": [
+   "announced",
+   "adopted",
+   "funded",
+   "delivered",
+   "evaluated"
+  ],
+  "signals_kinds": [
+   "commitment",
+   "gathering",
+   "finding",
+   "guidance"
+  ],
+  "lk_conditions": [
+   "sanitation",
+   "income",
+   "rest",
+   "tenure",
+   "household",
+   "information"
+  ],
+  "heat_economy_channels": [
+   "work",
+   "health",
+   "household",
+   "energy",
+   "water",
+   "food",
+   "firms",
+   "markets",
+   "infrastructure",
+   "public",
+   "finance",
+   "macro",
+   "protection"
+  ],
+  "signals_topics": [
+   "food",
+   "cooling",
+   "labour",
+   "esg",
+   "csr"
+  ]
+ }
+}
