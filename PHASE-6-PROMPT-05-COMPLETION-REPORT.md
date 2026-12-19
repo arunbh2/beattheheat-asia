@@ -136,3 +136,31 @@ Each records start, actions, what was expected, what happened, evidence, limits 
 | 6 | NGO, proposal | Older persons, Persons with disabilities, Heatwave from the reader's own words; JSON saved | None to use |
 | 7 | Financial institution, physical climate risk | Money terms first, but "Heat-exposed workers" still appears | Aliases; independent evaluation |
 | 8 | Too little information | No exact term; one possible term from "heat"; overlooked questions shown | None |
+
+## Results
+
+Checks run on 19 December 2026, in two parts: the first run stopped at the shell's time limit during the contrast check, and the second run covered every check that had not yet run. Together they cover the whole list in `tools/checks.js`.
+
+| Check | Result |
+| --- | --- |
+| Taxonomy tests (`tools/taxonomy/test.js`) | 391 passed, 0 failed |
+| Taxonomy preview in a browser (`taxonomy-preview-ui`) | 320 passed, 0 failed |
+| Six `--check` modes (classify, explore, retrieval, evidence, companion, rules) | all match |
+| `migrate --dry-run` | no readers |
+| Editorial lint | 1,008 files, 0 hits |
+| Every other check in check-all | pass (design-ui passes with notes) |
+| `funding-review-ui` | fails: "APCRDA listing at 1440: the action is not 'View procurement notice'". This is the known failure in an older listing, left as it is on the owner's instruction; it is not caused by this work. |
+| Skipped | none in the combined runs |
+
+Search evaluations, reported separately: development 87 (unchanged from 04A), adversarial 26/26, proposals 93, independent evaluation not available (A05 is no longer blind).
+
+## Commits
+
+| Commit | What |
+| --- | --- |
+| 0d5f4b52 | Search 0.5.0: the money sense of a cross-cutting word read apart |
+| a773a4e5 | Experience cores: walk, explain, classify, finance screen and gaps |
+| ce6fef65 | Preview: four experiences in release and development modes, and the review workbench |
+| dafed4ee | Browser check at six sizes, leak scan, aligned choices |
+| c0277698 | Rebuild: dates and the opportunities search entry |
+| b82e3f02 | Decisions D-0044 to D-0047 proposed, status, this report |
