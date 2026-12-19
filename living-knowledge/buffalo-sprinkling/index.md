@@ -153,6 +153,8 @@ Randomised trial of three cooling routines (handheld hose twice daily, sprinkler
 
 - Where does heat enter food and farming?[Follow food from seed to plate](https://beattheheat.asia/understand/food-and-agriculture/)
 
+Terms used for this record in the shared language for heat: [Dry climate](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000222/) (what the record describes); [Dry heat](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000005/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
+
 A documented local practice is described as its sources report it; a link here is a place to read further, not evidence that the practice works elsewhere.
 
 ---

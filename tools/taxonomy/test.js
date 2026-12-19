@@ -41,7 +41,7 @@ t("every approved concept is hash-bound to D-0013", T.approved.every(c => T.appr
 const pv = L.publicView(T), pvIds = new Set(pv.map(c => c.id));
 t("public view holds approved concepts only, with no link to a draft", pv.length === T.approved.length && pv.every(c => [...c.broader, ...c.related].every(o => pvIds.has(o))), "a draft leaked into the public view");
 // D-0057 (owner, 19 December 2026): only assignments bound to a recorded owner decision by tools/taxonomy/assign-61.js may be approved
-t("no assignment, mapping or framework mapping is approved except assignments bound to a recorded decision", T.assignments.every(x => x.status !== "approved" || (T.approvals?.records || {})[x.id] && !require("./assign-61.js").check(x, T, T.approvals, null)) && [...T.mappings, ...T.assertions].every(x => x.status !== "approved") && T.fmaps.every(m => m.reviewerStatus !== "approved"), "an approval was filled in");
+t("no assignment, mapping or framework mapping is approved except assignments bound to a recorded decision", T.assignments.every(x => x.status !== "approved" || (T.approvals?.records || {})[x.id] && !require("./assign-61.js").check(x, T, T.approvals, null)) && T.mappings.every(x => x.status !== "approved") && T.assertions.every(x => x.status !== "approved" || ((r) => r && r.kind === "statement" && r.decision === x.reviewRef && (T.approvals.decisions || {})[r.decision] && r.hash === L.statementHash(x))((T.approvals?.records || {})[x.id])) && T.fmaps.every(m => m.reviewerStatus !== "approved"), "an approval was filled in");
 
 // 4. identity: URIs, slash convention, registry
 t("concept URIs sit under the verified origin and root", T.registry.ids.every(x => x.uri === `${L.ORIGIN}/evidence/heat-taxonomy/concept/${x.id}/` && x.uri.endsWith("/")), "uri pattern");
@@ -84,7 +84,13 @@ t("tags on a split are queued for a person", S["Reconcile tags"].queue.length ==
 t("a historical mapping is kept once closed", S["Keep a historical mapping"].whileOpen.length === 1 && !S["Keep a historical mapping"].onceClosed.length, JSON.stringify(S["Keep a historical mapping"]));
 
 // 9. adapters: original records untouched, ids qualified
-for (const e of T.entities) t(`adapter round trip ${e.id}`, JSON.stringify(A.denormalise(e)) === JSON.stringify(A.normalise(e.collection, e.originalId).rec) && e.id === `${e.collection}:${e.originalId}`, "the original record or id changed");
+// cohort entities (D-0058) come from the collections, read through collections.js; the rest round-trip through their adapter
+const CLX = require("./collections.js"), colIds = new Map();
+for (const e of T.entities.filter(e => !A.ADAPTERS[e.collection])) {
+  if (!colIds.has(e.collection)) { const c = CLX.COLLECTIONS.find(c => c.name === e.collection); colIds.set(e.collection, c ? new Set(c.load().rows.map(r => String(r.id))) : new Set()); }
+  t(`collection record resolves ${e.id}`, colIds.get(e.collection).has(String(e.originalId)) && e.id === `${e.collection}:${e.originalId}`, "the record is no longer in its collection");
+}
+for (const e of T.entities.filter(e => A.ADAPTERS[e.collection])) t(`adapter round trip ${e.id}`, JSON.stringify(A.denormalise(e)) === JSON.stringify(A.normalise(e.collection, e.originalId).rec) && e.id === `${e.collection}:${e.originalId}`, "the original record or id changed");
 
 // 10. framework integrity (6.0A.1)
 t("no framework mapping names an official classification", T.fmaps.every(m => m.officialClassification === null), "officialClassification set");
@@ -666,7 +672,7 @@ t("legacy records unchanged by a taxonomy build", !mig.changed.length, mig.chang
 {
   const S6 = require("./serialize-06.js"), G6 = require("./graph.js"), T6 = L.load(); T6.mappingsFlat = [];
   const real = S6.snapshot(T6), rf = S6.build(real), rc = S6.checks(real, rf, { T: L.load(), sopt: {} });
-  t("06-prep: the real snapshot holds the approved concepts only, with bound assignments only and an empty assertion table", real.concepts.length === T6.approved.filter(c => c.status === "approved").length && real.assignments.every(a => (T6.approvals?.records || {})[a.id]) && !real.assertions.length && !real.concepts.some(c => c.id === "CS-C-000236"), "snapshot");
+  t("06-prep: the real snapshot holds the approved concepts only, with bound assignments and bound statements only", real.concepts.length === T6.approved.filter(c => c.status === "approved").length && real.assignments.every(a => (T6.approvals?.records || {})[a.id]) && real.assertions.every(a => (T6.approvals?.records || {})[a.id] && T6.approvals.records[a.id].kind === "statement") && real.assertions.length === T6.assertions.filter(a => a.status === "approved").length && !real.concepts.some(c => c.id === "CS-C-000236"), "snapshot");
   t("06-prep: the withheld link CS-C-000093 to CS-C-000027 is in no table, either way round", !real.related.concat(real.hierarchy).some(x => JSON.stringify(x).includes("CS-C-000027")) && real.excluded.withheldLinks.some(x => /CS-C-000093.*CS-C-000027/.test(x)), "withheld");
   t("06-prep: every parity, orphan, hash, guard, text and determinism check passes on the real snapshot", rc.every(r => r.pass), rc.filter(r => !r.pass).map(r => r.name).join("; "));
   t("06-prep: no release date, no version and no published flag", real.scheme.releaseDate === null && real.scheme.version === null && !/published"\s*:\s*true/.test(rf["manifest.json"].toString()), "release fields");

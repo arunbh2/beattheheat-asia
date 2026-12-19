@@ -324,6 +324,10 @@ Developments in Bangladesh tracked on Signals, newest first, with the furthest s
 
 [All 6 for Bangladesh on Signals](https://beattheheat.asia/signals/?place=bangladesh) · [24 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
 
+## Where to go next
+
+Terms used for this record in the shared language for heat: [Urban setting](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000224/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
+
 ## What’s still missing here
 
 Gaps in the sources read so far for Dhaka. Each describes the record, not the city.

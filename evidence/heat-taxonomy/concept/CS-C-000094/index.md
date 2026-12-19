@@ -5,7 +5,7 @@ Licence: CC BY 4.0
 
 > Heat and debt feedback: Heat creates costs or losses that are met by borrowing, and repaying leaves less for protection next season.
 
-[Working edition 0.1.0-beta.2, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.3, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 Systems heat runs through
 
@@ -79,7 +79,7 @@ Working on one of these for a project? [Name what you still need to know](https:
 
 **Also called**: medical-debt trap; farm-debt loop
 
-**Version**: Term version 0.1.0, in working edition 0.1.0-beta.2.
+**Version**: Term version 0.1.0, in working edition 0.1.0-beta.3.
 
 **Permanent address**: [https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000094/](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000094/), identifier CS-C-000094
 

@@ -62,11 +62,8 @@
     "why": "ACTION_SETTINGS names streets, markets, stops and public spaces together; the codebook cites it for two concepts"
    },
    "summer": {
-    "kind": "direct",
-    "concepts": [
-     "CS-C-000134"
-    ],
-    "why": "ACTION_SETTINGS 'Before summer: for municipalities' is the season's preparation, a timing, not a place"
+    "kind": "none",
+    "why": "a season of use, not a place and not a phase of action: Pre-season preparedness (CS-C-000134) describes when protective action happens, which this value does not say (D-0058 rejected cohorts K-023 and K-290)"
    }
   },
   "place": {

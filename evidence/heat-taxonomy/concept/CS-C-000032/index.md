@@ -5,7 +5,7 @@ Licence: CC BY 4.0
 
 > Workplace: Any place where people work, paid or unpaid.
 
-[Working edition 0.1.0-beta.2, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.3, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 Places where people meet heat
 
@@ -21,7 +21,96 @@ Places where people meet heat
 
 ## Where this term is used
 
-No record in this edition is classified with this term yet. That means not yet reviewed, not none.
+Records classified with this term by a recorded decision: 257 in all. A classification says what a record describes; it is not evidence that anything was delivered or worked.
+
+### Solutions (55)
+
+- [Circulating-liquid personal cooling vest](https://beattheheat.asia/solutions/active_circulating_liquid_vest/)
+The record's own settings field reads "work", which the lookup maps to Workplace. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [PCM or ice-pack cooling vest](https://beattheheat.asia/solutions/active_pcm_ice_vest/)
+The record's own settings field reads "work", which the lookup maps to Workplace. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Solar-PV-supported compressor air conditioning](https://beattheheat.asia/solutions/active_pv_powered_ac/)
+The record's own settings field reads "work", which the lookup maps to Workplace. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Solar-thermal absorption cooling](https://beattheheat.asia/solutions/active_solar_thermal_absorption/)
+The record's own settings field reads "work", which the lookup maps to Workplace. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Wetted garments or towels, including fan-assisted clothing](https://beattheheat.asia/solutions/active_wetted_garment_cooling/)
+The record's own settings field reads "work", which the lookup maps to Workplace. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Gradual heat acclimatisation with protected work organisation](https://beattheheat.asia/solutions/nonphysical_acclimatisation/)
+The record's own settings field reads "work", which the lookup maps to Workplace. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Heat-death investigation and consistent certification](https://beattheheat.asia/solutions/nonphysical_heat_death_certification/)
+The record's own settings field reads "work", which the lookup maps to Workplace. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Heat-focused inspections and compliance follow-up](https://beattheheat.asia/solutions/nonphysical_heat_inspections/)
+The record's own settings field reads "work", which the lookup maps to Workplace. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Locally calibrated impact-based heat-warning triggers](https://beattheheat.asia/solutions/nonphysical_impact_based_warning/)
+The record's own settings field reads "work", which the lookup maps to Workplace. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Multilingual heat information and routes for migrant workers](https://beattheheat.asia/solutions/nonphysical_multilingual_migrant_access/)
+The record's own settings field reads "work", which the lookup maps to Workplace. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Heat-triggered cash outside an insurance contract](https://beattheheat.asia/solutions/nonphysical_noninsurance_cash/)
+The record's own settings field reads "work", which the lookup maps to Workplace. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Enforceable occupational heat-protection duties](https://beattheheat.asia/solutions/nonphysical_occupational_standard/)
+The record's own settings field reads "work", which the lookup maps to Workplace. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+
+43 more in this group.
+
+### Local practices (27)
+
+- [Water-rich traditional food, airy cloth and shade breaks among farmers in northern Ghana](https://beattheheat.asia/living-knowledge/bawku-food-cloth/)
+The record's own settings field reads "work", which the lookup maps to Workplace. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Resting in tree shade at West Bengal brickfields, and who gets to rest after work](https://beattheheat.asia/living-knowledge/brickfield-rest/)
+The record's own settings field reads "work", which the lookup maps to Workplace. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Chalivendrams: summer drinking-water booths kept by social organisations](https://beattheheat.asia/living-knowledge/chalivendram/)
+The record's own settings field reads "work", which the lookup maps to Workplace. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Resting in shade and working in shorter stretches: pregnant women farmers in The Gambia](https://beattheheat.asia/living-knowledge/gambia-farm-shade/)
+The record's own settings field reads "work", which the lookup maps to Workplace. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Water bottles and lunch breaks on Bangladesh's garment production lines, and the quotas that decide whether workers drin](https://beattheheat.asia/living-knowledge/garment-line-water/)
+The record's own settings field reads "work", which the lookup maps to Workplace. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Cold drinking water and rest for women baking injera on clay griddles in Addis Ababa](https://beattheheat.asia/living-knowledge/injera-bakers-rest/)
+The record's own settings field reads "work", which the lookup maps to Workplace. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Saris, churidars and a towel on the head at brick kilns near Chennai, and the heat clothing adds](https://beattheheat.asia/living-knowledge/kiln-clothing/)
+The record's own settings field reads "work", which the lookup maps to Workplace. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Drinking water through the working day in Sri Lanka's dry-zone farming villages](https://beattheheat.asia/living-knowledge/lk-dryzone-water/)
+The record's own settings field reads "work", which the lookup maps to Workplace. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Light, loose cotton clothing](https://beattheheat.asia/living-knowledge/loose-cotton-clothing/)
+The record's own settings field reads "work", which the lookup maps to Workplace. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Shade breaks, water and head cloths among Nepal's outdoor workers](https://beattheheat.asia/living-knowledge/nepal-worker-shade/)
+The record's own settings field reads "work", which the lookup maps to Workplace. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Water, fans and water over the head among garment workers in Phnom Penh](https://beattheheat.asia/living-knowledge/phnompenh-garment-relief/)
+The record's own settings field reads "work", which the lookup maps to Workplace. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Rajasthani garments and head coverings (as described in the Churu plan)](https://beattheheat.asia/living-knowledge/rajasthani-garments/)
+The record's own settings field reads "work", which the lookup maps to Workplace. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+
+15 more in this group.
+
+### Businesses (175)
+
+- [75F](https://beattheheat.asia/heat-economy/businesses/75f/)
+The record's own settings field reads "work", which the lookup maps to Workplace. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [A-Gas](https://beattheheat.asia/heat-economy/businesses/a-gas/)
+The record's own settings field reads "work", which the lookup maps to Workplace. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Abans - fans, air coolers and air conditioning](https://beattheheat.asia/heat-economy/businesses/abans/)
+The record's own settings field reads "work", which the lookup maps to Workplace. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Acson Malaysia](https://beattheheat.asia/heat-economy/businesses/acson-my/)
+The record's own settings field reads "work", which the lookup maps to Workplace. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Airveda - weather stations](https://beattheheat.asia/heat-economy/businesses/airveda/)
+The record's own settings field reads "work", which the lookup maps to Workplace. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [AkzoNobel / Dulux - Singapore roof line](https://beattheheat.asia/heat-economy/businesses/akzonobel/)
+The record's own settings field reads "work", which the lookup maps to Workplace. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Ambiator](https://beattheheat.asia/heat-economy/businesses/ambiator/)
+The record's own settings field reads "work", which the lookup maps to Workplace. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Arashi - fans](https://beattheheat.asia/heat-economy/businesses/arashi/)
+The record's own settings field reads "work", which the lookup maps to Workplace. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Arbol](https://beattheheat.asia/heat-economy/businesses/arbol/)
+The record's own settings field reads "work", which the lookup maps to Workplace. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Asian Paints - SmartCare roof line](https://beattheheat.asia/heat-economy/businesses/asianpaints/)
+The record's own settings field reads "work", which the lookup maps to Workplace. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Atomberg Technologies - fans](https://beattheheat.asia/heat-economy/businesses/atomberg/)
+The record's own settings field reads "work", which the lookup maps to Workplace. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Aurassure](https://beattheheat.asia/heat-economy/businesses/aurassure/)
+The record's own settings field reads "work", which the lookup maps to Workplace. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+
+163 more in this group.
+
+Every record is listed in the [record index](https://beattheheat.asia/evidence/heat-taxonomy/connections/record-index.json).
 
 ## Connections
 
@@ -83,7 +172,7 @@ Working on one of these for a project? [Name what you still need to know](https:
 
 **Also called**: No other names recorded.
 
-**Version**: Term version 0.1.0, in working edition 0.1.0-beta.2.
+**Version**: Term version 0.1.0, in working edition 0.1.0-beta.3.
 
 **Permanent address**: [https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000032/](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000032/), identifier CS-C-000032
 

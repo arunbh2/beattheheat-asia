@@ -204,6 +204,14 @@
      "predicate": "studiedIn",
      "object": "study:src-mh-jareemit",
      "certainty": "documented",
+     "limitation": "One place, two seasons, 2 m by 2 m trial canopies on a parking lot (the record's own limitation), not a working market; not a general result.",
+     "status": "approved"
+    },
+    {
+     "subject": "solution:passive_public_shade_structures",
+     "predicate": "studiedIn",
+     "object": "study:src-mh-jareemit",
+     "certainty": "documented",
      "limitation": "One study, one place and season; not a general result.",
      "status": "draft"
     },
@@ -274,6 +282,14 @@
     }
    ],
    "relationships": [
+    {
+     "subject": "solution:passive_public_shade_structures",
+     "predicate": "studiedIn",
+     "object": "study:src-mh-jareemit",
+     "certainty": "documented",
+     "limitation": "One place, two seasons, 2 m by 2 m trial canopies on a parking lot (the record's own limitation), not a working market; not a general result.",
+     "status": "approved"
+    },
     {
      "subject": "solution:passive_public_shade_structures",
      "predicate": "studiedIn",

@@ -817,6 +817,7 @@ require("./build-print")().then(list => {
   require("./build-ticker.js");
   require("./growth-dates.js"); require("./news-status.js"); require("./build-pages.js"); require("./build-field-check.js").context(); require("./build-heat-taxonomy.js").context(); require("./build-heat-finance-lab.js").context(); require("./build-urban-heat-risk.js").build(); require("./new-reads.js").fill(esc); require("./build-everything.js")({ llms: true }); require("./build-home.js")(); require("./build-nav.js")(); require("./shorts/embed.js"); require("./explainers/embed.js"); require("./city-dossier.js")();   // the city dossier: rail, gaps last, sources (after every block is in)
   require("./build-doorways.js").run();   // "Where to go next" (data/site/doorways.json), after every block and before the sitemap and Markdown twins
+  require("./city-dossier.js")();   // again, so a doorway block added to a city page keeps the gaps card and sources last (idempotent)
   // the sitemap lists every page that exists, so new sections never go missing from search engines
   {
     const urls = [], skip = /^(tools|media|node_modules|research|data|images|feeds|\.git|\.github|\.claude|\.agents)$/;

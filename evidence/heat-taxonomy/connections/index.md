@@ -1,11 +1,11 @@
 Title: How records connect to terms · A shared language for heat
 Address: https://beattheheat.asia/evidence/heat-taxonomy/connections/
-Updated: 2026-10-01
+Updated: 2026-12-19
 Licence: CC BY 4.0
 
 > Which Common Shade records the heat taxonomy classifies, the four kinds of connection kept apart, the eighteen typed predicates and the open files behind them.
 
-[Working edition 0.1.0-beta.2, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.3, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 # How records connect to terms
 
@@ -21,13 +21,13 @@ Links between pages, such as "Where to go next". They help a reader move on; the
 
 Record classifications
 
-**2 classifications on 1 record**
+**994 classifications on 502 records**
 
 A recorded decision that a record describes something a term names, resting on the record's own words. It does not report delivery, effectiveness or measured outcomes.
 
 Evidence statements
 
-**None yet: no evidence statements have been reviewed**
+**1 evidence statement**
 
 A typed statement between two ends, resting on checked sources, with its kind of evidence, certainty and limitation.
 
@@ -39,21 +39,39 @@ A match to a term in another published vocabulary, each with its justification.
 
 ## From a record to its terms and back
 
-- Start from a record: [Public shade structures, sails and market/queue canopies](https://beattheheat.asia/solutions/passive_public_shade_structures/) (solution:passive_public_shade_structures).
-- It carries these terms, each resting on a field of the record: [Shade structure](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000112/) (name; mechanism.text: "Public shade structures; blocks direct solar radiation"); [School and childcare](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000040/) (places; settings: "schools; schools").
+- Start from a record: [75F](https://beattheheat.asia/heat-economy/businesses/75f/) (businesses:75f).
+- It carries these terms, each resting on a field of the record: [Workplace](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000032/) (settings: "work").
 - Each term's page lists the records that carry it, so the way back leads to the same record.
 
-Classifies the intervention the record describes. It does not report delivery, effectiveness or measured outcomes.
+The record's own settings field reads "work", which the lookup maps to Workplace. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+
+## Evidence statements in this edition
+
+Each statement rests on a checked source and a recorded owner decision. It says what that source shows, where and when, and keeps its limitation beside it; it is not a general result, and it does not report delivery elsewhere, health benefits or income protection.
+
+- **[Public shade structures, sails and market/queue canopies](https://beattheheat.asia/solutions/passive_public_shade_structures/)** was studied in [A comparative study of cooling performance and thermal comfort under street market shades and tree canopies in tropical savanna climate](https://www.mdpi.com/2071-1050/14/8/4653) (Sustainability (MDPI), 2022).
+
+The record's evidence rests on one field trial in Pathum Thani, Thailand, comparing trial shade structures built to imitate street market shelters with tree canopies.
+
+**Where and what**: One field experiment cited by the Solutions Library record: trial shade structures on a parking area in Pathum Thani, Thailand, built to imitate street market shelters and compared with tree canopies. An experimental trial, not an operating street market.
+
+**When**: Two seasons of the field trial, as the study reports
+
+**Certainty**: documented
+
+**Limitation**: One place, two seasons, 2 m by 2 m trial canopies on a parking lot (the record's own limitation), not a working market; not a general result.
+
+**Recorded decision**: D-0059
 
 ## Every collection read
 
-33 of the 34 collections read have no classification in this edition yet. Not yet classified means not yet reviewed, not that nothing matches.
+28 of the 34 collections read have no classification in this edition yet. Not yet classified means not yet reviewed, not that nothing matches.
 
 Collection | Records read | Classified in this edition | State |
 Actions (levers) | 37 | 0 | not yet classified |
-Businesses offering protection | 192 | 0 | not yet classified |
+Businesses offering protection | 192 | 183 | classified |
 City heat activities | 83 | 0 | not yet classified |
-City profiles | 25 | 0 | not yet classified |
+City profiles | 25 | 25 | classified |
 Consequences | 92 | 0 | not yet classified |
 Cool places | 8 | 0 | not yet classified |
 Country heat plans | 2 | 0 | not yet classified |
@@ -62,11 +80,11 @@ Funding programmes | 32 | 0 | not yet classified |
 Glossary terms | 96 | 0 | not yet classified |
 Heat opportunities | 21 | 0 | not yet classified |
 Heat tools | 40 | 0 | not yet classified |
-India heat action plans | 147 | 0 | not yet classified |
+India heat action plans | 147 | 85 | classified |
 Insurance products | 48 | 0 | not yet classified |
 Knowledge base records | 43 | 0 | not yet classified |
 Local practice findings | 250 | 0 | not yet classified |
-Local practices | 80 | 0 | not yet classified |
+Local practices | 80 | 80 | classified |
 Open questions | 62 | 0 | not yet classified |
 Organisations | 389 | 0 | not yet classified |
 Past heatwaves | 10 | 0 | not yet classified |
@@ -76,10 +94,10 @@ Provisions (equity) | 10 | 0 | not yet classified |
 Research studies | 122 | 0 | not yet classified |
 Signals | 79 | 0 | not yet classified |
 Social protection schemes | 55 | 0 | not yet classified |
-Solutions | 131 | 1 | classified |
+Solutions | 131 | 110 | classified |
 Solutions (later batches) | 20 | 0 | not yet classified |
 Systems heat runs through | 10 | 0 | not yet classified |
-Vicious cycles | 22 | 0 | not yet classified |
+Vicious cycles | 22 | 19 | classified |
 Where heat's costs land | 97 | 0 | not yet classified |
 Where plans stall | 7 | 0 | not yet classified |
 Who keeps protection running | 11 | 0 | not yet classified |
@@ -113,7 +131,7 @@ studiedIn | was studied in | intervention | study | when the source names one |
 
 - [application-schema.json](https://beattheheat.asia/evidence/heat-taxonomy/connections/application-schema.json): the application schema: the four kinds, the classes at each end, every predicate with its meaning, inverse, domain, range, evidence, time and provenance fields
 - [data-dictionary.csv](https://beattheheat.asia/evidence/heat-taxonomy/connections/data-dictionary.csv): every field of every table and every predicate, one row each
-- [record-index.json](https://beattheheat.asia/evidence/heat-taxonomy/connections/record-index.json): every record classified in this edition with its terms, the way back from each term, and every collection read with its state
+- [record-index.json](https://beattheheat.asia/evidence/heat-taxonomy/connections/record-index.json): every record classified in this edition with its terms, the way back from each term, every collection read with its state, and the evidence statements with their sources, scope and limitations
 
 The schema is published apart from the vocabulary's SKOS files, which stay as they are. It has no OWL and draws no inference.
 

@@ -11,7 +11,7 @@
   "partial": 387,
   "unresolved": 577,
   "unassessed": 0,
-  "direct_tags": 2652,
+  "direct_tags": 2578,
   "inferred_tags": 1457
  },
  "collections": [
@@ -151,10 +151,10 @@
    "partial": 0,
    "unresolved": 0,
    "unassessed": 0,
-   "direct_tags": 804,
+   "direct_tags": 737,
    "inferred_tags": 220,
    "source_hash": "245fb1e42c1c849b",
-   "direct_share": 0.785,
+   "direct_share": 0.77,
    "records_with_direct_tag": 131,
    "questions": {
     "group": "intervention",
@@ -845,10 +845,10 @@
    "partial": 3,
    "unresolved": 0,
    "unassessed": 0,
-   "direct_tags": 497,
+   "direct_tags": 490,
    "inferred_tags": 171,
    "source_hash": "a001d3a237553372",
-   "direct_share": 0.744,
+   "direct_share": 0.741,
    "records_with_direct_tag": 189,
    "questions": {
     "group": "actor",

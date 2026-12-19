@@ -5,7 +5,7 @@ Licence: CC BY 4.0
 
 > Urban heat island: The way built-up areas stay hotter than their surroundings, especially at night, because surfaces store heat and green cover is scarce.
 
-[Working edition 0.1.0-beta.2, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.3, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 Kinds of heat
 
@@ -82,7 +82,7 @@ Working on one of these for a project? [Name what you still need to know](https:
 
 **Also called**: UHI; urban heat island effect
 
-**Version**: Term version 0.1.0, in working edition 0.1.0-beta.2.
+**Version**: Term version 0.1.0, in working edition 0.1.0-beta.3.
 
 **Permanent address**: [https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000008/](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000008/), identifier CS-C-000008
 

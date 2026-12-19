@@ -49,10 +49,15 @@ function termsByPage() {
   const AS = require("./taxonomy/assign-61.js"), label = new Map(st.snap.concepts.map(c => [c.id, c.prefLabel]));
   const base = require("./heat-taxonomy-text.js").BASE;
   Object.entries(AS.targets(st.snap.assignments)).forEach(([concept, rows]) => rows.forEach(r => {
-    if (!r.page || !label.has(concept)) return;
+    // a record that lives at an anchor on a shared page (a plan in the archive, a cycle on /loops/) has no page of its own: its terms stay on the term and record pages
+    if (!r.page || r.page.includes("#") || !label.has(concept)) return;
     const role = /places|settings/.test(r.field) ? "a setting the record names as possible" : "what the record describes";
     (by[r.page] = by[r.page] || []).push({ url: `${base}concept/${concept}/`, label: label.get(concept), role });
   }));
+  // evidence statements whose subject is a record with a page of its own: shown there with their limitation
+  const pageOf = new Map(); Object.values(AS.targets(st.snap.assignments)).flat().forEach(r => { if (r.page && !r.page.includes("#")) pageOf.set(r.record, r.page); });
+  (st.snap.assertions || []).forEach(a => { const pg = pageOf.get(a.subject); if (!pg) return;
+    (by[pg] = by[pg] || []).push({ statement: true, claim: a.claim, limitation: a.limitation, url: `${base}connections/#st-h` }); });
   return by;
 }
 
@@ -60,7 +65,9 @@ const STYLE = `<style>.cs-dw{max-width:72rem;margin:2rem auto 1rem;padding:0 16p
 
 function block(entries, terms, limit) {
   const items = entries.map(e => `<li><span class="cs-dw__q">${esc(e.ask)}</span><a href="${esc(e.to)}">${esc(e.say || e.to)}</a></li>`).join("");
-  const t = terms && terms.length ? `<p class="cs-dw__terms">Terms used for this record in the shared language for heat: ${terms.map(x => `<a href="${esc(x.url)}">${esc(x.label)}</a> (${esc(x.role)})`).join("; ")}. A term says what a record describes; it does not report delivery, use or results.</p>` : "";
+  const sts = (terms || []).filter(x => x.statement); terms = (terms || []).filter(x => !x.statement);
+  const st = sts.map(x => `<p class="cs-dw__terms">Evidence statement in the shared language for heat: ${esc(x.claim)} Limitation: ${esc(x.limitation)} <a href="${esc(x.url)}">How this statement is recorded</a>.</p>`).join("");
+  const t = (terms && terms.length ? `<p class="cs-dw__terms">Terms used for this record in the shared language for heat: ${terms.map(x => `<a href="${esc(x.url)}">${esc(x.label)}</a> (${esc(x.role)})`).join("; ")}. A term says what a record describes; it does not report delivery, use or results.</p>` : "") + st;
   const l = limit ? `<p class="cs-dw__limit">${esc(limit)}</p>` : "";
   return `\n<!--dw--><aside class="cs-dw" aria-labelledby="dw-h">${STYLE}<div class="cs-dw__in"><h2 id="dw-h">Where to go next</h2>${items ? `<ul>${items}</ul>` : ""}${t}${l}</div></aside><!--/dw-->`;
 }
@@ -85,7 +92,7 @@ function run({ quiet = false, file, dry = false } = {}) {
       const cfg = P.for(slug) || {}, own = ownLinks(s);
       const r = DW.resolve(slug, cfg.entries, exists, own);
       r.skipped.forEach(x => report.skipped.push({ page: slug, to: x.to, why: x.why }));
-      const terms = (TB["/" + slug + "/"] || []).filter(x => exists(x.url));
+      const terms = (TB["/" + slug + "/"] || []).filter(x => exists(x.url.split("#")[0]));
       if (!r.kept.length && !terms.length) continue;
       const i = at.has(f) && at.get(f) <= s.lastIndexOf("</main>") ? at.get(f) : s.lastIndexOf("</main>");
       touched.set(f, s.slice(0, i) + block(r.kept, terms, r.kept.length ? cfg.limit : null) + "\n" + s.slice(i));

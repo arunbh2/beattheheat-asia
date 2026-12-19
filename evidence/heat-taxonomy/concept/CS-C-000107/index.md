@@ -5,7 +5,7 @@ Licence: CC BY 4.0
 
 > Transfer residual risk: Moving the financial cost of losses that remain to another party, such as an insurer. It pays for loss; it does not reduce exposure.
 
-[Working edition 0.1.0-beta.2, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.3, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 Ways to reduce harm
 
@@ -79,7 +79,7 @@ Working on one of these for a project? [Name what you still need to know](https:
 
 **Also called**: No other names recorded.
 
-**Version**: Term version 0.1.0, in working edition 0.1.0-beta.2.
+**Version**: Term version 0.1.0, in working edition 0.1.0-beta.3.
 
 **Permanent address**: [https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000107/](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000107/), identifier CS-C-000107
 

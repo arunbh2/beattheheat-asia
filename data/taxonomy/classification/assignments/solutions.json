@@ -167,6 +167,11 @@
    "flags": [],
    "none": [
     {
+     "field": "settings",
+     "value": "summer",
+     "why": "a season of use, not a place and not a phase of action: Pre-season preparedness (CS-C-000134) describes when protective action happens, which this value does not say (D-0058 rejected cohorts K-023 and K-290)"
+    },
+    {
      "field": "places",
      "value": "system",
      "why": "COOL_PLACES 'Making it last' is about upkeep across every setting, not one setting"
@@ -211,6 +216,11 @@
    "flags": [],
    "none": [
     {
+     "field": "settings",
+     "value": "summer",
+     "why": "a season of use, not a place and not a phase of action: Pre-season preparedness (CS-C-000134) describes when protective action happens, which this value does not say (D-0058 rejected cohorts K-023 and K-290)"
+    },
+    {
      "field": "places",
      "value": "system",
      "why": "COOL_PLACES 'Making it last' is about upkeep across every setting, not one setting"
@@ -254,6 +264,11 @@
    ],
    "flags": [],
    "none": [
+    {
+     "field": "settings",
+     "value": "summer",
+     "why": "a season of use, not a place and not a phase of action: Pre-season preparedness (CS-C-000134) describes when protective action happens, which this value does not say (D-0058 rejected cohorts K-023 and K-290)"
+    },
     {
      "field": "places",
      "value": "system",
@@ -337,6 +352,11 @@
    "flags": [],
    "none": [
     {
+     "field": "settings",
+     "value": "summer",
+     "why": "a season of use, not a place and not a phase of action: Pre-season preparedness (CS-C-000134) describes when protective action happens, which this value does not say (D-0058 rejected cohorts K-023 and K-290)"
+    },
+    {
      "field": "places",
      "value": "system",
      "why": "COOL_PLACES 'Making it last' is about upkeep across every setting, not one setting"
@@ -408,6 +428,11 @@
    "flags": [],
    "none": [
     {
+     "field": "settings",
+     "value": "summer",
+     "why": "a season of use, not a place and not a phase of action: Pre-season preparedness (CS-C-000134) describes when protective action happens, which this value does not say (D-0058 rejected cohorts K-023 and K-290)"
+    },
+    {
      "field": "places",
      "value": "system",
      "why": "COOL_PLACES 'Making it last' is about upkeep across every setting, not one setting"
@@ -448,6 +473,11 @@
    ],
    "flags": [],
    "none": [
+    {
+     "field": "settings",
+     "value": "summer",
+     "why": "a season of use, not a place and not a phase of action: Pre-season preparedness (CS-C-000134) describes when protective action happens, which this value does not say (D-0058 rejected cohorts K-023 and K-290)"
+    },
     {
      "field": "places",
      "value": "system",
@@ -560,6 +590,11 @@
    "flags": [],
    "none": [
     {
+     "field": "settings",
+     "value": "summer",
+     "why": "a season of use, not a place and not a phase of action: Pre-season preparedness (CS-C-000134) describes when protective action happens, which this value does not say (D-0058 rejected cohorts K-023 and K-290)"
+    },
+    {
      "field": "places",
      "value": "system",
      "why": "COOL_PLACES 'Making it last' is about upkeep across every setting, not one setting"
@@ -661,6 +696,11 @@
    "flags": [],
    "none": [
     {
+     "field": "settings",
+     "value": "summer",
+     "why": "a season of use, not a place and not a phase of action: Pre-season preparedness (CS-C-000134) describes when protective action happens, which this value does not say (D-0058 rejected cohorts K-023 and K-290)"
+    },
+    {
      "field": "places",
      "value": "system",
      "why": "COOL_PLACES 'Making it last' is about upkeep across every setting, not one setting"
@@ -698,6 +738,11 @@
      "field": "family",
      "value": "Health",
      "why": "a grouping by system"
+    },
+    {
+     "field": "settings",
+     "value": "summer",
+     "why": "a season of use, not a place and not a phase of action: Pre-season preparedness (CS-C-000134) describes when protective action happens, which this value does not say (D-0058 rejected cohorts K-023 and K-290)"
     },
     {
      "field": "places",
@@ -781,6 +826,11 @@
      "why": "a grouping by who acts, not an intervention type"
     },
     {
+     "field": "settings",
+     "value": "summer",
+     "why": "a season of use, not a place and not a phase of action: Pre-season preparedness (CS-C-000134) describes when protective action happens, which this value does not say (D-0058 rejected cohorts K-023 and K-290)"
+    },
+    {
      "field": "places",
      "value": "system",
      "why": "COOL_PLACES 'Making it last' is about upkeep across every setting, not one setting"
@@ -820,6 +870,11 @@
    ],
    "flags": [],
    "none": [
+    {
+     "field": "settings",
+     "value": "summer",
+     "why": "a season of use, not a place and not a phase of action: Pre-season preparedness (CS-C-000134) describes when protective action happens, which this value does not say (D-0058 rejected cohorts K-023 and K-290)"
+    },
     {
      "field": "places",
      "value": "system",
@@ -897,6 +952,11 @@
    "flags": [],
    "none": [
     {
+     "field": "settings",
+     "value": "summer",
+     "why": "a season of use, not a place and not a phase of action: Pre-season preparedness (CS-C-000134) describes when protective action happens, which this value does not say (D-0058 rejected cohorts K-023 and K-290)"
+    },
+    {
      "field": "places",
      "value": "system",
      "why": "COOL_PLACES 'Making it last' is about upkeep across every setting, not one setting"
@@ -934,6 +994,11 @@
      "field": "family",
      "value": "Health",
      "why": "a grouping by system"
+    },
+    {
+     "field": "settings",
+     "value": "summer",
+     "why": "a season of use, not a place and not a phase of action: Pre-season preparedness (CS-C-000134) describes when protective action happens, which this value does not say (D-0058 rejected cohorts K-023 and K-290)"
     },
     {
      "field": "places",
@@ -1012,6 +1077,11 @@
    "flags": [],
    "none": [
     {
+     "field": "settings",
+     "value": "summer",
+     "why": "a season of use, not a place and not a phase of action: Pre-season preparedness (CS-C-000134) describes when protective action happens, which this value does not say (D-0058 rejected cohorts K-023 and K-290)"
+    },
+    {
      "field": "places",
      "value": "system",
      "why": "COOL_PLACES 'Making it last' is about upkeep across every setting, not one setting"
@@ -1047,6 +1117,11 @@
    "flags": [],
    "none": [
     {
+     "field": "settings",
+     "value": "summer",
+     "why": "a season of use, not a place and not a phase of action: Pre-season preparedness (CS-C-000134) describes when protective action happens, which this value does not say (D-0058 rejected cohorts K-023 and K-290)"
+    },
+    {
      "field": "places",
      "value": "system",
      "why": "COOL_PLACES 'Making it last' is about upkeep across every setting, not one setting"
@@ -1080,6 +1155,11 @@
    ],
    "flags": [],
    "none": [
+    {
+     "field": "settings",
+     "value": "summer",
+     "why": "a season of use, not a place and not a phase of action: Pre-season preparedness (CS-C-000134) describes when protective action happens, which this value does not say (D-0058 rejected cohorts K-023 and K-290)"
+    },
     {
      "field": "places",
      "value": "system",
@@ -1158,6 +1238,11 @@
      "field": "family",
      "value": "Health",
      "why": "a grouping by system"
+    },
+    {
+     "field": "settings",
+     "value": "summer",
+     "why": "a season of use, not a place and not a phase of action: Pre-season preparedness (CS-C-000134) describes when protective action happens, which this value does not say (D-0058 rejected cohorts K-023 and K-290)"
     },
     {
      "field": "places",
@@ -1266,6 +1351,11 @@
    "flags": [],
    "none": [
     {
+     "field": "settings",
+     "value": "summer",
+     "why": "a season of use, not a place and not a phase of action: Pre-season preparedness (CS-C-000134) describes when protective action happens, which this value does not say (D-0058 rejected cohorts K-023 and K-290)"
+    },
+    {
      "field": "places",
      "value": "system",
      "why": "COOL_PLACES 'Making it last' is about upkeep across every setting, not one setting"
@@ -1300,6 +1390,11 @@
    ],
    "flags": [],
    "none": [
+    {
+     "field": "settings",
+     "value": "summer",
+     "why": "a season of use, not a place and not a phase of action: Pre-season preparedness (CS-C-000134) describes when protective action happens, which this value does not say (D-0058 rejected cohorts K-023 and K-290)"
+    },
     {
      "field": "places",
      "value": "system",
@@ -1668,6 +1763,11 @@
    "flags": [],
    "none": [
     {
+     "field": "settings",
+     "value": "summer",
+     "why": "a season of use, not a place and not a phase of action: Pre-season preparedness (CS-C-000134) describes when protective action happens, which this value does not say (D-0058 rejected cohorts K-023 and K-290)"
+    },
+    {
      "field": "places",
      "value": "system",
      "why": "COOL_PLACES 'Making it last' is about upkeep across every setting, not one setting"
@@ -1737,6 +1837,11 @@
    ],
    "flags": [],
    "none": [
+    {
+     "field": "settings",
+     "value": "summer",
+     "why": "a season of use, not a place and not a phase of action: Pre-season preparedness (CS-C-000134) describes when protective action happens, which this value does not say (D-0058 rejected cohorts K-023 and K-290)"
+    },
     {
      "field": "places",
      "value": "system",
@@ -1858,6 +1963,11 @@
      "why": "a grouping by who acts, not an intervention type"
     },
     {
+     "field": "settings",
+     "value": "summer",
+     "why": "a season of use, not a place and not a phase of action: Pre-season preparedness (CS-C-000134) describes when protective action happens, which this value does not say (D-0058 rejected cohorts K-023 and K-290)"
+    },
+    {
      "field": "places",
      "value": "system",
      "why": "COOL_PLACES 'Making it last' is about upkeep across every setting, not one setting"
@@ -1893,6 +2003,11 @@
    ],
    "flags": [],
    "none": [
+    {
+     "field": "settings",
+     "value": "summer",
+     "why": "a season of use, not a place and not a phase of action: Pre-season preparedness (CS-C-000134) describes when protective action happens, which this value does not say (D-0058 rejected cohorts K-023 and K-290)"
+    },
     {
      "field": "places",
      "value": "system",
@@ -1965,6 +2080,11 @@
      "field": "family",
      "value": "Health",
      "why": "a grouping by system"
+    },
+    {
+     "field": "settings",
+     "value": "summer",
+     "why": "a season of use, not a place and not a phase of action: Pre-season preparedness (CS-C-000134) describes when protective action happens, which this value does not say (D-0058 rejected cohorts K-023 and K-290)"
     },
     {
      "field": "places",
@@ -2041,6 +2161,11 @@
    ],
    "flags": [],
    "none": [
+    {
+     "field": "settings",
+     "value": "summer",
+     "why": "a season of use, not a place and not a phase of action: Pre-season preparedness (CS-C-000134) describes when protective action happens, which this value does not say (D-0058 rejected cohorts K-023 and K-290)"
+    },
     {
      "field": "places",
      "value": "system",
@@ -2260,6 +2385,11 @@
    "flags": [],
    "none": [
     {
+     "field": "settings",
+     "value": "summer",
+     "why": "a season of use, not a place and not a phase of action: Pre-season preparedness (CS-C-000134) describes when protective action happens, which this value does not say (D-0058 rejected cohorts K-023 and K-290)"
+    },
+    {
      "field": "places",
      "value": "flood",
      "why": "heat and waterlogging: a second hazard outside this release; kept on the record"
@@ -2445,6 +2575,11 @@
    "flags": [],
    "none": [
     {
+     "field": "settings",
+     "value": "summer",
+     "why": "a season of use, not a place and not a phase of action: Pre-season preparedness (CS-C-000134) describes when protective action happens, which this value does not say (D-0058 rejected cohorts K-023 and K-290)"
+    },
+    {
      "field": "places",
      "value": "system",
      "why": "COOL_PLACES 'Making it last' is about upkeep across every setting, not one setting"
@@ -2487,6 +2622,11 @@
    ],
    "flags": [],
    "none": [
+    {
+     "field": "settings",
+     "value": "summer",
+     "why": "a season of use, not a place and not a phase of action: Pre-season preparedness (CS-C-000134) describes when protective action happens, which this value does not say (D-0058 rejected cohorts K-023 and K-290)"
+    },
     {
      "field": "places",
      "value": "system",
@@ -2564,6 +2704,11 @@
    "flags": [],
    "none": [
     {
+     "field": "settings",
+     "value": "summer",
+     "why": "a season of use, not a place and not a phase of action: Pre-season preparedness (CS-C-000134) describes when protective action happens, which this value does not say (D-0058 rejected cohorts K-023 and K-290)"
+    },
+    {
      "field": "places",
      "value": "system",
      "why": "COOL_PLACES 'Making it last' is about upkeep across every setting, not one setting"
@@ -2597,6 +2742,11 @@
    ],
    "flags": [],
    "none": [
+    {
+     "field": "settings",
+     "value": "summer",
+     "why": "a season of use, not a place and not a phase of action: Pre-season preparedness (CS-C-000134) describes when protective action happens, which this value does not say (D-0058 rejected cohorts K-023 and K-290)"
+    },
     {
      "field": "places",
      "value": "system",
@@ -2888,6 +3038,11 @@
    "flags": [],
    "none": [
     {
+     "field": "settings",
+     "value": "summer",
+     "why": "a season of use, not a place and not a phase of action: Pre-season preparedness (CS-C-000134) describes when protective action happens, which this value does not say (D-0058 rejected cohorts K-023 and K-290)"
+    },
+    {
      "field": "places",
      "value": "system",
      "why": "COOL_PLACES 'Making it last' is about upkeep across every setting, not one setting"
@@ -2973,6 +3128,11 @@
    "flags": [],
    "none": [
     {
+     "field": "settings",
+     "value": "summer",
+     "why": "a season of use, not a place and not a phase of action: Pre-season preparedness (CS-C-000134) describes when protective action happens, which this value does not say (D-0058 rejected cohorts K-023 and K-290)"
+    },
+    {
      "field": "places",
      "value": "flood",
      "why": "heat and waterlogging: a second hazard outside this release; kept on the record"
@@ -3020,6 +3180,11 @@
    ],
    "flags": [],
    "none": [
+    {
+     "field": "settings",
+     "value": "summer",
+     "why": "a season of use, not a place and not a phase of action: Pre-season preparedness (CS-C-000134) describes when protective action happens, which this value does not say (D-0058 rejected cohorts K-023 and K-290)"
+    },
     {
      "field": "places",
      "value": "system",
@@ -3093,6 +3258,11 @@
    ],
    "flags": [],
    "none": [
+    {
+     "field": "settings",
+     "value": "summer",
+     "why": "a season of use, not a place and not a phase of action: Pre-season preparedness (CS-C-000134) describes when protective action happens, which this value does not say (D-0058 rejected cohorts K-023 and K-290)"
+    },
     {
      "field": "places",
      "value": "system",
@@ -3195,6 +3365,11 @@
    "flags": [],
    "none": [
     {
+     "field": "settings",
+     "value": "summer",
+     "why": "a season of use, not a place and not a phase of action: Pre-season preparedness (CS-C-000134) describes when protective action happens, which this value does not say (D-0058 rejected cohorts K-023 and K-290)"
+    },
+    {
      "field": "places",
      "value": "system",
      "why": "COOL_PLACES 'Making it last' is about upkeep across every setting, not one setting"
@@ -3266,6 +3441,11 @@
    "flags": [],
    "none": [
     {
+     "field": "settings",
+     "value": "summer",
+     "why": "a season of use, not a place and not a phase of action: Pre-season preparedness (CS-C-000134) describes when protective action happens, which this value does not say (D-0058 rejected cohorts K-023 and K-290)"
+    },
+    {
      "field": "places",
      "value": "flood",
      "why": "heat and waterlogging: a second hazard outside this release; kept on the record"
@@ -3303,6 +3483,11 @@
    ],
    "flags": [],
    "none": [
+    {
+     "field": "settings",
+     "value": "summer",
+     "why": "a season of use, not a place and not a phase of action: Pre-season preparedness (CS-C-000134) describes when protective action happens, which this value does not say (D-0058 rejected cohorts K-023 and K-290)"
+    },
     {
      "field": "places",
      "value": "flood",
@@ -3350,6 +3535,11 @@
    "flags": [],
    "none": [
     {
+     "field": "settings",
+     "value": "summer",
+     "why": "a season of use, not a place and not a phase of action: Pre-season preparedness (CS-C-000134) describes when protective action happens, which this value does not say (D-0058 rejected cohorts K-023 and K-290)"
+    },
+    {
      "field": "systems",
      "value": "nature",
      "why": "no T07 concept for nature and ecosystems in this release"
@@ -3392,6 +3582,11 @@
    ],
    "flags": [],
    "none": [
+    {
+     "field": "settings",
+     "value": "summer",
+     "why": "a season of use, not a place and not a phase of action: Pre-season preparedness (CS-C-000134) describes when protective action happens, which this value does not say (D-0058 rejected cohorts K-023 and K-290)"
+    },
     {
      "field": "places",
      "value": "system",
@@ -3502,6 +3697,11 @@
    "flags": [],
    "none": [
     {
+     "field": "settings",
+     "value": "summer",
+     "why": "a season of use, not a place and not a phase of action: Pre-season preparedness (CS-C-000134) describes when protective action happens, which this value does not say (D-0058 rejected cohorts K-023 and K-290)"
+    },
+    {
      "field": "places",
      "value": "system",
      "why": "COOL_PLACES 'Making it last' is about upkeep across every setting, not one setting"
@@ -3549,6 +3749,11 @@
    ],
    "flags": [],
    "none": [
+    {
+     "field": "settings",
+     "value": "summer",
+     "why": "a season of use, not a place and not a phase of action: Pre-season preparedness (CS-C-000134) describes when protective action happens, which this value does not say (D-0058 rejected cohorts K-023 and K-290)"
+    },
     {
      "field": "places",
      "value": "system",
@@ -3629,6 +3834,11 @@
    "flags": [],
    "none": [
     {
+     "field": "settings",
+     "value": "summer",
+     "why": "a season of use, not a place and not a phase of action: Pre-season preparedness (CS-C-000134) describes when protective action happens, which this value does not say (D-0058 rejected cohorts K-023 and K-290)"
+    },
+    {
      "field": "places",
      "value": "system",
      "why": "COOL_PLACES 'Making it last' is about upkeep across every setting, not one setting"
@@ -3670,6 +3880,11 @@
    ],
    "flags": [],
    "none": [
+    {
+     "field": "settings",
+     "value": "summer",
+     "why": "a season of use, not a place and not a phase of action: Pre-season preparedness (CS-C-000134) describes when protective action happens, which this value does not say (D-0058 rejected cohorts K-023 and K-290)"
+    },
     {
      "field": "places",
      "value": "system",
@@ -3714,6 +3929,11 @@
    ],
    "flags": [],
    "none": [
+    {
+     "field": "settings",
+     "value": "summer",
+     "why": "a season of use, not a place and not a phase of action: Pre-season preparedness (CS-C-000134) describes when protective action happens, which this value does not say (D-0058 rejected cohorts K-023 and K-290)"
+    },
     {
      "field": "places",
      "value": "system",
@@ -3822,6 +4042,11 @@
    "flags": [],
    "none": [
     {
+     "field": "settings",
+     "value": "summer",
+     "why": "a season of use, not a place and not a phase of action: Pre-season preparedness (CS-C-000134) describes when protective action happens, which this value does not say (D-0058 rejected cohorts K-023 and K-290)"
+    },
+    {
      "field": "places",
      "value": "system",
      "why": "COOL_PLACES 'Making it last' is about upkeep across every setting, not one setting"
@@ -3867,6 +4092,11 @@
    ],
    "flags": [],
    "none": [
+    {
+     "field": "settings",
+     "value": "summer",
+     "why": "a season of use, not a place and not a phase of action: Pre-season preparedness (CS-C-000134) describes when protective action happens, which this value does not say (D-0058 rejected cohorts K-023 and K-290)"
+    },
     {
      "field": "systems",
      "value": "nature",
@@ -3974,6 +4204,11 @@
    "flags": [],
    "none": [
     {
+     "field": "settings",
+     "value": "summer",
+     "why": "a season of use, not a place and not a phase of action: Pre-season preparedness (CS-C-000134) describes when protective action happens, which this value does not say (D-0058 rejected cohorts K-023 and K-290)"
+    },
+    {
      "field": "places",
      "value": "system",
      "why": "COOL_PLACES 'Making it last' is about upkeep across every setting, not one setting"
@@ -4017,6 +4252,11 @@
    ],
    "flags": [],
    "none": [
+    {
+     "field": "settings",
+     "value": "summer",
+     "why": "a season of use, not a place and not a phase of action: Pre-season preparedness (CS-C-000134) describes when protective action happens, which this value does not say (D-0058 rejected cohorts K-023 and K-290)"
+    },
     {
      "field": "places",
      "value": "flood",
@@ -4070,6 +4310,11 @@
    ],
    "flags": [],
    "none": [
+    {
+     "field": "settings",
+     "value": "summer",
+     "why": "a season of use, not a place and not a phase of action: Pre-season preparedness (CS-C-000134) describes when protective action happens, which this value does not say (D-0058 rejected cohorts K-023 and K-290)"
+    },
     {
      "field": "places",
      "value": "system",
@@ -4192,6 +4437,11 @@
      "why": "delivery and upkeep of cooling: a role (T11 Maintainer) and timing, not an intervention type"
     },
     {
+     "field": "settings",
+     "value": "summer",
+     "why": "a season of use, not a place and not a phase of action: Pre-season preparedness (CS-C-000134) describes when protective action happens, which this value does not say (D-0058 rejected cohorts K-023 and K-290)"
+    },
+    {
      "field": "places",
      "value": "system",
      "why": "COOL_PLACES 'Making it last' is about upkeep across every setting, not one setting"
@@ -4234,6 +4484,11 @@
      "field": "family",
      "value": "Policy, procurement and access finance",
      "why": "a mixed family of policies and finance; the records' own names decide"
+    },
+    {
+     "field": "settings",
+     "value": "summer",
+     "why": "a season of use, not a place and not a phase of action: Pre-season preparedness (CS-C-000134) describes when protective action happens, which this value does not say (D-0058 rejected cohorts K-023 and K-290)"
     },
     {
      "field": "places",
@@ -4283,6 +4538,11 @@
      "why": "a mixed family of policies and finance; the records' own names decide"
     },
     {
+     "field": "settings",
+     "value": "summer",
+     "why": "a season of use, not a place and not a phase of action: Pre-season preparedness (CS-C-000134) describes when protective action happens, which this value does not say (D-0058 rejected cohorts K-023 and K-290)"
+    },
+    {
      "field": "places",
      "value": "system",
      "why": "COOL_PLACES 'Making it last' is about upkeep across every setting, not one setting"
@@ -4329,6 +4589,11 @@
      "why": "a mixed family of policies and finance; the records' own names decide"
     },
     {
+     "field": "settings",
+     "value": "summer",
+     "why": "a season of use, not a place and not a phase of action: Pre-season preparedness (CS-C-000134) describes when protective action happens, which this value does not say (D-0058 rejected cohorts K-023 and K-290)"
+    },
+    {
      "field": "places",
      "value": "system",
      "why": "COOL_PLACES 'Making it last' is about upkeep across every setting, not one setting"
@@ -4369,6 +4634,11 @@
    ],
    "flags": [],
    "none": [
+    {
+     "field": "settings",
+     "value": "summer",
+     "why": "a season of use, not a place and not a phase of action: Pre-season preparedness (CS-C-000134) describes when protective action happens, which this value does not say (D-0058 rejected cohorts K-023 and K-290)"
+    },
     {
      "field": "places",
      "value": "system",
@@ -4416,6 +4686,11 @@
      "why": "a mixed family of policies and finance; the records' own names decide"
     },
     {
+     "field": "settings",
+     "value": "summer",
+     "why": "a season of use, not a place and not a phase of action: Pre-season preparedness (CS-C-000134) describes when protective action happens, which this value does not say (D-0058 rejected cohorts K-023 and K-290)"
+    },
+    {
      "field": "places",
      "value": "system",
      "why": "COOL_PLACES 'Making it last' is about upkeep across every setting, not one setting"
@@ -4456,6 +4731,11 @@
    ],
    "flags": [],
    "none": [
+    {
+     "field": "settings",
+     "value": "summer",
+     "why": "a season of use, not a place and not a phase of action: Pre-season preparedness (CS-C-000134) describes when protective action happens, which this value does not say (D-0058 rejected cohorts K-023 and K-290)"
+    },
     {
      "field": "places",
      "value": "system",
@@ -4498,6 +4778,11 @@
    "flags": [],
    "none": [
     {
+     "field": "settings",
+     "value": "summer",
+     "why": "a season of use, not a place and not a phase of action: Pre-season preparedness (CS-C-000134) describes when protective action happens, which this value does not say (D-0058 rejected cohorts K-023 and K-290)"
+    },
+    {
      "field": "places",
      "value": "system",
      "why": "COOL_PLACES 'Making it last' is about upkeep across every setting, not one setting"
@@ -4533,6 +4818,11 @@
    ],
    "flags": [],
    "none": [
+    {
+     "field": "settings",
+     "value": "summer",
+     "why": "a season of use, not a place and not a phase of action: Pre-season preparedness (CS-C-000134) describes when protective action happens, which this value does not say (D-0058 rejected cohorts K-023 and K-290)"
+    },
     {
      "field": "places",
      "value": "system",
@@ -4642,6 +4932,11 @@
    "flags": [],
    "none": [
     {
+     "field": "settings",
+     "value": "summer",
+     "why": "a season of use, not a place and not a phase of action: Pre-season preparedness (CS-C-000134) describes when protective action happens, which this value does not say (D-0058 rejected cohorts K-023 and K-290)"
+    },
+    {
      "field": "places",
      "value": "system",
      "why": "COOL_PLACES 'Making it last' is about upkeep across every setting, not one setting"
@@ -4672,6 +4967,11 @@
    ],
    "flags": [],
    "none": [
+    {
+     "field": "settings",
+     "value": "summer",
+     "why": "a season of use, not a place and not a phase of action: Pre-season preparedness (CS-C-000134) describes when protective action happens, which this value does not say (D-0058 rejected cohorts K-023 and K-290)"
+    },
     {
      "field": "places",
      "value": "system",
@@ -4761,6 +5061,11 @@
      "why": "refrigerant handling has no intervention concept in this release"
     },
     {
+     "field": "settings",
+     "value": "summer",
+     "why": "a season of use, not a place and not a phase of action: Pre-season preparedness (CS-C-000134) describes when protective action happens, which this value does not say (D-0058 rejected cohorts K-023 and K-290)"
+    },
+    {
      "field": "places",
      "value": "system",
      "why": "COOL_PLACES 'Making it last' is about upkeep across every setting, not one setting"
@@ -4804,6 +5109,11 @@
      "field": "family",
      "value": "Policy, procurement and access finance",
      "why": "a mixed family of policies and finance; the records' own names decide"
+    },
+    {
+     "field": "settings",
+     "value": "summer",
+     "why": "a season of use, not a place and not a phase of action: Pre-season preparedness (CS-C-000134) describes when protective action happens, which this value does not say (D-0058 rejected cohorts K-023 and K-290)"
     },
     {
      "field": "places",
@@ -4854,6 +5164,11 @@
      "why": "a mixed family of policies and finance; the records' own names decide"
     },
     {
+     "field": "settings",
+     "value": "summer",
+     "why": "a season of use, not a place and not a phase of action: Pre-season preparedness (CS-C-000134) describes when protective action happens, which this value does not say (D-0058 rejected cohorts K-023 and K-290)"
+    },
+    {
      "field": "places",
      "value": "system",
      "why": "COOL_PLACES 'Making it last' is about upkeep across every setting, not one setting"
@@ -4900,6 +5215,11 @@
      "field": "family",
      "value": "Policy, procurement and access finance",
      "why": "a mixed family of policies and finance; the records' own names decide"
+    },
+    {
+     "field": "settings",
+     "value": "summer",
+     "why": "a season of use, not a place and not a phase of action: Pre-season preparedness (CS-C-000134) describes when protective action happens, which this value does not say (D-0058 rejected cohorts K-023 and K-290)"
     },
     {
      "field": "places",
@@ -4951,6 +5271,11 @@
      "why": "refrigerant handling has no intervention concept in this release"
     },
     {
+     "field": "settings",
+     "value": "summer",
+     "why": "a season of use, not a place and not a phase of action: Pre-season preparedness (CS-C-000134) describes when protective action happens, which this value does not say (D-0058 rejected cohorts K-023 and K-290)"
+    },
+    {
      "field": "places",
      "value": "system",
      "why": "COOL_PLACES 'Making it last' is about upkeep across every setting, not one setting"
@@ -4990,6 +5315,11 @@
    ],
    "flags": [],
    "none": [
+    {
+     "field": "settings",
+     "value": "summer",
+     "why": "a season of use, not a place and not a phase of action: Pre-season preparedness (CS-C-000134) describes when protective action happens, which this value does not say (D-0058 rejected cohorts K-023 and K-290)"
+    },
     {
      "field": "places",
      "value": "system",
@@ -5032,6 +5362,11 @@
    ],
    "flags": [],
    "none": [
+    {
+     "field": "settings",
+     "value": "summer",
+     "why": "a season of use, not a place and not a phase of action: Pre-season preparedness (CS-C-000134) describes when protective action happens, which this value does not say (D-0058 rejected cohorts K-023 and K-290)"
+    },
     {
      "field": "places",
      "value": "system",
@@ -5766,24 +6101,6 @@
    "collection": "solutions"
   },
   {
-   "id": "assignment:solutions:active_decoupled_latent_sensible_cooling/CS-C-000134",
-   "record": "solutions:active_decoupled_latent_sensible_cooling",
-   "concept": "CS-C-000134",
-   "field": "settings",
-   "method": "direct",
-   "reason": "ACTION_SETTINGS 'Before summer: for municipalities' is the season's preparation, a timing, not a place",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:research/2026-10/active_solutions.json",
-     "locator": "active_solutions[id=active_decoupled_latent_sensible_cooling] settings=\"summer\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "solutions"
-  },
-  {
    "id": "assignment:solutions:active_direct_evaporative_cooler/CS-C-000030",
    "record": "solutions:active_direct_evaporative_cooler",
    "concept": "CS-C-000030",
@@ -5976,24 +6293,6 @@
    "collection": "solutions"
   },
   {
-   "id": "assignment:solutions:active_direct_evaporative_cooler/CS-C-000134",
-   "record": "solutions:active_direct_evaporative_cooler",
-   "concept": "CS-C-000134",
-   "field": "settings",
-   "method": "direct",
-   "reason": "ACTION_SETTINGS 'Before summer: for municipalities' is the season's preparation, a timing, not a place",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:research/2026-10/active_solutions.json",
-     "locator": "active_solutions[id=active_direct_evaporative_cooler] settings=\"summer\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "solutions"
-  },
-  {
    "id": "assignment:solutions:active_efficient_inverter_room_ac/CS-C-000030",
    "record": "solutions:active_efficient_inverter_room_ac",
    "concept": "CS-C-000030",
@@ -6179,24 +6478,6 @@
     {
      "sourceId": "site:research/2026-10/active_solutions.json",
      "locator": "active_solutions[id=active_efficient_inverter_room_ac] family=\"vapour_compression_cooling\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "solutions"
-  },
-  {
-   "id": "assignment:solutions:active_efficient_inverter_room_ac/CS-C-000134",
-   "record": "solutions:active_efficient_inverter_room_ac",
-   "concept": "CS-C-000134",
-   "field": "settings",
-   "method": "direct",
-   "reason": "ACTION_SETTINGS 'Before summer: for municipalities' is the season's preparation, a timing, not a place",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:research/2026-10/active_solutions.json",
-     "locator": "active_solutions[id=active_efficient_inverter_room_ac] settings=\"summer\""
     }
    ],
    "version": "0.1.0",
@@ -6556,24 +6837,6 @@
    "collection": "solutions"
   },
   {
-   "id": "assignment:solutions:active_indirect_evaporative_cooler/CS-C-000134",
-   "record": "solutions:active_indirect_evaporative_cooler",
-   "concept": "CS-C-000134",
-   "field": "settings",
-   "method": "direct",
-   "reason": "ACTION_SETTINGS 'Before summer: for municipalities' is the season's preparation, a timing, not a place",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:research/2026-10/active_solutions.json",
-     "locator": "active_solutions[id=active_indirect_evaporative_cooler] settings=\"summer\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "solutions"
-  },
-  {
    "id": "assignment:solutions:active_pcm_ice_vest/CS-C-000032",
    "record": "solutions:active_pcm_ice_vest",
    "concept": "CS-C-000032",
@@ -6806,24 +7069,6 @@
    "collection": "solutions"
   },
   {
-   "id": "assignment:solutions:active_public_cooling_centre/CS-C-000134",
-   "record": "solutions:active_public_cooling_centre",
-   "concept": "CS-C-000134",
-   "field": "settings",
-   "method": "direct",
-   "reason": "ACTION_SETTINGS 'Before summer: for municipalities' is the season's preparation, a timing, not a place",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:research/2026-10/active_solutions.json",
-     "locator": "active_solutions[id=active_public_cooling_centre] settings=\"summer\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "solutions"
-  },
-  {
    "id": "assignment:solutions:active_pv_powered_ac/CS-C-000030",
    "record": "solutions:active_pv_powered_ac",
    "concept": "CS-C-000030",
@@ -6973,24 +7218,6 @@
     {
      "sourceId": "site:research/2026-10/active_solutions.json",
      "locator": "active_solutions[id=active_pv_powered_ac] systems=\"gov\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "solutions"
-  },
-  {
-   "id": "assignment:solutions:active_pv_powered_ac/CS-C-000134",
-   "record": "solutions:active_pv_powered_ac",
-   "concept": "CS-C-000134",
-   "field": "settings",
-   "method": "direct",
-   "reason": "ACTION_SETTINGS 'Before summer: for municipalities' is the season's preparation, a timing, not a place",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:research/2026-10/active_solutions.json",
-     "locator": "active_solutions[id=active_pv_powered_ac] settings=\"summer\""
     }
    ],
    "version": "0.1.0",
@@ -7284,24 +7511,6 @@
    "collection": "solutions"
   },
   {
-   "id": "assignment:solutions:active_solar_thermal_absorption/CS-C-000134",
-   "record": "solutions:active_solar_thermal_absorption",
-   "concept": "CS-C-000134",
-   "field": "settings",
-   "method": "direct",
-   "reason": "ACTION_SETTINGS 'Before summer: for municipalities' is the season's preparation, a timing, not a place",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:research/2026-10/active_solutions.json",
-     "locator": "active_solutions[id=active_solar_thermal_absorption] settings=\"summer\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "solutions"
-  },
-  {
    "id": "assignment:solutions:active_wetted_garment_cooling/CS-C-000030",
    "record": "solutions:active_wetted_garment_cooling",
    "concept": "CS-C-000030",
@@ -7570,24 +7779,6 @@
    "collection": "solutions"
   },
   {
-   "id": "assignment:solutions:nonphysical_basis_risk_fallback/CS-C-000134",
-   "record": "solutions:nonphysical_basis_risk_fallback",
-   "concept": "CS-C-000134",
-   "field": "settings",
-   "method": "direct",
-   "reason": "ACTION_SETTINGS 'Before summer: for municipalities' is the season's preparation, a timing, not a place",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:research/2026-10/policy_and_finance_solutions.json",
-     "locator": "policy_and_finance_solutions[id=nonphysical_basis_risk_fallback] settings=\"summer\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "solutions"
-  },
-  {
    "id": "assignment:solutions:nonphysical_clinic_readiness/CS-C-000041",
    "record": "solutions:nonphysical_clinic_readiness",
    "concept": "CS-C-000041",
@@ -7639,24 +7830,6 @@
     {
      "sourceId": "site:research/2026-10/policy_and_finance_solutions.json",
      "locator": "policy_and_finance_solutions[id=nonphysical_clinic_readiness] systems=\"gov\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "solutions"
-  },
-  {
-   "id": "assignment:solutions:nonphysical_clinic_readiness/CS-C-000134",
-   "record": "solutions:nonphysical_clinic_readiness",
-   "concept": "CS-C-000134",
-   "field": "settings",
-   "method": "direct",
-   "reason": "ACTION_SETTINGS 'Before summer: for municipalities' is the season's preparation, a timing, not a place",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:research/2026-10/policy_and_finance_solutions.json",
-     "locator": "policy_and_finance_solutions[id=nonphysical_clinic_readiness] settings=\"summer\""
     }
    ],
    "version": "0.1.0",
@@ -7776,24 +7949,6 @@
    "collection": "solutions"
   },
   {
-   "id": "assignment:solutions:nonphysical_community_maintenance/CS-C-000134",
-   "record": "solutions:nonphysical_community_maintenance",
-   "concept": "CS-C-000134",
-   "field": "settings",
-   "method": "direct",
-   "reason": "ACTION_SETTINGS 'Before summer: for municipalities' is the season's preparation, a timing, not a place",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:research/2026-10/policy_and_finance_solutions.json",
-     "locator": "policy_and_finance_solutions[id=nonphysical_community_maintenance] settings=\"summer\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "solutions"
-  },
-  {
    "id": "assignment:solutions:nonphysical_dedicated_heat_budgets/CS-C-000087",
    "record": "solutions:nonphysical_dedicated_heat_budgets",
    "concept": "CS-C-000087",
@@ -7823,24 +7978,6 @@
     {
      "sourceId": "site:research/2026-10/policy_and_finance_solutions.json",
      "locator": "policy_and_finance_solutions[id=nonphysical_dedicated_heat_budgets] systems=\"gov\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "solutions"
-  },
-  {
-   "id": "assignment:solutions:nonphysical_dedicated_heat_budgets/CS-C-000134",
-   "record": "solutions:nonphysical_dedicated_heat_budgets",
-   "concept": "CS-C-000134",
-   "field": "settings",
-   "method": "direct",
-   "reason": "ACTION_SETTINGS 'Before summer: for municipalities' is the season's preparation, a timing, not a place",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:research/2026-10/policy_and_finance_solutions.json",
-     "locator": "policy_and_finance_solutions[id=nonphysical_dedicated_heat_budgets] settings=\"summer\""
     }
    ],
    "version": "0.1.0",
@@ -7960,24 +8097,6 @@
    "collection": "solutions"
   },
   {
-   "id": "assignment:solutions:nonphysical_disaster_law_fund_access/CS-C-000134",
-   "record": "solutions:nonphysical_disaster_law_fund_access",
-   "concept": "CS-C-000134",
-   "field": "settings",
-   "method": "direct",
-   "reason": "ACTION_SETTINGS 'Before summer: for municipalities' is the season's preparation, a timing, not a place",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:research/2026-10/policy_and_finance_solutions.json",
-     "locator": "policy_and_finance_solutions[id=nonphysical_disaster_law_fund_access] settings=\"summer\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "solutions"
-  },
-  {
    "id": "assignment:solutions:nonphysical_excess_mortality/CS-C-000087",
    "record": "solutions:nonphysical_excess_mortality",
    "concept": "CS-C-000087",
@@ -8007,24 +8126,6 @@
     {
      "sourceId": "site:research/2026-10/policy_and_finance_solutions.json",
      "locator": "policy_and_finance_solutions[id=nonphysical_excess_mortality] systems=\"gov\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "solutions"
-  },
-  {
-   "id": "assignment:solutions:nonphysical_excess_mortality/CS-C-000134",
-   "record": "solutions:nonphysical_excess_mortality",
-   "concept": "CS-C-000134",
-   "field": "settings",
-   "method": "direct",
-   "reason": "ACTION_SETTINGS 'Before summer: for municipalities' is the season's preparation, a timing, not a place",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:research/2026-10/policy_and_finance_solutions.json",
-     "locator": "policy_and_finance_solutions[id=nonphysical_excess_mortality] settings=\"summer\""
     }
    ],
    "version": "0.1.0",
@@ -8144,24 +8245,6 @@
    "collection": "solutions"
   },
   {
-   "id": "assignment:solutions:nonphysical_forecast_based_finance/CS-C-000134",
-   "record": "solutions:nonphysical_forecast_based_finance",
-   "concept": "CS-C-000134",
-   "field": "settings",
-   "method": "direct",
-   "reason": "ACTION_SETTINGS 'Before summer: for municipalities' is the season's preparation, a timing, not a place",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:research/2026-10/policy_and_finance_solutions.json",
-     "locator": "policy_and_finance_solutions[id=nonphysical_forecast_based_finance] settings=\"summer\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "solutions"
-  },
-  {
    "id": "assignment:solutions:nonphysical_heat_action_plan/CS-C-000087",
    "record": "solutions:nonphysical_heat_action_plan",
    "concept": "CS-C-000087",
@@ -8198,24 +8281,6 @@
    "collection": "solutions"
   },
   {
-   "id": "assignment:solutions:nonphysical_heat_action_plan/CS-C-000134",
-   "record": "solutions:nonphysical_heat_action_plan",
-   "concept": "CS-C-000134",
-   "field": "settings",
-   "method": "direct",
-   "reason": "ACTION_SETTINGS 'Before summer: for municipalities' is the season's preparation, a timing, not a place",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:research/2026-10/policy_and_finance_solutions.json",
-     "locator": "policy_and_finance_solutions[id=nonphysical_heat_action_plan] settings=\"summer\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "solutions"
-  },
-  {
    "id": "assignment:solutions:nonphysical_heat_coordinator/CS-C-000087",
    "record": "solutions:nonphysical_heat_coordinator",
    "concept": "CS-C-000087",
@@ -8245,24 +8310,6 @@
     {
      "sourceId": "site:research/2026-10/policy_and_finance_solutions.json",
      "locator": "policy_and_finance_solutions[id=nonphysical_heat_coordinator] systems=\"gov\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "solutions"
-  },
-  {
-   "id": "assignment:solutions:nonphysical_heat_coordinator/CS-C-000134",
-   "record": "solutions:nonphysical_heat_coordinator",
-   "concept": "CS-C-000134",
-   "field": "settings",
-   "method": "direct",
-   "reason": "ACTION_SETTINGS 'Before summer: for municipalities' is the season's preparation, a timing, not a place",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:research/2026-10/policy_and_finance_solutions.json",
-     "locator": "policy_and_finance_solutions[id=nonphysical_heat_coordinator] settings=\"summer\""
     }
    ],
    "version": "0.1.0",
@@ -8393,24 +8440,6 @@
     {
      "sourceId": "site:research/2026-10/policy_and_finance_solutions.json",
      "locator": "policy_and_finance_solutions[id=nonphysical_heat_illness_surveillance] systems=\"gov\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "solutions"
-  },
-  {
-   "id": "assignment:solutions:nonphysical_heat_illness_surveillance/CS-C-000134",
-   "record": "solutions:nonphysical_heat_illness_surveillance",
-   "concept": "CS-C-000134",
-   "field": "settings",
-   "method": "direct",
-   "reason": "ACTION_SETTINGS 'Before summer: for municipalities' is the season's preparation, a timing, not a place",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:research/2026-10/policy_and_finance_solutions.json",
-     "locator": "policy_and_finance_solutions[id=nonphysical_heat_illness_surveillance] settings=\"summer\""
     }
    ],
    "version": "0.1.0",
@@ -8610,24 +8639,6 @@
    "collection": "solutions"
   },
   {
-   "id": "assignment:solutions:nonphysical_impact_based_warning/CS-C-000134",
-   "record": "solutions:nonphysical_impact_based_warning",
-   "concept": "CS-C-000134",
-   "field": "settings",
-   "method": "direct",
-   "reason": "ACTION_SETTINGS 'Before summer: for municipalities' is the season's preparation, a timing, not a place",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:research/2026-10/policy_and_finance_solutions.json",
-     "locator": "policy_and_finance_solutions[id=nonphysical_impact_based_warning] settings=\"summer\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "solutions"
-  },
-  {
    "id": "assignment:solutions:nonphysical_independent_service_audit/CS-C-000087",
    "record": "solutions:nonphysical_independent_service_audit",
    "concept": "CS-C-000087",
@@ -8657,24 +8668,6 @@
     {
      "sourceId": "site:research/2026-10/policy_and_finance_solutions.json",
      "locator": "policy_and_finance_solutions[id=nonphysical_independent_service_audit] systems=\"gov\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "solutions"
-  },
-  {
-   "id": "assignment:solutions:nonphysical_independent_service_audit/CS-C-000134",
-   "record": "solutions:nonphysical_independent_service_audit",
-   "concept": "CS-C-000134",
-   "field": "settings",
-   "method": "direct",
-   "reason": "ACTION_SETTINGS 'Before summer: for municipalities' is the season's preparation, a timing, not a place",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:research/2026-10/policy_and_finance_solutions.json",
-     "locator": "policy_and_finance_solutions[id=nonphysical_independent_service_audit] settings=\"summer\""
     }
    ],
    "version": "0.1.0",
@@ -9382,24 +9375,6 @@
    "collection": "solutions"
   },
   {
-   "id": "assignment:solutions:nonphysical_pooled_risk_finance/CS-C-000134",
-   "record": "solutions:nonphysical_pooled_risk_finance",
-   "concept": "CS-C-000134",
-   "field": "settings",
-   "method": "direct",
-   "reason": "ACTION_SETTINGS 'Before summer: for municipalities' is the season's preparation, a timing, not a place",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:research/2026-10/policy_and_finance_solutions.json",
-     "locator": "policy_and_finance_solutions[id=nonphysical_pooled_risk_finance] settings=\"summer\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "solutions"
-  },
-  {
    "id": "assignment:solutions:nonphysical_premium_support/CS-C-000030",
    "record": "solutions:nonphysical_premium_support",
    "concept": "CS-C-000030",
@@ -9527,24 +9502,6 @@
     {
      "sourceId": "site:research/2026-10/policy_and_finance_solutions.json",
      "locator": "policy_and_finance_solutions[id=nonphysical_readiness_drills] systems=\"gov\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "solutions"
-  },
-  {
-   "id": "assignment:solutions:nonphysical_readiness_drills/CS-C-000134",
-   "record": "solutions:nonphysical_readiness_drills",
-   "concept": "CS-C-000134",
-   "field": "settings",
-   "method": "direct",
-   "reason": "ACTION_SETTINGS 'Before summer: for municipalities' is the season's preparation, a timing, not a place",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:research/2026-10/policy_and_finance_solutions.json",
-     "locator": "policy_and_finance_solutions[id=nonphysical_readiness_drills] settings=\"summer\""
     }
    ],
    "version": "0.1.0",
@@ -9734,24 +9691,6 @@
    "collection": "solutions"
   },
   {
-   "id": "assignment:solutions:nonphysical_service_procurement/CS-C-000134",
-   "record": "solutions:nonphysical_service_procurement",
-   "concept": "CS-C-000134",
-   "field": "settings",
-   "method": "direct",
-   "reason": "ACTION_SETTINGS 'Before summer: for municipalities' is the season's preparation, a timing, not a place",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:research/2026-10/policy_and_finance_solutions.json",
-     "locator": "policy_and_finance_solutions[id=nonphysical_service_procurement] settings=\"summer\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "solutions"
-  },
-  {
    "id": "assignment:solutions:nonphysical_shock_responsive_social_protection/CS-C-000030",
    "record": "solutions:nonphysical_shock_responsive_social_protection",
    "concept": "CS-C-000030",
@@ -9803,24 +9742,6 @@
     {
      "sourceId": "site:research/2026-10/policy_and_finance_solutions.json",
      "locator": "policy_and_finance_solutions[id=nonphysical_shock_responsive_social_protection] systems=\"gov\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "solutions"
-  },
-  {
-   "id": "assignment:solutions:nonphysical_shock_responsive_social_protection/CS-C-000134",
-   "record": "solutions:nonphysical_shock_responsive_social_protection",
-   "concept": "CS-C-000134",
-   "field": "settings",
-   "method": "direct",
-   "reason": "ACTION_SETTINGS 'Before summer: for municipalities' is the season's preparation, a timing, not a place",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:research/2026-10/policy_and_finance_solutions.json",
-     "locator": "policy_and_finance_solutions[id=nonphysical_shock_responsive_social_protection] settings=\"summer\""
     }
    ],
    "version": "0.1.0",
@@ -9951,24 +9872,6 @@
     {
      "sourceId": "site:research/2026-10/policy_and_finance_solutions.json",
      "locator": "policy_and_finance_solutions[id=nonphysical_surge_referral] systems=\"gov\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "solutions"
-  },
-  {
-   "id": "assignment:solutions:nonphysical_surge_referral/CS-C-000134",
-   "record": "solutions:nonphysical_surge_referral",
-   "concept": "CS-C-000134",
-   "field": "settings",
-   "method": "direct",
-   "reason": "ACTION_SETTINGS 'Before summer: for municipalities' is the season's preparation, a timing, not a place",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:research/2026-10/policy_and_finance_solutions.json",
-     "locator": "policy_and_finance_solutions[id=nonphysical_surge_referral] settings=\"summer\""
     }
    ],
    "version": "0.1.0",
@@ -10121,24 +10024,6 @@
     {
      "sourceId": "site:research/2026-10/policy_and_finance_solutions.json",
      "locator": "policy_and_finance_solutions[id=nonphysical_vulnerability_targeting] systems=\"gov\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "solutions"
-  },
-  {
-   "id": "assignment:solutions:nonphysical_vulnerability_targeting/CS-C-000134",
-   "record": "solutions:nonphysical_vulnerability_targeting",
-   "concept": "CS-C-000134",
-   "field": "settings",
-   "method": "direct",
-   "reason": "ACTION_SETTINGS 'Before summer: for municipalities' is the season's preparation, a timing, not a place",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:research/2026-10/policy_and_finance_solutions.json",
-     "locator": "policy_and_finance_solutions[id=nonphysical_vulnerability_targeting] settings=\"summer\""
     }
    ],
    "version": "0.1.0",
@@ -10665,24 +10550,6 @@
     {
      "sourceId": "site:research/2026-10/passive_solutions.json",
      "locator": "passive_solutions[id=passive_bluegreen_corridors] systems=\"gov\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "solutions"
-  },
-  {
-   "id": "assignment:solutions:passive_bluegreen_corridors/CS-C-000134",
-   "record": "solutions:passive_bluegreen_corridors",
-   "concept": "CS-C-000134",
-   "field": "settings",
-   "method": "direct",
-   "reason": "ACTION_SETTINGS 'Before summer: for municipalities' is the season's preparation, a timing, not a place",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:research/2026-10/passive_solutions.json",
-     "locator": "passive_solutions[id=passive_bluegreen_corridors] settings=\"summer\""
     }
    ],
    "version": "0.1.0",
@@ -11314,24 +11181,6 @@
    "collection": "solutions"
   },
   {
-   "id": "assignment:solutions:passive_cool_roof_coating/CS-C-000134",
-   "record": "solutions:passive_cool_roof_coating",
-   "concept": "CS-C-000134",
-   "field": "settings",
-   "method": "direct",
-   "reason": "ACTION_SETTINGS 'Before summer: for municipalities' is the season's preparation, a timing, not a place",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:research/2026-10/passive_solutions.json",
-     "locator": "passive_solutions[id=passive_cool_roof_coating] settings=\"summer\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "solutions"
-  },
-  {
    "id": "assignment:solutions:passive_cool_roof_membrane/CS-C-000030",
    "record": "solutions:passive_cool_roof_membrane",
    "concept": "CS-C-000030",
@@ -11481,24 +11330,6 @@
     {
      "sourceId": "site:research/2026-10/passive_solutions.json",
      "locator": "passive_solutions[id=passive_cool_roof_membrane] family=\"building_envelope_roofs\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "solutions"
-  },
-  {
-   "id": "assignment:solutions:passive_cool_roof_membrane/CS-C-000134",
-   "record": "solutions:passive_cool_roof_membrane",
-   "concept": "CS-C-000134",
-   "field": "settings",
-   "method": "direct",
-   "reason": "ACTION_SETTINGS 'Before summer: for municipalities' is the season's preparation, a timing, not a place",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:research/2026-10/passive_solutions.json",
-     "locator": "passive_solutions[id=passive_cool_roof_membrane] settings=\"summer\""
     }
    ],
    "version": "0.1.0",
@@ -11720,24 +11551,6 @@
    "collection": "solutions"
   },
   {
-   "id": "assignment:solutions:passive_crop_agroforestry/CS-C-000134",
-   "record": "solutions:passive_crop_agroforestry",
-   "concept": "CS-C-000134",
-   "field": "settings",
-   "method": "direct",
-   "reason": "ACTION_SETTINGS 'Before summer: for municipalities' is the season's preparation, a timing, not a place",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:research/2026-10/passive_solutions.json",
-     "locator": "passive_solutions[id=passive_crop_agroforestry] settings=\"summer\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "solutions"
-  },
-  {
    "id": "assignment:solutions:passive_crop_shade_nets/CS-C-000032",
    "record": "solutions:passive_crop_shade_nets",
    "concept": "CS-C-000032",
@@ -11825,24 +11638,6 @@
     {
      "sourceId": "site:research/2026-10/passive_solutions.json",
      "locator": "passive_solutions[id=passive_crop_shade_nets] family=\"Nature-based and rural cooling\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "solutions"
-  },
-  {
-   "id": "assignment:solutions:passive_crop_shade_nets/CS-C-000134",
-   "record": "solutions:passive_crop_shade_nets",
-   "concept": "CS-C-000134",
-   "field": "settings",
-   "method": "direct",
-   "reason": "ACTION_SETTINGS 'Before summer: for municipalities' is the season's preparation, a timing, not a place",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:research/2026-10/passive_solutions.json",
-     "locator": "passive_solutions[id=passive_crop_shade_nets] settings=\"summer\""
     }
    ],
    "version": "0.1.0",
@@ -12922,24 +12717,6 @@
    "collection": "solutions"
   },
   {
-   "id": "assignment:solutions:passive_false_ceiling/CS-C-000134",
-   "record": "solutions:passive_false_ceiling",
-   "concept": "CS-C-000134",
-   "field": "settings",
-   "method": "direct",
-   "reason": "ACTION_SETTINGS 'Before summer: for municipalities' is the season's preparation, a timing, not a place",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:research/2026-10/passive_solutions.json",
-     "locator": "passive_solutions[id=passive_false_ceiling] settings=\"summer\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "solutions"
-  },
-  {
    "id": "assignment:solutions:passive_fixed_window_overhangs/CS-C-000030",
    "record": "solutions:passive_fixed_window_overhangs",
    "concept": "CS-C-000030",
@@ -13234,24 +13011,6 @@
    "collection": "solutions"
   },
   {
-   "id": "assignment:solutions:passive_green_roof/CS-C-000134",
-   "record": "solutions:passive_green_roof",
-   "concept": "CS-C-000134",
-   "field": "settings",
-   "method": "direct",
-   "reason": "ACTION_SETTINGS 'Before summer: for municipalities' is the season's preparation, a timing, not a place",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:research/2026-10/passive_solutions.json",
-     "locator": "passive_solutions[id=passive_green_roof] settings=\"summer\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "solutions"
-  },
-  {
    "id": "assignment:solutions:passive_independent_roof_shade/CS-C-000030",
    "record": "solutions:passive_independent_roof_shade",
    "concept": "CS-C-000030",
@@ -13401,24 +13160,6 @@
     {
      "sourceId": "site:research/2026-10/passive_solutions.json",
      "locator": "passive_solutions[id=passive_independent_roof_shade] family=\"building_envelope_roofs\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "solutions"
-  },
-  {
-   "id": "assignment:solutions:passive_independent_roof_shade/CS-C-000134",
-   "record": "solutions:passive_independent_roof_shade",
-   "concept": "CS-C-000134",
-   "field": "settings",
-   "method": "direct",
-   "reason": "ACTION_SETTINGS 'Before summer: for municipalities' is the season's preparation, a timing, not a place",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:research/2026-10/passive_solutions.json",
-     "locator": "passive_solutions[id=passive_independent_roof_shade] settings=\"summer\""
     }
    ],
    "version": "0.1.0",
@@ -13651,24 +13392,6 @@
     {
      "sourceId": "site:research/2026-10/passive_solutions.json",
      "locator": "passive_solutions[id=passive_livestock_shade_structures] family=\"Nature-based and rural cooling\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "solutions"
-  },
-  {
-   "id": "assignment:solutions:passive_livestock_shade_structures/CS-C-000134",
-   "record": "solutions:passive_livestock_shade_structures",
-   "concept": "CS-C-000134",
-   "field": "settings",
-   "method": "direct",
-   "reason": "ACTION_SETTINGS 'Before summer: for municipalities' is the season's preparation, a timing, not a place",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:research/2026-10/passive_solutions.json",
-     "locator": "passive_solutions[id=passive_livestock_shade_structures] settings=\"summer\""
     }
    ],
    "version": "0.1.0",
@@ -13984,24 +13707,6 @@
    "collection": "solutions"
   },
   {
-   "id": "assignment:solutions:passive_mobile_farmworker_shade/CS-C-000134",
-   "record": "solutions:passive_mobile_farmworker_shade",
-   "concept": "CS-C-000134",
-   "field": "settings",
-   "method": "direct",
-   "reason": "ACTION_SETTINGS 'Before summer: for municipalities' is the season's preparation, a timing, not a place",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:research/2026-10/passive_solutions.json",
-     "locator": "passive_solutions[id=passive_mobile_farmworker_shade] settings=\"summer\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "solutions"
-  },
-  {
    "id": "assignment:solutions:passive_night_flushing/CS-C-000030",
    "record": "solutions:passive_night_flushing",
    "concept": "CS-C-000030",
@@ -14198,24 +13903,6 @@
    "collection": "solutions"
   },
   {
-   "id": "assignment:solutions:passive_organic_soil_mulch/CS-C-000134",
-   "record": "solutions:passive_organic_soil_mulch",
-   "concept": "CS-C-000134",
-   "field": "settings",
-   "method": "direct",
-   "reason": "ACTION_SETTINGS 'Before summer: for municipalities' is the season's preparation, a timing, not a place",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:research/2026-10/passive_solutions.json",
-     "locator": "passive_solutions[id=passive_organic_soil_mulch] settings=\"summer\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "solutions"
-  },
-  {
    "id": "assignment:solutions:passive_permeable_pavements/CS-C-000034",
    "record": "solutions:passive_permeable_pavements",
    "concept": "CS-C-000034",
@@ -14365,24 +14052,6 @@
     {
      "sourceId": "site:research/2026-10/passive_solutions.json",
      "locator": "passive_solutions[id=passive_permeable_pavements] systems=\"gov\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "solutions"
-  },
-  {
-   "id": "assignment:solutions:passive_permeable_pavements/CS-C-000134",
-   "record": "solutions:passive_permeable_pavements",
-   "concept": "CS-C-000134",
-   "field": "settings",
-   "method": "direct",
-   "reason": "ACTION_SETTINGS 'Before summer: for municipalities' is the season's preparation, a timing, not a place",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:research/2026-10/passive_solutions.json",
-     "locator": "passive_solutions[id=passive_permeable_pavements] settings=\"summer\""
     }
    ],
    "version": "0.1.0",
@@ -14550,24 +14219,6 @@
    "collection": "solutions"
   },
   {
-   "id": "assignment:solutions:passive_public_shade_structures/CS-C-000134",
-   "record": "solutions:passive_public_shade_structures",
-   "concept": "CS-C-000134",
-   "field": "settings",
-   "method": "direct",
-   "reason": "ACTION_SETTINGS 'Before summer: for municipalities' is the season's preparation, a timing, not a place",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:research/2026-10/passive_solutions.json",
-     "locator": "passive_solutions[id=passive_public_shade_structures] settings=\"summer\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "solutions"
-  },
-  {
    "id": "assignment:solutions:passive_radiant_barrier/CS-C-000030",
    "record": "solutions:passive_radiant_barrier",
    "concept": "CS-C-000030",
@@ -14717,24 +14368,6 @@
     {
      "sourceId": "site:research/2026-10/passive_solutions.json",
      "locator": "passive_solutions[id=passive_radiant_barrier] family=\"building_envelope_roofs\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "solutions"
-  },
-  {
-   "id": "assignment:solutions:passive_radiant_barrier/CS-C-000134",
-   "record": "solutions:passive_radiant_barrier",
-   "concept": "CS-C-000134",
-   "field": "settings",
-   "method": "direct",
-   "reason": "ACTION_SETTINGS 'Before summer: for municipalities' is the season's preparation, a timing, not a place",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:research/2026-10/passive_solutions.json",
-     "locator": "passive_solutions[id=passive_radiant_barrier] settings=\"summer\""
     }
    ],
    "version": "0.1.0",
@@ -15080,24 +14713,6 @@
    "collection": "solutions"
   },
   {
-   "id": "assignment:solutions:passive_reflective_pavements/CS-C-000134",
-   "record": "solutions:passive_reflective_pavements",
-   "concept": "CS-C-000134",
-   "field": "settings",
-   "method": "direct",
-   "reason": "ACTION_SETTINGS 'Before summer: for municipalities' is the season's preparation, a timing, not a place",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:research/2026-10/passive_solutions.json",
-     "locator": "passive_solutions[id=passive_reflective_pavements] settings=\"summer\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "solutions"
-  },
-  {
    "id": "assignment:solutions:passive_reflective_roof_tiles/CS-C-000030",
    "record": "solutions:passive_reflective_roof_tiles",
    "concept": "CS-C-000030",
@@ -15247,24 +14862,6 @@
     {
      "sourceId": "site:research/2026-10/passive_solutions.json",
      "locator": "passive_solutions[id=passive_reflective_roof_tiles] family=\"building_envelope_roofs\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "solutions"
-  },
-  {
-   "id": "assignment:solutions:passive_reflective_roof_tiles/CS-C-000134",
-   "record": "solutions:passive_reflective_roof_tiles",
-   "concept": "CS-C-000134",
-   "field": "settings",
-   "method": "direct",
-   "reason": "ACTION_SETTINGS 'Before summer: for municipalities' is the season's preparation, a timing, not a place",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:research/2026-10/passive_solutions.json",
-     "locator": "passive_solutions[id=passive_reflective_roof_tiles] settings=\"summer\""
     }
    ],
    "version": "0.1.0",
@@ -15566,24 +15163,6 @@
    "collection": "solutions"
   },
   {
-   "id": "assignment:solutions:passive_roof_bulk_insulation/CS-C-000134",
-   "record": "solutions:passive_roof_bulk_insulation",
-   "concept": "CS-C-000134",
-   "field": "settings",
-   "method": "direct",
-   "reason": "ACTION_SETTINGS 'Before summer: for municipalities' is the season's preparation, a timing, not a place",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:research/2026-10/passive_solutions.json",
-     "locator": "passive_solutions[id=passive_roof_bulk_insulation] settings=\"summer\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "solutions"
-  },
-  {
    "id": "assignment:solutions:passive_schoolyard_greening/CS-C-000040",
    "record": "solutions:passive_schoolyard_greening",
    "concept": "CS-C-000040",
@@ -15696,24 +15275,6 @@
    "collection": "solutions"
   },
   {
-   "id": "assignment:solutions:passive_schoolyard_greening/CS-C-000134",
-   "record": "solutions:passive_schoolyard_greening",
-   "concept": "CS-C-000134",
-   "field": "settings",
-   "method": "direct",
-   "reason": "ACTION_SETTINGS 'Before summer: for municipalities' is the season's preparation, a timing, not a place",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:research/2026-10/passive_solutions.json",
-     "locator": "passive_solutions[id=passive_schoolyard_greening] settings=\"summer\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "solutions"
-  },
-  {
    "id": "assignment:solutions:passive_silvopasture/CS-C-000032",
    "record": "solutions:passive_silvopasture",
    "concept": "CS-C-000032",
@@ -15801,24 +15362,6 @@
     {
      "sourceId": "site:research/2026-10/passive_solutions.json",
      "locator": "passive_solutions[id=passive_silvopasture] family=\"Nature-based and rural cooling\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "solutions"
-  },
-  {
-   "id": "assignment:solutions:passive_silvopasture/CS-C-000134",
-   "record": "solutions:passive_silvopasture",
-   "concept": "CS-C-000134",
-   "field": "settings",
-   "method": "direct",
-   "reason": "ACTION_SETTINGS 'Before summer: for municipalities' is the season's preparation, a timing, not a place",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:research/2026-10/passive_solutions.json",
-     "locator": "passive_solutions[id=passive_silvopasture] settings=\"summer\""
     }
    ],
    "version": "0.1.0",
@@ -16236,24 +15779,6 @@
    "collection": "solutions"
   },
   {
-   "id": "assignment:solutions:passive_street_geometry/CS-C-000134",
-   "record": "solutions:passive_street_geometry",
-   "concept": "CS-C-000134",
-   "field": "settings",
-   "method": "direct",
-   "reason": "ACTION_SETTINGS 'Before summer: for municipalities' is the season's preparation, a timing, not a place",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:research/2026-10/passive_solutions.json",
-     "locator": "passive_solutions[id=passive_street_geometry] settings=\"summer\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "solutions"
-  },
-  {
    "id": "assignment:solutions:passive_street_trees/CS-C-000034",
    "record": "solutions:passive_street_trees",
    "concept": "CS-C-000034",
@@ -16403,24 +15928,6 @@
     {
      "sourceId": "site:research/2026-10/passive_solutions.json",
      "locator": "passive_solutions[id=passive_street_trees] systems=\"gov\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "solutions"
-  },
-  {
-   "id": "assignment:solutions:passive_street_trees/CS-C-000134",
-   "record": "solutions:passive_street_trees",
-   "concept": "CS-C-000134",
-   "field": "settings",
-   "method": "direct",
-   "reason": "ACTION_SETTINGS 'Before summer: for municipalities' is the season's preparation, a timing, not a place",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:research/2026-10/passive_solutions.json",
-     "locator": "passive_solutions[id=passive_street_trees] settings=\"summer\""
     }
    ],
    "version": "0.1.0",
@@ -16816,24 +16323,6 @@
    "collection": "solutions"
   },
   {
-   "id": "assignment:solutions:passive_urban_parks/CS-C-000134",
-   "record": "solutions:passive_urban_parks",
-   "concept": "CS-C-000134",
-   "field": "settings",
-   "method": "direct",
-   "reason": "ACTION_SETTINGS 'Before summer: for municipalities' is the season's preparation, a timing, not a place",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:research/2026-10/passive_solutions.json",
-     "locator": "passive_solutions[id=passive_urban_parks] settings=\"summer\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "solutions"
-  },
-  {
    "id": "assignment:solutions:passive_urban_waterbodies/CS-C-000030",
    "record": "solutions:passive_urban_waterbodies",
    "concept": "CS-C-000030",
@@ -16957,24 +16446,6 @@
     {
      "sourceId": "site:research/2026-10/passive_solutions.json",
      "locator": "passive_solutions[id=passive_urban_waterbodies] systems=\"gov\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "solutions"
-  },
-  {
-   "id": "assignment:solutions:passive_urban_waterbodies/CS-C-000134",
-   "record": "solutions:passive_urban_waterbodies",
-   "concept": "CS-C-000134",
-   "field": "settings",
-   "method": "direct",
-   "reason": "ACTION_SETTINGS 'Before summer: for municipalities' is the season's preparation, a timing, not a place",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:research/2026-10/passive_solutions.json",
-     "locator": "passive_solutions[id=passive_urban_waterbodies] settings=\"summer\""
     }
    ],
    "version": "0.1.0",
@@ -17131,24 +16602,6 @@
     {
      "sourceId": "site:research/2026-10/passive_solutions.json",
      "locator": "passive_solutions[id=passive_ventilated_double_roof] family=\"building_envelope_roofs\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "solutions"
-  },
-  {
-   "id": "assignment:solutions:passive_ventilated_double_roof/CS-C-000134",
-   "record": "solutions:passive_ventilated_double_roof",
-   "concept": "CS-C-000134",
-   "field": "settings",
-   "method": "direct",
-   "reason": "ACTION_SETTINGS 'Before summer: for municipalities' is the season's preparation, a timing, not a place",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:research/2026-10/passive_solutions.json",
-     "locator": "passive_solutions[id=passive_ventilated_double_roof] settings=\"summer\""
     }
    ],
    "version": "0.1.0",
@@ -17588,24 +17041,6 @@
    "collection": "solutions"
   },
   {
-   "id": "assignment:solutions:system_ac_commissioning_controls/CS-C-000134",
-   "record": "solutions:system_ac_commissioning_controls",
-   "concept": "CS-C-000134",
-   "field": "settings",
-   "method": "direct",
-   "reason": "ACTION_SETTINGS 'Before summer: for municipalities' is the season's preparation, a timing, not a place",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:research/2026-10/active_solutions.json",
-     "locator": "active_solutions[id=system_ac_commissioning_controls] settings=\"summer\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "solutions"
-  },
-  {
    "id": "assignment:solutions:system_appliance_energy_labels/CS-C-000030",
    "record": "solutions:system_appliance_energy_labels",
    "concept": "CS-C-000030",
@@ -17755,24 +17190,6 @@
     {
      "sourceId": "site:research/2026-10/active_solutions.json",
      "locator": "active_solutions[id=system_appliance_energy_labels] systems=\"gov\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "solutions"
-  },
-  {
-   "id": "assignment:solutions:system_appliance_energy_labels/CS-C-000134",
-   "record": "solutions:system_appliance_energy_labels",
-   "concept": "CS-C-000134",
-   "field": "settings",
-   "method": "direct",
-   "reason": "ACTION_SETTINGS 'Before summer: for municipalities' is the season's preparation, a timing, not a place",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:research/2026-10/active_solutions.json",
-     "locator": "active_solutions[id=system_appliance_energy_labels] settings=\"summer\""
     }
    ],
    "version": "0.1.0",
@@ -17936,24 +17353,6 @@
    "collection": "solutions"
   },
   {
-   "id": "assignment:solutions:system_building_energy_codes/CS-C-000134",
-   "record": "solutions:system_building_energy_codes",
-   "concept": "CS-C-000134",
-   "field": "settings",
-   "method": "direct",
-   "reason": "ACTION_SETTINGS 'Before summer: for municipalities' is the season's preparation, a timing, not a place",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:research/2026-10/active_solutions.json",
-     "locator": "active_solutions[id=system_building_energy_codes] settings=\"summer\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "solutions"
-  },
-  {
    "id": "assignment:solutions:system_bulk_procurement/CS-C-000030",
    "record": "solutions:system_bulk_procurement",
    "concept": "CS-C-000030",
@@ -18103,24 +17502,6 @@
     {
      "sourceId": "site:research/2026-10/active_solutions.json",
      "locator": "active_solutions[id=system_bulk_procurement] systems=\"gov\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "solutions"
-  },
-  {
-   "id": "assignment:solutions:system_bulk_procurement/CS-C-000134",
-   "record": "solutions:system_bulk_procurement",
-   "concept": "CS-C-000134",
-   "field": "settings",
-   "method": "direct",
-   "reason": "ACTION_SETTINGS 'Before summer: for municipalities' is the season's preparation, a timing, not a place",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:research/2026-10/active_solutions.json",
-     "locator": "active_solutions[id=system_bulk_procurement] settings=\"summer\""
     }
    ],
    "version": "0.1.0",
@@ -18284,24 +17665,6 @@
    "collection": "solutions"
   },
   {
-   "id": "assignment:solutions:system_chilled_water_storage/CS-C-000134",
-   "record": "solutions:system_chilled_water_storage",
-   "concept": "CS-C-000134",
-   "field": "settings",
-   "method": "direct",
-   "reason": "ACTION_SETTINGS 'Before summer: for municipalities' is the season's preparation, a timing, not a place",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:research/2026-10/active_solutions.json",
-     "locator": "active_solutions[id=system_chilled_water_storage] settings=\"summer\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "solutions"
-  },
-  {
    "id": "assignment:solutions:system_cool_roof_policy/CS-C-000030",
    "record": "solutions:system_cool_roof_policy",
    "concept": "CS-C-000030",
@@ -18451,24 +17814,6 @@
     {
      "sourceId": "site:research/2026-10/active_solutions.json",
      "locator": "active_solutions[id=system_cool_roof_policy] systems=\"gov\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "solutions"
-  },
-  {
-   "id": "assignment:solutions:system_cool_roof_policy/CS-C-000134",
-   "record": "solutions:system_cool_roof_policy",
-   "concept": "CS-C-000134",
-   "field": "settings",
-   "method": "direct",
-   "reason": "ACTION_SETTINGS 'Before summer: for municipalities' is the season's preparation, a timing, not a place",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:research/2026-10/active_solutions.json",
-     "locator": "active_solutions[id=system_cool_roof_policy] settings=\"summer\""
     }
    ],
    "version": "0.1.0",
@@ -18632,24 +17977,6 @@
    "collection": "solutions"
   },
   {
-   "id": "assignment:solutions:system_cooling_as_service/CS-C-000134",
-   "record": "solutions:system_cooling_as_service",
-   "concept": "CS-C-000134",
-   "field": "settings",
-   "method": "direct",
-   "reason": "ACTION_SETTINGS 'Before summer: for municipalities' is the season's preparation, a timing, not a place",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:research/2026-10/active_solutions.json",
-     "locator": "active_solutions[id=system_cooling_as_service] settings=\"summer\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "solutions"
-  },
-  {
    "id": "assignment:solutions:system_demand_flexibility/CS-C-000041",
    "record": "solutions:system_demand_flexibility",
    "concept": "CS-C-000041",
@@ -18715,24 +18042,6 @@
     {
      "sourceId": "site:research/2026-10/active_solutions.json",
      "locator": "active_solutions[id=system_demand_flexibility] systems=\"gov\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "solutions"
-  },
-  {
-   "id": "assignment:solutions:system_demand_flexibility/CS-C-000134",
-   "record": "solutions:system_demand_flexibility",
-   "concept": "CS-C-000134",
-   "field": "settings",
-   "method": "direct",
-   "reason": "ACTION_SETTINGS 'Before summer: for municipalities' is the season's preparation, a timing, not a place",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:research/2026-10/active_solutions.json",
-     "locator": "active_solutions[id=system_demand_flexibility] settings=\"summer\""
     }
    ],
    "version": "0.1.0",
@@ -18889,24 +18198,6 @@
     {
      "sourceId": "site:research/2026-10/active_solutions.json",
      "locator": "active_solutions[id=system_district_cooling] systems=\"gov\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "solutions"
-  },
-  {
-   "id": "assignment:solutions:system_district_cooling/CS-C-000134",
-   "record": "solutions:system_district_cooling",
-   "concept": "CS-C-000134",
-   "field": "settings",
-   "method": "direct",
-   "reason": "ACTION_SETTINGS 'Before summer: for municipalities' is the season's preparation, a timing, not a place",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:research/2026-10/active_solutions.json",
-     "locator": "active_solutions[id=system_district_cooling] settings=\"summer\""
     }
    ],
    "version": "0.1.0",
@@ -19116,24 +18407,6 @@
    "collection": "solutions"
   },
   {
-   "id": "assignment:solutions:system_heatwave_grid_readiness/CS-C-000134",
-   "record": "solutions:system_heatwave_grid_readiness",
-   "concept": "CS-C-000134",
-   "field": "settings",
-   "method": "direct",
-   "reason": "ACTION_SETTINGS 'Before summer: for municipalities' is the season's preparation, a timing, not a place",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:research/2026-10/active_solutions.json",
-     "locator": "active_solutions[id=system_heatwave_grid_readiness] settings=\"summer\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "solutions"
-  },
-  {
    "id": "assignment:solutions:system_ice_thermal_storage/CS-C-000030",
    "record": "solutions:system_ice_thermal_storage",
    "concept": "CS-C-000030",
@@ -19283,24 +18556,6 @@
     {
      "sourceId": "site:research/2026-10/active_solutions.json",
      "locator": "active_solutions[id=system_ice_thermal_storage] systems=\"gov\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "solutions"
-  },
-  {
-   "id": "assignment:solutions:system_ice_thermal_storage/CS-C-000134",
-   "record": "solutions:system_ice_thermal_storage",
-   "concept": "CS-C-000134",
-   "field": "settings",
-   "method": "direct",
-   "reason": "ACTION_SETTINGS 'Before summer: for municipalities' is the season's preparation, a timing, not a place",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:research/2026-10/active_solutions.json",
-     "locator": "active_solutions[id=system_ice_thermal_storage] settings=\"summer\""
     }
    ],
    "version": "0.1.0",
@@ -19620,24 +18875,6 @@
    "collection": "solutions"
   },
   {
-   "id": "assignment:solutions:system_low_gwp_room_ac_transition/CS-C-000134",
-   "record": "solutions:system_low_gwp_room_ac_transition",
-   "concept": "CS-C-000134",
-   "field": "settings",
-   "method": "direct",
-   "reason": "ACTION_SETTINGS 'Before summer: for municipalities' is the season's preparation, a timing, not a place",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:research/2026-10/active_solutions.json",
-     "locator": "active_solutions[id=system_low_gwp_room_ac_transition] settings=\"summer\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "solutions"
-  },
-  {
    "id": "assignment:solutions:system_minimum_energy_performance_standards/CS-C-000030",
    "record": "solutions:system_minimum_energy_performance_standards",
    "concept": "CS-C-000030",
@@ -19787,24 +19024,6 @@
     {
      "sourceId": "site:research/2026-10/active_solutions.json",
      "locator": "active_solutions[id=system_minimum_energy_performance_standards] systems=\"gov\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "solutions"
-  },
-  {
-   "id": "assignment:solutions:system_minimum_energy_performance_standards/CS-C-000134",
-   "record": "solutions:system_minimum_energy_performance_standards",
-   "concept": "CS-C-000134",
-   "field": "settings",
-   "method": "direct",
-   "reason": "ACTION_SETTINGS 'Before summer: for municipalities' is the season's preparation, a timing, not a place",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:research/2026-10/active_solutions.json",
-     "locator": "active_solutions[id=system_minimum_energy_performance_standards] settings=\"summer\""
     }
    ],
    "version": "0.1.0",
@@ -19968,24 +19187,6 @@
    "collection": "solutions"
   },
   {
-   "id": "assignment:solutions:system_national_cooling_action_plans/CS-C-000134",
-   "record": "solutions:system_national_cooling_action_plans",
-   "concept": "CS-C-000134",
-   "field": "settings",
-   "method": "direct",
-   "reason": "ACTION_SETTINGS 'Before summer: for municipalities' is the season's preparation, a timing, not a place",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:research/2026-10/active_solutions.json",
-     "locator": "active_solutions[id=system_national_cooling_action_plans] settings=\"summer\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "solutions"
-  },
-  {
    "id": "assignment:solutions:system_on_bill_finance/CS-C-000030",
    "record": "solutions:system_on_bill_finance",
    "concept": "CS-C-000030",
@@ -20135,24 +19336,6 @@
     {
      "sourceId": "site:research/2026-10/active_solutions.json",
      "locator": "active_solutions[id=system_on_bill_finance] systems=\"gov\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "solutions"
-  },
-  {
-   "id": "assignment:solutions:system_on_bill_finance/CS-C-000134",
-   "record": "solutions:system_on_bill_finance",
-   "concept": "CS-C-000134",
-   "field": "settings",
-   "method": "direct",
-   "reason": "ACTION_SETTINGS 'Before summer: for municipalities' is the season's preparation, a timing, not a place",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:research/2026-10/active_solutions.json",
-     "locator": "active_solutions[id=system_on_bill_finance] settings=\"summer\""
     }
    ],
    "version": "0.1.0",
@@ -20334,24 +19517,6 @@
    "collection": "solutions"
   },
   {
-   "id": "assignment:solutions:system_refrigerant_service_recovery/CS-C-000134",
-   "record": "solutions:system_refrigerant_service_recovery",
-   "concept": "CS-C-000134",
-   "field": "settings",
-   "method": "direct",
-   "reason": "ACTION_SETTINGS 'Before summer: for municipalities' is the season's preparation, a timing, not a place",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:research/2026-10/active_solutions.json",
-     "locator": "active_solutions[id=system_refrigerant_service_recovery] settings=\"summer\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "solutions"
-  },
-  {
    "id": "assignment:solutions:system_water_power_resilience/CS-C-000041",
    "record": "solutions:system_water_power_resilience",
    "concept": "CS-C-000041",
@@ -20424,24 +19589,6 @@
    "collection": "solutions"
   },
   {
-   "id": "assignment:solutions:system_water_power_resilience/CS-C-000134",
-   "record": "solutions:system_water_power_resilience",
-   "concept": "CS-C-000134",
-   "field": "settings",
-   "method": "direct",
-   "reason": "ACTION_SETTINGS 'Before summer: for municipalities' is the season's preparation, a timing, not a place",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:research/2026-10/active_solutions.json",
-     "locator": "active_solutions[id=system_water_power_resilience] settings=\"summer\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "solutions"
-  },
-  {
    "id": "assignment:solutions:system_worksite_wbgt_action/CS-C-000034",
    "record": "solutions:system_worksite_wbgt_action",
    "concept": "CS-C-000034",
@@ -20507,24 +19654,6 @@
     {
      "sourceId": "site:research/2026-10/active_solutions.json",
      "locator": "active_solutions[id=system_worksite_wbgt_action] systems=\"work\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "solutions"
-  },
-  {
-   "id": "assignment:solutions:system_worksite_wbgt_action/CS-C-000134",
-   "record": "solutions:system_worksite_wbgt_action",
-   "concept": "CS-C-000134",
-   "field": "settings",
-   "method": "direct",
-   "reason": "ACTION_SETTINGS 'Before summer: for municipalities' is the season's preparation, a timing, not a place",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:research/2026-10/active_solutions.json",
-     "locator": "active_solutions[id=system_worksite_wbgt_action] settings=\"summer\""
     }
    ],
    "version": "0.1.0",

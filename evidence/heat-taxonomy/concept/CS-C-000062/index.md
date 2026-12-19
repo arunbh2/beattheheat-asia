@@ -5,7 +5,7 @@ Licence: CC BY 4.0
 
 > Unpaid care burden: Unpaid work caring for others that limits a person's own rest, cooling or income.
 
-[Working edition 0.1.0-beta.2, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.3, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 What makes heat harder to bear
 
@@ -80,7 +80,7 @@ Working on one of these for a project? [Name what you still need to know](https:
 
 **Also called**: No other names recorded.
 
-**Version**: Term version 0.1.0, in working edition 0.1.0-beta.2.
+**Version**: Term version 0.1.0, in working edition 0.1.0-beta.3.
 
 **Permanent address**: [https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000062/](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000062/), identifier CS-C-000062
 

@@ -157,6 +157,8 @@ Household survey of farmers. Wards of Gulariya municipality, Bardiya district, a
 - Where does heat enter food and farming?[Follow food from seed to plate](https://beattheheat.asia/understand/food-and-agriculture/)
 - What else is documented for heat in Nepal?[Read the Nepal heat snapshot](https://beattheheat.asia/countries/nepal/)
 
+Terms used for this record in the shared language for heat: [Workplace](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000032/) (a setting the record names as possible); [Humid climate](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000221/) (what the record describes); [Humid heat](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000004/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
+
 A documented local practice is described as its sources report it; a link here is a place to read further, not evidence that the practice works elsewhere.
 
 ---

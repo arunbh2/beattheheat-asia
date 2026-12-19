@@ -5,7 +5,7 @@ Licence: CC BY 4.0
 
 > Heat early warning service: A standing service that forecasts heat and issues warnings with advice. A single warning issued is an event, recorded separately.
 
-[Working edition 0.1.0-beta.2, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.3, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 Kinds of action
 
@@ -82,7 +82,7 @@ Working on one of these for a project? [Name what you still need to know](https:
 
 **Also called**: heat warning; heat-health warning system
 
-**Version**: Term version 0.1.0, in working edition 0.1.0-beta.2.
+**Version**: Term version 0.1.0, in working edition 0.1.0-beta.3.
 
 **Permanent address**: [https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000122/](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000122/), identifier CS-C-000122
 

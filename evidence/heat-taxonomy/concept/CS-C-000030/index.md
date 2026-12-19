@@ -5,7 +5,7 @@ Licence: CC BY 4.0
 
 > Dwelling: A home where people sleep, rest and care for others.
 
-[Working edition 0.1.0-beta.2, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.3, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 Places where people meet heat
 
@@ -21,7 +21,96 @@ Places where people meet heat
 
 ## Where this term is used
 
-No record in this edition is classified with this term yet. That means not yet reviewed, not none.
+Records classified with this term by a recorded decision: 215 in all. A classification says what a record describes; it is not evidence that anything was delivered or worked.
+
+### Solutions (77)
+
+- [Efficient BLDC ceiling fans](https://beattheheat.asia/solutions/active_bldc_ceiling_fan/)
+The record's own settings field reads "homes", which the lookup maps to Dwelling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Efficient DC table/pedestal fans, including solar-home-system operation](https://beattheheat.asia/solutions/active_dc_table_pedestal_fan/)
+The record's own settings field reads "homes", which the lookup maps to Dwelling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Integrated dehumidification with separate sensible cooling](https://beattheheat.asia/solutions/active_decoupled_latent_sensible_cooling/)
+The record's own settings field reads "homes", which the lookup maps to Dwelling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Powered direct evaporative air cooler](https://beattheheat.asia/solutions/active_direct_evaporative_cooler/)
+The record's own settings field reads "homes", which the lookup maps to Dwelling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Efficient variable-speed/inverter room air conditioner](https://beattheheat.asia/solutions/active_efficient_inverter_room_ac/)
+The record's own settings field reads "homes", which the lookup maps to Dwelling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Coordinated fans and higher-setpoint air conditioning](https://beattheheat.asia/solutions/active_fan_assisted_ac_control/)
+The record's own settings field reads "homes", which the lookup maps to Dwelling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Indirect/dew-point evaporative cooling](https://beattheheat.asia/solutions/active_indirect_evaporative_cooler/)
+The record's own settings field reads "homes", which the lookup maps to Dwelling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Solar-PV-supported compressor air conditioning](https://beattheheat.asia/solutions/active_pv_powered_ac/)
+The record's own settings field reads "homes", which the lookup maps to Dwelling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Solar-thermal absorption cooling](https://beattheheat.asia/solutions/active_solar_thermal_absorption/)
+The record's own settings field reads "homes", which the lookup maps to Dwelling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Wetted garments or towels, including fan-assisted clothing](https://beattheheat.asia/solutions/active_wetted_garment_cooling/)
+The record's own settings field reads "homes", which the lookup maps to Dwelling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [A fallback funding layer when an index misses real harm](https://beattheheat.asia/solutions/nonphysical_basis_risk_fallback/)
+The record's own settings field reads "homes", which the lookup maps to Dwelling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Community-health-worker heat education and referral](https://beattheheat.asia/solutions/nonphysical_community_heat_education/)
+The record's own settings field reads "homes", which the lookup maps to Dwelling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+
+65 more in this group.
+
+### Local practices (48)
+
+- [Air wells in terraced houses](https://beattheheat.asia/living-knowledge/air-well-terrace/)
+The record's own settings field reads "home", which the lookup maps to Dwelling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Openings, eaves and stilts of the bahay kubo](https://beattheheat.asia/living-knowledge/bahay-kubo-strategies/)
+The record's own settings field reads "home", which the lookup maps to Dwelling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Banco earth roofs in rural Burkina Faso, and the move to metal sheets](https://beattheheat.asia/living-knowledge/banco-roofs-burkina/)
+The record's own settings field reads "home", which the lookup maps to Dwelling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Water-rich traditional food, airy cloth and shade breaks among farmers in northern Ghana](https://beattheheat.asia/living-knowledge/bawku-food-cloth/)
+The record's own settings field reads "home", which the lookup maps to Dwelling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Traditional Bugis raised houses in South Sulawesi](https://beattheheat.asia/living-knowledge/bugis-raised-houses/)
+The record's own settings field reads "home", which the lookup maps to Dwelling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Hearing about heat through official channels, social media and local authorities in central Viet Nam](https://beattheheat.asia/living-knowledge/central-vn-heat-info/)
+The record's own settings field reads "home", which the lookup maps to Dwelling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Light wells and open windows in Colombo's low-income high-rises, closed for privacy](https://beattheheat.asia/living-knowledge/colombo-lightwells-privacy/)
+The record's own settings field reads "home", which the lookup maps to Dwelling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Cooking early and late, and stoves outside](https://beattheheat.asia/living-knowledge/cooking-timing/)
+The record's own settings field reads "home", which the lookup maps to Dwelling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [White roof coatings on metal roofs: what residents in Nouna and Umlazi weigh up](https://beattheheat.asia/living-knowledge/cool-roof-views-africa/)
+The record's own settings field reads "home", which the lookup maps to Dwelling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Courtyards, dense lanes and shaded façades in old Rajasthan towns](https://beattheheat.asia/living-knowledge/courtyards-lanes/)
+The record's own settings field reads "home", which the lookup maps to Dwelling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Moving from shade to shade through the day: pregnancy in the hot season in rural Burkina Faso](https://beattheheat.asia/living-knowledge/delga-shadow-to-shadow/)
+The record's own settings field reads "home", which the lookup maps to Dwelling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Double-height mud houses](https://beattheheat.asia/living-knowledge/double-height-mud-house/)
+The record's own settings field reads "home", which the lookup maps to Dwelling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+
+36 more in this group.
+
+### Businesses (90)
+
+- [Abans - fans, air coolers and air conditioning](https://beattheheat.asia/heat-economy/businesses/abans/)
+The record's own settings field reads "homes", which the lookup maps to Dwelling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Acson Malaysia](https://beattheheat.asia/heat-economy/businesses/acson-my/)
+The record's own settings field reads "homes", which the lookup maps to Dwelling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [AkzoNobel / Dulux - Singapore roof line](https://beattheheat.asia/heat-economy/businesses/akzonobel/)
+The record's own settings field reads "homes", which the lookup maps to Dwelling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Arashi - fans](https://beattheheat.asia/heat-economy/businesses/arashi/)
+The record's own settings field reads "homes", which the lookup maps to Dwelling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Asian Paints - SmartCare roof line](https://beattheheat.asia/heat-economy/businesses/asianpaints/)
+The record's own settings field reads "homes", which the lookup maps to Dwelling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Atomberg Technologies - fans](https://beattheheat.asia/heat-economy/businesses/atomberg/)
+The record's own settings field reads "homes", which the lookup maps to Dwelling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Bajaj Electricals](https://beattheheat.asia/heat-economy/businesses/bajaj/)
+The record's own settings field reads "homes", which the lookup maps to Dwelling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Berger Paints India - Roof Kool & Seal](https://beattheheat.asia/heat-economy/businesses/berger/)
+The record's own settings field reads "homes", which the lookup maps to Dwelling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Big Ass Fans](https://beattheheat.asia/heat-economy/businesses/big-ass-fans/)
+The record's own settings field reads "homes", which the lookup maps to Dwelling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Blue Star](https://beattheheat.asia/heat-economy/businesses/bluestar/)
+The record's own settings field reads "homes", which the lookup maps to Dwelling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Carrier Philippines - air conditioning](https://beattheheat.asia/heat-economy/businesses/carrier-ph/)
+The record's own settings field reads "homes", which the lookup maps to Dwelling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Climax Fans](https://beattheheat.asia/heat-economy/businesses/climax-fans/)
+The record's own settings field reads "homes", which the lookup maps to Dwelling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+
+78 more in this group.
+
+Every record is listed in the [record index](https://beattheheat.asia/evidence/heat-taxonomy/connections/record-index.json).
 
 ## Connections
 
@@ -79,7 +168,7 @@ Working on one of these for a project? [Name what you still need to know](https:
 
 **Also called**: home
 
-**Version**: Term version 0.1.0, in working edition 0.1.0-beta.2.
+**Version**: Term version 0.1.0, in working edition 0.1.0-beta.3.
 
 **Permanent address**: [https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000030/](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000030/), identifier CS-C-000030
 

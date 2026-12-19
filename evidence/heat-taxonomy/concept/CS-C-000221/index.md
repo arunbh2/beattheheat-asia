@@ -5,7 +5,7 @@ Licence: CC BY 4.0
 
 > Humid climate: A climate where heat usually comes with high humidity.
 
-[Working edition 0.1.0-beta.2, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.3, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 Place and conditions
 
@@ -21,7 +21,38 @@ Place and conditions
 
 ## Where this term is used
 
-No record in this edition is classified with this term yet. That means not yet reviewed, not none.
+Records classified with this term by a recorded decision: 44 in all. A classification says what a record describes; it is not evidence that anything was delivered or worked.
+
+### Local practices (44)
+
+- [Air wells in terraced houses](https://beattheheat.asia/living-knowledge/air-well-terrace/)
+The record's own climates field reads "hot-humid", which the lookup maps to Humid climate. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Openings, eaves and stilts of the bahay kubo](https://beattheheat.asia/living-knowledge/bahay-kubo-strategies/)
+The record's own climates field reads "hot-humid", which the lookup maps to Humid climate. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Resting in tree shade at West Bengal brickfields, and who gets to rest after work](https://beattheheat.asia/living-knowledge/brickfield-rest/)
+The record's own climates field reads "hot-humid", which the lookup maps to Humid climate. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Traditional Bugis raised houses in South Sulawesi](https://beattheheat.asia/living-knowledge/bugis-raised-houses/)
+The record's own climates field reads "hot-humid", which the lookup maps to Humid climate. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Hearing about heat through official channels, social media and local authorities in central Viet Nam](https://beattheheat.asia/living-knowledge/central-vn-heat-info/)
+The record's own climates field reads "hot-humid", which the lookup maps to Humid climate. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Light wells and open windows in Colombo's low-income high-rises, closed for privacy](https://beattheheat.asia/living-knowledge/colombo-lightwells-privacy/)
+The record's own climates field reads "hot-humid", which the lookup maps to Humid climate. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [White roof coatings on metal roofs: what residents in Nouna and Umlazi weigh up](https://beattheheat.asia/living-knowledge/cool-roof-views-africa/)
+The record's own climates field reads "hot-humid", which the lookup maps to Humid climate. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Double-height mud houses](https://beattheheat.asia/living-knowledge/double-height-mud-house/)
+The record's own climates field reads "hot-humid", which the lookup maps to Humid climate. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Resting in shade and working in shorter stretches: pregnant women farmers in The Gambia](https://beattheheat.asia/living-knowledge/gambia-farm-shade/)
+The record's own climates field reads "hot-humid", which the lookup maps to Humid climate. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Water bottles and lunch breaks on Bangladesh's garment production lines, and the quotas that decide whether workers drin](https://beattheheat.asia/living-knowledge/garment-line-water/)
+The record's own climates field reads "hot-humid", which the lookup maps to Humid climate. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [River-breeze alleys and old houses in Hoi An](https://beattheheat.asia/living-knowledge/hoian-alleys-houses/)
+The record's own climates field reads "hot-humid", which the lookup maps to Humid climate. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Trees shading tin-roofed homes in coastal Chakaria](https://beattheheat.asia/living-knowledge/homestead-shade-chakaria/)
+The record's own climates field reads "hot-humid", which the lookup maps to Humid climate. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+
+32 more in this group.
+
+Every record is listed in the [record index](https://beattheheat.asia/evidence/heat-taxonomy/connections/record-index.json).
 
 ## Connections
 
@@ -78,7 +109,7 @@ Working on one of these for a project? [Name what you still need to know](https:
 
 **Also called**: No other names recorded.
 
-**Version**: Term version 0.1.0, in working edition 0.1.0-beta.2.
+**Version**: Term version 0.1.0, in working edition 0.1.0-beta.3.
 
 **Permanent address**: [https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000221/](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000221/), identifier CS-C-000221
 

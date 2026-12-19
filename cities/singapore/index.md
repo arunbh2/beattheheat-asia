@@ -393,6 +393,10 @@ Developments in Singapore tracked on Signals, newest first, with the furthest st
 
 [All 5 for Singapore on Signals](https://beattheheat.asia/signals/?place=singapore) · [24 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
 
+## Where to go next
+
+Terms used for this record in the shared language for heat: [Urban setting](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000224/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
+
 ## What’s still missing here
 
 Gaps in the sources read so far for Singapore. Each describes the record, not the city.

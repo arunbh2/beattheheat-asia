@@ -5,7 +5,7 @@ Licence: CC BY 4.0
 
 > Heat index: A measure of how hot it feels in the shade, calculated from air temperature and relative humidity.
 
-[Working edition 0.1.0-beta.2, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.3, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 How heat is measured
 
@@ -79,7 +79,7 @@ Working on one of these for a project? [Name what you still need to know](https:
 
 **Also called**: apparent temperature (one family of indices); feels-like temperature
 
-**Version**: Term version 0.1.0, in working edition 0.1.0-beta.2.
+**Version**: Term version 0.1.0, in working edition 0.1.0-beta.3.
 
 **Permanent address**: [https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000025/](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000025/), identifier CS-C-000025
 

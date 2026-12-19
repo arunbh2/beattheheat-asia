@@ -174,7 +174,13 @@
     "loops:reactive"
    ],
    "flags": [],
-   "none": [],
+   "none": [
+    {
+     "field": "settings",
+     "value": "summer",
+     "why": "a season of use, not a place and not a phase of action: Pre-season preparedness (CS-C-000134) describes when protective action happens, which this value does not say (D-0058 rejected cohorts K-023 and K-290)"
+    }
+   ],
    "notes": []
   },
   {
@@ -335,7 +341,13 @@
     "loops:squeeze"
    ],
    "flags": [],
-   "none": [],
+   "none": [
+    {
+     "field": "settings",
+     "value": "summer",
+     "why": "a season of use, not a place and not a phase of action: Pre-season preparedness (CS-C-000134) describes when protective action happens, which this value does not say (D-0058 rejected cohorts K-023 and K-290)"
+    }
+   ],
    "notes": []
   },
   {
@@ -721,7 +733,13 @@
     "loops:reactive"
    ],
    "flags": [],
-   "none": [],
+   "none": [
+    {
+     "field": "settings",
+     "value": "summer",
+     "why": "a season of use, not a place and not a phase of action: Pre-season preparedness (CS-C-000134) describes when protective action happens, which this value does not say (D-0058 rejected cohorts K-023 and K-290)"
+    }
+   ],
    "notes": []
   },
   {
@@ -2046,7 +2064,13 @@
     "loops:reactive"
    ],
    "flags": [],
-   "none": [],
+   "none": [
+    {
+     "field": "settings",
+     "value": "summer",
+     "why": "a season of use, not a place and not a phase of action: Pre-season preparedness (CS-C-000134) describes when protective action happens, which this value does not say (D-0058 rejected cohorts K-023 and K-290)"
+    }
+   ],
    "notes": []
   },
   {
@@ -2535,7 +2559,13 @@
     "loops:reactive"
    ],
    "flags": [],
-   "none": [],
+   "none": [
+    {
+     "field": "settings",
+     "value": "summer",
+     "why": "a season of use, not a place and not a phase of action: Pre-season preparedness (CS-C-000134) describes when protective action happens, which this value does not say (D-0058 rejected cohorts K-023 and K-290)"
+    }
+   ],
    "notes": []
   },
   {
@@ -4060,7 +4090,13 @@
     "loops:reactive"
    ],
    "flags": [],
-   "none": [],
+   "none": [
+    {
+     "field": "settings",
+     "value": "summer",
+     "why": "a season of use, not a place and not a phase of action: Pre-season preparedness (CS-C-000134) describes when protective action happens, which this value does not say (D-0058 rejected cohorts K-023 and K-290)"
+    }
+   ],
    "notes": []
   },
   {
@@ -4419,7 +4455,13 @@
     "loops:reactive"
    ],
    "flags": [],
-   "none": [],
+   "none": [
+    {
+     "field": "settings",
+     "value": "summer",
+     "why": "a season of use, not a place and not a phase of action: Pre-season preparedness (CS-C-000134) describes when protective action happens, which this value does not say (D-0058 rejected cohorts K-023 and K-290)"
+    }
+   ],
    "notes": []
   }
  ],
@@ -4706,24 +4748,6 @@
     {
      "sourceId": "site:research/2026-12/heat-businesses/wave-c/records.json",
      "locator": "records[id=ambee] segment=\"heat-data-warnings\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "businesses"
-  },
-  {
-   "id": "assignment:businesses:ambee/CS-C-000134",
-   "record": "businesses:ambee",
-   "concept": "CS-C-000134",
-   "field": "settings",
-   "method": "direct",
-   "reason": "ACTION_SETTINGS 'Before summer: for municipalities' is the season's preparation, a timing, not a place",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:research/2026-12/heat-businesses/wave-c/records.json",
-     "locator": "records[id=ambee] settings=\"summer\""
     }
    ],
    "version": "0.1.0",
@@ -5066,24 +5090,6 @@
     {
      "sourceId": "site:research/2026-10/economy/businesses.json",
      "locator": "[id=axa] settings=\"work\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "businesses"
-  },
-  {
-   "id": "assignment:businesses:axa/CS-C-000134",
-   "record": "businesses:axa",
-   "concept": "CS-C-000134",
-   "field": "settings",
-   "method": "direct",
-   "reason": "ACTION_SETTINGS 'Before summer: for municipalities' is the season's preparation, a timing, not a place",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:research/2026-10/economy/businesses.json",
-     "locator": "[id=axa] settings=\"summer\""
     }
    ],
    "version": "0.1.0",
@@ -5732,24 +5738,6 @@
     {
      "sourceId": "site:research/2026-10/economy/businesses.json",
      "locator": "[id=climatex] segment=\"heat-data-warnings\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "businesses"
-  },
-  {
-   "id": "assignment:businesses:climatex/CS-C-000134",
-   "record": "businesses:climatex",
-   "concept": "CS-C-000134",
-   "field": "settings",
-   "method": "direct",
-   "reason": "ACTION_SETTINGS 'Before summer: for municipalities' is the season's preparation, a timing, not a place",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:research/2026-10/economy/businesses.json",
-     "locator": "[id=climatex] settings=\"summer\""
     }
    ],
    "version": "0.1.0",
@@ -8493,24 +8481,6 @@
    "collection": "businesses"
   },
   {
-   "id": "assignment:businesses:jupiter/CS-C-000134",
-   "record": "businesses:jupiter",
-   "concept": "CS-C-000134",
-   "field": "settings",
-   "method": "direct",
-   "reason": "ACTION_SETTINGS 'Before summer: for municipalities' is the season's preparation, a timing, not a place",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:research/2026-10/economy/businesses.json",
-     "locator": "[id=jupiter] settings=\"summer\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "businesses"
-  },
-  {
    "id": "assignment:businesses:kaer/CS-C-000032",
    "record": "businesses:kaer",
    "concept": "CS-C-000032",
@@ -9602,24 +9572,6 @@
     {
      "sourceId": "site:research/2026-12/heat-businesses/wave-c/records.json",
      "locator": "records[id=meteomatics] segment=\"heat-data-warnings\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "businesses"
-  },
-  {
-   "id": "assignment:businesses:meteomatics/CS-C-000134",
-   "record": "businesses:meteomatics",
-   "concept": "CS-C-000134",
-   "field": "settings",
-   "method": "direct",
-   "reason": "ACTION_SETTINGS 'Before summer: for municipalities' is the season's preparation, a timing, not a place",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:research/2026-12/heat-businesses/wave-c/records.json",
-     "locator": "records[id=meteomatics] settings=\"summer\""
     }
    ],
    "version": "0.1.0",
@@ -12687,24 +12639,6 @@
    "collection": "businesses"
   },
   {
-   "id": "assignment:businesses:tomorrow/CS-C-000134",
-   "record": "businesses:tomorrow",
-   "concept": "CS-C-000134",
-   "field": "settings",
-   "method": "direct",
-   "reason": "ACTION_SETTINGS 'Before summer: for municipalities' is the season's preparation, a timing, not a place",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:research/2026-10/economy/businesses.json",
-     "locator": "[id=tomorrow] settings=\"summer\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "businesses"
-  },
-  {
    "id": "assignment:businesses:tradewater/CS-C-000032",
    "record": "businesses:tradewater",
    "concept": "CS-C-000032",
@@ -13346,24 +13280,6 @@
     {
      "sourceId": "site:research/2026-10/economy/businesses.json",
      "locator": "[id=xdi] segment=\"heat-data-warnings\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "businesses"
-  },
-  {
-   "id": "assignment:businesses:xdi/CS-C-000134",
-   "record": "businesses:xdi",
-   "concept": "CS-C-000134",
-   "field": "settings",
-   "method": "direct",
-   "reason": "ACTION_SETTINGS 'Before summer: for municipalities' is the season's preparation, a timing, not a place",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:research/2026-10/economy/businesses.json",
-     "locator": "[id=xdi] settings=\"summer\""
     }
    ],
    "version": "0.1.0",
