@@ -1,7 +1,7 @@
 ---
 title: "Extreme heat is a wicked problem: the story in five acts | Common Shade"
 url: https://beattheheat.asia/story/
-updated: 2026-12-17
+updated: 2026-12-19
 licence: CC BY 4.0
 ---
 

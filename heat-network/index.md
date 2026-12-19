@@ -307,7 +307,6 @@ Works on: [Anticipatory action](https://beattheheat.asia/actions/#anticipatory),
 - [Global Heat Health Information Network, Southeast Asia Hub](https://heathealth.info/southeastasia/) (Platform): Based in Singapore, shares heat-health evidence and practice across the region; Philanthropy Asia Alliance supports its work in countries including Indonesia and Thailand.
 Network or allianceThailand, Indonesia, SingaporePublic health
 Works on: [Heat action plans](https://beattheheat.asia/actions/#hap)
-[Open opportunities listed on Common Shade (1)](https://beattheheat.asia/opportunities/?org=ghhinsea&rel=all)
 - [Ministry of Sustainability and the Environment, Singapore](https://www.mse.gov.sg/latest-news/speech-by-sms-janil-puthucheary-committee-of-supply-2026/) (Demand): Coordinates heat resilience and sustainable cooling policy. In March 2026 it set up a Heat Resilience Policy Office to coordinate action across agencies, oversee research and draft a heat resilience action plan, and announced a S$40 million ‘Adapting to Heat Impacts’ funding initiative for research on heat impacts and community heat resilience, within its RIE2030 Heat Resilience R&D Programme.
 Government bodySingaporeBuildings, cities and coolingPolicy and governance
 Works on: [Cooling centres and check-ins](https://beattheheat.asia/actions/#coolingcentres), [Heat action plans](https://beattheheat.asia/actions/#hap), [Dedicated heat budgets](https://beattheheat.asia/actions/#heatbudget)

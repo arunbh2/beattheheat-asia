@@ -1,124 +1,7 @@
 {
  "about": "Heat Opportunities (Common Shade): every published listing, with its status as of the build. Statuses change with the clock; recompute from deadlines with opportunities/hub-core.js. Read the official listing before applying.",
- "built": "2026-12-17",
+ "built": "2026-12-19",
  "items": [
-  {
-   "id": "opp-ghhinsea-heritage-practices-2026",
-   "kind": "opportunity",
-   "cat": "partnership",
-   "cat_label": "Partnership or support call",
-   "who": "organisation",
-   "title": "Open call: share traditional and cultural heat management practices (Southeast Asia)",
-   "aliases": [],
-   "org": null,
-   "org_name": "Global Heat Health Information Network (GHHIN) Southeast Asia Hub",
-   "network_id": "ghhinsea",
-   "rel": "direct",
-   "rel_why": "Heat prevention and management practices are the subject of the call.",
-   "rel_evidence": {
-    "text": "heat management practices",
-    "confirmed": true
-   },
-   "summary": "Community members, practitioners and knowledge-holders are invited to contribute traditional and cultural heat management practices (traditional medicine, vernacular architecture, farming, clothing, oral history) to a public repository.",
-   "themes": [
-    "nature",
-    "homes",
-    "inclusion"
-   ],
-   "countries": [],
-   "cities": [],
-   "location": "Southeast Asia.",
-   "mode": "not-stated",
-   "remote_text": "",
-   "eligibility_geo": "Community members, practitioners and knowledge-holders.",
-   "experience": "Not stated",
-   "level": null,
-   "qualifications": "",
-   "contract": "Not stated",
-   "comp_disclosed": false,
-   "comp_text": "No payment or funding: an unpaid contribution",
-   "comp_kind": "funding",
-   "deadline": {
-    "date": "2026-12-18",
-    "time": null,
-    "tz": null,
-    "wording": "by 18 December 2026",
-    "confirmed": true
-   },
-   "deadlines": [
-    {
-     "stage": "Contributions",
-     "date": "2026-12-18",
-     "time": null,
-     "tz": null,
-     "wording": "by 18 December 2026"
-    }
-   ],
-   "deadline_history": [],
-   "stated_status": "open",
-   "rolling": false,
-   "until_filled": false,
-   "withdrawn": false,
-   "opens": null,
-   "published": "2026-07-01",
-   "first_seen": "2026-11-28",
-   "requisition": "",
-   "official_url": "https://heathealth.info/news/new-regional-initiative-documenting-traditional-cultural-practices-of-heat-management-in-southeast-asia/",
-   "application_url": "https://forms.cloud.microsoft/r/CHczauxS7j",
-   "apply_text": "",
-   "repost_of": null,
-   "duplicates": [],
-   "conflict": "",
-   "check": {
-    "checked": "2026-12-13",
-    "ok": true,
-    "confirmed": true,
-    "by_owner": false
-   },
-   "sources": [
-    {
-     "url": "https://heathealth.info/news/new-regional-initiative-documenting-traditional-cultural-practices-of-heat-management-in-southeast-asia/",
-     "label": "Global Heat Health Information Network (GHHIN) Southeast Asia Hub: New Regional Initiative Documenting Traditional & Cultural Practices of Heat Management in Southeast Asia"
-    }
-   ],
-   "jobposting": null,
-   "type": "contribution-call",
-   "instrument": "none",
-   "programme": null,
-   "round": "2026",
-   "access": [
-    "open-call"
-   ],
-   "applicants": [
-    "community"
-   ],
-   "lead_countries": [],
-   "requires": [],
-   "lead_text": "",
-   "elig_text": "Community members, practitioners and knowledge-holders.",
-   "geo_codes": [
-    "ASIA"
-   ],
-   "geo_text": "Southeast Asia.",
-   "partnership_text": "",
-   "amount": null,
-   "network_name": "Global Heat Health Information Network, Southeast Asia Hub",
-   "programme_name": "",
-   "purpose": "unpaid",
-   "purpose_label": "Unpaid contributions",
-   "lifecycle": "closing",
-   "verification": "verified",
-   "verified_open": true,
-   "terms": {
-    "kind": "unpaid",
-    "short": "No payment",
-    "label": "No payment: an unpaid contribution",
-    "amount": "No payment, as the listing states",
-    "disclosed": false,
-    "unpaid": true
-   },
-   "url": "https://beattheheat.asia/opportunities/opp-ghhinsea-heritage-practices-2026/"
-  },
   {
    "id": "car-nrdcin-admin-assistant-2026",
    "kind": "career",
@@ -1963,6 +1846,123 @@
    "verification": "verified",
    "verified_open": true,
    "url": "https://beattheheat.asia/opportunities/car-nus-microclimate-rf/"
+  },
+  {
+   "id": "opp-ghhinsea-heritage-practices-2026",
+   "kind": "opportunity",
+   "cat": "partnership",
+   "cat_label": "Partnership or support call",
+   "who": "organisation",
+   "title": "Open call: share traditional and cultural heat management practices (Southeast Asia)",
+   "aliases": [],
+   "org": null,
+   "org_name": "Global Heat Health Information Network (GHHIN) Southeast Asia Hub",
+   "network_id": "ghhinsea",
+   "rel": "direct",
+   "rel_why": "Heat prevention and management practices are the subject of the call.",
+   "rel_evidence": {
+    "text": "heat management practices",
+    "confirmed": true
+   },
+   "summary": "Community members, practitioners and knowledge-holders are invited to contribute traditional and cultural heat management practices (traditional medicine, vernacular architecture, farming, clothing, oral history) to a public repository.",
+   "themes": [
+    "nature",
+    "homes",
+    "inclusion"
+   ],
+   "countries": [],
+   "cities": [],
+   "location": "Southeast Asia.",
+   "mode": "not-stated",
+   "remote_text": "",
+   "eligibility_geo": "Community members, practitioners and knowledge-holders.",
+   "experience": "Not stated",
+   "level": null,
+   "qualifications": "",
+   "contract": "Not stated",
+   "comp_disclosed": false,
+   "comp_text": "No payment or funding: an unpaid contribution",
+   "comp_kind": "funding",
+   "deadline": {
+    "date": "2026-12-18",
+    "time": null,
+    "tz": null,
+    "wording": "by 18 December 2026",
+    "confirmed": true
+   },
+   "deadlines": [
+    {
+     "stage": "Contributions",
+     "date": "2026-12-18",
+     "time": null,
+     "tz": null,
+     "wording": "by 18 December 2026"
+    }
+   ],
+   "deadline_history": [],
+   "stated_status": "open",
+   "rolling": false,
+   "until_filled": false,
+   "withdrawn": false,
+   "opens": null,
+   "published": "2026-07-01",
+   "first_seen": "2026-11-28",
+   "requisition": "",
+   "official_url": "https://heathealth.info/news/new-regional-initiative-documenting-traditional-cultural-practices-of-heat-management-in-southeast-asia/",
+   "application_url": "https://forms.cloud.microsoft/r/CHczauxS7j",
+   "apply_text": "",
+   "repost_of": null,
+   "duplicates": [],
+   "conflict": "",
+   "check": {
+    "checked": "2026-12-13",
+    "ok": true,
+    "confirmed": true,
+    "by_owner": false
+   },
+   "sources": [
+    {
+     "url": "https://heathealth.info/news/new-regional-initiative-documenting-traditional-cultural-practices-of-heat-management-in-southeast-asia/",
+     "label": "Global Heat Health Information Network (GHHIN) Southeast Asia Hub: New Regional Initiative Documenting Traditional & Cultural Practices of Heat Management in Southeast Asia"
+    }
+   ],
+   "jobposting": null,
+   "type": "contribution-call",
+   "instrument": "none",
+   "programme": null,
+   "round": "2026",
+   "access": [
+    "open-call"
+   ],
+   "applicants": [
+    "community"
+   ],
+   "lead_countries": [],
+   "requires": [],
+   "lead_text": "",
+   "elig_text": "Community members, practitioners and knowledge-holders.",
+   "geo_codes": [
+    "ASIA"
+   ],
+   "geo_text": "Southeast Asia.",
+   "partnership_text": "",
+   "amount": null,
+   "network_name": "Global Heat Health Information Network, Southeast Asia Hub",
+   "programme_name": "",
+   "purpose": "unpaid",
+   "purpose_label": "Unpaid contributions",
+   "lifecycle": "closed",
+   "verification": "verified",
+   "verified_open": false,
+   "terms": {
+    "kind": "unpaid",
+    "short": "No payment",
+    "label": "No payment: an unpaid contribution",
+    "amount": "No payment, as the listing states",
+    "disclosed": false,
+    "unpaid": true
+   },
+   "url": "https://beattheheat.asia/opportunities/opp-ghhinsea-heritage-practices-2026/"
   },
   {
    "id": "opp-apcrda-district-cooling-seed-road-2026",
