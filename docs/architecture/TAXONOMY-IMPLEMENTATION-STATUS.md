@@ -118,6 +118,19 @@ A supplementary assignment between Gates 04 and 05. Nothing is published, nothin
 
 **Implemented and verified:** the files above. **Approved:** nothing new. **Published:** nothing.
 
+## Prompt 05: public experience, as a private preview (19 December 2026)
+
+Built under the Prompt 05 execution authorisation and amendment. Integration stays false: nothing is published, no route is added and no approval is written. Gate 05 is not passed; its human parts (owner review, usability with readers, an independent assessor) have not happened.
+
+| Part | Files | State |
+| --- | --- | --- |
+| Search | `tools/taxonomy/search-core.js` (0.5.0), `retrieval.js`, `data/taxonomy/evaluation/retrieval-05.json` | The money sense of exposure, risk and loss read apart by a general rule (D-0047); development run 87, unchanged, no gains or regressions; adversarial 26 of 26; draft-proposal run 93, apart; independent evaluation not available |
+| Shared cores | `tools/taxonomy/experience/` (`words.js`, `walk-core.js`, `explain-core.js`, `classify-core.js`, `finance-core.js`, `gaps-core.js`, `ui.js`) | The eleven questions, one-step connections, classification with exact and possible terms (D-0046), the investment questions with India's taxonomy read beside them, and gaps in seven states; the cores hold no data |
+| Preview | `tools/taxonomy/preview-05.js` writes `research/taxonomy-preview/p05/` (git-ignored) | Release-equivalent, development (fictional examples from `data/taxonomy/preview/synthetic-05.json`) and the owner review workbench (142 items in 9 groups), kept apart (D-0045); the workbench proposes proportionate review (D-0044) and approves nothing |
+| Verification | `tools/taxonomy/test.js` sections 18 and 19; `tools/check-taxonomy-preview-ui.js` (browser, registered in `tools/checks.js`) | 391 tests; 320 browser assertions at six sizes, 200% text, reduced motion, storage blocked, no JavaScript, print, keyboard, export and import, privacy and a scan of what Pages serves |
+
+**Implemented and verified:** the files above. **Approved:** nothing new. **Published:** nothing.
+
 ## Open
 
 - Restage UNDRR MH0501, ISO 7243, Climate Bonds and the W3C pages through readable copies; rerun `build.js`.
@@ -132,4 +145,6 @@ A supplementary assignment between Gates 04 and 05. Nothing is published, nothin
 - Approve tags, then turn on related records and the site search integration.
 - Owner to decide D-0037 to D-0043 (Prompt 04A) and the 25 items in `review/batch-04a.json`.
 - Reviewers to read the 17 companions and 20 rules before any rule reads a real record.
-- Prompt 05, once the owner gives the go-ahead.
+- Owner to decide D-0044 to D-0047 (Prompt 05) and to read the preview and its workbench.
+- Reader testing of the four experiences; the independent assessor's evaluation set.
+- Prompt 06, once the owner gives the go-ahead.

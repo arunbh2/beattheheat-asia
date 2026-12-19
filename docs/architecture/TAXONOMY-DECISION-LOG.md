@@ -49,4 +49,9 @@ The decisions are recorded in `research/2026-12/heat-taxonomy/decision-log.csv` 
 | D-0042 | Twenty draft rules under a five-state reasoning contract, no chaining, no favourable result from unknown or contested facts; synthetic scenarios only. |
 | D-0043 | Integration stays off after 04A; Prompts 05 and 06 read only approved material, as amended. |
 
+| D-0044 | Proposed proportionate review: batch for low risk after a sample of five or more with every control, one decision per group for medium, per item for high. Until approved, one recorded human decision per item. |
+| D-0045 | Prompt 05 preview: release-equivalent, development (fictional examples) and the review workbench, git-ignored and kept off Pages; integration stays false. |
+| D-0046 | Classify offers possible terms from a shared word, labelled not a match, never for people, circumstances or place. |
+| D-0047 | Search reads the money sense of exposure, risk and loss apart by a general rule; no alias added, development run unchanged at 87. |
+
 Add a decision by appending a row with the next id, then a line here. A decision that replaces another names it in `supersedes`.
