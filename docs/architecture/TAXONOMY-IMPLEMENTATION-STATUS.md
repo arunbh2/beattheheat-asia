@@ -131,6 +131,21 @@ Built under the Prompt 05 execution authorisation and amendment. Integration sta
 
 **Implemented and verified:** the files above. **Approved:** nothing new. **Published:** nothing.
 
+## Prompt 05B: corrections after the 05 review (19 December 2026)
+
+The reviewer CSV that prompted this work holds AI-assisted technical and editorial recommendations, matched to all 146 workbench items by id with no drift. It is not approval, a source signoff, blind assessment or user research, and it stays outside the checkout. Integration stays false; Gate 05 is not passed.
+
+| Part | Files | State |
+| --- | --- | --- |
+| Review routing | `tools/taxonomy/review-policy.js`, `review-reconcile.js` | Advisory (D-0048, replacing the D-0044 proposal): typed fields, a reason for every route, release blocks held; 146 decisions to 133 if approved. The rule in force is unchanged |
+| Classify | `tools/taxonomy/experience/classify-core.js`, `ui.js` | Denied measures are never suggested; planned, delivered, absent and unknown kept apart; contradictions flagged (D-0049) |
+| Search | `tools/taxonomy/search-core.js` (0.6.0) | Holding frame read apart; the gap is stated with labelled related terms (D-0050). Development 87, adversarial 26 of 26, proposals 93, all unchanged; independent evaluation not available |
+| Empty states | `tools/taxonomy/experience/words.js`, `preview-05.js` | Approved-only views say how much has been reviewed and that an empty answer is unknown, not none |
+| Graph | `tools/taxonomy/graph.js` | A related pair declared from either end is one edge: release edges 295 to 329 (related 84 to 118), the 34 pairs declared only on the higher id were dropped before |
+| Prompt 06 preparation | `tools/taxonomy/serialize-06.js`, `fixtures-06/`, `TAXONOMY-RELEASE-GOVERNANCE-DRAFT.md` | Private serializers, fixtures and governance drafts (D-0051); output only in the git-ignored `research/taxonomy-preview/p06/` |
+
+**Implemented and verified:** the files above. **Approved:** nothing new. **Published:** nothing.
+
 ## Open
 
 - Restage UNDRR MH0501, ISO 7243, Climate Bonds and the W3C pages through readable copies; rerun `build.js`.
@@ -145,6 +160,6 @@ Built under the Prompt 05 execution authorisation and amendment. Integration sta
 - Approve tags, then turn on related records and the site search integration.
 - Owner to decide D-0037 to D-0043 (Prompt 04A) and the 25 items in `review/batch-04a.json`.
 - Reviewers to read the 17 companions and 20 rules before any rule reads a real record.
-- Owner to decide D-0044 to D-0047 (Prompt 05) and to read the preview and its workbench.
+- Owner to decide D-0044 to D-0047 (Prompt 05) and D-0048 to D-0051 (05B), and to read the preview and its workbench.
 - Reader testing of the four experiences; the independent assessor's evaluation set.
 - Prompt 06, once the owner gives the go-ahead.

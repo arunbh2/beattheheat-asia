@@ -48,10 +48,13 @@ The decisions are recorded in `research/2026-12/heat-taxonomy/decision-log.csv` 
 | D-0041 | Seventeen draft companion qualifiers; a statement whose material qualifier is not active is withheld. |
 | D-0042 | Twenty draft rules under a five-state reasoning contract, no chaining, no favourable result from unknown or contested facts; synthetic scenarios only. |
 | D-0043 | Integration stays off after 04A; Prompts 05 and 06 read only approved material, as amended. |
-
 | D-0044 | Proposed proportionate review: batch for low risk after a sample of five or more with every control, one decision per group for medium, per item for high. Until approved, one recorded human decision per item. |
 | D-0045 | Prompt 05 preview: release-equivalent, development (fictional examples) and the review workbench, git-ignored and kept off Pages; integration stays false. |
 | D-0046 | Classify offers possible terms from a shared word, labelled not a match, never for people, circumstances or place. |
 | D-0047 | Search reads the money sense of exposure, risk and loss apart by a general rule; no alias added, development run unchanged at 87. |
+| D-0048 | Proposed, replacing D-0044: advisory routing from typed fields, sensitivity before directness, unknown to individual review, groups bound to listed members, cohorts of identical exact matches read through a reproducible sample of five or more, controls apart, release blocks held. Until approved, one recorded human decision per item. |
+| D-0049 | Proposed, revising D-0046: Classify never suggests a measure a clause denies; planned, delivered, absent and unknown kept apart; contradictions flagged, choices kept. |
+| D-0050 | Proposed, revising D-0047: a holding frame (portfolio, loan book, balance sheet, collateral with risk or exposure) is read apart by a general rule; the gap is stated with labelled related terms; no alias or draft promoted. |
+| D-0051 | Proposed: private Prompt 06 serializers (CSV, canonical JSON, JSON-LD, Turtle, XLSX, manifest) from the approved-only snapshot, git-ignored output, fiction apart; scheme address and licence for the owner to decide. |
 
 Add a decision by appending a row with the next id, then a line here. A decision that replaces another names it in `supersedes`.

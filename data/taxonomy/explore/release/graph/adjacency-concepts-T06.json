@@ -54,6 +54,7 @@
  "CS-C-000076": {
   "out": [
    "eaa12f58fccad",
+   "e4184b6176cc4",
    "e1aeb07194272"
   ],
   "in": [
@@ -82,14 +83,17 @@
  "CS-C-000079": {
   "out": [
    "e842fc36c995b",
-   "eaed589f0f8ef"
+   "eaed589f0f8ef",
+   "e5d7a7622c16e",
+   "e590eae6cbc07"
   ],
   "in": []
  },
  "CS-C-000080": {
   "out": [
    "ec5cc4c31ecad",
-   "eb24b85ffa412"
+   "eb24b85ffa412",
+   "e37d9b5295574"
   ],
   "in": []
  },

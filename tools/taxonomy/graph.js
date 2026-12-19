@@ -46,7 +46,9 @@ function build(T, opts = {}) {
   };
   for (const c of concepts) {
     for (const p of c.broader) edge({ from: c.id, to: p, kind: "hierarchy", label: "narrower than", status: c.status });
-    for (const r of c.related) if (c.id < r) edge({ from: c.id, to: r, kind: "related", label: "related to", status: c.status, symmetric: true });
+    // related is symmetric: a pair declared from either end is one edge, stored low id to high id (05B: pairs declared
+    // only on the higher id were dropped before)
+    for (const r of c.related) { const [a, b] = c.id < r ? [c.id, r] : [r, c.id]; edge({ from: a, to: b, kind: "related", label: "related to", status: c.status, symmetric: true }); }
   }
   // statements: the kit's predicates, signature-checked, sources and limits carried with them
   const pred = new Map(T.predicates.map(p => [p.id, p]));

@@ -1,0 +1,33 @@
+{
+  "_meta": {
+    "what": "FICTION. Invented records for testing the Prompt 06 serializers only. Every id starts FX-, every address is under example.org, every status is \"fixture\". Nothing here is a concept, a tag, a statement, a source, a review or an approval of Common Shade, and nothing here is evidence.",
+    "namespace": "https://example.org/fiction/heat-taxonomy/",
+    "scheme": "https://example.org/fiction/heat-taxonomy/scheme",
+    "conceptPattern": "https://example.org/fiction/heat-taxonomy/concept/{id}"
+  },
+  "facets": { "FX1": "Fictional places", "FX2": "Fictional measures" },
+  "concepts": [
+    { "id": "FX-C-000001", "dimension": "FX1", "label": "Fictional market", "aliases": ["बाज़ार (कल्पित)", "ตลาดสมมติ", "chợ hư cấu"], "definition": "An invented place where goods are sold outdoors, used only to test exports.", "include": "Invented for tests.", "exclude": "Any real market.", "example": "Đây là một ví dụ hư cấu.", "nearMiss": "A real market.", "broader": [], "related": ["FX-C-000003"], "status": "fixture" },
+    { "id": "FX-C-000002", "dimension": "FX1", "label": "Fictional covered stall", "aliases": ["=HYPERLINK(\"https://example.org\",\"x\")", "+1 rogue", "@SUM(A1)", "-cmd"], "definition": "A stall with a roof, invented for tests. It holds \"quotes\", a backslash \\ and a line\nbreak.", "include": "", "exclude": "", "example": "", "nearMiss": "", "broader": ["FX-C-000001"], "related": [], "status": "fixture" },
+    { "id": "FX-C-000003", "dimension": "FX2", "label": "Fictional shade canopy", "aliases": ["ছায়া ক্যানোপি (কাল্পনিক)", "நிழல் விதானம் (கற்பனை)"], "definition": "An invented cloth canopy over a market lane, used as the worked example in tests.", "include": "Invented for tests.", "exclude": "", "example": "", "nearMiss": "", "broader": [], "related": ["FX-C-000001"], "status": "fixture" },
+    { "id": "FX-C-000004", "dimension": "FX2", "label": "Fictional draft measure", "aliases": [], "definition": "A draft that the snapshot leaves out.", "include": "", "exclude": "", "example": "", "nearMiss": "", "broader": [], "related": ["FX-C-000003"], "status": "draft" }
+  ],
+  "mappings": [
+    { "id": "FX-M-1", "concept": "FX-C-000003", "predicate": "closeMatch", "target": "https://example.org/fiction/other-scheme/concept/canopy", "targetKind": "concept", "status": "fixture" },
+    { "id": "FX-M-2", "concept": "FX-C-000003", "predicate": "exactMatch", "target": "https://example.org/fiction/study/1", "targetKind": "study", "status": "fixture" }
+  ],
+  "sources": [
+    { "id": "fx-src-1", "title": "Fictional market survey", "publisher": "Example Fiction Press", "year": 2001, "url": "https://example.org/fiction/source/1", "checked": "passed" },
+    { "id": "fx-src-2", "title": "Fictional report that could not be opened", "publisher": "Example Fiction Press", "year": 2002, "url": "https://example.org/fiction/source/2", "checked": "unavailable" }
+  ],
+  "assignments": [
+    { "id": "FX-A-1", "record": "fx-record:market-1", "concept": "FX-C-000003", "field": "name", "method": "direct", "quote": "Fictional lane canopy", "status": "fixture", "refs": [{ "sourceId": "fx-src-1", "locator": "page 1" }] },
+    { "id": "FX-A-2", "record": "fx-record:market-2", "concept": "FX-C-000003", "field": "name", "method": "direct", "quote": "Another fictional canopy", "status": "fixture", "refs": [{ "sourceId": "fx-src-2", "locator": "page 2" }] },
+    { "id": "FX-A-3", "record": "fx-record:market-3", "concept": "FX-C-000004", "field": "name", "method": "direct", "quote": "A draft tag", "status": "draft", "refs": [] }
+  ],
+  "assertions": [
+    { "id": "FX-S-1", "subject": "fx-record:market-1", "predicate": "implements", "object": "FX-C-000003", "claim": "The fictional survey reports a canopy over one fictional lane.", "scope": "One fictional lane", "period": "2001", "certainty": "reported", "limitation": "Fiction for tests; not evidence.", "status": "fixture", "refs": [{ "sourceId": "fx-src-1", "locator": "page 1" }] },
+    { "id": "FX-S-2", "subject": "fx-record:market-2", "predicate": "implements", "object": "FX-C-000003", "claim": "A fictional report that could not be opened.", "scope": "One fictional lane", "period": "2002", "certainty": "reported", "limitation": "Its source is unavailable, so it supports nothing.", "status": "fixture", "refs": [{ "sourceId": "fx-src-2", "locator": "page 2" }] }
+  ],
+  "responsibility": { "FX-C-000003": "A fictional market committee keeps the canopy in repair (invented for the worked example)." }
+}

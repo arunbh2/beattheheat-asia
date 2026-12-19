@@ -10,10 +10,10 @@
   "nodeTypes": {
    "concept": 232
   },
-  "edges": 295,
+  "edges": 329,
   "edgeKinds": {
    "hierarchy": 211,
-   "related": 84
+   "related": 118
   },
   "rejectedStatements": 0
  },

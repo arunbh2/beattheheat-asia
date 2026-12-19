@@ -623,6 +623,30 @@ t("legacy records unchanged by a taxonomy build", !mig.changed.length, mig.chang
   t("05B: no companion reads 'undefined'", WB.every(i => !/undefined/.test(i.explain)), "undefined");
 }
 
+// ---------- 05B: Prompt 06 serializers, prepared privately (proposed D-0051) ----------
+{
+  const S6 = require("./serialize-06.js"), G6 = require("./graph.js"), T6 = L.load(); T6.mappingsFlat = [];
+  const real = S6.snapshot(T6), rf = S6.build(real), rc = S6.checks(real, rf, { T: L.load(), sopt: {} });
+  t("06-prep: the real snapshot holds the approved concepts only, with empty assignment and assertion tables", real.concepts.length === T6.approved.filter(c => c.status === "approved").length && !real.assignments.length && !real.assertions.length && !real.concepts.some(c => c.id === "CS-C-000236"), "snapshot");
+  t("06-prep: the withheld link CS-C-000093 to CS-C-000027 is in no table, either way round", !real.related.concat(real.hierarchy).some(x => JSON.stringify(x).includes("CS-C-000027")) && real.excluded.withheldLinks.some(x => /CS-C-000093.*CS-C-000027/.test(x)), "withheld");
+  t("06-prep: every parity, orphan, hash, guard, text and determinism check passes on the real snapshot", rc.every(r => r.pass), rc.filter(r => !r.pass).map(r => r.name).join("; "));
+  t("06-prep: no release date, no version and no published flag", real.scheme.releaseDate === null && real.scheme.version === null && !/published"\s*:\s*true/.test(rf["manifest.json"].toString()), "release fields");
+  const relG = G6.build(T6, { mode: "release", records: [] }).edges.filter(e => e.kind === "related").length;
+  t("06-prep: the release graph and the export hold the same related pairs (a pair declared from either end)", relG === real.related.length, `graph ${relG}, export ${real.related.length}`);
+  const fx = S6.fictionT(), fs6 = S6.snapshot(fx.T, fx.opt), ff = S6.build(fs6), fc = S6.checks(fs6, ff, { T: S6.fictionT().T, sopt: fx.opt });
+  t("06-prep: fiction ids and addresses never touch the real namespace", fs6.concepts.every(c => /^FX-/.test(c.id) && c.uri.startsWith("https://example.org/fiction/")) && !Object.values(ff).some(b => /beattheheat\.asia/.test(b.toString("latin1"))), "fiction namespace");
+  t("06-prep: on fiction every check passes, multilingual labels and formula-like text included", fc.every(r => r.pass), fc.filter(r => !r.pass).map(r => r.name + ": " + r.detail).join("; "));
+  t("06-prep: a draft concept, a draft tag and a mapping to a study are left out", !fs6.concepts.some(c => c.id === "FX-C-000004") && !fs6.assignments.some(a => a.id === "FX-A-3") && fs6.excluded.mappingsToNonConcepts.includes("FX-M-2") && fs6.mappings.length === 1, "exclusions");
+  t("06-prep: a statement resting on a source that could not be opened is held, and the join names it", fs6.excluded.assertionsSourceNotPassed.includes("FX-S-2") && (q => q.state === "answered" && q.rows.some(r => r.unavailable.some(u => u.id === "FX-S-2")))(S6.answer(fs6, fx.T, "FX-C-000003")), "unavailable");
+  t("06-prep: the join never answers none where nothing has been reviewed", S6.answer(real, T6, "CS-C-000112").state === "unknown", "unknown");
+  const tam = Object.assign({}, ff); tam["scheme.ttl"] = Buffer.from(ff["scheme.ttl"].toString().replace("Fictional market", "Fictional bazaar"));
+  t("06-prep: a changed file is caught as a stale hash", S6.checks(fs6, tam, { T: S6.fictionT().T, sopt: fx.opt }).some(r => /Manifest hashes/.test(r.name) && !r.pass), "tamper");
+  t("06-prep: the formula guard round-trips and leaves numbers alone", ["=1+1", "+x", "@a", "-cmd", "\tx"].every(v => S6.uncell(S6.cellText(v)) === v && S6.cellText(v)[0] === "'") && S6.cellText("plain") === "plain", "guard");
+  t("06-prep: the Turtle reader refuses a malformed file", (() => { try { S6.readTurtle("@prefix skos: <x#> .\n<a> skos:b \"c\" ,"); return false; } catch (e) { return true; } })(), "malformed");
+  const kid = require("child_process").spawnSync(process.execPath, [path.join(__dirname, "serialize-06.js"), "--out", path.join(L.ROOT, "tools", "x-out")], { encoding: "utf8" });
+  t("06-prep: the serializer refuses to write anywhere in the checkout but the git-ignored preview folder", kid.status === 2 && !fs.existsSync(path.join(L.ROOT, "tools", "x-out")), "out dir");
+}
+
 console.log(`taxonomy tests: ${pass} passed, ${fails.length} failed`);
 if (fails.length) { console.log(fails.map(f => "  FAIL " + f).join("\n")); process.exit(1); }
 module.exports = {};
