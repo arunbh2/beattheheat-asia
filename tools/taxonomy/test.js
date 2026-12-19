@@ -381,6 +381,89 @@ t("legacy records unchanged by a taxonomy build", !mig.changed.length, mig.chang
   t("04A-C: the release graph is unchanged by companions and holds none", JSON.stringify(relC) === JSON.stringify(relNow) && !/cmp-/.test(Xc.run().files["graph/edges.json"]), "release changed: " + JSON.stringify(relC));
 }
 
+// ---------- 17. Prompt 04A work package D: declarative rules and three-valued reasoning ----------
+{
+  const RL = require("./rules.js"), rr = RL.run(), L0 = rr.L0, reg = L0.reg, ctx = rr.ctx, D = rr.report.derivations;
+  const { T: TT, F: FF, U: UU, X: XX, N: NN, RESULT: RS } = RL;
+  const v = (value, o = {}) => ({ value, ...o }), unk = { state: "unknown" }, na = { state: "not applicable" }, con = { state: "contested", values: [{ value: true }, { value: false }] };
+  const ev = (c, facts) => RL.evalCond(c, facts, reg, ctx, []);
+  const A = { fact: "coolingPowered", is: true }, B = { fact: "powerReliableInHeat", is: false };
+  const fx = (a, b) => ({ coolingPowered: a, powerReliableInHeat: b });
+  const rule = id => L0.rules.find(r => r.id === id);
+  const res = (id, facts, types) => RL.evaluate(rule(id), { inputTypes: types || rule(id).inputTypes, facts }, reg, ctx).result;
+  const bad = (r) => RL.checkRule(r, reg).errs.length > 0;
+  const base = JSON.parse(JSON.stringify(rule("R-01")));
+  const mut = f => { const r = JSON.parse(JSON.stringify(base)); f(r); return r; };
+  t("04A-D: the rule tool reports no error and reads twenty rules", !rr.errors.length && L0.rules.length === 20, rr.errors.join("; "));
+  t("04A-D: committed derivations match a fresh run", fs.readFileSync(RL.OUT, "utf8") === rr.files[RL.OUT], "run node tools/taxonomy/rules.js");
+  t("04A-D: every rule has id, version, purpose, input types, condition, exceptions, output, scope, references, limitations and review state", L0.rules.every(r => !L.check("rule", r).length), "a rule is incomplete");
+  t("04A-D: every rule is a draft", L0.rules.every(r => r.review === "draft" && !r.reviewRef), "a rule claims review");
+  t("04A-D: every statement a rule cites exists", L0.rules.every(r => r.refs.every(x => x.kind !== "statement" || ctx.S.has(x.id))), "a rule cites a missing statement");
+  // three-valued logic
+  t("04A-D: NOT UNKNOWN is UNKNOWN", ev({ not: A }, fx(unk, v(false))) === UU, "NOT UNKNOWN");
+  t("04A-D: NOT CONTESTED stays CONTESTED and NOT NA stays NA", ev({ not: A }, fx(con, v(false))) === XX && ev({ not: A }, fx(na, v(false))) === NN, "NOT of a special state");
+  t("04A-D: NOT TRUE is FALSE", ev({ not: A }, fx(v(true), v(false))) === FF, "NOT TRUE");
+  t("04A-D: ALL is FALSE on any confirmed false, even beside unknown", ev({ all: [A, B] }, fx(unk, v(true))) === FF, "ALL with a false");
+  t("04A-D: ALL is UNKNOWN when nothing is false and something is unknown", ev({ all: [A, B] }, fx(v(true), unk)) === UU, "ALL unknown");
+  t("04A-D: ALL is CONTESTED before UNKNOWN", ev({ all: [A, B] }, fx(con, unk)) === XX, "ALL contested");
+  t("04A-D: ALL of two trues is TRUE", ev({ all: [A, B] }, fx(v(true), v(false))) === TT, "ALL true");
+  t("04A-D: ANY is TRUE on any confirmed true, even beside unknown", ev({ any: [A, B] }, fx(unk, v(false))) === TT, "ANY with a true");
+  t("04A-D: ANY is UNKNOWN when nothing is true and something is unknown", ev({ any: [A, B] }, fx(v(false), unk)) === UU, "ANY unknown");
+  t("04A-D: ANY of two falses is FALSE", ev({ any: [A, B] }, fx(v(false), v(true))) === FF, "ANY false");
+  t("04A-D: ANY of two not-applicables is NA, and NA beside false is FALSE", ev({ any: [A, B] }, fx(na, na)) === NN && ev({ any: [A, B] }, fx(na, v(true))) === FF, "ANY NA");
+  t("04A-D: contested and not applicable are distinct from unknown", res("R-01", fx(con, v(false))) === RS.con && res("R-01", fx(na, v(false))) === RS.na && res("R-01", fx(unk, v(false))) === RS.unk, "states merged");
+  // validation
+  t("04A-D: an empty ALL group is refused", bad(mut(r => r.condition = { all: [] })), "empty all accepted");
+  t("04A-D: an empty ANY group is refused", bad(mut(r => r.condition = { any: [] })), "empty any accepted");
+  t("04A-D: an unknown fact is refused", bad(mut(r => r.condition = { fact: "somethingElse", is: true })), "unknown fact accepted");
+  t("04A-D: a property path is refused", bad(mut(r => r.condition = { fact: "constructor.name", is: true })) && bad(mut(r => r.condition = { fact: "__proto__", is: true })), "path accepted");
+  t("04A-D: an unknown operator or key is refused", bad(mut(r => r.condition = { fact: "warningLeadHours", cmp: "!=", value: 1 })) && bad(mut(r => r.condition = { eval: "1" })), "operator accepted");
+  t("04A-D: a threshold in another unit is refused", bad(mut(r => r.condition = { fact: "warningLeadHours", cmp: "<", value: 2, unit: "days" })), "unit mismatch accepted");
+  t("04A-D: a non-finite threshold is refused", bad(mut(r => r.condition = { fact: "warningLeadHours", cmp: "<", value: Infinity })), "Infinity accepted");
+  t("04A-D: a comparison between facts of different kinds is refused", bad(mut(r => r.condition = { fact: "warningLeadHours", cmp: "<", other: "coolingPowered" })), "cross-type comparison accepted");
+  t("04A-D: nesting beyond the limit is refused", bad(mut(r => { let c = A; for (let i = 0; i < RL.MAX_DEPTH + 1; i++) c = { not: c }; r.condition = c; })), "deep nesting accepted");
+  t("04A-D: an output template with anything but {fact:name} is refused", bad(mut(r => r.output = "Power ${process.exit()}")) && bad(mut(r => r.output = "{fact:warningLeadHours}")), "template accepted");
+  t("04A-D: an approved rule without a decision reference is refused", bad(mut(r => r.review = "approved")), "approval without reference accepted");
+  t("04A-D: a fact value in the wrong unit is refused when read", (() => { try { RL.readFact("warningLeadHours", { warningLeadHours: { value: 2, unit: "days" } }, reg, ctx); return false; } catch (e) { return /unit/.test(e.message); } })(), "unit not checked");
+  t("04A-D: a non-finite fact value is refused when read", (() => { try { RL.readFact("warningLeadHours", { warningLeadHours: { value: NaN, unit: "hours" } }, reg, ctx); return false; } catch (e) { return /finite/.test(e.message); } })(), "NaN accepted");
+  t("04A-D: a boolean fact with a string value is refused", (() => { try { RL.readFact("coolingPowered", { coolingPowered: { value: "yes" } }, reg, ctx); return false; } catch (e) { return true; } })(), "string accepted for bool");
+  // boundaries
+  const lt = (a, b) => res("R-07", { warningLeadHours: v(a, { unit: "hours" }), deliveryHours: v(b, { unit: "hours" }) });
+  t("04A-D: lead time equal to delivery is not shorter (strict)", lt(24, 24) === RS.no, lt(24, 24));
+  t("04A-D: lead time one hour short is raised", lt(23, 24) === RS.yes, lt(23, 24));
+  t("04A-D: lead time one hour more is not raised", lt(25, 24) === RS.no, lt(25, 24));
+  t("04A-D: '<=' holds at equality", ev({ fact: "warningLeadHours", cmp: "<=", value: 24 }, { warningLeadHours: v(24, { unit: "hours" }) }) === TT && ev({ fact: "warningLeadHours", cmp: ">=", value: 24 }, { warningLeadHours: v(24, { unit: "hours" }) }) === TT, "non-strict boundary");
+  // results and exceptions
+  t("04A-D: an exception that holds excepts the rule", res("R-01", { ...fx(v(true), v(false)), backupPower: v(true) }) === RS.ex, "exception ignored");
+  t("04A-D: an unknown exception prevents an unqualified finding", res("R-01", { ...fx(v(true), v(false)), backupPower: unk }) === RS.q, "unknown exception gave a plain finding");
+  t("04A-D: a contested exception never excepts", res("R-08", { coverInPlace: v(true), payoutRecorded: v(false), triggerCrossed: con }) === RS.q, "contested exception excepted");
+  t("04A-D: a material conflict blocks a favourable conclusion", res("R-05", { assetNeedsMaintenance: v(true), maintenanceResponsibleNamed: con }) === RS.con, "conflict gave not raised");
+  t("04A-D: missing evidence never yields a favourable result", L0.rules.every(r => { const f = {}; for (const k of L0.used[r.id]) f[k] = unk; return !RL.FAVOURABLE.has(RL.evaluate(r, { inputTypes: r.inputTypes, facts: f }, reg, ctx).result); }), "an all-unknown input gave a favourable result");
+  t("04A-D: a rule outside the scenario's input types is outside scope", res("R-01", fx(v(true), v(false)), ["insurance"]) === RS.out, "scope ignored");
+  t("04A-D: a fact resting on a withheld statement is read as unknown", RL.readFact("triggerCrossed", { triggerCrossed: { value: false, claims: ["ev4a-v01"] } }, reg, ctx).state === UU, "withheld statement used");
+  t("04A-D: no rule reads another rule's result (no chaining)", L0.rules.every(r => !/"rule"|R-\d\d/.test(JSON.stringify([r.condition, r.exceptions]))), "a rule reads a rule");
+  // the twenty rules, each on a raising input
+  const raise = { "R-02": { coolingNeedsWater: v(true), waterReliableInHeat: v(false) }, "R-03": { respiteRequiresLeavingWork: v(true), incomeProtectedDuringRespite: v(false) }, "R-04": { setting: v("school"), evidenceDuringOccupiedHours: v(false) }, "R-06": { warningIssued: v(true), authorityToActNamed: v(false) }, "R-09": { payoutRecorded: v(true), recoveryEvidence: v(false) }, "R-10": { commitmentRecorded: v(true), expenditureRecorded: v(false) }, "R-11": { announced: v(true), implementationObserved: v(false) }, "R-12": { claimsObservedHealthEffect: v(true), strongestEvidenceKind: v("simulation") }, "R-13": { sourceClimate: v("hot-dry"), targetClimate: v("hot-humid"), humidEvidenceCited: v(false) }, "R-14": { householdBearsCost: v(true), householdCostsResolved: v(false) }, "R-15": { reliesOnHouseholdCare: v(true), careBurdenAssessed: v(false) }, "R-16": { projectKind: v("mitigation"), heatExposureAssessed: v(false) }, "R-17": { projectKind: v("adaptation"), climateRationaleDocumented: v(false) }, "R-18": { mappedToIcft: v(true), technicalScreeningCriteriaPublished: v(false) }, "R-19": { coolingPowered: v(true), peakDemandAssessed: v(false) }, "R-20": { economicValueClaimed: v(true), repaymentSourceIdentified: v(false) } };
+  for (const [id, f] of Object.entries(raise)) if (typeof Object.values(f)[1].value === "boolean") t(`04A-D: ${id} ${rule(id).title.toLowerCase()} is raised on its facts and not raised when the second fact is true`, res(id, f) === RS.yes && res(id, Object.fromEntries(Object.entries(f).map(([k, x], i) => [k, i === 1 && typeof x.value === "boolean" ? v(!x.value) : x]))) !== RS.yes, res(id, f));
+  t("04A-D: R-12 raised on simulation alone, not on an association", res("R-12", raise["R-12"]) === RS.yes && res("R-12", { claimsObservedHealthEffect: v(true), strongestEvidenceKind: v("association") }) === RS.no, "association blocked");
+  t("04A-D: R-13 raised dry to humid, excepted with humid evidence, not raised humid to dry", res("R-13", raise["R-13"]) === RS.yes && res("R-13", { ...raise["R-13"], humidEvidenceCited: v(true) }) === RS.ex && res("R-13", { sourceClimate: v("hot-humid"), targetClimate: v("hot-dry"), humidEvidenceCited: na }) === RS.no, "direction ignored");
+  t("04A-D: R-18 never states a tier", !/\bTier\s*[12]\b/.test(rule("R-18").output.replace("no tier", "")), "a tier is stated");
+  // scenarios
+  const pairs = [...new Set(D.map(d => d.scenario))];
+  t("04A-D: five scenarios, each with a complete and an incomplete variant", pairs.length === 5 && pairs.every(s => ["complete", "incomplete"].every(vn => D.some(d => d.scenario === s && d.variant === vn))), pairs.join(","));
+  t("04A-D: every complete variant has no missing fact and no conflict", D.filter(d => d.variant === "complete").every(d => !d.missingFacts.length && !d.conflicts.length), "a complete variant is incomplete");
+  t("04A-D: every incomplete variant names what is missing or contested and what could change it", D.filter(d => d.variant === "incomplete").every(d => (d.missingFacts.length + d.conflicts.length) > 0 && d.whatCouldChange.length === d.missingFacts.length + d.conflicts.length), "an incomplete variant hides its gaps");
+  t("04A-D: every derivation carries inputs, claims with versions, sources, checks, rules, assumptions, exceptions, missing facts, conflicts, finding, limits, what could change it and an explanation", D.every(d => ["inputs", "claims", "sources", "checks", "rules", "assumptions", "exceptions", "missingFacts", "conflicts", "finding", "limits", "whatCouldChange", "explanation", "hash"].every(k => k in d) && d.claims.every(c => c.version && /^[0-9a-f]{64}$/.test(c.contentHash))), "a derivation lacks a field");
+  t("04A-D: a derivation's hash covers the record and leaves run details out", D.every(d => { const c = JSON.parse(JSON.stringify(d)); delete c.hash; return L.sha(JSON.stringify(L.stable(c))) === d.hash; }) && !D.some(d => "_run" in d || "asOf" in d), "hash mismatch or run details inside");
+  t("04A-D: two runs give the same bytes", RL.run().files[RL.OUT] === rr.files[RL.OUT], "not deterministic");
+  t("04A-D: a changed claim hash changes the derivation hash", (() => { const s = JSON.parse(L.readJSON(RL.SCEN) && JSON.stringify(L.readJSON(RL.SCEN))); const sc = s.scenarios[0], vv = sc.variants[0]; const a = RL.derive(sc, vv, L0, ctx).hash; vv.facts.coolingPowered = v(false, { source: "synthetic scenario" }); return a !== RL.derive(sc, vv, L0, ctx).hash; })(), "hash ignores input");
+  t("04A-D: the insurance scenario keeps coverage apart from payout (excepted when the trigger was not crossed)", D.find(d => d.scenario === "informal-insurance" && d.variant === "complete").finding.excepted.includes("R-08"), "R-08 not excepted");
+  t("04A-D: a withheld statement turns the trigger fact unknown in the incomplete insurance variant", (d => d.checks.claimsWithheld.includes("ev4a-v01") && d.finding.qualified.includes("R-08"))(D.find(d => d.scenario === "informal-insurance" && d.variant === "incomplete")), "withheld claim used");
+  t("04A-D: no derivation states a verdict word", !/\b(approved|certified|compliant|eligible|guaranteed|verified)\b/i.test(JSON.stringify(D.map(d => [d.explanation, d.rules.map(r => r.text)]))), "a verdict word appears");
+  const qh = f => L.sha(fs.readFileSync(path.join(L.ROOT, f), "utf8"));
+  t("04A-D: the original 100 development and 24 India questions are unchanged (hashes as at Gate 04)", qh("research/2026-12/heat-taxonomy/eval/kit/acceptance-tests/competency-questions.json") === "938725861a5180026add9264987d0de416b73b1719098123b52aacc4955f7690" && qh("research/2026-12/india-cft/competency-questions-india.json") === "08de3cf089775b282c2acc009b19a6f36d367ebd908819a7a271cffb4853c82b", "a frozen question set changed");
+}
+
 console.log(`taxonomy tests: ${pass} passed, ${fails.length} failed`);
 if (fails.length) { console.log(fails.map(f => "  FAIL " + f).join("\n")); process.exit(1); }
 module.exports = {};

@@ -1,0 +1,827 @@
+{
+ "_meta": {
+  "what": "Five synthetic paired scenarios for Prompt 04A. Invented for testing the rules; not evidence about any real place, programme or person. Each has a complete and an incomplete variant.",
+  "version": "0.1.0",
+  "synthetic": true
+ },
+ "scenarios": [
+  {
+   "id": "akola-markets",
+   "label": "Shade and misting fans in a synthetic Akola market",
+   "inputTypes": [
+    "intervention"
+   ],
+   "assumptions": [
+    "The market, its vendors and its fans are invented for the exercise.",
+    "Akola's hot season is read as hot-dry; the shade evidence comes from a hot-humid trial."
+   ],
+   "variants": [
+    {
+     "id": "complete",
+     "facts": {
+      "coolingPowered": {
+       "value": true,
+       "source": "synthetic scenario"
+      },
+      "powerReliableInHeat": {
+       "value": false,
+       "source": "synthetic scenario"
+      },
+      "backupPower": {
+       "value": false,
+       "source": "synthetic scenario"
+      },
+      "coolingNeedsWater": {
+       "value": true,
+       "source": "synthetic scenario"
+      },
+      "waterReliableInHeat": {
+       "value": true,
+       "source": "synthetic scenario"
+      },
+      "respiteRequiresLeavingWork": {
+       "value": false,
+       "source": "synthetic scenario"
+      },
+      "incomeProtectedDuringRespite": {
+       "state": "not applicable",
+       "why": "vendors stay at their stalls"
+      },
+      "setting": {
+       "value": "market",
+       "source": "synthetic scenario"
+      },
+      "evidenceDuringOccupiedHours": {
+       "value": true,
+       "source": "synthetic scenario"
+      },
+      "assetNeedsMaintenance": {
+       "value": true,
+       "source": "synthetic scenario"
+      },
+      "maintenanceResponsibleNamed": {
+       "value": true,
+       "source": "synthetic scenario"
+      },
+      "announced": {
+       "value": true,
+       "source": "synthetic scenario"
+      },
+      "implementationObserved": {
+       "value": true,
+       "source": "synthetic scenario"
+      },
+      "claimsObservedHealthEffect": {
+       "value": false,
+       "source": "synthetic scenario"
+      },
+      "strongestEvidenceKind": {
+       "value": "simulation",
+       "source": "synthetic scenario",
+       "claims": [
+        "ev4a-m03"
+       ]
+      },
+      "sourceClimate": {
+       "value": "hot-humid",
+       "source": "synthetic scenario",
+       "claims": [
+        "ev4a-m01"
+       ]
+      },
+      "targetClimate": {
+       "value": "hot-dry",
+       "source": "synthetic scenario"
+      },
+      "humidEvidenceCited": {
+       "state": "not applicable",
+       "why": "the transfer is humid to dry"
+      },
+      "householdBearsCost": {
+       "value": true,
+       "source": "synthetic scenario"
+      },
+      "householdCostsResolved": {
+       "value": false,
+       "source": "synthetic scenario"
+      },
+      "reliesOnHouseholdCare": {
+       "value": false,
+       "source": "synthetic scenario"
+      },
+      "careBurdenAssessed": {
+       "state": "not applicable",
+       "why": "no care at home relied on"
+      },
+      "peakDemandAssessed": {
+       "value": false,
+       "source": "synthetic scenario"
+      }
+     }
+    },
+    {
+     "id": "incomplete",
+     "facts": {
+      "coolingPowered": {
+       "value": true,
+       "source": "synthetic scenario"
+      },
+      "powerReliableInHeat": {
+       "state": "unknown"
+      },
+      "backupPower": {
+       "value": false,
+       "source": "synthetic scenario"
+      },
+      "coolingNeedsWater": {
+       "value": true,
+       "source": "synthetic scenario"
+      },
+      "waterReliableInHeat": {
+       "state": "contested",
+       "values": [
+        {
+         "value": true,
+         "source": "synthetic account A"
+        },
+        {
+         "value": false,
+         "source": "synthetic account B"
+        }
+       ]
+      },
+      "respiteRequiresLeavingWork": {
+       "value": false,
+       "source": "synthetic scenario"
+      },
+      "incomeProtectedDuringRespite": {
+       "state": "not applicable",
+       "why": "vendors stay at their stalls"
+      },
+      "setting": {
+       "value": "market",
+       "source": "synthetic scenario"
+      },
+      "evidenceDuringOccupiedHours": {
+       "value": true,
+       "source": "synthetic scenario"
+      },
+      "assetNeedsMaintenance": {
+       "value": true,
+       "source": "synthetic scenario"
+      },
+      "maintenanceResponsibleNamed": {
+       "state": "unknown"
+      },
+      "announced": {
+       "value": true,
+       "source": "synthetic scenario"
+      },
+      "implementationObserved": {
+       "value": true,
+       "source": "synthetic scenario"
+      },
+      "claimsObservedHealthEffect": {
+       "value": false,
+       "source": "synthetic scenario"
+      },
+      "strongestEvidenceKind": {
+       "value": "simulation",
+       "source": "synthetic scenario",
+       "claims": [
+        "ev4a-m03"
+       ]
+      },
+      "sourceClimate": {
+       "value": "hot-humid",
+       "source": "synthetic scenario",
+       "claims": [
+        "ev4a-m01"
+       ]
+      },
+      "targetClimate": {
+       "value": "hot-dry",
+       "source": "synthetic scenario"
+      },
+      "humidEvidenceCited": {
+       "state": "not applicable",
+       "why": "the transfer is humid to dry"
+      },
+      "householdBearsCost": {
+       "value": true,
+       "source": "synthetic scenario"
+      },
+      "householdCostsResolved": {
+       "value": false,
+       "source": "synthetic scenario"
+      },
+      "reliesOnHouseholdCare": {
+       "value": false,
+       "source": "synthetic scenario"
+      },
+      "careBurdenAssessed": {
+       "state": "not applicable",
+       "why": "no care at home relied on"
+      },
+      "peakDemandAssessed": {
+       "value": false,
+       "source": "synthetic scenario"
+      }
+     },
+     "assumptions": [
+      "The market, its vendors and its fans are invented for the exercise.",
+      "Akola's hot season is read as hot-dry; the shade evidence comes from a hot-humid trial."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "government-schools",
+   "label": "Cool roofs on synthetic government schools",
+   "inputTypes": [
+    "intervention"
+   ],
+   "assumptions": [
+    "The schools and their roofs are invented.",
+    "Occupied hours are read from the evidence's own description."
+   ],
+   "variants": [
+    {
+     "id": "complete",
+     "facts": {
+      "coolingPowered": {
+       "value": false,
+       "source": "synthetic scenario"
+      },
+      "coolingNeedsWater": {
+       "value": false,
+       "source": "synthetic scenario"
+      },
+      "respiteRequiresLeavingWork": {
+       "value": false,
+       "source": "synthetic scenario"
+      },
+      "incomeProtectedDuringRespite": {
+       "state": "not applicable",
+       "why": "children do not leave paid work"
+      },
+      "setting": {
+       "value": "school",
+       "source": "synthetic scenario"
+      },
+      "evidenceDuringOccupiedHours": {
+       "value": false,
+       "source": "synthetic scenario",
+       "claims": [
+        "ev4a-s01"
+       ]
+      },
+      "assetNeedsMaintenance": {
+       "value": true,
+       "source": "synthetic scenario"
+      },
+      "maintenanceResponsibleNamed": {
+       "value": true,
+       "source": "synthetic scenario"
+      },
+      "announced": {
+       "value": true,
+       "source": "synthetic scenario"
+      },
+      "implementationObserved": {
+       "value": true,
+       "source": "synthetic scenario"
+      },
+      "claimsObservedHealthEffect": {
+       "value": false,
+       "source": "synthetic scenario"
+      },
+      "strongestEvidenceKind": {
+       "value": "implementation record",
+       "source": "synthetic scenario"
+      },
+      "sourceClimate": {
+       "value": "hot-humid",
+       "source": "synthetic scenario"
+      },
+      "targetClimate": {
+       "value": "hot-humid",
+       "source": "synthetic scenario"
+      },
+      "humidEvidenceCited": {
+       "value": true,
+       "source": "synthetic scenario"
+      },
+      "householdBearsCost": {
+       "value": false,
+       "source": "synthetic scenario"
+      },
+      "householdCostsResolved": {
+       "state": "not applicable",
+       "why": "no household cost"
+      },
+      "reliesOnHouseholdCare": {
+       "value": false,
+       "source": "synthetic scenario"
+      },
+      "careBurdenAssessed": {
+       "state": "not applicable",
+       "why": "no care at home relied on"
+      },
+      "powerReliableInHeat": {
+       "state": "not applicable",
+       "why": "nothing powered"
+      },
+      "waterReliableInHeat": {
+       "state": "not applicable",
+       "why": "no water used"
+      },
+      "peakDemandAssessed": {
+       "state": "not applicable",
+       "why": "nothing powered"
+      },
+      "backupPower": {
+       "state": "not applicable",
+       "why": "nothing powered"
+      }
+     }
+    },
+    {
+     "id": "incomplete",
+     "facts": {
+      "coolingPowered": {
+       "value": false,
+       "source": "synthetic scenario"
+      },
+      "coolingNeedsWater": {
+       "value": false,
+       "source": "synthetic scenario"
+      },
+      "respiteRequiresLeavingWork": {
+       "value": false,
+       "source": "synthetic scenario"
+      },
+      "incomeProtectedDuringRespite": {
+       "state": "not applicable",
+       "why": "children do not leave paid work"
+      },
+      "setting": {
+       "value": "school",
+       "source": "synthetic scenario"
+      },
+      "evidenceDuringOccupiedHours": {
+       "state": "unknown"
+      },
+      "assetNeedsMaintenance": {
+       "value": true,
+       "source": "synthetic scenario"
+      },
+      "maintenanceResponsibleNamed": {
+       "state": "contested",
+       "values": [
+        {
+         "value": true,
+         "source": "synthetic account A"
+        },
+        {
+         "value": false,
+         "source": "synthetic account B"
+        }
+       ]
+      },
+      "announced": {
+       "value": true,
+       "source": "synthetic scenario"
+      },
+      "implementationObserved": {
+       "value": true,
+       "source": "synthetic scenario"
+      },
+      "claimsObservedHealthEffect": {
+       "value": false,
+       "source": "synthetic scenario"
+      },
+      "strongestEvidenceKind": {
+       "value": "implementation record",
+       "source": "synthetic scenario"
+      },
+      "sourceClimate": {
+       "value": "hot-humid",
+       "source": "synthetic scenario"
+      },
+      "targetClimate": {
+       "value": "hot-humid",
+       "source": "synthetic scenario"
+      },
+      "humidEvidenceCited": {
+       "value": true,
+       "source": "synthetic scenario"
+      },
+      "householdBearsCost": {
+       "value": false,
+       "source": "synthetic scenario"
+      },
+      "householdCostsResolved": {
+       "state": "not applicable",
+       "why": "no household cost"
+      },
+      "reliesOnHouseholdCare": {
+       "value": false,
+       "source": "synthetic scenario"
+      },
+      "careBurdenAssessed": {
+       "state": "not applicable",
+       "why": "no care at home relied on"
+      },
+      "powerReliableInHeat": {
+       "state": "not applicable",
+       "why": "nothing powered"
+      },
+      "waterReliableInHeat": {
+       "state": "not applicable",
+       "why": "no water used"
+      },
+      "peakDemandAssessed": {
+       "state": "not applicable",
+       "why": "nothing powered"
+      },
+      "backupPower": {
+       "state": "not applicable",
+       "why": "nothing powered"
+      }
+     },
+     "assumptions": [
+      "The schools and their roofs are invented.",
+      "Occupied hours are read from the evidence's own description."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bangladesh-warning",
+   "label": "A synthetic heat warning with cash for slum households in Bangladesh",
+   "inputTypes": [
+    "warning"
+   ],
+   "assumptions": [
+    "The lead and delivery times are invented for the exercise.",
+    "Cash is read as protecting the income of a day off work."
+   ],
+   "variants": [
+    {
+     "id": "complete",
+     "facts": {
+      "warningIssued": {
+       "value": true,
+       "source": "synthetic scenario",
+       "claims": [
+        "ev4a-b01"
+       ]
+      },
+      "authorityToActNamed": {
+       "value": true,
+       "source": "synthetic scenario",
+       "claims": [
+        "ev4a-b01"
+       ]
+      },
+      "warningLeadHours": {
+       "value": 48,
+       "source": "synthetic scenario",
+       "unit": "hours"
+      },
+      "deliveryHours": {
+       "value": 24,
+       "source": "synthetic scenario",
+       "unit": "hours"
+      },
+      "respiteRequiresLeavingWork": {
+       "value": true,
+       "source": "synthetic scenario"
+      },
+      "incomeProtectedDuringRespite": {
+       "value": true,
+       "source": "synthetic scenario"
+      },
+      "reliesOnHouseholdCare": {
+       "value": true,
+       "source": "synthetic scenario"
+      },
+      "careBurdenAssessed": {
+       "value": false,
+       "source": "synthetic scenario"
+      }
+     }
+    },
+    {
+     "id": "incomplete",
+     "facts": {
+      "warningIssued": {
+       "value": true,
+       "source": "synthetic scenario",
+       "claims": [
+        "ev4a-b01"
+       ]
+      },
+      "authorityToActNamed": {
+       "state": "contested",
+       "values": [
+        {
+         "value": true,
+         "source": "synthetic account A"
+        },
+        {
+         "value": false,
+         "source": "synthetic account B"
+        }
+       ]
+      },
+      "warningLeadHours": {
+       "value": 48,
+       "source": "synthetic scenario",
+       "unit": "hours"
+      },
+      "deliveryHours": {
+       "state": "unknown"
+      },
+      "respiteRequiresLeavingWork": {
+       "value": true,
+       "source": "synthetic scenario"
+      },
+      "incomeProtectedDuringRespite": {
+       "value": true,
+       "source": "synthetic scenario"
+      },
+      "reliesOnHouseholdCare": {
+       "value": true,
+       "source": "synthetic scenario"
+      },
+      "careBurdenAssessed": {
+       "value": false,
+       "source": "synthetic scenario"
+      }
+     },
+     "assumptions": [
+      "The lead and delivery times are invented for the exercise.",
+      "Cash is read as protecting the income of a day off work."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "informal-insurance",
+   "label": "Synthetic heat insurance for women informal workers",
+   "inputTypes": [
+    "insurance"
+   ],
+   "assumptions": [
+    "The scheme and its members are invented.",
+    "In the incomplete variant the trigger fact rests on a statement that is withheld until its material qualifier is approved."
+   ],
+   "variants": [
+    {
+     "id": "complete",
+     "facts": {
+      "coverInPlace": {
+       "value": true,
+       "source": "synthetic scenario"
+      },
+      "payoutRecorded": {
+       "value": false,
+       "source": "synthetic scenario"
+      },
+      "triggerCrossed": {
+       "value": false,
+       "source": "synthetic scenario"
+      },
+      "recoveryEvidence": {
+       "state": "not applicable",
+       "why": "no payout to recover from"
+      },
+      "householdBearsCost": {
+       "value": true,
+       "source": "synthetic scenario"
+      },
+      "householdCostsResolved": {
+       "value": true,
+       "source": "synthetic scenario"
+      }
+     }
+    },
+    {
+     "id": "incomplete",
+     "facts": {
+      "coverInPlace": {
+       "value": true,
+       "source": "synthetic scenario"
+      },
+      "payoutRecorded": {
+       "value": false,
+       "source": "synthetic scenario"
+      },
+      "triggerCrossed": {
+       "value": false,
+       "source": "synthetic scenario",
+       "claims": [
+        "ev4a-v01"
+       ]
+      },
+      "recoveryEvidence": {
+       "state": "not applicable",
+       "why": "no payout to recover from"
+      },
+      "householdBearsCost": {
+       "value": true,
+       "source": "synthetic scenario"
+      },
+      "householdCostsResolved": {
+       "state": "unknown"
+      }
+     },
+     "assumptions": [
+      "The scheme and its members are invented.",
+      "In the incomplete variant the trigger fact rests on a statement that is withheld until its material qualifier is approved."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "women-ev-drivers",
+   "label": "Synthetic loans for women electric-vehicle drivers in India",
+   "inputTypes": [
+    "finance",
+    "mapping"
+   ],
+   "assumptions": [
+    "The drivers, lender and loans are invented.",
+    "Fare income is read as the repayment source; no figure is given."
+   ],
+   "variants": [
+    {
+     "id": "complete",
+     "facts": {
+      "projectKind": {
+       "value": "both",
+       "source": "synthetic scenario"
+      },
+      "heatExposureAssessed": {
+       "value": false,
+       "source": "synthetic scenario"
+      },
+      "climateRationaleDocumented": {
+       "value": true,
+       "source": "synthetic scenario"
+      },
+      "mappedToIcft": {
+       "value": true,
+       "source": "synthetic scenario"
+      },
+      "technicalScreeningCriteriaPublished": {
+       "value": false,
+       "source": "synthetic scenario",
+       "claims": [
+        "ev4a-i04"
+       ]
+      },
+      "economicValueClaimed": {
+       "value": true,
+       "source": "synthetic scenario"
+      },
+      "repaymentSourceIdentified": {
+       "value": true,
+       "source": "synthetic scenario"
+      },
+      "coolingPowered": {
+       "value": true,
+       "source": "synthetic scenario"
+      },
+      "peakDemandAssessed": {
+       "value": false,
+       "source": "synthetic scenario"
+      },
+      "commitmentRecorded": {
+       "value": true,
+       "source": "synthetic scenario"
+      },
+      "expenditureRecorded": {
+       "value": false,
+       "source": "synthetic scenario"
+      },
+      "announced": {
+       "value": true,
+       "source": "synthetic scenario"
+      },
+      "implementationObserved": {
+       "value": false,
+       "source": "synthetic scenario"
+      },
+      "assetNeedsMaintenance": {
+       "value": true,
+       "source": "synthetic scenario"
+      },
+      "maintenanceResponsibleNamed": {
+       "value": true,
+       "source": "synthetic scenario"
+      },
+      "payoutRecorded": {
+       "state": "not applicable",
+       "why": "a loan, not insurance"
+      },
+      "recoveryEvidence": {
+       "state": "not applicable",
+       "why": "a loan, not insurance"
+      }
+     }
+    },
+    {
+     "id": "incomplete",
+     "facts": {
+      "projectKind": {
+       "value": "both",
+       "source": "synthetic scenario"
+      },
+      "heatExposureAssessed": {
+       "state": "contested",
+       "values": [
+        {
+         "value": false,
+         "source": "synthetic account A"
+        },
+        {
+         "value": true,
+         "source": "synthetic account B"
+        }
+       ]
+      },
+      "climateRationaleDocumented": {
+       "value": true,
+       "source": "synthetic scenario"
+      },
+      "mappedToIcft": {
+       "value": true,
+       "source": "synthetic scenario"
+      },
+      "technicalScreeningCriteriaPublished": {
+       "value": false,
+       "source": "synthetic scenario",
+       "claims": [
+        "ev4a-i04"
+       ]
+      },
+      "economicValueClaimed": {
+       "value": true,
+       "source": "synthetic scenario"
+      },
+      "repaymentSourceIdentified": {
+       "state": "unknown"
+      },
+      "coolingPowered": {
+       "value": true,
+       "source": "synthetic scenario"
+      },
+      "peakDemandAssessed": {
+       "value": false,
+       "source": "synthetic scenario"
+      },
+      "commitmentRecorded": {
+       "value": true,
+       "source": "synthetic scenario"
+      },
+      "expenditureRecorded": {
+       "value": false,
+       "source": "synthetic scenario"
+      },
+      "announced": {
+       "value": true,
+       "source": "synthetic scenario"
+      },
+      "implementationObserved": {
+       "value": false,
+       "source": "synthetic scenario"
+      },
+      "assetNeedsMaintenance": {
+       "value": true,
+       "source": "synthetic scenario"
+      },
+      "maintenanceResponsibleNamed": {
+       "value": true,
+       "source": "synthetic scenario"
+      },
+      "payoutRecorded": {
+       "state": "not applicable",
+       "why": "a loan, not insurance"
+      },
+      "recoveryEvidence": {
+       "state": "not applicable",
+       "why": "a loan, not insurance"
+      }
+     },
+     "assumptions": [
+      "The drivers, lender and loans are invented.",
+      "Fare income is read as the repayment source; no figure is given."
+     ]
+    }
+   ]
+  }
+ ]
+}

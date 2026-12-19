@@ -1,0 +1,25 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Prompt 04A reasoning rule (draft)",
+ "description": "The envelope of a declarative rule. Conditions are checked by tools/taxonomy/rules.js, which refuses anything outside the grammar.",
+ "type": "object",
+ "required": ["id", "version", "title", "purpose", "inputTypes", "condition", "exceptions", "output", "scope", "refs", "limitations", "review"],
+ "additionalProperties": false,
+ "properties": {
+  "id": { "type": "string", "pattern": "^R-[0-9]{2}$" },
+  "version": { "type": "string", "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$" },
+  "title": { "type": "string" },
+  "purpose": { "type": "string" },
+  "inputTypes": { "type": "array", "items": { "enum": ["intervention", "study", "warning", "insurance", "finance", "policy", "mapping"] } },
+  "condition": { "type": "object" },
+  "exceptions": { "type": "array", "items": { "type": "object" } },
+  "output": { "type": "string" },
+  "scope": { "type": "string" },
+  "refs": { "type": "array", "items": { "type": "object", "required": ["kind", "id"], "additionalProperties": false, "properties": { "kind": { "enum": ["statement", "source", "design"] }, "id": { "type": "string" }, "note": { "type": "string" } } } },
+  "limitations": { "type": "string" },
+  "review": { "enum": ["draft", "approved", "retired"] },
+  "reviewRef": { "type": "string", "pattern": "^D-[0-9]{4}$" }
+ },
+ "if": { "properties": { "review": { "const": "approved" } } },
+ "then": { "required": ["reviewRef"] }
+}

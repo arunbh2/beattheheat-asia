@@ -3707,6 +3707,11 @@
    "reason": "schemas and tone configuration"
   },
   {
+   "file": "data/schema/taxonomy/companion.schema.json",
+   "disposition": "excluded",
+   "reason": "schemas and tone configuration"
+  },
+  {
    "file": "data/schema/taxonomy/concept.schema.json",
    "disposition": "excluded",
    "reason": "schemas and tone configuration"
