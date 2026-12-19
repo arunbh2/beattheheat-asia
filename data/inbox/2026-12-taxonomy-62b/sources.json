@@ -1,68 +1,69 @@
 [
-  {
-    "type": "source",
-    "id": "tx62b-bd032-fr",
-    "title": "Bangladesh: Heatwave Early Action Protocol activation, final report (MDRBD032), delivery figures",
-    "publisher": "IFRC and Bangladesh Red Crescent Society",
-    "year": 2025,
-    "kind": "Activation final report",
-    "family": "report",
-    "url": "https://go-api.ifrc.org/api/DownloadFile/87646/MDRBD032eapafr",
-    "expect": [
-      "4,000 slum dwellers (18,000 people)",
-      "18,000 people",
-      "20,000 people",
-      "4,000 households",
-      "243 households",
-      "200 households",
-      "BDT 2,500",
-      "mobile money",
-      "post-distribution monitoring",
-      "people reached"
-    ],
-    "note": "Phase 6.2B (D-0061): the same final report as uhr-go-bd032-fr, staged again to read every place it states the people, households and transfers reached, so differing figures are kept side by side and none is chosen. Taxonomy evidence only.",
-    "archive": "https://web.archive.org/web/20261031152802/https://go-api.ifrc.org/api/downloadfile/87646/MDRBD032eapafr"
-  },
-  {
-    "type": "source",
-    "id": "tx62b-jareemit-mrt",
-    "title": "Shade structures and thermal comfort in a street market, Pathum Thani (outcome variable terms)",
-    "publisher": "MDPI Sustainability",
-    "year": 2022,
-    "kind": "Peer-reviewed study",
-    "family": "study",
-    "url": "https://www.mdpi.com/2071-1050/14/8/4653",
-    "expect": [
-      "mean radiant temperature",
-      "higher than that of the polycarbonate-roofing sheet",
-      "Tree02 had the lowest temperature reduction",
-      "ISO 7726",
-      "iButton",
-      "acceptable thermal comfort",
-      "4.6–8.5",
-      "globe temperature at 1.1 m in height were then used to calculate the mean radiant temperature",
-      "One iButton (DS1922L) was attached to the roof sheet materials"
-    ],
-    "note": "Phase 6.2B (D-0061): the same study as tx4a-jareemit-method, staged again for the words that name the outcome variable (mean radiant temperature), so a qualified finding names it. Taxonomy evidence only.",
-    "archive": "https://web.archive.org/web/2024/https://www.mdpi.com/2071-1050/14/8/4653"
-  },
-  {
-    "type": "source",
-    "id": "tx62b-bd032-eap",
-    "title": "Bangladesh: Heatwave Early Action Protocol (EAP2023BD05, MDRBD032), trigger conditions",
-    "publisher": "IFRC and Bangladesh Red Crescent Society",
-    "year": 2023,
-    "kind": "Early action protocol",
-    "family": "report",
-    "url": "https://go-api.ifrc.org/api/DownloadFile/85142/EAP2023BD05_MDRBD032",
-    "expect": [
-      "forecast temperature of at least 38°C (1 in 7-year return period)",
-      "the heat index is 38 or more for 2 consecutive days",
-      "When BMD and either ECMWF or GFS",
-      "The expected lead time is 5-7 days",
-      "in the range of 2-3 days",
-      "start the readiness actions"
-    ],
-    "note": "Phase 6.2B (D-0061): the same protocol as uhr-go-bd032-eap, staged again for the exact words of its two triggers, the forecast authorities and the lead times, so a qualifier names them as written. Taxonomy evidence only."
-  }
+ {
+  "type": "source",
+  "id": "tx62b-bd032-fr",
+  "title": "Bangladesh: Heatwave Early Action Protocol activation, final report (MDRBD032), delivery figures",
+  "publisher": "IFRC and Bangladesh Red Crescent Society",
+  "year": 2025,
+  "kind": "Activation final report",
+  "family": "report",
+  "url": "https://go-api.ifrc.org/api/DownloadFile/87646/MDRBD032eapafr",
+  "expect": [
+   "4,000 slum dwellers (18,000 people)",
+   "18,000 people",
+   "20,000 people",
+   "4,000 households",
+   "243 households",
+   "200 households",
+   "BDT 2,500",
+   "mobile money",
+   "post-distribution monitoring",
+   "people reached"
+  ],
+  "note": "Phase 6.2B (D-0061): the same final report as uhr-go-bd032-fr, staged again to read every place it states the people, households and transfers reached, so differing figures are kept side by side and none is chosen. Taxonomy evidence only.",
+  "archive": "https://web.archive.org/web/20261031152802/https://go-api.ifrc.org/api/downloadfile/87646/MDRBD032eapafr"
+ },
+ {
+  "type": "source",
+  "id": "tx62b-jareemit-mrt",
+  "title": "Shade structures and thermal comfort in a street market, Pathum Thani (outcome variable terms)",
+  "publisher": "MDPI Sustainability",
+  "year": 2022,
+  "kind": "Peer-reviewed study",
+  "family": "study",
+  "url": "https://www.mdpi.com/2071-1050/14/8/4653",
+  "expect": [
+   "mean radiant temperature",
+   "higher than that of the polycarbonate-roofing sheet",
+   "Tree02 had the lowest temperature reduction",
+   "ISO 7726",
+   "iButton",
+   "acceptable thermal comfort",
+   "4.6–8.5",
+   "globe temperature at 1.1 m in height were then used to calculate the mean radiant temperature",
+   "One iButton (DS1922L) was attached to the roof sheet materials"
+  ],
+  "note": "Phase 6.2B (D-0061): the same study as tx4a-jareemit-method, staged again for the words that name the outcome variable (mean radiant temperature), so a qualified finding names it. Taxonomy evidence only.",
+  "archive": "https://web.archive.org/web/2024/https://www.mdpi.com/2071-1050/14/8/4653"
+ },
+ {
+  "type": "source",
+  "id": "tx62b-bd032-eap",
+  "title": "Bangladesh: Heatwave Early Action Protocol (EAP2023BD05, MDRBD032), trigger conditions",
+  "publisher": "IFRC and Bangladesh Red Crescent Society",
+  "year": 2023,
+  "kind": "Early action protocol",
+  "family": "report",
+  "url": "https://go-api.ifrc.org/api/DownloadFile/85142/EAP2023BD05_MDRBD032",
+  "expect": [
+   "forecast temperature of at least 38°C (1 in 7-year return period)",
+   "the heat index is 38 or more for 2 consecutive days",
+   "When BMD and either ECMWF or GFS",
+   "The expected lead time is 5-7 days",
+   "in the range of 2-3 days",
+   "start the readiness actions"
+  ],
+  "note": "Phase 6.2B (D-0061): the same protocol as uhr-go-bd032-eap, staged again for the exact words of its two triggers, the forecast authorities and the lead times, so a qualifier names them as written. Taxonomy evidence only.",
+  "archive": "https://web.archive.org/web/20261217092625/https://go-api.ifrc.org/api/DownloadFile/85142/EAP2023BD05_MDRBD032"
+ }
 ]
