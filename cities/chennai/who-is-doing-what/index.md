@@ -271,5 +271,12 @@ The research matrix and the claims are published as files: [research matrix](htt
 
 Know of work that is missing, a stage that has moved, or a name that is wrong? Tell us through the corrections page, with a public source; it is checked before anything changes. [Corrections](https://beattheheat.asia/corrections/) · [Join Common Shade](https://beattheheat.asia/join/)
 
+## Where to go next
+
+- What would a visit to one of these schools check?[Prepare a field visit to a school](https://beattheheat.asia/plan/field-check/)
+- Which measures work together in a school?[See measures that work together, schools first](https://beattheheat.asia/solutions/together/)
+
+A planned expansion and work reported complete are separate records here; neither is a measure of indoor cooling during school hours, and no completion rate is drawn from them.
+
 ---
 Human edition: https://beattheheat.asia/cities/chennai/who-is-doing-what/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

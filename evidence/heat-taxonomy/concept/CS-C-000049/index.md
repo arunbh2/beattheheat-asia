@@ -7,7 +7,7 @@ licence: CC BY 4.0
 
 > Outdoor workers: People who work mainly outdoors.
 
-[Working edition 0.1.0-beta.1, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.2, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 People and circumstances
 
@@ -87,9 +87,18 @@ A more specific idea inside this term. Use it to move down.
 
 - [Street vendors](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000051/)
 
-## Records and findings
+## Where this term is used
 
-This edition links no records or findings to terms yet. None listed here means unknown, not none.
+No record in this edition is classified with this term yet. None listed here means not yet reviewed, not none.
+
+No finding links to this term in this edition.
+
+## Read it on Common Shade
+
+This definition rests on outside sources. Pages most terms in its facet were drawn from: further reading about the area, not about this term.
+
+- [The health and equity definitions](https://beattheheat.asia/heat-health-and-equity/)
+- [Who is at risk, and why](https://beattheheat.asia/who-is-at-risk/)
 
 ## India's Climate Finance Taxonomy
 
@@ -102,7 +111,7 @@ Details: names, sources, address and corrections
 **Where the term comes from**:
 - [DOST-PAGASA Launches iHeatMap: An Online Heat Index Monitoring Platform](https://pagasa.dost.gov.ph/press-release/174), PAGASA (Department of Science and Technology), Philippines (2025) at term: "outdoor workers, such as traffic enforcers and street sweepers, are provided heat breaks"
 
-**Version**: Term version , in working edition 0.1.0-beta.1.
+**Version**: Term version , in working edition 0.1.0-beta.2.
 
 **Permanent address**: , identifier CS-C-000049
 

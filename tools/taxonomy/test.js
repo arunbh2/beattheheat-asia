@@ -40,7 +40,8 @@ t("approved and candidate files are disjoint", !T.approved.some(a => T.candidate
 t("every approved concept is hash-bound to D-0013", T.approved.every(c => T.approvals.concepts[c.id]?.hash === L.contentHash(c) && c.reviewRef === "D-0013"), "approval hash or reviewRef mismatch");
 const pv = L.publicView(T), pvIds = new Set(pv.map(c => c.id));
 t("public view holds approved concepts only, with no link to a draft", pv.length === T.approved.length && pv.every(c => [...c.broader, ...c.related].every(o => pvIds.has(o))), "a draft leaked into the public view");
-t("no assignment, mapping or framework mapping is approved", [...T.assignments, ...T.mappings, ...T.assertions].every(x => x.status !== "approved") && T.fmaps.every(m => m.reviewerStatus !== "approved"), "an approval was filled in");
+// D-0057 (owner, 19 December 2026): only assignments bound to a recorded owner decision by tools/taxonomy/assign-61.js may be approved
+t("no assignment, mapping or framework mapping is approved except assignments bound to a recorded decision", T.assignments.every(x => x.status !== "approved" || (T.approvals?.records || {})[x.id] && !require("./assign-61.js").check(x, T, T.approvals, null)) && [...T.mappings, ...T.assertions].every(x => x.status !== "approved") && T.fmaps.every(m => m.reviewerStatus !== "approved"), "an approval was filled in");
 
 // 4. identity: URIs, slash convention, registry
 t("concept URIs sit under the verified origin and root", T.registry.ids.every(x => x.uri === `${L.ORIGIN}/evidence/heat-taxonomy/concept/${x.id}/` && x.uri.endsWith("/")), "uri pattern");
@@ -664,7 +665,7 @@ t("legacy records unchanged by a taxonomy build", !mig.changed.length, mig.chang
 {
   const S6 = require("./serialize-06.js"), G6 = require("./graph.js"), T6 = L.load(); T6.mappingsFlat = [];
   const real = S6.snapshot(T6), rf = S6.build(real), rc = S6.checks(real, rf, { T: L.load(), sopt: {} });
-  t("06-prep: the real snapshot holds the approved concepts only, with empty assignment and assertion tables", real.concepts.length === T6.approved.filter(c => c.status === "approved").length && !real.assignments.length && !real.assertions.length && !real.concepts.some(c => c.id === "CS-C-000236"), "snapshot");
+  t("06-prep: the real snapshot holds the approved concepts only, with bound assignments only and an empty assertion table", real.concepts.length === T6.approved.filter(c => c.status === "approved").length && real.assignments.every(a => (T6.approvals?.records || {})[a.id]) && !real.assertions.length && !real.concepts.some(c => c.id === "CS-C-000236"), "snapshot");
   t("06-prep: the withheld link CS-C-000093 to CS-C-000027 is in no table, either way round", !real.related.concat(real.hierarchy).some(x => JSON.stringify(x).includes("CS-C-000027")) && real.excluded.withheldLinks.some(x => /CS-C-000093.*CS-C-000027/.test(x)), "withheld");
   t("06-prep: every parity, orphan, hash, guard, text and determinism check passes on the real snapshot", rc.every(r => r.pass), rc.filter(r => !r.pass).map(r => r.name).join("; "));
   t("06-prep: no release date, no version and no published flag", real.scheme.releaseDate === null && real.scheme.version === null && !/published"\s*:\s*true/.test(rf["manifest.json"].toString()), "release fields");
@@ -675,7 +676,9 @@ t("legacy records unchanged by a taxonomy build", !mig.changed.length, mig.chang
   t("06-prep: on fiction every check passes, multilingual labels and formula-like text included", fc.every(r => r.pass), fc.filter(r => !r.pass).map(r => r.name + ": " + r.detail).join("; "));
   t("06-prep: a draft concept, a draft tag and a mapping to a study are left out", !fs6.concepts.some(c => c.id === "FX-C-000004") && !fs6.assignments.some(a => a.id === "FX-A-3") && fs6.excluded.mappingsToNonConcepts.includes("FX-M-2") && fs6.mappings.length === 1, "exclusions");
   t("06-prep: a statement resting on a source that could not be opened is held, and the join names it", fs6.excluded.assertionsSourceNotPassed.includes("FX-S-2") && (q => q.state === "answered" && q.rows.some(r => r.unavailable.some(u => u.id === "FX-S-2")))(S6.answer(fs6, fx.T, "FX-C-000003")), "unavailable");
-  t("06-prep: the join never answers none where nothing has been reviewed", S6.answer(real, T6, "CS-C-000112").state === "unknown", "unknown");
+  { const un = real.concepts.find(c => !real.assignments.some(a => a.concept === c.id)).id, st = S6.answer(real, T6, un).state;
+  t("06-prep: the join never answers none where nothing has been reviewed", real.assignments.length ? st === "no-reviewed-tags" : st === "unknown", st);
+  t("06-prep: a bound assignment answers the join with its record and quote", !real.assignments.length || S6.answer(real, T6, real.assignments[0].concept).state === "answered", "answered"); }
   const tam = Object.assign({}, ff); tam["scheme.ttl"] = Buffer.from(ff["scheme.ttl"].toString().replace("Fictional market", "Fictional bazaar"));
   t("06-prep: a changed file is caught as a stale hash", S6.checks(fs6, tam, { T: S6.fictionT().T, sopt: fx.opt }).some(r => /Manifest hashes/.test(r.name) && !r.pass), "tamper");
   t("06-prep: the formula guard round-trips and leaves numbers alone", ["=1+1", "+x", "@a", "-cmd", "\tx"].every(v => S6.uncell(S6.cellText(v)) === v && S6.cellText(v)[0] === "'") && S6.cellText("plain") === "plain", "guard");

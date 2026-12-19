@@ -33,6 +33,7 @@ const OUT = path.join(ROOT, DIR);
 const CORES = ["search-core.js", "experience/walk-core.js", "experience/explain-core.js", "experience/classify-core.js", "experience/finance-core.js", "experience/gaps-core.js", "experience/ui.js"];
 const STATE = process.env.PHASE6_STATE || path.join(ROOT, "..", "beattheheat-asia.phase6-state");
 const esc = s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const AS = require("./taxonomy/assign-61.js"), DW = require("./doorways.js");
 const V = () => (fs.readFileSync(path.join(ROOT, "index.html"), "utf8").match(/styles\.css\?v=(\d+)/) || [, "1"])[1];
 const sha = b => crypto.createHash("sha256").update(b).digest("hex");
 
@@ -70,7 +71,7 @@ function data(T, snap) {
     provisions: T.provisions.filter(p => p.framework === fw.id).map(p => ({ id: p.id, term: p.term, locator: `section ${p.section}, printed page ${p.printedPage}, PDF page ${p.pdfPage}`, topics: p.topics })),
     activities: T.activities.map(a => ({ id: a.id, system: a.system === "nic" ? "NIC-2025" : "ISIC Rev. 5", code: a.code, title: a.title, at: a.locator })),
     mappings: [], criteria: [] } : null;
-  return { concepts, ix, icft, srcBy };
+  return { concepts, ix, icft, srcBy, assignments: snap.assignments };
 }
 
 // ---------- the page pieces ----------
@@ -103,9 +104,13 @@ function landing(rel, n, e) {
 
 function explorer(D, rel) {
   const by = new Map(D.concepts.map(c => [c.id, c]));
+  const used = AS.targets(D.assignments), doors = DW.manifest().on;
+  const reads = c => doors ? DW.termLinks({ refs: c.refs.map(r => ({ sourceId: r.s, locator: r.at })) }) : [];
+  const readsHtml = (list, say) => list.length ? `<h2>Read it on Common Shade</h2><p class="tx-sec">${esc(say)}</p><ul class="tx-chips">${list.map(l => `<li><a href="${esc(l.url)}">${esc(l.say.charAt(0).toUpperCase() + l.say.slice(1))}</a></li>`).join("")}</ul>` : "";
   const GR = WALK.build({ concepts: D.concepts, statements: [] });
   const link = id => `<a href="${conceptUrl(id)}">${esc(by.get(id).l)}</a>`;
   const out = {};
+  const facetReads = list => { const n = new Map(); for (const c of list) for (const l of reads(c)) { const k = l.url.split("#")[0]; const e = n.get(k) || { url: k, say: l.say, n: 0 }; e.n++; n.set(k, e); } return [...n.values()].sort((a, b) => b.n - a.n || a.url.localeCompare(b.url)).slice(0, 3); };
   // facets
   for (const d of Object.keys(W.FACETS)) {
     const list = WALK.byFacet(GR, d), roots = list.filter(c => !c.b.length || !c.b.some(b => by.get(b) && by.get(b).d === d));
@@ -115,7 +120,7 @@ function explorer(D, rel) {
     out[`facet/${d}`] = { title: W.FACETS[d].name, desc: `${W.FACETS[d].ask} ${list.length} terms in ${H.TITLE}.`, page: "facet",
       body: wrap(rel, [top, [H.BASE + "explore/", "Explore"], [null, W.FACETS[d].name]], `<p class="tx-kick">Facet ${esc(d)}</p><h1>${esc(W.FACETS[d].name)}</h1><p class="tx-qq">${esc(W.FACETS[d].ask)}</p>
 <p class="tx-sec">${list.length} terms, alphabetical, with narrower terms under the broader one. Choose one to see what it means and what it connects to.</p>
-<ul class="tx-tree">${roots.sort((a, b) => a.l.localeCompare(b.l)).map(c => tree(c, seen)).join("")}</ul><p><a href="${H.BASE}explore/">Other ways in</a></p>`) };
+<ul class="tx-tree">${roots.sort((a, b) => a.l.localeCompare(b.l)).map(c => tree(c, seen)).join("")}</ul>${readsHtml(facetReads(list), "The pages most of these terms were drawn from: further reading, not evidence about the terms.")}<p><a href="${H.BASE}explore/">Other ways in</a></p>`) };
   }
   // concepts
   for (const c of D.concepts) {
@@ -131,7 +136,9 @@ ${q(rows[0])}${q(rows[1])}
 <details><summary>More about this: nine more questions</summary><p class="tx-sec">${esc(H.UNKNOWN)}</p>${rows.slice(2).map(q).join("")}</details>
 <h2>Connections</h2><p class="tx-sec">${esc(H.NOT_EVIDENCE)}</p>
 <div class="tx-lanes">${lane("Broader", H.RELATIONS[0][1], lanes.up)}${lane("Related", H.RELATIONS[2][1], lanes.side)}${lane("Narrower", H.RELATIONS[1][1], lanes.down)}</div>
-<h2>Records and findings</h2><p class="tx-sec">This edition links no records or findings to terms yet. None listed here means unknown, not none.</p>
+<h2>Where this term is used</h2>${(used[c.id] || []).length ? `<p class="tx-sec">Records classified with this term by a recorded decision. A classification says what a record describes; it is not evidence that anything was delivered or worked.</p><ul>${used[c.id].map(u => `<li><a href="${esc(u.page)}">${esc(u.label)}</a><br><span class="tx-sec">${esc(u.meaning)}</span></li>`).join("")}</ul>` : `<p class="tx-sec">No record in this edition is classified with this term yet. None listed here means not yet reviewed, not none.</p>`}
+<p class="tx-sec">No finding links to this term in this edition.</p>
+${reads(c).length ? readsHtml(reads(c), "Where Common Shade explains this: the page its definition was drawn from. Further reading, not evidence about the term.") : readsHtml(facetReads(WALK.byFacet(GR, c.d)), "This definition rests on outside sources. Pages most terms in its facet were drawn from: further reading about the area, not about this term.")}
 <h2>India's Climate Finance Taxonomy</h2><p class="tx-sec">This edition publishes no reading of this term against the framework. Nothing here says the framework covers it or not. No tier is assigned.</p>
 <details><summary>Details: names, sources, address and corrections</summary><dl class="tx-dl">
 <dt>Also called</dt><dd>${c.a.length ? c.a.map(esc).join("; ") : "No other names recorded."}</dd>
@@ -185,10 +192,10 @@ function downloadsPage(rel, files) {
   const rows = (man.files || []).map(f => `<tr><td><a href="${H.BASE}downloads/${esc(f.name || f.path)}" download>${esc(f.name || f.path)}</a></td><td>${esc(f.bytes != null ? f.bytes.toLocaleString("en") + " bytes" : "")}</td><td><code class="tx-hash">${esc(f.sha256)}</code></td></tr>`).join("");
   return { title: "Downloads", desc: `Every file of ${H.TITLE}, ${rel.label.toLowerCase()} ${rel.version}, with SHA-256 hashes.`, page: "downloads",
     body: wrap(rel, [top, [null, "Downloads"]], `<h1>Downloads</h1><p class="tx-lede">The same published snapshot in every format. ${esc(rel.licence)}. ${esc(rel.rights)}</p>
-<p class="tx-sec">Assignments, assertions and mappings are empty tables with their schemas in this edition. <a href="${H.BASE}downloads/manifest.json">manifest.json</a> lists every file with its SHA-256 hash and the snapshot it came from; <a href="${H.BASE}downloads/README.txt">README.txt</a> says what each holds.</p>
+<p class="tx-sec">${esc(rel.changes)} <a href="${H.BASE}downloads/manifest.json">manifest.json</a> lists every file with its SHA-256 hash and the snapshot it came from; <a href="${H.BASE}downloads/README.txt">README.txt</a> says what each holds.</p>
 <div class="w" role="region" aria-label="Files and hashes" tabindex="0"><table><thead><tr><th scope="col">File</th><th scope="col">Size</th><th scope="col">SHA-256</th></tr></thead><tbody>
 <tr><td><a href="${H.BASE}downloads/manifest.json" download>manifest.json</a></td><td>${files["manifest.json"].length.toLocaleString("en")} bytes</td><td><code class="tx-hash">${sha(files["manifest.json"])}</code></td></tr>${rows}</tbody></table></div>
-<p>Cite as: ${esc(rel.cite)}</p>`) };
+<p>Cite as: ${esc(rel.cite)}</p>${(rel.previous || []).length ? `<h2>Earlier versions</h2><p class="tx-sec">Earlier versions stay where they were, unchanged, so a past citation still resolves to the words it cited.</p><ul>${rel.previous.map(p => `<li><a href="${H.BASE}downloads/${esc(p.version)}/manifest.json">${esc(p.version)}</a> (${esc(p.releaseDate)}): ${esc(p.changes)}</li>`).join("")}</ul>` : ""}`) };
 }
 
 const CSS = `/* The heat taxonomy's working edition (tools/build-heat-taxonomy.js writes this file). Tokens from styles.css. */
@@ -274,6 +281,8 @@ function page({ page: pg, write }) {
   const files = R.files(snap); delete files["truth.nt"];
   fs.mkdirSync(path.join(OUT, "downloads"), { recursive: true });
   for (const [name, buf] of Object.entries(files)) fs.writeFileSync(path.join(OUT, "downloads", name), buf);
+  // earlier versions stay downloadable, byte for byte, so a past citation still resolves to the words it cited
+  for (const p of rel.previous || []) { const src = path.join(L.DATA, "releases", p.version); if (!fs.existsSync(src)) continue; const to = path.join(OUT, "downloads", p.version); fs.mkdirSync(to, { recursive: true }); for (const f of fs.readdirSync(src).sort()) fs.copyFileSync(path.join(src, f), path.join(to, f)); }
   pages.downloads = downloadsPage(rel, files);
   for (const [k, p] of Object.entries(pages)) {
     const slug = k ? `${DIR}/${k}` : DIR;

@@ -115,5 +115,11 @@ When in-person learning cannot safely continue, provide an accessible alternativ
 
 [Back to the solutions library](https://beattheheat.asia/solutions/) · [Every solution, page by page](https://beattheheat.asia/solutions/all/)
 
+## Where to go next
+
+- Is a package of measures worth paying for, and for whom?[Assess a heat investment](https://beattheheat.asia/plan/investment/)
+
+These groupings are an editorial reading, not tested packages.
+
 ---
 Human edition: https://beattheheat.asia/solutions/together/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

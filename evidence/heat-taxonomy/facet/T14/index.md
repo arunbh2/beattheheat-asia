@@ -1,13 +1,13 @@
 ---
 title: "Results to look for · A shared language for heat"
 url: https://beattheheat.asia/evidence/heat-taxonomy/facet/T14/
-updated: 2026-10-01
+updated: 2026-12-19
 licence: CC BY 4.0
 ---
 
 > What would change for people? 11 terms in A shared language for heat.
 
-[Working edition 0.1.0-beta.1, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.2, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 Facet T14
 
@@ -28,6 +28,14 @@ What would change for people?
 - [Reduced exposure](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000198/)
 - [Service continuity](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000202/)
 - [Thermal comfort](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000199/)
+
+## Read it on Common Shade
+
+The pages most of these terms were drawn from: further reading, not evidence about the terms.
+
+- [The health and equity definitions](https://beattheheat.asia/heat-health-and-equity/)
+- [The glossary entry](https://beattheheat.asia/glossary/)
+- [The action and its break points](https://beattheheat.asia/actions/)
 
 [Other ways in](https://beattheheat.asia/evidence/heat-taxonomy/explore/)
 

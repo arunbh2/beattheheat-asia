@@ -1,13 +1,13 @@
 ---
 title: "How we know · A shared language for heat"
 url: https://beattheheat.asia/evidence/heat-taxonomy/facet/T13/
-updated: 2026-10-01
+updated: 2026-12-19
 licence: CC BY 4.0
 ---
 
 > How was it studied? 12 terms in A shared language for heat.
 
-[Working edition 0.1.0-beta.1, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.2, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 Facet T13
 
@@ -29,6 +29,14 @@ How was it studied?
 - [Remote sensing](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000186/)
 - [Simulation modelling](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000188/)
 - [Survey](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000192/)
+
+## Read it on Common Shade
+
+The pages most of these terms were drawn from: further reading, not evidence about the terms.
+
+- [Where heat's costs land](https://beattheheat.asia/heat-economy/where-costs-land/)
+- [The evidence map](https://beattheheat.asia/evidence-map/)
+- [The page this term comes from](https://beattheheat.asia/living-knowledge/)
 
 [Other ways in](https://beattheheat.asia/evidence/heat-taxonomy/explore/)
 

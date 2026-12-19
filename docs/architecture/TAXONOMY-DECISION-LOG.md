@@ -61,5 +61,6 @@ The decisions are recorded in `research/2026-12/heat-taxonomy/decision-log.csv` 
 | D-0054 | Adopted: a separate public build at /evidence/heat-taxonomy/ from one allowlist projection; D-0049 with corrections (replaces D-0046), D-0050 (replaces D-0047), D-0051. |
 | D-0055 | Adopted: scheme address, scheme version 0.1.0-beta.1, CC BY 4.0 for original words with third-party rights kept, RDFLib pinned as a development-only parser, English labels only. |
 | D-0056 | Adopted: D-0013 kept for the 232 hash-matching terms; every other proposal and draft is reconciled one by one and stays out of the public edition. |
+| D-0057 | Adopted: two classifications of solution passive_public_shade_structures (Shade structure from its name and mechanism; School and childcare as a documented possible setting), each bound to its fields, concept and decision and held on any change; carried by working edition 0.1.0-beta.2, with 0.1.0-beta.1 kept unchanged. |
 
 Add a decision by appending a row with the next id, then a line here. A decision that replaces another names it in `supersedes`.

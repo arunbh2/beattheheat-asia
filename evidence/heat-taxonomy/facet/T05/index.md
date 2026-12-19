@@ -1,13 +1,13 @@
 ---
 title: "What makes heat harder to bear · A shared language for heat"
 url: https://beattheheat.asia/evidence/heat-taxonomy/facet/T05/
-updated: 2026-10-01
+updated: 2026-12-19
 licence: CC BY 4.0
 ---
 
 > What makes some people more at risk? 12 terms in A shared language for heat.
 
-[Working edition 0.1.0-beta.1, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.2, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 Facet T05
 
@@ -29,6 +29,14 @@ What makes some people more at risk?
 - [Limited decision authority](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000065/)
 - [Restricted mobility](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000064/)
 - [Unpaid care burden](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000062/)
+
+## Read it on Common Shade
+
+The pages most of these terms were drawn from: further reading, not evidence about the terms.
+
+- [The health and equity definitions](https://beattheheat.asia/heat-health-and-equity/)
+- [What lets people use a local practice](https://beattheheat.asia/living-knowledge/conditions/)
+- [The glossary entry](https://beattheheat.asia/glossary/)
 
 [Other ways in](https://beattheheat.asia/evidence/heat-taxonomy/explore/)
 

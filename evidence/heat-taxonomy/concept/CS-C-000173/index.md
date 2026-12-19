@@ -7,7 +7,7 @@ licence: CC BY 4.0
 
 > Kind of amount: What a money figure counts. Figures of different kinds are never added together.
 
-[Working edition 0.1.0-beta.1, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.2, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 Money and how it moves
 
@@ -92,9 +92,17 @@ A more specific idea inside this term. Use it to move down.
 - [Household receipt](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000179/)
 - [Premium](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000176/)
 
-## Records and findings
+## Where this term is used
 
-This edition links no records or findings to terms yet. None listed here means unknown, not none.
+No record in this edition is classified with this term yet. None listed here means not yet reviewed, not none.
+
+No finding links to this term in this edition.
+
+## Read it on Common Shade
+
+Where Common Shade explains this: the page its definition was drawn from. Further reading, not evidence about the term.
+
+- [Who carries heat risk](https://beattheheat.asia/paying-when-heat-strikes/)
 
 ## India's Climate Finance Taxonomy
 
@@ -107,7 +115,7 @@ Details: names, sources, address and corrections
 **Where the term comes from**:
 - [Common Shade data file: README.md](https://github.com/arunbh2/beattheheat-asia/blob/main/research/2026-12/urban-heat-risk/README.md), Common Shade at no limits, premiums, allocations or payouts are added up
 
-**Version**: Term version , in working edition 0.1.0-beta.1.
+**Version**: Term version , in working edition 0.1.0-beta.2.
 
 **Permanent address**: , identifier CS-C-000173
 

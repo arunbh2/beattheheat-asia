@@ -166,7 +166,7 @@ function validateAll(T, opts = {}) {
     if (!ents.has(a.record)) err("orphan", a.id, `record ${a.record} is not in entities.json`);
     const c = byId.get(a.concept); if (!c) err("join", a.id, `concept ${a.concept} does not exist`); else if (c.status === "retired") err("deprecated", a.id, `concept ${a.concept} is retired; use its successor or queue for review`);
     const key = [a.record, a.concept, a.field].join("|"); if (pairs.has(key)) err("duplicate", a.id, "the same record, concept and field are tagged twice"); pairs.add(key);
-    if (a.status === "approved") err("approval", a.id, "assignments are not approved in Prompt 02; no decision exists for them");
+    if (a.status === "approved") { const why = require("./assign-61.js").check(a, T, T.approvals || {}, null); if (why) err("approval", a.id, `an approved assignment must rest on a bound decision: ${why}`); }
     if (a.expanded) err("expansion", a.id, "inferred ancestors are computed (expand()), never stored as tags");
   }
   // assertions (relationships): predicate signature from the kit

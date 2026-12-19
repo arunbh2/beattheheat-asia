@@ -140,5 +140,11 @@ Mixed methods: household self-assessment, six focus group discussions by dwellin
 
 [Compare side by side](https://beattheheat.asia/living-knowledge/compare/)
 
+## Where to go next
+
+- What else is documented for heat in India?[Read the India heat snapshot](https://beattheheat.asia/countries/india/)
+
+A documented local practice is described as its sources report it; a link here is a place to read further, not evidence that the practice works elsewhere.
+
 ---
 Human edition: https://beattheheat.asia/living-knowledge/floor-wetting/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

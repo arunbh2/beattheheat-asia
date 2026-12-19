@@ -7,7 +7,7 @@ licence: CC BY 4.0
 
 > Heat index: A measure of how hot it feels in the shade, calculated from air temperature and relative humidity.
 
-[Working edition 0.1.0-beta.1, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.2, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 How heat is measured
 
@@ -87,9 +87,17 @@ A more specific idea inside this term. Use it to move down.
 
 None recorded.
 
-## Records and findings
+## Where this term is used
 
-This edition links no records or findings to terms yet. None listed here means unknown, not none.
+No record in this edition is classified with this term yet. None listed here means not yet reviewed, not none.
+
+No finding links to this term in this edition.
+
+## Read it on Common Shade
+
+Where Common Shade explains this: the page its definition was drawn from. Further reading, not evidence about the term.
+
+- [The glossary entry](https://beattheheat.asia/glossary/#heatindex)
 
 ## India's Climate Finance Taxonomy
 
@@ -103,7 +111,7 @@ Details: names, sources, address and corrections
 - [DOST-PAGASA Launches iHeatMap: An Online Heat Index Monitoring Platform](https://pagasa.dost.gov.ph/press-release/174), PAGASA (Department of Science and Technology), Philippines (2025) at term: "High-resolution, gridded heat index information"
 - [Common Shade data file: GLOSSARY.json](https://github.com/arunbh2/beattheheat-asia/blob/main/data/core/GLOSSARY.json), Common Shade at id=heatindex
 
-**Version**: Term version , in working edition 0.1.0-beta.1.
+**Version**: Term version , in working edition 0.1.0-beta.2.
 
 **Permanent address**: , identifier CS-C-000025
 

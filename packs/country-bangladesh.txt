@@ -708,5 +708,11 @@ Developments in Bangladesh tracked on Signals, newest first, with the furthest s
 
 [All 6 for Bangladesh on Signals](https://beattheheat.asia/signals/?place=bangladesh) · [24 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
 
+## Where to go next
+
+- Can people act on a heat warning?[Follow a warning through to action](https://beattheheat.asia/plan/investment/warnings/)
+
+A trigger, an activation, the people reached, what they did and any losses avoided are different records; one does not show the next. Counts of households and of persons are kept apart.
+
 ---
 Human edition: https://beattheheat.asia/countries/bangladesh/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

@@ -63,5 +63,9 @@ Next check on (date): ____________ · Agreed by (worker side): ____________ · (
 
 This worksheet helps people look together. It is not a safety assessment, and it does not replace qualified assessment or the rules that apply where you work. Source: beattheheat.asia/factory-heat/
 
+## Where to go next
+
+- Planning a visit before money is committed?[Prepare a short field visit](https://beattheheat.asia/plan/field-check/)
+
 ---
 Human edition: https://beattheheat.asia/factory-heat/worksheet/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

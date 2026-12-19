@@ -7,7 +7,7 @@ licence: CC BY 4.0
 
 > Outcome: A change that protection aims for or that a study measures. Intended and observed outcomes are kept apart.
 
-[Working edition 0.1.0-beta.1, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.2, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 Results to look for
 
@@ -96,9 +96,17 @@ A more specific idea inside this term. Use it to move down.
 - [Service continuity](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000202/)
 - [Thermal comfort](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000199/)
 
-## Records and findings
+## Where this term is used
 
-This edition links no records or findings to terms yet. None listed here means unknown, not none.
+No record in this edition is classified with this term yet. None listed here means not yet reviewed, not none.
+
+No finding links to this term in this edition.
+
+## Read it on Common Shade
+
+Where Common Shade explains this: the page its definition was drawn from. Further reading, not evidence about the term.
+
+- [The page this term comes from](https://beattheheat.asia/plan/investment/)
 
 ## India's Climate Finance Taxonomy
 
@@ -111,7 +119,7 @@ Details: names, sources, address and corrections
 **Where the term comes from**:
 - [Common Shade page: /plan/investment/](https://beattheheat.asia/plan/investment/), Common Shade at what to measure
 
-**Version**: Term version , in working edition 0.1.0-beta.1.
+**Version**: Term version , in working edition 0.1.0-beta.2.
 
 **Permanent address**: , identifier CS-C-000197
 

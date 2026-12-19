@@ -1,13 +1,13 @@
 ---
 title: "Check a heat investment · A shared language for heat"
 url: https://beattheheat.asia/evidence/heat-taxonomy/invest/
-updated: 2026-10-01
+updated: 2026-12-19
 licence: CC BY 4.0
 ---
 
 > Ten questions on whether an investment protects people from heat, as a checklist you fill in yourself. No tier, rating, advice or eligibility finding.
 
-[Working edition 0.1.0-beta.1, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.2, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 # Does this investment protect people from heat?
 
@@ -28,6 +28,12 @@ Already working on a plan? Continue in [Assess a heat investment](https://beatth
 - Could protection transfer heat, cost, risk or unpaid labour to someone else?
 - Who funds operation, repairs and replacement after the first grant?
 - What outcome, denominator, timing and responsible institution would allow verification?
+
+## Where to go next
+
+- How do public budgets carry heat?[Read how treasuries see heat](https://beattheheat.asia/fund/public-finance/)
+
+Potential relevance to a framework is not eligibility: no tier is assigned and no official classification is drawn here.
 
 ---
 Human edition: https://beattheheat.asia/evidence/heat-taxonomy/invest/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

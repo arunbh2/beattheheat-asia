@@ -158,5 +158,11 @@ Pilot randomised field study with mixed methods: 40 houses in four arms (cool ro
 
 [Compare side by side](https://beattheheat.asia/living-knowledge/compare/)
 
+## Where to go next
+
+- How do passive cooling and air conditioning compare?[Read the cooling trap](https://beattheheat.asia/understand/cooling-trap/)
+
+A documented local practice is described as its sources report it; a link here is a place to read further, not evidence that the practice works elsewhere.
+
 ---
 Human edition: https://beattheheat.asia/living-knowledge/siaya-mat-ceilings/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

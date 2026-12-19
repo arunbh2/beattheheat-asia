@@ -42,5 +42,9 @@ Action we want to try | Who on site leads | Who else needs to agree or help pay 
 
 Adapted from Common Shade, Heat on construction sites. Free to copy, translate and print with your own organisation's name, under CC BY 4.0. Source: beattheheat.asia/construction-heat/
 
+## Where to go next
+
+- Planning a visit before money is committed?[Prepare a short field visit](https://beattheheat.asia/plan/field-check/)
+
 ---
 Human edition: https://beattheheat.asia/construction-heat/worksheet/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

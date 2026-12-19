@@ -1,1 +1,3 @@
-id,record,concept,field,method,quote,sources
+id,record,concept,field,method,quote,meaning,sources
+assignment:owner-61-01,solution:passive_public_shade_structures,CS-C-000112,name; mechanism.text,direct,Public shade structures; blocks direct solar radiation,"Classifies the intervention the record describes. It does not report delivery, effectiveness or measured outcomes.",site:research/2026-10/passive_solutions.json
+assignment:owner-61-02,solution:passive_public_shade_structures,CS-C-000040,places; settings,direct,schools; schools,"A setting the record names as possible. It does not report delivery, use there, effectiveness or measured outcomes, and says nothing about childcare provision.",site:research/2026-10/passive_solutions.json

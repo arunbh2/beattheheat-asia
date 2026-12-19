@@ -1,13 +1,13 @@
 ---
 title: "People and circumstances · A shared language for heat"
 url: https://beattheheat.asia/evidence/heat-taxonomy/facet/T04/
-updated: 2026-10-01
+updated: 2026-12-19
 licence: CC BY 4.0
 ---
 
 > Who is exposed? 15 terms in A shared language for heat.
 
-[Working edition 0.1.0-beta.1, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.2, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 Facet T04
 
@@ -35,6 +35,13 @@ Who is exposed?
 - [Pregnant and postpartum women](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000046/)
 - [Tenants and informal settlement residents](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000057/)
 - [Women and gender-excluded groups](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000056/)
+
+## Read it on Common Shade
+
+The pages most of these terms were drawn from: further reading, not evidence about the terms.
+
+- [The health and equity definitions](https://beattheheat.asia/heat-health-and-equity/)
+- [Who is at risk, and why](https://beattheheat.asia/who-is-at-risk/)
 
 [Other ways in](https://beattheheat.asia/evidence/heat-taxonomy/explore/)
 

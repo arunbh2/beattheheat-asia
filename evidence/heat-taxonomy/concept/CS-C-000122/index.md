@@ -7,7 +7,7 @@ licence: CC BY 4.0
 
 > Heat early warning service: A standing service that forecasts heat and issues warnings with advice. A single warning issued is an event, recorded separately.
 
-[Working edition 0.1.0-beta.1, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.2, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 Kinds of action
 
@@ -87,9 +87,19 @@ A more specific idea inside this term. Use it to move down.
 
 None recorded.
 
-## Records and findings
+## Where this term is used
 
-This edition links no records or findings to terms yet. None listed here means unknown, not none.
+No record in this edition is classified with this term yet. None listed here means not yet reviewed, not none.
+
+No finding links to this term in this edition.
+
+## Read it on Common Shade
+
+This definition rests on outside sources. Pages most terms in its facet were drawn from: further reading about the area, not about this term.
+
+- [The glossary entry](https://beattheheat.asia/glossary/)
+- [The action and its break points](https://beattheheat.asia/actions/)
+- [The solutions library](https://beattheheat.asia/solutions/)
 
 ## India's Climate Finance Taxonomy
 
@@ -104,7 +114,7 @@ Details: names, sources, address and corrections
 - [Heat wave warnings](https://mausam.imd.gov.in/), India Meteorological Department (2026) at IMD heat wave warnings page (staged in 2026-11-city-heat)
 - [Annex II: Glossary, Climate Change 2022: Impacts, Adaptation and Vulnerability](https://www.ipcc.ch/report/ar6/wg2/downloads/report/IPCC_AR6_WGII_Annex-II.pdf), IPCC Working Group II (2022) at term: "Early warning system"
 
-**Version**: Term version , in working edition 0.1.0-beta.1.
+**Version**: Term version , in working edition 0.1.0-beta.2.
 
 **Permanent address**: , identifier CS-C-000122
 

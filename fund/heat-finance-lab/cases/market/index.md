@@ -208,5 +208,11 @@ A funded variant can proceed: if the city raises the operations line to 240,000 
 
 Move the case to a shaded transit interchange. Passengers replace vendors, the transport operator replaces the markets officer, and advertising rights, footfall and public service obligations replace stall fees. Do not reuse stall fees.
 
+## Where to go next
+
+- What are the options for shading a stall?[Compare ways to shade a stall](https://beattheheat.asia/solutions/passive_public_shade_structures/)
+
+This case is illustrative: its figures are an exercise, not a market's accounts.
+
 ---
 Human edition: https://beattheheat.asia/fund/heat-finance-lab/cases/market/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

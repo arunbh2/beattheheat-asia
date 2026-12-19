@@ -7,7 +7,7 @@ licence: CC BY 4.0
 
 > Market or vending area: A place where goods are sold in the open or under light cover, whoever owns it.
 
-[Working edition 0.1.0-beta.1, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.2, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 Places where people meet heat
 
@@ -88,9 +88,17 @@ A more specific idea inside this term. Use it to move down.
 
 None recorded.
 
-## Records and findings
+## Where this term is used
 
-This edition links no records or findings to terms yet. None listed here means unknown, not none.
+No record in this edition is classified with this term yet. None listed here means not yet reviewed, not none.
+
+No finding links to this term in this edition.
+
+## Read it on Common Shade
+
+Where Common Shade explains this: the page its definition was drawn from. Further reading, not evidence about the term.
+
+- [The page this term comes from](https://beattheheat.asia/market-heat/)
 
 ## India's Climate Finance Taxonomy
 
@@ -104,7 +112,7 @@ Details: names, sources, address and corrections
 - [Policy Brief 34: street vendors and extreme heat in Delhi](https://www.wiego.org/wp-content/uploads/2026/02/WIEGO-Policy-Brief-34.pdf), WIEGO (2026) at term: "heat protection (shade, water, rest spaces) absent from vending zone planning"
 - [Common Shade page: /market-heat/](https://beattheheat.asia/market-heat/), Common Shade at guide
 
-**Version**: Term version , in working edition 0.1.0-beta.1.
+**Version**: Term version , in working edition 0.1.0-beta.2.
 
 **Permanent address**: , identifier CS-C-000034
 

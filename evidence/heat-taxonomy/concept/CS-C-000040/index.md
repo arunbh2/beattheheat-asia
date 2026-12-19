@@ -7,7 +7,7 @@ licence: CC BY 4.0
 
 > School and childcare: Places where children learn or are cared for.
 
-[Working edition 0.1.0-beta.1, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.2, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 Places where people meet heat
 
@@ -89,9 +89,20 @@ A more specific idea inside this term. Use it to move down.
 
 None recorded.
 
-## Records and findings
+## Where this term is used
 
-This edition links no records or findings to terms yet. None listed here means unknown, not none.
+Records classified with this term by a recorded decision. A classification says what a record describes; it is not evidence that anything was delivered or worked.
+
+- [Public shade structures, sails and market/queue canopies](https://beattheheat.asia/solutions/passive_public_shade_structures/)
+A setting the record names as possible. It does not report delivery, use there, effectiveness or measured outcomes, and says nothing about childcare provision.
+
+No finding links to this term in this edition.
+
+## Read it on Common Shade
+
+Where Common Shade explains this: the page its definition was drawn from. Further reading, not evidence about the term.
+
+- [Practical actions in this setting](https://beattheheat.asia/practical-actions/#schools)
 
 ## India's Climate Finance Taxonomy
 
@@ -104,7 +115,7 @@ Details: names, sources, address and corrections
 **Where the term comes from**:
 - [Common Shade data file: ACTION_SETTINGS.json](https://github.com/arunbh2/beattheheat-asia/blob/main/data/core/ACTION_SETTINGS.json), Common Shade at id=schools
 
-**Version**: Term version , in working edition 0.1.0-beta.1.
+**Version**: Term version , in working edition 0.1.0-beta.2.
 
 **Permanent address**: , identifier CS-C-000040
 

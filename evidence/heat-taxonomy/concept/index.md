@@ -1,13 +1,13 @@
 ---
 title: "Every term, A to Z · A shared language for heat"
 url: https://beattheheat.asia/evidence/heat-taxonomy/concept/
-updated: 2026-10-01
+updated: 2026-12-19
 licence: CC BY 4.0
 ---
 
 > Every term in A shared language for heat, from A to Z.
 
-[Working edition 0.1.0-beta.1, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.2, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 # Every term, A to Z
 
@@ -307,6 +307,10 @@ licence: CC BY 4.0
 - [Work arrangement](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000118/)
 - [Workplace](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000032/)
 - [Workplace heat rule](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000130/)
+
+## Where to go next
+
+- Prefer a short definition in plain words?[Open the glossary](https://beattheheat.asia/glossary/)
 
 ---
 Human edition: https://beattheheat.asia/evidence/heat-taxonomy/concept/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

@@ -7,7 +7,7 @@ licence: CC BY 4.0
 
 > Exposure duration: How long a person spends in a hot condition, counted in time.
 
-[Working edition 0.1.0-beta.1, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.2, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 How heat is measured
 
@@ -88,9 +88,17 @@ A more specific idea inside this term. Use it to move down.
 
 None recorded.
 
-## Records and findings
+## Where this term is used
 
-This edition links no records or findings to terms yet. None listed here means unknown, not none.
+No record in this edition is classified with this term yet. None listed here means not yet reviewed, not none.
+
+No finding links to this term in this edition.
+
+## Read it on Common Shade
+
+Where Common Shade explains this: the page its definition was drawn from. Further reading, not evidence about the term.
+
+- [The shade person-time exercise](https://beattheheat.asia/plan/field-check/#shade-time)
 
 ## India's Climate Finance Taxonomy
 
@@ -103,7 +111,7 @@ Details: names, sources, address and corrections
 **Where the term comes from**:
 - [Common Shade data file: uhr-core.js](https://github.com/arunbh2/beattheheat-asia/blob/main/urban-heat-risk/uhr-core.js), Common Shade at shade person-time
 
-**Version**: Term version , in working edition 0.1.0-beta.1.
+**Version**: Term version , in working edition 0.1.0-beta.2.
 
 **Permanent address**: , identifier CS-C-000028
 

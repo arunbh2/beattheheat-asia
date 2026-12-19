@@ -49,5 +49,11 @@ Common Shade's comparison of the two records' own fields and sources.
 
 Common Shade's comparison of the two records' own fields and sources.
 
+## Where to go next
+
+- Where can people cool down nearby?[Read about community cooling spaces](https://beattheheat.asia/community-cooling-spaces/)
+
+A documented local practice is described as its sources report it; a link here is a place to read further, not evidence that the practice works elsewhere.
+
 ---
 Human edition: https://beattheheat.asia/living-knowledge/family/shared-shade/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

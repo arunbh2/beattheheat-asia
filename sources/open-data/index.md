@@ -28,7 +28,7 @@ Only services that send their warnings to the WMO register appear; many national
 
 No heat warning from a service in the region was in force in the register at the last check.
 
-Services in the region with any warning in the register at the last check: Indonesia (id-inatews-id), Singapore (sg-mss-en). Content last changed 19 December 2026.
+Services in the region with any warning in the register at the last check: Indonesia (id-inatews-id). Content last changed 19 December 2026.
 
 Source: [World Meteorological Organization, Severe Weather Information Centre (CAP warnings from national services)](https://severeweather.wmo.int/). Licence: WMO Unified Data Policy (Resolution 1, Cg-Ext 2021); each warning stays its issuing service's. Read every six hours; content last changed 19 December 2026. [JSON](https://beattheheat.asia/data/live/wmo-warnings.json)
 

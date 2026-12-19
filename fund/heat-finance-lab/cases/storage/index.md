@@ -193,5 +193,9 @@ At 40% use the first-year cover ratio is about 0.60: the loan cannot be serviced
 
 Move the case to a village solar mini-grid. Households and shops replace farmers, kilowatt-hours replace crate-days, and tariff rules replace a cooperative price.
 
+## Where to go next
+
+- Where does heat enter a crop's journey to market?[Follow food from seed to plate](https://beattheheat.asia/understand/food-and-agriculture/)
+
 ---
 Human edition: https://beattheheat.asia/fund/heat-finance-lab/cases/storage/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

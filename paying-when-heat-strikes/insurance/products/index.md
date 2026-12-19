@@ -4284,5 +4284,11 @@ Sources: [Parametric insurance toolkit, CelsiusPro, 2026](https://www.celsiuspro
 
 Common Shade's summary of the documented record, not a recommendation of any product, provider or arrangement. [Download the records (JSON, version 1.0.0)](https://beattheheat.asia/paying-when-heat-strikes/insurance/products.json)
 
+## Where to go next
+
+- What does rest cost a worker who earns by the day?[Read about rest without losing income](https://beattheheat.asia/rest-without-losing-income/)
+
+A product's policy versions, its contract trigger, enrolment, payments and any recovery are separate records. A contract trigger is a payment term, not a health threshold or advice.
+
 ---
 Human edition: https://beattheheat.asia/paying-when-heat-strikes/insurance/products/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

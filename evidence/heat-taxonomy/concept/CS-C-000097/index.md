@@ -7,7 +7,7 @@ licence: CC BY 4.0
 
 > Reduce solar exposure: Keeping sun off people, roofs and walls.
 
-[Working edition 0.1.0-beta.1, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.2, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 Ways to reduce harm
 
@@ -90,9 +90,19 @@ A more specific idea inside this term. Use it to move down.
 
 None recorded.
 
-## Records and findings
+## Where this term is used
 
-This edition links no records or findings to terms yet. None listed here means unknown, not none.
+No record in this edition is classified with this term yet. None listed here means not yet reviewed, not none.
+
+No finding links to this term in this edition.
+
+## Read it on Common Shade
+
+This definition rests on outside sources. Pages most terms in its facet were drawn from: further reading about the area, not about this term.
+
+- [The glossary entry](https://beattheheat.asia/glossary/)
+- [Planning a response](https://beattheheat.asia/plan/)
+- [The health and equity definitions](https://beattheheat.asia/heat-health-and-equity/)
 
 ## India's Climate Finance Taxonomy
 
@@ -105,7 +115,7 @@ Details: names, sources, address and corrections
 **Where the term comes from**:
 - [Reclaiming Heat-Resilient Public Spaces: A Simulation Toolkit for Urban Heat Mitigation](https://www.cseindia.org/content/downloadreports/13135), Centre for Science and Environment (2026) at term: "mean radiant temperature (MRT)"
 
-**Version**: Term version , in working edition 0.1.0-beta.1.
+**Version**: Term version , in working edition 0.1.0-beta.2.
 
 **Permanent address**: , identifier CS-C-000097
 

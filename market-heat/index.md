@@ -942,5 +942,9 @@ A teaching case
 
 Heat-resilient municipal markets: Who will pay to keep it working next summer? [Practise financing this intervention in the Heat Finance Lab](https://beattheheat.asia/fund/heat-finance-lab/cases/market/)
 
+## Where to go next
+
+- Can vendors stay at their stalls?[Compare ways to shade a stall](https://beattheheat.asia/solutions/passive_public_shade_structures/)
+
 ---
 Human edition: https://beattheheat.asia/market-heat/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

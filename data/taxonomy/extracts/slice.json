@@ -100,6 +100,28 @@
       "status": "approved",
       "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000112/"
      },
+     "field": "name; mechanism.text",
+     "quote": "Public shade structures; blocks direct solar radiation",
+     "status": "approved"
+    },
+    {
+     "concept": {
+      "id": "CS-C-000040",
+      "label": "School and childcare",
+      "status": "approved",
+      "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000040/"
+     },
+     "field": "places; settings",
+     "quote": "schools; schools",
+     "status": "approved"
+    },
+    {
+     "concept": {
+      "id": "CS-C-000112",
+      "label": "Shade structure",
+      "status": "approved",
+      "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000112/"
+     },
      "field": "name",
      "quote": "Public shade structures",
      "status": "draft"

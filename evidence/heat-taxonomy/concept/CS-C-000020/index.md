@@ -7,7 +7,7 @@ licence: CC BY 4.0
 
 > Relative humidity: How much water vapour the air holds compared with the most it could hold at that temperature.
 
-[Working edition 0.1.0-beta.1, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.2, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 How heat is measured
 
@@ -88,9 +88,19 @@ A more specific idea inside this term. Use it to move down.
 
 None recorded.
 
-## Records and findings
+## Where this term is used
 
-This edition links no records or findings to terms yet. None listed here means unknown, not none.
+No record in this edition is classified with this term yet. None listed here means not yet reviewed, not none.
+
+No finding links to this term in this edition.
+
+## Read it on Common Shade
+
+This definition rests on outside sources. Pages most terms in its facet were drawn from: further reading about the area, not about this term.
+
+- [The glossary entry](https://beattheheat.asia/glossary/)
+- [Projected hot days and nights by city](https://beattheheat.asia/heat-futures/)
+- [The shade person-time exercise](https://beattheheat.asia/plan/field-check/)
 
 ## India's Climate Finance Taxonomy
 
@@ -103,7 +113,7 @@ Details: names, sources, address and corrections
 **Where the term comes from**:
 - [Circular Letter No. 2015-53: Parametric MicroAgri Insurance Rules](https://www.insurance.gov.ph/wp-content/uploads/2022/11/CL2015_53.pdf), Insurance Commission (Republic of the Philippines) (2015) at term: "Relative humidity (percentage)"
 
-**Version**: Term version , in working edition 0.1.0-beta.1.
+**Version**: Term version , in working edition 0.1.0-beta.2.
 
 **Permanent address**: , identifier CS-C-000020
 

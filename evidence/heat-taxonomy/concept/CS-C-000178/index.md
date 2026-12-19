@@ -7,7 +7,7 @@ licence: CC BY 4.0
 
 > Claim payout: Money an insurer or fund pays when a trigger or claim is met.
 
-[Working edition 0.1.0-beta.1, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.2, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 Money and how it moves
 
@@ -87,9 +87,19 @@ A more specific idea inside this term. Use it to move down.
 
 None recorded.
 
-## Records and findings
+## Where this term is used
 
-This edition links no records or findings to terms yet. None listed here means unknown, not none.
+No record in this edition is classified with this term yet. None listed here means not yet reviewed, not none.
+
+No finding links to this term in this edition.
+
+## Read it on Common Shade
+
+This definition rests on outside sources. Pages most terms in its facet were drawn from: further reading about the area, not about this term.
+
+- [The glossary entry](https://beattheheat.asia/glossary/)
+- [How Signals follows commitments step by step](https://beattheheat.asia/signals/)
+- [The page this term comes from](https://beattheheat.asia/fund/heat-finance-lab/)
 
 ## India's Climate Finance Taxonomy
 
@@ -102,7 +112,7 @@ Details: names, sources, address and corrections
 **Where the term comes from**:
 - [SEWA's Journey Towards Climate Resilience (2025-26 Multi-Peril Parametric Review)](https://www.ilo.org/sites/default/files/2026-06/SEWAs%20journey%20towards%20climate%20resilience%20final_1.pdf), International Labour Organization (ILO) & SEWA (2026) at term: "corresponding to a loss ratio of about 71 per cent"
 
-**Version**: Term version , in working edition 0.1.0-beta.1.
+**Version**: Term version , in working edition 0.1.0-beta.2.
 
 **Permanent address**: , identifier CS-C-000178
 

@@ -1,13 +1,13 @@
 ---
 title: "Ways to reduce harm · A shared language for heat"
 url: https://beattheheat.asia/evidence/heat-taxonomy/facet/T08/
-updated: 2026-10-01
+updated: 2026-12-19
 licence: CC BY 4.0
 ---
 
 > How does the protection work? 12 terms in A shared language for heat.
 
-[Working edition 0.1.0-beta.1, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.2, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 Facet T08
 
@@ -29,6 +29,14 @@ How does the protection work?
 - [Stabilise income](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000106/)
 - [Support body recovery](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000102/)
 - [Transfer residual risk](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000107/)
+
+## Read it on Common Shade
+
+The pages most of these terms were drawn from: further reading, not evidence about the terms.
+
+- [The glossary entry](https://beattheheat.asia/glossary/)
+- [Planning a response](https://beattheheat.asia/plan/)
+- [The health and equity definitions](https://beattheheat.asia/heat-health-and-equity/)
 
 [Other ways in](https://beattheheat.asia/evidence/heat-taxonomy/explore/)
 

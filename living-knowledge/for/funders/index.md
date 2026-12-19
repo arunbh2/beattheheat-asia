@@ -497,5 +497,11 @@ Work and rest · Evidence: Community-reported practice; Policy or plan statement
 
 This collection is not exhaustive. A practice missing here is not a practice that does not exist. In dangerous heat or if someone shows signs of heat illness, follow official health guidance and seek medical care. Everyday practices are not emergency treatment. Sources and dates are on each practice's page.
 
+## Where to go next
+
+- Where does money for heat come from?[Start with the cost you have to cover](https://beattheheat.asia/fund/)
+
+A documented local practice is described as its sources report it; a link here is a place to read further, not evidence that the practice works elsewhere.
+
 ---
 Human edition: https://beattheheat.asia/living-knowledge/for/funders/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

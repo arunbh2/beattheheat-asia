@@ -4,6 +4,13 @@
    "date": "2026-12-18",
    "scope": "Owner approved the 232 release candidates of working edition 0.1.0 as drafted, without an item-by-item review",
    "by": "the site owner (non-personal record)"
+  },
+  "D-0057": {
+   "date": "2026-12-19",
+   "scope": "Owner adopted the OWNER section of the Phase 6.1 and 6.2 kit: two classifications of the Solutions Library record passive_public_shade_structures as described at df655f0f (Shade structure CS-C-000112 from its name and mechanism; School and childcare CS-C-000040 as a documented possible setting). No other row is approved.",
+   "by": "the site owner (non-personal record)",
+   "instruction": "owner message of 2026-12-19 adopting START-HERE.md OWNER section, sha256 4b8028b8693cf5eeb3156e99364ec0ef63dbaa270b8d7c3400da070a716c7a8c",
+   "checks": "content, source and control checks run by tools/taxonomy/assign-61.js at build; the owner did not perform source verification or second coding"
   }
  },
  "concepts": {
@@ -934,6 +941,22 @@
   "CS-C-000230": {
    "decision": "D-0013",
    "hash": "4a8b4a8a9fcaad25dfa695f43fc68fab86508afe0ab6a06cb4b6c513e6340dbe"
+  }
+ },
+ "records": {
+  "assignment:owner-61-01": {
+   "decision": "D-0057",
+   "hash": "7cffa12dada28a5650c5403215a7aa3d158c736d2d59a17981a54c4f236ec4ba",
+   "source": "306d9c2df20ac00b010641db79ea9b8eaf5e37e5df316c080835182939874b8c",
+   "concept": "0caece50b4929b653b81659e78fee389b2f3040ceb34908f744a127a4c9107aa",
+   "sourceFile": "research/2026-10/passive_solutions.json"
+  },
+  "assignment:owner-61-02": {
+   "decision": "D-0057",
+   "hash": "1146a39097801ed182a18e3af05376425df00c4ec4fad70554c93489d764b43f",
+   "source": "959512d8630e8fd3edd8a39c9c08c577ccb0bfd6a28aca606a039973f63016d2",
+   "concept": "90cd6a95128c03180addf3152810bb93f9d13c47bf8855e0681661a8d0e42309",
+   "sourceFile": "research/2026-10/passive_solutions.json"
   }
  }
 }

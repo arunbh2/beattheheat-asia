@@ -198,5 +198,9 @@ Payouts are support to workers, never programme revenue.
 
 Move the case to flood early warning for river communities. Water level replaces temperature, evacuation replaces work stoppage, and the event table changes.
 
+## Where to go next
+
+- Can people act on a heat warning?[Follow a warning through to action](https://beattheheat.asia/plan/investment/warnings/)
+
 ---
 Human edition: https://beattheheat.asia/fund/heat-finance-lab/cases/warning/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

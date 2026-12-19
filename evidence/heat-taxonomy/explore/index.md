@@ -1,13 +1,13 @@
 ---
 title: "Explore the connections · A shared language for heat"
 url: https://beattheheat.asia/evidence/heat-taxonomy/explore/
-updated: 2026-10-01
+updated: 2026-12-19
 licence: CC BY 4.0
 ---
 
 > Start with a person, a place, a kind of heat, a way to protect people, an institution, a way to pay or an outcome, and move one connection at a time.
 
-[Working edition 0.1.0-beta.1, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.2, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 # Explore the connections
 
@@ -341,6 +341,10 @@ Every term from A to Z
 - [Work arrangement](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000118/)
 - [Workplace](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000032/)
 - [Workplace heat rule](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000130/)
+
+## Where to go next
+
+- Prefer a short definition in plain words?[Open the glossary](https://beattheheat.asia/glossary/)
 
 ---
 Human edition: https://beattheheat.asia/evidence/heat-taxonomy/explore/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

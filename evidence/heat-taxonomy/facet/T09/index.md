@@ -1,13 +1,13 @@
 ---
 title: "Kinds of action · A shared language for heat"
 url: https://beattheheat.asia/evidence/heat-taxonomy/facet/T09/
-updated: 2026-10-01
+updated: 2026-12-19
 licence: CC BY 4.0
 ---
 
 > What is done? 28 terms in A shared language for heat.
 
-[Working edition 0.1.0-beta.1, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.2, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 Facet T09
 
@@ -52,6 +52,14 @@ What is done?
 - [Work arrangement](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000118/)
 - [Paid rest break](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000119/)
 - [Shifted working hours](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000120/)
+
+## Read it on Common Shade
+
+The pages most of these terms were drawn from: further reading, not evidence about the terms.
+
+- [The glossary entry](https://beattheheat.asia/glossary/)
+- [The action and its break points](https://beattheheat.asia/actions/)
+- [The solutions library](https://beattheheat.asia/solutions/)
 
 [Other ways in](https://beattheheat.asia/evidence/heat-taxonomy/explore/)
 

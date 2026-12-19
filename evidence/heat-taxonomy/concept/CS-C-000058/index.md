@@ -7,7 +7,7 @@ licence: CC BY 4.0
 
 > Driver of heat vulnerability: A condition that makes it harder for people to avoid heat, cope with it or recover. It describes a structural constraint, never a fault of the people affected.
 
-[Working edition 0.1.0-beta.1, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.2, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 What makes heat harder to bear
 
@@ -97,9 +97,19 @@ A more specific idea inside this term. Use it to move down.
 - [Restricted mobility](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000064/)
 - [Unpaid care burden](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000062/)
 
-## Records and findings
+## Where this term is used
 
-This edition links no records or findings to terms yet. None listed here means unknown, not none.
+No record in this edition is classified with this term yet. None listed here means not yet reviewed, not none.
+
+No finding links to this term in this edition.
+
+## Read it on Common Shade
+
+This definition rests on outside sources. Pages most terms in its facet were drawn from: further reading about the area, not about this term.
+
+- [The health and equity definitions](https://beattheheat.asia/heat-health-and-equity/)
+- [What lets people use a local practice](https://beattheheat.asia/living-knowledge/conditions/)
+- [The glossary entry](https://beattheheat.asia/glossary/)
 
 ## India's Climate Finance Taxonomy
 
@@ -113,7 +123,7 @@ Details: names, sources, address and corrections
 - [Annex II: Glossary, Climate Change 2022: Impacts, Adaptation and Vulnerability](https://www.ipcc.ch/report/ar6/wg2/downloads/report/IPCC_AR6_WGII_Annex-II.pdf), IPCC Working Group II (2022) at term: "The propensity or predisposition to be adversely affected"
 - [Common Shade data file: AT_RISK_BARRIERS.json](https://github.com/arunbh2/beattheheat-asia/blob/main/data/core/AT_RISK_BARRIERS.json), Common Shade at barriers
 
-**Version**: Term version , in working edition 0.1.0-beta.1.
+**Version**: Term version , in working edition 0.1.0-beta.2.
 
 **Permanent address**: , identifier CS-C-000058
 

@@ -7,7 +7,7 @@ licence: CC BY 4.0
 
 > Heat intervention: A type of action intended to protect people from heat. The type says nothing about whether it was done in a place or whether it worked.
 
-[Working edition 0.1.0-beta.1, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.2, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 Kinds of action
 
@@ -97,9 +97,17 @@ A more specific idea inside this term. Use it to move down.
 - [Social and financial protection measure](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000126/)
 - [Work arrangement](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000118/)
 
-## Records and findings
+## Where this term is used
 
-This edition links no records or findings to terms yet. None listed here means unknown, not none.
+No record in this edition is classified with this term yet. None listed here means not yet reviewed, not none.
+
+No finding links to this term in this edition.
+
+## Read it on Common Shade
+
+Where Common Shade explains this: the page its definition was drawn from. Further reading, not evidence about the term.
+
+- [The solutions library](https://beattheheat.asia/solutions/)
 
 ## India's Climate Finance Taxonomy
 
@@ -112,7 +120,7 @@ Details: names, sources, address and corrections
 **Where the term comes from**:
 - [Common Shade data file: library-core.js](https://github.com/arunbh2/beattheheat-asia/blob/main/solutions/library-core.js), Common Shade at solution families
 
-**Version**: Term version , in working edition 0.1.0-beta.1.
+**Version**: Term version , in working edition 0.1.0-beta.2.
 
 **Permanent address**: , identifier CS-C-000108
 

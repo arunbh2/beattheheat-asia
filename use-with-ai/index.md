@@ -102,5 +102,10 @@ Each action pack holds what the action is, who acts, how it is measured, example
 - [Shared cold rooms and storage at the farm gateEvidence pack, plain text](https://beattheheat.asia/packs/action-farmgatecold.txt)
 - [Shade, water and cooling for animalsEvidence pack, plain text](https://beattheheat.asia/packs/action-animalcool.txt)
 
+## Where to go next
+
+- Which words does Common Shade use, and what do they mean?[Look up a term in the shared language for heat](https://beattheheat.asia/evidence/heat-taxonomy/explore/)
+- Where is the evidence behind a pack?[Open the evidence map](https://beattheheat.asia/evidence-map/)
+
 ---
 Human edition: https://beattheheat.asia/use-with-ai/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
