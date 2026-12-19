@@ -18,7 +18,10 @@
    "Tree02 had the lowest temperature reduction": true,
    "ISO 7726": true,
    "iButton": true,
-   "acceptable thermal comfort": true
+   "acceptable thermal comfort": true,
+   "4.6–8.5": true,
+   "globe temperature at 1.1 m in height were then used to calculate the mean radiant temperature": true,
+   "One iButton (DS1922L) was attached to the roof sheet materials": true
   },
   "https://go-api.ifrc.org/api/DownloadFile/85142/EAP2023BD05_MDRBD032": {
    "forecast temperature of at least 38°C (1 in 7-year return period)": true,
