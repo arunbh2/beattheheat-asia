@@ -86,9 +86,9 @@ Scheme address (proposed `https://beattheheat.asia/evidence/heat-taxonomy/`), li
 | `migrate.js --dry-run` | nothing written |
 | `node tools/build-static.js` | exit 0 |
 | Editorial lint, voice | 0 hits; clean |
-| `node tools/check-all.js` | see the final line below |
+| `node tools/check-all.js` | 99 pass, 8 with notes, 1 known failure (below) |
 
-Full suite (`node tools/check-all.js`): in progress at the time of this commit; the result is added in the next commit.
+Full suite (`node tools/check-all.js`, 2,566 s): 99 pass, 8 pass with notes, 1 fail. The one failure is `funding-review-ui` (the APCRDA listing's action at 1440 and 390 px), on a page outside this work, left as it is at the owner's instruction. Among the passes: taxonomy 451/0, taxonomy preview UI 332/0, site 799 pages with 0 problems, contrast 799 pages at WCAG AA, touch targets 799 pages, voice 958 pages, editorial 1,008 files with 0 hits, weight 913 pages within budget.
 
 ## 8. Owner decision sheet (one page)
 
@@ -140,4 +140,4 @@ Gate 05 has not passed: its human parts (the owner's decisions above and a named
 
 ## 12. Commit
 
-See `git log` on `claude/eloquent-keller-v7ba0s` for the 05B commits (40d45807, a3d97521 and those after).
+05B commits on `claude/eloquent-keller-v7ba0s`: 40d45807, a3d97521, 38915e64, and the one recording these check results.
