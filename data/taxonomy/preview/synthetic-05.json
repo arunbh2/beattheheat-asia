@@ -1,0 +1,38 @@
+{
+ "_meta": {
+  "title": "Synthetic examples for the Prompt 05 development preview",
+  "note": "Every record, statement, mapping and absence here is fictional, made to exercise the design of the four experiences. None is evidence, none describes a real place, project or person, and none may reach a release-equivalent view, a public page or an export. Concept ids are approved concepts, used only as tags.",
+  "source": "fiction:test",
+  "version": "0.5.0"
+ },
+ "records": [
+  { "id": "fiction:r01", "label": "Fictional record 1: shade over stalls in a town market", "collection": "fiction-solutions", "kind": "intervention", "assessed": true, "measured": true, "tags": ["CS-C-000051", "CS-C-000112", "CS-C-000034", "CS-C-000198", "CS-C-000097"] },
+  { "id": "fiction:r02", "label": "Fictional record 2: drinking water points in a market", "collection": "fiction-solutions", "kind": "intervention", "assessed": true, "measured": false, "tags": ["CS-C-000051", "CS-C-000125", "CS-C-000034", "CS-C-000102"] },
+  { "id": "fiction:r03", "label": "Fictional record 3: cool roofs on primary schools", "collection": "fiction-solutions", "kind": "intervention", "assessed": true, "measured": true, "tags": ["CS-C-000044", "CS-C-000113", "CS-C-000040", "CS-C-000203", "CS-C-000098"] },
+  { "id": "fiction:r04", "label": "Fictional record 4: a district warning service by text message", "collection": "fiction-solutions", "kind": "intervention", "assessed": true, "measured": false, "tags": ["CS-C-000045", "CS-C-000122", "CS-C-000104", "CS-C-000136"] },
+  { "id": "fiction:r05", "label": "Fictional record 5: paid rest breaks for site workers", "collection": "fiction-solutions", "kind": "intervention", "assessed": true, "measured": false, "tags": ["CS-C-000049", "CS-C-000119", "CS-C-000036", "CS-C-000201"] },
+  { "id": "fiction:r06", "label": "Fictional record 6: a grant line for school roofs", "collection": "fiction-funding", "kind": "finance", "assessed": true, "measured": false, "tags": ["CS-C-000155", "CS-C-000113", "CS-C-000044"] },
+  { "id": "fiction:r07", "label": "Fictional record 7: an index-triggered payout for home-based workers", "collection": "fiction-funding", "kind": "finance", "assessed": true, "measured": false, "tags": ["CS-C-000160", "CS-C-000052", "CS-C-000107", "CS-C-000201"] },
+  { "id": "fiction:r08", "label": "Fictional record 8: a study of fans in rented rooms", "collection": "fiction-studies", "kind": "study", "assessed": true, "measured": true, "tags": ["CS-C-000057", "CS-C-000116", "CS-C-000187", "CS-C-000199"] },
+  { "id": "fiction:r09", "label": "Fictional record 9: a market shade plan not yet read", "collection": "fiction-solutions", "kind": "intervention", "assessed": false, "measured": false, "tags": [] },
+  { "id": "fiction:r10", "label": "Fictional record 10: a care network during hot nights", "collection": "fiction-solutions", "kind": "intervention", "assessed": true, "measured": false, "tags": ["CS-C-000045", "CS-C-000055", "CS-C-000124", "CS-C-000138"] }
+ ],
+ "coverage": { "read": 3, "total": 4, "note": "Fictional: three of four fictional collections read." },
+ "absences": [
+  { "a": "CS-C-000047", "b": "CS-C-000124", "source": "fiction:test", "note": "Fictional: a made-up survey that looked for cooling places built for persons with disabilities and found none." }
+ ],
+ "na": [["CS-C-000209", "CS-C-000218"]],
+ "statements": [
+  { "id": "fiction:s01", "subject": "CS-C-000112", "predicate": "reduces", "object": "CS-C-000010", "kind": "empirical", "text": "Fictional finding: shade over stalls lowered the radiant heat measured at the counter during afternoon hours.", "answers": ["how", "evidence"], "evidence": "fiction:r01 (a fictional field measurement)", "direction": "decrease", "scope": "One fictional market, one hot season, afternoon hours only.", "uncertainty": "Fictional; a single site, no comparison market.", "limitations": "Says nothing about income, health or who could use the stalls.", "status": "synthetic" },
+  { "id": "fiction:s02", "subject": "CS-C-000112", "predicate": "dependsOn", "object": "CS-C-000149", "kind": "empirical", "text": "Fictional finding: canopies that no one was named to repair were gone by the second season.", "answers": ["resources", "limits"], "evidence": "fiction:r09 (a fictional follow-up visit)", "direction": "condition", "scope": "One fictional market.", "uncertainty": "Fictional; recalled by traders, not recorded.", "limitations": "No count of canopies; a second season only.", "status": "synthetic" },
+  { "id": "fiction:s03", "subject": "CS-C-000112", "predicate": "mayShift", "object": "CS-C-000035", "kind": "empirical", "text": "Fictional finding: some vendors without a stall under the canopy moved to the open street nearby.", "answers": ["side", "who"], "evidence": "fiction:r01 (a fictional observation)", "direction": "displacement", "scope": "One fictional market.", "uncertainty": "Fictional; a few observations.", "limitations": "Whether earnings changed is not known.", "status": "synthetic" },
+  { "id": "fiction:s04", "subject": "CS-C-000112", "predicate": "isA", "object": "CS-C-000097", "kind": "conceptual", "text": "Defined relationship (fictional example): a shade structure works by reducing solar exposure.", "answers": ["how"], "status": "synthetic" },
+  { "id": "fiction:s05", "subject": "CS-C-000113", "predicate": "reduces", "object": "CS-C-000009", "kind": "empirical", "text": "Fictional finding: classrooms under cool roofs were cooler in the afternoon than classrooms under plain roofs.", "answers": ["evidence", "problem"], "evidence": "fiction:r03 (a fictional comparison)", "direction": "decrease", "scope": "Fictional: two schools, top-floor rooms.", "uncertainty": "Fictional; small sample.", "limitations": "Learning results were not measured.", "status": "synthetic" },
+  { "id": "fiction:s06", "subject": "CS-C-000122", "predicate": "unknown", "object": "CS-C-000045", "kind": "empirical", "text": "Fictional finding: whether older persons living alone received the warnings was not recorded.", "answers": ["unknown", "change"], "evidence": "fiction:r04 (a fictional service log)", "direction": "unknown", "scope": "One fictional district.", "uncertainty": "Fictional; the log counted messages sent, not received.", "limitations": "No record of action taken.", "status": "synthetic" },
+  { "id": "fiction:s07", "subject": "CS-C-000124", "predicate": "reduces", "object": "CS-C-000071", "kind": "empirical", "text": "Fictional finding with a missing limitation: this one is refused and never shown.", "answers": ["evidence"], "evidence": "fiction:test", "direction": "decrease", "scope": "Fictional", "uncertainty": "Fictional", "limitations": "", "status": "synthetic" }
+ ],
+ "mappings": [
+  { "id": "fiction:m01", "concept": "CS-C-000113", "interpretation": "Fictional interpretation: a cool roof on a public building could sit under the framework's adaptation and resilience objective; no technical criteria were read for it.", "status": "synthetic, not reviewed" },
+  { "id": "fiction:m02", "concept": "CS-C-000160", "interpretation": "Fictional interpretation: an index-triggered payout transfers residual risk; whether the framework treats it as adaptation is unresolved.", "status": "synthetic, not reviewed" }
+ ]
+}

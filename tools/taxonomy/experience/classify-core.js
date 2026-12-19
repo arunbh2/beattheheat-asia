@@ -82,6 +82,35 @@
     return out.sort(function (a, b) { return a.at - b.at; });
   }
 
+  // "Possible terms": a single word of the reader's text that is also a word of a term's name or reviewed alias
+  // ("shaded" and "shade"). Kept apart from the exact suggestions above, grouped by the reader's word, never for people,
+  // circumstances or place (SENSITIVE), at most `cap` per word, and never accepted without a choice.
+  var near = function (a, b) {
+    if (a === b) return true;
+    if (a.length < 5 || b.length < 5) return false;
+    var s = a.length < b.length ? a : b, l = s === a ? b : a;
+    return l.indexOf(s) === 0 && l.length - s.length <= 3;
+  };
+  function partial(text, P, exact, cap) {
+    cap = cap || 8;
+    var skip = {}; (exact || []).forEach(function (s) { skip[s.concept] = 1; });
+    var T = tokens(text), out = [], seenWord = {};
+    T.forEach(function (t) {
+      if (SMALL[t.w] || t.w.length < 4 || seenWord[t.w]) return;
+      seenWord[t.w] = 1;
+      var hits = [], ids = {};
+      P.forEach(function (p) {
+        if (SENSITIVE[p.d] || skip[p.id] || ids[p.id]) return;
+        if (p.w.some(function (w) { return !SMALL[w] && near(t.w, w); })) { ids[p.id] = 1; hits.push({ concept: p.id, label: p.label, field: byFacet[p.d].id, facet: p.d, via: p.phrase }); }
+      });
+      if (!hits.length) return;
+      hits.sort(function (a, b) { return a.label.localeCompare(b.label); });
+      out.push({ word: String(text).slice(t.at, t.end), at: t.at, terms: hits.slice(0, cap), more: Math.max(0, hits.length - cap),
+        why: "Your word \u201c" + String(text).slice(t.at, t.end) + "\u201d is also a word in these terms' names. A shared word is not a match: choose one only if it is what you mean." });
+    });
+    return out;
+  }
+
   function blank() {
     var fields = {}; FIELDS.forEach(function (f) { fields[f.id] = []; });
     return { schema: SCHEMA, version: VERSION, title: "", text: "", fields: fields, measured: [], notes: "" };
@@ -166,5 +195,5 @@
     });
   }
 
-  return { FIELDS: FIELDS, SENSITIVE: SENSITIVE, SCHEMA: SCHEMA, VERSION: VERSION, MAX_BYTES: MAX_BYTES, tokens: tokens, phrases: phrases, suggest: suggest, blank: blank, add: add, remove: remove, validate: validate, json: json, csv: csv, filename: filename, overlooked: overlooked, OVERLOOK: OVERLOOK };
+  return { FIELDS: FIELDS, SENSITIVE: SENSITIVE, SCHEMA: SCHEMA, VERSION: VERSION, MAX_BYTES: MAX_BYTES, tokens: tokens, phrases: phrases, suggest: suggest, partial: partial, blank: blank, add: add, remove: remove, validate: validate, json: json, csv: csv, filename: filename, overlooked: overlooked, OVERLOOK: OVERLOOK };
 }));

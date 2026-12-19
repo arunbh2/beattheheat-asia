@@ -509,6 +509,9 @@ t("legacy records unchanged by a taxonomy build", !mig.changed.length, mig.chang
   t("05-classify: word forms join markets and market, aliases are named as aliases", sg.some(x => x.concept === "CS-C-900003" && x.phrase === "markets") && sg.some(x => x.concept === "CS-C-900001" && /reviewed alias/.test(x.why)), JSON.stringify(sg.map(x => x.phrase)));
   t("05-classify: a group of people is suggested only from its own name, and asks for confirmation", sg.filter(x => x.facet === "T04").every(x => x.sensitive && x.needs && x.phrase === "street vendors") && !sg.some(x => x.concept === "CS-C-900005"), "a broader group was inferred");
   t("05-classify: nothing is inferred from a place or about women, income or effect", !C5.suggest("Women traders in Akola earn little; the shade worked well.", P5).length, "inferred from text without the terms");
+  const pt = C5.partial("Shaded stalls for vendors; informal workers at the market.", P5, C5.suggest("Shaded stalls for vendors; informal workers at the market.", P5));
+  t("05-classify: possible terms come from a shared word, apart from exact suggestions, and say a shared word is not a match", pt.some(g => g.word === "Shaded" && g.terms.some(x => x.concept === "CS-C-900001")) && pt.every(g => /not a match/.test(g.why)) && !pt.some(g => g.terms.some(x => x.concept === "CS-C-900003")), JSON.stringify(pt));
+  t("05-classify: possible terms never reach people, circumstances or place", !pt.some(g => g.terms.some(x => x.facet === "T04")) && !C5.partial("vendors workers", P5, []).length, "a group of people was proposed from a shared word");
   const pr = C5.blank(); C5.add(pr, "intervention", "CS-C-900001", "suggested", "canopy");
   t("05-classify: suggestions go to intended fields; measured outcomes are a separate list needing a source", Array.isArray(pr.measured) && !pr.measured.length && C5.validate(JSON.stringify({ ...pr, measured: [{ concept: "CS-C-900002" }] }), { "CS-C-900001": 1, "CS-C-900002": 1 }).profile.measured.length === 0, "measured without a source");
   const known = Object.fromEntries(cs.map(c => [c.id, 1]));
@@ -548,6 +551,13 @@ t("legacy records unchanged by a taxonomy build", !mig.changed.length, mig.chang
   t("05-gaps: a share link with unknown values falls back safely", (q => q.a === "T04" && q.filter === "")(GP.parse("#a=<script>&f=CS-C-000000", GPp, WD.FACETS)), "bad link accepted");
   t("05-gaps: seven states, each with plain words", Object.keys(WD.STATES).length === 7 && /not the world/.test(WD.STATES.none.say), "states words");
   t("05: the experience cores hold no data: no concept id of the vocabulary is written into them", ["walk-core.js", "explain-core.js", "classify-core.js", "finance-core.js", "gaps-core.js", "words.js"].every(f => !/CS-C-0\d{5}/.test(fs.readFileSync(path.join(__dirname, "experience", f), "utf8"))), "a core holds a concept id");
+  t("05: the page script holds no data and no private text reaches the address", !/CS-C-0\d{5}/.test(fs.readFileSync(path.join(__dirname, "experience", "ui.js"), "utf8")) && !/location\.(search|href)\s*=/.test(fs.readFileSync(path.join(__dirname, "experience", "ui.js"), "utf8")), "ui.js");
+  const PV = require("./preview-05.js"), RT = path.join(__dirname, "..", "..");
+  t("05: the preview writes only to a git-ignored folder", (() => { try { require("child_process").execFileSync("git", ["check-ignore", "-q", path.join(PV.OUT, "index.html")], { cwd: RT }); return true; } catch (e) { return false; } })(), PV.OUT);
+  const PS = JSON.parse(fs.readFileSync(PV.SYN, "utf8")), PR = PV.modeData(T, "release", PS), PD = PV.modeData(T, "dev", JSON.parse(fs.readFileSync(PV.SYN, "utf8")));
+  t("05: release-equivalent data holds approved concepts only and nothing fictional or drafted", !/fiction:|ev4a-|cmp-|rb4a-|P-A0|fmap:/.test(JSON.stringify(PR)) && PR.statements.length === 0 && PR.icft.mappings.length === 0 && PR.records.length === 0 && (A => (Array.isArray(PR.concepts) ? PR.concepts.map(c => c.id) : Object.keys(PR.concepts)).every(id => A.has(id)))(new Set(T.approved.map(c => c.id))), "release leak");
+  t("05: development data marks every record, statement and mapping fictional", PD.records.every(r => r.id.startsWith("fiction:")) && PD.statements.every(s => s.id.startsWith("fiction:")) && PD.icft.mappings.every(m => m.id.startsWith("fiction:")), "dev not fictional");
+  t("05: the workbench approves nothing: every item's decision waits on a person", (w => w.length > 100 && w.every(i => !("decision" in i) || i.decision == null))(PV.workbench(T)), "workbench");
 }
 
 console.log(`taxonomy tests: ${pass} passed, ${fails.length} failed`);
