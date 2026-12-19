@@ -1,9 +1,7 @@
----
-title: "Onida - air conditioning: efficient air conditioning"
-url: https://beattheheat.asia/heat-economy/businesses/onida/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: Onida - air conditioning: efficient air conditioning
+Address: https://beattheheat.asia/heat-economy/businesses/onida/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > Inverter air conditioners for Indian homes.
 

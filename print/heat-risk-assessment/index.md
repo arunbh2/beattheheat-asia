@@ -1,9 +1,7 @@
----
-title: "Assessing a city's heat risk: the two-page sheet | Common Shade two-page sheet"
-url: https://beattheheat.asia/print/heat-risk-assessment/
-updated: 2026-12-11
-licence: CC BY 4.0
----
+Title: Assessing a city's heat risk: the two-page sheet | Common Shade two-page sheet
+Address: https://beattheheat.asia/print/heat-risk-assessment/
+Updated: 2026-12-11
+Licence: CC BY 4.0
 
 > How can a city team assess its heat risk? Three levels of assessment from a World Bank technical note, with the questions to ask about hazard, health, work and infrastructure, the methods that answer them, where to start on Common Shade, and a meeting sheet for each kind of reader.
 

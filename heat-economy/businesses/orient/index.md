@@ -1,9 +1,7 @@
----
-title: "Orient Electric: efficient fans"
-url: https://beattheheat.asia/heat-economy/businesses/orient/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: Orient Electric: efficient fans
+Address: https://beattheheat.asia/heat-economy/businesses/orient/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > Commercially offered household/room fans
 

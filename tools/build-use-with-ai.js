@@ -84,7 +84,7 @@ function packs() {
   const write = (file, lines) => fs.writeFileSync(path.join(ROOT, file), lines.join("\n").replace(/—/g, "-").replace(/\.\.(?=\s|$)/g, ".") + "\n");
   let bytes = 0;
   for (const p of P.country) {
-    const md = fs.readFileSync(path.join(ROOT, "countries", p.id, "index.md"), "utf8").replace(/^---[\s\S]*?---\n/, "");
+    const md = fs.readFileSync(path.join(ROOT, "countries", p.id, "index.md"), "utf8").replace(/^---[\s\S]*?---\n/, "").replace(/^Title: [^\n]*\nAddress: [^\n]*\nUpdated: [^\n]*\nLicence: [^\n]*\n/, "");
     write(p.file, [...head("Country", p, SITE + p.page), md.trim()]);
   }
   for (const p of P.cycle) {

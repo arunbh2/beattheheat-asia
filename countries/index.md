@@ -1,9 +1,7 @@
----
-title: "Country snapshots"
-url: https://beattheheat.asia/countries/
-updated: 2026-12-13
-licence: CC BY 4.0
----
+Title: Country snapshots
+Address: https://beattheheat.asia/countries/
+Updated: 2026-12-13
+Licence: CC BY 4.0
 
 > Heat country snapshots for Bangladesh, India, Indonesia, Nepal, the Philippines, Sri Lanka and Thailand.
 

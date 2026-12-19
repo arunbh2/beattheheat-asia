@@ -1,9 +1,7 @@
----
-title: "Help build Common Shade"
-url: https://beattheheat.asia/join/
-updated: 2026-12-11
-licence: CC BY 4.0
----
+Title: Help build Common Shade
+Address: https://beattheheat.asia/join/
+Updated: 2026-12-11
+Licence: CC BY 4.0
 
 > Help shape the collaborative behind Common Shade: people and organisations working together on protection from extreme heat in South and Southeast Asia. Different entry points, one shared commitment.
 

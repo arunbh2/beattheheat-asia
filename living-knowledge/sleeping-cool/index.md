@@ -1,9 +1,7 @@
----
-title: "Sleeping on the floor or outdoors on hot nights: Living Knowledge"
-url: https://beattheheat.asia/living-knowledge/sleeping-cool/
-updated: 2026-11-30
-licence: CC BY 4.0
----
+Title: Sleeping on the floor or outdoors on hot nights: Living Knowledge
+Address: https://beattheheat.asia/living-knowledge/sleeping-cool/
+Updated: 2026-11-30
+Licence: CC BY 4.0
 
 > In a Delhi resettlement colony people slept directly on the ground or outdoors, on terraces or the street, and moved to cooler ground floor rooms. In a survey of 1,000 households in Kolkata and Angul, households that slept on the bare floor on hot nights were more likely to score
 

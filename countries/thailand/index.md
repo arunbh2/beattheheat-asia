@@ -1,9 +1,7 @@
----
-title: "Thailand: heat country snapshot"
-url: https://beattheheat.asia/countries/thailand/
-updated: 2026-12-13
-licence: CC BY 4.0
----
+Title: Thailand: heat country snapshot
+Address: https://beattheheat.asia/countries/thailand/
+Updated: 2026-12-13
+Licence: CC BY 4.0
 
 > Extreme heat in Thailand: plans, warnings, rules at work, cooling, money for protection, cities, programmes and who is working on it.
 

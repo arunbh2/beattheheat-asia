@@ -1,9 +1,7 @@
----
-title: "SayTrees: shade and greenery"
-url: https://beattheheat.asia/heat-economy/businesses/saytrees/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: SayTrees: shade and greenery
+Address: https://beattheheat.asia/heat-economy/businesses/saytrees/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > Dense urban forests planted with the Miyawaki method, which the organisation says reduce the urban heat island effect, funded by companies.
 

@@ -1,9 +1,7 @@
----
-title: "Kinds of heat · A shared language for heat"
-url: https://beattheheat.asia/evidence/heat-taxonomy/facet/T01/
-updated: 2026-12-19
-licence: CC BY 4.0
----
+Title: Kinds of heat · A shared language for heat
+Address: https://beattheheat.asia/evidence/heat-taxonomy/facet/T01/
+Updated: 2026-12-19
+Licence: CC BY 4.0
 
 > What kind of heat is it? 12 terms in A shared language for heat.
 

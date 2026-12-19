@@ -1,9 +1,7 @@
----
-title: "All-cause and excess-mortality analysis for heat attribution"
-url: https://beattheheat.asia/solutions/nonphysical_excess_mortality/
-updated: 2026-12-15
-licence: CC BY 4.0
----
+Title: All-cause and excess-mortality analysis for heat attribution
+Address: https://beattheheat.asia/solutions/nonphysical_excess_mortality/
+Updated: 2026-12-15
+Licence: CC BY 4.0
 
 > Compare observed mortality with an explicit counterfactual to estimate burden beyond certified heatstroke.
 

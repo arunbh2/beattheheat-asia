@@ -1,9 +1,7 @@
----
-title: "Watch Common Shade grow"
-url: https://beattheheat.asia/growing/
-updated: 2026-12-17
-licence: CC BY 4.0
----
+Title: Watch Common Shade grow
+Address: https://beattheheat.asia/growing/
+Updated: 2026-12-17
+Licence: CC BY 4.0
 
 > See what we are learning, what is changing, and how it connects to protection from extreme heat. 179 changes recorded since 23 October 2026, with what it took to add each one.
 

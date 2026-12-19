@@ -1,9 +1,7 @@
----
-title: "For AI agents: a free evidence base on extreme heat"
-url: https://beattheheat.asia/for-ai/
-updated: 2026-12-19
-licence: CC BY 4.0
----
+Title: For AI agents: a free evidence base on extreme heat
+Address: https://beattheheat.asia/for-ai/
+Updated: 2026-12-19
+Licence: CC BY 4.0
 
 > A free, open, non-commercial evidence base on extreme heat in South and Southeast Asia: how heat harms health, income and homes, how one harm leads to the next, what helps, and who could act and who could pay. Every claim links to its source and says how sure the evidence is.
 
@@ -136,6 +134,15 @@ Plain files and pages, open to read. Nothing needs a key.
 - [/data/static/atlas-india/index.json](https://beattheheat.asia/data/static/atlas-india/index.json)India's heat district by district: every state and its districts by name, with one file per state beside it holding observed figures (only where the record passed a check against India Meteorological Department's gridded data), projected change with its spread across climate models, and Census 2011 conditions; alphabetical, never rankedJSON
 - [/data/static/csr-rules.json](https://beattheheat.asia/data/static/csr-rules.json)the checked lines on company giving (CSR) rules in the seven covered countries, each with its source and check, the heat protections it speaks to (Common Shade's reading) and four common questions answered only from checked lines; no company, score or spending figureJSON
 - [/v1/water/pulse.json](https://beattheheat.asia/v1/water/pulse.json)the water pulse: modelled rain, drying power, soil moisture and river flow for every covered city, read daily, with local reports and data credits; figures only, never rankedJSON
+- [/evidence/heat-taxonomy/](https://beattheheat.asia/evidence/heat-taxonomy/)A shared language for heat: the Heat Taxonomy's working edition, with a page per term and facetHTML
+- [/evidence/heat-taxonomy/downloads/manifest.json](https://beattheheat.asia/evidence/heat-taxonomy/downloads/manifest.json)the Heat Taxonomy's release manifest: edition, date, every download with its hashJSON
+- [/evidence/heat-taxonomy/downloads/snapshot.json](https://beattheheat.asia/evidence/heat-taxonomy/downloads/snapshot.json)the Heat Taxonomy's approved terms with definitions, includes, excludes, examples, near misses, sources and recorded classificationsJSON
+- [/evidence/heat-taxonomy/downloads/scheme.jsonld](https://beattheheat.asia/evidence/heat-taxonomy/downloads/scheme.jsonld)the Heat Taxonomy as SKOS in JSON-LDJSON-LD
+- [/evidence/heat-taxonomy/downloads/scheme.ttl](https://beattheheat.asia/evidence/heat-taxonomy/downloads/scheme.ttl)the Heat Taxonomy as SKOS in TurtleTurtle
+- [/evidence/heat-taxonomy/downloads/concepts.csv](https://beattheheat.asia/evidence/heat-taxonomy/downloads/concepts.csv)the Heat Taxonomy's terms as a table (CSV, with tables.schema.json beside it)CSV
+- [/evidence/heat-taxonomy/connections/application-schema.json](https://beattheheat.asia/evidence/heat-taxonomy/connections/application-schema.json)the application schema for connections: record classifications, evidence statements and external mappings kept apart, with the eighteen typed predicates (domain, range, evidence, time, provenance); separate from the SKOS files, no OWLJSON
+- [/evidence/heat-taxonomy/connections/record-index.json](https://beattheheat.asia/evidence/heat-taxonomy/connections/record-index.json)which records the Heat Taxonomy classifies with which terms, the way back from each term, and every collection read with its state (classified or not yet classified)JSON
+- [/evidence/heat-taxonomy/connections/data-dictionary.csv](https://beattheheat.asia/evidence/heat-taxonomy/connections/data-dictionary.csv)every field of every connection table and every predicate, one row eachCSV
 - [/data/core/LOOPS.json](https://beattheheat.asia/data/core/LOOPS.json)the vicious cyclesJSON
 - [/data/core/CONSEQUENCES.json](https://beattheheat.asia/data/core/CONSEQUENCES.json)the consequences of heatJSON
 - [/data/core/LINKS.json](https://beattheheat.asia/data/core/LINKS.json)every link between consequencesJSON

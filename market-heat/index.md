@@ -1,9 +1,7 @@
----
-title: "Heat in markets and street vending"
-url: https://beattheheat.asia/market-heat/
-updated: 2026-12-16
-licence: CC BY 4.0
----
+Title: Heat in markets and street vending
+Address: https://beattheheat.asia/market-heat/
+Updated: 2026-12-19
+Licence: CC BY 4.0
 
 > Heat in South and Southeast Asia's open markets and street vending: an illustrative market plan by time of day, the seven things that set a vendor's or porter's heat load, health and gender equity, an intervention library with comparison and shortlist, worked examples, evidence gaps and a printable walk-through worksheet.
 
@@ -420,7 +418,7 @@ How it works, when it fits, and its evidence
 - **Field report from markets.** In Nagpur in May 2026, temporary green nets over busy junctions kept collapsing in strong winds; commuters and officials asked for durable structures and a long-term heat action plan instead of seasonal fixes. [The Hitavada, 2026](https://www.thehitavada.com//Encyc/2026/5/11/green-nets-at-city-squares-relief-measure-or-another-half-planned-half-planned-civic-experiment.html)
 - Shade lowers measured temperatures; no evaluation of market shade on vendors' health or earnings was found in the sources checked.
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are on [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Mean radiant temperature under stalls around 13:00; canopies still standing after pre-monsoon storms; vendors on the same pitches a year later.
 
@@ -458,7 +456,7 @@ How it works, when it fits, and its evidence
 - **Measured temperature, not health or earnings.** In a small trial in a university car park in Pathum Thani, Thailand, artificial canopy materials of the kind used over market stalls lowered air temperature by 1.6-2.3 °C, and dense tree clusters by up to 2.3-3 °C. It measured air temperature, not a working market or anyone's health. [Sustainability (MDPI), 2022](https://www.mdpi.com/2071-1050/14/8/4653)
 - Measured cooling under tree clusters comes from one small trial, not a working market.
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are on [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Shade cover over waiting and rest areas through the day; tree survival after three years.
 
@@ -554,7 +552,7 @@ How it works, when it fits, and its evidence
 **Evidence**:
 - **Proposal requiring validation.** No evaluation of market water points on vendors' heat illness was found in the sources checked.
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are on [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Minutes walk from the furthest stall; days the point was dry; how much vendors drink on hot days.
 
@@ -650,7 +648,7 @@ How it works, when it fits, and its evidence
 **Evidence**:
 - **Proposal requiring validation.** No evaluation of market rest points was found in the sources checked.
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are on [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Use of the rest point on hot afternoons; breaks taken by porters.
 
@@ -692,7 +690,7 @@ How it works, when it fits, and its evidence
 - **Field report from markets.** A 2024 report by Greenpeace India and the National Hawkers Federation recorded the experiences of over 700 street vendors through one of India's worst heat waves, and the toll it took on their livelihoods. [Greenpeace India and National Hawkers Federation, 2024](https://www.greenpeace.org/india/en/press/16737/new-report-by-greenpeace-india-and-national-hawkers-federation-reveals-harsh-heatwave-toll-on-street-vendors/)
 - The survey shows the loss, not a remedy; no evaluation of combined cooling and cash packages on vendors' incomes was found in the sources checked. An ice-price agreement for fish traders in Sri Lanka (2023) is described elsewhere on the site but is not cited here, because its original notice is no longer online to check.
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are on [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Share of stock spoiled before closing; ice cost as a share of daily sales; missed loan repayments in hot months.
 
@@ -734,7 +732,7 @@ How it works, when it fits, and its evidence
 - **Study of the harm, not of this measure.** Heatwaves disrupted schooling for an estimated 171 million students in 2024; South Asia was the most affected region. [UNICEF, 2025](https://www.unicef.org/reports/learning-interrupted-global-snapshot-2024)
 - School heat closures are documented at scale; market-linked crèches have not been evaluated in the sources checked.
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are on [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Children attending on alert days; parents' trading hours kept; children's heat-symptom visits.
 
@@ -776,7 +774,7 @@ How it works, when it fits, and its evidence
 - **Field report from markets.** In Delhi in 2025, the India Meteorological Department, worker organisations and Greenpeace India set up colour-coded heat boards at vending carts and sent bilingual audio and text alerts on WhatsApp to worker leaders, who passed them on. [Greenpeace India, 2025](https://www.greenpeace.org/india/en/story/18953/beyond-the-forecast-inside-indias-first-community-led-early-warning-system-for-extreme-weather-for-informal-workers/)
 - Described as set up in Delhi; its effect on health or behaviour has not been evaluated in the sources checked.
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are on [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Share of vendors on the row who know the day's alert level; time to fix a reported broken water point or toilet.
 
@@ -813,7 +811,7 @@ How it works, when it fits, and its evidence
 **Evidence**:
 - **Proposal requiring validation.** Common Shade's reading of the displacement risk; no evaluation of pitch protection in heat projects was found in the sources checked.
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are on [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Vendors on the same pitches a year after the works; women vendors on the committee.
 

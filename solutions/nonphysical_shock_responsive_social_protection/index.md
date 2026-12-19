@@ -1,9 +1,7 @@
----
-title: "Scale up existing social protection for heat risk"
-url: https://beattheheat.asia/solutions/nonphysical_shock_responsive_social_protection/
-updated: 2026-12-15
-licence: CC BY 4.0
----
+Title: Scale up existing social protection for heat risk
+Address: https://beattheheat.asia/solutions/nonphysical_shock_responsive_social_protection/
+Updated: 2026-12-15
+Licence: CC BY 4.0
 
 > Use existing delivery systems for temporary top-ups or expanded reach with pre-agreed authority and finance.
 

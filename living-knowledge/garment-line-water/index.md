@@ -1,9 +1,7 @@
----
-title: "Water bottles and lunch breaks on Bangladesh's garment production lines, and the quotas that decide whether workers drink: Living Knowledge"
-url: https://beattheheat.asia/living-knowledge/garment-line-water/
-updated: 2026-11-30
-licence: CC BY 4.0
----
+Title: Water bottles and lunch breaks on Bangladesh's garment production lines, and the quotas that decide whether workers drink: Living Knowledge
+Address: https://beattheheat.asia/living-knowledge/garment-line-water/
+Updated: 2026-11-30
+Licence: CC BY 4.0
 
 > In two Bangladeshi garment factories, drinking water stations stood on every floor, but the lunch hour was the only break. Workers said quota pressure, and supervisors who scolded them for breaks, meant they often skipped refilling their bottles. Women also named the layered clot
 

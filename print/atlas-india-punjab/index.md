@@ -1,9 +1,7 @@
----
-title: "Punjab: the hot season on two pages | Common Shade two-page sheet"
-url: https://beattheheat.asia/print/atlas-india-punjab/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: Punjab: the hot season on two pages | Common Shade two-page sheet
+Address: https://beattheheat.asia/print/atlas-india-punjab/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > Days over 40 °C observed: not shown here: the record and the observations disagree by more than the test allows; projected change by 2041-2060 under SSP2-4.5: +9 days (+4 days to +16 days; 31 of 31 models agree on the direction).
 

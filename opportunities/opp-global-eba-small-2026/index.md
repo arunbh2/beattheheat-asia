@@ -1,9 +1,7 @@
----
-title: "Global EbA Fund: small-size grants, eighth call (IUCN)"
-url: https://beattheheat.asia/opportunities/opp-global-eba-small-2026/
-updated: 2026-12-13
-licence: CC BY 4.0
----
+Title: Global EbA Fund: small-size grants, eighth call (IUCN)
+Address: https://beattheheat.asia/opportunities/opp-global-eba-small-2026/
+Updated: 2026-12-13
+Licence: CC BY 4.0
 
 > Grant or funding call at IUCN. ODA-eligible countries, with priority for least developed countries and small island states.. Deadline: 26 October 2026 (cut-off time not published). Ecosystem-based measures such as urban greening can lower heat; fit depends on the call's priorities.
 

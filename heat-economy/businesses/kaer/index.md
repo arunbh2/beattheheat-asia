@@ -1,9 +1,7 @@
----
-title: "Kaer: shared cooling networks"
-url: https://beattheheat.asia/heat-economy/businesses/kaer/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: Kaer: shared cooling networks
+Address: https://beattheheat.asia/heat-economy/businesses/kaer/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > Kaer Air cooling-as-a-service, including central plants and associated operation and maintenance.
 

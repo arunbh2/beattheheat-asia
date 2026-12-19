@@ -1,9 +1,7 @@
----
-title: "Insulated boxes with ice packs for produce sent by parcel"
-url: https://beattheheat.asia/solutions/sx_produce_ice_pack_shipping/
-updated: 2026-12-15
-licence: CC BY 4.0
----
+Title: Insulated boxes with ice packs for produce sent by parcel
+Address: https://beattheheat.asia/solutions/sx_produce_ice_pack_shipping/
+Updated: 2026-12-15
+Licence: CC BY 4.0
 
 > Ship pre-cooled fresh produce in insulated foam boxes with enough ice packs for the journey, choosing the pre-cooling temperature and the number of packs to…
 

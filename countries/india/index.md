@@ -1,9 +1,7 @@
----
-title: "India: heat country snapshot"
-url: https://beattheheat.asia/countries/india/
-updated: 2026-12-16
-licence: CC BY 4.0
----
+Title: India: heat country snapshot
+Address: https://beattheheat.asia/countries/india/
+Updated: 2026-12-16
+Licence: CC BY 4.0
 
 > Extreme heat in India: plans, warnings, rules at work, cooling, money for protection, cities, programmes and who is working on it.
 

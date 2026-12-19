@@ -1,9 +1,7 @@
----
-title: "From seed to plate: extreme heat across South and Southeast Asia's food system"
-url: https://beattheheat.asia/understand/food-and-agriculture/
-updated: 2026-12-16
-licence: CC BY 4.0
----
+Title: From seed to plate: extreme heat across South and Southeast Asia's food system
+Address: https://beattheheat.asia/understand/food-and-agriculture/
+Updated: 2026-12-16
+Licence: CC BY 4.0
 
 > How extreme heat moves through South and Southeast Asia's food system, from seeds, crops, livestock and fish ponds to cold chains, farm debt, food prices and city households, line by line in the documents' own checked words, with Common Shade's reading, labelled proposals, open questions and every document with its check.
 

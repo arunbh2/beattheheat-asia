@@ -1,9 +1,7 @@
----
-title: "How Common Shade sees heat"
-url: https://beattheheat.asia/approach/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: How Common Shade sees heat
+Address: https://beattheheat.asia/approach/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > The ideas behind Common Shade, and the standards every page follows: sourced, honest about evidence, careful in tone, and kept current.
 

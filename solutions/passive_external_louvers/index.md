@@ -1,9 +1,7 @@
----
-title: "External louvers, including manually adjustable systems"
-url: https://beattheheat.asia/solutions/passive_external_louvers/
-updated: 2026-12-15
-licence: CC BY 4.0
----
+Title: External louvers, including manually adjustable systems
+Address: https://beattheheat.asia/solutions/passive_external_louvers/
+Updated: 2026-12-15
+Licence: CC BY 4.0
 
 > Slats block incident sun while allowing some light and air through gaps; manual adjustment changes the shading angle.
 

@@ -1,9 +1,7 @@
----
-title: "Rajasthani garments and head coverings (as described in the Churu plan): Living Knowledge"
-url: https://beattheheat.asia/living-knowledge/rajasthani-garments/
-updated: 2026-11-30
-licence: CC BY 4.0
----
+Title: Rajasthani garments and head coverings (as described in the Churu plan): Living Knowledge
+Address: https://beattheheat.asia/living-knowledge/rajasthani-garments/
+Updated: 2026-11-30
+Licence: CC BY 4.0
 
 > The Churu plan names turbans, odhnis, angarkhas and lehengas as garments that allow airflow while shielding from the sun, and says layered clothing protects by insulating against hot air. These are the plan's descriptions; no measurement is cited.
 

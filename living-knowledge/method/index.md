@@ -1,9 +1,7 @@
----
-title: "Method and rights: Living Knowledge"
-url: https://beattheheat.asia/living-knowledge/method/
-updated: 2026-12-10
-licence: CC BY 4.0
----
+Title: Method and rights: Living Knowledge
+Address: https://beattheheat.asia/living-knowledge/method/
+Updated: 2026-12-10
+Licence: CC BY 4.0
 
 > How the Living Knowledge repository was researched, what each evidence label means, how knowledge rights are handled, and how it is updated and corrected.
 

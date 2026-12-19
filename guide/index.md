@@ -1,9 +1,7 @@
----
-title: "How to use this site | Common Shade"
-url: https://beattheheat.asia/guide/
-updated: 2026-12-13
-licence: CC BY 4.0
----
+Title: How to use this site | Common Shade
+Address: https://beattheheat.asia/guide/
+Updated: 2026-12-13
+Licence: CC BY 4.0
 
 > Find your way in: two questions give a short path through the site. The five tools, in the order they build on each other, and a running order for a 90-minute workshop.
 

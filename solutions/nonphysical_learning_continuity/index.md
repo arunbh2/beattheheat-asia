@@ -1,9 +1,7 @@
----
-title: "Closure decisions with offline learning continuity"
-url: https://beattheheat.asia/solutions/nonphysical_learning_continuity/
-updated: 2026-12-15
-licence: CC BY 4.0
----
+Title: Closure decisions with offline learning continuity
+Address: https://beattheheat.asia/solutions/nonphysical_learning_continuity/
+Updated: 2026-12-15
+Licence: CC BY 4.0
 
 > When in-person learning cannot safely continue, provide an accessible alternative and a return plan.
 

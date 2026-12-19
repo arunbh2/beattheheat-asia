@@ -1,9 +1,7 @@
----
-title: "Private capital and extreme heat: what investors price, and what they cannot yet see"
-url: https://beattheheat.asia/fund/private-capital/
-updated: 2026-12-14
-licence: CC BY 4.0
----
+Title: Private capital and extreme heat: what investors price, and what they cannot yet see
+Address: https://beattheheat.asia/fund/private-capital/
+Updated: 2026-12-14
+Licence: CC BY 4.0
 
 > How asset owners, infrastructure and venture investors, development finance and reinsurers see extreme heat in South and Southeast Asia, line by line in their own checked words, with Common Shade's reading of what markets do not yet see, labelled proposals and every document with its check.
 

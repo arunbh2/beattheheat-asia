@@ -1,9 +1,7 @@
----
-title: "Bangladesh: heat country snapshot"
-url: https://beattheheat.asia/countries/bangladesh/
-updated: 2026-12-13
-licence: CC BY 4.0
----
+Title: Bangladesh: heat country snapshot
+Address: https://beattheheat.asia/countries/bangladesh/
+Updated: 2026-12-13
+Licence: CC BY 4.0
 
 > Extreme heat in Bangladesh: plans, warnings, rules at work, cooling, money for protection, cities, programmes and who is working on it.
 

@@ -1,9 +1,7 @@
----
-title: "Journalists and researchers: a path through Common Shade"
-url: https://beattheheat.asia/paths/research/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: Journalists and researchers: a path through Common Shade
+Address: https://beattheheat.asia/paths/research/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > How heat is reported, the evidence behind every claim, and the open questions. A guided path for journalists and researchers.
 

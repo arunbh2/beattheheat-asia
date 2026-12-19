@@ -1,9 +1,7 @@
----
-title: "Free public drinking-water points at busy places during heatwaves"
-url: https://beattheheat.asia/solutions/sx_public_drinking_water_points/
-updated: 2026-12-15
-licence: CC BY 4.0
----
+Title: Free public drinking-water points at busy places during heatwaves
+Address: https://beattheheat.asia/solutions/sx_public_drinking_water_points/
+Updated: 2026-12-15
+Licence: CC BY 4.0
 
 > For the heat season, a water utility, city corporation or police service sets up free drinking-water points (tanks, mobile vans, kiosks or dispensers) at…
 

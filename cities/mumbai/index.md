@@ -1,9 +1,7 @@
----
-title: "Extreme heat in Mumbai: plans, cycles and who is at work | Common Shade"
-url: https://beattheheat.asia/cities/mumbai/
-updated: 2026-12-19
-licence: CC BY 4.0
----
+Title: Extreme heat in Mumbai: plans, cycles and who is at work | Common Shade
+Address: https://beattheheat.asia/cities/mumbai/
+Updated: 2026-12-19
+Licence: CC BY 4.0
 
 > A coastal megacity where the nights are heating faster than the days. Heat plan: parts in place, no full plan found.
 

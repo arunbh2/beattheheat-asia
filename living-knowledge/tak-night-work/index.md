@@ -1,9 +1,7 @@
----
-title: "Working at night on farms in Tak, among migrants from Myanmar: Living Knowledge"
-url: https://beattheheat.asia/living-knowledge/tak-night-work/
-updated: 2026-11-30
-licence: CC BY 4.0
----
+Title: Working at night on farms in Tak, among migrants from Myanmar: Living Knowledge
+Address: https://beattheheat.asia/living-knowledge/tak-night-work/
+Updated: 2026-11-30
+Licence: CC BY 4.0
 
 > Migrant and displaced farm workers from Myanmar living in Tak Province described shifting to night work to avoid the heat or finish what the day's heat stopped. Night work brought its own risks to safety, especially for women, and pregnant women described working on through very 
 

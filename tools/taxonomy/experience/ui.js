@@ -62,11 +62,11 @@
   if (page === "classify" && window.CS_TXCLASSIFY) (function () {
     var C = CS_TXCLASSIFY, P = C.phrases(D.concepts), app = $("#app"), known = {}; D.concepts.forEach(function (c) { known[c.id] = true; });
     var labels = {}; D.concepts.forEach(function (c) { labels[c.id] = c.l; });
-    var kept = load("profile"), keep = !!kept, prof = kept && C.validate(kept, known).ok ? C.validate(kept, known).profile : C.blank(), sugg = [], poss = [], clar = [];
+    var kept = load("profile"), keep = !!kept, prof = kept && C.validate(kept, known).ok ? C.validate(kept, known).profile : C.blank(), sugg = [], poss = [], clar = [], lang = null;
     var EXAMPLE = "A municipality is considering shaded stalls and shared water points in three markets.";
     app.innerHTML =
       '<form id="cf" onsubmit="return false"><label for="ct">Name of the project</label><input id="ct" maxlength="200" style="width:100%">' +
-      '<p><label for="cx">Describe the project in your own words</label><textarea id="cx" maxlength="4000" aria-describedby="cxh"></textarea><span id="cxh" class="sec">For example: \u201c' + esc(EXAMPLE) + '\u201d (an example, not a real project). People, places and incomes are never guessed from your words.</span></p>' +
+      '<p><label for="cx">Describe the project in your own words</label><textarea id="cx" maxlength="4000" aria-describedby="cxh"></textarea><span id="cxh" class="sec">For example: \u201c' + esc(EXAMPLE) + '\u201d (an example, not a real project). People, places and incomes are never guessed from your words. Suggestions read English words only in this edition; text in Hindi, Marathi, Tamil or another language is not read, so choose terms field by field below.</span></p>' +
       '<div class="row"><button type="button" class="pri" id="cs">Suggest terms from my words</button><button type="button" id="ce">Use the example</button></div></form>' +
       '<section aria-labelledby="sh"><h2 id="sh">Suggestions</h2><div id="sl" aria-live="polite"><p class="sec">No suggestions yet.</p></div></section>' +
       '<section aria-labelledby="fh"><h2 id="fh">The profile, field by field</h2><p class="sec">Three fields are open; the rest are folded. Each term can be removed.</p><div id="fc" aria-live="polite"></div><div id="fl"></div></section>' +
@@ -101,7 +101,8 @@
       var has = function (id) { return C.FIELDS.some(function (f) { return prof.fields[f.id].some(function (r) { return r.concept === id; }); }); };
       var ph = poss.map(function (g, gi) { var ts = g.terms.filter(function (x) { return !has(x.concept); }); return !ts.length ? "" : '<li class="card"><strong>\u201c' + esc(g.word) + '\u201d</strong><br><span class="sec">' + esc(g.why) + '</span><ul class="chips">' + ts.map(function (x) { return '<li><button type="button" data-pacc="' + gi + "|" + x.concept + '">Choose ' + esc(x.label) + '</button></li>'; }).join("") + "</ul>" + (g.more ? '<p class="sec">' + g.more + " more terms share this word; find them field by field below.</p>" : "") + "</li>"; }).join("");
       var possHtml = ph ? '<h3>Possible terms (a word in common, not a match)</h3><ul>' + ph + "</ul>" : "";
-      $("#sl").innerHTML = (!sugg.length ? '<p class="sec">No term in the vocabulary is spelled out by your words.' + (ph ? " Some share a word with your text:" : " Choose terms field by field below.") + "</p>" :
+      var lg = lang && lang.unread.length ? '<p class="sec" data-lang-limit>Your text includes ' + esc(lang.unread.join(" and ")) + (lang.mixed ? ". Only its English words were read; the rest was not read at all." : ", which this edition does not read.") + " That is a limit of this tool, not a finding that no term fits: choose terms field by field below.</p>" : "";
+      $("#sl").innerHTML = lg + (!sugg.length ? (lang && lang.onlyUnread ? "" : '<p class="sec">No term in the vocabulary is spelled out by your words.' + (ph ? " Some share a word with your text:" : " Choose terms field by field below.") + "</p>") :
         "<ul>" + sugg.map(function (s, i) {
           var f = C.FIELDS.filter(function (x) { return x.id === s.field; })[0];
           return '<li class="card"><strong>' + esc(s.label) + '</strong> <span class="sec">for ' + esc(f.label.toLowerCase()) + " (from your " + esc(s.where || "description") + ")</span><br>" + esc(s.why) + '<br><span class="sec">' + esc(s.statusSay) + "</span>" + (s.needs ? '<br><span class="sec">' + esc(s.needs) + "</span>" : "") +
@@ -110,7 +111,7 @@
         (clar.length ? '<h3>To clarify (not suggested)</h3><ul>' + clar.map(function (c) { return '<li class="card"><strong>' + esc(c.label) + "</strong><br>" + esc(c.statusSay) + '<br><span class="sec">Your ' + esc(c.where) + ": \u201c" + esc(c.clause) + '\u201d</span><br><span class="sec">If it is part of the project after all, choose it field by field below.</span></li>'; }).join("") + "</ul>" : "");
     };
     $("#cs").addEventListener("click", function () {
-      persist(); var an = C.analyse(prof.title, prof.text, P); sugg = an.positive.filter(function (s) { return !prof.fields[s.field].some(function (r) { return r.concept === s.concept; }); }); poss = an.possible; clar = an.clarify; showSugg(); render();
+      persist(); var an = C.analyse(prof.title, prof.text, P); sugg = an.positive.filter(function (s) { return !prof.fields[s.field].some(function (r) { return r.concept === s.concept; }); }); poss = an.possible; clar = an.clarify; lang = an.language; showSugg(); render();
     });
     $("#ce").addEventListener("click", function () { $("#cx").value = EXAMPLE; persist(); $("#cs").click(); });
     ["#ct", "#cx", "#cn"].forEach(function (s) { $(s).addEventListener("input", persist); });

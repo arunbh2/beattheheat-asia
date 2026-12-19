@@ -1,9 +1,7 @@
----
-title: "One setting, protected before the heat | Common Shade one-pager"
-url: https://beattheheat.asia/print/el-nino-worksheet/
-updated: 2026-11-26
-licence: CC BY 4.0
----
+Title: One setting, protected before the heat | Common Shade one-pager
+Address: https://beattheheat.asia/print/el-nino-worksheet/
+Updated: 2026-11-26
+Licence: CC BY 4.0
 
 > One sheet for each setting, filled in together at one meeting with what you already know. In part 3, tick each item on the day and fix anything left unticked.
 

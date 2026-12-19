@@ -1,9 +1,7 @@
----
-title: "Health workers and services: a path through Common Shade"
-url: https://beattheheat.asia/paths/health/
-updated: 2026-11-07
-licence: CC BY 4.0
----
+Title: Health workers and services: a path through Common Shade
+Address: https://beattheheat.asia/paths/health/
+Updated: 2026-11-07
+Licence: CC BY 4.0
 
 > Who is most at risk, what the evidence says, and how clinics prepare. A guided path for health workers and services.
 

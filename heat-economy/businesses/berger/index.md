@@ -1,9 +1,7 @@
----
-title: "Berger Paints India - Roof Kool & Seal: cool roofs"
-url: https://beattheheat.asia/heat-economy/businesses/berger/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: Berger Paints India - Roof Kool & Seal: cool roofs
+Address: https://beattheheat.asia/heat-economy/businesses/berger/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > HomeShield Roof Kool & Seal acrylic coating with published heat-reflection purpose.
 

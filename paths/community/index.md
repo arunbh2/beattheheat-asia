@@ -1,9 +1,7 @@
----
-title: "Worker and community organisations: a path through Common Shade"
-url: https://beattheheat.asia/paths/community/
-updated: 2026-11-07
-licence: CC BY 4.0
----
+Title: Worker and community organisations: a path through Common Shade
+Address: https://beattheheat.asia/paths/community/
+Updated: 2026-11-07
+Licence: CC BY 4.0
 
 > Who is exposed, what protection needs, and how to make it work together. A guided path for worker and community organisations.
 

@@ -1,9 +1,7 @@
----
-title: "Double-height mud houses: Living Knowledge"
-url: https://beattheheat.asia/living-knowledge/double-height-mud-house/
-updated: 2026-11-30
-licence: CC BY 4.0
----
+Title: Double-height mud houses: Living Knowledge
+Address: https://beattheheat.asia/living-knowledge/double-height-mud-house/
+Updated: 2026-11-30
+Licence: CC BY 4.0
 
 > A field and questionnaire study of rural houses in the Dhaka region found double-height mud houses more comfortable, by measurement and by residents' responses, than single-height mud houses and corrugated iron sheet houses.
 

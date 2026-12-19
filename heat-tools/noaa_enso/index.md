@@ -1,9 +1,7 @@
----
-title: "NOAA ENSO Diagnostic Discussion and probabilities: Heat Tool Finder"
-url: https://beattheheat.asia/heat-tools/noaa_enso/
-updated: 2026-12-10
-licence: CC BY 4.0
----
+Title: NOAA ENSO Diagnostic Discussion and probabilities: Heat Tool Finder
+Address: https://beattheheat.asia/heat-tools/noaa_enso/
+Updated: 2026-12-10
+Licence: CC BY 4.0
 
 > NOAA ENSO Diagnostic Discussion and probabilities (NOAA Climate Prediction Center) helps you prepare for el niño and seasonal risk. Important limit: Describes the Pacific, not any town's heat, rain or water supply.
 

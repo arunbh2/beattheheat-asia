@@ -1,9 +1,7 @@
----
-title: "Actions that break the vicious cycles of extreme heat | Common Shade"
-url: https://beattheheat.asia/actions/
-updated: 2026-12-13
-licence: CC BY 4.0
----
+Title: Actions that break the vicious cycles of extreme heat | Common Shade
+Address: https://beattheheat.asia/actions/
+Updated: 2026-12-13
+Licence: CC BY 4.0
 
 > 37 actions that cut a link in one or more vicious cycles of extreme heat: who can take each one, how soon it works, examples from Asia and practical guides.
 

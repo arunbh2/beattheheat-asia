@@ -1,9 +1,7 @@
----
-title: "Extreme heat in Surabaya | Common Shade one-pager"
-url: https://beattheheat.asia/print/city-surabaya/
-updated: 2026-12-19
-licence: CC BY 4.0
----
+Title: Extreme heat in Surabaya | Common Shade one-pager
+Address: https://beattheheat.asia/print/city-surabaya/
+Updated: 2026-12-19
+Licence: CC BY 4.0
 
 > Indonesia’s second city, long known for its heat, which put in public parks where others put in buildings.
 

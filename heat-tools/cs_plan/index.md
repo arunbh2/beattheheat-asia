@@ -1,9 +1,7 @@
----
-title: "Common Shade: Plan a response: Heat Tool Finder"
-url: https://beattheheat.asia/heat-tools/cs_plan/
-updated: 2026-12-10
-licence: CC BY 4.0
----
+Title: Common Shade: Plan a response: Heat Tool Finder
+Address: https://beattheheat.asia/heat-tools/cs_plan/
+Updated: 2026-12-10
+Licence: CC BY 4.0
 
 > Common Shade: Plan a response (Common Shade) helps you build a heat response. Important limit: Named roles are proposals until agreed; completion does not establish funding or readiness.
 

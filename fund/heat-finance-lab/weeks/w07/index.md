@@ -1,9 +1,7 @@
----
-title: "W07 What could fail? · The Heat Finance Lab"
-url: https://beattheheat.asia/fund/heat-finance-lab/weeks/w07/
-updated: 2026-12-16
-licence: CC BY 4.0
----
+Title: W07 What could fail? · The Heat Finance Lab
+Address: https://beattheheat.asia/fund/heat-finance-lab/weeks/w07/
+Updated: 2026-12-16
+Licence: CC BY 4.0
 
 > Build a risk register with owners, controls and residual risk, and write one reason the project might stop. Ninety minutes of instruction and 210 of application, in three views: understand it, try it in heat, apply it elsewhere.
 

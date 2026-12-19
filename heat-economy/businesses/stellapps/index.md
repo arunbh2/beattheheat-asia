@@ -1,9 +1,7 @@
----
-title: "Stellapps - cold chain management: cold storage for food and medicine"
-url: https://beattheheat.asia/heat-economy/businesses/stellapps/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: Stellapps - cold chain management: cold storage for food and medicine
+Address: https://beattheheat.asia/heat-economy/businesses/stellapps/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > Monitoring and control of milk chilling centres and dairy cold chains.
 

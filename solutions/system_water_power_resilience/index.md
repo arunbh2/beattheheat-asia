@@ -1,9 +1,7 @@
----
-title: "Solar/hybrid pumping with water storage for resilient water service"
-url: https://beattheheat.asia/solutions/system_water_power_resilience/
-updated: 2026-12-15
-licence: CC BY 4.0
----
+Title: Solar/hybrid pumping with water storage for resilient water service
+Address: https://beattheheat.asia/solutions/system_water_power_resilience/
+Updated: 2026-12-15
+Licence: CC BY 4.0
 
 > PV or hybrid supply powers pumping/treatment and water storage can decouple delivery from immediate electricity availability.
 

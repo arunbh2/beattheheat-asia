@@ -1,9 +1,7 @@
----
-title: "Blue-green river corridors and naturalised drainage landscapes"
-url: https://beattheheat.asia/solutions/passive_bluegreen_corridors/
-updated: 2026-12-15
-licence: CC BY 4.0
----
+Title: Blue-green river corridors and naturalised drainage landscapes
+Address: https://beattheheat.asia/solutions/passive_bluegreen_corridors/
+Updated: 2026-12-15
+Licence: CC BY 4.0
 
 > Combine riparian shade and vegetated ground with an open watercourse; the surrounding green strip affects where a river-associated surface cooling signal…
 

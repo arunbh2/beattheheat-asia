@@ -1,9 +1,7 @@
----
-title: "Climbing-plant green facades and trellises"
-url: https://beattheheat.asia/solutions/passive_climbing_green_facades/
-updated: 2026-12-15
-licence: CC BY 4.0
----
+Title: Climbing-plant green facades and trellises
+Address: https://beattheheat.asia/solutions/passive_climbing_green_facades/
+Updated: 2026-12-15
+Licence: CC BY 4.0
 
 > Foliage shades the facade; evapotranspiration and the air layer alter heat and moisture exchange.
 

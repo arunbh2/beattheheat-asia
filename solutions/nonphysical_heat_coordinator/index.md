@@ -1,9 +1,7 @@
----
-title: "Accountable heat officer or cross-departmental coordinator"
-url: https://beattheheat.asia/solutions/nonphysical_heat_coordinator/
-updated: 2026-12-15
-licence: CC BY 4.0
----
+Title: Accountable heat officer or cross-departmental coordinator
+Address: https://beattheheat.asia/solutions/nonphysical_heat_coordinator/
+Updated: 2026-12-15
+Licence: CC BY 4.0
 
 > Give coordination a named institutional home and escalation route, with resources and accepted authority.
 

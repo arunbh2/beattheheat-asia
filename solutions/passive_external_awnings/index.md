@@ -1,9 +1,7 @@
----
-title: "External fabric awnings"
-url: https://beattheheat.asia/solutions/passive_external_awnings/
-updated: 2026-12-15
-licence: CC BY 4.0
----
+Title: External fabric awnings
+Address: https://beattheheat.asia/solutions/passive_external_awnings/
+Updated: 2026-12-15
+Licence: CC BY 4.0
 
 > An exterior fabric canopy shades openings or adjacent occupied space before sunlight reaches people or glass.
 

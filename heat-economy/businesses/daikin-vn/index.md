@@ -1,9 +1,7 @@
----
-title: "Daikin Air Conditioning (Vietnam): efficient air conditioning"
-url: https://beattheheat.asia/heat-economy/businesses/daikin-vn/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: Daikin Air Conditioning (Vietnam): efficient air conditioning
+Address: https://beattheheat.asia/heat-economy/businesses/daikin-vn/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > Air conditioners for the Vietnamese market, presented for cooling rooms quickly in hot summer weather.
 

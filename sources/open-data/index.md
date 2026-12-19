@@ -1,9 +1,7 @@
----
-title: "Open data feeds: Sources"
-url: https://beattheheat.asia/sources/open-data/
-updated: 2026-12-19
-licence: CC BY 4.0
----
+Title: Open data feeds: Sources
+Address: https://beattheheat.asia/sources/open-data/
+Updated: 2026-12-19
+Licence: CC BY 4.0
 
 > Health, work, electricity and sunshine figures for the countries and cities Common Shade covers, and official heat warnings, read on a schedule from open public sources. Each shows where it comes from, when it was fetched and what it misses.
 

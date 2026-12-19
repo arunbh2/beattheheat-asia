@@ -1,9 +1,7 @@
----
-title: "Common Shade: Paying when heat strikes: Heat Tool Finder"
-url: https://beattheheat.asia/heat-tools/cs_finance/
-updated: 2026-12-10
-licence: CC BY 4.0
----
+Title: Common Shade: Paying when heat strikes: Heat Tool Finder
+Address: https://beattheheat.asia/heat-tools/cs_finance/
+Updated: 2026-12-10
+Licence: CC BY 4.0
 
 > Common Shade: Paying when heat strikes (Common Shade) helps you explore financial protection. Important limit: Listing is not availability, eligibility, procurement advice or a payout guarantee.
 

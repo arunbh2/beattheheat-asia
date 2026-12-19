@@ -1,9 +1,7 @@
----
-title: "Brick-and-wet-sand zero-energy produce chamber"
-url: https://beattheheat.asia/solutions/passive_brick_evaporative_chamber/
-updated: 2026-12-15
-licence: CC BY 4.0
----
+Title: Brick-and-wet-sand zero-energy produce chamber
+Address: https://beattheheat.asia/solutions/passive_brick_evaporative_chamber/
+Updated: 2026-12-15
+Licence: CC BY 4.0
 
 > Evaporation from wetted porous brick walls and sand removes heat from a shaded storage enclosure.
 

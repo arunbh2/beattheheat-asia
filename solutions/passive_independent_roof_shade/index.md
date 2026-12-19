@@ -1,9 +1,7 @@
----
-title: "Independent over-roof shade, including ventilated PV shade"
-url: https://beattheheat.asia/solutions/passive_independent_roof_shade/
-updated: 2026-12-15
-licence: CC BY 4.0
----
+Title: Independent over-roof shade, including ventilated PV shade
+Address: https://beattheheat.asia/solutions/passive_independent_roof_shade/
+Updated: 2026-12-15
+Licence: CC BY 4.0
 
 > An elevated canopy intercepts solar radiation before it reaches the original roof.
 

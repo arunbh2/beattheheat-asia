@@ -1,9 +1,7 @@
----
-title: "My Common Shade"
-url: https://beattheheat.asia/my/
-updated: 2026-10-01
-licence: CC BY 4.0
----
+Title: My Common Shade
+Address: https://beattheheat.asia/my/
+Updated: 2026-10-01
+Licence: CC BY 4.0
 
 > Come back to the places, evidence and decisions you kept on Common Shade. Saved in this browser on this device; nothing is sent anywhere.
 

@@ -1,9 +1,7 @@
----
-title: "Check a heat investment · A shared language for heat"
-url: https://beattheheat.asia/evidence/heat-taxonomy/invest/
-updated: 2026-12-19
-licence: CC BY 4.0
----
+Title: Check a heat investment · A shared language for heat
+Address: https://beattheheat.asia/evidence/heat-taxonomy/invest/
+Updated: 2026-12-19
+Licence: CC BY 4.0
 
 > Ten questions on whether an investment protects people from heat, as a checklist you fill in yourself. No tier, rating, advice or eligibility finding.
 

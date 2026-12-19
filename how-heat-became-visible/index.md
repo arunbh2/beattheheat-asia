@@ -1,9 +1,7 @@
----
-title: "How heat became visible"
-url: https://beattheheat.asia/how-heat-became-visible/
-updated: 2026-11-30
-licence: CC BY 4.0
----
+Title: How heat became visible
+Address: https://beattheheat.asia/how-heat-became-visible/
+Updated: 2026-11-30
+Licence: CC BY 4.0
 
 > When science, health, labour, finance and the UN began to notice extreme heat, and who was still missing: 70 graded events, turning points and how heat appears in IPCC reports.
 

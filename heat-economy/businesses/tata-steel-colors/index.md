@@ -1,9 +1,7 @@
----
-title: "Tata BlueScope Steel - roofing: cool roofs"
-url: https://beattheheat.asia/heat-economy/businesses/tata-steel-colors/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: Tata BlueScope Steel - roofing: cool roofs
+Address: https://beattheheat.asia/heat-economy/businesses/tata-steel-colors/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > Coated steel roofing sheets that the company says keep interiors cooler by reducing heat radiation.
 

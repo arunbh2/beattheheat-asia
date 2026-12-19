@@ -1,9 +1,7 @@
----
-title: "Heat and security: what defence documents see, and what they miss"
-url: https://beattheheat.asia/heat-and-security/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: Heat and security: what defence documents see, and what they miss
+Address: https://beattheheat.asia/heat-and-security/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > How defence and intelligence documents describe extreme heat (troops, equipment, energy, cascading failures, displacement), in their own checked words, with Common Shade's reading of what they do not yet see about ordinary people and a list of every document with its check.
 

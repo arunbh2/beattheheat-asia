@@ -1,9 +1,7 @@
----
-title: "Heat early warning and income protection · The Heat Finance Lab"
-url: https://beattheheat.asia/fund/heat-finance-lab/cases/warning/
-updated: 2026-12-16
-licence: CC BY 4.0
----
+Title: Heat early warning and income protection · The Heat Finance Lab
+Address: https://beattheheat.asia/fund/heat-finance-lab/cases/warning/
+Updated: 2026-12-16
+Licence: CC BY 4.0
 
 > What does the district fund first? An illustrative teaching case with invented figures: the setting, the model, stress tests, ways to pay and who carries the cost.
 

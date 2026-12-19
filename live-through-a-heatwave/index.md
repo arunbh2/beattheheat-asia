@@ -1,9 +1,7 @@
----
-title: "Live through a heatwave"
-url: https://beattheheat.asia/live-through-a-heatwave/
-updated: 2026-12-13
-licence: CC BY 4.0
----
+Title: Live through a heatwave
+Address: https://beattheheat.asia/live-through-a-heatwave/
+Updated: 2026-12-13
+Licence: CC BY 4.0
 
 > Three ways to live through a heatwave on Common Shade: a worker’s week, a hot night at home and a clinic visit, and a city’s power, water and clinics under strain.
 

@@ -1,9 +1,7 @@
----
-title: "Climate X: heat warnings and data"
-url: https://beattheheat.asia/heat-economy/businesses/climatex/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: Climate X: heat warnings and data
+Address: https://beattheheat.asia/heat-economy/businesses/climatex/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > Physical-climate risk and adaptation analysis, explicitly including extreme heat in asset-risk modelling.
 

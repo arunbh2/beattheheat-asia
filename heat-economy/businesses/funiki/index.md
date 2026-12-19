@@ -1,9 +1,7 @@
----
-title: "Funiki - air conditioning: efficient air conditioning"
-url: https://beattheheat.asia/heat-economy/businesses/funiki/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: Funiki - air conditioning: efficient air conditioning
+Address: https://beattheheat.asia/heat-economy/businesses/funiki/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > Wall, standing and ceiling air conditioners, freezers and coolers under the Funiki and Hoa Phat brands.
 

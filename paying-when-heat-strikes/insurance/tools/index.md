@@ -1,9 +1,7 @@
----
-title: "Heat insurance tools: Heat insurance"
-url: https://beattheheat.asia/paying-when-heat-strikes/insurance/tools/
-updated: 2026-12-17
-licence: CC BY 4.0
----
+Title: Heat insurance tools: Heat insurance
+Address: https://beattheheat.asia/paying-when-heat-strikes/insurance/tools/
+Updated: 2026-12-17
+Licence: CC BY 4.0
 
 > Learning tools for how a trigger pays, how basis risk shows up, how financing options compare, how documented products differ, and how to write a design brief. All run in your browser; nothing is sent anywhere.
 

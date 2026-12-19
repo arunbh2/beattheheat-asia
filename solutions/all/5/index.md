@@ -1,9 +1,7 @@
----
-title: "Every solution, page 5 of 7"
-url: https://beattheheat.asia/solutions/all/5/
-updated: 2026-12-14
-licence: CC BY 4.0
----
+Title: Every solution, page 5 of 7
+Address: https://beattheheat.asia/solutions/all/5/
+Updated: 2026-12-14
+Licence: CC BY 4.0
 
 > Solutions library directory, page 5 of 7: each solution with its kind, the heat it suits, its evidence label and a one-line description.
 

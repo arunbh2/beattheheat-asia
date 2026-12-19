@@ -1,9 +1,7 @@
----
-title: "Avoiding meat during the hottest summers (Kolkata and Angul): Living Knowledge"
-url: https://beattheheat.asia/living-knowledge/summer-meat-avoidance/
-updated: 2026-11-30
-licence: CC BY 4.0
----
+Title: Avoiding meat during the hottest summers (Kolkata and Angul): Living Knowledge
+Address: https://beattheheat.asia/living-knowledge/summer-meat-avoidance/
+Updated: 2026-11-30
+Licence: CC BY 4.0
 
 > In Kolkata and Angul, some households avoid meat and other non-vegetarian food during extreme summers. Those households were more likely to score lower on the study's heat vulnerability index. The study does not show that the diet change itself lowers risk.
 

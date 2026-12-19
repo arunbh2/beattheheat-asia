@@ -1,9 +1,7 @@
----
-title: "Mud, hay and thatch houses, with more openings: Living Knowledge"
-url: https://beattheheat.asia/living-knowledge/kutcha-roofs/
-updated: 2026-11-30
-licence: CC BY 4.0
----
+Title: Mud, hay and thatch houses, with more openings: Living Knowledge
+Address: https://beattheheat.asia/living-knowledge/kutcha-roofs/
+Updated: 2026-11-30
+Licence: CC BY 4.0
 
 > Older villagers in Jodhpur district recalled that houses with mud-and-hay walls and roofs, or thatched roofs, stayed cooler than tin-sheet and closed concrete houses, and described adding windows for ventilation.
 

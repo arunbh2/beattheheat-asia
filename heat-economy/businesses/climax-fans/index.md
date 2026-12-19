@@ -1,9 +1,7 @@
----
-title: "Climax Fans: efficient fans"
-url: https://beattheheat.asia/heat-economy/businesses/climax-fans/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: Climax Fans: efficient fans
+Address: https://beattheheat.asia/heat-economy/businesses/climax-fans/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > Ceiling, pedestal, exhaust and bracket fans made in Pakistan.
 

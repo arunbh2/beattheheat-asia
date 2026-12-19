@@ -1,9 +1,7 @@
----
-title: "Andaman & Nicobar: sub-districts, projected change"
-url: https://beattheheat.asia/atlas/india/andaman-nicobar/sub-districts/
-updated: 2026-10-01
-licence: CC BY 4.0
----
+Title: Andaman & Nicobar: sub-districts, projected change
+Address: https://beattheheat.asia/atlas/india/andaman-nicobar/sub-districts/
+Updated: 2026-10-01
+Licence: CC BY 4.0
 
 > Andaman & Nicobar, sub-district by sub-district: projected change in hot days, warm nights and the hottest day by 2041-2060, the median of the models with their spread.
 

@@ -1,9 +1,7 @@
----
-title: "Indonesia: company giving (CSR) and heat | Common Shade two-page sheet"
-url: https://beattheheat.asia/print/csr-id/
-updated: 2026-12-10
-licence: CC BY 4.0
----
+Title: Indonesia: company giving (CSR) and heat | Common Shade two-page sheet
+Address: https://beattheheat.asia/print/csr-id/
+Updated: 2026-12-10
+Licence: CC BY 4.0
 
 > What Indonesia's CSR rules ask of companies, in checked words, and the questions to settle before a heat proposal reaches a CSR committee.
 

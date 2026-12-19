@@ -1,9 +1,7 @@
----
-title: "Artificial shade shelters for livestock"
-url: https://beattheheat.asia/solutions/passive_livestock_shade_structures/
-updated: 2026-12-15
-licence: CC BY 4.0
----
+Title: Artificial shade shelters for livestock
+Address: https://beattheheat.asia/solutions/passive_livestock_shade_structures/
+Updated: 2026-12-15
+Licence: CC BY 4.0
 
 > An overhead shading material intercepts solar radiation before it reaches animals.
 

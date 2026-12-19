@@ -1,9 +1,7 @@
----
-title: "Extreme heat in Hyderabad: plans, cycles and who is at work | Common Shade"
-url: https://beattheheat.asia/cities/hyderabad/
-updated: 2026-12-19
-licence: CC BY 4.0
----
+Title: Extreme heat in Hyderabad: plans, cycles and who is at work | Common Shade
+Address: https://beattheheat.asia/cities/hyderabad/
+Updated: 2026-12-19
+Licence: CC BY 4.0
 
 > A fast-growing Deccan city in a state that classes heatwaves as a disaster. Heat plan: parts in place, no full plan found.
 

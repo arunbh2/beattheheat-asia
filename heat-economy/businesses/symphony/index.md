@@ -1,9 +1,7 @@
----
-title: "Symphony: evaporative coolers"
-url: https://beattheheat.asia/heat-economy/businesses/symphony/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: Symphony: evaporative coolers
+Address: https://beattheheat.asia/heat-economy/businesses/symphony/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > Direct evaporative room/desert coolers; it also sells tower fans.
 

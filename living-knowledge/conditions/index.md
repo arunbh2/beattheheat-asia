@@ -1,9 +1,7 @@
----
-title: "What lets people use a practice: Living Knowledge"
-url: https://beattheheat.asia/living-knowledge/conditions/
-updated: 2026-11-29
-licence: CC BY 4.0
----
+Title: What lets people use a practice: Living Knowledge
+Address: https://beattheheat.asia/living-knowledge/conditions/
+Updated: 2026-12-19
+Licence: CC BY 4.0
 
 > Read across every record: the conditions the sources name as deciding whether women, older people, households in informal settlements and informal workers can use a practice.
 
@@ -25,7 +23,7 @@ Common Shade's reading across the records, not a finding of any one source.
 
 Where these costs land in the economy: [Health and care](https://beattheheat.asia/heat-economy/where-costs-land/#ch-health).
 
-In the site's equity taxonomy: [Water, sanitation and privacy](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+In the shared provisions for equitable protection: [Water, sanitation and privacy](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 - People in slums and informal settlements The source shows this group left outSlum residents had no ponds, and limited water and privacy kept them from bathing at home.
 
@@ -75,7 +73,7 @@ In the site's equity taxonomy: [Water, sanitation and privacy](https://beatthehe
 
 Where these costs land in the economy: [Work and earnings](https://beattheheat.asia/heat-economy/where-costs-land/#ch-work).
 
-In the site's equity taxonomy: [Earnings protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+In the shared provisions for equitable protection: [Earnings protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 - Informal and outdoor workers The source shows limits for this groupDaily-wage workers described lost wages when heat kept them from work, so shifting hours costs them income.
 
@@ -109,7 +107,7 @@ In the site's equity taxonomy: [Earnings protection](https://beattheheat.asia/he
 
 Where these costs land in the economy: [Work and earnings](https://beattheheat.asia/heat-economy/where-costs-land/#ch-work).
 
-In the site's equity taxonomy: [Work-rest coverage](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+In the shared provisions for equitable protection: [Work-rest coverage](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 - Informal and outdoor workers The source shows limits for this groupWelding work tied to fixed stations, equipment and safety gear leaves fewer chances to rest than building-site work, as the authors describe.
 
@@ -151,7 +149,7 @@ In the site's equity taxonomy: [Work-rest coverage](https://beattheheat.asia/hea
 
 Where these costs land in the economy: [Household budgets](https://beattheheat.asia/heat-economy/where-costs-land/#ch-household).
 
-In the site's equity taxonomy: [Tenant protections](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+In the shared provisions for equitable protection: [Tenant protections](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 - People in slums and informal settlements The source names what lets this group use itThe Ahmedabad slum study notes that these roofs need no legal sanction and can be taken down and moved, which protects the investment of households without secure tenure.
 

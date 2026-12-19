@@ -1,9 +1,7 @@
----
-title: "Who decides, pays and acts · A shared language for heat"
-url: https://beattheheat.asia/evidence/heat-taxonomy/facet/T11/
-updated: 2026-12-19
-licence: CC BY 4.0
----
+Title: Who decides, pays and acts · A shared language for heat
+Address: https://beattheheat.asia/evidence/heat-taxonomy/facet/T11/
+Updated: 2026-12-19
+Licence: CC BY 4.0
 
 > Who makes it possible? 13 terms in A shared language for heat.
 

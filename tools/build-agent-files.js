@@ -54,16 +54,18 @@ for (const u of pages) {
   fs.writeFileSync(f, html);
   const title = ((html.match(/<title>([\s\S]*?)<\/title>/) || [])[1] || u).replace(/\s*·\s*Common Shade\s*$/, "");
   const desc = dec((html.match(/<meta name="description" content="([^"]*)"/) || [])[1] || "");
-  w(path.join(u, "index.md"), `---\ntitle: "${dec(title).replace(/"/g, "'")}"\nurl: ${SITE}${u}\nupdated: ${(VERS[u] || { changed: TODAY }).changed}\nlicence: CC BY 4.0\n---\n\n${desc ? `> ${desc}\n\n` : ""}${toMd(html)}\n\n---\nHuman edition: ${SITE}${u} · Corrections: ${SITE}/corrections/ · All pages as one file: ${SITE}/llms-full.txt\n`);
+  // metadata as plain "Key: value" lines, never YAML front matter: GitHub Pages renders a file that opens with "---" into
+  // HTML, so a twin with front matter is never served as Markdown (it answered 404 until December 2026)
+  w(path.join(u, "index.md"), `Title: ${dec(title).replace(/\s+/g, " ")}\nAddress: ${SITE}${u}\nUpdated: ${(VERS[u] || { changed: TODAY }).changed}\nLicence: CC BY 4.0\n\n${desc ? `> ${desc}\n\n` : ""}${toMd(html)}\n\n---\nHuman edition: ${SITE}${u} · Corrections: ${SITE}/corrections/ · All pages as one file: ${SITE}/llms-full.txt\n`);
   twins++;
 }
 
 // ---- OpenAPI 3.1: the open files, read-only, with real examples taken from the files themselves ----
-const mime = { JSON: "application/json", text: "text/plain", XML: "application/xml", HTML: "text/html" };
+const mime = { JSON: "application/json", "JSON-LD": "application/ld+json", Turtle: "text/turtle", CSV: "text/csv", text: "text/plain", XML: "application/xml", HTML: "text/html" };
 const sample = (p, fmt) => {
   const f = path.join(ROOT, p); if (!fs.existsSync(f) || !fs.statSync(f).isFile()) return undefined;
   const raw = fs.readFileSync(f, "utf8");
-  if (fmt === "JSON") { try { const j = JSON.parse(raw); const x = Array.isArray(j) ? j.slice(0, 1) : j;
+  if (/^JSON/.test(fmt)) { try { const j = JSON.parse(raw); const x = Array.isArray(j) ? j.slice(0, 1) : j;
     const t = JSON.stringify(x); if (t.length <= 1200) return x;
     if (!Array.isArray(j) && typeof j === "object") { const o = {}; for (const [k, v] of Object.entries(j)) { if (JSON.stringify(v).length <= 200) o[k] = v; if (Object.keys(o).length >= 4) break; } return o; } } catch (e) {} return undefined; }
   return raw.split("\n").slice(0, 6).join("\n").slice(0, 600);
@@ -71,8 +73,8 @@ const sample = (p, fmt) => {
 const paths = {};
 for (const [p, what, fmt] of T.ENDPOINTS.filter(e => !e[0].endsWith("/"))) {
   const ex = sample(p, fmt), ctype = mime[fmt] || "text/plain";
-  paths[p] = { get: { operationId: "get" + p.replace(/[^a-zA-Z0-9]+(.)?/g, (_, c) => (c || "").toUpperCase()), summary: what, description: `${what}. A plain static file: no key, no login.`, tags: [fmt === "JSON" ? "data" : "guides"],
-    responses: { "200": { description: "The file.", content: { [ctype]: Object.assign({ schema: fmt === "JSON" ? { type: ["object", "array"] } : { type: "string" } }, ex !== undefined ? { example: ex } : {}) } } } } };
+  paths[p] = { get: { operationId: "get" + p.replace(/[^a-zA-Z0-9]+(.)?/g, (_, c) => (c || "").toUpperCase()), summary: what, description: `${what}. A plain static file: no key, no login.`, tags: [/^(JSON|Turtle|CSV)/.test(fmt) ? "data" : "guides"],
+    responses: { "200": { description: "The file.", content: { [ctype]: Object.assign({ schema: /^JSON/.test(fmt) ? { type: ["object", "array"] } : { type: "string" } }, ex !== undefined ? { example: ex } : {}) } } } } };
 }
 w("openapi.json", json({
   openapi: "3.1.0",

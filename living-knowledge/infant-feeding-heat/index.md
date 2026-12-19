@@ -1,9 +1,7 @@
----
-title: "Feeding infants in hot weather: water supplements and exclusive breastfeeding: Living Knowledge"
-url: https://beattheheat.asia/living-knowledge/infant-feeding-heat/
-updated: 2026-11-30
-licence: CC BY 4.0
----
+Title: Feeding infants in hot weather: water supplements and exclusive breastfeeding: Living Knowledge
+Address: https://beattheheat.asia/living-knowledge/infant-feeding-heat/
+Updated: 2026-11-30
+Licence: CC BY 4.0
 
 > In some places relatives and health workers advise giving water to young infants in hot weather. A systematic review found no evidence that infants under six months need extra fluids in hot weather, and UNICEF advises exclusive breastfeeding for infants under six months.
 

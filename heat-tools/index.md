@@ -1,9 +1,7 @@
----
-title: "Heat Tool Finder: which heat tool fits your decision"
-url: https://beattheheat.asia/heat-tools/
-updated: 2026-12-19
-licence: CC BY 4.0
----
+Title: Heat Tool Finder: which heat tool fits your decision
+Address: https://beattheheat.asia/heat-tools/
+Updated: 2026-12-19
+Licence: CC BY 4.0
 
 > Find tools for heat warnings, risk assessment, cooling and protection planning in South and Southeast Asia. Compare what each needs, what it gives and where its limits matter.
 

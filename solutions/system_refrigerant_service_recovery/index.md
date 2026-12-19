@@ -1,9 +1,7 @@
----
-title: "Leak prevention, refrigerant recovery and end-of-life management"
-url: https://beattheheat.asia/solutions/system_refrigerant_service_recovery/
-updated: 2026-12-15
-licence: CC BY 4.0
----
+Title: Leak prevention, refrigerant recovery and end-of-life management
+Address: https://beattheheat.asia/solutions/system_refrigerant_service_recovery/
+Updated: 2026-12-15
+Licence: CC BY 4.0
 
 > Leak detection/repair helps retain intended refrigerant charge.
 

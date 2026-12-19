@@ -1,9 +1,7 @@
----
-title: "Village information groups that pass on heat alerts: Living Knowledge"
-url: https://beattheheat.asia/living-knowledge/village-alert-group/
-updated: 2026-11-30
-licence: CC BY 4.0
----
+Title: Village information groups that pass on heat alerts: Living Knowledge
+Address: https://beattheheat.asia/living-knowledge/village-alert-group/
+Updated: 2026-11-30
+Licence: CC BY 4.0
 
 > A village council in Jodhpur district runs an informal group called Sajag to pass on weather updates; when the state meteorological department warns of heat, scheme hours are adjusted and residents told to drink water. Older people without smartphones may miss such messages.
 

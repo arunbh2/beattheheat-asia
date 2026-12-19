@@ -1,9 +1,7 @@
----
-title: "Bodytrak: heat sensors"
-url: https://beattheheat.asia/heat-economy/businesses/bodytrak/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: Bodytrak: heat sensors
+Address: https://beattheheat.asia/heat-economy/businesses/bodytrak/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > Wearable physiological monitoring and alerts for heat-exposed work.
 

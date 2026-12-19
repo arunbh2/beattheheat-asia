@@ -1,9 +1,7 @@
----
-title: "Shade in shared spaces: Living Knowledge"
-url: https://beattheheat.asia/living-knowledge/family/shared-shade/
-updated: 2026-11-29
-licence: CC BY 4.0
----
+Title: Shade in shared spaces: Living Knowledge
+Address: https://beattheheat.asia/living-knowledge/family/shared-shade/
+Updated: 2026-11-29
+Licence: CC BY 4.0
 
 > Trees, arcades, canopies and dense lanes that shade streets and resting places. Shade mainly cuts radiant heat; air temperature changes less.
 

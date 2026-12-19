@@ -1,9 +1,7 @@
----
-title: "Everest Industries - cool roofing: cool roofs"
-url: https://beattheheat.asia/heat-economy/businesses/everest-roofing/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: Everest Industries - cool roofing: cool roofs
+Address: https://beattheheat.asia/heat-economy/businesses/everest-roofing/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > Fibre cement and cool roofing sheets, which the company says keep homes and animal sheds cooler.
 

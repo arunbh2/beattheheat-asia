@@ -1,9 +1,7 @@
----
-title: "Hearing about heat through official channels, social media and local authorities in central Viet Nam: Living Knowledge"
-url: https://beattheheat.asia/living-knowledge/central-vn-heat-info/
-updated: 2026-11-30
-licence: CC BY 4.0
----
+Title: Hearing about heat through official channels, social media and local authorities in central Viet Nam: Living Knowledge
+Address: https://beattheheat.asia/living-knowledge/central-vn-heat-info/
+Updated: 2026-11-30
+Licence: CC BY 4.0
 
 > Among people hospitalised after heat stress in central Viet Nam, weather information came from official agencies, social media and local authorities, and using several channels was linked with lower costs of illness. A large share of people had no access to these channels.
 

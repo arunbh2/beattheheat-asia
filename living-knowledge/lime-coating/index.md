@@ -1,9 +1,7 @@
----
-title: "Lime or alum coating of roofs and floors, and lime plaster: Living Knowledge"
-url: https://beattheheat.asia/living-knowledge/lime-coating/
-updated: 2026-11-30
-licence: CC BY 4.0
----
+Title: Lime or alum coating of roofs and floors, and lime plaster: Living Knowledge
+Address: https://beattheheat.asia/living-knowledge/lime-coating/
+Updated: 2026-11-30
+Licence: CC BY 4.0
 
 > Villagers in Jodhpur district described coating roofs and floors with limestone or alum to keep houses cool; lime plaster is part of older buildings in Bikaner and is encouraged in the Churu plan. Its separate effect on indoor temperature has not been measured in these sources.
 

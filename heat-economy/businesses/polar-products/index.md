@@ -1,9 +1,7 @@
----
-title: "Polar Products - body cooling: cooling for workers"
-url: https://beattheheat.asia/heat-economy/businesses/polar-products/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: Polar Products - body cooling: cooling for workers
+Address: https://beattheheat.asia/heat-economy/businesses/polar-products/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > Body cooling vests and accessories, including products for people with medical heat intolerance and multiple sclerosis.
 

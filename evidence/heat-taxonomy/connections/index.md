@@ -1,0 +1,121 @@
+Title: How records connect to terms · A shared language for heat
+Address: https://beattheheat.asia/evidence/heat-taxonomy/connections/
+Updated: 2026-10-01
+Licence: CC BY 4.0
+
+> Which Common Shade records the heat taxonomy classifies, the four kinds of connection kept apart, the eighteen typed predicates and the open files behind them.
+
+[Working edition 0.1.0-beta.2, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+
+# How records connect to terms
+
+A term is useful when it leads to the records it describes and back. This page shows how far that goes in this edition, and keeps four kinds of connection apart so a reading link is never mistaken for evidence.
+
+## Four kinds of connection
+
+Reading links
+
+**Not counted**
+
+Links between pages, such as "Where to go next". They help a reader move on; they are never evidence and are never counted here.
+
+Record classifications
+
+**2 classifications on 1 record**
+
+A recorded decision that a record describes something a term names, resting on the record's own words. It does not report delivery, effectiveness or measured outcomes.
+
+Evidence statements
+
+**None yet: no evidence statements have been reviewed**
+
+A typed statement between two ends, resting on checked sources, with its kind of evidence, certainty and limitation.
+
+External mappings
+
+**None yet: no external mappings have been reviewed**
+
+A match to a term in another published vocabulary, each with its justification.
+
+## From a record to its terms and back
+
+- Start from a record: [Public shade structures, sails and market/queue canopies](https://beattheheat.asia/solutions/passive_public_shade_structures/) (solution:passive_public_shade_structures).
+- It carries these terms, each resting on a field of the record: [Shade structure](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000112/) (name; mechanism.text: "Public shade structures; blocks direct solar radiation"); [School and childcare](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000040/) (places; settings: "schools; schools").
+- Each term's page lists the records that carry it, so the way back leads to the same record.
+
+Classifies the intervention the record describes. It does not report delivery, effectiveness or measured outcomes.
+
+## Every collection read
+
+33 of the 34 collections read have no classification in this edition yet. Not yet classified means not yet reviewed, not that nothing matches.
+
+Collection | Records read | Classified in this edition | State |
+Actions (levers) | 37 | 0 | not yet classified |
+Businesses offering protection | 192 | 0 | not yet classified |
+City heat activities | 83 | 0 | not yet classified |
+City profiles | 25 | 0 | not yet classified |
+Consequences | 92 | 0 | not yet classified |
+Cool places | 8 | 0 | not yet classified |
+Country heat plans | 2 | 0 | not yet classified |
+Funders | 38 | 0 | not yet classified |
+Funding programmes | 32 | 0 | not yet classified |
+Glossary terms | 96 | 0 | not yet classified |
+Heat opportunities | 21 | 0 | not yet classified |
+Heat tools | 40 | 0 | not yet classified |
+India heat action plans | 147 | 0 | not yet classified |
+Insurance products | 48 | 0 | not yet classified |
+Knowledge base records | 43 | 0 | not yet classified |
+Local practice findings | 250 | 0 | not yet classified |
+Local practices | 80 | 0 | not yet classified |
+Open questions | 62 | 0 | not yet classified |
+Organisations | 389 | 0 | not yet classified |
+Past heatwaves | 10 | 0 | not yet classified |
+People and settings (equity) | 10 | 0 | not yet classified |
+People at risk | 10 | 0 | not yet classified |
+Provisions (equity) | 10 | 0 | not yet classified |
+Research studies | 122 | 0 | not yet classified |
+Signals | 79 | 0 | not yet classified |
+Social protection schemes | 55 | 0 | not yet classified |
+Solutions | 131 | 1 | classified |
+Solutions (later batches) | 20 | 0 | not yet classified |
+Systems heat runs through | 10 | 0 | not yet classified |
+Vicious cycles | 22 | 0 | not yet classified |
+Where heat's costs land | 97 | 0 | not yet classified |
+Where plans stall | 7 | 0 | not yet classified |
+Who keeps protection running | 11 | 0 | not yet classified |
+Worked examples | 5 | 0 | not yet classified |
+
+## Eighteen typed predicates
+
+An evidence statement uses exactly one of these. None is transitive, a reversed statement is a separate statement with its own evidence, and nothing is inferred from a reading link.
+
+Predicate | Reads as | From | To | Needs evidence kind and limitation |
+increasesExposureTo | raises how much heat people meet | setting, driver | hazard | yes |
+contributesTo | is documented as one cause of | hazard, driver, consequence | consequence | yes |
+exacerbates | makes worse | consequence, driver | driver, consequence | yes |
+reducesExposureTo | is documented to lower how much heat people meet from | intervention, mechanism | hazard | yes |
+enables | makes possible | intervention, finance, actor | intervention, mechanism | yes |
+requires | needs, to work as described, | intervention | resource, role | when the source names one |
+finances | pays for, in a documented amount or arrangement, | actor, finance | project, intervention | when the source names one |
+implements | carries out | actor | project, intervention | when the source names one |
+maintains | keeps running | actor | project, intervention | when the source names one |
+measuredBy | is measured by | hazard, outcome, consequence | measure | when the source names one |
+supportedBy | rests on | claim | source | when the source names one |
+mayConflictWith | may work against | intervention | intervention, outcome | yes |
+usesMechanism | works through | intervention | mechanism | when the source names one |
+intendedFor | is meant for | project, intervention | population | when the source names one |
+operatesIn | works in | actor, project | place | when the source names one |
+observedIn | was observed in | outcome | project | yes |
+hasRole | takes the role of | actor | role | when the source names one |
+studiedIn | was studied in | intervention | study | when the source names one |
+
+## Open files
+
+- [application-schema.json](https://beattheheat.asia/evidence/heat-taxonomy/connections/application-schema.json): the application schema: the four kinds, the classes at each end, every predicate with its meaning, inverse, domain, range, evidence, time and provenance fields
+- [data-dictionary.csv](https://beattheheat.asia/evidence/heat-taxonomy/connections/data-dictionary.csv): every field of every table and every predicate, one row each
+- [record-index.json](https://beattheheat.asia/evidence/heat-taxonomy/connections/record-index.json): every record classified in this edition with its terms, the way back from each term, and every collection read with its state
+
+The schema is published apart from the vocabulary's SKOS files, which stay as they are. It has no OWL and draws no inference.
+
+---
+Human edition: https://beattheheat.asia/evidence/heat-taxonomy/connections/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

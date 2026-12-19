@@ -1,9 +1,7 @@
----
-title: "Openings in the Javanese joglo roof: Living Knowledge"
-url: https://beattheheat.asia/living-knowledge/joglo-roof-openings/
-updated: 2026-11-30
-licence: CC BY 4.0
----
+Title: Openings in the Javanese joglo roof: Living Knowledge
+Address: https://beattheheat.asia/living-knowledge/joglo-roof-openings/
+Updated: 2026-11-30
+Licence: CC BY 4.0
 
 > A computer simulation of a joglo roof with openings found that ventilating the roof raised indoor air speed by about 0.4 m/s and cooled the room by a little under one degree. It is a model, not a measurement in a lived-in house.
 

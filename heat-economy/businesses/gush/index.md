@@ -1,9 +1,7 @@
----
-title: "Gush: cooler building design"
-url: https://beattheheat.asia/heat-economy/businesses/gush/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: Gush: cooler building design
+Address: https://beattheheat.asia/heat-economy/businesses/gush/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > Solar-control window films and exterior coating products intended to reduce solar heat gain.
 

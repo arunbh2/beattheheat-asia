@@ -1,9 +1,7 @@
----
-title: "Extreme heat in Bengaluru | Common Shade one-pager"
-url: https://beattheheat.asia/print/city-bengaluru/
-updated: 2026-12-19
-licence: CC BY 4.0
----
+Title: Extreme heat in Bengaluru | Common Shade one-pager
+Address: https://beattheheat.asia/print/city-bengaluru/
+Updated: 2026-12-19
+Licence: CC BY 4.0
 
 > A plateau city that has lost most of its tree cover and lakes as it has grown and warmed.
 

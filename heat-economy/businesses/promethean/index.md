@@ -1,9 +1,7 @@
----
-title: "Promethean Power Systems: cold storage for food and medicine"
-url: https://beattheheat.asia/heat-economy/businesses/promethean/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: Promethean Power Systems: cold storage for food and medicine
+Address: https://beattheheat.asia/heat-economy/businesses/promethean/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > Milk chilling systems using thermal storage; its company history also describes subscription chilling and dairy-linked farmer services.
 

@@ -1,9 +1,7 @@
----
-title: "Water-rich traditional food, airy cloth and shade breaks among farmers in northern Ghana: Living Knowledge"
-url: https://beattheheat.asia/living-knowledge/bawku-food-cloth/
-updated: 2026-11-30
-licence: CC BY 4.0
----
+Title: Water-rich traditional food, airy cloth and shade breaks among farmers in northern Ghana: Living Knowledge
+Address: https://beattheheat.asia/living-knowledge/bawku-food-cloth/
+Updated: 2026-11-30
+Licence: CC BY 4.0
 
 > In a survey of farmers in Bawku East, the most common traditional way of coping with heat was eating traditional food that leads people to drink water regularly; others wore airy traditional cloth or covered their heads with a traditional scarf. In the field, farmers moved into s
 

@@ -1,9 +1,7 @@
----
-title: "Heat as an economic risk, read for action: the two-page sheet | Common Shade two-page sheet"
-url: https://beattheheat.asia/print/heat-economic-risk/
-updated: 2026-12-07
-licence: CC BY 4.0
----
+Title: Heat as an economic risk, read for action: the two-page sheet | Common Shade two-page sheet
+Address: https://beattheheat.asia/print/heat-economic-risk/
+Updated: 2026-12-07
+Licence: CC BY 4.0
 
 > Heat is becoming an economic risk. A World Economic Forum report on insurance, IMF working papers on heat and growth, an Asia-Pacific story with the Asian Development Bank and McKinsey studies of India, read for action: each figure in its own frame, every endnote checked, and a meeting sheet.
 

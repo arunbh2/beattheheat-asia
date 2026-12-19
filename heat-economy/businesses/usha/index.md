@@ -1,9 +1,7 @@
----
-title: "Usha International: efficient fans"
-url: https://beattheheat.asia/heat-economy/businesses/usha/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: Usha International: efficient fans
+Address: https://beattheheat.asia/heat-economy/businesses/usha/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > Commercially offered household/room fans
 

@@ -1,9 +1,7 @@
----
-title: "Regular breaks during work: Living Knowledge"
-url: https://beattheheat.asia/living-knowledge/rest-breaks/
-updated: 2026-11-30
-licence: CC BY 4.0
----
+Title: Regular breaks during work: Living Knowledge
+Address: https://beattheheat.asia/living-knowledge/rest-breaks/
+Updated: 2026-11-30
+Licence: CC BY 4.0
 
 > Taking regular breaks was the adaptive behaviour construction workers in Bangladesh were most likely to have increased. A pilot study of informal workers in Dhaka calls for rest breaks and hydration access.
 

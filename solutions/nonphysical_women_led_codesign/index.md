@@ -1,9 +1,7 @@
----
-title: "Women-led co-design and worker governance"
-url: https://beattheheat.asia/solutions/nonphysical_women_led_codesign/
-updated: 2026-12-15
-licence: CC BY 4.0
----
+Title: Women-led co-design and worker governance
+Address: https://beattheheat.asia/solutions/nonphysical_women_led_codesign/
+Updated: 2026-12-15
+Licence: CC BY 4.0
 
 > Give affected women and workers influence over priorities, terms and delivery rather than only consultation.
 

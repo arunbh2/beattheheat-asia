@@ -1,9 +1,7 @@
----
-title: "DEFT: Ecosystem-based Adaptation Feasibility Tool (Bengaluru): Heat Tool Finder"
-url: https://beattheheat.asia/heat-tools/cstep_deft/
-updated: 2026-12-10
-licence: CC BY 4.0
----
+Title: DEFT: Ecosystem-based Adaptation Feasibility Tool (Bengaluru): Heat Tool Finder
+Address: https://beattheheat.asia/heat-tools/cstep_deft/
+Updated: 2026-12-10
+Licence: CC BY 4.0
 
 > DEFT: Ecosystem-based Adaptation Feasibility Tool (Bengaluru) (CSTEP, supported by IUCN (Global EbA Fund)) helps you design cooler places; decide where to focus. Important limit: In development: no live tool address was found.
 

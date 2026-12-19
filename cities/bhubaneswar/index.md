@@ -1,9 +1,7 @@
----
-title: "Extreme heat in Bhubaneswar: plans, cycles and who is at work | Common Shade"
-url: https://beattheheat.asia/cities/bhubaneswar/
-updated: 2026-12-19
-licence: CC BY 4.0
----
+Title: Extreme heat in Bhubaneswar: plans, cycles and who is at work | Common Shade
+Address: https://beattheheat.asia/cities/bhubaneswar/
+Updated: 2026-12-19
+Licence: CC BY 4.0
 
 > An eastern state capital that has paired its heat plan with a plan for cooling demand. Heat plan: heat plan in force.
 

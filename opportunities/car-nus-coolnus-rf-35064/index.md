@@ -1,9 +1,7 @@
----
-title: "Research Fellow (Environmental, Energy and Thermal Simulation) (National University of Singapore)"
-url: https://beattheheat.asia/opportunities/car-nus-coolnus-rf-35064/
-updated: 2026-10-01
-licence: CC BY 4.0
----
+Title: Research Fellow (Environmental, Energy and Thermal Simulation) (National University of Singapore)
+Address: https://beattheheat.asia/opportunities/car-nus-coolnus-rf-35064/
+Updated: 2026-10-01
+Licence: CC BY 4.0
 
 > Research position at National University of Singapore. Singapore.. Deadline: No deadline published (not the same as rolling). Simulation work for CoolNUS, a campus-scale living laboratory for urban heat.
 

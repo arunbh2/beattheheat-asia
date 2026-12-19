@@ -1,9 +1,7 @@
----
-title: "AC sizing, commissioning and operational controls"
-url: https://beattheheat.asia/solutions/system_ac_commissioning_controls/
-updated: 2026-12-15
-licence: CC BY 4.0
----
+Title: AC sizing, commissioning and operational controls
+Address: https://beattheheat.asia/solutions/system_ac_commissioning_controls/
+Updated: 2026-12-15
+Licence: CC BY 4.0
 
 > Commissioning checks whether capacity, airflow, refrigerant charge, schedules and controls meet the intended load and occupancy.
 

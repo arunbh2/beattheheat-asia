@@ -1,9 +1,7 @@
----
-title: "Every term, A to Z · A shared language for heat"
-url: https://beattheheat.asia/evidence/heat-taxonomy/concept/
-updated: 2026-12-19
-licence: CC BY 4.0
----
+Title: Every term, A to Z · A shared language for heat
+Address: https://beattheheat.asia/evidence/heat-taxonomy/concept/
+Updated: 2026-12-19
+Licence: CC BY 4.0
 
 > Every term in A shared language for heat, from A to Z.
 

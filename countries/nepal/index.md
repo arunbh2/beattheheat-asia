@@ -1,9 +1,7 @@
----
-title: "Nepal: heat country snapshot"
-url: https://beattheheat.asia/countries/nepal/
-updated: 2026-12-13
-licence: CC BY 4.0
----
+Title: Nepal: heat country snapshot
+Address: https://beattheheat.asia/countries/nepal/
+Updated: 2026-12-13
+Licence: CC BY 4.0
 
 > Extreme heat in Nepal: plans, warnings, rules at work, cooling, money for protection, cities, programmes and who is working on it.
 

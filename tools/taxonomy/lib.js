@@ -22,7 +22,9 @@ const conceptUri = id => `${ORIGIN}${ROOT_PATH}concept/${id}/`;
 const CONCEPT_ID = /^CS-C-[0-9]{6}$/;
 // Typed, collection-qualified ids: "<collection>:<original id>". Concepts keep the kit's bare CS-C form.
 const COLLECTIONS = ["solution", "insurance-product", "funding-programme", "study", "place", "source", "assignment", "mapping", "assertion",
-  "framework", "provision", "fmap", "safeguard", "criteria", "nic-2025", "isic-rev5", "illustrative", "site"];
+  "framework", "provision", "fmap", "safeguard", "criteria", "nic-2025", "isic-rev5", "illustrative", "site",
+  // Phase 6.2A: every content collection classify.js reads (tools/taxonomy/collections.js), so a cohort decision can bind its records
+  ...require("./collections.js").COLLECTIONS.map(c => c.name)];
 const collectionOf = id => CONCEPT_ID.test(id) ? "concept" : String(id).split(":")[0];
 // dimension -> the kind the kit's predicate signatures use (kit scripts/check-graph.cjs, same order)
 const KINDS = "hazard measure setting population driver consequence system mechanism intervention timing role finance method outcome status context".split(" ");
@@ -80,7 +82,7 @@ function load(dir = DATA) {
   return {
     dir, config: r("config.json"), registry: r("registry/ids.json"), approvals: r("registry/approvals.json"),
     approved: (r("concepts/approved.json") || {}).concepts || [], candidates: (r("candidates/concepts.json") || {}).concepts || [],
-    sources: (r("sources.json") || {}).sources || [], entities: (r("entities.json") || {}).entities || [],
+    sources: ((r("sources.json") || {}).sources || []).concat(fs.existsSync(path.join(dir, "entities")) ? fs.readdirSync(path.join(dir, "entities")).filter(f => f.endsWith(".json")).sort().flatMap(f => r(path.join("entities", f)).sources || []) : []), entities: ((r("entities.json") || {}).entities || []).concat(fs.existsSync(path.join(dir, "entities")) ? fs.readdirSync(path.join(dir, "entities")).filter(f => f.endsWith(".json")).sort().flatMap(f => r(path.join("entities", f)).entities || []) : []),
     mappings: list("mappings"), assignments: list("assignments"), assertions: list("assertions"),
     frameworks: (r("frameworks/registry.json") || {}).frameworks || [], frameworkPredicates: (r("frameworks/predicates.json") || {}).predicates || [],
     provisions: fs.existsSync(path.join(dir, "frameworks/india")) ? fs.readdirSync(path.join(dir, "frameworks/india")).flatMap(v => (r(`frameworks/india/${v}/provisions.json`) || {}).provisions || []) : [],

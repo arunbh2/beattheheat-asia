@@ -1,9 +1,7 @@
----
-title: "Comparable appliance energy labels and product registries"
-url: https://beattheheat.asia/solutions/system_appliance_energy_labels/
-updated: 2026-12-15
-licence: CC BY 4.0
----
+Title: Comparable appliance energy labels and product registries
+Address: https://beattheheat.asia/solutions/system_appliance_energy_labels/
+Updated: 2026-12-15
+Licence: CC BY 4.0
 
 > Display tested energy-performance information and support checking registered models, allowing comparisons within the same jurisdiction, product class and…
 

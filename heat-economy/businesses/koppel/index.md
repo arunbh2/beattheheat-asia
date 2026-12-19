@@ -1,9 +1,7 @@
----
-title: "Koppel - air conditioning: efficient air conditioning"
-url: https://beattheheat.asia/heat-economy/businesses/koppel/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: Koppel - air conditioning: efficient air conditioning
+Address: https://beattheheat.asia/heat-economy/businesses/koppel/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > Inverter wall-mounted air conditioners for the Philippine market.
 

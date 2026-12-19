@@ -1,9 +1,7 @@
----
-title: "Paying for heat protection: who pays, how money arrives, and whether it lasts | Common Shade"
-url: https://beattheheat.asia/paying-for-protection/
-updated: 2026-12-06
-licence: CC BY 4.0
----
+Title: Paying for heat protection: who pays, how money arrives, and whether it lasts | Common Shade
+Address: https://beattheheat.asia/paying-for-protection/
+Updated: 2026-12-06
+Licence: CC BY 4.0
 
 > Protection only works if someone pays for it, the money arrives in time, and it is still there next season. Start from what needs paying for, not from a product.
 

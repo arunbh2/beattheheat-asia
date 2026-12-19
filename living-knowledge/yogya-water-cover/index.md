@@ -1,9 +1,7 @@
----
-title: "Carrying water and covering skin among young people in Yogyakarta: Living Knowledge"
-url: https://beattheheat.asia/living-knowledge/yogya-water-cover/
-updated: 2026-11-30
-licence: CC BY 4.0
----
+Title: Carrying water and covering skin among young people in Yogyakarta: Living Knowledge
+Address: https://beattheheat.asia/living-knowledge/yogya-water-cover/
+Updated: 2026-11-30
+Licence: CC BY 4.0
 
 > Among 439 adolescents and young people in Yogyakarta, the most common heat practices were sunblock and bringing drinking water outdoors, each used by about six in ten. Overall engagement was low, and young women were more likely than young men to take up heat practices.
 

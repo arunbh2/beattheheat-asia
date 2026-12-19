@@ -1,9 +1,7 @@
----
-title: "Building energy and environmental sustainability codes"
-url: https://beattheheat.asia/solutions/system_building_energy_codes/
-updated: 2026-12-15
-licence: CC BY 4.0
----
+Title: Building energy and environmental sustainability codes
+Address: https://beattheheat.asia/solutions/system_building_energy_codes/
+Updated: 2026-12-15
+Licence: CC BY 4.0
 
 > Set building-envelope and system-performance requirements and compliance procedures to shape cooling demand over the building life; publication and local…
 

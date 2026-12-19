@@ -1,9 +1,7 @@
----
-title: "Sri Lanka: company giving (CSR) and heat | Common Shade two-page sheet"
-url: https://beattheheat.asia/print/csr-lk/
-updated: 2026-12-10
-licence: CC BY 4.0
----
+Title: Sri Lanka: company giving (CSR) and heat | Common Shade two-page sheet
+Address: https://beattheheat.asia/print/csr-lk/
+Updated: 2026-12-10
+Licence: CC BY 4.0
 
 > What Sri Lanka's CSR rules ask of companies, in checked words, and the questions to settle before a heat proposal reaches a CSR committee.
 

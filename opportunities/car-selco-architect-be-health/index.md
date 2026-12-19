@@ -1,9 +1,7 @@
----
-title: "Consultant Project Architect - BE for Health (SELCO Foundation)"
-url: https://beattheheat.asia/opportunities/car-selco-architect-be-health/
-updated: 2026-12-14
-licence: CC BY 4.0
----
+Title: Consultant Project Architect - BE for Health (SELCO Foundation)
+Address: https://beattheheat.asia/opportunities/car-selco-architect-be-health/
+Updated: 2026-12-14
+Licence: CC BY 4.0
 
 > Individual consultancy at SELCO Foundation. Not stated on the listing; it asks for regular field travel to rural and semi-urban project sites across states in India.. Deadline: No deadline published (not the same as rolling). Designs healthcare buildings for underserved communities; the listing asks
 

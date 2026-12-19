@@ -1,9 +1,7 @@
----
-title: "Understand heat"
-url: https://beattheheat.asia/understand/
-updated: 2026-12-13
-licence: CC BY 4.0
----
+Title: Understand heat
+Address: https://beattheheat.asia/understand/
+Updated: 2026-12-13
+Licence: CC BY 4.0
 
 > Understand heat on Common Shade: What extreme heat does, where, to whom, and how one harm leads to the next.
 

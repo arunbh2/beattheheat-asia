@@ -1,9 +1,7 @@
----
-title: "Twelve weeks of applied learning · The Heat Finance Lab"
-url: https://beattheheat.asia/fund/heat-finance-lab/weeks/
-updated: 2026-12-16
-licence: CC BY 4.0
----
+Title: Twelve weeks of applied learning · The Heat Finance Lab
+Address: https://beattheheat.asia/fund/heat-finance-lab/weeks/
+Updated: 2026-12-16
+Licence: CC BY 4.0
 
 > Twelve teaching weeks, 60 learning hours, four gates and six transfer tasks: from a decision that needs money to a defended funding request.
 

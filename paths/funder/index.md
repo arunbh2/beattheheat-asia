@@ -1,9 +1,7 @@
----
-title: "Funders and philanthropy: a path through Common Shade"
-url: https://beattheheat.asia/paths/funder/
-updated: 2026-12-15
-licence: CC BY 4.0
----
+Title: Funders and philanthropy: a path through Common Shade
+Address: https://beattheheat.asia/paths/funder/
+Updated: 2026-12-15
+Licence: CC BY 4.0
 
 > Where support could matter most, what works, and who could carry it to people. A guided path for funders and philanthropy.
 

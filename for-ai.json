@@ -294,6 +294,60 @@
       "format": "JSON"
     },
     {
+      "url": "https://beattheheat.asia/evidence/heat-taxonomy/",
+      "path": "/evidence/heat-taxonomy/",
+      "what": "A shared language for heat: the Heat Taxonomy's working edition, with a page per term and facet",
+      "format": "HTML"
+    },
+    {
+      "url": "https://beattheheat.asia/evidence/heat-taxonomy/downloads/manifest.json",
+      "path": "/evidence/heat-taxonomy/downloads/manifest.json",
+      "what": "the Heat Taxonomy's release manifest: edition, date, every download with its hash",
+      "format": "JSON"
+    },
+    {
+      "url": "https://beattheheat.asia/evidence/heat-taxonomy/downloads/snapshot.json",
+      "path": "/evidence/heat-taxonomy/downloads/snapshot.json",
+      "what": "the Heat Taxonomy's approved terms with definitions, includes, excludes, examples, near misses, sources and recorded classifications",
+      "format": "JSON"
+    },
+    {
+      "url": "https://beattheheat.asia/evidence/heat-taxonomy/downloads/scheme.jsonld",
+      "path": "/evidence/heat-taxonomy/downloads/scheme.jsonld",
+      "what": "the Heat Taxonomy as SKOS in JSON-LD",
+      "format": "JSON-LD"
+    },
+    {
+      "url": "https://beattheheat.asia/evidence/heat-taxonomy/downloads/scheme.ttl",
+      "path": "/evidence/heat-taxonomy/downloads/scheme.ttl",
+      "what": "the Heat Taxonomy as SKOS in Turtle",
+      "format": "Turtle"
+    },
+    {
+      "url": "https://beattheheat.asia/evidence/heat-taxonomy/downloads/concepts.csv",
+      "path": "/evidence/heat-taxonomy/downloads/concepts.csv",
+      "what": "the Heat Taxonomy's terms as a table (CSV, with tables.schema.json beside it)",
+      "format": "CSV"
+    },
+    {
+      "url": "https://beattheheat.asia/evidence/heat-taxonomy/connections/application-schema.json",
+      "path": "/evidence/heat-taxonomy/connections/application-schema.json",
+      "what": "the application schema for connections: record classifications, evidence statements and external mappings kept apart, with the eighteen typed predicates (domain, range, evidence, time, provenance); separate from the SKOS files, no OWL",
+      "format": "JSON"
+    },
+    {
+      "url": "https://beattheheat.asia/evidence/heat-taxonomy/connections/record-index.json",
+      "path": "/evidence/heat-taxonomy/connections/record-index.json",
+      "what": "which records the Heat Taxonomy classifies with which terms, the way back from each term, and every collection read with its state (classified or not yet classified)",
+      "format": "JSON"
+    },
+    {
+      "url": "https://beattheheat.asia/evidence/heat-taxonomy/connections/data-dictionary.csv",
+      "path": "/evidence/heat-taxonomy/connections/data-dictionary.csv",
+      "what": "every field of every connection table and every predicate, one row each",
+      "format": "CSV"
+    },
+    {
       "url": "https://beattheheat.asia/data/core/LOOPS.json",
       "path": "/data/core/LOOPS.json",
       "what": "the vicious cycles",

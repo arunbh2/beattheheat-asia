@@ -1,9 +1,7 @@
----
-title: "Environmental Design Solutions: cooler building design"
-url: https://beattheheat.asia/heat-economy/businesses/environmental-design/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: Environmental Design Solutions: cooler building design
+Address: https://beattheheat.asia/heat-economy/businesses/environmental-design/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > Sustainable building consultancy covering cool roofs, green roofs, shading and daylight.
 

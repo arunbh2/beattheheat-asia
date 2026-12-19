@@ -1,9 +1,7 @@
----
-title: "Carrier Philippines - air conditioning: efficient air conditioning"
-url: https://beattheheat.asia/heat-economy/businesses/carrier-ph/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: Carrier Philippines - air conditioning: efficient air conditioning
+Address: https://beattheheat.asia/heat-economy/businesses/carrier-ph/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > Window, split and other air conditioners for Philippine homes and businesses.
 

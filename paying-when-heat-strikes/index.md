@@ -1,9 +1,7 @@
----
-title: "Paying when heat strikes"
-url: https://beattheheat.asia/paying-when-heat-strikes/
-updated: 2026-12-17
-licence: CC BY 4.0
----
+Title: Paying when heat strikes
+Address: https://beattheheat.asia/paying-when-heat-strikes/
+Updated: 2026-12-17
+Licence: CC BY 4.0
 
 > Which layer of money could carry heat? Insurance, pools, credit, forecast-based funds and social protection for extreme heat in South and Southeast Asia: what exists, whether it paid, and when.
 

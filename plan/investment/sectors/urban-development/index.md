@@ -1,9 +1,7 @@
----
-title: "Urban development: heat investment workbook"
-url: https://beattheheat.asia/plan/investment/sectors/urban-development/
-updated: 2026-12-15
-licence: CC BY 4.0
----
+Title: Urban development: heat investment workbook
+Address: https://beattheheat.asia/plan/investment/sectors/urban-development/
+Updated: 2026-12-15
+Licence: CC BY 4.0
 
 > Which neighbourhoods and users gain usable protection during the hours they need it? A climate, sector and gender assessment for urban development, with blank worksheets and answers kept in your browser only.
 

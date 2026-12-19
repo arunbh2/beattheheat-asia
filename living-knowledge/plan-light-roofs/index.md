@@ -1,9 +1,7 @@
----
-title: "Light-coloured and lime-washed roofs in Karnataka's and Ahmedabad's heat plans: Living Knowledge"
-url: https://beattheheat.asia/living-knowledge/plan-light-roofs/
-updated: 2026-11-30
-licence: CC BY 4.0
----
+Title: Light-coloured and lime-washed roofs in Karnataka's and Ahmedabad's heat plans: Living Knowledge
+Address: https://beattheheat.asia/living-knowledge/plan-light-roofs/
+Updated: 2026-11-30
+Licence: CC BY 4.0
 
 > Karnataka's heat plan describes light-coloured roofs as a traditional heat management technique in India and proposes collating local coping strategies and vernacular building materials. Ahmedabad's plan reports pilots in 2017 and 2018 that applied white lime wash to 3,000 low-in
 

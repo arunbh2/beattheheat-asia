@@ -1,9 +1,7 @@
----
-title: "National heat plan workbook"
-url: https://beattheheat.asia/plan/national/
-updated: 2026-12-11
-licence: CC BY 4.0
----
+Title: National heat plan workbook
+Address: https://beattheheat.asia/plan/national/
+Updated: 2026-12-11
+Licence: CC BY 4.0
 
 > A workbook for city and county teams turning a heat plan into budget lines: each action's lever, type, readiness, roles, budget checklist and costs, with exports. Entries stay in your browser.
 

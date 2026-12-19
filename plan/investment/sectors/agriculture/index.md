@@ -1,9 +1,7 @@
----
-title: "Agriculture: heat investment workbook"
-url: https://beattheheat.asia/plan/investment/sectors/agriculture/
-updated: 2026-12-15
-licence: CC BY 4.0
----
+Title: Agriculture: heat investment workbook
+Address: https://beattheheat.asia/plan/investment/sectors/agriculture/
+Updated: 2026-12-15
+Licence: CC BY 4.0
 
 > How could a change protect women farm workers while sustaining livelihoods and production? A climate, sector and gender assessment for agriculture, with blank worksheets and answers kept in your browser only.
 

@@ -1,9 +1,7 @@
----
-title: "Who shares the heat: one market through one hot season"
-url: https://beattheheat.asia/shared-heat/
-updated: 2026-11-19
-licence: CC BY 4.0
----
+Title: Who shares the heat: one market through one hot season
+Address: https://beattheheat.asia/shared-heat/
+Updated: 2026-11-19
+Licence: CC BY 4.0
 
 > A worked example of how a hot day ties lives together through shared places, work and services, why people sharing the heat do not share the same power over it, and what makes protection last beyond one season.
 

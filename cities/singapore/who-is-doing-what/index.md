@@ -1,9 +1,7 @@
----
-title: "Singapore: who is doing what about heat?"
-url: https://beattheheat.asia/cities/singapore/who-is-doing-what/
-updated: 2026-10-01
-licence: CC BY 4.0
----
+Title: Singapore: who is doing what about heat?
+Address: https://beattheheat.asia/cities/singapore/who-is-doing-what/
+Updated: 2026-10-01
+Licence: CC BY 4.0
 
 > Who is working on heat in Singapore, what they are doing, what can be used and what is still only planned: 7 activities, tools and open questions, each checked against its source.
 

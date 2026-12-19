@@ -1,9 +1,7 @@
----
-title: "Assistant Professor, Yong Loo Lin School of Medicine (National University of Singapore)"
-url: https://beattheheat.asia/opportunities/car-nus-ylls-assistant-professor/
-updated: 2026-12-14
-licence: CC BY 4.0
----
+Title: Assistant Professor, Yong Loo Lin School of Medicine (National University of Singapore)
+Address: https://beattheheat.asia/opportunities/car-nus-ylls-assistant-professor/
+Updated: 2026-12-14
+Licence: CC BY 4.0
 
 > Job at National University of Singapore. Kent Ridge Campus, Singapore.. Deadline: No deadline published (not the same as rolling). Faculty post whose listing names heat resilience among its areas.
 

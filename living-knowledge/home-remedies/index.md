@@ -1,9 +1,7 @@
----
-title: "Reported home remedies for heat illness (documented, not recommended): Living Knowledge"
-url: https://beattheheat.asia/living-knowledge/home-remedies/
-updated: 2026-11-30
-licence: CC BY 4.0
----
+Title: Reported home remedies for heat illness (documented, not recommended): Living Knowledge
+Address: https://beattheheat.asia/living-knowledge/home-remedies/
+Updated: 2026-11-30
+Licence: CC BY 4.0
 
 > Villagers in Jodhpur district described applying bentonite clay to the skin, drinking or applying tamarind water, and a spice decoction for heat symptoms, alongside ORS and fluids. The study's authors note there is no scientific evidence for the decoction. These are documented he
 

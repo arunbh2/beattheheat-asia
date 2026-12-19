@@ -1,9 +1,7 @@
----
-title: "Corporate ESG and supply chains: who counts heat?"
-url: https://beattheheat.asia/understand/corporate-esg/
-updated: 2026-12-07
-licence: CC BY 4.0
----
+Title: Corporate ESG and supply chains: who counts heat?
+Address: https://beattheheat.asia/understand/corporate-esg/
+Updated: 2026-12-07
+Licence: CC BY 4.0
 
 > A plain-English guide to corporate ESG reporting and extreme heat in Asia: what ESG means, why carbon-only reporting misses heat, the rules that now ask for numbers (India's BRSR Core, IFRS S2, the EU after Omnibus I, Singapore), what raters and lenders look at, and where heat lands in supply chains, in checked sources.
 

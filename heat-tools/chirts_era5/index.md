@@ -1,9 +1,7 @@
----
-title: "CHIRTS-ERA5 daily temperature and heat data: Heat Tool Finder"
-url: https://beattheheat.asia/heat-tools/chirts_era5/
-updated: 2026-12-10
-licence: CC BY 4.0
----
+Title: CHIRTS-ERA5 daily temperature and heat data: Heat Tool Finder
+Address: https://beattheheat.asia/heat-tools/chirts_era5/
+Updated: 2026-12-10
+Licence: CC BY 4.0
 
 > CHIRTS-ERA5 daily temperature and heat data (UC Santa Barbara Climate Hazards Center) helps you analyse heat exposure. Important limit: A gridded estimate built partly from reanalysis, not a local measurement; outdoor grid values do not describe indoor rooms or specific workloads.
 

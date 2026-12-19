@@ -1,9 +1,7 @@
----
-title: "Company giving and heat: the two-page sheet | Common Shade two-page sheet"
-url: https://beattheheat.asia/print/csr/
-updated: 2026-12-10
-licence: CC BY 4.0
----
+Title: Company giving and heat: the two-page sheet | Common Shade two-page sheet
+Address: https://beattheheat.asia/print/csr/
+Updated: 2026-12-10
+Licence: CC BY 4.0
 
 > Company giving rules rarely name heat, yet heat protection can sit under health, water, environment and disaster. This page reads the CSR rules of seven countries in their own checked words, and helps prepare a concept note and a checklist for a CSR committee. Not legal, tax or financial advice.
 

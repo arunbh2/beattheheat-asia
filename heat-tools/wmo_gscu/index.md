@@ -1,9 +1,7 @@
----
-title: "WMO Global Seasonal Climate Update: Heat Tool Finder"
-url: https://beattheheat.asia/heat-tools/wmo_gscu/
-updated: 2026-12-10
-licence: CC BY 4.0
----
+Title: WMO Global Seasonal Climate Update: Heat Tool Finder
+Address: https://beattheheat.asia/heat-tools/wmo_gscu/
+Updated: 2026-12-10
+Licence: CC BY 4.0
 
 > WMO Global Seasonal Climate Update (World Meteorological Organization) helps you prepare for el niño and seasonal risk. Important limit: Global maps are too coarse for a district; read with the national service's outlook.
 

@@ -1,9 +1,7 @@
----
-title: "Extreme heat in Akola | Common Shade one-pager"
-url: https://beattheheat.asia/print/city-akola/
-updated: 2026-12-19
-licence: CC BY 4.0
----
+Title: Extreme heat in Akola | Common Shade one-pager
+Address: https://beattheheat.asia/print/city-akola/
+Updated: 2026-12-19
+Licence: CC BY 4.0
 
 > A town in Vidarbha's dry interior, where summer heat above 45 °C brings orange alerts and heat stroke cases.
 

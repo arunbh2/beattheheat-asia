@@ -1,9 +1,7 @@
----
-title: "Walk the kiln together"
-url: https://beattheheat.asia/kiln-heat/worksheet/
-updated: 2026-10-01
-licence: CC BY 4.0
----
+Title: Walk the kiln together
+Address: https://beattheheat.asia/kiln-heat/worksheet/
+Updated: 2026-10-01
+Licence: CC BY 4.0
 
 > A one-page printable heat check for kiln workers, families, owners and local services: six quick checks, a protection check before any change, and three steps for the next 30 days.
 

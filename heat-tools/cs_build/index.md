@@ -1,9 +1,7 @@
----
-title: "Common Shade: Build protection: Heat Tool Finder"
-url: https://beattheheat.asia/heat-tools/cs_build/
-updated: 2026-12-10
-licence: CC BY 4.0
----
+Title: Common Shade: Build protection: Heat Tool Finder
+Address: https://beattheheat.asia/heat-tools/cs_build/
+Updated: 2026-12-10
+Licence: CC BY 4.0
 
 > Common Shade: Build protection (Common Shade) helps you build a heat response. Important limit: Highlighted cycles indicate possible connections, not quantified impact or certified protection.
 

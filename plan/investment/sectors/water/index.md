@@ -1,9 +1,7 @@
----
-title: "Water: heat investment workbook"
-url: https://beattheheat.asia/plan/investment/sectors/water/
-updated: 2026-12-15
-licence: CC BY 4.0
----
+Title: Water: heat investment workbook
+Address: https://beattheheat.asia/plan/investment/sectors/water/
+Updated: 2026-12-15
+Licence: CC BY 4.0
 
 > What keeps safe, affordable service available during peak demand? A climate, sector and gender assessment for water, with blank worksheets and answers kept in your browser only.
 

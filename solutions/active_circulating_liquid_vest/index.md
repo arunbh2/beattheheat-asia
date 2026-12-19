@@ -1,9 +1,7 @@
----
-title: "Circulating-liquid personal cooling vest"
-url: https://beattheheat.asia/solutions/active_circulating_liquid_vest/
-updated: 2026-12-15
-licence: CC BY 4.0
----
+Title: Circulating-liquid personal cooling vest
+Address: https://beattheheat.asia/solutions/active_circulating_liquid_vest/
+Updated: 2026-12-15
+Licence: CC BY 4.0
 
 > A pump circulates chilled liquid through garment tubing to carry heat from the body to an ice reservoir or chiller.
 

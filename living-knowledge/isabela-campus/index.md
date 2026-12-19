@@ -1,9 +1,7 @@
----
-title: "Water, tree shade and changed class times on a campus in Isabela: Living Knowledge"
-url: https://beattheheat.asia/living-knowledge/isabela-campus/
-updated: 2026-11-30
-licence: CC BY 4.0
----
+Title: Water, tree shade and changed class times on a campus in Isabela: Living Knowledge
+Address: https://beattheheat.asia/living-knowledge/isabela-campus/
+Updated: 2026-11-30
+Licence: CC BY 4.0
 
 > Students at a university campus in Isabela coped with heat mainly by drinking cold water and carrying their own tumblers, and rested under trees and in parks. The campus provided free water dispensers, adjusted class schedules and kept up green and blue spaces.
 

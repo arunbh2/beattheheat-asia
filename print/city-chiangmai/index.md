@@ -1,9 +1,7 @@
----
-title: "Extreme heat in Chiang Mai | Common Shade one-pager"
-url: https://beattheheat.asia/print/city-chiangmai/
-updated: 2026-12-19
-licence: CC BY 4.0
----
+Title: Extreme heat in Chiang Mai | Common Shade one-pager
+Address: https://beattheheat.asia/print/city-chiangmai/
+Updated: 2026-12-19
+Licence: CC BY 4.0
 
 > A northern Thai city where the hottest weeks of the year arrive with the haze season.
 

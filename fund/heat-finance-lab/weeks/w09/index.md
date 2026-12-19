@@ -1,9 +1,7 @@
----
-title: "W09 What capital fits? · The Heat Finance Lab"
-url: https://beattheheat.asia/fund/heat-finance-lab/weeks/w09/
-updated: 2026-12-16
-licence: CC BY 4.0
----
+Title: W09 What capital fits? · The Heat Finance Lab
+Address: https://beattheheat.asia/fund/heat-finance-lab/weeks/w09/
+Updated: 2026-12-16
+Licence: CC BY 4.0
 
 > Compare a public budget or grant, commercial funding and a mixed option on the same uses, with sources and uses and debt service. Ninety minutes of instruction and 210 of application, in three views: understand it, try it in heat, apply it elsewhere.
 

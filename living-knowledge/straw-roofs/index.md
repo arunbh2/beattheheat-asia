@@ -1,9 +1,7 @@
----
-title: "Straw spread on roofs in the slums of Bhubaneswar and Cuttack: Living Knowledge"
-url: https://beattheheat.asia/living-knowledge/straw-roofs/
-updated: 2026-11-30
-licence: CC BY 4.0
----
+Title: Straw spread on roofs in the slums of Bhubaneswar and Cuttack: Living Knowledge
+Address: https://beattheheat.asia/living-knowledge/straw-roofs/
+Updated: 2026-11-30
+Licence: CC BY 4.0
 
 > In a 2017 survey of 766 households in Bhubaneswar and Cuttack, people in slums spread straw on their roofs to protect their houses from heat and relied more on water and other traditional cooling; outside slums, painting houses light was common. Nearly half of slum houses had tin
 

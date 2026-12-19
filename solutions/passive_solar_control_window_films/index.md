@@ -1,9 +1,7 @@
----
-title: "Solar-control retrofit window films"
-url: https://beattheheat.asia/solutions/passive_solar_control_window_films/
-updated: 2026-12-15
-licence: CC BY 4.0
----
+Title: Solar-control retrofit window films
+Address: https://beattheheat.asia/solutions/passive_solar_control_window_films/
+Updated: 2026-12-15
+Licence: CC BY 4.0
 
 > A film changes how glass transmits, reflects and absorbs sunlight.
 

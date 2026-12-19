@@ -1,9 +1,7 @@
----
-title: "Dedicated and traceable heat operating budgets"
-url: https://beattheheat.asia/solutions/nonphysical_dedicated_heat_budgets/
-updated: 2026-12-15
-licence: CC BY 4.0
----
+Title: Dedicated and traceable heat operating budgets
+Address: https://beattheheat.asia/solutions/nonphysical_dedicated_heat_budgets/
+Updated: 2026-12-15
+Licence: CC BY 4.0
 
 > Fund coordination and recurring service costs explicitly, with appropriation and expenditure tracked separately.
 

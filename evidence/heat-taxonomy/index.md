@@ -1,9 +1,7 @@
----
-title: "A shared language for heat"
-url: https://beattheheat.asia/evidence/heat-taxonomy/
-updated: 2026-12-19
-licence: CC BY 4.0
----
+Title: A shared language for heat
+Address: https://beattheheat.asia/evidence/heat-taxonomy/
+Updated: 2026-12-19
+Licence: CC BY 4.0
 
 > A shared language for heat: Common Shade's working vocabulary of terms for heat, people, places, protection, money and results, with definitions, connections, four tools and open downloads.
 
@@ -39,6 +37,8 @@ How to cite and reuse
 Common Shade (2026). Common Shade heat taxonomy, working edition 0.1.0-beta.2 (2026-12-19). https://beattheheat.asia/evidence/heat-taxonomy/
 
 CC BY 4.0 for Common Shade's original words (definitions, notes, examples and structure). Source titles, publishers and any words quoted from a source keep their owners' rights; they are cited here, not relicensed.
+
+[How records connect to terms](https://beattheheat.asia/evidence/heat-taxonomy/connections/): Which Common Shade records the heat taxonomy classifies, the four kinds of connection kept apart, the eighteen typed predicates and the open files behind them.
 
 [Downloads](https://beattheheat.asia/evidence/heat-taxonomy/downloads/): CSV, JSON, JSON-LD, SKOS Turtle, a spreadsheet, a README, a citation file, the version history and a SHA-256 manifest. [Corrections](https://beattheheat.asia/corrections/): Something wrong or missing? The corrections page says how to tell us, and every correction is listed there.
 

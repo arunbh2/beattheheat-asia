@@ -1,9 +1,7 @@
----
-title: "Call for submissions: heat and health (PLOS Climate) (PLOS Climate (call shared by the Global Heat Health Information Network))"
-url: https://beattheheat.asia/opportunities/opp-plos-climate-heat-health-2026/
-updated: 2026-12-13
-licence: CC BY 4.0
----
+Title: Call for submissions: heat and health (PLOS Climate) (PLOS Climate (call shared by the Global Heat Health Information Network))
+Address: https://beattheheat.asia/opportunities/opp-plos-climate-heat-health-2026/
+Updated: 2026-12-13
+Licence: CC BY 4.0
 
 > Partnership or support call at PLOS Climate (call shared by the Global Heat Health Information Network). Open to research from anywhere.. Deadline: No deadline published (not the same as rolling). Heat and health is the subject of the call.
 

@@ -205,10 +205,22 @@
     return out;
   }
 
+  // The language the suggestions read: English only in this edition. Text in another script is not read at all, which
+  // is a limit of the tool, never a "no match". Devanagari serves Hindi and Marathi (and others) alike, so the script is
+  // named, never a guessed language. Mixed text: the English words are still read, the rest is named as not read.
+  var SCRIPTS = [["Devanagari script (used for Hindi, Marathi and other languages)", /[\u0900-\u097F]/g], ["Tamil script", /[\u0B80-\u0BFF]/g],
+    ["Bengali script", /[\u0980-\u09FF]/g], ["Sinhala script", /[\u0D80-\u0DFF]/g], ["Thai script", /[\u0E00-\u0E7F]/g],
+    ["Arabic script (used for Urdu and other languages)", /[\u0600-\u06FF]/g], ["another script", /[\u0A00-\u0B7F\u0C00-\u0D7F\u1000-\u109F\u1780-\u17FF\u0E80-\u0EFF]/g]];
+  function languageOf(text) {
+    var t = String(text || ""), latin = (t.match(/[A-Za-z]/g) || []).length, found = [], other = 0;
+    SCRIPTS.forEach(function (s) { var n = (t.match(s[1]) || []).length; if (n) { found.push(s[0]); other += n; } });
+    return { read: "English", unread: found, english: latin > 0, mixed: latin > 0 && other > 0, onlyUnread: other > 0 && latin === 0 };
+  }
+
   // Title and description read separately. positive: suggestions the reader may accept; clarify: terms the words name
   // but say are absent or leave unclear (no accept button: a reader who means it chooses it field by field).
   function analyse(title, text, P) {
-    var res = { positive: [], clarify: [], possible: [] }, seen = {};
+    var res = { positive: [], clarify: [], possible: [], language: languageOf(String(title || "") + " " + String(text || "")) }, seen = {};
     [["title", title], ["description", text]].forEach(function (pair) {
       var where = pair[0], src = String(pair[1] || ""); if (!src.trim()) return;
       var all = suggest(src, P);
@@ -330,5 +342,5 @@
     });
   }
 
-  return { FIELDS: FIELDS, SENSITIVE: SENSITIVE, SCHEMA: SCHEMA, VERSION: VERSION, MAX_BYTES: MAX_BYTES, tokens: tokens, phrases: phrases, suggest: suggest, partial: partial, scopeOf: scopeOf, analyse: analyse, contradictions: contradictions, STATUS_SAY: STATUS_SAY, STATUS_NAME: STATUS_NAME, HELD: HELD, blank: blank, add: add, remove: remove, validate: validate, json: json, csv: csv, filename: filename, overlooked: overlooked, OVERLOOK: OVERLOOK };
+  return { FIELDS: FIELDS, SENSITIVE: SENSITIVE, SCHEMA: SCHEMA, VERSION: VERSION, MAX_BYTES: MAX_BYTES, tokens: tokens, phrases: phrases, suggest: suggest, partial: partial, languageOf: languageOf, scopeOf: scopeOf, analyse: analyse, contradictions: contradictions, STATUS_SAY: STATUS_SAY, STATUS_NAME: STATUS_NAME, HELD: HELD, blank: blank, add: add, remove: remove, validate: validate, json: json, csv: csv, filename: filename, overlooked: overlooked, OVERLOOK: OVERLOOK };
 }));

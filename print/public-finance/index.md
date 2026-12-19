@@ -1,9 +1,7 @@
----
-title: "Public finance and procurement: the two-page sheet | Common Shade two-page sheet"
-url: https://beattheheat.asia/print/public-finance/
-updated: 2026-12-11
-licence: CC BY 4.0
----
+Title: Public finance and procurement: the two-page sheet | Common Shade two-page sheet
+Address: https://beattheheat.asia/print/public-finance/
+Updated: 2026-12-11
+Licence: CC BY 4.0
 
 > Where does heat sit in a public budget? This page reads what finance ministries, finance commissions, cities and audits say about heat, in their own checked words, with a tool to find heat in a national, state or city budget and to tell a budget line from money spent.
 

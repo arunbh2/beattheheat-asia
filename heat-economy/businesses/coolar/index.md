@@ -1,9 +1,7 @@
----
-title: "Coolar: heat-ready health care"
-url: https://beattheheat.asia/heat-economy/businesses/coolar/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: Coolar: heat-ready health care
+Address: https://beattheheat.asia/heat-economy/businesses/coolar/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > Medical refrigerators that run on warm water from solar heat instead of electricity.
 

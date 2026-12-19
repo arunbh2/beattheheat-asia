@@ -1,9 +1,7 @@
----
-title: "Pre-cool fresh produce to remove field heat"
-url: https://beattheheat.asia/solutions/sx_produce_precooling/
-updated: 2026-12-15
-licence: CC BY 4.0
----
+Title: Pre-cool fresh produce to remove field heat
+Address: https://beattheheat.asia/solutions/sx_produce_precooling/
+Updated: 2026-12-15
+Licence: CC BY 4.0
 
 > Cool vegetables and fruit quickly after harvest (with cold water, forced air or vacuum) before they are stored or transported.
 

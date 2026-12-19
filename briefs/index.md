@@ -1,9 +1,7 @@
----
-title: "Evidence briefs"
-url: https://beattheheat.asia/briefs/
-updated: 2026-11-15
-licence: CC BY 4.0
----
+Title: Evidence briefs
+Address: https://beattheheat.asia/briefs/
+Updated: 2026-11-15
+Licence: CC BY 4.0
 
 > Short, citable evidence briefs from Common Shade: what is known, inferred and uncertain on one question, with the research that could answer it.
 

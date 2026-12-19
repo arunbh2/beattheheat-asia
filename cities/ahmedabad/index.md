@@ -1,9 +1,7 @@
----
-title: "Extreme heat in Ahmedabad: plans, cycles and who is at work | Common Shade"
-url: https://beattheheat.asia/cities/ahmedabad/
-updated: 2026-12-19
-licence: CC BY 4.0
----
+Title: Extreme heat in Ahmedabad: plans, cycles and who is at work | Common Shade
+Address: https://beattheheat.asia/cities/ahmedabad/
+Updated: 2026-12-19
+Licence: CC BY 4.0
 
 > Where South Asia’s first heat action plan began, and where its results were measured. Heat plan: heat plan in force.
 

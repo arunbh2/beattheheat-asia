@@ -319,7 +319,7 @@ const body = `
           <fieldset class="sol-eqf"><legend>Equity and access</legend>
             <label><span>Provision</span><select id="sol-eq"><option value="">Any</option>${EQ.T.provisions.map(v => `<option value="${v.id}">${esc(v.label)}</option>`).join("")}</select></label>
             <label><span>Shown as</span><select id="sol-eqs"><option value="inc">Includes it</option><option value="any">Includes it, or names it as needed</option><option value="na">Not yet assessed for it</option></select></label>
-            <p class="sol-note">One provision at a time. Read from each record’s own wording. “Not yet assessed” lists records that do not mention the provision: silence is not a finding that it is missing. <a href="/heat-health-and-equity/#taxonomy">What each provision means</a></p>
+            <p class="sol-note">One provision at a time. Read from each record’s own wording. “Not yet assessed” lists records that do not mention the provision: silence is not a finding that it is missing. <a href="/heat-health-and-equity/#taxonomy">Shared provisions for equitable protection: what each means</a></p>
           </fieldset>`)}
           <button type="button" class="sol-reset" id="sol-reset">Clear all filters</button>
           <p class="sol-count" id="sol-count" role="status" aria-live="polite">${total} solutions</p>

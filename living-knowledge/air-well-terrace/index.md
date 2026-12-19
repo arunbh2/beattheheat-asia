@@ -1,9 +1,7 @@
----
-title: "Air wells in terraced houses: Living Knowledge"
-url: https://beattheheat.asia/living-knowledge/air-well-terrace/
-updated: 2026-11-30
-licence: CC BY 4.0
----
+Title: Air wells in terraced houses: Living Knowledge
+Address: https://beattheheat.asia/living-knowledge/air-well-terrace/
+Updated: 2026-11-30
+Licence: CC BY 4.0
 
 > A six-month field measurement in one single-storey terraced house in Malaysia found air-well and test-room temperatures of roughly 27.5 to 30.9 °C with humidity above 70%. The authors conclude the minimum opening rule is less effective than intended.
 

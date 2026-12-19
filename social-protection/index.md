@@ -1,9 +1,7 @@
----
-title: "Who could help a household through a hot season"
-url: https://beattheheat.asia/social-protection/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: Who could help a household through a hot season
+Address: https://beattheheat.asia/social-protection/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > Public schemes that could cushion a household through a hot season: 55 schemes in 6 countries, the steps of access, delivery routes and where no public system responds.
 

@@ -1,9 +1,7 @@
----
-title: "Minimum energy performance standards for cooling appliances"
-url: https://beattheheat.asia/solutions/system_minimum_energy_performance_standards/
-updated: 2026-12-15
-licence: CC BY 4.0
----
+Title: Minimum energy performance standards for cooling appliances
+Address: https://beattheheat.asia/solutions/system_minimum_energy_performance_standards/
+Updated: 2026-12-15
+Licence: CC BY 4.0
 
 > Set a minimum eligible energy-performance level for regulated equipment supplied to a market, supported by registration and testing; this does not determine…
 

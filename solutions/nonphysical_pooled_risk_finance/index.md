@@ -1,9 +1,7 @@
----
-title: "Pooled pre-arranged finance for heat action"
-url: https://beattheheat.asia/solutions/nonphysical_pooled_risk_finance/
-updated: 2026-12-15
-licence: CC BY 4.0
----
+Title: Pooled pre-arranged finance for heat action
+Address: https://beattheheat.asia/solutions/nonphysical_pooled_risk_finance/
+Updated: 2026-12-15
+Licence: CC BY 4.0
 
 > Pool capital across risks while retaining defined allocation rules and a route to local delivery.
 

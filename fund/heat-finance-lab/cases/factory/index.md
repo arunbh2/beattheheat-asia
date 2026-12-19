@@ -1,9 +1,7 @@
----
-title: "Factory heat and productivity · The Heat Finance Lab"
-url: https://beattheheat.asia/fund/heat-finance-lab/cases/factory/
-updated: 2026-12-16
-licence: CC BY 4.0
----
+Title: Factory heat and productivity · The Heat Finance Lab
+Address: https://beattheheat.asia/fund/heat-finance-lab/cases/factory/
+Updated: 2026-12-16
+Licence: CC BY 4.0
 
 > Which option goes forward? An illustrative teaching case with invented figures: the setting, the model, stress tests, ways to pay and who carries the cost.
 

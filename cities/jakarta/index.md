@@ -1,9 +1,7 @@
----
-title: "Extreme heat in Jakarta: plans, cycles and who is at work | Common Shade"
-url: https://beattheheat.asia/cities/jakarta/
-updated: 2026-12-19
-licence: CC BY 4.0
----
+Title: Extreme heat in Jakarta: plans, cycles and who is at work | Common Shade
+Address: https://beattheheat.asia/cities/jakarta/
+Updated: 2026-12-19
+Licence: CC BY 4.0
 
 > A sinking, sprawling capital in the country where half of Southeast Asia’s air conditioners could be. Heat plan: parts in place, no full plan found.
 

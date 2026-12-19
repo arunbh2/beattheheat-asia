@@ -1,9 +1,7 @@
----
-title: "Heat Opportunities: coverage of the heat network"
-url: https://beattheheat.asia/opportunities/coverage/
-updated: 2026-12-15
-licence: CC BY 4.0
----
+Title: Heat Opportunities: coverage of the heat network
+Address: https://beattheheat.asia/opportunities/coverage/
+Updated: 2026-12-15
+Licence: CC BY 4.0
 
 > Which of the 389 heat network organisations had their opportunity pages read in the latest review cycle, and what was found.
 

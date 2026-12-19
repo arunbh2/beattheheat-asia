@@ -1,9 +1,7 @@
----
-title: "Prevent heat-period electricity/water disconnection for inability to pay"
-url: https://beattheheat.asia/solutions/nonphysical_utility_heat_protection/
-updated: 2026-12-15
-licence: CC BY 4.0
----
+Title: Prevent heat-period electricity/water disconnection for inability to pay
+Address: https://beattheheat.asia/solutions/nonphysical_utility_heat_protection/
+Updated: 2026-12-15
+Licence: CC BY 4.0
 
 > Keep essential service access during dangerous heat while resolving arrears through a separate fair process.
 

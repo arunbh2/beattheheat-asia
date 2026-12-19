@@ -1,9 +1,7 @@
----
-title: "Parametric heat insurance for income shocks"
-url: https://beattheheat.asia/solutions/nonphysical_parametric_heat_insurance/
-updated: 2026-12-15
-licence: CC BY 4.0
----
+Title: Parametric heat insurance for income shocks
+Address: https://beattheheat.asia/solutions/nonphysical_parametric_heat_insurance/
+Updated: 2026-12-15
+Licence: CC BY 4.0
 
 > Pay according to an agreed index rather than individually assessed loss; retain prevention and non-trigger support.
 

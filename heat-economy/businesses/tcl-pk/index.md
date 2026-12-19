@@ -1,9 +1,7 @@
----
-title: "TCL Pakistan - air conditioning: efficient air conditioning"
-url: https://beattheheat.asia/heat-economy/businesses/tcl-pk/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: TCL Pakistan - air conditioning: efficient air conditioning
+Address: https://beattheheat.asia/heat-economy/businesses/tcl-pk/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > Inverter air conditioners for Pakistan, with models the company says keep full capacity in high temperatures.
 

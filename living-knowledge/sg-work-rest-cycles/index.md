@@ -1,9 +1,7 @@
----
-title: "Water parades and work-rest cycles in Singapore's military training: Living Knowledge"
-url: https://beattheheat.asia/living-knowledge/sg-work-rest-cycles/
-updated: 2026-11-30
-licence: CC BY 4.0
----
+Title: Water parades and work-rest cycles in Singapore's military training: Living Knowledge
+Address: https://beattheheat.asia/living-knowledge/sg-work-rest-cycles/
+Updated: 2026-11-30
+Licence: CC BY 4.0
 
 > Singapore's military set rest by rule: 15 minutes of rest for every 60 of continuous strenuous exertion, and water parades where drinking before strenuous exercise was enforced. A history of these policies reports heat injuries falling from 6.9 per 1,000 soldiers in 1987 to 1.4 i
 

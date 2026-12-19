@@ -1,9 +1,7 @@
----
-title: "Extreme heat in Ho Chi Minh City | Common Shade one-pager"
-url: https://beattheheat.asia/print/city-hochiminh/
-updated: 2026-12-19
-licence: CC BY 4.0
----
+Title: Extreme heat in Ho Chi Minh City | Common Shade one-pager
+Address: https://beattheheat.asia/print/city-hochiminh/
+Updated: 2026-12-19
+Licence: CC BY 4.0
 
 > Viet Nam’s largest city, where heat radiates from crowded streets onto people who work outdoors.
 

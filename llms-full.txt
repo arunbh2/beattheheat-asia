@@ -13595,6 +13595,7 @@ Each term is written from pages and sources Common Shade had already checked, an
 - Classify a project (https://beattheheat.asia/evidence/heat-taxonomy/classify/): Describe a project in your own words or choose terms field by field. Suggestions show the words that triggered them, and nothing leaves this browser.
 - Check a heat investment (https://beattheheat.asia/evidence/heat-taxonomy/invest/): Ten questions on whether an investment protects people from heat, as a checklist you fill in yourself. No tier, rating, advice or eligibility finding.
 - Name what you still need to know (https://beattheheat.asia/evidence/heat-taxonomy/gaps/): Write one evidence question about a population, a setting, a measure and an outcome, then print or save it with the evidence it needs and the next measurement.
+- How records connect to terms (https://beattheheat.asia/evidence/heat-taxonomy/connections/): Which Common Shade records the heat taxonomy classifies, the four kinds of connection kept apart, the eighteen typed predicates and the open files behind them. Files: https://beattheheat.asia/evidence/heat-taxonomy/connections/application-schema.json, https://beattheheat.asia/evidence/heat-taxonomy/connections/data-dictionary.csv, https://beattheheat.asia/evidence/heat-taxonomy/connections/record-index.json.
 - One page per term: https://beattheheat.asia/evidence/heat-taxonomy/concept/<id>/
 - Downloads (CSV, JSON, JSON-LD, SKOS Turtle, XLSX, README, citation, version history and a SHA-256 manifest): https://beattheheat.asia/evidence/heat-taxonomy/downloads/
 

@@ -1,9 +1,7 @@
----
-title: "OSHA–NIOSH Heat Safety Tool: Heat Tool Finder"
-url: https://beattheheat.asia/heat-tools/niosh/
-updated: 2026-12-10
-licence: CC BY 4.0
----
+Title: OSHA–NIOSH Heat Safety Tool: Heat Tool Finder
+Address: https://beattheheat.asia/heat-tools/niosh/
+Updated: 2026-12-10
+Licence: CC BY 4.0
 
 > OSHA–NIOSH Heat Safety Tool (CDC / NIOSH) helps you plan worker protection. Important limit: Official page says the app is not receiving updates at present. Asian forecast coverage was not verified. Not an operational default.
 

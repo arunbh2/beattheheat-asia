@@ -1,9 +1,7 @@
----
-title: "Saris, churidars and a towel on the head at brick kilns near Chennai, and the heat clothing adds: Living Knowledge"
-url: https://beattheheat.asia/living-knowledge/kiln-clothing/
-updated: 2026-11-30
-licence: CC BY 4.0
----
+Title: Saris, churidars and a towel on the head at brick kilns near Chennai, and the heat clothing adds: Living Knowledge
+Address: https://beattheheat.asia/living-knowledge/kiln-clothing/
+Updated: 2026-11-30
+Licence: CC BY 4.0
 
 > At brick kilns near Chennai, women commonly work in churidars or saris, the sari often with a protective shirt and a towel on the head. The study estimated their clothing insulation at 0.58 clo for a churidar and up to 0.96 clo for the sari outfit, against 0.61 clo for men's shir
 

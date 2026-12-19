@@ -1,9 +1,7 @@
----
-title: "A-Gas: safe servicing of cooling gases"
-url: https://beattheheat.asia/heat-economy/businesses/a-gas/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: A-Gas: safe servicing of cooling gases
+Address: https://beattheheat.asia/heat-economy/businesses/a-gas/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > Refrigerant recovery services and lifecycle refrigerant management for the air-conditioning and refrigeration industries; the company lists operations in Singapore and Thailand.
 

@@ -1,9 +1,7 @@
----
-title: "Heat at brick kilns"
-url: https://beattheheat.asia/kiln-heat/
-updated: 2026-10-01
-licence: CC BY 4.0
----
+Title: Heat at brick kilns
+Address: https://beattheheat.asia/kiln-heat/
+Updated: 2026-12-19
+Licence: CC BY 4.0
 
 > Heat at brick kilns in South and Southeast Asia: an illustrative kiln plan from moulding to firing and the workers' housing, the seven things that set a kiln worker's heat load, health and equity for migrant families, women and children, an intervention library with comparison and shortlist, worked examples, evidence gaps and a printable kiln walk worksheet.
 
@@ -422,7 +420,7 @@ How it works, when it fits, and its evidence
 - **Study of the harm, not of this measure.** Workers slowed their pace and lengthened their work cycle in the heat. [Global Health Action, 2014](https://pmc.ncbi.nlm.nih.gov/articles/PMC3914028/)
 - Workers slowing down in heat is documented; no evaluation of a kiln changing its hours and pay was found in the sources checked.
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are on [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Hours worked in the hottest part of the day; family earnings per week; reported symptoms.
 
@@ -464,7 +462,7 @@ How it works, when it fits, and its evidence
 - **Study of the harm, not of this measure.** The same study describes a typical lack of basic facilities at kilns, such as clean drinking water and sanitation. [International Journal of Biometeorology, 2018](https://pmc.ncbi.nlm.nih.gov/articles/PMC5854725/)
 - The lack of water is documented and water is being tested in a registered trial; results were not found in the sources checked.
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are on [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Minutes to water from each task; how much workers drink; water testing.
 
@@ -502,7 +500,7 @@ How it works, when it fits, and its evidence
 - **Study of the harm, not of this measure.** A study of Indian women workers, brick workers among them, linked poor or missing toilets at work to genitourinary problems, alongside heat strain and dehydration. [Global Health Action, 2016](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5025522/)
 - The harm of poor toilets is documented; no evaluation of toilets at kilns was found in the sources checked.
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are on [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Toilets per family; whether women say they drink less; cleaning records.
 
@@ -540,7 +538,7 @@ How it works, when it fits, and its evidence
 - **Study of the harm, not of this measure.** In three brickfields of West Bengal, women workers rested for 10 to 15 minutes in the shade of trees, and some worked until they were fully exhausted. [Global Health Action, 2014](https://pmc.ncbi.nlm.nih.gov/articles/PMC3914028/)
 - Workers resting in tree shade is documented and shaded rest is being tested in a registered trial; results were not found in the sources checked.
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are on [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Shade within reach of each work area; breaks taken in shade.
 
@@ -581,7 +579,7 @@ How it works, when it fits, and its evidence
 **Evidence**:
 - **Proposal requiring validation.** No checked source on this page yet.
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are on [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Turn length on top; rest between turns; burns and heat symptoms.
 
@@ -618,7 +616,7 @@ How it works, when it fits, and its evidence
 **Evidence**:
 - **Proposal requiring validation.** No checked source on this page yet.
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are on [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Loads carried on the head per day; carriers' work kept.
 
@@ -655,7 +653,7 @@ How it works, when it fits, and its evidence
 **Evidence**:
 - **Proposal requiring validation.** No checked source on this page yet.
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are on [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Trained people per kiln; transport plan in place; what happened after each case.
 
@@ -696,7 +694,7 @@ How it works, when it fits, and its evidence
 **Evidence**:
 - **Proposal requiring validation.** No checked source on this page yet.
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are on [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Kilns visited in the hot season; families linked to services.
 
@@ -733,7 +731,7 @@ How it works, when it fits, and its evidence
 **Evidence**:
 - **Proposal requiring validation.** No checked source on this page yet.
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are on [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Hut temperature at midnight and 04:00; reported sleep.
 
@@ -771,7 +769,7 @@ How it works, when it fits, and its evidence
 - **Study of the harm, not of this measure.** In the same study, men went back to rest while women workers managed their children and cooked. [Global Health Action, 2014](https://pmc.ncbi.nlm.nih.gov/articles/PMC3914028/)
 - Women's care work at kilns is documented; no evaluation of a kiln crèche in heat was found in the sources checked.
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are on [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Children in the crèche on hot days; temperature in the room.
 
@@ -809,7 +807,7 @@ How it works, when it fits, and its evidence
 - **Survey of workers and families.** A national survey of Nepal's brick kilns estimated 34,593 children aged five to 17 living at kilns. [International Labour Organization, UNICEF and Central Bureau of Statistics, Nepal, 2020](https://www.ilo.org/kathmandu/info/public/pr/WCMS_767696/lang--en/index.htm)
 - How many children live at kilns is counted; no evaluation of schooling at kilns in heat was found in the sources checked.
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are on [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Children in school during the season; children working on hot days.
 

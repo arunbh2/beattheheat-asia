@@ -1,9 +1,7 @@
----
-title: "Openings, eaves and stilts of the bahay kubo: Living Knowledge"
-url: https://beattheheat.asia/living-knowledge/bahay-kubo-strategies/
-updated: 2026-11-30
-licence: CC BY 4.0
----
+Title: Openings, eaves and stilts of the bahay kubo: Living Knowledge
+Address: https://beattheheat.asia/living-knowledge/bahay-kubo-strategies/
+Updated: 2026-11-30
+Licence: CC BY 4.0
 
 > A study of the bahay kubo's strategies for low-income housing measured one house in Cebu, then simulated each strategy. Large openings did most for comfort, followed by orientation, eaves and stilts. Most results are modelled, from a master's thesis.
 

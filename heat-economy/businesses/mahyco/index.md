@@ -1,9 +1,7 @@
----
-title: "Mahyco: heat-tolerant farming"
-url: https://beattheheat.asia/heat-economy/businesses/mahyco/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: Mahyco: heat-tolerant farming
+Address: https://beattheheat.asia/heat-economy/businesses/mahyco/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > Seeds that the company says are bred to be resilient to drought, heat, salt, pests and diseases.
 

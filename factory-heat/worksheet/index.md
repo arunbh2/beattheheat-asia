@@ -1,9 +1,7 @@
----
-title: "Factory heat: worker-management assessment and action worksheet"
-url: https://beattheheat.asia/factory-heat/worksheet/
-updated: 2026-10-01
-licence: CC BY 4.0
----
+Title: Factory heat: worker-management assessment and action worksheet
+Address: https://beattheheat.asia/factory-heat/worksheet/
+Updated: 2026-10-01
+Licence: CC BY 4.0
 
 > A printable worksheet for worker representatives and managers to walk a factory floor together, record heat sources and worker reports, check whether people can use protection, and agree actions and checks.
 

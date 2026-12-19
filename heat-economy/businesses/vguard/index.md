@@ -1,9 +1,7 @@
----
-title: "V-Guard Industries: efficient fans"
-url: https://beattheheat.asia/heat-economy/businesses/vguard/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: V-Guard Industries: efficient fans
+Address: https://beattheheat.asia/heat-economy/businesses/vguard/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > Commercially offered household/room fans
 

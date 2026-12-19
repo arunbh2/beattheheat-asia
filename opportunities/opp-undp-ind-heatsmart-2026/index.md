@@ -1,9 +1,7 @@
----
-title: "UNDP India RFP-050-IND-2026: workplan for a 'heat-smart' city and a digital heat-resilience toolkit (UNDP)"
-url: https://beattheheat.asia/opportunities/opp-undp-ind-heatsmart-2026/
-updated: 2026-12-13
-licence: CC BY 4.0
----
+Title: UNDP India RFP-050-IND-2026: workplan for a 'heat-smart' city and a digital heat-resilience toolkit (UNDP)
+Address: https://beattheheat.asia/opportunities/opp-undp-ind-heatsmart-2026/
+Updated: 2026-12-13
+Licence: CC BY 4.0
 
 > Consulting RFP or tender at UNDP. India.. Deadline: 19 June 2026, 08:00 ET. Heat resilience in a city is the subject of the procurement.
 

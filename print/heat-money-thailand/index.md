@@ -1,9 +1,7 @@
----
-title: "Thailand: how public money can reach a heat action | Common Shade two-page sheet"
-url: https://beattheheat.asia/print/heat-money-thailand/
-updated: 2026-10-01
-licence: CC BY 4.0
----
+Title: Thailand: how public money can reach a heat action | Common Shade two-page sheet
+Address: https://beattheheat.asia/print/heat-money-thailand/
+Updated: 2026-10-01
+Licence: CC BY 4.0
 
 > Country by country, what the laws, finance commission reports, budget calendars and charts of accounts read so far say about where money for a heat action sits. Each line rests on the words a source check found in the document itself.
 

@@ -1,9 +1,7 @@
----
-title: "Miyako - fans: efficient fans"
-url: https://beattheheat.asia/heat-economy/businesses/miyako/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: Miyako - fans: efficient fans
+Address: https://beattheheat.asia/heat-economy/businesses/miyako/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > Wall, stand, desk, box, exhaust and industrial fans made in Indonesia.
 

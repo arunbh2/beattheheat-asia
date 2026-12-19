@@ -1,9 +1,7 @@
----
-title: "XDI (Cross Dependency Initiative): heat warnings and data"
-url: https://beattheheat.asia/heat-economy/businesses/xdi/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: XDI (Cross Dependency Initiative): heat warnings and data
+Address: https://beattheheat.asia/heat-economy/businesses/xdi/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > Asset-level climate-risk analysis; the Hub documentation includes extreme-heat risk information.
 

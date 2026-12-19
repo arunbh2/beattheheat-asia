@@ -1,9 +1,7 @@
----
-title: "State governments: Living Knowledge"
-url: https://beattheheat.asia/living-knowledge/for/state/
-updated: 2026-11-30
-licence: CC BY 4.0
----
+Title: State governments: Living Knowledge
+Address: https://beattheheat.asia/living-knowledge/for/state/
+Updated: 2026-11-30
+Licence: CC BY 4.0
 
 > What state governments could do with each documented local heat practice, with the evidence, limits and enabling conditions.
 

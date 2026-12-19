@@ -1,9 +1,7 @@
----
-title: "Coverage and research gaps: Living Knowledge"
-url: https://beattheheat.asia/living-knowledge/coverage/
-updated: 2026-11-29
-licence: CC BY 4.0
----
+Title: Coverage and research gaps: Living Knowledge
+Address: https://beattheheat.asia/living-knowledge/coverage/
+Updated: 2026-11-29
+Licence: CC BY 4.0
 
 > Which countries and domains were searched, what was found, where the evidence is thin, and which questions an evaluation could answer.
 

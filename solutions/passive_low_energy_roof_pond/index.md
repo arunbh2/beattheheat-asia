@@ -1,9 +1,7 @@
----
-title: "Roof pond with intermittent water refresh (low-energy hybrid)"
-url: https://beattheheat.asia/solutions/passive_low_energy_roof_pond/
-updated: 2026-12-15
-licence: CC BY 4.0
----
+Title: Roof pond with intermittent water refresh (low-energy hybrid)
+Address: https://beattheheat.asia/solutions/passive_low_energy_roof_pond/
+Updated: 2026-12-15
+Licence: CC BY 4.0
 
 > A shallow roof water layer absorbs heat; evaporation and cooler replacement water limit roof heating.
 

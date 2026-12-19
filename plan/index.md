@@ -1,9 +1,7 @@
----
-title: "Plan a response to extreme heat | Common Shade"
-url: https://beattheheat.asia/plan/
-updated: 2026-12-16
-licence: CC BY 4.0
----
+Title: Plan a response to extreme heat | Common Shade
+Address: https://beattheheat.asia/plan/
+Updated: 2026-12-16
+Licence: CC BY 4.0
 
 > A six-step workbook for a workshop or a team meeting: who you are protecting, the actions, who leads and pays, the alert levels that switch them on, what could stop it, and a check against WHO’s eight core elements of a heat-health action plan.
 

@@ -1,9 +1,7 @@
----
-title: "Seasonal food and drink: Living Knowledge"
-url: https://beattheheat.asia/living-knowledge/family/seasonal-food/
-updated: 2026-11-29
-licence: CC BY 4.0
----
+Title: Seasonal food and drink: Living Knowledge
+Address: https://beattheheat.asia/living-knowledge/family/seasonal-food/
+Updated: 2026-11-29
+Licence: CC BY 4.0
 
 > Hot-season diets with their cultural explanations. Fluids help hydration; claims that foods cool the body are documented as beliefs unless measured.
 

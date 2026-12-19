@@ -1,9 +1,7 @@
----
-title: "Brand & Media"
-url: https://beattheheat.asia/brand/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: Brand & Media
+Address: https://beattheheat.asia/brand/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > Common Shade’s logo files, colours and fonts, shareable images, every film on the site with its captions, and the official social channels, with notes on using them.
 

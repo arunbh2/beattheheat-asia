@@ -1,9 +1,7 @@
----
-title: "Recognise heat in disaster-funding rules and eligibility"
-url: https://beattheheat.asia/solutions/nonphysical_disaster_law_fund_access/
-updated: 2026-12-15
-licence: CC BY 4.0
----
+Title: Recognise heat in disaster-funding rules and eligibility
+Address: https://beattheheat.asia/solutions/nonphysical_disaster_law_fund_access/
+Updated: 2026-12-15
+Licence: CC BY 4.0
 
 > Make the legal funding route explicit so public bodies can finance eligible heat relief and mitigation.
 

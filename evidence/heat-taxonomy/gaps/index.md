@@ -1,9 +1,7 @@
----
-title: "Name what you still need to know · A shared language for heat"
-url: https://beattheheat.asia/evidence/heat-taxonomy/gaps/
-updated: 2026-12-19
-licence: CC BY 4.0
----
+Title: Name what you still need to know · A shared language for heat
+Address: https://beattheheat.asia/evidence/heat-taxonomy/gaps/
+Updated: 2026-12-19
+Licence: CC BY 4.0
 
 > Write one evidence question about a population, a setting, a measure and an outcome, then print or save it with the evidence it needs and the next measurement.
 

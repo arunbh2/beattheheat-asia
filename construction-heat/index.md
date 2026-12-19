@@ -1,9 +1,7 @@
----
-title: "Heat on construction sites"
-url: https://beattheheat.asia/construction-heat/
-updated: 2026-12-09
-licence: CC BY 4.0
----
+Title: Heat on construction sites
+Address: https://beattheheat.asia/construction-heat/
+Updated: 2026-12-19
+Licence: CC BY 4.0
 
 > Heat on construction sites in South and Southeast Asia: an illustrative site plan from slab to labour camp, the seven things that set a construction worker's heat load, health and equity for migrant, women and contract workers, an intervention library with comparison and shortlist, worked examples, evidence gaps and a printable site walk worksheet.
 
@@ -424,7 +422,7 @@ How it works, when it fits, and its evidence
 - **Study of the harm, not of this measure.** A survey of 320 construction and welding workers in Bangladesh found taking regular breaks, wearing loose clothing and planning work during cooler hours among the ways workers adapted. [Scientific Reports, 2026](https://pmc.ncbi.nlm.nih.gov/articles/PMC13381582/)
 - Workers report planning work during cooler hours; no evaluation of a site-wide schedule change on health or pay was found in the sources checked.
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are on [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Share of heavy work done before 11:00 and after 15:00; total hours per day; reported heat symptoms.
 
@@ -464,7 +462,7 @@ How it works, when it fits, and its evidence
 - **Study of the harm, not of this measure.** Construction workers in Delhi said they keep working through heat illness because rest costs the day's earnings, and asked for wage support on extreme heat days. [GIZ India with ADRA India (Integrated Climate Risk Management in India project), 2026](https://adraindia.org/wp-content/uploads/2026/04/Landscape-Assessment-and-Gap-Analysis-for-Heatwave-Management.pdf)
 - Rules set rest breaks; how fully they are taken on sites, and their effect on illness, is little measured in the sources checked.
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are on [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Breaks taken per hour on hot days; whether pay changed; reported symptoms.
 
@@ -508,7 +506,7 @@ How it works, when it fits, and its evidence
 - **Study of the harm, not of this measure.** In Delhi, construction workers described paying for each use of a public toilet, with a further charge to bathe, and women workers drinking less to avoid the cost of toilet visits. [GIZ India with ADRA India (Integrated Climate Risk Management in India project), 2026](https://adraindia.org/wp-content/uploads/2026/04/Landscape-Assessment-and-Gap-Analysis-for-Heatwave-Management.pdf)
 - Water is required in rules and its absence is documented; its effect on illness on Asian sites was not found in the sources checked.
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are on [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Minutes from each level to water; water temperature in the afternoon; how much workers drink.
 
@@ -546,7 +544,7 @@ How it works, when it fits, and its evidence
 - **Study of the harm, not of this measure.** A study of Indian women workers linked poor or missing toilets at work to genitourinary problems, alongside heat strain and dehydration. [Global Health Action, 2016](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5025522/)
 - The harm of poor toilets is documented; no evaluation of toilet upgrades on Asian sites was found in the sources checked.
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are on [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Toilets per worker and for women; cleaning records; whether women say they drink less.
 
@@ -585,7 +583,7 @@ How it works, when it fits, and its evidence
 - **Study of the harm, not of this measure.** At labour chowks in north Delhi, construction workers said there were no shaded rest areas with drinking water. [GIZ India with ADRA India (Integrated Climate Risk Management in India project), 2026](https://adraindia.org/wp-content/uploads/2026/04/Landscape-Assessment-and-Gap-Analysis-for-Heatwave-Management.pdf)
 - Workers report resting in the shade to cope; no evaluation of rest areas on sites was found in the sources checked.
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are on [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Temperature in the rest area against the site; how many use it on hot days.
 
@@ -628,7 +626,7 @@ How it works, when it fits, and its evidence
 - **Study of the harm, not of this measure.** In the same study, local workers showed higher acclimatisation and heat tolerance than workers from elsewhere. [Journal of Innovation in Civil Engineering, 2026](https://riset.unisma.ac.id/index.php/JICE/article/download/24468/17730)
 - Acclimatisation is in guidance and differences between local and non-local workers are documented; its practice on Asian sites is little studied in the sources checked.
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are on [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Share of new workers on a graded first week; heat symptoms in the first weeks.
 
@@ -665,7 +663,7 @@ How it works, when it fits, and its evidence
 **Evidence**:
 - **Proposal requiring validation.** No checked source on this page yet.
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are on [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Share of workers who can name the signs of heat illness; buddy pairs in place.
 
@@ -703,7 +701,7 @@ How it works, when it fits, and its evidence
 - **Study of the harm, not of this measure.** The same review reports that workers who collapsed from heat illness often faced termination without medical care or compensation. [Review article (PMC), 2026](https://pmc.ncbi.nlm.nih.gov/articles/PMC13249586/)
 - How often sites are ready to start cooling at once, and what happens to workers who fall ill, is little documented in the sources checked.
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are on [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Equipment checked each week; trained people per shift; what happened after each case.
 
@@ -744,7 +742,7 @@ How it works, when it fits, and its evidence
 **Evidence**:
 - **Proposal requiring validation.** No checked source on this page yet.
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are on [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Shaded rest points per working level; globe temperature in and out of shade.
 
@@ -782,7 +780,7 @@ How it works, when it fits, and its evidence
 - **Study of the harm, not of this measure.** The same study observed that welding tasks are often tied to fixed locations, equipment and safety requirements that may limit movement and ways to adapt. [Scientific Reports, 2026](https://pmc.ncbi.nlm.nih.gov/articles/PMC13381582/)
 - Welders' limited ways to adapt are documented; no evaluation of shading their stations was found in the sources checked.
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are on [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Temperature at the station; breaks taken; symptoms reported.
 
@@ -820,7 +818,7 @@ How it works, when it fits, and its evidence
 - **Review of studies.** A systematic review of heat stress prevention in construction found cooling vests, work-rest schedules and hydration among the most studied controls. [International Journal of Environmental Research and Public Health, 2024](https://pmc.ncbi.nlm.nih.gov/articles/PMC11675740/)
 - Reviews find cooling vests among the most studied controls; trials on South and Southeast Asian sites are few in the sources checked.
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are on [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Vests in use; worker reports; core or skin temperature where measured.
 
@@ -857,7 +855,7 @@ How it works, when it fits, and its evidence
 **Evidence**:
 - **Proposal requiring validation.** No checked source on this page yet.
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are on [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Loads carried by hand per day; carriers' jobs kept; reported strain.
 
@@ -898,7 +896,7 @@ How it works, when it fits, and its evidence
 **Evidence**:
 - **Proposal requiring validation.** No checked source on this page yet.
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are on [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Room temperature at midnight and 05:00; hours of power; reported sleep.
 
@@ -935,7 +933,7 @@ How it works, when it fits, and its evidence
 **Evidence**:
 - **Proposal requiring validation.** No checked source on this page yet.
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are on [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Children in the crèche on hot days; temperature in the room; parents' reports.
 
@@ -978,7 +976,7 @@ How it works, when it fits, and its evidence
 - **Study of the harm, not of this measure.** Many construction workers in Delhi had no labour card, and few women held one; applying or renewing could cost a daily wage earner far more than the official fees. [GIZ India with ADRA India (Integrated Climate Risk Management in India project), 2026](https://adraindia.org/wp-content/uploads/2026/04/Landscape-Assessment-and-Gap-Analysis-for-Heatwave-Management.pdf)
 - Reporting shows cess funds unused; whether boards fund heat protection was not found in the sources checked.
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are on [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Workers registered; benefits paid in hot months.
 
@@ -1015,7 +1013,7 @@ How it works, when it fits, and its evidence
 **Evidence**:
 - **Proposal requiring validation.** No checked source on this page yet.
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are on [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Tenders with heat clauses; sites checked; days of heat delay paid.
 

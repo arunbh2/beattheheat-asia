@@ -1,9 +1,7 @@
----
-title: "Courtyard houses in Jaffna: Living Knowledge"
-url: https://beattheheat.asia/living-knowledge/jaffna-courtyard/
-updated: 2026-11-30
-licence: CC BY 4.0
----
+Title: Courtyard houses in Jaffna: Living Knowledge
+Address: https://beattheheat.asia/living-knowledge/jaffna-courtyard/
+Updated: 2026-11-30
+Licence: CC BY 4.0
 
 > A conference study compared the thermal performance of two vernacular courtyard houses of different types in Jaffna and argues courtyards improve thermal performance. The abstract does not say how performance was assessed.
 

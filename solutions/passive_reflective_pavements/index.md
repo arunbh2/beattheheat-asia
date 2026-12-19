@@ -1,9 +1,7 @@
----
-title: "Reflective cool pavements with pedestrian radiation screening"
-url: https://beattheheat.asia/solutions/passive_reflective_pavements/
-updated: 2026-12-15
-licence: CC BY 4.0
----
+Title: Reflective cool pavements with pedestrian radiation screening
+Address: https://beattheheat.asia/solutions/passive_reflective_pavements/
+Updated: 2026-12-15
+Licence: CC BY 4.0
 
 > Higher solar reflectance reduces absorbed energy and surface heat storage, but sends additional shortwave radiation towards surrounding people and buildings.
 

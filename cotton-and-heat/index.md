@@ -1,9 +1,7 @@
----
-title: "Heat from field to factory"
-url: https://beattheheat.asia/cotton-and-heat/
-updated: 2026-12-05
-licence: CC BY 4.0
----
+Title: Heat from field to factory
+Address: https://beattheheat.asia/cotton-and-heat/
+Updated: 2026-12-05
+Licence: CC BY 4.0
 
 > Where heat meets the people who grow, pick, move and process cotton in Asia, how it affects workers, crops and livelihoods by different routes, why some workers have fewer ways to protect themselves, and which arrangements make protection usable: an interactive cotton journey, an intervention library with who acts and who pays, an explorer, and the evidence with its limits.
 

@@ -1,9 +1,7 @@
----
-title: "Review the investment note"
-url: https://beattheheat.asia/plan/investment/note/
-updated: 2026-12-14
-licence: CC BY 4.0
----
+Title: Review the investment note
+Address: https://beattheheat.asia/plan/investment/note/
+Updated: 2026-12-14
+Licence: CC BY 4.0
 
 > A draft note for local review, built only from the team's own assessment in this browser.
 

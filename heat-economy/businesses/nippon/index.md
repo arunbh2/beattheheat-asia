@@ -1,9 +1,7 @@
----
-title: "Nippon Paint - India cool-roof line: cool roofs"
-url: https://beattheheat.asia/heat-economy/businesses/nippon/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: Nippon Paint - India cool-roof line: cool roofs
+Address: https://beattheheat.asia/heat-economy/businesses/nippon/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > Walltron Cool Roof coating documented in the manufacturer’s technical data sheet.
 

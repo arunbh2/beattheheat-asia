@@ -1,9 +1,7 @@
----
-title: "Extreme heat in Kolkata: plans, cycles and who is at work | Common Shade"
-url: https://beattheheat.asia/cities/kolkata/
-updated: 2026-12-19
-licence: CC BY 4.0
----
+Title: Extreme heat in Kolkata: plans, cycles and who is at work | Common Shade
+Address: https://beattheheat.asia/cities/kolkata/
+Updated: 2026-12-19
+Licence: CC BY 4.0
 
 > A humid delta megacity where the heat index runs far above the thermometer. Heat plan: parts in place, no full plan found.
 

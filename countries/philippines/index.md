@@ -1,9 +1,7 @@
----
-title: "Philippines: heat country snapshot"
-url: https://beattheheat.asia/countries/philippines/
-updated: 2026-12-13
-licence: CC BY 4.0
----
+Title: Philippines: heat country snapshot
+Address: https://beattheheat.asia/countries/philippines/
+Updated: 2026-12-13
+Licence: CC BY 4.0
 
 > Extreme heat in Philippines: plans, warnings, rules at work, cooling, money for protection, cities, programmes and who is working on it.
 

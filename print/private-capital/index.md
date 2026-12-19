@@ -1,9 +1,7 @@
----
-title: "Private capital and markets: the two-page sheet | Common Shade two-page sheet"
-url: https://beattheheat.asia/print/private-capital/
-updated: 2026-12-07
-licence: CC BY 4.0
----
+Title: Private capital and markets: the two-page sheet | Common Shade two-page sheet
+Address: https://beattheheat.asia/print/private-capital/
+Updated: 2026-12-07
+Licence: CC BY 4.0
 
 > What do investors price when it comes to extreme heat, and what do they miss? Asset owners, infrastructure and venture investors, development finance and reinsurers, in their own checked words, with a tool showing where heat enters an investment. Nothing here is financial advice.
 

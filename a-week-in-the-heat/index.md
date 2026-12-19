@@ -1,9 +1,7 @@
----
-title: "A week in the heat: a worker protection exercise | Common Shade"
-url: https://beattheheat.asia/a-week-in-the-heat/
-updated: 2026-12-13
-licence: CC BY 4.0
----
+Title: A week in the heat: a worker protection exercise | Common Shade
+Address: https://beattheheat.asia/a-week-in-the-heat/
+Updated: 2026-12-13
+Licence: CC BY 4.0
 
 > Follow one worker’s money through a heatwave week in ten Asian countries, build a package of protection, then try to break it. Protection only counts when the person can actually use it.
 

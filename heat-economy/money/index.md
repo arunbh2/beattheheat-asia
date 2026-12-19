@@ -1,9 +1,7 @@
----
-title: "Funding and support for protection from heat"
-url: https://beattheheat.asia/heat-economy/money/
-updated: 2026-12-14
-licence: CC BY 4.0
----
+Title: Funding and support for protection from heat
+Address: https://beattheheat.asia/heat-economy/money/
+Updated: 2026-12-14
+Licence: CC BY 4.0
 
 > The funding landscape and access routes, open calls and careers, plus 78 funders and investors, 52 pieces of funding traced and 24 accelerators, prizes and challenges in protection from extreme heat.
 

@@ -1,9 +1,7 @@
----
-title: "Mechanically cooled worker rest shelter"
-url: https://beattheheat.asia/solutions/active_cooled_worker_rest_shelter/
-updated: 2026-12-15
-licence: CC BY 4.0
----
+Title: Mechanically cooled worker rest shelter
+Address: https://beattheheat.asia/solutions/active_cooled_worker_rest_shelter/
+Updated: 2026-12-15
+Licence: CC BY 4.0
 
 > A cooled rest enclosure reduces environmental heat exposure while workers stop exertion.
 

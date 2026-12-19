@@ -1,9 +1,7 @@
----
-title: "Sri Lanka: heat country snapshot"
-url: https://beattheheat.asia/countries/sri-lanka/
-updated: 2026-12-13
-licence: CC BY 4.0
----
+Title: Sri Lanka: heat country snapshot
+Address: https://beattheheat.asia/countries/sri-lanka/
+Updated: 2026-12-13
+Licence: CC BY 4.0
 
 > Extreme heat in Sri Lanka: plans, warnings, rules at work, cooling, money for protection, cities, programmes and who is working on it.
 

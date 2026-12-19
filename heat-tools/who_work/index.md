@@ -1,9 +1,7 @@
----
-title: "WHO–WMO Workplace Heat Stress Guidance (2025): Heat Tool Finder"
-url: https://beattheheat.asia/heat-tools/who_work/
-updated: 2026-12-10
-licence: CC BY 4.0
----
+Title: WHO–WMO Workplace Heat Stress Guidance (2025): Heat Tool Finder
+Address: https://beattheheat.asia/heat-tools/who_work/
+Updated: 2026-12-10
+Licence: CC BY 4.0
 
 > WHO–WMO Workplace Heat Stress Guidance (2025) (WHO / WMO) helps you plan worker protection. Important limit: Only the official announcement was reviewed here. The full technical report is the basis for operational use; a press summary gives no universal productivity or safety thresholds.
 

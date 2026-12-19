@@ -1,9 +1,7 @@
----
-title: "Climate-responsive street orientation and canyon geometry"
-url: https://beattheheat.asia/solutions/passive_street_geometry/
-updated: 2026-12-15
-licence: CC BY 4.0
----
+Title: Climate-responsive street orientation and canyon geometry
+Address: https://beattheheat.asia/solutions/passive_street_geometry/
+Updated: 2026-12-15
+Licence: CC BY 4.0
 
 > Building height, street width and orientation alter solar access, longwave heat loss and airflow; improving one can compromise another.
 

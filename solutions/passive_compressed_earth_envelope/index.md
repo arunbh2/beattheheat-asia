@@ -1,9 +1,7 @@
----
-title: "Compressed-earth block envelope with designed insulation and heat release"
-url: https://beattheheat.asia/solutions/passive_compressed_earth_envelope/
-updated: 2026-12-15
-licence: CC BY 4.0
----
+Title: Compressed-earth block envelope with designed insulation and heat release
+Address: https://beattheheat.asia/solutions/passive_compressed_earth_envelope/
+Updated: 2026-12-15
+Licence: CC BY 4.0
 
 > Earth walls provide thermal storage and delay heat transfer; layer placement, insulation and ventilation determine whether stored heat is helpful.
 

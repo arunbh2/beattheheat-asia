@@ -1,9 +1,7 @@
----
-title: "Public parks with shade and permeable planted ground"
-url: https://beattheheat.asia/solutions/passive_urban_parks/
-updated: 2026-12-15
-licence: CC BY 4.0
----
+Title: Public parks with shade and permeable planted ground
+Address: https://beattheheat.asia/solutions/passive_urban_parks/
+Updated: 2026-12-15
+Licence: CC BY 4.0
 
 > Shaded planted ground receives and stores heat differently from exposed hardscape; vegetation redistributes radiation and latent heat.
 

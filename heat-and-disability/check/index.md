@@ -1,9 +1,7 @@
----
-title: "Accessibility check for cooling places and warnings"
-url: https://beattheheat.asia/heat-and-disability/check/
-updated: 2026-11-30
-licence: CC BY 4.0
----
+Title: Accessibility check for cooling places and warnings
+Address: https://beattheheat.asia/heat-and-disability/check/
+Updated: 2026-11-30
+Licence: CC BY 4.0
 
 > A printable check of cooling places and heat warnings for persons with disabilities: getting there, getting in, knowing about it, and who decided. No score.
 

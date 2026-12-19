@@ -1,9 +1,7 @@
----
-title: "Heat, health and the ability to act"
-url: https://beattheheat.asia/heat-health-and-equity/
-updated: 2026-11-30
-licence: CC BY 4.0
----
+Title: Heat, health and the ability to act
+Address: https://beattheheat.asia/heat-health-and-equity/
+Updated: 2026-11-30
+Licence: CC BY 4.0
 
 > A route through Common Shade on heat, health and gender equity: who can use protection, what makes it possible, who decides, what the evidence shows and what remains unknown.
 

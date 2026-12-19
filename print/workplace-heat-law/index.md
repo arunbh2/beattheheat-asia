@@ -1,9 +1,7 @@
----
-title: "Workplace heat law in Asia: the two-page sheet | Common Shade two-page sheet"
-url: https://beattheheat.asia/print/workplace-heat-law/
-updated: 2026-12-11
-licence: CC BY 4.0
----
+Title: Workplace heat law in Asia: the two-page sheet | Common Shade two-page sheet
+Address: https://beattheheat.asia/print/workplace-heat-law/
+Updated: 2026-12-11
+Licence: CC BY 4.0
 
 > What does the law say about working in heat? A general overview of workplace heat stress law in South and Southeast Asia, country by country, in checked sources, with a tool showing which lines speak to your workplace and questions to take to it. Not legal advice; consult local counsel.
 

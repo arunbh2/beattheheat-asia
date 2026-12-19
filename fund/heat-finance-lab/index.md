@@ -1,9 +1,7 @@
----
-title: "The Heat Finance Lab"
-url: https://beattheheat.asia/fund/heat-finance-lab/
-updated: 2026-12-16
-licence: CC BY 4.0
----
+Title: The Heat Finance Lab
+Address: https://beattheheat.asia/fund/heat-finance-lab/
+Updated: 2026-12-16
+Licence: CC BY 4.0
 
 > Learn how to cost, assess and finance heat resilience projects through practical cases, editable financial models and a twelve-week programme.
 

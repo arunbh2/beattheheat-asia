@@ -1,9 +1,7 @@
----
-title: "Common Shade · Extreme heat in Asia, an open evidence platform"
-url: https://beattheheat.asia/
-updated: 2026-12-19
-licence: CC BY 4.0
----
+Title: Common Shade · Extreme heat in Asia, an open evidence platform
+Address: https://beattheheat.asia/
+Updated: 2026-12-19
+Licence: CC BY 4.0
 
 > An open evidence platform on extreme heat in South and Southeast Asia: how heat breaks the systems people rely on, who it reaches first, and what helps.
 
@@ -66,6 +64,8 @@ Investment assessment tools
 - [Compare investment options](https://beattheheat.asia/plan/investment/compare/)
 - [Can people act on a warning?](https://beattheheat.asia/plan/investment/warnings/)
 - [Choose what to measure](https://beattheheat.asia/plan/investment/indicators/)
+
+[Find the right terms for a heat project](https://beattheheat.asia/evidence/heat-taxonomy/classify/)A working edition of the Heat Taxonomy. It names what a project describes; it does not rate it.
 
 [Which measures could work together at a school?](https://beattheheat.asia/solutions/together/#schools)The library groups these measures for comparison. It does not establish their combined effect.
 

@@ -1,9 +1,7 @@
----
-title: "Extreme heat in Hanoi: plans, cycles and who is at work | Common Shade"
-url: https://beattheheat.asia/cities/hanoi/
-updated: 2026-12-19
-licence: CC BY 4.0
----
+Title: Extreme heat in Hanoi: plans, cycles and who is at work | Common Shade
+Address: https://beattheheat.asia/cities/hanoi/
+Updated: 2026-12-19
+Licence: CC BY 4.0
 
 > A fast-growing northern capital whose power and water strain together in the heat. Heat plan: no published city heat plan found.
 

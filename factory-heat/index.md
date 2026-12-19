@@ -1,9 +1,7 @@
----
-title: "Heat inside factories"
-url: https://beattheheat.asia/factory-heat/
-updated: 2026-12-16
-licence: CC BY 4.0
----
+Title: Heat inside factories
+Address: https://beattheheat.asia/factory-heat/
+Updated: 2026-12-19
+Licence: CC BY 4.0
 
 > Why two people in the same factory can face very different heat, what each source of heat does to the body, and which measures address it: an interactive floor plan, an intervention library with its evidence and limits, a finder, four worked examples, a measurement guide and a worksheet for workers and managers to fill in together. Garment manufacturing is the main example.
 
@@ -523,7 +521,7 @@ How it works, when it fits, and its evidence
 **Evidence**:
 - **Authoritative occupational guidance.** [US Occupational Safety and Health Administration (OSHA), 2024](https://www.osha.gov/heat-exposure/controls); [Canadian Centre for Occupational Health and Safety (CCOHS), 2026](https://www.ccohs.ca/oshanswers/phys_agents/heat/heat_control.html)
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are on [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Humidity and globe temperature at pressing tables before and after; count of open leak reports and days to fix.
 
@@ -559,7 +557,7 @@ How it works, when it fits, and its evidence
 - **Authoritative occupational guidance.** [US Occupational Safety and Health Administration (OSHA), 2024](https://www.osha.gov/heat-exposure/controls); [Canadian Centre for Occupational Health and Safety (CCOHS), 2026](https://www.ccohs.ca/oshanswers/phys_agents/heat/heat_control.html)
 - **Field report from operating factories.** [Cornell Global Labor Institute and IFC, with ILO Better Work, 2025](https://betterwork.org/wp-content/uploads/Heat_Stress-Report_Oct-31_2025.pdf)
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are on [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Surface temperatures of pipes; globe and air temperature at nearby workstations; fuel use.
 
@@ -594,7 +592,7 @@ How it works, when it fits, and its evidence
 **Evidence**:
 - **Field report from operating factories.** [Adhvaryu, Kala and Nyshadham, MIT CEEPR working paper, 2017](https://ceepr.mit.edu/wp-content/uploads/2021/09/2017-019.pdf); [Cornell Global Labor Institute, 2025](https://archive.ilr.cornell.edu/sites/default/files-d8/2025-11/gli-brief-warming-to-the-idea-nov-2025.pdf)
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are on [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Light levels at work surfaces; air and globe temperature at head height; electricity use.
 
@@ -629,7 +627,7 @@ How it works, when it fits, and its evidence
 **Evidence**:
 - **Proposal requiring validation.** Occupational guidance describes this measure, but its source has not yet passed Common Shade's automated check, so this page does not cite it.
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are on [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Temperatures at neighbouring lines and inside the separated area, before and after.
 
@@ -664,7 +662,7 @@ How it works, when it fits, and its evidence
 **Evidence**:
 - **Authoritative occupational guidance.** [Canadian Centre for Occupational Health and Safety (CCOHS), 2026](https://www.ccohs.ca/oshanswers/phys_agents/heat/heat_control.html)
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are on [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Booth temperature and how long operators spend outside it.
 
@@ -699,7 +697,7 @@ How it works, when it fits, and its evidence
 **Evidence**:
 - **Field report from operating factories.** [Cornell Global Labor Institute and IFC, with ILO Better Work, 2025](https://betterwork.org/wp-content/uploads/Heat_Stress-Report_Oct-31_2025.pdf)
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are on [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Temperatures near plant rooms and exhaust points; energy use.
 
@@ -740,7 +738,7 @@ How it works, when it fits, and its evidence
 - **Field report from operating factories.** A roof heat shield was one of several measures; its separate effect was not reported. [Cornell Global Labor Institute and IFC, with ILO Better Work, 2025](https://betterwork.org/wp-content/uploads/Heat_Stress-Report_Oct-31_2025.pdf)
 - **Modelling or engineering analysis.** A simulation of one Dhaka garment factory; a white cool roof was one of four retrofits tested. [Bach et al., Energy and Buildings, 2023](https://pubmed.ncbi.nlm.nih.gov/37601430/)
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are on [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Globe temperature below the roof and at work height on comparable sunny afternoons, before and after.
 
@@ -776,7 +774,7 @@ How it works, when it fits, and its evidence
 - **Field report from operating factories.** [Cornell Global Labor Institute, 2026](https://archive.ilr.cornell.edu/sites/default/files-d8/2026-01/gli-cooling-before-it-got-cool-jan-2026.pdf)
 - **Modelling or engineering analysis.** An insulated white cool roof was one of four retrofits simulated for a Dhaka garment factory. [Bach et al., Energy and Buildings, 2023](https://pubmed.ncbi.nlm.nih.gov/37601430/)
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are on [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Ceiling surface and globe temperature at work height, afternoons before and after.
 
@@ -812,7 +810,7 @@ How it works, when it fits, and its evidence
 - **Field report from operating factories.** Rooftop solar panels with new insulation; management-reported, combined effect. [Cornell Global Labor Institute, 2026](https://archive.ilr.cornell.edu/sites/default/files-d8/2026-01/gli-cooling-before-it-got-cool-jan-2026.pdf)
 - **Modelling or engineering analysis.** Rooftop shading was one of four retrofits simulated for a Dhaka garment factory. [Bach et al., Energy and Buildings, 2023](https://pubmed.ncbi.nlm.nih.gov/37601430/)
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are on [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: As for cool roofs.
 
@@ -847,7 +845,7 @@ How it works, when it fits, and its evidence
 **Evidence**:
 - **Proposal requiring validation.** Occupational guidance describes this measure, but its source has not yet passed Common Shade's automated check, so this page does not cite it.
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are on [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Globe temperature at sunlit workstations at the time the sun falls on them.
 
@@ -882,7 +880,7 @@ How it works, when it fits, and its evidence
 **Evidence**:
 - **Proposal requiring validation.** Occupational guidance describes this measure, but its source has not yet passed Common Shade's automated check, so this page does not cite it.
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are on [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Globe temperature at the dock in sun and in the new shade.
 
@@ -917,7 +915,7 @@ How it works, when it fits, and its evidence
 **Evidence**:
 - **Proposal requiring validation.** No checked source on this page measures trees around factories. Common Shade's city pages cover urban greening evidence.
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are on [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Shade at walls and paths; wall surface temperatures.
 
@@ -952,7 +950,7 @@ How it works, when it fits, and its evidence
 **Evidence**:
 - **Field report from operating factories.** High ceilings were one of several measures; their separate effect was not reported. [Cornell Global Labor Institute and IFC, with ILO Better Work, 2025](https://betterwork.org/wp-content/uploads/Heat_Stress-Report_Oct-31_2025.pdf)
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are on [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Compare the new building with the old one at the same time of year.
 
@@ -987,7 +985,7 @@ How it works, when it fits, and its evidence
 **Evidence**:
 - **Proposal requiring validation.** No checked source on this page tests night ventilation in factories.
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are on [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Morning indoor temperatures with and without night flushing.
 
@@ -1026,7 +1024,7 @@ How it works, when it fits, and its evidence
 **Evidence**:
 - **Authoritative occupational guidance.** [US Occupational Safety and Health Administration (OSHA), 2024](https://www.osha.gov/heat-exposure/controls); [Canadian Centre for Occupational Health and Safety (CCOHS), 2026](https://www.ccohs.ca/oshanswers/phys_agents/heat/heat_control.html)
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are on [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Globe temperature at the worker's position before and after.
 
@@ -1061,7 +1059,7 @@ How it works, when it fits, and its evidence
 **Evidence**:
 - **Proposal requiring validation.** Occupational guidance describes this measure, but its source has not yet passed Common Shade's automated check, so this page does not cite it.
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are on [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Globe temperature at old and new positions.
 
@@ -1096,7 +1094,7 @@ How it works, when it fits, and its evidence
 **Evidence**:
 - **Proposal requiring validation.** No checked source on this page appraises reflective protective clothing; follow the safety rules that apply to the process.
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are on [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Duration of use; wearers' heat symptoms.
 
@@ -1135,7 +1133,7 @@ How it works, when it fits, and its evidence
 **Evidence**:
 - **Proposal requiring validation.** Occupational guidance describes this measure, but its source has not yet passed Common Shade's automated check, so this page does not cite it.
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are on [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Air speed and temperature at lines near and far from openings.
 
@@ -1170,7 +1168,7 @@ How it works, when it fits, and its evidence
 **Evidence**:
 - **Proposal requiring validation.** No checked source on this page measures stack ventilation in factories.
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are on [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Temperature just under the roof and at work height.
 
@@ -1205,7 +1203,7 @@ How it works, when it fits, and its evidence
 **Evidence**:
 - **Field report from operating factories.** [Cornell Global Labor Institute and IFC, with ILO Better Work, 2025](https://betterwork.org/wp-content/uploads/Heat_Stress-Report_Oct-31_2025.pdf)
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are on [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Air speed and temperature across the floor; airflow through exhaust fans.
 
@@ -1240,7 +1238,7 @@ How it works, when it fits, and its evidence
 **Evidence**:
 - **Authoritative occupational guidance.** [US Occupational Safety and Health Administration (OSHA), 2024](https://www.osha.gov/heat-exposure/controls)
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are on [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Humidity and temperature at the pressing position before and after; capture visible in steam plumes.
 
@@ -1278,7 +1276,7 @@ How it works, when it fits, and its evidence
 - **Authoritative occupational guidance.** [Canadian Centre for Occupational Health and Safety (CCOHS), 2026](https://www.ccohs.ca/oshanswers/phys_agents/heat/heat_control.html)
 - **Field report from operating factories.** [Cornell Global Labor Institute and IFC, with ILO Better Work, 2025](https://betterwork.org/wp-content/uploads/Heat_Stress-Report_Oct-31_2025.pdf); [Cornell Global Labor Institute, 2025](https://archive.ilr.cornell.edu/sites/default/files-d8/2025-11/gli-brief-warming-to-the-idea-nov-2025.pdf)
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are on [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Air speed and temperature at head height; workers' reports; check fans run during power cuts.
 
@@ -1313,7 +1311,7 @@ How it works, when it fits, and its evidence
 **Evidence**:
 - **Authoritative occupational guidance.** [Canadian Centre for Occupational Health and Safety (CCOHS), 2026](https://www.ccohs.ca/oshanswers/phys_agents/heat/heat_control.html)
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are on [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Air speed across the floor.
 
@@ -1348,7 +1346,7 @@ How it works, when it fits, and its evidence
 **Evidence**:
 - **Field report from operating factories.** [GIZ FABRIC Cambodia, with Cornell Global Labor Institute, 2026](https://www.giz.de/sites/default/files/media/els-document/2026-06/5-heat-stress-srp-final_2.pdf)
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are on [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Air speed before and after at the affected positions.
 
@@ -1383,7 +1381,7 @@ How it works, when it fits, and its evidence
 **Evidence**:
 - **Proposal requiring validation.** Occupational guidance describes this measure, but its source has not yet passed Common Shade's automated check, so this page does not cite it.
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are on [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Measured airflow against design; maintenance log.
 
@@ -1422,7 +1420,7 @@ How it works, when it fits, and its evidence
 **Evidence**:
 - **Field report from operating factories.** [Cornell Global Labor Institute, 2026](https://archive.ilr.cornell.edu/sites/default/files-d8/2026-01/gli-cooling-before-it-got-cool-jan-2026.pdf); [Cornell Global Labor Institute and IFC, with ILO Better Work, 2025](https://betterwork.org/wp-content/uploads/Heat_Stress-Report_Oct-31_2025.pdf)
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are on [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Air temperature and humidity near and far from the pads, across seasons; a heat stress index, not air temperature alone.
 
@@ -1457,7 +1455,7 @@ How it works, when it fits, and its evidence
 **Evidence**:
 - **Proposal requiring validation.** No checked source on this page tests indirect evaporative cooling in factories.
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are on [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Supply air temperature and humidity; heat stress index at work positions.
 
@@ -1493,7 +1491,7 @@ How it works, when it fits, and its evidence
 - **Controlled experimental study.** [Smallcombe et al., The Lancet Planetary Health, 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC7618560/)
 - **Field report from operating factories.** Refrigerant air-cooling combined with evaporative units and exhaust fans. [Cornell Global Labor Institute and IFC, with ILO Better Work, 2025](https://betterwork.org/wp-content/uploads/Heat_Stress-Report_Oct-31_2025.pdf)
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are on [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Temperature and humidity across the floor; energy use; what happens in a power cut.
 
@@ -1528,7 +1526,7 @@ How it works, when it fits, and its evidence
 **Evidence**:
 - **Authoritative occupational guidance.** [Canadian Centre for Occupational Health and Safety (CCOHS), 2026](https://www.ccohs.ca/oshanswers/phys_agents/heat/heat_control.html)
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are on [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Temperature at the cooled position and around it.
 
@@ -1563,7 +1561,7 @@ How it works, when it fits, and its evidence
 **Evidence**:
 - **Authoritative occupational guidance.** Guidance lists dehumidification among ways to reduce humidity. The warning about standalone units follows from where their heat goes, not from a measured study. [Canadian Centre for Occupational Health and Safety (CCOHS), 2026](https://www.ccohs.ca/oshanswers/phys_agents/heat/heat_control.html)
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are on [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Humidity and air temperature together; a heat stress index.
 
@@ -1599,7 +1597,7 @@ How it works, when it fits, and its evidence
 - **Authoritative occupational guidance.** [Canadian Centre for Occupational Health and Safety (CCOHS), 2026](https://www.ccohs.ca/oshanswers/phys_agents/heat/heat_control.html)
 - **Field report from operating factories.** A cooling station beside the work lowered heat strain in a pilot field trial, but workers found it interrupted work: placement and break time matter. [Journal of Agromedicine, 2026](https://pubmed.ncbi.nlm.nih.gov/42897938/)
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are on [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Rest-room temperature; walking time from lines; how many people use it.
 
@@ -1638,7 +1636,7 @@ How it works, when it fits, and its evidence
 **Evidence**:
 - **Authoritative occupational guidance.** [US Occupational Safety and Health Administration (OSHA), 2024](https://www.osha.gov/heat-exposure/controls); [Canadian Centre for Occupational Health and Safety (CCOHS), 2026](https://www.ccohs.ca/oshanswers/phys_agents/heat/heat_control.html)
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are on [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Weights and distances carried; workers' exertion reports.
 
@@ -1673,7 +1671,7 @@ How it works, when it fits, and its evidence
 **Evidence**:
 - **Proposal requiring validation.** No checked source on this page measures this for heat; it rests on the principle that less effort makes less body heat.
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are on [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Steps and carries per hour.
 
@@ -1708,7 +1706,7 @@ How it works, when it fits, and its evidence
 **Evidence**:
 - **Proposal requiring validation.** No checked source on this page evaluates relief staffing for heat.
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are on [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Breaks actually taken per person, per shift.
 
@@ -1743,7 +1741,7 @@ How it works, when it fits, and its evidence
 **Evidence**:
 - **Field report from operating factories.** Adjusted breaks are listed among measures that can be put in place quickly. [GIZ FABRIC Cambodia, with Cornell Global Labor Institute, 2026](https://www.giz.de/sites/default/files/media/els-document/2026-06/5-heat-stress-srp-final_2.pdf)
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are on [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Targets in hot versus cool periods; pay; breaks taken.
 
@@ -1782,7 +1780,7 @@ How it works, when it fits, and its evidence
 **Evidence**:
 - **Field report from operating factories.** [GIZ FABRIC Cambodia, with Cornell Global Labor Institute, 2026](https://www.giz.de/sites/default/files/media/els-document/2026-06/5-heat-stress-srp-final_2.pdf); [Yeasmin et al., Environmental and Occupational Health Practice, 2025](https://pubmed.ncbi.nlm.nih.gov/40568029/)
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are on [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Breaks taken; where they are taken; pay records.
 
@@ -1817,7 +1815,7 @@ How it works, when it fits, and its evidence
 **Evidence**:
 - **Authoritative occupational guidance.** [US National Institute for Occupational Safety and Health (NIOSH), 2016](https://stacks.cdc.gov/view/cdc/37911); [Cornell Global Labor Institute and IFC, with ILO Better Work, 2025](https://betterwork.org/wp-content/uploads/Heat_Stress-Report_Oct-31_2025.pdf)
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are on [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Index readings and rest taken.
 
@@ -1853,7 +1851,7 @@ How it works, when it fits, and its evidence
 - **Field report from operating factories.** Proposed by the research note; not evaluated. [Cornell Global Labor Institute and IFC, with ILO Better Work, 2025](https://betterwork.org/wp-content/uploads/Heat_Stress-Report_Oct-31_2025.pdf)
 - **Field report from operating factories.** Quota pressure restricted drinking water in two Dhaka garment factories. [Yeasmin et al., Environmental and Occupational Health Practice, 2025](https://pubmed.ncbi.nlm.nih.gov/40568029/)
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are on [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Pay in hot versus cool months; attendance bonus losses; symptom reports.
 
@@ -1888,7 +1886,7 @@ How it works, when it fits, and its evidence
 **Evidence**:
 - **Proposal requiring validation.** No checked source on this page evaluates overtime limits for heat.
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are on [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Hours worked; symptoms; sleep reports.
 
@@ -1924,7 +1922,7 @@ How it works, when it fits, and its evidence
 - **Authoritative occupational guidance.** [Canadian Centre for Occupational Health and Safety (CCOHS), 2026](https://www.ccohs.ca/oshanswers/phys_agents/heat/heat_control.html)
 - **Authoritative occupational guidance.** Guidance on pregnant workers suggests completing tasks earlier in the day. [Canadian Centre for Occupational Health and Safety (CCOHS), 2024](https://ccohs.gc.ca/oshanswers/psychosocial/wh/reproductive-health-pregnancy-in-the-workplace.html)
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are on [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Heat at the time tasks are done; workers' feedback.
 
@@ -1959,7 +1957,7 @@ How it works, when it fits, and its evidence
 **Evidence**:
 - **Proposal requiring validation.** No checked source on this page evaluates shift changes for factory heat.
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are on [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Exposure by shift; who works which shift; transport and care effects.
 
@@ -1994,7 +1992,7 @@ How it works, when it fits, and its evidence
 **Evidence**:
 - **Authoritative occupational guidance.** [US National Institute for Occupational Safety and Health (NIOSH), 2024](https://www.cdc.gov/niosh/heat-stress/recommendations/index.html)
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are on [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Symptom reports among new workers.
 
@@ -2029,7 +2027,7 @@ How it works, when it fits, and its evidence
 **Evidence**:
 - **Field report from operating factories.** A right to stop work without penalty or loss of income is proposed, not evaluated. [Cornell Global Labor Institute and IFC, with ILO Better Work, 2025](https://betterwork.org/wp-content/uploads/Heat_Stress-Report_Oct-31_2025.pdf)
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are on [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Trigger readings; actions taken; time to act.
 
@@ -2064,7 +2062,7 @@ How it works, when it fits, and its evidence
 **Evidence**:
 - **Authoritative occupational guidance.** Guidance lists job rotation; it spreads exposure rather than reducing the total, and no checked study here evaluates it in factories. [Canadian Centre for Occupational Health and Safety (CCOHS), 2026](https://www.ccohs.ca/oshanswers/phys_agents/heat/heat_control.html)
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are on [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Time each person spends in hot tasks.
 
@@ -2105,7 +2103,7 @@ How it works, when it fits, and its evidence
 - **Controlled experimental study.** In the simulation, a fan with drinking water reduced sweat-loss fluid deficit for both men and women. [Smallcombe et al., The Lancet Planetary Health, 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC7618560/)
 - **Field report from operating factories.** [Cornell Global Labor Institute and IFC, with ILO Better Work, 2025](https://betterwork.org/wp-content/uploads/Heat_Stress-Report_Oct-31_2025.pdf); [Yeasmin et al., Environmental and Occupational Health Practice, 2025](https://pubmed.ncbi.nlm.nih.gov/40568029/)
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are on [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Walking time to water; water points running dry; workers' reports.
 
@@ -2140,7 +2138,7 @@ How it works, when it fits, and its evidence
 **Evidence**:
 - **Proposal requiring validation.** No checked study on this page links toilet access to drinking in factories; the site's actions page carries one funder-commissioned summary.
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are on [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Walking time; cleaning; whether permission is needed.
 
@@ -2175,7 +2173,7 @@ How it works, when it fits, and its evidence
 **Evidence**:
 - **Authoritative occupational guidance.** [Canadian Centre for Occupational Health and Safety (CCOHS), 2026](https://www.ccohs.ca/oshanswers/phys_agents/heat/heat_control.html)
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are on [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Seats per worker on break; rest-space temperature.
 
@@ -2214,7 +2212,7 @@ How it works, when it fits, and its evidence
 **Evidence**:
 - **Authoritative occupational guidance.** Clothing is one part of the heat load. [Canadian Centre for Occupational Health and Safety (CCOHS), 2026](https://www.ccohs.ca/oshanswers/phys_agents/heat/heat_health.html)
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are on [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Wearers' reports.
 
@@ -2249,7 +2247,7 @@ How it works, when it fits, and its evidence
 **Evidence**:
 - **Authoritative occupational guidance.** Guidance on how protective clothing holds heat; no checked study here measures fit for women in factory heat. [Canadian Centre for Occupational Health and Safety (CCOHS), 2026](https://www.ccohs.ca/oshanswers/phys_agents/heat/heat_health.html)
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are on [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Time in protection; wearers' symptoms.
 
@@ -2285,7 +2283,7 @@ How it works, when it fits, and its evidence
 - **Controlled experimental study.** A meta-analysis of trials among workers or acclimatised adults; certainty low to very low. [Sheth et al., Scandinavian Journal of Work, Environment and Health, 2026](https://pubmed.ncbi.nlm.nih.gov/42055079/)
 - **Field report from operating factories.** A pilot field trial with 12 workers in an indoor sawmill, not a garment factory. [Journal of Agromedicine, 2026](https://pubmed.ncbi.nlm.nih.gov/42897938/)
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are on [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Duration of benefit; wearers' heat symptoms; whether people keep using it.
 
@@ -2320,7 +2318,7 @@ How it works, when it fits, and its evidence
 **Evidence**:
 - **Proposal requiring validation.** No checked study on this page tests misting in factories; review literature supports skin wetting in some settings.
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are on [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Humidity effects; product quality.
 
@@ -2359,7 +2357,7 @@ How it works, when it fits, and its evidence
 **Evidence**:
 - **Field report from operating factories.** [GIZ FABRIC Cambodia, with Cornell Global Labor Institute, 2026](https://www.giz.de/sites/default/files/media/els-document/2026-06/5-heat-stress-srp-final_2.pdf); [Cornell Global Labor Institute, 2026](https://archive.ilr.cornell.edu/sites/default/files-d8/2026-01/gli-cooling-before-it-got-cool-jan-2026.pdf)
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are on [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Issues raised and fixed; workers' trust in the process.
 
@@ -2394,7 +2392,7 @@ How it works, when it fits, and its evidence
 **Evidence**:
 - **Authoritative occupational guidance.** [Canadian Centre for Occupational Health and Safety (CCOHS), 2024](https://ccohs.gc.ca/oshanswers/psychosocial/wh/reproductive-health-pregnancy-in-the-workplace.html); [Ministry of Health and Family Welfare and UNFPA India, 2026](https://india.unfpa.org/en/publications/heat-and-pregnancy-guidance-healthcare-providers-and-community-health-workers); [Canadian Centre for Occupational Health and Safety (CCOHS), 2026](https://www.ccohs.ca/oshanswers/phys_agents/heat/heat_health.html)
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are on [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Accommodations requested and given; pay kept.
 
@@ -2429,7 +2427,7 @@ How it works, when it fits, and its evidence
 **Evidence**:
 - **Authoritative occupational guidance.** [International Labour Organization (NORMLEX), 2000](https://normlex.ilo.org/dyn/nrmlx_en/f?p=NORMLEXPUB:12100:0::NO::P12100_ILO_CODE:C183)
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are on [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Use of the facility; breaks taken.
 
@@ -2464,7 +2462,7 @@ How it works, when it fits, and its evidence
 **Evidence**:
 - **Proposal requiring validation.** No checked study on this page links menstrual facilities to heat outcomes; it is presented as access and dignity.
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are on [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Facilities available and used.
 
@@ -2499,7 +2497,7 @@ How it works, when it fits, and its evidence
 **Evidence**:
 - **Field report from operating factories.** [GIZ FABRIC Cambodia, with Cornell Global Labor Institute, 2026](https://www.giz.de/sites/default/files/media/els-document/2026-06/5-heat-stress-srp-final_2.pdf)
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are on [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Who sits on the committee.
 
@@ -2539,7 +2537,7 @@ How it works, when it fits, and its evidence
 - **Authoritative occupational guidance.** [Canadian Centre for Occupational Health and Safety (CCOHS), 2026](https://www.ccohs.ca/oshanswers/phys_agents/heat/heat_control.html)
 - **Field report from operating factories.** [Cornell Global Labor Institute, 2025](https://archive.ilr.cornell.edu/sites/default/files-d8/2025-11/gli-brief-warming-to-the-idea-nov-2025.pdf); [GIZ FABRIC Cambodia, with Cornell Global Labor Institute, 2026](https://www.giz.de/sites/default/files/media/els-document/2026-06/5-heat-stress-srp-final_2.pdf)
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are on [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Plan reviewed; budget spent; actions done.
 
@@ -2574,7 +2572,7 @@ How it works, when it fits, and its evidence
 **Evidence**:
 - **Field report from operating factories.** [Cornell Global Labor Institute, 2026](https://archive.ilr.cornell.edu/sites/default/files-d8/2026-01/gli-cooling-before-it-got-cool-jan-2026.pdf)
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are on [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Meetings held; issues closed.
 
@@ -2609,7 +2607,7 @@ How it works, when it fits, and its evidence
 **Evidence**:
 - **Field report from operating factories.** Training for workers, not supervisors; it measured knowledge and practice scores, not exposure or illness. [BMC Public Health, 2025](https://pubmed.ncbi.nlm.nih.gov/40751142/)
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are on [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Symptom reports handled; worker feedback.
 
@@ -2644,7 +2642,7 @@ How it works, when it fits, and its evidence
 **Evidence**:
 - **Field report from operating factories.** [Cornell Global Labor Institute, 2026](https://archive.ilr.cornell.edu/sites/default/files-d8/2026-01/gli-cooling-before-it-got-cool-jan-2026.pdf)
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are on [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Reports received and answered.
 
@@ -2733,7 +2731,7 @@ How it works, when it fits, and its evidence
 - **Guidance.** Canadian Centre for Occupational Health and Safety: [Hot environments: control measures](https://www.ccohs.ca/oshanswers/phys_agents/heat_control.html)
 - **Proposal requiring validation.** This page has not checked a first-aid protocol; follow local medical guidance and the occupational guidance that applies where you work.
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are on [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Drill time to cooling and transfer.
 
@@ -2766,7 +2764,7 @@ How it works, when it fits, and its evidence
 **Evidence**:
 - **Proposal requiring validation.** No checked study on this page evaluates incident review for factory heat.
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are on [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Incidents recorded and reviewed.
 
@@ -2799,7 +2797,7 @@ How it works, when it fits, and its evidence
 **Evidence**:
 - **Authoritative occupational guidance.** Health guidance in India includes a heat-risk checklist for pregnancy. [Ministry of Health and Family Welfare and UNFPA India, 2026](https://india.unfpa.org/en/publications/heat-and-pregnancy-guidance-healthcare-providers-and-community-health-workers)
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are on [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Consultations; accommodations.
 
@@ -2830,7 +2828,7 @@ How it works, when it fits, and its evidence
 **Evidence**:
 - **Proposal requiring validation.** No checked source on this page evaluates continuity plans for factory heat.
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are on [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: What runs during an outage.
 
@@ -2866,7 +2864,7 @@ How it works, when it fits, and its evidence
 - **Field report from operating factories.** [Cornell Global Labor Institute, 2026](https://archive.ilr.cornell.edu/sites/default/files-d8/2026-01/gli-cooling-before-it-got-cool-jan-2026.pdf)
 - **Authoritative occupational guidance.** [US Occupational Safety and Health Administration (OSHA), 2017](https://www.osha.gov/otm/section-3-health-hazards/chapter-4)
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are on [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: This is the measure.
 
@@ -2905,7 +2903,7 @@ How it works, when it fits, and its evidence
 **Evidence**:
 - **Field report from operating factories.** Proposed; not evaluated. [Cornell Global Labor Institute and IFC, with ILO Better Work, 2025](https://betterwork.org/wp-content/uploads/Heat_Stress-Report_Oct-31_2025.pdf)
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are on [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Lead times; overtime in hot months.
 
@@ -2936,7 +2934,7 @@ How it works, when it fits, and its evidence
 **Evidence**:
 - **Field report from operating factories.** A recommendation in the research note. [Cornell Global Labor Institute and IFC, with ILO Better Work, 2025](https://betterwork.org/wp-content/uploads/Heat_Stress-Report_Oct-31_2025.pdf)
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are on [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Contracts with the clause; penalties waived.
 
@@ -2971,7 +2969,7 @@ How it works, when it fits, and its evidence
 **Evidence**:
 - **Field report from operating factories.** [GIZ FABRIC Cambodia, with Cornell Global Labor Institute, 2026](https://www.giz.de/sites/default/files/media/els-document/2026-06/5-heat-stress-srp-final_2.pdf)
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are on [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Funds committed and spent; systems still running a year later.
 
@@ -3004,7 +3002,7 @@ How it works, when it fits, and its evidence
 **Evidence**:
 - **Field report from operating factories.** [Cornell Global Labor Institute and IFC, with ILO Better Work, 2025](https://betterwork.org/wp-content/uploads/Heat_Stress-Report_Oct-31_2025.pdf)
 
-**Can people actually use this?**: Not assessed yet for this measure. The questions are on [Heat, health and the ability to act](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
+**Can people actually use this?**: Not assessed yet for this measure. The questions are in [Shared provisions for equitable protection](https://beattheheat.asia/heat-health-and-equity/#taxonomy).
 
 **Measure before and after**: Heat included in audits; findings fixed.
 

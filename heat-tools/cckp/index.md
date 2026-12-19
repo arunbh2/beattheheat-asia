@@ -1,9 +1,7 @@
----
-title: "World Bank Climate Change Knowledge Portal: Heat Tool Finder"
-url: https://beattheheat.asia/heat-tools/cckp/
-updated: 2026-12-10
-licence: CC BY 4.0
----
+Title: World Bank Climate Change Knowledge Portal: Heat Tool Finder
+Address: https://beattheheat.asia/heat-tools/cckp/
+Updated: 2026-12-10
+Licence: CC BY 4.0
 
 > World Bank Climate Change Knowledge Portal (World Bank) helps you understand future heat. Important limit: Scenario output is not a seasonal forecast. Retain baseline, model, scenario, resolution and uncertainty.
 

@@ -1,9 +1,7 @@
----
-title: "Cold drinking water and rest for women baking injera on clay griddles in Addis Ababa: Living Knowledge"
-url: https://beattheheat.asia/living-knowledge/injera-bakers-rest/
-updated: 2026-11-30
-licence: CC BY 4.0
----
+Title: Cold drinking water and rest for women baking injera on clay griddles in Addis Ababa: Living Knowledge
+Address: https://beattheheat.asia/living-knowledge/injera-bakers-rest/
+Updated: 2026-11-30
+Licence: CC BY 4.0
 
 > Injera is baked on hot clay griddles by women, often in enclosed rooms with poor ventilation. At a baking centre in Addis Ababa, heat stress was measured higher than at a local market, and heat-related illness was linked with no cold drinking water and too few rest breaks.
 

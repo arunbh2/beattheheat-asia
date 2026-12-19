@@ -508,7 +508,7 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "---\ntitle: \"Common Shade · Extreme heat in Asia, an open evidence platform\"\nurl: https://beattheheat.asia/\nupdated: 2026-12-19\nlicence: CC BY 4.0\n---"
+                "example": "Title: Common Shade · Extreme heat in Asia, an open evidence platform\nAddress: https://beattheheat.asia/\nUpdated: 2026-12-19\nLicence: CC BY 4.0\n\n> An open evidence platform on extreme heat in South and Southeast Asia: how heat breaks the systems people rely on, who it reaches first, and what helps."
               }
             }
           }
@@ -696,6 +696,257 @@
                   ]
                 },
                 "example": {}
+              }
+            }
+          }
+        }
+      }
+    },
+    "/evidence/heat-taxonomy/downloads/manifest.json": {
+      "get": {
+        "operationId": "getEvidenceHeatTaxonomyDownloadsManifestJson",
+        "summary": "the Heat Taxonomy's release manifest: edition, date, every download with its hash",
+        "description": "the Heat Taxonomy's release manifest: edition, date, every download with its hash. A plain static file: no key, no login.",
+        "tags": [
+          "data"
+        ],
+        "responses": {
+          "200": {
+            "description": "The file.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": [
+                    "object",
+                    "array"
+                  ]
+                },
+                "example": {
+                  "byFacet": {
+                    "T01": 12,
+                    "T02": 15,
+                    "T03": 14,
+                    "T04": 15,
+                    "T05": 12,
+                    "T06": 14,
+                    "T07": 11,
+                    "T08": 12,
+                    "T09": 28,
+                    "T10": 9,
+                    "T11": 13,
+                    "T12": 31,
+                    "T13": 12,
+                    "T14": 11,
+                    "T15": 12,
+                    "T16": 11
+                  },
+                  "counts": {
+                    "altLabels": 157,
+                    "assertions": 0,
+                    "assignments": 2,
+                    "concepts": 232,
+                    "facets": 16,
+                    "hierarchy": 211,
+                    "mappings": 0,
+                    "related": 118,
+                    "sources": 86,
+                    "triples": 2891
+                  },
+                  "idsHash": "ea3758c1585017fcea43a4ce7223ee90e7886fc7b7de7c3f597abf1b565a42b1",
+                  "licence": "CC BY 4.0 for Common Shade's original words (definitions, notes, examples and structure)"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/evidence/heat-taxonomy/downloads/snapshot.json": {
+      "get": {
+        "operationId": "getEvidenceHeatTaxonomyDownloadsSnapshotJson",
+        "summary": "the Heat Taxonomy's approved terms with definitions, includes, excludes, examples, near misses, sources and recorded classifications",
+        "description": "the Heat Taxonomy's approved terms with definitions, includes, excludes, examples, near misses, sources and recorded classifications. A plain static file: no key, no login.",
+        "tags": [
+          "data"
+        ],
+        "responses": {
+          "200": {
+            "description": "The file.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": [
+                    "object",
+                    "array"
+                  ]
+                },
+                "example": {
+                  "assertions": [],
+                  "mappings": [],
+                  "snapshotHash": "4401361c1db89a9f2f1035970c7c2971dd43f071075ce34c9ccd113746b27f20"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/evidence/heat-taxonomy/downloads/scheme.jsonld": {
+      "get": {
+        "operationId": "getEvidenceHeatTaxonomyDownloadsSchemeJsonld",
+        "summary": "the Heat Taxonomy as SKOS in JSON-LD",
+        "description": "the Heat Taxonomy as SKOS in JSON-LD. A plain static file: no key, no login.",
+        "tags": [
+          "data"
+        ],
+        "responses": {
+          "200": {
+            "description": "The file.",
+            "content": {
+              "application/ld+json": {
+                "schema": {
+                  "type": [
+                    "object",
+                    "array"
+                  ]
+                },
+                "example": {}
+              }
+            }
+          }
+        }
+      }
+    },
+    "/evidence/heat-taxonomy/downloads/scheme.ttl": {
+      "get": {
+        "operationId": "getEvidenceHeatTaxonomyDownloadsSchemeTtl",
+        "summary": "the Heat Taxonomy as SKOS in Turtle",
+        "description": "the Heat Taxonomy as SKOS in Turtle. A plain static file: no key, no login.",
+        "tags": [
+          "data"
+        ],
+        "responses": {
+          "200": {
+            "description": "The file.",
+            "content": {
+              "text/turtle": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "# Common Shade heat taxonomy. working edition 0.1.0-beta.2, published 2026-12-19. Snapshot 4401361c1db89a9f2f1035970c7c2971dd43f071075ce34c9ccd113746b27f20.\n@prefix skos: <http://www.w3.org/2004/02/skos/core#> .\n@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .\n@prefix dct: <http://purl.org/dc/terms/> .\n@prefix prov: <http://www.w3.org/ns/prov#> .\n"
+              }
+            }
+          }
+        }
+      }
+    },
+    "/evidence/heat-taxonomy/downloads/concepts.csv": {
+      "get": {
+        "operationId": "getEvidenceHeatTaxonomyDownloadsConceptsCsv",
+        "summary": "the Heat Taxonomy's terms as a table (CSV, with tables.schema.json beside it)",
+        "description": "the Heat Taxonomy's terms as a table (CSV, with tables.schema.json beside it). A plain static file: no key, no login.",
+        "tags": [
+          "data"
+        ],
+        "responses": {
+          "200": {
+            "description": "The file.",
+            "content": {
+              "text/csv": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "id,uri,facet,prefLabel,definition,include,exclude,example,nearMiss,version\r\nCS-C-000001,https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000001/,T01,Ambient extreme heat,\"Outdoor weather conditions hotter than people in a place are used to, whether by day, by night or both.\",The heat comes from the weather and the climate of a place.,\"Heat produced by a machine, furnace or fire (process heat); heat trapped by a building alone (indoor overheating).\",A pre-monsoon spell of very hot afternoons across a plain.,A single hot afternoon within the normal range for the season.,0.1.0\r\nCS-C-0"
+              }
+            }
+          }
+        }
+      }
+    },
+    "/evidence/heat-taxonomy/connections/application-schema.json": {
+      "get": {
+        "operationId": "getEvidenceHeatTaxonomyConnectionsApplicationSchemaJson",
+        "summary": "the application schema for connections: record classifications, evidence statements and external mappings kept apart, with the eighteen typed predicates (domain, range, evidence, time, provenance); separate from the SKOS files, no OWL",
+        "description": "the application schema for connections: record classifications, evidence statements and external mappings kept apart, with the eighteen typed predicates (domain, range, evidence, time, provenance); separate from the SKOS files, no OWL. A plain static file: no key, no login.",
+        "tags": [
+          "data"
+        ],
+        "responses": {
+          "200": {
+            "description": "The file.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": [
+                    "object",
+                    "array"
+                  ]
+                },
+                "example": {
+                  "edition": "0.1.0-beta.2",
+                  "@context": {
+                    "skos": "http://www.w3.org/2004/02/skos/core#",
+                    "cs": "https://beattheheat.asia/evidence/heat-taxonomy/schema/#"
+                  },
+                  "id": "https://beattheheat.asia/evidence/heat-taxonomy/connections/application-schema.json",
+                  "version": "0.1.0-beta.1"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/evidence/heat-taxonomy/connections/record-index.json": {
+      "get": {
+        "operationId": "getEvidenceHeatTaxonomyConnectionsRecordIndexJson",
+        "summary": "which records the Heat Taxonomy classifies with which terms, the way back from each term, and every collection read with its state (classified or not yet classified)",
+        "description": "which records the Heat Taxonomy classifies with which terms, the way back from each term, and every collection read with its state (classified or not yet classified). A plain static file: no key, no login.",
+        "tags": [
+          "data"
+        ],
+        "responses": {
+          "200": {
+            "description": "The file.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": [
+                    "object",
+                    "array"
+                  ]
+                },
+                "example": {
+                  "@context": {
+                    "cs": "https://beattheheat.asia/evidence/heat-taxonomy/schema/#"
+                  },
+                  "title": "Heat Taxonomy: record index",
+                  "edition": "0.1.0-beta.2",
+                  "releaseDate": "2026-12-19"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/evidence/heat-taxonomy/connections/data-dictionary.csv": {
+      "get": {
+        "operationId": "getEvidenceHeatTaxonomyConnectionsDataDictionaryCsv",
+        "summary": "every field of every connection table and every predicate, one row each",
+        "description": "every field of every connection table and every predicate, one row each. A plain static file: no key, no login.",
+        "tags": [
+          "data"
+        ],
+        "responses": {
+          "200": {
+            "description": "The file.",
+            "content": {
+              "text/csv": {
+                "schema": {
+                  "type": "string"
+                },
+                "example": "table,name,meaning,inverse,domain,range,transitive,evidence_required,time,provenance\nassignment,id,Stable id of the classification.,,,,,,,\nassignment,record,\"The record classified, as <collection>:<id>.\",,,,,,,\nassignment,concept,The term's id (CS-C-nnnnnn).,,,,,,,\nassignment,field,The record's own field the classification rests on.,,,,,,,\nassignment,quote,The words or value read in that field.,,,,,,,"
               }
             }
           }

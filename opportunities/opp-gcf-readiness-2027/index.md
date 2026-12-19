@@ -1,9 +1,7 @@
----
-title: "GCF Readiness support: proposals accepted at any time, recommended by 31 March 2027 (Green Climate Fund)"
-url: https://beattheheat.asia/opportunities/opp-gcf-readiness-2027/
-updated: 2026-12-14
-licence: CC BY 4.0
----
+Title: GCF Readiness support: proposals accepted at any time, recommended by 31 March 2027 (Green Climate Fund)
+Address: https://beattheheat.asia/opportunities/opp-gcf-readiness-2027/
+Updated: 2026-12-14
+Licence: CC BY 4.0
 
 > Partnership or support call at Green Climate Fund. Developing countries that are Parties to the UNFCCC.. Deadline: 31 March 2027 (cut-off time not published). Readiness can support adaptation planning that covers heat, where national priorities include it.
 

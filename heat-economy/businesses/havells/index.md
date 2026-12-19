@@ -1,9 +1,7 @@
----
-title: "Havells India - fans/cooling: efficient fans"
-url: https://beattheheat.asia/heat-economy/businesses/havells/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: Havells India - fans/cooling: efficient fans
+Address: https://beattheheat.asia/heat-economy/businesses/havells/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > Commercially offered household/room fans
 

@@ -1,9 +1,7 @@
----
-title: "How extreme heat is reported in South and Southeast Asia"
-url: https://beattheheat.asia/how-heat-is-reported/
-updated: 2026-12-13
-licence: CC BY 4.0
----
+Title: How extreme heat is reported in South and Southeast Asia
+Address: https://beattheheat.asia/how-heat-is-reported/
+Updated: 2026-12-13
+Licence: CC BY 4.0
 
 > How 101 news articles on extreme heat in South and Southeast Asia (2018–2026), in 10 languages, follow protection: an explorer with the reporting trail of each reviewed article, worked examples, comparisons and a question kit.
 

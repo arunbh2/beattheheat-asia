@@ -1,9 +1,7 @@
----
-title: "Health: heat investment workbook"
-url: https://beattheheat.asia/plan/investment/sectors/health/
-updated: 2026-12-15
-licence: CC BY 4.0
----
+Title: Health: heat investment workbook
+Address: https://beattheheat.asia/plan/investment/sectors/health/
+Updated: 2026-12-15
+Licence: CC BY 4.0
 
 > Which essential clinic functions can continue under heat and service interruption? A climate, sector and gender assessment for health, with blank worksheets and answers kept in your browser only.
 

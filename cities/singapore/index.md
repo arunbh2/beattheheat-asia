@@ -1,9 +1,7 @@
----
-title: "Extreme heat in Singapore: plans, cycles and who is at work | Common Shade"
-url: https://beattheheat.asia/cities/singapore/
-updated: 2026-12-19
-licence: CC BY 4.0
----
+Title: Extreme heat in Singapore: plans, cycles and who is at work | Common Shade
+Address: https://beattheheat.asia/cities/singapore/
+Updated: 2026-12-19
+Licence: CC BY 4.0
 
 > A city-state with hot nights, dense towers and an early national heat stress advisory. Heat plan: heat plan in force.
 

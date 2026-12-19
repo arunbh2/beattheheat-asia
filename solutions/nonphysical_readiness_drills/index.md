@@ -1,9 +1,7 @@
----
-title: "Pre-season drills and operational handovers"
-url: https://beattheheat.asia/solutions/nonphysical_readiness_drills/
-updated: 2026-12-15
-licence: CC BY 4.0
----
+Title: Pre-season drills and operational handovers
+Address: https://beattheheat.asia/solutions/nonphysical_readiness_drills/
+Updated: 2026-12-15
+Licence: CC BY 4.0
 
 > Rehearse authorisation, communication, transport and payment steps before a forecast crisis.
 

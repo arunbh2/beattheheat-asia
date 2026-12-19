@@ -1,9 +1,7 @@
----
-title: "Solutions library"
-url: https://beattheheat.asia/solutions/
-updated: 2026-12-14
-licence: CC BY 4.0
----
+Title: Solutions library
+Address: https://beattheheat.asia/solutions/
+Updated: 2026-12-19
+Licence: CC BY 4.0
 
 > 151 ways to protect people from extreme heat: passive cooling, active cooling, and the plans, rules and money that make it last, with evidence, costs and what each depends on.
 
@@ -35,7 +33,7 @@ Evidence
 Equity and access
 Provision
 Shown as
-One provision at a time. Read from each record’s own wording. “Not yet assessed” lists records that do not mention the provision: silence is not a finding that it is missing. [What each provision means](https://beattheheat.asia/heat-health-and-equity/#taxonomy)
+One provision at a time. Read from each record’s own wording. “Not yet assessed” lists records that do not mention the provision: silence is not a finding that it is missing. [Shared provisions for equitable protection: what each means](https://beattheheat.asia/heat-health-and-equity/#taxonomy)
 
 151 solutions
 

@@ -1,9 +1,7 @@
----
-title: "When action happens · A shared language for heat"
-url: https://beattheheat.asia/evidence/heat-taxonomy/facet/T10/
-updated: 2026-12-19
-licence: CC BY 4.0
----
+Title: When action happens · A shared language for heat
+Address: https://beattheheat.asia/evidence/heat-taxonomy/facet/T10/
+Updated: 2026-12-19
+Licence: CC BY 4.0
 
 > When does it happen? 9 terms in A shared language for heat.
 

@@ -1,9 +1,7 @@
----
-title: "Shaded streets and covered walkways: Living Knowledge"
-url: https://beattheheat.asia/living-knowledge/street-shade/
-updated: 2026-11-30
-licence: CC BY 4.0
----
+Title: Shaded streets and covered walkways: Living Knowledge
+Address: https://beattheheat.asia/living-knowledge/street-shade/
+Updated: 2026-11-30
+Licence: CC BY 4.0
 
 > On an extremely hot afternoon in Singapore, shaded spots were on average 0.8 °C cooler in air temperature and much cooler in radiant heat than paired sunlit spots, lowering heat stress categories. The World Bank lists shade and urban design as a way to cool city spaces.
 

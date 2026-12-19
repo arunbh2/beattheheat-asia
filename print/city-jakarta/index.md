@@ -1,9 +1,7 @@
----
-title: "Extreme heat in Jakarta | Common Shade one-pager"
-url: https://beattheheat.asia/print/city-jakarta/
-updated: 2026-12-19
-licence: CC BY 4.0
----
+Title: Extreme heat in Jakarta | Common Shade one-pager
+Address: https://beattheheat.asia/print/city-jakarta/
+Updated: 2026-12-19
+Licence: CC BY 4.0
 
 > A sinking, sprawling capital in the country where half of Southeast Asia’s air conditioners could be.
 

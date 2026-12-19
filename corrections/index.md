@@ -1,9 +1,7 @@
----
-title: "Corrections"
-url: https://beattheheat.asia/corrections/
-updated: 2026-12-11
-licence: CC BY 4.0
----
+Title: Corrections
+Address: https://beattheheat.asia/corrections/
+Updated: 2026-12-11
+Licence: CC BY 4.0
 
 > Common Shade is built together. When something here is wrong, unfair or unclear, we say sorry, correct it in the open and record what changed.
 

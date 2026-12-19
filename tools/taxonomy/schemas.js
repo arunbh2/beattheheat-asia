@@ -18,7 +18,7 @@ W.concept = extend(kit("concept-schema.json"), { uri, labels: { type: "object", 
 // mapping (SKOS, to an external vocabulary): kit fields + validity period, so historical mappings survive
 W.mapping = extend(kit("mapping-schema.json"), { validFrom: date, validTo: { anyOf: [date, { type: "null" }] } }, ["validFrom"]);
 // assignment (explicit tag on a record): kit fields + where the words were found
-W.assignment = extend(kit("assignment-schema.json"), { quote: str, collection: str });
+W.assignment = extend(kit("assignment-schema.json"), { quote: str, meaning: str, collection: str });
 W.relationship = extend(kit("relationship-schema.json"), {});
 W["registry-entry"] = { $schema: S, type: "object", additionalProperties: false, required: ["id", "key", "dimension", "state", "successors", "uri", "events"], properties: {
   id: { type: "string", pattern: "^CS-C-[0-9]{6}$" }, key: str, dimension: kit("concept-schema.json").properties.dimension, state: { enum: ["active", "retired"] },
@@ -29,7 +29,7 @@ W.source = { $schema: S, type: "object", additionalProperties: false, required: 
   id: str, kind: { enum: ["staged", "site-file"] }, title: str, publisher: str, year: { type: ["integer", "null"] }, url: uri, batch: str, file: str,
   checked: { enum: ["passed", "not passed", "not staged", "site file"] } } };
 W.entity = { $schema: S, type: "object", additionalProperties: false, required: ["id", "collection", "type", "label", "originalId", "source"], properties: {
-  id: str, collection: str, type: { enum: ["intervention", "finance", "study", "place", "project", "actor", "source", "claim"] }, label: str, originalId: str,
+  id: str, collection: str, type: { enum: ["intervention", "finance", "study", "place", "project", "actor", "source", "claim", "consequence", "resource", "record"] }, label: str, originalId: str,
   source: { type: "object", additionalProperties: false, required: ["file", "locator"], properties: { file: str, locator: str } }, illustrative: { type: "boolean" } } };
 // Phase 6.0A.1: external frameworks
 W.framework = { $schema: S, type: "object", additionalProperties: false, required: ["id", "title", "jurisdiction", "authority", "published", "version", "effective", "legalStatus", "url", "sourceId",

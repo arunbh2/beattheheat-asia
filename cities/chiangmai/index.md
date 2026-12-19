@@ -1,9 +1,7 @@
----
-title: "Extreme heat in Chiang Mai: plans, cycles and who is at work | Common Shade"
-url: https://beattheheat.asia/cities/chiangmai/
-updated: 2026-12-19
-licence: CC BY 4.0
----
+Title: Extreme heat in Chiang Mai: plans, cycles and who is at work | Common Shade
+Address: https://beattheheat.asia/cities/chiangmai/
+Updated: 2026-12-19
+Licence: CC BY 4.0
 
 > A northern Thai city where the hottest weeks of the year arrive with the haze season. Heat plan: no published city heat plan found.
 

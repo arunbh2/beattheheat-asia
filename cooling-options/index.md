@@ -1,9 +1,7 @@
----
-title: "Cooling options by place, and what keeps them working | Common Shade"
-url: https://beattheheat.asia/cooling-options/
-updated: 2026-12-19
-licence: CC BY 4.0
----
+Title: Cooling options by place, and what keeps them working | Common Shade
+Address: https://beattheheat.asia/cooling-options/
+Updated: 2026-12-19
+Licence: CC BY 4.0
 
 > What to build or change where people are: homes, outdoor work, schools, markets, waiting areas, heat with waterlogging and greening where water is short. With what keeps each option working, rough costs and the traps to avoid.
 

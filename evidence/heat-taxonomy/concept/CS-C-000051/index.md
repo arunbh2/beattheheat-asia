@@ -1,9 +1,7 @@
----
-title: "Street vendors · A shared language for heat"
-url: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000051/
-updated: 2026-12-19
-licence: CC BY 4.0
----
+Title: Street vendors · A shared language for heat
+Address: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000051/
+Updated: 2026-12-19
+Licence: CC BY 4.0
 
 > Street vendors: People selling goods or food in streets, pavements and open markets.
 
@@ -21,49 +19,9 @@ People and circumstances
 - example A fruit seller who cannot leave the stall.
 - near miss Market porters (workers in a market, related).
 
-### How does it work?
+## Where this term is used
 
-Not yet documented in the content reviewed so far.
-
-More about this: nine more questions
-
-This edition defines terms and how they connect. It does not yet link records, findings or readings of frameworks to them, so where a page shows none, the answer is unknown, not none.
-
-### What problem does it address?
-
-Not yet documented in the content reviewed so far.
-
-### Who could benefit?
-
-Not yet documented in the content reviewed so far.
-
-### What conditions are necessary?
-
-Not yet documented in the content reviewed so far.
-
-### What resources does it depend on?
-
-Not yet documented in the content reviewed so far.
-
-### What evidence supports it?
-
-Not yet documented in the content reviewed so far.
-
-### What might limit its effectiveness?
-
-Not yet documented in the content reviewed so far.
-
-### What unintended consequences are possible?
-
-Not yet documented in the content reviewed so far.
-
-### What remains unknown?
-
-Not yet documented in the content reviewed so far.
-
-### What would change our understanding?
-
-Not yet documented in the content reviewed so far.
+No record in this edition is classified with this term yet. That means not yet reviewed, not none.
 
 ## Connections
 
@@ -88,11 +46,10 @@ A more specific idea inside this term. Use it to move down.
 
 None recorded.
 
-## Where this term is used
+## Where the term comes from
 
-No record in this edition is classified with this term yet. None listed here means not yet reviewed, not none.
-
-No finding links to this term in this edition.
+- [Policy Brief 34: street vendors and extreme heat in Delhi](https://www.wiego.org/wp-content/uploads/2026/02/WIEGO-Policy-Brief-34.pdf), WIEGO (2026) at term: "heat protection (shade, water, rest spaces) absent from vending zone planning"
+- [Climate change and heat stress: impacts on informal workers in Bangkok, Thailand (Policy Brief 33)](https://www.wiego.org/wp-content/uploads/2025/10/WIEGO-Policy-Brief-33-Climate-Change-and-Heat-Stress.pdf), WIEGO and HomeNet Thailand (2025) at term: "Bangkok"
 
 ## Read it on Common Shade
 
@@ -101,23 +58,34 @@ This definition rests on outside sources. Pages most terms in its facet were dra
 - [The health and equity definitions](https://beattheheat.asia/heat-health-and-equity/)
 - [Who is at risk, and why](https://beattheheat.asia/who-is-at-risk/)
 
-## India's Climate Finance Taxonomy
+## What this edition does not answer yet
 
-This edition publishes no reading of this term against the framework. Nothing here says the framework covers it or not. No tier is assigned.
+Not yet documented in the content reviewed so far for 10 of the 11 questions this vocabulary asks of a term. No finding and no reading of India's Climate Finance Taxonomy is linked to this term in this edition, and no tier is assigned. A blank here is not evidence of absence.
 
-Details: names, sources, address and corrections
+The 10 open questions
+
+- How does it work?
+- What problem does it address?
+- Who could benefit?
+- What conditions are necessary?
+- What resources does it depend on?
+- What evidence supports it?
+- What might limit its effectiveness?
+- What unintended consequences are possible?
+- What remains unknown?
+- What would change our understanding?
+
+Working on one of these for a project? [Name what you still need to know](https://beattheheat.asia/evidence/heat-taxonomy/gaps/) turns it into one evidence question.
+
+## Cite this term
 
 **Also called**: hawkers
 
-**Where the term comes from**:
-- [Policy Brief 34: street vendors and extreme heat in Delhi](https://www.wiego.org/wp-content/uploads/2026/02/WIEGO-Policy-Brief-34.pdf), WIEGO (2026) at term: "heat protection (shade, water, rest spaces) absent from vending zone planning"
-- [Climate change and heat stress: impacts on informal workers in Bangkok, Thailand (Policy Brief 33)](https://www.wiego.org/wp-content/uploads/2025/10/WIEGO-Policy-Brief-33-Climate-Change-and-Heat-Stress.pdf), WIEGO and HomeNet Thailand (2025) at term: "Bangkok"
+**Version**: Term version 0.1.0, in working edition 0.1.0-beta.2.
 
-**Version**: Term version , in working edition 0.1.0-beta.2.
+**Permanent address**: [https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000051/](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000051/), identifier CS-C-000051
 
-**Permanent address**: , identifier CS-C-000051
-
-**Corrections**: Something wrong? The [corrections page](https://beattheheat.asia/corrections/) says how to tell us.
+**Corrections**: Something wrong? The [corrections page](https://beattheheat.asia/corrections/?concept=CS-C-000051&version=0.1.0) says how to tell us; the link carries this term's identifier and version, nothing else. Quote the identifier CS-C-000051 and term version 0.1.0.
 
 ---
 Human edition: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000051/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

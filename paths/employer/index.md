@@ -1,9 +1,7 @@
----
-title: "Employers and businesses: a path through Common Shade"
-url: https://beattheheat.asia/paths/employer/
-updated: 2026-10-01
-licence: CC BY 4.0
----
+Title: Employers and businesses: a path through Common Shade
+Address: https://beattheheat.asia/paths/employer/
+Updated: 2026-10-01
+Licence: CC BY 4.0
 
 > What heat does to work and pay, and what protects people and the business. A guided path for employers and businesses.
 

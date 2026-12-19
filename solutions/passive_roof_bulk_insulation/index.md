@@ -1,9 +1,7 @@
----
-title: "Bulk roof insulation, including beneath metal sheets"
-url: https://beattheheat.asia/solutions/passive_roof_bulk_insulation/
-updated: 2026-12-15
-licence: CC BY 4.0
----
+Title: Bulk roof insulation, including beneath metal sheets
+Address: https://beattheheat.asia/solutions/passive_roof_bulk_insulation/
+Updated: 2026-12-15
+Licence: CC BY 4.0
 
 > Low-conductivity material slows conductive heat flow through the roof.
 

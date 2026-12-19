@@ -1,9 +1,7 @@
----
-title: "Extreme heat in Dhaka | Common Shade one-pager"
-url: https://beattheheat.asia/print/city-dhaka/
-updated: 2026-12-19
-licence: CC BY 4.0
----
+Title: Extreme heat in Dhaka | Common Shade one-pager
+Address: https://beattheheat.asia/print/city-dhaka/
+Updated: 2026-12-19
+Licence: CC BY 4.0
 
 > One of the world’s densest cities, where heat costs workdays and fills tin-roofed homes.
 

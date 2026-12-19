@@ -1,9 +1,7 @@
----
-title: "How far along it is · A shared language for heat"
-url: https://beattheheat.asia/evidence/heat-taxonomy/facet/T15/
-updated: 2026-12-19
-licence: CC BY 4.0
----
+Title: How far along it is · A shared language for heat
+Address: https://beattheheat.asia/evidence/heat-taxonomy/facet/T15/
+Updated: 2026-12-19
+Licence: CC BY 4.0
 
 > How mature is it? 12 terms in A shared language for heat.
 

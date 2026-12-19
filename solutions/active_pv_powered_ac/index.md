@@ -1,9 +1,7 @@
----
-title: "Solar-PV-supported compressor air conditioning"
-url: https://beattheheat.asia/solutions/active_pv_powered_ac/
-updated: 2026-12-15
-licence: CC BY 4.0
----
+Title: Solar-PV-supported compressor air conditioning
+Address: https://beattheheat.asia/solutions/active_pv_powered_ac/
+Updated: 2026-12-15
+Licence: CC BY 4.0
 
 > PV generates electricity for an AC compressor or chiller.
 

@@ -1,9 +1,7 @@
----
-title: "W02 Where does value go? · The Heat Finance Lab"
-url: https://beattheheat.asia/fund/heat-finance-lab/weeks/w02/
-updated: 2026-12-16
-licence: CC BY 4.0
----
+Title: W02 Where does value go? · The Heat Finance Lab
+Address: https://beattheheat.asia/fund/heat-finance-lab/weeks/w02/
+Updated: 2026-12-16
+Licence: CC BY 4.0
 
 > Map who uses, owns, operates, pays and decides, and trace one benefit to the person who receives it. Ninety minutes of instruction and 210 of application, in three views: understand it, try it in heat, apply it elsewhere.
 

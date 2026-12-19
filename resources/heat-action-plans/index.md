@@ -1,9 +1,7 @@
----
-title: "Heat action plans"
-url: https://beattheheat.asia/resources/heat-action-plans/
-updated: 2026-11-19
-licence: CC BY 4.0
----
+Title: Heat action plans
+Address: https://beattheheat.asia/resources/heat-action-plans/
+Updated: 2026-11-19
+Licence: CC BY 4.0
 
 > Archives of heat action plans and related guidance, with links to the original documents.
 

@@ -1,9 +1,7 @@
----
-title: "Uttarakhand: the hot season on two pages | Common Shade two-page sheet"
-url: https://beattheheat.asia/print/atlas-india-uttarakhand/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: Uttarakhand: the hot season on two pages | Common Shade two-page sheet
+Address: https://beattheheat.asia/print/atlas-india-uttarakhand/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > Days over 40 °C from March to May, averaged over the state: 1 day a year, 1991-2020; change across 1981-2025: 0 days, not a clear trend at the 5% level; projected change by 2041-2060 under SSP2-4.5: +2 days (+1 day to +3 days; 31 of 31 models agree on the direction).
 

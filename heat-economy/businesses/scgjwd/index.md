@@ -1,9 +1,7 @@
----
-title: "SCGJWD - cold chain: cold storage for food and medicine"
-url: https://beattheheat.asia/heat-economy/businesses/scgjwd/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: SCGJWD - cold chain: cold storage for food and medicine
+Address: https://beattheheat.asia/heat-economy/businesses/scgjwd/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > Temperature-controlled logistics: cold storage, refrigerated transport and cold chain management.
 

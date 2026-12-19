@@ -1,9 +1,7 @@
----
-title: "Extreme heat in Dhaka: plans, cycles and who is at work | Common Shade"
-url: https://beattheheat.asia/cities/dhaka/
-updated: 2026-12-19
-licence: CC BY 4.0
----
+Title: Extreme heat in Dhaka: plans, cycles and who is at work | Common Shade
+Address: https://beattheheat.asia/cities/dhaka/
+Updated: 2026-12-19
+Licence: CC BY 4.0
 
 > One of the world’s densest cities, where heat costs workdays and fills tin-roofed homes. Heat plan: parts in place, no full plan found.
 

@@ -1,9 +1,7 @@
----
-title: "Rest areas, PPE off at breaks and ice slurry for hospital workers in Singapore: Living Knowledge"
-url: https://beattheheat.asia/living-knowledge/sg-rest-ice-ppe/
-updated: 2026-11-30
-licence: CC BY 4.0
----
+Title: Rest areas, PPE off at breaks and ice slurry for hospital workers in Singapore: Living Knowledge
+Address: https://beattheheat.asia/living-knowledge/sg-rest-ice-ppe/
+Updated: 2026-11-30
+Licence: CC BY 4.0
 
 > Health workers in protective equipment at a Singapore emergency department all had a dedicated rest area and almost all took off their PPE during breaks. In a small test, comfort ratings improved after drinking ice slurry. The study compared them with health workers in southern I
 

@@ -1,9 +1,7 @@
----
-title: "Paths by role"
-url: https://beattheheat.asia/paths/
-updated: 2026-10-31
-licence: CC BY 4.0
----
+Title: Paths by role
+Address: https://beattheheat.asia/paths/
+Updated: 2026-10-31
+Licence: CC BY 4.0
 
 > Short, guided routes through Common Shade for funders, city teams, health workers, employers, community organisations, national governments and researchers.
 

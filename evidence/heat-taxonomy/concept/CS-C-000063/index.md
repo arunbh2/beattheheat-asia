@@ -1,9 +1,7 @@
----
-title: "Income insecurity · A shared language for heat"
-url: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000063/
-updated: 2026-12-19
-licence: CC BY 4.0
----
+Title: Income insecurity · A shared language for heat
+Address: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000063/
+Updated: 2026-12-19
+Licence: CC BY 4.0
 
 > Income insecurity: Earnings that stop when people protect themselves, so rest or shelter costs money.
 
@@ -21,49 +19,9 @@ What makes heat harder to bear
 - example A daily wage worker who loses pay for resting.
 - near miss A salaried worker with paid leave.
 
-### How does it work?
+## Where this term is used
 
-Not yet documented in the content reviewed so far.
-
-More about this: nine more questions
-
-This edition defines terms and how they connect. It does not yet link records, findings or readings of frameworks to them, so where a page shows none, the answer is unknown, not none.
-
-### What problem does it address?
-
-Not yet documented in the content reviewed so far.
-
-### Who could benefit?
-
-Not yet documented in the content reviewed so far.
-
-### What conditions are necessary?
-
-Not yet documented in the content reviewed so far.
-
-### What resources does it depend on?
-
-Not yet documented in the content reviewed so far.
-
-### What evidence supports it?
-
-Not yet documented in the content reviewed so far.
-
-### What might limit its effectiveness?
-
-Not yet documented in the content reviewed so far.
-
-### What unintended consequences are possible?
-
-Not yet documented in the content reviewed so far.
-
-### What remains unknown?
-
-Not yet documented in the content reviewed so far.
-
-### What would change our understanding?
-
-Not yet documented in the content reviewed so far.
+No record in this edition is classified with this term yet. That means not yet reviewed, not none.
 
 ## Connections
 
@@ -88,11 +46,10 @@ A more specific idea inside this term. Use it to move down.
 
 None recorded.
 
-## Where this term is used
+## Where the term comes from
 
-No record in this edition is classified with this term yet. None listed here means not yet reviewed, not none.
-
-No finding links to this term in this edition.
+- [Common Shade data file: lk-core.js](https://github.com/arunbh2/beattheheat-asia/blob/main/living-knowledge/lk-core.js), Common Shade at CONDITION income
+- [Common Shade data file: equity-taxonomy.json](https://github.com/arunbh2/beattheheat-asia/blob/main/data/site/equity-taxonomy.json), Common Shade at id=v-earnings
 
 ## Read it on Common Shade
 
@@ -101,23 +58,34 @@ Where Common Shade explains this: the page its definition was drawn from. Furthe
 - [What lets people use a local practice](https://beattheheat.asia/living-knowledge/conditions/)
 - [The health and equity definitions](https://beattheheat.asia/heat-health-and-equity/#v-earnings)
 
-## India's Climate Finance Taxonomy
+## What this edition does not answer yet
 
-This edition publishes no reading of this term against the framework. Nothing here says the framework covers it or not. No tier is assigned.
+Not yet documented in the content reviewed so far for 10 of the 11 questions this vocabulary asks of a term. No finding and no reading of India's Climate Finance Taxonomy is linked to this term in this edition, and no tier is assigned. A blank here is not evidence of absence.
 
-Details: names, sources, address and corrections
+The 10 open questions
+
+- How does it work?
+- What problem does it address?
+- Who could benefit?
+- What conditions are necessary?
+- What resources does it depend on?
+- What evidence supports it?
+- What might limit its effectiveness?
+- What unintended consequences are possible?
+- What remains unknown?
+- What would change our understanding?
+
+Working on one of these for a project? [Name what you still need to know](https://beattheheat.asia/evidence/heat-taxonomy/gaps/) turns it into one evidence question.
+
+## Cite this term
 
 **Also called**: No other names recorded.
 
-**Where the term comes from**:
-- [Common Shade data file: lk-core.js](https://github.com/arunbh2/beattheheat-asia/blob/main/living-knowledge/lk-core.js), Common Shade at CONDITION income
-- [Common Shade data file: equity-taxonomy.json](https://github.com/arunbh2/beattheheat-asia/blob/main/data/site/equity-taxonomy.json), Common Shade at id=v-earnings
+**Version**: Term version 0.1.0, in working edition 0.1.0-beta.2.
 
-**Version**: Term version , in working edition 0.1.0-beta.2.
+**Permanent address**: [https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000063/](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000063/), identifier CS-C-000063
 
-**Permanent address**: , identifier CS-C-000063
-
-**Corrections**: Something wrong? The [corrections page](https://beattheheat.asia/corrections/) says how to tell us.
+**Corrections**: Something wrong? The [corrections page](https://beattheheat.asia/corrections/?concept=CS-C-000063&version=0.1.0) says how to tell us; the link carries this term's identifier and version, nothing else. Quote the identifier CS-C-000063 and term version 0.1.0.
 
 ---
 Human edition: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000063/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

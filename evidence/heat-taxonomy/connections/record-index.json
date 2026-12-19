@@ -1,0 +1,291 @@
+{
+ "@context": {
+  "cs": "https://beattheheat.asia/evidence/heat-taxonomy/schema/#"
+ },
+ "title": "Heat Taxonomy: record index",
+ "edition": "0.1.0-beta.2",
+ "releaseDate": "2026-12-19",
+ "contentVersion": "0.2.0+4401361c1db8",
+ "schema": "application-schema.json",
+ "meaning": "Which records the public edition classifies with which terms, and the way back from a term to its records. A classification says what a record describes; it is not evidence that anything was delivered or worked. A collection marked not yet classified has not been reviewed; that is not the same as no match.",
+ "counts": {
+  "records": 1,
+  "classifications": 2,
+  "assertions": 0,
+  "mappings": 0
+ },
+ "collections": [
+  {
+   "collection": "levers",
+   "name": "Actions (levers)",
+   "recordsRead": 37,
+   "classified": 0,
+   "state": "not yet classified"
+  },
+  {
+   "collection": "businesses",
+   "name": "Businesses offering protection",
+   "recordsRead": 192,
+   "classified": 0,
+   "state": "not yet classified"
+  },
+  {
+   "collection": "city_ecosystem_activities",
+   "name": "City heat activities",
+   "recordsRead": 83,
+   "classified": 0,
+   "state": "not yet classified"
+  },
+  {
+   "collection": "cities",
+   "name": "City profiles",
+   "recordsRead": 25,
+   "classified": 0,
+   "state": "not yet classified"
+  },
+  {
+   "collection": "consequences",
+   "name": "Consequences",
+   "recordsRead": 92,
+   "classified": 0,
+   "state": "not yet classified"
+  },
+  {
+   "collection": "cool_places",
+   "name": "Cool places",
+   "recordsRead": 8,
+   "classified": 0,
+   "state": "not yet classified"
+  },
+  {
+   "collection": "national",
+   "name": "Country heat plans",
+   "recordsRead": 2,
+   "classified": 0,
+   "state": "not yet classified"
+  },
+  {
+   "collection": "funding_organisations",
+   "name": "Funders",
+   "recordsRead": 38,
+   "classified": 0,
+   "state": "not yet classified"
+  },
+  {
+   "collection": "funding_programmes",
+   "name": "Funding programmes",
+   "recordsRead": 32,
+   "classified": 0,
+   "state": "not yet classified"
+  },
+  {
+   "collection": "glossary",
+   "name": "Glossary terms",
+   "recordsRead": 96,
+   "classified": 0,
+   "state": "not yet classified"
+  },
+  {
+   "collection": "opportunities",
+   "name": "Heat opportunities",
+   "recordsRead": 21,
+   "classified": 0,
+   "state": "not yet classified"
+  },
+  {
+   "collection": "heat_tools",
+   "name": "Heat tools",
+   "recordsRead": 40,
+   "classified": 0,
+   "state": "not yet classified"
+  },
+  {
+   "collection": "hap_archive",
+   "name": "India heat action plans",
+   "recordsRead": 147,
+   "classified": 0,
+   "state": "not yet classified"
+  },
+  {
+   "collection": "insurance_products",
+   "name": "Insurance products",
+   "recordsRead": 48,
+   "classified": 0,
+   "state": "not yet classified"
+  },
+  {
+   "collection": "kb_records",
+   "name": "Knowledge base records",
+   "recordsRead": 43,
+   "classified": 0,
+   "state": "not yet classified"
+  },
+  {
+   "collection": "lk_claims",
+   "name": "Local practice findings",
+   "recordsRead": 250,
+   "classified": 0,
+   "state": "not yet classified"
+  },
+  {
+   "collection": "lk_practices",
+   "name": "Local practices",
+   "recordsRead": 80,
+   "classified": 0,
+   "state": "not yet classified"
+  },
+  {
+   "collection": "learning_questions",
+   "name": "Open questions",
+   "recordsRead": 62,
+   "classified": 0,
+   "state": "not yet classified"
+  },
+  {
+   "collection": "organisations",
+   "name": "Organisations",
+   "recordsRead": 389,
+   "classified": 0,
+   "state": "not yet classified"
+  },
+  {
+   "collection": "heatwaves",
+   "name": "Past heatwaves",
+   "recordsRead": 10,
+   "classified": 0,
+   "state": "not yet classified"
+  },
+  {
+   "collection": "equity_people",
+   "name": "People and settings (equity)",
+   "recordsRead": 10,
+   "classified": 0,
+   "state": "not yet classified"
+  },
+  {
+   "collection": "at_risk",
+   "name": "People at risk",
+   "recordsRead": 10,
+   "classified": 0,
+   "state": "not yet classified"
+  },
+  {
+   "collection": "equity_provisions",
+   "name": "Provisions (equity)",
+   "recordsRead": 10,
+   "classified": 0,
+   "state": "not yet classified"
+  },
+  {
+   "collection": "evidence_studies",
+   "name": "Research studies",
+   "recordsRead": 122,
+   "classified": 0,
+   "state": "not yet classified"
+  },
+  {
+   "collection": "signals",
+   "name": "Signals",
+   "recordsRead": 79,
+   "classified": 0,
+   "state": "not yet classified"
+  },
+  {
+   "collection": "social_protection",
+   "name": "Social protection schemes",
+   "recordsRead": 55,
+   "classified": 0,
+   "state": "not yet classified"
+  },
+  {
+   "collection": "solutions",
+   "name": "Solutions",
+   "recordsRead": 131,
+   "classified": 1,
+   "state": "classified"
+  },
+  {
+   "collection": "solutions_sx",
+   "name": "Solutions (later batches)",
+   "recordsRead": 20,
+   "classified": 0,
+   "state": "not yet classified"
+  },
+  {
+   "collection": "systems",
+   "name": "Systems heat runs through",
+   "recordsRead": 10,
+   "classified": 0,
+   "state": "not yet classified"
+  },
+  {
+   "collection": "loops",
+   "name": "Vicious cycles",
+   "recordsRead": 22,
+   "classified": 0,
+   "state": "not yet classified"
+  },
+  {
+   "collection": "heat_economy_flows",
+   "name": "Where heat's costs land",
+   "recordsRead": 97,
+   "classified": 0,
+   "state": "not yet classified"
+  },
+  {
+   "collection": "stalls",
+   "name": "Where plans stall",
+   "recordsRead": 7,
+   "classified": 0,
+   "state": "not yet classified"
+  },
+  {
+   "collection": "protections",
+   "name": "Who keeps protection running",
+   "recordsRead": 11,
+   "classified": 0,
+   "state": "not yet classified"
+  },
+  {
+   "collection": "worked_examples",
+   "name": "Worked examples",
+   "recordsRead": 5,
+   "classified": 0,
+   "state": "not yet classified"
+  }
+ ],
+ "records": [
+  {
+   "record": "solution:passive_public_shade_structures",
+   "collection": "solution",
+   "label": "Public shade structures, sails and market/queue canopies",
+   "page": "/solutions/passive_public_shade_structures/",
+   "concepts": [
+    {
+     "id": "CS-C-000112",
+     "label": "Shade structure",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000112/",
+     "field": "name; mechanism.text",
+     "quote": "Public shade structures; blocks direct solar radiation",
+     "meaning": "Classifies the intervention the record describes. It does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000040",
+     "label": "School and childcare",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000040/",
+     "field": "places; settings",
+     "quote": "schools; schools",
+     "meaning": "A setting the record names as possible. It does not report delivery, use there, effectiveness or measured outcomes, and says nothing about childcare provision."
+    }
+   ]
+  }
+ ],
+ "concepts": {
+  "CS-C-000112": [
+   "solution:passive_public_shade_structures"
+  ],
+  "CS-C-000040": [
+   "solution:passive_public_shade_structures"
+  ]
+ }
+}

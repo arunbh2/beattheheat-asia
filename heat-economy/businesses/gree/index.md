@@ -1,9 +1,7 @@
----
-title: "Gree Electric Appliances: efficient air conditioning"
-url: https://beattheheat.asia/heat-economy/businesses/gree/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: Gree Electric Appliances: efficient air conditioning
+Address: https://beattheheat.asia/heat-economy/businesses/gree/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > Room or commercial air-conditioning equipment from the named supplier’s published cooling catalogue.
 

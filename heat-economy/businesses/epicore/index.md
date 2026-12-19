@@ -1,9 +1,7 @@
----
-title: "Epicore Biosystems: heat sensors"
-url: https://beattheheat.asia/heat-economy/businesses/epicore/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: Epicore Biosystems: heat sensors
+Address: https://beattheheat.asia/heat-economy/businesses/epicore/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > Sweat, hydration and skin-based wearable monitoring for work and other high-heat activities.
 

@@ -1,9 +1,7 @@
----
-title: "Heat futures: 2035–2050"
-url: https://beattheheat.asia/heat-futures/
-updated: 2026-12-10
-licence: CC BY 4.0
----
+Title: Heat futures: 2035–2050
+Address: https://beattheheat.asia/heat-futures/
+Updated: 2026-12-10
+Licence: CC BY 4.0
 
 > Projected hot days, hot nights and hottest days around 2030 and 2050 near 25 Asian cities under three emissions paths, beside an illustrative panel on how the timing and reach of protection change who is covered.
 

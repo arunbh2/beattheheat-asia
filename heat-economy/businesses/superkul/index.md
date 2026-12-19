@@ -1,9 +1,7 @@
----
-title: "Superkul: cold storage for food and medicine"
-url: https://beattheheat.asia/heat-economy/businesses/superkul/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: Superkul: cold storage for food and medicine
+Address: https://beattheheat.asia/heat-economy/businesses/superkul/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > Chilled last-mile and mid-mile delivery for temperature-sensitive products.
 

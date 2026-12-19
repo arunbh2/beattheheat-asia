@@ -1,9 +1,7 @@
----
-title: "Place and conditions · A shared language for heat"
-url: https://beattheheat.asia/evidence/heat-taxonomy/facet/T16/
-updated: 2026-12-19
-licence: CC BY 4.0
----
+Title: Place and conditions · A shared language for heat
+Address: https://beattheheat.asia/evidence/heat-taxonomy/facet/T16/
+Updated: 2026-12-19
+Licence: CC BY 4.0
 
 > In what conditions? 11 terms in A shared language for heat.
 

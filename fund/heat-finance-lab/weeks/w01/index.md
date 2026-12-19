@@ -1,9 +1,7 @@
----
-title: "W01 What decision needs money? · The Heat Finance Lab"
-url: https://beattheheat.asia/fund/heat-finance-lab/weeks/w01/
-updated: 2026-12-16
-licence: CC BY 4.0
----
+Title: W01 What decision needs money? · The Heat Finance Lab
+Address: https://beattheheat.asia/fund/heat-finance-lab/weeks/w01/
+Updated: 2026-12-16
+Licence: CC BY 4.0
 
 > Separate a hazard from the decision that needs money, and state who can change what. Ninety minutes of instruction and 210 of application, in three views: understand it, try it in heat, apply it elsewhere.
 

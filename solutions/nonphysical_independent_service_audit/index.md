@@ -1,9 +1,7 @@
----
-title: "Independent service audits and corrective-action review"
-url: https://beattheheat.asia/solutions/nonphysical_independent_service_audit/
-updated: 2026-12-15
-licence: CC BY 4.0
----
+Title: Independent service audits and corrective-action review
+Address: https://beattheheat.asia/solutions/nonphysical_independent_service_audit/
+Updated: 2026-12-15
+Licence: CC BY 4.0
 
 > Check whether promised services and plans are usable, then make corrective responsibility public.
 

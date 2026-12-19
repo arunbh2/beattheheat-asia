@@ -1,9 +1,7 @@
----
-title: "Secondary or false ceiling with an air gap"
-url: https://beattheheat.asia/solutions/passive_false_ceiling/
-updated: 2026-12-15
-licence: CC BY 4.0
----
+Title: Secondary or false ceiling with an air gap
+Address: https://beattheheat.asia/solutions/passive_false_ceiling/
+Updated: 2026-12-15
+Licence: CC BY 4.0
 
 > A secondary ceiling separates occupants from the hot roof and creates an intervening air layer.
 

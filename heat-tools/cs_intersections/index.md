@@ -1,9 +1,7 @@
----
-title: "Common Shade: Intersections: Heat Tool Finder"
-url: https://beattheheat.asia/heat-tools/cs_intersections/
-updated: 2026-12-10
-licence: CC BY 4.0
----
+Title: Common Shade: Intersections: Heat Tool Finder
+Address: https://beattheheat.asia/heat-tools/cs_intersections/
+Updated: 2026-12-10
+Licence: CC BY 4.0
 
 > Common Shade: Intersections (Common Shade) helps you check who protection misses. Important limit: Not a validated vulnerability score or a prediction of outcomes in a real street.
 

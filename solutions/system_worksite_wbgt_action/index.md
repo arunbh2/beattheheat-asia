@@ -1,9 +1,7 @@
----
-title: "Worksite WBGT monitoring linked to heat protection"
-url: https://beattheheat.asia/solutions/system_worksite_wbgt_action/
-updated: 2026-12-15
-licence: CC BY 4.0
----
+Title: Worksite WBGT monitoring linked to heat protection
+Address: https://beattheheat.asia/solutions/system_worksite_wbgt_action/
+Updated: 2026-12-15
+Licence: CC BY 4.0
 
 > Measure worksite heat load with a wet-bulb globe temperature assessment and use it with workload, clothing/PPE, acclimatisation and worker condition to…
 

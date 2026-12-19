@@ -1,9 +1,7 @@
----
-title: "The wet-bulb wall"
-url: https://beattheheat.asia/wet-bulb-wall/
-updated: 2026-12-15
-licence: CC BY 4.0
----
+Title: The wet-bulb wall
+Address: https://beattheheat.asia/wet-bulb-wall/
+Updated: 2026-12-15
+Licence: CC BY 4.0
 
 > Explore how heat and humidity together limit the body’s ability to cool: drag temperature and humidity across a wet-bulb chart and compare 25 Asian cities’ latest available weather.
 

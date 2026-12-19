@@ -1,9 +1,7 @@
----
-title: "Program Manager - Disaster & Climate Resilience (SELCO Foundation)"
-url: https://beattheheat.asia/opportunities/car-selco-pm-disaster-climate/
-updated: 2026-12-14
-licence: CC BY 4.0
----
+Title: Program Manager - Disaster & Climate Resilience (SELCO Foundation)
+Address: https://beattheheat.asia/opportunities/car-selco-pm-disaster-climate/
+Updated: 2026-12-14
+Licence: CC BY 4.0
 
 > Job at SELCO Foundation. Bengaluru (SELCO Foundation headquarters), with regular travel to project areas in the Northeast, Maharashtra, Karnataka and Odisha.. Deadline: No deadline published (not the same as rolling). SELCO Foundation works on heat (including design for work at high temperatures), b
 

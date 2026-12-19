@@ -50,6 +50,17 @@ const ENDPOINTS = [
   ["/data/static/csr-rules.json", "the checked lines on company giving (CSR) rules in the seven covered countries, each with its source and check, the heat protections it speaks to (Common Shade's reading) and four common questions answered only from checked lines; no company, score or spending figure", "JSON"],
   // listed once its first daily read has written it (tools/water-pulse/run.js)
   ...(require("fs").existsSync(require("path").join(__dirname, "..", "v1", "water", "pulse.json")) ? [["/v1/water/pulse.json", "the water pulse: modelled rain, drying power, soil moisture and river flow for every covered city, read daily, with local reports and data credits; figures only, never ranked", "JSON"]] : []),
+  // the heat taxonomy's working edition, listed only while it is published (data/taxonomy/release.json)
+  ...((() => { try { return require("./taxonomy/release-06.js").config().open; } catch (e) { return false; } })() ? [
+    ["/evidence/heat-taxonomy/", "A shared language for heat: the Heat Taxonomy's working edition, with a page per term and facet", "HTML"],
+    ["/evidence/heat-taxonomy/downloads/manifest.json", "the Heat Taxonomy's release manifest: edition, date, every download with its hash", "JSON"],
+    ["/evidence/heat-taxonomy/downloads/snapshot.json", "the Heat Taxonomy's approved terms with definitions, includes, excludes, examples, near misses, sources and recorded classifications", "JSON"],
+    ["/evidence/heat-taxonomy/downloads/scheme.jsonld", "the Heat Taxonomy as SKOS in JSON-LD", "JSON-LD"],
+    ["/evidence/heat-taxonomy/downloads/scheme.ttl", "the Heat Taxonomy as SKOS in Turtle", "Turtle"],
+    ["/evidence/heat-taxonomy/downloads/concepts.csv", "the Heat Taxonomy's terms as a table (CSV, with tables.schema.json beside it)", "CSV"],
+    ["/evidence/heat-taxonomy/connections/application-schema.json", "the application schema for connections: record classifications, evidence statements and external mappings kept apart, with the eighteen typed predicates (domain, range, evidence, time, provenance); separate from the SKOS files, no OWL", "JSON"],
+    ["/evidence/heat-taxonomy/connections/record-index.json", "which records the Heat Taxonomy classifies with which terms, the way back from each term, and every collection read with its state (classified or not yet classified)", "JSON"],
+    ["/evidence/heat-taxonomy/connections/data-dictionary.csv", "every field of every connection table and every predicate, one row each", "CSV"]] : []),
   ["/data/core/LOOPS.json", "the vicious cycles", "JSON"],
   ["/data/core/CONSEQUENCES.json", "the consequences of heat", "JSON"],
   ["/data/core/LINKS.json", "every link between consequences", "JSON"],

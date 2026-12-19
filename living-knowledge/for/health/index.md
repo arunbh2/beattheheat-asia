@@ -1,9 +1,7 @@
----
-title: "Health and care services: Living Knowledge"
-url: https://beattheheat.asia/living-knowledge/for/health/
-updated: 2026-11-30
-licence: CC BY 4.0
----
+Title: Health and care services: Living Knowledge
+Address: https://beattheheat.asia/living-knowledge/for/health/
+Updated: 2026-11-30
+Licence: CC BY 4.0
 
 > What health and care services could do with each documented local heat practice, with the evidence, limits and enabling conditions.
 

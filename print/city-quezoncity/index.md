@@ -1,9 +1,7 @@
----
-title: "Extreme heat in Quezon City | Common Shade one-pager"
-url: https://beattheheat.asia/print/city-quezoncity/
-updated: 2026-12-19
-licence: CC BY 4.0
----
+Title: Extreme heat in Quezon City | Common Shade one-pager
+Address: https://beattheheat.asia/print/city-quezoncity/
+Updated: 2026-12-19
+Licence: CC BY 4.0
 
 > A Metro Manila city that has set up its own heat action team and opened libraries as cooling centres.
 

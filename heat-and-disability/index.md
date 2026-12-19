@@ -1,9 +1,7 @@
----
-title: "Disability and extreme heat: pathways, evidence and what can change"
-url: https://beattheheat.asia/heat-and-disability/
-updated: 2026-11-30
-licence: CC BY 4.0
----
+Title: Disability and extreme heat: pathways, evidence and what can change
+Address: https://beattheheat.asia/heat-and-disability/
+Updated: 2026-11-30
+Licence: CC BY 4.0
 
 > How extreme heat reaches persons with disabilities through the body, warnings, cool places, power, devices, homes, care and income, what the evidence shows and how far it travels, and what each institution can change.
 

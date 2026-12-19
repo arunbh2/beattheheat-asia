@@ -1,9 +1,7 @@
----
-title: "Who keeps it running"
-url: https://beattheheat.asia/heat-economy/who-keeps-it-running/
-updated: 2026-12-05
-licence: CC BY 4.0
----
+Title: Who keeps it running
+Address: https://beattheheat.asia/heat-economy/who-keeps-it-running/
+Updated: 2026-12-05
+Licence: CC BY 4.0
 
 > Protection that works on paper fails when no one pays to keep it going. For each kind of protection: who decides, who acts, who pays to build it, who pays to keep it running, who maintains it and who benefits, and where those roles do not line up.
 

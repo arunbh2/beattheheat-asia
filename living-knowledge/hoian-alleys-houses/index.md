@@ -1,9 +1,7 @@
----
-title: "River-breeze alleys and old houses in Hoi An: Living Knowledge"
-url: https://beattheheat.asia/living-knowledge/hoian-alleys-houses/
-updated: 2026-11-30
-licence: CC BY 4.0
----
+Title: River-breeze alleys and old houses in Hoi An: Living Knowledge
+Address: https://beattheheat.asia/living-knowledge/hoian-alleys-houses/
+Updated: 2026-11-30
+Licence: CC BY 4.0
 
 > In Hoi An's old town, narrow alleys run from the river into the houses behind the main street, and the authors describe them bringing a cool breeze deep inside. Yet over a month of measurement, indoor temperatures in two vernacular houses were higher than in two modern terraced h
 
