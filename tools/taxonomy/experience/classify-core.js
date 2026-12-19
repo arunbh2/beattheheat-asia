@@ -45,6 +45,8 @@
     if (w.length > 3 && /s$/.test(w) && !/ss$/.test(w)) return w.slice(0, -1);
     return w;
   }
+  // Words that join a sentence and name nothing: never a reason to offer a possible term.
+  var GLUE = {}; "about after also among before being between both could during each from have into many more most other over same some such than that their them then there these they this those through under until very were what when where which while will with within without would your".split(" ").forEach(function (w) { GLUE[w] = 1; });
   var SMALL = { a: 1, an: 1, the: 1, of: 1, and: 1, or: 1, to: 1, "in": 1, "for": 1, on: 1, at: 1, by: 1, with: 1 };
 
   // concepts: [{id, l, d, a: [aliases], status}] (approved only, in a release-equivalent view)
@@ -96,7 +98,7 @@
     var skip = {}; (exact || []).forEach(function (s) { skip[s.concept] = 1; });
     var T = tokens(text), out = [], seenWord = {};
     T.forEach(function (t) {
-      if (SMALL[t.w] || t.w.length < 4 || seenWord[t.w]) return;
+      if (SMALL[t.w] || GLUE[t.w] || t.w.length < 4 || seenWord[t.w]) return;
       seenWord[t.w] = 1;
       var hits = [], ids = {};
       P.forEach(function (p) {

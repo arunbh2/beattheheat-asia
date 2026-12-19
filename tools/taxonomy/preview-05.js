@@ -60,6 +60,8 @@ const CSS = `
 .tx input,.tx select,.tx textarea{font:inherit;font-size:16px;max-width:100%;min-height:40px;padding:6px 8px;border:1px solid var(--line-strong,#999);border-radius:var(--r-sm,4px);background:#fff;color:var(--ink)}
 .tx textarea{width:100%;min-height:6rem}
 .tx label{font-weight:600}
+.tx label:has(>input[type=radio]),.tx label:has(>input[type=checkbox]){display:inline-flex;align-items:center;gap:8px;min-height:32px;cursor:pointer}
+.tx input[type=radio],.tx input[type=checkbox]{accent-color:var(--orange);width:18px;height:18px;margin:0;flex:none}
 .tx fieldset{border:1px solid var(--line);border-radius:var(--r-md,8px);padding:var(--pad-compact,12px);margin:0 0 .75rem;min-width:0}
 .tx legend{font-weight:700;padding:0 4px}
 .tx details{border-top:1px solid var(--line);padding:.5rem 0}

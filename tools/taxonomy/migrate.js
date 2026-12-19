@@ -11,7 +11,7 @@ const L = require("./lib.js"), A = require("./adapters.js");
 function readers() {
   const out = [], skip = new Set(["taxonomy", "node_modules"]);
   const walk = d => { for (const f of fs.readdirSync(d, { withFileTypes: true })) { const p = path.join(d, f.name);
-    if (f.isDirectory()) { if (!skip.has(f.name)) walk(p); } else if (/\.(js|mjs|cjs)$/.test(f.name) && f.name !== "check-taxonomy.js" && f.name !== "checks.js" && /data[\/\\"', +]*taxonomy/.test(fs.readFileSync(p, "utf8"))) out.push(path.relative(L.ROOT, p)); } };
+    if (f.isDirectory()) { if (!skip.has(f.name)) walk(p); } else if (/\.(js|mjs|cjs)$/.test(f.name) && !["check-taxonomy.js", "check-taxonomy-preview-ui.js", "checks.js"].includes(f.name) && /data[\/\\"', +]*taxonomy/.test(fs.readFileSync(p, "utf8"))) out.push(path.relative(L.ROOT, p)); } };
   walk(path.join(L.ROOT, "tools"));
   return out;
 }
