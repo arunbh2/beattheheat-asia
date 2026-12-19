@@ -16,3 +16,4 @@ exclude:
   - data/schema/taxonomy
 # Phase 6.0 handover reports for the owner: working documents, not site pages.
   - PHASE-6-PROMPT-04-COMPLETION-REPORT.md
+  - PHASE-6-PROMPT-04A-COMPLETION-REPORT.md

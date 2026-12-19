@@ -1,6 +1,6 @@
 # Heat vocabulary: decision log
 
-The decisions are recorded in `research/2026-12/heat-taxonomy/decision-log.csv` (kit columns). D-0001 to D-0012 and D-0014 to D-0036 are `proposed`; D-0013 is the owner's approval. D-0014 to D-0021 belong to the Phase 6.0A.1 amendment (`INDIA-CLIMATE-FINANCE-TAXONOMY-AMENDMENT.md`). Summary:
+The decisions are recorded in `research/2026-12/heat-taxonomy/decision-log.csv` (kit columns). D-0001 to D-0012 and D-0014 to D-0043 are `proposed`; D-0013 is the owner's approval. D-0014 to D-0021 belong to the Phase 6.0A.1 amendment (`INDIA-CLIMATE-FINANCE-TAXONOMY-AMENDMENT.md`). Summary:
 
 | Id | Decision |
 | --- | --- |
@@ -40,5 +40,13 @@ The decisions are recorded in `research/2026-12/heat-taxonomy/decision-log.csv` 
 | D-0034 | Matching order: id, label, alias, controlled synonym, part of a label, then definition words apart; ambiguity clarified or held; gaps explicit; nothing widened silently. |
 | D-0035 | Hierarchy, statements and tags kept apart; no transitivity, no parent inheritance, reverse views labelled, a capped deliberate second step, related records only with a stated reason. |
 | D-0036 | "Needs no electricity" only on the record's own affirmative words; silence is unknown. |
+
+| D-0037 | Prompt 04A search fixes (alias words, include-note words, word forms, stated absence): development run 75 to 87, no regressions, still below target. |
+| D-0038 | Three slice entities reconciled by sameAs (two twins, one study source); counted once. |
+| D-0039 | Search aliases and homonym notes kept as draft proposals, scored apart; none applied while D-0013 binds the approved concepts. |
+| D-0040 | Eighteen gated draft statements across five investigations, eleven gaps, a review batch of 25; no decision filled. |
+| D-0041 | Seventeen draft companion qualifiers; a statement whose material qualifier is not active is withheld. |
+| D-0042 | Twenty draft rules under a five-state reasoning contract, no chaining, no favourable result from unknown or contested facts; synthetic scenarios only. |
+| D-0043 | Integration stays off after 04A; Prompts 05 and 06 read only approved material, as amended. |
 
 Add a decision by appending a row with the next id, then a line here. A decision that replaces another names it in `supersedes`.

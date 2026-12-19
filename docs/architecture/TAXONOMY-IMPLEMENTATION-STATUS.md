@@ -100,6 +100,24 @@ Search, filters and a graph over the approved vocabulary, with a candidate previ
 
 **Implemented and verified:** the files above; `node tools/check-all.js --only taxonomy` passes. **Approved:** nothing new. **Published:** nothing.
 
+## Prompt 04A: search, evidence and reasoning readiness (18 December 2026)
+
+A supplementary assignment between Gates 04 and 05. Nothing is published, nothing is approved and integration stays false. Each tool has a `--check` mode that fails when the committed files differ from a fresh run.
+
+| Work package | Files | State |
+| --- | --- | --- |
+| A. Retrieval | `tools/taxonomy/search-core.js`, `retrieval.js`, `data/taxonomy/evaluation/`, `data/taxonomy/proposals/search-04a.json` | Each miss diagnosed by type; four general fixes (D-0037); 24 adversarial and 2 filter tests frozen before tuning; aliases and homonym notes kept as drafts (D-0039) |
+| B. Evidence | `tools/taxonomy/evidence.js`, `data/taxonomy/evidence/`, `data/taxonomy/review/` | Five investigations (market shade, school roofs, Bangladesh early action, VimoSEWA, India's taxonomy); 18 draft statements gated by `found()`, 11 gaps, a review batch of 25 with every decision empty (D-0040) |
+| C. Companions | `tools/taxonomy/companion.js`, `data/taxonomy/companions/` (field dictionary `FIELDS.md`), `data/schema/taxonomy/companion.schema.json` | 17 draft qualifiers, all inactive; 5 statements withheld while their material qualifier is inactive; quantities combine like with like only (D-0041) |
+| D. Rules | `tools/taxonomy/rules.js`, `data/taxonomy/rules/`, `data/schema/taxonomy/rule.schema.json`, `TAXONOMY-REASONING-CONTRACT.md` | 20 draft rules over 40 facts, five truth states, no chaining; 5 synthetic scenario pairs give 10 derivations with gaps, conflicts and limits (D-0042) |
+| E. Verification | `tools/taxonomy/test.js` sections 14 to 17 | 328 tests pass (171 before 04A); builds deterministic; no 04A id in any public file |
+
+**Development run (provisional, not independent).** 75 to 87: hits 72 to 83 of 95, hit@5 0.758 to 0.874, other questions 3 to 4 of 5, unsafe 0; 12 gains, 0 regressions; target 90 not met. A candidate-only run with the draft proposals applied scores 93 and is not the current state. The audit of thirteen hits found that retrieving the right concept is not answering the question.
+
+**Not resolved.** Six sources still refused by the checking runner (UNDRR MH0501 and its PreventionWeb copy, ISO 7243 at its own address, three W3C Recommendations); the `1.6-2.3 °C` shade figure is not among the checked terms; no reviewer has read a statement, companion or rule.
+
+**Implemented and verified:** the files above. **Approved:** nothing new. **Published:** nothing.
+
 ## Open
 
 - Restage UNDRR MH0501, ISO 7243, Climate Bonds and the W3C pages through readable copies; rerun `build.js`.
@@ -112,4 +130,6 @@ Search, filters and a graph over the approved vocabulary, with a candidate previ
 - Owner to decide D-0032 to D-0036 (Prompt 04).
 - Independent assessor to label the questions and a blinded paraphrase set before any claim of validation.
 - Approve tags, then turn on related records and the site search integration.
-- Prompt 04A (reasoning readiness), then Prompt 05.
+- Owner to decide D-0037 to D-0043 (Prompt 04A) and the 25 items in `review/batch-04a.json`.
+- Reviewers to read the 17 companions and 20 rules before any rule reads a real record.
+- Prompt 05, once the owner gives the go-ahead.
