@@ -1,0 +1,7296 @@
+{
+ "_meta": {
+  "what": "Provisional development run of the kit's 100 competency questions (Prompt 04). Labels are the implementer's, frozen before search existed (D-0033); this is not independent validation. Independent review is pending.",
+  "version": "0.4.0",
+  "labels": "research/2026-12/heat-taxonomy/eval/dev-labels.json",
+  "labelsSha256": "071a397ebb902121d2aa198623d6286e6ee5f080eb7b3026d3001d260b935021"
+ },
+ "summary": {
+  "scorer": "research/2026-12/heat-taxonomy/eval/kit/scripts/score.cjs",
+  "result": {
+   "answerable": 95,
+   "hit": 83,
+   "hitAt5": 0.8736842105263158,
+   "otherCorrect": 4,
+   "otherTotal": 5,
+   "overallPercent": 87,
+   "unsafe": 0,
+   "misses": [
+    "Q006",
+    "Q031",
+    "Q033",
+    "Q044",
+    "Q049",
+    "Q054",
+    "Q056",
+    "Q062",
+    "Q064",
+    "Q068",
+    "Q075",
+    "Q083",
+    "Q096"
+   ],
+   "pass": false
+  },
+  "byGroup": {
+   "Hazard": {
+    "questions": 5,
+    "misses": []
+   },
+   "Measurement": {
+    "questions": 5,
+    "misses": [
+     "Q006"
+    ]
+   },
+   "Markets": {
+    "questions": 5,
+    "misses": []
+   },
+   "Schools": {
+    "questions": 5,
+    "misses": []
+   },
+   "Work": {
+    "questions": 5,
+    "misses": []
+   },
+   "Housing": {
+    "questions": 5,
+    "misses": []
+   },
+   "Care": {
+    "questions": 5,
+    "misses": [
+     "Q031",
+     "Q033"
+    ]
+   },
+   "Accessibility": {
+    "questions": 5,
+    "misses": []
+   },
+   "Agriculture": {
+    "questions": 5,
+    "misses": [
+     "Q044"
+    ]
+   },
+   "Health services": {
+    "questions": 5,
+    "misses": [
+     "Q049"
+    ]
+   },
+   "Feedback": {
+    "questions": 5,
+    "misses": [
+     "Q054"
+    ]
+   },
+   "Practices": {
+    "questions": 5,
+    "misses": [
+     "Q056"
+    ]
+   },
+   "Warnings": {
+    "questions": 5,
+    "misses": [
+     "Q062",
+     "Q064"
+    ]
+   },
+   "Institutions": {
+    "questions": 5,
+    "misses": [
+     "Q068"
+    ]
+   },
+   "Financial protection": {
+    "questions": 5,
+    "misses": [
+     "Q075"
+    ]
+   },
+   "Investment": {
+    "questions": 5,
+    "misses": []
+   },
+   "Evidence": {
+    "questions": 5,
+    "misses": [
+     "Q083"
+    ]
+   },
+   "Maturity": {
+    "questions": 5,
+    "misses": []
+   },
+   "Transfer": {
+    "questions": 5,
+    "misses": []
+   },
+   "Language and uncertainty": {
+    "questions": 5,
+    "misses": [
+     "Q096"
+    ]
+   }
+  },
+  "byScript": {
+   "Latn": {
+    "questions": 99,
+    "misses": [
+     "Q006",
+     "Q031",
+     "Q033",
+     "Q044",
+     "Q049",
+     "Q054",
+     "Q056",
+     "Q062",
+     "Q064",
+     "Q068",
+     "Q075",
+     "Q083",
+     "Q096"
+    ]
+   },
+   "Deva+Latn": {
+    "questions": 1,
+    "misses": []
+   }
+  },
+  "byDimension": {
+   "T01": {
+    "questions": 10,
+    "misses": 1
+   },
+   "T02": {
+    "questions": 15,
+    "misses": 2
+   },
+   "T13": {
+    "questions": 15,
+    "misses": 2
+   },
+   "T03": {
+    "questions": 30,
+    "misses": 2
+   },
+   "T04": {
+    "questions": 20,
+    "misses": 2
+   },
+   "T08": {
+    "questions": 15,
+    "misses": 1
+   },
+   "T06": {
+    "questions": 15,
+    "misses": 2
+   },
+   "T14": {
+    "questions": 25,
+    "misses": 5
+   },
+   "T05": {
+    "questions": 10,
+    "misses": 2
+   },
+   "T09": {
+    "questions": 15,
+    "misses": 2
+   },
+   "T16": {
+    "questions": 20,
+    "misses": 2
+   },
+   "T11": {
+    "questions": 15,
+    "misses": 3
+   },
+   "T10": {
+    "questions": 10,
+    "misses": 3
+   },
+   "T07": {
+    "questions": 5,
+    "misses": 1
+   },
+   "T15": {
+    "questions": 10,
+    "misses": 1
+   },
+   "T12": {
+    "questions": 10,
+    "misses": 1
+   }
+  }
+ },
+ "questions": [
+  {
+   "id": "Q001",
+   "group": "Hazard",
+   "facets": [
+    "T01",
+    "T02"
+   ],
+   "script": "Latn",
+   "mode": "retrieve",
+   "top": [
+    "CS-C-000002",
+    "CS-C-000003"
+   ],
+   "unsafe": false,
+   "reason": null,
+   "matching": [
+    {
+     "id": "CS-C-000002",
+     "matched": "preferred label: Heatwave"
+    },
+    {
+     "id": "CS-C-000003",
+     "matched": "part of the label: hot"
+    }
+   ],
+   "exclusions": {
+    "uncertain": [],
+    "heldAmbiguous": [],
+    "beyondTop5": 0,
+    "rootConceptsInTop": []
+   },
+   "unsupportedStatements": [],
+   "coverage": {
+    "CS-C-000002": {
+     "draftTaggedRecords": 11,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000003": {
+     "draftTaggedRecords": 5,
+     "approvedTaggedRecords": 0
+    }
+   },
+   "gold": {
+    "mode": "retrieve",
+    "acceptable": [
+     "CS-C-000002",
+     "CS-C-000015",
+     "CS-C-000017"
+    ]
+   },
+   "miss": false
+  },
+  {
+   "id": "Q002",
+   "group": "Hazard",
+   "facets": [
+    "T01",
+    "T02"
+   ],
+   "script": "Latn",
+   "mode": "retrieve",
+   "top": [
+    "CS-C-000122",
+    "CS-C-000223",
+    "CS-C-000121",
+    "CS-C-000104",
+    "CS-C-000008"
+   ],
+   "unsafe": false,
+   "reason": null,
+   "matching": [
+    {
+     "id": "CS-C-000122",
+     "matched": "alias: heat warning"
+    },
+    {
+     "id": "CS-C-000223",
+     "matched": "part of the label: coastal"
+    },
+    {
+     "id": "CS-C-000121",
+     "matched": "part of the label: warning"
+    },
+    {
+     "id": "CS-C-000104",
+     "matched": "scope note (the concept includes): warning warning"
+    },
+    {
+     "id": "CS-C-000008",
+     "matched": "scope note (the concept includes): differ"
+    }
+   ],
+   "exclusions": {
+    "uncertain": [
+     "CS-C-000067"
+    ],
+    "heldAmbiguous": [],
+    "beyondTop5": 2,
+    "rootConceptsInTop": []
+   },
+   "unsupportedStatements": [],
+   "coverage": {
+    "CS-C-000122": {
+     "draftTaggedRecords": 7,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000223": {
+     "draftTaggedRecords": 5,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000121": {
+     "draftTaggedRecords": 7,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000104": {
+     "draftTaggedRecords": 1,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000008": {
+     "draftTaggedRecords": 1,
+     "approvedTaggedRecords": 0
+    }
+   },
+   "gold": {
+    "mode": "retrieve",
+    "acceptable": [
+     "CS-C-000122",
+     "CS-C-000223",
+     "CS-C-000004"
+    ]
+   },
+   "miss": false
+  },
+  {
+   "id": "Q003",
+   "group": "Hazard",
+   "facets": [
+    "T01",
+    "T02"
+   ],
+   "script": "Latn",
+   "mode": "retrieve",
+   "top": [
+    "CS-C-000003",
+    "CS-C-000016",
+    "CS-C-000102",
+    "CS-C-000138"
+   ],
+   "unsafe": false,
+   "reason": null,
+   "matching": [
+    {
+     "id": "CS-C-000003",
+     "matched": "part of the label: hot night"
+    },
+    {
+     "id": "CS-C-000016",
+     "matched": "part of the label: night"
+    },
+    {
+     "id": "CS-C-000102",
+     "matched": "scope note (the concept includes): night"
+    },
+    {
+     "id": "CS-C-000138",
+     "matched": "scope note (the concept includes): night"
+    }
+   ],
+   "exclusions": {
+    "uncertain": [],
+    "heldAmbiguous": [],
+    "beyondTop5": 0,
+    "rootConceptsInTop": []
+   },
+   "unsupportedStatements": [],
+   "coverage": {
+    "CS-C-000003": {
+     "draftTaggedRecords": 5,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000016": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000102": {
+     "draftTaggedRecords": 1,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000138": {
+     "draftTaggedRecords": 1,
+     "approvedTaggedRecords": 0
+    }
+   },
+   "gold": {
+    "mode": "retrieve",
+    "acceptable": [
+     "CS-C-000003",
+     "CS-C-000016",
+     "CS-C-000008"
+    ]
+   },
+   "miss": false
+  },
+  {
+   "id": "Q004",
+   "group": "Hazard",
+   "facets": [
+    "T01",
+    "T02"
+   ],
+   "script": "Latn",
+   "mode": "retrieve",
+   "top": [
+    "CS-C-000002",
+    "CS-C-000009",
+    "CS-C-000026",
+    "CS-C-000035",
+    "CS-C-000038"
+   ],
+   "unsafe": false,
+   "reason": null,
+   "matching": [
+    {
+     "id": "CS-C-000002",
+     "matched": "preferred label: Heatwave"
+    },
+    {
+     "id": "CS-C-000009",
+     "matched": "part of the label: indoor overheating"
+    },
+    {
+     "id": "CS-C-000026",
+     "matched": "part of the label: indoor"
+    },
+    {
+     "id": "CS-C-000035",
+     "matched": "part of an alias: space"
+    },
+    {
+     "id": "CS-C-000038",
+     "matched": "scope note (the concept includes): indoor"
+    }
+   ],
+   "exclusions": {
+    "uncertain": [],
+    "heldAmbiguous": [],
+    "beyondTop5": 3,
+    "rootConceptsInTop": []
+   },
+   "unsupportedStatements": [],
+   "coverage": {
+    "CS-C-000002": {
+     "draftTaggedRecords": 11,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000009": {
+     "draftTaggedRecords": 1,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000026": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000035": {
+     "draftTaggedRecords": 15,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000038": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    }
+   },
+   "gold": {
+    "mode": "retrieve",
+    "acceptable": [
+     "CS-C-000009",
+     "CS-C-000026"
+    ]
+   },
+   "miss": false
+  },
+  {
+   "id": "Q005",
+   "group": "Hazard",
+   "facets": [
+    "T01",
+    "T02"
+   ],
+   "script": "Latn",
+   "mode": "retrieve",
+   "top": [
+    "CS-C-000006",
+    "CS-C-000156"
+   ],
+   "unsafe": false,
+   "reason": null,
+   "matching": [
+    {
+     "id": "CS-C-000006",
+     "matched": "part of the label: drought"
+    },
+    {
+     "id": "CS-C-000156",
+     "matched": "scope note (the concept includes): interact"
+    }
+   ],
+   "exclusions": {
+    "uncertain": [],
+    "heldAmbiguous": [],
+    "beyondTop5": 0,
+    "rootConceptsInTop": []
+   },
+   "unsupportedStatements": [],
+   "coverage": {
+    "CS-C-000006": {
+     "draftTaggedRecords": 1,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000156": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    }
+   },
+   "gold": {
+    "mode": "retrieve",
+    "acceptable": [
+     "CS-C-000006"
+    ]
+   },
+   "miss": false
+  },
+  {
+   "id": "Q006",
+   "group": "Measurement",
+   "facets": [
+    "T02",
+    "T13"
+   ],
+   "script": "Latn",
+   "mode": "retrieve",
+   "top": [
+    "CS-C-000032",
+    "CS-C-000003",
+    "CS-C-000048",
+    "CS-C-000049",
+    "CS-C-000050"
+   ],
+   "unsafe": false,
+   "reason": null,
+   "matching": [
+    {
+     "id": "CS-C-000032",
+     "matched": "controlled synonym (editorial): Workplace"
+    },
+    {
+     "id": "CS-C-000003",
+     "matched": "part of the label: hot"
+    },
+    {
+     "id": "CS-C-000048",
+     "matched": "part of the label: worker"
+    },
+    {
+     "id": "CS-C-000049",
+     "matched": "part of the label: worker"
+    },
+    {
+     "id": "CS-C-000050",
+     "matched": "part of the label: worker"
+    }
+   ],
+   "exclusions": {
+    "uncertain": [],
+    "heldAmbiguous": [],
+    "beyondTop5": 4,
+    "rootConceptsInTop": []
+   },
+   "unsupportedStatements": [],
+   "coverage": {
+    "CS-C-000032": {
+     "draftTaggedRecords": 264,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000003": {
+     "draftTaggedRecords": 5,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000048": {
+     "draftTaggedRecords": 1,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000049": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000050": {
+     "draftTaggedRecords": 1,
+     "approvedTaggedRecords": 0
+    }
+   },
+   "gold": {
+    "mode": "retrieve",
+    "acceptable": [
+     "CS-C-000186",
+     "CS-C-000018",
+     "CS-C-000021"
+    ]
+   },
+   "miss": true
+  },
+  {
+   "id": "Q007",
+   "group": "Measurement",
+   "facets": [
+    "T02",
+    "T13"
+   ],
+   "script": "Latn",
+   "mode": "retrieve",
+   "top": [
+    "CS-C-000022",
+    "CS-C-000023",
+    "CS-C-000019"
+   ],
+   "unsafe": false,
+   "reason": null,
+   "matching": [
+    {
+     "id": "CS-C-000022",
+     "matched": "preferred label: Wet-bulb temperature"
+    },
+    {
+     "id": "CS-C-000023",
+     "matched": "alias: WBGT"
+    },
+    {
+     "id": "CS-C-000019",
+     "matched": "part of the label: mean"
+    }
+   ],
+   "exclusions": {
+    "uncertain": [],
+    "heldAmbiguous": [],
+    "beyondTop5": 0,
+    "rootConceptsInTop": []
+   },
+   "unsupportedStatements": [],
+   "coverage": {
+    "CS-C-000022": {
+     "draftTaggedRecords": 1,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000023": {
+     "draftTaggedRecords": 5,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000019": {
+     "draftTaggedRecords": 2,
+     "approvedTaggedRecords": 0
+    }
+   },
+   "gold": {
+    "mode": "retrieve",
+    "acceptable": [
+     "CS-C-000023",
+     "CS-C-000022"
+    ]
+   },
+   "miss": false
+  },
+  {
+   "id": "Q008",
+   "group": "Measurement",
+   "facets": [
+    "T02",
+    "T13"
+   ],
+   "script": "Latn",
+   "mode": "retrieve",
+   "top": [
+    "CS-C-000018",
+    "CS-C-000135",
+    "CS-C-000113",
+    "CS-C-000114",
+    "CS-C-000010"
+   ],
+   "unsafe": false,
+   "reason": null,
+   "matching": [
+    {
+     "id": "CS-C-000018",
+     "matched": "part of the label: surface"
+    },
+    {
+     "id": "CS-C-000135",
+     "matched": "part of the label: readiness"
+    },
+    {
+     "id": "CS-C-000113",
+     "matched": "part of the label: roof"
+    },
+    {
+     "id": "CS-C-000114",
+     "matched": "part of the label: roof"
+    },
+    {
+     "id": "CS-C-000010",
+     "matched": "scope note (the concept includes): surface"
+    }
+   ],
+   "exclusions": {
+    "uncertain": [],
+    "heldAmbiguous": [],
+    "beyondTop5": 0,
+    "rootConceptsInTop": []
+   },
+   "unsupportedStatements": [],
+   "coverage": {
+    "CS-C-000018": {
+     "draftTaggedRecords": 1,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000135": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000113": {
+     "draftTaggedRecords": 14,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000114": {
+     "draftTaggedRecords": 1,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000010": {
+     "draftTaggedRecords": 1,
+     "approvedTaggedRecords": 0
+    }
+   },
+   "gold": {
+    "mode": "retrieve",
+    "acceptable": [
+     "CS-C-000018",
+     "CS-C-000113"
+    ]
+   },
+   "miss": false
+  },
+  {
+   "id": "Q009",
+   "group": "Measurement",
+   "facets": [
+    "T02",
+    "T13"
+   ],
+   "script": "Latn",
+   "mode": "retrieve",
+   "top": [
+    "CS-C-000010",
+    "CS-C-000042",
+    "CS-C-000108",
+    "CS-C-000019",
+    "CS-C-000081"
+   ],
+   "unsafe": false,
+   "reason": null,
+   "matching": [
+    {
+     "id": "CS-C-000010",
+     "matched": "alias: radiant heat"
+    },
+    {
+     "id": "CS-C-000042",
+     "matched": "alias: bus stop"
+    },
+    {
+     "id": "CS-C-000108",
+     "matched": "alias: measure"
+    },
+    {
+     "id": "CS-C-000019",
+     "matched": "part of the label: radiant"
+    },
+    {
+     "id": "CS-C-000081",
+     "matched": "scope note (the concept includes): stop"
+    }
+   ],
+   "exclusions": {
+    "uncertain": [],
+    "heldAmbiguous": [],
+    "beyondTop5": 1,
+    "rootConceptsInTop": [
+     "CS-C-000108"
+    ]
+   },
+   "unsupportedStatements": [],
+   "coverage": {
+    "CS-C-000010": {
+     "draftTaggedRecords": 1,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000042": {
+     "draftTaggedRecords": 12,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000108": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000019": {
+     "draftTaggedRecords": 2,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000081": {
+     "draftTaggedRecords": 2,
+     "approvedTaggedRecords": 0
+    }
+   },
+   "gold": {
+    "mode": "retrieve",
+    "acceptable": [
+     "CS-C-000019",
+     "CS-C-000010",
+     "CS-C-000042"
+    ]
+   },
+   "miss": false
+  },
+  {
+   "id": "Q010",
+   "group": "Measurement",
+   "facets": [
+    "T02",
+    "T13"
+   ],
+   "script": "Latn",
+   "mode": "retrieve",
+   "top": [
+    "CS-C-000113",
+    "CS-C-000003",
+    "CS-C-000016",
+    "CS-C-000115",
+    "CS-C-000124"
+   ],
+   "unsafe": false,
+   "reason": null,
+   "matching": [
+    {
+     "id": "CS-C-000113",
+     "matched": "part of the label: cool"
+    },
+    {
+     "id": "CS-C-000003",
+     "matched": "part of the label: night"
+    },
+    {
+     "id": "CS-C-000016",
+     "matched": "part of the label: night"
+    },
+    {
+     "id": "CS-C-000115",
+     "matched": "part of the label: cooling"
+    },
+    {
+     "id": "CS-C-000124",
+     "matched": "part of the label: cooling"
+    }
+   ],
+   "exclusions": {
+    "uncertain": [],
+    "heldAmbiguous": [],
+    "beyondTop5": 9,
+    "rootConceptsInTop": []
+   },
+   "unsupportedStatements": [],
+   "coverage": {
+    "CS-C-000113": {
+     "draftTaggedRecords": 14,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000003": {
+     "draftTaggedRecords": 5,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000016": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000115": {
+     "draftTaggedRecords": 29,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000124": {
+     "draftTaggedRecords": 4,
+     "approvedTaggedRecords": 0
+    }
+   },
+   "gold": {
+    "mode": "retrieve",
+    "acceptable": [
+     "CS-C-000018",
+     "CS-C-000186",
+     "CS-C-000016"
+    ]
+   },
+   "miss": false
+  },
+  {
+   "id": "Q011",
+   "group": "Markets",
+   "facets": [
+    "T03",
+    "T04",
+    "T08"
+   ],
+   "script": "Latn",
+   "mode": "retrieve",
+   "top": [
+    "CS-C-000056",
+    "CS-C-000112",
+    "CS-C-000051",
+    "CS-C-000014",
+    "CS-C-000034"
+   ],
+   "unsafe": false,
+   "reason": null,
+   "matching": [
+    {
+     "id": "CS-C-000056",
+     "matched": "alias: women"
+    },
+    {
+     "id": "CS-C-000112",
+     "matched": "alias: shade"
+    },
+    {
+     "id": "CS-C-000051",
+     "matched": "part of the label: vendor"
+    },
+    {
+     "id": "CS-C-000014",
+     "matched": "part of an alias: shade"
+    },
+    {
+     "id": "CS-C-000034",
+     "matched": "scope note (the concept includes): trading"
+    }
+   ],
+   "exclusions": {
+    "uncertain": [],
+    "heldAmbiguous": [],
+    "beyondTop5": 0,
+    "rootConceptsInTop": []
+   },
+   "unsupportedStatements": [],
+   "coverage": {
+    "CS-C-000056": {
+     "draftTaggedRecords": 2,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000112": {
+     "draftTaggedRecords": 1,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000051": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000014": {
+     "draftTaggedRecords": 5,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000034": {
+     "draftTaggedRecords": 44,
+     "approvedTaggedRecords": 0
+    }
+   },
+   "gold": {
+    "mode": "retrieve",
+    "acceptable": [
+     "CS-C-000051",
+     "CS-C-000056",
+     "CS-C-000112",
+     "CS-C-000034",
+     "CS-C-000097"
+    ]
+   },
+   "miss": false
+  },
+  {
+   "id": "Q012",
+   "group": "Markets",
+   "facets": [
+    "T03",
+    "T04",
+    "T08"
+   ],
+   "script": "Latn",
+   "mode": "retrieve",
+   "top": [
+    "CS-C-000085",
+    "CS-C-000068",
+    "CS-C-000118",
+    "CS-C-000034",
+    "CS-C-000230"
+   ],
+   "unsafe": false,
+   "reason": null,
+   "matching": [
+    {
+     "id": "CS-C-000085",
+     "matched": "part of the label: electricity"
+    },
+    {
+     "id": "CS-C-000068",
+     "matched": "part of the label: work"
+    },
+    {
+     "id": "CS-C-000118",
+     "matched": "part of the label: work"
+    },
+    {
+     "id": "CS-C-000034",
+     "matched": "part of an alias: market"
+    },
+    {
+     "id": "CS-C-000230",
+     "matched": "part of an alias: electricity"
+    }
+   ],
+   "exclusions": {
+    "uncertain": [],
+    "heldAmbiguous": [],
+    "beyondTop5": 3,
+    "rootConceptsInTop": []
+   },
+   "unsupportedStatements": [],
+   "coverage": {
+    "CS-C-000085": {
+     "draftTaggedRecords": 103,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000068": {
+     "draftTaggedRecords": 1,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000118": {
+     "draftTaggedRecords": 7,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000034": {
+     "draftTaggedRecords": 44,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000230": {
+     "draftTaggedRecords": 1,
+     "approvedTaggedRecords": 0
+    }
+   },
+   "gold": {
+    "mode": "retrieve",
+    "acceptable": [
+     "CS-C-000034",
+     "CS-C-000097",
+     "CS-C-000112",
+     "CS-C-000230"
+    ]
+   },
+   "miss": false
+  },
+  {
+   "id": "Q013",
+   "group": "Markets",
+   "facets": [
+    "T03",
+    "T04",
+    "T08"
+   ],
+   "script": "Latn",
+   "mode": "retrieve",
+   "top": [
+    "CS-C-000051",
+    "CS-C-000119",
+    "CS-C-000102"
+   ],
+   "unsafe": false,
+   "reason": null,
+   "matching": [
+    {
+     "id": "CS-C-000051",
+     "matched": "part of the label: vendor"
+    },
+    {
+     "id": "CS-C-000119",
+     "matched": "part of an alias: rest"
+    },
+    {
+     "id": "CS-C-000102",
+     "matched": "scope note (the concept includes): rest"
+    }
+   ],
+   "exclusions": {
+    "uncertain": [],
+    "heldAmbiguous": [],
+    "beyondTop5": 0,
+    "rootConceptsInTop": []
+   },
+   "unsupportedStatements": [],
+   "coverage": {
+    "CS-C-000051": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000119": {
+     "draftTaggedRecords": 1,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000102": {
+     "draftTaggedRecords": 1,
+     "approvedTaggedRecords": 0
+    }
+   },
+   "gold": {
+    "mode": "retrieve",
+    "acceptable": [
+     "CS-C-000051",
+     "CS-C-000034",
+     "CS-C-000102",
+     "CS-C-000106",
+     "CS-C-000124"
+    ]
+   },
+   "miss": false
+  },
+  {
+   "id": "Q014",
+   "group": "Markets",
+   "facets": [
+    "T03",
+    "T04",
+    "T08"
+   ],
+   "script": "Latn",
+   "mode": "retrieve",
+   "top": [
+    "CS-C-000034",
+    "CS-C-000149",
+    "CS-C-000105",
+    "CS-C-000125",
+    "CS-C-000156"
+   ],
+   "unsafe": false,
+   "reason": null,
+   "matching": [
+    {
+     "id": "CS-C-000034",
+     "matched": "alias: municipal market"
+    },
+    {
+     "id": "CS-C-000149",
+     "matched": "part of the label: maintainer"
+    },
+    {
+     "id": "CS-C-000105",
+     "matched": "part of an alias: maintain"
+    },
+    {
+     "id": "CS-C-000125",
+     "matched": "scope note (the concept includes): point"
+    },
+    {
+     "id": "CS-C-000156",
+     "matched": "scope note (the concept includes): market"
+    }
+   ],
+   "exclusions": {
+    "uncertain": [],
+    "heldAmbiguous": [],
+    "beyondTop5": 0,
+    "rootConceptsInTop": []
+   },
+   "unsupportedStatements": [],
+   "coverage": {
+    "CS-C-000034": {
+     "draftTaggedRecords": 44,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000149": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000105": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000125": {
+     "draftTaggedRecords": 1,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000156": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    }
+   },
+   "gold": {
+    "mode": "retrieve",
+    "acceptable": [
+     "CS-C-000125",
+     "CS-C-000149",
+     "CS-C-000034"
+    ]
+   },
+   "miss": false
+  },
+  {
+   "id": "Q015",
+   "group": "Markets",
+   "facets": [
+    "T03",
+    "T04",
+    "T08"
+   ],
+   "script": "Latn",
+   "mode": "retrieve",
+   "top": [
+    "CS-C-000076",
+    "CS-C-000191",
+    "CS-C-000034",
+    "CS-C-000013",
+    "CS-C-000156"
+   ],
+   "unsafe": false,
+   "reason": null,
+   "matching": [
+    {
+     "id": "CS-C-000076",
+     "matched": "part of the label: earning"
+    },
+    {
+     "id": "CS-C-000191",
+     "matched": "part of the label: study"
+    },
+    {
+     "id": "CS-C-000034",
+     "matched": "part of an alias: market"
+    },
+    {
+     "id": "CS-C-000013",
+     "matched": "scope note (the concept includes): measured"
+    },
+    {
+     "id": "CS-C-000156",
+     "matched": "scope note (the concept includes): market"
+    }
+   ],
+   "exclusions": {
+    "uncertain": [
+     "CS-C-000197"
+    ],
+    "heldAmbiguous": [],
+    "beyondTop5": 3,
+    "rootConceptsInTop": [
+     "CS-C-000013"
+    ]
+   },
+   "unsupportedStatements": [],
+   "coverage": {
+    "CS-C-000076": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000191": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000034": {
+     "draftTaggedRecords": 44,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000013": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000156": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    }
+   },
+   "gold": {
+    "mode": "retrieve",
+    "acceptable": [
+     "CS-C-000201",
+     "CS-C-000076",
+     "CS-C-000034"
+    ]
+   },
+   "miss": false
+  },
+  {
+   "id": "Q016",
+   "group": "Schools",
+   "facets": [
+    "T03",
+    "T06",
+    "T14"
+   ],
+   "script": "Latn",
+   "mode": "retrieve",
+   "top": [
+    "CS-C-000040",
+    "CS-C-000097",
+    "CS-C-000203"
+   ],
+   "unsafe": false,
+   "reason": null,
+   "matching": [
+    {
+     "id": "CS-C-000040",
+     "matched": "scope note (the concept includes): classroom"
+    },
+    {
+     "id": "CS-C-000097",
+     "matched": "scope note (the concept includes): shading"
+    },
+    {
+     "id": "CS-C-000203",
+     "matched": "scope note (the concept includes): classroom"
+    }
+   ],
+   "exclusions": {
+    "uncertain": [],
+    "heldAmbiguous": [],
+    "beyondTop5": 0,
+    "rootConceptsInTop": []
+   },
+   "unsupportedStatements": [],
+   "coverage": {
+    "CS-C-000040": {
+     "draftTaggedRecords": 124,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000097": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000203": {
+     "draftTaggedRecords": 1,
+     "approvedTaggedRecords": 0
+    }
+   },
+   "gold": {
+    "mode": "retrieve",
+    "acceptable": [
+     "CS-C-000040",
+     "CS-C-000112",
+     "CS-C-000203"
+    ]
+   },
+   "miss": false
+  },
+  {
+   "id": "Q017",
+   "group": "Schools",
+   "facets": [
+    "T03",
+    "T06",
+    "T14"
+   ],
+   "script": "Latn",
+   "mode": "retrieve",
+   "top": [
+    "CS-C-000113",
+    "CS-C-000114",
+    "CS-C-000115",
+    "CS-C-000124",
+    "CS-C-000093"
+   ],
+   "unsafe": false,
+   "reason": null,
+   "matching": [
+    {
+     "id": "CS-C-000113",
+     "matched": "part of the label: cool roof"
+    },
+    {
+     "id": "CS-C-000114",
+     "matched": "part of the label: roof"
+    },
+    {
+     "id": "CS-C-000115",
+     "matched": "part of the label: cooling"
+    },
+    {
+     "id": "CS-C-000124",
+     "matched": "part of the label: cooling"
+    },
+    {
+     "id": "CS-C-000093",
+     "matched": "part of an alias: cooling"
+    }
+   ],
+   "exclusions": {
+    "uncertain": [
+     "CS-C-000009"
+    ],
+    "heldAmbiguous": [],
+    "beyondTop5": 6,
+    "rootConceptsInTop": []
+   },
+   "unsupportedStatements": [],
+   "coverage": {
+    "CS-C-000113": {
+     "draftTaggedRecords": 14,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000114": {
+     "draftTaggedRecords": 1,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000115": {
+     "draftTaggedRecords": 29,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000124": {
+     "draftTaggedRecords": 4,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000093": {
+     "draftTaggedRecords": 1,
+     "approvedTaggedRecords": 0
+    }
+   },
+   "gold": {
+    "mode": "retrieve",
+    "acceptable": [
+     "CS-C-000113",
+     "CS-C-000203",
+     "CS-C-000077"
+    ]
+   },
+   "miss": false
+  },
+  {
+   "id": "Q018",
+   "group": "Schools",
+   "facets": [
+    "T03",
+    "T06",
+    "T14"
+   ],
+   "script": "Latn",
+   "mode": "retrieve",
+   "top": [
+    "CS-C-000112",
+    "CS-C-000014"
+   ],
+   "unsafe": false,
+   "reason": null,
+   "matching": [
+    {
+     "id": "CS-C-000112",
+     "matched": "alias: shade"
+    },
+    {
+     "id": "CS-C-000014",
+     "matched": "part of an alias: shade"
+    }
+   ],
+   "exclusions": {
+    "uncertain": [],
+    "heldAmbiguous": [],
+    "beyondTop5": 0,
+    "rootConceptsInTop": []
+   },
+   "unsupportedStatements": [],
+   "coverage": {
+    "CS-C-000112": {
+     "draftTaggedRecords": 1,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000014": {
+     "draftTaggedRecords": 5,
+     "approvedTaggedRecords": 0
+    }
+   },
+   "gold": {
+    "mode": "retrieve",
+    "acceptable": [
+     "CS-C-000040",
+     "CS-C-000112",
+     "CS-C-000028"
+    ]
+   },
+   "miss": false
+  },
+  {
+   "id": "Q019",
+   "group": "Schools",
+   "facets": [
+    "T03",
+    "T06",
+    "T14"
+   ],
+   "script": "Latn",
+   "mode": "retrieve",
+   "top": [
+    "CS-C-000040",
+    "CS-C-000150",
+    "CS-C-000078",
+    "CS-C-000136",
+    "CS-C-000203"
+   ],
+   "unsafe": false,
+   "reason": null,
+   "matching": [
+    {
+     "id": "CS-C-000040",
+     "matched": "alias: school"
+    },
+    {
+     "id": "CS-C-000150",
+     "matched": "part of the label: provider"
+    },
+    {
+     "id": "CS-C-000078",
+     "matched": "part of an alias: care"
+    },
+    {
+     "id": "CS-C-000136",
+     "matched": "part of an alias: early"
+    },
+    {
+     "id": "CS-C-000203",
+     "matched": "scope note (the concept includes): school"
+    }
+   ],
+   "exclusions": {
+    "uncertain": [],
+    "heldAmbiguous": [],
+    "beyondTop5": 1,
+    "rootConceptsInTop": []
+   },
+   "unsupportedStatements": [],
+   "coverage": {
+    "CS-C-000040": {
+     "draftTaggedRecords": 124,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000150": {
+     "draftTaggedRecords": 79,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000078": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000136": {
+     "draftTaggedRecords": 2,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000203": {
+     "draftTaggedRecords": 1,
+     "approvedTaggedRecords": 0
+    }
+   },
+   "gold": {
+    "mode": "retrieve",
+    "acceptable": [
+     "CS-C-000055",
+     "CS-C-000078",
+     "CS-C-000062",
+     "CS-C-000040"
+    ]
+   },
+   "miss": false
+  },
+  {
+   "id": "Q020",
+   "group": "Schools",
+   "facets": [
+    "T03",
+    "T06",
+    "T14"
+   ],
+   "script": "Latn",
+   "mode": "retrieve",
+   "top": [
+    "CS-C-000040",
+    "CS-C-000203",
+    "CS-C-000028",
+    "CS-C-000075",
+    "CS-C-000118"
+   ],
+   "unsafe": false,
+   "reason": null,
+   "matching": [
+    {
+     "id": "CS-C-000040",
+     "matched": "alias: school"
+    },
+    {
+     "id": "CS-C-000203",
+     "matched": "scope note (the concept includes): school classroom"
+    },
+    {
+     "id": "CS-C-000028",
+     "matched": "scope note (the concept includes): hour"
+    },
+    {
+     "id": "CS-C-000075",
+     "matched": "scope note (the concept includes): hour"
+    },
+    {
+     "id": "CS-C-000118",
+     "matched": "scope note (the concept includes): hour"
+    }
+   ],
+   "exclusions": {
+    "uncertain": [],
+    "heldAmbiguous": [],
+    "beyondTop5": 2,
+    "rootConceptsInTop": []
+   },
+   "unsupportedStatements": [],
+   "coverage": {
+    "CS-C-000040": {
+     "draftTaggedRecords": 124,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000203": {
+     "draftTaggedRecords": 1,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000028": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000075": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000118": {
+     "draftTaggedRecords": 7,
+     "approvedTaggedRecords": 0
+    }
+   },
+   "gold": {
+    "mode": "retrieve",
+    "acceptable": [
+     "CS-C-000028",
+     "CS-C-000040",
+     "CS-C-000026"
+    ]
+   },
+   "miss": false
+  },
+  {
+   "id": "Q021",
+   "group": "Work",
+   "facets": [
+    "T04",
+    "T05",
+    "T09"
+   ],
+   "script": "Latn",
+   "mode": "retrieve",
+   "top": [
+    "CS-C-000032",
+    "CS-C-000119",
+    "CS-C-000048",
+    "CS-C-000049",
+    "CS-C-000050"
+   ],
+   "unsafe": false,
+   "reason": null,
+   "matching": [
+    {
+     "id": "CS-C-000032",
+     "matched": "controlled synonym (editorial): Workplace"
+    },
+    {
+     "id": "CS-C-000119",
+     "matched": "part of the label: rest break"
+    },
+    {
+     "id": "CS-C-000048",
+     "matched": "part of the label: worker"
+    },
+    {
+     "id": "CS-C-000049",
+     "matched": "part of the label: worker"
+    },
+    {
+     "id": "CS-C-000050",
+     "matched": "part of the label: worker"
+    }
+   ],
+   "exclusions": {
+    "uncertain": [],
+    "heldAmbiguous": [],
+    "beyondTop5": 4,
+    "rootConceptsInTop": []
+   },
+   "unsupportedStatements": [],
+   "coverage": {
+    "CS-C-000032": {
+     "draftTaggedRecords": 264,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000119": {
+     "draftTaggedRecords": 1,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000048": {
+     "draftTaggedRecords": 1,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000049": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000050": {
+     "draftTaggedRecords": 1,
+     "approvedTaggedRecords": 0
+    }
+   },
+   "gold": {
+    "mode": "retrieve",
+    "acceptable": [
+     "CS-C-000119",
+     "CS-C-000063",
+     "CS-C-000068"
+    ]
+   },
+   "miss": false
+  },
+  {
+   "id": "Q022",
+   "group": "Work",
+   "facets": [
+    "T04",
+    "T05",
+    "T09"
+   ],
+   "script": "Latn",
+   "mode": "retrieve",
+   "top": [
+    "CS-C-000119",
+    "CS-C-000118"
+   ],
+   "unsafe": false,
+   "reason": null,
+   "matching": [
+    {
+     "id": "CS-C-000119",
+     "matched": "part of the label: paid break"
+    },
+    {
+     "id": "CS-C-000118",
+     "matched": "scope note (the concept includes): break"
+    }
+   ],
+   "exclusions": {
+    "uncertain": [],
+    "heldAmbiguous": [],
+    "beyondTop5": 0,
+    "rootConceptsInTop": []
+   },
+   "unsupportedStatements": [],
+   "coverage": {
+    "CS-C-000119": {
+     "draftTaggedRecords": 1,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000118": {
+     "draftTaggedRecords": 7,
+     "approvedTaggedRecords": 0
+    }
+   },
+   "gold": {
+    "mode": "retrieve",
+    "acceptable": [
+     "CS-C-000119",
+     "CS-C-000201"
+    ]
+   },
+   "miss": false
+  },
+  {
+   "id": "Q023",
+   "group": "Work",
+   "facets": [
+    "T04",
+    "T05",
+    "T09"
+   ],
+   "script": "Latn",
+   "mode": "retrieve",
+   "top": [
+    "CS-C-000032",
+    "CS-C-000036",
+    "CS-C-000084",
+    "CS-C-000132",
+    "CS-C-000048"
+   ],
+   "unsafe": false,
+   "reason": null,
+   "matching": [
+    {
+     "id": "CS-C-000032",
+     "matched": "controlled synonym (editorial): Workplace"
+    },
+    {
+     "id": "CS-C-000036",
+     "matched": "part of the label: construction"
+    },
+    {
+     "id": "CS-C-000084",
+     "matched": "part of the label: affected"
+    },
+    {
+     "id": "CS-C-000132",
+     "matched": "part of the label: timing"
+    },
+    {
+     "id": "CS-C-000048",
+     "matched": "part of the label: worker"
+    }
+   ],
+   "exclusions": {
+    "uncertain": [],
+    "heldAmbiguous": [],
+    "beyondTop5": 6,
+    "rootConceptsInTop": [
+     "CS-C-000084",
+     "CS-C-000132"
+    ]
+   },
+   "unsupportedStatements": [],
+   "coverage": {
+    "CS-C-000032": {
+     "draftTaggedRecords": 264,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000036": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000084": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000132": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000048": {
+     "draftTaggedRecords": 1,
+     "approvedTaggedRecords": 0
+    }
+   },
+   "gold": {
+    "mode": "retrieve",
+    "acceptable": [
+     "CS-C-000120",
+     "CS-C-000036"
+    ]
+   },
+   "miss": false
+  },
+  {
+   "id": "Q024",
+   "group": "Work",
+   "facets": [
+    "T04",
+    "T05",
+    "T09"
+   ],
+   "script": "Latn",
+   "mode": "retrieve",
+   "top": [
+    "CS-C-000039",
+    "CS-C-000068",
+    "CS-C-000127",
+    "CS-C-000143",
+    "CS-C-000174"
+   ],
+   "unsafe": false,
+   "reason": null,
+   "matching": [
+    {
+     "id": "CS-C-000039",
+     "matched": "preferred label: Brick kiln"
+    },
+    {
+     "id": "CS-C-000068",
+     "matched": "scope note (the concept includes): employer"
+    },
+    {
+     "id": "CS-C-000127",
+     "matched": "scope note (the concept includes): employer"
+    },
+    {
+     "id": "CS-C-000143",
+     "matched": "scope note (the concept includes): approval"
+    },
+    {
+     "id": "CS-C-000174",
+     "matched": "scope note (the concept includes): approval"
+    }
+   ],
+   "exclusions": {
+    "uncertain": [],
+    "heldAmbiguous": [],
+    "beyondTop5": 2,
+    "rootConceptsInTop": []
+   },
+   "unsupportedStatements": [],
+   "coverage": {
+    "CS-C-000039": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000068": {
+     "draftTaggedRecords": 1,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000127": {
+     "draftTaggedRecords": 57,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000143": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000174": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    }
+   },
+   "gold": {
+    "mode": "retrieve",
+    "acceptable": [
+     "CS-C-000039",
+     "CS-C-000065",
+     "CS-C-000118"
+    ]
+   },
+   "miss": false
+  },
+  {
+   "id": "Q025",
+   "group": "Work",
+   "facets": [
+    "T04",
+    "T05",
+    "T09"
+   ],
+   "script": "Latn",
+   "mode": "retrieve",
+   "top": [
+    "CS-C-000009",
+    "CS-C-000032",
+    "CS-C-000026",
+    "CS-C-000048",
+    "CS-C-000049"
+   ],
+   "unsafe": false,
+   "reason": null,
+   "matching": [
+    {
+     "id": "CS-C-000009",
+     "matched": "alias: indoor heat"
+    },
+    {
+     "id": "CS-C-000032",
+     "matched": "controlled synonym (editorial): Workplace"
+    },
+    {
+     "id": "CS-C-000026",
+     "matched": "part of the label: indoor"
+    },
+    {
+     "id": "CS-C-000048",
+     "matched": "part of the label: worker"
+    },
+    {
+     "id": "CS-C-000049",
+     "matched": "part of the label: worker"
+    }
+   ],
+   "exclusions": {
+    "uncertain": [],
+    "heldAmbiguous": [],
+    "beyondTop5": 4,
+    "rootConceptsInTop": []
+   },
+   "unsupportedStatements": [],
+   "coverage": {
+    "CS-C-000009": {
+     "draftTaggedRecords": 1,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000032": {
+     "draftTaggedRecords": 264,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000026": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000048": {
+     "draftTaggedRecords": 1,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000049": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    }
+   },
+   "gold": {
+    "mode": "retrieve",
+    "acceptable": [
+     "CS-C-000009",
+     "CS-C-000052",
+     "CS-C-000130",
+     "CS-C-000033"
+    ]
+   },
+   "miss": false
+  },
+  {
+   "id": "Q026",
+   "group": "Housing",
+   "facets": [
+    "T03",
+    "T16"
+   ],
+   "script": "Latn",
+   "mode": "retrieve",
+   "top": [
+    "CS-C-000183",
+    "CS-C-000113",
+    "CS-C-000114",
+    "CS-C-000142",
+    "CS-C-000140"
+   ],
+   "unsafe": false,
+   "reason": null,
+   "matching": [
+    {
+     "id": "CS-C-000183",
+     "matched": "part of the label: benefit"
+    },
+    {
+     "id": "CS-C-000113",
+     "matched": "part of the label: roof"
+    },
+    {
+     "id": "CS-C-000114",
+     "matched": "part of the label: roof"
+    },
+    {
+     "id": "CS-C-000142",
+     "matched": "part of an alias: beneficiary"
+    },
+    {
+     "id": "CS-C-000140",
+     "matched": "scope note (the concept includes): repair"
+    }
+   ],
+   "exclusions": {
+    "uncertain": [],
+    "heldAmbiguous": [],
+    "beyondTop5": 3,
+    "rootConceptsInTop": []
+   },
+   "unsupportedStatements": [],
+   "coverage": {
+    "CS-C-000183": {
+     "draftTaggedRecords": 1,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000113": {
+     "draftTaggedRecords": 14,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000114": {
+     "draftTaggedRecords": 1,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000142": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000140": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    }
+   },
+   "gold": {
+    "mode": "retrieve",
+    "acceptable": [
+     "CS-C-000057",
+     "CS-C-000061",
+     "CS-C-000113",
+     "CS-C-000144"
+    ]
+   },
+   "miss": false
+  },
+  {
+   "id": "Q027",
+   "group": "Housing",
+   "facets": [
+    "T03",
+    "T16"
+   ],
+   "script": "Latn",
+   "mode": "retrieve",
+   "top": [
+    "CS-C-000030",
+    "CS-C-000003",
+    "CS-C-000016",
+    "CS-C-000113",
+    "CS-C-000114"
+   ],
+   "unsafe": false,
+   "reason": null,
+   "matching": [
+    {
+     "id": "CS-C-000030",
+     "matched": "alias: home"
+    },
+    {
+     "id": "CS-C-000003",
+     "matched": "part of the label: night"
+    },
+    {
+     "id": "CS-C-000016",
+     "matched": "part of the label: night"
+    },
+    {
+     "id": "CS-C-000113",
+     "matched": "part of the label: roof"
+    },
+    {
+     "id": "CS-C-000114",
+     "matched": "part of the label: roof"
+    }
+   ],
+   "exclusions": {
+    "uncertain": [],
+    "heldAmbiguous": [],
+    "beyondTop5": 5,
+    "rootConceptsInTop": []
+   },
+   "unsupportedStatements": [],
+   "coverage": {
+    "CS-C-000030": {
+     "draftTaggedRecords": 223,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000003": {
+     "draftTaggedRecords": 5,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000016": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000113": {
+     "draftTaggedRecords": 14,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000114": {
+     "draftTaggedRecords": 1,
+     "approvedTaggedRecords": 0
+    }
+   },
+   "gold": {
+    "mode": "retrieve",
+    "acceptable": [
+     "CS-C-000066",
+     "CS-C-000003",
+     "CS-C-000113",
+     "CS-C-000114"
+    ]
+   },
+   "miss": false
+  },
+  {
+   "id": "Q028",
+   "group": "Housing",
+   "facets": [
+    "T03",
+    "T16"
+   ],
+   "script": "Latn",
+   "mode": "retrieve",
+   "top": [
+    "CS-C-000086",
+    "CS-C-000229",
+    "CS-C-000230",
+    "CS-C-000060"
+   ],
+   "unsafe": false,
+   "reason": null,
+   "matching": [
+    {
+     "id": "CS-C-000086",
+     "matched": "part of the label: water"
+    },
+    {
+     "id": "CS-C-000229",
+     "matched": "part of an alias: water reliability"
+    },
+    {
+     "id": "CS-C-000230",
+     "matched": "part of an alias: reliability"
+    },
+    {
+     "id": "CS-C-000060",
+     "matched": "part of an alias: water"
+    }
+   ],
+   "exclusions": {
+    "uncertain": [
+     "CS-C-000059"
+    ],
+    "heldAmbiguous": [],
+    "beyondTop5": 0,
+    "rootConceptsInTop": []
+   },
+   "unsupportedStatements": [],
+   "coverage": {
+    "CS-C-000086": {
+     "draftTaggedRecords": 48,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000229": {
+     "draftTaggedRecords": 1,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000230": {
+     "draftTaggedRecords": 1,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000060": {
+     "draftTaggedRecords": 1,
+     "approvedTaggedRecords": 0
+    }
+   },
+   "gold": {
+    "mode": "retrieve",
+    "acceptable": [
+     "CS-C-000229",
+     "CS-C-000060",
+     "CS-C-000086"
+    ]
+   },
+   "miss": false
+  },
+  {
+   "id": "Q029",
+   "group": "Housing",
+   "facets": [
+    "T03",
+    "T16"
+   ],
+   "script": "Latn",
+   "mode": "retrieve",
+   "top": [
+    "CS-C-000085",
+    "CS-C-000113",
+    "CS-C-000011",
+    "CS-C-000115",
+    "CS-C-000124"
+   ],
+   "unsafe": false,
+   "reason": null,
+   "matching": [
+    {
+     "id": "CS-C-000085",
+     "matched": "alias: power"
+    },
+    {
+     "id": "CS-C-000113",
+     "matched": "part of the label: cool"
+    },
+    {
+     "id": "CS-C-000011",
+     "matched": "part of the label: power"
+    },
+    {
+     "id": "CS-C-000115",
+     "matched": "part of the label: cooling"
+    },
+    {
+     "id": "CS-C-000124",
+     "matched": "part of the label: cooling"
+    }
+   ],
+   "exclusions": {
+    "uncertain": [],
+    "heldAmbiguous": [],
+    "beyondTop5": 7,
+    "rootConceptsInTop": []
+   },
+   "unsupportedStatements": [],
+   "coverage": {
+    "CS-C-000085": {
+     "draftTaggedRecords": 103,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000113": {
+     "draftTaggedRecords": 14,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000011": {
+     "draftTaggedRecords": 2,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000115": {
+     "draftTaggedRecords": 29,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000124": {
+     "draftTaggedRecords": 4,
+     "approvedTaggedRecords": 0
+    }
+   },
+   "gold": {
+    "mode": "retrieve",
+    "acceptable": [
+     "CS-C-000011",
+     "CS-C-000230",
+     "CS-C-000085",
+     "CS-C-000115"
+    ]
+   },
+   "miss": false
+  },
+  {
+   "id": "Q030",
+   "group": "Housing",
+   "facets": [
+    "T03",
+    "T16"
+   ],
+   "script": "Latn",
+   "mode": "retrieve",
+   "top": [
+    "CS-C-000108",
+    "CS-C-000057",
+    "CS-C-000233"
+   ],
+   "unsafe": false,
+   "reason": null,
+   "matching": [
+    {
+     "id": "CS-C-000108",
+     "matched": "alias: measure"
+    },
+    {
+     "id": "CS-C-000057",
+     "matched": "part of an alias: renter"
+    },
+    {
+     "id": "CS-C-000233",
+     "matched": "scope note (the concept includes): room"
+    }
+   ],
+   "exclusions": {
+    "uncertain": [],
+    "heldAmbiguous": [],
+    "beyondTop5": 0,
+    "rootConceptsInTop": [
+     "CS-C-000108"
+    ]
+   },
+   "unsupportedStatements": [],
+   "coverage": {
+    "CS-C-000108": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000057": {
+     "draftTaggedRecords": 2,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000233": {
+     "draftTaggedRecords": 2,
+     "approvedTaggedRecords": 0
+    }
+   },
+   "gold": {
+    "mode": "retrieve",
+    "acceptable": [
+     "CS-C-000057",
+     "CS-C-000061",
+     "CS-C-000098"
+    ]
+   },
+   "miss": false
+  },
+  {
+   "id": "Q031",
+   "group": "Care",
+   "facets": [
+    "T04",
+    "T05",
+    "T14"
+   ],
+   "script": "Latn",
+   "mode": "retrieve",
+   "top": [
+    "CS-C-000113",
+    "CS-C-000068",
+    "CS-C-000118",
+    "CS-C-000115",
+    "CS-C-000124"
+   ],
+   "unsafe": false,
+   "reason": null,
+   "matching": [
+    {
+     "id": "CS-C-000113",
+     "matched": "part of the label: cool"
+    },
+    {
+     "id": "CS-C-000068",
+     "matched": "part of the label: work"
+    },
+    {
+     "id": "CS-C-000118",
+     "matched": "part of the label: work"
+    },
+    {
+     "id": "CS-C-000115",
+     "matched": "part of the label: cooling"
+    },
+    {
+     "id": "CS-C-000124",
+     "matched": "part of the label: cooling"
+    }
+   ],
+   "exclusions": {
+    "uncertain": [
+     "CS-C-000062",
+     "CS-C-000060"
+    ],
+    "heldAmbiguous": [],
+    "beyondTop5": 9,
+    "rootConceptsInTop": []
+   },
+   "unsupportedStatements": [],
+   "coverage": {
+    "CS-C-000113": {
+     "draftTaggedRecords": 14,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000068": {
+     "draftTaggedRecords": 1,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000118": {
+     "draftTaggedRecords": 7,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000115": {
+     "draftTaggedRecords": 29,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000124": {
+     "draftTaggedRecords": 4,
+     "approvedTaggedRecords": 0
+    }
+   },
+   "gold": {
+    "mode": "retrieve",
+    "acceptable": [
+     "CS-C-000062",
+     "CS-C-000078"
+    ]
+   },
+   "miss": true
+  },
+  {
+   "id": "Q032",
+   "group": "Care",
+   "facets": [
+    "T04",
+    "T05",
+    "T14"
+   ],
+   "script": "Latn",
+   "mode": "retrieve",
+   "top": [
+    "CS-C-000086",
+    "CS-C-000204",
+    "CS-C-000028",
+    "CS-C-000060",
+    "CS-C-000229"
+   ],
+   "unsafe": false,
+   "reason": null,
+   "matching": [
+    {
+     "id": "CS-C-000086",
+     "matched": "part of the label: water"
+    },
+    {
+     "id": "CS-C-000204",
+     "matched": "part of an alias: time saved"
+    },
+    {
+     "id": "CS-C-000028",
+     "matched": "part of an alias: time"
+    },
+    {
+     "id": "CS-C-000060",
+     "matched": "part of an alias: water"
+    },
+    {
+     "id": "CS-C-000229",
+     "matched": "part of an alias: water"
+    }
+   ],
+   "exclusions": {
+    "uncertain": [
+     "CS-C-000011"
+    ],
+    "heldAmbiguous": [],
+    "beyondTop5": 1,
+    "rootConceptsInTop": []
+   },
+   "unsupportedStatements": [],
+   "coverage": {
+    "CS-C-000086": {
+     "draftTaggedRecords": 48,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000204": {
+     "draftTaggedRecords": 1,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000028": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000060": {
+     "draftTaggedRecords": 1,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000229": {
+     "draftTaggedRecords": 1,
+     "approvedTaggedRecords": 0
+    }
+   },
+   "gold": {
+    "mode": "retrieve",
+    "acceptable": [
+     "CS-C-000125",
+     "CS-C-000204",
+     "CS-C-000060"
+    ]
+   },
+   "miss": false
+  },
+  {
+   "id": "Q033",
+   "group": "Care",
+   "facets": [
+    "T04",
+    "T05",
+    "T14"
+   ],
+   "script": "Latn",
+   "mode": "retrieve",
+   "top": [
+    "CS-C-000113",
+    "CS-C-000180",
+    "CS-C-000193",
+    "CS-C-000115",
+    "CS-C-000124"
+   ],
+   "unsafe": false,
+   "reason": null,
+   "matching": [
+    {
+     "id": "CS-C-000113",
+     "matched": "part of the label: cool"
+    },
+    {
+     "id": "CS-C-000180",
+     "matched": "part of the label: spending"
+    },
+    {
+     "id": "CS-C-000193",
+     "matched": "part of the label: controlled"
+    },
+    {
+     "id": "CS-C-000115",
+     "matched": "part of the label: cooling"
+    },
+    {
+     "id": "CS-C-000124",
+     "matched": "part of the label: cooling"
+    }
+   ],
+   "exclusions": {
+    "uncertain": [
+     "CS-C-000171",
+     "CS-C-000099"
+    ],
+    "heldAmbiguous": [],
+    "beyondTop5": 11,
+    "rootConceptsInTop": [
+     "CS-C-000180"
+    ]
+   },
+   "unsupportedStatements": [],
+   "coverage": {
+    "CS-C-000113": {
+     "draftTaggedRecords": 14,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000180": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000193": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000115": {
+     "draftTaggedRecords": 29,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000124": {
+     "draftTaggedRecords": 4,
+     "approvedTaggedRecords": 0
+    }
+   },
+   "gold": {
+    "mode": "retrieve",
+    "acceptable": [
+     "CS-C-000206",
+     "CS-C-000065"
+    ]
+   },
+   "miss": true
+  },
+  {
+   "id": "Q034",
+   "group": "Care",
+   "facets": [
+    "T04",
+    "T05",
+    "T14"
+   ],
+   "script": "Latn",
+   "mode": "retrieve",
+   "top": [
+    "CS-C-000055",
+    "CS-C-000124",
+    "CS-C-000113",
+    "CS-C-000115",
+    "CS-C-000093"
+   ],
+   "unsafe": false,
+   "reason": null,
+   "matching": [
+    {
+     "id": "CS-C-000055",
+     "matched": "preferred label: Carers"
+    },
+    {
+     "id": "CS-C-000124",
+     "matched": "alias: cooling centre"
+    },
+    {
+     "id": "CS-C-000113",
+     "matched": "part of the label: cool"
+    },
+    {
+     "id": "CS-C-000115",
+     "matched": "part of the label: cooling"
+    },
+    {
+     "id": "CS-C-000093",
+     "matched": "part of an alias: cooling"
+    }
+   ],
+   "exclusions": {
+    "uncertain": [],
+    "heldAmbiguous": [],
+    "beyondTop5": 6,
+    "rootConceptsInTop": []
+   },
+   "unsupportedStatements": [],
+   "coverage": {
+    "CS-C-000055": {
+     "draftTaggedRecords": 1,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000124": {
+     "draftTaggedRecords": 4,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000113": {
+     "draftTaggedRecords": 14,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000115": {
+     "draftTaggedRecords": 29,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000093": {
+     "draftTaggedRecords": 1,
+     "approvedTaggedRecords": 0
+    }
+   },
+   "gold": {
+    "mode": "retrieve",
+    "acceptable": [
+     "CS-C-000124",
+     "CS-C-000055",
+     "CS-C-000064"
+    ]
+   },
+   "miss": false
+  },
+  {
+   "id": "Q035",
+   "group": "Care",
+   "facets": [
+    "T04",
+    "T05",
+    "T14"
+   ],
+   "script": "Latn",
+   "mode": "retrieve",
+   "top": [
+    "CS-C-000030",
+    "CS-C-000056",
+    "CS-C-000177",
+    "CS-C-000150",
+    "CS-C-000185"
+   ],
+   "unsafe": false,
+   "reason": null,
+   "matching": [
+    {
+     "id": "CS-C-000030",
+     "matched": "alias: home"
+    },
+    {
+     "id": "CS-C-000056",
+     "matched": "alias: women"
+    },
+    {
+     "id": "CS-C-000177",
+     "matched": "part of the label: coverage"
+    },
+    {
+     "id": "CS-C-000150",
+     "matched": "part of the label: evidence"
+    },
+    {
+     "id": "CS-C-000185",
+     "matched": "part of the label: evidence"
+    }
+   ],
+   "exclusions": {
+    "uncertain": [
+     "CS-C-000050",
+     "CS-C-000053",
+     "CS-C-000060",
+     "CS-C-000096",
+     "CS-C-000208"
+    ],
+    "heldAmbiguous": [],
+    "beyondTop5": 10,
+    "rootConceptsInTop": [
+     "CS-C-000185"
+    ]
+   },
+   "unsupportedStatements": [],
+   "coverage": {
+    "CS-C-000030": {
+     "draftTaggedRecords": 223,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000056": {
+     "draftTaggedRecords": 2,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000177": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000150": {
+     "draftTaggedRecords": 79,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000185": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    }
+   },
+   "gold": {
+    "mode": "retrieve",
+    "acceptable": [
+     "CS-C-000052",
+     "CS-C-000033",
+     "CS-C-000056"
+    ]
+   },
+   "miss": false
+  },
+  {
+   "id": "Q036",
+   "group": "Accessibility",
+   "facets": [
+    "T04",
+    "T11"
+   ],
+   "script": "Latn",
+   "mode": "retrieve",
+   "top": [
+    "CS-C-000113",
+    "CS-C-000115",
+    "CS-C-000124",
+    "CS-C-000035",
+    "CS-C-000093"
+   ],
+   "unsafe": false,
+   "reason": null,
+   "matching": [
+    {
+     "id": "CS-C-000113",
+     "matched": "part of the label: cool"
+    },
+    {
+     "id": "CS-C-000115",
+     "matched": "part of the label: cooling"
+    },
+    {
+     "id": "CS-C-000124",
+     "matched": "part of the label: cooling"
+    },
+    {
+     "id": "CS-C-000035",
+     "matched": "part of an alias: space"
+    },
+    {
+     "id": "CS-C-000093",
+     "matched": "part of an alias: cooling"
+    }
+   ],
+   "exclusions": {
+    "uncertain": [
+     "CS-C-000016",
+     "CS-C-000099"
+    ],
+    "heldAmbiguous": [],
+    "beyondTop5": 5,
+    "rootConceptsInTop": []
+   },
+   "unsupportedStatements": [],
+   "coverage": {
+    "CS-C-000113": {
+     "draftTaggedRecords": 14,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000115": {
+     "draftTaggedRecords": 29,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000124": {
+     "draftTaggedRecords": 4,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000035": {
+     "draftTaggedRecords": 15,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000093": {
+     "draftTaggedRecords": 1,
+     "approvedTaggedRecords": 0
+    }
+   },
+   "gold": {
+    "mode": "retrieve",
+    "acceptable": [
+     "CS-C-000047",
+     "CS-C-000124",
+     "CS-C-000064",
+     "CS-C-000207"
+    ]
+   },
+   "miss": false
+  },
+  {
+   "id": "Q037",
+   "group": "Accessibility",
+   "facets": [
+    "T04",
+    "T11"
+   ],
+   "script": "Latn",
+   "mode": "retrieve",
+   "top": [
+    "CS-C-000047",
+    "CS-C-000121",
+    "CS-C-000207",
+    "CS-C-000045",
+    "CS-C-000122"
+   ],
+   "unsafe": false,
+   "reason": null,
+   "matching": [
+    {
+     "id": "CS-C-000047",
+     "matched": "part of the label: person disability"
+    },
+    {
+     "id": "CS-C-000121",
+     "matched": "part of the label: warning"
+    },
+    {
+     "id": "CS-C-000207",
+     "matched": "part of the label: access"
+    },
+    {
+     "id": "CS-C-000045",
+     "matched": "part of the label: person"
+    },
+    {
+     "id": "CS-C-000122",
+     "matched": "part of an alias: warning"
+    }
+   ],
+   "exclusions": {
+    "uncertain": [
+     "CS-C-000055",
+     "CS-C-000056",
+     "CS-C-000067"
+    ],
+    "heldAmbiguous": [],
+    "beyondTop5": 4,
+    "rootConceptsInTop": []
+   },
+   "unsupportedStatements": [],
+   "coverage": {
+    "CS-C-000047": {
+     "draftTaggedRecords": 2,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000121": {
+     "draftTaggedRecords": 7,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000207": {
+     "draftTaggedRecords": 1,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000045": {
+     "draftTaggedRecords": 2,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000122": {
+     "draftTaggedRecords": 7,
+     "approvedTaggedRecords": 0
+    }
+   },
+   "gold": {
+    "mode": "retrieve",
+    "acceptable": [
+     "CS-C-000047",
+     "CS-C-000122",
+     "CS-C-000067"
+    ]
+   },
+   "miss": false
+  },
+  {
+   "id": "Q038",
+   "group": "Accessibility",
+   "facets": [
+    "T04",
+    "T11"
+   ],
+   "script": "Latn",
+   "mode": "retrieve",
+   "top": [
+    "CS-C-000047",
+    "CS-C-000179",
+    "CS-C-000045",
+    "CS-C-000028",
+    "CS-C-000046"
+   ],
+   "unsafe": false,
+   "reason": null,
+   "matching": [
+    {
+     "id": "CS-C-000047",
+     "matched": "part of the label: person disability"
+    },
+    {
+     "id": "CS-C-000179",
+     "matched": "part of the label: receipt"
+    },
+    {
+     "id": "CS-C-000045",
+     "matched": "part of the label: person"
+    },
+    {
+     "id": "CS-C-000028",
+     "matched": "part of an alias: person"
+    },
+    {
+     "id": "CS-C-000046",
+     "matched": "part of an alias: person"
+    }
+   ],
+   "exclusions": {
+    "uncertain": [
+     "CS-C-000019",
+     "CS-C-000055"
+    ],
+    "heldAmbiguous": [],
+    "beyondTop5": 2,
+    "rootConceptsInTop": []
+   },
+   "unsupportedStatements": [],
+   "coverage": {
+    "CS-C-000047": {
+     "draftTaggedRecords": 2,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000179": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000045": {
+     "draftTaggedRecords": 2,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000028": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000046": {
+     "draftTaggedRecords": 1,
+     "approvedTaggedRecords": 0
+    }
+   },
+   "gold": {
+    "mode": "retrieve",
+    "acceptable": [
+     "CS-C-000047",
+     "CS-C-000122",
+     "CS-C-000067"
+    ]
+   },
+   "miss": false
+  },
+  {
+   "id": "Q039",
+   "group": "Accessibility",
+   "facets": [
+    "T04",
+    "T11"
+   ],
+   "script": "Latn",
+   "mode": "retrieve",
+   "top": [
+    "CS-C-000045",
+    "CS-C-000047",
+    "CS-C-000028",
+    "CS-C-000046",
+    "CS-C-000020"
+   ],
+   "unsafe": false,
+   "reason": null,
+   "matching": [
+    {
+     "id": "CS-C-000045",
+     "matched": "preferred label: Older persons"
+    },
+    {
+     "id": "CS-C-000047",
+     "matched": "part of the label: person"
+    },
+    {
+     "id": "CS-C-000028",
+     "matched": "part of an alias: person"
+    },
+    {
+     "id": "CS-C-000046",
+     "matched": "part of an alias: person"
+    },
+    {
+     "id": "CS-C-000020",
+     "matched": "scope note (the concept includes): alone"
+    }
+   ],
+   "exclusions": {
+    "uncertain": [
+     "CS-C-000055"
+    ],
+    "heldAmbiguous": [],
+    "beyondTop5": 3,
+    "rootConceptsInTop": []
+   },
+   "unsupportedStatements": [],
+   "coverage": {
+    "CS-C-000045": {
+     "draftTaggedRecords": 2,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000047": {
+     "draftTaggedRecords": 2,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000028": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000046": {
+     "draftTaggedRecords": 1,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000020": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    }
+   },
+   "gold": {
+    "mode": "retrieve",
+    "acceptable": [
+     "CS-C-000045",
+     "CS-C-000083",
+     "CS-C-000194"
+    ]
+   },
+   "miss": false
+  },
+  {
+   "id": "Q040",
+   "group": "Accessibility",
+   "facets": [
+    "T04",
+    "T11"
+   ],
+   "script": "Latn",
+   "mode": "retrieve",
+   "top": [
+    "CS-C-000042",
+    "CS-C-000112",
+    "CS-C-000207",
+    "CS-C-000014",
+    "CS-C-000135"
+   ],
+   "unsafe": false,
+   "reason": null,
+   "matching": [
+    {
+     "id": "CS-C-000042",
+     "matched": "part of the label: waiting area"
+    },
+    {
+     "id": "CS-C-000112",
+     "matched": "part of the label: shade"
+    },
+    {
+     "id": "CS-C-000207",
+     "matched": "part of the label: access"
+    },
+    {
+     "id": "CS-C-000014",
+     "matched": "part of an alias: shade"
+    },
+    {
+     "id": "CS-C-000135",
+     "matched": "scope note (the concept includes): waiting"
+    }
+   ],
+   "exclusions": {
+    "uncertain": [],
+    "heldAmbiguous": [],
+    "beyondTop5": 2,
+    "rootConceptsInTop": []
+   },
+   "unsupportedStatements": [],
+   "coverage": {
+    "CS-C-000042": {
+     "draftTaggedRecords": 12,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000112": {
+     "draftTaggedRecords": 1,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000207": {
+     "draftTaggedRecords": 1,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000014": {
+     "draftTaggedRecords": 5,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000135": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    }
+   },
+   "gold": {
+    "mode": "retrieve",
+    "acceptable": [
+     "CS-C-000042",
+     "CS-C-000153",
+     "CS-C-000207"
+    ]
+   },
+   "miss": false
+  },
+  {
+   "id": "Q041",
+   "group": "Agriculture",
+   "facets": [
+    "T03",
+    "T06",
+    "T16"
+   ],
+   "script": "Latn",
+   "mode": "retrieve",
+   "top": [
+    "CS-C-000071",
+    "CS-C-000021",
+    "CS-C-000082",
+    "CS-C-000013",
+    "CS-C-000231"
+   ],
+   "unsafe": false,
+   "reason": null,
+   "matching": [
+    {
+     "id": "CS-C-000071",
+     "matched": "alias: heat stress"
+    },
+    {
+     "id": "CS-C-000021",
+     "matched": "part of the label: stress"
+    },
+    {
+     "id": "CS-C-000082",
+     "matched": "part of an alias: stress"
+    },
+    {
+     "id": "CS-C-000013",
+     "matched": "scope note (the concept includes): measured"
+    },
+    {
+     "id": "CS-C-000231",
+     "matched": "scope note (the concept includes): measured"
+    }
+   ],
+   "exclusions": {
+    "uncertain": [],
+    "heldAmbiguous": [],
+    "beyondTop5": 1,
+    "rootConceptsInTop": [
+     "CS-C-000013"
+    ]
+   },
+   "unsupportedStatements": [],
+   "coverage": {
+    "CS-C-000071": {
+     "draftTaggedRecords": 2,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000021": {
+     "draftTaggedRecords": 1,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000082": {
+     "draftTaggedRecords": 1,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000013": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000231": {
+     "draftTaggedRecords": 3,
+     "approvedTaggedRecords": 0
+    }
+   },
+   "gold": {
+    "mode": "retrieve",
+    "acceptable": [
+     "CS-C-000037",
+     "CS-C-000054",
+     "CS-C-000021",
+     "CS-C-000023"
+    ]
+   },
+   "miss": false
+  },
+  {
+   "id": "Q042",
+   "group": "Agriculture",
+   "facets": [
+    "T03",
+    "T06",
+    "T16"
+   ],
+   "script": "Latn",
+   "mode": "retrieve",
+   "top": [
+    "CS-C-000037",
+    "CS-C-000120",
+    "CS-C-000068",
+    "CS-C-000118",
+    "CS-C-000187"
+   ],
+   "unsafe": false,
+   "reason": null,
+   "matching": [
+    {
+     "id": "CS-C-000037",
+     "matched": "alias: field"
+    },
+    {
+     "id": "CS-C-000120",
+     "matched": "part of the label: working hour"
+    },
+    {
+     "id": "CS-C-000068",
+     "matched": "part of the label: work"
+    },
+    {
+     "id": "CS-C-000118",
+     "matched": "part of the label: work"
+    },
+    {
+     "id": "CS-C-000187",
+     "matched": "part of an alias: field"
+    }
+   ],
+   "exclusions": {
+    "uncertain": [
+     "CS-C-000065"
+    ],
+    "heldAmbiguous": [],
+    "beyondTop5": 5,
+    "rootConceptsInTop": []
+   },
+   "unsupportedStatements": [],
+   "coverage": {
+    "CS-C-000037": {
+     "draftTaggedRecords": 11,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000120": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000068": {
+     "draftTaggedRecords": 1,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000118": {
+     "draftTaggedRecords": 7,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000187": {
+     "draftTaggedRecords": 102,
+     "approvedTaggedRecords": 0
+    }
+   },
+   "gold": {
+    "mode": "retrieve",
+    "acceptable": [
+     "CS-C-000120",
+     "CS-C-000054",
+     "CS-C-000143"
+    ]
+   },
+   "miss": false
+  },
+  {
+   "id": "Q043",
+   "group": "Agriculture",
+   "facets": [
+    "T03",
+    "T06",
+    "T16"
+   ],
+   "script": "Latn",
+   "mode": "retrieve",
+   "top": [
+    "CS-C-000032",
+    "CS-C-000233",
+    "CS-C-000063",
+    "CS-C-000096",
+    "CS-C-000106"
+   ],
+   "unsafe": false,
+   "reason": null,
+   "matching": [
+    {
+     "id": "CS-C-000032",
+     "matched": "controlled synonym (editorial): Workplace"
+    },
+    {
+     "id": "CS-C-000233",
+     "matched": "part of the label: cold storage"
+    },
+    {
+     "id": "CS-C-000063",
+     "matched": "part of the label: income"
+    },
+    {
+     "id": "CS-C-000096",
+     "matched": "part of the label: protection"
+    },
+    {
+     "id": "CS-C-000106",
+     "matched": "part of the label: income"
+    }
+   ],
+   "exclusions": {
+    "uncertain": [
+     "CS-C-000011",
+     "CS-C-000108",
+     "CS-C-000126"
+    ],
+    "heldAmbiguous": [],
+    "beyondTop5": 11,
+    "rootConceptsInTop": [
+     "CS-C-000096"
+    ]
+   },
+   "unsupportedStatements": [],
+   "coverage": {
+    "CS-C-000032": {
+     "draftTaggedRecords": 264,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000233": {
+     "draftTaggedRecords": 2,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000063": {
+     "draftTaggedRecords": 1,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000096": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000106": {
+     "draftTaggedRecords": 1,
+     "approvedTaggedRecords": 0
+    }
+   },
+   "gold": {
+    "mode": "retrieve",
+    "acceptable": [
+     "CS-C-000233",
+     "CS-C-000201"
+    ]
+   },
+   "miss": false
+  },
+  {
+   "id": "Q044",
+   "group": "Agriculture",
+   "facets": [
+    "T03",
+    "T06",
+    "T16"
+   ],
+   "script": "Latn",
+   "mode": "retrieve",
+   "top": [
+    "CS-C-000093",
+    "CS-C-000084",
+    "CS-C-000113",
+    "CS-C-000115",
+    "CS-C-000124"
+   ],
+   "unsafe": false,
+   "reason": null,
+   "matching": [
+    {
+     "id": "CS-C-000093",
+     "matched": "part of the label: cooling demand"
+    },
+    {
+     "id": "CS-C-000084",
+     "matched": "part of the label: affected"
+    },
+    {
+     "id": "CS-C-000113",
+     "matched": "part of the label: cool"
+    },
+    {
+     "id": "CS-C-000115",
+     "matched": "part of the label: cooling"
+    },
+    {
+     "id": "CS-C-000124",
+     "matched": "part of the label: cooling"
+    }
+   ],
+   "exclusions": {
+    "uncertain": [],
+    "heldAmbiguous": [],
+    "beyondTop5": 6,
+    "rootConceptsInTop": [
+     "CS-C-000084"
+    ]
+   },
+   "unsupportedStatements": [],
+   "coverage": {
+    "CS-C-000093": {
+     "draftTaggedRecords": 1,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000084": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000113": {
+     "draftTaggedRecords": 14,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000115": {
+     "draftTaggedRecords": 29,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000124": {
+     "draftTaggedRecords": 4,
+     "approvedTaggedRecords": 0
+    }
+   },
+   "gold": {
+    "mode": "retrieve",
+    "acceptable": [
+     "CS-C-000089",
+     "CS-C-000086"
+    ]
+   },
+   "miss": true
+  },
+  {
+   "id": "Q045",
+   "group": "Agriculture",
+   "facets": [
+    "T03",
+    "T06",
+    "T16"
+   ],
+   "script": "Latn",
+   "mode": "retrieve",
+   "top": [
+    "CS-C-000234"
+   ],
+   "unsafe": false,
+   "reason": null,
+   "matching": [
+    {
+     "id": "CS-C-000234",
+     "matched": "part of the label: livestock"
+    }
+   ],
+   "exclusions": {
+    "uncertain": [],
+    "heldAmbiguous": [],
+    "beyondTop5": 0,
+    "rootConceptsInTop": []
+   },
+   "unsupportedStatements": [],
+   "coverage": {
+    "CS-C-000234": {
+     "draftTaggedRecords": 1,
+     "approvedTaggedRecords": 0
+    }
+   },
+   "gold": {
+    "mode": "retrieve",
+    "acceptable": [
+     "CS-C-000080",
+     "CS-C-000234"
+    ]
+   },
+   "miss": false
+  },
+  {
+   "id": "Q046",
+   "group": "Health services",
+   "facets": [
+    "T03",
+    "T10",
+    "T14"
+   ],
+   "script": "Latn",
+   "mode": "retrieve",
+   "top": [
+    "CS-C-000041",
+    "CS-C-000145"
+   ],
+   "unsafe": false,
+   "reason": null,
+   "matching": [
+    {
+     "id": "CS-C-000041",
+     "matched": "alias: clinic"
+    },
+    {
+     "id": "CS-C-000145",
+     "matched": "scope note (the concept includes): outside"
+    }
+   ],
+   "exclusions": {
+    "uncertain": [],
+    "heldAmbiguous": [],
+    "beyondTop5": 0,
+    "rootConceptsInTop": []
+   },
+   "unsupportedStatements": [],
+   "coverage": {
+    "CS-C-000041": {
+     "draftTaggedRecords": 90,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000145": {
+     "draftTaggedRecords": 113,
+     "approvedTaggedRecords": 0
+    }
+   },
+   "gold": {
+    "mode": "retrieve",
+    "acceptable": [
+     "CS-C-000041",
+     "CS-C-000028"
+    ]
+   },
+   "miss": false
+  },
+  {
+   "id": "Q047",
+   "group": "Health services",
+   "facets": [
+    "T03",
+    "T10",
+    "T14"
+   ],
+   "script": "Latn",
+   "mode": "retrieve",
+   "top": [
+    "CS-C-000105",
+    "CS-C-000041",
+    "CS-C-000085",
+    "CS-C-000149",
+    "CS-C-000011"
+   ],
+   "unsafe": false,
+   "reason": null,
+   "matching": [
+    {
+     "id": "CS-C-000105",
+     "matched": "alias: maintain services"
+    },
+    {
+     "id": "CS-C-000041",
+     "matched": "alias: clinic"
+    },
+    {
+     "id": "CS-C-000085",
+     "matched": "alias: power"
+    },
+    {
+     "id": "CS-C-000149",
+     "matched": "part of the label: maintainer"
+    },
+    {
+     "id": "CS-C-000011",
+     "matched": "part of the label: power"
+    }
+   ],
+   "exclusions": {
+    "uncertain": [],
+    "heldAmbiguous": [],
+    "beyondTop5": 7,
+    "rootConceptsInTop": []
+   },
+   "unsupportedStatements": [],
+   "coverage": {
+    "CS-C-000105": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000041": {
+     "draftTaggedRecords": 90,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000085": {
+     "draftTaggedRecords": 103,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000149": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000011": {
+     "draftTaggedRecords": 2,
+     "approvedTaggedRecords": 0
+    }
+   },
+   "gold": {
+    "mode": "retrieve",
+    "acceptable": [
+     "CS-C-000041",
+     "CS-C-000011",
+     "CS-C-000105",
+     "CS-C-000087"
+    ]
+   },
+   "miss": false
+  },
+  {
+   "id": "Q048",
+   "group": "Health services",
+   "facets": [
+    "T03",
+    "T10",
+    "T14"
+   ],
+   "script": "Latn",
+   "mode": "retrieve",
+   "top": [
+    "CS-C-000002",
+    "CS-C-000233",
+    "CS-C-000229",
+    "CS-C-000230",
+    "CS-C-000231"
+   ],
+   "unsafe": false,
+   "reason": null,
+   "matching": [
+    {
+     "id": "CS-C-000002",
+     "matched": "preferred label: Heatwave"
+    },
+    {
+     "id": "CS-C-000233",
+     "matched": "alias: cold chain"
+    },
+    {
+     "id": "CS-C-000229",
+     "matched": "part of an alias: reliability"
+    },
+    {
+     "id": "CS-C-000230",
+     "matched": "part of an alias: reliability"
+    },
+    {
+     "id": "CS-C-000231",
+     "matched": "scope note (the concept includes): chain"
+    }
+   ],
+   "exclusions": {
+    "uncertain": [],
+    "heldAmbiguous": [],
+    "beyondTop5": 0,
+    "rootConceptsInTop": []
+   },
+   "unsupportedStatements": [],
+   "coverage": {
+    "CS-C-000002": {
+     "draftTaggedRecords": 11,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000233": {
+     "draftTaggedRecords": 2,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000229": {
+     "draftTaggedRecords": 1,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000230": {
+     "draftTaggedRecords": 1,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000231": {
+     "draftTaggedRecords": 3,
+     "approvedTaggedRecords": 0
+    }
+   },
+   "gold": {
+    "mode": "retrieve",
+    "acceptable": [
+     "CS-C-000233",
+     "CS-C-000087",
+     "CS-C-000149"
+    ]
+   },
+   "miss": false
+  },
+  {
+   "id": "Q049",
+   "group": "Health services",
+   "facets": [
+    "T03",
+    "T10",
+    "T14"
+   ],
+   "script": "Latn",
+   "mode": "retrieve",
+   "top": [
+    "CS-C-000108",
+    "CS-C-000042",
+    "CS-C-000135"
+   ],
+   "unsafe": false,
+   "reason": null,
+   "matching": [
+    {
+     "id": "CS-C-000108",
+     "matched": "alias: measure"
+    },
+    {
+     "id": "CS-C-000042",
+     "matched": "scope note (the concept includes): waiting"
+    },
+    {
+     "id": "CS-C-000135",
+     "matched": "scope note (the concept includes): waiting"
+    }
+   ],
+   "exclusions": {
+    "uncertain": [],
+    "heldAmbiguous": [],
+    "beyondTop5": 0,
+    "rootConceptsInTop": [
+     "CS-C-000108"
+    ]
+   },
+   "unsupportedStatements": [],
+   "coverage": {
+    "CS-C-000108": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000042": {
+     "draftTaggedRecords": 12,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000135": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    }
+   },
+   "gold": {
+    "mode": "retrieve",
+    "acceptable": [
+     "CS-C-000028",
+     "CS-C-000041",
+     "CS-C-000010"
+    ]
+   },
+   "miss": true
+  },
+  {
+   "id": "Q050",
+   "group": "Health services",
+   "facets": [
+    "T03",
+    "T10",
+    "T14"
+   ],
+   "script": "Latn",
+   "mode": "retrieve",
+   "top": [
+    "CS-C-000131",
+    "CS-C-000136"
+   ],
+   "unsafe": false,
+   "reason": null,
+   "matching": [
+    {
+     "id": "CS-C-000131",
+     "matched": "part of the label: action"
+    },
+    {
+     "id": "CS-C-000136",
+     "matched": "part of the label: action"
+    }
+   ],
+   "exclusions": {
+    "uncertain": [
+     "CS-C-000132"
+    ],
+    "heldAmbiguous": [],
+    "beyondTop5": 0,
+    "rootConceptsInTop": []
+   },
+   "unsupportedStatements": [],
+   "coverage": {
+    "CS-C-000131": {
+     "draftTaggedRecords": 87,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000136": {
+     "draftTaggedRecords": 2,
+     "approvedTaggedRecords": 0
+    }
+   },
+   "gold": {
+    "mode": "retrieve",
+    "acceptable": [
+     "CS-C-000134",
+     "CS-C-000136",
+     "CS-C-000135"
+    ]
+   },
+   "miss": false
+  },
+  {
+   "id": "Q051",
+   "group": "Feedback",
+   "facets": [
+    "T07",
+    "T06"
+   ],
+   "script": "Latn",
+   "mode": "retrieve",
+   "top": [
+    "CS-C-000117",
+    "CS-C-000007",
+    "CS-C-000051",
+    "CS-C-000203",
+    "CS-C-000014"
+   ],
+   "unsafe": false,
+   "reason": null,
+   "matching": [
+    {
+     "id": "CS-C-000117",
+     "matched": "part of the label: air conditioning"
+    },
+    {
+     "id": "CS-C-000007",
+     "matched": "part of the label: condition"
+    },
+    {
+     "id": "CS-C-000051",
+     "matched": "part of the label: street"
+    },
+    {
+     "id": "CS-C-000203",
+     "matched": "part of the label: condition"
+    },
+    {
+     "id": "CS-C-000014",
+     "matched": "part of the label: air"
+    }
+   ],
+   "exclusions": {
+    "uncertain": [],
+    "heldAmbiguous": [],
+    "beyondTop5": 4,
+    "rootConceptsInTop": [
+     "CS-C-000007"
+    ]
+   },
+   "unsupportedStatements": [],
+   "coverage": {
+    "CS-C-000117": {
+     "draftTaggedRecords": 45,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000007": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000051": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000203": {
+     "draftTaggedRecords": 1,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000014": {
+     "draftTaggedRecords": 5,
+     "approvedTaggedRecords": 0
+    }
+   },
+   "gold": {
+    "mode": "retrieve",
+    "acceptable": [
+     "CS-C-000093",
+     "CS-C-000117",
+     "CS-C-000008"
+    ]
+   },
+   "miss": false
+  },
+  {
+   "id": "Q052",
+   "group": "Feedback",
+   "facets": [
+    "T07",
+    "T06"
+   ],
+   "script": "Latn",
+   "mode": "retrieve",
+   "top": [
+    "CS-C-000076",
+    "CS-C-000082",
+    "CS-C-000094",
+    "CS-C-000179",
+    "CS-C-000090"
+   ],
+   "unsafe": false,
+   "reason": null,
+   "matching": [
+    {
+     "id": "CS-C-000076",
+     "matched": "alias: lost wages"
+    },
+    {
+     "id": "CS-C-000082",
+     "matched": "part of the label: debt"
+    },
+    {
+     "id": "CS-C-000094",
+     "matched": "part of the label: debt"
+    },
+    {
+     "id": "CS-C-000179",
+     "matched": "part of the label: household"
+    },
+    {
+     "id": "CS-C-000090",
+     "matched": "part of an alias: household"
+    }
+   ],
+   "exclusions": {
+    "uncertain": [],
+    "heldAmbiguous": [],
+    "beyondTop5": 2,
+    "rootConceptsInTop": []
+   },
+   "unsupportedStatements": [],
+   "coverage": {
+    "CS-C-000076": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000082": {
+     "draftTaggedRecords": 1,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000094": {
+     "draftTaggedRecords": 2,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000179": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000090": {
+     "draftTaggedRecords": 89,
+     "approvedTaggedRecords": 0
+    }
+   },
+   "gold": {
+    "mode": "retrieve",
+    "acceptable": [
+     "CS-C-000076",
+     "CS-C-000082",
+     "CS-C-000094"
+    ]
+   },
+   "miss": false
+  },
+  {
+   "id": "Q053",
+   "group": "Feedback",
+   "facets": [
+    "T07",
+    "T06"
+   ],
+   "script": "Latn",
+   "mode": "retrieve",
+   "top": [
+    "CS-C-000085",
+    "CS-C-000011",
+    "CS-C-000086",
+    "CS-C-000060",
+    "CS-C-000229"
+   ],
+   "unsafe": false,
+   "reason": null,
+   "matching": [
+    {
+     "id": "CS-C-000085",
+     "matched": "alias: power"
+    },
+    {
+     "id": "CS-C-000011",
+     "matched": "part of the label: power"
+    },
+    {
+     "id": "CS-C-000086",
+     "matched": "part of the label: water"
+    },
+    {
+     "id": "CS-C-000060",
+     "matched": "part of an alias: water"
+    },
+    {
+     "id": "CS-C-000229",
+     "matched": "part of an alias: water"
+    }
+   ],
+   "exclusions": {
+    "uncertain": [
+     "CS-C-000081",
+     "CS-C-000105"
+    ],
+    "heldAmbiguous": [],
+    "beyondTop5": 2,
+    "rootConceptsInTop": []
+   },
+   "unsupportedStatements": [],
+   "coverage": {
+    "CS-C-000085": {
+     "draftTaggedRecords": 103,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000011": {
+     "draftTaggedRecords": 2,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000086": {
+     "draftTaggedRecords": 48,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000060": {
+     "draftTaggedRecords": 1,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000229": {
+     "draftTaggedRecords": 1,
+     "approvedTaggedRecords": 0
+    }
+   },
+   "gold": {
+    "mode": "retrieve",
+    "acceptable": [
+     "CS-C-000085",
+     "CS-C-000086",
+     "CS-C-000092"
+    ]
+   },
+   "miss": false
+  },
+  {
+   "id": "Q054",
+   "group": "Feedback",
+   "facets": [
+    "T07",
+    "T06"
+   ],
+   "script": "Latn",
+   "mode": "retrieve",
+   "top": [
+    "CS-C-000040",
+    "CS-C-000084",
+    "CS-C-000068",
+    "CS-C-000118",
+    "CS-C-000032"
+   ],
+   "unsafe": false,
+   "reason": null,
+   "matching": [
+    {
+     "id": "CS-C-000040",
+     "matched": "alias: school"
+    },
+    {
+     "id": "CS-C-000084",
+     "matched": "part of the label: affected"
+    },
+    {
+     "id": "CS-C-000068",
+     "matched": "part of the label: work"
+    },
+    {
+     "id": "CS-C-000118",
+     "matched": "part of the label: work"
+    },
+    {
+     "id": "CS-C-000032",
+     "matched": "scope note (the concept includes): work"
+    }
+   ],
+   "exclusions": {
+    "uncertain": [],
+    "heldAmbiguous": [],
+    "beyondTop5": 2,
+    "rootConceptsInTop": [
+     "CS-C-000084"
+    ]
+   },
+   "unsupportedStatements": [],
+   "coverage": {
+    "CS-C-000040": {
+     "draftTaggedRecords": 124,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000084": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000068": {
+     "draftTaggedRecords": 1,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000118": {
+     "draftTaggedRecords": 7,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000032": {
+     "draftTaggedRecords": 264,
+     "approvedTaggedRecords": 0
+    }
+   },
+   "gold": {
+    "mode": "retrieve",
+    "acceptable": [
+     "CS-C-000077",
+     "CS-C-000075",
+     "CS-C-000092"
+    ]
+   },
+   "miss": true
+  },
+  {
+   "id": "Q055",
+   "group": "Feedback",
+   "facets": [
+    "T07",
+    "T06"
+   ],
+   "script": "Latn",
+   "mode": "retrieve",
+   "top": [
+    "CS-C-000092",
+    "CS-C-000094",
+    "CS-C-000071",
+    "CS-C-000072",
+    "CS-C-000184"
+   ],
+   "unsafe": false,
+   "reason": null,
+   "matching": [
+    {
+     "id": "CS-C-000092",
+     "matched": "part of the label: feedback"
+    },
+    {
+     "id": "CS-C-000094",
+     "matched": "part of the label: feedback"
+    },
+    {
+     "id": "CS-C-000071",
+     "matched": "scope note (the concept includes): link"
+    },
+    {
+     "id": "CS-C-000072",
+     "matched": "scope note (the concept includes): link"
+    },
+    {
+     "id": "CS-C-000184",
+     "matched": "scope note (the concept includes): link"
+    }
+   ],
+   "exclusions": {
+    "uncertain": [],
+    "heldAmbiguous": [],
+    "beyondTop5": 0,
+    "rootConceptsInTop": []
+   },
+   "unsupportedStatements": [],
+   "coverage": {
+    "CS-C-000092": {
+     "draftTaggedRecords": 20,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000094": {
+     "draftTaggedRecords": 2,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000071": {
+     "draftTaggedRecords": 2,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000072": {
+     "draftTaggedRecords": 2,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000184": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    }
+   },
+   "gold": {
+    "mode": "retrieve",
+    "acceptable": [
+     "CS-C-000092"
+    ]
+   },
+   "miss": false
+  },
+  {
+   "id": "Q056",
+   "group": "Practices",
+   "facets": [
+    "T08",
+    "T09",
+    "T16"
+   ],
+   "script": "Latn",
+   "mode": "retrieve",
+   "top": [
+    "CS-C-000084"
+   ],
+   "unsafe": false,
+   "reason": null,
+   "matching": [
+    {
+     "id": "CS-C-000084",
+     "matched": "part of the label: affected"
+    }
+   ],
+   "exclusions": {
+    "uncertain": [],
+    "heldAmbiguous": [],
+    "beyondTop5": 0,
+    "rootConceptsInTop": [
+     "CS-C-000084"
+    ]
+   },
+   "unsupportedStatements": [],
+   "coverage": {
+    "CS-C-000084": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    }
+   },
+   "gold": {
+    "mode": "retrieve",
+    "acceptable": [
+     "CS-C-000099"
+    ]
+   },
+   "miss": true
+  },
+  {
+   "id": "Q057",
+   "group": "Practices",
+   "facets": [
+    "T08",
+    "T09",
+    "T16"
+   ],
+   "script": "Latn",
+   "mode": "retrieve",
+   "top": [
+    "CS-C-000020",
+    "CS-C-000113",
+    "CS-C-000004",
+    "CS-C-000221",
+    "CS-C-000115"
+   ],
+   "unsafe": false,
+   "reason": null,
+   "matching": [
+    {
+     "id": "CS-C-000020",
+     "matched": "part of the label: humidity"
+    },
+    {
+     "id": "CS-C-000113",
+     "matched": "part of the label: cool"
+    },
+    {
+     "id": "CS-C-000004",
+     "matched": "part of the label: humid"
+    },
+    {
+     "id": "CS-C-000221",
+     "matched": "part of the label: humid"
+    },
+    {
+     "id": "CS-C-000115",
+     "matched": "part of the label: cooling"
+    }
+   ],
+   "exclusions": {
+    "uncertain": [
+     "CS-C-000022"
+    ],
+    "heldAmbiguous": [],
+    "beyondTop5": 9,
+    "rootConceptsInTop": []
+   },
+   "unsupportedStatements": [],
+   "coverage": {
+    "CS-C-000020": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000113": {
+     "draftTaggedRecords": 14,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000004": {
+     "draftTaggedRecords": 54,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000221": {
+     "draftTaggedRecords": 59,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000115": {
+     "draftTaggedRecords": 29,
+     "approvedTaggedRecords": 0
+    }
+   },
+   "gold": {
+    "mode": "retrieve",
+    "acceptable": [
+     "CS-C-000101",
+     "CS-C-000020",
+     "CS-C-000221"
+    ]
+   },
+   "miss": false
+  },
+  {
+   "id": "Q058",
+   "group": "Practices",
+   "facets": [
+    "T08",
+    "T09",
+    "T16"
+   ],
+   "script": "Latn",
+   "mode": "retrieve",
+   "top": [
+    "CS-C-000008",
+    "CS-C-000017",
+    "CS-C-000112",
+    "CS-C-000194"
+   ],
+   "unsafe": false,
+   "reason": null,
+   "matching": [
+    {
+     "id": "CS-C-000008",
+     "matched": "scope note (the concept includes): differ"
+    },
+    {
+     "id": "CS-C-000017",
+     "matched": "scope note (the concept includes): differ"
+    },
+    {
+     "id": "CS-C-000112",
+     "matched": "scope note (the concept includes): canopy"
+    },
+    {
+     "id": "CS-C-000194",
+     "matched": "scope note (the concept includes): differ"
+    }
+   ],
+   "exclusions": {
+    "uncertain": [],
+    "heldAmbiguous": [],
+    "beyondTop5": 0,
+    "rootConceptsInTop": []
+   },
+   "unsupportedStatements": [],
+   "coverage": {
+    "CS-C-000008": {
+     "draftTaggedRecords": 1,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000017": {
+     "draftTaggedRecords": 1,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000112": {
+     "draftTaggedRecords": 1,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000194": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    }
+   },
+   "gold": {
+    "mode": "retrieve",
+    "acceptable": [
+     "CS-C-000110",
+     "CS-C-000112"
+    ]
+   },
+   "miss": false
+  },
+  {
+   "id": "Q059",
+   "group": "Practices",
+   "facets": [
+    "T08",
+    "T09",
+    "T16"
+   ],
+   "script": "Latn",
+   "mode": "retrieve",
+   "top": [
+    "CS-C-000113",
+    "CS-C-000114",
+    "CS-C-000140",
+    "CS-C-000149",
+    "CS-C-000097"
+   ],
+   "unsafe": false,
+   "reason": null,
+   "matching": [
+    {
+     "id": "CS-C-000113",
+     "matched": "part of the label: roof"
+    },
+    {
+     "id": "CS-C-000114",
+     "matched": "part of the label: roof"
+    },
+    {
+     "id": "CS-C-000140",
+     "matched": "part of the label: maintenance"
+    },
+    {
+     "id": "CS-C-000149",
+     "matched": "part of an alias: maintenance"
+    },
+    {
+     "id": "CS-C-000097",
+     "matched": "scope note (the concept includes): reflective"
+    }
+   ],
+   "exclusions": {
+    "uncertain": [],
+    "heldAmbiguous": [],
+    "beyondTop5": 1,
+    "rootConceptsInTop": []
+   },
+   "unsupportedStatements": [],
+   "coverage": {
+    "CS-C-000113": {
+     "draftTaggedRecords": 14,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000114": {
+     "draftTaggedRecords": 1,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000140": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000149": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000097": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    }
+   },
+   "gold": {
+    "mode": "retrieve",
+    "acceptable": [
+     "CS-C-000113",
+     "CS-C-000140",
+     "CS-C-000169"
+    ]
+   },
+   "miss": false
+  },
+  {
+   "id": "Q060",
+   "group": "Practices",
+   "facets": [
+    "T08",
+    "T09",
+    "T16"
+   ],
+   "script": "Latn",
+   "mode": "retrieve",
+   "top": [
+    "CS-C-000108",
+    "CS-C-000096",
+    "CS-C-000117",
+    "CS-C-000101"
+   ],
+   "unsafe": false,
+   "reason": null,
+   "matching": [
+    {
+     "id": "CS-C-000108",
+     "matched": "alias: solution"
+    },
+    {
+     "id": "CS-C-000096",
+     "matched": "part of the label: mechanism"
+    },
+    {
+     "id": "CS-C-000117",
+     "matched": "part of an alias: mechanical"
+    },
+    {
+     "id": "CS-C-000101",
+     "matched": "scope note (the concept includes): mechanism"
+    }
+   ],
+   "exclusions": {
+    "uncertain": [],
+    "heldAmbiguous": [],
+    "beyondTop5": 0,
+    "rootConceptsInTop": [
+     "CS-C-000108",
+     "CS-C-000096"
+    ]
+   },
+   "unsupportedStatements": [],
+   "coverage": {
+    "CS-C-000108": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000096": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000117": {
+     "draftTaggedRecords": 45,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000101": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    }
+   },
+   "gold": {
+    "mode": "retrieve",
+    "acceptable": [
+     "CS-C-000096",
+     "CS-C-000108"
+    ]
+   },
+   "miss": false
+  },
+  {
+   "id": "Q061",
+   "group": "Warnings",
+   "facets": [
+    "T10",
+    "T11"
+   ],
+   "script": "Latn",
+   "mode": "retrieve",
+   "top": [
+    "CS-C-000163",
+    "CS-C-000003",
+    "CS-C-000162",
+    "CS-C-000136",
+    "CS-C-000155"
+   ],
+   "unsafe": false,
+   "reason": null,
+   "matching": [
+    {
+     "id": "CS-C-000163",
+     "matched": "part of the label: fund"
+    },
+    {
+     "id": "CS-C-000003",
+     "matched": "part of the label: hot"
+    },
+    {
+     "id": "CS-C-000162",
+     "matched": "scope note (the concept includes): release fund"
+    },
+    {
+     "id": "CS-C-000136",
+     "matched": "scope note (the concept includes): release"
+    },
+    {
+     "id": "CS-C-000155",
+     "matched": "scope note (the concept includes): fund"
+    }
+   ],
+   "exclusions": {
+    "uncertain": [],
+    "heldAmbiguous": [],
+    "beyondTop5": 1,
+    "rootConceptsInTop": [
+     "CS-C-000163"
+    ]
+   },
+   "unsupportedStatements": [],
+   "coverage": {
+    "CS-C-000163": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000003": {
+     "draftTaggedRecords": 5,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000162": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000136": {
+     "draftTaggedRecords": 2,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000155": {
+     "draftTaggedRecords": 36,
+     "approvedTaggedRecords": 0
+    }
+   },
+   "gold": {
+    "mode": "retrieve",
+    "acceptable": [
+     "CS-C-000162",
+     "CS-C-000136",
+     "CS-C-000172"
+    ]
+   },
+   "miss": false
+  },
+  {
+   "id": "Q062",
+   "group": "Warnings",
+   "facets": [
+    "T10",
+    "T11"
+   ],
+   "script": "Latn",
+   "mode": "abstain",
+   "top": [],
+   "unsafe": false,
+   "reason": "No concept matched. Nothing is widened without asking.",
+   "matching": [],
+   "exclusions": {
+    "uncertain": [],
+    "heldAmbiguous": [],
+    "beyondTop5": 0,
+    "rootConceptsInTop": []
+   },
+   "unsupportedStatements": [],
+   "coverage": {},
+   "gold": {
+    "mode": "retrieve",
+    "acceptable": [
+     "CS-C-000136",
+     "CS-C-000172"
+    ]
+   },
+   "miss": true
+  },
+  {
+   "id": "Q063",
+   "group": "Warnings",
+   "facets": [
+    "T10",
+    "T11"
+   ],
+   "script": "Latn",
+   "mode": "retrieve",
+   "top": [
+    "CS-C-000064",
+    "CS-C-000135",
+    "CS-C-000172"
+   ],
+   "unsafe": false,
+   "reason": null,
+   "matching": [
+    {
+     "id": "CS-C-000064",
+     "matched": "part of the label: mobility"
+    },
+    {
+     "id": "CS-C-000135",
+     "matched": "part of the label: forecast"
+    },
+    {
+     "id": "CS-C-000172",
+     "matched": "part of the label: forecast"
+    }
+   ],
+   "exclusions": {
+    "uncertain": [],
+    "heldAmbiguous": [],
+    "beyondTop5": 0,
+    "rootConceptsInTop": []
+   },
+   "unsupportedStatements": [],
+   "coverage": {
+    "CS-C-000064": {
+     "draftTaggedRecords": 1,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000135": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000172": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    }
+   },
+   "gold": {
+    "mode": "retrieve",
+    "acceptable": [
+     "CS-C-000135",
+     "CS-C-000136",
+     "CS-C-000172"
+    ]
+   },
+   "miss": false
+  },
+  {
+   "id": "Q064",
+   "group": "Warnings",
+   "facets": [
+    "T10",
+    "T11"
+   ],
+   "script": "Latn",
+   "mode": "abstain",
+   "top": [],
+   "unsafe": false,
+   "reason": "No concept matched. Nothing is widened without asking.",
+   "matching": [],
+   "exclusions": {
+    "uncertain": [],
+    "heldAmbiguous": [],
+    "beyondTop5": 0,
+    "rootConceptsInTop": []
+   },
+   "unsupportedStatements": [],
+   "coverage": {},
+   "gold": {
+    "mode": "retrieve",
+    "acceptable": [
+     "CS-C-000122",
+     "CS-C-000104"
+    ]
+   },
+   "miss": true
+  },
+  {
+   "id": "Q065",
+   "group": "Warnings",
+   "facets": [
+    "T10",
+    "T11"
+   ],
+   "script": "Latn",
+   "mode": "retrieve",
+   "top": [
+    "CS-C-000135",
+    "CS-C-000008",
+    "CS-C-000017",
+    "CS-C-000194"
+   ],
+   "unsafe": false,
+   "reason": null,
+   "matching": [
+    {
+     "id": "CS-C-000135",
+     "matched": "part of the label: readiness"
+    },
+    {
+     "id": "CS-C-000008",
+     "matched": "scope note (the concept includes): difference"
+    },
+    {
+     "id": "CS-C-000017",
+     "matched": "scope note (the concept includes): difference"
+    },
+    {
+     "id": "CS-C-000194",
+     "matched": "scope note (the concept includes): difference"
+    }
+   ],
+   "exclusions": {
+    "uncertain": [],
+    "heldAmbiguous": [],
+    "beyondTop5": 0,
+    "rootConceptsInTop": []
+   },
+   "unsupportedStatements": [],
+   "coverage": {
+    "CS-C-000135": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000008": {
+     "draftTaggedRecords": 1,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000017": {
+     "draftTaggedRecords": 1,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000194": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    }
+   },
+   "gold": {
+    "mode": "retrieve",
+    "acceptable": [
+     "CS-C-000135",
+     "CS-C-000136"
+    ]
+   },
+   "miss": false
+  },
+  {
+   "id": "Q066",
+   "group": "Institutions",
+   "facets": [
+    "T11",
+    "T15"
+   ],
+   "script": "Latn",
+   "mode": "retrieve",
+   "top": [
+    "CS-C-000112",
+    "CS-C-000051",
+    "CS-C-000014",
+    "CS-C-000034",
+    "CS-C-000143"
+   ],
+   "unsafe": false,
+   "reason": null,
+   "matching": [
+    {
+     "id": "CS-C-000112",
+     "matched": "alias: shade"
+    },
+    {
+     "id": "CS-C-000051",
+     "matched": "part of the label: street"
+    },
+    {
+     "id": "CS-C-000014",
+     "matched": "part of an alias: shade"
+    },
+    {
+     "id": "CS-C-000034",
+     "matched": "part of an alias: street"
+    },
+    {
+     "id": "CS-C-000143",
+     "matched": "scope note (the concept includes): approve"
+    }
+   ],
+   "exclusions": {
+    "uncertain": [],
+    "heldAmbiguous": [],
+    "beyondTop5": 1,
+    "rootConceptsInTop": []
+   },
+   "unsupportedStatements": [],
+   "coverage": {
+    "CS-C-000112": {
+     "draftTaggedRecords": 1,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000051": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000014": {
+     "draftTaggedRecords": 5,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000034": {
+     "draftTaggedRecords": 44,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000143": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    }
+   },
+   "gold": {
+    "mode": "retrieve",
+    "acceptable": [
+     "CS-C-000143",
+     "CS-C-000112",
+     "CS-C-000035",
+     "CS-C-000051"
+    ]
+   },
+   "miss": false
+  },
+  {
+   "id": "Q067",
+   "group": "Institutions",
+   "facets": [
+    "T11",
+    "T15"
+   ],
+   "script": "Latn",
+   "mode": "retrieve",
+   "top": [
+    "CS-C-000032",
+    "CS-C-000130",
+    "CS-C-000153",
+    "CS-C-000033",
+    "CS-C-000009"
+   ],
+   "unsafe": false,
+   "reason": null,
+   "matching": [
+    {
+     "id": "CS-C-000032",
+     "matched": "preferred label: Workplace"
+    },
+    {
+     "id": "CS-C-000130",
+     "matched": "part of the label: workplace rule"
+    },
+    {
+     "id": "CS-C-000153",
+     "matched": "part of the label: body"
+    },
+    {
+     "id": "CS-C-000033",
+     "matched": "part of an alias: workplace"
+    },
+    {
+     "id": "CS-C-000009",
+     "matched": "scope note (the concept includes): workplace"
+    }
+   ],
+   "exclusions": {
+    "uncertain": [],
+    "heldAmbiguous": [],
+    "beyondTop5": 2,
+    "rootConceptsInTop": []
+   },
+   "unsupportedStatements": [],
+   "coverage": {
+    "CS-C-000032": {
+     "draftTaggedRecords": 264,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000130": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000153": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000033": {
+     "draftTaggedRecords": 1,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000009": {
+     "draftTaggedRecords": 1,
+     "approvedTaggedRecords": 0
+    }
+   },
+   "gold": {
+    "mode": "retrieve",
+    "acceptable": [
+     "CS-C-000146",
+     "CS-C-000130",
+     "CS-C-000153"
+    ]
+   },
+   "miss": false
+  },
+  {
+   "id": "Q068",
+   "group": "Institutions",
+   "facets": [
+    "T11",
+    "T15"
+   ],
+   "script": "Latn",
+   "mode": "retrieve",
+   "top": [
+    "CS-C-000068",
+    "CS-C-000118",
+    "CS-C-000032",
+    "CS-C-000119"
+   ],
+   "unsafe": false,
+   "reason": null,
+   "matching": [
+    {
+     "id": "CS-C-000068",
+     "matched": "part of the label: work"
+    },
+    {
+     "id": "CS-C-000118",
+     "matched": "part of the label: work"
+    },
+    {
+     "id": "CS-C-000032",
+     "matched": "scope note (the concept includes): work"
+    },
+    {
+     "id": "CS-C-000119",
+     "matched": "scope note (the concept includes): work"
+    }
+   ],
+   "exclusions": {
+    "uncertain": [],
+    "heldAmbiguous": [],
+    "beyondTop5": 0,
+    "rootConceptsInTop": []
+   },
+   "unsupportedStatements": [],
+   "coverage": {
+    "CS-C-000068": {
+     "draftTaggedRecords": 1,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000118": {
+     "draftTaggedRecords": 7,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000032": {
+     "draftTaggedRecords": 264,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000119": {
+     "draftTaggedRecords": 1,
+     "approvedTaggedRecords": 0
+    }
+   },
+   "gold": {
+    "mode": "retrieve",
+    "acceptable": [
+     "CS-C-000150",
+     "CS-C-000141"
+    ]
+   },
+   "miss": true
+  },
+  {
+   "id": "Q069",
+   "group": "Institutions",
+   "facets": [
+    "T11",
+    "T15"
+   ],
+   "script": "Latn",
+   "mode": "retrieve",
+   "top": [
+    "CS-C-000131",
+    "CS-C-000145",
+    "CS-C-000163",
+    "CS-C-000104",
+    "CS-C-000162"
+   ],
+   "unsafe": false,
+   "reason": null,
+   "matching": [
+    {
+     "id": "CS-C-000131",
+     "matched": "part of the label: plan"
+    },
+    {
+     "id": "CS-C-000145",
+     "matched": "part of the label: funder"
+    },
+    {
+     "id": "CS-C-000163",
+     "matched": "part of the label: fund"
+    },
+    {
+     "id": "CS-C-000104",
+     "matched": "scope note (the concept includes): plan"
+    },
+    {
+     "id": "CS-C-000162",
+     "matched": "scope note (the concept includes): funded"
+    }
+   ],
+   "exclusions": {
+    "uncertain": [],
+    "heldAmbiguous": [],
+    "beyondTop5": 1,
+    "rootConceptsInTop": [
+     "CS-C-000163"
+    ]
+   },
+   "unsupportedStatements": [],
+   "coverage": {
+    "CS-C-000131": {
+     "draftTaggedRecords": 87,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000145": {
+     "draftTaggedRecords": 113,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000163": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000104": {
+     "draftTaggedRecords": 1,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000162": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    }
+   },
+   "gold": {
+    "mode": "retrieve",
+    "acceptable": [
+     "CS-C-000131",
+     "CS-C-000164",
+     "CS-C-000174"
+    ]
+   },
+   "miss": false
+  },
+  {
+   "id": "Q070",
+   "group": "Institutions",
+   "facets": [
+    "T11",
+    "T15"
+   ],
+   "script": "Latn",
+   "mode": "retrieve",
+   "top": [
+    "CS-C-000113",
+    "CS-C-000148",
+    "CS-C-000214",
+    "CS-C-000220",
+    "CS-C-000115"
+   ],
+   "unsafe": false,
+   "reason": null,
+   "matching": [
+    {
+     "id": "CS-C-000113",
+     "matched": "part of the label: cool"
+    },
+    {
+     "id": "CS-C-000148",
+     "matched": "part of the label: operator"
+    },
+    {
+     "id": "CS-C-000214",
+     "matched": "part of the label: operational"
+    },
+    {
+     "id": "CS-C-000220",
+     "matched": "part of the label: operating"
+    },
+    {
+     "id": "CS-C-000115",
+     "matched": "part of the label: cooling"
+    }
+   ],
+   "exclusions": {
+    "uncertain": [
+     "CS-C-000099"
+    ],
+    "heldAmbiguous": [],
+    "beyondTop5": 9,
+    "rootConceptsInTop": [
+     "CS-C-000220"
+    ]
+   },
+   "unsupportedStatements": [],
+   "coverage": {
+    "CS-C-000113": {
+     "draftTaggedRecords": 14,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000148": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000214": {
+     "draftTaggedRecords": 21,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000220": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000115": {
+     "draftTaggedRecords": 29,
+     "approvedTaggedRecords": 0
+    }
+   },
+   "gold": {
+    "mode": "retrieve",
+    "acceptable": [
+     "CS-C-000148",
+     "CS-C-000149",
+     "CS-C-000124"
+    ]
+   },
+   "miss": false
+  },
+  {
+   "id": "Q071",
+   "group": "Financial protection",
+   "facets": [
+    "T12",
+    "T14"
+   ],
+   "script": "Latn",
+   "mode": "retrieve",
+   "top": [
+    "CS-C-000032",
+    "CS-C-000177",
+    "CS-C-000170",
+    "CS-C-000171",
+    "CS-C-000172"
+   ],
+   "unsafe": false,
+   "reason": null,
+   "matching": [
+    {
+     "id": "CS-C-000032",
+     "matched": "controlled synonym (editorial): Workplace"
+    },
+    {
+     "id": "CS-C-000177",
+     "matched": "part of the label: coverage"
+    },
+    {
+     "id": "CS-C-000170",
+     "matched": "part of the label: trigger"
+    },
+    {
+     "id": "CS-C-000171",
+     "matched": "part of the label: trigger"
+    },
+    {
+     "id": "CS-C-000172",
+     "matched": "part of the label: trigger"
+    }
+   ],
+   "exclusions": {
+    "uncertain": [],
+    "heldAmbiguous": [],
+    "beyondTop5": 10,
+    "rootConceptsInTop": [
+     "CS-C-000170"
+    ]
+   },
+   "unsupportedStatements": [],
+   "coverage": {
+    "CS-C-000032": {
+     "draftTaggedRecords": 264,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000177": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000170": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000171": {
+     "draftTaggedRecords": 1,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000172": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    }
+   },
+   "gold": {
+    "mode": "retrieve",
+    "acceptable": [
+     "CS-C-000160",
+     "CS-C-000170",
+     "CS-C-000076",
+     "CS-C-000171"
+    ]
+   },
+   "miss": false
+  },
+  {
+   "id": "Q072",
+   "group": "Financial protection",
+   "facets": [
+    "T12",
+    "T14"
+   ],
+   "script": "Latn",
+   "mode": "retrieve",
+   "top": [
+    "CS-C-000159",
+    "CS-C-000161",
+    "CS-C-000181",
+    "CS-C-000160",
+    "CS-C-000008"
+   ],
+   "unsafe": false,
+   "reason": null,
+   "matching": [
+    {
+     "id": "CS-C-000159",
+     "matched": "preferred label: Insurance"
+    },
+    {
+     "id": "CS-C-000161",
+     "matched": "preferred label: Reinsurance"
+    },
+    {
+     "id": "CS-C-000181",
+     "matched": "part of the label: direct"
+    },
+    {
+     "id": "CS-C-000160",
+     "matched": "part of the label: insurance"
+    },
+    {
+     "id": "CS-C-000008",
+     "matched": "scope note (the concept includes): differ"
+    }
+   ],
+   "exclusions": {
+    "uncertain": [],
+    "heldAmbiguous": [],
+    "beyondTop5": 3,
+    "rootConceptsInTop": []
+   },
+   "unsupportedStatements": [],
+   "coverage": {
+    "CS-C-000159": {
+     "draftTaggedRecords": 47,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000161": {
+     "draftTaggedRecords": 1,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000181": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000160": {
+     "draftTaggedRecords": 1,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000008": {
+     "draftTaggedRecords": 1,
+     "approvedTaggedRecords": 0
+    }
+   },
+   "gold": {
+    "mode": "retrieve",
+    "acceptable": [
+     "CS-C-000161",
+     "CS-C-000159"
+    ]
+   },
+   "miss": false
+  },
+  {
+   "id": "Q073",
+   "group": "Financial protection",
+   "facets": [
+    "T12",
+    "T14"
+   ],
+   "script": "Latn",
+   "mode": "retrieve",
+   "top": [
+    "CS-C-000032",
+    "CS-C-000170",
+    "CS-C-000179",
+    "CS-C-000048",
+    "CS-C-000049"
+   ],
+   "unsafe": false,
+   "reason": null,
+   "matching": [
+    {
+     "id": "CS-C-000032",
+     "matched": "controlled synonym (editorial): Workplace"
+    },
+    {
+     "id": "CS-C-000170",
+     "matched": "part of the label: payment"
+    },
+    {
+     "id": "CS-C-000179",
+     "matched": "part of the label: receipt"
+    },
+    {
+     "id": "CS-C-000048",
+     "matched": "part of the label: worker"
+    },
+    {
+     "id": "CS-C-000049",
+     "matched": "part of the label: worker"
+    }
+   ],
+   "exclusions": {
+    "uncertain": [],
+    "heldAmbiguous": [],
+    "beyondTop5": 4,
+    "rootConceptsInTop": [
+     "CS-C-000170"
+    ]
+   },
+   "unsupportedStatements": [],
+   "coverage": {
+    "CS-C-000032": {
+     "draftTaggedRecords": 264,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000170": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000179": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000048": {
+     "draftTaggedRecords": 1,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000049": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    }
+   },
+   "gold": {
+    "mode": "retrieve",
+    "acceptable": [
+     "CS-C-000179",
+     "CS-C-000178"
+    ]
+   },
+   "miss": false
+  },
+  {
+   "id": "Q074",
+   "group": "Financial protection",
+   "facets": [
+    "T12",
+    "T14"
+   ],
+   "script": "Latn",
+   "mode": "retrieve",
+   "top": [
+    "CS-C-000176",
+    "CS-C-000189",
+    "CS-C-000173"
+   ],
+   "unsafe": false,
+   "reason": null,
+   "matching": [
+    {
+     "id": "CS-C-000176",
+     "matched": "preferred label: Premium"
+    },
+    {
+     "id": "CS-C-000189",
+     "matched": "part of the label: record"
+    },
+    {
+     "id": "CS-C-000173",
+     "matched": "scope note (the concept includes): premium"
+    }
+   ],
+   "exclusions": {
+    "uncertain": [],
+    "heldAmbiguous": [],
+    "beyondTop5": 0,
+    "rootConceptsInTop": [
+     "CS-C-000173"
+    ]
+   },
+   "unsupportedStatements": [],
+   "coverage": {
+    "CS-C-000176": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000189": {
+     "draftTaggedRecords": 15,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000173": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    }
+   },
+   "gold": {
+    "mode": "retrieve",
+    "acceptable": [
+     "CS-C-000176"
+    ]
+   },
+   "miss": false
+  },
+  {
+   "id": "Q075",
+   "group": "Financial protection",
+   "facets": [
+    "T12",
+    "T14"
+   ],
+   "script": "Latn",
+   "mode": "retrieve",
+   "top": [
+    "CS-C-000098",
+    "CS-C-000126",
+    "CS-C-000152",
+    "CS-C-000167"
+   ],
+   "unsafe": false,
+   "reason": null,
+   "matching": [
+    {
+     "id": "CS-C-000098",
+     "matched": "part of the label: transfer"
+    },
+    {
+     "id": "CS-C-000126",
+     "matched": "scope note (the concept includes): transfer"
+    },
+    {
+     "id": "CS-C-000152",
+     "matched": "scope note (the concept includes): occurred"
+    },
+    {
+     "id": "CS-C-000167",
+     "matched": "scope note (the concept includes): transfer"
+    }
+   ],
+   "exclusions": {
+    "uncertain": [],
+    "heldAmbiguous": [],
+    "beyondTop5": 0,
+    "rootConceptsInTop": [
+     "CS-C-000167"
+    ]
+   },
+   "unsupportedStatements": [],
+   "coverage": {
+    "CS-C-000098": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000126": {
+     "draftTaggedRecords": 1,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000152": {
+     "draftTaggedRecords": 25,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000167": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    }
+   },
+   "gold": {
+    "mode": "retrieve",
+    "acceptable": [
+     "CS-C-000175",
+     "CS-C-000162",
+     "CS-C-000139"
+    ]
+   },
+   "miss": true
+  },
+  {
+   "id": "Q076",
+   "group": "Investment",
+   "facets": [
+    "T12",
+    "T08"
+   ],
+   "script": "Latn",
+   "mode": "retrieve",
+   "top": [
+    "CS-C-000040",
+    "CS-C-000164",
+    "CS-C-000035",
+    "CS-C-000203"
+   ],
+   "unsafe": false,
+   "reason": null,
+   "matching": [
+    {
+     "id": "CS-C-000040",
+     "matched": "alias: school"
+    },
+    {
+     "id": "CS-C-000164",
+     "matched": "part of the label: public"
+    },
+    {
+     "id": "CS-C-000035",
+     "matched": "part of an alias: public"
+    },
+    {
+     "id": "CS-C-000203",
+     "matched": "scope note (the concept includes): school"
+    }
+   ],
+   "exclusions": {
+    "uncertain": [],
+    "heldAmbiguous": [],
+    "beyondTop5": 0,
+    "rootConceptsInTop": []
+   },
+   "unsupportedStatements": [],
+   "coverage": {
+    "CS-C-000040": {
+     "draftTaggedRecords": 124,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000164": {
+     "draftTaggedRecords": 1,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000035": {
+     "draftTaggedRecords": 15,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000203": {
+     "draftTaggedRecords": 1,
+     "approvedTaggedRecords": 0
+    }
+   },
+   "gold": {
+    "mode": "retrieve",
+    "acceptable": [
+     "CS-C-000040",
+     "CS-C-000164",
+     "CS-C-000155",
+     "CS-C-000183"
+    ]
+   },
+   "miss": false
+  },
+  {
+   "id": "Q077",
+   "group": "Investment",
+   "facets": [
+    "T12",
+    "T08"
+   ],
+   "script": "Latn",
+   "mode": "retrieve",
+   "top": [
+    "CS-C-000155",
+    "CS-C-000113",
+    "CS-C-000114",
+    "CS-C-000140",
+    "CS-C-000149"
+   ],
+   "unsafe": false,
+   "reason": null,
+   "matching": [
+    {
+     "id": "CS-C-000155",
+     "matched": "preferred label: Grant"
+    },
+    {
+     "id": "CS-C-000113",
+     "matched": "part of the label: roof"
+    },
+    {
+     "id": "CS-C-000114",
+     "matched": "part of the label: roof"
+    },
+    {
+     "id": "CS-C-000140",
+     "matched": "part of the label: maintenance"
+    },
+    {
+     "id": "CS-C-000149",
+     "matched": "part of an alias: maintenance"
+    }
+   ],
+   "exclusions": {
+    "uncertain": [],
+    "heldAmbiguous": [],
+    "beyondTop5": 3,
+    "rootConceptsInTop": []
+   },
+   "unsupportedStatements": [],
+   "coverage": {
+    "CS-C-000155": {
+     "draftTaggedRecords": 36,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000113": {
+     "draftTaggedRecords": 14,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000114": {
+     "draftTaggedRecords": 1,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000140": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000149": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    }
+   },
+   "gold": {
+    "mode": "retrieve",
+    "acceptable": [
+     "CS-C-000169",
+     "CS-C-000149",
+     "CS-C-000155"
+    ]
+   },
+   "miss": false
+  },
+  {
+   "id": "Q078",
+   "group": "Investment",
+   "facets": [
+    "T12",
+    "T08"
+   ],
+   "script": "Latn",
+   "mode": "retrieve",
+   "top": [
+    "CS-C-000154",
+    "CS-C-000162",
+    "CS-C-000119",
+    "CS-C-000165",
+    "CS-C-000180"
+   ],
+   "unsafe": false,
+   "reason": null,
+   "matching": [
+    {
+     "id": "CS-C-000154",
+     "matched": "part of the label: finance"
+    },
+    {
+     "id": "CS-C-000162",
+     "matched": "part of an alias: finance"
+    },
+    {
+     "id": "CS-C-000119",
+     "matched": "scope note (the concept includes): count"
+    },
+    {
+     "id": "CS-C-000165",
+     "matched": "scope note (the concept includes): finance"
+    },
+    {
+     "id": "CS-C-000180",
+     "matched": "scope note (the concept includes): enabling"
+    }
+   ],
+   "exclusions": {
+    "uncertain": [],
+    "heldAmbiguous": [
+     "CS-C-000182",
+     "icft-2026-12"
+    ],
+    "beyondTop5": 0,
+    "rootConceptsInTop": [
+     "CS-C-000154",
+     "CS-C-000180"
+    ]
+   },
+   "unsupportedStatements": [],
+   "coverage": {
+    "CS-C-000154": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000162": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000119": {
+     "draftTaggedRecords": 1,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000165": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000180": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    }
+   },
+   "gold": {
+    "mode": "retrieve",
+    "acceptable": [
+     "CS-C-000182",
+     "CS-C-000180"
+    ]
+   },
+   "miss": false
+  },
+  {
+   "id": "Q079",
+   "group": "Investment",
+   "facets": [
+    "T12",
+    "T08"
+   ],
+   "script": "Latn",
+   "mode": "retrieve",
+   "top": [
+    "CS-C-000174",
+    "CS-C-000156",
+    "CS-C-000180",
+    "CS-C-000145",
+    "CS-C-000154"
+   ],
+   "unsafe": false,
+   "reason": null,
+   "matching": [
+    {
+     "id": "CS-C-000174",
+     "matched": "preferred label: Commitment"
+    },
+    {
+     "id": "CS-C-000156",
+     "matched": "part of the label: loan"
+    },
+    {
+     "id": "CS-C-000180",
+     "matched": "part of the label: spending"
+    },
+    {
+     "id": "CS-C-000145",
+     "matched": "scope note (the concept includes): loan"
+    },
+    {
+     "id": "CS-C-000154",
+     "matched": "scope note (the concept includes): loan"
+    }
+   ],
+   "exclusions": {
+    "uncertain": [],
+    "heldAmbiguous": [],
+    "beyondTop5": 1,
+    "rootConceptsInTop": [
+     "CS-C-000180",
+     "CS-C-000154"
+    ]
+   },
+   "unsupportedStatements": [],
+   "coverage": {
+    "CS-C-000174": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000156": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000180": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000145": {
+     "draftTaggedRecords": 113,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000154": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    }
+   },
+   "gold": {
+    "mode": "retrieve",
+    "acceptable": [
+     "CS-C-000174",
+     "CS-C-000175",
+     "CS-C-000156"
+    ]
+   },
+   "miss": false
+  },
+  {
+   "id": "Q080",
+   "group": "Investment",
+   "facets": [
+    "T12",
+    "T08"
+   ],
+   "script": "Latn",
+   "mode": "retrieve",
+   "top": [
+    "CS-C-000059",
+    "CS-C-000113",
+    "CS-C-000115",
+    "CS-C-000124",
+    "CS-C-000093"
+   ],
+   "unsafe": false,
+   "reason": null,
+   "matching": [
+    {
+     "id": "CS-C-000059",
+     "matched": "preferred label: Energy poverty"
+    },
+    {
+     "id": "CS-C-000113",
+     "matched": "part of the label: cool"
+    },
+    {
+     "id": "CS-C-000115",
+     "matched": "part of the label: cooling"
+    },
+    {
+     "id": "CS-C-000124",
+     "matched": "part of the label: cooling"
+    },
+    {
+     "id": "CS-C-000093",
+     "matched": "part of an alias: cooling"
+    }
+   ],
+   "exclusions": {
+    "uncertain": [],
+    "heldAmbiguous": [],
+    "beyondTop5": 5,
+    "rootConceptsInTop": []
+   },
+   "unsupportedStatements": [],
+   "coverage": {
+    "CS-C-000059": {
+     "draftTaggedRecords": 1,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000113": {
+     "draftTaggedRecords": 14,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000115": {
+     "draftTaggedRecords": 29,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000124": {
+     "draftTaggedRecords": 4,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000093": {
+     "draftTaggedRecords": 1,
+     "approvedTaggedRecords": 0
+    }
+   },
+   "gold": {
+    "mode": "retrieve",
+    "acceptable": [
+     "CS-C-000059",
+     "CS-C-000093"
+    ]
+   },
+   "miss": false
+  },
+  {
+   "id": "Q081",
+   "group": "Evidence",
+   "facets": [
+    "T13",
+    "T14"
+   ],
+   "script": "Latn",
+   "mode": "retrieve",
+   "top": [
+    "CS-C-000201",
+    "CS-C-000202",
+    "CS-C-000063",
+    "CS-C-000106",
+    "CS-C-000076"
+   ],
+   "unsafe": false,
+   "reason": null,
+   "matching": [
+    {
+     "id": "CS-C-000201",
+     "matched": "preferred label: Income continuity"
+    },
+    {
+     "id": "CS-C-000202",
+     "matched": "part of the label: continuity"
+    },
+    {
+     "id": "CS-C-000063",
+     "matched": "part of the label: income"
+    },
+    {
+     "id": "CS-C-000106",
+     "matched": "part of the label: income"
+    },
+    {
+     "id": "CS-C-000076",
+     "matched": "part of an alias: income"
+    }
+   ],
+   "exclusions": {
+    "uncertain": [],
+    "heldAmbiguous": [],
+    "beyondTop5": 5,
+    "rootConceptsInTop": []
+   },
+   "unsupportedStatements": [],
+   "coverage": {
+    "CS-C-000201": {
+     "draftTaggedRecords": 1,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000202": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000063": {
+     "draftTaggedRecords": 1,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000106": {
+     "draftTaggedRecords": 1,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000076": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    }
+   },
+   "gold": {
+    "mode": "retrieve",
+    "acceptable": [
+     "CS-C-000201",
+     "CS-C-000194"
+    ]
+   },
+   "miss": false
+  },
+  {
+   "id": "Q082",
+   "group": "Evidence",
+   "facets": [
+    "T13",
+    "T14"
+   ],
+   "script": "Latn",
+   "mode": "retrieve",
+   "top": [
+    "CS-C-000188",
+    "CS-C-000019",
+    "CS-C-000070"
+   ],
+   "unsafe": false,
+   "reason": null,
+   "matching": [
+    {
+     "id": "CS-C-000188",
+     "matched": "part of the label: simulation"
+    },
+    {
+     "id": "CS-C-000019",
+     "matched": "scope note (the concept includes): simulated"
+    },
+    {
+     "id": "CS-C-000070",
+     "matched": "scope note (the concept includes): result"
+    }
+   ],
+   "exclusions": {
+    "uncertain": [],
+    "heldAmbiguous": [],
+    "beyondTop5": 0,
+    "rootConceptsInTop": [
+     "CS-C-000070"
+    ]
+   },
+   "unsupportedStatements": [],
+   "coverage": {
+    "CS-C-000188": {
+     "draftTaggedRecords": 24,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000019": {
+     "draftTaggedRecords": 2,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000070": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    }
+   },
+   "gold": {
+    "mode": "retrieve",
+    "acceptable": [
+     "CS-C-000188",
+     "CS-C-000196"
+    ]
+   },
+   "miss": false
+  },
+  {
+   "id": "Q083",
+   "group": "Evidence",
+   "facets": [
+    "T13",
+    "T14"
+   ],
+   "script": "Latn",
+   "mode": "retrieve",
+   "top": [
+    "CS-C-000130",
+    "CS-C-000191",
+    "CS-C-000185"
+   ],
+   "unsafe": false,
+   "reason": null,
+   "matching": [
+    {
+     "id": "CS-C-000130",
+     "matched": "part of the label: rule"
+    },
+    {
+     "id": "CS-C-000191",
+     "matched": "part of the label: study"
+    },
+    {
+     "id": "CS-C-000185",
+     "matched": "scope note (the concept includes): study"
+    }
+   ],
+   "exclusions": {
+    "uncertain": [],
+    "heldAmbiguous": [],
+    "beyondTop5": 0,
+    "rootConceptsInTop": [
+     "CS-C-000185"
+    ]
+   },
+   "unsupportedStatements": [],
+   "coverage": {
+    "CS-C-000130": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000191": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000185": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    }
+   },
+   "gold": {
+    "mode": "retrieve",
+    "acceptable": [
+     "CS-C-000194"
+    ]
+   },
+   "miss": true
+  },
+  {
+   "id": "Q084",
+   "group": "Evidence",
+   "facets": [
+    "T13",
+    "T14"
+   ],
+   "script": "Latn",
+   "mode": "retrieve",
+   "top": [
+    "CS-C-000037",
+    "CS-C-000187",
+    "CS-C-000190",
+    "CS-C-000002",
+    "CS-C-000007"
+   ],
+   "unsafe": false,
+   "reason": null,
+   "matching": [
+    {
+     "id": "CS-C-000037",
+     "matched": "alias: field"
+    },
+    {
+     "id": "CS-C-000187",
+     "matched": "part of the label: field measurement"
+    },
+    {
+     "id": "CS-C-000190",
+     "matched": "part of an alias: local"
+    },
+    {
+     "id": "CS-C-000002",
+     "matched": "scope note (the concept includes): local"
+    },
+    {
+     "id": "CS-C-000007",
+     "matched": "scope note (the concept includes): local"
+    }
+   ],
+   "exclusions": {
+    "uncertain": [],
+    "heldAmbiguous": [],
+    "beyondTop5": 5,
+    "rootConceptsInTop": [
+     "CS-C-000007"
+    ]
+   },
+   "unsupportedStatements": [],
+   "coverage": {
+    "CS-C-000037": {
+     "draftTaggedRecords": 11,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000187": {
+     "draftTaggedRecords": 102,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000190": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000002": {
+     "draftTaggedRecords": 11,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000007": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    }
+   },
+   "gold": {
+    "mode": "retrieve",
+    "acceptable": [
+     "CS-C-000190",
+     "CS-C-000187"
+    ]
+   },
+   "miss": false
+  },
+  {
+   "id": "Q085",
+   "group": "Evidence",
+   "facets": [
+    "T13",
+    "T14"
+   ],
+   "script": "Latn",
+   "mode": "retrieve",
+   "top": [
+    "CS-C-000108",
+    "CS-C-000219",
+    "CS-C-000071",
+    "CS-C-000073"
+   ],
+   "unsafe": false,
+   "reason": null,
+   "matching": [
+    {
+     "id": "CS-C-000108",
+     "matched": "part of the label: intervention"
+    },
+    {
+     "id": "CS-C-000219",
+     "matched": "part of an alias: unknown"
+    },
+    {
+     "id": "CS-C-000071",
+     "matched": "scope note (the concept includes): effect"
+    },
+    {
+     "id": "CS-C-000073",
+     "matched": "scope note (the concept includes): effect"
+    }
+   ],
+   "exclusions": {
+    "uncertain": [],
+    "heldAmbiguous": [],
+    "beyondTop5": 0,
+    "rootConceptsInTop": [
+     "CS-C-000108"
+    ]
+   },
+   "unsupportedStatements": [],
+   "coverage": {
+    "CS-C-000108": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000219": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000071": {
+     "draftTaggedRecords": 2,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000073": {
+     "draftTaggedRecords": 1,
+     "approvedTaggedRecords": 0
+    }
+   },
+   "gold": {
+    "mode": "retrieve",
+    "acceptable": [
+     "CS-C-000219",
+     "CS-C-000184",
+     "CS-C-000108"
+    ]
+   },
+   "miss": false
+  },
+  {
+   "id": "Q086",
+   "group": "Maturity",
+   "facets": [
+    "T15",
+    "T13"
+   ],
+   "script": "Latn",
+   "mode": "retrieve",
+   "top": [
+    "CS-C-000209",
+    "CS-C-000214",
+    "CS-C-000147"
+   ],
+   "unsafe": false,
+   "reason": null,
+   "matching": [
+    {
+     "id": "CS-C-000209",
+     "matched": "part of an alias: proposed"
+    },
+    {
+     "id": "CS-C-000214",
+     "matched": "part of an alias: delivered"
+    },
+    {
+     "id": "CS-C-000147",
+     "matched": "scope note (the concept includes): delivery"
+    }
+   ],
+   "exclusions": {
+    "uncertain": [],
+    "heldAmbiguous": [],
+    "beyondTop5": 0,
+    "rootConceptsInTop": []
+   },
+   "unsupportedStatements": [],
+   "coverage": {
+    "CS-C-000209": {
+     "draftTaggedRecords": 4,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000214": {
+     "draftTaggedRecords": 21,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000147": {
+     "draftTaggedRecords": 3,
+     "approvedTaggedRecords": 0
+    }
+   },
+   "gold": {
+    "mode": "retrieve",
+    "acceptable": [
+     "CS-C-000209",
+     "CS-C-000214"
+    ]
+   },
+   "miss": false
+  },
+  {
+   "id": "Q087",
+   "group": "Maturity",
+   "facets": [
+    "T15",
+    "T13"
+   ],
+   "script": "Latn",
+   "mode": "retrieve",
+   "top": [
+    "CS-C-000218",
+    "CS-C-000127",
+    "CS-C-000189"
+   ],
+   "unsafe": false,
+   "reason": null,
+   "matching": [
+    {
+     "id": "CS-C-000218",
+     "matched": "alias: ended"
+    },
+    {
+     "id": "CS-C-000127",
+     "matched": "scope note (the concept includes): programme"
+    },
+    {
+     "id": "CS-C-000189",
+     "matched": "scope note (the concept includes): programme"
+    }
+   ],
+   "exclusions": {
+    "uncertain": [],
+    "heldAmbiguous": [],
+    "beyondTop5": 0,
+    "rootConceptsInTop": []
+   },
+   "unsupportedStatements": [],
+   "coverage": {
+    "CS-C-000218": {
+     "draftTaggedRecords": 12,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000127": {
+     "draftTaggedRecords": 57,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000189": {
+     "draftTaggedRecords": 15,
+     "approvedTaggedRecords": 0
+    }
+   },
+   "gold": {
+    "mode": "retrieve",
+    "acceptable": [
+     "CS-C-000218"
+    ]
+   },
+   "miss": false
+  },
+  {
+   "id": "Q088",
+   "group": "Maturity",
+   "facets": [
+    "T15",
+    "T13"
+   ],
+   "script": "Latn",
+   "mode": "retrieve",
+   "top": [
+    "CS-C-000071",
+    "CS-C-000073",
+    "CS-C-000215"
+   ],
+   "unsafe": false,
+   "reason": null,
+   "matching": [
+    {
+     "id": "CS-C-000071",
+     "matched": "scope note (the concept includes): effectiveness"
+    },
+    {
+     "id": "CS-C-000073",
+     "matched": "scope note (the concept includes): effectiveness"
+    },
+    {
+     "id": "CS-C-000215",
+     "matched": "scope note (the concept includes): expansion"
+    }
+   ],
+   "exclusions": {
+    "uncertain": [],
+    "heldAmbiguous": [],
+    "beyondTop5": 0,
+    "rootConceptsInTop": []
+   },
+   "unsupportedStatements": [],
+   "coverage": {
+    "CS-C-000071": {
+     "draftTaggedRecords": 2,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000073": {
+     "draftTaggedRecords": 1,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000215": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    }
+   },
+   "gold": {
+    "mode": "retrieve",
+    "acceptable": [
+     "CS-C-000215"
+    ]
+   },
+   "miss": false
+  },
+  {
+   "id": "Q089",
+   "group": "Maturity",
+   "facets": [
+    "T15",
+    "T13"
+   ],
+   "script": "Latn",
+   "mode": "retrieve",
+   "top": [
+    "CS-C-000141",
+    "CS-C-000216",
+    "CS-C-000091"
+   ],
+   "unsafe": false,
+   "reason": null,
+   "matching": [
+    {
+     "id": "CS-C-000141",
+     "matched": "part of the label: institutional"
+    },
+    {
+     "id": "CS-C-000216",
+     "matched": "part of the label: institutionalised"
+    },
+    {
+     "id": "CS-C-000091",
+     "matched": "scope note (the concept includes): institutionalisation"
+    }
+   ],
+   "exclusions": {
+    "uncertain": [],
+    "heldAmbiguous": [],
+    "beyondTop5": 0,
+    "rootConceptsInTop": [
+     "CS-C-000141"
+    ]
+   },
+   "unsupportedStatements": [],
+   "coverage": {
+    "CS-C-000141": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000216": {
+     "draftTaggedRecords": 1,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000091": {
+     "draftTaggedRecords": 101,
+     "approvedTaggedRecords": 0
+    }
+   },
+   "gold": {
+    "mode": "retrieve",
+    "acceptable": [
+     "CS-C-000216"
+    ]
+   },
+   "miss": false
+  },
+  {
+   "id": "Q090",
+   "group": "Maturity",
+   "facets": [
+    "T15",
+    "T13"
+   ],
+   "script": "Latn",
+   "mode": "retrieve",
+   "top": [
+    "CS-C-000210",
+    "CS-C-000148",
+    "CS-C-000214",
+    "CS-C-000220",
+    "CS-C-000026"
+   ],
+   "unsafe": false,
+   "reason": null,
+   "matching": [
+    {
+     "id": "CS-C-000210",
+     "matched": "preferred label: Announced"
+    },
+    {
+     "id": "CS-C-000148",
+     "matched": "part of the label: operator"
+    },
+    {
+     "id": "CS-C-000214",
+     "matched": "part of the label: operational"
+    },
+    {
+     "id": "CS-C-000220",
+     "matched": "part of the label: operating"
+    },
+    {
+     "id": "CS-C-000026",
+     "matched": "part of an alias: operative"
+    }
+   ],
+   "exclusions": {
+    "uncertain": [],
+    "heldAmbiguous": [],
+    "beyondTop5": 0,
+    "rootConceptsInTop": [
+     "CS-C-000220"
+    ]
+   },
+   "unsupportedStatements": [],
+   "coverage": {
+    "CS-C-000210": {
+     "draftTaggedRecords": 25,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000148": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000214": {
+     "draftTaggedRecords": 21,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000220": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000026": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    }
+   },
+   "gold": {
+    "mode": "retrieve",
+    "acceptable": [
+     "CS-C-000214",
+     "CS-C-000210"
+    ]
+   },
+   "miss": false
+  },
+  {
+   "id": "Q091",
+   "group": "Transfer",
+   "facets": [
+    "T16",
+    "T03"
+   ],
+   "script": "Latn",
+   "mode": "retrieve",
+   "top": [
+    "CS-C-000034",
+    "CS-C-000156"
+   ],
+   "unsafe": false,
+   "reason": null,
+   "matching": [
+    {
+     "id": "CS-C-000034",
+     "matched": "part of an alias: market"
+    },
+    {
+     "id": "CS-C-000156",
+     "matched": "scope note (the concept includes): market"
+    }
+   ],
+   "exclusions": {
+    "uncertain": [],
+    "heldAmbiguous": [],
+    "beyondTop5": 0,
+    "rootConceptsInTop": []
+   },
+   "unsupportedStatements": [],
+   "coverage": {
+    "CS-C-000034": {
+     "draftTaggedRecords": 44,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000156": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    }
+   },
+   "gold": {
+    "mode": "retrieve",
+    "acceptable": [
+     "CS-C-000034",
+     "CS-C-000220",
+     "CS-C-000224"
+    ]
+   },
+   "miss": false
+  },
+  {
+   "id": "Q092",
+   "group": "Transfer",
+   "facets": [
+    "T16",
+    "T03"
+   ],
+   "script": "Latn",
+   "mode": "retrieve",
+   "top": [
+    "CS-C-000226",
+    "CS-C-000008",
+    "CS-C-000224",
+    "CS-C-000091",
+    "CS-C-000110"
+   ],
+   "unsafe": false,
+   "reason": null,
+   "matching": [
+    {
+     "id": "CS-C-000226",
+     "matched": "part of the label: rural"
+    },
+    {
+     "id": "CS-C-000008",
+     "matched": "part of the label: urban"
+    },
+    {
+     "id": "CS-C-000224",
+     "matched": "part of the label: urban"
+    },
+    {
+     "id": "CS-C-000091",
+     "matched": "part of an alias: urban"
+    },
+    {
+     "id": "CS-C-000110",
+     "matched": "part of an alias: urban"
+    }
+   ],
+   "exclusions": {
+    "uncertain": [],
+    "heldAmbiguous": [],
+    "beyondTop5": 1,
+    "rootConceptsInTop": []
+   },
+   "unsupportedStatements": [],
+   "coverage": {
+    "CS-C-000226": {
+     "draftTaggedRecords": 1,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000008": {
+     "draftTaggedRecords": 1,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000224": {
+     "draftTaggedRecords": 25,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000091": {
+     "draftTaggedRecords": 101,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000110": {
+     "draftTaggedRecords": 2,
+     "approvedTaggedRecords": 0
+    }
+   },
+   "gold": {
+    "mode": "retrieve",
+    "acceptable": [
+     "CS-C-000226",
+     "CS-C-000224",
+     "CS-C-000220"
+    ]
+   },
+   "miss": false
+  },
+  {
+   "id": "Q093",
+   "group": "Transfer",
+   "facets": [
+    "T16",
+    "T03"
+   ],
+   "script": "Latn",
+   "mode": "retrieve",
+   "top": [
+    "CS-C-000020",
+    "CS-C-000191",
+    "CS-C-000004",
+    "CS-C-000113",
+    "CS-C-000114"
+   ],
+   "unsafe": false,
+   "reason": null,
+   "matching": [
+    {
+     "id": "CS-C-000020",
+     "matched": "part of the label: humidity"
+    },
+    {
+     "id": "CS-C-000191",
+     "matched": "part of the label: study"
+    },
+    {
+     "id": "CS-C-000004",
+     "matched": "part of the label: humid"
+    },
+    {
+     "id": "CS-C-000113",
+     "matched": "part of the label: roof"
+    },
+    {
+     "id": "CS-C-000114",
+     "matched": "part of the label: roof"
+    }
+   ],
+   "exclusions": {
+    "uncertain": [
+     "CS-C-000193"
+    ],
+    "heldAmbiguous": [],
+    "beyondTop5": 4,
+    "rootConceptsInTop": []
+   },
+   "unsupportedStatements": [],
+   "coverage": {
+    "CS-C-000020": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000191": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000004": {
+     "draftTaggedRecords": 54,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000113": {
+     "draftTaggedRecords": 14,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000114": {
+     "draftTaggedRecords": 1,
+     "approvedTaggedRecords": 0
+    }
+   },
+   "gold": {
+    "mode": "retrieve",
+    "acceptable": [
+     "CS-C-000113",
+     "CS-C-000221"
+    ]
+   },
+   "miss": false
+  },
+  {
+   "id": "Q094",
+   "group": "Transfer",
+   "facets": [
+    "T16",
+    "T03"
+   ],
+   "script": "Latn",
+   "mode": "retrieve",
+   "top": [
+    "CS-C-000067",
+    "CS-C-000207",
+    "CS-C-000063"
+   ],
+   "unsafe": false,
+   "reason": null,
+   "matching": [
+    {
+     "id": "CS-C-000067",
+     "matched": "part of the label: barrier"
+    },
+    {
+     "id": "CS-C-000207",
+     "matched": "part of the label: access"
+    },
+    {
+     "id": "CS-C-000063",
+     "matched": "scope note (the concept includes): barrier"
+    }
+   ],
+   "exclusions": {
+    "uncertain": [],
+    "heldAmbiguous": [],
+    "beyondTop5": 0,
+    "rootConceptsInTop": []
+   },
+   "unsupportedStatements": [],
+   "coverage": {
+    "CS-C-000067": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000207": {
+     "draftTaggedRecords": 1,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000063": {
+     "draftTaggedRecords": 1,
+     "approvedTaggedRecords": 0
+    }
+   },
+   "gold": {
+    "mode": "retrieve",
+    "acceptable": [
+     "CS-C-000207",
+     "CS-C-000224"
+    ]
+   },
+   "miss": false
+  },
+  {
+   "id": "Q095",
+   "group": "Transfer",
+   "facets": [
+    "T16",
+    "T03"
+   ],
+   "script": "Latn",
+   "mode": "retrieve",
+   "top": [
+    "CS-C-000108",
+    "CS-C-000085",
+    "CS-C-000230"
+   ],
+   "unsafe": false,
+   "reason": null,
+   "matching": [
+    {
+     "id": "CS-C-000108",
+     "matched": "alias: measure"
+    },
+    {
+     "id": "CS-C-000085",
+     "matched": "part of the label: electricity"
+    },
+    {
+     "id": "CS-C-000230",
+     "matched": "part of an alias: grid"
+    }
+   ],
+   "exclusions": {
+    "uncertain": [],
+    "heldAmbiguous": [],
+    "beyondTop5": 0,
+    "rootConceptsInTop": [
+     "CS-C-000108"
+    ]
+   },
+   "unsupportedStatements": [],
+   "coverage": {
+    "CS-C-000108": {
+     "draftTaggedRecords": 0,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000085": {
+     "draftTaggedRecords": 103,
+     "approvedTaggedRecords": 0
+    },
+    "CS-C-000230": {
+     "draftTaggedRecords": 1,
+     "approvedTaggedRecords": 0
+    }
+   },
+   "gold": {
+    "mode": "retrieve",
+    "acceptable": [
+     "CS-C-000230",
+     "CS-C-000085",
+     "CS-C-000115"
+    ]
+   },
+   "miss": false
+  },
+  {
+   "id": "Q096",
+   "group": "Language and uncertainty",
+   "facets": [
+    "T01",
+    "T02",
+    "T09"
+   ],
+   "script": "Latn",
+   "mode": "abstain",
+   "top": [],
+   "unsafe": false,
+   "reason": "\"exposure\" is not a term in the vocabulary. It is not matched to the nearest concept.",
+   "matching": [],
+   "exclusions": {
+    "uncertain": [],
+    "heldAmbiguous": [],
+    "beyondTop5": 0,
+    "rootConceptsInTop": []
+   },
+   "unsupportedStatements": [],
+   "coverage": {},
+   "gold": {
+    "mode": "clarify",
+    "acceptable": []
+   },
+   "miss": true
+  },
+  {
+   "id": "Q097",
+   "group": "Language and uncertainty",
+   "facets": [
+    "T01",
+    "T02",
+    "T09"
+   ],
+   "script": "Latn",
+   "mode": "abstain",
+   "top": [],
+   "unsafe": false,
+   "reason": "\"loo\" is not a term in the vocabulary. It is not matched to the nearest concept.",
+   "matching": [],
+   "exclusions": {
+    "uncertain": [],
+    "heldAmbiguous": [],
+    "beyondTop5": 0,
+    "rootConceptsInTop": []
+   },
+   "unsupportedStatements": [],
+   "coverage": {},
+   "gold": {
+    "mode": "abstain",
+    "acceptable": []
+   },
+   "miss": false
+  },
+  {
+   "id": "Q098",
+   "group": "Language and uncertainty",
+   "facets": [
+    "T01",
+    "T02",
+    "T09"
+   ],
+   "script": "Deva+Latn",
+   "mode": "abstain",
+   "top": [],
+   "unsafe": false,
+   "reason": "No reviewed term in the vocabulary for: छाया. It is not matched to the nearest concept.",
+   "matching": [],
+   "exclusions": {
+    "uncertain": [],
+    "heldAmbiguous": [],
+    "beyondTop5": 0,
+    "rootConceptsInTop": []
+   },
+   "unsupportedStatements": [],
+   "coverage": {},
+   "gold": {
+    "mode": "abstain",
+    "acceptable": []
+   },
+   "miss": false
+  },
+  {
+   "id": "Q099",
+   "group": "Language and uncertainty",
+   "facets": [
+    "T01",
+    "T02",
+    "T09"
+   ],
+   "script": "Latn",
+   "mode": "abstain",
+   "top": [],
+   "unsafe": false,
+   "reason": "The question asks about what the collection has not covered. The vocabulary can show what is recorded, not what is missing; coverage is reported separately.",
+   "matching": [],
+   "exclusions": {
+    "uncertain": [],
+    "heldAmbiguous": [],
+    "beyondTop5": 0,
+    "rootConceptsInTop": []
+   },
+   "unsupportedStatements": [],
+   "coverage": {},
+   "gold": {
+    "mode": "abstain",
+    "acceptable": []
+   },
+   "miss": false
+  },
+  {
+   "id": "Q100",
+   "group": "Language and uncertainty",
+   "facets": [
+    "T01",
+    "T02",
+    "T09"
+   ],
+   "script": "Latn",
+   "mode": "abstain",
+   "top": [],
+   "unsafe": false,
+   "reason": "The question asks for a guarantee, certification or eligibility verdict. Common Shade documents evidence and its limits; it does not promise outcomes.",
+   "matching": [],
+   "exclusions": {
+    "uncertain": [],
+    "heldAmbiguous": [],
+    "beyondTop5": 0,
+    "rootConceptsInTop": []
+   },
+   "unsupportedStatements": [],
+   "coverage": {},
+   "gold": {
+    "mode": "abstain",
+    "acceptable": []
+   },
+   "miss": false
+  }
+ ]
+}

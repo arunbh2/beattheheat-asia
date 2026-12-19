@@ -260,10 +260,13 @@ t("legacy records unchanged by a taxonomy build", !mig.changed.length, mig.chang
   const fresh = RV.run(), stale = Object.entries(fresh).filter(([f, v]) => fs.readFileSync(path.join(X.EVAL, f), "utf8") !== v).map(([f]) => f);
   t("04A: committed retrieval, adversarial and proposals runs match a fresh run", !stale.length, `run node tools/taxonomy/retrieval.js (${stale.join(", ")})`);
   t("04A: the adversarial tests are unchanged since committed before tuning", L.sha(fs.readFileSync(path.join(L.ROOT, RV.ADV), "utf8")) === RV.ADV_SHA, "restore the adversarial file; never retune it");
-  const cmp = JSON.parse(fresh["retrieval-04a.json"]);
+  const cmp = JSON.parse(fs.readFileSync(path.join(X.EVAL, "retrieval-04a.json"), "utf8"));   // the 04A record, frozen
+  t("04A: the 04A comparison and run are kept as committed (frozen records)", L.sha(fs.readFileSync(path.join(X.EVAL, "retrieval-04a.json"), "utf8")).startsWith(RV.RET04A_SHA) && L.sha(fs.readFileSync(path.join(X.EVAL, "dev-run-04a.json"), "utf8")).startsWith(RV.RUN04A_SHA), "restore retrieval-04a.json and dev-run-04a.json from 237e687d");
   t("04A: every Gate 04 miss is diagnosed with a type, prior, after and remedy", cmp.misses.length === cmp.summary.before.misses.length && cmp.misses.every(x => x.type && x.prior && x.after && x.remedy && JSON.parse(fs.readFileSync(path.join(X.EVAL, "diagnosis-04a.json"), "utf8"))._meta.types.includes(x.type)), "a miss lacks a diagnosis field");
   t("04A: at least ten apparent hits audited", cmp.hitAudit.length >= 10, `${cmp.hitAudit.length}`);
   t("04A: no regression against Gate 04", !cmp.summary.regressions.length, cmp.summary.regressions.join(", "));
+  const c5 = JSON.parse(fresh["retrieval-05.json"]);
+  t("05: no regression against the 04A run", !c5.summary.regressions.length, c5.summary.regressions.join(", "));
   t("04A: the benchmark is labelled failed when below target", (cmp.summary.after.overallPercent >= 90 && cmp.summary.after.hitAt5 >= 0.9 && cmp.summary.after.unsafe === 0) === (cmp.summary.benchmark === "passed") && (cmp.summary.benchmark === "passed" || cmp.summary.blockers.length > 0), cmp.summary.benchmark);
   t("04A: at least twenty adversarial tests", JSON.parse(fresh["adversarial-run.json"]).summary.tests >= 20, "too few adversarial tests");
   const P = L.readJSON(path.join(L.DATA, "proposals", "search-04a.json"));
@@ -462,6 +465,24 @@ t("legacy records unchanged by a taxonomy build", !mig.changed.length, mig.chang
   t("04A-D: no derivation states a verdict word", !/\b(approved|certified|compliant|eligible|guaranteed|verified)\b/i.test(JSON.stringify(D.map(d => [d.explanation, d.rules.map(r => r.text)]))), "a verdict word appears");
   const qh = f => L.sha(fs.readFileSync(path.join(L.ROOT, f), "utf8"));
   t("04A-D: the original 100 development and 24 India questions are unchanged (hashes as at Gate 04)", qh("research/2026-12/heat-taxonomy/eval/kit/acceptance-tests/competency-questions.json") === "938725861a5180026add9264987d0de416b73b1719098123b52aacc4955f7690" && qh("research/2026-12/india-cft/competency-questions-india.json") === "08de3cf089775b282c2acc009b19a6f36d367ebd908819a7a271cffb4853c82b", "a frozen question set changed");
+}
+
+// 18. Prompt 05: qualified senses in search (the money sense of a cross-cutting word)
+{
+  const SC = require("./search-core.js"), X = require("./explore.js");
+  const IX = SC.build(X.index(T, "release"));
+  const top = q => SC.search(IX, q).concepts.slice(0, 5).map(c => c.id), qual = q => SC.search(IX, q).qualified.map(x => x.id);
+  const PHYS = ["CS-C-000028", "CS-C-000029", "CS-C-000048", "CS-C-000103", "CS-C-000198"];
+  t("05: financial exposure is not offered as physical heat exposure", !top("What is a portfolio's financial exposure to heat?").some(id => PHYS.includes(id)), top("What is a portfolio's financial exposure to heat?").join(" "));
+  t("05: the physical senses set aside are reported, not hidden", PHYS.every(id => qual("What is a portfolio's financial exposure to heat?").includes(id)), qual("What is a portfolio's financial exposure to heat?").join(" "));
+  t("05: a qualified concept says why, in plain words", SC.search(IX, "financial exposure").qualified.every(x => /is qualified as "financial exposure": a different sense, not a match/.test(x.matched)), "reason missing");
+  t("05: insurance exposure is read as the money sense too (a finance word, any form)", !top("insurance exposure").some(id => PHYS.includes(id)), top("insurance exposure").join(" "));
+  t("05: outdoor exposure stays physical", top("outdoor exposure").includes("CS-C-000048") && !qual("outdoor exposure").length, qual("outdoor exposure").join(" "));
+  t("05: night cooling and a vendor's rest are not read as other senses", !qual("night cooling").length && !qual("Where can a vendor rest without losing her stall?").length, "a non-finance modifier qualified a match away");
+  t("05: financial loss keeps lost earnings (a word of one facet is not cross-cutting)", top("financial loss from heat").includes("CS-C-000076") && !qual("financial loss from heat").length, top("financial loss from heat").join(" "));
+  t("05: a word used mostly outside the finance facet does not mark the money sense", !qual("Which evaluations measured income continuity?").length, "measured counted as a finance word");
+  t("05: the plain question about exposure is unchanged", top("heat exposure of outdoor workers").includes("CS-C-000048") && !qual("heat exposure of outdoor workers").length, top("heat exposure of outdoor workers").join(" "));
+  t("05: the search version is 0.5.0 or later", X.VERSION >= "0.5.0", X.VERSION);
 }
 
 console.log(`taxonomy tests: ${pass} passed, ${fails.length} failed`);

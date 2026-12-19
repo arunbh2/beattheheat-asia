@@ -90,7 +90,10 @@
     });
     var hom = {};
     (opts.homonyms || []).forEach(function (h) { hom[words(h.term).join(" ")] = h; });
-    return { concepts: concepts, by: by, forms: forms, df: df, scripts: scripts, children: children, defw: defw, incw: incw, incdf: incdf, hom: hom, syn: opts.syn || {}, generic: opts.generic || 8, scope: opts.scope || 3 };
+    // wfac: each Latin label or alias word, the facets whose concepts use it and which concepts (Prompt 05, qualified senses)
+    var wfac = {};
+    forms.forEach(function (f) { var d = by[f.id].d; f.w.forEach(function (t) { if (STOP[t] || script(t) !== "Latn") return; var e = (wfac[t] = wfac[t] || {}); (e[d] = e[d] || {})[f.id] = 1; }); });
+    return { concepts: concepts, by: by, forms: forms, df: df, scripts: scripts, children: children, defw: defw, incw: incw, incdf: incdf, hom: hom, wfac: wfac, syn: opts.syn || {}, generic: opts.generic || 8, scope: opts.scope || 3 };
   }
 
   // postings: token -> concept ids, by script ("language") and facet (dimension). Deterministic.
@@ -122,6 +125,7 @@
   }
 
   var TIER = { id: 1, label: 2, alias: 3, synonym: 4, partial: 5, definition: 6 };
+  var MONEY = "T12";   // Finance and allocation: the facet whose words mark the money sense of a shared word
   var TIERNAME = { 1: "concept id", 2: "preferred label", 3: "alias", 4: "controlled synonym (editorial)", 5: "part of the label", 5.25: "part of an alias", 5.5: "scope note (the concept includes)", 6: "definition words or one word of a longer label" };
   var ABSOLUTE = /\b(zero|no)\s+(heat\s+)?(death|deaths|illness|illnesses|risk)\b|\b(guarantee|guarantees|guaranteed|ensure|ensures)\s+(zero|no|safety|full|that)\b|\b(certified|certify|eligible|eligibility)\b/;
   // a question about what the collection has not covered asks about an absence the vocabulary cannot show (Prompt 04A)
@@ -149,12 +153,49 @@
     // here too: a part of an alias ranks after every part of a label (Prompt 04A).
     var N = ix.concepts.length, idf = function (t) { return Math.log(N / (1 + (ix.df[t] || 0))); };
     var inQ = function (t) { for (var i = 0; i < w.length; i++) if (same(w[i], t)) return true; return false; };
+    // Qualified senses (Prompt 05, a general rule for the money sense): when one word of a label, alias or include
+    // note matches and the question puts a modifier right before it ("financial exposure", "insurance exposure"), and
+    // that modifier is a word mostly used by the finance facet's concepts (MONEY: at least half of the concepts whose
+    // labels or aliases use it, in any word form; "measured" is not, "financial" is) but this concept never uses
+    // in its own label, aliases, definition or include note, and the head word is a cross-cutting word (used across
+    // three facets or more) that no facet using the modifier shares, the question names the money sense, not the
+    // physical one ("financial loss" stays with lost earnings: "loss" belongs to one facet). The concept is not offered as a match; it
+    // is reported apart as qualified away. Other modifiers ("night cooling", "outdoor exposure") are left alone.
+    var qualified = {}, facetsOf = {};
+    var mfac = function (m) {
+      if (facetsOf[m]) return facetsOf[m];
+      var d = {}; Object.keys(ix.wfac || {}).forEach(function (t) { if (same(t, m)) Object.keys(ix.wfac[t]).forEach(function (k) { d[k] = d[k] || {}; Object.keys(ix.wfac[t][k]).forEach(function (id) { d[k][id] = 1; }); }); });
+      return (facetsOf[m] = d);
+    };
+    var own = function (id, m) {
+      var c = ix.by[id], txt = [c.l].concat(c.a || [], c.def || "", c.inc || "").join(" ");
+      return words(txt).some(function (t) { return same(t, m); });
+    };
+    var qualifiedBy = function (id, got) {
+      if (got.length !== 1) return null;
+      for (var i = 1; i < w.length; i++) {
+        if (!same(w[i], got[0])) continue;
+        var m = w[i - 1];
+        if (STOP[m] || m.length < 4 || script(m) !== "Latn") continue;
+        var d = mfac(m);
+        var n = function (k) { return Object.keys(d[k]).length; }, all = Object.keys(d).reduce(function (a, k) { return a + n(k); }, 0);
+        if (!d[MONEY] || n(MONEY) * 2 < all || d[ix.by[id].d] || own(id, m)) continue;
+        // the modifier's facets and the facets that use the head word never meet: "outdoor" names people who are
+        // exposed (T04), so "outdoor exposure" stays physical; "financial" belongs only to finance and systems facets
+        var h = mfac(w[i]);
+        if (Object.keys(h).length < 3 || Object.keys(d).some(function (k) { return h[k]; })) continue;
+        return { by: m, word: w[i] };
+      }
+      return null;
+    };
     ix.forms.forEach(function (f) {
       if (hits[f.id] && hits[f.id].tier < 5) return;
       if (script(f.w[0]) !== "Latn") return;
       var content = f.w.filter(function (t) { return !STOP[t] && (ix.df[t] || 0) < ix.generic; });
       var got = content.filter(inQ);
       if (!got.length || got.length * 2 < content.length) return;
+      var by = qualifiedBy(f.id, got);
+      if (by) { qualified[f.id] = qualified[f.id] || { id: f.id, word: by.word, by: by.by }; return; }
       add(f.id, f.kind === "alias" ? 5.25 : 5, got.join(" "), got.reduce(function (s, t) { return s + idf(t); }, 0));
     });
     // scope notes (Prompt 04A): a distinctive word of the question that the concept's own approved include note names,
@@ -165,7 +206,10 @@
       if (hits[c.id] && hits[c.id].tier <= 5.25) return;
       var inc = Object.keys(ix.incw[c.id] || {});
       var got = cand.filter(function (t) { return inc.some(function (x) { return same(x, t) && (ix.incdf[x] || 0) <= ix.scope; }); });
-      if (got.length) add(c.id, 5.5, got.join(" "), got.length);
+      if (!got.length) return;
+      var by = qualifiedBy(c.id, got);
+      if (by) { qualified[c.id] = qualified[c.id] || { id: c.id, word: by.word, by: by.by }; return; }
+      add(c.id, 5.5, got.join(" "), got.length);
     });
     // definition words: rare words of the question found in a concept's definition (uncertain, shown apart)
     var rare = w.filter(function (t) { return !STOP[t] && t.length > 3 && (ix.df[t] || 0) < ix.generic; });
@@ -174,15 +218,17 @@
       var got = rare.filter(function (t) { return Object.keys(ix.defw[c.id]).some(function (d) { return same(d, t); }); });
       if (got.length >= 2) add(c.id, 6, got.join(" "), got.length);
     });
-    return Object.keys(hits).map(function (k) { return hits[k]; }).sort(function (a, b) {
+    var out = Object.keys(hits).map(function (k) { return hits[k]; }).sort(function (a, b) {
       return a.tier - b.tier || b.len - a.len || (a.id < b.id ? -1 : 1);
     });
+    out.qualified = Object.keys(qualified).sort().filter(function (k) { return !hits[k]; }).map(function (k) { return qualified[k]; });
+    return out;
   }
 
   // search(): the whole question; returns a mode (retrieve, clarify, abstain) and the reasons
   function search(ix, q, opts) {
     opts = opts || {};
-    var n = norm(q), w = words(q), out = { query: String(q || ""), norm: n, mode: "retrieve", reason: "", concepts: [], uncertain: [], ambiguous: [], broader: [] };
+    var n = norm(q), w = words(q), out = { query: String(q || ""), norm: n, mode: "retrieve", reason: "", concepts: [], uncertain: [], ambiguous: [], broader: [], qualified: [] };
     if (!n) { out.mode = "abstain"; out.reason = "Empty query."; return out; }
     if (ABSOLUTE.test(n)) { out.mode = "abstain"; out.reason = "The question asks for a guarantee, certification or eligibility verdict. Common Shade documents evidence and its limits; it does not promise outcomes."; return out; }
     // a word in a script the vocabulary holds no reviewed term in, or an unknown word in a covered non-Latin script
@@ -199,7 +245,9 @@
     if (ix.hom[w.join(" ")]) { out.mode = "clarify"; out.reason = "\"" + w.join(" ") + "\" has more than one recorded sense."; out.ambiguous = ix.hom[w.join(" ")].senses; return out; }
     Object.keys(ix.hom).forEach(function (h) { if (at(w, h.split(" "), null)) out.ambiguous = out.ambiguous.concat(ix.hom[h].senses.map(function (s) { return Object.assign({ term: h }, s); })); });
     var held = {}; out.ambiguous.forEach(function (s) { if (s.concept) held[s.concept] = 1; });
-    match(ix, q).forEach(function (h) {
+    var hits = match(ix, q);
+    out.qualified = (hits.qualified || []).map(function (x) { return { id: x.id, label: ix.by[x.id].l, matched: "\"" + x.word + "\" is qualified as \"" + x.by + " " + x.word + "\": a different sense, not a match" }; });
+    hits.forEach(function (h) {
       var c = ix.by[h.id], row = { id: h.id, label: c.l, dimension: c.d, matched: (TIERNAME[h.tier] || TIERNAME[Math.floor(h.tier)]) + ": " + h.why, tier: h.tier, status: c.status };
       // a sense of an ambiguous term is held back unless the question names it another way (its label or alias)
       if (held[h.id] && h.tier > 3) return;

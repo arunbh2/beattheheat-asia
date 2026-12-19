@@ -34,11 +34,9 @@
   ],
   "regressionsOverCurrent": [],
   "adversarial": {
-   "passed": 25,
+   "passed": 26,
    "tests": 26,
-   "failed": [
-    "A05"
-   ]
+   "failed": []
   }
  },
  "perProposal": [
@@ -135,5 +133,5 @@
    "gainedInCombinedRun": []
   }
  ],
- "note": "All proposals are applied together; a question gained is credited to every proposal written for it. A05 still fails: the exposure homonym holds only its two heat senses, and CS-C-000198 Reduced exposure is still reached by its label."
+ "note": "All proposals are applied together; a question gained is credited to every proposal written for it. Every adversarial test passes with the proposals applied."
 }

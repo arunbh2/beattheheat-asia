@@ -1,7 +1,7 @@
 {
  "_meta": {
   "what": "Release-safe heat taxonomy graph and search snapshot (Prompt 04). Approved concepts and their declared hierarchy only. No draft concept, draft tag, candidate or unapproved statement is in this folder.",
-  "version": "0.4.0",
+  "version": "0.5.0",
   "publicRoute": null,
   "why": "config.json integration: false (D-0025); data/taxonomy is kept off GitHub Pages; the Explorer route is Prompt 05. Empty public links are suppressed (D-0032)."
  },

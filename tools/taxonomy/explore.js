@@ -18,7 +18,7 @@ const LABELS = "research/2026-12/heat-taxonomy/eval/dev-labels.json";
 const LABELS_SHA = "071a397ebb902121d2aa198623d6286e6ee5f080eb7b3026d3001d260b935021";   // frozen before search existed (D-0033)
 const QUESTIONS = "research/2026-12/heat-taxonomy/eval/kit/acceptance-tests/competency-questions.json";   // byte copies of the kit's files
 const SCORER = "research/2026-12/heat-taxonomy/eval/kit/scripts/score.cjs";            // the kit's scorer, unchanged
-const VERSION = "0.4.0";   // 0.4.0: Prompt 04A search fixes (alias parts, scope notes, word forms, absence)
+const VERSION = "0.5.0";   // 0.5.0: Prompt 05 qualified senses ("financial exposure" is not physical exposure); 0.4.0: Prompt 04A search fixes
 
 // ---------- electricity: affirmative evidence only ----------
 // independent: the record's own field says it needs none. dependent: it says it needs a supply. partial: it states a

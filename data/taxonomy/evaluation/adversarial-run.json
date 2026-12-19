@@ -3,14 +3,12 @@
   "what": "Prompt 04A adversarial run. The tests were written and committed before the search was tuned (296c3015); they are not blinded and not independent.",
   "file": "research/2026-12/heat-taxonomy/eval/adversarial.json",
   "sha256": "43ab2914cf7840b4c3eaa000516480a55ff27187c8df422b5e0b0d2b81f1be79",
-  "version": "0.4.0"
+  "version": "0.5.0"
  },
  "summary": {
   "tests": 26,
-  "passed": 25,
-  "failed": [
-   "A05"
-  ]
+  "passed": 26,
+  "failed": []
  },
  "rows": [
   {
@@ -129,16 +127,14 @@
    "got": {
     "mode": "retrieve",
     "top": [
-     "CS-C-000048",
-     "CS-C-000028",
-     "CS-C-000029",
-     "CS-C-000103",
-     "CS-C-000154"
+     "CS-C-000154",
+     "CS-C-000162",
+     "CS-C-000165"
     ],
     "reason": null
    },
-   "pass": false,
-   "why": "an excluded concept in the top five: CS-C-000048, CS-C-000028"
+   "pass": true,
+   "why": null
   },
   {
    "id": "A06",
