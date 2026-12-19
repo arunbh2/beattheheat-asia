@@ -90,5 +90,47 @@
     return q;
   }
 
-  return { prepare: prepare, descendants: descendants, table: table, share: share, parse: parse };
+
+  // ---------- the evidence question worksheet (Prompt 06, public working edition) ----------
+  // One question at a time: population, setting, measure, outcome, then the question in words, the evidence that would
+  // answer it, the person or role responsible and the next measurement. A worksheet is the reader's own: it is never
+  // counted, never added to any table and never sent anywhere. Terms are optional; free words are always allowed.
+  var WS_FIELDS = [
+    { id: "population", facet: "T04", label: "Who: the people or group", hint: "For example, women who sell food at an open market." },
+    { id: "setting", facet: "T03", label: "Where: the setting", hint: "For example, an open-air market with tin roofs." },
+    { id: "measure", facet: "T09", label: "What is done: the protection or action", hint: "For example, shaded stalls and a shared water point." },
+    { id: "outcome", facet: "T14", label: "What would change for people: the outcome", hint: "For example, fewer hours lost to heat in the afternoon." }
+  ];
+  var WS_MORE = [
+    { id: "evidence", label: "What evidence would answer it", hint: "For example, hours worked and stall temperature before and after, in the same weeks." },
+    { id: "responsible", label: "Who is responsible for finding out (a role, not a name)", hint: "For example, the market committee with the ward health officer." },
+    { id: "next", label: "The next measurement, and when", hint: "For example, stall temperatures at 2 pm for two weeks in April." }
+  ];
+  var LIMIT = 400;
+  function wsBlank() { var w = { schema: "common-shade-evidence-question", version: 1, terms: {}, words: {} }; WS_FIELDS.forEach(function (f) { w.terms[f.id] = ""; w.words[f.id] = ""; }); WS_MORE.forEach(function (f) { w.words[f.id] = ""; }); return w; }
+  function wsValidate(raw, known) {
+    if (typeof raw === "string") { if (raw.length > 100000) return { ok: false, errors: ["The file is larger than 100 KB."] }; try { raw = JSON.parse(raw); } catch (e) { return { ok: false, errors: ["The file is not valid JSON."] }; } }
+    if (!raw || raw.schema !== "common-shade-evidence-question" || raw.version !== 1) return { ok: false, errors: ["The file is not a version 1 Common Shade evidence question."] };
+    var w = wsBlank(), str = function (v) { return typeof v === "string" ? v.slice(0, LIMIT) : ""; };
+    WS_FIELDS.forEach(function (f) { var t = str((raw.terms || {})[f.id]); w.terms[f.id] = t && known && known[t] ? t : ""; w.words[f.id] = str((raw.words || {})[f.id]); });
+    WS_MORE.forEach(function (f) { w.words[f.id] = str((raw.words || {})[f.id]); });
+    return { ok: true, worksheet: w, errors: [] };
+  }
+  // the question in words: the reader's own words first, else the chosen term's label, else a placeholder in brackets
+  function wsPart(w, id, labels) { var v = (w.words[id] || "").trim() || (w.terms[id] && labels[w.terms[id]]) || ""; return v; }
+  function wsQuestion(w, labels) {
+    var p = wsPart(w, "population", labels), s = wsPart(w, "setting", labels), m = wsPart(w, "measure", labels), o = wsPart(w, "outcome", labels);
+    var missing = WS_FIELDS.filter(function (f) { return !wsPart(w, f.id, labels); }).map(function (f) { return f.label.split(":")[0]; });
+    return { text: "For " + (p || "[who]") + " in " + (s || "[where]") + ", does " + (m || "[what is done]") + " change " + (o || "[what would change]") + "?", complete: !missing.length, missing: missing };
+  }
+  function wsMarkdown(w, labels) {
+    var q = wsQuestion(w, labels), L = ["# An evidence question", "", q.text, ""];
+    WS_FIELDS.forEach(function (f) { L.push("- " + f.label + ": " + (wsPart(w, f.id, labels) || "not yet stated") + (w.terms[f.id] && labels[w.terms[f.id]] ? " (term: " + labels[w.terms[f.id]] + ", " + w.terms[f.id] + ")" : "")); });
+    L.push("");
+    WS_MORE.forEach(function (f) { L.push("## " + f.label, (w.words[f.id] || "").trim() || "Not yet stated.", ""); });
+    L.push("Made with Common Shade's heat taxonomy. Your own worksheet: it is not counted anywhere and was not sent anywhere.");
+    return L.join("\n") + "\n";
+  }
+
+  return { WS_FIELDS: WS_FIELDS, WS_MORE: WS_MORE, wsBlank: wsBlank, wsValidate: wsValidate, wsQuestion: wsQuestion, wsMarkdown: wsMarkdown, prepare: prepare, descendants: descendants, table: table, share: share, parse: parse };
 }));

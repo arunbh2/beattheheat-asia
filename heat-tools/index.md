@@ -1,7 +1,7 @@
 ---
 title: "Heat Tool Finder: which heat tool fits your decision"
 url: https://beattheheat.asia/heat-tools/
-updated: 2026-12-15
+updated: 2026-12-19
 licence: CC BY 4.0
 ---
 
@@ -941,6 +941,10 @@ Records are reviewed monthly, with a broader search each quarter; a record older
 Inspired by UNEP FI's approach to making risk tools easier to compare. Independently developed by Common Shade.
 
 Measures [Same afternoon, different work](https://beattheheat.asia/wet-bulb-wall/#same-afternoon): the same weather read for light and heavy work, in shade and sun, and seven measures of heat side by side.
+
+A shared language for heat
+
+[Classify a project in shared terms](https://beattheheat.asia/evidence/heat-taxonomy/classify/): Describe a project in your own words and get suggested terms with the words that triggered them; nothing leaves your browser.
 
 ---
 Human edition: https://beattheheat.asia/heat-tools/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

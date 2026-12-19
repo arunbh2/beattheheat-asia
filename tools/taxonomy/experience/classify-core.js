@@ -64,44 +64,95 @@
     return list.sort(function (a, b) { return b.w.length - a.w.length || (a.id < b.id ? -1 : 1); });
   }
 
-  // ---- What the reader's own sentence says about a term (D-0049, revising D-0046) ----
-  // A phrase is read inside its clause (split at . ; : ! ? new lines, and at but, however, although, though, whereas,
-  // while, yet). Status, in order of precedence:
-  //   absent    a negation earlier in the clause (no, not, without, never, nor, neither, none, except, excluding,
-  //             instead of, rather than, lack) or a removal after it (removed, demolished, dismantled, taken down).
-  //             "not only" is not a negation.
-  //   unclear   a negation far from the phrase (more than eight words before it), or a hedge (may, might, could,
-  //             unless, if, whether): shown as a neutral clarification with the whole clause, never as a suggestion.
-  //   proposed  planned, proposed, will, would, intends, aims, considering, design, future, to be
-  //   delivered provided, built, installed, completed, delivered, operational, running, existing, in place
-  //   stated    none of these: the text names it, and says nothing of whether it exists.
-  // Nothing about identity, circumstances, income or place is inferred from any of this.
-  var NEG = {}; "no not without never nor neither none except excluding exclude instead rather lack lacking doesn don didn isn aren wasn weren won cannot".split(" ").forEach(function (w) { NEG[w] = 1; });
-  var REMOVED = {}; "removed remove removing demolished demolish dismantled dismantle cut felled withdrawn discontinued stopped".split(" ").forEach(function (w) { REMOVED[w] = 1; });
+  // ---- What the reader's own sentence says about a term (D-0049 with the Prompt 06 corrections, revising D-0046) ----
+  // A phrase is read inside its clause: split at . ; : ! ? and new lines, at but, however, although, though, whereas,
+  // while, so, because, since and therefore ("but also" after "not only" does not split). Status, in order:
+  //   absent        explicitly excluded: a negation shortly before the phrase in its clause (no, not, without, never,
+  //                 nor, neither, none, except, excluding, instead of, rather than, lack, won't, don't...), or one in
+  //                 the verb group straight after it ("are not included", "aren't", "were not", "will not be built").
+  //   discontinued  in place once and then removed: removed, demolished, dismantled, taken down, discontinued, stopped,
+  //                 "no longer".
+  //   unclear       the scope is uncertain: a negation far from the phrase, a hedge (may, might, could, unless, if,
+  //                 whether), "not required", "not needed", "not necessarily", "not sure", or a statement of a lack ("has no",
+  //                 "lacks") that may describe a condition rather than the project. Asked about, with the clause.
+  //   proposed      intended: planned, proposed, will, would, intends, aims, considering, design, future, to be,
+  //                 and "not yet" (intended and not in place: never read as excluded).
+  //   delivered     actual: provided, built, installed, completed, delivered, operational, running, existing, in place.
+  //   stated        none of these: the text names it, and says nothing of whether it exists.
+  // "not only" is never a denial. Nothing about identity, circumstances, income or place is inferred from any of this.
+  var NEG = {}; "no not without never nor neither none except excluding exclude instead rather lack lacking lacks doesn don didn isn aren wasn weren won cannot haven hasn hadn shan wouldn shouldn couldn".split(" ").forEach(function (w) { NEG[w] = 1; });
+  var REMOVED = {}; "removed remove removing demolished demolish dismantled dismantle felled withdrawn discontinued stopped closed scrapped abandoned".split(" ").forEach(function (w) { REMOVED[w] = 1; });
   var HEDGE = {}; "may might could unless if whether perhaps possibly".split(" ").forEach(function (w) { HEDGE[w] = 1; });
   var PROPOSED = {}; "plan planned planning propose proposed will would intend intended intends aim aims considering consider design designing future".split(" ").forEach(function (w) { PROPOSED[w] = 1; });
   var DELIVERED = {}; "provided provide built installed completed complete delivered operational running existing exist in-place".split(" ").forEach(function (w) { DELIVERED[w] = 1; });
-  var BREAK = /[.;:!?\n]|\b(?:but|however|although|though|whereas|while|yet)\b/gi;
+  // the verb group that can follow a noun before its negation: "shade structures [are | were | will be | have yet been] not ..."
+  var AUX = {}; "am is are was were be been being will would shall should can could may might must do does did have has had t also still yet currently now so far ever".split(" ").forEach(function (w) { AUX[w] = 1; });
+  // a negated word that leaves the scope open rather than excluding: not required, not needed, not necessarily
+  var SOFT = {}; "required require needed need necessary necessarily mandatory compulsory essential always all sure certain clear decided confirmed known".split(" ").forEach(function (w) { SOFT[w] = 1; });
+  var POSTNEG = {}; "not never cannot doesn don didn isn aren wasn weren won haven hasn hadn wouldn shouldn couldn".split(" ").forEach(function (w) { POSTNEG[w] = 1; });
+  var NEAR = 6;
+  var BREAK = /[.;:!?\n]|\b(?:but|however|although|though|whereas|while|so|because|since|therefore)\b/gi;
   function clauseOf(text, at, end) {
     text = String(text || ""); var start = 0, stop = text.length, m; BREAK.lastIndex = 0;
-    while ((m = BREAK.exec(text))) { if (m.index + m[0].length <= at) start = m.index + m[0].length; else if (m.index >= end) { stop = m.index; break; } }
+    while ((m = BREAK.exec(text))) {
+      // "not only X but also Y" is one clause
+      if (/^but$/i.test(m[0]) && /^\s+also\b/i.test(text.slice(m.index + 3))) continue;
+      if (/^so$/i.test(m[0]) && /\bso\s+far\b/i.test(text.slice(m.index, m.index + 7))) continue;
+      if (m.index + m[0].length <= at) start = m.index + m[0].length; else if (m.index >= end) { stop = m.index; break; }
+    }
     return { start: start, end: stop, text: text.slice(start, stop).trim() };
+  }
+  // is the negation at position i of words a real negation, and of what kind?
+  function negKind(words, i) {
+    var w = words[i], nx = words[i + 1], nx2 = words[i + 2];
+    if (!NEG[w]) return null;
+    if (w === "not" && nx === "only") return null;
+    if (w === "rather" && nx !== "than") return null;
+    if (w === "instead" && nx !== "of") return null;
+    if (w === "no" && nx === "longer") return "discontinued";
+    // "not yet", "haven't yet", "isn't yet": intended and not in place
+    if (words.slice(i + 1, i + 6).indexOf("yet") >= 0) return "yet";
+    // won't / don't etc arrive as two tokens: "won" "t"
+    var k = i + 1; while (k < words.length && (words[k] === "t" || words[k] === "be" || words[k] === "been" || words[k] === "being")) k++;
+    if (SOFT[words[k]] || SOFT[nx]) return "soft";
+    // "has no", "have no", "lacks": a stated lack may be a condition, not something the project leaves out
+    if ((w === "no" && /^(has|have|had|with)$/.test(words[i - 1] || "")) || w === "lack" || w === "lacks" || w === "lacking") return "lack";
+    return "neg";
   }
   function scopeOf(text, at, end) {
     var c = clauseOf(text, at, end), before = tokens(String(text).slice(c.start, at)).map(function (x) { return x.w; }), after = tokens(String(text).slice(end, c.end)).map(function (x) { return x.w; });
-    var all = before.concat(after), neg = -1;
-    for (var i = 0; i < before.length; i++) if (NEG[before[i]] && !(before[i] === "not" && before[i + 1] === "only") && !(before[i] === "rather" && before[i + 1] !== "than") && !(before[i] === "instead" && before[i + 1] !== "of")) neg = i;
-    var removed = after.some(function (w) { return REMOVED[w]; }) || (after.indexOf("taken") >= 0 && after.indexOf("down") > after.indexOf("taken"));
-    if (neg >= 0 && before.length - neg > 8) return { status: "unclear", cue: before[neg], clause: c.text };
-    if (neg >= 0) return { status: "absent", cue: before[neg], clause: c.text };
-    if (removed) return { status: "absent", cue: "removed", clause: c.text };
+    var all = before.concat(after), neg = -1, nk = null, i;
+    for (i = 0; i < before.length; i++) { var k1 = negKind(before, i); if (k1) { neg = i; nk = k1; } }
+    // a negation in the verb group straight after the phrase ("are not included", "aren't", "were not")
+    var post = null;
+    for (i = 0; i < after.length && i < 6; i++) {
+      // after the noun only a verb negation counts (not, never, n't); "has no electricity" negates electricity, not the noun
+      // and only as a verb: after an auxiliary ("are not"), as a contraction ("aren't") or before a participle ("not installed");
+      // "cool roofs, not shade structures" negates what follows, not the noun before it
+      var verbal = i > 0 || after[i + 1] === "t" || after[i + 1] === "yet" || after[i + 1] === "longer" || /ed$/.test(after[i + 1] || "");
+      var k2 = verbal && (POSTNEG[after[i]] || (after[i] === "no" && after[i + 1] === "longer")) ? negKind(after, i) : null; if (k2) { post = { cue: after[i], kind: k2 }; break; }
+      if (!AUX[after[i]]) break;
+    }
+    var removedAt = -1; after.forEach(function (w, j) { if (removedAt < 0 && REMOVED[w]) removedAt = j; });
+    var removed = removedAt >= 0 || (after.indexOf("taken") >= 0 && after.indexOf("down") > after.indexOf("taken"));
+    var finding = post ? post : (neg >= 0 ? { cue: before[neg], kind: nk, far: before.length - neg > NEAR } : null);
+    if (finding) {
+      if (finding.kind === "discontinued") return { status: "discontinued", cue: "no longer", clause: c.text };
+      if (finding.kind === "yet" || (finding.kind === "neg" && !post && after.indexOf("yet") >= 0)) return { status: "proposed", cue: "not yet", clause: c.text };
+      if (finding.kind === "soft" || finding.kind === "lack" || finding.far) return { status: "unclear", cue: finding.cue, clause: c.text };
+      return { status: "absent", cue: finding.cue, clause: c.text };
+    }
+    if (removed) return { status: "discontinued", cue: removedAt >= 0 ? after[removedAt] : "taken down", clause: c.text };
     var h = all.filter(function (w) { return HEDGE[w]; })[0]; if (h) return { status: "unclear", cue: h, clause: c.text };
     var p = all.filter(function (w) { return PROPOSED[w]; })[0] || (before.join(" ").match(/\bto be\b/) || after.join(" ").match(/\bto be\b/) ? "to be" : null); if (p) return { status: "proposed", cue: p, clause: c.text };
     var d = all.filter(function (w) { return DELIVERED[w]; })[0] || (after.join(" ").match(/\bin place\b/) ? "in place" : null); if (d) return { status: "delivered", cue: d, clause: c.text };
     return { status: "stated", cue: null, clause: c.text };
   }
-  var STATUS_SAY = { stated: "Your words name it; they do not say whether it exists yet.", proposed: "Your words describe it as planned or proposed.", delivered: "Your words describe it as in place or delivered.",
-    absent: "Your words say it is not part of the project, so it is not suggested.", unclear: "It is not clear from your words whether it is part of the project, so it is not suggested." };
+  var STATUS_SAY = { stated: "Your words name it; they do not say whether it exists yet.", proposed: "Your words describe it as intended: planned, proposed or not yet in place.", delivered: "Your words describe it as actually in place or delivered.",
+    absent: "Your words say it is explicitly not part of the project, so it is not suggested.", discontinued: "Your words say it was in place and has been removed or stopped, so it is not suggested.",
+    unclear: "It is not clear from your words whether it is part of the project, so it is not suggested." };
+  var STATUS_NAME = { stated: "Named only", proposed: "Intended", delivered: "Actual", absent: "Explicitly excluded", discontinued: "Discontinued", unclear: "Unclear" };
+  var HELD = { absent: 1, discontinued: 1, unclear: 1 };
 
   function suggest(text, P) {
     var T = tokens(text), used = {}, out = [], seen = {};
@@ -139,7 +190,7 @@
     var T = tokens(text), out = [], seenWord = {};
     T.forEach(function (t) {
       if (SMALL[t.w] || GLUE[t.w] || NEG[t.w] || PROPOSED[t.w] || DELIVERED[t.w] || REMOVED[t.w] || HEDGE[t.w] || t.w.length < 4 || seenWord[t.w]) return;
-      var sc = scopeOf(text, t.at, t.end); if (sc.status === "absent" || sc.status === "unclear") return;
+      var sc = scopeOf(text, t.at, t.end); if (HELD[sc.status]) return;
       seenWord[t.w] = 1;
       var hits = [], ids = {};
       P.forEach(function (p) {
@@ -164,7 +215,7 @@
       all.forEach(function (s) {
         s.where = where;
         var key = s.concept;
-        if (s.status === "absent" || s.status === "unclear") { res.clarify.push(s); seen[key] = seen[key] || "clarify"; }
+        if (HELD[s.status]) { res.clarify.push(s); seen[key] = seen[key] || "clarify"; }
         else if (!seen[key] || seen[key] === "clarify") { res.positive.push(s); seen[key] = "positive"; }
         else if (s.status !== "stated") {
           // the same term named twice: keep the mention that says more (planned or in place) over one that only names it
@@ -185,7 +236,7 @@
     FIELDS.forEach(function (f) {
       profile.fields[f.id].forEach(function (r) {
         var c = a.clarify.filter(function (x) { return x.concept === r.concept; })[0];
-        if (c) out.push({ field: f.id, concept: r.concept, origin: r.origin, kind: c.status, clause: c.clause, where: c.where, why: c.status === "absent" ? "You chose this, and your words now say it is not part of the project." : "You chose this, and your words now leave it unclear." });
+        if (c) out.push({ field: f.id, concept: r.concept, origin: r.origin, kind: c.status, clause: c.clause, where: c.where, why: c.status === "absent" ? "You chose this, and your words now say it is not part of the project." : c.status === "discontinued" ? "You chose this, and your words now say it was removed or stopped." : "You chose this, and your words now leave it unclear." });
         else if ((r.origin === "suggested" || r.origin === "edited") && r.phrase && text.toLowerCase().indexOf(String(r.phrase).toLowerCase()) < 0)
           out.push({ field: f.id, concept: r.concept, origin: r.origin, kind: "gone", phrase: r.phrase, why: "It was suggested from your words \u201c" + r.phrase + "\u201d, which are no longer in the text." });
       });
@@ -247,7 +298,7 @@
   var cell = function (v) { v = String(v == null ? "" : v); if (/^[=+\-@\t\r]/.test(v)) v = "'" + v; return /[",\n]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v; };
   function csv(profile, labels) {
     var rows = [["field", "concept_id", "concept", "origin", "your_words", "status_in_your_words"]];
-    FIELDS.forEach(function (f) { profile.fields[f.id].forEach(function (r) { rows.push([f.label, r.concept, labels[r.concept] || "", r.origin, r.phrase || "", r.status || "not stated"]); }); });
+    FIELDS.forEach(function (f) { profile.fields[f.id].forEach(function (r) { rows.push([f.label, r.concept, labels[r.concept] || "", r.origin, r.phrase || "", r.status ? STATUS_NAME[r.status] : "not stated"]); }); });
     profile.measured.forEach(function (m) { rows.push(["Measured outcome", m.concept, labels[m.concept] || "", "measured", m.source, "measured"]); });
     return rows.map(function (r) { return r.map(cell).join(","); }).join("\n") + "\n";
   }
@@ -279,5 +330,5 @@
     });
   }
 
-  return { FIELDS: FIELDS, SENSITIVE: SENSITIVE, SCHEMA: SCHEMA, VERSION: VERSION, MAX_BYTES: MAX_BYTES, tokens: tokens, phrases: phrases, suggest: suggest, partial: partial, scopeOf: scopeOf, analyse: analyse, contradictions: contradictions, STATUS_SAY: STATUS_SAY, blank: blank, add: add, remove: remove, validate: validate, json: json, csv: csv, filename: filename, overlooked: overlooked, OVERLOOK: OVERLOOK };
+  return { FIELDS: FIELDS, SENSITIVE: SENSITIVE, SCHEMA: SCHEMA, VERSION: VERSION, MAX_BYTES: MAX_BYTES, tokens: tokens, phrases: phrases, suggest: suggest, partial: partial, scopeOf: scopeOf, analyse: analyse, contradictions: contradictions, STATUS_SAY: STATUS_SAY, STATUS_NAME: STATUS_NAME, HELD: HELD, blank: blank, add: add, remove: remove, validate: validate, json: json, csv: csv, filename: filename, overlooked: overlooked, OVERLOOK: OVERLOOK };
 }));

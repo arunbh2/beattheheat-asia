@@ -103,7 +103,10 @@ t("committed registries match a fresh build", !committed.length, `rerun node too
 const slice = require("./slice.js").extract();
 t("slice extract matches the committed file", fs.existsSync(path.join(L.DATA, "extracts", "slice.json")) && fs.readFileSync(path.join(L.DATA, "extracts", "slice.json"), "utf8") === L.ser(slice), "rerun node tools/taxonomy/slice.js");
 const mig = require("./migrate.js").dryRun();
-t("integration is off and no site builder reads the taxonomy", mig.integration === false && !mig.readers.length, `readers: ${mig.readers.join(", ")}`);
+// Prompt 06 (D-0054): the working edition is a separate public path behind data/taxonomy/release.json; integration
+// (sidecars on existing records) stays off, and only the release builder, its check and the page list that calls it read the taxonomy
+const RELEASE_READERS = ["tools/build-heat-taxonomy.js", "tools/build-pages.js", "tools/check-heat-taxonomy.js"];
+t("integration is off and only the release path reads the taxonomy", mig.integration === false && mig.readers.every(r => RELEASE_READERS.includes(r)), `readers: ${mig.readers.join(", ")}`);
 t("legacy records unchanged by a taxonomy build", !mig.changed.length, mig.changed.join(", "));
 
 // 12. content classification (Prompt 03): sidecars, partition, provenance, separation, stale tags, framework readings
@@ -183,7 +186,8 @@ t("legacy records unchanged by a taxonomy build", !mig.changed.length, mig.chang
   t("release: no tag, candidate, site or draft statement edge", [...kinds].every(k => k === "hierarchy" || k === "related"), [...kinds].join(", "));
   t("release: no draft concept id in any release file", drafts.every(id => !rel.includes(id)), drafts.filter(id => rel.includes(id)).join(", "));
   t("release: no record id in any release file", !/"(solutions|lk_practices|organisations|cities|signals|levers|loops):/.test(rel), "a record id leaked into the release files");
-  t("release: no public route is built while integration is off", !fs.existsSync(path.join(L.ROOT, "evidence", "heat-taxonomy")) && T.config.integration === false && JSON.parse(x1.files["manifest.json"])._meta.publicRoute === null, "evidence/heat-taxonomy/ exists or the manifest names a route");
+  { const open = require("./release-06.js").config().open;
+  t("release: the public route exists only while the release flag is open, and integration stays off", fs.existsSync(path.join(L.ROOT, "evidence", "heat-taxonomy")) === open && T.config.integration === false && JSON.parse(x1.files["manifest.json"])._meta.publicRoute === null, `release flag ${open ? "open" : "closed"}; rebuild with node tools/build-static.js`); }
   t("candidate preview is git-ignored", cp.spawnSync("git", ["check-ignore", "-q", "research/taxonomy-preview/explore/index.html"], { cwd: L.ROOT }).status === 0, "add research/taxonomy-preview/ to .gitignore");
   // negative fixtures on a synthetic graph
   const mk = (id, d, broader = []) => ({ id, dimension: d, label: id, definition: "", include: "", exclude: "", example: "", nearMiss: "", aliases: [], broader, related: [], replacedBy: [], status: "approved", refs: [], version: "0", reviewRef: "D-TEST" });
@@ -561,7 +565,9 @@ t("legacy records unchanged by a taxonomy build", !mig.changed.length, mig.chang
   t("05: the workbench approves nothing: every item's decision waits on a person", (w => w.length > 100 && w.every(i => !("decision" in i) || i.decision == null))(PV.workbench(T)), "workbench");
   // ---- 05B: review routing (D-0048, advisory) ----
   const RP = require("./review-policy.js"), WB = PV.workbench(T), WI = id => WB.find(i => i.id === id), RO = id => RP.route(WI(id));
-  t("05B-route: the routing is advisory; the rule in force is unchanged", RP.IN_FORCE === false && WB.every(i => RP.route(i).inForce === false) && /own recorded approval/.test(RP.CURRENT_RULE), "in force");
+  t("06-route: D-0048 is in force from the owner's adoption, and never promotes anything itself", RP.IN_FORCE === true && RP.IN_FORCE_FROM === "2026-12-19" && WB.every(i => RP.route(i).inForce === true && RP.route(i).promotes === false) && /sampling alone never authorises promotion/i.test(RP.CURRENT_RULE), "in force");
+  t("06-route: both modes give the same routes; only the rule named differs", WB.every(i => RP.route(i, { inForce: false }).route === RP.route(i, { inForce: true }).route) && /own recorded approval/.test(RP.plan(WB, { inForce: false }).currentRule) && RP.plan(WB).currentRule === RP.CURRENT_RULE, "modes");
+  t("06-route: a cohort whose sample passed still promotes nothing", (() => { const pl = RP.plan(WB), c = pl.cohorts[0]; if (!c) return false; const res = {}; c.sample.forEach(id => res[id] = "pass"); const e = RP.evaluateCohort(c, res, []); return !e.escalate && e.promotes === false; })(), "sample");
   t("05B-route: every alias (P-A01 to P-A09) is read on its own", WB.filter(i => i.type === "alias").length === 9 && WB.filter(i => i.type === "alias").every(i => RP.route(i).route === "individual"), "alias");
   t("05B-route: insurance and paused tags (rb4a-05 to 07) are read on their own though their match is direct", ["rb4a-05", "rb4a-06", "rb4a-07"].every(id => WI(id).meta.match === "direct" && RO(id).route === "individual"), "finance/status");
   t("05B-route: the withheld link is read on its own and held from release", RO("CS-C-000093 → CS-C-000027").route === "individual" && RO("CS-C-000093 → CS-C-000027").releaseBlocks.length === 1, "link");
@@ -611,15 +617,46 @@ t("legacy records unchanged by a taxonomy build", !mig.changed.length, mig.chang
   t("05B-classify: 'shade structures are planned' is proposed", (a => pos(a, SH) && a.positive[0].status === "proposed")(AN("", "shade structures are planned")), "planned");
   t("05B-classify: 'not only shade structures but also water' is not a negation", (a => pos(a, SH) && a.positive.find(s => s.concept === SH).status === "stated")(AN("", "not only shade structures but also water")), "not only");
   t("05B-classify: 'without air conditioning' suggests nothing positive", !AN("", "without air conditioning").positive.length, "without");
-  t("05B-classify: 'existing shade was removed' is absent, not delivered", (a => !pos(a, SH) && cla(a, SH) && cla(a, SH).status === "absent")(AN("", "existing shade was removed")), "removed");
+  t("05B-classify: 'existing shade was removed' is discontinued (06: kept apart from excluded), not delivered", (a => !pos(a, SH) && cla(a, SH) && cla(a, SH).status === "discontinued")(AN("", "existing shade was removed")), "removed");
   t("05B-classify: a positive control still suggests, as delivered", (a => pos(a, SH) && a.positive.find(s => s.concept === SH).status === "delivered")(AN("", "The project built shade structures in three markets.")), "positive");
   t("05B-classify: a far or hedged negation is a clarification, not a suggestion", (a => !pos(a, SH) && cla(a, SH).status === "unclear")(AN("", "Shade structures may be added in the second year")) && (a => cla(a, SH) && cla(a, SH).status === "unclear")(AN("", "No decision has been taken about the budget lines for the stalls or the shade structures")), "unclear");
   t("05B-classify: a word inside a denied clause never offers a possible term", !AN("", "This project does not provide shaded stalls.").possible.length, "possible");
   t("05B-classify: a term both named and denied is shown only as a clarification", (a => !pos(a, SH) && cla(a, SH))(AN("Shade structures for markets", "No shade structures will be built")), "mixed");
   t("05B-classify: editing away a suggested term is flagged, and the choice is kept", (() => { const p = C5B.blank(); p.text = "The project built shade structures."; C5B.add(p, "intervention", SH, "suggested", "shade structures", "delivered"); p.text = "The project trains vendors."; const x = C5B.contradictions(p, P5B); return x.length === 1 && x[0].kind === "gone" && p.fields.intervention.length === 1; })(), "gone");
   t("05B-classify: a manual choice contradicted by the words is surfaced, never removed", (() => { const p = C5B.blank(); p.text = "This project does not provide shade structures."; C5B.add(p, "intervention", SH, "chosen"); const x = C5B.contradictions(p, P5B); return x.length === 1 && x[0].kind === "absent" && p.fields.intervention.length === 1; })(), "manual");
-  t("05B-classify: status travels in JSON, CSV and re-import; an unknown status is dropped", (() => { const p = C5B.blank(); C5B.add(p, "intervention", SH, "suggested", "shade", "proposed"); const r = C5B.validate(C5B.json(p), { [SH]: true }), bad = C5B.validate(C5B.json(p).replace('"proposed"', '"=cmd()"'), { [SH]: true }); return r.ok && r.profile.fields.intervention[0].status === "proposed" && /,proposed\n/.test(C5B.csv(p, { [SH]: "Shade structure" })) && !bad.profile.fields.intervention[0].status; })(), "status io");
+  t("05B-classify: status travels in JSON, CSV and re-import; an unknown status is dropped", (() => { const p = C5B.blank(); C5B.add(p, "intervention", SH, "suggested", "shade", "proposed"); const r = C5B.validate(C5B.json(p), { [SH]: true }), bad = C5B.validate(C5B.json(p).replace('"proposed"', '"=cmd()"'), { [SH]: true }); return r.ok && r.profile.fields.intervention[0].status === "proposed" && /,Intended\n/.test(C5B.csv(p, { [SH]: "Shade structure" })) && !bad.profile.fields.intervention[0].status; })(), "status io");
   t("05B-classify: nothing about people, income or place is suggested as a possible term", AN("", "Women vendors earning little in Chennai may use the shade").possible.every(g => g.terms.every(x => !C5B.SENSITIVE[x.facet])), "sensitive");
+  // ---- Prompt 06 §6: the eight sentences, controls, titles, edits, overrides, reload, imports and exports ----
+  {
+    const CR = (T.approved.find(c => c.label === "Cool roof") || {}).id, st = (a, id) => (a.positive.find(s => s.concept === id) || cla(a, id) || {}).status;
+    const want = (title, tx, exp, pos2) => { const a = AN(title, tx); return Object.keys(exp).every(k => st(a, k) === exp[k]) && Object.keys(exp).every(k => (["absent", "discontinued", "unclear"].includes(exp[k]) ? !pos(a, k) : pos(a, k))); };
+    const CASES = [
+      ["We will not install cool roofs. The project does not provide shade structures.", { [CR]: "absent", [SH]: "absent" }],
+      ["Shade structures aren't included, but cool roofs are planned.", { [SH]: "absent", [CR]: "proposed" }],
+      ["Cool roofs have not yet been installed.", { [CR]: "proposed" }],
+      ["Cool roofs were installed but shade structures were not.", { [CR]: "delivered", [SH]: "absent" }],
+      ["Neither cool roofs nor shade structures will be installed.", { [CR]: "absent", [SH]: "absent" }],
+      ["The school has no electricity. Cool roofs were completed.", { [CR]: "delivered" }],
+      ["We plan to install cool roofs.", { [CR]: "proposed" }],
+      ["The project includes not only shade structures but also fans.", { [SH]: "stated" }],
+      ["Shade structures are not included.", { [SH]: "absent" }],
+      ["Cool roofs will not be installed.", { [CR]: "absent" }]
+    ];
+    CASES.forEach(([tx, exp], i) => t(`06-classify: sentence ${i + 1} reads as expected in a description`, want("", tx, exp), JSON.stringify((a => a.positive.concat(a.clarify).map(x => x.label + ":" + x.status))(AN("", tx)))));
+    CASES.forEach(([tx, exp], i) => t(`06-classify: sentence ${i + 1} reads the same as a title`, want(tx, "", exp), "title"));
+    t("06-classify: 'not yet installed' is intended, never excluded; 'not required' and 'not sure' are unclear, never excluded", st(AN("", "Cool roofs haven't been installed yet."), CR) === "proposed" && st(AN("", "Shade structures are not required."), SH) === "unclear" && st(AN("", "We are not sure whether cool roofs will be installed."), CR) === "unclear", "scope");
+    t("06-classify: 'no longer provided' is discontinued, kept apart from excluded", st(AN("", "Shade structures are no longer provided."), SH) === "discontinued", "discontinued");
+    t("06-classify: a negation of the next noun never denies the noun before it", st(AN("", "Cool roofs, not shade structures, will be installed."), CR) === "proposed" && st(AN("", "Cool roofs, not shade structures, will be installed."), SH) === "absent", "coordination");
+    t("06-classify: 'has no X' describes a lack, so the noun before it is not denied and a lacked term is only asked about", st(AN("", "The market has no shade structures."), SH) === "unclear" && !AN("", "The school has no electricity.").clarify.some(c => c.status === "absent"), "lack");
+    t("06-classify: a negation in another clause ('so') does not reach the phrase", st(AN("", "We did not want to delay, so cool roofs were installed."), CR) === "delivered", "boundary");
+    t("06-classify: positive controls stay positive (delivered, intended, named)", st(AN("", "Shade structures already exist in the market."), SH) === "delivered" && st(AN("", "The council will provide shade structures and drinking water."), SH) === "proposed" && st(AN("", "The market has shade structures."), SH) === "stated", "positive controls");
+    t("06-classify: negative controls stay negative (never, won't, without)", st(AN("", "Shade structures were never built."), SH) === "absent" && st(AN("", "We won't install cool roofs."), CR) === "absent" && st(AN("", "Without shade structures, vendors suffer; cool roofs were installed."), SH) === "absent", "negative controls");
+    t("06-classify: a mixed title and description shows the denial as a clarification and keeps the other term", (a => !pos(a, SH) && cla(a, SH) && pos(a, CR))(AN("Shade structures and cool roofs", "Shade structures aren't included, but cool roofs are planned.")), "mixed clauses");
+    t("06-classify: an edit that now denies a chosen term surfaces it, and a manual override is never removed", (() => { const p = C5B.blank(); p.text = "Cool roofs were completed."; C5B.add(p, "intervention", CR, "suggested", "Cool roofs", "delivered"); C5B.add(p, "intervention", SH, "chosen"); p.text = "Cool roofs were completed but shade structures were not."; const x = C5B.contradictions(p, P5B); return x.length === 1 && x[0].concept === SH && x[0].kind === "absent" && p.fields.intervention.length === 2; })(), "edit/override");
+    t("06-classify: a reloaded or imported profile keeps statuses, and a held status is never imported as a status", (() => { const p = C5B.blank(); C5B.add(p, "intervention", CR, "suggested", "Cool roofs", "delivered"); const raw = JSON.parse(C5B.json(p)); raw.fields.intervention.push({ concept: SH, origin: "suggested", phrase: "shade", status: "absent" }); const r = C5B.validate(JSON.stringify(raw), { [CR]: true, [SH]: true }); return r.ok && r.profile.fields.intervention[0].status === "delivered" && !r.profile.fields.intervention[1].status; })(), "reload/import");
+    t("06-classify: CSV names the status in words (Actual, Intended), formula-safe", (() => { const p = C5B.blank(); C5B.add(p, "intervention", CR, "suggested", "=Cool roofs", "delivered"); const c = C5B.csv(p, { [CR]: "Cool roof" }); return /,Actual\n/.test(c) && /,'=Cool roofs,/.test(c); })(), "csv");
+    t("06-classify: the rules hold no test sentence (no hardcoding)", !CASES.some(([tx]) => require("fs").readFileSync(require("path").join(__dirname, "experience", "classify-core.js"), "utf8").includes(tx.slice(0, 30))), "hardcoded");
+  }
   t("05B: no companion reads 'undefined'", WB.every(i => !/undefined/.test(i.explain)), "undefined");
 }
 

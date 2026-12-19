@@ -163,3 +163,19 @@ The reviewer CSV that prompted this work holds AI-assisted technical and editori
 - Owner to decide D-0044 to D-0047 (Prompt 05) and D-0048 to D-0051 (05B), and to read the preview and its workbench.
 - Reader testing of the four experiences; the independent assessor's evaluation set.
 - Prompt 06, once the owner gives the go-ahead.
+
+## Prompt 06: public working edition 0.1.0-beta.1 (19 December 2026)
+
+Published under the owner's beta policy (D-0052 to D-0056, release flag `data/taxonomy/release.json`, decision D-0054). This is a working edition, not the validated edition: the original unrestricted gate 06, which asks for an independent assessor and practitioner testing, is **not** passed and stays the bar for a validated edition. The beta has its own receipt outside the checkout.
+
+| Deliverable | File | State |
+| --- | --- | --- |
+| Projection | `tools/taxonomy/release-06.js` | one allowlist snapshot: 232 terms, 16 facets, 211 broader links, 118 related pairs; 0 assignments, 0 assertions, 0 mappings (none has an approval record); held 6 terms, 1 name in another script, 1 link (CS-C-000093 to CS-C-000027) |
+| Pages | `tools/build-heat-taxonomy.js`, words `tools/heat-taxonomy-text.js` | `/evidence/heat-taxonomy/`: landing, Explore, Classify, Invest (self-assessment), Gaps (worksheet), 16 facet pages, 232 term pages, A to Z, downloads; compact entries on /evidence/, /fund/, /heat-tools/ and /plan/investment/ |
+| Downloads | `evidence/heat-taxonomy/downloads/` | 19 files from the one snapshot (CSV, JSON, JSON-LD, Turtle, XLSX, README, CITATION.cff, CHANGELOG, empty tables with schemas) with SHA-256 in the manifest |
+| RDF | `tools/taxonomy/rdf/` (RDFLib 7.1.4, hash-pinned, dev only) | Turtle, JSON-LD and the truth graph isomorphic; SPARQL on CS-C-000093 gives its broader and related terms only |
+| Leak scan | `R.scan`, `R.canary` | 68 forbidden ids and 19 markers over the edition, llms files, sitemaps, search index and hub pages: clean; a planted canary is caught |
+| Search benchmarks | `tools/taxonomy/retrieval.js` | development 87 (target 90, not met; the candidate proposals reach 93 and are not applied); adversarial 26 of 26; independent set pending |
+| Checks | `tools/check-heat-taxonomy.js`, `tools/check-heat-taxonomy-ui.js` | fast check and a browser check at seven widths |
+
+**Rollback:** set `publish` to false in `data/taxonomy/release.json` and rebuild (the folder is removed and the compact entries emptied), or revert the merge commit.

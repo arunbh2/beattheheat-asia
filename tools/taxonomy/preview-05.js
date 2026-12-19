@@ -346,7 +346,7 @@ function workbenchPage(items) {
 <h3>${esc(i.id)} <span class="st">${esc(i.risk)} risk</span> <span class="st">${esc(i.priority)}</span></h3>
 <dl><dt>In plain words</dt><dd>${esc(i.explain)}</dd><dt>Original source or record</dt><dd>${esc(i.source)}</dd><dt>Proposed change</dt><dd>${esc(i.change)}</dd><dt>Why</dt><dd>${esc(i.why)}</dd>
 <dt>If approved</dt><dd>${esc(i.yes)}</dd><dt>If rejected</dt><dd>${esc(i.no)}</dd><dt>What remains uncertain</dt><dd>${esc(i.open)}</dd><dt>Suggested priority</dt><dd>${esc(i.priority)}</dd>
-<dt>Proposed route (advisory, not in force)</dt><dd>${esc(RT[i.route])}${i.groupKey ? ` <span class="sec">(${esc(i.groupKey)})</span>` : ""}. ${esc(i.routeReasons.join(" "))}</dd>
+<dt>Route (D-0048, in force from 19 December 2026)</dt><dd>${esc(RT[i.route])}${i.groupKey ? ` <span class="sec">(${esc(i.groupKey)})</span>` : ""}. ${esc(i.routeReasons.join(" "))}</dd>
 ${i.releaseBlocks.length ? `<dt>Held from release whatever the reading</dt><dd>${esc(i.releaseBlocks.join(" "))}</dd>` : ""}<dt>Content hash read</dt><dd class="sec"><code>${esc(i.meta.contentHash.slice(0, 16))}</code></dd></dl>
 <div class="noprint wb-mark"></div></article>`;
   const body = `<p class="crumbs"><a href="../index.html">All previews</a> / Owner review workbench</p>
@@ -354,7 +354,7 @@ ${i.releaseBlocks.length ? `<dt>Held from release whatever the reading</dt><dd>$
 <p class="lede">Everything awaiting a decision, in one place, read from the drafts as they stand. ${items.length} items in ${groups.length} groups.</p>
 <div class="note note--limit"><span class="lab">This page approves nothing</span><br>It writes no approval, no decision and no receipt. Your notes stay in this browser and leave it only if you download a worksheet. A worksheet is a record of your reading, not an approval: approvals are still recorded by you in the decision log, as now.</div>
 <details><summary>A proposed way to route the review (D-0048, a proposal that replaces D-0044)</summary>
-<p>Today every item needs its own recorded approval, and that stays the rule until you approve a replacement in the decision log. The routes shown on each item are advisory.</p>
+<p>Items are routed by D-0048 (in force from 19 December 2026): individual, group, cohort or control. A route says how an item is read and recorded; it approves nothing. Every decision is still recorded by a person, and sampling alone never authorises promotion.</p>
 <ol><li><strong>Read on its own</strong>: any change to an approved concept, every proposed other name, the withheld link, governance decisions, finance and status tags, readings against India's Climate Finance Taxonomy, material qualifiers, claims about people, harm or cause, rules, conflicts and unresolved sources, and anything whose kind or fields are missing.</li>
 <li><strong>Read as one group</strong>: a stated scope, its members listed by id and content hash, its exclusions and exceptions recorded. A record added later is never covered by the group's decision.</li>
 <li><strong>Identical exact matches</strong>: the same collection, field, mapping version and concept. A reproducible sample of five (or all, if fewer) is read first; one failure sends the whole cohort back to one-by-one reading. Five is a working minimum, not a statistical assurance.</li>
@@ -386,7 +386,7 @@ var rows=function(){return cards.map(function(c){var id=c.getAttribute("data-id"
 var save=function(name,type,text){var a=document.createElement("a");a.href=URL.createObjectURL(new Blob([text],{type:type}));a.download=name;document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(a.href);a.remove()},0)};
 var cell=function(v){v=String(v);if(/^[=+\\-@\\t\\r]/.test(v))v="'"+v;return /[",\\n]/.test(v)?'"'+v.replace(/"/g,'""')+'"':v};
 document.getElementById("wbcsv").addEventListener("click",function(){var r=rows(),h=["id","risk","collection","type","route","route_reason","group","release_blocks","content_hash","reading","note"];save("review-worksheet.csv","text/csv",["# A reviewer's worksheet: not an approval record"].concat([h.join(",")]).concat(r.map(function(x){return h.map(function(k){return cell(x[k])}).join(",")})).join("\\n")+"\\n")});
-document.getElementById("wbjson").addEventListener("click",function(){save("review-worksheet.json","application/json",JSON.stringify({kind:"common-shade-review-worksheet",version:2,routing:"advisory, not in force (D-0048 proposed)",note:"A reviewer's worksheet: not an approval record.",items:rows()},null,1))});
+document.getElementById("wbjson").addEventListener("click",function(){save("review-worksheet.json","application/json",JSON.stringify({kind:"common-shade-review-worksheet",version:2,routing:"D-0048, in force from 2026-12-19 (D-0053)",note:"A reviewer's worksheet: not an approval record.",items:rows()},null,1))});
 document.getElementById("wbclear").addEventListener("click",function(){notes={};if(store)try{store.removeItem(KEY)}catch(e){}location.reload()});
 })();`;
 

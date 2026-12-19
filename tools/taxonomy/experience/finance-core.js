@@ -139,6 +139,33 @@
     return { ok: true, screen: s, errors: [] };
   }
 
+
+  // The public working edition's guided checklist (Prompt 06, D-0054): the same answers read as a list of what is
+  // documented, what rests on the user's own reading and what is still open. No contribution or assurance label, no
+  // tier, rating, suitability, eligibility or advice: concerns are listed first, then the open questions.
+  function checklist(s) {
+    var r = assess(s), rows = QUESTIONS.map(function (q, i) {
+      var a = s.answers[q.id] || {}, st = a.value === "yes" ? (a.basis === "source" && a.source ? "source" : "proposed") : a.value === "no" ? "no" : a.value === "na" && a.reason ? "na" : "open";
+      return { n: i + 1, id: q.id, short: q.short, q: q.q, state: st, evidence: a.evidence || "", source: a.source || "", action: a.action || "" };
+    });
+    var count = function (k) { return rows.filter(function (x) { return x.state === k; }).length; };
+    return { concerns: r.concerns, flags: r.flags, rows: rows, counts: { source: count("source"), proposed: count("proposed"), no: count("no"), na: count("na"), open: count("open") },
+      STATES: CHECK, next: note(s).next, decisions: note(s).decisions, money: note(s).money, tier: null, officialClassification: null };
+  }
+  var CHECK = { source: "Answered, with a source named", proposed: "Answered from your own reading (proposed)", no: "Answered no", na: "Not applicable, with a reason", open: "Still open" };
+  function checklistMarkdown(s) {
+    var c = checklist(s), L = [];
+    L.push("# Heat protection checklist: " + (s.proposition || "untitled"), "", "A self-assessment from your own answers. Not advice, not a rating, not an eligibility or suitability finding and not a certification.", "");
+    if (c.concerns.length) { L.push("## Concerns to look at first"); c.concerns.forEach(function (x) { L.push("- " + x); }); L.push(""); }
+    L.push("## The ten questions");
+    c.rows.forEach(function (x) { L.push(x.n + ". " + x.q, "   " + CHECK[x.state] + (x.evidence ? ": " + x.evidence : "") + (x.source ? " (source: " + x.source + ")" : "") + (x.action ? " Next: " + x.action : "")); });
+    L.push("", "## Who is responsible");
+    c.decisions.forEach(function (d) { L.push("- " + d.q + ": " + d.answer + (d.action ? " (next: " + d.action + ")" : "")); });
+    L.push("", "## Next verification", c.next, "");
+    if (c.money.length) { L.push("## Money, kind by kind", "Each kind is its own line and they are not added together."); c.money.forEach(function (m) { L.push("- " + m.label + ": " + m.amount + " " + m.currency + " (" + m.basis + ")"); }); L.push(""); }
+    return L.join("\n") + "\n";
+  }
+
   // India Climate Finance Taxonomy panel: the kinds of statement kept apart. data: { framework, provisions, mappings,
   // criteria } as the preview holds them for its mode. Never a tier.
   var KINDS = {
@@ -162,5 +189,5 @@
     return out;
   }
 
-  return { QUESTIONS: QUESTIONS, VALUES: VALUES, CONTRIBUTION: CONTRIBUTION, ASSURANCE: ASSURANCE, MONEY: MONEY, PATHWAYS: PATHWAYS, KINDS: KINDS, blank: blank, assess: assess, note: note, markdown: markdown, validate: validate, icft: icft };
+  return { QUESTIONS: QUESTIONS, VALUES: VALUES, CONTRIBUTION: CONTRIBUTION, ASSURANCE: ASSURANCE, MONEY: MONEY, PATHWAYS: PATHWAYS, KINDS: KINDS, blank: blank, assess: assess, note: note, markdown: markdown, validate: validate, icft: icft, checklist: checklist, checklistMarkdown: checklistMarkdown, CHECK: CHECK };
 }));

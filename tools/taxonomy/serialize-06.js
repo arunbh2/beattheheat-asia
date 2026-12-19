@@ -265,10 +265,18 @@ function readCsv(s) {
 
 // ---------- the package ----------
 function readme(snap) {
-  const c = snap.concepts.length;
+  const c = snap.concepts.length, R = snap.release;
+  const counts = `Snapshot ${snap.snapshotHash}: ${c} concepts, ${snap.hierarchy.length} broader links, ${snap.related.length} related pairs, ${snap.facets.length} facet collections, ${snap.mappings.length} external mappings, ${snap.assignments.length} assignments, ${snap.assertions.length} sourced assertions.`;
+  const empty = snap.assignments.length || snap.assertions.length ? "Assignments and assertions are in their own tables." : "The assignment and assertion tables are empty because nothing in them has been reviewed yet. An empty table means not yet reviewed, not that no record concerns a concept.";
+  if (R) return [`${snap.scheme.title}, ${R.label} ${R.version}, released ${R.releaseDate}.`,
+    `What this is: a shared vocabulary of ${c} terms for talking about extreme heat, the people it affects, the ways to protect them and how protection is paid for, with each term's definition, what it includes and excludes, an example, a near miss and its broader and related terms. It is a working edition: it has not been independently assessed, and the terms may be refined in later versions.`,
+    counts, empty, "Related terms are ways to move around the vocabulary. A link between two terms is not evidence that one causes or changes the other.",
+    "Every file holds the same snapshot. Concept ids and addresses are stable; labels may change between versions.",
+    `Scheme version ${R.version}; content version ${R.contentVersion}; serializer ${R.software}.`,
+    `Licence: ${R.licence}. ${R.rights}`, `Cite as: ${R.cite}`,
+    `Corrections and proposals: ${R.corrections}. See CHANGELOG.md for how a correction is reissued.`, `Where to find it: ${snap.scheme.uri}`];
   return [`${snap.scheme.title}: export prepared for review, not a release.`, `Status: ${snap.scheme.status}. No release date and no version number are set: both wait for a human decision under the release procedure.`,
-    `Snapshot ${snap.snapshotHash}: ${c} concepts, ${snap.hierarchy.length} broader links, ${snap.related.length} related pairs, ${snap.facets.length} facet collections, ${snap.mappings.length} external mappings, ${snap.assignments.length} assignments, ${snap.assertions.length} sourced assertions.`,
-    snap.assignments.length || snap.assertions.length ? "Assignments and assertions are in their own tables." : "The assignment and assertion tables are empty because nothing in them has been reviewed yet. An empty table means not yet reviewed, not that no record concerns a concept.",
+    counts, empty,
     "Every file holds the same snapshot. Concept ids and addresses are stable; labels may change between versions.",
     `Licence: ${snap.scheme.licence}.`, "Corrections and proposals: through the site's existing corrections route (/corrections/) once a release exists; see CHANGELOG.md for how a correction is reissued."];
 }
@@ -283,13 +291,21 @@ function build(snap) {
   files["scheme.ttl"] = Buffer.from(toTurtle(snap), "utf8");
   files["heat-taxonomy.xlsx"] = toXlsx(snap, readme(snap));
   files["README.txt"] = Buffer.from(readme(snap).join("\n\n") + "\n", "utf8");
-  files["CITATION.cff"] = Buffer.from(["cff-version: 1.2.0", 'message: "Draft citation, prepared for review. Not valid until a release is approved and dated."', `title: "${snap.scheme.title}"`, "authors:", "  - name: Common Shade", "version: null", "date-released: null", `identifiers:\n  - type: url\n    value: "${snap.scheme.uri}"`, `license: ${snap.scheme.fiction ? "NOASSERTION" : "CC-BY-4.0"}`, ""].join("\n"), "utf8");
-  files["CHANGELOG.md"] = Buffer.from(["# Changelog (draft)", "", "No version has been released. The first entry is written when a release is approved.", "", "Versions follow three steps: a patch for a clarification that changes no meaning, a minor version for additions that keep every earlier id and meaning, and a major version for a change of meaning (a split, a merge, a narrower or wider definition). An id is never reused; a retired id stays as a pointer to what replaced it.", "", "A correction is reissued as a new version with its own date and a line here saying what changed and why; earlier versions stay where they were, so a past citation still resolves to the words it cited.", ""].join("\n"), "utf8");
+  const R = snap.release;
+  if (R) files["CITATION.cff"] = Buffer.from(["cff-version: 1.2.0", 'message: "If you use this vocabulary, please cite it as below."', `title: "${snap.scheme.title}"`, "type: dataset", "authors:", "  - name: Common Shade", `version: "${R.version}"`, `date-released: "${R.releaseDate}"`, `url: "${snap.scheme.uri}"`, `identifiers:\n  - type: url\n    value: "${snap.scheme.uri}"`, "license: CC-BY-4.0", ""].join("\n"), "utf8");
+  else files["CITATION.cff"] = Buffer.from(["cff-version: 1.2.0", 'message: "Draft citation, prepared for review. Not valid until a release is approved and dated."', `title: "${snap.scheme.title}"`, "authors:", "  - name: Common Shade", "version: null", "date-released: null", `identifiers:\n  - type: url\n    value: "${snap.scheme.uri}"`, `license: ${snap.scheme.fiction ? "NOASSERTION" : "CC-BY-4.0"}`, ""].join("\n"), "utf8");
+  if (R) files["CHANGELOG.md"] = Buffer.from(["# Changelog", "", `## ${R.version} (${R.releaseDate})`, "", R.changes, "", "## How versions work", "", "Versions follow three steps: a patch for a clarification that changes no meaning, a minor version for additions that keep every earlier id and meaning, and a major version for a change of meaning (a split, a merge, a narrower or wider definition). An id is never reused; a retired id stays as a pointer to what replaced it.", "", "A correction is reissued as a new version with its own date and a line here saying what changed and why; earlier versions stay where they were, so a past citation still resolves to the words it cited.", ""].join("\n"), "utf8");
+  else files["CHANGELOG.md"] = Buffer.from(["# Changelog (draft)", "", "No version has been released. The first entry is written when a release is approved.", "", "Versions follow three steps: a patch for a clarification that changes no meaning, a minor version for additions that keep every earlier id and meaning, and a major version for a change of meaning (a split, a merge, a narrower or wider definition). An id is never reused; a retired id stays as a pointer to what replaced it.", "", "A correction is reissued as a new version with its own date and a line here saying what changed and why; earlier versions stay where they were, so a past citation still resolves to the words it cited.", ""].join("\n"), "utf8");
   const counts = { concepts: snap.concepts.length, altLabels: snap.concepts.reduce((n, c) => n + c.altLabels.length, 0), hierarchy: snap.hierarchy.length, related: snap.related.length, facets: snap.facets.length, mappings: snap.mappings.length, assignments: snap.assignments.length, assertions: snap.assertions.length, sources: snap.sources.length, triples: triples(snap).length };
   const byFacet = Object.fromEntries(snap.facets.map(f => [f.id, f.members.length]));
-  files["manifest.json"] = Buffer.from(canon({ what: "Manifest of a draft export. Not a release: releaseDate and version stay null until a release is approved.", serializer: "tools/taxonomy/serialize-06.js " + VERSION, scheme: snap.scheme, snapshotHash: snap.snapshotHash, counts, byFacet,
+  const list = Object.keys(files).sort().map(n => ({ name: n, bytes: files[n].length, sha256: sha(files[n]) }));
+  // A public manifest is written from an explicit allowlist of keys: no exclusions, reasons or private ids reach it.
+  if (R) files["manifest.json"] = Buffer.from(canon({ what: `Manifest of ${snap.scheme.title}, ${R.label} ${R.version}.`, scheme: snap.scheme, snapshotHash: snap.snapshotHash, counts, byFacet,
+    idsHash: sha(snap.concepts.map(c => c.id).join("\n")), versions: { scheme: R.version, content: R.contentVersion, software: R.software }, licence: R.licence, rights: R.rights,
+    files: list, retrieval: snap.scheme.uri + "downloads/" }) + "\n", "utf8");
+  else files["manifest.json"] = Buffer.from(canon({ what: "Manifest of a draft export. Not a release: releaseDate and version stay null until a release is approved.", serializer: "tools/taxonomy/serialize-06.js " + VERSION, scheme: snap.scheme, snapshotHash: snap.snapshotHash, counts, byFacet,
     idsHash: sha(snap.concepts.map(c => c.id).join("\n")), excluded: snap.excluded,
-    files: Object.keys(files).sort().map(n => ({ name: n, bytes: files[n].length, sha256: sha(files[n]) })),
+    files: list,
     retrieval: "Not published. When a release is approved, its address and retrieval instructions are written here by the release procedure." }) + "\n", "utf8");
   return files;
 }
@@ -325,18 +341,20 @@ function checks(snap, files, opt = {}) {
     snap.assignments.filter(a => !ids.has(a.concept)).map(a => a.id), snap.facets.flatMap(f => f.members.filter(m => !ids.has(m))), snap.concepts.filter(c => !snap.facets.some(f => f.members.includes(c.id))).map(c => "no facet " + c.id),
     snap.concepts.flatMap(c => c.refs.filter(r => !snap.sources.some(s => s.id === r.sourceId && (s.checked === "passed" || s.checked === "site file"))).map(r => `${c.id} cites ${r.sourceId} (not passed or unknown)`)));
   ok("No orphan link, member, tag or unchecked source", !orph.length, orph.length ? orph.slice(0, 5).join("; ") : "none");
-  ok("Mappings only to concept targets", snap.mappings.every(m => MAPPING_PREDICATES.has(m.predicate)) && !(snap.excluded.mappingsToNonConcepts || []).some(id => snap.mappings.some(m => m.id === id)), `${snap.mappings.length} kept; refused ${snap.excluded.mappingsToNonConcepts.length}`);
+  const exc = snap.excluded || { mappingsToNonConcepts: [] };
+  ok("Mappings only to concept targets", snap.mappings.every(m => MAPPING_PREDICATES.has(m.predicate)) && !(exc.mappingsToNonConcepts || []).some(id => snap.mappings.some(m => m.id === id)), `${snap.mappings.length} kept${snap.release ? "" : "; refused " + exc.mappingsToNonConcepts.length}`);
   // stale hashes
   const man = JSON.parse(files["manifest.json"].toString("utf8")); const stale = man.files.filter(f => sha(files[f.name]) !== f.sha256 || files[f.name].length !== f.bytes).map(f => f.name);
   ok("Manifest hashes match every file", !stale.length && man.files.length === Object.keys(files).length - 1, stale.join(", ") || `${man.files.length} files`);
   ok("Every file carries the same snapshot hash", files["scheme.ttl"].toString("utf8").includes(snap.snapshotHash) && files["snapshot.json"].toString("utf8").includes(snap.snapshotHash) && man.snapshotHash === snap.snapshotHash, snap.snapshotHash.slice(0, 16));
-  ok("No release date, no version, nothing marked published", man.scheme.releaseDate === null && man.scheme.version === null && !/"published"\s*:\s*true/.test(files["manifest.json"].toString("utf8")), "releaseDate null, version null");
+  if (snap.release) ok("A public release names its version and date, and its manifest holds no exclusion list", man.scheme.releaseDate === snap.release.releaseDate && man.scheme.version === snap.release.version && !("excluded" in man) && !/withheld|excluded/i.test(files["manifest.json"].toString("utf8")), `${man.scheme.version}, ${man.scheme.releaseDate}`);
+  else ok("No release date, no version, nothing marked published", man.scheme.releaseDate === null && man.scheme.version === null && !/"published"\s*:\s*true/.test(files["manifest.json"].toString("utf8")), "releaseDate null, version null");
   // formula guard and text
   const csvText = Object.keys(TABLES).map(n => files[n].toString("utf8")).join("\n");
   ok("No CSV cell starts with = + - @ unguarded", !csvText.split(/\r\n/).some(line => line.split(",").some(c => /^"?[=+@\t]/.test(c) || /^"?-[^\d]/.test(c))), "guarded with a leading apostrophe; readers drop it");
   ok("UTF-8 throughout, no byte order mark, no replacement characters", Object.entries(files).filter(([n]) => !/\.xlsx$/.test(n)).every(([, b]) => b[0] !== 0xEF && b.toString("utf8").indexOf("\uFFFD") < 0 && Buffer.from(b.toString("utf8"), "utf8").equals(b)), "text files");
   // determinism
-  const again = build(snapshot(opt.T, opt.sopt)); const diff = Object.keys(files).filter(n => !again[n] || !again[n].equals(files[n]));
+  const again = build(opt.rebuild ? opt.rebuild() : snapshot(opt.T, opt.sopt)); const diff = Object.keys(files).filter(n => !again[n] || !again[n].equals(files[n]));
   ok("Two builds give identical bytes", !diff.length, diff.join(", ") || "identical");
   return R;
 }

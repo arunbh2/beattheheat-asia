@@ -1,6 +1,6 @@
 // Common Shade: "Behind the newest pages" on /news/. Going forward, whenever new pages are published: the reports, laws,
 // rules, policies and briefings dated the year before the newest page or later that pages first published in the WINDOW
-// days up to the newest page read (data/site/page-firsts.json, anchored to the newest page's date, not the clock, so a
+// days up to the newest page read (data/site/page-firsts.json, anchored to the date of the newest page that reads a checked document, not the clock, so a
 // rebuild on another day lists the same documents). A page's documents are the external links it carries that match a
 // staged source in any data/inbox batch which opened in the source check (verify-sources.yml) with at least one of its
 // words found. Grouped by menu section (data/site/nav.json), each with its kind, the pages that read it, and the Signals
@@ -14,10 +14,18 @@ const ROOT = path.join(__dirname, ".."), G = require("./source-gate.js");
 const WINDOW = 7; // days up to the newest page
 const CITED = /bibliography|, reference|; [A-Z]/; // staged as a reference printed in another report
 const read = p => JSON.parse(fs.readFileSync(path.join(ROOT, p), "utf8"));
-function recent() {
-  const first = read("data/site/page-firsts.json").first, dates = Object.values(first).filter(Boolean).sort(), newest = dates[dates.length - 1];
+// a page reads a document when its main text links a staged source that opened with a word found
+function readsOne(u) {
+  const f = path.join(ROOT, u.replace(/^\//, ""), "index.html"); if (!fs.existsSync(f)) return false;
+  const H = fs.readFileSync(f, "utf8"), main = H.slice(H.indexOf("<main") >= 0 ? H.indexOf("<main") : 0), idx = index();
+  for (const m of main.matchAll(/href="(https?:[^"]+)"/g)) { const s = idx.get(m[1].replace(/&amp;/g, "&")); const g = s && G.get(s.id); if (g && g.opened && Object.values(g.terms || {}).some(Boolean)) return true; }
+  return false;
+}
+function recent() { // anchored to the newest page that reads a checked document, so a week of tools or reference pages never empties the list
+  const first = read("data/site/page-firsts.json").first, dated = Object.entries(first).filter(([u, d]) => d && !u.includes("#")).sort((a, b) => (a[1] < b[1] ? 1 : -1));
+  const anchor = dated.find(([u]) => readsOne(u)) || dated[0], newest = anchor[1];
   const from = new Date(Date.parse(newest) - WINDOW * 864e5).toISOString().slice(0, 10);
-  const pages = Object.entries(first).filter(([u, d]) => d && d > from && !u.includes("#")).map(([u, d]) => ({ url: u, date: d }));
+  const pages = dated.filter(([, d]) => d > from && d <= newest).map(([u, d]) => ({ url: u, date: d }));
   return { newest, from, since: +newest.slice(0, 4) - 1, pages };
 }
 function sectionOf(u) {

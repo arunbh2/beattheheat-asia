@@ -645,7 +645,7 @@
     {
      "id": "ev4a-s01",
      "version": "0.1.0",
-     "contentHash": "9ded4659dc3ff3d6a3dbd1e470d1754171e7253e7d68835ddb3ecf34a6485bd4",
+     "contentHash": "76e1e37e57a3d2e706e8fb7a564f085f9c1a5bf1011a72285a319fe9f5fc0c09",
      "withheld": false
     }
    ],
@@ -773,7 +773,7 @@
    ],
    "whatCouldChange": [],
    "explanation": "Cool roofs on synthetic government schools (complete): Raised: school evidence omits occupied hours. Synthetic scenario; draft rules.",
-   "hash": "88be909dc8e75cee6b458f5aa174b36b295fbc78300049bd6df26c10bceceb95"
+   "hash": "0194a99e518f0a433c7a91b0c1325a4d2e43852c664d190b05acc0455a8bada9"
   },
   {
    "scenario": "government-schools",

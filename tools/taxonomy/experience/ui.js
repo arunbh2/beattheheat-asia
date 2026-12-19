@@ -11,7 +11,8 @@
   var $$ = function (s, r) { return [].slice.call((r || document).querySelectorAll(s)); };
   var by = {}; D.concepts.forEach(function (c) { by[c.id] = c; });
   var file = function (id) { return id.replace(/[^A-Za-z0-9-]/g, "_") + ".html"; };
-  var cpage = function (id, up) { return (up || "../") + "explore/c/" + file(id); };
+  var cpage = function (id, up) { return D.conceptBase ? D.conceptBase + id + "/" : (up || "../") + "explore/c/" + file(id); };
+  var clink = function (id) { return D.conceptBase ? D.conceptBase + id + "/" : "c/" + file(id); };
   var store = (function () { try { var s = window.localStorage, k = "cs-tx-probe"; s.setItem(k, "1"); s.removeItem(k); return s; } catch (e) { return null; } }());
   var keepKey = function (name) { return "cs-tx-" + name + "-" + D.mode + "-v1"; };
   var load = function (name) { if (!store) return null; try { var v = store.getItem(keepKey(name)); return v ? JSON.parse(v) : null; } catch (e) { return null; } };
@@ -36,21 +37,22 @@
 
   // ---------- explore: search the approved vocabulary ----------
   if (page === "explore" && window.CS_TAXSEARCH) {
-    var IX = CS_TAXSEARCH.build(D.ix), q = $("#xq"), out = $("#xr");
+    var IX = CS_TAXSEARCH.build(D.ix), q = $("#xq"), out = $("#xr"), xs = $("#xs");
+    if (xs) xs.hidden = false; // the public page keeps the search form hidden until this script can answer it
     var run = function () {
       var v = q.value.trim(); if (!v) { out.innerHTML = ""; return; }
       var r = CS_TAXSEARCH.search(IX, v), h = "";
-      if (r.concepts.length) h += "<ul>" + r.concepts.slice(0, 12).map(function (c) { return '<li><a href="c/' + file(c.id) + '">' + esc(c.label) + '</a> <span class="sec">(' + esc(W.FACETS[by[c.id].d].name) + "; " + esc(c.matched) + ")</span></li>"; }).join("") + "</ul>";
+      if (r.concepts.length) h += "<ul>" + r.concepts.slice(0, 12).map(function (c) { return '<li><a href="' + clink(c.id) + '">' + esc(c.label) + '</a> <span class="sec">(' + esc(W.FACETS[by[c.id].d].name) + "; " + esc(c.matched) + ")</span></li>"; }).join("") + "</ul>";
       (r.qualified || []).filter(function (x) { return !x.frame; }).forEach(function (x) { h += '<p class="sec">' + esc(x.matched) + "</p>"; });
       if (r.frame) {
         // the question names what a lender, insurer or investor holds: say what is missing, then offer the senses held
         h += '<div class="note note--limit" id="xgap"><span class="lab">Not in the vocabulary yet</span><p>' + esc(r.mode === "abstain" ? r.reason : "Part of your question is about the risk or exposure of what a lender, insurer or investor holds (\u201c" + r.frame.phrase + "\u201d). The approved vocabulary has no term for that part.") + "</p>";
-        if (r.clarify && r.clarify.length) h += "<p>Did you mean one of these instead? Each is a different sense from your question:</p><ul>" + r.clarify.map(function (g) { return "<li>" + esc(W.FACETS[g.dimension].name) + ": " + g.concepts.slice(0, 4).map(function (c) { return '<a href="c/' + file(c.id) + '">' + esc(c.label) + "</a>"; }).join(", ") + "</li>"; }).join("") + "</ul>";
-        if (r.related && r.related.length) h += '<p class="sec">Related terms, not a match: ' + r.related.slice(0, 6).map(function (c) { return '<a href="c/' + file(c.id) + '">' + esc(c.label) + "</a>"; }).join(", ") + ".</p>";
+        if (r.clarify && r.clarify.length) h += "<p>Did you mean one of these instead? Each is a different sense from your question:</p><ul>" + r.clarify.map(function (g) { return "<li>" + esc(W.FACETS[g.dimension].name) + ": " + g.concepts.slice(0, 4).map(function (c) { return '<a href="' + clink(c.id) + '">' + esc(c.label) + "</a>"; }).join(", ") + "</li>"; }).join("") + "</ul>";
+        if (r.related && r.related.length) h += '<p class="sec">Related terms, not a match: ' + r.related.slice(0, 6).map(function (c) { return '<a href="' + clink(c.id) + '">' + esc(c.label) + "</a>"; }).join(", ") + ".</p>";
         h += "</div>";
       }
       if (r.ambiguous && r.ambiguous.length) h += '<p class="sec">This word has more than one meaning here. Choose the one you mean from the list.</p>';
-      if (!r.concepts.length && !r.frame) h += '<p class="sec">No term matches. ' + esc(r.reason || "") + " Try a shorter word, or start from one of the ways in below.</p>";
+      if (!r.concepts.length && !r.frame) h += '<p class="sec">No term matches. ' + esc(r.reason || "") + " Try a shorter word, or start from one of the ways in below." + (D.edition === "public" ? " No match means the vocabulary has no term for those words yet; it is different from no evidence." : "") + "</p>";
       out.innerHTML = h;
     };
     q.addEventListener("input", run); $("#xs").addEventListener("reset", function () { setTimeout(run, 0); });
@@ -80,7 +82,7 @@
       $("#fl").innerHTML = C.FIELDS.map(function (f, i) {
         var rows = prof.fields[f.id];
         return "<details" + (i < 3 || rows.length ? " open" : "") + '><summary>' + esc(f.label) + " (" + rows.length + ")</summary>" +
-          (rows.length ? "<ul>" + rows.map(function (r) { return '<li><a href="' + cpage(r.concept) + '">' + esc(labels[r.concept]) + '</a> <span class="sec">(' + esc(r.origin) + (r.phrase ? ": your words \u201c" + esc(r.phrase) + "\u201d" : "") + (r.status ? "; " + esc(r.status) + " in your words" : "") + ')</span> <button type="button" data-rm="' + f.id + "|" + r.concept + '" aria-label="Remove ' + esc(labels[r.concept]) + '">Remove</button></li>'; }).join("") + "</ul>" : '<p class="sec">Nothing chosen.</p>') +
+          (rows.length ? "<ul>" + rows.map(function (r) { return '<li><a href="' + cpage(r.concept) + '">' + esc(labels[r.concept]) + '</a> <span class="sec">(' + esc(r.origin) + (r.phrase ? ": your words \u201c" + esc(r.phrase) + "\u201d" : "") + (r.status ? "; " + esc((C.STATUS_NAME[r.status] || r.status).toLowerCase()) + " in your words" : "") + ')</span> <button type="button" data-rm="' + f.id + "|" + r.concept + '" aria-label="Remove ' + esc(labels[r.concept]) + '">Remove</button></li>'; }).join("") + "</ul>" : '<p class="sec">Nothing chosen.</p>') +
           '<div class="row"><select aria-label="Add a term to ' + esc(f.label) + '" data-pick="' + f.id + '"><option value="">Add a term\u2026</option>' + facetOptions(f.facet) + "</select></div>" +
           (C.SENSITIVE[f.facet] ? '<p class="sec">Only what you state. Nothing here is inferred from a place or a name.</p>' : "") + "</details>";
       }).join("");
@@ -91,7 +93,7 @@
       var chosen = []; C.FIELDS.forEach(function (f) { prof.fields[f.id].forEach(function (r) { chosen.push(r.concept); }); });
       var withS = chosen.filter(function (id) { return (D.statements || []).some(function (s) { return s.subject === id || s.object === id; }); });
       $("#gl").innerHTML = !chosen.length ? '<p class="sec">Choose terms to see what is documented about them.</p>' :
-        "<p>" + withS.length + " of " + chosen.length + " chosen terms have a documented statement in this preview" + (D.mode === "release" ? " (none have been reviewed yet, so every term reads \u201cnot yet documented\u201d)." : " (fictional).") + "</p><ul>" +
+        "<p>" + withS.length + " of " + chosen.length + " chosen terms have a documented statement in this " + (D.edition === "public" ? "edition" : "preview") + (D.edition === "public" ? " (this edition defines terms and links no findings to them yet, so every term reads \u201cnot yet documented\u201d)." : D.mode !== "dev" ? " (none have been reviewed yet, so every term reads \u201cnot yet documented\u201d)." : " (fictional).") + "</p><ul>" +
         chosen.map(function (id) { return '<li><a href="' + cpage(id) + '">' + esc(labels[id]) + "</a>: " + (withS.indexOf(id) >= 0 ? "statements to read" : esc(W.EMPTY)) + "</li>"; }).join("") + "</ul>";
       persist();
     };
@@ -176,6 +178,15 @@
       s.pathway = $("#fp").value; s.harms.waterConstrained = $("#hw").checked; s.harms.transfersBurden = $("#ht").checked;
     };
     var show = function () {
+      if (D.edition === "public" && F.checklist) {
+        var c = F.checklist(s);
+        $("#fr").innerHTML = '<div class="cs-card">' + (c.concerns.length ? '<div class="cs-note cs-note--watch"><p class="cs-note__label">Concerns to look at first</p><ul>' + c.concerns.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ul></div>" : "") +
+          "<ul>" + Object.keys(c.STATES).map(function (k) { return "<li>" + esc(c.STATES[k]) + ": " + c.counts[k] + " of 10</li>"; }).join("") + "</ul>" +
+          '<ol class="tx-check">' + c.rows.map(function (x) { return "<li><strong>" + esc(x.short) + "</strong>: " + esc(c.STATES[x.state]) + (x.action ? ' <span class="sec">Next: ' + esc(x.action) + "</span>" : "") + "</li>"; }).join("") + "</ol>" +
+          c.flags.map(function (x) { return '<p class="sec">' + esc(x) + "</p>"; }).join("") +
+          "<p><strong>Next verification.</strong> " + esc(c.next) + "</p>" +
+          '<p class="sec">A self-assessment from your own answers. Not advice, not a rating, not a tier, not an eligibility or suitability finding and not a certification. Answers that rest on your own reading are marked proposed.</p></div>';
+      } else {
       var n = F.note(s), r = n.assessment;
       $("#fr").innerHTML = '<div class="card"><p><span class="lab">Contribution</span><br><strong>' + esc(r.contributionLabel) + '</strong></p><p><span class="lab">Assurance</span><br><strong>' + esc(r.assuranceLabel) + "</strong></p>" +
         (r.concerns.length ? '<div class="note note--limit"><span class="lab">Concerns, read first</span><ul>' + r.concerns.map(function (c) { return "<li>" + esc(c) + "</li>"; }).join("") + "</ul></div>" : "") +
@@ -184,22 +195,23 @@
         '<p class="sec">Decision support only. Not financial advice, not an eligibility finding and not a certification. Answers that rest on your own reading are marked proposed.</p></div>' +
         "<h3>The note</h3><p><strong>Claim.</strong> " + esc(n.claim) + "</p><p><strong>Strongest counterargument.</strong> " + esc(n.counterargument) + "</p><p><strong>Next verification.</strong> " + esc(n.next) + "</p>" +
         (n.money.length ? "<p><strong>Money, kind by kind.</strong> " + esc(n.moneyNote) + "</p><ul>" + n.money.map(function (m) { return "<li>" + esc(m.label) + ": " + esc(m.amount) + " " + esc(m.currency) + " (" + esc(m.basis) + ")</li>"; }).join("") + "</ul>" : "");
+      }
       var I = F.icft(D.icft, s), fw = D.icft.framework;
       $("#fi").innerHTML = '<p class="sec">' + esc(fw.title) + ", " + esc(fw.authority) + ", published " + esc(fw.published) + " (" + esc(fw.version) + "; " + esc(fw.legalStatus) + '). <a href="' + esc(fw.url) + '">The framework</a>. No tier is assigned here: the official classification stays empty.</p>' +
         I.sections.map(function (sec) {
           var rows = sec.kind === "official" ? sec.rows.slice(0, 6) : sec.rows;
           return "<details" + (sec.kind === "official" || sec.kind === "harm" ? " open" : "") + "><summary>" + esc(sec.label) + " (" + sec.rows.length + ")</summary>" +
             (rows.length ? "<ul>" + rows.map(function (x) { return "<li>" + (sec.kind === "official" ? "Words located in the framework: \u201c" + esc(x.text) + "\u2026\u201d <span class=\"sec\">(" + esc(x.where) + ")</span>" : esc(x.text) + (x.status ? ' <span class="sec">(' + esc(x.status) + ")</span>" : "")) + "</li>"; }).join("") + "</ul>" + (sec.rows.length > rows.length ? '<p class="sec">' + (sec.rows.length - rows.length) + " more located passages.</p>" : "")
-              : '<p class="sec">' + (sec.kind === "interpretation" || sec.kind === "unresolved" || sec.kind === "safeguard" ? (D.mode === "release" ? "None reviewed yet. Drafts exist and are left out of this view." : "None in the fictional set.") : "None from your answers so far.") + "</p>") + "</details>";
+              : '<p class="sec">' + (sec.kind === "interpretation" || sec.kind === "unresolved" || sec.kind === "safeguard" ? (D.edition === "public" ? "Common Shade has published no reading of the framework for this yet." : D.mode !== "dev" ? "None reviewed yet. Drafts exist and are left out of this view." : "None in the fictional set.") : "None from your answers so far.") + "</p>") + "</details>";
         }).join("") +
-        '<details><summary>Activity codes (NIC-2025 and ISIC Rev. 5)</summary><label>Find a code or activity <input type="search" id="fa" autocomplete="off"></label><ul id="fal"></ul><p class="sec">Codes and titles as printed in the official files. No Common Shade mapping from a code to a heat protection has been approved yet.</p></details>';
+        '<details><summary>Activity codes (NIC-2025 and ISIC Rev. 5)</summary><label>Find a code or activity <input type="search" id="fa" autocomplete="off"></label><ul id="fal"></ul><p class="sec">Codes and titles as printed in the official files. ' + (D.edition === "public" ? "This edition links no code to a heat protection." : "No Common Shade mapping from a code to a heat protection has been approved yet.") + '</p></details>';
       var fa = $("#fa"), fal = $("#fal"), list = function () { var v = fa.value.trim().toLowerCase(); fal.innerHTML = !v ? "" : D.icft.activities.filter(function (a) { return a.code.indexOf(v) === 0 || a.title.toLowerCase().indexOf(v) >= 0; }).slice(0, 20).map(function (a) { return "<li>" + esc(a.system) + " " + esc(a.code) + ": " + esc(a.title) + ' <span class="sec">(' + esc(a.at) + ")</span></li>"; }).join("") || '<li class="sec">No code matches.</li>'; };
       fa.addEventListener("input", list);
     };
     var update = function () { read(); save("screen", s, keep); show(); };
     $("#ff").addEventListener("input", update); $("#ff").addEventListener("change", update);
     $("#fk").addEventListener("change", function () { keep = this.checked; save("screen", s, keep); $("#fmsg").textContent = keep ? (store ? "Kept in this browser until you clear it." : "This browser is not keeping anything.") : "Not kept: it goes when you close the page."; });
-    $("#fm").addEventListener("click", function () { read(); download("heat-protection-screen-v1.md", "text/markdown", F.markdown(s)); });
+    $("#fm").addEventListener("click", function () { read(); download(D.edition === "public" ? "heat-protection-checklist-v1.md" : "heat-protection-screen-v1.md", "text/markdown", D.edition === "public" ? F.checklistMarkdown(s) : F.markdown(s)); });
     $("#fj").addEventListener("click", function () { read(); download("heat-protection-screen-v1.json", "application/json", JSON.stringify(s, null, 1) + "\n"); });
     $("#fo").addEventListener("change", function () { readFile(this, function (text, err) { var r = err ? { ok: false, errors: [err] } : F.validate(text); if (!r.ok) { $("#fmsg").textContent = r.errors.join(" "); return; } s = r.screen; fill(); update(); $("#fmsg").textContent = "Screen opened."; }); this.value = ""; });
     $("#fx").addEventListener("click", function () { s = F.blank(); keep = false; save("screen", null, false); fill(); update(); $("#fmsg").textContent = "Cleared."; });
@@ -207,7 +219,35 @@
   }());
 
   // ---------- gaps ----------
-  if (page === "gaps" && window.CS_TXGAPS) (function () {
+  if (page === "gaps" && window.CS_TXGAPS && D.edition === "public") (function () {
+    var G = CS_TXGAPS, app = $("#app"), known = {}, labels = {}; D.concepts.forEach(function (c) { known[c.id] = true; labels[c.id] = c.l; });
+    var kept = load("question"), keep = !!kept, w = kept && G.wsValidate(kept, known).ok ? G.wsValidate(kept, known).worksheet : G.wsBlank();
+    var field = function (f) { return '<fieldset><legend>' + esc(f.label) + '</legend><label for="w-' + f.id + '">In your words</label><input id="w-' + f.id + '" data-w="' + f.id + '" maxlength="400" style="width:100%" aria-describedby="h-' + f.id + '"><span id="h-' + f.id + '" class="sec">' + esc(f.hint) + '</span>' +
+      '<label for="t-' + f.id + '">Or choose a term (optional)</label><select id="t-' + f.id + '" data-t="' + f.id + '"><option value="">No term chosen</option>' + facetOptions(f.facet) + "</select></fieldset>"; };
+    var more = function (f) { return '<p><label for="w-' + f.id + '">' + esc(f.label) + '</label><textarea id="w-' + f.id + '" data-w="' + f.id + '" maxlength="400" aria-describedby="h-' + f.id + '"></textarea><span id="h-' + f.id + '" class="sec">' + esc(f.hint) + "</span></p>"; };
+    app.innerHTML = '<form id="wf" onsubmit="return false"><h2>1. The question</h2>' + G.WS_FIELDS.map(field).join("") +
+      '<section aria-labelledby="wqh"><h2 id="wqh">Your question</h2><p id="wq" class="tx-q" aria-live="polite"></p><p id="wqm" class="sec"></p></section>' +
+      "<h2>2. How it could be answered</h2>" + G.WS_MORE.map(more).join("") + "</form>" +
+      '<section class="noprint" aria-labelledby="wkh"><h2 id="wkh">Keep, print and share</h2>' + keepBox("wk") + '<div class="row"><button type="button" onclick="print()">Print the question</button><button type="button" id="wm">Download (Markdown)</button><button type="button" id="wj">Download JSON</button><label class="btnx">Open a saved question <input type="file" id="wo" accept="application/json,.json" class="sr"></label><button type="button" id="wx">Clear everything</button></div><p id="wmsg" class="sec" aria-live="polite"></p></section>' +
+      '<section aria-labelledby="wlh"><h2 id="wlh">Terms in your question</h2><ul id="wl"></ul></section>';
+    var fill = function () { $$("[data-w]").forEach(function (x) { x.value = w.words[x.getAttribute("data-w")] || ""; }); $$("[data-t]").forEach(function (x) { x.value = w.terms[x.getAttribute("data-t")] || ""; }); $("#wk").checked = keep; };
+    var read = function () { $$("[data-w]").forEach(function (x) { w.words[x.getAttribute("data-w")] = x.value; }); $$("[data-t]").forEach(function (x) { w.terms[x.getAttribute("data-t")] = known[x.value] ? x.value : ""; }); };
+    var show = function () {
+      var q = G.wsQuestion(w, labels); $("#wq").textContent = q.text;
+      $("#wqm").textContent = q.complete ? "Each part is stated. Print it or keep it for the next step." : "Still to state: " + q.missing.join(", ") + ".";
+      var ts = G.WS_FIELDS.filter(function (f) { return w.terms[f.id]; });
+      $("#wl").innerHTML = ts.length ? ts.map(function (f) { return '<li><a href="' + cpage(w.terms[f.id]) + '">' + esc(labels[w.terms[f.id]]) + '</a> <span class="sec">(' + esc(f.label.split(":")[0]) + ")</span></li>"; }).join("") : '<li class="sec">No term chosen. Words alone are enough for the question.</li>';
+    };
+    var update = function () { read(); save("question", w, keep); show(); };
+    fill(); show();
+    $("#wf").addEventListener("input", update); $("#wf").addEventListener("change", update);
+    $("#wk").addEventListener("change", function () { keep = this.checked; save("question", w, keep); $("#wmsg").textContent = keep ? (store ? "Kept in this browser until you clear it." : "This browser is not keeping anything.") : "Not kept: it will be gone when you leave the page."; });
+    $("#wm").addEventListener("click", function () { read(); download("evidence-question-v1.md", "text/markdown", G.wsMarkdown(w, labels)); });
+    $("#wj").addEventListener("click", function () { read(); download("evidence-question-v1.json", "application/json", JSON.stringify(w, null, 1) + "\n"); });
+    $("#wo").addEventListener("change", function () { readFile(this, function (text, err) { var r = err ? { ok: false, errors: [err] } : G.wsValidate(text, known); if (!r.ok) { $("#wmsg").textContent = r.errors.join(" "); return; } w = r.worksheet; fill(); update(); $("#wmsg").textContent = "Opened."; }); this.value = ""; });
+    $("#wx").addEventListener("click", function () { w = G.wsBlank(); keep = false; save("question", null, false); fill(); show(); $("#wmsg").textContent = "Cleared."; });
+  }());
+  if (page === "gaps" && window.CS_TXGAPS && D.edition !== "public") (function () {
     var G = CS_TXGAPS, g = D.gaps, recs = g.records.slice();
     (g.counts || []).forEach(function (x) { for (var i = 0; i < x.n; i++) recs.push({ id: x.c + ":" + i, label: "", collection: x.c, kind: "", assessed: false, tags: [], measured: false }); });
     var P = G.prepare({ concepts: D.concepts, records: recs, coverage: g.coverage, absences: g.absences, na: g.na });

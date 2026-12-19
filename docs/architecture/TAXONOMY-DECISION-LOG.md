@@ -56,5 +56,10 @@ The decisions are recorded in `research/2026-12/heat-taxonomy/decision-log.csv` 
 | D-0049 | Proposed, revising D-0046: Classify never suggests a measure a clause denies; planned, delivered, absent and unknown kept apart; contradictions flagged, choices kept. |
 | D-0050 | Proposed, revising D-0047: a holding frame (portfolio, loan book, balance sheet, collateral with risk or exposure) is read apart by a general rule; the gap is stated with labelled related terms; no alias or draft promoted. |
 | D-0051 | Proposed: private Prompt 06 serializers (CSV, canonical JSON, JSON-LD, Turtle, XLSX, manifest) from the approved-only snapshot, git-ignored output, fiction apart; scheme address and licence for the owner to decide. |
+| D-0052 | Adopted: a public working edition before independent assessment and practitioner testing (owner instruction, 19 December 2026); the original unrestricted gate is not marked passed and stays the bar for a validated edition. |
+| D-0053 | Adopted: D-0048 replaces D-0044; routing is in force from 19 December 2026, approves nothing, and a passing sample never promotes. |
+| D-0054 | Adopted: a separate public build at /evidence/heat-taxonomy/ from one allowlist projection; D-0049 with corrections (replaces D-0046), D-0050 (replaces D-0047), D-0051. |
+| D-0055 | Adopted: scheme address, scheme version 0.1.0-beta.1, CC BY 4.0 for original words with third-party rights kept, RDFLib pinned as a development-only parser, English labels only. |
+| D-0056 | Adopted: D-0013 kept for the 232 hash-matching terms; every other proposal and draft is reconciled one by one and stays out of the public edition. |
 
 Add a decision by appending a row with the next id, then a line here. A decision that replaces another names it in `supersedes`.

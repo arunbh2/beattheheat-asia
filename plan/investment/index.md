@@ -1,7 +1,7 @@
 ---
 title: "Assess a heat investment"
 url: https://beattheheat.asia/plan/investment/
-updated: 2026-12-15
+updated: 2026-12-19
 licence: CC BY 4.0
 ---
 
@@ -80,6 +80,10 @@ A structured aid for a team preparing or reviewing a heat investment. No worked 
 **What to check here** Prepare a field visit before money is committed: three answers, a first check, a printable sheet and a record of what changed.
 
 [What to check on the ground](https://beattheheat.asia/plan/field-check/)
+
+A shared language for heat
+
+[Name what you still need to know](https://beattheheat.asia/evidence/heat-taxonomy/gaps/): Write one evidence question for this investment: population, setting, measure and outcome, with the evidence it needs and the next measurement.
 
 ---
 Human edition: https://beattheheat.asia/plan/investment/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

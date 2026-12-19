@@ -192,10 +192,18 @@
      "subject": "city_ecosystem_activities:chennai/che-school-roofs",
      "predicate": "implements",
      "object": "CS-C-000113",
-     "claim": "The city corporation's cool roof initiative was reported as extended to 55 schools: 49 Corporation schools and six government schools.",
+     "claim": "In June 2026, Chennai announced plans to extend cool roofs to 55 schools.",
+     "revisions": [
+      {
+       "claim": "The city corporation's cool roof initiative was reported as extended to 55 schools: 49 Corporation schools and six government schools.",
+       "until": "2026-12-19",
+       "why": "Prompt 06 section 4: the source says the project will be expanded to 55 schools (future tense), in a report updated on 20 June 2026. Reworded as an announced plan; the rewording does not clear the statement for publication."
+      }
+     ],
+     "sourceReading": "DT Next, updated 20 June 2026: the Greater Chennai Corporation held a training on Friday; the project, implemented through TN Green Climate Company with UNEP, will be expanded to 55 schools (49 Corporation and six government schools). The same report says work has already been completed in five government schools, a separate fact tied to that report's date. Nothing here says the programme was completed, gives a ratio, measured indoor cooling or learning.",
      "evidenceKind": "implementation record",
      "certainty": "reported",
-     "limitation": "A news report of a plan to extend; extended is not completed.",
+     "limitation": "A news report of an announced plan; planned is not delivered. Completion at five government schools is a separate report of that date, not a share of the 55.",
      "refs": [
       {
        "sourceId": "src-ce-che-roofs",

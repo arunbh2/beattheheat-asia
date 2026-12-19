@@ -245,7 +245,13 @@ const SECRET = "Zq7privatewords";
   const served = tracked.filter(f => (/\.html$/.test(f) && !/^(research|data|docs|briefs|tools|workers)\//.test(f)) ||
     /^(search-index\.json|sitemap\.(xml|json)|llms(-full)?\.txt|for-ai\.(json|txt)|openapi\.json|agents\.txt)$/.test(f) || /^data\/static\//.test(f));
   const PAT = /fiction:|synthetic-05|taxonomy-preview|ev4a-\d|rb4a-|\bP-A0\d|fmap:|"reviewRef"|cs-tx-/;
-  const hits = served.filter(f => { try { return PAT.test(fs.readFileSync(path.join(ROOT, f), "utf8")); } catch (e) { return false; } });
+  // Prompt 06: the working edition (/evidence/heat-taxonomy/) is published on purpose; check-heat-taxonomy.js scans it with the
+  // full list of draft and held ids, so here its folder is set aside and the ids it publishes are not drafts
+  const R6 = require("./taxonomy/release-06.js"), cfg6 = R6.config();
+  const PUB = new Set(cfg6.open ? R6.publicSnapshot(T, cfg6).snap.concepts.map(c => c.id) : []);
+  const EDITION = /^evidence\/heat-taxonomy\//;
+  const draftIds = t => (t.match(/CS-C-\d{6}/g) || []).some(id => !PUB.has(id));
+  const hits = served.filter(f => !EDITION.test(f)).filter(f => { try { return PAT.test(fs.readFileSync(path.join(ROOT, f), "utf8")); } catch (e) { return false; } });
   ok(`served files (${served.length}): nothing from the preview or the drafts`, !hits.length, hits.slice(0, 5).join(", "));
   // 05B (D-0045): every file Pages would serve, not only pages: scripts, data, feeds, sitemaps, llms files, Markdown twins,
   // calendars and archives (each zip, xlsx, docx and pptx entry inflated and read). Source code (tools/, scripts/), the
@@ -257,8 +263,9 @@ const SECRET = "Zq7privatewords";
     const all = tracked.filter(f => !f.split("/").some(x => /^[._]/.test(x) && x !== ".well-known") && !exl.some(e => f === e || f.startsWith(e + "/")));
     const dev = f => /^(tools|scripts|docs|research|briefs|kg)\//.test(f) || /^[A-Z-]+\.md$|^PHASE-/.test(f);
     const unzip = b => { const out = []; let i = 0; while (i < b.length - 30 && b.readUInt32LE(i) === 0x04034b50) { const m = b.readUInt16LE(i + 8), cs = b.readUInt32LE(i + 18), nl = b.readUInt16LE(i + 26), xl = b.readUInt16LE(i + 28), name = b.slice(i + 30, i + 30 + nl).toString(), d = b.slice(i + 30 + nl + xl, i + 30 + nl + xl + cs); let t = ""; try { t = m === 8 ? zlib.inflateRawSync(d).toString("utf8") : m === 0 ? d.toString("utf8") : ""; } catch (e) { t = ""; } out.push(name + "\n" + t); i += 30 + nl + xl + cs; } return out; };
-    const PAT2 = /fiction:|synthetic-05|taxonomy-preview|ev4a-\d|rb4a-|\bP-A0\d|fmap:|"reviewRef"|cs-tx-|CS-C-\d{6}|data\/taxonomy\/|heat-taxonomy\/(approvals|concepts|eval)/;
-    const reader = all.filter(f => !dev(f) && !/\.(mp4|webm|jpg|png|webp|woff2|ttf|pdf|gif|ico)$/i.test(f));
+    const PAT2r = /fiction:|synthetic-05|taxonomy-preview|ev4a-\d|rb4a-|\bP-A0\d|fmap:|"reviewRef"|cs-tx-|data\/taxonomy\/|heat-taxonomy\/(approvals|concepts|eval)/;
+    const PAT2 = { test: t => PAT2r.test(t) || draftIds(t) };
+    const reader = all.filter(f => !dev(f) && !EDITION.test(f) && !/\.(mp4|webm|jpg|png|webp|woff2|ttf|pdf|gif|ico)$/i.test(f));
     let entries = 0; const bad = [];
     for (const f of reader) { const b = fs.readFileSync(path.join(ROOT, f)); const parts = /\.(zip|xlsx|docx|pptx)$/i.test(f) ? unzip(b) : [b.toString("utf8")]; entries += parts.length; if (parts.some(t => PAT2.test(t))) bad.push(f); }
     ok(`every reader file Pages serves (${reader.length} files, ${entries} entries read, archives inflated): nothing from the taxonomy drafts or preview`, !bad.length, bad.slice(0, 5).join(", "));

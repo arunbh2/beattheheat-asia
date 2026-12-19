@@ -1,7 +1,7 @@
 ---
 title: "Fund and build"
 url: https://beattheheat.asia/fund/
-updated: 2026-12-16
+updated: 2026-12-19
 licence: CC BY 4.0
 ---
 
@@ -47,6 +47,10 @@ Short, guided routes for each kind of reader. Choose one, and the site points yo
 - [Employers and businessesWhat heat does to work and pay, and what protects people and the business.](https://beattheheat.asia/paths/employer/)
 - [Worker and community organisationsWho is exposed, what protection needs, and how to make it work together.](https://beattheheat.asia/paths/community/)
 - [National government and regulatorsCountry snapshots, worked plans, the evidence and how protection is paid for.](https://beattheheat.asia/paths/national/)
+
+A shared language for heat
+
+[Check a heat investment](https://beattheheat.asia/evidence/heat-taxonomy/invest/): Ten questions on whether an investment protects people from heat, as a checklist you fill in yourself, with India's Climate Finance Taxonomy's own words beside them.
 
 Learn it with a case
 

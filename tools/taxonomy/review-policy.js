@@ -1,8 +1,11 @@
-// Review routing, as revised for signoff (D-0048, a proposal that replaces the D-0044 proposal). Prompt 05B.
+// Review routing (D-0048, replacing D-0044). Prompt 05B; in force from Prompt 06 (D-0053, the owner's adoption,
+// 19 December 2026). Before that date it was advisory and every item needed its own recorded approval.
 //
-// ADVISORY ONLY. Until the owner records a genuine decision approving D-0048, the rule in force stays as it is:
-// every item needs its own recorded approval. Nothing here approves, records a receipt, writes a decision or
-// creates a tag. The routing is read by the workbench page, its worksheet export and the tests, from one function.
+// In force means routing decides HOW an item is read and recorded; it never approves anything itself. Nothing here
+// records a receipt, writes a decision or creates a tag. Sampling alone never authorises promotion: a cohort whose
+// sample passed still needs a person's recorded cohort decision, and any error escalates the whole cohort. A change to
+// an item's content or to a source version invalidates its approval (stillValid, covers). The routing is read by the
+// workbench page, its worksheet export and the tests, from one function; route(item, { inForce }) tests both modes.
 //
 // Every route is decided from typed fields (kind, dimension, match, collection, field, mapping version, flags),
 // never from the wording of a note. Sensitivity is checked before directness, so a direct match never lowers the
@@ -17,9 +20,11 @@
 "use strict";
 const crypto = require("crypto");
 
-const VERSION = "0.1.0";
-const IN_FORCE = false;
-const CURRENT_RULE = "Each item needs its own recorded approval (the rule in force until the owner approves a replacement).";
+const VERSION = "0.2.0";   // 0.2.0: in force (D-0053); 0.1.0: advisory (05B)
+const IN_FORCE = true;
+const IN_FORCE_FROM = "2026-12-19";
+const ADVISORY_RULE = "Each item needs its own recorded approval (the rule in force until 19 December 2026).";
+const CURRENT_RULE = "Items are routed by D-0048 from typed fields: individual, group (content-bound), cohort (identical exact matches, a reproducible sample of five or every member if fewer) or control. A person records every decision; sampling alone never authorises promotion; any error escalates to individual review; a content or source change invalidates the approval.";
 const SAMPLE_MIN = 5;
 
 // Dimensions whose tags change what a record says about people, harm, money or maturity: always read one by one.
@@ -41,9 +46,10 @@ const canon = v => Array.isArray(v) ? "[" + v.map(canon).join(",") + "]"
   : JSON.stringify(v === undefined ? null : v);
 const contentHash = content => sha(canon(content));
 
-function route(item) {
+function route(item, opts) {
+  const inForce = opts && typeof opts.inForce === "boolean" ? opts.inForce : IN_FORCE;
   const m = item && item.meta, reasons = [], blocks = [];
-  const out = (r, extra) => Object.assign({ id: item && item.id, route: r, reasons, releaseBlocks: blocks, inForce: IN_FORCE }, extra || {});
+  const out = (r, extra) => Object.assign({ id: item && item.id, route: r, reasons, releaseBlocks: blocks, inForce, promotes: false }, extra || {});
   if (!m || !KINDS.has(m.kind)) { reasons.push("Its kind is missing or unknown, so it is read on its own."); return out("individual"); }
   if (!m.contentHash) { reasons.push("It has no content hash, so an approval could not be bound to what was read."); return out("individual"); }
 
@@ -98,8 +104,9 @@ function route(item) {
 }
 
 // Groups and cohorts: membership with content hashes, a reproducible sample and the cohort hash.
-function plan(items) {
-  const routed = items.map(i => Object.assign({ item: i }, route(i)));
+function plan(items, opts) {
+  const inForce = opts && typeof opts.inForce === "boolean" ? opts.inForce : IN_FORCE;
+  const routed = items.map(i => Object.assign({ item: i }, route(i, { inForce })));
   const groups = {}, cohorts = {};
   for (const r of routed) {
     const member = { id: r.id, contentHash: r.item.meta && r.item.meta.contentHash };
@@ -111,7 +118,7 @@ function plan(items) {
   const count = k => routed.filter(r => r.route === k).length;
   const ng = Object.keys(groups).length, nc = Object.keys(cohorts).length;
   return {
-    version: VERSION, inForce: IN_FORCE, currentRule: CURRENT_RULE, routed, groups: Object.values(groups), cohorts: Object.values(cohorts),
+    version: VERSION, inForce, currentRule: inForce ? CURRENT_RULE : ADVISORY_RULE, routed, groups: Object.values(groups), cohorts: Object.values(cohorts),
     workload: {
       before: { decisions: items.length, itemsRead: items.length, note: "One recorded decision per item (the rule in force)." },
       after: { decisions: count("individual") + ng + nc, individual: count("individual"), groupDecisions: ng, cohortDecisions: nc, controlsInspected: count("control"),
@@ -136,7 +143,8 @@ function evaluateCohort(cohort, results, controls) {
   for (const id of cohort.sample) { if (!results || !results[id]) why.push(`${id} in the sample was not read.`); else if (results[id] !== "pass") why.push(`${id} in the sample did not pass.`); }
   if (membershipHash(cohort.members) !== cohort.hash) why.push("The cohort's membership changed after its sample was drawn.");
   for (const c of controls || []) if (!c.ok) why.push(`Control ${c.id} failed: ${c.why}`);
-  return { cohort: cohort.key, escalate: why.length > 0, to: why.length ? "individual" : "cohort", reasons: why };
+  return { cohort: cohort.key, escalate: why.length > 0, to: why.length ? "individual" : "cohort", reasons: why,
+    promotes: false, note: "A passing sample lets a person record one cohort decision; it approves nothing by itself." };
 }
 
 // Controls. Every control asks whether one field value alone establishes a concept. Its correct reading is that it
@@ -169,4 +177,4 @@ function covers(groupDecision, item) {
   return { covered: true };
 }
 
-module.exports = { VERSION, IN_FORCE, CURRENT_RULE, SAMPLE_MIN, SENSITIVE_DIMENSIONS, CAUSAL_PREDICATES, contentHash, canon, route, plan, sample, membershipHash, evaluateCohort, evaluateControl, evaluatePair, bind, stillValid, covers };
+module.exports = { VERSION, IN_FORCE, IN_FORCE_FROM, ADVISORY_RULE, CURRENT_RULE, SAMPLE_MIN, SENSITIVE_DIMENSIONS, CAUSAL_PREDICATES, contentHash, canon, route, plan, sample, membershipHash, evaluateCohort, evaluateControl, evaluatePair, bind, stillValid, covers };
