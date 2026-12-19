@@ -1,9 +1,7 @@
----
-title: "Find practical actions against extreme heat | Common Shade"
-url: https://beattheheat.asia/practical/
-updated: 2026-12-13
-licence: CC BY 4.0
----
+Title: Find practical actions against extreme heat | Common Shade
+Address: https://beattheheat.asia/practical/
+Updated: 2026-12-13
+Licence: CC BY 4.0
 
 > Practical actions against extreme heat, by setting: workplaces, homes, schools, clinics, markets and what a city decides before summer. What to do, who it protects, who acts, what it takes to run, the evidence and what could stop it.
 

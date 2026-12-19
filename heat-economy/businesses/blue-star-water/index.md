@@ -1,9 +1,7 @@
----
-title: "Blue Star - water coolers: drinking water in the heat"
-url: https://beattheheat.asia/heat-economy/businesses/blue-star-water/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: Blue Star - water coolers: drinking water in the heat
+Address: https://beattheheat.asia/heat-economy/businesses/blue-star-water/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > Water coolers and bottled-water dispensers that cool drinking water, for offices and homes.
 

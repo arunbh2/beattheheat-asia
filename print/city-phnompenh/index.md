@@ -1,9 +1,7 @@
----
-title: "Extreme heat in Phnom Penh | Common Shade one-pager"
-url: https://beattheheat.asia/print/city-phnompenh/
-updated: 2026-12-19
-licence: CC BY 4.0
----
+Title: Extreme heat in Phnom Penh | Common Shade one-pager
+Address: https://beattheheat.asia/print/city-phnompenh/
+Updated: 2026-12-19
+Licence: CC BY 4.0
 
 > A fast-growing capital of garment factories and metal roofs, where the hot season peaks before the rains.
 

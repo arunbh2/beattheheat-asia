@@ -1,9 +1,7 @@
----
-title: "El Niño and heat in Asia | Common Shade one-pager"
-url: https://beattheheat.asia/print/el-nino-briefing/
-updated: 2026-12-11
-licence: CC BY 4.0
----
+Title: El Niño and heat in Asia | Common Shade one-pager
+Address: https://beattheheat.asia/print/el-nino-briefing/
+Updated: 2026-12-11
+Licence: CC BY 4.0
 
 > How a change in the Pacific affects rainfall, heat and the choices available to people.
 

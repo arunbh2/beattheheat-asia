@@ -1,9 +1,7 @@
----
-title: "Indigo Paints - Leakproof Emulsion: cool roofs"
-url: https://beattheheat.asia/heat-economy/businesses/indigo-paints/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: Indigo Paints - Leakproof Emulsion: cool roofs
+Address: https://beattheheat.asia/heat-economy/businesses/indigo-paints/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > A coating that combines waterproofing and heat reflect properties to keep rooms cooler.
 

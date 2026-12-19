@@ -1,9 +1,7 @@
----
-title: "Company giving and heat: what CSR can fund"
-url: https://beattheheat.asia/understand/csr/
-updated: 2026-12-10
-licence: CC BY 4.0
----
+Title: Company giving and heat: what CSR can fund
+Address: https://beattheheat.asia/understand/csr/
+Updated: 2026-12-10
+Licence: CC BY 4.0
 
 > Corporate social responsibility (CSR) and extreme heat in Bangladesh, India, Indonesia, Nepal, the Philippines, Sri Lanka and Thailand: what each country's rules ask of companies, where heat protection could fit, and a tool that prepares a concept note and a checklist for a CSR committee. Checked sources; not legal or financial advice.
 

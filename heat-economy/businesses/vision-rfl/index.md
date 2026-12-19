@@ -1,9 +1,7 @@
----
-title: "Vision Electronics (RFL) - cooling appliances: efficient air conditioning"
-url: https://beattheheat.asia/heat-economy/businesses/vision-rfl/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: Vision Electronics (RFL) - cooling appliances: efficient air conditioning
+Address: https://beattheheat.asia/heat-economy/businesses/vision-rfl/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > Cooling appliances, including air conditioners and refrigerators, made and sold in Bangladesh under the Vision brand.
 

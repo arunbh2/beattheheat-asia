@@ -1,9 +1,7 @@
----
-title: "Trigger levels and basis risk, city by city: Heat insurance"
-url: https://beattheheat.asia/paying-when-heat-strikes/insurance/city-records/
-updated: 2026-12-06
-licence: CC BY 4.0
----
+Title: Trigger levels and basis risk, city by city: Heat insurance
+Address: https://beattheheat.asia/paying-when-heat-strikes/insurance/city-records/
+Updated: 2026-12-06
+Licence: CC BY 4.0
 
 > How often each city's hottest day has passed a given level since 1991, how recent years compare, and how far a nearby weather station and a modelled grid disagree. For learning how a heat trigger behaves, not for pricing.
 

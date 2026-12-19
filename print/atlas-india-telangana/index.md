@@ -1,9 +1,7 @@
----
-title: "Telangana: the hot season on two pages | Common Shade two-page sheet"
-url: https://beattheheat.asia/print/atlas-india-telangana/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: Telangana: the hot season on two pages | Common Shade two-page sheet
+Address: https://beattheheat.asia/print/atlas-india-telangana/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > Days over 40 °C from March to May, averaged over the state: 27 days a year, 1991-2020; change across 1981-2025: -3 days, not a clear trend at the 5% level; projected change by 2041-2060 under SSP2-4.5: +16 days (+7 days to +23 days; 31 of 31 models agree on the direction).
 

@@ -1,9 +1,7 @@
----
-title: "Reduce financial barriers to heat-related care"
-url: https://beattheheat.asia/solutions/nonphysical_financial_access_to_care/
-updated: 2026-12-15
-licence: CC BY 4.0
----
+Title: Reduce financial barriers to heat-related care
+Address: https://beattheheat.asia/solutions/nonphysical_financial_access_to_care/
+Updated: 2026-12-15
+Licence: CC BY 4.0
 
 > Link early assessment and necessary care to verified fee protection, coverage and essential-service availability.
 

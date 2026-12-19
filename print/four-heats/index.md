@@ -1,9 +1,7 @@
----
-title: "Four heats in a home | Common Shade one-pager"
-url: https://beattheheat.asia/print/four-heats/
-updated: 2026-12-19
-licence: CC BY 4.0
----
+Title: Four heats in a home | Common Shade one-pager
+Address: https://beattheheat.asia/print/four-heats/
+Updated: 2026-12-19
+Licence: CC BY 4.0
 
 > A heat warning gives one number. A family under a tin roof lives with four, and the worst of it often comes after dark.
 

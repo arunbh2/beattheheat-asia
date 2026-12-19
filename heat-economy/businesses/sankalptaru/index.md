@@ -1,9 +1,7 @@
----
-title: "SankalpTaru: shade and greenery"
-url: https://beattheheat.asia/heat-economy/businesses/sankalptaru/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: SankalpTaru: shade and greenery
+Address: https://beattheheat.asia/heat-economy/businesses/sankalptaru/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > Tree planting for individuals, companies and programmes; the organisation says every tree planted contributes to cooling the environment.
 

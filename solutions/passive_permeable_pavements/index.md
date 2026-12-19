@@ -1,9 +1,7 @@
----
-title: "Permeable pavements retaining rainfall for evaporative surface cooling"
-url: https://beattheheat.asia/solutions/passive_permeable_pavements/
-updated: 2026-12-15
-licence: CC BY 4.0
----
+Title: Permeable pavements retaining rainfall for evaporative surface cooling
+Address: https://beattheheat.asia/solutions/passive_permeable_pavements/
+Updated: 2026-12-15
+Licence: CC BY 4.0
 
 > Pores admit water and can retain moisture that evaporates using heat; a dry porous surface does not automatically provide strong cooling.
 

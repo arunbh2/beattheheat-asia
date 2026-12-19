@@ -1,9 +1,7 @@
----
-title: "Resting in shade and working in shorter stretches: pregnant women farmers in The Gambia: Living Knowledge"
-url: https://beattheheat.asia/living-knowledge/gambia-farm-shade/
-updated: 2026-11-30
-licence: CC BY 4.0
----
+Title: Resting in shade and working in shorter stretches: pregnant women farmers in The Gambia: Living Knowledge
+Address: https://beattheheat.asia/living-knowledge/gambia-farm-shade/
+Updated: 2026-11-30
+Licence: CC BY 4.0
 
 > Pregnant women farming rice fields and gardens in The Gambia rested in the shade, split their work into shorter stretches and kept water in the shade to drink and cool down. Lost work was rarely made up, collective work made it hard to set their own pace, and norms of dress kept 
 

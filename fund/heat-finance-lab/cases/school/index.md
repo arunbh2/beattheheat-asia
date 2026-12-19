@@ -1,9 +1,7 @@
----
-title: "Passive cooling in government schools · The Heat Finance Lab"
-url: https://beattheheat.asia/fund/heat-finance-lab/cases/school/
-updated: 2026-12-16
-licence: CC BY 4.0
----
+Title: Passive cooling in government schools · The Heat Finance Lab
+Address: https://beattheheat.asia/fund/heat-finance-lab/cases/school/
+Updated: 2026-12-16
+Licence: CC BY 4.0
 
 > What goes in the budget request? An illustrative teaching case with invented figures: the setting, the model, stress tests, ways to pay and who carries the cost.
 

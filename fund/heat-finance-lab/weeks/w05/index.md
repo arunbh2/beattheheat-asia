@@ -1,9 +1,7 @@
----
-title: "W05 Whose cash flow? · The Heat Finance Lab"
-url: https://beattheheat.asia/fund/heat-finance-lab/weeks/w05/
-updated: 2026-12-16
-licence: CC BY 4.0
----
+Title: W05 Whose cash flow? · The Heat Finance Lab
+Address: https://beattheheat.asia/fund/heat-finance-lab/weeks/w05/
+Updated: 2026-12-16
+Licence: CC BY 4.0
 
 > Model receipts and payments by period for the entity that actually pays, including delays and seasonal gaps. Ninety minutes of instruction and 210 of application, in three views: understand it, try it in heat, apply it elsewhere.
 

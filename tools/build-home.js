@@ -140,8 +140,10 @@ module.exports = function buildHome() {
   if (T.DO.decide.map(d => d[1]).join() !== ["/plan/field-check/", L.go[0], "/plan/investment/review/"].join()) throw new Error("build-home: DO.decide is not field visit, investment, funding case (tools/home-text.js)");
   const SCH = T.DO.school, schoolOn = require("./solution-pathways.js").pathways.some(p => p.id === SCH.group);
   const school = schoolOn ? `<p class="hp-school">${a(SCH.href, esc(SCH.q) + arrow, "hp-arrow", "do-school")}<small>${esc(SCH.note)}</small></p>` : "";
+  const TM = T.DO.terms, termsOn = (() => { try { return require("./taxonomy/release-06.js").config().open; } catch (e) { return false; } })();
+  const terms = termsOn ? `<p class="hp-school">${a(TM.href, esc(TM.q) + arrow, "hp-arrow", "do-terms")}<small>${esc(TM.note)}</small></p>` : "";
   const decide = `<div class="hp-inv"><ul class="hp-dec">${T.DO.decide.map(([id, u, t, p]) => `<li><h3>${a(u, esc(t) + arrow, "hp-arrow", "do-" + id)}</h3><p>${esc(p)}</p>${u === L.go[0] ? `<small>${esc(L.note)}</small>` : ""}</li>`).join("")}</ul>
-<div class="hp-inv__more"><details class="hp-inv__tasks" data-hp-open><summary>${esc(L.more)}</summary><ul>${caps.map(([u, t]) => `<li>${a(u, `<span>${esc(t)}</span>`, "", "do-invest-task")}</li>`).join("")}</ul></details>${school}</div></div>`;
+<div class="hp-inv__more"><details class="hp-inv__tasks" data-hp-open><summary>${esc(L.more)}</summary><ul>${caps.map(([u, t]) => `<li>${a(u, `<span>${esc(t)}</span>`, "", "do-invest-task")}</li>`).join("")}</ul></details>${terms}${school}</div></div>`;
   // the course: its case count from its own list, its status line in its own words
   const CT = require("./heat-finance-lab-text.js"), CC = T.DO.c2c, WORD = ["no", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine"];
   if (!CT.ORDER.includes("market")) throw new Error("build-home: the Heat Finance Lab has no market case for DO.c2c.market");

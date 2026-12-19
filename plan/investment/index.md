@@ -1,9 +1,7 @@
----
-title: "Assess a heat investment"
-url: https://beattheheat.asia/plan/investment/
-updated: 2026-12-19
-licence: CC BY 4.0
----
+Title: Assess a heat investment
+Address: https://beattheheat.asia/plan/investment/
+Updated: 2026-12-19
+Licence: CC BY 4.0
 
 > Check who can benefit from a heat investment, compare options and decide what still needs evidence. Five tasks, blank worksheets, answers kept in your browser only.
 

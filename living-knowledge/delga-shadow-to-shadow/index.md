@@ -1,9 +1,7 @@
----
-title: "Moving from shade to shade through the day: pregnancy in the hot season in rural Burkina Faso: Living Knowledge"
-url: https://beattheheat.asia/living-knowledge/delga-shadow-to-shadow/
-updated: 2026-11-30
-licence: CC BY 4.0
----
+Title: Moving from shade to shade through the day: pregnancy in the hot season in rural Burkina Faso: Living Knowledge
+Address: https://beattheheat.asia/living-knowledge/delga-shadow-to-shadow/
+Updated: 2026-11-30
+Licence: CC BY 4.0
 
 > In a village in rural Burkina Faso, where very few rural households have electricity, a pregnant woman described moving from shadow to shadow through the day until evening, and still being unable to sleep at night. A custom of not taking a baby outside before the fortieth day can
 

@@ -1,9 +1,7 @@
----
-title: "Printable one-pagers | Common Shade"
-url: https://beattheheat.asia/print/
-updated: 2026-12-19
-licence: CC BY 4.0
----
+Title: Printable one-pagers | Common Shade
+Address: https://beattheheat.asia/print/
+Updated: 2026-12-19
+Licence: CC BY 4.0
 
 > Printable, one-page briefs from Common Shade for officials, planners, partners and journalists. Free to share under CC BY 4.0.
 

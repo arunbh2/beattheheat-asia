@@ -1,9 +1,7 @@
----
-title: "Mahila Housing Trust - cool roofs: cool roofs"
-url: https://beattheheat.asia/heat-economy/businesses/mahila-housing-trust/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: Mahila Housing Trust - cool roofs: cool roofs
+Address: https://beattheheat.asia/heat-economy/businesses/mahila-housing-trust/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > Habitat work with women in informal settlements, including cool roofs and support for city heat action plans.
 

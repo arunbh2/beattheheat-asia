@@ -1,9 +1,7 @@
----
-title: "Practical actions: Outdoor and hot workplaces (2 of 2) | Common Shade one-pager"
-url: https://beattheheat.asia/print/actions-work-2/
-updated: 2026-12-19
-licence: CC BY 4.0
----
+Title: Practical actions: Outdoor and hot workplaces (2 of 2) | Common Shade one-pager
+Address: https://beattheheat.asia/print/actions-work-2/
+Updated: 2026-12-19
+Licence: CC BY 4.0
 
 > What to do, who acts, what it takes to run, what could stop it, and what it only works with.
 

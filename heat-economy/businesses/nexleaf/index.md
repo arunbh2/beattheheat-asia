@@ -1,9 +1,7 @@
----
-title: "Nexleaf Analytics - vaccine cold chain: heat-ready health care"
-url: https://beattheheat.asia/heat-economy/businesses/nexleaf/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: Nexleaf Analytics - vaccine cold chain: heat-ready health care
+Address: https://beattheheat.asia/heat-economy/businesses/nexleaf/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > Sensors and data that monitor vaccine refrigerators, so health systems can stop vaccines being damaged by temperature.
 

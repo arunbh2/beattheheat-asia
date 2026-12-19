@@ -1,9 +1,7 @@
----
-title: "Netafim - greenhouse cooling: heat-tolerant farming"
-url: https://beattheheat.asia/heat-economy/businesses/netafim/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: Netafim - greenhouse cooling: heat-tolerant farming
+Address: https://beattheheat.asia/heat-economy/businesses/netafim/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > Climate-controlled greenhouse systems, including cooling systems with pads and fans and screen systems.
 

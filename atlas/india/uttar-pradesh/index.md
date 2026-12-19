@@ -1,9 +1,7 @@
----
-title: "Uttar Pradesh: how the hot season has changed"
-url: https://beattheheat.asia/atlas/india/uttar-pradesh/
-updated: 2026-12-15
-licence: CC BY 4.0
----
+Title: Uttar Pradesh: how the hot season has changed
+Address: https://beattheheat.asia/atlas/india/uttar-pradesh/
+Updated: 2026-12-15
+Licence: CC BY 4.0
 
 > Uttar Pradesh, district by district: days over 40 °C, warm nights and the hottest day, observed since 1981 and projected to 2060, each with its source and the check it passed.
 

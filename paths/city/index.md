@@ -1,9 +1,7 @@
----
-title: "City and local government: a path through Common Shade"
-url: https://beattheheat.asia/paths/city/
-updated: 2026-12-06
-licence: CC BY 4.0
----
+Title: City and local government: a path through Common Shade
+Address: https://beattheheat.asia/paths/city/
+Updated: 2026-12-06
+Licence: CC BY 4.0
 
 > Your city’s heat, the actions that fit, and a plan your team can run. A guided path for city and local government.
 

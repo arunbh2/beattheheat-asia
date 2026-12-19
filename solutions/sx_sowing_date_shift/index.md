@@ -1,9 +1,7 @@
----
-title: "Shift sowing dates so the crop's sensitive stage avoids the hottest weeks"
-url: https://beattheheat.asia/solutions/sx_sowing_date_shift/
-updated: 2026-12-15
-licence: CC BY 4.0
----
+Title: Shift sowing dates so the crop's sensitive stage avoids the hottest weeks
+Address: https://beattheheat.asia/solutions/sx_sowing_date_shift/
+Updated: 2026-12-15
+Licence: CC BY 4.0
 
 > Advance or adjust the sowing date, using local trials or crop models, so that flowering and grain filling fall in cooler weeks.
 

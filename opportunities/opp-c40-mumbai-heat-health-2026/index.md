@@ -1,9 +1,7 @@
----
-title: "C40 request for proposals: integrating heat actions into Mumbai's healthcare operations, with a cooling centre implementation guide (C40 Cities)"
-url: https://beattheheat.asia/opportunities/opp-c40-mumbai-heat-health-2026/
-updated: 2026-12-13
-licence: CC BY 4.0
----
+Title: C40 request for proposals: integrating heat actions into Mumbai's healthcare operations, with a cooling centre implementation guide (C40 Cities)
+Address: https://beattheheat.asia/opportunities/opp-c40-mumbai-heat-health-2026/
+Updated: 2026-12-13
+Licence: CC BY 4.0
 
 > Consulting RFP or tender at C40 Cities. Mumbai, India.. Deadline: 17 August 2026 (cut-off time not published). Heat actions in health care and cooling centres are the subject.
 

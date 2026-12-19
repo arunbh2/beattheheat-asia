@@ -1,9 +1,7 @@
----
-title: "State of the field: October 2026"
-url: https://beattheheat.asia/whats-new/2026-10/
-updated: 2026-12-04
-licence: CC BY 4.0
----
+Title: State of the field: October 2026
+Address: https://beattheheat.asia/whats-new/2026-10/
+Updated: 2026-12-04
+Licence: CC BY 4.0
 
 > Support announced for the work between institutions, with amounts and delivery still to show. State of the field, October 2026: reporting period 1 to 31 October 2026, evidence cut-off 31 October 2026.
 

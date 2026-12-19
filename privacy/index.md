@@ -1,9 +1,7 @@
----
-title: "Privacy and terms"
-url: https://beattheheat.asia/privacy/
-updated: 2026-12-14
-licence: CC BY 4.0
----
+Title: Privacy and terms
+Address: https://beattheheat.asia/privacy/
+Updated: 2026-12-14
+Licence: CC BY 4.0
 
 > What Common Shade keeps, what it asks other services for, and the terms for reusing its text, data and films.
 

@@ -1,9 +1,7 @@
----
-title: "Versa Drives - Superfan: efficient fans"
-url: https://beattheheat.asia/heat-economy/businesses/superfan/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: Versa Drives - Superfan: efficient fans
+Address: https://beattheheat.asia/heat-economy/businesses/superfan/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > Superfan BLDC ceiling fans.
 

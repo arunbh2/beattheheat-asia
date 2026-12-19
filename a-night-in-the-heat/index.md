@@ -1,9 +1,7 @@
----
-title: "A night in the heat"
-url: https://beattheheat.asia/a-night-in-the-heat/
-updated: 2026-11-07
-licence: CC BY 4.0
----
+Title: A night in the heat
+Address: https://beattheheat.asia/a-night-in-the-heat/
+Updated: 2026-11-07
+Licence: CC BY 4.0
 
 > Stay with an older woman living alone, a pregnant woman or a family with a baby through a hot night and a clinic visit, and see what protects them: a cooler roof, a fan that stays on, someone who checks in, a clinic that is ready.
 

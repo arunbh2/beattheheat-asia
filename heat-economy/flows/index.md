@@ -1,9 +1,7 @@
----
-title: "Follow the money"
-url: https://beattheheat.asia/heat-economy/flows/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: Follow the money
+Address: https://beattheheat.asia/heat-economy/flows/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > Where funding for heat protection comes from and where it reaches: 52 pieces of traced funding, followed from who gave them to the cycles they could help break.
 

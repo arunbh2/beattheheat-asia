@@ -1,9 +1,7 @@
----
-title: "GHHIN Heat Tool Directory: Heat Tool Finder"
-url: https://beattheheat.asia/heat-tools/ghhin/
-updated: 2026-12-10
-licence: CC BY 4.0
----
+Title: GHHIN Heat Tool Directory: Heat Tool Finder
+Address: https://beattheheat.asia/heat-tools/ghhin/
+Updated: 2026-12-10
+Licence: CC BY 4.0
 
 > GHHIN Heat Tool Directory (GHHIN) helps you browse other directories. Important limit: A listing is not an independent validation. Verify each underlying resource's coverage and current operation.
 

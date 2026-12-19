@@ -1,9 +1,7 @@
----
-title: "A city under strain"
-url: https://beattheheat.asia/a-city-under-strain/
-updated: 2026-10-31
-licence: CC BY 4.0
----
+Title: A city under strain
+Address: https://beattheheat.asia/a-city-under-strain/
+Updated: 2026-10-31
+Licence: CC BY 4.0
 
 > Stress-test a city’s power, water, clinics and trees through a five-day heatwave. Choose what is in place, then watch where the strain spreads, and what holds.
 

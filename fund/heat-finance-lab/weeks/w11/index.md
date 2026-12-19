@@ -1,9 +1,7 @@
----
-title: "W11 Would a committee support it? · The Heat Finance Lab"
-url: https://beattheheat.asia/fund/heat-finance-lab/weeks/w11/
-updated: 2026-12-16
-licence: CC BY 4.0
----
+Title: W11 Would a committee support it? · The Heat Finance Lab
+Address: https://beattheheat.asia/fund/heat-finance-lab/weeks/w11/
+Updated: 2026-12-16
+Licence: CC BY 4.0
 
 > Answer a committee's questions in writing, revise the model and record the decision with dissent. Ninety minutes of instruction and 210 of application, in three views: understand it, try it in heat, apply it elsewhere.
 

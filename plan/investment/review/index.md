@@ -1,9 +1,7 @@
----
-title: "What will this money change?"
-url: https://beattheheat.asia/plan/investment/review/
-updated: 2026-12-16
-licence: CC BY 4.0
----
+Title: What will this money change?
+Address: https://beattheheat.asia/plan/investment/review/
+Updated: 2026-12-16
+Licence: CC BY 4.0
 
 > An optional review of a heat investment's funding case: trace the spending to the protection people could use, check what could stop it working, and record who takes it forward.
 

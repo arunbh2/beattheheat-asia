@@ -1,9 +1,7 @@
----
-title: "Solar-reflective/light-coloured exterior walls"
-url: https://beattheheat.asia/solutions/passive_reflective_walls/
-updated: 2026-12-15
-licence: CC BY 4.0
----
+Title: Solar-reflective/light-coloured exterior walls
+Address: https://beattheheat.asia/solutions/passive_reflective_walls/
+Updated: 2026-12-15
+Licence: CC BY 4.0
 
 > Higher solar reflectance reduces absorbed sunlight and subsequent wall heat storage.
 

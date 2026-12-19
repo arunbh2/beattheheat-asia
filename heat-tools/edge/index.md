@@ -1,9 +1,7 @@
----
-title: "IFC EDGE: Heat Tool Finder"
-url: https://beattheheat.asia/heat-tools/edge/
-updated: 2026-12-10
-licence: CC BY 4.0
----
+Title: IFC EDGE: Heat Tool Finder
+Address: https://beattheheat.asia/heat-tools/edge/
+Updated: 2026-12-10
+Licence: CC BY 4.0
 
 > IFC EDGE (IFC) helps you design cooler places. Important limit: Energy savings do not demonstrate safe indoor conditions during extreme heat. Software access and certification costs are separate.
 

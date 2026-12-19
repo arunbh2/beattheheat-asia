@@ -1,9 +1,7 @@
----
-title: "Workplace heat law in Asia: a practical guide"
-url: https://beattheheat.asia/act/workplace-heat-law/
-updated: 2026-12-15
-licence: CC BY 4.0
----
+Title: Workplace heat law in Asia: a practical guide
+Address: https://beattheheat.asia/act/workplace-heat-law/
+Updated: 2026-12-15
+Licence: CC BY 4.0
 
 > A general overview of workplace heat stress law in South and Southeast Asia: binding heat limits, general duties and advisories, how heat is measured (WBGT and the heat index), platform and contract workers, compensation and pay, in checked sources. Not legal advice.
 

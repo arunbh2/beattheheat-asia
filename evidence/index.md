@@ -1,9 +1,7 @@
----
-title: "News and evidence"
-url: https://beattheheat.asia/evidence/
-updated: 2026-12-19
-licence: CC BY 4.0
----
+Title: News and evidence
+Address: https://beattheheat.asia/evidence/
+Updated: 2026-12-19
+Licence: CC BY 4.0
 
 > News and evidence on Common Shade: What the evidence says, how sure we are, and where every claim comes from.
 

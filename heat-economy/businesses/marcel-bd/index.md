@@ -1,9 +1,7 @@
----
-title: "Marcel - air coolers and air conditioning: evaporative coolers"
-url: https://beattheheat.asia/heat-economy/businesses/marcel-bd/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: Marcel - air coolers and air conditioning: evaporative coolers
+Address: https://beattheheat.asia/heat-economy/businesses/marcel-bd/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > Air coolers and air conditioners among its home appliances in Bangladesh.
 

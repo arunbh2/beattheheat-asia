@@ -1,9 +1,7 @@
----
-title: "Coldspace: cold storage for food and medicine"
-url: https://beattheheat.asia/heat-economy/businesses/coldspace/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: Coldspace: cold storage for food and medicine
+Address: https://beattheheat.asia/heat-economy/businesses/coldspace/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > Cold storage, refrigerated transport and fulfilment services with Indonesian facilities listed on its site.
 

@@ -1,9 +1,7 @@
----
-title: "Extreme heat in Bhubaneswar | Common Shade one-pager"
-url: https://beattheheat.asia/print/city-bhubaneswar/
-updated: 2026-12-19
-licence: CC BY 4.0
----
+Title: Extreme heat in Bhubaneswar | Common Shade one-pager
+Address: https://beattheheat.asia/print/city-bhubaneswar/
+Updated: 2026-12-19
+Licence: CC BY 4.0
 
 > An eastern state capital that has paired its heat plan with a plan for cooling demand.
 

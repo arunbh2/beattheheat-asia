@@ -1,9 +1,7 @@
----
-title: "Extreme heat in Singapore | Common Shade one-pager"
-url: https://beattheheat.asia/print/city-singapore/
-updated: 2026-12-19
-licence: CC BY 4.0
----
+Title: Extreme heat in Singapore | Common Shade one-pager
+Address: https://beattheheat.asia/print/city-singapore/
+Updated: 2026-12-19
+Licence: CC BY 4.0
 
 > A city-state with hot nights, dense towers and an early national heat stress advisory.
 

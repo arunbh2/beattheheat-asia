@@ -1,9 +1,7 @@
----
-title: "Heatwave grid-readiness planning and emergency resource coordination"
-url: https://beattheheat.asia/solutions/system_heatwave_grid_readiness/
-updated: 2026-12-15
-licence: CC BY 4.0
----
+Title: Heatwave grid-readiness planning and emergency resource coordination
+Address: https://beattheheat.asia/solutions/system_heatwave_grid_readiness/
+Updated: 2026-12-15
+Licence: CC BY 4.0
 
 > Utilities and public agencies coordinate forecasts, maintenance, regional transfers, reserves and demand measures to meet heat-period electricity needs.
 

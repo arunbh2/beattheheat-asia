@@ -1,9 +1,7 @@
----
-title: "National Central Cooling Company (Tabreed): shared cooling networks"
-url: https://beattheheat.asia/heat-economy/businesses/tabreed/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: National Central Cooling Company (Tabreed): shared cooling networks
+Address: https://beattheheat.asia/heat-economy/businesses/tabreed/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > District cooling plant development and operation serving contracted buildings.
 

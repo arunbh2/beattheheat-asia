@@ -1,9 +1,7 @@
----
-title: "Pre-agreed heat anticipatory action and forecast finance"
-url: https://beattheheat.asia/solutions/nonphysical_forecast_based_finance/
-updated: 2026-12-15
-licence: CC BY 4.0
----
+Title: Pre-agreed heat anticipatory action and forecast finance
+Address: https://beattheheat.asia/solutions/nonphysical_forecast_based_finance/
+Updated: 2026-12-15
+Licence: CC BY 4.0
 
 > Release money and agreed protective actions before severe impacts using a locally designed forecast protocol.
 

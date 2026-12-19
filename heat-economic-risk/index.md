@@ -1,9 +1,7 @@
----
-title: "Heat as an economic risk, read for action"
-url: https://beattheheat.asia/heat-economic-risk/
-updated: 2026-12-11
-licence: CC BY 4.0
----
+Title: Heat as an economic risk, read for action
+Address: https://beattheheat.asia/heat-economic-risk/
+Updated: 2026-12-11
+Licence: CC BY 4.0
 
 > Heat as an economic risk, read for action: a World Economic Forum report on insuring against extreme heat, two IMF working papers on heat and growth, an Asia-Pacific story with the Asian Development Bank, and two McKinsey studies of India's heat and adaptation costs, with each figure in its own frame and every endnote checked.
 

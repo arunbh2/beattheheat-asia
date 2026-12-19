@@ -1,9 +1,7 @@
----
-title: "Lakshadweep: the hot season on two pages | Common Shade two-page sheet"
-url: https://beattheheat.asia/print/atlas-india-lakshadweep/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: Lakshadweep: the hot season on two pages | Common Shade two-page sheet
+Address: https://beattheheat.asia/print/atlas-india-lakshadweep/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > Days over 40 °C observed: not shown here: the record and the observations disagree by more than the test allows; projected change by 2041-2060 under SSP2-4.5: 0 days (0 days to 0 days; 0 of 31 models agree on the direction).
 

@@ -1,9 +1,7 @@
----
-title: "Cool Cities Lab: Heat Tool Finder"
-url: https://beattheheat.asia/heat-tools/wri_cool_cities_lab/
-updated: 2026-12-10
-licence: CC BY 4.0
----
+Title: Cool Cities Lab: Heat Tool Finder
+Address: https://beattheheat.asia/heat-tools/wri_cool_cities_lab/
+Updated: 2026-12-10
+Licence: CC BY 4.0
 
 > Cool Cities Lab (World Resources Institute (WRI)) helps you decide where to focus; design cooler places; analyse heat exposure. Important limit: Covers a set of cities that WRI is extending; at launch its Asian cities were Bhopal, Gwalior, Indore and Jabalpur in India, and Jakarta.
 

@@ -1,9 +1,7 @@
----
-title: "WHO Heat–Health Action Plans Guidance (2026): Heat Tool Finder"
-url: https://beattheheat.asia/heat-tools/who_hhap/
-updated: 2026-12-10
-licence: CC BY 4.0
----
+Title: WHO Heat–Health Action Plans Guidance (2026): Heat Tool Finder
+Address: https://beattheheat.asia/heat-tools/who_hhap/
+Updated: 2026-12-10
+Licence: CC BY 4.0
 
 > WHO Heat–Health Action Plans Guidance (2026) (WHO) helps you build a heat response. Important limit: Developed for WHO Europe and adaptable elsewhere; local law, climate and institutional roles need checking.
 

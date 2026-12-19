@@ -1,9 +1,7 @@
----
-title: "Cooling options: Bus stops and queues | Common Shade one-pager"
-url: https://beattheheat.asia/print/cooling-waiting/
-updated: 2026-12-19
-licence: CC BY 4.0
----
+Title: Cooling options: Bus stops and queues | Common Shade one-pager
+Address: https://beattheheat.asia/print/cooling-waiting/
+Updated: 2026-12-19
+Licence: CC BY 4.0
 
 > What to build or change, what keeps it working, the traps to avoid and rough costs.
 

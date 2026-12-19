@@ -1,9 +1,7 @@
----
-title: "Himachal Pradesh: the hot season on two pages | Common Shade two-page sheet"
-url: https://beattheheat.asia/print/atlas-india-himachal-pradesh/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: Himachal Pradesh: the hot season on two pages | Common Shade two-page sheet
+Address: https://beattheheat.asia/print/atlas-india-himachal-pradesh/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > Days over 40 °C from March to May, averaged over the state: 1 day a year, 1991-2020; change across 1981-2025: +1 day, a clear trend (modified Mann-Kendall test, 5% level); projected change by 2041-2060 under SSP2-4.5: 0 days (0 days to +1 day; 30 of 31 models agree on the direction).
 

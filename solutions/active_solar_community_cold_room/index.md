@@ -1,9 +1,7 @@
----
-title: "Shared solar-powered food cold rooms"
-url: https://beattheheat.asia/solutions/active_solar_community_cold_room/
-updated: 2026-12-15
-licence: CC BY 4.0
----
+Title: Shared solar-powered food cold rooms
+Address: https://beattheheat.asia/solutions/active_solar_community_cold_room/
+Updated: 2026-12-15
+Licence: CC BY 4.0
 
 > Solar electricity supplies compressor-based cooling in insulated storage.
 

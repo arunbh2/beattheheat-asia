@@ -1,9 +1,7 @@
----
-title: "Stack ventilation with high and low openings"
-url: https://beattheheat.asia/solutions/passive_stack_ventilation/
-updated: 2026-12-15
-licence: CC BY 4.0
----
+Title: Stack ventilation with high and low openings
+Address: https://beattheheat.asia/solutions/passive_stack_ventilation/
+Updated: 2026-12-15
+Licence: CC BY 4.0
 
 > A vertical temperature and density difference can make warm air exit high openings and draw replacement air through lower inlets.
 

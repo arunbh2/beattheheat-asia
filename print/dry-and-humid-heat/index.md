@@ -1,9 +1,7 @@
----
-title: "Dry heat and humid heat | Common Shade one-pager"
-url: https://beattheheat.asia/print/dry-and-humid-heat/
-updated: 2026-12-19
-licence: CC BY 4.0
----
+Title: Dry heat and humid heat | Common Shade one-pager
+Address: https://beattheheat.asia/print/dry-and-humid-heat/
+Updated: 2026-12-19
+Licence: CC BY 4.0
 
 > Dry heat is high temperature with low humidity: sweat still evaporates, but the body soaks up heat fast. It peaks in South Asia’s pre-monsoon months. Humid heat is warm, wet air in which sweat can’t evaporate, so the body can’t cool itself even at lower temperatures. It dominates Southeast Asia and builds through South Asia’s monsoon, and it is rising faster than dry heat. The two need different warnings and different cooling.
 

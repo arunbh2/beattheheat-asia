@@ -1,9 +1,7 @@
----
-title: "Vestfrost Solutions - vaccine cold chain: heat-ready health care"
-url: https://beattheheat.asia/heat-economy/businesses/vestfrost/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: Vestfrost Solutions - vaccine cold chain: heat-ready health care
+Address: https://beattheheat.asia/heat-economy/businesses/vestfrost/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > Medical refrigerators and freezers, including solar direct-drive vaccine refrigerators, for clinics and hospitals.
 

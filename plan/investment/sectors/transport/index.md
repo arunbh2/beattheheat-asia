@@ -1,9 +1,7 @@
----
-title: "Transport: heat investment workbook"
-url: https://beattheheat.asia/plan/investment/sectors/transport/
-updated: 2026-12-15
-licence: CC BY 4.0
----
+Title: Transport: heat investment workbook
+Address: https://beattheheat.asia/plan/investment/sectors/transport/
+Updated: 2026-12-15
+Licence: CC BY 4.0
 
 > Can passengers, staff and vendors remain protected throughout the journey? A climate, sector and gender assessment for transport, with blank worksheets and answers kept in your browser only.
 

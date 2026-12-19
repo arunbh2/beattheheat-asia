@@ -1,9 +1,7 @@
----
-title: "Intersections: same heat, different lives"
-url: https://beattheheat.asia/intersections/
-updated: 2026-11-30
-licence: CC BY 4.0
----
+Title: Intersections: same heat, different lives
+Address: https://beattheheat.asia/intersections/
+Updated: 2026-11-30
+Licence: CC BY 4.0
 
 > Why the same heatwave reaches people so differently, and a game about who protection reaches: eight composite people on one street, a limited set of protections, and the chance to redesign them.
 

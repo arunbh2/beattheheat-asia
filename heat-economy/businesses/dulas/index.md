@@ -1,9 +1,7 @@
----
-title: "Dulas: heat-ready health care"
-url: https://beattheheat.asia/heat-economy/businesses/dulas/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: Dulas: heat-ready health care
+Address: https://beattheheat.asia/heat-economy/businesses/dulas/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > Solar vaccine refrigeration, including reported health-programme and boat-clinic applications.
 

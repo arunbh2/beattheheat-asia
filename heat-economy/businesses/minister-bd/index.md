@@ -1,9 +1,7 @@
----
-title: "Minister Hi-Tech Park - fans and air conditioning: efficient fans"
-url: https://beattheheat.asia/heat-economy/businesses/minister-bd/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: Minister Hi-Tech Park - fans and air conditioning: efficient fans
+Address: https://beattheheat.asia/heat-economy/businesses/minister-bd/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > Fans, including rechargeable fans, and air conditioners made and sold in Bangladesh, with instalment purchase.
 

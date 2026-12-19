@@ -1,9 +1,7 @@
----
-title: "Slowing down and seeking shade on building sites in East Sumba: Living Knowledge"
-url: https://beattheheat.asia/living-knowledge/sumba-site-pace/
-updated: 2026-11-30
-licence: CC BY 4.0
----
+Title: Slowing down and seeking shade on building sites in East Sumba: Living Knowledge
+Address: https://beattheheat.asia/living-knowledge/sumba-site-pace/
+Updated: 2026-11-30
+Licence: CC BY 4.0
 
 > On building sites in East Sumba, where heat stress was high in most months and work ran from 08:00 to 16:00, local workers showed more heat tolerance than workers from elsewhere. The authors suggest local workers adjust their pace and seek shade more often, but did not measure th
 

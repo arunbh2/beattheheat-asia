@@ -1,9 +1,7 @@
----
-title: "Corporate ESG and supply chains: the two-page sheet | Common Shade two-page sheet"
-url: https://beattheheat.asia/print/corporate-esg/
-updated: 2026-12-07
-licence: CC BY 4.0
----
+Title: Corporate ESG and supply chains: the two-page sheet | Common Shade two-page sheet
+Address: https://beattheheat.asia/print/corporate-esg/
+Updated: 2026-12-07
+Licence: CC BY 4.0
 
 > When companies report on climate, heat often goes uncounted. A plain-English guide to ESG reporting and extreme heat in Asia: the rules that now ask for numbers, what raters and lenders look at, where heat lands in supply chains, and questions buyers and investors can ask. Not investment advice.
 

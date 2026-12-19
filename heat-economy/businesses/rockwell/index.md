@@ -1,9 +1,7 @@
----
-title: "Rockwell Industries: cold storage for food and medicine"
-url: https://beattheheat.asia/heat-economy/businesses/rockwell/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: Rockwell Industries: cold storage for food and medicine
+Address: https://beattheheat.asia/heat-economy/businesses/rockwell/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > Commercial and medical refrigeration: freezers, visi coolers and refrigeration for dairy, frozen food and medical uses.
 

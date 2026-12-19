@@ -1,9 +1,7 @@
----
-title: "Administrative Assistant (NRDC India)"
-url: https://beattheheat.asia/opportunities/car-nrdcin-admin-assistant-2026/
-updated: 2026-12-14
-licence: CC BY 4.0
----
+Title: Administrative Assistant (NRDC India)
+Address: https://beattheheat.asia/opportunities/car-nrdcin-admin-assistant-2026/
+Updated: 2026-12-14
+Licence: CC BY 4.0
 
 > Job at NRDC India. New Delhi, India (hybrid; about 10% travel).. Deadline: 26 December 2026 (cut-off time not published). NRDC India works on extreme heat and cooling, but this administrative post lists no heat-specific duties; the listing says interest in climate, energy or the environment is a plu
 

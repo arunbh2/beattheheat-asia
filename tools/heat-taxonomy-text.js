@@ -48,8 +48,37 @@ function md(SITE, rel, n) {
   const e = edition(rel, n);
   return `\n## ${TITLE} (heat taxonomy, ${rel.label.toLowerCase()})\n\n${SITE}${BASE}\n\n${QUESTION} ${INTRO}\n\n${e.summary} ${e.scope}\n\n${e.notYet} ${UNKNOWN}\n\n${e.method} ${e.english}\n\n` +
     ROUTES.map(r => `- ${r.label} (${SITE}${BASE}${r.path}): ${r.say}`).join("\n") +
+    `\n- ${CONNECT.title} (${SITE}${BASE}connections/): ${CONNECT.desc} Files: ${CONNECT.files.map(f => SITE + BASE + "connections/" + f[0]).join(", ")}.` +
     `\n- One page per term: ${SITE}${BASE}concept/<id>/\n- Downloads (CSV, JSON, JSON-LD, SKOS Turtle, XLSX, README, citation, version history and a SHA-256 manifest): ${SITE}${BASE}downloads/\n\n` +
     `How terms connect, in plain words: ${RELATIONS.map(([k, v]) => `${k}: ${v}`).join(" ")}\n\n${NO_MATCH}\n\nCite as: ${e.cite}\n\n${e.licence} ${e.rights}\n`;
 }
 
-module.exports = { BASE, TITLE, QUESTION, INTRO, DESC, ROUTES, RELATIONS, NO_MATCH, NOT_EVIDENCE, UNKNOWN, NOT_ADVICE, edition, md };
+// how records connect to terms (/evidence/heat-taxonomy/connections/)
+const CONNECT = {
+  title: "How records connect to terms",
+  desc: "Which Common Shade records the heat taxonomy classifies, the four kinds of connection kept apart, the eighteen typed predicates and the open files behind them.",
+  lede: "A term is useful when it leads to the records it describes and back. This page shows how far that goes in this edition, and keeps four kinds of connection apart so a reading link is never mistaken for evidence.",
+  kindsH: "Four kinds of connection",
+  kinds: [
+    ["navigation", "Reading links", "Links between pages, such as \"Where to go next\". They help a reader move on; they are never evidence and are never counted here."],
+    ["assignment", "Record classifications", "A recorded decision that a record describes something a term names, resting on the record's own words. It does not report delivery, effectiveness or measured outcomes."],
+    ["assertion", "Evidence statements", "A typed statement between two ends, resting on checked sources, with its kind of evidence, certainty and limitation."],
+    ["mapping", "External mappings", "A match to a term in another published vocabulary, each with its justification."]],
+  navCount: "Not counted",
+  count: (t, r) => `${t} classification${t === 1 ? "" : "s"} on ${r} record${r === 1 ? "" : "s"}`,
+  none: (k, what) => k ? `${k} ${what}` : `None yet: no ${what} have been reviewed`,
+  roundH: "From a record to its terms and back",
+  round: ["Start from a record:", "It carries these terms, each resting on a field of the record:", "Each term's page lists the records that carry it, so the way back leads to the same record."],
+  noRound: "No record is classified in this edition yet.",
+  colH: "Every collection read",
+  colSay: (k, t) => `${k} of the ${t} collections read have no classification in this edition yet. Not yet classified means not yet reviewed, not that nothing matches.`,
+  predH: "Eighteen typed predicates",
+  predSay: "An evidence statement uses exactly one of these. None is transitive, a reversed statement is a separate statement with its own evidence, and nothing is inferred from a reading link.",
+  filesH: "Open files",
+  files: [["application-schema.json", "the application schema: the four kinds, the classes at each end, every predicate with its meaning, inverse, domain, range, evidence, time and provenance fields"],
+    ["data-dictionary.csv", "every field of every table and every predicate, one row each"],
+    ["record-index.json", "every record classified in this edition with its terms, the way back from each term, and every collection read with its state"]],
+  filesSay: "The schema is published apart from the vocabulary's SKOS files, which stay as they are. It has no OWL and draws no inference."
+};
+const gapLine = (n, t) => n ? `Not yet documented in the content reviewed so far for ${n} of the ${t} questions this vocabulary asks of a term.` : "Every question this vocabulary asks of a term has an answer here.";
+module.exports = { CONNECT, gapLine, BASE, TITLE, QUESTION, INTRO, DESC, ROUTES, RELATIONS, NO_MATCH, NOT_EVIDENCE, UNKNOWN, NOT_ADVICE, edition, md };

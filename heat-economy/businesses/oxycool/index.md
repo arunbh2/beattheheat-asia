@@ -1,9 +1,7 @@
----
-title: "Oxycom: evaporative coolers"
-url: https://beattheheat.asia/heat-economy/businesses/oxycool/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: Oxycom: evaporative coolers
+Address: https://beattheheat.asia/heat-economy/businesses/oxycool/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > IntrCooll two-stage adiabatic cooling and related pre-cooling for industrial/commercial settings.
 

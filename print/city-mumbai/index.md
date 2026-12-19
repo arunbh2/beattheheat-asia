@@ -1,9 +1,7 @@
----
-title: "Extreme heat in Mumbai | Common Shade one-pager"
-url: https://beattheheat.asia/print/city-mumbai/
-updated: 2026-12-19
-licence: CC BY 4.0
----
+Title: Extreme heat in Mumbai | Common Shade one-pager
+Address: https://beattheheat.asia/print/city-mumbai/
+Updated: 2026-12-19
+Licence: CC BY 4.0
 
 > A coastal megacity where the nights are heating faster than the days.
 

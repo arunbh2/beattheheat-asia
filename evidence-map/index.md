@@ -1,9 +1,7 @@
----
-title: "Evidence map"
-url: https://beattheheat.asia/evidence-map/
-updated: 2026-12-13
-licence: CC BY 4.0
----
+Title: Evidence map
+Address: https://beattheheat.asia/evidence-map/
+Updated: 2026-12-13
+Licence: CC BY 4.0
 
 > How sure we are, cycle by cycle: 200 studies graded by kind, where evidence looks stronger than the funding we traced, and 63 questions nobody has answered yet.
 

@@ -1,9 +1,7 @@
----
-title: "The cooling trap: the two-page sheet | Common Shade two-page sheet"
-url: https://beattheheat.asia/print/cooling-trap/
-updated: 2026-12-10
-licence: CC BY 4.0
----
+Title: The cooling trap: the two-page sheet | Common Shade two-page sheet
+Address: https://beattheheat.asia/print/cooling-trap/
+Updated: 2026-12-10
+Licence: CC BY 4.0
 
 > Heat sells air conditioners, and air conditioners heat the street. This page reads what markets, efficiency standards, refrigerant rules and power grids say about cooling, in their own checked words, with three tiers of cooling, passive first, and a tool to choose a tier for a place.
 

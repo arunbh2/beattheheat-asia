@@ -1,9 +1,7 @@
----
-title: "India: company giving (CSR) and heat | Common Shade two-page sheet"
-url: https://beattheheat.asia/print/csr-in/
-updated: 2026-12-10
-licence: CC BY 4.0
----
+Title: India: company giving (CSR) and heat | Common Shade two-page sheet
+Address: https://beattheheat.asia/print/csr-in/
+Updated: 2026-12-10
+Licence: CC BY 4.0
 
 > What India's CSR rules ask of companies, in checked words, and the questions to settle before a heat proposal reaches a CSR committee.
 

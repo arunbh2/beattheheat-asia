@@ -1,9 +1,7 @@
----
-title: "Who can use the investment?"
-url: https://beattheheat.asia/plan/investment/gender/
-updated: 2026-12-14
-licence: CC BY 4.0
----
+Title: Who can use the investment?
+Address: https://beattheheat.asia/plan/investment/gender/
+Updated: 2026-12-14
+Licence: CC BY 4.0
 
 > Ten questions on who can use a heat investment, with design changes the team can accept or decline. No scores, no names.
 

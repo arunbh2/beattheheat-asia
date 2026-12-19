@@ -1,9 +1,7 @@
----
-title: "W08 When does the decision change? · The Heat Finance Lab"
-url: https://beattheheat.asia/fund/heat-finance-lab/weeks/w08/
-updated: 2026-12-16
-licence: CC BY 4.0
----
+Title: W08 When does the decision change? · The Heat Finance Lab
+Address: https://beattheheat.asia/fund/heat-finance-lab/weeks/w08/
+Updated: 2026-12-16
+Licence: CC BY 4.0
 
 > Stress a model one variable at a time, in combination and in reverse, and revise the design. Ninety minutes of instruction and 210 of application, in three views: understand it, try it in heat, apply it elsewhere.
 

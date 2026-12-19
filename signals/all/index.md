@@ -1,9 +1,7 @@
----
-title: "Signals: every record"
-url: https://beattheheat.asia/signals/all/
-updated: 2026-12-11
-licence: CC BY 4.0
----
+Title: Signals: every record
+Address: https://beattheheat.asia/signals/all/
+Updated: 2026-12-11
+Licence: CC BY 4.0
 
 > All 79 records on Signals, newest first, on one page.
 

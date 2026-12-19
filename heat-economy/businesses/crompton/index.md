@@ -1,9 +1,7 @@
----
-title: "Crompton Greaves Consumer Electricals: efficient fans"
-url: https://beattheheat.asia/heat-economy/businesses/crompton/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: Crompton Greaves Consumer Electricals: efficient fans
+Address: https://beattheheat.asia/heat-economy/businesses/crompton/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > Commercially offered household/room fans
 

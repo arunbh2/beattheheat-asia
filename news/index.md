@@ -1,9 +1,7 @@
----
-title: "Heat in the news, and new research | Common Shade"
-url: https://beattheheat.asia/news/
-updated: 2026-12-19
-licence: CC BY 4.0
----
+Title: Heat in the news, and new research | Common Shade
+Address: https://beattheheat.asia/news/
+Updated: 2026-12-19
+Licence: CC BY 4.0
 
 > Recent headlines about extreme heat in South and Southeast Asia, and new research papers and preprints, refreshed automatically from open sources.
 

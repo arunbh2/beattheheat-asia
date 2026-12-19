@@ -1,9 +1,7 @@
----
-title: "Azendian Solutions: power for cooling"
-url: https://beattheheat.asia/heat-economy/businesses/azendian/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: Azendian Solutions: power for cooling
+Address: https://beattheheat.asia/heat-economy/businesses/azendian/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > EVOLV building analysis and optimisation, including Heating, ventilation and air conditioning operation.
 

@@ -1,9 +1,7 @@
----
-title: "Dadra and Nagar Haveli and Daman and Diu: how the hot season has changed"
-url: https://beattheheat.asia/atlas/india/dadra-and-nagar-haveli-and-daman-and-diu/
-updated: 2026-12-15
-licence: CC BY 4.0
----
+Title: Dadra and Nagar Haveli and Daman and Diu: how the hot season has changed
+Address: https://beattheheat.asia/atlas/india/dadra-and-nagar-haveli-and-daman-and-diu/
+Updated: 2026-12-15
+Licence: CC BY 4.0
 
 > Dadra and Nagar Haveli and Daman and Diu, as a whole: days over 40 °C, warm nights and the hottest day, observed since 1981 and projected to 2060, each with its source and the check it passed.
 

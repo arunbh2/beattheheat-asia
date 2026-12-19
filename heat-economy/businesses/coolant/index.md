@@ -1,9 +1,7 @@
----
-title: "CoolAnt / Ant Studio: evaporative coolers"
-url: https://beattheheat.asia/heat-economy/businesses/coolant/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: CoolAnt / Ant Studio: evaporative coolers
+Address: https://beattheheat.asia/heat-economy/businesses/coolant/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > Terracotta evaporative installations, including Cooling Cacti, for buildings and shared spaces.
 

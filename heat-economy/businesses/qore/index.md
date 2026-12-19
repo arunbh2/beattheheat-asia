@@ -1,9 +1,7 @@
----
-title: "Qore Performance: cooling for workers"
-url: https://beattheheat.asia/heat-economy/businesses/qore/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: Qore Performance: cooling for workers
+Address: https://beattheheat.asia/heat-economy/businesses/qore/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > ICEPLATE wearable ice/water cooling and hydration products used in work and other demanding settings.
 

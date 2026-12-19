@@ -1,9 +1,7 @@
----
-title: "Acson Malaysia: efficient air conditioning"
-url: https://beattheheat.asia/heat-economy/businesses/acson-my/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: Acson Malaysia: efficient air conditioning
+Address: https://beattheheat.asia/heat-economy/businesses/acson-my/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > Air conditioners and air-conditioner cleaning and repair services in Malaysia.
 

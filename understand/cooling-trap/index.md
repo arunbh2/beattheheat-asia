@@ -1,9 +1,7 @@
----
-title: "The cooling trap: air conditioners, refrigerants and passive cooling across South and Southeast Asia"
-url: https://beattheheat.asia/understand/cooling-trap/
-updated: 2026-12-13
-licence: CC BY 4.0
----
+Title: The cooling trap: air conditioners, refrigerants and passive cooling across South and Southeast Asia
+Address: https://beattheheat.asia/understand/cooling-trap/
+Updated: 2026-12-13
+Licence: CC BY 4.0
 
 > How air conditioning markets, efficiency standards, refrigerants, power grids and passive cooling interact across South and Southeast Asia, line by line in the documents' own checked words, with three tiers of cooling, Common Shade's reading of who the market leaves out, labelled proposals, open questions and every document with its check.
 

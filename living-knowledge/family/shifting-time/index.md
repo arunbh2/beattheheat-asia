@@ -1,9 +1,7 @@
----
-title: "Moving tasks out of the hottest hours: Living Knowledge"
-url: https://beattheheat.asia/living-knowledge/family/shifting-time/
-updated: 2026-11-29
-licence: CC BY 4.0
----
+Title: Moving tasks out of the hottest hours: Living Knowledge
+Address: https://beattheheat.asia/living-knowledge/family/shifting-time/
+Updated: 2026-11-29
+Licence: CC BY 4.0
 
 > Doing heavy or hot tasks, from outdoor work to cooking, early or late in the day. Depends on who controls the hours and what happens to earnings, care and transport.
 

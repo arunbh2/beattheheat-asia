@@ -1,9 +1,7 @@
----
-title: "India heat action plan archive"
-url: https://beattheheat.asia/resources/heat-action-plans/india/
-updated: 2026-12-15
-licence: CC BY 4.0
----
+Title: India heat action plan archive
+Address: https://beattheheat.asia/resources/heat-action-plans/india/
+Updated: 2026-12-15
+Licence: CC BY 4.0
 
 > A searchable archive of 147 verified Indian heat action plans, heat-health plans and guidance documents, with links to each PDF. Verified 1 November 2026 and 19 November 2026; a growing archive, not a complete collection.
 

@@ -1,9 +1,7 @@
----
-title: "Work it through"
-url: https://beattheheat.asia/heat-economy/work-it-through/
-updated: 2026-12-05
-licence: CC BY 4.0
----
+Title: Work it through
+Address: https://beattheheat.asia/heat-economy/work-it-through/
+Updated: 2026-12-05
+Licence: CC BY 4.0
 
 > Five ways to put your own figures beside the questions on these pages: what rest costs and who carries it, a household's hot season, what a heat plan costs to run, the costs an employer already carries, and the routes money can take.
 

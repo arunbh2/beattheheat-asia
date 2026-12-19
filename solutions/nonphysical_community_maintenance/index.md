@@ -1,9 +1,7 @@
----
-title: "Community maintenance arrangements backed by public/service support"
-url: https://beattheheat.asia/solutions/nonphysical_community_maintenance/
-updated: 2026-12-15
-licence: CC BY 4.0
----
+Title: Community maintenance arrangements backed by public/service support
+Address: https://beattheheat.asia/solutions/nonphysical_community_maintenance/
+Updated: 2026-12-15
+Licence: CC BY 4.0
 
 > Assign daily operation, fees where appropriate, fault escalation and repair responsibility so protective services continue.
 

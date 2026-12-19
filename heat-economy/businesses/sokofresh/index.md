@@ -1,9 +1,7 @@
----
-title: "SokoFresh: cold storage for food and medicine"
-url: https://beattheheat.asia/heat-economy/businesses/sokofresh/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: SokoFresh: cold storage for food and medicine
+Address: https://beattheheat.asia/heat-economy/businesses/sokofresh/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > Solar cold storage, collection and market-access services for horticulture.
 

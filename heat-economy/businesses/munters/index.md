@@ -1,9 +1,7 @@
----
-title: "Munters: evaporative coolers"
-url: https://beattheheat.asia/heat-economy/businesses/munters/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: Munters: evaporative coolers
+Address: https://beattheheat.asia/heat-economy/businesses/munters/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > Industrial evaporative cooling and climate-control products, alongside dehumidification equipment.
 

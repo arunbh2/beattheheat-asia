@@ -1,9 +1,7 @@
----
-title: "Heat-ready social security"
-url: https://beattheheat.asia/briefs/heat-ready-social-security/
-updated: 2026-11-30
-licence: CC BY 4.0
----
+Title: Heat-ready social security
+Address: https://beattheheat.asia/briefs/heat-ready-social-security/
+Updated: 2026-11-30
+Licence: CC BY 4.0
 
 > A policy brief on heat-ready social security: wage support when heat stops work, cash that moves with the warning, welfare funds and public works, help with cooling and care, and prevention, with examples from Asia and elsewhere.
 

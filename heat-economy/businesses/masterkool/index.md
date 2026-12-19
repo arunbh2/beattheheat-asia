@@ -1,9 +1,7 @@
----
-title: "Masterkool: evaporative coolers"
-url: https://beattheheat.asia/heat-economy/businesses/masterkool/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: Masterkool: evaporative coolers
+Address: https://beattheheat.asia/heat-economy/businesses/masterkool/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > Evaporative coolers and evaporative cooling systems for factories, warehouses, shopping centres and gyms.
 

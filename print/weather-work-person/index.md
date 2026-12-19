@@ -1,9 +1,7 @@
----
-title: "Weather, work and the person | Common Shade one-pager"
-url: https://beattheheat.asia/print/weather-work-person/
-updated: 2026-12-19
-licence: CC BY 4.0
----
+Title: Weather, work and the person | Common Shade one-pager
+Address: https://beattheheat.asia/print/weather-work-person/
+Updated: 2026-12-19
+Licence: CC BY 4.0
 
 > The same thermometer reading can be safe for one person and dangerous for another. Heat strain is where the weather, the work and the person meet.
 

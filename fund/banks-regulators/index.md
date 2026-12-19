@@ -1,9 +1,7 @@
----
-title: "Banks, microfinance and regulators: how financial supervision sees extreme heat"
-url: https://beattheheat.asia/fund/banks-regulators/
-updated: 2026-12-14
-licence: CC BY 4.0
----
+Title: Banks, microfinance and regulators: how financial supervision sees extreme heat
+Address: https://beattheheat.asia/fund/banks-regulators/
+Updated: 2026-12-14
+Licence: CC BY 4.0
 
 > How central banks, banks, microfinance institutions and insurance regulators in South and Southeast Asia treat extreme heat, line by line in their own checked words, with instruments already working, Common Shade's reading of what supervision does not yet see, labelled proposals and every document with its check.
 

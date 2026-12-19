@@ -1,9 +1,7 @@
----
-title: "Build your financing proposition · The Heat Finance Lab"
-url: https://beattheheat.asia/fund/heat-finance-lab/workspace/
-updated: 2026-12-16
-licence: CC BY 4.0
----
+Title: Build your financing proposition · The Heat Finance Lab
+Address: https://beattheheat.asia/fund/heat-finance-lab/workspace/
+Updated: 2026-12-16
+Licence: CC BY 4.0
 
 > An editable model for a climate project: cash flows, the annual gap, ledgers, stress tests, capital, unpaid time, a committee rehearsal and downloadable files. Nothing leaves your browser.
 

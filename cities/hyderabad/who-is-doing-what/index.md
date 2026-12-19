@@ -1,9 +1,7 @@
----
-title: "Hyderabad: who is doing what about heat?"
-url: https://beattheheat.asia/cities/hyderabad/who-is-doing-what/
-updated: 2026-12-09
-licence: CC BY 4.0
----
+Title: Hyderabad: who is doing what about heat?
+Address: https://beattheheat.asia/cities/hyderabad/who-is-doing-what/
+Updated: 2026-12-09
+Licence: CC BY 4.0
 
 > Who is working on heat in Hyderabad, what they are doing, what can be used and what is still only planned: 5 activities and open questions, each checked against its source.
 

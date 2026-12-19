@@ -1,9 +1,7 @@
----
-title: "Retain or restore urban lakes and ponds with climate screening"
-url: https://beattheheat.asia/solutions/passive_urban_waterbodies/
-updated: 2026-12-15
-licence: CC BY 4.0
----
+Title: Retain or restore urban lakes and ponds with climate screening
+Address: https://beattheheat.asia/solutions/passive_urban_waterbodies/
+Updated: 2026-12-15
+Licence: CC BY 4.0
 
 > Water exchanges sensible and latent heat with its surroundings; its thermal storage can moderate daytime conditions but release heat at night.
 

@@ -1,9 +1,7 @@
----
-title: "Koolboks: cold storage for food and medicine"
-url: https://beattheheat.asia/heat-economy/businesses/koolboks/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: Koolboks: cold storage for food and medicine
+Address: https://beattheheat.asia/heat-economy/businesses/koolboks/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > Solar-powered freezer systems with pay-as-you-go purchasing routes.
 

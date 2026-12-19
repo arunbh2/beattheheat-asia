@@ -1,9 +1,7 @@
----
-title: "HGHI-Salata Burke Climate and Health Research Fellowship, 2027 to 2028 cohort (Harvard Global Health Institute)"
-url: https://beattheheat.asia/opportunities/car-hghi-burke-climate-2027/
-updated: 2026-12-19
-licence: CC BY 4.0
----
+Title: HGHI-Salata Burke Climate and Health Research Fellowship, 2027 to 2028 cohort (Harvard Global Health Institute)
+Address: https://beattheheat.asia/opportunities/car-hghi-burke-climate-2027/
+Updated: 2026-12-19
+Licence: CC BY 4.0
 
 > Fellowship at Harvard Global Health Institute. Harvard University; applicants need a Harvard faculty mentor whose department hosts the fellow.. Deadline: 3 January 2027, 23:59 ET · 15 days left. Climate and health research; heat-related health is within its scope, though the fellowship is not heat-s
 

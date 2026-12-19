@@ -1,9 +1,7 @@
----
-title: "Care that continues through heat"
-url: https://beattheheat.asia/care-through-heat/
-updated: 2026-12-11
-licence: CC BY 4.0
----
+Title: Care that continues through heat
+Address: https://beattheheat.asia/care-through-heat/
+Updated: 2026-12-11
+Licence: CC BY 4.0
 
 > Who takes on the work when someone becomes ill or a service closes? Childcare, eldercare, disability support, care workers, pregnancy and newborn care, schools, and what keeps care going in heat.
 

@@ -1,9 +1,7 @@
----
-title: "ENGIE South East Asia - cooling services: shared cooling networks"
-url: https://beattheheat.asia/heat-economy/businesses/engie/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: ENGIE South East Asia - cooling services: shared cooling networks
+Address: https://beattheheat.asia/heat-economy/businesses/engie/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > District and centralised cooling services offered through its Southeast Asia business.
 

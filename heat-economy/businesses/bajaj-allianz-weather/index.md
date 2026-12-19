@@ -1,9 +1,7 @@
----
-title: "Bajaj Allianz - weather-based crop insurance: heat insurance"
-url: https://beattheheat.asia/heat-economy/businesses/bajaj-allianz-weather/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: Bajaj Allianz - weather-based crop insurance: heat insurance
+Address: https://beattheheat.asia/heat-economy/businesses/bajaj-allianz-weather/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > Weather-based crop insurance that uses weather parameters as indicators, with compensation for crop losses from conditions including heatwaves.
 

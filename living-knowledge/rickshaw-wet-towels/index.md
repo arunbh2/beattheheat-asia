@@ -1,9 +1,7 @@
----
-title: "Head cover, wet towels and shade among rickshaw pullers in Chattogram: Living Knowledge"
-url: https://beattheheat.asia/living-knowledge/rickshaw-wet-towels/
-updated: 2026-11-30
-licence: CC BY 4.0
----
+Title: Head cover, wet towels and shade among rickshaw pullers in Chattogram: Living Knowledge
+Address: https://beattheheat.asia/living-knowledge/rickshaw-wet-towels/
+Updated: 2026-11-30
+Licence: CC BY 4.0
 
 > In a survey of 399 rickshaw pullers in Chattogram during a hot spell, about half covered their heads with a cap, straw hat or umbrella and about a quarter used wet towels. Few could move work to cooler hours (under 7%) and almost none had planted trees, which the authors read as 
 

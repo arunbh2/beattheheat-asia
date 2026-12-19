@@ -1,9 +1,7 @@
----
-title: "W03 What would change anyway? · The Heat Finance Lab"
-url: https://beattheheat.asia/fund/heat-finance-lab/weeks/w03/
-updated: 2026-12-16
-licence: CC BY 4.0
----
+Title: W03 What would change anyway? · The Heat Finance Lab
+Address: https://beattheheat.asia/fund/heat-finance-lab/weeks/w03/
+Updated: 2026-12-16
+Licence: CC BY 4.0
 
 > Build a baseline and a testable counterfactual, and grade the evidence behind it. Ninety minutes of instruction and 210 of application, in three views: understand it, try it in heat, apply it elsewhere.
 

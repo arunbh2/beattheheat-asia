@@ -1,9 +1,7 @@
----
-title: "Results to look for · A shared language for heat"
-url: https://beattheheat.asia/evidence/heat-taxonomy/facet/T14/
-updated: 2026-12-19
-licence: CC BY 4.0
----
+Title: Results to look for · A shared language for heat
+Address: https://beattheheat.asia/evidence/heat-taxonomy/facet/T14/
+Updated: 2026-12-19
+Licence: CC BY 4.0
 
 > What would change for people? 11 terms in A shared language for heat.
 

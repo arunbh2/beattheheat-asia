@@ -1,9 +1,7 @@
----
-title: "W06 What is a credible return? · The Heat Finance Lab"
-url: https://beattheheat.asia/fund/heat-finance-lab/weeks/w06/
-updated: 2026-12-16
-licence: CC BY 4.0
----
+Title: W06 What is a credible return? · The Heat Finance Lab
+Address: https://beattheheat.asia/fund/heat-finance-lab/weeks/w06/
+Updated: 2026-12-16
+Licence: CC BY 4.0
 
 > Discount from first principles, and read NPV, IRR, payback, cash available for debt service and the cover ratio for what each can and cannot show. Ninety minutes of instruction and 210 of application, in three views: understand it, try it in heat, apply it elsewhere.
 

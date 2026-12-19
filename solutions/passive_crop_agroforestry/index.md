@@ -1,9 +1,7 @@
----
-title: "Shade-tree agroforestry for crops"
-url: https://beattheheat.asia/solutions/passive_crop_agroforestry/
-updated: 2026-12-15
-licence: CC BY 4.0
----
+Title: Shade-tree agroforestry for crops
+Address: https://beattheheat.asia/solutions/passive_crop_agroforestry/
+Updated: 2026-12-15
+Licence: CC BY 4.0
 
 > Tree canopies intercept sunlight and modify the crop microclimate.
 

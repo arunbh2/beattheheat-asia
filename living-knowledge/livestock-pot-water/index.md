@@ -1,9 +1,7 @@
----
-title: "Earthen pot water for livestock: Living Knowledge"
-url: https://beattheheat.asia/living-knowledge/livestock-pot-water/
-updated: 2026-11-30
-licence: CC BY 4.0
----
+Title: Earthen pot water for livestock: Living Knowledge
+Address: https://beattheheat.asia/living-knowledge/livestock-pot-water/
+Updated: 2026-11-30
+Licence: CC BY 4.0
 
 > In a chamber experiment, heat-stressed sheep given cooler earthen-pot water lost less body weight and ate more than heat-stressed sheep given water at ambient temperature.
 

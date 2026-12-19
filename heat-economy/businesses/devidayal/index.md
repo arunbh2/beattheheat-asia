@@ -1,9 +1,7 @@
----
-title: "Devidayal Solar Solutions: cold storage for food and medicine"
-url: https://beattheheat.asia/heat-economy/businesses/devidayal/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: Devidayal Solar Solutions: cold storage for food and medicine
+Address: https://beattheheat.asia/heat-economy/businesses/devidayal/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > Solar refrigeration and livelihood-linked cold-chain solutions, with pay-as-you-go and finance routes advertised.
 

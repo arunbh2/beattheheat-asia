@@ -1,9 +1,7 @@
----
-title: "ARTPARK heat-risk forecasting (Karnataka): Heat Tool Finder"
-url: https://beattheheat.asia/heat-tools/artpark_heat_forecast/
-updated: 2026-12-10
-licence: CC BY 4.0
----
+Title: ARTPARK heat-risk forecasting (Karnataka): Heat Tool Finder
+Address: https://beattheheat.asia/heat-tools/artpark_heat_forecast/
+Updated: 2026-12-10
+Licence: CC BY 4.0
 
 > ARTPARK heat-risk forecasting (Karnataka) (ARTPARK (IISc), with KSNDMC, KSDMA and the Karnataka Department of Health) helps you decide where to focus; build a heat response. Important limit: A forecast horizon is not evidence of accuracy; no validation is published on the page.
 

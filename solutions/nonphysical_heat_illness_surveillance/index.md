@@ -1,9 +1,7 @@
----
-title: "Timely heat-illness and death surveillance"
-url: https://beattheheat.asia/solutions/nonphysical_heat_illness_surveillance/
-updated: 2026-12-15
-licence: CC BY 4.0
----
+Title: Timely heat-illness and death surveillance
+Address: https://beattheheat.asia/solutions/nonphysical_heat_illness_surveillance/
+Updated: 2026-12-15
+Licence: CC BY 4.0
 
 > Use consistent case reporting and timely aggregation to support response and learning.
 

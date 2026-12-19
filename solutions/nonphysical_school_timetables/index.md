@@ -1,9 +1,7 @@
----
-title: "Heat-responsive school timetables and activity changes"
-url: https://beattheheat.asia/solutions/nonphysical_school_timetables/
-updated: 2026-12-15
-licence: CC BY 4.0
----
+Title: Heat-responsive school timetables and activity changes
+Address: https://beattheheat.asia/solutions/nonphysical_school_timetables/
+Updated: 2026-12-15
+Licence: CC BY 4.0
 
 > Adjust timing and physical activity to local heat conditions while protecting attendance and access.
 

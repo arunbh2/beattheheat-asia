@@ -1,9 +1,7 @@
----
-title: "FreshBox: cold storage for food and medicine"
-url: https://beattheheat.asia/heat-economy/businesses/freshbox-ke/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: FreshBox: cold storage for food and medicine
+Address: https://beattheheat.asia/heat-economy/businesses/freshbox-ke/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > A network of cold storage for fresh produce across Africa, with solar and grid-powered facilities rented by the kilogram.
 

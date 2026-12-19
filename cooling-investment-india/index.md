@@ -1,9 +1,7 @@
----
-title: "Cooling India, read for action"
-url: https://beattheheat.asia/cooling-investment-india/
-updated: 2026-12-07
-licence: CC BY 4.0
----
+Title: Cooling India, read for action
+Address: https://beattheheat.asia/cooling-investment-india/
+Updated: 2026-12-07
+Licence: CC BY 4.0
 
 > The World Bank's 2022 report on India's cooling sector, read for action: who has cooling, the India Cooling Action Plan's goals, eight investment opportunities with their figures in the report's frame, limits, and every reference it cites, each checked.
 

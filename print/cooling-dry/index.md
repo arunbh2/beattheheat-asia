@@ -1,9 +1,7 @@
----
-title: "Cooling options: Greening where water is short | Common Shade one-pager"
-url: https://beattheheat.asia/print/cooling-dry/
-updated: 2026-12-19
-licence: CC BY 4.0
----
+Title: Cooling options: Greening where water is short | Common Shade one-pager
+Address: https://beattheheat.asia/print/cooling-dry/
+Updated: 2026-12-19
+Licence: CC BY 4.0
 
 > What to build or change, what keeps it working, the traps to avoid and rough costs.
 

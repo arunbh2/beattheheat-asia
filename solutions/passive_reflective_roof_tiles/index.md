@@ -1,9 +1,7 @@
----
-title: "White reflective tiles or china-mosaic roof finish"
-url: https://beattheheat.asia/solutions/passive_reflective_roof_tiles/
-updated: 2026-12-15
-licence: CC BY 4.0
----
+Title: White reflective tiles or china-mosaic roof finish
+Address: https://beattheheat.asia/solutions/passive_reflective_roof_tiles/
+Updated: 2026-12-15
+Licence: CC BY 4.0
 
 > A reflective tile/mosaic finish reduces solar absorption at the roof surface.
 

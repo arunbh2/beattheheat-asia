@@ -1,9 +1,7 @@
----
-title: "ThinkHazard!: extreme heat: Heat Tool Finder"
-url: https://beattheheat.asia/heat-tools/thinkhazard/
-updated: 2026-12-10
-licence: CC BY 4.0
----
+Title: ThinkHazard!: extreme heat: Heat Tool Finder
+Address: https://beattheheat.asia/heat-tools/thinkhazard/
+Updated: 2026-12-10
+Licence: CC BY 4.0
 
 > ThinkHazard!: extreme heat (GFDRR) helps you decide where to focus. Important limit: Hazard is not full risk or a site-specific engineering assessment; its categories are not work-stop thresholds.
 

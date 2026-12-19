@@ -1,9 +1,7 @@
----
-title: "A Livable Future, read for action: the two-page sheet | Common Shade two-page sheet"
-url: https://beattheheat.asia/print/a-livable-future/
-updated: 2026-12-11
-licence: CC BY 4.0
----
+Title: A Livable Future, read for action: the two-page sheet | Common Shade two-page sheet
+Address: https://beattheheat.asia/print/a-livable-future/
+Updated: 2026-12-11
+Licence: CC BY 4.0
 
 > The World Bank's 2026 report on heat, jobs and growth in South Asia's cities, read for action: its findings with their limits, its interventions mapped to where Common Shade covers them, and a one-page meeting sheet with three questions for city teams, health workers, funders or community groups.
 

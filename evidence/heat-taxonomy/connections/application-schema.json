@@ -1,0 +1,950 @@
+{
+ "edition": "0.1.0-beta.2",
+ "@context": {
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "cs": "https://beattheheat.asia/evidence/heat-taxonomy/schema/#"
+ },
+ "id": "https://beattheheat.asia/evidence/heat-taxonomy/connections/application-schema.json",
+ "version": "0.1.0-beta.1",
+ "title": "Heat Taxonomy: application schema for connections",
+ "scope": "How Common Shade records a connection between a record, a term and a source. An application profile in JSON, separate from the SKOS vocabulary. No OWL and no inference: every predicate is non-transitive, a reversed statement is a different statement, and nothing is inferred from navigation links.",
+ "kinds": [
+  {
+   "id": "navigation",
+   "label": "Reading links",
+   "meaning": "Editorial links between pages (\"Where to go next\"). Never evidence, never counted as a connection, never exported here."
+  },
+  {
+   "id": "assignment",
+   "label": "Record classification",
+   "meaning": "A recorded decision that a record describes something a term names. It says what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "fields": [
+    "id",
+    "record",
+    "concept",
+    "field",
+    "quote",
+    "meaning",
+    "decision",
+    "sourceFingerprint"
+   ]
+  },
+  {
+   "id": "assertion",
+   "label": "Evidence statement",
+   "meaning": "A typed statement between two ends, using one predicate below, resting on checked sources, with its evidence kind, certainty and limitation.",
+   "fields": [
+    "id",
+    "subject",
+    "predicate",
+    "object",
+    "claim",
+    "evidenceKind",
+    "certainty",
+    "limitation",
+    "refs",
+    "validFrom",
+    "validTo",
+    "observedAt",
+    "decision"
+   ]
+  },
+  {
+   "id": "mapping",
+   "label": "External mapping",
+   "meaning": "A SKOS exactMatch or closeMatch to a term in another published vocabulary, each with its justification."
+  }
+ ],
+ "facetClasses": {
+  "T01": [
+   "hazard"
+  ],
+  "T02": [
+   "measure"
+  ],
+  "T03": [
+   "setting"
+  ],
+  "T04": [
+   "population"
+  ],
+  "T05": [
+   "driver"
+  ],
+  "T06": [
+   "consequence"
+  ],
+  "T07": [
+   "resource"
+  ],
+  "T08": [
+   "intervention",
+   "mechanism"
+  ],
+  "T09": [
+   "intervention"
+  ],
+  "T10": [
+   "intervention"
+  ],
+  "T11": [
+   "role",
+   "actor"
+  ],
+  "T12": [
+   "finance"
+  ],
+  "T13": [
+   "study"
+  ],
+  "T14": [
+   "outcome"
+  ],
+  "T15": [],
+  "T16": [
+   "place"
+  ]
+ },
+ "classes": [
+  {
+   "id": "hazard",
+   "label": "Kind of heat",
+   "facets": [
+    "T01"
+   ],
+   "records": []
+  },
+  {
+   "id": "measure",
+   "label": "Way heat or harm is measured",
+   "facets": [
+    "T02"
+   ],
+   "records": []
+  },
+  {
+   "id": "setting",
+   "label": "Place where people meet heat",
+   "facets": [
+    "T03"
+   ],
+   "records": []
+  },
+  {
+   "id": "population",
+   "label": "People and circumstances",
+   "facets": [
+    "T04"
+   ],
+   "records": []
+  },
+  {
+   "id": "driver",
+   "label": "What makes heat harder to bear",
+   "facets": [
+    "T05"
+   ],
+   "records": []
+  },
+  {
+   "id": "consequence",
+   "label": "What heat costs people",
+   "facets": [
+    "T06"
+   ],
+   "records": [
+    "consequences"
+   ]
+  },
+  {
+   "id": "resource",
+   "label": "System heat runs through",
+   "facets": [
+    "T07"
+   ],
+   "records": [
+    "systems"
+   ]
+  },
+  {
+   "id": "intervention",
+   "label": "Way to reduce harm",
+   "facets": [
+    "T08",
+    "T09"
+   ],
+   "records": [
+    "solutions",
+    "solutions_sx",
+    "levers",
+    "lk_practices"
+   ]
+  },
+  {
+   "id": "mechanism",
+   "label": "How a measure works",
+   "facets": [
+    "T08"
+   ],
+   "records": []
+  },
+  {
+   "id": "role",
+   "label": "Role in deciding, paying or acting",
+   "facets": [
+    "T11"
+   ],
+   "records": []
+  },
+  {
+   "id": "actor",
+   "label": "Organisation or public body",
+   "facets": [
+    "T11"
+   ],
+   "records": [
+    "organisations",
+    "funding_organisations",
+    "businesses"
+   ]
+  },
+  {
+   "id": "finance",
+   "label": "Money and how it moves",
+   "facets": [
+    "T12"
+   ],
+   "records": [
+    "funding_programmes",
+    "insurance_products"
+   ]
+  },
+  {
+   "id": "study",
+   "label": "Study or report",
+   "facets": [
+    "T13"
+   ],
+   "records": [
+    "evidence_studies"
+   ]
+  },
+  {
+   "id": "outcome",
+   "label": "Result to look for",
+   "facets": [
+    "T14"
+   ],
+   "records": []
+  },
+  {
+   "id": "place",
+   "label": "Place and conditions",
+   "facets": [
+    "T16"
+   ],
+   "records": [
+    "cities",
+    "national"
+   ]
+  },
+  {
+   "id": "project",
+   "label": "Plan, programme or project",
+   "facets": [],
+   "records": [
+    "hap_archive",
+    "social_protection",
+    "city_ecosystem_activities"
+   ]
+  },
+  {
+   "id": "claim",
+   "label": "Evidence statement",
+   "facets": [],
+   "records": []
+  },
+  {
+   "id": "source",
+   "label": "Checked source",
+   "facets": [],
+   "records": []
+  }
+ ],
+ "predicates": [
+  {
+   "id": "increasesExposureTo",
+   "meaning": "raises how much heat people meet",
+   "inverse": "is made worse by",
+   "domain": [
+    "setting",
+    "driver"
+   ],
+   "range": [
+    "hazard"
+   ],
+   "transitive": false,
+   "symmetric": false,
+   "evidence": {
+    "required": true,
+    "kinds": [
+     "association",
+     "causal estimate",
+     "mechanistic hypothesis",
+     "implementation record",
+     "simulation",
+     "projection",
+     "recommendation",
+     "formal requirement"
+    ],
+    "certainty": [
+     "documented",
+     "reported",
+     "proposed"
+    ],
+    "limitation": "required"
+   },
+   "provenance": {
+    "refs": "at least one checked source, each with a locator and the words it rests on",
+    "decision": "the recorded decision that approved the statement"
+   },
+   "time": {
+    "validFrom": "optional date",
+    "validTo": "optional date",
+    "observedAt": "optional"
+   },
+   "exceptions": [
+    "Never inferred from a reading link or from another statement",
+    "A reversed statement is a separate statement and needs its own evidence"
+   ]
+  },
+  {
+   "id": "contributesTo",
+   "meaning": "is documented as one cause of",
+   "inverse": "has, as one documented cause,",
+   "domain": [
+    "hazard",
+    "driver",
+    "consequence"
+   ],
+   "range": [
+    "consequence"
+   ],
+   "transitive": false,
+   "symmetric": false,
+   "evidence": {
+    "required": true,
+    "kinds": [
+     "association",
+     "causal estimate",
+     "mechanistic hypothesis",
+     "implementation record",
+     "simulation",
+     "projection",
+     "recommendation",
+     "formal requirement"
+    ],
+    "certainty": [
+     "documented",
+     "reported",
+     "proposed"
+    ],
+    "limitation": "required"
+   },
+   "provenance": {
+    "refs": "at least one checked source, each with a locator and the words it rests on",
+    "decision": "the recorded decision that approved the statement"
+   },
+   "time": {
+    "validFrom": "optional date",
+    "validTo": "optional date",
+    "observedAt": "optional"
+   },
+   "exceptions": [
+    "Never inferred from a reading link or from another statement",
+    "A reversed statement is a separate statement and needs its own evidence"
+   ]
+  },
+  {
+   "id": "exacerbates",
+   "meaning": "makes worse",
+   "inverse": "is made worse by",
+   "domain": [
+    "consequence",
+    "driver"
+   ],
+   "range": [
+    "driver",
+    "consequence"
+   ],
+   "transitive": false,
+   "symmetric": false,
+   "evidence": {
+    "required": true,
+    "kinds": [
+     "association",
+     "causal estimate",
+     "mechanistic hypothesis",
+     "implementation record",
+     "simulation",
+     "projection",
+     "recommendation",
+     "formal requirement"
+    ],
+    "certainty": [
+     "documented",
+     "reported",
+     "proposed"
+    ],
+    "limitation": "required"
+   },
+   "provenance": {
+    "refs": "at least one checked source, each with a locator and the words it rests on",
+    "decision": "the recorded decision that approved the statement"
+   },
+   "time": {
+    "validFrom": "optional date",
+    "validTo": "optional date",
+    "observedAt": "optional"
+   },
+   "exceptions": [
+    "Never inferred from a reading link or from another statement",
+    "A reversed statement is a separate statement and needs its own evidence"
+   ]
+  },
+  {
+   "id": "reducesExposureTo",
+   "meaning": "is documented to lower how much heat people meet from",
+   "inverse": "is lowered by",
+   "domain": [
+    "intervention",
+    "mechanism"
+   ],
+   "range": [
+    "hazard"
+   ],
+   "transitive": false,
+   "symmetric": false,
+   "evidence": {
+    "required": true,
+    "kinds": [
+     "association",
+     "causal estimate",
+     "mechanistic hypothesis",
+     "implementation record",
+     "simulation",
+     "projection",
+     "recommendation",
+     "formal requirement"
+    ],
+    "certainty": [
+     "documented",
+     "reported",
+     "proposed"
+    ],
+    "limitation": "required"
+   },
+   "provenance": {
+    "refs": "at least one checked source, each with a locator and the words it rests on",
+    "decision": "the recorded decision that approved the statement"
+   },
+   "time": {
+    "validFrom": "optional date",
+    "validTo": "optional date",
+    "observedAt": "optional"
+   },
+   "exceptions": [
+    "Never inferred from a reading link or from another statement",
+    "A reversed statement is a separate statement and needs its own evidence"
+   ]
+  },
+  {
+   "id": "enables",
+   "meaning": "makes possible",
+   "inverse": "is made possible by",
+   "domain": [
+    "intervention",
+    "finance",
+    "actor"
+   ],
+   "range": [
+    "intervention",
+    "mechanism"
+   ],
+   "transitive": false,
+   "symmetric": false,
+   "evidence": {
+    "required": true,
+    "kinds": [
+     "association",
+     "causal estimate",
+     "mechanistic hypothesis",
+     "implementation record",
+     "simulation",
+     "projection",
+     "recommendation",
+     "formal requirement"
+    ],
+    "certainty": [
+     "documented",
+     "reported",
+     "proposed"
+    ],
+    "limitation": "required"
+   },
+   "provenance": {
+    "refs": "at least one checked source, each with a locator and the words it rests on",
+    "decision": "the recorded decision that approved the statement"
+   },
+   "time": {
+    "validFrom": "optional date",
+    "validTo": "optional date",
+    "observedAt": "optional"
+   },
+   "exceptions": [
+    "Never inferred from a reading link or from another statement",
+    "A reversed statement is a separate statement and needs its own evidence"
+   ]
+  },
+  {
+   "id": "requires",
+   "meaning": "needs, to work as described,",
+   "inverse": "is needed by",
+   "domain": [
+    "intervention"
+   ],
+   "range": [
+    "resource",
+    "role"
+   ],
+   "transitive": false,
+   "symmetric": false,
+   "evidence": {
+    "required": false,
+    "limitation": "required when the source names one"
+   },
+   "provenance": {
+    "refs": "at least one checked source, each with a locator and the words it rests on",
+    "decision": "the recorded decision that approved the statement"
+   },
+   "time": {
+    "validFrom": "optional date",
+    "validTo": "optional date",
+    "observedAt": "optional"
+   },
+   "exceptions": [
+    "Never inferred from a reading link or from another statement",
+    "A reversed statement is a separate statement and needs its own evidence"
+   ]
+  },
+  {
+   "id": "finances",
+   "meaning": "pays for, in a documented amount or arrangement,",
+   "inverse": "is paid for by",
+   "domain": [
+    "actor",
+    "finance"
+   ],
+   "range": [
+    "project",
+    "intervention"
+   ],
+   "transitive": false,
+   "symmetric": false,
+   "evidence": {
+    "required": false,
+    "limitation": "required when the source names one"
+   },
+   "provenance": {
+    "refs": "at least one checked source, each with a locator and the words it rests on",
+    "decision": "the recorded decision that approved the statement"
+   },
+   "time": {
+    "validFrom": "optional date",
+    "validTo": "optional date",
+    "observedAt": "optional"
+   },
+   "exceptions": [
+    "Never inferred from a reading link or from another statement",
+    "A reversed statement is a separate statement and needs its own evidence"
+   ]
+  },
+  {
+   "id": "implements",
+   "meaning": "carries out",
+   "inverse": "is carried out by",
+   "domain": [
+    "actor"
+   ],
+   "range": [
+    "project",
+    "intervention"
+   ],
+   "transitive": false,
+   "symmetric": false,
+   "evidence": {
+    "required": false,
+    "limitation": "required when the source names one"
+   },
+   "provenance": {
+    "refs": "at least one checked source, each with a locator and the words it rests on",
+    "decision": "the recorded decision that approved the statement"
+   },
+   "time": {
+    "validFrom": "optional date",
+    "validTo": "optional date",
+    "observedAt": "optional"
+   },
+   "exceptions": [
+    "Never inferred from a reading link or from another statement",
+    "A reversed statement is a separate statement and needs its own evidence"
+   ]
+  },
+  {
+   "id": "maintains",
+   "meaning": "keeps running",
+   "inverse": "is kept running by",
+   "domain": [
+    "actor"
+   ],
+   "range": [
+    "project",
+    "intervention"
+   ],
+   "transitive": false,
+   "symmetric": false,
+   "evidence": {
+    "required": false,
+    "limitation": "required when the source names one"
+   },
+   "provenance": {
+    "refs": "at least one checked source, each with a locator and the words it rests on",
+    "decision": "the recorded decision that approved the statement"
+   },
+   "time": {
+    "validFrom": "optional date",
+    "validTo": "optional date",
+    "observedAt": "optional"
+   },
+   "exceptions": [
+    "Never inferred from a reading link or from another statement",
+    "A reversed statement is a separate statement and needs its own evidence"
+   ]
+  },
+  {
+   "id": "measuredBy",
+   "meaning": "is measured by",
+   "inverse": "measures",
+   "domain": [
+    "hazard",
+    "outcome",
+    "consequence"
+   ],
+   "range": [
+    "measure"
+   ],
+   "transitive": false,
+   "symmetric": false,
+   "evidence": {
+    "required": false,
+    "limitation": "required when the source names one"
+   },
+   "provenance": {
+    "refs": "at least one checked source, each with a locator and the words it rests on",
+    "decision": "the recorded decision that approved the statement"
+   },
+   "time": {
+    "validFrom": "optional date",
+    "validTo": "optional date",
+    "observedAt": "optional"
+   },
+   "exceptions": [
+    "Never inferred from a reading link or from another statement",
+    "A reversed statement is a separate statement and needs its own evidence"
+   ]
+  },
+  {
+   "id": "supportedBy",
+   "meaning": "rests on",
+   "inverse": "supports",
+   "domain": [
+    "claim"
+   ],
+   "range": [
+    "source"
+   ],
+   "transitive": false,
+   "symmetric": false,
+   "evidence": {
+    "required": false,
+    "limitation": "required when the source names one"
+   },
+   "provenance": {
+    "refs": "at least one checked source, each with a locator and the words it rests on",
+    "decision": "the recorded decision that approved the statement"
+   },
+   "time": {
+    "validFrom": "optional date",
+    "validTo": "optional date",
+    "observedAt": "optional"
+   },
+   "exceptions": [
+    "Never inferred from a reading link or from another statement",
+    "A reversed statement is a separate statement and needs its own evidence"
+   ]
+  },
+  {
+   "id": "mayConflictWith",
+   "meaning": "may work against",
+   "inverse": "may be worked against by",
+   "domain": [
+    "intervention"
+   ],
+   "range": [
+    "intervention",
+    "outcome"
+   ],
+   "transitive": false,
+   "symmetric": false,
+   "evidence": {
+    "required": true,
+    "kinds": [
+     "association",
+     "causal estimate",
+     "mechanistic hypothesis",
+     "implementation record",
+     "simulation",
+     "projection",
+     "recommendation",
+     "formal requirement"
+    ],
+    "certainty": [
+     "documented",
+     "reported",
+     "proposed"
+    ],
+    "limitation": "required"
+   },
+   "provenance": {
+    "refs": "at least one checked source, each with a locator and the words it rests on",
+    "decision": "the recorded decision that approved the statement"
+   },
+   "time": {
+    "validFrom": "optional date",
+    "validTo": "optional date",
+    "observedAt": "optional"
+   },
+   "exceptions": [
+    "Never inferred from a reading link or from another statement",
+    "A reversed statement is a separate statement and needs its own evidence"
+   ]
+  },
+  {
+   "id": "usesMechanism",
+   "meaning": "works through",
+   "inverse": "is how this works:",
+   "domain": [
+    "intervention"
+   ],
+   "range": [
+    "mechanism"
+   ],
+   "transitive": false,
+   "symmetric": false,
+   "evidence": {
+    "required": false,
+    "limitation": "required when the source names one"
+   },
+   "provenance": {
+    "refs": "at least one checked source, each with a locator and the words it rests on",
+    "decision": "the recorded decision that approved the statement"
+   },
+   "time": {
+    "validFrom": "optional date",
+    "validTo": "optional date",
+    "observedAt": "optional"
+   },
+   "exceptions": [
+    "Never inferred from a reading link or from another statement",
+    "A reversed statement is a separate statement and needs its own evidence"
+   ]
+  },
+  {
+   "id": "intendedFor",
+   "meaning": "is meant for",
+   "inverse": "is the intended group of",
+   "domain": [
+    "project",
+    "intervention"
+   ],
+   "range": [
+    "population"
+   ],
+   "transitive": false,
+   "symmetric": false,
+   "evidence": {
+    "required": false,
+    "limitation": "required when the source names one"
+   },
+   "provenance": {
+    "refs": "at least one checked source, each with a locator and the words it rests on",
+    "decision": "the recorded decision that approved the statement"
+   },
+   "time": {
+    "validFrom": "optional date",
+    "validTo": "optional date",
+    "observedAt": "optional"
+   },
+   "exceptions": [
+    "Never inferred from a reading link or from another statement",
+    "A reversed statement is a separate statement and needs its own evidence"
+   ]
+  },
+  {
+   "id": "operatesIn",
+   "meaning": "works in",
+   "inverse": "is where this works:",
+   "domain": [
+    "actor",
+    "project"
+   ],
+   "range": [
+    "place"
+   ],
+   "transitive": false,
+   "symmetric": false,
+   "evidence": {
+    "required": false,
+    "limitation": "required when the source names one"
+   },
+   "provenance": {
+    "refs": "at least one checked source, each with a locator and the words it rests on",
+    "decision": "the recorded decision that approved the statement"
+   },
+   "time": {
+    "validFrom": "optional date",
+    "validTo": "optional date",
+    "observedAt": "optional"
+   },
+   "exceptions": [
+    "Never inferred from a reading link or from another statement",
+    "A reversed statement is a separate statement and needs its own evidence"
+   ]
+  },
+  {
+   "id": "observedIn",
+   "meaning": "was observed in",
+   "inverse": "is where this was observed:",
+   "domain": [
+    "outcome"
+   ],
+   "range": [
+    "project"
+   ],
+   "transitive": false,
+   "symmetric": false,
+   "evidence": {
+    "required": true,
+    "kinds": [
+     "association",
+     "causal estimate",
+     "mechanistic hypothesis",
+     "implementation record",
+     "simulation",
+     "projection",
+     "recommendation",
+     "formal requirement"
+    ],
+    "certainty": [
+     "documented",
+     "reported",
+     "proposed"
+    ],
+    "limitation": "required"
+   },
+   "provenance": {
+    "refs": "at least one checked source, each with a locator and the words it rests on",
+    "decision": "the recorded decision that approved the statement"
+   },
+   "time": {
+    "validFrom": "optional date",
+    "validTo": "optional date",
+    "observedAt": "required date or period"
+   },
+   "exceptions": [
+    "Never inferred from a reading link or from another statement",
+    "A reversed statement is a separate statement and needs its own evidence"
+   ]
+  },
+  {
+   "id": "hasRole",
+   "meaning": "takes the role of",
+   "inverse": "is a role taken by",
+   "domain": [
+    "actor"
+   ],
+   "range": [
+    "role"
+   ],
+   "transitive": false,
+   "symmetric": false,
+   "evidence": {
+    "required": false,
+    "limitation": "required when the source names one"
+   },
+   "provenance": {
+    "refs": "at least one checked source, each with a locator and the words it rests on",
+    "decision": "the recorded decision that approved the statement"
+   },
+   "time": {
+    "validFrom": "optional date",
+    "validTo": "optional date",
+    "observedAt": "optional"
+   },
+   "exceptions": [
+    "Never inferred from a reading link or from another statement",
+    "A reversed statement is a separate statement and needs its own evidence"
+   ]
+  },
+  {
+   "id": "studiedIn",
+   "meaning": "was studied in",
+   "inverse": "studied",
+   "domain": [
+    "intervention"
+   ],
+   "range": [
+    "study"
+   ],
+   "transitive": false,
+   "symmetric": false,
+   "evidence": {
+    "required": false,
+    "limitation": "required when the source names one"
+   },
+   "provenance": {
+    "refs": "at least one checked source, each with a locator and the words it rests on",
+    "decision": "the recorded decision that approved the statement"
+   },
+   "time": {
+    "validFrom": "optional date",
+    "validTo": "optional date",
+    "observedAt": "optional"
+   },
+   "exceptions": [
+    "Never inferred from a reading link or from another statement",
+    "A reversed statement is a separate statement and needs its own evidence"
+   ]
+  }
+ ],
+ "structuredFields": {
+  "concept": [
+   "definition",
+   "include",
+   "exclude",
+   "example",
+   "nearMiss"
+  ],
+  "note": "Include, exclude, example and near miss are separate structured fields of each term, never folded into the definition."
+ }
+}

@@ -1,9 +1,7 @@
----
-title: "Cooling India, read for action: the two-page sheet | Common Shade two-page sheet"
-url: https://beattheheat.asia/print/cooling-investment-india/
-updated: 2026-12-07
-licence: CC BY 4.0
----
+Title: Cooling India, read for action: the two-page sheet | Common Shade two-page sheet
+Address: https://beattheheat.asia/print/cooling-investment-india/
+Updated: 2026-12-07
+Licence: CC BY 4.0
 
 > Who in India has cooling, and where could investment go? The World Bank's 2022 report on India's cooling sector, read for action: the India Cooling Action Plan, investment opportunities with figures kept in the report's frame, limits, every reference checked, and a meeting sheet for your role.
 

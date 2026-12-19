@@ -1,9 +1,7 @@
----
-title: "National government and regulators: a path through Common Shade"
-url: https://beattheheat.asia/paths/national/
-updated: 2026-10-31
-licence: CC BY 4.0
----
+Title: National government and regulators: a path through Common Shade
+Address: https://beattheheat.asia/paths/national/
+Updated: 2026-10-31
+Licence: CC BY 4.0
 
 > Country snapshots, worked plans, the evidence and how protection is paid for. A guided path for national government and regulators.
 

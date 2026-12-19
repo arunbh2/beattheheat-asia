@@ -1,9 +1,7 @@
----
-title: "'West open' houses that catch the sea breeze in Karachi: Living Knowledge"
-url: https://beattheheat.asia/living-knowledge/west-open-karachi/
-updated: 2026-11-30
-licence: CC BY 4.0
----
+Title: 'West open' houses that catch the sea breeze in Karachi: Living Knowledge
+Address: https://beattheheat.asia/living-knowledge/west-open-karachi/
+Updated: 2026-11-30
+Licence: CC BY 4.0
 
 > In Karachi, houses or flats facing west or with west-facing windows are locally called 'west open' and are sought after for the cooling breeze. A trial in the low-income area of Ibrahim Hyderi recorded which homes were west-facing, about half of them. The trial also dropped bathi
 

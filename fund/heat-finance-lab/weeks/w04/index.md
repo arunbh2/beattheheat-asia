@@ -1,9 +1,7 @@
----
-title: "W04 What does it cost to keep working? · The Heat Finance Lab"
-url: https://beattheheat.asia/fund/heat-finance-lab/weeks/w04/
-updated: 2026-12-16
-licence: CC BY 4.0
----
+Title: W04 What does it cost to keep working? · The Heat Finance Lab
+Address: https://beattheheat.asia/fund/heat-finance-lab/weeks/w04/
+Updated: 2026-12-16
+Licence: CC BY 4.0
 
 > Build a cost book with quantities, unit rates, timing, replacement and running costs, each with a source and price date. Ninety minutes of instruction and 210 of application, in three views: understand it, try it in heat, apply it elsewhere.
 

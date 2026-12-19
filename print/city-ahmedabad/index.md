@@ -1,9 +1,7 @@
----
-title: "Extreme heat in Ahmedabad | Common Shade one-pager"
-url: https://beattheheat.asia/print/city-ahmedabad/
-updated: 2026-12-19
-licence: CC BY 4.0
----
+Title: Extreme heat in Ahmedabad | Common Shade one-pager
+Address: https://beattheheat.asia/print/city-ahmedabad/
+Updated: 2026-12-19
+Licence: CC BY 4.0
 
 > Where South Asia’s first heat action plan began, and where its results were measured.
 

@@ -1,9 +1,7 @@
----
-title: "SunDanzer: cold storage for food and medicine"
-url: https://beattheheat.asia/heat-economy/businesses/sundanzer/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: SunDanzer: cold storage for food and medicine
+Address: https://beattheheat.asia/heat-economy/businesses/sundanzer/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > Solar household/freezer and medical refrigeration products.
 

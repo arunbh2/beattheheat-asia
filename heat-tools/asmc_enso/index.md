@@ -1,9 +1,7 @@
----
-title: "ASMC El Niño / La Niña status: Heat Tool Finder"
-url: https://beattheheat.asia/heat-tools/asmc_enso/
-updated: 2026-12-10
-licence: CC BY 4.0
----
+Title: ASMC El Niño / La Niña status: Heat Tool Finder
+Address: https://beattheheat.asia/heat-tools/asmc_enso/
+Updated: 2026-12-10
+Licence: CC BY 4.0
 
 > ASMC El Niño / La Niña status (ASEAN Specialised Meteorological Centre) helps you prepare for el niño and seasonal risk. Important limit: Typical effects are historical tendencies, not this season's forecast for any province.
 

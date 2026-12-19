@@ -1,9 +1,7 @@
----
-title: "W12 What are we asking for? · The Heat Finance Lab"
-url: https://beattheheat.asia/fund/heat-finance-lab/weeks/w12/
-updated: 2026-12-16
-licence: CC BY 4.0
----
+Title: W12 What are we asking for? · The Heat Finance Lab
+Address: https://beattheheat.asia/fund/heat-finance-lab/weeks/w12/
+Updated: 2026-12-16
+Licence: CC BY 4.0
 
 > Present a proposition, model, memo, pitch, risk register, delivery plan and verification log, and say what decision changed. Ninety minutes of instruction and 210 of application, in three views: understand it, try it in heat, apply it elsewhere.
 

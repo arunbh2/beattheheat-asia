@@ -1,9 +1,7 @@
----
-title: "Atlas of Asia's heat"
-url: https://beattheheat.asia/atlas/
-updated: 2026-12-06
-licence: CC BY 4.0
----
+Title: Atlas of Asia's heat
+Address: https://beattheheat.asia/atlas/
+Updated: 2026-12-06
+Licence: CC BY 4.0
 
 > Where, and when, heat has changed what places do: 10 heatwaves since 1998 and the plans, rules and roles that followed, on a drawn map of South and Southeast Asia.
 

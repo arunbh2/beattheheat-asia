@@ -1,9 +1,7 @@
----
-title: "Gradient - window heat pump: efficient air conditioning"
-url: https://beattheheat.asia/heat-economy/businesses/gradient/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: Gradient - window heat pump: efficient air conditioning
+Address: https://beattheheat.asia/heat-economy/businesses/gradient/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > A window heat pump that heats and cools and plugs into a standard outlet.
 

@@ -1,9 +1,7 @@
----
-title: "Nubian vault earth-brick houses in the Sahel, modelled in Burkina Faso: Living Knowledge"
-url: https://beattheheat.asia/living-knowledge/nubian-vault-burkina/
-updated: 2026-11-30
-licence: CC BY 4.0
----
+Title: Nubian vault earth-brick houses in the Sahel, modelled in Burkina Faso: Living Knowledge
+Address: https://beattheheat.asia/living-knowledge/nubian-vault-burkina/
+Updated: 2026-11-30
+Licence: CC BY 4.0
 
 > A Nubian vault is built entirely of mud brick, with an earth vault for a roof and no wood. In a simulation of one such building in Burkina Faso, checked against measured temperatures, the authors judged thermal comfort acceptable in both cool and hot months.
 

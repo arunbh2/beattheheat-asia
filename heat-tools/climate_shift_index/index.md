@@ -1,9 +1,7 @@
----
-title: "Climate Shift Index: Heat Tool Finder"
-url: https://beattheheat.asia/heat-tools/climate_shift_index/
-updated: 2026-12-10
-licence: CC BY 4.0
----
+Title: Climate Shift Index: Heat Tool Finder
+Address: https://beattheheat.asia/heat-tools/climate_shift_index/
+Updated: 2026-12-10
+Licence: CC BY 4.0
 
 > Climate Shift Index (Climate Central) helps you understand future heat; check official warnings. Important limit: Says how much more likely a temperature was, not how dangerous it was for people.
 

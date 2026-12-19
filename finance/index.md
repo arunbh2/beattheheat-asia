@@ -1,9 +1,7 @@
----
-title: "Paying for heat protection | Common Shade"
-url: https://beattheheat.asia/finance/
-updated: 2026-12-13
-licence: CC BY 4.0
----
+Title: Paying for heat protection | Common Shade
+Address: https://beattheheat.asia/finance/
+Updated: 2026-12-13
+Licence: CC BY 4.0
 
 > Paying for heat protection: what needs paying for and when the money is needed, three kinds of trigger, basis risk, the path from trigger to protection, whether it lasts, and what has been tried across Asia.
 

@@ -1,9 +1,7 @@
----
-title: "Programme support and MEL expert: Sustainable Cooling and Cold Chain Solutions programme (UN Environment Programme)"
-url: https://beattheheat.asia/opportunities/car-unep-scccs-mel-287469/
-updated: 2026-12-09
-licence: CC BY 4.0
----
+Title: Programme support and MEL expert: Sustainable Cooling and Cold Chain Solutions programme (UN Environment Programme)
+Address: https://beattheheat.asia/opportunities/car-unep-scccs-mel-287469/
+Updated: 2026-12-09
+Licence: CC BY 4.0
 
 > Individual consultancy at UN Environment Programme. Listed under the Paris duty station; the posting names ACES, the programme's first Regional Centre of Excellence, among delivery partners, and does not name a country in Asia.. Deadline: 22 November 2026, 23:59 ET. Sustainable cooling and cold chai
 

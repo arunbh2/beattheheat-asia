@@ -1,9 +1,7 @@
----
-title: "Investment Prospectus Guide for Heat and Cooling Action Plans: Heat Tool Finder"
-url: https://beattheheat.asia/heat-tools/seforall_investment_prospectus_guide/
-updated: 2026-12-10
-licence: CC BY 4.0
----
+Title: Investment Prospectus Guide for Heat and Cooling Action Plans: Heat Tool Finder
+Address: https://beattheheat.asia/heat-tools/seforall_investment_prospectus_guide/
+Updated: 2026-12-10
+Licence: CC BY 4.0
 
 > Investment Prospectus Guide for Heat and Cooling Action Plans (Sustainable Energy for All (SEforALL)) helps you build a heat response; explore financial protection. Important limit: Developed with county governments in Kenya; finance rules and budget processes differ in South and Southeast Asia.
 

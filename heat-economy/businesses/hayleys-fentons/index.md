@@ -1,9 +1,7 @@
----
-title: "Hayleys Fentons - air conditioning and ventilation: efficient air conditioning"
-url: https://beattheheat.asia/heat-economy/businesses/hayleys-fentons/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: Hayleys Fentons - air conditioning and ventilation: efficient air conditioning
+Address: https://beattheheat.asia/heat-economy/businesses/hayleys-fentons/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > Design and installation of air-conditioning and ventilation systems for buildings in Sri Lanka.
 

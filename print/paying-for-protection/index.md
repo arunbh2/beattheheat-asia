@@ -1,9 +1,7 @@
----
-title: "Paying for heat protection | Common Shade one-pager"
-url: https://beattheheat.asia/print/paying-for-protection/
-updated: 2026-12-19
-licence: CC BY 4.0
----
+Title: Paying for heat protection | Common Shade one-pager
+Address: https://beattheheat.asia/print/paying-for-protection/
+Updated: 2026-12-19
+Licence: CC BY 4.0
 
 > Protection only works if someone pays for it, the money arrives in time, and it is still there next season.
 

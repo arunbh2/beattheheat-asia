@@ -1,9 +1,7 @@
----
-title: "Extreme heat in Kolkata | Common Shade one-pager"
-url: https://beattheheat.asia/print/city-kolkata/
-updated: 2026-12-19
-licence: CC BY 4.0
----
+Title: Extreme heat in Kolkata | Common Shade one-pager
+Address: https://beattheheat.asia/print/city-kolkata/
+Updated: 2026-12-19
+Licence: CC BY 4.0
 
 > A humid delta megacity where the heat index runs far above the thermometer.
 

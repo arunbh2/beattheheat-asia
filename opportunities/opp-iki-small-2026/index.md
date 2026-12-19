@@ -1,9 +1,7 @@
----
-title: "IKI Small Grants: eighth call (GIZ)"
-url: https://beattheheat.asia/opportunities/opp-iki-small-2026/
-updated: 2026-12-13
-licence: CC BY 4.0
----
+Title: IKI Small Grants: eighth call (GIZ)
+Address: https://beattheheat.asia/opportunities/opp-iki-small-2026/
+Updated: 2026-12-13
+Licence: CC BY 4.0
 
 > Grant or funding call at GIZ. ODA-eligible countries.. Deadline: No deadline published (not the same as rolling). A local adaptation project could address heat; fit with the call's themes needs confirming.
 

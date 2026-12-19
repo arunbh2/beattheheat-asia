@@ -1,9 +1,7 @@
----
-title: "Earthen pots (matka) for drinking water: Living Knowledge"
-url: https://beattheheat.asia/living-knowledge/matka/
-updated: 2026-11-30
-licence: CC BY 4.0
----
+Title: Earthen pots (matka) for drinking water: Living Knowledge
+Address: https://beattheheat.asia/living-knowledge/matka/
+Updated: 2026-11-30
+Licence: CC BY 4.0
 
 > Keeping drinking water in unglazed earthen pots, which cool it by evaporation. Researchers observed pots outside most houses in two Jodhpur villages, open to everyone; the Churu plan proposes distributing them and filling community pots in public places.
 

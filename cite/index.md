@@ -1,9 +1,7 @@
----
-title: "Cite and reuse"
-url: https://beattheheat.asia/cite/
-updated: 2026-12-06
-licence: CC BY 4.0
----
+Title: Cite and reuse
+Address: https://beattheheat.asia/cite/
+Updated: 2026-12-06
+Licence: CC BY 4.0
 
 > How to cite Common Shade and reuse its content and data, free under CC BY 4.0.
 

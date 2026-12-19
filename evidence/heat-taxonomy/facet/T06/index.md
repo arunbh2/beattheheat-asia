@@ -1,9 +1,7 @@
----
-title: "What heat costs people · A shared language for heat"
-url: https://beattheheat.asia/evidence/heat-taxonomy/facet/T06/
-updated: 2026-12-19
-licence: CC BY 4.0
----
+Title: What heat costs people · A shared language for heat
+Address: https://beattheheat.asia/evidence/heat-taxonomy/facet/T06/
+Updated: 2026-12-19
+Licence: CC BY 4.0
 
 > What is lost or harmed? 14 terms in A shared language for heat.
 

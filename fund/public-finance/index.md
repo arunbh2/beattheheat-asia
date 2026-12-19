@@ -1,9 +1,7 @@
----
-title: "Public finance and extreme heat: what budgets show, and what they do not yet see"
-url: https://beattheheat.asia/fund/public-finance/
-updated: 2026-12-17
-licence: CC BY 4.0
----
+Title: Public finance and extreme heat: what budgets show, and what they do not yet see
+Address: https://beattheheat.asia/fund/public-finance/
+Updated: 2026-12-17
+Licence: CC BY 4.0
 
 > How ministries of finance, finance commissions, cities and audits in South and Southeast Asia budget and buy for extreme heat, line by line in their own checked words, with Common Shade's reading of who public budgets do not yet reach, labelled proposals and every document with its check.
 

@@ -1,9 +1,7 @@
----
-title: "From seed to plate: the two-page sheet | Common Shade two-page sheet"
-url: https://beattheheat.asia/print/food-and-agriculture/
-updated: 2026-12-07
-licence: CC BY 4.0
----
+Title: From seed to plate: the two-page sheet | Common Shade two-page sheet
+Address: https://beattheheat.asia/print/food-and-agriculture/
+Updated: 2026-12-07
+Licence: CC BY 4.0
 
 > Heat reaches the plate long before the market. This page follows extreme heat from seeds, crops, livestock and fish ponds through cold chains, farm debt and food prices to city households, in the documents' own checked words, with a tool to follow one food stage by stage.
 

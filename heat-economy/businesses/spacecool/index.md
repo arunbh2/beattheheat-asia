@@ -1,9 +1,7 @@
----
-title: "SPACECOOL: cool roofs"
-url: https://beattheheat.asia/heat-economy/businesses/spacecool/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: SPACECOOL: cool roofs
+Address: https://beattheheat.asia/heat-economy/businesses/spacecool/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > Radiative-cooling films and related sheet products for structures and equipment.
 

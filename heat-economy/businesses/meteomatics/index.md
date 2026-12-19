@@ -1,9 +1,7 @@
----
-title: "Meteomatics: heat warnings and data"
-url: https://beattheheat.asia/heat-economy/businesses/meteomatics/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: Meteomatics: heat warnings and data
+Address: https://beattheheat.asia/heat-economy/businesses/meteomatics/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > A weather API with severe-weather indicators including temperature extremes, and weather alerts by e-mail or SMS.
 

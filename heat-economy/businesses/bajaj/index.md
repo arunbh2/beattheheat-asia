@@ -1,9 +1,7 @@
----
-title: "Bajaj Electricals: efficient fans"
-url: https://beattheheat.asia/heat-economy/businesses/bajaj/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: Bajaj Electricals: efficient fans
+Address: https://beattheheat.asia/heat-economy/businesses/bajaj/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > Commercially offered household/room fans
 

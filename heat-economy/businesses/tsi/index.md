@@ -1,9 +1,7 @@
----
-title: "TSI - QUESTemp instruments: heat sensors"
-url: https://beattheheat.asia/heat-economy/businesses/tsi/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: TSI - QUESTemp instruments: heat sensors
+Address: https://beattheheat.asia/heat-economy/businesses/tsi/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > QUESTemp WBGT area heat-stress monitors and associated data-management tools.
 

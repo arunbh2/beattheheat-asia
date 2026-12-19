@@ -1,9 +1,7 @@
----
-title: "Wind catchers, courtyards and thick walls in rural Pakistan, and a trial to retrofit homes in Matiari: Living Knowledge"
-url: https://beattheheat.asia/living-knowledge/sindh-vernacular-retrofit/
-updated: 2026-11-30
-licence: CC BY 4.0
----
+Title: Wind catchers, courtyards and thick walls in rural Pakistan, and a trial to retrofit homes in Matiari: Living Knowledge
+Address: https://beattheheat.asia/living-knowledge/sindh-vernacular-retrofit/
+Updated: 2026-11-30
+Licence: CC BY 4.0
 
 > A trial protocol from rural Sindh describes how rural communities historically used mud, brick and stone, wind catchers, thermal mass, orientation, courtyards and shade to keep homes cool. The planned trial in Matiari district retrofits roofs and walls, adds shade and ventilation
 

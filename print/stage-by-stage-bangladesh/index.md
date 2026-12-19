@@ -1,9 +1,7 @@
----
-title: "Bangladesh: heat resilience, stage by stage | Common Shade two-page sheet"
-url: https://beattheheat.asia/print/stage-by-stage-bangladesh/
-updated: 2026-12-09
-licence: CC BY 4.0
----
+Title: Bangladesh: heat resilience, stage by stage | Common Shade two-page sheet
+Address: https://beattheheat.asia/print/stage-by-stage-bangladesh/
+Updated: 2026-12-09
+Licence: CC BY 4.0
 
 > Five questions a national heat plan answers, read from Common Shade's checked records for Bangladesh. Nothing here scores or ranks a country. Where a line reads "Not found in the sources read", it describes the records read, not the country.
 

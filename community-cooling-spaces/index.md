@@ -1,9 +1,7 @@
----
-title: "Community cooling spaces: a masterclass in cool hours"
-url: https://beattheheat.asia/community-cooling-spaces/
-updated: 2026-12-11
-licence: CC BY 4.0
----
+Title: Community cooling spaces: a masterclass in cool hours
+Address: https://beattheheat.asia/community-cooling-spaces/
+Updated: 2026-12-11
+Licence: CC BY 4.0
 
 > A practical masterclass on community cooling spaces for extreme heat in South and Southeast Asia: why cool rooms stand empty, the night and daytime problems in checked evidence, seven design principles, 21 ideas to test in public space, risks, two pilots to propose and a tool to design your own experiment.
 

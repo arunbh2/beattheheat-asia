@@ -1,9 +1,7 @@
----
-title: "Passive radiative-cooling film or laminate (emerging)"
-url: https://beattheheat.asia/solutions/passive_radiative_film/
-updated: 2026-12-15
-licence: CC BY 4.0
----
+Title: Passive radiative-cooling film or laminate (emerging)
+Address: https://beattheheat.asia/solutions/passive_radiative_film/
+Updated: 2026-12-15
+Licence: CC BY 4.0
 
 > A solar-reflective, infrared-emitting film reduces solar absorption and radiates heat through the atmospheric window.
 

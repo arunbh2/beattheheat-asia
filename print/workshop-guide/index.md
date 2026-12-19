@@ -1,9 +1,7 @@
----
-title: "Using Common Shade in a 90-minute workshop | Common Shade one-pager"
-url: https://beattheheat.asia/print/workshop-guide/
-updated: 2026-12-19
-licence: CC BY 4.0
----
+Title: Using Common Shade in a 90-minute workshop | Common Shade one-pager
+Address: https://beattheheat.asia/print/workshop-guide/
+Updated: 2026-12-19
+Licence: CC BY 4.0
 
 > A shared picture first, then the felt experience of one worker’s week, then a plan with owners, money and triggers, and decisions recorded before people leave.
 

@@ -1,9 +1,7 @@
----
-title: "Radi-Cool: cool roofs"
-url: https://beattheheat.asia/heat-economy/businesses/radi-cool/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: Radi-Cool: cool roofs
+Address: https://beattheheat.asia/heat-economy/businesses/radi-cool/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > Radiative cooling materials that the company says cool surfaces with no energy consumption.
 

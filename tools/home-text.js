@@ -101,6 +101,10 @@ const DO = {
   // plan/investment/capabilities.json); each label here names which of their own words to show ("action" or "h1")
   lead: { go: ["/plan/investment/", "Assess a heat investment"], note: "Testing with practitioners is still pending.", more: "Investment assessment tools",
     label: { gender: "action", sectors: "action", compare: "h1", warnings: "h1", indicators: "action" } },
+  // shown only while the Heat Taxonomy's working edition is published (data/taxonomy/release.json): the shared vocabulary,
+  // reached from the investment decision it serves (V2 amendment, December 2026)
+  terms: { q: "Find the right terms for a heat project", href: "/evidence/heat-taxonomy/classify/",
+    note: "A working edition of the Heat Taxonomy. It names what a project describes; it does not rate it." },
   // shown only while /solutions/together/ publishes a schools group (tools/solution-pathways.js)
   school: { q: "Which measures could work together at a school?", href: "/solutions/together/#schools", group: "schools",
     note: "The library groups these measures for comparison. It does not establish their combined effect." },

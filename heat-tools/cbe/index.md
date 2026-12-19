@@ -1,9 +1,7 @@
----
-title: "CBE Thermal Comfort Tool: Heat Tool Finder"
-url: https://beattheheat.asia/heat-tools/cbe/
-updated: 2026-12-10
-licence: CC BY 4.0
----
+Title: CBE Thermal Comfort Tool: Heat Tool Finder
+Address: https://beattheheat.asia/heat-tools/cbe/
+Updated: 2026-12-10
+Licence: CC BY 4.0
 
 > CBE Thermal Comfort Tool (UC Berkeley Center for the Built Environment) helps you design cooler places. Important limit: Comfort predictions are not medical safety limits. Check each model's population and applicability assumptions.
 

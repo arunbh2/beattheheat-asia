@@ -1,9 +1,7 @@
----
-title: "CEEW request for proposals: insurance broker for a heat insurance pilot in Delhi and Amravati (Council on Energy, Environment and Water (CEEW))"
-url: https://beattheheat.asia/opportunities/opp-ceew-incris-heat-insurance-broker-2026/
-updated: 2026-12-13
-licence: CC BY 4.0
----
+Title: CEEW request for proposals: insurance broker for a heat insurance pilot in Delhi and Amravati (Council on Energy, Environment and Water (CEEW))
+Address: https://beattheheat.asia/opportunities/opp-ceew-incris-heat-insurance-broker-2026/
+Updated: 2026-12-13
+Licence: CC BY 4.0
 
 > Consulting RFP or tender at Council on Energy, Environment and Water (CEEW). Shalimar Bagh, North West Delhi, and Amravati district, Maharashtra, India.. Deadline: 11 December 2026, 23:59 IST. The assignment places a heat insurance cover that pays informal workers when a heat threshold is crossed.
 

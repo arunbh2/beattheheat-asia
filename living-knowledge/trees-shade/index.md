@@ -1,9 +1,7 @@
----
-title: "Trees around homes and shared spaces: Living Knowledge"
-url: https://beattheheat.asia/living-knowledge/trees-shade/
-updated: 2026-11-30
-licence: CC BY 4.0
----
+Title: Trees around homes and shared spaces: Living Knowledge
+Address: https://beattheheat.asia/living-knowledge/trees-shade/
+Updated: 2026-11-30
+Licence: CC BY 4.0
 
 > In Dalkhola, West Bengal, trees were the primary way people coped with heat, though many noted trees being lost; in Jodhpur district, almost all households had large trees in their setbacks. At Angkor, temples with less tree cover were 1 to 5 °C warmer at night than the surroundi
 

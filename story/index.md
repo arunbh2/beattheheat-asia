@@ -1,9 +1,7 @@
----
-title: "Extreme heat is a wicked problem: the story in five acts | Common Shade"
-url: https://beattheheat.asia/story/
-updated: 2026-12-19
-licence: CC BY 4.0
----
+Title: Extreme heat is a wicked problem: the story in five acts | Common Shade
+Address: https://beattheheat.asia/story/
+Updated: 2026-12-19
+Licence: CC BY 4.0
 
 > A free, sourced map of extreme heat in South and Southeast Asia: how harm ripples through daily life, the cycles that worsen it, and where they can be broken.
 

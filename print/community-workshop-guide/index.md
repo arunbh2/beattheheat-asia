@@ -1,9 +1,7 @@
----
-title: "A 90-minute heat meeting for your community or workplace | Common Shade one-pager"
-url: https://beattheheat.asia/print/community-workshop-guide/
-updated: 2026-12-19
-licence: CC BY 4.0
----
+Title: A 90-minute heat meeting for your community or workplace | Common Shade one-pager
+Address: https://beattheheat.asia/print/community-workshop-guide/
+Updated: 2026-12-19
+Licence: CC BY 4.0
 
 > Start from what people know, follow one worker’s week, find what you can do yourselves, and agree what to ask of partners, written as invitations to work together.
 

@@ -1,9 +1,7 @@
----
-title: "Worker and supervisor training linked to action"
-url: https://beattheheat.asia/solutions/nonphysical_worker_training/
-updated: 2026-12-15
-licence: CC BY 4.0
----
+Title: Worker and supervisor training linked to action
+Address: https://beattheheat.asia/solutions/nonphysical_worker_training/
+Updated: 2026-12-15
+Licence: CC BY 4.0
 
 > Teach recognition, prevention and escalation together with supervisors’ responsibility to respond.
 

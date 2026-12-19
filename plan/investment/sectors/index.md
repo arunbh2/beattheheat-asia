@@ -1,9 +1,7 @@
----
-title: "Choose a sector"
-url: https://beattheheat.asia/plan/investment/sectors/
-updated: 2026-12-14
-licence: CC BY 4.0
----
+Title: Choose a sector
+Address: https://beattheheat.asia/plan/investment/sectors/
+Updated: 2026-12-14
+Licence: CC BY 4.0
 
 > Six sector workbooks for heat investments (agriculture, urban development, water, energy, transport, health), each with a climate, sector and gender assessment.
 

@@ -1,9 +1,7 @@
----
-title: "El Niño preparedness worksheet (one A4 page): Heat Tool Finder"
-url: https://beattheheat.asia/heat-tools/cs_enso_worksheet/
-updated: 2026-12-10
-licence: CC BY 4.0
----
+Title: El Niño preparedness worksheet (one A4 page): Heat Tool Finder
+Address: https://beattheheat.asia/heat-tools/cs_enso_worksheet/
+Updated: 2026-12-10
+Licence: CC BY 4.0
 
 > El Niño preparedness worksheet (one A4 page) (Common Shade) helps you prepare for el niño and seasonal risk. Important limit: It does not forecast anything; local warnings set the timing.
 

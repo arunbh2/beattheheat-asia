@@ -1,9 +1,7 @@
----
-title: "How heat harms health, read for action: the two-page sheet | Common Shade two-page sheet"
-url: https://beattheheat.asia/print/heat-health-risks/
-updated: 2026-12-11
-licence: CC BY 4.0
----
+Title: How heat harms health, read for action: the two-page sheet | Common Shade two-page sheet
+Address: https://beattheheat.asia/print/heat-health-risks/
+Updated: 2026-12-11
+Licence: CC BY 4.0
 
 > How does heat harm the body, and who carries more risk? The Lancet's 2021 review in plain language: work, sport, cities and the future, with a reading for South and Southeast Asia, every reference checked, and three questions to bring to a meeting for your role.
 

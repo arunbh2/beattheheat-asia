@@ -1,9 +1,7 @@
----
-title: "Ram Coolers: evaporative coolers"
-url: https://beattheheat.asia/heat-economy/businesses/ram-coolers/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: Ram Coolers: evaporative coolers
+Address: https://beattheheat.asia/heat-economy/businesses/ram-coolers/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > Desert, duct, industrial, tent, room and tower air coolers.
 

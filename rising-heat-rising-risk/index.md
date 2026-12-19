@@ -1,9 +1,7 @@
----
-title: "Rising heat across Asia and the Pacific, read for action"
-url: https://beattheheat.asia/rising-heat-rising-risk/
-updated: 2026-12-11
-licence: CC BY 4.0
----
+Title: Rising heat across Asia and the Pacific, read for action
+Address: https://beattheheat.asia/rising-heat-rising-risk/
+Updated: 2026-12-11
+Licence: CC BY 4.0
 
 > ESCAP's Asia-Pacific Disaster Report 2025, Rising Heat, Rising Risk, read for action: cities, health, work, power and warnings, a regional heat-resilience framework and how to pay for it, with each figure in its own frame and every bibliography entry checked.
 

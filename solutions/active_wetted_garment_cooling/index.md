@@ -1,9 +1,7 @@
----
-title: "Wetted garments or towels, including fan-assisted clothing"
-url: https://beattheheat.asia/solutions/active_wetted_garment_cooling/
-updated: 2026-12-15
-licence: CC BY 4.0
----
+Title: Wetted garments or towels, including fan-assisted clothing
+Address: https://beattheheat.asia/solutions/active_wetted_garment_cooling/
+Updated: 2026-12-15
+Licence: CC BY 4.0
 
 > Wetting cloth adds water that can evaporate and carry heat away; fans may increase air movement through the garment.
 

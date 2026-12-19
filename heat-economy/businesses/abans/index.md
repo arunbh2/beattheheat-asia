@@ -1,9 +1,7 @@
----
-title: "Abans - fans, air coolers and air conditioning: efficient fans"
-url: https://beattheheat.asia/heat-economy/businesses/abans/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: Abans - fans, air coolers and air conditioning: efficient fans
+Address: https://beattheheat.asia/heat-economy/businesses/abans/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > Ceiling, pedestal, wall and industrial fans, air coolers and air conditioners sold in Sri Lanka.
 

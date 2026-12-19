@@ -1,9 +1,7 @@
----
-title: "El Niño and India's smaller cities: preparing for summer 2027"
-url: https://beattheheat.asia/el-nino-and-cities/
-updated: 2026-12-15
-licence: CC BY 4.0
----
+Title: El Niño and India's smaller cities: preparing for summer 2027
+Address: https://beattheheat.asia/el-nino-and-cities/
+Updated: 2026-12-15
+Licence: CC BY 4.0
 
 > A practical guide for municipal teams and community organisations in India's Tier 2 and Tier 3 cities. Choose where people already have to be in the hottest hours (a school, a market, a clinic or a waiting space), agree who will keep protection working, and decide what changes when a local warning arrives.
 

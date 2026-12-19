@@ -1,9 +1,7 @@
----
-title: "Make it work together: protection in a place | Common Shade"
-url: https://beattheheat.asia/together/
-updated: 2026-12-13
-licence: CC BY 4.0
----
+Title: Make it work together: protection in a place | Common Shade
+Address: https://beattheheat.asia/together/
+Updated: 2026-12-13
+Licence: CC BY 4.0
 
 > A step-by-step simulation for NGOs, volunteer groups and anyone coordinating heat protection in one place: meet the people, find who has to say yes, build what needs to happen together, run a hot week and see what reaches people.
 

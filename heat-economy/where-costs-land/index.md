@@ -1,9 +1,7 @@
----
-title: "Where heat's costs land"
-url: https://beattheheat.asia/heat-economy/where-costs-land/
-updated: 2026-12-05
-licence: CC BY 4.0
----
+Title: Where heat's costs land
+Address: https://beattheheat.asia/heat-economy/where-costs-land/
+Updated: 2026-12-05
+Licence: CC BY 4.0
 
 > Heat's costs fall on bodies, hours, household budgets, care work and public budgets, often far from where the heat was felt. 96 checked records, each read for where a cost first falls, where it ends up and whether anyone counts it.
 

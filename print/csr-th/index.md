@@ -1,9 +1,7 @@
----
-title: "Thailand: company giving (CSR) and heat | Common Shade two-page sheet"
-url: https://beattheheat.asia/print/csr-th/
-updated: 2026-12-10
-licence: CC BY 4.0
----
+Title: Thailand: company giving (CSR) and heat | Common Shade two-page sheet
+Address: https://beattheheat.asia/print/csr-th/
+Updated: 2026-12-10
+Licence: CC BY 4.0
 
 > What Thailand's CSR rules ask of companies, in checked words, and the questions to settle before a heat proposal reaches a CSR committee.
 

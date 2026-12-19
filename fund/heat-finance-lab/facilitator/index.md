@@ -1,9 +1,7 @@
----
-title: "Facilitate the Heat Finance Lab · The Heat Finance Lab"
-url: https://beattheheat.asia/fund/heat-finance-lab/facilitator/
-updated: 2026-12-16
-licence: CC BY 4.0
----
+Title: Facilitate the Heat Finance Lab · The Heat Finance Lab
+Address: https://beattheheat.asia/fund/heat-finance-lab/facilitator/
+Updated: 2026-12-16
+Licence: CC BY 4.0
 
 > Run the programme with a group: an adaptable schedule, run sheets, answer keys, permissions checklist, clinic script, committee cards, rubric, programme design pack and validation pack.
 

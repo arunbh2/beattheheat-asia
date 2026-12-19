@@ -1,9 +1,7 @@
----
-title: "Extreme heat in Chennai | Common Shade one-pager"
-url: https://beattheheat.asia/print/city-chennai/
-updated: 2026-12-19
-licence: CC BY 4.0
----
+Title: Extreme heat in Chennai | Common Shade one-pager
+Address: https://beattheheat.asia/print/city-chennai/
+Updated: 2026-12-19
+Licence: CC BY 4.0
 
 > One of India’s hottest and most humid big cities, where homes stay hot long after sunset.
 

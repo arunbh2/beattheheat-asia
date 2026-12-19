@@ -1,9 +1,7 @@
----
-title: "Solar Gard window film: cooler building design"
-url: https://beattheheat.asia/heat-economy/businesses/solar-gard/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: Solar Gard window film: cooler building design
+Address: https://beattheheat.asia/heat-economy/businesses/solar-gard/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > Window films that the company says reject solar heat and keep rooms cool.
 

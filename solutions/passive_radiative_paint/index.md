@@ -1,9 +1,7 @@
----
-title: "Spectrally engineered daytime radiative-cooling paint (emerging)"
-url: https://beattheheat.asia/solutions/passive_radiative_paint/
-updated: 2026-12-15
-licence: CC BY 4.0
----
+Title: Spectrally engineered daytime radiative-cooling paint (emerging)
+Address: https://beattheheat.asia/solutions/passive_radiative_paint/
+Updated: 2026-12-15
+Licence: CC BY 4.0
 
 > An engineered coating strongly reflects sunlight while emitting thermal infrared toward the sky.
 

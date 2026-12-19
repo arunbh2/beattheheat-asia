@@ -1,9 +1,7 @@
----
-title: "Businesses offering protection from heat"
-url: https://beattheheat.asia/heat-economy/businesses/
-updated: 2026-12-13
-licence: CC BY 4.0
----
+Title: Businesses offering protection from heat
+Address: https://beattheheat.asia/heat-economy/businesses/
+Updated: 2026-12-13
+Licence: CC BY 4.0
 
 > 192 businesses offering protection from extreme heat, 129 working in South or Southeast Asia, with who pays, who could be left out and what to ask before buying.
 

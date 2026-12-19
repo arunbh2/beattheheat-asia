@@ -1,9 +1,7 @@
----
-title: "Banks, microfinance and regulators: the two-page sheet | Common Shade two-page sheet"
-url: https://beattheheat.asia/print/banks-regulators/
-updated: 2026-12-07
-licence: CC BY 4.0
----
+Title: Banks, microfinance and regulators: the two-page sheet | Common Shade two-page sheet
+Address: https://beattheheat.asia/print/banks-regulators/
+Updated: 2026-12-07
+Licence: CC BY 4.0
 
 > How do central banks, lenders, microfinance institutions and insurance regulators see extreme heat? Their own checked words, the instruments already working, and a tool that walks a supervisor, lender, insurer or investor through where heat enters a loan or an investment. Nothing here is financial advice.
 

@@ -1,9 +1,7 @@
----
-title: "TechNiche: cooling for workers"
-url: https://beattheheat.asia/heat-economy/businesses/techniche/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: TechNiche: cooling for workers
+Address: https://beattheheat.asia/heat-economy/businesses/techniche/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > Evaporative and phase-change cooling garments for workers and other heat-exposed users.
 

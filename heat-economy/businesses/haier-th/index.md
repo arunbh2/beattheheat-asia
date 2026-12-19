@@ -1,9 +1,7 @@
----
-title: "Haier Thailand - air conditioning: efficient air conditioning"
-url: https://beattheheat.asia/heat-economy/businesses/haier-th/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: Haier Thailand - air conditioning: efficient air conditioning
+Address: https://beattheheat.asia/heat-economy/businesses/haier-th/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > Inverter and solar-assisted air conditioners for the Thai market.
 

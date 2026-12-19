@@ -1,9 +1,7 @@
----
-title: "Chhattisgarh: sub-districts, projected change"
-url: https://beattheheat.asia/atlas/india/chhattisgarh/sub-districts/
-updated: 2026-10-01
-licence: CC BY 4.0
----
+Title: Chhattisgarh: sub-districts, projected change
+Address: https://beattheheat.asia/atlas/india/chhattisgarh/sub-districts/
+Updated: 2026-10-01
+Licence: CC BY 4.0
 
 > Chhattisgarh, sub-district by sub-district: projected change in hot days, warm nights and the hottest day by 2041-2060, the median of the models with their spread.
 

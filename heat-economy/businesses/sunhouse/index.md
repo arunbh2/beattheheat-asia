@@ -1,9 +1,7 @@
----
-title: "Sunhouse - fans and air coolers: efficient fans"
-url: https://beattheheat.asia/heat-economy/businesses/sunhouse/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: Sunhouse - fans and air coolers: efficient fans
+Address: https://beattheheat.asia/heat-economy/businesses/sunhouse/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > Ceiling, standing and mini fans, air coolers and air conditioners for Vietnamese homes.
 

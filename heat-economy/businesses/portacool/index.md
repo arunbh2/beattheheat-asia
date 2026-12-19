@@ -1,9 +1,7 @@
----
-title: "Portacool: workplace heat safety"
-url: https://beattheheat.asia/heat-economy/businesses/portacool/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: Portacool: workplace heat safety
+Address: https://beattheheat.asia/heat-economy/businesses/portacool/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > Portable evaporative coolers for worksites, warehouses and other hot open spaces.
 

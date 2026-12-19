@@ -1,9 +1,7 @@
----
-title: "State of the field"
-url: https://beattheheat.asia/whats-new/
-updated: 2026-12-11
-licence: CC BY 4.0
----
+Title: State of the field
+Address: https://beattheheat.asia/whats-new/
+Updated: 2026-12-11
+Licence: CC BY 4.0
 
 > State of the field, November 2026: A heat rule for outdoor work is scheduled to take effect; whether rules reach workers is not yet visible. A monthly briefing on extreme heat in South and Southeast Asia, with its sources and dates.
 

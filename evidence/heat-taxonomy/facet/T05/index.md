@@ -1,9 +1,7 @@
----
-title: "What makes heat harder to bear · A shared language for heat"
-url: https://beattheheat.asia/evidence/heat-taxonomy/facet/T05/
-updated: 2026-12-19
-licence: CC BY 4.0
----
+Title: What makes heat harder to bear · A shared language for heat
+Address: https://beattheheat.asia/evidence/heat-taxonomy/facet/T05/
+Updated: 2026-12-19
+Licence: CC BY 4.0
 
 > What makes some people more at risk? 12 terms in A shared language for heat.
 

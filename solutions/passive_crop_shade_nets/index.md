@@ -1,9 +1,7 @@
----
-title: "Shade-net structures for crop microclimate protection"
-url: https://beattheheat.asia/solutions/passive_crop_shade_nets/
-updated: 2026-12-15
-licence: CC BY 4.0
----
+Title: Shade-net structures for crop microclimate protection
+Address: https://beattheheat.asia/solutions/passive_crop_shade_nets/
+Updated: 2026-12-15
+Licence: CC BY 4.0
 
 > A porous shading cover reduces incoming solar radiation while allowing air exchange.
 

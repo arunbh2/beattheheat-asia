@@ -1,9 +1,7 @@
----
-title: "Extreme heat in Manila | Common Shade one-pager"
-url: https://beattheheat.asia/print/city-manila/
-updated: 2026-12-19
-licence: CC BY 4.0
----
+Title: Extreme heat in Manila | Common Shade one-pager
+Address: https://beattheheat.asia/print/city-manila/
+Updated: 2026-12-19
+Licence: CC BY 4.0
 
 > A dense, humid metropolis where heat closes schools and pushes the heat index into danger.
 

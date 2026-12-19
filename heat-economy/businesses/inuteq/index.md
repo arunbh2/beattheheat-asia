@@ -1,9 +1,7 @@
----
-title: "INUTEQ - cooling vests: cooling for workers"
-url: https://beattheheat.asia/heat-economy/businesses/inuteq/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: INUTEQ - cooling vests: cooling for workers
+Address: https://beattheheat.asia/heat-economy/businesses/inuteq/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > Evaporative, phase-change and ventilated cooling vests, with guidance on heat stress.
 

@@ -1,9 +1,7 @@
----
-title: "Compare investment options"
-url: https://beattheheat.asia/plan/investment/compare/
-updated: 2026-12-14
-licence: CC BY 4.0
----
+Title: Compare investment options
+Address: https://beattheheat.asia/plan/investment/compare/
+Updated: 2026-12-14
+Licence: CC BY 4.0
 
 > Compare two or three heat investment options with current practice: conditions first, fixed anchors, swing weights, and the tests that could change the order.
 

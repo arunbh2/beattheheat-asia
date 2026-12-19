@@ -1,9 +1,7 @@
----
-title: "Crystal Group - cold chain: cold storage for food and medicine"
-url: https://beattheheat.asia/heat-economy/businesses/onkar-crystal/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: Crystal Group - cold chain: cold storage for food and medicine
+Address: https://beattheheat.asia/heat-economy/businesses/onkar-crystal/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > Refrigerated containers, portable cold storage, cold rooms and temperature-controlled warehousing, to rent or buy.
 

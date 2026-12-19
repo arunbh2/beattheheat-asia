@@ -1,9 +1,7 @@
----
-title: "Raised houses: Living Knowledge"
-url: https://beattheheat.asia/living-knowledge/family/raised-houses/
-updated: 2026-11-29
-licence: CC BY 4.0
----
+Title: Raised houses: Living Knowledge
+Address: https://beattheheat.asia/living-knowledge/family/raised-houses/
+Updated: 2026-11-29
+Licence: CC BY 4.0
 
 > Houses lifted on posts or stilts, with air moving underneath. Common across humid and flood-prone places; roof form and openings decide how hot upper rooms get.
 

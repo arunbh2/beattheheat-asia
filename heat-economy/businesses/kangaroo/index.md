@@ -1,9 +1,7 @@
----
-title: "Kangaroo - air coolers: evaporative coolers"
-url: https://beattheheat.asia/heat-economy/businesses/kangaroo/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: Kangaroo - air coolers: evaporative coolers
+Address: https://beattheheat.asia/heat-economy/businesses/kangaroo/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > Air coolers and fans among its home appliances in Vietnam.
 

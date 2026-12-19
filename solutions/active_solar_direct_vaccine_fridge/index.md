@@ -1,9 +1,7 @@
----
-title: "Solar-direct-drive vaccine refrigeration"
-url: https://beattheheat.asia/solutions/active_solar_direct_vaccine_fridge/
-updated: 2026-12-15
-licence: CC BY 4.0
----
+Title: Solar-direct-drive vaccine refrigeration
+Address: https://beattheheat.asia/solutions/active_solar_direct_vaccine_fridge/
+Updated: 2026-12-15
+Licence: CC BY 4.0
 
 > PV electricity runs a refrigeration compressor directly; integrated cold storage maintains temperature between sunny periods.
 

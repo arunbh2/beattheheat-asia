@@ -1,9 +1,7 @@
----
-title: "India, district by district: how the hot season has changed"
-url: https://beattheheat.asia/atlas/india/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: India, district by district: how the hot season has changed
+Address: https://beattheheat.asia/atlas/india/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > Days over 40 °C, nights above 26 °C and 30 °C and the hottest day, in every Indian district where the record can tell districts apart: observed since 1979, projected to 2060, each figure with its period, its source and the check it passed.
 

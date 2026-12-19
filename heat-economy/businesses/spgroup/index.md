@@ -1,9 +1,7 @@
----
-title: "SP Group - district/centralised cooling: shared cooling networks"
-url: https://beattheheat.asia/heat-economy/businesses/spgroup/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: SP Group - district/centralised cooling: shared cooling networks
+Address: https://beattheheat.asia/heat-economy/businesses/spgroup/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > District and distributed cooling, with operating Singapore and Chongqing examples described.
 

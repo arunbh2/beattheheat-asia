@@ -1,9 +1,7 @@
----
-title: "Heat and security: the two-page sheet | Common Shade two-page sheet"
-url: https://beattheheat.asia/print/heat-and-security/
-updated: 2026-12-11
-licence: CC BY 4.0
----
+Title: Heat and security: the two-page sheet | Common Shade two-page sheet
+Address: https://beattheheat.asia/print/heat-and-security/
+Updated: 2026-12-11
+Licence: CC BY 4.0
 
 > Defence and intelligence documents plan for heat: troops, equipment, power grids, cascading failure. This page reads them in their own checked words, then sets out, as Common Shade's reading, what a continuity plan for people would add: the household, the clinic and the water pump when power fails.
 

@@ -1,9 +1,7 @@
----
-title: "Extreme heat in Hanoi | Common Shade one-pager"
-url: https://beattheheat.asia/print/city-hanoi/
-updated: 2026-12-19
-licence: CC BY 4.0
----
+Title: Extreme heat in Hanoi | Common Shade one-pager
+Address: https://beattheheat.asia/print/city-hanoi/
+Updated: 2026-12-19
+Licence: CC BY 4.0
 
 > A fast-growing northern capital whose power and water strain together in the heat.
 

@@ -1,9 +1,7 @@
----
-title: "Extreme heat in Hyderabad | Common Shade one-pager"
-url: https://beattheheat.asia/print/city-hyderabad/
-updated: 2026-12-19
-licence: CC BY 4.0
----
+Title: Extreme heat in Hyderabad | Common Shade one-pager
+Address: https://beattheheat.asia/print/city-hyderabad/
+Updated: 2026-12-19
+Licence: CC BY 4.0
 
 > A fast-growing Deccan city in a state that classes heatwaves as a disaster.
 

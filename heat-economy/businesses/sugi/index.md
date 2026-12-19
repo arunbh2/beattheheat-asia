@@ -1,9 +1,7 @@
----
-title: "SUGi - urban forests: shade and greenery"
-url: https://beattheheat.asia/heat-economy/businesses/sugi/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: SUGi - urban forests: shade and greenery
+Address: https://beattheheat.asia/heat-economy/businesses/sugi/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > Pocket forests planted in cities, with an urban heat profile recorded for each forest.
 

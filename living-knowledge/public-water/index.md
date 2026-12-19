@@ -1,9 +1,7 @@
----
-title: "Public water points: pots, taps and reservoirs: Living Knowledge"
-url: https://beattheheat.asia/living-knowledge/public-water/
-updated: 2026-11-30
-licence: CC BY 4.0
----
+Title: Public water points: pots, taps and reservoirs: Living Knowledge
+Address: https://beattheheat.asia/living-knowledge/public-water/
+Updated: 2026-11-30
+Licence: CC BY 4.0
 
 > In Jodhpur district, rural employment-scheme workers and villagers set up temporary shelters and water reservoirs; in Dalkhola, cool drinking water from public taps was a preferred way to cope, though many lacked access. The Churu plan proposes community pots and water kiosks.
 

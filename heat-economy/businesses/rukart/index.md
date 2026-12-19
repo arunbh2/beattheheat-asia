@@ -1,9 +1,7 @@
----
-title: "Rukart: cold storage for food and medicine"
-url: https://beattheheat.asia/heat-economy/businesses/rukart/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: Rukart: cold storage for food and medicine
+Address: https://beattheheat.asia/heat-economy/businesses/rukart/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > Subjee Cooler and related produce-storage products using water-based evaporative cooling.
 

@@ -1,9 +1,7 @@
----
-title: "Godrej Enterprises - commercial appliances: cold storage for food and medicine"
-url: https://beattheheat.asia/heat-economy/businesses/godrej/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: Godrej Enterprises - commercial appliances: cold storage for food and medicine
+Address: https://beattheheat.asia/heat-economy/businesses/godrej/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > Commercial refrigeration equipment for food and other temperature-controlled applications.
 

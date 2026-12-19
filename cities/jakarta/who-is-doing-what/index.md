@@ -1,9 +1,7 @@
----
-title: "Jakarta: who is doing what about heat?"
-url: https://beattheheat.asia/cities/jakarta/who-is-doing-what/
-updated: 2026-12-09
-licence: CC BY 4.0
----
+Title: Jakarta: who is doing what about heat?
+Address: https://beattheheat.asia/cities/jakarta/who-is-doing-what/
+Updated: 2026-12-09
+Licence: CC BY 4.0
 
 > Who is working on heat in Jakarta, what they are doing, what can be used and what is still only planned: 9 activities and open questions, each checked against its source.
 

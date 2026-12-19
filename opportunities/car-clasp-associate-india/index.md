@@ -1,9 +1,7 @@
----
-title: "Associate, India Program (CLASP)"
-url: https://beattheheat.asia/opportunities/car-clasp-associate-india/
-updated: 2026-12-14
-licence: CC BY 4.0
----
+Title: Associate, India Program (CLASP)
+Address: https://beattheheat.asia/opportunities/car-clasp-associate-india/
+Updated: 2026-12-14
+Licence: CC BY 4.0
 
 > Job at CLASP. New Delhi office, with time at government and private sector partners' offices.. Deadline: Until filled, as the source states. CLASP works on the efficiency of appliances including air conditioners and fans, but this role covers India's energy efficiency programmes broadly and lists no
 

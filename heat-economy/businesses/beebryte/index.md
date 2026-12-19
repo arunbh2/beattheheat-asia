@@ -1,9 +1,7 @@
----
-title: "BeeBryte: power for cooling"
-url: https://beattheheat.asia/heat-economy/businesses/beebryte/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: BeeBryte: power for cooling
+Address: https://beattheheat.asia/heat-economy/businesses/beebryte/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > Predictive control and maintenance for refrigeration and Heating, ventilation and air conditioning equipment.
 

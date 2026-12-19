@@ -1,9 +1,7 @@
----
-title: "Odisha: the hot season on two pages | Common Shade two-page sheet"
-url: https://beattheheat.asia/print/atlas-india-odisha/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: Odisha: the hot season on two pages | Common Shade two-page sheet
+Address: https://beattheheat.asia/print/atlas-india-odisha/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > Days over 40 °C from March to May, averaged over the state: 13 days a year, 1991-2020; change across 1981-2025: +6 days, not a clear trend at the 5% level; projected change by 2041-2060 under SSP2-4.5: +8 days (+4 days to +13 days; 30 of 31 models agree on the direction).
 

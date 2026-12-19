@@ -1,9 +1,7 @@
----
-title: "Vicious cycles of extreme heat, and where they can be broken | Common Shade"
-url: https://beattheheat.asia/loops/
-updated: 2026-12-13
-licence: CC BY 4.0
----
+Title: Vicious cycles of extreme heat, and where they can be broken | Common Shade
+Address: https://beattheheat.asia/loops/
+Updated: 2026-12-13
+Licence: CC BY 4.0
 
 > 22 vicious cycles in which extreme heat feeds itself, traps people or overwhelms institutions, with where each one plays out in Asia, the evidence, and the actions that could break it.
 

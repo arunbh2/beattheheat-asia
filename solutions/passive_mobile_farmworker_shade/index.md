@@ -1,9 +1,7 @@
----
-title: "Mobile shaded rest shelters for agricultural workers"
-url: https://beattheheat.asia/solutions/passive_mobile_farmworker_shade/
-updated: 2026-12-15
-licence: CC BY 4.0
----
+Title: Mobile shaded rest shelters for agricultural workers
+Address: https://beattheheat.asia/solutions/passive_mobile_farmworker_shade/
+Updated: 2026-12-15
+Licence: CC BY 4.0
 
 > A movable canopy intercepts direct sunlight at a rest location near the work area.
 

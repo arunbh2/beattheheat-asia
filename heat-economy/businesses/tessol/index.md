@@ -1,9 +1,7 @@
----
-title: "TESSOL (Thermal Energy Service Solutions): cold storage for food and medicine"
-url: https://beattheheat.asia/heat-economy/businesses/tessol/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: TESSOL (Thermal Energy Service Solutions): cold storage for food and medicine
+Address: https://beattheheat.asia/heat-economy/businesses/tessol/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > PLUGnCHILL/SWAP cold-distribution systems using electrically charged phase-change storage and insulated compartments.
 

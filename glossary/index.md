@@ -1,9 +1,7 @@
----
-title: "Plain-language glossary of extreme heat | Common Shade"
-url: https://beattheheat.asia/glossary/
-updated: 2026-12-17
-licence: CC BY 4.0
----
+Title: Plain-language glossary of extreme heat | Common Shade
+Address: https://beattheheat.asia/glossary/
+Updated: 2026-12-17
+Licence: CC BY 4.0
 
 > 96 terms that come up again and again in extreme heat, explained in a sentence or two.
 

@@ -1,9 +1,7 @@
----
-title: "Energy Efficiency Specialist: ASEAN Cooling Strategy (United for Efficiency) (UN Environment Programme)"
-url: https://beattheheat.asia/opportunities/car-unep-u4e-ee-specialist-288890/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: Energy Efficiency Specialist: ASEAN Cooling Strategy (United for Efficiency) (UN Environment Programme)
+Address: https://beattheheat.asia/opportunities/car-unep-u4e-ee-specialist-288890/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > Individual consultancy at UN Environment Programme. Listed under the Paris duty station, with the work location given as remote.. Deadline: 11 December 2026, 23:59 ET. Supports the ASEAN Cooling Strategy project; experience on energy-efficient cooling is asked for.
 

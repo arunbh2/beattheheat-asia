@@ -1,9 +1,7 @@
----
-title: "Fanco - ceiling fans: efficient fans"
-url: https://beattheheat.asia/heat-economy/businesses/fanco-sg/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: Fanco - ceiling fans: efficient fans
+Address: https://beattheheat.asia/heat-economy/businesses/fanco-sg/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > Ceiling fans for homes in Singapore.
 

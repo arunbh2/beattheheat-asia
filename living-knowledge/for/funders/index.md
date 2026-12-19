@@ -1,9 +1,7 @@
----
-title: "Funders: Living Knowledge"
-url: https://beattheheat.asia/living-knowledge/for/funders/
-updated: 2026-11-30
-licence: CC BY 4.0
----
+Title: Funders: Living Knowledge
+Address: https://beattheheat.asia/living-knowledge/for/funders/
+Updated: 2026-11-30
+Licence: CC BY 4.0
 
 > What funders could do with each documented local heat practice, with the evidence, limits and enabling conditions.
 

@@ -1,9 +1,7 @@
----
-title: "B Medical Systems: heat-ready health care"
-url: https://beattheheat.asia/heat-economy/businesses/bmedical/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: B Medical Systems: heat-ready health care
+Address: https://beattheheat.asia/heat-economy/businesses/bmedical/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > Medical refrigeration and cold-chain equipment for vaccines, blood and related healthcare products.
 

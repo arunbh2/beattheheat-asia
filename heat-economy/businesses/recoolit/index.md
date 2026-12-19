@@ -1,9 +1,7 @@
----
-title: "Recoolit: safe servicing of cooling gases"
-url: https://beattheheat.asia/heat-economy/businesses/recoolit/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: Recoolit: safe servicing of cooling gases
+Address: https://beattheheat.asia/heat-economy/businesses/recoolit/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > Recovery of used refrigerant gas from air conditioners and its destruction, with records of equipment, servicing, recovered gas and end-of-life treatment, financed by carbon credits.
 

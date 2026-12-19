@@ -1,9 +1,7 @@
----
-title: "ASMC seasonal outlook: Heat Tool Finder"
-url: https://beattheheat.asia/heat-tools/asmc_so/
-updated: 2026-12-10
-licence: CC BY 4.0
----
+Title: ASMC seasonal outlook: Heat Tool Finder
+Address: https://beattheheat.asia/heat-tools/asmc_so/
+Updated: 2026-12-10
+Licence: CC BY 4.0
 
 > ASMC seasonal outlook (ASEAN Specialised Meteorological Centre) helps you prepare for el niño and seasonal risk. Important limit: A regional tercile does not give a province's rainfall or temperature.
 

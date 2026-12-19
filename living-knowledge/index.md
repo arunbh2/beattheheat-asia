@@ -1,9 +1,7 @@
----
-title: "Living Knowledge: Local Practices for Heat Resilience"
-url: https://beattheheat.asia/living-knowledge/
-updated: 2026-11-30
-licence: CC BY 4.0
----
+Title: Living Knowledge: Local Practices for Heat Resilience
+Address: https://beattheheat.asia/living-knowledge/
+Updated: 2026-11-30
+Licence: CC BY 4.0
 
 > How people have learned to live with heat, and what enables those practices to protect people today. 80 documented practices from South and Southeast Asia, each with its evidence, limits and what it takes to keep it usable.
 

@@ -1,0 +1,43 @@
+table,name,meaning,inverse,domain,range,transitive,evidence_required,time,provenance
+assignment,id,Stable id of the classification.,,,,,,,
+assignment,record,"The record classified, as <collection>:<id>.",,,,,,,
+assignment,concept,The term's id (CS-C-nnnnnn).,,,,,,,
+assignment,field,The record's own field the classification rests on.,,,,,,,
+assignment,quote,The words or value read in that field.,,,,,,,
+assignment,meaning,"What the classification says about the record, and what it does not say.",,,,,,,
+assignment,decision,The recorded decision that approved it.,,,,,,,
+assignment,sourceFingerprint,Fingerprint of the record when it was approved; a later change holds the classification.,,,,,,,
+assertion,subject,The record or term the statement is about.,,,,,,,
+assertion,predicate,One of the predicates below.,,,,,,,
+assertion,object,What the statement links it to.,,,,,,,
+assertion,claim,The statement in words.,,,,,,,
+assertion,evidenceKind,"One of: association, causal estimate, mechanistic hypothesis, implementation record, simulation, projection, recommendation, formal requirement.",,,,,,,
+assertion,certainty,"One of: documented, reported, proposed.",,,,,,,
+assertion,limitation,What the statement does not show.,,,,,,,
+assertion,refs,"Checked sources, each with a locator and the words it rests on.",,,,,,,
+assertion,validFrom / validTo / observedAt,When the statement holds or was observed.,,,,,,,
+mapping,concept,The term's id.,,,,,,,
+mapping,predicate,skos:exactMatch or skos:closeMatch.,,,,,,,
+mapping,target,The other vocabulary's term address.,,,,,,,
+mapping,justification,"Why the two terms match, in words.",,,,,,,
+record-index,collections[].state,"classified or not yet classified, for every collection read.",,,,,,,
+record-index,records[].concepts[],"The terms a record carries, each with its field, words, meaning and decision.",,,,,,,
+record-index,concepts{},"For each term, the records that carry it (the way back from a term to its records).",,,,,,,
+predicate,increasesExposureTo,raises how much heat people meet,is made worse by,setting | driver,hazard,false,true,"validFrom, validTo",refs with locator; decision
+predicate,contributesTo,is documented as one cause of,"has, as one documented cause,",hazard | driver | consequence,consequence,false,true,"validFrom, validTo",refs with locator; decision
+predicate,exacerbates,makes worse,is made worse by,consequence | driver,driver | consequence,false,true,"validFrom, validTo",refs with locator; decision
+predicate,reducesExposureTo,is documented to lower how much heat people meet from,is lowered by,intervention | mechanism,hazard,false,true,"validFrom, validTo",refs with locator; decision
+predicate,enables,makes possible,is made possible by,intervention | finance | actor,intervention | mechanism,false,true,"validFrom, validTo",refs with locator; decision
+predicate,requires,"needs, to work as described,",is needed by,intervention,resource | role,false,false,"validFrom, validTo",refs with locator; decision
+predicate,finances,"pays for, in a documented amount or arrangement,",is paid for by,actor | finance,project | intervention,false,false,"validFrom, validTo",refs with locator; decision
+predicate,implements,carries out,is carried out by,actor,project | intervention,false,false,"validFrom, validTo",refs with locator; decision
+predicate,maintains,keeps running,is kept running by,actor,project | intervention,false,false,"validFrom, validTo",refs with locator; decision
+predicate,measuredBy,is measured by,measures,hazard | outcome | consequence,measure,false,false,"validFrom, validTo",refs with locator; decision
+predicate,supportedBy,rests on,supports,claim,source,false,false,"validFrom, validTo",refs with locator; decision
+predicate,mayConflictWith,may work against,may be worked against by,intervention,intervention | outcome,false,true,"validFrom, validTo",refs with locator; decision
+predicate,usesMechanism,works through,is how this works:,intervention,mechanism,false,false,"validFrom, validTo",refs with locator; decision
+predicate,intendedFor,is meant for,is the intended group of,project | intervention,population,false,false,"validFrom, validTo",refs with locator; decision
+predicate,operatesIn,works in,is where this works:,actor | project,place,false,false,"validFrom, validTo",refs with locator; decision
+predicate,observedIn,was observed in,is where this was observed:,outcome,project,false,true,"validFrom, validTo, observedAt (required)",refs with locator; decision
+predicate,hasRole,takes the role of,is a role taken by,actor,role,false,false,"validFrom, validTo",refs with locator; decision
+predicate,studiedIn,was studied in,studied,intervention,study,false,false,"validFrom, validTo",refs with locator; decision

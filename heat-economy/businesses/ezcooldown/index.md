@@ -1,9 +1,7 @@
----
-title: "EZCooldown: cooling for workers"
-url: https://beattheheat.asia/heat-economy/businesses/ezcooldown/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: EZCooldown: cooling for workers
+Address: https://beattheheat.asia/heat-economy/businesses/ezcooldown/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > Phase-change and evaporative cooling vests and accessory products.
 

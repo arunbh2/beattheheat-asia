@@ -1,9 +1,7 @@
----
-title: "Cooling Singapore Digital Urban Climate Twin: Heat Tool Finder"
-url: https://beattheheat.asia/heat-tools/cooling_singapore_duct/
-updated: 2026-12-10
-licence: CC BY 4.0
----
+Title: Cooling Singapore Digital Urban Climate Twin: Heat Tool Finder
+Address: https://beattheheat.asia/heat-tools/cooling_singapore_duct/
+Updated: 2026-12-10
+Licence: CC BY 4.0
 
 > Cooling Singapore Digital Urban Climate Twin (Cooling Singapore) helps you design cooler places; understand future heat; decide where to focus. Important limit: Built for Singapore; using it elsewhere would need new data and new models.
 

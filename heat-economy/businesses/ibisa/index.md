@@ -1,9 +1,7 @@
----
-title: "IBISA: heat insurance"
-url: https://beattheheat.asia/heat-economy/businesses/ibisa/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: IBISA: heat insurance
+Address: https://beattheheat.asia/heat-economy/businesses/ibisa/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > Parametric insurance design/platform services, including Ushma Kavach for heat-related dairy risk.
 

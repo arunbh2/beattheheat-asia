@@ -1,9 +1,7 @@
----
-title: "Who holds it up"
-url: https://beattheheat.asia/who-holds-it/
-updated: 2026-11-19
-licence: CC BY 4.0
----
+Title: Who holds it up
+Address: https://beattheheat.asia/who-holds-it/
+Updated: 2026-11-19
+Licence: CC BY 4.0
 
 > For protection from heat to reach people, someone has to permit it, pay for it, deliver it and check it. Choose an action to see the kinds of body involved and the organisations already at work.
 

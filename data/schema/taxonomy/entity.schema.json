@@ -30,7 +30,10 @@
     "project",
     "actor",
     "source",
-    "claim"
+    "claim",
+    "consequence",
+    "resource",
+    "record"
    ]
   },
   "label": {

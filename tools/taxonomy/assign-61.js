@@ -29,9 +29,38 @@ const ADAPTERS = {
 const get = (o, f) => f.split(".").reduce((v, k) => v == null ? v : v[k], o);
 const asText = v => Array.isArray(v) ? v.join(" | ") : v == null ? "" : String(v);
 const parts = a => ({ fields: String(a.field).split(";").map(s => s.trim()).filter(Boolean), quotes: String(a.quote || "").split(";").map(s => s.trim()).filter(Boolean) });
+// Phase 6.2A: any collection classify.js reads. A cohort tag rests on the record's own field value that the lookup maps
+// to the concept; the check reruns the same classifier, so the tag holds the moment the record or the lookup changes.
+// The fingerprint is the classifier's own record hash (a change to any field holds the tag).
+const PAGES = { solutions: id => `/solutions/${id}/`, solutions_sx: id => `/solutions/${id}/`, heat_tools: id => `/heat-tools/${id}/`,
+  lk_practices: id => `/living-knowledge/${id}/`, businesses: id => `/heat-economy/businesses/${id}/`, cities: id => `/cities/${id}/`,
+  opportunities: id => `/opportunities/${id}/`, glossary: id => `/glossary/#${id}`, organisations: id => `/heat-network/#${id}`,
+  hap_archive: id => `/resources/heat-action-plans/india/#${id}`, funding_programmes: id => `/heat-economy/money/#${id}`, signals: id => `/signals/#${id}`,
+  insurance_products: id => `/paying-when-heat-strikes/insurance/products/#${id}`, loops: id => `/loops/#${id}`, levers: id => `/actions/#${id}` };
+const pageCache = new Map();
+function pageFor(col, id) {
+  const f = PAGES[col]; if (!f) return null;
+  const u = f(id), [p, frag] = u.split("#"), file = path.join(L.ROOT, p.replace(/^\//, ""), "index.html");
+  if (!pageCache.has(file)) pageCache.set(file, fs.existsSync(file) ? fs.readFileSync(file, "utf8") : null);
+  const html = pageCache.get(file); if (html == null) return null;
+  return !frag || html.includes(`id="${frag}"`) ? u : null;
+}
+let CLS = null;
+// a record's reader-facing name: the collection's subject field, else a common name field, else its id
+const labelOf = (c, row) => { const r = row.rec || row; const v = [...(Array.isArray(c.subject) ? c.subject : [c.subject]), "name", "title", "label", "term", "city"].map(f => r && r[f]).find(x => typeof x === "string" && x.trim()); return String(v || row.id).slice(0, 120); };
+function cohortSource(a, col, id) {
+  if (!CLS) { const CL = require("./collections.js"), C = require("./classify.js"); CLS = { C, cb: C.codebook(), cols: new Map(CL.COLLECTIONS.map(c => [c.name, c])), rows: new Map() }; }
+  const c = CLS.cols.get(col); if (!c) return { why: `no adapter for collection ${col}` };
+  if (!CLS.rows.has(col)) CLS.rows.set(col, new Map(c.load().rows.map(r => [String(r.id), r])));
+  const rec = CLS.rows.get(col).get(String(id)); if (!rec) return { why: `record ${a.record} was not found (withdrawn or renamed)` };
+  const r = CLS.C.classifyRow(CLS.cb, c, rec);
+  if (!r.assignments.some(t => t.method === "direct" && t.concept === a.concept && String(t.field) === String(a.field))) return { why: `the record's ${a.field} no longer maps to ${a.concept}` };
+  const label = labelOf(c, rec);
+  return { col, id, file: c.file, rec, fp: r.sourceHash, page: pageFor(col, id), label: String(label) };
+}
 function source(a) {
   const [col, id] = String(a.record).split(/:(.+)/);
-  const ad = ADAPTERS[col]; if (!ad) return { why: `no adapter for collection ${col}` };
+  const ad = ADAPTERS[col]; if (!ad) return cohortSource(a, col, id);
   const hit = ad.find(id); if (!hit) return { why: `record ${a.record} was not found (withdrawn or renamed)` };
   const { fields, quotes } = parts(a);
   if (!fields.length || fields.length !== quotes.length) return { why: "each field needs its own quoted words" };
@@ -75,7 +104,7 @@ function targets(assignments) {
   for (const a of assignments || []) { const s = source(a); if (s.why) continue; (out[a.concept] = out[a.concept] || []).push({ id: a.id, record: a.record, page: s.page, label: s.label, field: a.field, meaning: a.meaning }); }
   return out;
 }
-module.exports = { ADAPTERS, source, check, controls, binding, targets, sha };
+module.exports = { ADAPTERS, PAGES, labelOf, pageFor, source, check, controls, binding, targets, sha };
 
 if (require.main === module) {
   const T = L.load(), A = T.approvals;

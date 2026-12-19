@@ -1,9 +1,7 @@
----
-title: "Extreme heat in Kathmandu | Common Shade one-pager"
-url: https://beattheheat.asia/print/city-kathmandu/
-updated: 2026-12-19
-licence: CC BY 4.0
----
+Title: Extreme heat in Kathmandu | Common Shade one-pager
+Address: https://beattheheat.asia/print/city-kathmandu/
+Updated: 2026-12-19
+Licence: CC BY 4.0
 
 > A valley city warming fast, below the Himalayan ice that feeds South Asia’s rivers.
 

@@ -1,9 +1,7 @@
----
-title: "Cooling off in village ponds, south of Kolkata: Living Knowledge"
-url: https://beattheheat.asia/living-knowledge/village-ponds/
-updated: 2026-11-30
-licence: CC BY 4.0
----
+Title: Cooling off in village ponds, south of Kolkata: Living Knowledge
+Address: https://beattheheat.asia/living-knowledge/village-ponds/
+Updated: 2026-11-30
+Licence: CC BY 4.0
 
 > In villages about 75 km south of Kolkata, ponds were common and older men often used them to cool off during the day, significantly more than older women. In Kolkata's slums there was no such option, and limited water and privacy meant showers or sponge baths were not generally u
 

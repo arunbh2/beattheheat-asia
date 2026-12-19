@@ -1,9 +1,7 @@
----
-title: "Light, loose and covering clothing: Living Knowledge"
-url: https://beattheheat.asia/living-knowledge/family/light-clothing/
-updated: 2026-11-29
-licence: CC BY 4.0
----
+Title: Light, loose and covering clothing: Living Knowledge
+Address: https://beattheheat.asia/living-knowledge/family/light-clothing/
+Updated: 2026-11-29
+Licence: CC BY 4.0
 
 > Clothing chosen for heat: loose, breathable fabrics, light colours and head coverings, within the dress norms and work rules of each place.
 

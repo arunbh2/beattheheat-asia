@@ -1,9 +1,7 @@
----
-title: "Carrying water to work, and the toilets that decide whether women drink it: Living Knowledge"
-url: https://beattheheat.asia/living-knowledge/work-water-bottles/
-updated: 2026-11-30
-licence: CC BY 4.0
----
+Title: Carrying water to work, and the toilets that decide whether women drink it: Living Knowledge
+Address: https://beattheheat.asia/living-knowledge/work-water-bottles/
+Updated: 2026-11-30
+Licence: CC BY 4.0
 
 > Salt pan workers in Tamil Nadu bring water bottles from home and refill them at work, yet median intake was about a litre a day and there were no toilets. Women usually waited 5 to 6 hours before going to find a place to urinate, and about 23% said they would drink more with bett
 

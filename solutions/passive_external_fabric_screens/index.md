@@ -1,9 +1,7 @@
----
-title: "Exterior fabric roller screens"
-url: https://beattheheat.asia/solutions/passive_external_fabric_screens/
-updated: 2026-12-15
-licence: CC BY 4.0
----
+Title: Exterior fabric roller screens
+Address: https://beattheheat.asia/solutions/passive_external_fabric_screens/
+Updated: 2026-12-15
+Licence: CC BY 4.0
 
 > Fabric outside the window intercepts solar gain before it reaches the glass; rolling it away restores view and light when shade is unnecessary.
 

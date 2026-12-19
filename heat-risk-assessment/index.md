@@ -1,9 +1,7 @@
----
-title: "Assessing a city's heat risk"
-url: https://beattheheat.asia/heat-risk-assessment/
-updated: 2026-12-11
-licence: CC BY 4.0
----
+Title: Assessing a city's heat risk
+Address: https://beattheheat.asia/heat-risk-assessment/
+Updated: 2026-12-11
+Licence: CC BY 4.0
 
 > Three levels of city heat risk assessment from a World Bank technical note (2026): the questions to ask about heat hazard, health, work and infrastructure, the methods that answer them, and where to start on Common Shade.
 

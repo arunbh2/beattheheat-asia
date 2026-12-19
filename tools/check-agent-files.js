@@ -24,6 +24,8 @@ const home = read("index.html"), d = ((home.match(/<meta name="description" cont
 d >= 50 && d <= 170 ? ok(`home meta description is ${d} characters`) : no(`home meta description is ${d} characters; 50 to 170 reads well in search results. Edit index.html.`);
 const sm = [...read("sitemap.xml").matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => m[1].replace(SITE, "")).filter(u => u.endsWith("/") && has(u.replace(/^\//, "") + "index.html"));
 const noTwin = sm.filter(u => !has(u.replace(/^\//, "") + "index.md")), noLink = sm.filter(u => !read(u.replace(/^\//, "") + "index.html").includes('type="text/markdown"'));
+const yaml = sm.filter(u => has(u.replace(/^\//, "") + "index.md") && read(u.replace(/^\//, "") + "index.md").startsWith("---"));
+yaml.length ? no(`Markdown twins that open with YAML front matter, which GitHub Pages renders instead of serving (so the twin answers 404): ${yaml.slice(0, 5).join(", ")}. Write metadata as "Key: value" lines in tools/build-agent-files.js.`) : ok("no Markdown twin opens with front matter, so GitHub Pages serves each as Markdown");
 noTwin.length ? no(`pages without a Markdown twin: ${noTwin.slice(0, 5).join(", ")}`) : ok(`${sm.length} pages have a Markdown twin`);
 noLink.length ? no(`pages without the twin link in the head: ${noLink.slice(0, 5).join(", ")}`) : ok("every page links its twin in the head");
 /<feed[^>]*Atom|<feed xmlns="http:\/\/www.w3.org\/2005\/Atom"/.test(read("feed.xml")) && (read("feed.xml").match(/<entry>/g) || []).length ? ok("feed.xml is an Atom feed with entries") : no("feed.xml has no entries. Check data/site/growth.json.");

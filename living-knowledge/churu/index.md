@@ -1,9 +1,7 @@
----
-title: "Churu worked example: Living Knowledge"
-url: https://beattheheat.asia/living-knowledge/churu/
-updated: 2026-11-29
-licence: CC BY 4.0
----
+Title: Churu worked example: Living Knowledge
+Address: https://beattheheat.asia/living-knowledge/churu/
+Updated: 2026-11-29
+Licence: CC BY 4.0
 
 > How Churu's heat action plan documents traditional clothing, food and architecture and turns some of it into measures with named responsibilities, and what is not yet known.
 

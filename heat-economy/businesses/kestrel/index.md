@@ -1,9 +1,7 @@
----
-title: "Nielsen-Kellerman - Kestrel heat instruments: heat sensors"
-url: https://beattheheat.asia/heat-economy/businesses/kestrel/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: Nielsen-Kellerman - Kestrel heat instruments: heat sensors
+Address: https://beattheheat.asia/heat-economy/businesses/kestrel/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > Kestrel 5400 portable WBGT and heat-stress instrumentation.
 

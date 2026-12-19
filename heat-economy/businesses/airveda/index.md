@@ -1,9 +1,7 @@
----
-title: "Airveda - weather stations: heat sensors"
-url: https://beattheheat.asia/heat-economy/businesses/airveda/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: Airveda - weather stations: heat sensors
+Address: https://beattheheat.asia/heat-economy/businesses/airveda/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > Weather stations that measure temperature and humidity with air quality, with GSM and Wi-Fi connectivity.
 

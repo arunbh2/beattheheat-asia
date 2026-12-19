@@ -1,9 +1,7 @@
----
-title: "Signals: which way heat policy is moving"
-url: https://beattheheat.asia/signals/
-updated: 2026-12-13
-licence: CC BY 4.0
----
+Title: Signals: which way heat policy is moving
+Address: https://beattheheat.asia/signals/
+Updated: 2026-12-13
+Licence: CC BY 4.0
 
 > Which way heat policy, finance, research and practice are moving in South and Southeast Asia: what was announced, found or agreed, what the evidence confirms for each promise, and what would show the next step.
 

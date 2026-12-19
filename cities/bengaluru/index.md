@@ -1,9 +1,7 @@
----
-title: "Extreme heat in Bengaluru: plans, cycles and who is at work | Common Shade"
-url: https://beattheheat.asia/cities/bengaluru/
-updated: 2026-12-19
-licence: CC BY 4.0
----
+Title: Extreme heat in Bengaluru: plans, cycles and who is at work | Common Shade
+Address: https://beattheheat.asia/cities/bengaluru/
+Updated: 2026-12-19
+Licence: CC BY 4.0
 
 > A plateau city that has lost most of its tree cover and lakes as it has grown and warmed. Heat plan: no published city heat plan found.
 

@@ -1,9 +1,7 @@
----
-title: "Indirect/dew-point evaporative cooling"
-url: https://beattheheat.asia/solutions/active_indirect_evaporative_cooler/
-updated: 2026-12-15
-licence: CC BY 4.0
----
+Title: Indirect/dew-point evaporative cooling
+Address: https://beattheheat.asia/solutions/active_indirect_evaporative_cooler/
+Updated: 2026-12-15
+Licence: CC BY 4.0
 
 > Water evaporates in a separate working-air stream and cools supply air through a heat exchanger, avoiding direct moisture addition to that supply stream.
 

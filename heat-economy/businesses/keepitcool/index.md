@@ -1,9 +1,7 @@
----
-title: "Keep IT Cool: cold storage for food and medicine"
-url: https://beattheheat.asia/heat-economy/businesses/keepitcool/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: Keep IT Cool: cold storage for food and medicine
+Address: https://beattheheat.asia/heat-economy/businesses/keepitcool/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > Cold-chain and distribution services linking fish and other food producers to markets.
 

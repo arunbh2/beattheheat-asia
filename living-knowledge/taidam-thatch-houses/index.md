@@ -1,9 +1,7 @@
----
-title: "Thatched stilt houses of the Tai Dam in Houaphanh, built with mutual help: Living Knowledge"
-url: https://beattheheat.asia/living-knowledge/taidam-thatch-houses/
-updated: 2026-11-30
-licence: CC BY 4.0
----
+Title: Thatched stilt houses of the Tai Dam in Houaphanh, built with mutual help: Living Knowledge
+Address: https://beattheheat.asia/living-knowledge/taidam-thatch-houses/
+Updated: 2026-11-30
+Licence: CC BY 4.0
 
 > Tai Dam houses in a village in Houaphanh are mainly two-level stilt houses with thatched roofs and plank walls. Thatch or tiles are laid to give shade and keep off rain, and houses are built through a tradition of mutual help among villagers.
 

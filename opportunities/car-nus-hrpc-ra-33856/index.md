@@ -1,9 +1,7 @@
----
-title: "Research Assistant (Heat Resilience and Performance Centre) (National University of Singapore)"
-url: https://beattheheat.asia/opportunities/car-nus-hrpc-ra-33856/
-updated: 2026-10-01
-licence: CC BY 4.0
----
+Title: Research Assistant (Heat Resilience and Performance Centre) (National University of Singapore)
+Address: https://beattheheat.asia/opportunities/car-nus-hrpc-ra-33856/
+Updated: 2026-10-01
+Licence: CC BY 4.0
 
 > Research position at National University of Singapore. Singapore.. Deadline: No deadline published (not the same as rolling). A research post at the Heat Resilience and Performance Centre, which studies extreme heat as a health and performance challenge.
 

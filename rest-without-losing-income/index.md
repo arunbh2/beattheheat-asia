@@ -1,9 +1,7 @@
----
-title: "Rest without losing income"
-url: https://beattheheat.asia/rest-without-losing-income/
-updated: 2026-12-11
-licence: CC BY 4.0
----
+Title: Rest without losing income
+Address: https://beattheheat.asia/rest-without-losing-income/
+Updated: 2026-12-11
+Licence: CC BY 4.0
 
 > What would make advice to stop working possible to follow? Pay, permission, targets, care and travel for vendors, day-wage, home-based and agricultural workers, with water, toilets and dignity at work.
 

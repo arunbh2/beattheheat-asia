@@ -1,9 +1,7 @@
----
-title: "IMD ENSO and IOD update bulletin: Heat Tool Finder"
-url: https://beattheheat.asia/heat-tools/imd_enso/
-updated: 2026-12-10
-licence: CC BY 4.0
----
+Title: IMD ENSO and IOD update bulletin: Heat Tool Finder
+Address: https://beattheheat.asia/heat-tools/imd_enso/
+Updated: 2026-12-10
+Licence: CC BY 4.0
 
 > IMD ENSO and IOD update bulletin (India Meteorological Department) helps you prepare for el niño and seasonal risk. Important limit: May differ from other agencies' readings of the Indian Ocean Dipole, which use their own indices and thresholds.
 

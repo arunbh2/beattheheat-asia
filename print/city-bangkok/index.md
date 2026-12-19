@@ -1,9 +1,7 @@
----
-title: "Extreme heat in Bangkok | Common Shade one-pager"
-url: https://beattheheat.asia/print/city-bangkok/
-updated: 2026-12-19
-licence: CC BY 4.0
----
+Title: Extreme heat in Bangkok | Common Shade one-pager
+Address: https://beattheheat.asia/print/city-bangkok/
+Updated: 2026-12-19
+Licence: CC BY 4.0
 
 > A tropical megacity where heat costs lives, livelihoods and a share of the city’s economy.
 

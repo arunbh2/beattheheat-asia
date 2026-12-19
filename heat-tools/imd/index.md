@@ -1,9 +1,7 @@
----
-title: "IMD Heat Wave Guidance: Heat Tool Finder"
-url: https://beattheheat.asia/heat-tools/imd/
-updated: 2026-12-10
-licence: CC BY 4.0
----
+Title: IMD Heat Wave Guidance: Heat Tool Finder
+Address: https://beattheheat.asia/heat-tools/imd/
+Updated: 2026-12-10
+Licence: CC BY 4.0
 
 > IMD Heat Wave Guidance (India Meteorological Department) helps you check official warnings. Important limit: Check issue and validity times at source. Experimental heat index is not a WBGT measurement or workplace safety clearance.
 

@@ -1,9 +1,7 @@
----
-title: "Extreme heat in Nanded | Common Shade one-pager"
-url: https://beattheheat.asia/print/city-nanded/
-updated: 2026-12-19
-licence: CC BY 4.0
----
+Title: Extreme heat in Nanded | Common Shade one-pager
+Address: https://beattheheat.asia/print/city-nanded/
+Updated: 2026-12-19
+Licence: CC BY 4.0
 
 > A Marathwada city where summer heat arrives as lakes and dams run low.
 

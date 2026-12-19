@@ -1,9 +1,7 @@
----
-title: "El Niño and heat in Asia"
-url: https://beattheheat.asia/el-nino/
-updated: 2026-12-15
-licence: CC BY 4.0
----
+Title: El Niño and heat in Asia
+Address: https://beattheheat.asia/el-nino/
+Updated: 2026-12-15
+Licence: CC BY 4.0
 
 > How El Niño in the Pacific can shift heat and rainfall across South and Southeast Asia, what the current outlook establishes and what it cannot, and which preparations deserve attention locally.
 

@@ -1,9 +1,7 @@
----
-title: "Himstar - air conditioners: efficient air conditioning"
-url: https://beattheheat.asia/heat-economy/businesses/himstar-np/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: Himstar - air conditioners: efficient air conditioning
+Address: https://beattheheat.asia/heat-economy/businesses/himstar-np/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > Air conditioners among its appliances sold in Nepal.
 

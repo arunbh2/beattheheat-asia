@@ -1,9 +1,7 @@
----
-title: "Classify a project · A shared language for heat"
-url: https://beattheheat.asia/evidence/heat-taxonomy/classify/
-updated: 2026-12-19
-licence: CC BY 4.0
----
+Title: Classify a project · A shared language for heat
+Address: https://beattheheat.asia/evidence/heat-taxonomy/classify/
+Updated: 2026-12-19
+Licence: CC BY 4.0
 
 > Describe a project in your own words or choose terms field by field. Suggestions show the words that triggered them, and nothing leaves this browser.
 

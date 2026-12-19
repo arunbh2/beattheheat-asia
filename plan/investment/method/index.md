@@ -1,9 +1,7 @@
----
-title: "How the assessment works"
-url: https://beattheheat.asia/plan/investment/method/
-updated: 2026-12-14
-licence: CC BY 4.0
----
+Title: How the assessment works
+Address: https://beattheheat.asia/plan/investment/method/
+Updated: 2026-12-14
+Licence: CC BY 4.0
 
 > How the heat investment assessment works: version, sources for each part, states of evidence, the comparison method and what it leaves out.
 

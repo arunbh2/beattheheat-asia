@@ -1,9 +1,7 @@
----
-title: "Hindware - air coolers: evaporative coolers"
-url: https://beattheheat.asia/heat-economy/businesses/hindware-coolers/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: Hindware - air coolers: evaporative coolers
+Address: https://beattheheat.asia/heat-economy/businesses/hindware-coolers/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > Air coolers that the company presents for relief in India's hot summers.
 

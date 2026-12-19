@@ -1,9 +1,7 @@
----
-title: "Skin wetting instead of electric fans in very hot, dry heat"
-url: https://beattheheat.asia/solutions/sx_skin_wetting_dry_heat/
-updated: 2026-12-15
-licence: CC BY 4.0
----
+Title: Skin wetting instead of electric fans in very hot, dry heat
+Address: https://beattheheat.asia/solutions/sx_skin_wetting_dry_heat/
+Updated: 2026-12-15
+Licence: CC BY 4.0
 
 > Advise and equip older people to spray or sponge water on their skin during very hot, dry heat, rather than relying on an electric fan.
 

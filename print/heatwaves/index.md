@@ -1,9 +1,7 @@
----
-title: "Lessons from Asia’s heatwaves, 1998–2026 | Common Shade one-pager"
-url: https://beattheheat.asia/print/heatwaves/
-updated: 2026-12-19
-licence: CC BY 4.0
----
+Title: Lessons from Asia’s heatwaves, 1998–2026 | Common Shade one-pager
+Address: https://beattheheat.asia/print/heatwaves/
+Updated: 2026-12-19
+Licence: CC BY 4.0
 
 > 10 heatwaves across South and Southeast Asia: what they cost, what changed afterwards, and what they teach.
 

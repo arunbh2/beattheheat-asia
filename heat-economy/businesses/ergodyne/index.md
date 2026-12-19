@@ -1,9 +1,7 @@
----
-title: "Ergodyne - Chill-Its cooling: workplace heat safety"
-url: https://beattheheat.asia/heat-economy/businesses/ergodyne/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: Ergodyne - Chill-Its cooling: workplace heat safety
+Address: https://beattheheat.asia/heat-economy/businesses/ergodyne/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > Chill-Its cooling towels, cooling vests and cooling shirts for workers, with guidance on heat stress and heat-related illnesses.
 

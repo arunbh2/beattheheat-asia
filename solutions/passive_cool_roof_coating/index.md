@@ -1,9 +1,7 @@
----
-title: "Solar-reflective roof coatings"
-url: https://beattheheat.asia/solutions/passive_cool_roof_coating/
-updated: 2026-12-15
-licence: CC BY 4.0
----
+Title: Solar-reflective roof coatings
+Address: https://beattheheat.asia/solutions/passive_cool_roof_coating/
+Updated: 2026-12-15
+Licence: CC BY 4.0
 
 > Reflect more incoming sunlight, reducing absorbed solar heat and heat conducted through the roof.
 

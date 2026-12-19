@@ -1,9 +1,7 @@
----
-title: "On-bill financing and tariff-based cost recovery for efficient cooling"
-url: https://beattheheat.asia/solutions/system_on_bill_finance/
-updated: 2026-12-15
-licence: CC BY 4.0
----
+Title: On-bill financing and tariff-based cost recovery for efficient cooling
+Address: https://beattheheat.asia/solutions/system_on_bill_finance/
+Updated: 2026-12-15
+Licence: CC BY 4.0
 
 > Spread eligible equipment/retrofit cost across payments collected through an electricity bill or tariff.
 

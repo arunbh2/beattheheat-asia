@@ -1,9 +1,7 @@
----
-title: "Choose what to measure"
-url: https://beattheheat.asia/plan/investment/indicators/
-updated: 2026-12-14
-licence: CC BY 4.0
----
+Title: Choose what to measure
+Address: https://beattheheat.asia/plan/investment/indicators/
+Updated: 2026-12-14
+Licence: CC BY 4.0
 
 > A library of fully defined measures for heat investments across nine domains, with a small measurement plan. Values stay blank until measured.
 

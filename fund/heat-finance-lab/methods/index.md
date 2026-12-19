@@ -1,9 +1,7 @@
----
-title: "How the calculations work · The Heat Finance Lab"
-url: https://beattheheat.asia/fund/heat-finance-lab/methods/
-updated: 2026-12-16
-licence: CC BY 4.0
----
+Title: How the calculations work · The Heat Finance Lab
+Address: https://beattheheat.asia/fund/heat-finance-lab/methods/
+Updated: 2026-12-16
+Licence: CC BY 4.0
 
 > Calculation conventions, a plain-language glossary, the committee rehearsal, optional AI use with a verification register, a planted-error exercise and the teaching rubric.
 

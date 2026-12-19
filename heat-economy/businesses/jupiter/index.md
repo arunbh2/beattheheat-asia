@@ -1,9 +1,7 @@
----
-title: "Jupiter Intelligence: heat warnings and data"
-url: https://beattheheat.asia/heat-economy/businesses/jupiter/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: Jupiter Intelligence: heat warnings and data
+Address: https://beattheheat.asia/heat-economy/businesses/jupiter/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > Climate-risk analysis; its HeatScore manual documents urban heat, hot-day frequency and heat-index modelling.
 

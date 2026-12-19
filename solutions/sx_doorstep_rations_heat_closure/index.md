@@ -1,9 +1,7 @@
----
-title: "Doorstep rations when early-childhood centres close for heat"
-url: https://beattheheat.asia/solutions/sx_doorstep_rations_heat_closure/
-updated: 2026-12-15
-licence: CC BY 4.0
----
+Title: Doorstep rations when early-childhood centres close for heat
+Address: https://beattheheat.asia/solutions/sx_doorstep_rations_heat_closure/
+Updated: 2026-12-15
+Licence: CC BY 4.0
 
 > When early-childhood and nutrition centres close for a heatwave, deliver the rations children and mothers would have received there to their homes for the…
 

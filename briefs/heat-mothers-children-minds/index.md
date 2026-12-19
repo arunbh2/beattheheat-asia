@@ -1,9 +1,7 @@
----
-title: "Heat and the health of mothers, children and minds"
-url: https://beattheheat.asia/briefs/heat-mothers-children-minds/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: Heat and the health of mothers, children and minds
+Address: https://beattheheat.asia/briefs/heat-mothers-children-minds/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > An evidence brief on extreme heat and pregnancy, newborns and young children, mental health and violence against women in South and Southeast Asia: what is known, inferred and uncertain, and five questions research could answer.
 

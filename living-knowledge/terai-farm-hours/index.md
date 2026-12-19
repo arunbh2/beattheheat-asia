@@ -1,9 +1,7 @@
----
-title: "Umbrellas, shade and shifted hours among farmers in Nepal's Terai: Living Knowledge"
-url: https://beattheheat.asia/living-knowledge/terai-farm-hours/
-updated: 2026-11-30
-licence: CC BY 4.0
----
+Title: Umbrellas, shade and shifted hours among farmers in Nepal's Terai: Living Knowledge
+Address: https://beattheheat.asia/living-knowledge/terai-farm-hours/
+Updated: 2026-11-30
+Licence: CC BY 4.0
 
 > Farmers in Bardiya and Banke, in Nepal's Terai, almost all wore broad-brimmed hats or used umbrellas in the fields. Most heat-stressed farmers rested in shade and slowed down; about two-thirds had rescheduled working shifts, and over four in five wanted to work early morning and 
 

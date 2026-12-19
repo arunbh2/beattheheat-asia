@@ -1,9 +1,7 @@
----
-title: "Models, templates and teaching resources · The Heat Finance Lab"
-url: https://beattheheat.asia/fund/heat-finance-lab/downloads/
-updated: 2026-12-16
-licence: CC BY 4.0
----
+Title: Models, templates and teaching resources · The Heat Finance Lab
+Address: https://beattheheat.asia/fund/heat-finance-lab/downloads/
+Updated: 2026-12-16
+Licence: CC BY 4.0
 
 > Editable Word, Excel and PowerPoint files for every teaching case and a blank project, the facilitator and programme packs, and plain HTML lessons for offline use.
 

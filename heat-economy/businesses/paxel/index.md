@@ -1,9 +1,7 @@
----
-title: "Paxel - cold-chain services: cold storage for food and medicine"
-url: https://beattheheat.asia/heat-economy/businesses/paxel/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: Paxel - cold-chain services: cold storage for food and medicine
+Address: https://beattheheat.asia/heat-economy/businesses/paxel/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > Delivery and fulfilment with documented same-day cold-chain services, refrigerated vehicles and transit cold storage.
 

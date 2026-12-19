@@ -1,9 +1,7 @@
----
-title: "How the heat insurance pages were built: Heat insurance"
-url: https://beattheheat.asia/paying-when-heat-strikes/insurance/method/
-updated: 2026-12-04
-licence: CC BY 4.0
----
+Title: How the heat insurance pages were built: Heat insurance
+Address: https://beattheheat.asia/paying-when-heat-strikes/insurance/method/
+Updated: 2026-12-04
+Licence: CC BY 4.0
 
 > A broad, reproducible landscape scan, not an exhaustive one: what was searched, how records were checked, what the evidence levels mean, and where the gaps are.
 

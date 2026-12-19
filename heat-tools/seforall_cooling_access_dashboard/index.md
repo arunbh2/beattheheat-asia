@@ -1,9 +1,7 @@
----
-title: "Global Cooling Access Dashboard: Heat Tool Finder"
-url: https://beattheheat.asia/heat-tools/seforall_cooling_access_dashboard/
-updated: 2026-12-10
-licence: CC BY 4.0
----
+Title: Global Cooling Access Dashboard: Heat Tool Finder
+Address: https://beattheheat.asia/heat-tools/seforall_cooling_access_dashboard/
+Updated: 2026-12-10
+Licence: CC BY 4.0
 
 > Global Cooling Access Dashboard (Sustainable Energy for All (SEforALL)) helps you decide where to focus; check who protection misses. Important limit: Country-level estimates; they do not show who lacks cooling within a city or district.
 

@@ -1,9 +1,7 @@
----
-title: "Compare practices: Living Knowledge"
-url: https://beattheheat.asia/living-knowledge/compare/
-updated: 2026-11-29
-licence: CC BY 4.0
----
+Title: Compare practices: Living Knowledge
+Address: https://beattheheat.asia/living-knowledge/compare/
+Updated: 2026-11-29
+Licence: CC BY 4.0
 
 > Up to four documented practices side by side: climate, evidence, what each needs, labour, water, costs, upkeep and uncertainty.
 

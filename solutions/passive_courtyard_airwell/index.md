@@ -1,9 +1,7 @@
----
-title: "Courtyards and open air wells"
-url: https://beattheheat.asia/solutions/passive_courtyard_airwell/
-updated: 2026-12-15
-licence: CC BY 4.0
----
+Title: Courtyards and open air wells
+Address: https://beattheheat.asia/solutions/passive_courtyard_airwell/
+Updated: 2026-12-15
+Licence: CC BY 4.0
 
 > An internal open space can provide shade, access to air and a route for air exchange; its geometry and openings determine whether it ventilates or instead…
 

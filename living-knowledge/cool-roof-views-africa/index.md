@@ -1,9 +1,7 @@
----
-title: "White roof coatings on metal roofs: what residents in Nouna and Umlazi weigh up: Living Knowledge"
-url: https://beattheheat.asia/living-knowledge/cool-roof-views-africa/
-updated: 2026-11-30
-licence: CC BY 4.0
----
+Title: White roof coatings on metal roofs: what residents in Nouna and Umlazi weigh up: Living Knowledge
+Address: https://beattheheat.asia/living-knowledge/cool-roof-views-africa/
+Updated: 2026-11-30
+Licence: CC BY 4.0
 
 > Before cool roof trials in rural Burkina Faso and peri-urban South Africa, residents said they would welcome a cooler home but named the conditions: a price people without work can pay, a coating that lasts, local production and upkeep they can do themselves. In Umlazi, homes wit
 

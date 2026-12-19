@@ -1,9 +1,7 @@
----
-title: "Extreme heat in Colombo | Common Shade one-pager"
-url: https://beattheheat.asia/print/city-colombo/
-updated: 2026-12-19
-licence: CC BY 4.0
----
+Title: Extreme heat in Colombo | Common Shade one-pager
+Address: https://beattheheat.asia/print/city-colombo/
+Updated: 2026-12-19
+Licence: CC BY 4.0
 
 > A coastal capital where humid heat meets crowded markets, harbours and fish landing sites.
 

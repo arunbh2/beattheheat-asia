@@ -1,9 +1,7 @@
----
-title: "Resources"
-url: https://beattheheat.asia/resources/
-updated: 2026-11-19
-licence: CC BY 4.0
----
+Title: Resources
+Address: https://beattheheat.asia/resources/
+Updated: 2026-11-19
+Licence: CC BY 4.0
 
 > Archives and downloadable collections from Common Shade: heat action plans, printable one-pagers and the sources behind the site.
 

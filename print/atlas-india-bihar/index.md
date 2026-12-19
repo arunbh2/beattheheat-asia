@@ -1,9 +1,7 @@
----
-title: "Bihar: the hot season on two pages | Common Shade two-page sheet"
-url: https://beattheheat.asia/print/atlas-india-bihar/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: Bihar: the hot season on two pages | Common Shade two-page sheet
+Address: https://beattheheat.asia/print/atlas-india-bihar/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > Days over 40 °C from March to May, averaged over the state: 10 days a year, 1991-2020; change across 1981-2025: +2 days, not a clear trend at the 5% level; projected change by 2041-2060 under SSP2-4.5: +10 days (+2 days to +16 days; 30 of 31 models agree on the direction).
 

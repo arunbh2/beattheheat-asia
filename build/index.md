@@ -1,9 +1,7 @@
----
-title: "Build protection"
-url: https://beattheheat.asia/build/
-updated: 2026-11-16
-licence: CC BY 4.0
----
+Title: Build protection
+Address: https://beattheheat.asia/build/
+Updated: 2026-11-16
+Licence: CC BY 4.0
 
 > Choose a place, add practical actions, and see which cycles of heat they could help interrupt, what they depend on, who acts and what they cannot fix. Or sketch a portfolio across places.
 

@@ -1,9 +1,7 @@
----
-title: "The Heat Assembly"
-url: https://beattheheat.asia/heat-assembly/
-updated: 2026-12-13
-licence: CC BY 4.0
----
+Title: The Heat Assembly
+Address: https://beattheheat.asia/heat-assembly/
+Updated: 2026-12-13
+Licence: CC BY 4.0
 
 > A shaded hall is open beside the market, and almost nobody who needs it can use it. Take a seat at the table, make agreements over four rounds of heat, and see who could take a break, whose earnings changed and why. About 10 minutes on your own, or 15 to 20 minutes around a table.
 

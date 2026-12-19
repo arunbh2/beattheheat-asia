@@ -1,9 +1,7 @@
----
-title: "ROCKWOOL insulation: cooler building design"
-url: https://beattheheat.asia/heat-economy/businesses/rockwool/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: ROCKWOOL insulation: cooler building design
+Address: https://beattheheat.asia/heat-economy/businesses/rockwool/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > Stone wool insulation for walls, roofs and floors, sold for thermal performance.
 

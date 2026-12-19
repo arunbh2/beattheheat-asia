@@ -1,9 +1,7 @@
----
-title: "Kenstar - air coolers: evaporative coolers"
-url: https://beattheheat.asia/heat-economy/businesses/kenstar/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: Kenstar - air coolers: evaporative coolers
+Address: https://beattheheat.asia/heat-economy/businesses/kenstar/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > Personal, desert and energy-saving air coolers among its home appliances.
 

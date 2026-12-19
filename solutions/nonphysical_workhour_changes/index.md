@@ -1,9 +1,7 @@
----
-title: "Reschedule work and reduce peak-heat task exposure"
-url: https://beattheheat.asia/solutions/nonphysical_workhour_changes/
-updated: 2026-12-15
-licence: CC BY 4.0
----
+Title: Reschedule work and reduce peak-heat task exposure
+Address: https://beattheheat.asia/solutions/nonphysical_workhour_changes/
+Updated: 2026-12-15
+Licence: CC BY 4.0
 
 > Move or redesign tasks while protecting wages, safe transport and recovery time.
 

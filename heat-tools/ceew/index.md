@@ -1,9 +1,7 @@
----
-title: "CEEW District Heat Risk Assessment: Heat Tool Finder"
-url: https://beattheheat.asia/heat-tools/ceew/
-updated: 2026-12-10
-licence: CC BY 4.0
----
+Title: CEEW District Heat Risk Assessment: Heat Tool Finder
+Address: https://beattheheat.asia/heat-tools/ceew/
+Updated: 2026-12-10
+Licence: CC BY 4.0
 
 > CEEW District Heat Risk Assessment (CEEW) helps you decide where to focus. Important limit: District ranking does not measure street-level or individual risk. Climate and social inputs have different reference years.
 

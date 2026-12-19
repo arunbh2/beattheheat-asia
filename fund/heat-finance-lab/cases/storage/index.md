@@ -1,9 +1,7 @@
----
-title: "Solar-powered agricultural cold storage · The Heat Finance Lab"
-url: https://beattheheat.asia/fund/heat-finance-lab/cases/storage/
-updated: 2026-12-16
-licence: CC BY 4.0
----
+Title: Solar-powered agricultural cold storage · The Heat Finance Lab
+Address: https://beattheheat.asia/fund/heat-finance-lab/cases/storage/
+Updated: 2026-12-16
+Licence: CC BY 4.0
 
 > How will the cold room be paid for? An illustrative teaching case with invented figures: the setting, the model, stress tests, ways to pay and who carries the cost.
 

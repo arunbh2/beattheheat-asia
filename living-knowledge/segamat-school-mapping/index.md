@@ -1,9 +1,7 @@
----
-title: "Students mapping hot and cool spots at a rural school in Segamat: Living Knowledge"
-url: https://beattheheat.asia/living-knowledge/segamat-school-mapping/
-updated: 2026-11-30
-licence: CC BY 4.0
----
+Title: Students mapping hot and cool spots at a rural school in Segamat: Living Knowledge
+Address: https://beattheheat.asia/living-knowledge/segamat-school-mapping/
+Updated: 2026-11-30
+Licence: CC BY 4.0
 
 > Thirty students at a rural school in Segamat mapped where heat gathers: cool spots were indoor or shaded rooms, hot spots were workshops, canteens, prayer halls, classrooms and fields. Peak heat fell at school dismissal. Students proposed resting in shade, less outdoor activity a
 

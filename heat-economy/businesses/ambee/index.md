@@ -1,9 +1,7 @@
----
-title: "Ambee: heat warnings and data"
-url: https://beattheheat.asia/heat-economy/businesses/ambee/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: Ambee: heat warnings and data
+Address: https://beattheheat.asia/heat-economy/businesses/ambee/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > Weather and climate data through an API, including heat index and feels-like temperature, and real-time alerts.
 

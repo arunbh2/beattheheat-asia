@@ -1,9 +1,7 @@
----
-title: "Fit questions: Living Knowledge"
-url: https://beattheheat.asia/living-knowledge/fit/
-updated: 2026-11-29
-licence: CC BY 4.0
----
+Title: Fit questions: Living Knowledge
+Address: https://beattheheat.asia/living-knowledge/fit/
+Updated: 2026-11-29
+Licence: CC BY 4.0
 
 > Four questions about your setting return the documented practices that may fit, with the reasons and limits for each. No prediction of cooling, no safety verdict.
 

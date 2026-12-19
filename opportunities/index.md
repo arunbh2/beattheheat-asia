@@ -1,9 +1,7 @@
----
-title: "Heat Opportunities"
-url: https://beattheheat.asia/opportunities/
-updated: 2026-12-19
-licence: CC BY 4.0
----
+Title: Heat Opportunities
+Address: https://beattheheat.asia/opportunities/
+Updated: 2026-12-19
+Licence: CC BY 4.0
 
 > Find work, research and funding opportunities to help protect people from extreme heat. 16 open with direct or related heat relevance, each checked against its official listing.
 

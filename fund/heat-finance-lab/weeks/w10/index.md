@@ -1,9 +1,7 @@
----
-title: "W10 What does catalytic capital unlock? · The Heat Finance Lab"
-url: https://beattheheat.asia/fund/heat-finance-lab/weeks/w10/
-updated: 2026-12-16
-licence: CC BY 4.0
----
+Title: W10 What does catalytic capital unlock? · The Heat Finance Lab
+Address: https://beattheheat.asia/fund/heat-finance-lab/weeks/w10/
+Updated: 2026-12-16
+Licence: CC BY 4.0
 
 > Name a specific barrier and test whether a subsidy is needed, how much and for how long. Ninety minutes of instruction and 210 of application, in three views: understand it, try it in heat, apply it elsewhere.
 

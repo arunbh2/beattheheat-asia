@@ -1,9 +1,7 @@
----
-title: "Tomorrow.io - WBGT data: heat warnings and data"
-url: https://beattheheat.asia/heat-economy/businesses/tomorrow/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: Tomorrow.io - WBGT data: heat warnings and data
+Address: https://beattheheat.asia/heat-economy/businesses/tomorrow/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > Premium WBGT weather-data layer and weather-intelligence services.
 

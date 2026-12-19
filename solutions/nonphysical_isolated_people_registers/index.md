@@ -1,9 +1,7 @@
----
-title: "Consent-based registers and check-ins for isolated people"
-url: https://beattheheat.asia/solutions/nonphysical_isolated_people_registers/
-updated: 2026-12-15
-licence: CC BY 4.0
----
+Title: Consent-based registers and check-ins for isolated people
+Address: https://beattheheat.asia/solutions/nonphysical_isolated_people_registers/
+Updated: 2026-12-15
+Licence: CC BY 4.0
 
 > Maintain a protected contact route for people who request or need support during heat alerts.
 

@@ -71,7 +71,16 @@ function data(T, snap) {
     provisions: T.provisions.filter(p => p.framework === fw.id).map(p => ({ id: p.id, term: p.term, locator: `section ${p.section}, printed page ${p.printedPage}, PDF page ${p.pdfPage}`, topics: p.topics })),
     activities: T.activities.map(a => ({ id: a.id, system: a.system === "nic" ? "NIC-2025" : "ISIC Rev. 5", code: a.code, title: a.title, at: a.locator })),
     mappings: [], criteria: [] } : null;
-  return { concepts, ix, icft, srcBy, assignments: snap.assignments };
+  // per-term metadata for the term pages only (not sent to the page scripts): the term's own version and its canonical
+  // address, read from the snapshot and checked against the registry; the scheme's version never stands in for either
+  const meta = new Map(snap.concepts.map(c => {
+    const reg = T.approved.find(x => x.id === c.id), want = L.conceptUri(c.id);
+    if (!/^\d+\.\d+\.\d+$/.test(String(c.version || ""))) throw new Error(`heat taxonomy: ${c.id} has no term version in the snapshot`);
+    if (!reg || reg.version !== c.version) throw new Error(`heat taxonomy: ${c.id} term version ${c.version} differs from the registry (${reg && reg.version})`);
+    if (c.uri !== want || (reg.uri && reg.uri !== want)) throw new Error(`heat taxonomy: ${c.id} address ${c.uri} is not its canonical address ${want}`);
+    return [c.id, { v: c.version, uri: c.uri }];
+  }));
+  return { concepts, ix, icft, srcBy, assignments: snap.assignments, meta };
 }
 
 // ---------- the page pieces ----------
@@ -96,6 +105,7 @@ function landing(rel, n, e) {
 <p>${esc(e.notYet)} ${esc(H.UNKNOWN)}</p>
 <details><summary>How the terms were written</summary><p>${esc(e.method)} ${esc(e.english)}</p><p>Content version ${esc(e.contentVersion)}. The version number changes when a term is added, removed or reworded; the content version changes with any change to the published data.</p></details>
 <details><summary>How to cite and reuse</summary><p>${esc(e.cite)}</p><p>${esc(e.licence)} ${esc(e.rights)}</p></details>
+<p><a href="${H.BASE}connections/">${esc(H.CONNECT.title)}</a>: ${esc(H.CONNECT.desc)}</p>
 <p><a href="${H.BASE}downloads/">Downloads</a>: CSV, JSON, JSON-LD, SKOS Turtle, a spreadsheet, a README, a citation file, the version history and a SHA-256 manifest. <a href="/corrections/">Corrections</a>: ${esc(e.corrections)}</p></section>
 <section aria-labelledby="how-h"><h2 id="how-h">How terms connect, in plain words</h2><dl class="tx-rel">${H.RELATIONS.map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join("")}</dl><p class="tx-sec">${esc(H.NO_MATCH)}</p></section>
 <section aria-labelledby="ways-h"><h2 id="ways-h">Sixteen ways of looking</h2><p class="tx-sec">Each facet asks one question of a situation. Together they hold ${n.concepts} terms.</p>
@@ -130,22 +140,25 @@ function explorer(D, rel) {
     const lanes = { up: nb.rows.filter(r => r.kind === "broader"), down: nb.rows.filter(r => r.kind === "narrower"), side: nb.rows.filter(r => r.kind === "related") };
     const lane = (t, say, rs) => `<div class="tx-lane"><p class="tx-kind">${esc(t)}</p><p class="tx-sec">${esc(say)}</p>${rs.length ? `<ul class="tx-chips">${rs.map(r => `<li>${link(r.other)}</li>`).join("")}</ul>` : `<p class="tx-sec">None recorded.</p>`}</div>`;
     const src = c.refs.map(r => { const s = D.srcBy.get(r.s); return s ? `<li>${s.url ? `<a href="${esc(s.url)}">${esc(s.title)}</a>` : esc(s.title)}${s.publisher ? `, ${esc(s.publisher)}` : ""}${s.year ? ` (${esc(s.year)})` : ""}${r.at ? ` <span class="tx-sec">at ${esc(r.at)}</span>` : ""}</li>` : ""; }).filter(Boolean);
+    const m = D.meta.get(c.id);
+    if (!m) throw new Error(`heat taxonomy: no version or address for ${c.id}`);
+    const answered = rows.filter(r => !r.empty), open = rows.filter(r => r.empty);
+    const usedHtml = (used[c.id] || []).length ? `<p class="tx-sec">Records classified with this term by a recorded decision. A classification says what a record describes; it is not evidence that anything was delivered or worked.</p><ul>${used[c.id].slice(0, 40).map(u => `<li>${u.page ? `<a href="${esc(u.page)}">${esc(u.label)}</a>` : esc(u.label)}<br><span class="tx-sec">${esc(u.meaning)}</span></li>`).join("")}</ul>${used[c.id].length > 40 ? `<p class="tx-sec">${used[c.id].length - 40} more records carry this term. Every one is listed in the <a href="${H.BASE}connections/record-index.json">record index</a>.</p>` : ""}` : `<p class="tx-sec">No record in this edition is classified with this term yet. That means not yet reviewed, not none.</p>`;
     out[`concept/${c.id}`] = { title: c.l, desc: `${c.l}: ${c.def}`, page: "concept",
       body: wrap(rel, [top, [H.BASE + "facet/" + c.d + "/", W.FACETS[c.d].name], [null, c.l]], `<p class="tx-kick">${esc(W.FACETS[c.d].name)}</p><h1>${esc(c.l)}</h1>
-${q(rows[0])}${q(rows[1])}
-<details><summary>More about this: nine more questions</summary><p class="tx-sec">${esc(H.UNKNOWN)}</p>${rows.slice(2).map(q).join("")}</details>
+${answered.map(q).join("")}
+<h2>Where this term is used</h2>${usedHtml}
 <h2>Connections</h2><p class="tx-sec">${esc(H.NOT_EVIDENCE)}</p>
 <div class="tx-lanes">${lane("Broader", H.RELATIONS[0][1], lanes.up)}${lane("Related", H.RELATIONS[2][1], lanes.side)}${lane("Narrower", H.RELATIONS[1][1], lanes.down)}</div>
-<h2>Where this term is used</h2>${(used[c.id] || []).length ? `<p class="tx-sec">Records classified with this term by a recorded decision. A classification says what a record describes; it is not evidence that anything was delivered or worked.</p><ul>${used[c.id].map(u => `<li><a href="${esc(u.page)}">${esc(u.label)}</a><br><span class="tx-sec">${esc(u.meaning)}</span></li>`).join("")}</ul>` : `<p class="tx-sec">No record in this edition is classified with this term yet. None listed here means not yet reviewed, not none.</p>`}
-<p class="tx-sec">No finding links to this term in this edition.</p>
+<h2>Where the term comes from</h2>${src.length ? `<ul>${src.join("")}</ul>` : `<p class="tx-sec">No source recorded.</p>`}
 ${reads(c).length ? readsHtml(reads(c), "Where Common Shade explains this: the page its definition was drawn from. Further reading, not evidence about the term.") : readsHtml(facetReads(WALK.byFacet(GR, c.d)), "This definition rests on outside sources. Pages most terms in its facet were drawn from: further reading about the area, not about this term.")}
-<h2>India's Climate Finance Taxonomy</h2><p class="tx-sec">This edition publishes no reading of this term against the framework. Nothing here says the framework covers it or not. No tier is assigned.</p>
-<details><summary>Details: names, sources, address and corrections</summary><dl class="tx-dl">
+<h2>What this edition does not answer yet</h2><p class="tx-sec">${esc(H.gapLine(open.length, rows.length))} No finding and no reading of India's Climate Finance Taxonomy is linked to this term in this edition, and no tier is assigned. A blank here is not evidence of absence.</p>
+${open.length ? `<details><summary>The ${open.length} open questions</summary><ul>${open.map(r => `<li>${esc(r.q)}</li>`).join("")}</ul><p class="tx-sec">Working on one of these for a project? <a href="${H.BASE}gaps/">Name what you still need to know</a> turns it into one evidence question.</p></details>` : ""}
+<h2>Cite this term</h2><dl class="tx-dl">
 <dt>Also called</dt><dd>${c.a.length ? c.a.map(esc).join("; ") : "No other names recorded."}</dd>
-<dt>Where the term comes from</dt><dd>${src.length ? `<ul>${src.join("")}</ul>` : "No source recorded."}</dd>
-<dt>Version</dt><dd>Term version ${esc(c.v)}, in ${esc(rel.label.toLowerCase())} ${esc(rel.version)}.</dd>
-<dt>Permanent address</dt><dd><code>${esc(c.uri)}</code>, identifier <code>${esc(c.id)}</code></dd>
-<dt>Corrections</dt><dd>Something wrong? The <a href="/corrections/">corrections page</a> says how to tell us.</dd></dl></details>`) };
+<dt>Version</dt><dd>Term version ${esc(m.v)}, in ${esc(rel.label.toLowerCase())} ${esc(rel.version)}.</dd>
+<dt>Permanent address</dt><dd><a href="${esc(m.uri)}">${esc(m.uri)}</a>, identifier <code>${esc(c.id)}</code></dd>
+<dt>Corrections</dt><dd>Something wrong? The <a href="/corrections/?concept=${encodeURIComponent(c.id)}&amp;version=${encodeURIComponent(m.v)}">corrections page</a> says how to tell us; the link carries this term's identifier and version, nothing else. Quote the identifier ${esc(c.id)} and term version ${esc(m.v)}.</dd></dl>`) };
   }
   // A to Z
   const az = WALK.alphabetic(GR);
@@ -196,6 +209,50 @@ function downloadsPage(rel, files) {
 <div class="w" role="region" aria-label="Files and hashes" tabindex="0"><table><thead><tr><th scope="col">File</th><th scope="col">Size</th><th scope="col">SHA-256</th></tr></thead><tbody>
 <tr><td><a href="${H.BASE}downloads/manifest.json" download>manifest.json</a></td><td>${files["manifest.json"].length.toLocaleString("en")} bytes</td><td><code class="tx-hash">${sha(files["manifest.json"])}</code></td></tr>${rows}</tbody></table></div>
 <p>Cite as: ${esc(rel.cite)}</p>${(rel.previous || []).length ? `<h2>Earlier versions</h2><p class="tx-sec">Earlier versions stay where they were, unchanged, so a past citation still resolves to the words it cited.</p><ul>${rel.previous.map(p => `<li><a href="${H.BASE}downloads/${esc(p.version)}/manifest.json">${esc(p.version)}</a> (${esc(p.releaseDate)}): ${esc(p.changes)}</li>`).join("")}</ul>` : ""}`) };
+}
+
+// ---------- how records connect to terms (Phase 6.2A) ----------
+// Four kinds of connection, kept apart: reading links (never exported here), record classifications (approved assignments
+// only), evidence statements and external mappings (each only once approved). The record index carries the way from a
+// record to its terms and back, and names every collection read, classified or not yet, so a missing one is explicit.
+const GS = require("./taxonomy/graph-schema-62a.js");
+function recordIndex(snap, rel) {
+  const K = require("./taxonomy/cohorts-62a.js");
+  const cf = path.join(L.DATA, "cohorts", "collections.json"), cols = fs.existsSync(cf) ? L.readJSON(cf).collections : [];
+  const lab = new Map(snap.concepts.map(c => [c.id, c.prefLabel]));
+  const recs = new Map();
+  for (const a of snap.assignments) {
+    const s = AS.source(a); if (s.why) continue;
+    const r = recs.get(a.record) || { record: a.record, collection: String(a.record).split(":")[0], label: s.label, page: s.page, concepts: [] };
+    r.concepts.push({ id: a.concept, label: lab.get(a.concept) || a.concept, uri: L.conceptUri(a.concept), field: a.field, quote: a.quote || "", meaning: a.meaning || "", decision: a.reviewRef });
+    recs.set(a.record, r);
+  }
+  const records = [...recs.values()].sort((a, b) => a.record < b.record ? -1 : 1);
+  const concepts = {}; for (const r of records) for (const c of r.concepts) (concepts[c.id] = concepts[c.id] || []).push(r.record);
+  const norm = c => c === "solution" ? "solutions" : c;
+  const byCol = {}; for (const r of records) byCol[norm(r.collection)] = (byCol[norm(r.collection)] || 0) + 1;
+  const collections = cols.map(c => ({ collection: c.collection, name: K.NAMED[c.collection] || c.collection, recordsRead: c.eligible, classified: byCol[c.collection] || 0,
+    state: byCol[c.collection] ? "classified" : "not yet classified" })).sort((a, b) => a.name < b.name ? -1 : 1);
+  return { "@context": { cs: "https://beattheheat.asia/evidence/heat-taxonomy/schema/#" }, title: "Heat Taxonomy: record index",
+    edition: rel.version, releaseDate: rel.releaseDate, contentVersion: rel.contentVersion, schema: "application-schema.json",
+    meaning: "Which records the public edition classifies with which terms, and the way back from a term to its records. A classification says what a record describes; it is not evidence that anything was delivered or worked. A collection marked not yet classified has not been reviewed; that is not the same as no match.",
+    counts: { records: records.length, classifications: records.reduce((n, r) => n + r.concepts.length, 0), assertions: snap.assertions.length, mappings: snap.mappings.length },
+    collections, records, concepts };
+}
+function connections(snap, rel, n) {
+  const sc = GS.schema(), ix = recordIndex(snap, rel);
+  const files = { "application-schema.json": JSON.stringify(Object.assign({ edition: rel.version }, sc), null, 1) + "\n", "data-dictionary.csv": GS.dictionaryCsv(sc), "record-index.json": JSON.stringify(ix, null, 1) + "\n" };
+  const C = H.CONNECT, ex = ix.records[0];
+  const notYet = ix.collections.filter(c => c.state !== "classified");
+  const body = wrap(rel, [top, [null, C.title]], `<h1>${esc(C.title)}</h1><p class="tx-lede">${esc(C.lede)}</p>
+<section aria-labelledby="k-h"><h2 id="k-h">${esc(C.kindsH)}</h2><div class="tx-lanes">${C.kinds.map(([k, h, say]) => `<div class="tx-lane"><p class="tx-kind">${esc(h)}</p><p><strong>${k === "navigation" ? esc(C.navCount) : k === "assignment" ? esc(C.count(ix.counts.classifications, ix.counts.records)) : k === "assertion" ? esc(C.none(ix.counts.assertions, "evidence statements")) : esc(C.none(ix.counts.mappings, "external mappings"))}</strong></p><p class="tx-sec">${esc(say)}</p></div>`).join("")}</div></section>
+<section aria-labelledby="rt-h"><h2 id="rt-h">${esc(C.roundH)}</h2>${ex ? `<ol><li>${esc(C.round[0])} <a href="${esc(ex.page || "#")}">${esc(ex.label)}</a> (<code>${esc(ex.record)}</code>).</li><li>${esc(C.round[1])} ${ex.concepts.map(c => `<a href="${conceptUrl(c.id)}">${esc(c.label)}</a> (${esc(c.field)}: "${esc(c.quote)}")`).join("; ")}.</li><li>${esc(C.round[2])}</li></ol><p class="tx-sec">${esc(ex.concepts[0].meaning)}</p>` : `<p>${esc(C.noRound)}</p>`}</section>
+<section aria-labelledby="col-h"><h2 id="col-h">${esc(C.colH)}</h2><p class="tx-sec">${esc(C.colSay(notYet.length, ix.collections.length))}</p>
+<div class="w" role="region" aria-label="${esc(C.colH)}" tabindex="0"><table><thead><tr><th scope="col">Collection</th><th scope="col">Records read</th><th scope="col">Classified in this edition</th><th scope="col">State</th></tr></thead><tbody>${ix.collections.map(c => `<tr><td>${esc(c.name)}</td><td>${c.recordsRead}</td><td>${c.classified}</td><td>${esc(c.state)}</td></tr>`).join("")}</tbody></table></div></section>
+<section aria-labelledby="p-h"><h2 id="p-h">${esc(C.predH)}</h2><p class="tx-sec">${esc(C.predSay)}</p>
+<div class="w" role="region" aria-label="${esc(C.predH)}" tabindex="0"><table><thead><tr><th scope="col">Predicate</th><th scope="col">Reads as</th><th scope="col">From</th><th scope="col">To</th><th scope="col">Needs evidence kind and limitation</th></tr></thead><tbody>${sc.predicates.map(p => `<tr><td><code>${esc(p.id)}</code></td><td>${esc(p.meaning)}</td><td>${esc(p.domain.join(", "))}</td><td>${esc(p.range.join(", "))}</td><td>${p.evidence.required ? "yes" : "when the source names one"}</td></tr>`).join("")}</tbody></table></div></section>
+<section aria-labelledby="f-h"><h2 id="f-h">${esc(C.filesH)}</h2><ul>${C.files.map(([f, say]) => `<li><a href="${H.BASE}connections/${f}" download>${f}</a>: ${esc(say)}</li>`).join("")}</ul><p class="tx-sec">${esc(C.filesSay)}</p></section>`);
+  return { files, page: { title: C.title, desc: C.desc, page: "connections", body } };
 }
 
 const CSS = `/* The heat taxonomy's working edition (tools/build-heat-taxonomy.js writes this file). Tokens from styles.css. */
@@ -284,6 +341,10 @@ function page({ page: pg, write }) {
   // earlier versions stay downloadable, byte for byte, so a past citation still resolves to the words it cited
   for (const p of rel.previous || []) { const src = path.join(L.DATA, "releases", p.version); if (!fs.existsSync(src)) continue; const to = path.join(OUT, "downloads", p.version); fs.mkdirSync(to, { recursive: true }); for (const f of fs.readdirSync(src).sort()) fs.copyFileSync(path.join(src, f), path.join(to, f)); }
   pages.downloads = downloadsPage(rel, files);
+  const cx = connections(snap, rel, n);
+  fs.mkdirSync(path.join(OUT, "connections"), { recursive: true });
+  for (const [name, body] of Object.entries(cx.files)) fs.writeFileSync(path.join(OUT, "connections", name), body);
+  pages.connections = cx.page;
   for (const [k, p] of Object.entries(pages)) {
     const slug = k ? `${DIR}/${k}` : DIR;
     write(slug, shell(pg, slug, p.title === H.TITLE ? p.title : `${p.title} · ${H.TITLE}`, p.desc, p.body, { page: p.page, scripts: p.scripts }));

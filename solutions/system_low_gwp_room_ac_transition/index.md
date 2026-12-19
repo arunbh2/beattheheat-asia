@@ -1,9 +1,7 @@
----
-title: "Transition to purpose-designed low-GWP room AC"
-url: https://beattheheat.asia/solutions/system_low_gwp_room_ac_transition/
-updated: 2026-12-15
-licence: CC BY 4.0
----
+Title: Transition to purpose-designed low-GWP room AC
+Address: https://beattheheat.asia/solutions/system_low_gwp_room_ac_transition/
+Updated: 2026-12-15
+Licence: CC BY 4.0
 
 > Selecting purpose-designed low-GWP refrigerant equipment reduces the climate consequence of refrigerant leakage relative to high-GWP alternatives.
 

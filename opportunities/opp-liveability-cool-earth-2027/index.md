@@ -1,9 +1,7 @@
----
-title: "The Liveability Challenge 2027: Cool Earth (The Liveability Challenge (Temasek Foundation))"
-url: https://beattheheat.asia/opportunities/opp-liveability-cool-earth-2027/
-updated: 2026-12-13
-licence: CC BY 4.0
----
+Title: The Liveability Challenge 2027: Cool Earth (The Liveability Challenge (Temasek Foundation))
+Address: https://beattheheat.asia/opportunities/opp-liveability-cool-earth-2027/
+Updated: 2026-12-13
+Licence: CC BY 4.0
 
 > Innovation challenge or prize at The Liveability Challenge (Temasek Foundation). Southeast Asia.. Deadline: 12 February 2027 (cut-off time not published). The Cool Earth track is about heat.
 

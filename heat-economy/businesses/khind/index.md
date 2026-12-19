@@ -1,9 +1,7 @@
----
-title: "KHIND - Malaysia fans: efficient fans"
-url: https://beattheheat.asia/heat-economy/businesses/khind/
-updated: 2026-12-12
-licence: CC BY 4.0
----
+Title: KHIND - Malaysia fans: efficient fans
+Address: https://beattheheat.asia/heat-economy/businesses/khind/
+Updated: 2026-12-12
+Licence: CC BY 4.0
 
 > Household and workplace fans and air movers offered through its Malaysia storefront.
 

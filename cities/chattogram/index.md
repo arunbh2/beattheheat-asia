@@ -1,9 +1,7 @@
----
-title: "Extreme heat in Chattogram: plans, cycles and who is at work | Common Shade"
-url: https://beattheheat.asia/cities/chattogram/
-updated: 2026-12-19
-licence: CC BY 4.0
----
+Title: Extreme heat in Chattogram: plans, cycles and who is at work | Common Shade
+Address: https://beattheheat.asia/cities/chattogram/
+Updated: 2026-12-19
+Licence: CC BY 4.0
 
 > Bangladesh’s port city, which had the country’s highest climate-driven heat exposure in a recent summer. Heat plan: no published city heat plan found.
 

@@ -1,9 +1,7 @@
----
-title: "Sleeping where it is coolest: Living Knowledge"
-url: https://beattheheat.asia/living-knowledge/family/cool-sleeping/
-updated: 2026-11-29
-licence: CC BY 4.0
----
+Title: Sleeping where it is coolest: Living Knowledge
+Address: https://beattheheat.asia/living-knowledge/family/cool-sleeping/
+Updated: 2026-11-29
+Licence: CC BY 4.0
 
 > Moving to the floor, the ground floor, a roof or outdoors on hot nights. Relief comes at no cost, but privacy, safety, insects and rain decide who can use it.
 
