@@ -579,6 +579,30 @@ t("legacy records unchanged by a taxonomy build", !mig.changed.length, mig.chang
   t("05B-route: an approval binds to content and source versions; either change invalidates it", (() => { const i = clone(WI("ev4a-m01")), b = RP.bind(i), j = clone(i), k = clone(i); j.meta.contentHash = "x"; k.meta.sourceVersions = [{ id: "src-mh-jareemit", checked: "failed" }]; return RP.stillValid(b, i).valid && !RP.stillValid(b, j).valid && !RP.stillValid(b, k).valid; })(), "binding");
   t("05B-route: no route reads free prose: changing an item's notes never changes its route", (() => { const i = clone(WI("rb4a-02")); i.explain = i.why = i.open = "finance money women causes harm"; return RP.route(i).route === RO("rb4a-02").route; })(), "prose");
   t("05B-route: the workload counts add up and nothing is hidden", PL.workload.before.decisions === WB.length && PL.routed.length === WB.length && PL.workload.after.individual + PL.groups.reduce((n, g) => n + g.members.length, 0) + PL.cohorts.reduce((n, c) => n + c.members.length, 0) + PL.workload.after.controlsInspected === WB.length, "workload");
+  // ---- 05B: the holding frame in search (D-0050) ----
+  {
+    const SC6 = require("./search-core.js"), X6 = require("./explore.js"), IX6 = SC6.build(X6.index(T, "release")), Q = q => SC6.search(IX6, q);
+    const id = l => (T.approved.find(c => c.label === l) || {}).id, top5 = r => r.concepts.slice(0, 5).map(c => c.id);
+    const LOAN = id("Concessional loan"), HEW = id("Heat-exposed workers"), DUR = id("Exposure duration"), CS = id("Construction site"), INC = id("Income insecurity");
+    const people = [HEW, DUR, id("Reduced exposure"), id("Exposure setting"), id("Shorten exposure")];
+    const holding = ["physical climate risk exposure of a loan book", "exposure of a loan book to physical climate risk", "a loan book's physical climate risk exposure",
+      "how exposed is a bank's portfolio to physical climate risk", "climate risk in a bank's lending portfolio", "physical risk on a lender's balance sheet"];
+    t("05B-frame: the reproduced loan-book question offers neither a lending term nor people exposed to heat", (r => r.mode === "abstain" && !top5(r).includes(LOAN) && !top5(r).includes(HEW) && r.qualified.some(x => x.id === LOAN && x.frame) && r.qualified.some(x => x.id === HEW && x.frame))(Q(holding[0])), JSON.stringify(top5(Q(holding[0]))));
+    t("05B-frame: the gap is stated, with choices and labelled related terms, never a match", (r => /no term for that/.test(r.reason) && r.gap && r.clarify.length >= 2 && r.related.length > 0 && r.related.every(x => /not a match/.test(x.matched)))(Q(holding[0])), "gap");
+    t("05B-frame: word order and unseen paraphrases read the same way", holding.every(q => (r => !top5(r).some(x => x === LOAN || people.includes(x)))(Q(q))), holding.filter(q => top5(Q(q)).some(x => x === LOAN || people.includes(x))).join(" | "));
+    t("05B-frame: no draft term is offered as related or as a choice", holding.every(q => (r => r.related.concat(r.concepts).every(x => !T.candidates.some(c => c.id === x.id)))(Q(q))), "drafts");
+    t("05B-frame: no alias under review becomes a label or a match", (() => { const P = L.readJSON(require("path").join(L.DATA, "proposals", "search-04a.json")); const al = (P.aliases || []).map(a => String(a.alias || a.text || a.term || "").toLowerCase()).filter(Boolean); return al.length === 9 && T.approved.every(c => ![c.label].concat(c.aliases || []).some(x => al.includes(String(x).toLowerCase()))) && P.aliases.every(a => !Q(a.alias).related.some(x => x.matched.indexOf(a.alias) >= 0)); })(), "aliases");
+    t("05B-frame: construction workers exposed to heat still finds workers and construction sites", (r => r.mode === "retrieve" && top5(r).includes(HEW) && top5(r).includes(CS))(Q("construction workers exposed to heat")), "workers");
+    t("05B-frame: heat-exposed borrowers keeps the people sense", (r => r.mode === "retrieve" && top5(r).includes(HEW) && !r.frame)(Q("heat-exposed borrowers")), "borrowers");
+    t("05B-frame: lenders financing worker protection keeps workers and finance", (r => r.mode === "retrieve" && top5(r).includes(HEW) && top5(r).includes(id("Finance instrument")))(Q("lenders financing worker protection")), "lenders");
+    t("05B-frame: income losses stay with income; financial losses stay with finance", top5(Q("income losses from heat")).includes(INC) && !top5(Q("financial losses from heat")).includes(INC), "losses");
+    t("05B-frame: duration of heat exposure still finds exposure duration first", Q("duration of heat exposure").concepts[0].id === DUR, "duration");
+    t("05B-frame: a mixed question keeps the workers outside the frame and sets the loan book apart", (r => top5(r).includes(HEW) && top5(r).includes(CS) && !top5(r).includes(LOAN) && r.qualified.some(x => x.id === LOAN))(Q("loan book exposure and construction workers exposed to heat")), "mixed");
+    t("05B-frame: a named lending term still matches by its label inside a portfolio question", Q("concessional loan portfolio").concepts[0].id === LOAN, "label");
+    t("05B-frame: the A05 question keeps its frozen expectation (retrieve, no worker exposure)", (r => r.mode === "retrieve" && !top5(r).some(x => people.includes(x)))(Q("What is a portfolio's financial exposure to heat?")), "A05");
+    t("05B-frame: the rule reads no question text: the lexicon holds words, never queries", !/loan book exposure|physical climate risk exposure/.test(require("fs").readFileSync(require("path").join(__dirname, "search-core.js"), "utf8")), "no query");
+  }
+
   // ---- 05B: what the reader's sentence says (D-0049) ----
   const C5B = require("./experience/classify-core.js"), P5B = C5B.phrases(T.approved.map(c => ({ id: c.id, l: c.label, d: c.dimension, a: c.aliases }))), SH = (T.approved.find(c => c.label === "Shade structure") || {}).id;
   const AN = (ti, tx) => C5B.analyse(ti, tx, P5B), pos = (a, id) => a.positive.some(s => s.concept === id), cla = (a, id) => a.clarify.find(s => s.concept === id);

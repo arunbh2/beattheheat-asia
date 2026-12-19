@@ -41,9 +41,16 @@
       var v = q.value.trim(); if (!v) { out.innerHTML = ""; return; }
       var r = CS_TAXSEARCH.search(IX, v), h = "";
       if (r.concepts.length) h += "<ul>" + r.concepts.slice(0, 12).map(function (c) { return '<li><a href="c/' + file(c.id) + '">' + esc(c.label) + '</a> <span class="sec">(' + esc(W.FACETS[by[c.id].d].name) + "; " + esc(c.matched) + ")</span></li>"; }).join("") + "</ul>";
-      (r.qualified || []).forEach(function (x) { h += '<p class="sec">' + esc(x.matched) + "</p>"; });
+      (r.qualified || []).filter(function (x) { return !x.frame; }).forEach(function (x) { h += '<p class="sec">' + esc(x.matched) + "</p>"; });
+      if (r.frame) {
+        // the question names what a lender, insurer or investor holds: say what is missing, then offer the senses held
+        h += '<div class="note note--limit" id="xgap"><span class="lab">Not in the vocabulary yet</span><p>' + esc(r.mode === "abstain" ? r.reason : "Part of your question is about the risk or exposure of what a lender, insurer or investor holds (\u201c" + r.frame.phrase + "\u201d). The approved vocabulary has no term for that part.") + "</p>";
+        if (r.clarify && r.clarify.length) h += "<p>Did you mean one of these instead? Each is a different sense from your question:</p><ul>" + r.clarify.map(function (g) { return "<li>" + esc(W.FACETS[g.dimension].name) + ": " + g.concepts.slice(0, 4).map(function (c) { return '<a href="c/' + file(c.id) + '">' + esc(c.label) + "</a>"; }).join(", ") + "</li>"; }).join("") + "</ul>";
+        if (r.related && r.related.length) h += '<p class="sec">Related terms, not a match: ' + r.related.slice(0, 6).map(function (c) { return '<a href="c/' + file(c.id) + '">' + esc(c.label) + "</a>"; }).join(", ") + ".</p>";
+        h += "</div>";
+      }
       if (r.ambiguous && r.ambiguous.length) h += '<p class="sec">This word has more than one meaning here. Choose the one you mean from the list.</p>';
-      if (!r.concepts.length) h += '<p class="sec">No term matches. ' + esc(r.reason || "") + " Try a shorter word, or start from one of the ways in below.</p>";
+      if (!r.concepts.length && !r.frame) h += '<p class="sec">No term matches. ' + esc(r.reason || "") + " Try a shorter word, or start from one of the ways in below.</p>";
       out.innerHTML = h;
     };
     q.addEventListener("input", run); $("#xs").addEventListener("reset", function () { setTimeout(run, 0); });

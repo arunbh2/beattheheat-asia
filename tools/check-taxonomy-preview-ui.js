@@ -61,6 +61,17 @@ const SECRET = "Zq7privatewords";
     await ctx.close();
   }
 
+  // 2b. the workbench at 320 and 390px, text at 200%, with the longest ids and hashes and an injected worst case (05B, D-0045)
+  for (const w of [320, 390]) {
+    const ctx = await br.newContext({ viewport: { width: w, height: 800 } }), p = await ctx.newPage();
+    await p.goto(B + "workbench/index.html", { waitUntil: "load" });
+    await p.addStyleTag({ content: "html{font-size:200% !important}" });
+    await p.evaluate(() => { const c = document.querySelector("[data-route]"); const x = c.cloneNode(true); x.id = "worst"; x.querySelector("h3, h2, strong").textContent = "assignment:slice-99/" + "CS-C-000093".repeat(6) + "/" + "f".repeat(64); x.appendChild(Object.assign(document.createElement("code"), { textContent: "sha256:" + "0123456789abcdef".repeat(8) })); c.parentNode.insertBefore(x, c); });
+    const r = await p.evaluate(() => ({ ov: document.documentElement.scrollWidth - innerWidth, wide: [...document.querySelectorAll("main *")].filter(e => { const b = e.getBoundingClientRect(); return b.width && b.right > innerWidth + 1 && !e.closest("[role=region]"); }).slice(0, 3).map(e => e.tagName + "." + e.className) }));
+    ok(`workbench at ${w}px, text 200%, long ids: no sideways scroll and nothing past the edge`, r.ov <= 1 && !r.wide.length, r.ov + "px " + r.wide.join(", "));
+    await ctx.close();
+  }
+
   // 3. reduced motion: nothing animates
   {
     const ctx = await br.newContext({ viewport: { width: 390, height: 844 }, reducedMotion: "reduce" }), p = await ctx.newPage();
@@ -137,6 +148,23 @@ const SECRET = "Zq7privatewords";
     const fc = await p.textContent("#fc");
     ok("classify 05B: a kept choice the words now deny is surfaced, and kept", /your words and your choices differ/.test(fc) && /Shade structure/.test(fc) && /kept as they are/.test(fc), fc.slice(0, 200));
     ok("classify 05B: no script error and nothing sent", !errs.length && !ext.length, errs.concat(ext).join(" / "));
+    await ctx.close();
+  }
+
+  // 4c. Explore: the loan-book question states the gap and offers senses, never a lending term or people as a match (D-0050)
+  {
+    const ctx = await br.newContext({ viewport: { width: 390, height: 844 } }), p = await ctx.newPage(), errs = [], ext = [], posts = [];
+    watch(p, errs, ext, posts);
+    await p.goto(B + "release/explore/index.html", { waitUntil: "load" });
+    await p.fill("#xq", "physical climate risk exposure of a loan book"); await p.waitForTimeout(150);
+    const hits = await p.$$eval("#xr > ul:first-child li a", x => x.map(a => a.textContent));
+    ok("explore 05B: the loan-book question lists no match", !hits.length, hits.join(" | "));
+    const gap = await p.textContent("#xr");
+    ok("explore 05B: the gap is stated, with senses to choose and related terms marked as not a match", /Not in the vocabulary yet/.test(gap) && /Did you mean/.test(gap) && /Heat-exposed workers/.test(gap) && /Concessional loan/.test(gap) && /Related terms, not a match/.test(gap), gap.slice(0, 300));
+    await p.fill("#xq", "construction workers exposed to heat"); await p.waitForTimeout(150);
+    const w = await p.$$eval("#xr > ul:first-child li a", x => x.map(a => a.textContent));
+    ok("explore 05B: construction workers still find workers and construction sites", w.includes("Heat-exposed workers") && w.includes("Construction site") && !(await p.$("#xgap")), w.join(" | "));
+    ok("explore 05B: no script error and nothing sent", !errs.length && !ext.length, errs.concat(ext).join(" / "));
     await ctx.close();
   }
 
@@ -219,6 +247,24 @@ const SECRET = "Zq7privatewords";
   const PAT = /fiction:|synthetic-05|taxonomy-preview|ev4a-\d|rb4a-|\bP-A0\d|fmap:|"reviewRef"|cs-tx-/;
   const hits = served.filter(f => { try { return PAT.test(fs.readFileSync(path.join(ROOT, f), "utf8")); } catch (e) { return false; } });
   ok(`served files (${served.length}): nothing from the preview or the drafts`, !hits.length, hits.slice(0, 5).join(", "));
+  // 05B (D-0045): every file Pages would serve, not only pages: scripts, data, feeds, sitemaps, llms files, Markdown twins,
+  // calendars and archives (each zip, xlsx, docx and pptx entry inflated and read). Source code (tools/, scripts/), the
+  // architecture notes (docs/) and research working files are served as raw files by design (CLAUDE.md: research is
+  // published as files) and are reported apart; no reader file may hold or link to them.
+  {
+    const zlib = require("zlib");
+    const cfg0 = fs.readFileSync(path.join(ROOT, "_config.yml"), "utf8"), exl = [...cfg0.matchAll(/^\s*-\s*(\S+)/gm)].map(m => m[1].replace(/\/$/, ""));
+    const all = tracked.filter(f => !f.split("/").some(x => /^[._]/.test(x) && x !== ".well-known") && !exl.some(e => f === e || f.startsWith(e + "/")));
+    const dev = f => /^(tools|scripts|docs|research|briefs|kg)\//.test(f) || /^[A-Z-]+\.md$|^PHASE-/.test(f);
+    const unzip = b => { const out = []; let i = 0; while (i < b.length - 30 && b.readUInt32LE(i) === 0x04034b50) { const m = b.readUInt16LE(i + 8), cs = b.readUInt32LE(i + 18), nl = b.readUInt16LE(i + 26), xl = b.readUInt16LE(i + 28), name = b.slice(i + 30, i + 30 + nl).toString(), d = b.slice(i + 30 + nl + xl, i + 30 + nl + xl + cs); let t = ""; try { t = m === 8 ? zlib.inflateRawSync(d).toString("utf8") : m === 0 ? d.toString("utf8") : ""; } catch (e) { t = ""; } out.push(name + "\n" + t); i += 30 + nl + xl + cs; } return out; };
+    const PAT2 = /fiction:|synthetic-05|taxonomy-preview|ev4a-\d|rb4a-|\bP-A0\d|fmap:|"reviewRef"|cs-tx-|CS-C-\d{6}|data\/taxonomy\/|heat-taxonomy\/(approvals|concepts|eval)/;
+    const reader = all.filter(f => !dev(f) && !/\.(mp4|webm|jpg|png|webp|woff2|ttf|pdf|gif|ico)$/i.test(f));
+    let entries = 0; const bad = [];
+    for (const f of reader) { const b = fs.readFileSync(path.join(ROOT, f)); const parts = /\.(zip|xlsx|docx|pptx)$/i.test(f) ? unzip(b) : [b.toString("utf8")]; entries += parts.length; if (parts.some(t => PAT2.test(t))) bad.push(f); }
+    ok(`every reader file Pages serves (${reader.length} files, ${entries} entries read, archives inflated): nothing from the taxonomy drafts or preview`, !bad.length, bad.slice(0, 5).join(", "));
+    const devHits = all.filter(f => dev(f) && !/\.(mp4|webm|jpg|png|webp|woff2|ttf|pdf|zip|xlsx|docx|pptx)$/i.test(f) && PAT2.test(fs.readFileSync(path.join(ROOT, f), "utf8")));
+    console.log(`  note: ${devHits.length} developer files (source, architecture notes, research working files) name taxonomy drafts; Pages serves them as raw files, unlinked: ${[...new Set(devHits.map(f => f.split("/").slice(0, 2).join("/")))].join(", ")}`);
+  }
   const cfg = fs.readFileSync(path.join(ROOT, "_config.yml"), "utf8"), gi = fs.readFileSync(path.join(ROOT, ".gitignore"), "utf8");
   ok("the preview folder is git-ignored and the taxonomy data is kept off Pages", /research\/taxonomy-preview\//.test(gi) && /-\s*data\/taxonomy\b/.test(cfg));
 

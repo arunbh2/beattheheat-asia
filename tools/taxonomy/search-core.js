@@ -132,6 +132,39 @@
   var ABSENT = /\b(place|places|city|cities|country|countries|region|regions|district|districts|database|collection|site|here)\b.*\b(not|never)\s+(yet\s+)?(been\s+)?(covered|included|listed)\b|\b(not|never)\s+(yet\s+)?(been\s+)?(covered|included|listed)\s+(here|in the (database|collection|site))\b/;
   var MEANS = /^(?:what does|does|what is meant by|what is the meaning of)\s+(.+?)\s+mean\b/;
 
+  // Holding frame (05B, proposed D-0050): the money sense of "exposure", "risk" and "loan" when a question names what a
+  // lender, insurer or investor holds ("loan book", "credit portfolio", "a bank's balance sheet"). Words of the frame are
+  // a short editorial lexicon, never a list of questions. The frame is the holding phrase plus the run of words around
+  // it that are risk words, holder words or connectors, at most FRAME_REACH words either side, stopping at the first other
+  // word: so when a question adds "and heat-exposed workers" after the holding, the workers stay outside it. A partial match resting only
+  // on frame words reads the money sense: it is reported apart as a different sense, never offered as a match.
+  var HOLD_HEAD = { portfolio: 1, holding: 1, collateral: 1 };                                  // a holding on its own
+  var HOLD_BOOK = { book: 1 };                                                                   // "loan book", "credit book"
+  var HOLD_MOD = { loan: 1, credit: 1, lending: 1, mortgage: 1, insurance: 1, underwriting: 1, investment: 1, asset: 1, bond: 1, equity: 1 };
+  var HOLDER = { bank: 1, lender: 1, insurer: 1, investor: 1, s: 1, balance: 1, sheet: 1 };
+  var RISKW = { exposure: 1, exposed: 1, risk: 1, physical: 1, climate: 1, transition: 1 };
+  var JOIN = { of: 1, a: 1, an: 1, the: 1, to: 1, in: 1, on: 1, is: 1, are: 1, its: 1, their: 1, for: 1, how: 1 };
+  var FRAME_REACH = 8;
+  function holdingFrame(w) {
+    var anchors = [];
+    for (var i = 0; i < w.length; i++) {
+      if (HOLD_HEAD[w[i]]) anchors.push(i);
+      else if (HOLD_BOOK[w[i]] && i > 0 && HOLD_MOD[w[i - 1]]) anchors.push(i);
+      else if (w[i] === "sheet" && i > 0 && w[i - 1] === "balance") anchors.push(i);
+    }
+    if (!anchors.length) return null;
+    var inFrame = {};
+    var part = function (t) { return RISKW[t] || HOLD_MOD[t] || HOLDER[t] || JOIN[t] || HOLD_HEAD[t] || HOLD_BOOK[t]; };
+    anchors.forEach(function (a) {
+      inFrame[a] = 1;
+      for (var l = a - 1, n = 0; l >= 0 && n < FRAME_REACH && part(w[l]); l--, n++) inFrame[l] = 1;
+      for (var r = a + 1, m = 0; r < w.length && m < FRAME_REACH && part(w[r]); r++, m++) inFrame[r] = 1;
+    });
+    var idx = Object.keys(inFrame).map(Number).sort(function (x, y) { return x - y; });
+    var words_ = {}; idx.forEach(function (i) { if (!JOIN[w[i]]) words_[w[i]] = 1; });
+    return { words: words_, phrase: idx.map(function (i) { return w[i]; }).join(" "), at: idx };
+  }
+
   function match(ix, q) {
     var hits = {};
     var add = function (id, tier, why, len) {
@@ -161,7 +194,15 @@
     // three facets or more) that no facet using the modifier shares, the question names the money sense, not the
     // physical one ("financial loss" stays with lost earnings: "loss" belongs to one facet). The concept is not offered as a match; it
     // is reported apart as qualified away. Other modifiers ("night cooling", "outdoor exposure") are left alone.
-    var qualified = {}, facetsOf = {};
+    var qualified = {}, facetsOf = {}, frame = holdingFrame(w);
+    // every matched word sits in the holding frame, and the concept's own words never name a holding: the money sense
+    var framed = function (id, got) {
+      if (!frame || !got.length) return null;
+      // each matched word occurs in the question only inside the frame ("exposed" in "workers exposed" is outside it)
+      var inside = function (t) { var any = false; for (var i = 0; i < w.length; i++) if (same(w[i], t)) { if (frame.at.indexOf(i) < 0) return false; any = true; } return any; };
+      if (!got.every(inside)) return null;
+      return { word: got.join(" "), by: frame.phrase, frame: true };
+    };
     var mfac = function (m) {
       if (facetsOf[m]) return facetsOf[m];
       var d = {}; Object.keys(ix.wfac || {}).forEach(function (t) { if (same(t, m)) Object.keys(ix.wfac[t]).forEach(function (k) { d[k] = d[k] || {}; Object.keys(ix.wfac[t][k]).forEach(function (id) { d[k][id] = 1; }); }); });
@@ -194,8 +235,8 @@
       var content = f.w.filter(function (t) { return !STOP[t] && (ix.df[t] || 0) < ix.generic; });
       var got = content.filter(inQ);
       if (!got.length || got.length * 2 < content.length) return;
-      var by = qualifiedBy(f.id, got);
-      if (by) { qualified[f.id] = qualified[f.id] || { id: f.id, word: by.word, by: by.by }; return; }
+      var by = qualifiedBy(f.id, got) || framed(f.id, got);
+      if (by) { qualified[f.id] = qualified[f.id] || { id: f.id, word: by.word, by: by.by, frame: !!by.frame }; return; }
       add(f.id, f.kind === "alias" ? 5.25 : 5, got.join(" "), got.reduce(function (s, t) { return s + idf(t); }, 0));
     });
     // scope notes (Prompt 04A): a distinctive word of the question that the concept's own approved include note names,
@@ -207,8 +248,8 @@
       var inc = Object.keys(ix.incw[c.id] || {});
       var got = cand.filter(function (t) { return inc.some(function (x) { return same(x, t) && (ix.incdf[x] || 0) <= ix.scope; }); });
       if (!got.length) return;
-      var by = qualifiedBy(c.id, got);
-      if (by) { qualified[c.id] = qualified[c.id] || { id: c.id, word: by.word, by: by.by }; return; }
+      var by = qualifiedBy(c.id, got) || framed(c.id, got);
+      if (by) { qualified[c.id] = qualified[c.id] || { id: c.id, word: by.word, by: by.by, frame: !!by.frame }; return; }
       add(c.id, 5.5, got.join(" "), got.length);
     });
     // definition words: rare words of the question found in a concept's definition (uncertain, shown apart)
@@ -216,19 +257,21 @@
     ix.concepts.forEach(function (c) {
       if (hits[c.id]) return;
       var got = rare.filter(function (t) { return Object.keys(ix.defw[c.id]).some(function (d) { return same(d, t); }); });
+      if (got.length >= 2 && framed(c.id, got)) return;
       if (got.length >= 2) add(c.id, 6, got.join(" "), got.length);
     });
     var out = Object.keys(hits).map(function (k) { return hits[k]; }).sort(function (a, b) {
       return a.tier - b.tier || b.len - a.len || (a.id < b.id ? -1 : 1);
     });
     out.qualified = Object.keys(qualified).sort().filter(function (k) { return !hits[k]; }).map(function (k) { return qualified[k]; });
+    out.frame = frame;
     return out;
   }
 
   // search(): the whole question; returns a mode (retrieve, clarify, abstain) and the reasons
   function search(ix, q, opts) {
     opts = opts || {};
-    var n = norm(q), w = words(q), out = { query: String(q || ""), norm: n, mode: "retrieve", reason: "", concepts: [], uncertain: [], ambiguous: [], broader: [], qualified: [] };
+    var n = norm(q), w = words(q), out = { query: String(q || ""), norm: n, mode: "retrieve", reason: "", concepts: [], uncertain: [], ambiguous: [], broader: [], qualified: [], related: [], clarify: [] };
     if (!n) { out.mode = "abstain"; out.reason = "Empty query."; return out; }
     if (ABSOLUTE.test(n)) { out.mode = "abstain"; out.reason = "The question asks for a guarantee, certification or eligibility verdict. Common Shade documents evidence and its limits; it does not promise outcomes."; return out; }
     // a word in a script the vocabulary holds no reviewed term in, or an unknown word in a covered non-Latin script
@@ -246,7 +289,9 @@
     Object.keys(ix.hom).forEach(function (h) { if (at(w, h.split(" "), null)) out.ambiguous = out.ambiguous.concat(ix.hom[h].senses.map(function (s) { return Object.assign({ term: h }, s); })); });
     var held = {}; out.ambiguous.forEach(function (s) { if (s.concept) held[s.concept] = 1; });
     var hits = match(ix, q);
-    out.qualified = (hits.qualified || []).map(function (x) { return { id: x.id, label: ix.by[x.id].l, matched: "\"" + x.word + "\" is qualified as \"" + x.by + " " + x.word + "\": a different sense, not a match" }; });
+    out.qualified = (hits.qualified || []).map(function (x) { return { id: x.id, label: ix.by[x.id].l, dimension: ix.by[x.id].d, frame: !!x.frame,
+      matched: x.frame ? "\"" + x.word + "\" is read with \"" + x.by + "\": what a lender, insurer or investor holds, a different sense, not a match"
+        : "\"" + x.word + "\" is qualified as \"" + x.by + " " + x.word + "\": a different sense, not a match" }; });
     hits.forEach(function (h) {
       var c = ix.by[h.id], row = { id: h.id, label: c.l, dimension: c.d, matched: (TIERNAME[h.tier] || TIERNAME[Math.floor(h.tier)]) + ": " + h.why, tier: h.tier, status: c.status };
       // a sense of an ambiguous term is held back unless the question names it another way (its label or alias)
@@ -257,7 +302,25 @@
       var have = {}; out.concepts.forEach(function (r) { have[r.id] = 1; });
       out.concepts.forEach(function (r) { (ix.by[r.id].b || []).forEach(function (p) { if (!have[p]) { have[p] = 1; out.broader.push({ id: p, label: ix.by[p].l, from: r.id, matched: "broader exploration, asked for: not a match" }); } }); });
     }
-    if (!out.concepts.length) {
+    var fq = out.qualified.filter(function (x) { return x.frame; });
+    if (hits.frame && fq.length) {
+      // the question names a holding: say what the vocabulary lacks, offer the senses it does hold as a choice, and
+      // name related approved terms, each labelled; nothing here is a match and no draft term is ever offered
+      out.frame = { sense: "holding", phrase: hits.frame.phrase };
+      var seenD = {}; out.clarify = [];
+      fq.forEach(function (x) { if (!seenD[x.dimension]) { seenD[x.dimension] = 1; out.clarify.push({ dimension: x.dimension, concepts: fq.filter(function (y) { return y.dimension === x.dimension; }).map(function (y) { return { id: y.id, label: y.label }; }) }); } });
+      var have = {}; out.concepts.forEach(function (r) { have[r.id] = 1; }); fq.forEach(function (r) { have[r.id] = 1; });
+      out.related = ix.concepts.filter(function (c) {
+        if (have[c.id] || c.status && c.status !== "approved") return false;
+        var dw = words((c.def || "") + " " + (c.inc || ""));
+        return dw.some(function (t) { return t === "lender" || t === "insurer" || t === "investor"; }) || (c.d === MONEY && dw.indexOf("risk") >= 0);
+      }).map(function (c) { return { id: c.id, label: c.l, matched: "related term, not a match: its definition speaks of a lender, insurer or investor, or of risk in finance" }; });
+    }
+    if (!out.concepts.length && out.frame) {
+      out.mode = "abstain";
+      out.reason = "The question asks about the risk or exposure of what a lender, insurer or investor holds (\"" + out.frame.phrase + "\"). The approved vocabulary has no term for that, so nothing is matched to people exposed to heat or to the terms of a loan instead.";
+      out.gap = [out.frame.phrase];
+    } else if (!out.concepts.length) {
       out.mode = "abstain";
       out.reason = out.uncertain.length ? "Only definition words matched; those results are shown apart as uncertain." : "No concept matched. Nothing is widened without asking.";
     }

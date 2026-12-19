@@ -126,7 +126,7 @@ function modeData(T, mode, syn) {
     coverage = syn.coverage; statements = syn.statements; absences = syn.absences; na = syn.na;
   }
   return { mode, concepts, ix, icft, records, counts: counts || null, coverage, statements, absences, na,
-    totals: { eligible: cov.totals.eligible, approvedTags: 0 } };
+    totals: { eligible: cov.totals.eligible, approvedTags: 0, draftStatements: L.readJSON(path.join(L.DATA, "evidence", "drafts-04a.json")).investigations.reduce((n, i) => n + i.statements.length, 0) } };
 }
 
 const banner = mode => {
@@ -168,7 +168,7 @@ ${s2.rows.length ? `<details><summary>One step further through ${esc(by.get(r.ot
     const recs = recFor(c.id);
     const body = `${crumbs(D.mode, 3, W.FACETS[c.d].name)}
 <p class="lab">${esc(W.FACETS[c.d].name)}</p><h1>${esc(c.l)}</h1>
-<p class="sec">${EXPLAIN.documented(rows)} of the eleven questions below have something documented in the content reviewed so far. This is a count, not a score.</p>
+<p class="sec">${EXPLAIN.documented(rows)} of the eleven questions below have something documented in the content reviewed so far. This is a count, not a score.</p>${D.mode === "release" ? `<p class="note note--limit" data-unreviewed><span class="lab">Unknown, not none</span><br>${esc(W.UNREVIEWED(D.totals.eligible, D.totals.draftStatements))}</p>` : ""}
 ${q(rows[0])}${q(rows[1])}
 <details><summary>More about this: nine more questions</summary>${rows.slice(2).map(q).join("")}</details>
 <h2>Connections, one at a time</h2>
@@ -176,7 +176,7 @@ ${q(rows[0])}${q(rows[1])}
 <div class="strip" aria-hidden="true">${lane("Broader", lanes.up)}<div class="me">${esc(c.l)}</div>${lane("Related and findings", lanes.side)}${lane("Narrower", lanes.down)}</div>
 <h3>The same connections as a list</h3>${nb.rows.length ? `<ul>${nb.rows.map(r => rowHtml(c.id, r)).join("")}</ul>` : "<p>No connections recorded.</p>"}${nb.truncated ? `<p class="sec">${nb.truncated} more not shown.</p>` : ""}
 <h2>Records that use this term</h2>
-${D.mode === "release" ? `<p class="sec">No record tag has been reviewed yet, so no record is listed here. ${D.totals.eligible} records have been read and await review of their tags.</p>`
+${D.mode === "release" ? `<p class="sec">No record tag has been reviewed yet, so no record is listed here: 0 of ${D.totals.eligible} records read have reviewed tags. This does not mean that no record uses this term.</p>`
   : recs.length ? `<ul>${recs.map(r => `<li>${esc(r.label)} <span class="sec">(${esc(r.collection)}; fictional)</span></li>`).join("")}</ul>` : `<p class="sec">No fictional record carries this term.</p>`}
 <h2>Reading it against India's Climate Finance Taxonomy</h2>
 ${(D.icft.mappings.filter(m => m.concept === c.id)).map(m => `<p class="note note--limit"><span class="lab">Common Shade's reading, not the framework's</span><br>${esc(m.interpretation)} <span class="sec">(${esc(m.status)})</span></p>`).join("") || `<p class="sec">No reading of this term against the framework has been reviewed. Nothing here says the framework covers it or not.</p>`}
@@ -195,7 +195,7 @@ ${(D.icft.mappings.filter(m => m.concept === c.id)).map(m => `<p class="note not
   const home = `${crumbs(D.mode, 2, "Explore")}<h1>Explore the connections</h1>
 <p class="lede">Start with a person, a place, a kind of heat, a way to protect people, an institution, a way to pay or an outcome. Then move one connection at a time.</p>
 <form role="search" class="noprint" id="xs" onsubmit="return false"><label for="xq">Find a term</label><div class="row"><input id="xq" type="search" autocomplete="off" spellcheck="false"><button type="reset">Clear</button></div></form>
-<div id="xr" aria-live="polite"></div>
+<div id="xr" aria-live="polite"></div>${D.mode === "release" ? `<p class="sec" data-unreviewed>A term found here is a word in the vocabulary, not evidence. ${esc(W.UNREVIEWED(D.totals.eligible, D.totals.draftStatements))}</p>` : ""}
 <h2>Where would you like to start?</h2><ul class="doors">${W.START.map(s => `<li><a href="f/${s.id}.html"><strong>${esc(s.label)}</strong><span class="sec">${esc(W.FACETS[s.id].ask)}</span></a></li>`).join("")}</ul>
 <details><summary>More ways in</summary><ul class="chips">${Object.keys(W.FACETS).filter(d => !W.START.some(s => s.id === d)).map(d => `<li><a href="f/${d}.html">${esc(W.FACETS[d].name)}</a></li>`).join("")}</ul></details>
 <details><summary>Every term from A to Z</summary>${Object.keys(az).map(k => `<h3>${esc(k)}</h3><ul class="chips">${az[k].map(c => `<li><a href="c/${file(c.id)}">${esc(c.l)}</a></li>`).join("")}</ul>`).join("")}</details>`;
@@ -221,7 +221,7 @@ function apps(D, dir) {
   const P = GAPS.prepare(gapData(D));
   const t = GAPS.table(P, { a: "T04", b: "T09", filter: "", expand: false });
   write(path.join(dir, "gaps", "index.html"), page("Find gaps in the evidence", `${crumbs(D.mode, 2, "Gaps")}
-<h1>Find gaps in the evidence</h1><p class="lede">Set two ways of looking side by side. Each cell says whether records were found, none were found, or nothing has been assessed yet. A gap in Common Shade's records is not a gap in the world.</p>
+<h1>Find gaps in the evidence</h1><p class="lede">Set two ways of looking side by side. Each cell says whether records were found, none were found, or nothing has been assessed yet. A gap in Common Shade's records is not a gap in the world.</p>${D.mode === "release" ? `<p class="note note--limit" data-unreviewed><span class="lab">Unknown, not none</span><br>${esc(W.UNREVIEWED(D.totals.eligible, D.totals.draftStatements))} Every cell below reads \u201cnot yet assessed\u201d for that reason.</p>` : ""}
 <div id="app" data-app="gaps"><h2>${esc(W.FACETS.T04.name)} by ${esc(W.FACETS.T09.name).toLowerCase()}</h2>${staticTable(t, P)}</div>`, { mode: D.mode, page: "gaps", banner: banner(D.mode), scripts: scripts(["gaps-core.js"]) }));
 }
 function gapData(D) {

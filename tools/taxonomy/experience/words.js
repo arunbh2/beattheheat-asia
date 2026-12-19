@@ -59,6 +59,8 @@ const QUESTIONS = [
   { id: "change", q: "What would change our understanding?" }
 ];
 const EMPTY = "Not yet documented in the content reviewed so far.";
+// Release view (05B, D-0045): how much has been reviewed, and why an empty answer is unknown rather than none
+const UNREVIEWED = (records, statements) => `Reviewed so far: 0 of ${records} records have reviewed tags, and 0 of ${statements} draft evidence statements have been reviewed. Where this view shows nothing, the answer is unknown, not none: it does not mean that no project, place or intervention involves this.`;
 
 // The six states a cell or a record can be in. Missing Common Shade data is never a gap in the world.
 const STATES = {
@@ -76,4 +78,4 @@ const MODES = {
   dev: { label: "Development preview with synthetic examples", say: "Every record, statement and mapping on these pages is fictional, made to exercise the design. None is evidence and none describes a real place, project or person." }
 };
 
-module.exports = { COPY, FACETS, START, QUESTIONS, EMPTY, STATES, MODES };
+module.exports = { COPY, FACETS, START, QUESTIONS, EMPTY, UNREVIEWED, STATES, MODES };
