@@ -1,0 +1,26 @@
+{
+ "_terms": {
+  "https://go-api.ifrc.org/api/DownloadFile/87646/MDRBD032eapafr": {
+   "4,000 slum dwellers (18,000 people)": true,
+   "18,000 people": true,
+   "20,000 people": true,
+   "4,000 households": true,
+   "243 households": true,
+   "200 households": true,
+   "BDT 2,500": true,
+   "mobile money": true,
+   "post-distribution monitoring": true,
+   "people reached": true
+  },
+  "https://www.mdpi.com/2071-1050/14/8/4653": {
+   "mean radiant temperature": true,
+   "higher than that of the polycarbonate-roofing sheet": true,
+   "Tree02 had the lowest temperature reduction": true,
+   "ISO 7726": true,
+   "iButton": true,
+   "acceptable thermal comfort": true
+  }
+ },
+ "https://go-api.ifrc.org/api/DownloadFile/87646/MDRBD032eapafr": "OK",
+ "https://www.mdpi.com/2071-1050/14/8/4653": "OK"
+}
