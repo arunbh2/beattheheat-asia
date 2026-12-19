@@ -179,3 +179,18 @@ Published under the owner's beta policy (D-0052 to D-0056, release flag `data/ta
 | Checks | `tools/check-heat-taxonomy.js`, `tools/check-heat-taxonomy-ui.js` | fast check and a browser check at seven widths |
 
 **Rollback:** set `publish` to false in `data/taxonomy/release.json` and rebuild (the folder is removed and the compact entries emptied), or revert the merge commit.
+
+## Phases 6.1 and 6.2: doorways and the first recorded classifications, working edition 0.1.0-beta.2 (19 December 2026)
+
+Under the owner's instruction of 19 December 2026 (decision D-0057). Still a working edition; gate 06 is not passed.
+
+| Deliverable | File | State |
+| --- | --- | --- |
+| Assignments | `tools/taxonomy/assign-61.js`, `data/taxonomy/assignments/owner-61.json` | 2 published (Shade structure; School and childcare as a documented possible setting), each bound to D-0057 and to the record's and concept's current hashes; slice-01 to slice-08 stay drafts; controls rb4a-19 to rb4a-25 stay controls; rb4a-04 settled by owner-61-02 |
+| Versions | `data/taxonomy/releases/0.1.0-beta.1/` | beta.1 files byte-identical, served at `downloads/0.1.0-beta.1/`; beta.2 is a new version |
+| Doorways | `tools/doorways.js`, `tools/build-doorways.js`, `data/site/doorways.json` | "Where to go next" on 132 pages (pages, rules, Living Knowledge adapter); term provenance links on 195 term pages, facet reading on the rest; switch tested |
+| Coverage | `tools/doorway-audit.js` | 1,047 significant pages: no next step 2 to 0; leading outside their own section 663 to 988 |
+| Search | `tools/taxonomy/retrieval.js` | development 87 (target 90 not met; unapproved proposals not applied); adversarial 26 of 26; no doorway copy indexed |
+| Checks | `tools/check-doorways.js` | switch, lifecycle, pilot journey, eleven tampered assignments held |
+
+**Rollback:** set `on` to false in `data/site/doorways.json` and rebuild (blocks removed); to withdraw the classifications, set the two assignments to draft (they are held at the next build) or revert the merge.

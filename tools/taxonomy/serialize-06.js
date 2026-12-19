@@ -67,7 +67,7 @@ function snapshot(T, opt = {}) {
   const assignments = [], assertions = [];
   for (const a of T.assignments || []) {
     if (a.status !== ok || !ids.has(a.concept)) { excluded.assignmentsNotApproved++; continue; }
-    assignments.push({ id: a.id, record: a.record, concept: a.concept, field: a.field || "", method: a.method || "", quote: a.quote || "", sources: (a.refs || []).map(r => r.sourceId).join(" ") });
+    assignments.push({ id: a.id, record: a.record, concept: a.concept, field: a.field || "", method: a.method || "", quote: a.quote || "", meaning: a.meaning || "", sources: (a.refs || []).map(r => r.sourceId).join(" ") });
   }
   for (const s of T.assertions || []) {
     if (s.status !== ok) { excluded.assertionsNotApproved++; continue; }
@@ -122,7 +122,7 @@ function triples(snap) {
       [a.uri, cs + "period", S(a.period)], [a.uri, cs + "certainty", S(a.certainty)], [a.uri, cs + "limitation", S(a.limitation, lang)]);
     for (const s of a.sources.split("; ")) out.push([a.uri, NS.prov + "wasDerivedFrom", S(s)]);
   }
-  for (const a of snap.assignments) { const n = S_.replace(/\/?$/, "/") + "assignment/" + encodeURIComponent(a.id); out.push([n, NS.rdf + "type", I(cs + "Assignment")], [n, cs + "record", S(a.record)], [n, cs + "concept", I(u.get(a.concept))], [n, cs + "field", S(a.field)], [n, cs + "quote", S(a.quote)]); }
+  for (const a of snap.assignments) { const n = S_.replace(/\/?$/, "/") + "assignment/" + encodeURIComponent(a.id); out.push([n, NS.rdf + "type", I(cs + "Assignment")], [n, cs + "record", S(a.record)], [n, cs + "concept", I(u.get(a.concept))], [n, cs + "field", S(a.field)], [n, cs + "quote", S(a.quote)], [n, cs + "meaning", S(a.meaning)]); }
   return out;
 }
 // a language tag from the script, for labels that are not English; never a guess about the people who use them
@@ -146,7 +146,7 @@ const TABLES = {
   "concept-sources.csv": { key: "id+sourceId+locator", cols: ["id", "sourceId", "locator"], rows: s => s.concepts.flatMap(c => c.refs.map(r => ({ id: c.id, sourceId: r.sourceId, locator: r.locator }))) },
   "sources.csv": { key: "id", cols: ["id", "title", "publisher", "year", "url", "checked"], rows: s => s.sources },
   "mappings.csv": { key: "id", cols: ["id", "concept", "predicate", "target"], rows: s => s.mappings },
-  "assignments.csv": { key: "id", cols: ["id", "record", "concept", "field", "method", "quote", "sources"], rows: s => s.assignments },
+  "assignments.csv": { key: "id", cols: ["id", "record", "concept", "field", "method", "quote", "meaning", "sources"], rows: s => s.assignments },
   "assertions.csv": { key: "id", cols: ["id", "uri", "subject", "predicate", "object", "claim", "scope", "period", "certainty", "limitation", "sources"], rows: s => s.assertions }
 };
 const DICT = {
@@ -156,7 +156,7 @@ const DICT = {
   narrower: "The narrower concept id.", broader: "The broader concept id.", from: "One concept id of a related pair.", to: "The other concept id of the pair.",
   facetLabel: "The facet's plain name.", concept: "A concept id.", sourceId: "The id of a source in sources.csv.", locator: "Where in the source.", title: "Title as recorded.",
   publisher: "Publisher as recorded.", year: "Year as recorded.", url: "Address as recorded.", checked: "Result of the source check.", predicate: "The relation named.", target: "An external concept address (concept targets only).",
-  record: "The id of the record tagged or described.", field: "The field the words were read from.", method: "How the tag was found.", quote: "The words read.", sources: "Source ids (and locators).",
+  record: "The id of the record tagged or described.", field: "The field the words were read from.", method: "How the tag was found.", quote: "The words read.", meaning: "What the tag says about the record, and what it does not say.", sources: "Source ids (and locators).",
   subject: "The record the statement is about.", object: "What the statement links it to.", claim: "The statement in words.", scope: "Where and to what it applies.", period: "When.", certainty: "How it is known.", limitation: "What it does not show."
 };
 
@@ -294,7 +294,7 @@ function build(snap) {
   const R = snap.release;
   if (R) files["CITATION.cff"] = Buffer.from(["cff-version: 1.2.0", 'message: "If you use this vocabulary, please cite it as below."', `title: "${snap.scheme.title}"`, "type: dataset", "authors:", "  - name: Common Shade", `version: "${R.version}"`, `date-released: "${R.releaseDate}"`, `url: "${snap.scheme.uri}"`, `identifiers:\n  - type: url\n    value: "${snap.scheme.uri}"`, "license: CC-BY-4.0", ""].join("\n"), "utf8");
   else files["CITATION.cff"] = Buffer.from(["cff-version: 1.2.0", 'message: "Draft citation, prepared for review. Not valid until a release is approved and dated."', `title: "${snap.scheme.title}"`, "authors:", "  - name: Common Shade", "version: null", "date-released: null", `identifiers:\n  - type: url\n    value: "${snap.scheme.uri}"`, `license: ${snap.scheme.fiction ? "NOASSERTION" : "CC-BY-4.0"}`, ""].join("\n"), "utf8");
-  if (R) files["CHANGELOG.md"] = Buffer.from(["# Changelog", "", `## ${R.version} (${R.releaseDate})`, "", R.changes, "", "## How versions work", "", "Versions follow three steps: a patch for a clarification that changes no meaning, a minor version for additions that keep every earlier id and meaning, and a major version for a change of meaning (a split, a merge, a narrower or wider definition). An id is never reused; a retired id stays as a pointer to what replaced it.", "", "A correction is reissued as a new version with its own date and a line here saying what changed and why; earlier versions stay where they were, so a past citation still resolves to the words it cited.", ""].join("\n"), "utf8");
+  if (R) files["CHANGELOG.md"] = Buffer.from(["# Changelog", "", `## ${R.version} (${R.releaseDate})`, "", R.changes, "", ...(R.previous || []).flatMap(p => [`## ${p.version} (${p.releaseDate})`, "", p.changes, ""]), "## How versions work", "", "Versions follow three steps: a patch for a clarification that changes no meaning, a minor version for additions that keep every earlier id and meaning, and a major version for a change of meaning (a split, a merge, a narrower or wider definition). An id is never reused; a retired id stays as a pointer to what replaced it.", "", "A correction is reissued as a new version with its own date and a line here saying what changed and why; earlier versions stay where they were, so a past citation still resolves to the words it cited.", ""].join("\n"), "utf8");
   else files["CHANGELOG.md"] = Buffer.from(["# Changelog (draft)", "", "No version has been released. The first entry is written when a release is approved.", "", "Versions follow three steps: a patch for a clarification that changes no meaning, a minor version for additions that keep every earlier id and meaning, and a major version for a change of meaning (a split, a merge, a narrower or wider definition). An id is never reused; a retired id stays as a pointer to what replaced it.", "", "A correction is reissued as a new version with its own date and a line here saying what changed and why; earlier versions stay where they were, so a past citation still resolves to the words it cited.", ""].join("\n"), "utf8");
   const counts = { concepts: snap.concepts.length, altLabels: snap.concepts.reduce((n, c) => n + c.altLabels.length, 0), hierarchy: snap.hierarchy.length, related: snap.related.length, facets: snap.facets.length, mappings: snap.mappings.length, assignments: snap.assignments.length, assertions: snap.assertions.length, sources: snap.sources.length, triples: triples(snap).length };
   const byFacet = Object.fromEntries(snap.facets.map(f => [f.id, f.members.length]));

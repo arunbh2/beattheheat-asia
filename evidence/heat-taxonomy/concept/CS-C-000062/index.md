@@ -7,7 +7,7 @@ licence: CC BY 4.0
 
 > Unpaid care burden: Unpaid work caring for others that limits a person's own rest, cooling or income.
 
-[Working edition 0.1.0-beta.1, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.2, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 What makes heat harder to bear
 
@@ -88,9 +88,17 @@ A more specific idea inside this term. Use it to move down.
 
 None recorded.
 
-## Records and findings
+## Where this term is used
 
-This edition links no records or findings to terms yet. None listed here means unknown, not none.
+No record in this edition is classified with this term yet. None listed here means not yet reviewed, not none.
+
+No finding links to this term in this edition.
+
+## Read it on Common Shade
+
+Where Common Shade explains this: the page its definition was drawn from. Further reading, not evidence about the term.
+
+- [What lets people use a local practice](https://beattheheat.asia/living-knowledge/conditions/)
 
 ## India's Climate Finance Taxonomy
 
@@ -104,7 +112,7 @@ Details: names, sources, address and corrections
 - [Co-creating sustainable futures with women cotton farmers in Pakistan: insights on time use, support structures and farm-level programming](https://bettercotton.org/wp-content/uploads/2026/01/Co-Creating-Sustainable-Futures-With-Women-Farmers-in-Pakistan.pdf), Better Cotton Initiative (study by Ardis Research & Consultancy) (2025) at term: "unpaid domestic/care work"
 - [Common Shade data file: lk-core.js](https://github.com/arunbh2/beattheheat-asia/blob/main/living-knowledge/lk-core.js), Common Shade at CONDITION household
 
-**Version**: Term version , in working edition 0.1.0-beta.1.
+**Version**: Term version , in working edition 0.1.0-beta.2.
 
 **Permanent address**: , identifier CS-C-000062
 

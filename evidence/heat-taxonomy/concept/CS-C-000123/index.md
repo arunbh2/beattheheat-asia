@@ -7,7 +7,7 @@ licence: CC BY 4.0
 
 > Heat awareness and training: Teaching people to recognise heat illness and act.
 
-[Working edition 0.1.0-beta.1, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.2, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 Kinds of action
 
@@ -87,9 +87,17 @@ A more specific idea inside this term. Use it to move down.
 
 None recorded.
 
-## Records and findings
+## Where this term is used
 
-This edition links no records or findings to terms yet. None listed here means unknown, not none.
+No record in this edition is classified with this term yet. None listed here means not yet reviewed, not none.
+
+No finding links to this term in this edition.
+
+## Read it on Common Shade
+
+Where Common Shade explains this: the page its definition was drawn from. Further reading, not evidence about the term.
+
+- [The glossary entry](https://beattheheat.asia/glossary/#firstaid)
 
 ## India's Climate Finance Taxonomy
 
@@ -103,7 +111,7 @@ Details: names, sources, address and corrections
 - [Common Shade data file: GLOSSARY.json](https://github.com/arunbh2/beattheheat-asia/blob/main/data/core/GLOSSARY.json), Common Shade at id=firstaid
 - [Cotton farming communities trained on safe work practices amid extreme heat in India](https://www.ilo.org/resource/news/cotton-farming-communities-trained-safe-work-practices-amid-extreme-heat), International Labour Organization (2026) at ILO cotton training (staged in 2026-11-cotton-heat)
 
-**Version**: Term version , in working edition 0.1.0-beta.1.
+**Version**: Term version , in working edition 0.1.0-beta.2.
 
 **Permanent address**: , identifier CS-C-000123
 

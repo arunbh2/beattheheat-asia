@@ -7,7 +7,7 @@ licence: CC BY 4.0
 
 > Heat contribution of spending: How spending relates to heat protection, read on its own axis apart from how strong the evidence is.
 
-[Working edition 0.1.0-beta.1, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.2, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 Money and how it moves
 
@@ -90,9 +90,19 @@ A more specific idea inside this term. Use it to move down.
 - [Enabling capability](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000182/)
 - [Unclear contribution](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000184/)
 
-## Records and findings
+## Where this term is used
 
-This edition links no records or findings to terms yet. None listed here means unknown, not none.
+No record in this edition is classified with this term yet. None listed here means not yet reviewed, not none.
+
+No finding links to this term in this edition.
+
+## Read it on Common Shade
+
+This definition rests on outside sources. Pages most terms in its facet were drawn from: further reading about the area, not about this term.
+
+- [The glossary entry](https://beattheheat.asia/glossary/)
+- [How Signals follows commitments step by step](https://beattheheat.asia/signals/)
+- [The page this term comes from](https://beattheheat.asia/fund/heat-finance-lab/)
 
 ## India's Climate Finance Taxonomy
 
@@ -106,7 +116,7 @@ Details: names, sources, address and corrections
 - [Joint Methodology for Tracking Climate Change Adaptation Finance (extract of the 2021 Joint Report on MDBs' Climate Finance)](https://www.adb.org/sites/default/files/institutional-document/913431/mdbs-joint-tracking-climate-change-adaptation-finance.pdf), Multilateral development banks (ADB copy) (2023) at term: "clear and direct link"
 - [The Climate Impact Investing IMM Playbook](https://rfcatalytic.org/wp-content/uploads/2026/05/Climate-Impact-Investing-IMM-Playbook_Update-May-2026.pdf), Prime Coalition, commissioned by Climate SMILE (2026) at term: "Enabling or Adapted"
 
-**Version**: Term version , in working edition 0.1.0-beta.1.
+**Version**: Term version , in working edition 0.1.0-beta.2.
 
 **Permanent address**: , identifier CS-C-000180
 

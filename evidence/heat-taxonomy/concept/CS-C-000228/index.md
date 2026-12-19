@@ -7,7 +7,7 @@ licence: CC BY 4.0
 
 > Informal or self-built housing: Housing built without formal planning approval or by residents, often with light roofs.
 
-[Working edition 0.1.0-beta.1, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.2, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 Place and conditions
 
@@ -87,9 +87,19 @@ A more specific idea inside this term. Use it to move down.
 
 None recorded.
 
-## Records and findings
+## Where this term is used
 
-This edition links no records or findings to terms yet. None listed here means unknown, not none.
+No record in this edition is classified with this term yet. None listed here means not yet reviewed, not none.
+
+No finding links to this term in this edition.
+
+## Read it on Common Shade
+
+This definition rests on outside sources. Pages most terms in its facet were drawn from: further reading about the area, not about this term.
+
+- [Documented local practices](https://beattheheat.asia/living-knowledge/)
+- [The glossary entry](https://beattheheat.asia/glossary/)
+- [Who is at risk, and why](https://beattheheat.asia/who-is-at-risk/)
 
 ## India's Climate Finance Taxonomy
 
@@ -102,7 +112,7 @@ Details: names, sources, address and corrections
 **Where the term comes from**:
 - [Heat inside informal settlement dwellings (pilot study)](https://www.iied.org/sites/default/files/pdfs/2026-02/22697iied.pdf), IIED (2026) at term: "could be 9oC higher than external temperatures"
 
-**Version**: Term version , in working edition 0.1.0-beta.1.
+**Version**: Term version , in working edition 0.1.0-beta.2.
 
 **Permanent address**: , identifier CS-C-000228
 

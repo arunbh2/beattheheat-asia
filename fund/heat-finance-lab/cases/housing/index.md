@@ -192,5 +192,9 @@ The owner's position improves with a fee; that is a transfer from tenants, not a
 
 Move the case to rooftop solar on a rented commercial block. Shopkeepers replace tenants, power bills replace cooling, and net-metering rules replace a fee.
 
+## Where to go next
+
+- How do passive cooling and air conditioning compare for homes?[Read the cooling trap](https://beattheheat.asia/understand/cooling-trap/)
+
 ---
 Human edition: https://beattheheat.asia/fund/heat-finance-lab/cases/housing/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

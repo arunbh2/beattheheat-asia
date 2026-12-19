@@ -81,8 +81,12 @@ function publicSnapshot(T, cfg = config()) {
   });
   const blocks = qualifierBlocks();
   const approvedLike = r => { const a = (A.records || {})[r.id]; return a && (A.decisions || {})[a.decision] && a.hash === L.contentHash(r) ? r : null; };
+  // an assignment is checked against its decision, its record's fields and its concept (tools/taxonomy/assign-61.js);
+  // assertions and mappings keep the record-hash rule until one of them has an approval of its own
+  const AS = require("./assign-61.js");
   const pick = (list, kind) => (list || []).filter(r => {
     if (blocks.has(r.id)) { audit.qualifierBlocked.push({ id: r.id, kind }); return false; }
+    if (kind === "assignments") { const why = AS.check(r, { approved: T.approved }, A, ids); if (!why) return true; audit[kind].push({ id: r.id, why }); return false; }
     if (r.status === "approved" && approvedLike(r)) return true;
     audit[kind].push({ id: r.id, why: r.status === "approved" ? "status says approved but no matching approval record" : "not approved" }); return false;
   }).map(r => Object.assign({}, r, { status: "approved" }));
@@ -100,9 +104,9 @@ function publicSnapshot(T, cfg = config()) {
 function release(snap, cfg) {
   const data = L.readJSON(path.join(L.DATA, "config.json"));
   return { label: cfg.label, version: cfg.version, releaseDate: cfg.releaseDate, contentVersion: `${data.version}+${snap.snapshotHash.slice(0, 12)}`,
-    software: `serializer ${S.VERSION}, release projection ${VERSION}`, licence: cfg.licence, rights: cfg.rights, corrections: cfg.corrections,
+    previous: Array.isArray(cfg.previous) ? cfg.previous : [], software: `serializer ${S.VERSION}, release projection ${VERSION}`, licence: cfg.licence, rights: cfg.rights, corrections: cfg.corrections,
     cite: `Common Shade (${cfg.releaseDate.slice(0, 4)}). Common Shade heat taxonomy, ${cfg.label.toLowerCase()} ${cfg.version} (${cfg.releaseDate}). ${SITE + BASE}`,
-    changes: `First public ${cfg.label.toLowerCase()}: ${snap.concepts.length} terms in ${snap.facets.length} facets, ${snap.hierarchy.length} broader links and ${snap.related.length} related pairs. Assignments, assertions and external mappings are empty tables with their schemas: none has been reviewed yet. Labels in other scripts are held until a speaker confirms them.` };
+    changes: cfg.changes ? cfg.changes.replace(/\{(\w+)\}/g, (m, k) => String((snap[k] || []).length)) : `First public ${cfg.label.toLowerCase()}: ${snap.concepts.length} terms in ${snap.facets.length} facets, ${snap.hierarchy.length} broader links and ${snap.related.length} related pairs. Assignments, assertions and external mappings are empty tables with their schemas: none has been reviewed yet. Labels in other scripts are held until a speaker confirms them.` };
 }
 
 // ---------- files ----------

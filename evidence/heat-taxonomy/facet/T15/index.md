@@ -1,13 +1,13 @@
 ---
 title: "How far along it is · A shared language for heat"
 url: https://beattheheat.asia/evidence/heat-taxonomy/facet/T15/
-updated: 2026-10-01
+updated: 2026-12-19
 licence: CC BY 4.0
 ---
 
 > How mature is it? 12 terms in A shared language for heat.
 
-[Working edition 0.1.0-beta.1, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.2, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 Facet T15
 
@@ -29,6 +29,13 @@ How mature is it?
 - [Pilot](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000213/)
 - [Scaled up](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000215/)
 - [Status not documented](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000219/)
+
+## Read it on Common Shade
+
+The pages most of these terms were drawn from: further reading, not evidence about the terms.
+
+- [How Signals follows commitments step by step](https://beattheheat.asia/signals/)
+- [The health and equity definitions](https://beattheheat.asia/heat-health-and-equity/)
 
 [Other ways in](https://beattheheat.asia/evidence/heat-taxonomy/explore/)
 

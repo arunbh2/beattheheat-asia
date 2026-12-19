@@ -7,7 +7,7 @@ licence: CC BY 4.0
 
 > Lost earnings: Income that people lose because of heat: fewer hours, lower output, spoiled goods or days off sick.
 
-[Working edition 0.1.0-beta.1, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.2, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 What heat costs people
 
@@ -90,9 +90,17 @@ A more specific idea inside this term. Use it to move down.
 
 None recorded.
 
-## Records and findings
+## Where this term is used
 
-This edition links no records or findings to terms yet. None listed here means unknown, not none.
+No record in this edition is classified with this term yet. None listed here means not yet reviewed, not none.
+
+No finding links to this term in this edition.
+
+## Read it on Common Shade
+
+Where Common Shade explains this: the page its definition was drawn from. Further reading, not evidence about the term.
+
+- [The glossary entry](https://beattheheat.asia/glossary/#labourloss)
 
 ## India's Climate Finance Taxonomy
 
@@ -106,7 +114,7 @@ Details: names, sources, address and corrections
 - [SEWA's Journey Towards Climate Resilience (2025-26 Multi-Peril Parametric Review)](https://www.ilo.org/sites/default/files/2026-06/SEWAs%20journey%20towards%20climate%20resilience%20final_1.pdf), International Labour Organization (ILO) & SEWA (2026) at term: "The product covered 225,000 informal women workers across 34 districts"
 - [Common Shade data file: GLOSSARY.json](https://github.com/arunbh2/beattheheat-asia/blob/main/data/core/GLOSSARY.json), Common Shade at id=labourloss
 
-**Version**: Term version , in working edition 0.1.0-beta.1.
+**Version**: Term version , in working edition 0.1.0-beta.2.
 
 **Permanent address**: , identifier CS-C-000076
 

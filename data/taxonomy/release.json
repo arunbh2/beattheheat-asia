@@ -2,10 +2,18 @@
  "_what": "The switch for the public working edition of the heat taxonomy (Prompt 06, D-0052 to D-0056). Read by tools/taxonomy/release-06.js. Closed unless every field below is valid: a missing, unreadable or invalid file builds nothing and removes /evidence/heat-taxonomy/ and the links to it. To withdraw the edition, set publish to false and rebuild.",
  "publish": true,
  "label": "Working edition",
- "version": "0.1.0-beta.1",
+ "version": "0.1.0-beta.2",
  "releaseDate": "2026-12-19",
- "decision": "D-0054",
+ "decision": "D-0057",
  "licence": "CC BY 4.0 for Common Shade's original words (definitions, notes, examples and structure)",
  "rights": "Source titles, publishers and any words quoted from a source keep their owners' rights; they are cited here, not relicensed.",
- "corrections": "https://beattheheat.asia/corrections/"
+ "corrections": "https://beattheheat.asia/corrections/",
+ "changes": "Adds {assignments} assignments that rest on the owner decision D-0057: one solution record is classified as Shade structure and as School and childcare (a documented possible setting). A tag classifies what a record describes; it does not report delivery, effectiveness or measured outcomes. Terms, facets and links are unchanged ({concepts} terms, {hierarchy} broader links, {related} related pairs). Assertions and external mappings stay empty tables with their schemas.",
+ "previous": [
+  {
+   "version": "0.1.0-beta.1",
+   "releaseDate": "2026-12-19",
+   "changes": "First public working edition: 232 terms in 16 facets, 211 broader links and 118 related pairs. Assignments, assertions and external mappings were empty tables with their schemas. Its files stay downloadable, unchanged, at downloads/0.1.0-beta.1/."
+  }
+ ]
 }

@@ -1,0 +1,47 @@
+{
+ "_meta": {
+  "what": "Assignments that rest on the owner's decision D-0057 (19 December 2026), adopting the two classifications set out in the Phase 6.1 and 6.2 kit. Each is bound in registry/approvals.json to the record's fields, the concept and the decision; tools/taxonomy/assign-61.js holds a tag the moment any of them changes. A tag classifies what a record describes; it is not evidence that anything was delivered or worked."
+ },
+ "records": [
+  {
+   "id": "assignment:owner-61-01",
+   "record": "solution:passive_public_shade_structures",
+   "concept": "CS-C-000112",
+   "field": "name; mechanism.text",
+   "method": "direct",
+   "reason": "The record's name and stated mechanism describe built cover that blocks sunlight.",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "id=passive_public_shade_structures; fields=name, mechanism.text"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0057",
+   "quote": "Public shade structures; blocks direct solar radiation",
+   "meaning": "Classifies the intervention the record describes. It does not report delivery, effectiveness or measured outcomes.",
+   "collection": "solution"
+  },
+  {
+   "id": "assignment:owner-61-02",
+   "record": "solution:passive_public_shade_structures",
+   "concept": "CS-C-000040",
+   "field": "places; settings",
+   "method": "direct",
+   "reason": "The record's places and settings explicitly include schools.",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "id=passive_public_shade_structures; fields=places, settings"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0057",
+   "quote": "schools; schools",
+   "meaning": "A setting the record names as possible. It does not report delivery, use there, effectiveness or measured outcomes, and says nothing about childcare provision.",
+   "collection": "solution"
+  }
+ ]
+}

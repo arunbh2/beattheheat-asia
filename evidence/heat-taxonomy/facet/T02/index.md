@@ -1,13 +1,13 @@
 ---
 title: "How heat is measured · A shared language for heat"
 url: https://beattheheat.asia/evidence/heat-taxonomy/facet/T02/
-updated: 2026-10-01
+updated: 2026-12-19
 licence: CC BY 4.0
 ---
 
 > How is the heat measured? 15 terms in A shared language for heat.
 
-[Working edition 0.1.0-beta.1, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.2, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 Facet T02
 
@@ -34,6 +34,14 @@ How is the heat measured?
 - [Land surface temperature](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000018/)
 - [Mean radiant temperature](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000019/)
 - [Relative humidity](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000020/)
+
+## Read it on Common Shade
+
+The pages most of these terms were drawn from: further reading, not evidence about the terms.
+
+- [The glossary entry](https://beattheheat.asia/glossary/)
+- [Projected hot days and nights by city](https://beattheheat.asia/heat-futures/)
+- [The shade person-time exercise](https://beattheheat.asia/plan/field-check/)
 
 [Other ways in](https://beattheheat.asia/evidence/heat-taxonomy/explore/)
 

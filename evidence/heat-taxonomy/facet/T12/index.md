@@ -1,13 +1,13 @@
 ---
 title: "Money and how it moves · A shared language for heat"
 url: https://beattheheat.asia/evidence/heat-taxonomy/facet/T12/
-updated: 2026-10-01
+updated: 2026-12-19
 licence: CC BY 4.0
 ---
 
 > How is it paid for? 31 terms in A shared language for heat.
 
-[Working edition 0.1.0-beta.1, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.2, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 Facet T12
 
@@ -54,6 +54,14 @@ How is it paid for?
 - [Development partner finance](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000165/)
 - [Private and philanthropic finance](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000166/)
 - [Public budget](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000164/)
+
+## Read it on Common Shade
+
+The pages most of these terms were drawn from: further reading, not evidence about the terms.
+
+- [The glossary entry](https://beattheheat.asia/glossary/)
+- [How Signals follows commitments step by step](https://beattheheat.asia/signals/)
+- [The page this term comes from](https://beattheheat.asia/fund/heat-finance-lab/)
 
 [Other ways in](https://beattheheat.asia/evidence/heat-taxonomy/explore/)
 

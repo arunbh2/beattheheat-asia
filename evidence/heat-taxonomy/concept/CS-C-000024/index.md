@@ -7,7 +7,7 @@ licence: CC BY 4.0
 
 > Universal Thermal Climate Index (UTCI): An index of how outdoor conditions feel to a human body, built on a model of human heat balance.
 
-[Working edition 0.1.0-beta.1, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.2, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 How heat is measured
 
@@ -87,9 +87,19 @@ A more specific idea inside this term. Use it to move down.
 
 None recorded.
 
-## Records and findings
+## Where this term is used
 
-This edition links no records or findings to terms yet. None listed here means unknown, not none.
+No record in this edition is classified with this term yet. None listed here means not yet reviewed, not none.
+
+No finding links to this term in this edition.
+
+## Read it on Common Shade
+
+This definition rests on outside sources. Pages most terms in its facet were drawn from: further reading about the area, not about this term.
+
+- [The glossary entry](https://beattheheat.asia/glossary/)
+- [Projected hot days and nights by city](https://beattheheat.asia/heat-futures/)
+- [The shade person-time exercise](https://beattheheat.asia/plan/field-check/)
 
 ## India's Climate Finance Taxonomy
 
@@ -103,7 +113,7 @@ Details: names, sources, address and corrections
 - [An introduction to the Universal Thermal Climate Index (UTCI)](https://api.crossref.org/works/10.7163/gpol.2013.1), cited in C5 (2013) at term: "An introduction to the Universal Thermal"
 - [Common Shade data file: heat-indices-cities.json](https://github.com/arunbh2/beattheheat-asia/blob/main/data/site/heat-indices-cities.json), Common Shade at UTCI by approximation
 
-**Version**: Term version , in working edition 0.1.0-beta.1.
+**Version**: Term version , in working edition 0.1.0-beta.2.
 
 **Permanent address**: , identifier CS-C-000024
 

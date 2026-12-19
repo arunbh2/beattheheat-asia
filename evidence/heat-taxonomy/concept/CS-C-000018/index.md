@@ -7,7 +7,7 @@ licence: CC BY 4.0
 
 > Land surface temperature: The temperature of the ground, roofs and other surfaces, usually estimated from satellite images.
 
-[Working edition 0.1.0-beta.1, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.2, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 How heat is measured
 
@@ -89,9 +89,17 @@ A more specific idea inside this term. Use it to move down.
 
 None recorded.
 
-## Records and findings
+## Where this term is used
 
-This edition links no records or findings to terms yet. None listed here means unknown, not none.
+No record in this edition is classified with this term yet. None listed here means not yet reviewed, not none.
+
+No finding links to this term in this edition.
+
+## Read it on Common Shade
+
+Where Common Shade explains this: the page its definition was drawn from. Further reading, not evidence about the term.
+
+- [The glossary entry](https://beattheheat.asia/glossary/#lst)
 
 ## India's Climate Finance Taxonomy
 
@@ -105,7 +113,7 @@ Details: names, sources, address and corrections
 - [Making Delhi Heat-Resilient: A roadmap with the focus on vulnerable groups](https://www.cseindia.org/content/downloadreports/13109), Centre for Science and Environment (2026) at term: "Landsat"
 - [Common Shade data file: GLOSSARY.json](https://github.com/arunbh2/beattheheat-asia/blob/main/data/core/GLOSSARY.json), Common Shade at id=lst
 
-**Version**: Term version , in working edition 0.1.0-beta.1.
+**Version**: Term version , in working edition 0.1.0-beta.2.
 
 **Permanent address**: , identifier CS-C-000018
 

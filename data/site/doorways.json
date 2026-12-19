@@ -1,0 +1,444 @@
+{
+ "_what": "Editorial doorways (Phases 6.1 and 6.2): for a page, one to three questions a reader may have next, the public page that answers each, and why it was chosen. Navigation among pages already public: never evidence, never a classification and never counted as either. tools/build-doorways.js places them before the end of <main> between <!--dw--> markers (after the search index is built, so repeated link copy is not indexed as content); tools/doorways.js applies the rules (a built public page, not the page itself, not a duplicate, not a link the page already makes in its own words, at most three); tools/check-doorways.js checks them. 'limit' keeps an evidence limitation beside the links it concerns. Set 'on' to false and rebuild to remove every block; the heat taxonomy stays public either way.",
+ "on": true,
+ "terms": true,
+ "pages": {
+  "market-heat": {
+   "entries": [
+    {
+     "ask": "Can vendors stay at their stalls?",
+     "say": "Compare ways to shade a stall",
+     "to": "/solutions/passive_public_shade_structures/",
+     "why": "The library record for canopies over stalls and queues, with its measured trial results and their limits."
+    }
+   ]
+  },
+  "solutions/passive_public_shade_structures": {
+   "entries": [
+    {
+     "ask": "Can vendors stay at their stalls?",
+     "say": "Read the market guide, zone by zone",
+     "to": "/market-heat/",
+     "why": "The setting guide where stall shade sits beside water, rest and trading hours."
+    },
+    {
+     "ask": "Where does the shade fall during trading hours?",
+     "say": "Walk the market with the field worksheet",
+     "to": "/market-heat/worksheet/",
+     "why": "The printable check a market team uses on the ground."
+    },
+    {
+     "ask": "Who will pay for upkeep next summer?",
+     "say": "Work through an illustrative market case",
+     "to": "/fund/heat-finance-lab/cases/market/",
+     "why": "An illustrative case of a municipal market's costs, running costs and who carries them."
+    }
+   ],
+   "limit": "The measured results above come from trial canopies and paired street sites, as each source describes. They report air or radiant temperature, not health, income or results in another city's market. A question about upkeep does not say who is responsible."
+  },
+  "fund/heat-finance-lab/cases/market": {
+   "entries": [
+    {
+     "ask": "What are the options for shading a stall?",
+     "say": "Compare ways to shade a stall",
+     "to": "/solutions/passive_public_shade_structures/",
+     "why": "The library record behind a market canopy line, with its evidence limits."
+    }
+   ],
+   "limit": "This case is illustrative: its figures are an exercise, not a market's accounts."
+  },
+  "cities/chennai/who-is-doing-what": {
+   "entries": [
+    {
+     "ask": "What would a visit to one of these schools check?",
+     "say": "Prepare a field visit to a school",
+     "to": "/plan/field-check/",
+     "why": "The field check has a school pathway with questions to take on a visit."
+    },
+    {
+     "ask": "Which measures work together in a school?",
+     "say": "See measures that work together, schools first",
+     "to": "/solutions/together/",
+     "why": "An editorial grouping of published measures by what each does in one setting."
+    }
+   ],
+   "limit": "A planned expansion and work reported complete are separate records here; neither is a measure of indoor cooling during school hours, and no completion rate is drawn from them."
+  },
+  "countries/bangladesh": {
+   "entries": [
+    {
+     "ask": "Can people act on a heat warning?",
+     "say": "Follow a warning through to action",
+     "to": "/plan/investment/warnings/",
+     "why": "The steps from an alert to a service being there, with questions for each."
+    }
+   ],
+   "limit": "A trigger, an activation, the people reached, what they did and any losses avoided are different records; one does not show the next. Counts of households and of persons are kept apart."
+  },
+  "paying-when-heat-strikes/insurance/products": {
+   "entries": [
+    {
+     "ask": "How does a trigger decide a payment?",
+     "say": "Try a trigger on synthetic data",
+     "to": "/paying-when-heat-strikes/insurance/tools/",
+     "why": "The trigger explorer and basis-risk tools, run on invented figures."
+    },
+    {
+     "ask": "What does rest cost a worker who earns by the day?",
+     "say": "Read about rest without losing income",
+     "to": "/rest-without-losing-income/",
+     "why": "What has to be in place before rest during heat is an option for a daily earner."
+    }
+   ],
+   "limit": "A product's policy versions, its contract trigger, enrolment, payments and any recovery are separate records. A contract trigger is a payment term, not a health threshold or advice."
+  },
+  "evidence/heat-taxonomy/invest": {
+   "entries": [
+    {
+     "ask": "How do public budgets carry heat?",
+     "say": "Read how treasuries see heat",
+     "to": "/fund/public-finance/",
+     "why": "Treasuries' and budget offices' own words on heat, checked line by line."
+    },
+    {
+     "ask": "Is this investment worth making, and for whom?",
+     "say": "Assess a heat investment",
+     "to": "/plan/investment/",
+     "why": "The five-part assessment of a proposed heat investment before it is built."
+    }
+   ],
+   "limit": "Potential relevance to a framework is not eligibility: no tier is assigned and no official classification is drawn here."
+  },
+  "sources": {
+   "entries": [
+    {
+     "ask": "What do these sources show when read together?",
+     "say": "Open the evidence map",
+     "to": "/evidence-map/",
+     "why": "Studies grouped by the vicious cycle they speak to, with their strength and limits."
+    },
+    {
+     "ask": "What does a heat term mean here?",
+     "say": "Look up a term in the shared language for heat",
+     "to": "/evidence/heat-taxonomy/explore/",
+     "why": "Definitions with what each term includes and leaves out."
+    }
+   ]
+  },
+  "use-with-ai": {
+   "entries": [
+    {
+     "ask": "Which words does Common Shade use, and what do they mean?",
+     "say": "Look up a term in the shared language for heat",
+     "to": "/evidence/heat-taxonomy/explore/",
+     "why": "Definitions an assistant can quote with their limits."
+    },
+    {
+     "ask": "Where is the evidence behind a pack?",
+     "say": "Open the evidence map",
+     "to": "/evidence-map/",
+     "why": "The studies behind the packs, with their strength and limits."
+    }
+   ]
+  },
+  "evidence/heat-taxonomy": {
+   "entries": [
+    {
+     "ask": "Prefer a short definition in plain words?",
+     "say": "Open the glossary",
+     "to": "/glossary/",
+     "why": "Short definitions of the words the site uses, beside the vocabulary's fuller entries."
+    }
+   ]
+  },
+  "evidence/heat-taxonomy/explore": {
+   "entries": [
+    {
+     "ask": "Prefer a short definition in plain words?",
+     "say": "Open the glossary",
+     "to": "/glossary/",
+     "why": "Short definitions of the words the site uses, beside the vocabulary's fuller entries."
+    }
+   ]
+  },
+  "evidence/heat-taxonomy/facet": {
+   "entries": [
+    {
+     "ask": "Prefer a short definition in plain words?",
+     "say": "Open the glossary",
+     "to": "/glossary/",
+     "why": "Short definitions of the words the site uses, beside the vocabulary's fuller entries."
+    }
+   ]
+  },
+  "evidence/heat-taxonomy/concept": {
+   "entries": [
+    {
+     "ask": "Prefer a short definition in plain words?",
+     "say": "Open the glossary",
+     "to": "/glossary/",
+     "why": "Short definitions of the words the site uses, beside the vocabulary's fuller entries."
+    }
+   ]
+  },
+  "evidence/heat-taxonomy/classify": {
+   "entries": [
+    {
+     "ask": "Looking for measures to describe?",
+     "say": "Browse the solutions library",
+     "to": "/solutions/",
+     "why": "The records a classification describes come from the library."
+    }
+   ],
+   "limit": "A classification says what a record describes, not that it was delivered or worked."
+  },
+  "evidence/heat-taxonomy/gaps": {
+   "entries": [
+    {
+     "ask": "What does the evidence already show?",
+     "say": "Open the evidence map",
+     "to": "/evidence-map/",
+     "why": "Studies by vicious cycle, with their strength and limits, before naming a gap."
+    }
+   ]
+  },
+  "evidence/heat-taxonomy/downloads": {
+   "entries": [
+    {
+     "ask": "Looking for other open data?",
+     "say": "See the open data feeds",
+     "to": "/sources/open-data/",
+     "why": "Other open files Common Shade publishes, each with its source and licence."
+    }
+   ]
+  },
+  "heat-and-disability/check": {
+   "entries": [
+    {
+     "ask": "Taking this check on a visit?",
+     "say": "Prepare a short field visit",
+     "to": "/plan/field-check/",
+     "why": "The field check keeps a visit to at most three questions tied to a decision."
+    }
+   ]
+  },
+  "solutions/together": {
+   "entries": [
+    {
+     "ask": "Is a package of measures worth paying for, and for whom?",
+     "say": "Assess a heat investment",
+     "to": "/plan/investment/",
+     "why": "The assessment a team uses on its own proposal."
+    }
+   ],
+   "limit": "These groupings are an editorial reading, not tested packages."
+  }
+ },
+ "_rules": "'rules' apply one set of entries to every page whose address (without slashes at the ends) matches 'match'. 'adapters' derive entries from a record's own fields (tools/doorways.js adapters()): the record's country leads to that country's snapshot, and its domain or reader group to the page named here. A page's own entries come first, then rules, then adapters; at most three survive.",
+ "rules": [
+  {
+   "match": "^(market|factory|construction|kiln)-heat/worksheet$",
+   "entries": [
+    {
+     "ask": "Planning a visit before money is committed?",
+     "say": "Prepare a short field visit",
+     "to": "/plan/field-check/",
+     "why": "The field check turns a walk-through into at most three questions tied to a decision."
+    }
+   ]
+  },
+  {
+   "match": "^fund/heat-finance-lab/cases/factory$",
+   "entries": [
+    {
+     "ask": "What sets the heat inside a factory?",
+     "say": "Walk through heat inside factories, zone by zone",
+     "to": "/factory-heat/",
+     "why": "The setting guide behind a factory case."
+    }
+   ]
+  },
+  {
+   "match": "^fund/heat-finance-lab/cases/school$",
+   "entries": [
+    {
+     "ask": "Which measures work together in a school?",
+     "say": "See measures that work together, schools first",
+     "to": "/solutions/together/",
+     "why": "An editorial grouping of published measures for schools."
+    }
+   ]
+  },
+  {
+   "match": "^fund/heat-finance-lab/cases/storage$",
+   "entries": [
+    {
+     "ask": "Where does heat enter a crop's journey to market?",
+     "say": "Follow food from seed to plate",
+     "to": "/understand/food-and-agriculture/",
+     "why": "The food and agriculture lens, including cold chains."
+    }
+   ]
+  },
+  {
+   "match": "^fund/heat-finance-lab/cases/housing$",
+   "entries": [
+    {
+     "ask": "How do passive cooling and air conditioning compare for homes?",
+     "say": "Read the cooling trap",
+     "to": "/understand/cooling-trap/",
+     "why": "The cooling lens: standards, refrigerants and passive cooling."
+    }
+   ]
+  },
+  {
+   "match": "^fund/heat-finance-lab/cases/warning$",
+   "entries": [
+    {
+     "ask": "Can people act on a heat warning?",
+     "say": "Follow a warning through to action",
+     "to": "/plan/investment/warnings/",
+     "why": "The steps from an alert to a service being there."
+    }
+   ]
+  },
+  {
+   "match": "^fund/heat-finance-lab/cases$",
+   "entries": [
+    {
+     "ask": "Is a real investment worth making, and for whom?",
+     "say": "Assess a heat investment",
+     "to": "/plan/investment/",
+     "why": "The assessment a team uses on its own proposal, beside these illustrative cases."
+    }
+   ],
+   "limit": "The cases are illustrative exercises, not any market's, school's or city's accounts."
+  },
+  {
+   "match": "^paying-when-heat-strikes/insurance/(evidence|how-it-works|method)$",
+   "entries": [
+    {
+     "ask": "What has to be in place before rest during heat is an option?",
+     "say": "Read about rest without losing income",
+     "to": "/rest-without-losing-income/",
+     "why": "Income protection read from a worker's side."
+    }
+   ],
+   "limit": "A payout is a contract term being met, not evidence of health or welfare results."
+  }
+ ],
+ "adapters": {
+  "living-knowledge": {
+   "countries": {
+    "IN": [
+     "india",
+     "India"
+    ],
+    "BD": [
+     "bangladesh",
+     "Bangladesh"
+    ],
+    "ID": [
+     "indonesia",
+     "Indonesia"
+    ],
+    "NP": [
+     "nepal",
+     "Nepal"
+    ],
+    "PH": [
+     "philippines",
+     "the Philippines"
+    ],
+    "LK": [
+     "sri-lanka",
+     "Sri Lanka"
+    ],
+    "TH": [
+     "thailand",
+     "Thailand"
+    ]
+   },
+   "domains": {
+    "buildings": {
+     "ask": "How do passive cooling and air conditioning compare?",
+     "say": "Read the cooling trap",
+     "to": "/understand/cooling-trap/"
+    },
+    "work": {
+     "ask": "What applies to a workplace in heat?",
+     "say": "Read the workplace heat law guide",
+     "to": "/act/workplace-heat-law/"
+    },
+    "care": {
+     "ask": "How does care continue through a heatwave?",
+     "say": "Read care through heat",
+     "to": "/care-through-heat/"
+    },
+    "neighbourhood": {
+     "ask": "Where can people cool down nearby?",
+     "say": "Read about community cooling spaces",
+     "to": "/community-cooling-spaces/"
+    },
+    "food": {
+     "ask": "Where does heat enter food and farming?",
+     "say": "Follow food from seed to plate",
+     "to": "/understand/food-and-agriculture/"
+    },
+    "agriculture": {
+     "ask": "Where does heat enter food and farming?",
+     "say": "Follow food from seed to plate",
+     "to": "/understand/food-and-agriculture/"
+    }
+   },
+   "groups": {
+    "builders": {
+     "ask": "How do passive cooling and air conditioning compare?",
+     "say": "Read the cooling trap",
+     "to": "/understand/cooling-trap/"
+    },
+    "community": {
+     "ask": "Where can people cool down nearby?",
+     "say": "Read about community cooling spaces",
+     "to": "/community-cooling-spaces/"
+    },
+    "employers": {
+     "ask": "What applies to a workplace in heat?",
+     "say": "Read the workplace heat law guide",
+     "to": "/act/workplace-heat-law/"
+    },
+    "funders": {
+     "ask": "Where does money for heat come from?",
+     "say": "Start with the cost you have to cover",
+     "to": "/fund/"
+    },
+    "health": {
+     "ask": "Who is left out of heat protection, and why?",
+     "say": "Read heat, health and equity",
+     "to": "/heat-health-and-equity/"
+    },
+    "local": {
+     "ask": "Turning practice into a local plan?",
+     "say": "Plan a response",
+     "to": "/plan/"
+    },
+    "research": {
+     "ask": "What does the wider evidence show?",
+     "say": "Open the evidence map",
+     "to": "/evidence-map/"
+    },
+    "schools": {
+     "ask": "Which measures work together in a school?",
+     "say": "See measures that work together, schools first",
+     "to": "/solutions/together/"
+    },
+    "state": {
+     "ask": "Turning this into national budget lines?",
+     "say": "Open the national heat plan workbook",
+     "to": "/plan/national/"
+    }
+   },
+   "limit": "A documented local practice is described as its sources report it; a link here is a place to read further, not evidence that the practice works elsewhere."
+  }
+ }
+}

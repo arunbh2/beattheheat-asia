@@ -1,13 +1,13 @@
 ---
 title: "Systems heat runs through · A shared language for heat"
 url: https://beattheheat.asia/evidence/heat-taxonomy/facet/T07/
-updated: 2026-10-01
+updated: 2026-12-19
 licence: CC BY 4.0
 ---
 
 > Which systems carry the effects? 11 terms in A shared language for heat.
 
-[Working edition 0.1.0-beta.1, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.2, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 Facet T07
 
@@ -29,6 +29,14 @@ Which systems carry the effects?
 
 - [Water services](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000086/)
 - [Work and household economy](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000090/)
+
+## Read it on Common Shade
+
+The pages most of these terms were drawn from: further reading, not evidence about the terms.
+
+- [The system in the web of consequences](https://beattheheat.asia/the-web/)
+- [The vicious cycle on the map](https://beattheheat.asia/loops/)
+- [The glossary entry](https://beattheheat.asia/glossary/)
 
 [Other ways in](https://beattheheat.asia/evidence/heat-taxonomy/explore/)
 

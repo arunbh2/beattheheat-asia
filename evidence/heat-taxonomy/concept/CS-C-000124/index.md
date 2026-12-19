@@ -7,7 +7,7 @@ licence: CC BY 4.0
 
 > Cooling place: A space opened for people to rest out of the heat, by day or night.
 
-[Working edition 0.1.0-beta.1, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.2, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 Kinds of action
 
@@ -87,9 +87,17 @@ A more specific idea inside this term. Use it to move down.
 
 None recorded.
 
-## Records and findings
+## Where this term is used
 
-This edition links no records or findings to terms yet. None listed here means unknown, not none.
+No record in this edition is classified with this term yet. None listed here means not yet reviewed, not none.
+
+No finding links to this term in this edition.
+
+## Read it on Common Shade
+
+Where Common Shade explains this: the page its definition was drawn from. Further reading, not evidence about the term.
+
+- [The glossary entry](https://beattheheat.asia/glossary/#coolingcentre)
 
 ## India's Climate Finance Taxonomy
 
@@ -103,7 +111,7 @@ Details: names, sources, address and corrections
 - [Guidelines for Cooling Centers](https://heathealth.info/wp-content/uploads/NDMA-Cooling-centre-guidelines.pdf), National Disaster Management Authority, India (in the GHHIN library) (2025) at NDMA Guidelines for Cooling Centers (staged in 2026-11-el-nino-cities)
 - [Common Shade data file: GLOSSARY.json](https://github.com/arunbh2/beattheheat-asia/blob/main/data/core/GLOSSARY.json), Common Shade at id=coolingcentre
 
-**Version**: Term version , in working edition 0.1.0-beta.1.
+**Version**: Term version , in working edition 0.1.0-beta.2.
 
 **Permanent address**: , identifier CS-C-000124
 

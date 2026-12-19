@@ -7,7 +7,7 @@ licence: CC BY 4.0
 
 > Survey: Structured questions asked of a sample, reported in numbers.
 
-[Working edition 0.1.0-beta.1, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.2, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 How we know
 
@@ -87,9 +87,19 @@ A more specific idea inside this term. Use it to move down.
 
 None recorded.
 
-## Records and findings
+## Where this term is used
 
-This edition links no records or findings to terms yet. None listed here means unknown, not none.
+No record in this edition is classified with this term yet. None listed here means not yet reviewed, not none.
+
+No finding links to this term in this edition.
+
+## Read it on Common Shade
+
+This definition rests on outside sources. Pages most terms in its facet were drawn from: further reading about the area, not about this term.
+
+- [Where heat's costs land](https://beattheheat.asia/heat-economy/where-costs-land/)
+- [The evidence map](https://beattheheat.asia/evidence-map/)
+- [The page this term comes from](https://beattheheat.asia/living-knowledge/)
 
 ## India's Climate Finance Taxonomy
 
@@ -102,7 +112,7 @@ Details: names, sources, address and corrections
 **Where the term comes from**:
 - [Co-creating sustainable futures with women cotton farmers in Pakistan: insights on time use, support structures and farm-level programming](https://bettercotton.org/wp-content/uploads/2026/01/Co-Creating-Sustainable-Futures-With-Women-Farmers-in-Pakistan.pdf), Better Cotton Initiative (study by Ardis Research & Consultancy) (2025) at term: "300 BCI women cotton farmers"
 
-**Version**: Term version , in working edition 0.1.0-beta.1.
+**Version**: Term version , in working edition 0.1.0-beta.2.
 
 **Permanent address**: , identifier CS-C-000192
 

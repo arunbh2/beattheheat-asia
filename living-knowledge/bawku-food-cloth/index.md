@@ -148,5 +148,11 @@ Mixed methods: household survey and a focus group. Villages in Bawku East, North
 
 [Compare side by side](https://beattheheat.asia/living-knowledge/compare/)
 
+## Where to go next
+
+- Where does heat enter food and farming?[Follow food from seed to plate](https://beattheheat.asia/understand/food-and-agriculture/)
+
+A documented local practice is described as its sources report it; a link here is a place to read further, not evidence that the practice works elsewhere.
+
 ---
 Human edition: https://beattheheat.asia/living-knowledge/bawku-food-cloth/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

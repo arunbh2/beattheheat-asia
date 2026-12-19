@@ -150,5 +150,12 @@ In-situ measurement of one house, then validated energy and CFD simulations of v
 
 [Compare side by side](https://beattheheat.asia/living-knowledge/compare/)
 
+## Where to go next
+
+- How do passive cooling and air conditioning compare?[Read the cooling trap](https://beattheheat.asia/understand/cooling-trap/)
+- What else is documented for heat in the Philippines?[Read the Philippines heat snapshot](https://beattheheat.asia/countries/philippines/)
+
+A documented local practice is described as its sources report it; a link here is a place to read further, not evidence that the practice works elsewhere.
+
 ---
 Human edition: https://beattheheat.asia/living-knowledge/bahay-kubo-strategies/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

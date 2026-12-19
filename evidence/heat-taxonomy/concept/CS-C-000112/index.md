@@ -7,7 +7,7 @@ licence: CC BY 4.0
 
 > Shade structure: Built cover that blocks sun over people or spaces.
 
-[Working edition 0.1.0-beta.1, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.2, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 Kinds of action
 
@@ -89,9 +89,20 @@ A more specific idea inside this term. Use it to move down.
 
 None recorded.
 
-## Records and findings
+## Where this term is used
 
-This edition links no records or findings to terms yet. None listed here means unknown, not none.
+Records classified with this term by a recorded decision. A classification says what a record describes; it is not evidence that anything was delivered or worked.
+
+- [Public shade structures, sails and market/queue canopies](https://beattheheat.asia/solutions/passive_public_shade_structures/)
+Classifies the intervention the record describes. It does not report delivery, effectiveness or measured outcomes.
+
+No finding links to this term in this edition.
+
+## Read it on Common Shade
+
+Where Common Shade explains this: the page its definition was drawn from. Further reading, not evidence about the term.
+
+- [The glossary entry](https://beattheheat.asia/glossary/#shadegap)
 
 ## India's Climate Finance Taxonomy
 
@@ -104,7 +115,7 @@ Details: names, sources, address and corrections
 **Where the term comes from**:
 - [Common Shade data file: GLOSSARY.json](https://github.com/arunbh2/beattheheat-asia/blob/main/data/core/GLOSSARY.json), Common Shade at id=shadegap
 
-**Version**: Term version , in working edition 0.1.0-beta.1.
+**Version**: Term version , in working edition 0.1.0-beta.2.
 
 **Permanent address**: , identifier CS-C-000112
 

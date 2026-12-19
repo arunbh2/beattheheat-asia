@@ -1,13 +1,13 @@
 ---
 title: "Place and conditions · A shared language for heat"
 url: https://beattheheat.asia/evidence/heat-taxonomy/facet/T16/
-updated: 2026-10-01
+updated: 2026-12-19
 licence: CC BY 4.0
 ---
 
 > In what conditions? 11 terms in A shared language for heat.
 
-[Working edition 0.1.0-beta.1, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.2, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 Facet T16
 
@@ -28,6 +28,14 @@ In what conditions?
 - [Unreliable electricity supply](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000230/)
 - [Unreliable water supply](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000229/)
 - [Urban setting](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000224/)
+
+## Read it on Common Shade
+
+The pages most of these terms were drawn from: further reading, not evidence about the terms.
+
+- [Documented local practices](https://beattheheat.asia/living-knowledge/)
+- [The glossary entry](https://beattheheat.asia/glossary/)
+- [Who is at risk, and why](https://beattheheat.asia/who-is-at-risk/)
 
 [Other ways in](https://beattheheat.asia/evidence/heat-taxonomy/explore/)
 

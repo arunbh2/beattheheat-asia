@@ -191,5 +191,9 @@ Worker protections (water, rest, breaks) continue whatever the investment decisi
 
 Move the case to a food-processing unit's packing hall. Packers replace sewing operators, cold-chain energy costs replace ventilation, and food-safety rules join the design constraints.
 
+## Where to go next
+
+- What sets the heat inside a factory?[Walk through heat inside factories, zone by zone](https://beattheheat.asia/factory-heat/)
+
 ---
 Human edition: https://beattheheat.asia/fund/heat-finance-lab/cases/factory/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

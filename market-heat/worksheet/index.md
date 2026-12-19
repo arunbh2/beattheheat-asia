@@ -42,5 +42,9 @@ Action we want to try | Who in the market leads | Who else needs to agree or hel
 
 Adapted from Common Shade, Heat in markets and street vending. Free to copy, translate and print with your own association's name, under CC BY 4.0. Source: beattheheat.asia/market-heat/
 
+## Where to go next
+
+- Planning a visit before money is committed?[Prepare a short field visit](https://beattheheat.asia/plan/field-check/)
+
 ---
 Human edition: https://beattheheat.asia/market-heat/worksheet/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

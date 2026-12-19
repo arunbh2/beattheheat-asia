@@ -1,13 +1,13 @@
 ---
 title: "What heat costs people · A shared language for heat"
 url: https://beattheheat.asia/evidence/heat-taxonomy/facet/T06/
-updated: 2026-10-01
+updated: 2026-12-19
 licence: CC BY 4.0
 ---
 
 > What is lost or harmed? 14 terms in A shared language for heat.
 
-[Working edition 0.1.0-beta.1, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.2, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 Facet T06
 
@@ -31,6 +31,14 @@ What is lost or harmed?
 - [Service interruption](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000081/)
 - [Sleep disruption](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000074/)
 - [Social isolation in heat](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000083/)
+
+## Read it on Common Shade
+
+The pages most of these terms were drawn from: further reading, not evidence about the terms.
+
+- [The glossary entry](https://beattheheat.asia/glossary/)
+- [The vicious cycle on the map](https://beattheheat.asia/loops/)
+- [The action and its break points](https://beattheheat.asia/actions/)
 
 [Other ways in](https://beattheheat.asia/evidence/heat-taxonomy/explore/)
 

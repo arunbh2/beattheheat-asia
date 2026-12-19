@@ -78,7 +78,7 @@ const LOCAL = /^(http:\/\/127\.0\.0\.1:8765\/|blob:|data:|about:)/;
     await p.goto(B, { waitUntil: "load" });
     const m = await p.textContent("main");
     ok("landing: H1, question and intro", (await p.textContent("main h1")).trim() === "A shared language for heat" && /How does a hot market stall connect to a city budget\?/.test(m) && /Explore how heat affects people, compare ways to protect them and identify what you still need to know about a project\./.test(m));
-    ok("landing: the working edition note says version, date, method, citation, downloads and corrections", /Working edition/.test(m) && /0\.1\.0-beta\.1/.test(m) && /\/corrections\//.test(await p.innerHTML("#edition")) && /cite/i.test(m) && /downloads\//.test(await p.innerHTML("main")));
+    ok("landing: the working edition note says version, date, method, citation, downloads and corrections", /Working edition/.test(m) && m.includes(R.config().version) && /\/corrections\//.test(await p.innerHTML("#edition")) && /cite/i.test(m) && /downloads\//.test(await p.innerHTML("main")));
     ok("landing: four routes", (await p.$$eval("main a[href]", a => ["explore/", "classify/", "invest/", "gaps/"].filter(r => a.some(x => x.getAttribute("href").endsWith("/evidence/heat-taxonomy/" + r))).length)) === 4);
     ok("landing: no reviewer or production commentary", !/reviewer|assessor|Prompt 0|gate|AI pass|D-00\d\d/i.test(m), (m.match(/reviewer|assessor|Prompt 0|gate|AI pass|D-00\d\d/i) || [""])[0]);
     await p.goto(B + "concept/", { waitUntil: "load" });

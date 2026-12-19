@@ -7,7 +7,7 @@ licence: CC BY 4.0
 
 > Protection mechanism: How an action could reduce harm from heat. A mechanism explains the route; it is not evidence that an action works in a given place.
 
-[Working edition 0.1.0-beta.1, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.2, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 Ways to reduce harm
 
@@ -97,9 +97,17 @@ A more specific idea inside this term. Use it to move down.
 - [Support body recovery](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000102/)
 - [Transfer residual risk](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000107/)
 
-## Records and findings
+## Where this term is used
 
-This edition links no records or findings to terms yet. None listed here means unknown, not none.
+No record in this edition is classified with this term yet. None listed here means not yet reviewed, not none.
+
+No finding links to this term in this edition.
+
+## Read it on Common Shade
+
+Where Common Shade explains this: the page its definition was drawn from. Further reading, not evidence about the term.
+
+- [Planning a response](https://beattheheat.asia/plan/)
 
 ## India's Climate Finance Taxonomy
 
@@ -112,7 +120,7 @@ Details: names, sources, address and corrections
 **Where the term comes from**:
 - [Common Shade data file: PLAN_MECHANISMS.json](https://github.com/arunbh2/beattheheat-asia/blob/main/data/core/PLAN_MECHANISMS.json), Common Shade at mechanisms
 
-**Version**: Term version , in working edition 0.1.0-beta.1.
+**Version**: Term version , in working edition 0.1.0-beta.2.
 
 **Permanent address**: , identifier CS-C-000096
 

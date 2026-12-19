@@ -7,7 +7,7 @@ licence: CC BY 4.0
 
 > Informal workers: People working without the social protection or legal coverage that formal employment usually brings, including contract and piece-rate work.
 
-[Working edition 0.1.0-beta.1, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.2, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 People and circumstances
 
@@ -88,9 +88,17 @@ A more specific idea inside this term. Use it to move down.
 - [Home-based workers](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000052/)
 - [Street vendors](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000051/)
 
-## Records and findings
+## Where this term is used
 
-This edition links no records or findings to terms yet. None listed here means unknown, not none.
+No record in this edition is classified with this term yet. None listed here means not yet reviewed, not none.
+
+No finding links to this term in this edition.
+
+## Read it on Common Shade
+
+Where Common Shade explains this: the page its definition was drawn from. Further reading, not evidence about the term.
+
+- [The health and equity definitions](https://beattheheat.asia/heat-health-and-equity/#p-informal)
 
 ## India's Climate Finance Taxonomy
 
@@ -104,7 +112,7 @@ Details: names, sources, address and corrections
 - [More than 60 per cent of the world's employed population are in the informal economy](https://www.ilo.org/resource/news/more-60-cent-worlds-employed-population-are-informal-economy), International Labour Organization (2018) at term: "61 per cent"
 - [Common Shade data file: equity-taxonomy.json](https://github.com/arunbh2/beattheheat-asia/blob/main/data/site/equity-taxonomy.json), Common Shade at id=p-informal
 
-**Version**: Term version , in working edition 0.1.0-beta.1.
+**Version**: Term version , in working edition 0.1.0-beta.2.
 
 **Permanent address**: , identifier CS-C-000050
 

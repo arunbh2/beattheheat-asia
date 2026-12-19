@@ -48,5 +48,11 @@ South and Southeast Asia first, with global examples where they offer a design, 
 
 Common Shade's summary of the documented record, not a recommendation of any product, provider or arrangement.
 
+## Where to go next
+
+- What has to be in place before rest during heat is an option?[Read about rest without losing income](https://beattheheat.asia/rest-without-losing-income/)
+
+A payout is a contract term being met, not evidence of health or welfare results.
+
 ---
 Human edition: https://beattheheat.asia/paying-when-heat-strikes/insurance/method/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

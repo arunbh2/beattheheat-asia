@@ -7,7 +7,7 @@ licence: CC BY 4.0
 
 > Daily maximum temperature: The highest air temperature reached in a day.
 
-[Working edition 0.1.0-beta.1, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.2, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 How heat is measured
 
@@ -87,9 +87,19 @@ A more specific idea inside this term. Use it to move down.
 
 None recorded.
 
-## Records and findings
+## Where this term is used
 
-This edition links no records or findings to terms yet. None listed here means unknown, not none.
+No record in this edition is classified with this term yet. None listed here means not yet reviewed, not none.
+
+No finding links to this term in this edition.
+
+## Read it on Common Shade
+
+This definition rests on outside sources. Pages most terms in its facet were drawn from: further reading about the area, not about this term.
+
+- [The glossary entry](https://beattheheat.asia/glossary/)
+- [Projected hot days and nights by city](https://beattheheat.asia/heat-futures/)
+- [The shade person-time exercise](https://beattheheat.asia/plan/field-check/)
 
 ## India's Climate Finance Taxonomy
 
@@ -103,7 +113,7 @@ Details: names, sources, address and corrections
 - [Common Shade data file: LIVE_LEVELS.json](https://github.com/arunbh2/beattheheat-asia/blob/main/data/core/LIVE_LEVELS.json), Common Shade at levels
 - [Maharashtra State Heat Action Plan 2024 (Marathi)](https://cdnbbsr.s3waas.gov.in/s36143cc48107351648de16d8367dc5db4/uploads/2025/03/20250313742462885.pdf), Government of Maharashtra (2024) at a term in the source's own language
 
-**Version**: Term version , in working edition 0.1.0-beta.1.
+**Version**: Term version , in working edition 0.1.0-beta.2.
 
 **Permanent address**: , identifier CS-C-000015
 

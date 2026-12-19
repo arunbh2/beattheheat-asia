@@ -1,13 +1,13 @@
 ---
 title: "Kinds of heat · A shared language for heat"
 url: https://beattheheat.asia/evidence/heat-taxonomy/facet/T01/
-updated: 2026-10-01
+updated: 2026-12-19
 licence: CC BY 4.0
 ---
 
 > What kind of heat is it? 12 terms in A shared language for heat.
 
-[Working edition 0.1.0-beta.1, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.2, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 Facet T01
 
@@ -31,6 +31,14 @@ What kind of heat is it?
 - [Urban heat island](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000008/)
 
 - [Occupational process heat](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000012/)
+
+## Read it on Common Shade
+
+The pages most of these terms were drawn from: further reading, not evidence about the terms.
+
+- [The glossary entry](https://beattheheat.asia/glossary/)
+- [The vicious cycle on the map](https://beattheheat.asia/loops/)
+- [The brick kiln guide](https://beattheheat.asia/kiln-heat/)
 
 [Other ways in](https://beattheheat.asia/evidence/heat-taxonomy/explore/)
 

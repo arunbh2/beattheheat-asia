@@ -7,7 +7,7 @@ licence: CC BY 4.0
 
 > Pre-arranged anticipatory finance: Money set aside in advance and released by a trigger to fund early action.
 
-[Working edition 0.1.0-beta.1, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.2, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 Money and how it moves
 
@@ -88,9 +88,19 @@ A more specific idea inside this term. Use it to move down.
 
 None recorded.
 
-## Records and findings
+## Where this term is used
 
-This edition links no records or findings to terms yet. None listed here means unknown, not none.
+No record in this edition is classified with this term yet. None listed here means not yet reviewed, not none.
+
+No finding links to this term in this edition.
+
+## Read it on Common Shade
+
+This definition rests on outside sources. Pages most terms in its facet were drawn from: further reading about the area, not about this term.
+
+- [The glossary entry](https://beattheheat.asia/glossary/)
+- [How Signals follows commitments step by step](https://beattheheat.asia/signals/)
+- [The page this term comes from](https://beattheheat.asia/fund/heat-finance-lab/)
 
 ## India's Climate Finance Taxonomy
 
@@ -104,7 +114,7 @@ Details: names, sources, address and corrections
 - [What Is Anticipatory Action?](https://www.anticipation-hub.org/about/what-is-anticipatory-action), Anticipation Hub (2026) at term: "threshold levels that are used to release the funds"
 - [Disaster Response Emergency Fund (DREF)](https://www.ifrc.org/happening-now/emergency-appeals/disaster-response-emergency-fund-dref), IFRC (2026) at term: "anticipatory"
 
-**Version**: Term version , in working edition 0.1.0-beta.1.
+**Version**: Term version , in working edition 0.1.0-beta.2.
 
 **Permanent address**: , identifier CS-C-000162
 

@@ -7,7 +7,7 @@ licence: CC BY 4.0
 
 > Unreliable water supply: Water services in the area are intermittent or short in the hot season.
 
-[Working edition 0.1.0-beta.1, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.2, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 Place and conditions
 
@@ -89,9 +89,17 @@ A more specific idea inside this term. Use it to move down.
 
 None recorded.
 
-## Records and findings
+## Where this term is used
 
-This edition links no records or findings to terms yet. None listed here means unknown, not none.
+No record in this edition is classified with this term yet. None listed here means not yet reviewed, not none.
+
+No finding links to this term in this edition.
+
+## Read it on Common Shade
+
+Where Common Shade explains this: the page its definition was drawn from. Further reading, not evidence about the term.
+
+- [The vicious cycle on the map](https://beattheheat.asia/loops/#energywater)
 
 ## India's Climate Finance Taxonomy
 
@@ -104,7 +112,7 @@ Details: names, sources, address and corrections
 **Where the term comes from**:
 - [Common Shade data file: LOOPS.json](https://github.com/arunbh2/beattheheat-asia/blob/main/data/core/LOOPS.json), Common Shade at id=energywater
 
-**Version**: Term version , in working edition 0.1.0-beta.1.
+**Version**: Term version , in working edition 0.1.0-beta.2.
 
 **Permanent address**: , identifier CS-C-000229
 

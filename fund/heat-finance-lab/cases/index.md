@@ -63,5 +63,11 @@ What does the district fund first?
 
 Annual public gap in the base scenario: 40,000 INR (illustrative).
 
+## Where to go next
+
+- Is a real investment worth making, and for whom?[Assess a heat investment](https://beattheheat.asia/plan/investment/)
+
+The cases are illustrative exercises, not any market's, school's or city's accounts.
+
 ---
 Human edition: https://beattheheat.asia/fund/heat-finance-lab/cases/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

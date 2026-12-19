@@ -1,4 +1,4 @@
-# Common Shade heat taxonomy. working edition 0.1.0-beta.1, published 2026-12-19. Snapshot ca06bb47e72ca85eadb0243147245fe89c918b7c3136a00587a7f3a61ab0d7c6.
+# Common Shade heat taxonomy. working edition 0.1.0-beta.2, published 2026-12-19. Snapshot 4401361c1db89a9f2f1035970c7c2971dd43f071075ce34c9ccd113746b27f20.
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix dct: <http://purl.org/dc/terms/> .
@@ -7,6 +7,22 @@
 <https://beattheheat.asia/evidence/heat-taxonomy/>
     dct:title "Common Shade heat taxonomy"@en ;
     rdf:type skos:ConceptScheme .
+
+<https://beattheheat.asia/evidence/heat-taxonomy/assignment/assignment%3Aowner-61-01>
+    rdf:type <https://beattheheat.asia/evidence/heat-taxonomy/vocab#Assignment> ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#concept> <https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000112/> ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#field> "name; mechanism.text" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#meaning> "Classifies the intervention the record describes. It does not report delivery, effectiveness or measured outcomes." ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#quote> "Public shade structures; blocks direct solar radiation" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#record> "solution:passive_public_shade_structures" .
+
+<https://beattheheat.asia/evidence/heat-taxonomy/assignment/assignment%3Aowner-61-02>
+    rdf:type <https://beattheheat.asia/evidence/heat-taxonomy/vocab#Assignment> ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#concept> <https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000040/> ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#field> "places; settings" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#meaning> "A setting the record names as possible. It does not report delivery, use there, effectiveness or measured outcomes, and says nothing about childcare provision." ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#quote> "schools; schools" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#record> "solution:passive_public_shade_structures" .
 
 <https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000001/>
     rdf:type skos:Concept ;

@@ -117,5 +117,15 @@ Related practical actions: [Outdoor and hot workplaces](https://beattheheat.asia
 
 [Back to the solutions library](https://beattheheat.asia/solutions/) · [Every solution, page by page](https://beattheheat.asia/solutions/all/) · [Your shortlist](https://beattheheat.asia/solutions/#compare)
 
+## Where to go next
+
+- Can vendors stay at their stalls?[Read the market guide, zone by zone](https://beattheheat.asia/market-heat/)
+- Where does the shade fall during trading hours?[Walk the market with the field worksheet](https://beattheheat.asia/market-heat/worksheet/)
+- Who will pay for upkeep next summer?[Work through an illustrative market case](https://beattheheat.asia/fund/heat-finance-lab/cases/market/)
+
+Terms used for this record in the shared language for heat: [Shade structure](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000112/) (what the record describes); [School and childcare](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000040/) (a setting the record names as possible). A term says what a record describes; it does not report delivery, use or results.
+
+The measured results above come from trial canopies and paired street sites, as each source describes. They report air or radiant temperature, not health, income or results in another city's market. A question about upkeep does not say who is responsible.
+
 ---
 Human edition: https://beattheheat.asia/solutions/passive_public_shade_structures/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

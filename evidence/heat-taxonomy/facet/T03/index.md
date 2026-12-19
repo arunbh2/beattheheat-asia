@@ -1,13 +1,13 @@
 ---
 title: "Places where people meet heat · A shared language for heat"
 url: https://beattheheat.asia/evidence/heat-taxonomy/facet/T03/
-updated: 2026-10-01
+updated: 2026-12-19
 licence: CC BY 4.0
 ---
 
 > Where are people exposed? 14 terms in A shared language for heat.
 
-[Working edition 0.1.0-beta.1, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.2, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 Facet T03
 
@@ -32,6 +32,14 @@ Where are people exposed?
 - [Factory](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000038/)
 - [Farm and field](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000037/)
 - [Market or vending area](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000034/)
+
+## Read it on Common Shade
+
+The pages most of these terms were drawn from: further reading, not evidence about the terms.
+
+- [Practical actions in this setting](https://beattheheat.asia/practical-actions/)
+- [The page this term comes from](https://beattheheat.asia/construction-heat/)
+- [The page this term comes from](https://beattheheat.asia/cotton-and-heat/)
 
 [Other ways in](https://beattheheat.asia/evidence/heat-taxonomy/explore/)
 

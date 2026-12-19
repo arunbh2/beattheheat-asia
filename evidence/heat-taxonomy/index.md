@@ -1,13 +1,13 @@
 ---
 title: "A shared language for heat"
 url: https://beattheheat.asia/evidence/heat-taxonomy/
-updated: 2026-10-01
+updated: 2026-12-19
 licence: CC BY 4.0
 ---
 
 > A shared language for heat: Common Shade's working vocabulary of terms for heat, people, places, protection, money and results, with definitions, connections, four tools and open downloads.
 
-[Working edition 0.1.0-beta.1, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.2, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 Evidence
 
@@ -24,7 +24,7 @@ Explore how heat affects people, compare ways to protect them and identify what 
 
 ## Working edition What this edition is
 
-**Working edition 0.1.0-beta.1, published 2026-12-19.** 232 terms in 16 facets, with 211 broader links and 118 related pairs. Each term has a definition, what it includes and leaves out, an example and a near miss.
+**Working edition 0.1.0-beta.2, published 2026-12-19.** 232 terms in 16 facets, with 211 broader links and 118 related pairs. Each term has a definition, what it includes and leaves out, an example and a near miss.
 
 Not in this edition: records tagged with terms, findings linked to terms, and readings of external frameworks such as India's Climate Finance Taxonomy. Their tables are published empty, with their schemas, so tools can rely on their shape. This edition defines terms and how they connect. It does not yet link records, findings or readings of frameworks to them, so where a page shows none, the answer is unknown, not none.
 
@@ -32,11 +32,11 @@ How the terms were written
 
 Each term is written from pages and sources Common Shade had already checked, and its sources are listed on its page. A term appears here only once it carries a recorded approval that matches its current words; a term whose words change waits until it is approved again. Names in other scripts wait until a speaker confirms them. Labels are in English in this edition.
 
-Content version 0.2.0+ca06bb47e72c. The version number changes when a term is added, removed or reworded; the content version changes with any change to the published data.
+Content version 0.2.0+4401361c1db8. The version number changes when a term is added, removed or reworded; the content version changes with any change to the published data.
 
 How to cite and reuse
 
-Common Shade (2026). Common Shade heat taxonomy, working edition 0.1.0-beta.1 (2026-12-19). https://beattheheat.asia/evidence/heat-taxonomy/
+Common Shade (2026). Common Shade heat taxonomy, working edition 0.1.0-beta.2 (2026-12-19). https://beattheheat.asia/evidence/heat-taxonomy/
 
 CC BY 4.0 for Common Shade's original words (definitions, notes, examples and structure). Source titles, publishers and any words quoted from a source keep their owners' rights; they are cited here, not relicensed.
 
@@ -72,6 +72,10 @@ Each facet asks one question of a situation. Together they hold 232 terms.
 - [Results to look for](https://beattheheat.asia/evidence/heat-taxonomy/facet/T14/)
 - [How far along it is](https://beattheheat.asia/evidence/heat-taxonomy/facet/T15/)
 - [Place and conditions](https://beattheheat.asia/evidence/heat-taxonomy/facet/T16/)
+
+## Where to go next
+
+- Prefer a short definition in plain words?[Open the glossary](https://beattheheat.asia/glossary/)
 
 ---
 Human edition: https://beattheheat.asia/evidence/heat-taxonomy/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

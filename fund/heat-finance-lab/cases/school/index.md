@@ -191,5 +191,9 @@ Proceed with conditions: logger readings in the first hot season decide whether 
 
 Move the case to a primary health clinic's waiting room. Patients replace pupils, clinic hours replace school hours, and the outcome becomes waiting-hours in a cooler room, not a health result.
 
+## Where to go next
+
+- Which measures work together in a school?[See measures that work together, schools first](https://beattheheat.asia/solutions/together/)
+
 ---
 Human edition: https://beattheheat.asia/fund/heat-finance-lab/cases/school/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
