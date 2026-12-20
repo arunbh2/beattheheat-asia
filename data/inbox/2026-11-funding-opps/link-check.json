@@ -56,7 +56,9 @@
    "60,000": true,
    "200,000": true,
    "non-profit": true,
-   "8 January 2027": false
+   "8 January 2027": false,
+   "Small Grants 2026": true,
+   "Closed": true
   },
   "https://iki-small-grants.de/": {
    "Small Grants": true,
@@ -65,11 +67,11 @@
    "call": true
   },
   "https://www.apn-gcr.org/opportunities/calls-for-proposals/": {
-   "2026": false,
-   "CRRP": false,
-   "CAPaBLE": false,
+   "2026": true,
+   "CRRP": true,
+   "CAPaBLE": true,
    "30 November 2026": false,
-   "summary proposal": false
+   "summary proposal": true
   },
   "https://www.greenclimate.fund/readiness": {
    "Readiness": true,
@@ -121,7 +123,7 @@
    "Climate Impacts Awards": true,
    "2.5 million": true,
    "health effects of climate change": true,
-   "closed": false
+   "closed": true
   },
   "https://wellcome.org/our-priorities/climate-and-health": {
    "climate": true,
@@ -756,6 +758,114 @@
    "Southeast Asia": true,
    "12 February 2027": false,
    "S$1 million": true
+  },
+  "https://solve.mit.edu/challenges/climate-health-resilience-for-youth": {
+   "Climate-Health Resilience for Youth Challenge": true,
+   "January 20, 2027 12:00pm EST": true,
+   "$325,000": true,
+   "community cooling centers": true,
+   "shaded green spaces": true,
+   "Government or governmental institution-led projects": true,
+   "construction of public buildings": true,
+   "youth-led or driven": true,
+   "Brazil and/or India": true,
+   "Concept and prototype-stage solutions are not eligible": true
+  },
+  "https://prizeforcities.org/apply": {
+   "January 13, 2027, 11:59 P.M. Eastern Time": true,
+   "$250,000": true,
+   "$25,000": true,
+   "public, private and not-for-profit sectors": true,
+   "sixth cycle": true
+  },
+  "https://www.wri.org/news/release-wri-ross-center-opens-new-cycle-250000-prize-transformative-urban-projects": {
+   "reduced heat and flooding through green space": true,
+   "January 13, 2027": true,
+   "tangible results on the ground": true,
+   "extreme heat": true
+  },
+  "https://www.upayasv.org/climafii-alliance": {
+   "no-interest loan": true,
+   "Application Deadline: January 15, 2027": true,
+   "registered and operating in India": true,
+   "cold storage": true,
+   "cooling units": true,
+   "ten-month program": true,
+   "female founders": true,
+   "$70,000": true
+  },
+  "https://www.upayasv.org/blog/2026/12/17/climafii-alliance-welcomes-new-partners-and-opens-applications-for-the-third-cohort-of-climate-enterprises-in-sub-saharan-africa-and-india": {
+   "third cohort": true,
+   "sustainable cooling": true,
+   "January 15th 2027": true,
+   "India": true
+  },
+  "https://awards.judgify.me/27GDECA": {
+   "10th Global District Energy Climate Awards": true,
+   "22-Jan-2027": true,
+   "11:59 PM (GMT+01:00)": true,
+   "district heating and cooling": true,
+   "Bangkok, Thailand": true
+  },
+  "https://www.districtenergyaward.org/how-it-works/how-to-apply/": {
+   "Owners, operators, communities, and organizations served by a District Energy System are all eligible": true,
+   "Judgify": true,
+   "four award categories": true
+  },
+  "https://centa.ac.uk/studentship/2027-l13-the-role-of-air-conditioning-in-both-causing-and-protecting-against-extreme-heat/": {
+   "2027-L13": true,
+   "air conditioning": true,
+   "23:59 GMT on Wednesday 6th January 2027": true,
+   "importance of AC in India": true,
+   "University of Leicester": true,
+   "urban heat islands": true
+  },
+  "https://centa.ac.uk/studentship/2027-b13-health-risks-from-individual-and-synergistic-heat-and-air-pollution-under-climate-change/": {
+   "2027-B13": true,
+   "extreme heat and air pollution": true,
+   "23:59 GMT on Wednesday 6th January 2027": true,
+   "University of Birmingham": true
+  },
+  "https://centa.ac.uk/apply/": {
+   "maximum of 30% of the cohort": true,
+   "Home fee level": true,
+   "Wednesday 6th January 2027": true,
+   "CENTA Studentship Application Form": true
+  },
+  "https://centa.ac.uk/apply/centa-studentship-information/": {
+   "3.5 years": true,
+   "annual stipend": true,
+   "research training support grant": true
+  },
+  "https://www.lboro.ac.uk/study/postgraduate/research-degrees/phd-opportunities/unequal-climate-resilience/": {
+   "Unequal Climate Resilience": true,
+   "13 January 2027": true,
+   "October 2027": true,
+   "no more than 30% of the studentships": true,
+   "Oxfordshire County Council": true,
+   "extreme heat": true,
+   "tax-free stipend": true
+  },
+  "https://heatwave.itu.edu.tr/": {
+   "International Symposium on Heat Waves": true,
+   "15 January 2027": true,
+   "Abstract submission": true,
+   "Hybrid symposium": true,
+   "FREE PARTICIPATION AND PAPER SUBMISSION": true,
+   "early warnings protect lives": true,
+   "22–23 March 2027": true
+  },
+  "https://www.nature.com/collections/jfgahgfhdc": {
+   "Extreme temperatures and health": false,
+   "25 March 2027": false,
+   "Submission status": false,
+   "Both heat and cold exposures": false
+  },
+  "https://www.frontiersin.org/research-topics/86087/extreme-heat-in-sports-and-active-living-prevention-management-and-clinical-advances-in-heat-stroke-and-heat-related-illness": {
+   "Extreme Heat in Sports and Active Living": true,
+   "Manuscript Submission Deadline 22 July 2027": true,
+   "heat-related illness": true,
+   "currently accepting articles": true
   }
  },
  "https://www.grandchallenges.ca/funding-opportunity-nexa-lighthouse/": "OK",
@@ -766,7 +876,7 @@
  "https://www.international-climate-initiative.com/en/find-funding/medium-grants/": "OK",
  "https://www.international-climate-initiative.com/en/find-funding/small-grants/": "OK",
  "https://iki-small-grants.de/": "OK",
- "https://www.apn-gcr.org/opportunities/calls-for-proposals/": "BLOCKED",
+ "https://www.apn-gcr.org/opportunities/calls-for-proposals/": "REDIRECT",
  "https://www.greenclimate.fund/readiness": "OK",
  "https://www.greenclimate.fund/sites/default/files/documents/2026-06/guide-accessing-readiness-support-country-support-modality.pdf": "OK",
  "https://www.greenclimate.fund/partners/accredited-entities": "OK",
@@ -867,5 +977,20 @@
  "https://careers.nus.edu.sg/NUS/job/YONG-LOO-LIN-SCH-OF-MEDICINE-Assistant-Manager%2C-Communications-&-Engagement-%281-year-contract%29-Kent/61938344/": "OK",
  "https://careers.nus.edu.sg/NUS/job/COLLEGE-OF-DESIGN-&-ENG-Research-Fellow-%28Environmental%2C-Energy-and-Thermal-Simulation%29-Kent/61760544/": "OK",
  "https://heathealth.info/resources/plos-climate-call-for-submissions-on-heat-and-health/": "OK",
- "https://www.theliveabilitychallenge.org/cool-earth": "OK"
+ "https://www.theliveabilitychallenge.org/cool-earth": "OK",
+ "https://solve.mit.edu/challenges/climate-health-resilience-for-youth": "OK",
+ "https://prizeforcities.org/apply": "OK",
+ "https://www.wri.org/news/release-wri-ross-center-opens-new-cycle-250000-prize-transformative-urban-projects": "OK",
+ "https://www.upayasv.org/climafii-alliance": "OK",
+ "https://www.upayasv.org/blog/2026/12/17/climafii-alliance-welcomes-new-partners-and-opens-applications-for-the-third-cohort-of-climate-enterprises-in-sub-saharan-africa-and-india": "OK",
+ "https://awards.judgify.me/27GDECA": "OK",
+ "https://www.districtenergyaward.org/how-it-works/how-to-apply/": "OK",
+ "https://centa.ac.uk/studentship/2027-l13-the-role-of-air-conditioning-in-both-causing-and-protecting-against-extreme-heat/": "OK",
+ "https://centa.ac.uk/studentship/2027-b13-health-risks-from-individual-and-synergistic-heat-and-air-pollution-under-climate-change/": "OK",
+ "https://centa.ac.uk/apply/": "OK",
+ "https://centa.ac.uk/apply/centa-studentship-information/": "OK",
+ "https://www.lboro.ac.uk/study/postgraduate/research-degrees/phd-opportunities/unequal-climate-resilience/": "OK",
+ "https://heatwave.itu.edu.tr/": "OK",
+ "https://www.nature.com/collections/jfgahgfhdc": "REDIRECT",
+ "https://www.frontiersin.org/research-topics/86087/extreme-heat-in-sports-and-active-living-prevention-management-and-clinical-advances-in-heat-stroke-and-heat-related-illness": "OK"
 }
