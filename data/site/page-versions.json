@@ -17010,7 +17010,7 @@
   "t": "4d170f49ef602dcf"
  },
  "/actions/": {
-  "hash": "02d48ad16620ad4b",
+  "hash": "a18d8e0d49c00f35",
   "changed": "2026-12-13",
   "t": "bf2f6071234dcb9f"
  },
@@ -17335,7 +17335,7 @@
   "t": "99c48168621c950a"
  },
  "/cities/delhi/": {
-  "hash": "b1c200cb375496f7",
+  "hash": "f023dea33b6c2468",
   "changed": "2026-12-20",
   "t": "406c759f7606813e"
  },
@@ -19010,7 +19010,7 @@
   "t": "b5b500cee61b66b2"
  },
  "/fund/public-finance/": {
-  "hash": "386d24fc61ab67dc",
+  "hash": "5be6f7eb12367cb0",
   "changed": "2026-12-17",
   "t": "324f1f4e686bb85d"
  },
@@ -19045,7 +19045,7 @@
   "t": "c00b7972f68c75a3"
  },
  "/heat-assembly/": {
-  "hash": "b3f1c1ebadb3ddc8",
+  "hash": "ec5d54095e107480",
   "changed": "2026-12-13",
   "t": "bce5c774ef498f47"
  },
@@ -20083,7 +20083,7 @@
   "t": "a11e352dc5da2317"
  },
  "/heat-network/": {
-  "hash": "a52ce8cdc68d585d",
+  "hash": "9bc8f73e124b43ac",
   "changed": "2026-12-15",
   "t": "b2dd3a3ca060f7b2"
  },
@@ -20343,7 +20343,7 @@
   "t": "e23ab9ced124e33d"
  },
  "/live-through-a-heatwave/": {
-  "hash": "68b4329228dd4301",
+  "hash": "0f7add4d52551d0d",
   "changed": "2026-12-13",
   "t": "3c93f17a0283637b"
  },
@@ -21202,12 +21202,12 @@
   "t": "e9b4d420400a026f"
  },
  "/paying-when-heat-strikes/": {
-  "hash": "f38ab00a781400dd",
+  "hash": "dda067aac9dac483",
   "changed": "2026-12-17",
   "t": "424f1e630d2403aa"
  },
  "/paying-when-heat-strikes/insurance/": {
-  "hash": "eee8aad63fee3822",
+  "hash": "f74a9d52c2c7db5c",
   "changed": "2026-12-17",
   "t": "f76ea0de04ca432b"
  },
@@ -21237,7 +21237,7 @@
   "t": "985246fb0a66bfda"
  },
  "/paying-when-heat-strikes/insurance/tools/": {
-  "hash": "75c51a92cc90970b",
+  "hash": "b95de9f85a5ee932",
   "changed": "2026-12-17",
   "t": "a1962d8ae03034aa"
  },
@@ -21247,7 +21247,7 @@
   "t": "ad33b80ffdf0c0e3"
  },
  "/plan/field-check/": {
-  "hash": "75755c1263ee4f16",
+  "hash": "6bfe67b9b0a08ab5",
   "changed": "2026-12-19",
   "t": "776ddd5678d14a09"
  },
@@ -21322,7 +21322,7 @@
   "t": "762f0836798d125d"
  },
  "/plan/investment/warnings/": {
-  "hash": "cea24b293f12af52",
+  "hash": "8752231e9fb3d279",
   "changed": "2026-12-17",
   "t": "434242b4e4ba1c0c"
  },
@@ -21962,7 +21962,7 @@
   "t": "ab4ed29cddc4a4ab"
  },
  "/signals/": {
-  "hash": "1f3053b183e44258",
+  "hash": "f3fbc6e5be7f9b7b",
   "changed": "2026-12-13",
   "t": "8fd4d345b5a59042"
  },
