@@ -11,6 +11,7 @@
 .op-card { content-visibility: auto; contain-intrinsic-size: auto 420px; }
 .op-card--one { content-visibility: visible; }
 .op-card .fo-rec__h a { color: inherit; }
+.fo-rec__h a { display: inline-block; padding-block: 2px; }   /* a long title wraps into a block at least 24px tall, clear of the line below */
 .op-dl > div { margin-block: 6px; }
 .op-more { margin-block: var(--s-3, 12px); }
 .op-more summary { cursor: pointer; font-weight: 700; min-height: 24px; }

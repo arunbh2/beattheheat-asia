@@ -1,6 +1,6 @@
 Title: Sanofi Foundation: Climate-Health Resilience for Youth Challenge (MIT Solve with the Sanofi Foundation)
 Address: https://beattheheat.asia/opportunities/opp-solve-sanofi-youth-2027/
-Updated: 2026-10-01
+Updated: 2026-12-20
 Licence: CC BY 4.0
 
 > Innovation challenge or prize at MIT Solve with the Sanofi Foundation. Solutions based in and led from India and/or Brazil; solutions based elsewhere qualify only if already operating there or designed with and for local communities.. Deadline: 20 January 2027, 12:00 ET. The call names extreme heat 
@@ -21,7 +21,7 @@ Prizes and challenges Open Verified Verified open
 
 **Funding and its basis**: USD 325,000, for the whole programme, not per award
 
-**Who may lead**: Registered non-profit (preferred), for-profit or hybrid organisations whose solution is youth-led or youth-driven, with a team lead aged 18 or over; growth or scale stage preferred, or a well-proven pilot with a credible scale-up path. Concept and prototype-stage solutions, government-led projects, and construction of public buildings are excluded; check the full list of exclusions.
+**Who may lead**: Registered non-profit (preferred), for-profit or hybrid organisations whose solution is youth-led or youth-driven, with a team lead aged 18 or over; growth or scale stage preferred, or a pilot that has shown results and has a path to scale. Concept and prototype-stage solutions, government-led projects, and construction of public buildings are excluded; check the full list of exclusions.
 
 **Where the work takes place**: Solutions based in and led from India and/or Brazil; solutions based elsewhere qualify only if already operating there or designed with and for local communities.Country codes recorded: India, BR. A regional or global scope does not name a country.
 

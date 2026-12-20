@@ -17010,7 +17010,7 @@
   "t": "4d170f49ef602dcf"
  },
  "/actions/": {
-  "hash": "5e130d03b0b70826",
+  "hash": "ff2d57f28e70e13d",
   "changed": "2026-12-13",
   "t": "bf2f6071234dcb9f"
  },
@@ -17335,7 +17335,7 @@
   "t": "de9f8779654ed1aa"
  },
  "/cities/delhi/": {
-  "hash": "fe26255ef2964d5e",
+  "hash": "5b38745ca2b3cbef",
   "changed": "2026-12-20",
   "t": "15b07687a40c9506"
  },
@@ -19010,7 +19010,7 @@
   "t": "b5b500cee61b66b2"
  },
  "/fund/public-finance/": {
-  "hash": "7d5d905aab92d3a7",
+  "hash": "2c1f15ed316ae2ff",
   "changed": "2026-12-17",
   "t": "324f1f4e686bb85d"
  },
@@ -19045,7 +19045,7 @@
   "t": "c00b7972f68c75a3"
  },
  "/heat-assembly/": {
-  "hash": "0f55d5070f24b319",
+  "hash": "853afaa15a11e6d3",
   "changed": "2026-12-13",
   "t": "bce5c774ef498f47"
  },
@@ -20083,7 +20083,7 @@
   "t": "a11e352dc5da2317"
  },
  "/heat-network/": {
-  "hash": "27ffbcfbf0bdbb9f",
+  "hash": "d8d458feae923dc4",
   "changed": "2026-12-15",
   "t": "b2dd3a3ca060f7b2"
  },
@@ -20343,7 +20343,7 @@
   "t": "e23ab9ced124e33d"
  },
  "/live-through-a-heatwave/": {
-  "hash": "0eca0ce5b7bdaf06",
+  "hash": "98f67800a282685f",
   "changed": "2026-12-13",
   "t": "3c93f17a0283637b"
  },
@@ -20938,19 +20938,19 @@
   "t": "f44638d0123eb62f"
  },
  "/opportunities/": {
-  "hash": "55b181719e325c4f",
+  "hash": "0cdd387b621aa85f",
   "changed": "2026-12-20",
-  "t": "e40d34d69f3ed5c9"
+  "t": "5a982aa079d92307"
  },
  "/opportunities/car-centa-2027-b13-heat-air-pollution/": {
-  "hash": "ff0e4d629d448c9e",
-  "changed": "2026-10-01",
-  "t": "2127ec30293bc310"
+  "hash": "35b9e90430178774",
+  "changed": "2026-12-20",
+  "t": "7e9e7f498c683c07"
  },
  "/opportunities/car-centa-2027-l13-ac-heat/": {
-  "hash": "e776202265a53b10",
-  "changed": "2026-10-01",
-  "t": "266b2b6fe0624097"
+  "hash": "715785db1ed131ab",
+  "changed": "2026-12-20",
+  "t": "fe01d88798aea4c0"
  },
  "/opportunities/car-clasp-associate-india/": {
   "hash": "35271f8c91bd1753",
@@ -21177,9 +21177,9 @@
   "t": "cb9ecaa13312ace4"
  },
  "/opportunities/opp-solve-sanofi-youth-2027/": {
-  "hash": "2c9a10b0ecc7f840",
-  "changed": "2026-10-01",
-  "t": "44bb3a5b22f12684"
+  "hash": "fb2ffe0deef4a83d",
+  "changed": "2026-12-20",
+  "t": "6c6a1230bc6b1763"
  },
  "/opportunities/opp-undp-brc-women-heat-2026/": {
   "hash": "6851a1fd7c346120",
@@ -21247,12 +21247,12 @@
   "t": "e9b4d420400a026f"
  },
  "/paying-when-heat-strikes/": {
-  "hash": "b9b6e5abc4e607b8",
+  "hash": "76e8678d934c2e41",
   "changed": "2026-12-17",
   "t": "424f1e630d2403aa"
  },
  "/paying-when-heat-strikes/insurance/": {
-  "hash": "35df322ce0701091",
+  "hash": "4f1951f53060b1e7",
   "changed": "2026-12-17",
   "t": "f76ea0de04ca432b"
  },
@@ -21282,7 +21282,7 @@
   "t": "985246fb0a66bfda"
  },
  "/paying-when-heat-strikes/insurance/tools/": {
-  "hash": "f1b6a4977884eb31",
+  "hash": "9bab180da5e74ef3",
   "changed": "2026-12-17",
   "t": "a1962d8ae03034aa"
  },
@@ -21292,7 +21292,7 @@
   "t": "79e49891adf5d866"
  },
  "/plan/field-check/": {
-  "hash": "a1177ab70db2a4a1",
+  "hash": "d162f352300c25ae",
   "changed": "2026-12-19",
   "t": "776ddd5678d14a09"
  },
@@ -21367,7 +21367,7 @@
   "t": "762f0836798d125d"
  },
  "/plan/investment/warnings/": {
-  "hash": "69e7812d65484993",
+  "hash": "65f089a8fd6df931",
   "changed": "2026-12-17",
   "t": "434242b4e4ba1c0c"
  },
@@ -22007,7 +22007,7 @@
   "t": "ab4ed29cddc4a4ab"
  },
  "/signals/": {
-  "hash": "b5046d360bb4e308",
+  "hash": "6a4663e0f5b2c9d4",
   "changed": "2026-12-13",
   "t": "8fd4d345b5a59042"
  },

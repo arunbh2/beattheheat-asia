@@ -1,6 +1,6 @@
 {
  "note": "Written by tools/asset-version.js after every build: the site's cache version (?v=N) and a fingerprint of each stylesheet and script pages load with it, the number blanked out. N rises by one only when one of these files changes. Never edit by hand.",
- "version": 302,
+ "version": 303,
  "files": {
   "/a-city-under-strain/cy.js": "d3e5fe37f78e1b91",
   "/a-livable-future/wb-heat.css": "20779dc77f4796cd",
@@ -113,7 +113,7 @@
   "/news.js": "bcf3933b55f6fc7b",
   "/opportunities/hub-core.js": "81872fcc5ca8214a",
   "/opportunities/hub.js": "30ca82abd2eb2dba",
-  "/opportunities/opportunities.css": "b30adcecc7475b56",
+  "/opportunities/opportunities.css": "fa1d86fadd485398",
   "/paying-when-heat-strikes/rf.js": "1c4c50ba556338f2",
   "/plan-state.js": "f8502a210cb564f1",
   "/plan/city-plan.css": "23ae3e593a09191f",

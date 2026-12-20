@@ -85,7 +85,7 @@ Studentship or funded PhDFor individualsDirect heat relevanceOpenVerified
 
 CENTA, University of Birmingham
 
-**Deadline**: 6 January 2027, 23:59 GMT · 17 days leftAs published: “Applications must be submitted by 23:59 GMT on Wednesday 6th January 2027”
+**Deadline**: 6 January 2027, 23:59 GMT · 17 days leftAs published: “Closes 23:59 GMT on Wednesday 6 January 2027”
 
 **Location**: CENTA, University of Birmingham, United Kingdom. On site
 
@@ -116,7 +116,7 @@ Studentship or funded PhDFor individualsDirect heat relevanceOpenVerified
 
 CENTA, University of Leicester
 
-**Deadline**: 6 January 2027, 23:59 GMT · 17 days leftAs published: “Applications must be submitted by 23:59 GMT on Wednesday 6th January 2027”
+**Deadline**: 6 January 2027, 23:59 GMT · 17 days leftAs published: “Closes 23:59 GMT on Wednesday 6 January 2027”
 
 **Location**: CENTA, University of Leicester, United Kingdom. On site
 
@@ -278,7 +278,7 @@ USD 325,000, for the whole programme, not per award
 
 Eligibility
 
-Registered non-profit (preferred), for-profit or hybrid organisations whose solution is youth-led or youth-driven, with a team lead aged 18 or over; growth or scale stage preferred, or a well-proven pilot with a credible scale-up path. Concept and prototype-stage solutions, government-led projects, and construction of public buildings are excluded; check the full list of exclusions.
+Registered non-profit (preferred), for-profit or hybrid organisations whose solution is youth-led or youth-driven, with a team lead aged 18 or over; growth or scale stage preferred, or a pilot that has shown results and has a path to scale. Concept and prototype-stage solutions, government-led projects, and construction of public buildings are excluded; check the full list of exclusions.
 
 Geography
 

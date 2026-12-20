@@ -1,6 +1,6 @@
 Title: 2027-L13 The role of air conditioning in both causing, and protecting against, extreme heat (CENTA, University of Leicester)
 Address: https://beattheheat.asia/opportunities/car-centa-2027-l13-ac-heat/
-Updated: 2026-10-01
+Updated: 2026-12-20
 Licence: CC BY 4.0
 
 > Studentship or funded PhD at CENTA, University of Leicester. CENTA, University of Leicester, United Kingdom.. Deadline: 6 January 2027, 23:59 GMT · 17 days left. The project studies air conditioning as protection against extreme heat in India and as a cause of urban heat.
@@ -15,7 +15,7 @@ Studentship or funded PhDFor individualsDirect heat relevanceOpenVerified
 
 A NERC-funded PhD on air conditioning in India: its protective health effects against heat in rural areas, and how it adds to urban heat islands in cities.
 
-**Deadline**: 6 January 2027, 23:59 GMT · 17 days leftAs published: “Applications must be submitted by 23:59 GMT on Wednesday 6th January 2027”
+**Deadline**: 6 January 2027, 23:59 GMT · 17 days leftAs published: “Closes 23:59 GMT on Wednesday 6 January 2027”
 
 **Location**: CENTA, University of Leicester, United Kingdom. On site
 

@@ -235,7 +235,7 @@
     "date": "2027-01-06",
     "time": "23:59",
     "tz": "GMT",
-    "wording": "Applications must be submitted by 23:59 GMT on Wednesday 6th January 2027",
+    "wording": "Closes 23:59 GMT on Wednesday 6 January 2027",
     "confirmed": true
    },
    "deadlines": [
@@ -244,7 +244,7 @@
      "date": "2027-01-06",
      "time": "23:59",
      "tz": "GMT",
-     "wording": "Applications must be submitted by 23:59 GMT on Wednesday 6th January 2027"
+     "wording": "Closes 23:59 GMT on Wednesday 6 January 2027"
     }
    ],
    "deadline_history": [],
@@ -341,7 +341,7 @@
     "date": "2027-01-06",
     "time": "23:59",
     "tz": "GMT",
-    "wording": "Applications must be submitted by 23:59 GMT on Wednesday 6th January 2027",
+    "wording": "Closes 23:59 GMT on Wednesday 6 January 2027",
     "confirmed": true
    },
    "deadlines": [
@@ -350,7 +350,7 @@
      "date": "2027-01-06",
      "time": "23:59",
      "tz": "GMT",
-     "wording": "Applications must be submitted by 23:59 GMT on Wednesday 6th January 2027"
+     "wording": "Closes 23:59 GMT on Wednesday 6 January 2027"
     }
    ],
    "deadline_history": [],
@@ -908,7 +908,7 @@
    "location": "Solutions based in and led from India and/or Brazil; solutions based elsewhere qualify only if already operating there or designed with and for local communities.",
    "mode": "not-stated",
    "remote_text": "",
-   "eligibility_geo": "Registered non-profit (preferred), for-profit or hybrid organisations whose solution is youth-led or youth-driven, with a team lead aged 18 or over; growth or scale stage preferred, or a well-proven pilot with a credible scale-up path. Concept and prototype-stage solutions, government-led projects, and construction of public buildings are excluded; check the full list of exclusions.",
+   "eligibility_geo": "Registered non-profit (preferred), for-profit or hybrid organisations whose solution is youth-led or youth-driven, with a team lead aged 18 or over; growth or scale stage preferred, or a pilot that has shown results and has a path to scale. Concept and prototype-stage solutions, government-led projects, and construction of public buildings are excluded; check the full list of exclusions.",
    "experience": "Not stated",
    "level": null,
    "qualifications": "",
@@ -974,7 +974,7 @@
    "lead_countries": [],
    "requires": [],
    "lead_text": "",
-   "elig_text": "Registered non-profit (preferred), for-profit or hybrid organisations whose solution is youth-led or youth-driven, with a team lead aged 18 or over; growth or scale stage preferred, or a well-proven pilot with a credible scale-up path. Concept and prototype-stage solutions, government-led projects, and construction of public buildings are excluded; check the full list of exclusions.",
+   "elig_text": "Registered non-profit (preferred), for-profit or hybrid organisations whose solution is youth-led or youth-driven, with a team lead aged 18 or over; growth or scale stage preferred, or a pilot that has shown results and has a path to scale. Concept and prototype-stage solutions, government-led projects, and construction of public buildings are excluded; check the full list of exclusions.",
    "geo_codes": [
     "IN",
     "BR"

@@ -1,6 +1,6 @@
 Title: 2027-B13 Health risks from individual and synergistic heat and air pollution under climate change (CENTA, University of Birmingham)
 Address: https://beattheheat.asia/opportunities/car-centa-2027-b13-heat-air-pollution/
-Updated: 2026-10-01
+Updated: 2026-12-20
 Licence: CC BY 4.0
 
 > Studentship or funded PhD at CENTA, University of Birmingham. CENTA, University of Birmingham, United Kingdom.. Deadline: 6 January 2027, 23:59 GMT · 17 days left. The project studies the health risks of extreme heat, alone and together with air pollution.
@@ -15,7 +15,7 @@ Studentship or funded PhDFor individualsDirect heat relevanceOpenVerified
 
 A NERC-funded PhD on how extreme heat and air pollution together affect mortality, using CMIP7 projections to estimate future compound risks.
 
-**Deadline**: 6 January 2027, 23:59 GMT · 17 days leftAs published: “Applications must be submitted by 23:59 GMT on Wednesday 6th January 2027”
+**Deadline**: 6 January 2027, 23:59 GMT · 17 days leftAs published: “Closes 23:59 GMT on Wednesday 6 January 2027”
 
 **Location**: CENTA, University of Birmingham, United Kingdom. On site
 
