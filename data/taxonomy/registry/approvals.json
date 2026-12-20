@@ -59,6 +59,162 @@
     "ev4a-m01"
    ],
    "checks": "statement fingerprint over every field (tools/taxonomy/lib.js statementHash); source terms re-checked by tools/check-graph-62a.js; the owner did not perform source verification or second coding"
+  },
+  "D-0060": {
+   "date": "2026-12-19",
+   "scope": "Owner approved 64 cohorts of packet fb109187a6cc9f3f as classifications of described subjects, settings, categories and terminology, subject to their source, membership, semantic and fingerprint checks. 11 member tags are held because the record's own meaning conflicts with the term's definition, exclusions or near misses; each hold names its reason. The tags do not establish implementation, effectiveness, financial eligibility or causation.",
+   "by": "the site owner (non-personal record)",
+   "instruction": "owner message of 2026-12-19, Final semantic decisions and Phase 6.2B, section 01 (D-0060)",
+   "packet": "fb109187a6cc9f3f",
+   "cohorts": [
+    "K-009",
+    "K-010",
+    "K-013",
+    "K-015",
+    "K-018",
+    "K-035",
+    "K-036",
+    "K-037",
+    "K-038",
+    "K-068",
+    "K-069",
+    "K-071",
+    "K-075",
+    "K-077",
+    "K-078",
+    "K-080",
+    "K-081",
+    "K-082",
+    "K-090",
+    "K-100",
+    "K-101",
+    "K-103",
+    "K-108",
+    "K-111",
+    "K-112",
+    "K-114",
+    "K-115",
+    "K-119",
+    "K-134",
+    "K-135",
+    "K-136",
+    "K-137",
+    "K-138",
+    "K-139",
+    "K-140",
+    "K-141",
+    "K-142",
+    "K-210",
+    "K-211",
+    "K-213",
+    "K-215",
+    "K-216",
+    "K-219",
+    "K-220",
+    "K-221",
+    "K-222",
+    "K-265",
+    "K-266",
+    "K-272",
+    "K-273",
+    "K-275",
+    "K-276",
+    "K-277",
+    "K-278",
+    "K-281",
+    "K-282",
+    "K-298",
+    "K-299",
+    "K-300",
+    "K-301",
+    "K-302",
+    "K-303",
+    "K-304",
+    "K-305"
+   ],
+   "held": [
+    {
+     "cohort": "K-277",
+     "record": "solutions:active_public_cooling_centre",
+     "reason": "The solutions field places lists the places a measure serves, not the setting the record describes: a public cooling centre is a public facility people go to, not a dwelling (Dwelling excludes public buildings)."
+    },
+    {
+     "cohort": "K-277",
+     "record": "solutions:passive_street_geometry",
+     "reason": "The solutions field places lists the places a measure serves, not the setting the record describes: street geometry describes streets and open public space, not a dwelling."
+    },
+    {
+     "cohort": "K-277",
+     "record": "solutions:passive_urban_parks",
+     "reason": "The solutions field places lists the places a measure serves, not the setting the record describes: an urban park is open public space, not a dwelling."
+    },
+    {
+     "cohort": "K-277",
+     "record": "solutions:passive_urban_waterbodies",
+     "reason": "The solutions field places lists the places a measure serves, not the setting the record describes: urban water bodies are open public space, not a dwelling."
+    },
+    {
+     "cohort": "K-278",
+     "record": "solutions:system_freeze_preventive_transport",
+     "reason": "The record describes protecting vaccines from freezing in transport; it does not describe heat met by people while working, which is what Workplace classifies."
+    },
+    {
+     "cohort": "K-281",
+     "record": "solutions:passive_mobile_farmworker_shade",
+     "reason": "The solutions field places lists the places a measure serves, not the setting the record describes: mobile shade for farm workers describes a farm or field, not a market or vending area."
+    },
+    {
+     "cohort": "K-281",
+     "record": "solutions:system_worksite_wbgt_action",
+     "reason": "The solutions field places lists the places a measure serves, not the setting the record describes: worksite WBGT action describes workplaces in general, not a market or vending area."
+    },
+    {
+     "cohort": "K-282",
+     "record": "solutions:passive_urban_parks",
+     "reason": "The solutions field places lists the places a measure serves, not the setting the record describes: an urban park is open public space, not a school or childcare setting."
+    },
+    {
+     "cohort": "K-303",
+     "record": "solutions_sx:sx_produce_ice_pack_shipping",
+     "reason": "The record describes shipping produce with ice packs after harvest; cold stores and shipping are excluded from Farm and field."
+    },
+    {
+     "cohort": "K-303",
+     "record": "solutions_sx:sx_produce_thermal_camera_check",
+     "reason": "The record describes checking produce temperature in the cold chain after harvest; cold stores and shipping are excluded from Farm and field."
+    },
+    {
+     "cohort": "K-304",
+     "record": "solutions_sx:sx_produce_precooling",
+     "reason": "The record describes precooling produce in a packhouse, which Farm and field names as a near miss."
+    }
+   ],
+   "checks": "source, field value, lookup and concept fingerprints bound per assignment by tools/taxonomy/cohorts-62a.js --apply and re-checked at every build by tools/taxonomy/assign-61.js; the semantic holds were read record by record against each term's definition, exclusions and near misses; the owner did not perform source verification or second coding"
+  },
+  "D-0061": {
+   "date": "2026-12-19",
+   "scope": "Owner decision on the four statements returned under D-0059. ev4a-m04 is kept only as a qualified finding on the published statement ev4a-m01: the field trial measured mean radiant temperature at 1.1 m (not roof surface, air, modelled PET or comfort hours), and the 4.6 to 8.5 °C reduction under galvanized steel and HDPE sheets is kept in that frame, with no general reducesExposureTo statement. ev4a-b02 was approved in a corrected form (implements, Anticipatory action CS-C-000136) but is held: the predicate signature lets implements point only to a project or an intervention, and Anticipatory action is a timing term, so publishing it needs a change of predicate, object or signature, which is returned to the owner. The b01 trigger conditions and the b03 delivery figures were confirmed against the protocol and the final report and are prepared as qualifiers of b02; they are held with it. No figure in b03 was chosen where sections disagree, and no transfers were added together.",
+   "by": "the site owner (non-personal record)",
+   "instruction": "owner message of 2026-12-19, Final semantic decisions and Phase 6.2B, section 03 (D-0061)",
+   "statements": [],
+   "qualifiers": [
+    "qualifier:d61-m04-outcome"
+   ],
+   "held": [
+    {
+     "id": "assertion:ev4a-b02",
+     "reason": "predicate signature: implements takes actor to project or intervention; CS-C-000136 is a timing term (T10)"
+    },
+    {
+     "id": "qualifier:d61-b01-conditions",
+     "reason": "qualifies the held statement ev4a-b02"
+    },
+    {
+     "id": "qualifier:d61-b03-delivery",
+     "reason": "qualifies the held statement ev4a-b02"
+    }
+   ],
+   "checks": "qualifier fingerprint (tools/taxonomy/qualifiers-62b.js hash) and the fingerprint of the statement it qualifies; every source term re-checked through tools/source-gate.js found(); the owner did not perform source verification or second coding"
   }
  },
  "concepts": {
@@ -7954,6 +8110,1656 @@
    "decision": "D-0059",
    "kind": "statement",
    "hash": "dd7ee0d6e66a974a0d46b601801c7b47223afd09a21140dae610bbdb100c4ce0"
+  },
+  "assignment:d-0060-k-009-001": {
+   "decision": "D-0060",
+   "hash": "1c54d61e330f8e7579431ada9a90e7e9ce8c206ef53bc45fa57e21f2ec73580d",
+   "source": "b282c0e0e91f6403",
+   "concept": "b450be2d93afaf7f52bbf3f902838cf41456273fa4fd0b6c1676729b182fd6e6",
+   "sourceFile": "research/2026-10/economy/businesses.json + research/2026-12/heat-businesses/wave-*"
+  },
+  "assignment:d-0060-k-009-002": {
+   "decision": "D-0060",
+   "hash": "e604b30596add8423e2c0a76a4940b2e8a239507ceea4d4179a33fc17c9206ee",
+   "source": "9b656648a39f6915",
+   "concept": "b450be2d93afaf7f52bbf3f902838cf41456273fa4fd0b6c1676729b182fd6e6",
+   "sourceFile": "research/2026-10/economy/businesses.json + research/2026-12/heat-businesses/wave-*"
+  },
+  "assignment:d-0060-k-009-003": {
+   "decision": "D-0060",
+   "hash": "cce39a9ea87731def5ced794a8c7186b5100ddbb339a91b4d5dba3fdeb7e0363",
+   "source": "bbf857d97da8cab4",
+   "concept": "b450be2d93afaf7f52bbf3f902838cf41456273fa4fd0b6c1676729b182fd6e6",
+   "sourceFile": "research/2026-10/economy/businesses.json + research/2026-12/heat-businesses/wave-*"
+  },
+  "assignment:d-0060-k-009-004": {
+   "decision": "D-0060",
+   "hash": "ce771bf6d662709c63f170719384afbeb8a636019b565aa83bf2647c6a15e634",
+   "source": "af698e4c2f2a9453",
+   "concept": "b450be2d93afaf7f52bbf3f902838cf41456273fa4fd0b6c1676729b182fd6e6",
+   "sourceFile": "research/2026-10/economy/businesses.json + research/2026-12/heat-businesses/wave-*"
+  },
+  "assignment:d-0060-k-009-005": {
+   "decision": "D-0060",
+   "hash": "3f687d2cb7a22b78767814cb8e58e705fce6d426e8c7936321ca1d94e5006089",
+   "source": "82c752c8ed778664",
+   "concept": "b450be2d93afaf7f52bbf3f902838cf41456273fa4fd0b6c1676729b182fd6e6",
+   "sourceFile": "research/2026-10/economy/businesses.json + research/2026-12/heat-businesses/wave-*"
+  },
+  "assignment:d-0060-k-009-006": {
+   "decision": "D-0060",
+   "hash": "32ba10b19a244c6456dccd8149724bbccd6b207a7d1fceba4c00a38a37d9eedc",
+   "source": "45ad745d218432d5",
+   "concept": "b450be2d93afaf7f52bbf3f902838cf41456273fa4fd0b6c1676729b182fd6e6",
+   "sourceFile": "research/2026-10/economy/businesses.json + research/2026-12/heat-businesses/wave-*"
+  },
+  "assignment:d-0060-k-009-007": {
+   "decision": "D-0060",
+   "hash": "c8fa9cc7def0545f905be7b24875f3538e72d0db617eb9b7817bd1831a2ad4e2",
+   "source": "e70838fdce0aa7c0",
+   "concept": "b450be2d93afaf7f52bbf3f902838cf41456273fa4fd0b6c1676729b182fd6e6",
+   "sourceFile": "research/2026-10/economy/businesses.json + research/2026-12/heat-businesses/wave-*"
+  },
+  "assignment:d-0060-k-009-008": {
+   "decision": "D-0060",
+   "hash": "9436892dc3b7ee919912e00eefe1cc7077a839e794336a0de4ca4535724d7a3c",
+   "source": "26f1748feb219a7b",
+   "concept": "b450be2d93afaf7f52bbf3f902838cf41456273fa4fd0b6c1676729b182fd6e6",
+   "sourceFile": "research/2026-10/economy/businesses.json + research/2026-12/heat-businesses/wave-*"
+  },
+  "assignment:d-0060-k-009-009": {
+   "decision": "D-0060",
+   "hash": "2da2444f71c1e66292ad80fad77d622310754fc2f9b62157f2992a0412afa0df",
+   "source": "47923dc3b4beca37",
+   "concept": "b450be2d93afaf7f52bbf3f902838cf41456273fa4fd0b6c1676729b182fd6e6",
+   "sourceFile": "research/2026-10/economy/businesses.json + research/2026-12/heat-businesses/wave-*"
+  },
+  "assignment:d-0060-k-009-010": {
+   "decision": "D-0060",
+   "hash": "786ed664ad5a815cec9262a44dc8baac7aa2cadeed0f4ee473177cd95aafa870",
+   "source": "d6b0b85311b064fc",
+   "concept": "b450be2d93afaf7f52bbf3f902838cf41456273fa4fd0b6c1676729b182fd6e6",
+   "sourceFile": "research/2026-10/economy/businesses.json + research/2026-12/heat-businesses/wave-*"
+  },
+  "assignment:d-0060-k-010-001": {
+   "decision": "D-0060",
+   "hash": "47d06fbb9cfbbcdb4be82de7767f11709ba73859e209919284833156626fd9e6",
+   "source": "2fc4bac534446dc8",
+   "concept": "586da47dc6b3535629d355c610b7bbd54c120889d72385cd877dd8ef6f389335",
+   "sourceFile": "research/2026-10/economy/businesses.json + research/2026-12/heat-businesses/wave-*"
+  },
+  "assignment:d-0060-k-010-002": {
+   "decision": "D-0060",
+   "hash": "8595be0597c19d77dcb08b3be5d73c7fa0b6e11ee4117016f3c48cce02398534",
+   "source": "0d1430a8931ed36c",
+   "concept": "586da47dc6b3535629d355c610b7bbd54c120889d72385cd877dd8ef6f389335",
+   "sourceFile": "research/2026-10/economy/businesses.json + research/2026-12/heat-businesses/wave-*"
+  },
+  "assignment:d-0060-k-010-003": {
+   "decision": "D-0060",
+   "hash": "a08a9953482a189040bf4414eb6c6533399392d88499d49287a2a986f55c717d",
+   "source": "e4dc3690cb3ea8f1",
+   "concept": "586da47dc6b3535629d355c610b7bbd54c120889d72385cd877dd8ef6f389335",
+   "sourceFile": "research/2026-10/economy/businesses.json + research/2026-12/heat-businesses/wave-*"
+  },
+  "assignment:d-0060-k-010-004": {
+   "decision": "D-0060",
+   "hash": "9e50bb03acab7731e49cc2778c6d38bba863e80baa4f09c9440477d295355cfd",
+   "source": "eba9ccec811f840a",
+   "concept": "586da47dc6b3535629d355c610b7bbd54c120889d72385cd877dd8ef6f389335",
+   "sourceFile": "research/2026-10/economy/businesses.json + research/2026-12/heat-businesses/wave-*"
+  },
+  "assignment:d-0060-k-010-005": {
+   "decision": "D-0060",
+   "hash": "6448ec36d591450d470cff791c782176b075d751f491dc398a0c3df4310ddd0b",
+   "source": "2da9e0c8f496bf6f",
+   "concept": "586da47dc6b3535629d355c610b7bbd54c120889d72385cd877dd8ef6f389335",
+   "sourceFile": "research/2026-10/economy/businesses.json + research/2026-12/heat-businesses/wave-*"
+  },
+  "assignment:d-0060-k-010-006": {
+   "decision": "D-0060",
+   "hash": "89137927768592c4345aa1e539dd499f63267f59e56ce1b2ad35c02e6897b407",
+   "source": "66e8a9321ed621cc",
+   "concept": "586da47dc6b3535629d355c610b7bbd54c120889d72385cd877dd8ef6f389335",
+   "sourceFile": "research/2026-10/economy/businesses.json + research/2026-12/heat-businesses/wave-*"
+  },
+  "assignment:d-0060-k-010-007": {
+   "decision": "D-0060",
+   "hash": "5c000913eeea075c37b1acf3b3aa715249def091c429f1a25e300fe9cf98e64d",
+   "source": "10bc1eabd8af1851",
+   "concept": "586da47dc6b3535629d355c610b7bbd54c120889d72385cd877dd8ef6f389335",
+   "sourceFile": "research/2026-10/economy/businesses.json + research/2026-12/heat-businesses/wave-*"
+  },
+  "assignment:d-0060-k-010-008": {
+   "decision": "D-0060",
+   "hash": "12581155bdd4e4c07d2709bc6a0b1249a1724c08d041ee2747229d8ecdbeb583",
+   "source": "d9b892cc2ecafe3f",
+   "concept": "586da47dc6b3535629d355c610b7bbd54c120889d72385cd877dd8ef6f389335",
+   "sourceFile": "research/2026-10/economy/businesses.json + research/2026-12/heat-businesses/wave-*"
+  },
+  "assignment:d-0060-k-010-009": {
+   "decision": "D-0060",
+   "hash": "65b3b396b646addc70acdd62f051f4bde7040d9df5aa077dd13596139cf9b538",
+   "source": "031ba9d6bdb8d73d",
+   "concept": "586da47dc6b3535629d355c610b7bbd54c120889d72385cd877dd8ef6f389335",
+   "sourceFile": "research/2026-10/economy/businesses.json + research/2026-12/heat-businesses/wave-*"
+  },
+  "assignment:d-0060-k-010-010": {
+   "decision": "D-0060",
+   "hash": "0012b648a8a469f1d51d6f51053c877446750ac487eba971fbcc052d572bf12a",
+   "source": "e1cdc538a2d7946f",
+   "concept": "586da47dc6b3535629d355c610b7bbd54c120889d72385cd877dd8ef6f389335",
+   "sourceFile": "research/2026-10/economy/businesses.json + research/2026-12/heat-businesses/wave-*"
+  },
+  "assignment:d-0060-k-010-011": {
+   "decision": "D-0060",
+   "hash": "7d49f8969c5b2ab1ae6c643bcb8d128c4248e9c59da54842abfaf22735fd8fd7",
+   "source": "9eba64fe37656f0e",
+   "concept": "586da47dc6b3535629d355c610b7bbd54c120889d72385cd877dd8ef6f389335",
+   "sourceFile": "research/2026-10/economy/businesses.json + research/2026-12/heat-businesses/wave-*"
+  },
+  "assignment:d-0060-k-010-012": {
+   "decision": "D-0060",
+   "hash": "0e8d07cc1e721dcd1dcdb512b8a0aa89411780c5fe96432cf0fe00b614ea1bd9",
+   "source": "a88e77a4b26c151d",
+   "concept": "586da47dc6b3535629d355c610b7bbd54c120889d72385cd877dd8ef6f389335",
+   "sourceFile": "research/2026-10/economy/businesses.json + research/2026-12/heat-businesses/wave-*"
+  },
+  "assignment:d-0060-k-010-013": {
+   "decision": "D-0060",
+   "hash": "2dd38367047d15cc7514a3b3be11362321926d10a45891b66662dae9225a847c",
+   "source": "548b71c17ef16d39",
+   "concept": "586da47dc6b3535629d355c610b7bbd54c120889d72385cd877dd8ef6f389335",
+   "sourceFile": "research/2026-10/economy/businesses.json + research/2026-12/heat-businesses/wave-*"
+  },
+  "assignment:d-0060-k-013-001": {
+   "decision": "D-0060",
+   "hash": "4c4afe6d0473c286d929425389eacb1dacaffeee877211b82b1362b95af5c193",
+   "source": "61d6620fec499fd2",
+   "concept": "f1ebfa056344ff321298409128a10388ad2bc8b2ddd01bb587855b1fc8205dcc",
+   "sourceFile": "research/2026-10/economy/businesses.json + research/2026-12/heat-businesses/wave-*"
+  },
+  "assignment:d-0060-k-013-002": {
+   "decision": "D-0060",
+   "hash": "61c57855833104b87bcb3ff7e40d79575ac09a119609a91cb0eda8964dadd6c3",
+   "source": "9249a06be15a8fd1",
+   "concept": "f1ebfa056344ff321298409128a10388ad2bc8b2ddd01bb587855b1fc8205dcc",
+   "sourceFile": "research/2026-10/economy/businesses.json + research/2026-12/heat-businesses/wave-*"
+  },
+  "assignment:d-0060-k-013-003": {
+   "decision": "D-0060",
+   "hash": "8dfdad8adf2ddeb6da104704891ce543c21dc3a4c404f05c38a773fbeffb5e77",
+   "source": "c599d49559845fc8",
+   "concept": "f1ebfa056344ff321298409128a10388ad2bc8b2ddd01bb587855b1fc8205dcc",
+   "sourceFile": "research/2026-10/economy/businesses.json + research/2026-12/heat-businesses/wave-*"
+  },
+  "assignment:d-0060-k-013-004": {
+   "decision": "D-0060",
+   "hash": "93dba320bced793ad10218c8adb9a8831baa37189a31ea8e2f5a57c26b614be6",
+   "source": "b367187d18fb6acb",
+   "concept": "f1ebfa056344ff321298409128a10388ad2bc8b2ddd01bb587855b1fc8205dcc",
+   "sourceFile": "research/2026-10/economy/businesses.json + research/2026-12/heat-businesses/wave-*"
+  },
+  "assignment:d-0060-k-013-005": {
+   "decision": "D-0060",
+   "hash": "538a95070f3319e59ad2f61b1940ca46ef0e433bbfb65bbf2b2761c4e06415d6",
+   "source": "d16815f21bcd4d8f",
+   "concept": "f1ebfa056344ff321298409128a10388ad2bc8b2ddd01bb587855b1fc8205dcc",
+   "sourceFile": "research/2026-10/economy/businesses.json + research/2026-12/heat-businesses/wave-*"
+  },
+  "assignment:d-0060-k-013-006": {
+   "decision": "D-0060",
+   "hash": "96af3c660108e2c0907d35529418d8a934b90d202a90ce794c9ba46755676fe9",
+   "source": "2a3f348bbb49b806",
+   "concept": "f1ebfa056344ff321298409128a10388ad2bc8b2ddd01bb587855b1fc8205dcc",
+   "sourceFile": "research/2026-10/economy/businesses.json + research/2026-12/heat-businesses/wave-*"
+  },
+  "assignment:d-0060-k-013-007": {
+   "decision": "D-0060",
+   "hash": "12546a4d248a586c88a5f40a178d9f2a46306f2b7a21bf39e1303a002bbcb09d",
+   "source": "e3a709c67cb44a7e",
+   "concept": "f1ebfa056344ff321298409128a10388ad2bc8b2ddd01bb587855b1fc8205dcc",
+   "sourceFile": "research/2026-10/economy/businesses.json + research/2026-12/heat-businesses/wave-*"
+  },
+  "assignment:d-0060-k-013-008": {
+   "decision": "D-0060",
+   "hash": "27416c8cf3adb3b6c179e01bdb21178d8af50ff0ddc1803ba74dc3e8a0b72797",
+   "source": "6411346bbea72278",
+   "concept": "f1ebfa056344ff321298409128a10388ad2bc8b2ddd01bb587855b1fc8205dcc",
+   "sourceFile": "research/2026-10/economy/businesses.json + research/2026-12/heat-businesses/wave-*"
+  },
+  "assignment:d-0060-k-013-009": {
+   "decision": "D-0060",
+   "hash": "070f9decc9dc0258d394b08a83308aca876f583d06fe1b16e8e8ca03e863fa51",
+   "source": "f7f0b6aae9725c1e",
+   "concept": "f1ebfa056344ff321298409128a10388ad2bc8b2ddd01bb587855b1fc8205dcc",
+   "sourceFile": "research/2026-10/economy/businesses.json + research/2026-12/heat-businesses/wave-*"
+  },
+  "assignment:d-0060-k-013-010": {
+   "decision": "D-0060",
+   "hash": "24436437234253c39467af2b1eb5ac686d8837200576795f2210b886d3c66fe4",
+   "source": "71ef983708351b6f",
+   "concept": "f1ebfa056344ff321298409128a10388ad2bc8b2ddd01bb587855b1fc8205dcc",
+   "sourceFile": "research/2026-10/economy/businesses.json + research/2026-12/heat-businesses/wave-*"
+  },
+  "assignment:d-0060-k-013-011": {
+   "decision": "D-0060",
+   "hash": "333631475f02156b99f208a89298df27b47bde6fd8b2eac76ef0d786d053df88",
+   "source": "78eb128c321db4b7",
+   "concept": "f1ebfa056344ff321298409128a10388ad2bc8b2ddd01bb587855b1fc8205dcc",
+   "sourceFile": "research/2026-10/economy/businesses.json + research/2026-12/heat-businesses/wave-*"
+  },
+  "assignment:d-0060-k-013-012": {
+   "decision": "D-0060",
+   "hash": "642d66ca6bc0980e7e3f4664094c453c54af1a516f2c614bebbea3fde09d5dcb",
+   "source": "fb88112f05235c21",
+   "concept": "f1ebfa056344ff321298409128a10388ad2bc8b2ddd01bb587855b1fc8205dcc",
+   "sourceFile": "research/2026-10/economy/businesses.json + research/2026-12/heat-businesses/wave-*"
+  },
+  "assignment:d-0060-k-013-013": {
+   "decision": "D-0060",
+   "hash": "cebc93568db3130a2983daa4bac917b3f604b8b506affdfa22b88807ad40abd8",
+   "source": "05b64bf25ad4cec2",
+   "concept": "f1ebfa056344ff321298409128a10388ad2bc8b2ddd01bb587855b1fc8205dcc",
+   "sourceFile": "research/2026-10/economy/businesses.json + research/2026-12/heat-businesses/wave-*"
+  },
+  "assignment:d-0060-k-013-014": {
+   "decision": "D-0060",
+   "hash": "4c42032e7dbf05324dd363619b6521d6d823a4598e5b9256a2635dde1eda828b",
+   "source": "2c07b164e5fcf5d3",
+   "concept": "f1ebfa056344ff321298409128a10388ad2bc8b2ddd01bb587855b1fc8205dcc",
+   "sourceFile": "research/2026-10/economy/businesses.json + research/2026-12/heat-businesses/wave-*"
+  },
+  "assignment:d-0060-k-013-015": {
+   "decision": "D-0060",
+   "hash": "3f0c3db5b0f1b7b6d726b183444b347b2495b84c41e83935e863104468d49e62",
+   "source": "ee5f8ffa678464ca",
+   "concept": "f1ebfa056344ff321298409128a10388ad2bc8b2ddd01bb587855b1fc8205dcc",
+   "sourceFile": "research/2026-10/economy/businesses.json + research/2026-12/heat-businesses/wave-*"
+  },
+  "assignment:d-0060-k-013-016": {
+   "decision": "D-0060",
+   "hash": "65a719cdeaa866de77d9de97e44e3e674571f65e3f46c8df52bf91ffa406328c",
+   "source": "e413a6d5319e63f2",
+   "concept": "f1ebfa056344ff321298409128a10388ad2bc8b2ddd01bb587855b1fc8205dcc",
+   "sourceFile": "research/2026-10/economy/businesses.json + research/2026-12/heat-businesses/wave-*"
+  },
+  "assignment:d-0060-k-013-017": {
+   "decision": "D-0060",
+   "hash": "40acdfad7f779b2a32f27a275752026afc2c40071b25cff62e4ef6e1da06e95c",
+   "source": "5bb57c1e78976a8a",
+   "concept": "f1ebfa056344ff321298409128a10388ad2bc8b2ddd01bb587855b1fc8205dcc",
+   "sourceFile": "research/2026-10/economy/businesses.json + research/2026-12/heat-businesses/wave-*"
+  },
+  "assignment:d-0060-k-013-018": {
+   "decision": "D-0060",
+   "hash": "b02e4a52600603ce485314861172ebfcea2e03b686720f12c4ee8c76e3b1d7f0",
+   "source": "6f586e9656d98189",
+   "concept": "f1ebfa056344ff321298409128a10388ad2bc8b2ddd01bb587855b1fc8205dcc",
+   "sourceFile": "research/2026-10/economy/businesses.json + research/2026-12/heat-businesses/wave-*"
+  },
+  "assignment:d-0060-k-013-019": {
+   "decision": "D-0060",
+   "hash": "b5061e07e8f18b9919477ef11c7c3a4bd63cd534ea0f77dd9c65b755e0e90348",
+   "source": "c1a0acf64a69af18",
+   "concept": "f1ebfa056344ff321298409128a10388ad2bc8b2ddd01bb587855b1fc8205dcc",
+   "sourceFile": "research/2026-10/economy/businesses.json + research/2026-12/heat-businesses/wave-*"
+  },
+  "assignment:d-0060-k-013-020": {
+   "decision": "D-0060",
+   "hash": "b80d73bf91e059f1a5b5ebcc70aa504dfb23a9b1e7bcce95bec9fc38744a6df8",
+   "source": "4763e82b9a924743",
+   "concept": "f1ebfa056344ff321298409128a10388ad2bc8b2ddd01bb587855b1fc8205dcc",
+   "sourceFile": "research/2026-10/economy/businesses.json + research/2026-12/heat-businesses/wave-*"
+  },
+  "assignment:d-0060-k-013-021": {
+   "decision": "D-0060",
+   "hash": "34389373d55ef7d917fd3c92487a544cf0fa97cf664b159ae498dc6a9ed5a077",
+   "source": "800d370b46e9cde5",
+   "concept": "f1ebfa056344ff321298409128a10388ad2bc8b2ddd01bb587855b1fc8205dcc",
+   "sourceFile": "research/2026-10/economy/businesses.json + research/2026-12/heat-businesses/wave-*"
+  },
+  "assignment:d-0060-k-013-022": {
+   "decision": "D-0060",
+   "hash": "1c30b587761bd2fd7f96fffa22ecb53e23a34ea1a9f5495aa35766109889f40c",
+   "source": "5498b6304acbc008",
+   "concept": "f1ebfa056344ff321298409128a10388ad2bc8b2ddd01bb587855b1fc8205dcc",
+   "sourceFile": "research/2026-10/economy/businesses.json + research/2026-12/heat-businesses/wave-*"
+  },
+  "assignment:d-0060-k-015-001": {
+   "decision": "D-0060",
+   "hash": "f9392c9b733e71919b16424fc94ad93a04f33d5aa5e88d57b16065435379cbce",
+   "source": "e5ccac1078de5948",
+   "concept": "5215c00bd81dc82fc5eda8137b6c5cc2cc54e5879f3b839094c344f189d346c7",
+   "sourceFile": "research/2026-10/economy/businesses.json + research/2026-12/heat-businesses/wave-*"
+  },
+  "assignment:d-0060-k-015-002": {
+   "decision": "D-0060",
+   "hash": "8f21a99aa79373c415ec6d8802542c23486a9cdb48e28b71fdd2a5cbac65b9f0",
+   "source": "1c770e111deaacab",
+   "concept": "5215c00bd81dc82fc5eda8137b6c5cc2cc54e5879f3b839094c344f189d346c7",
+   "sourceFile": "research/2026-10/economy/businesses.json + research/2026-12/heat-businesses/wave-*"
+  },
+  "assignment:d-0060-k-015-003": {
+   "decision": "D-0060",
+   "hash": "73af47a7b239e69b83a339d653d99a97486d8a130a50ab6b604298d3f04da4fa",
+   "source": "b7288dde715c0a69",
+   "concept": "5215c00bd81dc82fc5eda8137b6c5cc2cc54e5879f3b839094c344f189d346c7",
+   "sourceFile": "research/2026-10/economy/businesses.json + research/2026-12/heat-businesses/wave-*"
+  },
+  "assignment:d-0060-k-015-004": {
+   "decision": "D-0060",
+   "hash": "a119722ac8116c8efe623d905ac749a4a64981a8f64915e4c628ec4901797b28",
+   "source": "4e4697d138d4f9d7",
+   "concept": "5215c00bd81dc82fc5eda8137b6c5cc2cc54e5879f3b839094c344f189d346c7",
+   "sourceFile": "research/2026-10/economy/businesses.json + research/2026-12/heat-businesses/wave-*"
+  },
+  "assignment:d-0060-k-015-005": {
+   "decision": "D-0060",
+   "hash": "8c6a9a69d67dc7ac3b2f72e9fc2f63cfad4ec0ab843063b5d7c31c2e82924c5e",
+   "source": "130252e06eb5a1ee",
+   "concept": "5215c00bd81dc82fc5eda8137b6c5cc2cc54e5879f3b839094c344f189d346c7",
+   "sourceFile": "research/2026-10/economy/businesses.json + research/2026-12/heat-businesses/wave-*"
+  },
+  "assignment:d-0060-k-015-006": {
+   "decision": "D-0060",
+   "hash": "91e354b5868dabc692241d5e3b18cda993fe63e48db8c76516af22d72dc48d19",
+   "source": "97a97feb118bd4fe",
+   "concept": "5215c00bd81dc82fc5eda8137b6c5cc2cc54e5879f3b839094c344f189d346c7",
+   "sourceFile": "research/2026-10/economy/businesses.json + research/2026-12/heat-businesses/wave-*"
+  },
+  "assignment:d-0060-k-015-007": {
+   "decision": "D-0060",
+   "hash": "38d2f0d4d30cbf41f9c3c06fc64df84ee6acfc23d8c9bdf4cd6eae2853a62a56",
+   "source": "edfdb8e0a6ef852e",
+   "concept": "5215c00bd81dc82fc5eda8137b6c5cc2cc54e5879f3b839094c344f189d346c7",
+   "sourceFile": "research/2026-10/economy/businesses.json + research/2026-12/heat-businesses/wave-*"
+  },
+  "assignment:d-0060-k-015-008": {
+   "decision": "D-0060",
+   "hash": "52d2b30636eb2fcc5ac2f835d1212c5c21f9d83f6b742955943084c7e1ee0ab8",
+   "source": "3465f3288e0148c7",
+   "concept": "5215c00bd81dc82fc5eda8137b6c5cc2cc54e5879f3b839094c344f189d346c7",
+   "sourceFile": "research/2026-10/economy/businesses.json + research/2026-12/heat-businesses/wave-*"
+  },
+  "assignment:d-0060-k-015-009": {
+   "decision": "D-0060",
+   "hash": "7dd03713cbea76007e2866da0e9ee9eb768eb2fd8135e2ca2c06fc716d8e0dd5",
+   "source": "320bf4f4fa577a2c",
+   "concept": "5215c00bd81dc82fc5eda8137b6c5cc2cc54e5879f3b839094c344f189d346c7",
+   "sourceFile": "research/2026-10/economy/businesses.json + research/2026-12/heat-businesses/wave-*"
+  },
+  "assignment:d-0060-k-015-010": {
+   "decision": "D-0060",
+   "hash": "2c611dd1d38c4ce7dd16253345661465a9a4740dd616f64f906491fe31875937",
+   "source": "daa1d7a79348ef87",
+   "concept": "5215c00bd81dc82fc5eda8137b6c5cc2cc54e5879f3b839094c344f189d346c7",
+   "sourceFile": "research/2026-10/economy/businesses.json + research/2026-12/heat-businesses/wave-*"
+  },
+  "assignment:d-0060-k-015-011": {
+   "decision": "D-0060",
+   "hash": "e67ef37cdb7b59649e1c169acd6b539b52ff41eaf5982eb2e5d774210ba65229",
+   "source": "2a10809c99faf4f1",
+   "concept": "5215c00bd81dc82fc5eda8137b6c5cc2cc54e5879f3b839094c344f189d346c7",
+   "sourceFile": "research/2026-10/economy/businesses.json + research/2026-12/heat-businesses/wave-*"
+  },
+  "assignment:d-0060-k-015-012": {
+   "decision": "D-0060",
+   "hash": "058531e55afd2e85eb70aff3be016120055a751703309461d855c6abfa6ff9df",
+   "source": "ac410d2df8c11490",
+   "concept": "5215c00bd81dc82fc5eda8137b6c5cc2cc54e5879f3b839094c344f189d346c7",
+   "sourceFile": "research/2026-10/economy/businesses.json + research/2026-12/heat-businesses/wave-*"
+  },
+  "assignment:d-0060-k-015-013": {
+   "decision": "D-0060",
+   "hash": "c39b27ebca2ab08f24455ba7511cd4e781788bc9fcb566738f0816f6e7431960",
+   "source": "ff61cce0415e4d4b",
+   "concept": "5215c00bd81dc82fc5eda8137b6c5cc2cc54e5879f3b839094c344f189d346c7",
+   "sourceFile": "research/2026-10/economy/businesses.json + research/2026-12/heat-businesses/wave-*"
+  },
+  "assignment:d-0060-k-015-014": {
+   "decision": "D-0060",
+   "hash": "825c6d5b0fdc8a1bf1b3846235e7407fb9fbd4d5f3d6955fbb5e49e9d67739c5",
+   "source": "b93be89f2c964ddd",
+   "concept": "5215c00bd81dc82fc5eda8137b6c5cc2cc54e5879f3b839094c344f189d346c7",
+   "sourceFile": "research/2026-10/economy/businesses.json + research/2026-12/heat-businesses/wave-*"
+  },
+  "assignment:d-0060-k-015-015": {
+   "decision": "D-0060",
+   "hash": "04a8b4de42feaa8f4d9919878fe005f3eaf780e14aaeb914ae0a60b1b3e1471a",
+   "source": "a6693fe22958d731",
+   "concept": "5215c00bd81dc82fc5eda8137b6c5cc2cc54e5879f3b839094c344f189d346c7",
+   "sourceFile": "research/2026-10/economy/businesses.json + research/2026-12/heat-businesses/wave-*"
+  },
+  "assignment:d-0060-k-015-016": {
+   "decision": "D-0060",
+   "hash": "267edf4efd6773b1b79f51bd48dd37279555273d9b8d58702aaa4c5b22a3c822",
+   "source": "d61bf19edb9c5ba6",
+   "concept": "5215c00bd81dc82fc5eda8137b6c5cc2cc54e5879f3b839094c344f189d346c7",
+   "sourceFile": "research/2026-10/economy/businesses.json + research/2026-12/heat-businesses/wave-*"
+  },
+  "assignment:d-0060-k-015-017": {
+   "decision": "D-0060",
+   "hash": "adebd464a01f79dea8088ee0258aff44b64b0b92e71358e54dee4b5fd30f4420",
+   "source": "120b131588332666",
+   "concept": "5215c00bd81dc82fc5eda8137b6c5cc2cc54e5879f3b839094c344f189d346c7",
+   "sourceFile": "research/2026-10/economy/businesses.json + research/2026-12/heat-businesses/wave-*"
+  },
+  "assignment:d-0060-k-015-018": {
+   "decision": "D-0060",
+   "hash": "8c34f49f5eb28b7c368fcd8491752e5db47a27b4129835aa752ab95c2fa9f4f6",
+   "source": "457f88e0e6f227ef",
+   "concept": "5215c00bd81dc82fc5eda8137b6c5cc2cc54e5879f3b839094c344f189d346c7",
+   "sourceFile": "research/2026-10/economy/businesses.json + research/2026-12/heat-businesses/wave-*"
+  },
+  "assignment:d-0060-k-015-019": {
+   "decision": "D-0060",
+   "hash": "a2bbf8b595b99d6d77f9ea309ff5dd541b3daab7a65cb292be328f13b3eba8fa",
+   "source": "e23e6be1f7b24262",
+   "concept": "5215c00bd81dc82fc5eda8137b6c5cc2cc54e5879f3b839094c344f189d346c7",
+   "sourceFile": "research/2026-10/economy/businesses.json + research/2026-12/heat-businesses/wave-*"
+  },
+  "assignment:d-0060-k-015-020": {
+   "decision": "D-0060",
+   "hash": "a243cab081217babc115247a226455758c809edf4cb596955be54e50e21a92b8",
+   "source": "ae47fdab06546e2c",
+   "concept": "5215c00bd81dc82fc5eda8137b6c5cc2cc54e5879f3b839094c344f189d346c7",
+   "sourceFile": "research/2026-10/economy/businesses.json + research/2026-12/heat-businesses/wave-*"
+  },
+  "assignment:d-0060-k-015-021": {
+   "decision": "D-0060",
+   "hash": "310c0e325b31ddacd06803be5c155659ffacb5524968f3867140ee6fcd433b9a",
+   "source": "5eb1845d3ea75213",
+   "concept": "5215c00bd81dc82fc5eda8137b6c5cc2cc54e5879f3b839094c344f189d346c7",
+   "sourceFile": "research/2026-10/economy/businesses.json + research/2026-12/heat-businesses/wave-*"
+  },
+  "assignment:d-0060-k-015-022": {
+   "decision": "D-0060",
+   "hash": "8b07b66ae1d03af657f9fdba4c7ef73e53664b2195f273b770ad7bef1853028b",
+   "source": "ab638b1d13c6bfa3",
+   "concept": "5215c00bd81dc82fc5eda8137b6c5cc2cc54e5879f3b839094c344f189d346c7",
+   "sourceFile": "research/2026-10/economy/businesses.json + research/2026-12/heat-businesses/wave-*"
+  },
+  "assignment:d-0060-k-015-023": {
+   "decision": "D-0060",
+   "hash": "07734abd6b1c198b764b3c72cf68ad2094530f098915caa45c2770c88d980f6f",
+   "source": "3d9d6408335f37bd",
+   "concept": "5215c00bd81dc82fc5eda8137b6c5cc2cc54e5879f3b839094c344f189d346c7",
+   "sourceFile": "research/2026-10/economy/businesses.json + research/2026-12/heat-businesses/wave-*"
+  },
+  "assignment:d-0060-k-015-024": {
+   "decision": "D-0060",
+   "hash": "faaa8ac2931cf2a882acaf0e3146c428ec26dcbb006745b58f91b9b5ebcdf79e",
+   "source": "baac056eb53d064a",
+   "concept": "5215c00bd81dc82fc5eda8137b6c5cc2cc54e5879f3b839094c344f189d346c7",
+   "sourceFile": "research/2026-10/economy/businesses.json + research/2026-12/heat-businesses/wave-*"
+  },
+  "assignment:d-0060-k-015-025": {
+   "decision": "D-0060",
+   "hash": "c4ba7a1c7ee10a9e6a92d58dc799b5decb35e955944164d9c73210c85f63431d",
+   "source": "02079f9ea611e7ed",
+   "concept": "5215c00bd81dc82fc5eda8137b6c5cc2cc54e5879f3b839094c344f189d346c7",
+   "sourceFile": "research/2026-10/economy/businesses.json + research/2026-12/heat-businesses/wave-*"
+  },
+  "assignment:d-0060-k-015-026": {
+   "decision": "D-0060",
+   "hash": "39c26e747ada7afd52a3b458d73c671e1e9c4bda7ee13e9eeaa3acea30cb6757",
+   "source": "9dc9ad6f652a6b46",
+   "concept": "5215c00bd81dc82fc5eda8137b6c5cc2cc54e5879f3b839094c344f189d346c7",
+   "sourceFile": "research/2026-10/economy/businesses.json + research/2026-12/heat-businesses/wave-*"
+  },
+  "assignment:d-0060-k-015-027": {
+   "decision": "D-0060",
+   "hash": "ac3df3b8301ac5a4c74e7703d88d5d1a76078317c6fb932b2a2d5be112b985fe",
+   "source": "1f86b66333bc8230",
+   "concept": "5215c00bd81dc82fc5eda8137b6c5cc2cc54e5879f3b839094c344f189d346c7",
+   "sourceFile": "research/2026-10/economy/businesses.json + research/2026-12/heat-businesses/wave-*"
+  },
+  "assignment:d-0060-k-015-028": {
+   "decision": "D-0060",
+   "hash": "91fe03324095fe31c45e9f21c642a3ce8e87d56e3dd333e71f09a0815a05fec8",
+   "source": "39a288c36459ea7d",
+   "concept": "5215c00bd81dc82fc5eda8137b6c5cc2cc54e5879f3b839094c344f189d346c7",
+   "sourceFile": "research/2026-10/economy/businesses.json + research/2026-12/heat-businesses/wave-*"
+  },
+  "assignment:d-0060-k-015-029": {
+   "decision": "D-0060",
+   "hash": "9647bd68ab19482d758f7410510f23e529ac4d9c8153606e405daa81861c5b38",
+   "source": "50eb06e4ce3b8bd9",
+   "concept": "5215c00bd81dc82fc5eda8137b6c5cc2cc54e5879f3b839094c344f189d346c7",
+   "sourceFile": "research/2026-10/economy/businesses.json + research/2026-12/heat-businesses/wave-*"
+  },
+  "assignment:d-0060-k-015-030": {
+   "decision": "D-0060",
+   "hash": "557892a9bc79515308392654a373f9603b1f84c7eb4d363d97cc5c024ad57703",
+   "source": "b70f8452ebf8fa4b",
+   "concept": "5215c00bd81dc82fc5eda8137b6c5cc2cc54e5879f3b839094c344f189d346c7",
+   "sourceFile": "research/2026-10/economy/businesses.json + research/2026-12/heat-businesses/wave-*"
+  },
+  "assignment:d-0060-k-015-031": {
+   "decision": "D-0060",
+   "hash": "a484b6d8380de1697f1ce89bfe0a00ca47cdfb3f5d0d580aed34eb09b42f89b2",
+   "source": "732b544bfe7475e7",
+   "concept": "5215c00bd81dc82fc5eda8137b6c5cc2cc54e5879f3b839094c344f189d346c7",
+   "sourceFile": "research/2026-10/economy/businesses.json + research/2026-12/heat-businesses/wave-*"
+  },
+  "assignment:d-0060-k-015-032": {
+   "decision": "D-0060",
+   "hash": "2cf6d533f2688fc9ee69fc1f24eda15fc068451eaf57a1885efae3d366372c34",
+   "source": "c02bc56513ec6f27",
+   "concept": "5215c00bd81dc82fc5eda8137b6c5cc2cc54e5879f3b839094c344f189d346c7",
+   "sourceFile": "research/2026-10/economy/businesses.json + research/2026-12/heat-businesses/wave-*"
+  },
+  "assignment:d-0060-k-015-033": {
+   "decision": "D-0060",
+   "hash": "5bfb59d643e8a1ac876eb97f1eb6fa39d64378208be8e4bc093a076bad4e3e94",
+   "source": "98592edc14700662",
+   "concept": "5215c00bd81dc82fc5eda8137b6c5cc2cc54e5879f3b839094c344f189d346c7",
+   "sourceFile": "research/2026-10/economy/businesses.json + research/2026-12/heat-businesses/wave-*"
+  },
+  "assignment:d-0060-k-015-034": {
+   "decision": "D-0060",
+   "hash": "077c7c8e57e15aeae56e35b8bed42fbe8a8bce372533f7faaf989d0b78902d0f",
+   "source": "8eedb677f5ec3e3d",
+   "concept": "5215c00bd81dc82fc5eda8137b6c5cc2cc54e5879f3b839094c344f189d346c7",
+   "sourceFile": "research/2026-10/economy/businesses.json + research/2026-12/heat-businesses/wave-*"
+  },
+  "assignment:d-0060-k-015-035": {
+   "decision": "D-0060",
+   "hash": "8606333be963e63bd2f08ba7672b72b60485a07213651b8f7f3cd2e2d860ab5c",
+   "source": "3381aa757f25e346",
+   "concept": "5215c00bd81dc82fc5eda8137b6c5cc2cc54e5879f3b839094c344f189d346c7",
+   "sourceFile": "research/2026-10/economy/businesses.json + research/2026-12/heat-businesses/wave-*"
+  },
+  "assignment:d-0060-k-015-036": {
+   "decision": "D-0060",
+   "hash": "e41340855d20aeed206c41863b2d282201716f5be3435708e277d7db96a6f34d",
+   "source": "8008b960c0eb745a",
+   "concept": "5215c00bd81dc82fc5eda8137b6c5cc2cc54e5879f3b839094c344f189d346c7",
+   "sourceFile": "research/2026-10/economy/businesses.json + research/2026-12/heat-businesses/wave-*"
+  },
+  "assignment:d-0060-k-015-037": {
+   "decision": "D-0060",
+   "hash": "12e01c083ceec31a80bca098738837e601081fb87253bd15e25c271bccef5fdf",
+   "source": "5e011277414c9fca",
+   "concept": "5215c00bd81dc82fc5eda8137b6c5cc2cc54e5879f3b839094c344f189d346c7",
+   "sourceFile": "research/2026-10/economy/businesses.json + research/2026-12/heat-businesses/wave-*"
+  },
+  "assignment:d-0060-k-018-001": {
+   "decision": "D-0060",
+   "hash": "91a2a50af5d2aa217700f9e37bfa7de478bedc49f7b7d17da042d64f41525ca0",
+   "source": "4f3a29c680022bc2",
+   "concept": "132e6c2b9f4698175fd087f1c684786f97a27410b2765b1b728a1e805372b922",
+   "sourceFile": "research/2026-10/economy/businesses.json + research/2026-12/heat-businesses/wave-*"
+  },
+  "assignment:d-0060-k-018-002": {
+   "decision": "D-0060",
+   "hash": "d597920a155915200c672884ee6c2756f3523583febe815d5a91c57a3f9d7ccb",
+   "source": "1bf69aaf16d9fe51",
+   "concept": "132e6c2b9f4698175fd087f1c684786f97a27410b2765b1b728a1e805372b922",
+   "sourceFile": "research/2026-10/economy/businesses.json + research/2026-12/heat-businesses/wave-*"
+  },
+  "assignment:d-0060-k-018-003": {
+   "decision": "D-0060",
+   "hash": "039bfd8b147131aa3cfcc8db3b8f5a047cf9b6703207c1a995251bc3003782c1",
+   "source": "28decf83c2a73081",
+   "concept": "132e6c2b9f4698175fd087f1c684786f97a27410b2765b1b728a1e805372b922",
+   "sourceFile": "research/2026-10/economy/businesses.json + research/2026-12/heat-businesses/wave-*"
+  },
+  "assignment:d-0060-k-035-001": {
+   "decision": "D-0060",
+   "hash": "e2853eb9c5f87f601366b65ef2d925e68a763149b9c7b0766fed633202d9bfff",
+   "source": "1dfe3ef214ae871c",
+   "concept": "906475a84a188214d33774f58a2330bef5b03c35960969b6f1c17bcfa1352880",
+   "sourceFile": "data/core/COOL_PLACES.json"
+  },
+  "assignment:d-0060-k-036-001": {
+   "decision": "D-0060",
+   "hash": "d95eec670d5193e8519b259ca932a777490046bfad4f8e68b856cfeaf8752859",
+   "source": "6f7d11034a3231e0",
+   "concept": "4d2a0cc54b68cd7a7658635135b5a7285f2a9d09899fc29908361147d9e93285",
+   "sourceFile": "data/core/COOL_PLACES.json"
+  },
+  "assignment:d-0060-k-037-001": {
+   "decision": "D-0060",
+   "hash": "361acb8feabbc3b6a07ac4de73e6a3fc848e004617207f96d7f0ba6de5ec3a66",
+   "source": "4a678d613b1116db",
+   "concept": "a5d14a99286e24acec8d90d9d4f1d3992824803be22bbcfd0fcad3f2762212dc",
+   "sourceFile": "data/core/COOL_PLACES.json"
+  },
+  "assignment:d-0060-k-038-001": {
+   "decision": "D-0060",
+   "hash": "1a9472644e914d1e3dc5f069c0ad58e1e667f4c8ec1cfa74dd8d2c53f8dfd02c",
+   "source": "90006aecc4b7a8ee",
+   "concept": "90cd6a95128c03180addf3152810bb93f9d13c47bf8855e0681661a8d0e42309",
+   "sourceFile": "data/core/COOL_PLACES.json"
+  },
+  "assignment:d-0060-k-068-001": {
+   "decision": "D-0060",
+   "hash": "1cb1ab098b310481f5dac746d23b39382ab0e87638bfcfeea00950006fdcad48",
+   "source": "86f0358c132db8e1",
+   "concept": "f6651aa4b6fa577709fc5facc85dd8909d4b419055a400415664806b20d0d41a",
+   "sourceFile": "data/core/GLOSSARY.json"
+  },
+  "assignment:d-0060-k-069-001": {
+   "decision": "D-0060",
+   "hash": "afff62a7922ff05c456126c918f71f6d1cff007a854efcf9e6c55f792ac27020",
+   "source": "46cebd6355576699",
+   "concept": "75360ecc53c238e44e652cb7a12588580ca02b830890e1a57a93011586c4c6f4",
+   "sourceFile": "data/core/GLOSSARY.json"
+  },
+  "assignment:d-0060-k-071-001": {
+   "decision": "D-0060",
+   "hash": "8d2ada18e73ca1de45ac9d9d25a6e5287deaab38b98be76842a4bfd690e6c3e7",
+   "source": "026e076be0a5d20b",
+   "concept": "4c913e202b8c46008b6840ca1c32b1965de527babd2223148585487e39395ede",
+   "sourceFile": "data/core/GLOSSARY.json"
+  },
+  "assignment:d-0060-k-075-001": {
+   "decision": "D-0060",
+   "hash": "7829dad7f2936ddd83bcf2f43664ae4a4871b9ef5b9215bdc9834997dd1f84c7",
+   "source": "e1056b690e9a1381",
+   "concept": "d42120dafed6fb6314d23dcd19d9b9a27293e7738ae098078a87e8d706708ad9",
+   "sourceFile": "data/core/GLOSSARY.json"
+  },
+  "assignment:d-0060-k-077-001": {
+   "decision": "D-0060",
+   "hash": "a2904dd0e99a09c177447e24dd147da78b077b8adc8160637b93027ea98237b8",
+   "source": "5a6c520c0c4adb10",
+   "concept": "57447a39a11088973ccd8fff658ab862366197f9a8fd049443bada5e1ddeae57",
+   "sourceFile": "data/core/GLOSSARY.json"
+  },
+  "assignment:d-0060-k-078-001": {
+   "decision": "D-0060",
+   "hash": "53060660bacc34fce300ea5dc57003c953642a269751abfe2b417786a8882b07",
+   "source": "549b402323bc9caf",
+   "concept": "cdcb97fe2a156cc12fd18f19904eb8fe59df200cb74bd10463ec4b9270b16c74",
+   "sourceFile": "data/core/GLOSSARY.json"
+  },
+  "assignment:d-0060-k-080-001": {
+   "decision": "D-0060",
+   "hash": "e042a4ab2db0403acc65e47689081e6176a89d123405d75b887ed312c274592d",
+   "source": "60a74dc1dd37b3fc",
+   "concept": "ec6ea66e005888ca85e15b9d0b33e8fe4bca33cb16dd2d3a5a2282b1821d8816",
+   "sourceFile": "data/core/GLOSSARY.json"
+  },
+  "assignment:d-0060-k-081-001": {
+   "decision": "D-0060",
+   "hash": "f571910a20f4c3ed427f383f233985180097d94125eee5f1bfa5af7d154714f9",
+   "source": "c399a37a6fdc1ea6",
+   "concept": "5ee4c26d92412ddcca1168e8cd9526b48b7c36191999d6328ba90b17288e9029",
+   "sourceFile": "data/core/GLOSSARY.json"
+  },
+  "assignment:d-0060-k-082-001": {
+   "decision": "D-0060",
+   "hash": "a8a838ca58d82e7ffa265231342eb31806351f6e78bde4f8b1574142e06bc78e",
+   "source": "5a692cbfe07c05a8",
+   "concept": "3c391f6f498453f449f4d0285230ca90064f6336c5078c5bce64b7559b5f9b76",
+   "sourceFile": "data/core/GLOSSARY.json"
+  },
+  "assignment:d-0060-k-090-001": {
+   "decision": "D-0060",
+   "hash": "8f9f2d09cd0d525cb7e8c1bffbd10b76ee27b7b6d2813ef19a4328249cad4227",
+   "source": "dcc3c868fb351f6f",
+   "concept": "fa27e1ec545ae93a81479a573f16d47ee20b4c293995ef85279034fc9828a9cd",
+   "sourceFile": "data/core/GLOSSARY.json"
+  },
+  "assignment:d-0060-k-100-001": {
+   "decision": "D-0060",
+   "hash": "8b745831c31b9505ca656b3363f6c5882968d1bf3bacab4134102b4e0087f8c1",
+   "source": "14a0c42f9d2c1561",
+   "concept": "651dec4c19027c7253ef855eb832f13fd1d6d9184f6fdb8bd0febe509887c881",
+   "sourceFile": "data/core/GLOSSARY.json"
+  },
+  "assignment:d-0060-k-101-001": {
+   "decision": "D-0060",
+   "hash": "d064651a66736db3f1852e4b4528226444feaebdde739cd4d32f0166f85eebdb",
+   "source": "5427aac41c06f382",
+   "concept": "c7452d0ee1d17df8dcae4e4438851db11b9fa8b76daac44c0e57a8a5640e439f",
+   "sourceFile": "data/core/GLOSSARY.json"
+  },
+  "assignment:d-0060-k-103-001": {
+   "decision": "D-0060",
+   "hash": "f5d4e8c25820b80aa59eb3269b3ac3a2a634600c7871077a33a2a8129f9c27f9",
+   "source": "f566f1b384054e30",
+   "concept": "586da47dc6b3535629d355c610b7bbd54c120889d72385cd877dd8ef6f389335",
+   "sourceFile": "data/core/GLOSSARY.json"
+  },
+  "assignment:d-0060-k-108-001": {
+   "decision": "D-0060",
+   "hash": "157754841a73fac1962b102aec504942e538878fba1f6e84f941f70f6f1309bb",
+   "source": "e406b8e0c149500e",
+   "concept": "224ba15a25593237b7a998b10fa110257f5ed8b411d4a1b9ae1998569e0c0c7e",
+   "sourceFile": "data/core/GLOSSARY.json"
+  },
+  "assignment:d-0060-k-111-001": {
+   "decision": "D-0060",
+   "hash": "9305df93bc349de67a361c1c43f855872289628acc554596b0f61252a05597ea",
+   "source": "7fa2e4018cf07213",
+   "concept": "3cf0acbacecd1f96ba4c8300170cbe757cfc0565d5d7ce80d2559cccd2907897",
+   "sourceFile": "data/core/GLOSSARY.json"
+  },
+  "assignment:d-0060-k-112-001": {
+   "decision": "D-0060",
+   "hash": "2ea4f738370c75daf611583713af119659e0a79acdb9f26e824ef8a2371ea9c2",
+   "source": "05d65bd2c31701e1",
+   "concept": "62111c3866d2cffd9e40308c99728503e0249f2f50007e4ad2e175fd58957508",
+   "sourceFile": "data/core/GLOSSARY.json"
+  },
+  "assignment:d-0060-k-114-001": {
+   "decision": "D-0060",
+   "hash": "160c140dbf1dbbe2e5d4d9ef504af1d7aa0b5fca8bb0d86da855153eef3d3b94",
+   "source": "28e3f2dfada47f0f",
+   "concept": "05081c1082787be33370f5a084607bb8cd10c711f894206ce2d784605af716a8",
+   "sourceFile": "data/core/GLOSSARY.json"
+  },
+  "assignment:d-0060-k-115-001": {
+   "decision": "D-0060",
+   "hash": "3677e4fcc8abbb5c2160d02c77812c4feab092ed1d3c6200ab5edc06c0bfc8bb",
+   "source": "119cccd3b396af50",
+   "concept": "e1bdf8859fbc49d2dedbf35fa9a368f92b1b2886ca6816fb229f4f29116262af",
+   "sourceFile": "data/core/GLOSSARY.json"
+  },
+  "assignment:d-0060-k-119-001": {
+   "decision": "D-0060",
+   "hash": "d07e6b9ebe749d4633870d6483cd7aebc259020ff42f11493fb33fbdad9a8348",
+   "source": "5e0a113e3a3796cb",
+   "concept": "8489afe02aa4626a5ba4a8f6499ec3e52ed73b32fb0585e063d55e1954a0b299",
+   "sourceFile": "data/core/GLOSSARY.json"
+  },
+  "assignment:d-0060-k-134-001": {
+   "decision": "D-0060",
+   "hash": "38c3fbb87df141007ce81f0564cd594f401776259589823c7aadf48dfd644fae",
+   "source": "659bdc2b30eff3c7",
+   "concept": "a93f599b741cd5ae609dfe90fa7a68497c1dc5dd199e46cda20b5ffad7ec3352",
+   "sourceFile": "data/heat-economy/flows*.json"
+  },
+  "assignment:d-0060-k-134-002": {
+   "decision": "D-0060",
+   "hash": "0e51d99374c9ece8a6c951155895ccbbd776f1b8ac5b23cff7e1bc09c77d638a",
+   "source": "9f663a20445e7f0f",
+   "concept": "a93f599b741cd5ae609dfe90fa7a68497c1dc5dd199e46cda20b5ffad7ec3352",
+   "sourceFile": "data/heat-economy/flows*.json"
+  },
+  "assignment:d-0060-k-134-003": {
+   "decision": "D-0060",
+   "hash": "45ab7abcfaac7dbcaa112f19f4807ffb9b50ceec517082af79613715ca4be5f5",
+   "source": "691e44d69d660f3c",
+   "concept": "a93f599b741cd5ae609dfe90fa7a68497c1dc5dd199e46cda20b5ffad7ec3352",
+   "sourceFile": "data/heat-economy/flows*.json"
+  },
+  "assignment:d-0060-k-134-004": {
+   "decision": "D-0060",
+   "hash": "5292799c92e4bbbb6deea3ad827d98458983a019d38d048ae2dc20d0df9b8370",
+   "source": "a8ed49e26c16dc9c",
+   "concept": "a93f599b741cd5ae609dfe90fa7a68497c1dc5dd199e46cda20b5ffad7ec3352",
+   "sourceFile": "data/heat-economy/flows*.json"
+  },
+  "assignment:d-0060-k-134-005": {
+   "decision": "D-0060",
+   "hash": "8784d58b889536923de03cfad99695943a1ca197cfb2b474df1b296e74f45b71",
+   "source": "5d6146dbfc5deb0b",
+   "concept": "a93f599b741cd5ae609dfe90fa7a68497c1dc5dd199e46cda20b5ffad7ec3352",
+   "sourceFile": "data/heat-economy/flows*.json"
+  },
+  "assignment:d-0060-k-134-006": {
+   "decision": "D-0060",
+   "hash": "c33cf00f0d15bb818ccd9b84679d4b4b85693b6a4e173aeaf7bdd121433bf205",
+   "source": "a1a759d0593e0e15",
+   "concept": "a93f599b741cd5ae609dfe90fa7a68497c1dc5dd199e46cda20b5ffad7ec3352",
+   "sourceFile": "data/heat-economy/flows*.json"
+  },
+  "assignment:d-0060-k-134-007": {
+   "decision": "D-0060",
+   "hash": "6f66f7ddc28e3ae5eeeb1b38068d1bfe93207167547ae89943f8465e8f6502d5",
+   "source": "410f890a7898a65a",
+   "concept": "a93f599b741cd5ae609dfe90fa7a68497c1dc5dd199e46cda20b5ffad7ec3352",
+   "sourceFile": "data/heat-economy/flows*.json"
+  },
+  "assignment:d-0060-k-134-008": {
+   "decision": "D-0060",
+   "hash": "15e4dec09ffa1c20d9dc98148445c8d467fd39beeb8613c8ea12d6f0469d7164",
+   "source": "87935a2ab50d57e0",
+   "concept": "a93f599b741cd5ae609dfe90fa7a68497c1dc5dd199e46cda20b5ffad7ec3352",
+   "sourceFile": "data/heat-economy/flows*.json"
+  },
+  "assignment:d-0060-k-134-009": {
+   "decision": "D-0060",
+   "hash": "4f788502fa7bc6c1f53510dc1fa87f9f10d83d0451eb6f12c7ced53d6c425da5",
+   "source": "d2dc12bfd7f33226",
+   "concept": "a93f599b741cd5ae609dfe90fa7a68497c1dc5dd199e46cda20b5ffad7ec3352",
+   "sourceFile": "data/heat-economy/flows*.json"
+  },
+  "assignment:d-0060-k-134-010": {
+   "decision": "D-0060",
+   "hash": "586feca56a0e5688a19360bfa0b195d466ca8cb9cb6d527729fc0e683da97a7e",
+   "source": "760e92440276fbd1",
+   "concept": "a93f599b741cd5ae609dfe90fa7a68497c1dc5dd199e46cda20b5ffad7ec3352",
+   "sourceFile": "data/heat-economy/flows*.json"
+  },
+  "assignment:d-0060-k-134-011": {
+   "decision": "D-0060",
+   "hash": "e421b371f5c487b836b39fd739dd6fd3a59b823e01b53b21238e4ce6518ee92b",
+   "source": "bfc13ac1c6fbe75c",
+   "concept": "a93f599b741cd5ae609dfe90fa7a68497c1dc5dd199e46cda20b5ffad7ec3352",
+   "sourceFile": "data/heat-economy/flows*.json"
+  },
+  "assignment:d-0060-k-134-012": {
+   "decision": "D-0060",
+   "hash": "799cadfaccacc5e0aee18a6dfce11bfde3554d271882518ebdd4e4de7d3a143b",
+   "source": "96557b2fc1f9b09a",
+   "concept": "a93f599b741cd5ae609dfe90fa7a68497c1dc5dd199e46cda20b5ffad7ec3352",
+   "sourceFile": "data/heat-economy/flows*.json"
+  },
+  "assignment:d-0060-k-134-013": {
+   "decision": "D-0060",
+   "hash": "15c072ded2f1abf5a4ff0b2771ff1c6e6dd9ca3ded64ee7d0e0ce1189c97d3e1",
+   "source": "da134130a1fb41bb",
+   "concept": "a93f599b741cd5ae609dfe90fa7a68497c1dc5dd199e46cda20b5ffad7ec3352",
+   "sourceFile": "data/heat-economy/flows*.json"
+  },
+  "assignment:d-0060-k-134-014": {
+   "decision": "D-0060",
+   "hash": "c972a910b0d14d1330ce1f5fa36b8f914b9451d74cf3a8cdf4136ab9b8d1ec8e",
+   "source": "d99faaa0db84ea73",
+   "concept": "a93f599b741cd5ae609dfe90fa7a68497c1dc5dd199e46cda20b5ffad7ec3352",
+   "sourceFile": "data/heat-economy/flows*.json"
+  },
+  "assignment:d-0060-k-134-015": {
+   "decision": "D-0060",
+   "hash": "c033fefe55a182fddedb88ebb2b3a590474d15eb9565fe9ce595dcd4f96a8992",
+   "source": "9f690fc85479f3f0",
+   "concept": "a93f599b741cd5ae609dfe90fa7a68497c1dc5dd199e46cda20b5ffad7ec3352",
+   "sourceFile": "data/heat-economy/flows*.json"
+  },
+  "assignment:d-0060-k-135-001": {
+   "decision": "D-0060",
+   "hash": "a8b14201c50aaa78942f02e5fedcccd1944f0d35d4816a24a515c5e2cba7f315",
+   "source": "70e1223faaf485d7",
+   "concept": "d42120dafed6fb6314d23dcd19d9b9a27293e7738ae098078a87e8d706708ad9",
+   "sourceFile": "data/heat-tools/catalogue.json"
+  },
+  "assignment:d-0060-k-135-002": {
+   "decision": "D-0060",
+   "hash": "756d56b2437699053c07adda408a250420b73fc3b10b6c8c28d47f7ef2fc0f8e",
+   "source": "43a4b8acd25a41fd",
+   "concept": "d42120dafed6fb6314d23dcd19d9b9a27293e7738ae098078a87e8d706708ad9",
+   "sourceFile": "data/heat-tools/catalogue.json"
+  },
+  "assignment:d-0060-k-135-003": {
+   "decision": "D-0060",
+   "hash": "2b57ae87cee5585d2b2f19298868fed6dd74b9f3d13b992e5548a544cb40706f",
+   "source": "73c04d4db52a8e99",
+   "concept": "d42120dafed6fb6314d23dcd19d9b9a27293e7738ae098078a87e8d706708ad9",
+   "sourceFile": "data/heat-tools/catalogue.json"
+  },
+  "assignment:d-0060-k-135-004": {
+   "decision": "D-0060",
+   "hash": "9ceefbd7b5287f8b842f438711a7e5f65b01a8c7094fe6658fdf8b6d17ecd4c2",
+   "source": "c30262bb28415b67",
+   "concept": "d42120dafed6fb6314d23dcd19d9b9a27293e7738ae098078a87e8d706708ad9",
+   "sourceFile": "data/heat-tools/catalogue.json"
+  },
+  "assignment:d-0060-k-136-001": {
+   "decision": "D-0060",
+   "hash": "bee7d4f40c5e7a6467cb2a5dd9a2483773c39a1260da42e7fb25be35e64638ff",
+   "source": "ffd4de40bbcffa6f",
+   "concept": "cdcb97fe2a156cc12fd18f19904eb8fe59df200cb74bd10463ec4b9270b16c74",
+   "sourceFile": "data/heat-tools/catalogue.json"
+  },
+  "assignment:d-0060-k-137-001": {
+   "decision": "D-0060",
+   "hash": "a867616ddf1ca758b4409364a5afd80ebe8e0012cc002446ddaa2d017fcbd3cf",
+   "source": "43a4b8acd25a41fd",
+   "concept": "5ee4c26d92412ddcca1168e8cd9526b48b7c36191999d6328ba90b17288e9029",
+   "sourceFile": "data/heat-tools/catalogue.json"
+  },
+  "assignment:d-0060-k-137-002": {
+   "decision": "D-0060",
+   "hash": "12bec0a132b33e882cc6b349e228d8d840610b0f01e6dd5d3e615db296e767b2",
+   "source": "78788434d279c44e",
+   "concept": "5ee4c26d92412ddcca1168e8cd9526b48b7c36191999d6328ba90b17288e9029",
+   "sourceFile": "data/heat-tools/catalogue.json"
+  },
+  "assignment:d-0060-k-137-003": {
+   "decision": "D-0060",
+   "hash": "18d491d351670ee29c0d718b860714eccb5b7babab20cca5bdb82245d8bc78c0",
+   "source": "1311fa077e8bb299",
+   "concept": "5ee4c26d92412ddcca1168e8cd9526b48b7c36191999d6328ba90b17288e9029",
+   "sourceFile": "data/heat-tools/catalogue.json"
+  },
+  "assignment:d-0060-k-137-004": {
+   "decision": "D-0060",
+   "hash": "63ea0a96e83c27850f736f9bb39590d02ea0ac9c390df7c4b08a9e7d14cee9bc",
+   "source": "5a19f2e0112b7d46",
+   "concept": "5ee4c26d92412ddcca1168e8cd9526b48b7c36191999d6328ba90b17288e9029",
+   "sourceFile": "data/heat-tools/catalogue.json"
+  },
+  "assignment:d-0060-k-138-001": {
+   "decision": "D-0060",
+   "hash": "f49bf35a3b87992f0806402b7cbd7c2b19a891ae94bf3da5508108fe44e250bf",
+   "source": "ff88e9b2baae4947",
+   "concept": "41fedb0a8f6961ac3aed06df144660aa071b77a7f36f0bcf7a445f627ac060f0",
+   "sourceFile": "data/heat-tools/catalogue.json"
+  },
+  "assignment:d-0060-k-139-001": {
+   "decision": "D-0060",
+   "hash": "b2aacdceca273783d6601ba5b9ba68ebe61ef7a6f8979d8fd8fd0fa188bbeb93",
+   "source": "43a4b8acd25a41fd",
+   "concept": "3c391f6f498453f449f4d0285230ca90064f6336c5078c5bce64b7559b5f9b76",
+   "sourceFile": "data/heat-tools/catalogue.json"
+  },
+  "assignment:d-0060-k-139-002": {
+   "decision": "D-0060",
+   "hash": "8c5bda4a2b25bf318dc47da926b04911b0fa22d71b20ab60b59f86143054debb",
+   "source": "5a57f423f7b64ced",
+   "concept": "3c391f6f498453f449f4d0285230ca90064f6336c5078c5bce64b7559b5f9b76",
+   "sourceFile": "data/heat-tools/catalogue.json"
+  },
+  "assignment:d-0060-k-140-001": {
+   "decision": "D-0060",
+   "hash": "6dbec134715fecfbede9dd876f1aeb748ae02c1efe8c3fb93d2a399d20a344a9",
+   "source": "4de5672122371424",
+   "concept": "8297ff2861fa3ad007327fd6eeaa97cc1e6f168d119c24e97d1e3e52f405ecdb",
+   "sourceFile": "data/heat-tools/catalogue.json"
+  },
+  "assignment:d-0060-k-140-002": {
+   "decision": "D-0060",
+   "hash": "0a3460af59c6649992d0b917830db7bbb19ef70338c29ca698f084a7203276bf",
+   "source": "2bb0aac8e0d3dc37",
+   "concept": "8297ff2861fa3ad007327fd6eeaa97cc1e6f168d119c24e97d1e3e52f405ecdb",
+   "sourceFile": "data/heat-tools/catalogue.json"
+  },
+  "assignment:d-0060-k-140-003": {
+   "decision": "D-0060",
+   "hash": "f8874142f29309c3514d62b660fe892f9e94dc1ffbe2239350c277e89735cce8",
+   "source": "acaa7f76726889a7",
+   "concept": "8297ff2861fa3ad007327fd6eeaa97cc1e6f168d119c24e97d1e3e52f405ecdb",
+   "sourceFile": "data/heat-tools/catalogue.json"
+  },
+  "assignment:d-0060-k-140-004": {
+   "decision": "D-0060",
+   "hash": "ce9825aa951b722bbb3849905d16773a243e43bcf0b45120e4da17b513c40d58",
+   "source": "3b4433e63422fac5",
+   "concept": "8297ff2861fa3ad007327fd6eeaa97cc1e6f168d119c24e97d1e3e52f405ecdb",
+   "sourceFile": "data/heat-tools/catalogue.json"
+  },
+  "assignment:d-0060-k-140-005": {
+   "decision": "D-0060",
+   "hash": "da83662c6cc614f1f62d136e012f506e1c80d16d2cfe5a440d1d714d31d7c603",
+   "source": "3c83924b601bc86e",
+   "concept": "8297ff2861fa3ad007327fd6eeaa97cc1e6f168d119c24e97d1e3e52f405ecdb",
+   "sourceFile": "data/heat-tools/catalogue.json"
+  },
+  "assignment:d-0060-k-140-006": {
+   "decision": "D-0060",
+   "hash": "5cd5afc96600a84be4e73e0362d0cbcbf8dffdcfd15b3535c07efef486703347",
+   "source": "4d69d8caf992bc12",
+   "concept": "8297ff2861fa3ad007327fd6eeaa97cc1e6f168d119c24e97d1e3e52f405ecdb",
+   "sourceFile": "data/heat-tools/catalogue.json"
+  },
+  "assignment:d-0060-k-140-007": {
+   "decision": "D-0060",
+   "hash": "ddbcc042db86e6ec7384c7a64151d7097b8d62421cc492b6d3a91001fd1a3865",
+   "source": "78788434d279c44e",
+   "concept": "8297ff2861fa3ad007327fd6eeaa97cc1e6f168d119c24e97d1e3e52f405ecdb",
+   "sourceFile": "data/heat-tools/catalogue.json"
+  },
+  "assignment:d-0060-k-141-001": {
+   "decision": "D-0060",
+   "hash": "d1c91aec5425b85f5269f40e53e338e13936de68fb1e4a76a5207b5d91e0f784",
+   "source": "4f7f44d60455f5cc",
+   "concept": "f6651aa4b6fa577709fc5facc85dd8909d4b419055a400415664806b20d0d41a",
+   "sourceFile": "data/core/HEATWAVES.json"
+  },
+  "assignment:d-0060-k-141-002": {
+   "decision": "D-0060",
+   "hash": "cdf0ddb61f8d3ea7a98ecd66e4d829d56d07daebc378a6f78d9536fed2fa1876",
+   "source": "a1ec348422cce785",
+   "concept": "f6651aa4b6fa577709fc5facc85dd8909d4b419055a400415664806b20d0d41a",
+   "sourceFile": "data/core/HEATWAVES.json"
+  },
+  "assignment:d-0060-k-141-003": {
+   "decision": "D-0060",
+   "hash": "bca8786aca7d03bea43528340c916b502d3bacc67b4eb0a54c70053795863b6c",
+   "source": "bd06dbe9dc7723bb",
+   "concept": "f6651aa4b6fa577709fc5facc85dd8909d4b419055a400415664806b20d0d41a",
+   "sourceFile": "data/core/HEATWAVES.json"
+  },
+  "assignment:d-0060-k-141-004": {
+   "decision": "D-0060",
+   "hash": "d1dd31df5fb8f520ea30cbfc692b16d623595797d55b90fe9ea33a882e6b35ca",
+   "source": "12f4c7b8a670d470",
+   "concept": "f6651aa4b6fa577709fc5facc85dd8909d4b419055a400415664806b20d0d41a",
+   "sourceFile": "data/core/HEATWAVES.json"
+  },
+  "assignment:d-0060-k-142-001": {
+   "decision": "D-0060",
+   "hash": "52086500d68876d69124c792f4d8be71a8e63ed6f3412d43fd909833818be6ea",
+   "source": "ca22bc341b45ad62",
+   "concept": "f6651aa4b6fa577709fc5facc85dd8909d4b419055a400415664806b20d0d41a",
+   "sourceFile": "data/core/HEATWAVES.json"
+  },
+  "assignment:d-0060-k-142-002": {
+   "decision": "D-0060",
+   "hash": "6f26432996fec24b9fd9a84c8ca92e8a6471d9191ca1d9a1ce3719f1122f31de",
+   "source": "d1f91982a8e2e750",
+   "concept": "f6651aa4b6fa577709fc5facc85dd8909d4b419055a400415664806b20d0d41a",
+   "sourceFile": "data/core/HEATWAVES.json"
+  },
+  "assignment:d-0060-k-142-003": {
+   "decision": "D-0060",
+   "hash": "98dc119ae96b8fb6644f258eb8c1b24f8c843fd5ddf959c64bd6c20dc5718fa8",
+   "source": "a2f26e37fdd20132",
+   "concept": "f6651aa4b6fa577709fc5facc85dd8909d4b419055a400415664806b20d0d41a",
+   "sourceFile": "data/core/HEATWAVES.json"
+  },
+  "assignment:d-0060-k-142-004": {
+   "decision": "D-0060",
+   "hash": "a51eea07284d33a3fa5b73cc8d1d2e2906968fe7036116e0ba8caff0d138e308",
+   "source": "1c9005a846e120c1",
+   "concept": "f6651aa4b6fa577709fc5facc85dd8909d4b419055a400415664806b20d0d41a",
+   "sourceFile": "data/core/HEATWAVES.json"
+  },
+  "assignment:d-0060-k-142-005": {
+   "decision": "D-0060",
+   "hash": "f6d73d2b664399e877b36ce61c790b679a68578abb18c395f24bc8b324f7b018",
+   "source": "9029c2d06e62a138",
+   "concept": "f6651aa4b6fa577709fc5facc85dd8909d4b419055a400415664806b20d0d41a",
+   "sourceFile": "data/core/HEATWAVES.json"
+  },
+  "assignment:d-0060-k-142-006": {
+   "decision": "D-0060",
+   "hash": "1bb83f70b24efbe7326e0bf5e5e25dc2c475b3dfa22aa3f43f11c044092ec7e5",
+   "source": "d978ef6b6abf8030",
+   "concept": "f6651aa4b6fa577709fc5facc85dd8909d4b419055a400415664806b20d0d41a",
+   "sourceFile": "data/core/HEATWAVES.json"
+  },
+  "assignment:d-0060-k-210-001": {
+   "decision": "D-0060",
+   "hash": "6c1ae5dfdccc6ddacc2fcf9823d28b5cb7129b55194d0e01ca7a135ee46b8f5d",
+   "source": "7da6ea679c202b7e",
+   "concept": "5215c00bd81dc82fc5eda8137b6c5cc2cc54e5879f3b839094c344f189d346c7",
+   "sourceFile": "data/core/LEVERS.json"
+  },
+  "assignment:d-0060-k-211-001": {
+   "decision": "D-0060",
+   "hash": "0fa0417edc4ba225bc22a391321ae3b03b02745ec60f126a7aa3c845fdcd2dd2",
+   "source": "17f3aec2147724e1",
+   "concept": "224ba15a25593237b7a998b10fa110257f5ed8b411d4a1b9ae1998569e0c0c7e",
+   "sourceFile": "data/core/LEVERS.json"
+  },
+  "assignment:d-0060-k-213-001": {
+   "decision": "D-0060",
+   "hash": "bb7ee4ba88cec0251f5abab565add45bbe8968855c5f5eb36f40b55edbc96a25",
+   "source": "176cdc3123815e99",
+   "concept": "4332e9e634b872a584bb45ced04b7bec8f0a658fc13b62fa170b11138628f536",
+   "sourceFile": "data/core/LEVERS.json"
+  },
+  "assignment:d-0060-k-215-001": {
+   "decision": "D-0060",
+   "hash": "7d0fa8896e5c5422816572d1434fb208a2ca21e164e1faf425de458462ce27de",
+   "source": "2c3564b4d717c1c2",
+   "concept": "3cf0acbacecd1f96ba4c8300170cbe757cfc0565d5d7ce80d2559cccd2907897",
+   "sourceFile": "data/core/LEVERS.json"
+  },
+  "assignment:d-0060-k-216-001": {
+   "decision": "D-0060",
+   "hash": "2895a8345573b30618301134a41a60c9e8a6894cbf8e869858e82a3835d1420e",
+   "source": "6cc1dd5d315b2c95",
+   "concept": "62111c3866d2cffd9e40308c99728503e0249f2f50007e4ad2e175fd58957508",
+   "sourceFile": "data/core/LEVERS.json"
+  },
+  "assignment:d-0060-k-219-001": {
+   "decision": "D-0060",
+   "hash": "1395343bb727d0f76a41d19b1d164641d929227d9c415b01f5fdc065b109ae33",
+   "source": "f23bee674d03c56d",
+   "concept": "481be82ba750acbb41d92c34cd052dbb1fc2c8402619af95ca26b1685140b15c",
+   "sourceFile": "data/core/LEVERS.json"
+  },
+  "assignment:d-0060-k-220-001": {
+   "decision": "D-0060",
+   "hash": "57c6583eaf081f84afcf13b39ff47ddd9560ae9ae1b8c706ee8e78903a17913c",
+   "source": "d4d7a841689359f6",
+   "concept": "6649f6ee9ea6d73e6c73f085e6c3ee3c5172c304fe922b53ae7014910a4e1326",
+   "sourceFile": "data/core/LEVERS.json"
+  },
+  "assignment:d-0060-k-221-001": {
+   "decision": "D-0060",
+   "hash": "270dbf653b8cc88ffcdb45453a3d732dc63a58fe06586e31e7c013026e7e9fc2",
+   "source": "d913a11760ad1fd6",
+   "concept": "e7ba0e55f155fe8ecb43edd249bd9d658ae94178eb1ea29c074f783c4193c9d4",
+   "sourceFile": "data/core/LEVERS.json"
+  },
+  "assignment:d-0060-k-222-001": {
+   "decision": "D-0060",
+   "hash": "9d61dc049ef667f848cd67bd4b9e90ba6d46a6c661f2cb6cf855d682678c5bb4",
+   "source": "3916a8c632f7529d",
+   "concept": "26cd8e94bc6fe55ba5a6329590fbfd9492c1aac02f61fa10d3039b44d8be281c",
+   "sourceFile": "data/core/LEVERS.json"
+  },
+  "assignment:d-0060-k-265-001": {
+   "decision": "D-0060",
+   "hash": "4f7104e55ec639f26d7b640b03244102a39a8c48ce03b667494ef99009473cb5",
+   "source": "d494ac47b8cb1ed3",
+   "concept": "b450be2d93afaf7f52bbf3f902838cf41456273fa4fd0b6c1676729b182fd6e6",
+   "sourceFile": "research/2026-10/*_solutions.json"
+  },
+  "assignment:d-0060-k-265-002": {
+   "decision": "D-0060",
+   "hash": "e4733447c67c0acd7915abe3110c5b7403dd28b59b3dd67d6dedd3ad207b2a1f",
+   "source": "b6fe66e018a52a84",
+   "concept": "b450be2d93afaf7f52bbf3f902838cf41456273fa4fd0b6c1676729b182fd6e6",
+   "sourceFile": "research/2026-10/*_solutions.json"
+  },
+  "assignment:d-0060-k-265-003": {
+   "decision": "D-0060",
+   "hash": "9dac9103e55bc6ac56f797601f939fbd9c1de8595d6b17c39f61640cf2a7ce9c",
+   "source": "0cf85855865f84e2",
+   "concept": "b450be2d93afaf7f52bbf3f902838cf41456273fa4fd0b6c1676729b182fd6e6",
+   "sourceFile": "research/2026-10/*_solutions.json"
+  },
+  "assignment:d-0060-k-265-004": {
+   "decision": "D-0060",
+   "hash": "e77ebc61fe453bcc760714045b313ffa2914ef1ac975d22bd4301f6f026013bc",
+   "source": "98959dc2f3c9a950",
+   "concept": "b450be2d93afaf7f52bbf3f902838cf41456273fa4fd0b6c1676729b182fd6e6",
+   "sourceFile": "research/2026-10/*_solutions.json"
+  },
+  "assignment:d-0060-k-265-005": {
+   "decision": "D-0060",
+   "hash": "863fc57b50a9e35a407bd292f3922f265048d139ef858b165a9129d564643336",
+   "source": "bd799d6cd3ad29dc",
+   "concept": "b450be2d93afaf7f52bbf3f902838cf41456273fa4fd0b6c1676729b182fd6e6",
+   "sourceFile": "research/2026-10/*_solutions.json"
+  },
+  "assignment:d-0060-k-265-006": {
+   "decision": "D-0060",
+   "hash": "ae015348a8157a7c6bebb18e1c71efdf991d2bc3ff93188c9ade68cce703b0ec",
+   "source": "72f0b573ad84cde4",
+   "concept": "b450be2d93afaf7f52bbf3f902838cf41456273fa4fd0b6c1676729b182fd6e6",
+   "sourceFile": "research/2026-10/*_solutions.json"
+  },
+  "assignment:d-0060-k-265-007": {
+   "decision": "D-0060",
+   "hash": "cdaaefb0a0b70e10b95ea57f10ce858f550c4abafa91fdf77d7dd83b963e63b9",
+   "source": "ec49816f8742987d",
+   "concept": "b450be2d93afaf7f52bbf3f902838cf41456273fa4fd0b6c1676729b182fd6e6",
+   "sourceFile": "research/2026-10/*_solutions.json"
+  },
+  "assignment:d-0060-k-265-008": {
+   "decision": "D-0060",
+   "hash": "06474a5611ff220db00572f2eabbaab95b0267bfe2f4962b240ab53f5abd3123",
+   "source": "bad86a8e31146d51",
+   "concept": "b450be2d93afaf7f52bbf3f902838cf41456273fa4fd0b6c1676729b182fd6e6",
+   "sourceFile": "research/2026-10/*_solutions.json"
+  },
+  "assignment:d-0060-k-265-009": {
+   "decision": "D-0060",
+   "hash": "3c5234dc10d8d2c3c6b068fcf6063dda9268111bf54cdf04631bbcd7872e5214",
+   "source": "51f236ec85adf9df",
+   "concept": "b450be2d93afaf7f52bbf3f902838cf41456273fa4fd0b6c1676729b182fd6e6",
+   "sourceFile": "research/2026-10/*_solutions.json"
+  },
+  "assignment:d-0060-k-266-001": {
+   "decision": "D-0060",
+   "hash": "852e8793b8209a712115ac7627dce18bde980b41605901b60adb62d6ab201c57",
+   "source": "d303ee88c1504652",
+   "concept": "b450be2d93afaf7f52bbf3f902838cf41456273fa4fd0b6c1676729b182fd6e6",
+   "sourceFile": "research/2026-10/*_solutions.json"
+  },
+  "assignment:d-0060-k-266-002": {
+   "decision": "D-0060",
+   "hash": "f623073829fbe738ab0562022988cac0c5a266402f472f02c1fc999827abd111",
+   "source": "87766397008d3de2",
+   "concept": "b450be2d93afaf7f52bbf3f902838cf41456273fa4fd0b6c1676729b182fd6e6",
+   "sourceFile": "research/2026-10/*_solutions.json"
+  },
+  "assignment:d-0060-k-266-003": {
+   "decision": "D-0060",
+   "hash": "3890a296e526451a497e3db93571b7e2f073e21124bfbc1cc01eec43b7c78ff6",
+   "source": "718493ca86d7a876",
+   "concept": "b450be2d93afaf7f52bbf3f902838cf41456273fa4fd0b6c1676729b182fd6e6",
+   "sourceFile": "research/2026-10/*_solutions.json"
+  },
+  "assignment:d-0060-k-266-004": {
+   "decision": "D-0060",
+   "hash": "700db14ec63a49cfb28b7de81ca0cafa702da805c3ed5abb70ee9dce6b03772d",
+   "source": "a3c4df5cd2ca667e",
+   "concept": "b450be2d93afaf7f52bbf3f902838cf41456273fa4fd0b6c1676729b182fd6e6",
+   "sourceFile": "research/2026-10/*_solutions.json"
+  },
+  "assignment:d-0060-k-266-005": {
+   "decision": "D-0060",
+   "hash": "cb5b03b0a79d2360a46f83a59bea9142502a6cca863a39289dd689f92c02609e",
+   "source": "415e50a67d035835",
+   "concept": "b450be2d93afaf7f52bbf3f902838cf41456273fa4fd0b6c1676729b182fd6e6",
+   "sourceFile": "research/2026-10/*_solutions.json"
+  },
+  "assignment:d-0060-k-266-006": {
+   "decision": "D-0060",
+   "hash": "aeedf0f752bda68eade38118c201d97ab0304bee3e7a40b2c6e8d7519a6dc138",
+   "source": "eecb561d12f4cd03",
+   "concept": "b450be2d93afaf7f52bbf3f902838cf41456273fa4fd0b6c1676729b182fd6e6",
+   "sourceFile": "research/2026-10/*_solutions.json"
+  },
+  "assignment:d-0060-k-266-007": {
+   "decision": "D-0060",
+   "hash": "4efd1e6e2dd9db4b0b73fce1fd44b277baa0669b6b7c211e01db7fb4568373e2",
+   "source": "e56d74a6166f8f96",
+   "concept": "b450be2d93afaf7f52bbf3f902838cf41456273fa4fd0b6c1676729b182fd6e6",
+   "sourceFile": "research/2026-10/*_solutions.json"
+  },
+  "assignment:d-0060-k-266-008": {
+   "decision": "D-0060",
+   "hash": "82bc04ae83a4fe08b0723bc2f57f7a5cc4e657a7cb7392e27b09abd2aacd75c8",
+   "source": "7e282553f0fc466e",
+   "concept": "b450be2d93afaf7f52bbf3f902838cf41456273fa4fd0b6c1676729b182fd6e6",
+   "sourceFile": "research/2026-10/*_solutions.json"
+  },
+  "assignment:d-0060-k-266-009": {
+   "decision": "D-0060",
+   "hash": "9b9eed648cc24a464f81221e85c0b6913b23a9f1ebd13dc9bb227a4f2af479fe",
+   "source": "788afc840758ae09",
+   "concept": "b450be2d93afaf7f52bbf3f902838cf41456273fa4fd0b6c1676729b182fd6e6",
+   "sourceFile": "research/2026-10/*_solutions.json"
+  },
+  "assignment:d-0060-k-266-010": {
+   "decision": "D-0060",
+   "hash": "85cbf4bcac2d6b1d7a3fe471934edb85223638a2e2fb8ebe36f8da5880916439",
+   "source": "b9c146290cb1c44c",
+   "concept": "b450be2d93afaf7f52bbf3f902838cf41456273fa4fd0b6c1676729b182fd6e6",
+   "sourceFile": "research/2026-10/*_solutions.json"
+  },
+  "assignment:d-0060-k-266-011": {
+   "decision": "D-0060",
+   "hash": "d012d6d918fc49ce87ffa5d0d6a449d5935fc442206c83808641726939fc2324",
+   "source": "3419cdea1a424dc4",
+   "concept": "b450be2d93afaf7f52bbf3f902838cf41456273fa4fd0b6c1676729b182fd6e6",
+   "sourceFile": "research/2026-10/*_solutions.json"
+  },
+  "assignment:d-0060-k-272-001": {
+   "decision": "D-0060",
+   "hash": "a16f69670bda07358fb36d0989276e46909d4f7ea401d1d291ec3381c2a34e76",
+   "source": "90a0cb6f918478d9",
+   "concept": "f1ebfa056344ff321298409128a10388ad2bc8b2ddd01bb587855b1fc8205dcc",
+   "sourceFile": "research/2026-10/*_solutions.json"
+  },
+  "assignment:d-0060-k-272-002": {
+   "decision": "D-0060",
+   "hash": "985080b00f3feacbc8829b6daebf58b46bfd8fd56010cc4c1c95fc7c55da1378",
+   "source": "d10c3d39039fb82e",
+   "concept": "f1ebfa056344ff321298409128a10388ad2bc8b2ddd01bb587855b1fc8205dcc",
+   "sourceFile": "research/2026-10/*_solutions.json"
+  },
+  "assignment:d-0060-k-272-003": {
+   "decision": "D-0060",
+   "hash": "d708d06975cff9d4311238ca2bcc642b9415457b6464e64d08b43fcd53d0f011",
+   "source": "0a30e47eed2d5158",
+   "concept": "f1ebfa056344ff321298409128a10388ad2bc8b2ddd01bb587855b1fc8205dcc",
+   "sourceFile": "research/2026-10/*_solutions.json"
+  },
+  "assignment:d-0060-k-273-001": {
+   "decision": "D-0060",
+   "hash": "a1b648d361b51b76151c7b8b6714ce75aa43cc4544a4558f1a5e69d275427338",
+   "source": "dc7558853bc0388d",
+   "concept": "5215c00bd81dc82fc5eda8137b6c5cc2cc54e5879f3b839094c344f189d346c7",
+   "sourceFile": "research/2026-10/*_solutions.json"
+  },
+  "assignment:d-0060-k-275-001": {
+   "decision": "D-0060",
+   "hash": "919a6143aad36c946b44d60101b7369f7763517b3ae8eb523fbbb4335a9bc5ad",
+   "source": "cae6f3c411bb2754",
+   "concept": "224ba15a25593237b7a998b10fa110257f5ed8b411d4a1b9ae1998569e0c0c7e",
+   "sourceFile": "research/2026-10/*_solutions.json"
+  },
+  "assignment:d-0060-k-276-001": {
+   "decision": "D-0060",
+   "hash": "e23224bdf812cdae3bed033ba25852de9d25691e1d0f2cd1a3250088c84d3d18",
+   "source": "c836eeaaa6a89431",
+   "concept": "224ba15a25593237b7a998b10fa110257f5ed8b411d4a1b9ae1998569e0c0c7e",
+   "sourceFile": "research/2026-10/*_solutions.json"
+  },
+  "assignment:d-0060-k-298-001": {
+   "decision": "D-0060",
+   "hash": "3c45eb2e80aa6cc045ab6f394da5e7f1b3f626dabac4a1a064a08923e0220296",
+   "source": "59c4e9c0c7555c89",
+   "concept": "0163db149b0d1c4ac34e1924315090fc31e5c075dc5ec6fdd978f98046ff580a",
+   "sourceFile": "data/solutions/sx500.json"
+  },
+  "assignment:d-0060-k-298-002": {
+   "decision": "D-0060",
+   "hash": "c4ec2dc93af98b79afb2a244ec762cb5bbb0fb41d347fc73d549293bbae08660",
+   "source": "12e23f7e5c6e7f61",
+   "concept": "0163db149b0d1c4ac34e1924315090fc31e5c075dc5ec6fdd978f98046ff580a",
+   "sourceFile": "data/solutions/sx500.json"
+  },
+  "assignment:d-0060-k-298-003": {
+   "decision": "D-0060",
+   "hash": "45427cfff9bbe1dce4c90ef566a0d0d17567ec374f8a4614164f9844de69deec",
+   "source": "b299b4ab92498548",
+   "concept": "0163db149b0d1c4ac34e1924315090fc31e5c075dc5ec6fdd978f98046ff580a",
+   "sourceFile": "data/solutions/sx500.json"
+  },
+  "assignment:d-0060-k-298-004": {
+   "decision": "D-0060",
+   "hash": "0e6e9b5c6e0eadbaee32b450999b4337d7e767bce8d52a3b3a4e55beb6a60044",
+   "source": "84399bfed5e5ed1d",
+   "concept": "0163db149b0d1c4ac34e1924315090fc31e5c075dc5ec6fdd978f98046ff580a",
+   "sourceFile": "data/solutions/sx500.json"
+  },
+  "assignment:d-0060-k-298-005": {
+   "decision": "D-0060",
+   "hash": "cd7c91d7a6f70fc766ac129ff5e3fda018e3d0b9f6e74b74dd7a32b30d8c2633",
+   "source": "d3b9dd5822898a35",
+   "concept": "0163db149b0d1c4ac34e1924315090fc31e5c075dc5ec6fdd978f98046ff580a",
+   "sourceFile": "data/solutions/sx500.json"
+  },
+  "assignment:d-0060-k-298-006": {
+   "decision": "D-0060",
+   "hash": "632d434a443d5376b92227bd929748241ce6da57fc5ab31878e9f759be213aec",
+   "source": "302e933f856a386a",
+   "concept": "0163db149b0d1c4ac34e1924315090fc31e5c075dc5ec6fdd978f98046ff580a",
+   "sourceFile": "data/solutions/sx500.json"
+  },
+  "assignment:d-0060-k-298-007": {
+   "decision": "D-0060",
+   "hash": "f54b6f8acfc1c691b44b4d26972ce71b8aeb25dd940dd95d18eb344a923a5107",
+   "source": "e0c5af636c8cc223",
+   "concept": "0163db149b0d1c4ac34e1924315090fc31e5c075dc5ec6fdd978f98046ff580a",
+   "sourceFile": "data/solutions/sx500.json"
+  },
+  "assignment:d-0060-k-298-008": {
+   "decision": "D-0060",
+   "hash": "77b043ae3136ff03ce4efd22b9517d74b2954a4b328d0bb38809bab18bd7bcb5",
+   "source": "6f9cae65ab1b9485",
+   "concept": "0163db149b0d1c4ac34e1924315090fc31e5c075dc5ec6fdd978f98046ff580a",
+   "sourceFile": "data/solutions/sx500.json"
+  },
+  "assignment:d-0060-k-298-009": {
+   "decision": "D-0060",
+   "hash": "4cd620a391d4cfea307a09effe24f600a20f823244e6ad9173756a934e7189ed",
+   "source": "efa8e80861140fbf",
+   "concept": "0163db149b0d1c4ac34e1924315090fc31e5c075dc5ec6fdd978f98046ff580a",
+   "sourceFile": "data/solutions/sx500.json"
+  },
+  "assignment:d-0060-k-298-010": {
+   "decision": "D-0060",
+   "hash": "8e9c0577218a37cd1373fe67c8054c482b5f3871feac981c66587e6440ca2745",
+   "source": "004baa4679b9ee0c",
+   "concept": "0163db149b0d1c4ac34e1924315090fc31e5c075dc5ec6fdd978f98046ff580a",
+   "sourceFile": "data/solutions/sx500.json"
+  },
+  "assignment:d-0060-k-298-011": {
+   "decision": "D-0060",
+   "hash": "f4f7c752c65ddb106a5b365ff416451fadb3b559ea7074a1c84dfacc9cfb49e3",
+   "source": "c4d049987e168744",
+   "concept": "0163db149b0d1c4ac34e1924315090fc31e5c075dc5ec6fdd978f98046ff580a",
+   "sourceFile": "data/solutions/sx500.json"
+  },
+  "assignment:d-0060-k-298-012": {
+   "decision": "D-0060",
+   "hash": "5121acb84175107aab4abaa39d91d0c36668fd2503e8f559695f7bf01b29ee9a",
+   "source": "3e0f16e8af6fcda2",
+   "concept": "0163db149b0d1c4ac34e1924315090fc31e5c075dc5ec6fdd978f98046ff580a",
+   "sourceFile": "data/solutions/sx500.json"
+  },
+  "assignment:d-0060-k-298-013": {
+   "decision": "D-0060",
+   "hash": "1211cd8745e2b863ad8cf03e58dca7ffbe67f1cfafef68824887b466e05826e0",
+   "source": "dc2040d49841e15d",
+   "concept": "0163db149b0d1c4ac34e1924315090fc31e5c075dc5ec6fdd978f98046ff580a",
+   "sourceFile": "data/solutions/sx500.json"
+  },
+  "assignment:d-0060-k-298-014": {
+   "decision": "D-0060",
+   "hash": "705ac7932e9e9b53a86379e2f000348823325a7c23f0dd8d457f7195d329084d",
+   "source": "39555ce7c2d1e300",
+   "concept": "0163db149b0d1c4ac34e1924315090fc31e5c075dc5ec6fdd978f98046ff580a",
+   "sourceFile": "data/solutions/sx500.json"
+  },
+  "assignment:d-0060-k-298-015": {
+   "decision": "D-0060",
+   "hash": "7085aea5d2f1e4e154f736686f9f6eb7e5123a3eb4a8c02d8c48bfe6a286aa8d",
+   "source": "7d8c6d7d7d3f8da6",
+   "concept": "0163db149b0d1c4ac34e1924315090fc31e5c075dc5ec6fdd978f98046ff580a",
+   "sourceFile": "data/solutions/sx500.json"
+  },
+  "assignment:d-0060-k-299-001": {
+   "decision": "D-0060",
+   "hash": "30790e07dbf8cb9e20862e2c2471815cbb2b255fba0332d5d4e355d9b540b729",
+   "source": "bc0bd7dead7ab107",
+   "concept": "4b103988baa0c19b154ecabd3e9e45345b56d3ab2755278eb229d0aa79251d51",
+   "sourceFile": "data/solutions/sx500.json"
+  },
+  "assignment:d-0060-k-299-002": {
+   "decision": "D-0060",
+   "hash": "1d75f6f4f9b7a82d92df26d2a30d3372bd6dd6791662d46283b81daf82012a9e",
+   "source": "59c4e9c0c7555c89",
+   "concept": "4b103988baa0c19b154ecabd3e9e45345b56d3ab2755278eb229d0aa79251d51",
+   "sourceFile": "data/solutions/sx500.json"
+  },
+  "assignment:d-0060-k-299-003": {
+   "decision": "D-0060",
+   "hash": "9463cb43f409634a338ecb683e2ea0ae12da550e99c31f614e118b1f2233bec7",
+   "source": "12e23f7e5c6e7f61",
+   "concept": "4b103988baa0c19b154ecabd3e9e45345b56d3ab2755278eb229d0aa79251d51",
+   "sourceFile": "data/solutions/sx500.json"
+  },
+  "assignment:d-0060-k-299-004": {
+   "decision": "D-0060",
+   "hash": "03381858648f0f5f286a374f9a7dc1fef59786faddabd885516195b13c03815a",
+   "source": "c4c67dbdf62a3c4d",
+   "concept": "4b103988baa0c19b154ecabd3e9e45345b56d3ab2755278eb229d0aa79251d51",
+   "sourceFile": "data/solutions/sx500.json"
+  },
+  "assignment:d-0060-k-299-005": {
+   "decision": "D-0060",
+   "hash": "a97c75320b840b30067e1bc9f3abafd999fdc7e2f18d0190ec614601745c0f70",
+   "source": "b299b4ab92498548",
+   "concept": "4b103988baa0c19b154ecabd3e9e45345b56d3ab2755278eb229d0aa79251d51",
+   "sourceFile": "data/solutions/sx500.json"
+  },
+  "assignment:d-0060-k-299-006": {
+   "decision": "D-0060",
+   "hash": "4a9ae09d93e8f4a0e4dcb881803d1500d705166db0e4ebb742fea65a397f192e",
+   "source": "e0c5af636c8cc223",
+   "concept": "4b103988baa0c19b154ecabd3e9e45345b56d3ab2755278eb229d0aa79251d51",
+   "sourceFile": "data/solutions/sx500.json"
+  },
+  "assignment:d-0060-k-299-007": {
+   "decision": "D-0060",
+   "hash": "ab44385acd83edfc2eae4413f2352289d6a179a014e98510277f54c8fba5a1e1",
+   "source": "d1b774d9558e786e",
+   "concept": "4b103988baa0c19b154ecabd3e9e45345b56d3ab2755278eb229d0aa79251d51",
+   "sourceFile": "data/solutions/sx500.json"
+  },
+  "assignment:d-0060-k-299-008": {
+   "decision": "D-0060",
+   "hash": "fe18f3952de2ae7d0a09e5bfc492f1be18692d19511704c9093b51f3e39707c4",
+   "source": "6f9cae65ab1b9485",
+   "concept": "4b103988baa0c19b154ecabd3e9e45345b56d3ab2755278eb229d0aa79251d51",
+   "sourceFile": "data/solutions/sx500.json"
+  },
+  "assignment:d-0060-k-299-009": {
+   "decision": "D-0060",
+   "hash": "2616e800d9e30e1b035eff33d9763a44e4e435d836339c6cc7378bb441d32519",
+   "source": "efa8e80861140fbf",
+   "concept": "4b103988baa0c19b154ecabd3e9e45345b56d3ab2755278eb229d0aa79251d51",
+   "sourceFile": "data/solutions/sx500.json"
+  },
+  "assignment:d-0060-k-299-010": {
+   "decision": "D-0060",
+   "hash": "dbc2a38f9de049acf8b5e9b28d7815739c8e90848c444e11810a583f0b4e5445",
+   "source": "c4d049987e168744",
+   "concept": "4b103988baa0c19b154ecabd3e9e45345b56d3ab2755278eb229d0aa79251d51",
+   "sourceFile": "data/solutions/sx500.json"
+  },
+  "assignment:d-0060-k-299-011": {
+   "decision": "D-0060",
+   "hash": "c6cb2ebc614f452ea1006c3bc6246d185bfe846163b7e0c125ce0e6fc40a6f66",
+   "source": "3e0f16e8af6fcda2",
+   "concept": "4b103988baa0c19b154ecabd3e9e45345b56d3ab2755278eb229d0aa79251d51",
+   "sourceFile": "data/solutions/sx500.json"
+  },
+  "assignment:d-0060-k-299-012": {
+   "decision": "D-0060",
+   "hash": "605429a7155bd63644539611d0d13e6ab2a44a1d7a0bc5c2c05ef3436344f899",
+   "source": "dc2040d49841e15d",
+   "concept": "4b103988baa0c19b154ecabd3e9e45345b56d3ab2755278eb229d0aa79251d51",
+   "sourceFile": "data/solutions/sx500.json"
+  },
+  "assignment:d-0060-k-299-013": {
+   "decision": "D-0060",
+   "hash": "97d5dc85893edd461971b016ff6ef9c6ca1a4a5ddf16afb5fc528b6965e1f419",
+   "source": "07615c8de275c8ed",
+   "concept": "4b103988baa0c19b154ecabd3e9e45345b56d3ab2755278eb229d0aa79251d51",
+   "sourceFile": "data/solutions/sx500.json"
+  },
+  "assignment:d-0060-k-299-014": {
+   "decision": "D-0060",
+   "hash": "a2a9b67b85d7f32fc94e74fce6755edb3c2459b6bb7173a7438f28134c776bd5",
+   "source": "b50be7c45e578d4b",
+   "concept": "4b103988baa0c19b154ecabd3e9e45345b56d3ab2755278eb229d0aa79251d51",
+   "sourceFile": "data/solutions/sx500.json"
+  },
+  "assignment:d-0060-k-299-015": {
+   "decision": "D-0060",
+   "hash": "012f0e4dd1d3bf9d5f6e363ecf7d3d111598df57e8afffb847732d234acf6026",
+   "source": "39555ce7c2d1e300",
+   "concept": "4b103988baa0c19b154ecabd3e9e45345b56d3ab2755278eb229d0aa79251d51",
+   "sourceFile": "data/solutions/sx500.json"
+  },
+  "assignment:d-0060-k-299-016": {
+   "decision": "D-0060",
+   "hash": "88d9904d46b1763d4a27b14683beb342d7913ff001def548bc312474ef74b885",
+   "source": "7d8c6d7d7d3f8da6",
+   "concept": "4b103988baa0c19b154ecabd3e9e45345b56d3ab2755278eb229d0aa79251d51",
+   "sourceFile": "data/solutions/sx500.json"
+  },
+  "assignment:d-0060-k-300-001": {
+   "decision": "D-0060",
+   "hash": "6790f61f727e9f7f07e84763a78bea3e8c3a06987541ff3b708cde58fba95ae6",
+   "source": "c4c67dbdf62a3c4d",
+   "concept": "906475a84a188214d33774f58a2330bef5b03c35960969b6f1c17bcfa1352880",
+   "sourceFile": "data/solutions/sx500.json"
+  },
+  "assignment:d-0060-k-300-002": {
+   "decision": "D-0060",
+   "hash": "548ac995fdec37b667dda20a93c938fec1ff221d8409a1d8840be2ae855d9e1f",
+   "source": "84399bfed5e5ed1d",
+   "concept": "906475a84a188214d33774f58a2330bef5b03c35960969b6f1c17bcfa1352880",
+   "sourceFile": "data/solutions/sx500.json"
+  },
+  "assignment:d-0060-k-300-003": {
+   "decision": "D-0060",
+   "hash": "b0641c6368a77076a6273d2855e3ce8d35629bb65e80a9f13e49a115e230d1bc",
+   "source": "b50be7c45e578d4b",
+   "concept": "906475a84a188214d33774f58a2330bef5b03c35960969b6f1c17bcfa1352880",
+   "sourceFile": "data/solutions/sx500.json"
+  },
+  "assignment:d-0060-k-301-001": {
+   "decision": "D-0060",
+   "hash": "b5f21b000698cd5c9fa7973c5740b9f4694bc3ea9ee3afe87793b9f30a1d894c",
+   "source": "b299b4ab92498548",
+   "concept": "4d2a0cc54b68cd7a7658635135b5a7285f2a9d09899fc29908361147d9e93285",
+   "sourceFile": "data/solutions/sx500.json"
+  },
+  "assignment:d-0060-k-301-002": {
+   "decision": "D-0060",
+   "hash": "3dea522249b4ee459bf53c1b9e4082a947699bdb16297a9c622f76eb0fcd90c9",
+   "source": "d3b9dd5822898a35",
+   "concept": "4d2a0cc54b68cd7a7658635135b5a7285f2a9d09899fc29908361147d9e93285",
+   "sourceFile": "data/solutions/sx500.json"
+  },
+  "assignment:d-0060-k-301-003": {
+   "decision": "D-0060",
+   "hash": "0cef5dc1ad71649fbd122141ca0f33a99c549ea28da93edf21e314af874571ab",
+   "source": "e0c5af636c8cc223",
+   "concept": "4d2a0cc54b68cd7a7658635135b5a7285f2a9d09899fc29908361147d9e93285",
+   "sourceFile": "data/solutions/sx500.json"
+  },
+  "assignment:d-0060-k-302-001": {
+   "decision": "D-0060",
+   "hash": "85dd0d1c73c547beb06ba4715677c0ffc751e146799731912e05a11e1508123e",
+   "source": "efa8e80861140fbf",
+   "concept": "4d2a0cc54b68cd7a7658635135b5a7285f2a9d09899fc29908361147d9e93285",
+   "sourceFile": "data/solutions/sx500.json"
+  },
+  "assignment:d-0060-k-302-002": {
+   "decision": "D-0060",
+   "hash": "c23fe1d0539b447938a354c14ccf0b4dc489439a77976fd08cae267119d38505",
+   "source": "7d8c6d7d7d3f8da6",
+   "concept": "4d2a0cc54b68cd7a7658635135b5a7285f2a9d09899fc29908361147d9e93285",
+   "sourceFile": "data/solutions/sx500.json"
+  },
+  "assignment:d-0060-k-303-001": {
+   "decision": "D-0060",
+   "hash": "32eb197f3b92cd02882030e8368fb0cf15840ad1c1ba635140af3feccf521313",
+   "source": "bc0bd7dead7ab107",
+   "concept": "36182468570b6b4665eb5f9d5aa6b825aa60bc7d519cc42709225c71edb19657",
+   "sourceFile": "data/solutions/sx500.json"
+  },
+  "assignment:d-0060-k-303-002": {
+   "decision": "D-0060",
+   "hash": "774ff7149623f6d07de38df57bca690b1568f58b0632dc85e579c74b8b1b10a5",
+   "source": "59c4e9c0c7555c89",
+   "concept": "36182468570b6b4665eb5f9d5aa6b825aa60bc7d519cc42709225c71edb19657",
+   "sourceFile": "data/solutions/sx500.json"
+  },
+  "assignment:d-0060-k-303-003": {
+   "decision": "D-0060",
+   "hash": "3bd86c90033c05d9d68cd7f14ec88b44fcda62df37a929d6e1b01496a3eb1760",
+   "source": "12e23f7e5c6e7f61",
+   "concept": "36182468570b6b4665eb5f9d5aa6b825aa60bc7d519cc42709225c71edb19657",
+   "sourceFile": "data/solutions/sx500.json"
+  },
+  "assignment:d-0060-k-303-004": {
+   "decision": "D-0060",
+   "hash": "fd40eef9fab547e5bac74041217aaad7e4908a056d19a6769c207dceb80ae852",
+   "source": "302e933f856a386a",
+   "concept": "36182468570b6b4665eb5f9d5aa6b825aa60bc7d519cc42709225c71edb19657",
+   "sourceFile": "data/solutions/sx500.json"
+  },
+  "assignment:d-0060-k-303-005": {
+   "decision": "D-0060",
+   "hash": "15f0527be8fed330de9b9ac1503bb8138f6ddd689e1a153a421b8be5f7af7f2b",
+   "source": "d1b774d9558e786e",
+   "concept": "36182468570b6b4665eb5f9d5aa6b825aa60bc7d519cc42709225c71edb19657",
+   "sourceFile": "data/solutions/sx500.json"
+  },
+  "assignment:d-0060-k-303-006": {
+   "decision": "D-0060",
+   "hash": "92a6dab842ff13b8cd633d998bb6448648956eed331f021e663f9819197ef3e0",
+   "source": "6f9cae65ab1b9485",
+   "concept": "36182468570b6b4665eb5f9d5aa6b825aa60bc7d519cc42709225c71edb19657",
+   "sourceFile": "data/solutions/sx500.json"
+  },
+  "assignment:d-0060-k-303-009": {
+   "decision": "D-0060",
+   "hash": "ed0dd97e1dbc05c6c7c27435edbf4869848c6dfca2a80c06115408508853d2ab",
+   "source": "07615c8de275c8ed",
+   "concept": "36182468570b6b4665eb5f9d5aa6b825aa60bc7d519cc42709225c71edb19657",
+   "sourceFile": "data/solutions/sx500.json"
+  },
+  "assignment:d-0060-k-303-010": {
+   "decision": "D-0060",
+   "hash": "5a4a407839eab86b11867d5b45eed8779fbf9c4c1b9044f74538e8e1dd724ffd",
+   "source": "39555ce7c2d1e300",
+   "concept": "36182468570b6b4665eb5f9d5aa6b825aa60bc7d519cc42709225c71edb19657",
+   "sourceFile": "data/solutions/sx500.json"
+  },
+  "assignment:d-0060-k-305-001": {
+   "decision": "D-0060",
+   "hash": "f65a891f3c1d2d58a1e8edc5f071f493592b7d721194e0bb1a1652ac04d7fc3e",
+   "source": "c4c67dbdf62a3c4d",
+   "concept": "90cd6a95128c03180addf3152810bb93f9d13c47bf8855e0681661a8d0e42309",
+   "sourceFile": "data/solutions/sx500.json"
+  },
+  "qualifier:d61-m04-outcome": {
+   "decision": "D-0061",
+   "kind": "qualifier",
+   "hash": "4331eebf092d3b4850283418698571a0cf56a86d5fe3427e680fdc8ed70cbfff"
   }
  }
 }

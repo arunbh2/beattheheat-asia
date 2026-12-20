@@ -5,7 +5,7 @@ Licence: CC BY 4.0
 
 > Wet-bulb temperature: The lowest temperature air can reach by evaporating water into it; it rises with both heat and humidity.
 
-[Working edition 0.1.0-beta.3, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.4, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 How heat is measured
 
@@ -21,7 +21,12 @@ How heat is measured
 
 ## Where this term is used
 
-No record in this edition is classified with this term yet. That means not yet reviewed, not none.
+Records classified with this term by a recorded decision: 1 in all. A classification says what a record describes; it is not evidence that anything was delivered or worked.
+
+### Other records (1)
+
+- [Wet-bulb temperature](https://beattheheat.asia/glossary/#wetbulb)
+The record's own id field reads "wet-bulb temperature" and "wetbulb", which the lookup maps to Wet-bulb temperature. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
 
 ## Connections
 
@@ -82,7 +87,7 @@ Working on one of these for a project? [Name what you still need to know](https:
 
 **Also called**: Tw
 
-**Version**: Term version 0.1.0, in working edition 0.1.0-beta.3.
+**Version**: Term version 0.1.0, in working edition 0.1.0-beta.4.
 
 **Permanent address**: [https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000022/](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000022/), identifier CS-C-000022
 

@@ -166,14 +166,18 @@ function write(x) {
 
 module.exports = { run, write, DISPOSITION, CORRECTED, OUT, FROZEN };
 
+// The second packet (fb109187a6cc9f3f) is frozen: the owner decided it as D-0060 and D-0061 on 2026-12-19, so its four
+// files are kept exactly as approved. What is still undecided after those decisions is a compact queue kept outside the
+// repository (tools/taxonomy/coverage-62b.js), not a new approval exercise.
+const FROZEN_2 = { "approval-packet.md": "be535076babe401d", "cohort-details.md": "c1eb597acc9615ac", "cohort-members.csv": "9a7d14c31c146236", "evidence-statements.csv": "bc2d4b0d5657afc7" };
+module.exports.FROZEN_2 = FROZEN_2;
+
 if (require.main === module) {
-  const files = write(run());
+  const sha = f => require("crypto").createHash("sha256").update(fs.readFileSync(f)).digest("hex").slice(0, 16);
+  const changed = Object.entries(FROZEN_2).filter(([f, h]) => !fs.existsSync(path.join(OUT, f)) || sha(path.join(OUT, f)) !== h).map(([f]) => f);
   if (process.argv.includes("--check")) {
-    const stale = Object.entries(files).filter(([f, s]) => !fs.existsSync(path.join(OUT, f)) || fs.readFileSync(path.join(OUT, f), "utf8") !== s).map(([f]) => f);
-    if (stale.length) { console.log(`approval packet out of date (${stale.join(", ")}); rerun node tools/taxonomy/packet-62a.js`); process.exit(1); }
-    console.log("approval packet up to date"); process.exit(0);
+    if (changed.length) { console.log(`the frozen second packet changed (${changed.join(", ")}); restore it from git: it is the record of what D-0060 and D-0061 approved`); process.exit(1); }
+    console.log("the second packet is frozen and unchanged"); process.exit(0);
   }
-  fs.mkdirSync(OUT, { recursive: true });
-  for (const [f, s] of Object.entries(files)) fs.writeFileSync(path.join(OUT, f), s);
-  console.log(`approval packet written to ${path.relative(L.ROOT, OUT)}/ (${Object.keys(files).join(", ")})`);
+  console.log("the second packet is frozen (decided as D-0060 and D-0061); nothing written. The remaining queue: node tools/taxonomy/coverage-62b.js");
 }

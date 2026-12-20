@@ -5,7 +5,7 @@ Licence: CC BY 4.0
 
 > Workplace: Any place where people work, paid or unpaid.
 
-[Working edition 0.1.0-beta.3, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.4, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 Places where people meet heat
 
@@ -21,7 +21,7 @@ Places where people meet heat
 
 ## Where this term is used
 
-Records classified with this term by a recorded decision: 257 in all. A classification says what a record describes; it is not evidence that anything was delivered or worked.
+Records classified with this term by a recorded decision: 263 in all. A classification says what a record describes; it is not evidence that anything was delivered or worked.
 
 ### Solutions (55)
 
@@ -110,6 +110,21 @@ The record's own settings field reads "work", which the lookup maps to Workplace
 
 163 more in this group.
 
+### Other records (6)
+
+- Outdoor work
+The record's own id field reads "work", which the lookup maps to Workplace. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Portable refrigerant-based cooling where cold-water immersion is not possible](https://beattheheat.asia/solutions/sx_field_refrigerant_cooling_device/)
+The record's own setting field reads "work", which the lookup maps to Workplace. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Electric cooking in institutional and commercial kitchens to reduce cooks' heat exposure](https://beattheheat.asia/solutions/sx_kitchen_electric_cooking/)
+The record's own setting field reads "work", which the lookup maps to Workplace. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [On-site cold-water immersion for exertional heat stroke](https://beattheheat.asia/solutions/sx_onsite_cold_water_immersion/)
+The record's own setting field reads "work", which the lookup maps to Workplace. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Recovery cooling between tasks for workers in heavy protective clothing](https://beattheheat.asia/solutions/sx_ppe_recovery_cooling/)
+The record's own setting field reads "workplaces", which the lookup maps to Workplace. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Ice slurry or cold drinks for workers in the heat](https://beattheheat.asia/solutions/sx_worker_cold_drink_ice_slurry/)
+The record's own setting field reads "workplaces", which the lookup maps to Workplace. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+
 Every record is listed in the [record index](https://beattheheat.asia/evidence/heat-taxonomy/connections/record-index.json).
 
 ## Connections
@@ -172,7 +187,7 @@ Working on one of these for a project? [Name what you still need to know](https:
 
 **Also called**: No other names recorded.
 
-**Version**: Term version 0.1.0, in working edition 0.1.0-beta.3.
+**Version**: Term version 0.1.0, in working edition 0.1.0-beta.4.
 
 **Permanent address**: [https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000032/](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000032/), identifier CS-C-000032
 

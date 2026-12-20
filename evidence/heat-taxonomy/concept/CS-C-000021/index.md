@@ -5,7 +5,7 @@ Licence: CC BY 4.0
 
 > Heat stress index: A combined measure of how hot conditions are for the body, joining temperature with humidity, sun, wind or work.
 
-[Working edition 0.1.0-beta.3, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.4, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 How heat is measured
 
@@ -81,7 +81,7 @@ Working on one of these for a project? [Name what you still need to know](https:
 
 **Also called**: thermal index
 
-**Version**: Term version 0.1.0, in working edition 0.1.0-beta.3.
+**Version**: Term version 0.1.0, in working edition 0.1.0-beta.4.
 
 **Permanent address**: [https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000021/](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000021/), identifier CS-C-000021
 

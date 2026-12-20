@@ -5,7 +5,7 @@ Licence: CC BY 4.0
 
 > Cooling place: A space opened for people to rest out of the heat, by day or night.
 
-[Working edition 0.1.0-beta.3, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.4, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 Kinds of action
 
@@ -21,7 +21,21 @@ Kinds of action
 
 ## Where this term is used
 
-No record in this edition is classified with this term yet. That means not yet reviewed, not none.
+Records classified with this term by a recorded decision: 4 in all. A classification says what a record describes; it is not evidence that anything was delivered or worked.
+
+### Solutions (2)
+
+- [Mechanically cooled worker rest shelter](https://beattheheat.asia/solutions/active_cooled_worker_rest_shelter/)
+The record's own family field reads "cooled places", which the lookup maps to Cooling place. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Public air-conditioned cooling centre or shared refuge](https://beattheheat.asia/solutions/active_public_cooling_centre/)
+The record's own family field reads "cooled places" and "cooling centre", which the lookup maps to Cooling place. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+
+### Other records (2)
+
+- [Cooling centre](https://beattheheat.asia/glossary/#coolingcentre)
+The record's own id field reads "cooling centre" and "coolingcentre", which the lookup maps to Cooling place. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Cooling centres and check-ins](https://beattheheat.asia/actions/#coolingcentres)
+The record's own id field reads "coolingcentres", which the lookup maps to Cooling place. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
 
 ## Connections
 
@@ -79,7 +93,7 @@ Working on one of these for a project? [Name what you still need to know](https:
 
 **Also called**: cooling centre; cooling center
 
-**Version**: Term version 0.1.0, in working edition 0.1.0-beta.3.
+**Version**: Term version 0.1.0, in working edition 0.1.0-beta.4.
 
 **Permanent address**: [https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000124/](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000124/), identifier CS-C-000124
 

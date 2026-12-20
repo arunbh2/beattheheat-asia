@@ -494,7 +494,7 @@
      "approvedTaggedRecords": 0
     },
     "CS-C-000035": {
-     "draftTaggedRecords": 15,
+     "draftTaggedRecords": 0,
      "approvedTaggedRecords": 0
     },
     "CS-C-000038": {
@@ -992,7 +992,7 @@
      "approvedTaggedRecords": 0
     },
     "CS-C-000112": {
-     "draftTaggedRecords": 1,
+     "draftTaggedRecords": 0,
      "approvedTaggedRecords": 0
     },
     "CS-C-000051": {
@@ -1508,7 +1508,7 @@
    "unsupportedStatements": [],
    "coverage": {
     "CS-C-000112": {
-     "draftTaggedRecords": 1,
+     "draftTaggedRecords": 0,
      "approvedTaggedRecords": 0
     },
     "CS-C-000014": {
@@ -2917,7 +2917,7 @@
      "approvedTaggedRecords": 0
     },
     "CS-C-000035": {
-     "draftTaggedRecords": 15,
+     "draftTaggedRecords": 0,
      "approvedTaggedRecords": 0
     },
     "CS-C-000093": {
@@ -3235,7 +3235,7 @@
      "approvedTaggedRecords": 0
     },
     "CS-C-000112": {
-     "draftTaggedRecords": 1,
+     "draftTaggedRecords": 0,
      "approvedTaggedRecords": 0
     },
     "CS-C-000207": {
@@ -3317,7 +3317,7 @@
      "approvedTaggedRecords": 0
     },
     "CS-C-000021": {
-     "draftTaggedRecords": 1,
+     "draftTaggedRecords": 0,
      "approvedTaggedRecords": 0
     },
     "CS-C-000082": {
@@ -3412,7 +3412,7 @@
      "approvedTaggedRecords": 0
     },
     "CS-C-000187": {
-     "draftTaggedRecords": 102,
+     "draftTaggedRecords": 83,
      "approvedTaggedRecords": 0
     }
    },
@@ -4351,7 +4351,7 @@
      "approvedTaggedRecords": 0
     },
     "CS-C-000072": {
-     "draftTaggedRecords": 2,
+     "draftTaggedRecords": 1,
      "approvedTaggedRecords": 0
     },
     "CS-C-000184": {
@@ -4546,7 +4546,7 @@
      "approvedTaggedRecords": 0
     },
     "CS-C-000112": {
-     "draftTaggedRecords": 1,
+     "draftTaggedRecords": 0,
      "approvedTaggedRecords": 0
     },
     "CS-C-000194": {
@@ -5036,7 +5036,7 @@
    "unsupportedStatements": [],
    "coverage": {
     "CS-C-000112": {
-     "draftTaggedRecords": 1,
+     "draftTaggedRecords": 0,
      "approvedTaggedRecords": 0
     },
     "CS-C-000051": {
@@ -5804,7 +5804,7 @@
      "approvedTaggedRecords": 0
     },
     "CS-C-000035": {
-     "draftTaggedRecords": 15,
+     "draftTaggedRecords": 0,
      "approvedTaggedRecords": 0
     },
     "CS-C-000203": {
@@ -6402,7 +6402,7 @@
      "approvedTaggedRecords": 0
     },
     "CS-C-000187": {
-     "draftTaggedRecords": 102,
+     "draftTaggedRecords": 83,
      "approvedTaggedRecords": 0
     },
     "CS-C-000190": {

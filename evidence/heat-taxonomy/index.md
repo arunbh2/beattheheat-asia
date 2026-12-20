@@ -5,9 +5,9 @@ Licence: CC BY 4.0
 
 > A shared language for heat: Common Shade's working vocabulary of terms for heat, people, places, protection, money and results, with definitions, connections, four tools and open downloads.
 
-[Working edition 0.1.0-beta.3, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.4, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
-Evidence
+Heat taxonomy
 
 # A shared language for heat
 
@@ -20,25 +20,51 @@ Explore how heat affects people, compare ways to protect them and identify what 
 - [Check a heat investmentTen questions on whether an investment protects people from heat, as a checklist you fill in yourself. No tier, rating, advice or eligibility finding.](https://beattheheat.asia/evidence/heat-taxonomy/invest/)
 - [Name what you still need to knowWrite one evidence question about a population, a setting, a measure and an outcome, then print or save it with the evidence it needs and the next measurement.](https://beattheheat.asia/evidence/heat-taxonomy/gaps/)
 
+## Why it was developed
+
+People who plan for heat use the same word for different things. Cooling can mean a fan, a tree, a cooling centre or a payment that lets someone rest through the afternoon. A city team, a lender and a health worker reading the same proposal can each picture something else.
+
+Common Shade grew in many collections, each with its own labels: solutions, local practices, city pages, heat action plans, businesses and more. This vocabulary gives them one set of defined terms, each with what it includes, what it leaves out, a near miss and the sources it was drawn from, so a record, a page and a download describe a situation in the same words.
+
+## What it enables
+
+**Find related work across collections**: One term leads to the solutions, practices, cities and plans classified with it by a recorded decision.
+
+**Describe a project before money is committed**: Who is exposed, where, when, and what protects them, in terms a budget office and a field team read the same way.
+
+**Check a heat investment**: Questions on whether people can act on a warning, who can change the design and whether a service holds up in the heat. No score.
+
+**Name what is still unknown**: A worksheet for the gaps a project has not answered yet; an unknown is never counted as none.
+
+**Trace a finding to its sources**: Each evidence statement has a permanent page with its sources, place, period and limitation.
+
+**Reuse the terms in your own tools**: Open files in CSV, JSON, JSON-LD and SKOS Turtle, with a manifest of their hashes.
+
+A term describes. It does not certify, score or rank a project, a place or an organisation.
+
 ## Working edition What this edition is
 
-**Working edition 0.1.0-beta.3, published 2026-12-19.** 232 terms in 16 facets, with 211 broader links and 118 related pairs. Each term has a definition, what it includes and leaves out, an example and a near miss.
+**Working edition 0.1.0-beta.4, published 2026-12-19.** 232 terms in 16 facets, with 211 broader links and 118 related pairs. Each term has a definition, what it includes and leaves out, an example and a near miss.
 
-In this edition: 994 record classifications and 1 evidence statement, each resting on a recorded owner decision. A classification says what a record describes; it is not evidence of delivery or effectiveness. Not in this edition yet: readings of external frameworks such as India's Climate Finance Taxonomy, and matches to other vocabularies; those tables are published empty, with their schemas, so tools can rely on their shape. Where a page shows no classified record, finding or reading of a framework for a term, the answer is unknown, not none: it has not been reviewed yet.
+In this edition: 1229 record classifications and 1 evidence statement, each resting on a recorded owner decision. A classification says what a record describes; it is not evidence of delivery or effectiveness. Not in this edition yet: readings of external frameworks such as India's Climate Finance Taxonomy, and matches to other vocabularies; those tables are published empty, with their schemas, so tools can rely on their shape. Where a page shows no classified record, finding or reading of a framework for a term, the answer is unknown, not none: it has not been reviewed yet.
 
 How the terms were written
 
 Each term is written from pages and sources Common Shade had already checked, and its sources are listed on its page. A term appears here only once it carries a recorded approval that matches its current words; a term whose words change waits until it is approved again. Names in other scripts wait until a speaker confirms them. Labels are in English in this edition.
 
-Content version 0.2.0+8ee57558f99c. The version number changes when a term is added, removed or reworded; the content version changes with any change to the published data.
+Content version 0.2.0+3ec42fed3219. The version number changes when a term is added, removed or reworded; the content version changes with any change to the published data.
 
-How to cite and reuse
+### How to cite
 
-Common Shade (2026). Common Shade heat taxonomy, working edition 0.1.0-beta.3 (2026-12-19). https://beattheheat.asia/evidence/heat-taxonomy/
+Cite the edition you read, with its version; earlier editions keep their own files and addresses.
+
+Common Shade (2026). Common Shade heat taxonomy, working edition 0.1.0-beta.4 (2026-12-19). https://beattheheat.asia/evidence/heat-taxonomy/
 
 CC BY 4.0 for Common Shade's original words (definitions, notes, examples and structure). Source titles, publishers and any words quoted from a source keep their owners' rights; they are cited here, not relicensed.
 
 [How records connect to terms](https://beattheheat.asia/evidence/heat-taxonomy/connections/): Which Common Shade records the heat taxonomy classifies, the four kinds of connection kept apart, the eighteen typed predicates and the open files behind them.
+
+[Evidence statements](https://beattheheat.asia/evidence/heat-taxonomy/assertion/): Every evidence statement this edition publishes, each on its own permanent page with its sources, where and when it applies, its limitation and any notes on what was measured.
 
 [Downloads](https://beattheheat.asia/evidence/heat-taxonomy/downloads/): CSV, JSON, JSON-LD, SKOS Turtle, a spreadsheet, a README, a citation file, the version history and a SHA-256 manifest. [Corrections](https://beattheheat.asia/corrections/): Something wrong or missing? The corrections page says how to tell us, and every correction is listed there.
 

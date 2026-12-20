@@ -48,10 +48,10 @@ function edition(rel, n) {
 function md(SITE, rel, n) {
   if (!rel) return "";
   const e = edition(rel, n);
-  return `\n## ${TITLE} (heat taxonomy, ${rel.label.toLowerCase()})\n\n${SITE}${BASE}\n\n${QUESTION} ${INTRO}\n\n${e.summary} ${e.scope}\n\n${e.notYet} ${UNKNOWN}\n\n${e.method} ${e.english}\n\n` +
+  return `\n## ${TITLE} (heat taxonomy, ${rel.label.toLowerCase()})\n\n${SITE}${BASE}\n\n${QUESTION} ${INTRO}\n\n${WHY.h}: ${WHY.say.join(" ")}\n\n${ENABLES.h}: ${ENABLES.items.map(([k, v]) => `${k}. ${v}`).join(" ")} ${ENABLES.limit}\n\n${e.summary} ${e.scope}\n\n${e.notYet} ${UNKNOWN}\n\n${e.method} ${e.english}\n\n` +
     ROUTES.map(r => `- ${r.label} (${SITE}${BASE}${r.path}): ${r.say}`).join("\n") +
     `\n- ${CONNECT.title} (${SITE}${BASE}connections/): ${CONNECT.desc} Files: ${CONNECT.files.map(f => SITE + BASE + "connections/" + f[0]).join(", ")}.` +
-    `\n- One page per term: ${SITE}${BASE}concept/<id>/\n- Downloads (CSV, JSON, JSON-LD, SKOS Turtle, XLSX, README, citation, version history and a SHA-256 manifest): ${SITE}${BASE}downloads/\n\n` +
+    `\n- ${ASSERT.indexTitle} (${SITE}${BASE}assertion/): ${ASSERT.indexSay}\n- One page per term: ${SITE}${BASE}concept/<id>/\n- Downloads (CSV, JSON, JSON-LD, SKOS Turtle, XLSX, README, citation, version history and a SHA-256 manifest): ${SITE}${BASE}downloads/\n\n` +
     `How terms connect, in plain words: ${RELATIONS.map(([k, v]) => `${k}: ${v}`).join(" ")}\n\n${NO_MATCH}\n\nCite as: ${e.cite}\n\n${e.licence} ${e.rights}\n`;
 }
 
@@ -84,5 +84,54 @@ const CONNECT = {
     ["record-index.json", "every record classified in this edition with its terms, the way back from each term, every collection read with its state, and the evidence statements with their sources, scope and limitations"]],
   filesSay: "The schema is published apart from the vocabulary's SKOS files, which stay as they are. It has no OWL and draws no inference."
 };
+// one page per published evidence statement (/evidence/heat-taxonomy/assertion/<id>/)
+const ASSERT = {
+  kick: "Evidence statement",
+  indexTitle: "Evidence statements",
+  indexSay: "Every evidence statement this edition publishes, each on its own permanent page with its sources, where and when it applies, its limitation and any notes on what was measured.",
+  none: "This edition publishes no evidence statement yet.",
+  pageTitle: id => `Evidence statement ${id}`,
+  labels: { subject: "Subject", relation: "Relationship", entity: "Linked to", where: "Where and what", when: "When", certainty: "Certainty", limitation: "Limitation", decision: "Recorded decision", page: "This page" },
+  certainty: { documented: "Documented: the source reports it directly", reported: "Reported: the source reports what others say", modelled: "Modelled: an estimate from a model", inferred: "Inferred: read from the source by Common Shade" },
+  sourcesH: "Sources",
+  sourcesSay: "Each source with the place in it the statement rests on and its kind. A statement shows only while every source has passed the source check.",
+  qH: "Notes on what was measured",
+  qSay: "These notes say what the source measured, under which conditions, and where sources disagree. They sit beside the statement and never change it; figures that disagree are kept side by side, never added up or chosen between.",
+  qkind: { finding: "What the study measured and found", conditions: "The conditions a protocol sets", delivery: "What reports of delivery say" },
+  role: { outcome: "What was measured", finding: "What it found", condition: "Condition", unit: "Unit", corroborated: "Where sources agree", disagreement: "Where sources differ", reader: "How to read the difference", not: "What it is not", limitation: "Limitation" },
+  relatedH: "Terms for the record",
+  relatedSay: "The terms this edition classifies the record with. A classification says what the record describes; it is not evidence that anything was delivered or worked.",
+  idH: "Permanent ID",
+  idSay: "The ID and URI stay the same in every edition. A change to the statement's words, scope or limitation is a new version under the same ID, and earlier editions keep their own files.",
+  corrH: "If something here is wrong",
+  corrSay: "Tell us what and where, with the source you are reading. Corrections are listed with their date and what changed.",
+  corrLink: "Corrections"
+};
+// why the vocabulary was built and what it lets a reader do (the landing, its Markdown twin and llms-full.txt)
+const WHY = {
+  h: "Why it was developed",
+  say: [
+    "People who plan for heat use the same word for different things. Cooling can mean a fan, a tree, a cooling centre or a payment that lets someone rest through the afternoon. A city team, a lender and a health worker reading the same proposal can each picture something else.",
+    "Common Shade grew in many collections, each with its own labels: solutions, local practices, city pages, heat action plans, businesses and more. This vocabulary gives them one set of defined terms, each with what it includes, what it leaves out, a near miss and the sources it was drawn from, so a record, a page and a download describe a situation in the same words."
+  ]
+};
+const ENABLES = {
+  h: "What it enables",
+  items: [
+    ["Find related work across collections", "One term leads to the solutions, practices, cities and plans classified with it by a recorded decision."],
+    ["Describe a project before money is committed", "Who is exposed, where, when, and what protects them, in terms a budget office and a field team read the same way."],
+    ["Check a heat investment", "Questions on whether people can act on a warning, who can change the design and whether a service holds up in the heat. No score."],
+    ["Name what is still unknown", "A worksheet for the gaps a project has not answered yet; an unknown is never counted as none."],
+    ["Trace a finding to its sources", "Each evidence statement has a permanent page with its sources, place, period and limitation."],
+    ["Reuse the terms in your own tools", "Open files in CSV, JSON, JSON-LD and SKOS Turtle, with a manifest of their hashes."]
+  ],
+  limit: "A term describes. It does not certify, score or rank a project, a place or an organisation."
+};
+const CITE = {
+  h: "How to cite",
+  say: "Cite the edition you read, with its version; earlier editions keep their own files and addresses.",
+  statement: (id, rel, url) => `Common Shade (${rel.releaseDate.slice(0, 4)}). Evidence statement ${id}. Common Shade heat taxonomy, ${rel.label.toLowerCase()} ${rel.version} (${rel.releaseDate}). ${url}`,
+  statementH: "How to cite this statement"
+};
 const gapLine = (n, t) => n ? `Not yet documented in the content reviewed so far for ${n} of the ${t} questions this vocabulary asks of a term.` : "Every question this vocabulary asks of a term has an answer here.";
-module.exports = { CONNECT, gapLine, BASE, TITLE, QUESTION, INTRO, DESC, ROUTES, RELATIONS, NO_MATCH, NOT_EVIDENCE, UNKNOWN, NOT_ADVICE, edition, md };
+module.exports = { WHY, ENABLES, CITE, ASSERT, CONNECT, gapLine, BASE, TITLE, QUESTION, INTRO, DESC, ROUTES, RELATIONS, NO_MATCH, NOT_EVIDENCE, UNKNOWN, NOT_ADVICE, edition, md };

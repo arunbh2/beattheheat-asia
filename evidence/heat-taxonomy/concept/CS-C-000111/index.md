@@ -5,7 +5,7 @@ Licence: CC BY 4.0
 
 > Built-environment measure: Changes to buildings, roofs, streets and public spaces.
 
-[Working edition 0.1.0-beta.3, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.4, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 Kinds of action
 
@@ -21,7 +21,61 @@ Kinds of action
 
 ## Where this term is used
 
-No record in this edition is classified with this term yet. That means not yet reviewed, not none.
+Records classified with this term by a recorded decision: 30 in all. A classification says what a record describes; it is not evidence that anything was delivered or worked.
+
+### Solutions (20)
+
+- [Solar-reflective roof coatings](https://beattheheat.asia/solutions/passive_cool_roof_coating/)
+The record's own family field reads "building_envelope_roofs", which the lookup maps to Built-environment measure. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Reflective single-ply roof membranes](https://beattheheat.asia/solutions/passive_cool_roof_membrane/)
+The record's own family field reads "building_envelope_roofs", which the lookup maps to Built-environment measure. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Secondary or false ceiling with an air gap](https://beattheheat.asia/solutions/passive_false_ceiling/)
+The record's own family field reads "building_envelope_roofs", which the lookup maps to Built-environment measure. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Vegetated or green roof](https://beattheheat.asia/solutions/passive_green_roof/)
+The record's own family field reads "building_envelope_roofs", which the lookup maps to Built-environment measure. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Independent over-roof shade, including ventilated PV shade](https://beattheheat.asia/solutions/passive_independent_roof_shade/)
+The record's own family field reads "building_envelope_roofs", which the lookup maps to Built-environment measure. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Low-emissivity radiant barrier beneath roof or ceiling](https://beattheheat.asia/solutions/passive_radiant_barrier/)
+The record's own family field reads "building_envelope_roofs", which the lookup maps to Built-environment measure. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [White reflective tiles or china-mosaic roof finish](https://beattheheat.asia/solutions/passive_reflective_roof_tiles/)
+The record's own family field reads "building_envelope_roofs", which the lookup maps to Built-environment measure. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Bulk roof insulation, including beneath metal sheets](https://beattheheat.asia/solutions/passive_roof_bulk_insulation/)
+The record's own family field reads "building_envelope_roofs", which the lookup maps to Built-environment measure. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Ventilated double-skin roof](https://beattheheat.asia/solutions/passive_ventilated_double_roof/)
+The record's own family field reads "building_envelope_roofs", which the lookup maps to Built-environment measure. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Climbing-plant green facades and trellises](https://beattheheat.asia/solutions/passive_climbing_green_facades/)
+The record's own family field reads "Building envelope: facades, windows and external shading", which the lookup maps to Built-environment measure. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [External fabric awnings](https://beattheheat.asia/solutions/passive_external_awnings/)
+The record's own family field reads "Building envelope: facades, windows and external shading", which the lookup maps to Built-environment measure. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Exterior fabric roller screens](https://beattheheat.asia/solutions/passive_external_fabric_screens/)
+The record's own family field reads "Building envelope: facades, windows and external shading", which the lookup maps to Built-environment measure. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+
+8 more in this group.
+
+### Businesses (10)
+
+- [Environmental Design Solutions](https://beattheheat.asia/heat-economy/businesses/environmental-design/)
+The record's own segment field reads "passive-buildings", which the lookup maps to Built-environment measure. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [GreenJams](https://beattheheat.asia/heat-economy/businesses/greenjams/)
+The record's own segment field reads "passive-buildings", which the lookup maps to Built-environment measure. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Greentech Knowledge Solutions](https://beattheheat.asia/heat-economy/businesses/greentech-knowledge/)
+The record's own segment field reads "passive-buildings", which the lookup maps to Built-environment measure. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Gush](https://beattheheat.asia/heat-economy/businesses/gush/)
+The record's own segment field reads "passive-buildings", which the lookup maps to Built-environment measure. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [LLumar window films](https://beattheheat.asia/heat-economy/businesses/llumar/)
+The record's own segment field reads "passive-buildings", which the lookup maps to Built-environment measure. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Owens Corning insulation](https://beattheheat.asia/heat-economy/businesses/owens-corning/)
+The record's own segment field reads "passive-buildings", which the lookup maps to Built-environment measure. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [ROCKWOOL insulation](https://beattheheat.asia/heat-economy/businesses/rockwool/)
+The record's own segment field reads "passive-buildings", which the lookup maps to Built-environment measure. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Saint-Gobain - India thermal-comfort materials](https://beattheheat.asia/heat-economy/businesses/saintgobain/)
+The record's own segment field reads "passive-buildings", which the lookup maps to Built-environment measure. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Solar Gard window film](https://beattheheat.asia/heat-economy/businesses/solar-gard/)
+The record's own segment field reads "passive-buildings", which the lookup maps to Built-environment measure. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [V-KOOL window films](https://beattheheat.asia/heat-economy/businesses/v-kool/)
+The record's own segment field reads "passive-buildings", which the lookup maps to Built-environment measure. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+
+Every record is listed in the [record index](https://beattheheat.asia/evidence/heat-taxonomy/connections/record-index.json).
 
 ## Connections
 
@@ -80,7 +134,7 @@ Working on one of these for a project? [Name what you still need to know](https:
 
 **Also called**: No other names recorded.
 
-**Version**: Term version 0.1.0, in working edition 0.1.0-beta.3.
+**Version**: Term version 0.1.0, in working edition 0.1.0-beta.4.
 
 **Permanent address**: [https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000111/](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000111/), identifier CS-C-000111
 

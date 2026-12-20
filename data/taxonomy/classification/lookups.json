@@ -360,11 +360,11 @@
     "why": ""
    },
    "public": {
-    "kind": "direct",
+    "kind": "candidate",
     "concepts": [
      "CS-C-000035"
     ],
-    "why": ""
+    "why": "a public setting may be a street or open space, or an indoor public facility such as a hall, clinic or station (D-0060 section 02: cohorts K-237 and K-238 not approved)"
    },
    "neighbourhood": {
     "kind": "candidate",
@@ -493,11 +493,11 @@
   },
   "result_kind": {
    "measured result": {
-    "kind": "direct",
+    "kind": "candidate",
     "concepts": [
      "CS-C-000187"
     ],
-    "why": ""
+    "why": "a measured result may come from field measurement, a laboratory or chamber trial, or routine records; the study decides which (D-0060 section 02: cohort K-063 not approved)"
    },
    "modelled result": {
     "kind": "direct",

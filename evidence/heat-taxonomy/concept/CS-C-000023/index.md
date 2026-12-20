@@ -5,7 +5,7 @@ Licence: CC BY 4.0
 
 > Wet bulb globe temperature (WBGT): A workplace heat stress index that combines humidity, air temperature, sun and wind, set out in an international standard.
 
-[Working edition 0.1.0-beta.3, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.4, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 How heat is measured
 
@@ -21,7 +21,20 @@ How heat is measured
 
 ## Where this term is used
 
-No record in this edition is classified with this term yet. That means not yet reviewed, not none.
+Records classified with this term by a recorded decision: 5 in all. A classification says what a record describes; it is not evidence that anything was delivered or worked.
+
+### Other records (5)
+
+- [WBGT (wet-bulb globe temperature)](https://beattheheat.asia/glossary/#wbgt)
+The record's own id field reads "wbgt", which the lookup maps to Wet bulb globe temperature (WBGT). The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [CHIRTS-ERA5 daily temperature and heat data](https://beattheheat.asia/heat-tools/chirts_era5/)
+The record's own heat_metrics field reads "wbgt", which the lookup maps to Wet bulb globe temperature (WBGT). The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Singapore Heat Stress Advisory](https://beattheheat.asia/heat-tools/sg/)
+The record's own heat_metrics field reads "wbgt", which the lookup maps to Wet bulb globe temperature (WBGT). The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [ThinkHazard!: extreme heat](https://beattheheat.asia/heat-tools/thinkhazard/)
+The record's own heat_metrics field reads "wbgt", which the lookup maps to Wet bulb globe temperature (WBGT). The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [ClimateCHIP WorkHeat](https://beattheheat.asia/heat-tools/workheat/)
+The record's own heat_metrics field reads "wbgt", which the lookup maps to Wet bulb globe temperature (WBGT). The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
 
 ## Connections
 
@@ -79,7 +92,7 @@ Working on one of these for a project? [Name what you still need to know](https:
 
 **Also called**: WBGT
 
-**Version**: Term version 0.1.0, in working edition 0.1.0-beta.3.
+**Version**: Term version 0.1.0, in working edition 0.1.0-beta.4.
 
 **Permanent address**: [https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000023/](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000023/), identifier CS-C-000023
 

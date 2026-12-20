@@ -74,7 +74,7 @@ function titleOf(html) {
   let t = h1 ? strip(h1[1]) : "";
   if (!t || t.length > 70) {
     const tt = html.match(/<title>([\s\S]*?)<\/title>/);
-    t = tt ? strip(tt[1]).replace(/\s*\|\s*Common Shade\s*$/, "") : t;
+    t = tt ? strip(tt[1]).replace(/\s*\|\s*Common Shade\s*$/, "").split(" · ")[0] : t;
   }
   t = decode(t);
   return t.length > 70 ? t.slice(0, 67).replace(/\s+\S*$/, "") + "…" : t;

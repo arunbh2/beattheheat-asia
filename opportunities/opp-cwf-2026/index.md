@@ -1,6 +1,6 @@
 Title: Commonwealth Foundation open grants call 2026 to 2027 (Commonwealth Foundation)
 Address: https://beattheheat.asia/opportunities/opp-cwf-2026/
-Updated: 2026-12-13
+Updated: 2026-12-20
 Licence: CC BY 4.0
 
 > Grant or funding call at Commonwealth Foundation. Eligible Commonwealth member countries (see the Foundation's eligible countries list); a project is implemented at least in the applicant's country of registration.. Deadline: 26 October 2026, 13:00 GMT. Civil society work on heat could fit the clima
@@ -11,7 +11,7 @@ Licence: CC BY 4.0
 
 Commonwealth Foundation · Eligible Commonwealth member countries (see the Foundation's eligible countries list); a project is implemented at least in the applicant's country of registration.
 
-Grants and research calls Deadline passed Verified
+Grants and research calls Deadline passed Review due
 
 Not openThe published deadline has passed. This listing is kept in the archive for the record.
 
@@ -31,7 +31,7 @@ Not openThe published deadline has passed. This listing is kept in the archive f
 
 **First deadline for a new applicant**: 26 October 2026, 13:00 GMTAs published: “1pm GMT on 26 October 2026”
 
-**Status and check**: Deadline passed: The published deadline has passed.Verification: Verified. Source checked 5 December 2026. Added to Common Shade date not recorded.
+**Status and check**: Deadline passed: The published deadline has passed.Verification: Review due. Source checked 5 December 2026. Added to Common Shade date not recorded.
 
 **Heat relevance and its limits**: Heat-network organisation. Civil society work on heat could fit the climate and environmental justice priority.
 

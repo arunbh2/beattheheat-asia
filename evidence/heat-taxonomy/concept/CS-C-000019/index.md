@@ -5,7 +5,7 @@ Licence: CC BY 4.0
 
 > Mean radiant temperature: A single temperature summarising the heat a person receives from the sun and surrounding surfaces.
 
-[Working edition 0.1.0-beta.3, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.4, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 How heat is measured
 
@@ -21,7 +21,14 @@ How heat is measured
 
 ## Where this term is used
 
-No record in this edition is classified with this term yet. That means not yet reviewed, not none.
+Records classified with this term by a recorded decision: 2 in all. A classification says what a record describes; it is not evidence that anything was delivered or worked.
+
+### Other records (2)
+
+- [Mean radiant temperature](https://beattheheat.asia/glossary/#mrt)
+The record's own id field reads "mean radiant temperature" and "mrt", which the lookup maps to Mean radiant temperature. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [UMEP / SOLWEIG](https://beattheheat.asia/heat-tools/solweig/)
+The record's own heat_metrics field reads "mean_radiant_temperature", which the lookup maps to Mean radiant temperature. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
 
 ## Connections
 
@@ -79,7 +86,7 @@ Working on one of these for a project? [Name what you still need to know](https:
 
 **Also called**: MRT
 
-**Version**: Term version 0.1.0, in working edition 0.1.0-beta.3.
+**Version**: Term version 0.1.0, in working edition 0.1.0-beta.4.
 
 **Permanent address**: [https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000019/](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000019/), identifier CS-C-000019
 

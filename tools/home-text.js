@@ -127,6 +127,8 @@ const EVIDENCE = {
     note: "Lines resting on words not found stay off the pages until their source passes.",
     go: ["/approach/", "How Common Shade checks a claim"],
   },
+  // shown only while the Heat Taxonomy's working edition is published (data/taxonomy/release.json)
+  lang: ["/evidence/heat-taxonomy/#why", "A shared language for heat: why the terms were defined"],
   open: (q) => [["/evidence-map/#questions", `${q} questions nobody has answered yet`], ["/corrections/", "Corrections, made in the open"], ["/sources/", "Every source, listed"]],
 };
 

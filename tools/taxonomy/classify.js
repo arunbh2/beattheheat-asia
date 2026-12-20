@@ -66,7 +66,7 @@ function classifyRow(cb, col, row) {
   const apply = (entry, field, value) => {
     if (!entry) { open.push({ facet: "?", field, value, reason: "value not in the lookup table", next: "add the value to research/2026-12/heat-taxonomy/lookups.js as D, C, N, O or F" }); return; }
     if (entry.kind === "direct") entry.concepts.forEach(c => add(c, field, value, "direct", entry.why || "exact controlled value"));
-    else if (entry.kind === "candidate") entry.concepts.forEach(c => add(c, field, value, "inferred", "ambiguous controlled value: " + entry.why));
+    else if (entry.kind === "candidate") entry.concepts.forEach(c => tags.push({ concept: c, field, value, method: "inferred", why: "ambiguous controlled value: " + entry.why, ambiguous: true }));
     else if (entry.kind === "none") none.push({ field, value, why: entry.why });
     else if (entry.kind === "open") open.push({ facet: "?", field, value, reason: entry.why, next: "a person decides which concept, if any, the value names" });
     else if (entry.kind === "flag") flags.push({ field, value, why: entry.why });
@@ -74,7 +74,9 @@ function classifyRow(cb, col, row) {
   for (const t of col.type || []) add(LK.id(t.n), "(collection)", col.name, "direct", t.why);
   if (col.byId) { const raw = LK.BY_ID[col.byId] || col.byId, tbl = typeof raw === "string" ? LK.LOOKUPS[raw] : raw, e = tbl[row.id]; if (e) apply(e, "id", row.id); else if (!(col.refs && cb.refIndex[col.refs]?.[row.id])) none.push({ field: "id", value: row.id, why: "no lookup entry for this record's own id; its fields decide" }); }
   if (col.refs) {
-    const hits = cb.refIndex[col.refs]?.[row.id] || [];
+    const not = (LK.REF_NOT || {})[col.refs]?.[row.id] || {};
+    for (const [c, why] of Object.entries(not)) none.push({ field: "id", value: row.id, why: "cited by " + c + " but not an identity: " + why });
+    const hits = (cb.refIndex[col.refs]?.[row.id] || []).filter(c => !not[c]);
     // several concepts in one facet: an ancestor gives way to its descendant; two that remain need a person
     const facets = {}; for (const c of hits) (facets[dim(cb, c)] = facets[dim(cb, c)] || []).push(c);
     for (const cs of Object.values(facets)) {
@@ -98,7 +100,19 @@ function classifyRow(cb, col, row) {
 
   // merge by concept: a direct tag wins over a candidate for the same concept; an ancestor gives way to a descendant
   const by = new Map();
-  for (const t of tags) { const p = by.get(t.concept); if (!p) by.set(t.concept, { ...t, fields: [[t.field, t.value]] }); else { if (t.method === "direct" && p.method !== "direct") Object.assign(p, { method: "direct", field: t.field, value: t.value, why: t.why }); p.fields.push([t.field, t.value]); } }
+  // An exact tag rests only on exact values: an ambiguous value that also suggests the concept (neighbourhoods beside
+  // markets, D-0060 section 02) is never added to its evidence, and is kept apart as alsoSuggested.
+  for (const t of tags) {
+    const p = by.get(t.concept);
+    if (!p) { by.set(t.concept, { ...t, fields: t.ambiguous ? [] : [[t.field, t.value]], also: t.ambiguous ? [[t.field, t.value]] : [], all: [[t.field, t.value]] }); continue; }
+    if (t.method === "direct" && p.method !== "direct") Object.assign(p, { method: "direct", field: t.field, value: t.value, why: t.why });
+    (t.ambiguous ? p.also : p.fields).push([t.field, t.value]); p.all.push([t.field, t.value]);
+  }
+  // a tag with no exact or label evidence rests on its ambiguous values, as before
+  for (const p of by.values()) if (!p.fields.length) { p.fields = p.also; p.also = []; }
+  // an exact tag never carries an ambiguous value as evidence
+  // (in the order the values were read, so a field list reads the same as before this rule)
+  for (const p of by.values()) if (p.method !== "direct" && p.also.length) { p.fields = p.all; p.also = []; }
   let list = [...by.values()];
   const direct = list.filter(t => t.method === "direct");
   list = list.filter(t => !direct.some(o => o !== t && anc(cb, o.concept).has(t.concept) && (t.method !== "direct" || dim(cb, o.concept) === dim(cb, t.concept))));
@@ -108,8 +122,9 @@ function classifyRow(cb, col, row) {
   const state = nd && !open.length ? "supported" : nd || ni ? "partial" : "unresolved";
   const assign = t => {
     const refs = []; for (const [f, v] of t.fields) { const r = { sourceId: src, locator: row.locator + " " + f + "=" + JSON.stringify(v) }; if (!refs.some(x => x.locator === r.locator)) refs.push(r); }
-    return { id: "assignment:" + key + "/" + t.concept, record: key, concept: t.concept, field: t.field, method: t.method, reason: t.why,
-      status: t.method === "direct" ? "draft" : "review", refs, version: VERSION, reviewRef: null, collection: col.name };
+    return Object.assign({ id: "assignment:" + key + "/" + t.concept, record: key, concept: t.concept, field: t.field, method: t.method, reason: t.why,
+      status: t.method === "direct" ? "draft" : "review", refs, version: VERSION, reviewRef: null, collection: col.name },
+      t.also && t.also.length ? { alsoSuggested: t.also.map(([f, v]) => f + "=" + JSON.stringify(v)) } : {});
   };
   return { key, id: row.id, file: row.file, locator: row.locator, sourceHash: sha16(rec), state, assignments: list.map(assign).sort((a, b) => a.id < b.id ? -1 : 1),
     open, flags, none, notes, links: [...new Set(links)].sort() };

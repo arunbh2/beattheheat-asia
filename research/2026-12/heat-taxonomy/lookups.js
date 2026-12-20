@@ -60,7 +60,8 @@ const LOOKUPS = {
   },
   // Living Knowledge practices
   lk_setting: {
-    home: D(30), work: D(32), public: D(35),
+    home: D(30), work: D(32),
+    public: C([35], "a public setting may be a street or open space, or an indoor public facility such as a hall, clinic or station (D-0060 section 02: cohorts K-237 and K-238 not approved)"),
     neighbourhood: C([35], "a neighbourhood may be streets or homes"),
     care: O("care as a setting: in homes, in facilities, or both; needs a decision"),
     livestock: N("animal shelter; no exposure-setting concept for animals")
@@ -83,7 +84,7 @@ const LOOKUPS = {
   },
   // Evidence map: the kind of result (review.result_kind)
   result_kind: {
-    "measured result": D(187), "modelled result": D(188),
+    "measured result": C([187], "a measured result may come from field measurement, a laboratory or chamber trial, or routine records; the study decides which (D-0060 section 02: cohort K-063 not approved)"), "modelled result": D(188),
     "observational association": C([192, 189, 187], "an association may come from a survey, records or measurement"),
     "participant-reported experience": C([191, 192], "interviews or a survey"),
     "author interpretation": N("an interpretation, not a method")
@@ -182,6 +183,17 @@ const LOOKUPS = {
 };
 
 // Records that ARE a vocabulary value, looked up by their own id (beyond what the codebook's references already give).
+// The codebook cites a site record as a source for a concept's wording. A citation is not always an identity: where the
+// record names a neighbouring idea, the tag is refused here, with the reason (D-0060 section 02). The concept and its
+// approved content are unchanged.
+const REF_NOT = {
+  "data/core/GLOSSARY.json": {
+    heatstress: { "CS-C-000021": "the entry defines heat stress, the strain on the body; Heat stress index is a combined measure of that strain (cohort K-079 not approved)" },
+    excessdeaths: { "CS-C-000072": "the entry defines excess mortality, deaths above an expected baseline from any cause; Heat-related death is mortality caused or brought forward by heat (cohort K-088 not approved)" },
+    shadegap: { "CS-C-000112": "the entry discusses unequal access to shade; Shade structure is built cover (cohort K-102 not approved)" }
+  }
+};
+
 const BY_ID = {
   levers: {
     hap: D(131), socialprotection: D(127), coolingcentres: D(124), anticipatory: D(136), heatcash: C([106, 127], "income protection may be a cash programme or insurance"),
@@ -215,4 +227,4 @@ const CUES = {
   farm: C([37], "a farm as a workplace; a farm loan names money, not a place"), farms: C([37], "farms as workplaces")
 };
 
-module.exports = { LOOKUPS, BY_ID, CUES, id, D, C, N, O, F };
+module.exports = { LOOKUPS, BY_ID, REF_NOT, CUES, id, D, C, N, O, F };

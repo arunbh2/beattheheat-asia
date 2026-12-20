@@ -5,7 +5,7 @@ Licence: CC BY 4.0
 
 > Thermal comfort: How people feel about the heat of a space.
 
-[Working edition 0.1.0-beta.3, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.4, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 Results to look for
 
@@ -21,7 +21,12 @@ Results to look for
 
 ## Where this term is used
 
-No record in this edition is classified with this term yet. That means not yet reviewed, not none.
+Records classified with this term by a recorded decision: 1 in all. A classification says what a record describes; it is not evidence that anything was delivered or worked.
+
+### Other records (1)
+
+- [Thermal comfort](https://beattheheat.asia/glossary/#thermalcomfort)
+The record's own id field reads "thermal comfort" and "thermalcomfort", which the lookup maps to Thermal comfort. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
 
 ## Connections
 
@@ -78,7 +83,7 @@ Working on one of these for a project? [Name what you still need to know](https:
 
 **Also called**: No other names recorded.
 
-**Version**: Term version 0.1.0, in working edition 0.1.0-beta.3.
+**Version**: Term version 0.1.0, in working edition 0.1.0-beta.4.
 
 **Permanent address**: [https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000199/](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000199/), identifier CS-C-000199
 

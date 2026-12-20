@@ -5,7 +5,7 @@ Licence: CC BY 4.0
 
 > Air temperature: The temperature of the air, measured in shade at a standard height.
 
-[Working edition 0.1.0-beta.3, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.4, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 How heat is measured
 
@@ -21,7 +21,20 @@ How heat is measured
 
 ## Where this term is used
 
-No record in this edition is classified with this term yet. That means not yet reviewed, not none.
+Records classified with this term by a recorded decision: 5 in all. A classification says what a record describes; it is not evidence that anything was delivered or worked.
+
+### Other records (5)
+
+- [Air temperature](https://beattheheat.asia/glossary/#airtemp)
+The record's own id field reads "air temperature" and "airtemp", which the lookup maps to Air temperature. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [World Bank Climate Change Knowledge Portal](https://beattheheat.asia/heat-tools/cckp/)
+The record's own heat_metrics field reads "air_temperature", which the lookup maps to Air temperature. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [CHIRTS-ERA5 daily temperature and heat data](https://beattheheat.asia/heat-tools/chirts_era5/)
+The record's own heat_metrics field reads "air_temperature", which the lookup maps to Air temperature. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Global Downscaled Projections for Climate Impacts Research (GDPCIR)](https://beattheheat.asia/heat-tools/cil_gdpcir/)
+The record's own heat_metrics field reads "air_temperature", which the lookup maps to Air temperature. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Climate Shift Index](https://beattheheat.asia/heat-tools/climate_shift_index/)
+The record's own heat_metrics field reads "air_temperature", which the lookup maps to Air temperature. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
 
 ## Connections
 
@@ -81,7 +94,7 @@ Working on one of these for a project? [Name what you still need to know](https:
 
 **Also called**: shade temperature
 
-**Version**: Term version 0.1.0, in working edition 0.1.0-beta.3.
+**Version**: Term version 0.1.0, in working edition 0.1.0-beta.4.
 
 **Permanent address**: [https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000014/](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000014/), identifier CS-C-000014
 

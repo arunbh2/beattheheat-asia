@@ -1,6 +1,6 @@
 Title: Project Scientist II (Urban Heat Expert): urban heat assessments in 50 cities in India (UN Environment Programme)
 Address: https://beattheheat.asia/opportunities/car-unep-urban-heat-expert-287135/
-Updated: 2026-12-05
+Updated: 2026-12-20
 Licence: CC BY 4.0
 
 > Individual consultancy at UN Environment Programme. Listed under the Paris duty station; the work covers 50 cities in India.. Deadline: 15 November 2026, 23:59 ET. Carries out urban heat island assessments and adaptation strategies for 50 Indian cities, following the UNEP-CEPT methodology.
@@ -11,7 +11,7 @@ Licence: CC BY 4.0
 
 [UN Environment Programme](https://beattheheat.asia/heat-network/#org-unenvironmentprogramme) · Listed under the Paris duty station; the work covers 50 cities in India.
 
-Individual consultancyFor individualsDirect heat relevanceDeadline passedVerified
+Individual consultancyFor individualsDirect heat relevanceDeadline passedReview due
 
 **Deadline**: 15 November 2026, 23:59 ETAs published: “Closes 16 November 2026, 04:59 UTC (15 November, 23:59 in New York)”
 

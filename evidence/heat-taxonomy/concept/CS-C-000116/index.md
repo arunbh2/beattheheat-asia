@@ -5,7 +5,7 @@ Licence: CC BY 4.0
 
 > Fan: A device that moves air.
 
-[Working edition 0.1.0-beta.3, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.4, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 Kinds of action
 
@@ -21,7 +21,47 @@ Kinds of action
 
 ## Where this term is used
 
-No record in this edition is classified with this term yet. That means not yet reviewed, not none.
+Records classified with this term by a recorded decision: 25 in all. A classification says what a record describes; it is not evidence that anything was delivered or worked.
+
+### Solutions (3)
+
+- [Efficient BLDC ceiling fans](https://beattheheat.asia/solutions/active_bldc_ceiling_fan/)
+The record's own family field reads "Fans and fan-assisted cooling", which the lookup maps to Fan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Efficient DC table/pedestal fans, including solar-home-system operation](https://beattheheat.asia/solutions/active_dc_table_pedestal_fan/)
+The record's own family field reads "Fans and fan-assisted cooling", which the lookup maps to Fan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Coordinated fans and higher-setpoint air conditioning](https://beattheheat.asia/solutions/active_fan_assisted_ac_control/)
+The record's own family field reads "Fans and fan-assisted cooling", which the lookup maps to Fan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+
+### Businesses (22)
+
+- [Abans - fans, air coolers and air conditioning](https://beattheheat.asia/heat-economy/businesses/abans/)
+The record's own segment field reads "efficient-fans", which the lookup maps to Fan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Arashi - fans](https://beattheheat.asia/heat-economy/businesses/arashi/)
+The record's own segment field reads "efficient-fans", which the lookup maps to Fan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Atomberg Technologies - fans](https://beattheheat.asia/heat-economy/businesses/atomberg/)
+The record's own segment field reads "efficient-fans", which the lookup maps to Fan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Bajaj Electricals](https://beattheheat.asia/heat-economy/businesses/bajaj/)
+The record's own segment field reads "efficient-fans", which the lookup maps to Fan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Big Ass Fans](https://beattheheat.asia/heat-economy/businesses/big-ass-fans/)
+The record's own segment field reads "efficient-fans", which the lookup maps to Fan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Climax Fans](https://beattheheat.asia/heat-economy/businesses/climax-fans/)
+The record's own segment field reads "efficient-fans", which the lookup maps to Fan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Crompton Greaves Consumer Electricals](https://beattheheat.asia/heat-economy/businesses/crompton/)
+The record's own segment field reads "efficient-fans", which the lookup maps to Fan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Dien Quang - fans](https://beattheheat.asia/heat-economy/businesses/dien-quang/)
+The record's own segment field reads "efficient-fans", which the lookup maps to Fan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Fanco - ceiling fans](https://beattheheat.asia/heat-economy/businesses/fanco-sg/)
+The record's own segment field reads "efficient-fans", which the lookup maps to Fan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Hatari](https://beattheheat.asia/heat-economy/businesses/hatari/)
+The record's own segment field reads "efficient-fans", which the lookup maps to Fan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Havells India - fans/cooling](https://beattheheat.asia/heat-economy/businesses/havells/)
+The record's own segment field reads "efficient-fans", which the lookup maps to Fan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [KDK Malaysia - fans](https://beattheheat.asia/heat-economy/businesses/kdk-my/)
+The record's own segment field reads "efficient-fans", which the lookup maps to Fan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+
+10 more in this group.
+
+Every record is listed in the [record index](https://beattheheat.asia/evidence/heat-taxonomy/connections/record-index.json).
 
 ## Connections
 
@@ -78,7 +118,7 @@ Working on one of these for a project? [Name what you still need to know](https:
 
 **Also called**: No other names recorded.
 
-**Version**: Term version 0.1.0, in working edition 0.1.0-beta.3.
+**Version**: Term version 0.1.0, in working edition 0.1.0-beta.4.
 
 **Permanent address**: [https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000116/](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000116/), identifier CS-C-000116
 

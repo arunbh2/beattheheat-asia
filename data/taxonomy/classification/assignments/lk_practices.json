@@ -1903,24 +1903,6 @@
    "collection": "lk_practices"
   },
   {
-   "id": "assignment:lk_practices:central-vn-heat-info/CS-C-000035",
-   "record": "lk_practices:central-vn-heat-info",
-   "concept": "CS-C-000035",
-   "field": "settings",
-   "method": "direct",
-   "reason": "exact controlled value",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:data/living-knowledge/practices.json",
-     "locator": "records[id=central-vn-heat-info] settings=\"public\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "lk_practices"
-  },
-  {
    "id": "assignment:lk_practices:central-vn-heat-info/CS-C-000221",
    "record": "lk_practices:central-vn-heat-info",
    "concept": "CS-C-000221",
@@ -1968,24 +1950,6 @@
     {
      "sourceId": "site:data/living-knowledge/practices.json",
      "locator": "records[id=chalivendram] settings=\"work\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "lk_practices"
-  },
-  {
-   "id": "assignment:lk_practices:chalivendram/CS-C-000035",
-   "record": "lk_practices:chalivendram",
-   "concept": "CS-C-000035",
-   "field": "settings",
-   "method": "direct",
-   "reason": "exact controlled value",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:data/living-knowledge/practices.json",
-     "locator": "records[id=chalivendram] settings=\"public\""
     }
    ],
    "version": "0.1.0",
@@ -3001,24 +2965,6 @@
    "collection": "lk_practices"
   },
   {
-   "id": "assignment:lk_practices:isabela-campus/CS-C-000035",
-   "record": "lk_practices:isabela-campus",
-   "concept": "CS-C-000035",
-   "field": "settings",
-   "method": "direct",
-   "reason": "exact controlled value",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:data/living-knowledge/practices.json",
-     "locator": "records[id=isabela-campus] settings=\"public\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "lk_practices"
-  },
-  {
    "id": "assignment:lk_practices:isabela-campus/CS-C-000221",
    "record": "lk_practices:isabela-campus",
    "concept": "CS-C-000221",
@@ -3685,24 +3631,6 @@
    "collection": "lk_practices"
   },
   {
-   "id": "assignment:lk_practices:loose-cotton-clothing/CS-C-000035",
-   "record": "lk_practices:loose-cotton-clothing",
-   "concept": "CS-C-000035",
-   "field": "settings",
-   "method": "direct",
-   "reason": "exact controlled value",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:data/living-knowledge/practices.json",
-     "locator": "records[id=loose-cotton-clothing] settings=\"public\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "lk_practices"
-  },
-  {
    "id": "assignment:lk_practices:loose-cotton-clothing/CS-C-000221",
    "record": "lk_practices:loose-cotton-clothing",
    "concept": "CS-C-000221",
@@ -3901,24 +3829,6 @@
    "collection": "lk_practices"
   },
   {
-   "id": "assignment:lk_practices:matka/CS-C-000035",
-   "record": "lk_practices:matka",
-   "concept": "CS-C-000035",
-   "field": "settings",
-   "method": "direct",
-   "reason": "exact controlled value",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:data/living-knowledge/practices.json",
-     "locator": "records[id=matka] settings=\"public\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "lk_practices"
-  },
-  {
    "id": "assignment:lk_practices:matka/CS-C-000222",
    "record": "lk_practices:matka",
    "concept": "CS-C-000222",
@@ -3966,24 +3876,6 @@
     {
      "sourceId": "site:data/living-knowledge/practices.json",
      "locator": "records[id=neighbour-warnings] settings=\"home\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "lk_practices"
-  },
-  {
-   "id": "assignment:lk_practices:neighbour-warnings/CS-C-000035",
-   "record": "lk_practices:neighbour-warnings",
-   "concept": "CS-C-000035",
-   "field": "settings",
-   "method": "direct",
-   "reason": "exact controlled value",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:data/living-knowledge/practices.json",
-     "locator": "records[id=neighbour-warnings] settings=\"public\""
     }
    ],
    "version": "0.1.0",
@@ -4387,24 +4279,6 @@
    "collection": "lk_practices"
   },
   {
-   "id": "assignment:lk_practices:public-water/CS-C-000035",
-   "record": "lk_practices:public-water",
-   "concept": "CS-C-000035",
-   "field": "settings",
-   "method": "direct",
-   "reason": "exact controlled value",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:data/living-knowledge/practices.json",
-     "locator": "records[id=public-water] settings=\"public\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "lk_practices"
-  },
-  {
    "id": "assignment:lk_practices:public-water/CS-C-000221",
    "record": "lk_practices:public-water",
    "concept": "CS-C-000221",
@@ -4470,24 +4344,6 @@
     {
      "sourceId": "site:data/living-knowledge/practices.json",
      "locator": "records[id=rajasthani-garments] settings=\"work\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "lk_practices"
-  },
-  {
-   "id": "assignment:lk_practices:rajasthani-garments/CS-C-000035",
-   "record": "lk_practices:rajasthani-garments",
-   "concept": "CS-C-000035",
-   "field": "settings",
-   "method": "direct",
-   "reason": "exact controlled value",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:data/living-knowledge/practices.json",
-     "locator": "records[id=rajasthani-garments] settings=\"public\""
     }
    ],
    "version": "0.1.0",
@@ -4596,24 +4452,6 @@
     {
      "sourceId": "site:data/living-knowledge/practices.json",
      "locator": "records[id=rickshaw-wet-towels] settings=\"work\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "lk_practices"
-  },
-  {
-   "id": "assignment:lk_practices:rickshaw-wet-towels/CS-C-000035",
-   "record": "lk_practices:rickshaw-wet-towels",
-   "concept": "CS-C-000035",
-   "field": "settings",
-   "method": "direct",
-   "reason": "exact controlled value",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:data/living-knowledge/practices.json",
-     "locator": "records[id=rickshaw-wet-towels] settings=\"public\""
     }
    ],
    "version": "0.1.0",
@@ -4740,24 +4578,6 @@
     {
      "sourceId": "site:data/living-knowledge/practices.json",
      "locator": "records[id=segamat-school-mapping] heat_type=\"humid\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "lk_practices"
-  },
-  {
-   "id": "assignment:lk_practices:segamat-school-mapping/CS-C-000035",
-   "record": "lk_practices:segamat-school-mapping",
-   "concept": "CS-C-000035",
-   "field": "settings",
-   "method": "direct",
-   "reason": "exact controlled value",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:data/living-knowledge/practices.json",
-     "locator": "records[id=segamat-school-mapping] settings=\"public\""
     }
    ],
    "version": "0.1.0",
@@ -5323,28 +5143,6 @@
    "collection": "lk_practices"
   },
   {
-   "id": "assignment:lk_practices:street-shade/CS-C-000035",
-   "record": "lk_practices:street-shade",
-   "concept": "CS-C-000035",
-   "field": "settings",
-   "method": "direct",
-   "reason": "exact controlled value",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:data/living-knowledge/practices.json",
-     "locator": "records[id=street-shade] settings=\"neighbourhood\""
-    },
-    {
-     "sourceId": "site:data/living-knowledge/practices.json",
-     "locator": "records[id=street-shade] settings=\"public\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "lk_practices"
-  },
-  {
    "id": "assignment:lk_practices:street-shade/CS-C-000221",
    "record": "lk_practices:street-shade",
    "concept": "CS-C-000221",
@@ -5759,24 +5557,6 @@
    "collection": "lk_practices"
   },
   {
-   "id": "assignment:lk_practices:traffic-police-rest/CS-C-000035",
-   "record": "lk_practices:traffic-police-rest",
-   "concept": "CS-C-000035",
-   "field": "settings",
-   "method": "direct",
-   "reason": "exact controlled value",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:data/living-knowledge/practices.json",
-     "locator": "records[id=traffic-police-rest] settings=\"public\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "lk_practices"
-  },
-  {
    "id": "assignment:lk_practices:traffic-police-rest/CS-C-000222",
    "record": "lk_practices:traffic-police-rest",
    "concept": "CS-C-000222",
@@ -5921,24 +5701,6 @@
    "collection": "lk_practices"
   },
   {
-   "id": "assignment:lk_practices:village-alert-group/CS-C-000035",
-   "record": "lk_practices:village-alert-group",
-   "concept": "CS-C-000035",
-   "field": "settings",
-   "method": "direct",
-   "reason": "exact controlled value",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:data/living-knowledge/practices.json",
-     "locator": "records[id=village-alert-group] settings=\"public\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "lk_practices"
-  },
-  {
    "id": "assignment:lk_practices:village-alert-group/CS-C-000222",
    "record": "lk_practices:village-alert-group",
    "concept": "CS-C-000222",
@@ -6076,24 +5838,6 @@
     {
      "sourceId": "site:data/living-knowledge/practices.json",
      "locator": "records[id=wet-jute-bottle] settings=\"work\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "lk_practices"
-  },
-  {
-   "id": "assignment:lk_practices:wet-jute-bottle/CS-C-000035",
-   "record": "lk_practices:wet-jute-bottle",
-   "concept": "CS-C-000035",
-   "field": "settings",
-   "method": "direct",
-   "reason": "exact controlled value",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:data/living-knowledge/practices.json",
-     "locator": "records[id=wet-jute-bottle] settings=\"public\""
     }
    ],
    "version": "0.1.0",
@@ -6328,24 +6072,6 @@
     {
      "sourceId": "site:data/living-knowledge/practices.json",
      "locator": "records[id=yogya-water-cover] heat_type=\"humid\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "lk_practices"
-  },
-  {
-   "id": "assignment:lk_practices:yogya-water-cover/CS-C-000035",
-   "record": "lk_practices:yogya-water-cover",
-   "concept": "CS-C-000035",
-   "field": "settings",
-   "method": "direct",
-   "reason": "exact controlled value",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:data/living-knowledge/practices.json",
-     "locator": "records[id=yogya-water-cover] settings=\"public\""
     }
    ],
    "version": "0.1.0",

@@ -1,6 +1,6 @@
 Title: APCRDA tender: district cooling system for business entities along Seed Access Road, Amaravati (PPP) (Amaravati Capital Region Development Authority (APCRDA))
 Address: https://beattheheat.asia/opportunities/opp-apcrda-district-cooling-seed-road-2026/
-Updated: 2026-12-16
+Updated: 2026-12-20
 Licence: CC BY 4.0
 
 > Consulting RFP or tender at Amaravati Capital Region Development Authority (APCRDA). Amaravati, Andhra Pradesh, India.. Deadline: 15 December 2026 (cut-off time not published). District cooling supplies chilled water to cool buildings; the notice names cooling, not heat or health.
@@ -11,7 +11,7 @@ Licence: CC BY 4.0
 
 Amaravati Capital Region Development Authority (APCRDA) · Amaravati, Andhra Pradesh, India.
 
-Tenders and consulting contracts Deadline passed Verified
+Tenders and consulting contracts Deadline passed Review due
 
 Not openThe deadline day has ended everywhere. This listing is kept in the archive for the record.
 
@@ -31,7 +31,7 @@ Not openThe deadline day has ended everywhere. This listing is kept in the archi
 
 **First deadline for a new applicant**: 15 December 2026 (cut-off time not published)As published: “Tender/Auction Valid up to 15/12/2026”
 
-**Status and check**: Deadline passed: The deadline day has ended everywhere.Verification: Verified. Source checked 5 December 2026. Added to Common Shade date not recorded.
+**Status and check**: Deadline passed: The deadline day has ended everywhere.Verification: Review due. Source checked 5 December 2026. Added to Common Shade date not recorded.
 
 **Heat relevance and its limits**: Related to heat resilience. District cooling supplies chilled water to cool buildings; the notice names cooling, not heat or health.
 

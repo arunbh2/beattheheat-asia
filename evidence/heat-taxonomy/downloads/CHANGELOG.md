@@ -1,8 +1,12 @@
 # Changelog
 
+## 0.1.0-beta.4 (2026-12-19)
+
+Adds the classifications of the owner decision D-0060 (64 cohorts from the second decision packet) beside those of D-0057 and D-0058: 1229 assignments in all. Records whose words conflict with a term's definition, exclusions or near misses are held, not classified. Adds the first note on what a published evidence statement measured, under the owner decision D-0061: the field trial behind the shade structure statement measured mean radiant temperature at 1.1 m, not roof surface temperature, air temperature, modelled PET or comfort hours (1 note in all). Each source locator now stays whole in every format, so the triple count in the manifest matches what a standards-aware parser reads. Solutions records carry one collection name, solutions:, and the earlier solution: form resolves to it. Each evidence statement has its own page. A tag classifies what a record describes; it does not report delivery, effectiveness, measured outcomes, endorsement or eligibility for money. Terms, facets and links are unchanged (232 terms, 211 broader links, 118 related pairs). External mappings stay an empty table with its schema.
+
 ## 0.1.0-beta.3 (2026-12-19)
 
-Classifies records from six collections (solutions, businesses, cities, India heat action plans, local practices and vicious cycles): 994 assignments in all, those of the owner decision D-0058 (described settings, climatic conditions, document types and conceptual categories) beside the two of D-0057. Adds 1 evidence statement under the owner decision D-0059: one solution record is studied in one field trial in Pathum Thani, Thailand, where trial shade structures on a parking area imitated street market shelters; it is not an operating street market, and the statement keeps its limits. A tag classifies what a record describes; it does not report delivery, effectiveness, measured outcomes, endorsement or eligibility for money. Terms, facets and links are unchanged (232 terms, 211 broader links, 118 related pairs). External mappings stay an empty table with its schema.
+Classified records from six collections under the owner decisions D-0057 and D-0058 (994 assignments) and added one evidence statement under D-0059. Its manifest counted 8,857 triples where a standards-aware parser reads 8,856: one source locator held a semicolon and was split in two. The files stay downloadable, unchanged, at downloads/0.1.0-beta.3/; the next edition keeps each locator whole.
 
 ## 0.1.0-beta.2 (2026-12-19)
 

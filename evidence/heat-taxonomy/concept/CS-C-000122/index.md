@@ -5,7 +5,7 @@ Licence: CC BY 4.0
 
 > Heat early warning service: A standing service that forecasts heat and issues warnings with advice. A single warning issued is an event, recorded separately.
 
-[Working edition 0.1.0-beta.3, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.4, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 Kinds of action
 
@@ -21,7 +21,24 @@ Kinds of action
 
 ## Where this term is used
 
-No record in this edition is classified with this term yet. That means not yet reviewed, not none.
+Records classified with this term by a recorded decision: 7 in all. A classification says what a record describes; it is not evidence that anything was delivered or worked.
+
+### Other records (7)
+
+- [BMD Heat Wave Warnings](https://beattheheat.asia/heat-tools/bmd/)
+The record's own resource_type field reads "warning_service", which the lookup maps to Heat early warning service. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Nepal DHM Weather and Heat-Wave Bulletins](https://beattheheat.asia/heat-tools/dhm/)
+The record's own resource_type field reads "warning_service", which the lookup maps to Heat early warning service. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [IMD Heat Wave Guidance](https://beattheheat.asia/heat-tools/imd/)
+The record's own resource_type field reads "warning_service", which the lookup maps to Heat early warning service. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [IMD ENSO and IOD update bulletin](https://beattheheat.asia/heat-tools/imd_enso/)
+The record's own resource_type field reads "warning_service", which the lookup maps to Heat early warning service. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [IMD extended range forecast](https://beattheheat.asia/heat-tools/imd_erf/)
+The record's own resource_type field reads "warning_service", which the lookup maps to Heat early warning service. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [NOAA ENSO Diagnostic Discussion and probabilities](https://beattheheat.asia/heat-tools/noaa_enso/)
+The record's own resource_type field reads "warning_service", which the lookup maps to Heat early warning service. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Singapore Heat Stress Advisory](https://beattheheat.asia/heat-tools/sg/)
+The record's own resource_type field reads "warning_service", which the lookup maps to Heat early warning service. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
 
 ## Connections
 
@@ -82,7 +99,7 @@ Working on one of these for a project? [Name what you still need to know](https:
 
 **Also called**: heat warning; heat-health warning system
 
-**Version**: Term version 0.1.0, in working edition 0.1.0-beta.3.
+**Version**: Term version 0.1.0, in working edition 0.1.0-beta.4.
 
 **Permanent address**: [https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000122/](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000122/), identifier CS-C-000122
 

@@ -1,6 +1,6 @@
 Title: Consultant: health sector capacity on heat, air quality and health (World Health Organization)
 Address: https://beattheheat.asia/opportunities/car-who-heat-aq-consultant-2026/
-Updated: 2026-12-05
+Updated: 2026-12-20
 Licence: CC BY 4.0
 
 > Individual consultancy at World Health Organization. As stated in the call.. Deadline: 2 October 2026 (cut-off time not published). Builds health sector capacity on heat and health.
@@ -11,7 +11,7 @@ Licence: CC BY 4.0
 
 [World Health Organization](https://beattheheat.asia/heat-network/#org-worldhealthorganization) · As stated in the call.
 
-Individual consultancyFor individualsDirect heat relevanceDeadline passedVerified
+Individual consultancyFor individualsDirect heat relevanceDeadline passedReview due
 
 **Deadline**: 2 October 2026 (cut-off time not published)As published: “2 October 2026”
 

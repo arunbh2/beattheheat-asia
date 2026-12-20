@@ -5,7 +5,7 @@ Licence: CC BY 4.0
 
 > Food system: Growing, storing, moving and selling food.
 
-[Working edition 0.1.0-beta.3, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.4, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 Systems heat runs through
 
@@ -83,7 +83,7 @@ Working on one of these for a project? [Name what you still need to know](https:
 
 **Also called**: food and agriculture
 
-**Version**: Term version 0.1.0, in working edition 0.1.0-beta.3.
+**Version**: Term version 0.1.0, in working edition 0.1.0-beta.4.
 
 **Permanent address**: [https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000089/](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000089/), identifier CS-C-000089
 

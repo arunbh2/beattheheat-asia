@@ -44,6 +44,8 @@ function run() {
   const published = new Map(); for (const a of snap.assignments || []) published.set(rk(a.record), (published.get(rk(a.record)) || 0) + 1);
   const refOf = new Map(T.assignments.map(a => [a.id, a.reviewRef || ""]));
   const pubPairs = new Map((snap.assignments || []).map(a => [rk(a.record) + "→" + a.concept, refOf.get(a.id) || ""]));
+  // members a recorded decision held (record meaning conflicts with the term): decided, never offered again
+  const heldBy = new Map(); for (const [d, dec] of Object.entries(T.approvals && T.approvals.decisions || {})) for (const h of dec.held || []) heldBy.set(h.cohort + " " + rk(h.record), d);
   const pubTags = new Map(); for (const a of snap.assignments || []) { const c = rk(a.record).split(":")[0]; pubTags.set(c, (pubTags.get(c) || 0) + 1); }
   const cohorts = new Map(), report = [];
   for (const col of CL.COLLECTIONS) {
@@ -87,7 +89,9 @@ function run() {
   const all = [...cohorts.values()].sort((a, b) => a.collection < b.collection ? -1 : a.collection > b.collection ? 1 : a.field < b.field ? -1 : a.field > b.field ? 1 : a.concept < b.concept ? -1 : 1);
   // stable ids: a cohort keeps the id it had in the first packet (01f16fcaa0efa0d0, frozen beside the cohorts); a new
   // cohort takes the next free number, so an owner instruction that names K-nnn never points at another group later
-  const frozen = (() => { const f = path.join(OUT, "packet-01f16fcaa0efa0d0.json"); return fs.existsSync(f) ? L.readJSON(f).cohorts : []; })();
+  // The second packet (fb109187a6cc9f3f, D-0060) is frozen the same way, so a correction to a lookup never moves an id
+  // the owner has already named; ids from the first packet win where both hold the same group.
+  const frozen = ["packet-fb109187a6cc9f3f.json", "packet-01f16fcaa0efa0d0.json"].flatMap(n => { const f = path.join(OUT, n); return fs.existsSync(f) ? L.readJSON(f).cohorts : []; });
   const keyOf = k => [k.collection, k.field, k.values.join(" | "), k.concept].join("§"), oldId = new Map(frozen.map(k => [keyOf(k), k.id]));
   let next = frozen.reduce((n, k) => Math.max(n, +k.id.slice(2)), 0);
   all.forEach(k => { k.id = oldId.get(keyOf(k)) || "K-" + String(++next).padStart(3, "0"); });
@@ -101,12 +105,13 @@ function run() {
       ? `Every record in this collection is a kind of ${k.term || k.concept}. The tag says what the record is; it does not report delivery, effectiveness or measured outcomes.`
       : `The record's own ${k.field} field reads ${k.values.map(v => '"' + v + '"').join(" and ")}, which the lookup maps to ${k.term || k.concept}. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.`;
     k.hash = sha16([k.collection, k.field, k.values, k.concept, k.members]);
-    k.open = k.members.filter(m => !m.alreadyPublic).length;
-    if (k.count && !k.open) k.state = "decided: every member is published (" + [...new Set(k.members.map(m => m.decision))].join(", ") + ")";
+    for (const m of k.members) if (!m.alreadyPublic && heldBy.has(k.id + " " + rk(m.record))) { m.heldBy = heldBy.get(k.id + " " + rk(m.record)); }
+    k.open = k.members.filter(m => !m.alreadyPublic && !m.heldBy).length;
+    if (k.count && !k.open) k.state = k.members.some(m => m.heldBy) ? "decided: every member is published or held (" + [...new Set(k.members.map(m => m.decision || m.heldBy))].join(", ") + ")" : "decided: every member is published (" + [...new Set(k.members.map(m => m.decision))].join(", ") + ")";
   });
   const ready = all.filter(k => k.state.startsWith("ready") && k.open);
   const totals = report.reduce((t, r) => { for (const [k, v] of Object.entries(r)) if (typeof v === "number") t[k] = (t[k] || 0) + v; return t; }, {});
-  const packet = { version: "6.2A-2", cohorts: ready.length, members: ready.reduce((n, k) => n + k.open, 0), records: new Set(ready.flatMap(k => k.members.filter(m => !m.alreadyPublic).map(m => m.record))).size, hash: sha16(ready.map(k => [k.id, k.hash])) };
+  const packet = { version: "6.2A-2", cohorts: ready.length, members: ready.reduce((n, k) => n + k.open, 0), records: new Set(ready.flatMap(k => k.members.filter(m => !m.alreadyPublic && !m.heldBy).map(m => m.record))).size, hash: sha16(ready.map(k => [k.id, k.hash])) };
   return { report, totals, cohorts: all, ready, packet, publishedRecords: published.size };
 }
 
@@ -126,14 +131,21 @@ function write(r) {
 // writes and what the check runs on a scratch decision to prove the round trip record -> assignment -> term -> record.
 const G = require("./graph-schema-62a.js"), AS = require("./assign-61.js");
 const ENTITY_TYPE = { intervention: "intervention", finance: "finance", study: "study", place: "place", project: "project", actor: "actor", consequence: "consequence", resource: "resource" };
-function plan(r, decision, ids, T = L.load()) {
+// held: [{ cohort, record, reason }] - members a decision approves the cohort without, because the record's own meaning
+// conflicts with the term's definition, exclusions or near misses. A held member keeps its place in the numbering, is
+// reported, and gets no assignment; a hold naming a member that is not in the cohort is refused.
+function plan(r, decision, ids, T = L.load(), held = []) {
   const want = new Set(ids), picked = r.ready.filter(k => want.has(k.id));
   const unknown = ids.filter(id => !r.ready.some(k => k.id === id)); if (unknown.length) throw new Error(`plan: not a ready cohort in this packet: ${unknown.join(", ")}`);
+  const hold = new Map(held.map(h => [h.cohort + " " + h.record, h]));
+  for (const h of held) { const k = picked.find(c => c.id === h.cohort); if (!k || !k.members.some(m => m.record === h.record && !m.alreadyPublic)) throw new Error(`plan: hold ${h.cohort} ${h.record} is not an open member of an approved cohort`); if (!h.reason) throw new Error(`plan: hold ${h.cohort} ${h.record} has no reason`); }
   const rows = new Map(), cols = new Map(CL.COLLECTIONS.map(c => [c.name, c]));
   const row = (col, id) => { if (!rows.has(col)) rows.set(col, new Map(cols.get(col).load().rows.map(x => [String(x.id), x]))); return rows.get(col).get(String(id)); };
   const entities = new Map(), sources = new Map(), assignments = [], records = {};
   const have = new Set(T.entities.map(e => e.id)), haveSrc = new Set(T.sources.map(x => x.id));
+  const heldOut = [];
   for (const k of picked) k.members.filter(m => !m.alreadyPublic).forEach((m, i) => {
+    if (hold.has(k.id + " " + m.record)) { heldOut.push(Object.assign({ concept: k.concept }, hold.get(k.id + " " + m.record))); return; }
     const [col, id] = m.record.split(/:(.+)/), x = row(col, id); if (!x) throw new Error(`plan: ${m.record} is no longer in its collection`);
     const sid = "site:" + x.file;
     if (!have.has(m.record) && !entities.has(m.record)) entities.set(m.record, { id: m.record, collection: col, type: ENTITY_TYPE[G.RECORD_CLASSES[col]] || "record", label: m.label, originalId: String(id), source: { file: x.file, locator: x.locator } });
@@ -142,7 +154,7 @@ function plan(r, decision, ids, T = L.load()) {
       reason: k.rule, status: "approved", refs: [{ sourceId: sid, locator: `${x.locator}; field=${k.field}` }], version: "0.1.0", reviewRef: decision, quote: k.values.join("; "), meaning: k.meaning, collection: col, cohort: k.id };
     assignments.push(a);
   });
-  return { picked, entities: [...entities.values()], sources: [...sources.values()], assignments };
+  return { picked, entities: [...entities.values()], sources: [...sources.values()], assignments, held: heldOut };
 }
 // bind every planned assignment the way assign-61.js --bind does (same fingerprints), into a copy of the approvals
 function bindAll(p, T, A) {
@@ -171,16 +183,16 @@ if (require.main === module) {
     const id = process.argv[process.argv.indexOf("--apply") + 1], A = L.load().approvals, dec = (A.decisions || {})[id];
     if (!dec || !Array.isArray(dec.cohorts) || !dec.packet) throw new Error(`apply refused: ${id} is not a recorded decision with a cohort list and the packet hash it approved`);
     if (dec.packet !== r.packet.hash) throw new Error(`apply refused: ${id} approved packet ${dec.packet}; the cohorts are now ${r.packet.hash}. Regenerate the packet and ask again.`);
-    const T = L.load(), p = plan(r, id, dec.cohorts, T), A2 = bindAll(p, T, A);
+    const T = L.load(), p = plan(r, id, dec.cohorts, T, dec.held || []), A2 = bindAll(p, T, A);
     for (const a of p.assignments) delete a.cohort;
     const slug = "cohort-" + id.toLowerCase();
     fs.writeFileSync(path.join(L.DATA, "entities", slug + ".json"), JSON.stringify({ _meta: { what: `Records and their site files classified under decision ${id} (cohorts ${dec.cohorts.join(", ")}, packet ${dec.packet}). Written by tools/taxonomy/cohorts-62a.js --apply; never edit by hand.` }, entities: p.entities, sources: p.sources }, null, 1) + "\n");
-    fs.writeFileSync(path.join(L.DATA, "assignments", slug + ".json"), JSON.stringify({ _meta: { what: `Assignments resting on decision ${id}. Each is bound in registry/approvals.json; tools/taxonomy/assign-61.js holds a tag the moment its record, its field value, the lookup or the term changes. A tag classifies what a record describes; it is not evidence that anything was delivered or worked.` }, records: p.assignments }, null, 1) + "\n");
+    fs.writeFileSync(path.join(L.DATA, "assignments", slug + ".json"), JSON.stringify({ _meta: { what: `Assignments resting on decision ${id}. Each is bound in registry/approvals.json; tools/taxonomy/assign-61.js holds a tag the moment its record, its field value, the lookup or the term changes. A tag classifies what a record describes; it is not evidence that anything was delivered or worked.`, held: p.held }, records: p.assignments }, null, 1) + "\n");
     const src2 = path.join(L.ROOT, "research", "2026-12", "heat-taxonomy", "approvals.json"), R2 = JSON.parse(fs.readFileSync(src2, "utf8"));
     R2.decisions[id] = A2.decisions[id]; R2.records = Object.assign(R2.records || {}, Object.fromEntries(p.assignments.map(a => [a.id, A2.records[a.id]])));
     fs.writeFileSync(src2, JSON.stringify(R2, null, 1) + "\n");
     fs.writeFileSync(path.join(L.DATA, "registry", "approvals.json"), JSON.stringify(A2, null, 1) + "\n");
-    console.log(`applied ${id}: ${p.assignments.length} assignments on ${new Set(p.assignments.map(a => a.record)).size} records in ${p.picked.length} cohorts`);
+    console.log(`applied ${id}: ${p.assignments.length} assignments on ${new Set(p.assignments.map(a => a.record)).size} records in ${p.picked.length} cohorts; ${p.held.length} members held`);
     process.exit(0);
   }
   write(r);

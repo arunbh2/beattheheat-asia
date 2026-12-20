@@ -5,7 +5,7 @@ Licence: CC BY 4.0
 
 > Describe a project in your own words or choose terms field by field. Suggestions show the words that triggered them, and nothing leaves this browser.
 
-[Working edition 0.1.0-beta.3, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.4, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 # Classify a project
 

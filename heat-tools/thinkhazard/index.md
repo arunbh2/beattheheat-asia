@@ -95,5 +95,9 @@ From the provider's sources: the description, inputs, outputs and access. Common
 
 Carry what you learn into [Build protection](https://beattheheat.asia/build/) on Common Shade, or go back to [the Heat Tool Finder](https://beattheheat.asia/heat-tools/) to compare it with others.
 
+## Where to go next
+
+Terms used for this record in the shared language for heat: [Wet bulb globe temperature (WBGT)](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000023/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
+
 ---
 Human edition: https://beattheheat.asia/heat-tools/thinkhazard/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

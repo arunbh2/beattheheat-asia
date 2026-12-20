@@ -26,6 +26,7 @@
 .tx-tree a{display:inline-block;min-height:24px;padding:2px 0}
 .tx-rel dt,.tx-dl dt{font-weight:700;margin-top:.5rem}
 .tx-rel dd,.tx-dl dd{margin:0 0 .25rem}
+.tx-cite code{display:block;white-space:normal;overflow-wrap:anywhere;padding:var(--pad-compact,12px);background:var(--sand-50,#fbf8f2);border:1px solid var(--line);border-radius:var(--r-sm,4px);font-size:var(--fs-14,.875rem);line-height:1.5}
 .tx-lanes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:12px}
 .tx-lane{border:1px solid var(--line);border-radius:var(--r-md,8px);padding:var(--pad-compact,12px);background:#fff}
 .tx-hash{font-size:var(--fs-12,.75rem);overflow-wrap:anywhere;word-break:break-all}
