@@ -12,7 +12,7 @@ how to reach them, and who is hiring.
 
 The funding landscape and how each programme can be reached, open calls and careers, and the record of funding we could trace: 78 funders and investors, 52 pieces of funding and 24 accelerators, prizes and challenges.
 
-## The funding landscape 27
+## The funding landscape 28
 
 More filters
 
@@ -149,7 +149,7 @@ Read by script from this record's checked remit, recipients and geography. A pro
 
 [Check institutional eligibility](https://www.international-climate-initiative.com/en/find-funding/medium-grants/) [Review this programme](https://beattheheat.asia/plan/#review-funding?programme=prog-iki-medium)
 
-**Source checked:** 9 December 2026 · [International Climate Initiative (IKI): Medium Grants](https://www.international-climate-initiative.com/en/find-funding/medium-grants/)
+**Source checked:** 20 December 2026 · [International Climate Initiative (IKI): Medium Grants](https://www.international-climate-initiative.com/en/find-funding/medium-grants/)
 
 Climate Justice Resilience Fund grantsPotential connection requiring confirmationNo public application route foundNo linked round in this collectionClimate Justice Resilience Fund
 
@@ -213,7 +213,7 @@ Read by script from this record's checked remit, recipients and geography. A pro
 
 [Monitor future calls](https://www.cjrfund.org/) [Review this programme](https://beattheheat.asia/plan/#review-funding?programme=prog-cjrf)
 
-**Source checked:** 9 December 2026 · [Climate Justice Resilience Fund: Climate Justice Resilience Fund](https://www.cjrfund.org/)
+**Source checked:** 20 December 2026 · [Climate Justice Resilience Fund: Climate Justice Resilience Fund](https://www.cjrfund.org/)
 
 Commonwealth Foundation grantsPotential connection requiring confirmationPeriodic competitive callsLinked round closed; programme continuesCommonwealth Foundation
 
@@ -343,7 +343,71 @@ Read by script from this record's checked remit, recipients and geography. A pro
 
 [Monitor future calls](https://idrc-crdi.ca/en/initiative/advancing-research-climate-and-health) [Review this programme](https://beattheheat.asia/plan/#review-funding?programme=prog-idrc-arch)
 
-**Source checked:** 9 December 2026 · [International Development Research Centre (IDRC): Advancing Research on Climate and Health](https://idrc-crdi.ca/en/initiative/advancing-research-climate-and-health)
+**Source checked:** 20 December 2026 · [International Development Research Centre (IDRC): Advancing Research on Climate and Health](https://idrc-crdi.ca/en/initiative/advancing-research-climate-and-health)
+
+APN Collaborative Regional Research (CRRP) and Scientific Capacity Development (CAPaBLE)Potential connection requiring confirmationPeriodic competitive callsConsortium or institutional leadNo linked round in this collectionAsia-Pacific Network for Global Change Research
+
+#### What it supports
+
+Annual calls for regional research and capacity development on global change in Asia and the Pacific.
+
+#### What it could support
+
+Research and evidence, Policy and institutional capacity
+
+#### How it connects to heat
+
+Common Shade's reading. Climate risk and health research in Asia can fit the programme's global change themes; heat is not a named priority.
+
+#### Who can receive money
+
+Researchers and institutions in APN member countries, usually in multi-country teams.
+
+#### How to approach it
+
+Periodic competitive calls; Consortium or institutional lead.
+
+#### Restrictions
+
+Not documented in the sources read.
+
+#### Kind of money
+
+Grant
+
+#### Linked rounds in this collection
+
+No linked round in this collection. Calls have been periodic; the next one is not announced.
+
+#### Past support (not money available now)
+
+Not documented in the sources read.
+
+Health and equity reach
+
+**Intended beneficiaries**: Not assessed
+
+**Setting and geography**: Not assessed
+
+**Type of protection**: Healthcare and maternal services; Warning and response systems
+
+**Equity provisions**: Not assessed
+
+**Who delivers**: Grantees or partners chosen by Asia-Pacific Network for Global Change Research; no delivery organisation is named for specific work
+
+**Participation or governance**: Not assessed
+
+**Funding stage**: A programme a funder runs; no amounts or allocations to particular components are tracked in this record
+
+**Implementation stage**: Reported operational by the funder (not independently evaluated)
+
+**Evidence of actual reach**: Not assessed
+
+Read by script from this record's checked remit, recipients and geography. A programme mentioning households does not show who in a household benefits, and a remit is not a gender-responsive budget.
+
+[Check institutional eligibility](https://www.apn-gcr.org/opportunities/calls-for-proposals/) [Review this programme](https://beattheheat.asia/plan/#review-funding?programme=prog-apn)
+
+**Source checked:** 20 December 2026 · [Asia-Pacific Network for Global Change Research: Calls for proposals](https://www.apn-gcr.org/opportunities/calls-for-proposals/)
 
 Climate Adaptation and Resilience (CLARE)Related remit with a clear heat applicationPeriodic competitive callsConsortium or institutional leadNo linked round in this collectionInternational Development Research Centre, with UK Foreign, Commonwealth and Development Office
 
@@ -607,7 +671,7 @@ Read by script from this record's checked remit, recipients and geography. A pro
 
 [Monitor future calls](https://www.grandchallenges.ca/portfolio/nexa-lighthouse/) [Review this programme](https://beattheheat.asia/plan/#review-funding?programme=prog-gcc-nexa-lighthouse)
 
-**Source checked:** 9 December 2026 · [Grand Challenges Canada: Funding Opportunity: Nexa Lighthouse](https://www.grandchallenges.ca/funding-opportunity-nexa-lighthouse/) · [Grand Challenges Canada: Nexa Lighthouse](https://www.grandchallenges.ca/portfolio/nexa-lighthouse/)
+**Source checked:** 20 December 2026 · [Grand Challenges Canada: Funding Opportunity: Nexa Lighthouse](https://www.grandchallenges.ca/funding-opportunity-nexa-lighthouse/) · [Grand Challenges Canada: Nexa Lighthouse](https://www.grandchallenges.ca/portfolio/nexa-lighthouse/)
 
 Wellcome Climate Impacts AwardsRelated remit with a clear heat applicationPeriodic competitive callsConsortium or institutional leadNo linked round in this collectionWellcome
 
@@ -676,7 +740,7 @@ Read by script from this record's checked remit, recipients and geography. A pro
 
 [Check institutional eligibility](https://wellcome.org/research-funding/schemes/climate-impacts-awards-unlocking-urgent-climate-action-making-health-2) [Review this programme](https://beattheheat.asia/plan/#review-funding?programme=prog-wellcome-cia)
 
-**Source checked:** 13 December 2026 · [Wellcome: Climate Impacts Awards](https://wellcome.org/research-funding/schemes/climate-impacts-awards-unlocking-urgent-climate-action-making-health-2)
+**Source checked:** 20 December 2026 · [Wellcome: Climate Impacts Awards](https://wellcome.org/research-funding/schemes/climate-impacts-awards-unlocking-urgent-climate-action-making-health-2)
 
 ClimateWorks Adaptation and Resilience FundExplicit heat focusPeriodic competitive callsInvitation onlyNo linked round in this collectionClimateWorks Foundation
 
@@ -1126,7 +1190,7 @@ Read by script from this record's checked remit, recipients and geography. A pro
 
 [Monitor future calls](https://www.globalresiliencepartnership.org/call-for-proposals-for-innovations-across-the-global-south-now-open/) [Review this programme](https://beattheheat.asia/plan/#review-funding?programme=prog-grp-challenge)
 
-**Source checked:** 9 December 2026 · [Global Resilience Partnership: Call for proposals for innovations across the Global South now open](https://www.globalresiliencepartnership.org/call-for-proposals-for-innovations-across-the-global-south-now-open/)
+**Source checked:** 20 December 2026 · [Global Resilience Partnership: Call for proposals for innovations across the Global South now open](https://www.globalresiliencepartnership.org/call-for-proposals-for-innovations-across-the-global-south-now-open/)
 
 UNICEF Venture Fund: climate and healthExplicit heat focusPeriodic competitive callsLinked round closed; programme continuesUNICEF Venture Fund
 
@@ -1192,7 +1256,7 @@ Read by script from this record's checked remit, recipients and geography. A pro
 
 [Monitor future calls](https://www.unicef.org/innovation/call-for-application-climate-and-health-2026) [Review this programme](https://beattheheat.asia/plan/#review-funding?programme=prog-unicef-venture)
 
-**Source checked:** 9 December 2026 · [UNICEF Venture Fund: Funding frontier climate tech for children's health](https://www.unicef.org/innovation/call-for-application-climate-and-health-2026)
+**Source checked:** 20 December 2026 · [UNICEF Venture Fund: Funding frontier climate tech for children's health](https://www.unicef.org/innovation/call-for-application-climate-and-health-2026)
 
 Community Resilience Partnership Program Trust FundRelated remit with a clear heat applicationGovernment nomination or endorsementNo linked round in this collectionAsian Development Bank
 
@@ -1256,7 +1320,7 @@ Read by script from this record's checked remit, recipients and geography. A pro
 
 [Check institutional eligibility](https://www.adb.org/what-we-do/funds/community-resilience-partnership-program-trust-fund) [Review this programme](https://beattheheat.asia/plan/#review-funding?programme=prog-adb-crpp)
 
-**Source checked:** 13 December 2026 · [Asian Development Bank: Community Resilience Partnership Program Trust Fund](https://www.adb.org/what-we-do/funds/community-resilience-partnership-program-trust-fund)
+**Source checked:** 20 December 2026 · [Asian Development Bank: Community Resilience Partnership Program Trust Fund](https://www.adb.org/what-we-do/funds/community-resilience-partnership-program-trust-fund)
 
 GEF Small Grants ProgrammePotential connection requiring confirmationPeriodic competitive callsNo linked round in this collectionGEF Small Grants Programme
 
@@ -1386,7 +1450,7 @@ Read by script from this record's checked remit, recipients and geography. A pro
 
 [Monitor future calls](https://www.international-climate-initiative.com/en/find-funding/small-grants/) [Review this programme](https://beattheheat.asia/plan/#review-funding?programme=prog-iki-small)
 
-**Source checked:** 9 December 2026 · [International Climate Initiative (IKI): Small Grants](https://www.international-climate-initiative.com/en/find-funding/small-grants/)
+**Source checked:** 20 December 2026 · [International Climate Initiative (IKI): Small Grants](https://www.international-climate-initiative.com/en/find-funding/small-grants/)
 
 ADB technical assistance: Investing in Resilience to Extreme Heat (59391-001)Explicit heat focusProcurement or vendor registrationGovernment nomination or endorsementNo linked round in this collectionAsian Development Bank
 
@@ -1720,7 +1784,7 @@ Read by script from this record's checked remit, recipients and geography. A pro
 
 [Monitor future calls](https://www.cleancoolingcollaborative.org/) [Review this programme](https://beattheheat.asia/plan/#review-funding?programme=prog-ccc)
 
-**Source checked:** 9 December 2026 · [Clean Cooling Collaborative (ClimateWorks Foundation): Clean Cooling Collaborative](https://www.cleancoolingcollaborative.org/)
+**Source checked:** 20 December 2026 · [Clean Cooling Collaborative (ClimateWorks Foundation): Clean Cooling Collaborative](https://www.cleancoolingcollaborative.org/)
 
 City Climate Finance Gap FundRelated remit with a clear heat applicationDirect open applicationsNo linked round in this collectionCity Climate Finance Gap Fund
 
@@ -1784,14 +1848,14 @@ Read by script from this record's checked remit, recipients and geography. A pro
 
 [Monitor future calls](https://www.citygapfund.org/) [Review this programme](https://beattheheat.asia/plan/#review-funding?programme=prog-gapfund)
 
-**Source checked:** 9 December 2026 · [City Climate Finance Gap Fund: City Climate Finance Gap Fund](https://www.citygapfund.org/)
+**Source checked:** 20 December 2026 · [City Climate Finance Gap Fund: City Climate Finance Gap Fund](https://www.citygapfund.org/)
 
 **The three relevance labels.** Explicit heat focus; Related remit with a clear heat application; Potential connection requiring confirmation. The third is never presented as confirmed eligibility.
 
 Each programme shows its access route, who can receive money, what kind of money it is, and how its remit connects to heat. The connection is labelled by how direct it is.
 
-[Open calls and tenders3 verified open now, with the archive of earlier rounds](https://beattheheat.asia/opportunities/?view=funding)
-[Careers23 listings, 12 verified open](https://beattheheat.asia/opportunities/?view=jobs)
+[Open calls and tenders9 verified open now, with the archive of earlier rounds](https://beattheheat.asia/opportunities/?view=funding)
+[Careers26 listings, 15 verified open](https://beattheheat.asia/opportunities/?view=jobs)
 [What needs funding?Where this dataset has verified support, and where it has little](#needs)
 
 **Watch: Money for heat protection** · 0:31 · narrated, captions in the picture
@@ -1800,25 +1864,25 @@ Each programme shows its access route, who can receive money, what kind of money
 
 The kinds of work heat protection needs, and how many records in this curated dataset explicitly support each. A low number is a gap in the dataset, not proof that no funding exists: the absence of a published call is not the absence of funding.
 
-- **Research and evidence**11 records[Wellcome Climate Impacts Awards](#fund-prog-wellcome-cia) · [Climate Adaptation and Resilience (CLARE)](#fund-prog-idrc-clare) · [Advancing Research on Climate and Health](#fund-prog-idrc-arch) · [ADB technical assistance: Investing in Resilience to Extreme Heat (59391-001)](#fund-prog-adb-heat-ta) · [Grand Challenges: climate change's impact on health, agriculture and gender](#fund-prog-gates-gc-climate) · [Horizon Europe Cluster 1: Health (environment and health topics)](#fund-prog-horizon-health) and 5 more
+- **Research and evidence**14 records[APN Collaborative Regional Research (CRRP) and Scientific Capacity Development (CAPaBLE)](#fund-prog-apn) · [Wellcome Climate Impacts Awards](#fund-prog-wellcome-cia) · [Climate Adaptation and Resilience (CLARE)](#fund-prog-idrc-clare) · [Advancing Research on Climate and Health](#fund-prog-idrc-arch) · [ADB technical assistance: Investing in Resilience to Extreme Heat (59391-001)](#fund-prog-adb-heat-ta) · [Grand Challenges: climate change's impact on health, agriculture and gender](#fund-prog-gates-gc-climate) and 8 more
 - **Community organising and participation**10 records[IKI Small Grants](#fund-prog-iki-small) · [GEF Small Grants Programme](#fund-prog-gef-sgp) · [Adaptation Fund locally led adaptation (single-country grants)](#fund-prog-af-lla) · [ClimateWorks Adaptation and Resilience Fund](#fund-prog-cw-arf) · [Climate Justice Resilience Fund grants](#fund-prog-cjrf) · [Community Resilience Partnership Program Trust Fund](#fund-prog-adb-crpp) and 4 more
-- **Pilots and demonstrations**19 records[Nexa Lighthouse (climate and health innovation, Asia and the Pacific)](#fund-prog-gcc-nexa-lighthouse) · [Nexa (climate and health, Africa, Latin America and the Caribbean)](#fund-prog-gcc-nexa) · [IKI Medium Grants](#fund-prog-iki-medium) · [IKI Small Grants](#fund-prog-iki-small) · [GEF Small Grants Programme](#fund-prog-gef-sgp) · [Adaptation Fund locally led adaptation (single-country grants)](#fund-prog-af-lla) and 13 more
-- **Infrastructure and equipment**4 records[GCF funding through accredited entities](#fund-prog-gcf-accredited) · [Community Resilience Partnership Program Trust Fund](#fund-prog-adb-crpp) · [City Climate Finance Gap Fund](#fund-prog-gapfund) · [APCRDA tender: district cooling system for business entities along Seed Access Road, Amaravati (PPP)](https://beattheheat.asia/opportunities/opp-apcrda-district-cooling-seed-road-2026/)
+- **Pilots and demonstrations**20 records[Nexa Lighthouse (climate and health innovation, Asia and the Pacific)](#fund-prog-gcc-nexa-lighthouse) · [Nexa (climate and health, Africa, Latin America and the Caribbean)](#fund-prog-gcc-nexa) · [IKI Medium Grants](#fund-prog-iki-medium) · [IKI Small Grants](#fund-prog-iki-small) · [GEF Small Grants Programme](#fund-prog-gef-sgp) · [Adaptation Fund locally led adaptation (single-country grants)](#fund-prog-af-lla) and 14 more
+- **Infrastructure and equipment**5 records[GCF funding through accredited entities](#fund-prog-gcf-accredited) · [Community Resilience Partnership Program Trust Fund](#fund-prog-adb-crpp) · [City Climate Finance Gap Fund](#fund-prog-gapfund) · [APCRDA tender: district cooling system for business entities along Seed Access Road, Amaravati (PPP)](https://beattheheat.asia/opportunities/opp-apcrda-district-cooling-seed-road-2026/) · [10th Global District Energy Climate Awards 2027](https://beattheheat.asia/opportunities/opp-gdeca-2027/)
 - **Recurring delivery and maintenance**2 records · Little verified coverage so far[Adaptation Fund locally led adaptation (single-country grants)](#fund-prog-af-lla) · [IFRC Disaster Response Emergency Fund (DREF)](#fund-prog-ifrc-dref)
-- **Policy and institutional capacity**14 records[IKI Medium Grants](#fund-prog-iki-medium) · [GCF Readiness and Preparatory Support](#fund-prog-gcf-readiness) · [GCF funding through accredited entities](#fund-prog-gcf-accredited) · [Climate Adaptation and Resilience (CLARE)](#fund-prog-idrc-clare) · [Clean Cooling Collaborative](#fund-prog-ccc) · [ADB technical assistance: Investing in Resilience to Extreme Heat (59391-001)](#fund-prog-adb-heat-ta) and 8 more
-- **Scaling and replication**7 records[Nexa Lighthouse (climate and health innovation, Asia and the Pacific)](#fund-prog-gcc-nexa-lighthouse) · [Nexa (climate and health, Africa, Latin America and the Caribbean)](#fund-prog-gcc-nexa) · [GCF funding through accredited entities](#fund-prog-gcf-accredited) · [Clean Cooling Collaborative](#fund-prog-ccc) · [GRP Innovation Challenge](#fund-prog-grp-challenge) · [Z Zurich Foundation partnership with the IFRC Global Climate Resilience Platform](#fund-prog-zurich-gcrp) and 1 more
+- **Policy and institutional capacity**15 records[IKI Medium Grants](#fund-prog-iki-medium) · [APN Collaborative Regional Research (CRRP) and Scientific Capacity Development (CAPaBLE)](#fund-prog-apn) · [GCF Readiness and Preparatory Support](#fund-prog-gcf-readiness) · [GCF funding through accredited entities](#fund-prog-gcf-accredited) · [Climate Adaptation and Resilience (CLARE)](#fund-prog-idrc-clare) · [Clean Cooling Collaborative](#fund-prog-ccc) and 9 more
+- **Scaling and replication**10 records[Nexa Lighthouse (climate and health innovation, Asia and the Pacific)](#fund-prog-gcc-nexa-lighthouse) · [Nexa (climate and health, Africa, Latin America and the Caribbean)](#fund-prog-gcc-nexa) · [GCF funding through accredited entities](#fund-prog-gcf-accredited) · [Clean Cooling Collaborative](#fund-prog-ccc) · [GRP Innovation Challenge](#fund-prog-grp-challenge) · [Z Zurich Foundation partnership with the IFRC Global Climate Resilience Platform](#fund-prog-zurich-gcrp) and 4 more
 
 ### By the heat problem it touches
 
 - **Occupational heat and informal workers** 7
-- **Factory and agricultural value chains** 2 · Little verified coverage so far
+- **Factory and agricultural value chains** 3
 - **Homes and night-time recovery** 2 · Little verified coverage so far
-- **Schools and care** 2 · Little verified coverage so far
-- **Health systems** 17
-- **Early warning and anticipatory action** 7
-- **Municipal governance** 18
-- **Water, nature and public space** 11
-- **Cooling and energy** 6
+- **Schools and care** 3
+- **Health systems** 20
+- **Early warning and anticipatory action** 9
+- **Municipal governance** 19
+- **Water, nature and public space** 12
+- **Cooling and energy** 8
 - **Gender, disability and social protection** 13
 
 - Coverage is curated, not complete. Calls in national languages, national government schemes and private foundations without public calls are under-represented.
@@ -1827,16 +1891,16 @@ The kinds of work heat protection needs, and how many records in this curated da
 
 ## Health and equity reach
 
-Within the records tracked by Common Shade: 27 funding programmes and 44 policy commitments on Signals. A record can sit under more than one kind of protection, so the counts do not add up to a total, and no money is summed: the records do not track amounts in a way that can be compared. Being absent here does not mean no funding exists.
+Within the records tracked by Common Shade: 28 funding programmes and 44 policy commitments on Signals. A record can sit under more than one kind of protection, so the counts do not add up to a total, and no money is summed: the records do not track amounts in a way that can be compared. Being absent here does not mean no funding exists.
 
 Records by the kind of protection they name (a record can count more than once)Kind of protection | Funding programmes | Policy commitments |
 Care-service continuity | 1 | 0 |
 Earnings or social protection | 9 | 7 |
-Healthcare and maternal services | 11 | 6 |
+Healthcare and maternal services | 12 | 6 |
 Household cooling | 1 | 2 |
 Household or public cooling | 4 | 0 |
 Public cooling and accessible infrastructure | 15 | 2 |
-Warning and response systems | 5 | 18 |
+Warning and response systems | 6 | 18 |
 Workplace heat protection | 4 | 9 |
 
 What remains unknown across these records: who actually benefits, how money is split between components, and evidence of reach. Each card's "Health and equity reach" panel says which of these it documents. Little funding identified, an undisclosed amount, funding not yet researched and an evidenced financing gap are different things; these records establish none of the last.

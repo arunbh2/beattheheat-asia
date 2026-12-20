@@ -507,7 +507,7 @@
     {
       "url": "https://beattheheat.asia/cooling-options/",
       "markdown": "https://beattheheat.asia/cooling-options/index.md",
-      "updated": "2026-12-19"
+      "updated": "2026-12-20"
     },
     {
       "url": "https://beattheheat.asia/corrections/",
@@ -532,7 +532,7 @@
     {
       "url": "https://beattheheat.asia/countries/india/",
       "markdown": "https://beattheheat.asia/countries/india/index.md",
-      "updated": "2026-12-16"
+      "updated": "2026-12-20"
     },
     {
       "url": "https://beattheheat.asia/countries/indonesia/",
@@ -3965,6 +3965,16 @@
       "updated": "2026-12-20"
     },
     {
+      "url": "https://beattheheat.asia/opportunities/car-centa-2027-b13-heat-air-pollution/",
+      "markdown": "https://beattheheat.asia/opportunities/car-centa-2027-b13-heat-air-pollution/index.md",
+      "updated": "2026-10-01"
+    },
+    {
+      "url": "https://beattheheat.asia/opportunities/car-centa-2027-l13-ac-heat/",
+      "markdown": "https://beattheheat.asia/opportunities/car-centa-2027-l13-ac-heat/index.md",
+      "updated": "2026-10-01"
+    },
+    {
       "url": "https://beattheheat.asia/opportunities/car-clasp-associate-india/",
       "markdown": "https://beattheheat.asia/opportunities/car-clasp-associate-india/index.md",
       "updated": "2026-12-14"
@@ -3973,6 +3983,11 @@
       "url": "https://beattheheat.asia/opportunities/car-hghi-burke-climate-2027/",
       "markdown": "https://beattheheat.asia/opportunities/car-hghi-burke-climate-2027/index.md",
       "updated": "2026-12-20"
+    },
+    {
+      "url": "https://beattheheat.asia/opportunities/car-lboro-unequal-climate-resilience-2027/",
+      "markdown": "https://beattheheat.asia/opportunities/car-lboro-unequal-climate-resilience-2027/index.md",
+      "updated": "2026-10-01"
     },
     {
       "url": "https://beattheheat.asia/opportunities/car-nrdcin-admin-assistant-2026/",
@@ -4062,7 +4077,7 @@
     {
       "url": "https://beattheheat.asia/opportunities/car-unep-scccs-mel-287469/",
       "markdown": "https://beattheheat.asia/opportunities/car-unep-scccs-mel-287469/index.md",
-      "updated": "2026-12-09"
+      "updated": "2026-12-20"
     },
     {
       "url": "https://beattheheat.asia/opportunities/car-unep-u4e-ee-specialist-288890/",
@@ -4100,19 +4115,34 @@
       "updated": "2026-12-13"
     },
     {
+      "url": "https://beattheheat.asia/opportunities/opp-climafii-india-cohort3-2027/",
+      "markdown": "https://beattheheat.asia/opportunities/opp-climafii-india-cohort3-2027/index.md",
+      "updated": "2026-10-01"
+    },
+    {
       "url": "https://beattheheat.asia/opportunities/opp-cwf-2026/",
       "markdown": "https://beattheheat.asia/opportunities/opp-cwf-2026/index.md",
       "updated": "2026-12-20"
     },
     {
+      "url": "https://beattheheat.asia/opportunities/opp-frontiers-heat-sports-2027/",
+      "markdown": "https://beattheheat.asia/opportunities/opp-frontiers-heat-sports-2027/index.md",
+      "updated": "2026-10-01"
+    },
+    {
       "url": "https://beattheheat.asia/opportunities/opp-gcc-nexa-lighthouse-2026/",
       "markdown": "https://beattheheat.asia/opportunities/opp-gcc-nexa-lighthouse-2026/index.md",
-      "updated": "2026-12-13"
+      "updated": "2026-12-20"
     },
     {
       "url": "https://beattheheat.asia/opportunities/opp-gcf-readiness-2027/",
       "markdown": "https://beattheheat.asia/opportunities/opp-gcf-readiness-2027/index.md",
       "updated": "2026-12-14"
+    },
+    {
+      "url": "https://beattheheat.asia/opportunities/opp-gdeca-2027/",
+      "markdown": "https://beattheheat.asia/opportunities/opp-gdeca-2027/index.md",
+      "updated": "2026-10-01"
     },
     {
       "url": "https://beattheheat.asia/opportunities/opp-ghhinsea-heritage-practices-2026/",
@@ -4127,7 +4157,7 @@
     {
       "url": "https://beattheheat.asia/opportunities/opp-grp-2026/",
       "markdown": "https://beattheheat.asia/opportunities/opp-grp-2026/index.md",
-      "updated": "2026-12-13"
+      "updated": "2026-12-20"
     },
     {
       "url": "https://beattheheat.asia/opportunities/opp-he-envhlth-02-2027/",
@@ -4137,7 +4167,7 @@
     {
       "url": "https://beattheheat.asia/opportunities/opp-iki-medium-2026/",
       "markdown": "https://beattheheat.asia/opportunities/opp-iki-medium-2026/index.md",
-      "updated": "2026-12-13"
+      "updated": "2026-12-20"
     },
     {
       "url": "https://beattheheat.asia/opportunities/opp-iki-small-2026/",
@@ -4147,7 +4177,12 @@
     {
       "url": "https://beattheheat.asia/opportunities/opp-ilo-th-heat-review-2026/",
       "markdown": "https://beattheheat.asia/opportunities/opp-ilo-th-heat-review-2026/index.md",
-      "updated": "2026-12-13"
+      "updated": "2026-12-20"
+    },
+    {
+      "url": "https://beattheheat.asia/opportunities/opp-ishw-2027-abstracts/",
+      "markdown": "https://beattheheat.asia/opportunities/opp-ishw-2027-abstracts/index.md",
+      "updated": "2026-10-01"
     },
     {
       "url": "https://beattheheat.asia/opportunities/opp-liveability-cool-earth-2027/",
@@ -4158,6 +4193,11 @@
       "url": "https://beattheheat.asia/opportunities/opp-plos-climate-heat-health-2026/",
       "markdown": "https://beattheheat.asia/opportunities/opp-plos-climate-heat-health-2026/index.md",
       "updated": "2026-12-13"
+    },
+    {
+      "url": "https://beattheheat.asia/opportunities/opp-solve-sanofi-youth-2027/",
+      "markdown": "https://beattheheat.asia/opportunities/opp-solve-sanofi-youth-2027/index.md",
+      "updated": "2026-10-01"
     },
     {
       "url": "https://beattheheat.asia/opportunities/opp-undp-brc-women-heat-2026/",
@@ -4172,7 +4212,12 @@
     {
       "url": "https://beattheheat.asia/opportunities/opp-unicef-climate-health-2026/",
       "markdown": "https://beattheheat.asia/opportunities/opp-unicef-climate-health-2026/index.md",
-      "updated": "2026-12-13"
+      "updated": "2026-12-20"
+    },
+    {
+      "url": "https://beattheheat.asia/opportunities/opp-wri-prize-for-cities-2027/",
+      "markdown": "https://beattheheat.asia/opportunities/opp-wri-prize-for-cities-2027/index.md",
+      "updated": "2026-10-01"
     },
     {
       "url": "https://beattheheat.asia/paths/",
@@ -4262,7 +4307,7 @@
     {
       "url": "https://beattheheat.asia/plan/",
       "markdown": "https://beattheheat.asia/plan/index.md",
-      "updated": "2026-12-16"
+      "updated": "2026-12-20"
     },
     {
       "url": "https://beattheheat.asia/plan/field-check/",
@@ -5797,7 +5842,7 @@
     {
       "url": "https://beattheheat.asia/sources/",
       "markdown": "https://beattheheat.asia/sources/index.md",
-      "updated": "2026-12-19"
+      "updated": "2026-12-20"
     },
     {
       "url": "https://beattheheat.asia/sources/open-data/",

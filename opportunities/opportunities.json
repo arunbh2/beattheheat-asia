@@ -167,7 +167,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-12-09",
+    "checked": "2026-12-20",
     "ok": true,
     "confirmed": true,
     "by_owner": false
@@ -199,6 +199,929 @@
    "verification": "verified",
    "verified_open": false,
    "url": "https://beattheheat.asia/opportunities/car-hghi-burke-climate-2027/"
+  },
+  {
+   "id": "car-centa-2027-b13-heat-air-pollution",
+   "kind": "career",
+   "cat": "studentship",
+   "cat_label": "Studentship or funded PhD",
+   "who": "individual",
+   "title": "2027-B13 Health risks from individual and synergistic heat and air pollution under climate change",
+   "aliases": [],
+   "org": null,
+   "org_name": "CENTA, University of Birmingham",
+   "network_id": null,
+   "rel": "direct",
+   "rel_why": "The project studies the health risks of extreme heat, alone and together with air pollution.",
+   "rel_evidence": null,
+   "summary": "A NERC-funded PhD on how extreme heat and air pollution together affect mortality, using CMIP7 projections to estimate future compound risks.",
+   "themes": [],
+   "countries": [
+    "GB"
+   ],
+   "cities": [],
+   "location": "CENTA, University of Birmingham, United Kingdom.",
+   "mode": "onsite",
+   "remote_text": "Not stated",
+   "eligibility_geo": "Not stated",
+   "experience": "Doctoral",
+   "level": "early",
+   "qualifications": "",
+   "contract": "A 3.5-year studentship.",
+   "comp_disclosed": false,
+   "comp_text": "A stipend and tuition at the UK Home rate for 3.5 years, as CENTA describes its studentships. International applicants (at most 30% of the cohort) need to cover the gap to the international fee; ask the supervisor about support. The 2027/28 stipend figure is not confirmed in the listing. Fee treatment at Birmingham is set by the university; check it there.",
+   "comp_kind": "pay",
+   "deadline": {
+    "date": "2027-01-06",
+    "time": "23:59",
+    "tz": "GMT",
+    "wording": "Applications must be submitted by 23:59 GMT on Wednesday 6th January 2027",
+    "confirmed": true
+   },
+   "deadlines": [
+    {
+     "stage": "Application",
+     "date": "2027-01-06",
+     "time": "23:59",
+     "tz": "GMT",
+     "wording": "Applications must be submitted by 23:59 GMT on Wednesday 6th January 2027"
+    }
+   ],
+   "deadline_history": [],
+   "stated_status": "open",
+   "rolling": false,
+   "until_filled": false,
+   "withdrawn": false,
+   "opens": null,
+   "published": null,
+   "first_seen": "2026-12-20",
+   "requisition": "",
+   "official_url": "https://centa.ac.uk/studentship/2027-b13-health-risks-from-individual-and-synergistic-heat-and-air-pollution-under-climate-change/",
+   "application_url": "",
+   "apply_text": "Two parts: the University of Birmingham application (PhD in Geography, CENTA, 2027 entry), with the CENTA studentship application form and a CV; quote CENTA 2027-B13.",
+   "repost_of": null,
+   "duplicates": [],
+   "conflict": "",
+   "check": {
+    "checked": "2026-12-20",
+    "ok": true,
+    "confirmed": true,
+    "by_owner": false
+   },
+   "sources": [
+    {
+     "url": "https://centa.ac.uk/studentship/2027-b13-health-risks-from-individual-and-synergistic-heat-and-air-pollution-under-climate-change/",
+     "label": "CENTA (University of Birmingham): 2027-B13 Health risks from individual and synergistic heat and air pollution under climate change"
+    },
+    {
+     "url": "https://centa.ac.uk/apply/",
+     "label": "CENTA: Apply"
+    },
+    {
+     "url": "https://centa.ac.uk/apply/centa-studentship-information/",
+     "label": "CENTA: CENTA Studentship Information"
+    }
+   ],
+   "jobposting": null,
+   "type": null,
+   "instrument": null,
+   "programme": null,
+   "round": "",
+   "access": [],
+   "applicants": [],
+   "lead_countries": [],
+   "requires": [],
+   "lead_text": "",
+   "elig_text": "",
+   "geo_codes": [
+    "GB"
+   ],
+   "geo_text": "",
+   "partnership_text": "",
+   "amount": null,
+   "network_name": "",
+   "programme_name": "",
+   "lifecycle": "open",
+   "verification": "verified",
+   "verified_open": true,
+   "url": "https://beattheheat.asia/opportunities/car-centa-2027-b13-heat-air-pollution/"
+  },
+  {
+   "id": "car-centa-2027-l13-ac-heat",
+   "kind": "career",
+   "cat": "studentship",
+   "cat_label": "Studentship or funded PhD",
+   "who": "individual",
+   "title": "2027-L13 The role of air conditioning in both causing, and protecting against, extreme heat",
+   "aliases": [],
+   "org": null,
+   "org_name": "CENTA, University of Leicester",
+   "network_id": null,
+   "rel": "direct",
+   "rel_why": "The project studies air conditioning as protection against extreme heat in India and as a cause of urban heat.",
+   "rel_evidence": null,
+   "summary": "A NERC-funded PhD on air conditioning in India: its protective health effects against heat in rural areas, and how it adds to urban heat islands in cities.",
+   "themes": [],
+   "countries": [
+    "GB"
+   ],
+   "cities": [],
+   "location": "CENTA, University of Leicester, United Kingdom.",
+   "mode": "onsite",
+   "remote_text": "Not stated",
+   "eligibility_geo": "Not stated",
+   "experience": "Doctoral",
+   "level": "early",
+   "qualifications": "",
+   "contract": "A 3.5-year studentship.",
+   "comp_disclosed": false,
+   "comp_text": "A stipend and tuition at the UK Home rate for 3.5 years, as CENTA describes its studentships. International applicants (at most 30% of the cohort) need to cover the gap to the international fee; ask the supervisor about support. The 2027/28 stipend figure is not confirmed in the listing.",
+   "comp_kind": "pay",
+   "deadline": {
+    "date": "2027-01-06",
+    "time": "23:59",
+    "tz": "GMT",
+    "wording": "Applications must be submitted by 23:59 GMT on Wednesday 6th January 2027",
+    "confirmed": true
+   },
+   "deadlines": [
+    {
+     "stage": "Application",
+     "date": "2027-01-06",
+     "time": "23:59",
+     "tz": "GMT",
+     "wording": "Applications must be submitted by 23:59 GMT on Wednesday 6th January 2027"
+    }
+   ],
+   "deadline_history": [],
+   "stated_status": "open",
+   "rolling": false,
+   "until_filled": false,
+   "withdrawn": false,
+   "opens": null,
+   "published": null,
+   "first_seen": "2026-12-20",
+   "requisition": "",
+   "official_url": "https://centa.ac.uk/studentship/2027-l13-the-role-of-air-conditioning-in-both-causing-and-protecting-against-extreme-heat/",
+   "application_url": "",
+   "apply_text": "Two parts: the University of Leicester application, with the CENTA studentship application form and a CV attached; quote CENTA 2027-L13.",
+   "repost_of": null,
+   "duplicates": [],
+   "conflict": "",
+   "check": {
+    "checked": "2026-12-20",
+    "ok": true,
+    "confirmed": true,
+    "by_owner": false
+   },
+   "sources": [
+    {
+     "url": "https://centa.ac.uk/studentship/2027-l13-the-role-of-air-conditioning-in-both-causing-and-protecting-against-extreme-heat/",
+     "label": "CENTA (University of Leicester): 2027-L13 The role of air conditioning in both causing, and protecting against, extreme heat"
+    },
+    {
+     "url": "https://centa.ac.uk/apply/",
+     "label": "CENTA: Apply"
+    },
+    {
+     "url": "https://centa.ac.uk/apply/centa-studentship-information/",
+     "label": "CENTA: CENTA Studentship Information"
+    }
+   ],
+   "jobposting": null,
+   "type": null,
+   "instrument": null,
+   "programme": null,
+   "round": "",
+   "access": [],
+   "applicants": [],
+   "lead_countries": [],
+   "requires": [],
+   "lead_text": "",
+   "elig_text": "",
+   "geo_codes": [
+    "GB"
+   ],
+   "geo_text": "",
+   "partnership_text": "",
+   "amount": null,
+   "network_name": "",
+   "programme_name": "",
+   "lifecycle": "open",
+   "verification": "verified",
+   "verified_open": true,
+   "url": "https://beattheheat.asia/opportunities/car-centa-2027-l13-ac-heat/"
+  },
+  {
+   "id": "car-lboro-unequal-climate-resilience-2027",
+   "kind": "career",
+   "cat": "studentship",
+   "cat_label": "Studentship or funded PhD",
+   "who": "individual",
+   "title": "Unequal Climate Resilience: AI-Enabled Flood and Heat Risk Intelligence for Equitable Adaptation",
+   "aliases": [],
+   "org": null,
+   "org_name": "Loughborough University",
+   "network_id": null,
+   "rel": "direct",
+   "rel_why": "The project maps heat and flood risk against social vulnerability for local planning.",
+   "rel_evidence": null,
+   "summary": "A funded PhD mapping how flood and heat risks meet social vulnerability and housing in Oxfordshire, working with county and district councils on planning choices.",
+   "themes": [],
+   "countries": [
+    "GB"
+   ],
+   "cities": [],
+   "location": "Loughborough University, United Kingdom; the study area is Oxfordshire. Where the work is done does not limit who can apply.",
+   "mode": "onsite",
+   "remote_text": "Not stated",
+   "eligibility_geo": "Not stated",
+   "experience": "Doctoral",
+   "level": "early",
+   "qualifications": "",
+   "contract": "Starts October 2027; 3.5 years.",
+   "comp_disclosed": false,
+   "comp_text": "A 3.5-year UKRI studentship with a tax-free stipend and UK-rate tuition, as the listing describes it; international candidates may receive a full fee waiver, but no more than 30% of the studentships can go to international candidates. The stipend figure given is the 2026/27 rate; the 2027/28 rate is not confirmed.",
+   "comp_kind": "pay",
+   "deadline": {
+    "date": "2027-01-13",
+    "time": null,
+    "tz": null,
+    "wording": "Application deadline 13 January 2027",
+    "confirmed": true
+   },
+   "deadlines": [
+    {
+     "stage": "Application",
+     "date": "2027-01-13",
+     "time": null,
+     "tz": null,
+     "wording": "Application deadline 13 January 2027"
+    }
+   ],
+   "deadline_history": [],
+   "stated_status": "open",
+   "rolling": false,
+   "until_filled": false,
+   "withdrawn": false,
+   "opens": null,
+   "published": null,
+   "first_seen": "2026-12-20",
+   "requisition": "",
+   "official_url": "https://www.lboro.ac.uk/study/postgraduate/research-degrees/phd-opportunities/unequal-climate-resilience/",
+   "application_url": "",
+   "apply_text": "Through Loughborough University's online application.",
+   "repost_of": null,
+   "duplicates": [],
+   "conflict": "",
+   "check": {
+    "checked": "2026-12-20",
+    "ok": true,
+    "confirmed": true,
+    "by_owner": false
+   },
+   "sources": [
+    {
+     "url": "https://www.lboro.ac.uk/study/postgraduate/research-degrees/phd-opportunities/unequal-climate-resilience/",
+     "label": "Loughborough University: Unequal Climate Resilience: AI-Enabled Flood and Heat Risk Intelligence for Equitable Adaptation"
+    }
+   ],
+   "jobposting": null,
+   "type": null,
+   "instrument": null,
+   "programme": null,
+   "round": "",
+   "access": [],
+   "applicants": [],
+   "lead_countries": [],
+   "requires": [],
+   "lead_text": "",
+   "elig_text": "",
+   "geo_codes": [
+    "GB"
+   ],
+   "geo_text": "",
+   "partnership_text": "",
+   "amount": null,
+   "network_name": "",
+   "programme_name": "",
+   "lifecycle": "open",
+   "verification": "verified",
+   "verified_open": true,
+   "url": "https://beattheheat.asia/opportunities/car-lboro-unequal-climate-resilience-2027/"
+  },
+  {
+   "id": "opp-wri-prize-for-cities-2027",
+   "kind": "opportunity",
+   "cat": "challenge",
+   "cat_label": "Innovation challenge or prize",
+   "who": "organisation",
+   "title": "WRI Ross Center Prize for Cities, 2027–2028 cycle",
+   "aliases": [],
+   "org": null,
+   "org_name": "WRI Ross Center for Sustainable Cities (World Resources Institute)",
+   "network_id": "wri",
+   "rel": "related",
+   "rel_why": "A prize for implemented urban projects; heat is one of the threats WRI names, and past finalists reduced heat through green space. It recognises completed work; it does not fund a new pilot.",
+   "rel_evidence": {
+    "text": "Previous finalists have made school journeys safer, reduced heat and flooding through green space",
+    "confirmed": true
+   },
+   "summary": "A recognition prize for urban projects already delivering results on the ground; WRI says earlier finalists reduced heat and flooding through green space.",
+   "themes": [
+    "municipal",
+    "nature"
+   ],
+   "countries": [],
+   "cities": [],
+   "location": "Open to cities anywhere.",
+   "mode": "not-stated",
+   "remote_text": "",
+   "eligibility_geo": "Businesses, non-governmental organisations, community groups, local governments and partnerships from the public, private and not-for-profit sectors, with a project that is already delivering results.",
+   "experience": "Not stated",
+   "level": null,
+   "qualifications": "",
+   "contract": "Not stated",
+   "comp_disclosed": true,
+   "comp_text": "USD 250,000 per award",
+   "comp_kind": "funding",
+   "deadline": {
+    "date": "2027-01-13",
+    "time": "23:59",
+    "tz": "ET",
+    "wording": "Applications close: January 13, 2027, 11:59 p.m. Eastern Time",
+    "confirmed": true
+   },
+   "deadlines": [
+    {
+     "stage": "Application",
+     "date": "2027-01-13",
+     "time": "23:59",
+     "tz": "ET",
+     "wording": "Applications close: January 13, 2027, 11:59 p.m. Eastern Time"
+    }
+   ],
+   "deadline_history": [],
+   "stated_status": "open",
+   "rolling": false,
+   "until_filled": false,
+   "withdrawn": false,
+   "opens": null,
+   "published": null,
+   "first_seen": "2026-12-20",
+   "requisition": "",
+   "official_url": "https://prizeforcities.org/apply",
+   "application_url": "",
+   "apply_text": "",
+   "repost_of": null,
+   "duplicates": [],
+   "conflict": "",
+   "check": {
+    "checked": "2026-12-20",
+    "ok": true,
+    "confirmed": true,
+    "by_owner": false
+   },
+   "sources": [
+    {
+     "url": "https://prizeforcities.org/apply",
+     "label": "WRI Ross Center Prize for Cities: Apply: WRI Ross Center Prize for Cities"
+    },
+    {
+     "url": "https://www.wri.org/news/release-wri-ross-center-opens-new-cycle-250000-prize-transformative-urban-projects",
+     "label": "World Resources Institute: WRI Ross Center Opens New Cycle of $250,000 Prize for Transformative Urban Projects"
+    }
+   ],
+   "jobposting": null,
+   "type": "prize",
+   "instrument": "prize",
+   "programme": null,
+   "round": "2027-2028",
+   "access": [
+    "periodic-call"
+   ],
+   "applicants": [
+    "municipality",
+    "ngo",
+    "company",
+    "community"
+   ],
+   "lead_countries": [],
+   "requires": [],
+   "lead_text": "",
+   "elig_text": "Businesses, non-governmental organisations, community groups, local governments and partnerships from the public, private and not-for-profit sectors, with a project that is already delivering results.",
+   "geo_codes": [
+    "GLOBAL"
+   ],
+   "geo_text": "Open to cities anywhere.",
+   "partnership_text": "",
+   "amount": {
+    "min": 250000,
+    "max": 250000,
+    "currency": "USD",
+    "basis": "per-award"
+   },
+   "network_name": "World Resources Institute (WRI)",
+   "programme_name": "",
+   "purpose": "prize",
+   "purpose_label": "Prizes and challenges",
+   "lifecycle": "open",
+   "verification": "verified",
+   "verified_open": true,
+   "terms": {
+    "kind": "prize",
+    "short": "Prize or challenge",
+    "label": "Prize or challenge (recorded instrument: prize)",
+    "amount": "USD 250,000, per award",
+    "disclosed": true
+   },
+   "url": "https://beattheheat.asia/opportunities/opp-wri-prize-for-cities-2027/"
+  },
+  {
+   "id": "opp-climafii-india-cohort3-2027",
+   "kind": "opportunity",
+   "cat": "partnership",
+   "cat_label": "Partnership or support call",
+   "who": "organisation",
+   "title": "ClimaFii Alliance, third cohort (India)",
+   "aliases": [],
+   "org": null,
+   "org_name": "Upaya Social Ventures, India partner of the ClimaFii Alliance",
+   "network_id": "upaya",
+   "rel": "related",
+   "rel_why": "Solar-powered cooling units and cold storage for small producers are named eligible solutions; the programme itself is about clean energy for livelihoods, not heat protection as such.",
+   "rel_evidence": {
+    "text": "irrigation (solar pumps), farm mechanisation tools, food processing machinery, aquaculture aerators, cooling units, and cold storage",
+    "confirmed": true
+   },
+   "summary": "A ten-month programme for climate enterprises in India that supply productive clean energy to micro-entrepreneurs; cooling units and cold storage are among the eligible solutions.",
+   "themes": [
+    "cooling",
+    "value-chain"
+   ],
+   "countries": [
+    "IN"
+   ],
+   "cities": [],
+   "location": "India (this record is the India round only; the sub-Saharan Africa round has its own terms).",
+   "mode": "not-stated",
+   "remote_text": "",
+   "eligibility_geo": "For-profit, impact-first startups and SMEs registered and operating in India that create livelihoods for micro-entrepreneurs; preference for businesses with women founders, many women jobholders, or women micro-entrepreneurs as customers. Check the market-linkage and reach criteria on the official page.",
+   "experience": "Not stated",
+   "level": null,
+   "qualifications": "",
+   "contract": "Not stated",
+   "comp_disclosed": true,
+   "comp_text": "Up to USD 70,000 per award",
+   "comp_kind": "funding",
+   "deadline": {
+    "date": "2027-01-15",
+    "time": null,
+    "tz": null,
+    "wording": "Application Deadline: January 15, 2027",
+    "confirmed": true
+   },
+   "deadlines": [
+    {
+     "stage": "Application",
+     "date": "2027-01-15",
+     "time": null,
+     "tz": null,
+     "wording": "Application Deadline: January 15, 2027"
+    }
+   ],
+   "deadline_history": [],
+   "stated_status": "open",
+   "rolling": false,
+   "until_filled": false,
+   "withdrawn": false,
+   "opens": null,
+   "published": null,
+   "first_seen": "2026-12-20",
+   "requisition": "",
+   "official_url": "https://www.upayasv.org/climafii-alliance",
+   "application_url": "https://www.f6s.com/climafii-alliance-2027/apply",
+   "apply_text": "",
+   "repost_of": null,
+   "duplicates": [],
+   "conflict": "",
+   "check": {
+    "checked": "2026-12-20",
+    "ok": true,
+    "confirmed": true,
+    "by_owner": false
+   },
+   "sources": [
+    {
+     "url": "https://www.upayasv.org/climafii-alliance",
+     "label": "Upaya Social Ventures: ClimaFii Alliance (India)"
+    },
+    {
+     "url": "https://www.upayasv.org/blog/2026/12/17/climafii-alliance-welcomes-new-partners-and-opens-applications-for-the-third-cohort-of-climate-enterprises-in-sub-saharan-africa-and-india",
+     "label": "Upaya Social Ventures: ClimaFii Alliance opens applications for the third cohort"
+    }
+   ],
+   "jobposting": null,
+   "type": "accelerator",
+   "instrument": "debt",
+   "programme": null,
+   "round": "Third cohort (2027)",
+   "access": [
+    "periodic-call"
+   ],
+   "applicants": [
+    "company"
+   ],
+   "lead_countries": [],
+   "requires": [],
+   "lead_text": "",
+   "elig_text": "For-profit, impact-first startups and SMEs registered and operating in India that create livelihoods for micro-entrepreneurs; preference for businesses with women founders, many women jobholders, or women micro-entrepreneurs as customers. Check the market-linkage and reach criteria on the official page.",
+   "geo_codes": [
+    "IN"
+   ],
+   "geo_text": "India (this record is the India round only; the sub-Saharan Africa round has its own terms).",
+   "partnership_text": "",
+   "amount": {
+    "min": null,
+    "max": 70000,
+    "currency": "USD",
+    "basis": "per-award"
+   },
+   "network_name": "Upaya Social Ventures",
+   "programme_name": "",
+   "purpose": "finance",
+   "purpose_label": "Loans and investment (repayable or equity, not grants)",
+   "lifecycle": "open",
+   "verification": "verified",
+   "verified_open": true,
+   "terms": {
+    "kind": "debt",
+    "short": "Loan or debt (not a grant)",
+    "label": "Loan or debt (not a grant)",
+    "amount": "Up to USD 70,000, per award",
+    "disclosed": true
+   },
+   "url": "https://beattheheat.asia/opportunities/opp-climafii-india-cohort3-2027/"
+  },
+  {
+   "id": "opp-ishw-2027-abstracts",
+   "kind": "opportunity",
+   "cat": "partnership",
+   "cat_label": "Partnership or support call",
+   "who": "organisation",
+   "title": "ISHW 2027: International Symposium on Heat Waves, call for abstracts",
+   "aliases": [],
+   "org": null,
+   "org_name": "Istanbul Technical University",
+   "network_id": null,
+   "rel": "direct",
+   "rel_why": "Heat waves are the subject of the symposium.",
+   "rel_evidence": {
+    "text": "how heat extremes form, how cities amplify them, and how early warnings protect lives",
+    "confirmed": true
+   },
+   "summary": "Abstracts for a two-day hybrid symposium (Istanbul and online) on how heat extremes form, how cities amplify them and how early warnings protect lives; tracks include urban heat, crops and early warning.",
+   "themes": [
+    "warning"
+   ],
+   "countries": [],
+   "cities": [],
+   "location": "Hybrid: in person at Istanbul Technical University, and online.",
+   "mode": "not-stated",
+   "remote_text": "",
+   "eligibility_geo": "Researchers and practitioners submitting an abstract; authors of accepted abstracts are invited to send a full paper.",
+   "experience": "Not stated",
+   "level": null,
+   "qualifications": "",
+   "contract": "Not stated",
+   "comp_disclosed": false,
+   "comp_text": "No payment or funding: an unpaid contribution",
+   "comp_kind": "funding",
+   "deadline": {
+    "date": "2027-01-15",
+    "time": null,
+    "tz": null,
+    "wording": "15 January 2027: Abstract submission",
+    "confirmed": true
+   },
+   "deadlines": [
+    {
+     "stage": "Abstract submission",
+     "date": "2027-01-15",
+     "time": null,
+     "tz": null,
+     "wording": "15 January 2027: Abstract submission"
+    }
+   ],
+   "deadline_history": [],
+   "stated_status": "open",
+   "rolling": false,
+   "until_filled": false,
+   "withdrawn": false,
+   "opens": null,
+   "published": null,
+   "first_seen": "2026-12-20",
+   "requisition": "",
+   "official_url": "https://heatwave.itu.edu.tr/",
+   "application_url": "https://heatwave.itu.edu.tr/openconf/author/submit.php",
+   "apply_text": "",
+   "repost_of": null,
+   "duplicates": [],
+   "conflict": "",
+   "check": {
+    "checked": "2026-12-20",
+    "ok": true,
+    "confirmed": true,
+    "by_owner": false
+   },
+   "sources": [
+    {
+     "url": "https://heatwave.itu.edu.tr/",
+     "label": "Istanbul Technical University: ISHW 2027: International Symposium on Heat Waves"
+    }
+   ],
+   "jobposting": null,
+   "type": "contribution-call",
+   "instrument": "none",
+   "programme": null,
+   "round": "2027",
+   "access": [
+    "open-call"
+   ],
+   "applicants": [
+    "research"
+   ],
+   "lead_countries": [],
+   "requires": [],
+   "lead_text": "",
+   "elig_text": "Researchers and practitioners submitting an abstract; authors of accepted abstracts are invited to send a full paper.",
+   "geo_codes": [
+    "GLOBAL"
+   ],
+   "geo_text": "Hybrid: in person at Istanbul Technical University, and online.",
+   "partnership_text": "",
+   "amount": null,
+   "network_name": "",
+   "programme_name": "",
+   "purpose": "unpaid",
+   "purpose_label": "Unpaid contributions",
+   "lifecycle": "open",
+   "verification": "verified",
+   "verified_open": true,
+   "terms": {
+    "kind": "unpaid",
+    "short": "No payment",
+    "label": "No payment: an unpaid contribution",
+    "amount": "No payment, as the listing states",
+    "disclosed": false,
+    "unpaid": true
+   },
+   "url": "https://beattheheat.asia/opportunities/opp-ishw-2027-abstracts/"
+  },
+  {
+   "id": "opp-solve-sanofi-youth-2027",
+   "kind": "opportunity",
+   "cat": "challenge",
+   "cat_label": "Innovation challenge or prize",
+   "who": "organisation",
+   "title": "Sanofi Foundation: Climate-Health Resilience for Youth Challenge",
+   "aliases": [],
+   "org": null,
+   "org_name": "MIT Solve with the Sanofi Foundation",
+   "network_id": null,
+   "rel": "direct",
+   "rel_why": "The call names extreme heat and lists community cooling centres and shaded green spaces among the solutions it seeks.",
+   "rel_evidence": {
+    "text": "Build resilient local infrastructure such as community cooling centers, shaded green spaces, and flood-resistant health facilities to protect children and youth from extreme heat",
+    "confirmed": true
+   },
+   "summary": "Youth-led solutions in India and Brazil that protect children and young people's health from climate risks, extreme heat among them; the challenge names community cooling centres and shaded green spaces as examples.",
+   "themes": [
+    "health",
+    "schools-care"
+   ],
+   "countries": [
+    "IN",
+    "BR"
+   ],
+   "cities": [],
+   "location": "Solutions based in and led from India and/or Brazil; solutions based elsewhere qualify only if already operating there or designed with and for local communities.",
+   "mode": "not-stated",
+   "remote_text": "",
+   "eligibility_geo": "Registered non-profit (preferred), for-profit or hybrid organisations whose solution is youth-led or youth-driven, with a team lead aged 18 or over; growth or scale stage preferred, or a well-proven pilot with a credible scale-up path. Concept and prototype-stage solutions, government-led projects, and construction of public buildings are excluded; check the full list of exclusions.",
+   "experience": "Not stated",
+   "level": null,
+   "qualifications": "",
+   "contract": "Not stated",
+   "comp_disclosed": true,
+   "comp_text": "USD 325,000 (total budget, not per award)",
+   "comp_kind": "funding",
+   "deadline": {
+    "date": "2027-01-20",
+    "time": "12:00",
+    "tz": "ET",
+    "wording": "January 20, 2027 12:00pm EST",
+    "confirmed": true
+   },
+   "deadlines": [
+    {
+     "stage": "Solution submission",
+     "date": "2027-01-20",
+     "time": "12:00",
+     "tz": "ET",
+     "wording": "January 20, 2027 12:00pm EST"
+    }
+   ],
+   "deadline_history": [],
+   "stated_status": "open",
+   "rolling": false,
+   "until_filled": false,
+   "withdrawn": false,
+   "opens": null,
+   "published": null,
+   "first_seen": "2026-12-20",
+   "requisition": "",
+   "official_url": "https://solve.mit.edu/challenges/climate-health-resilience-for-youth",
+   "application_url": "",
+   "apply_text": "",
+   "repost_of": null,
+   "duplicates": [],
+   "conflict": "",
+   "check": {
+    "checked": "2026-12-20",
+    "ok": true,
+    "confirmed": true,
+    "by_owner": false
+   },
+   "sources": [
+    {
+     "url": "https://solve.mit.edu/challenges/climate-health-resilience-for-youth",
+     "label": "MIT Solve: Sanofi Foundation: Climate-Health Resilience for Youth Challenge"
+    }
+   ],
+   "jobposting": null,
+   "type": "prize",
+   "instrument": "prize",
+   "programme": null,
+   "round": "2027",
+   "access": [
+    "periodic-call"
+   ],
+   "applicants": [
+    "ngo",
+    "company"
+   ],
+   "lead_countries": [],
+   "requires": [],
+   "lead_text": "",
+   "elig_text": "Registered non-profit (preferred), for-profit or hybrid organisations whose solution is youth-led or youth-driven, with a team lead aged 18 or over; growth or scale stage preferred, or a well-proven pilot with a credible scale-up path. Concept and prototype-stage solutions, government-led projects, and construction of public buildings are excluded; check the full list of exclusions.",
+   "geo_codes": [
+    "IN",
+    "BR"
+   ],
+   "geo_text": "Solutions based in and led from India and/or Brazil; solutions based elsewhere qualify only if already operating there or designed with and for local communities.",
+   "partnership_text": "",
+   "amount": {
+    "min": 325000,
+    "max": 325000,
+    "currency": "USD",
+    "basis": "programme-total"
+   },
+   "network_name": "",
+   "programme_name": "",
+   "purpose": "prize",
+   "purpose_label": "Prizes and challenges",
+   "lifecycle": "open",
+   "verification": "verified",
+   "verified_open": true,
+   "terms": {
+    "kind": "prize",
+    "short": "Prize or challenge",
+    "label": "Prize or challenge (recorded instrument: prize)",
+    "amount": "USD 325,000, for the whole programme, not per award",
+    "disclosed": true
+   },
+   "url": "https://beattheheat.asia/opportunities/opp-solve-sanofi-youth-2027/"
+  },
+  {
+   "id": "opp-gdeca-2027",
+   "kind": "opportunity",
+   "cat": "challenge",
+   "cat_label": "Innovation challenge or prize",
+   "who": "organisation",
+   "title": "10th Global District Energy Climate Awards 2027",
+   "aliases": [],
+   "org": null,
+   "org_name": "Global District Energy Climate Awards",
+   "network_id": null,
+   "rel": "related",
+   "rel_why": "District cooling is within the awards' scope; the awards recognise system performance, not reduced heat exposure for people.",
+   "rel_evidence": {
+    "text": "submissions relating to either or both applications fall within the scope of the Awards",
+    "confirmed": true
+   },
+   "summary": "Recognition for district heating and cooling systems; winners are announced at a ceremony in Bangkok, Thailand, in July 2027.",
+   "themes": [
+    "cooling"
+   ],
+   "countries": [],
+   "cities": [],
+   "location": "Open to district energy systems anywhere; the ceremony is in Bangkok.",
+   "mode": "not-stated",
+   "remote_text": "",
+   "eligibility_geo": "Owners, operators, communities and organisations served by a district energy system; each entry goes to one of four categories.",
+   "experience": "Not stated",
+   "level": null,
+   "qualifications": "",
+   "contract": "Not stated",
+   "comp_disclosed": false,
+   "comp_text": "Not published",
+   "comp_kind": "funding",
+   "deadline": {
+    "date": "2027-01-22",
+    "time": "23:59",
+    "tz": "CET",
+    "wording": "Entries deadline 22-Jan-2027, 11:59 PM (GMT+01:00)",
+    "confirmed": true
+   },
+   "deadlines": [
+    {
+     "stage": "Entries",
+     "date": "2027-01-22",
+     "time": "23:59",
+     "tz": "CET",
+     "wording": "Entries deadline 22-Jan-2027, 11:59 PM (GMT+01:00)"
+    }
+   ],
+   "deadline_history": [],
+   "stated_status": "open",
+   "rolling": false,
+   "until_filled": false,
+   "withdrawn": false,
+   "opens": null,
+   "published": null,
+   "first_seen": "2026-12-20",
+   "requisition": "",
+   "official_url": "https://www.districtenergyaward.org/how-it-works/how-to-apply/",
+   "application_url": "https://awards.judgify.me/27GDECA",
+   "apply_text": "",
+   "repost_of": null,
+   "duplicates": [],
+   "conflict": "",
+   "check": {
+    "checked": "2026-12-20",
+    "ok": true,
+    "confirmed": true,
+    "by_owner": false
+   },
+   "sources": [
+    {
+     "url": "https://awards.judgify.me/27GDECA",
+     "label": "Global District Energy Climate Awards (Judgify entry portal): 10th Global District Energy Climate Awards 2027"
+    },
+    {
+     "url": "https://www.districtenergyaward.org/how-it-works/how-to-apply/",
+     "label": "Global District Energy Climate Awards: How to apply"
+    }
+   ],
+   "jobposting": null,
+   "type": "prize",
+   "instrument": "prize",
+   "programme": null,
+   "round": "2027",
+   "access": [
+    "periodic-call"
+   ],
+   "applicants": [
+    "company",
+    "municipality",
+    "community"
+   ],
+   "lead_countries": [],
+   "requires": [],
+   "lead_text": "",
+   "elig_text": "Owners, operators, communities and organisations served by a district energy system; each entry goes to one of four categories.",
+   "geo_codes": [
+    "GLOBAL"
+   ],
+   "geo_text": "Open to district energy systems anywhere; the ceremony is in Bangkok.",
+   "partnership_text": "",
+   "amount": null,
+   "network_name": "",
+   "programme_name": "",
+   "purpose": "prize",
+   "purpose_label": "Prizes and challenges",
+   "lifecycle": "open",
+   "verification": "verified",
+   "verified_open": true,
+   "terms": {
+    "kind": "prize",
+    "short": "Prize or challenge",
+    "label": "Prize or challenge (recorded instrument: prize)",
+    "amount": "Amount not published",
+    "disclosed": false
+   },
+   "url": "https://beattheheat.asia/opportunities/opp-gdeca-2027/"
   },
   {
    "id": "opp-liveability-cool-earth-2027",
@@ -436,6 +1359,121 @@
     "disclosed": false
    },
    "url": "https://beattheheat.asia/opportunities/opp-gcf-readiness-2027/"
+  },
+  {
+   "id": "opp-frontiers-heat-sports-2027",
+   "kind": "opportunity",
+   "cat": "partnership",
+   "cat_label": "Partnership or support call",
+   "who": "organisation",
+   "title": "Research Topic: Extreme Heat in Sports and Active Living: Prevention, Management, and Clinical Advances in Heat Stroke and Heat-Related Illness",
+   "aliases": [],
+   "org": null,
+   "org_name": "Frontiers in Sports and Active Living",
+   "network_id": null,
+   "rel": "direct",
+   "rel_why": "Heat-related illness is the subject of the collection; it is about sport and physical activity and is not a clinical recommendation.",
+   "rel_evidence": {
+    "text": "Extreme Heat in Sports and Active Living",
+    "confirmed": true
+   },
+   "summary": "Articles on preventing, recognising and managing heat-related illness during sport and physical activity.",
+   "themes": [
+    "health"
+   ],
+   "countries": [],
+   "cities": [],
+   "location": "Open to research from anywhere.",
+   "mode": "not-stated",
+   "remote_text": "",
+   "eligibility_geo": "Researchers submitting to the participating journal; check its article types and publishing fees before submitting.",
+   "experience": "Not stated",
+   "level": null,
+   "qualifications": "",
+   "contract": "Not stated",
+   "comp_disclosed": false,
+   "comp_text": "No payment or funding: an unpaid contribution",
+   "comp_kind": "funding",
+   "deadline": {
+    "date": "2027-07-22",
+    "time": null,
+    "tz": null,
+    "wording": "Manuscript Submission Deadline 22 July 2027",
+    "confirmed": true
+   },
+   "deadlines": [
+    {
+     "stage": "Manuscript submission",
+     "date": "2027-07-22",
+     "time": null,
+     "tz": null,
+     "wording": "Manuscript Submission Deadline 22 July 2027"
+    }
+   ],
+   "deadline_history": [],
+   "stated_status": "open",
+   "rolling": false,
+   "until_filled": false,
+   "withdrawn": false,
+   "opens": null,
+   "published": null,
+   "first_seen": "2026-12-20",
+   "requisition": "",
+   "official_url": "https://www.frontiersin.org/research-topics/86087/extreme-heat-in-sports-and-active-living-prevention-management-and-clinical-advances-in-heat-stroke-and-heat-related-illness",
+   "application_url": "",
+   "apply_text": "",
+   "repost_of": null,
+   "duplicates": [],
+   "conflict": "",
+   "check": {
+    "checked": "2026-12-20",
+    "ok": true,
+    "confirmed": true,
+    "by_owner": false
+   },
+   "sources": [
+    {
+     "url": "https://www.frontiersin.org/research-topics/86087/extreme-heat-in-sports-and-active-living-prevention-management-and-clinical-advances-in-heat-stroke-and-heat-related-illness",
+     "label": "Frontiers in Sports and Active Living: Extreme Heat in Sports and Active Living: Prevention, Management, and Clinical Advances in Heat Stroke and Heat-Related Illness"
+    }
+   ],
+   "jobposting": null,
+   "type": "contribution-call",
+   "instrument": "none",
+   "programme": null,
+   "round": "2027",
+   "access": [
+    "open-call"
+   ],
+   "applicants": [
+    "research"
+   ],
+   "lead_countries": [],
+   "requires": [],
+   "lead_text": "",
+   "elig_text": "Researchers submitting to the participating journal; check its article types and publishing fees before submitting.",
+   "geo_codes": [
+    "GLOBAL"
+   ],
+   "geo_text": "Open to research from anywhere.",
+   "partnership_text": "",
+   "amount": null,
+   "network_name": "",
+   "programme_name": "",
+   "purpose": "unpaid",
+   "purpose_label": "Unpaid contributions",
+   "lifecycle": "open",
+   "verification": "verified",
+   "verified_open": true,
+   "terms": {
+    "kind": "unpaid",
+    "short": "No payment",
+    "label": "No payment: an unpaid contribution",
+    "amount": "No payment, as the listing states",
+    "disclosed": false,
+    "unpaid": true
+   },
+   "url": "https://beattheheat.asia/opportunities/opp-frontiers-heat-sports-2027/"
   },
   {
    "id": "car-nus-ghhinsea-comms-35102",
@@ -2484,7 +3522,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-12-09",
+    "checked": "2026-12-20",
     "ok": true,
     "confirmed": true,
     "by_owner": false
@@ -2702,7 +3740,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-12-09",
+    "checked": "2026-12-20",
     "ok": true,
     "confirmed": true,
     "by_owner": false
@@ -3006,7 +4044,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-12-09",
+    "checked": "2026-12-20",
     "ok": true,
     "confirmed": true,
     "by_owner": false
@@ -3791,7 +4829,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-12-09",
+    "checked": "2026-12-20",
     "ok": true,
     "confirmed": true,
     "by_owner": false
@@ -3905,7 +4943,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-12-09",
+    "checked": "2026-12-20",
     "ok": true,
     "confirmed": true,
     "by_owner": false
@@ -4008,7 +5046,7 @@
    "duplicates": [],
    "conflict": "The IKI page lists Medium Grants 2026 as closed; secondary listings gave a deadline of 12 January 2027. The official page is followed here.",
    "check": {
-    "checked": "2026-12-09",
+    "checked": "2026-12-20",
     "ok": true,
     "confirmed": true,
     "by_owner": false
@@ -4117,7 +5155,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-12-09",
+    "checked": "2026-12-20",
     "ok": true,
     "confirmed": true,
     "by_owner": false

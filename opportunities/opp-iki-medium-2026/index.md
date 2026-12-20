@@ -1,6 +1,6 @@
 Title: IKI Medium Grants 2026 (International Climate Initiative (IKI))
 Address: https://beattheheat.asia/opportunities/opp-iki-medium-2026/
-Updated: 2026-12-13
+Updated: 2026-12-20
 Licence: CC BY 4.0
 
 > Grant or funding call at International Climate Initiative (IKI). One or two ODA-eligible countries in the Global South.. Deadline: No deadline published (not the same as rolling). Adaptation has been a theme in past rounds; a heat project's fit depends on the 2026 funding announcement's priorities.
@@ -35,7 +35,7 @@ Not openThe source says applications are closed. This listing is kept in the arc
 
 **First deadline for a new applicant**: No deadline published (not the same as rolling)
 
-**Status and check**: Closed by provider: The source says applications are closed.Verification: Conflicting information. Source checked 9 December 2026. Added to Common Shade date not recorded.
+**Status and check**: Closed by provider: The source says applications are closed.Verification: Conflicting information. Source checked 20 December 2026. Added to Common Shade date not recorded.
 
 **Heat relevance and its limits**: Heat-network organisation. Adaptation has been a theme in past rounds; a heat project's fit depends on the 2026 funding announcement's priorities.
 

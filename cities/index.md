@@ -294,8 +294,8 @@ Who is working on heat in Singapore, what exactly they are doing, which tools an
 Programmes and calls in the funding dataset whose published remit touches this topic. A programme is not an open call; each record says how it can be reached.
 
 - [GCF Readiness support: proposals accepted at any time, recommended by 31 March 2027](https://beattheheat.asia/opportunities/opp-gcf-readiness-2027/) Rolling · Readiness support window
+- [WRI Ross Center Prize for Cities, 2027–2028 cycle](https://beattheheat.asia/opportunities/opp-wri-prize-for-cities-2027/) Open · Prize or challenge
 - [GCF Readiness and Preparatory Support](https://beattheheat.asia/heat-economy/money/#fund-prog-gcf-readiness) Related remit with a clear heat application · Government nomination or endorsement
-- [GCF funding through accredited entities](https://beattheheat.asia/heat-economy/money/#fund-prog-gcf-accredited) Related remit with a clear heat application · Through accredited entities
 
 [Open calls on this topic](https://beattheheat.asia/opportunities/?view=funding&theme=municipal) · [The funding landscape](https://beattheheat.asia/heat-economy/money/#landscape) · [Jobs and consultancies](https://beattheheat.asia/opportunities/?view=jobs)
 

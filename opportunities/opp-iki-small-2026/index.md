@@ -31,7 +31,7 @@ Not openThe source says applications are closed. This listing is kept in the arc
 
 **First deadline for a new applicant**: No deadline published (not the same as rolling)
 
-**Status and check**: Closed by provider: The source says applications are closed.Verification: Verified. Source checked 9 December 2026. Added to Common Shade date not recorded.
+**Status and check**: Closed by provider: The source says applications are closed.Verification: Verified. Source checked 20 December 2026. Added to Common Shade date not recorded.
 
 **Heat relevance and its limits**: Heat-network organisation. A local adaptation project could address heat; fit with the call's themes needs confirming.
 

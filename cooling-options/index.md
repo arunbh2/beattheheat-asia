@@ -1,6 +1,6 @@
 Title: Cooling options by place, and what keeps them working | Common Shade
 Address: https://beattheheat.asia/cooling-options/
-Updated: 2026-12-19
+Updated: 2026-12-20
 Licence: CC BY 4.0
 
 > What to build or change where people are: homes, outdoor work, schools, markets, waiting areas, heat with waterlogging and greening where water is short. With what keeps each option working, rough costs and the traps to avoid.
@@ -281,8 +281,8 @@ Cool roofs in low-income homes | Ahmedabad | 16 slum households, 4 to 10 October
 Programmes and calls in the funding dataset whose published remit touches this topic. A programme is not an open call; each record says how it can be reached.
 
 - [The Liveability Challenge 2027: Cool Earth](https://beattheheat.asia/opportunities/opp-liveability-cool-earth-2027/) Open · Prize or challenge
-- [GCF funding through accredited entities](https://beattheheat.asia/heat-economy/money/#fund-prog-gcf-accredited) Related remit with a clear heat application · Through accredited entities
-- [ClimateWorks Adaptation and Resilience Fund](https://beattheheat.asia/heat-economy/money/#fund-prog-cw-arf) Explicit heat focus · Periodic competitive calls
+- [ClimaFii Alliance, third cohort (India)](https://beattheheat.asia/opportunities/opp-climafii-india-cohort3-2027/) Open · Accelerator or support programme
+- [10th Global District Energy Climate Awards 2027](https://beattheheat.asia/opportunities/opp-gdeca-2027/) Open · Prize or challenge
 
 [Open calls on this topic](https://beattheheat.asia/opportunities/?view=funding&theme=cooling) · [The funding landscape](https://beattheheat.asia/heat-economy/money/#landscape) · [Jobs and consultancies](https://beattheheat.asia/opportunities/?view=jobs)
 

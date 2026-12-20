@@ -2293,14 +2293,14 @@ Why it matters our readingOne search for jobs, individual consultancies, fellows
 - Heat action plans
 - Cool by design
 
-ReviewAll 367 heat network organisations were attempted: 204 had their opportunity pages read, 40 refused automated reading, 33 did not respond and 90 need a person to look. Leads from 32 organisations were reviewed by hand. Fifteen new listings were checked against their official pages and all passed; no organisation was contacted.. 125 checked · 97 confirmed · 13 not confirmed, each recorded.
+ReviewAll 367 heat network organisations were attempted: 204 had their opportunity pages read, 40 refused automated reading, 33 did not respond and 90 need a person to look. Leads from 32 organisations were reviewed by hand. Fifteen new listings were checked against their official pages and all passed; no organisation was contacted.. 125 checked · 112 confirmed · 13 not confirmed, each recorded.
 
 What it took to add this
 
 - **The question.** Where can someone contribute to heat resilience, and what is genuinely open to them now?
 - **The search.** 125 sources were gathered for checking.
 
-- **The checking.** Each source was opened and read for the terms and numbers it was cited for: 97 confirmed, and 13 could not be (7 blocked automated reading, 3 did not respond, 3 did not show the expected text).
+- **The checking.** Each source was opened and read for the terms and numbers it was cited for: 112 confirmed, and 13 could not be (6 blocked automated reading, 3 did not respond, 4 did not show the expected text).
 - **What we set aside.** 66 items that rested on what could not be confirmed were set aside, regraded or reworded, each with its reason.
 
 - **What is still open.** Organisations whose opportunity pages need a login, JavaScript or a person to read; national-language listings; government procurement portals; an approved app name for ReliefWeb jobs.
@@ -2749,14 +2749,14 @@ What the source says quoted“submissions may be made at any time”
 - Heat action plans
 - Anticipatory action
 
-ReviewFifty-seven sources staged and checked, plus the 22 programme pages from the October research. Records whose key facts were not found stay held back; several secondary listings were corrected by the official pages, including a call listed as open that its funder shows as closed, and a tender deadline a week later than reported elsewhere.. 125 checked · 97 confirmed · 13 not confirmed, each recorded.
+ReviewFifty-seven sources staged and checked, plus the 22 programme pages from the October research. Records whose key facts were not found stay held back; several secondary listings were corrected by the official pages, including a call listed as open that its funder shows as closed, and a tender deadline a week later than reported elsewhere.. 125 checked · 112 confirmed · 13 not confirmed, each recorded.
 
 What it took to add this
 
 - **The question.** Who funds work on extreme heat in South and Southeast Asia, which calls are open, who can apply, and where are the jobs?
 - **The search.** 125 sources were gathered for checking.
 
-- **The checking.** Each source was opened and read for the terms and numbers it was cited for: 97 confirmed, and 13 could not be (7 blocked automated reading, 3 did not respond, 3 did not show the expected text).
+- **The checking.** Each source was opened and read for the terms and numbers it was cited for: 112 confirmed, and 13 could not be (6 blocked automated reading, 3 did not respond, 4 did not show the expected text).
 - **What we set aside.** 125 items that rested on what could not be confirmed were set aside, regraded or reworded, each with its reason.
 
 - **What is still open.** More verified current calls and jobs, especially in national languages and from national schemes; funding for recurring delivery, worker organisations and locally led work; ReliefWeb jobs once its app name is approved.
