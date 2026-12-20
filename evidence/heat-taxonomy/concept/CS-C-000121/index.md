@@ -1,4 +1,4 @@
-Title: Information and warning · A shared language for heat
+Title: Information and warning · Heat Taxonomy
 Address: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000121/
 Updated: 2026-12-20
 Licence: CC BY 4.0

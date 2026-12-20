@@ -193,7 +193,7 @@ Cross-sectional survey of women workers in three sectors. Brick kilns in two dis
 - What applies to a workplace in heat?[Read the workplace heat law guide](https://beattheheat.asia/act/workplace-heat-law/)
 - What else is documented for heat in India?[Read the India heat snapshot](https://beattheheat.asia/countries/india/)
 
-Terms used for this record in the shared language for heat: [Workplace](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000032/) (a setting the record names as possible); [Humid climate](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000221/) (what the record describes); [Humid heat](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000004/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
+Terms used for this record in the Heat Taxonomy: [Workplace](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000032/) (a setting the record names as possible); [Humid climate](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000221/) (what the record describes); [Humid heat](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000004/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
 
 A documented local practice is described as its sources report it; a link here is a place to read further, not evidence that the practice works elsewhere.
 

@@ -66,8 +66,8 @@ const STYLE = `<style>.cs-dw{max-width:72rem;margin:2rem auto 1rem;padding:0 16p
 function block(entries, terms, limit) {
   const items = entries.map(e => `<li><span class="cs-dw__q">${esc(e.ask)}</span><a href="${esc(e.to)}">${esc(e.say || e.to)}</a></li>`).join("");
   const sts = (terms || []).filter(x => x.statement); terms = (terms || []).filter(x => !x.statement);
-  const st = sts.map(x => `<p class="cs-dw__terms">Evidence statement in the shared language for heat: ${esc(x.claim)} Limitation: ${esc(x.limitation)} <a href="${esc(x.url)}">How this statement is recorded</a>.</p>`).join("");
-  const t = (terms && terms.length ? `<p class="cs-dw__terms">Terms used for this record in the shared language for heat: ${terms.map(x => `<a href="${esc(x.url)}">${esc(x.label)}</a> (${esc(x.role)})`).join("; ")}. A term says what a record describes; it does not report delivery, use or results.</p>` : "") + st;
+  const st = sts.map(x => `<p class="cs-dw__terms">Evidence statement in the Heat Taxonomy: ${esc(x.claim)} Limitation: ${esc(x.limitation)} <a href="${esc(x.url)}">How this statement is recorded</a>.</p>`).join("");
+  const t = (terms && terms.length ? `<p class="cs-dw__terms">Terms used for this record in the Heat Taxonomy: ${terms.map(x => `<a href="${esc(x.url)}">${esc(x.label)}</a> (${esc(x.role)})`).join("; ")}. A term says what a record describes; it does not report delivery, use or results.</p>` : "") + st;
   const l = limit ? `<p class="cs-dw__limit">${esc(limit)}</p>` : "";
   return `\n<!--dw--><aside class="cs-dw" aria-labelledby="dw-h">${STYLE}<div class="cs-dw__in"><h2 id="dw-h">Where to go next</h2>${items ? `<ul>${items}</ul>` : ""}${t}${l}</div></aside><!--/dw-->`;
 }

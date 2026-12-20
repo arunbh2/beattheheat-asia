@@ -1,4 +1,4 @@
-Title: Limit heat transfer · A shared language for heat
+Title: Limit heat transfer · Heat Taxonomy
 Address: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000098/
 Updated: 2026-12-20
 Licence: CC BY 4.0

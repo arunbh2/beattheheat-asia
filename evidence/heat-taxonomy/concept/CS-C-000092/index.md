@@ -1,4 +1,4 @@
-Title: Heat feedback loop · A shared language for heat
+Title: Heat feedback loop · Heat Taxonomy
 Address: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000092/
 Updated: 2026-12-20
 Licence: CC BY 4.0

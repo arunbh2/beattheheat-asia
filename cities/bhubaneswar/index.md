@@ -1,6 +1,6 @@
 Title: Extreme heat in Bhubaneswar: plans, cycles and who is at work | Common Shade
 Address: https://beattheheat.asia/cities/bhubaneswar/
-Updated: 2026-12-19
+Updated: 2026-12-20
 Licence: CC BY 4.0
 
 > An eastern state capital that has paired its heat plan with a plan for cooling demand. Heat plan: heat plan in force.
@@ -269,19 +269,24 @@ Listing does not imply partnership, affiliation or endorsement.
 
 Plans and law, warnings, rules for heat at work, cooling, money and other cities in India: [the India country snapshot](https://beattheheat.asia/countries/india/).
 
-## What to check here
+## What to check locally
 
-### What the map tells us
+### What the available information tells us
 
 - Each figure on this page names its level (country, state, district or city) and its date. A city inside a district never takes the district's label. (Common Shade's editorial rule)
+- Heat over time on this page comes from one named weather station's daily record, read against that station's own past. (Common Shade's editorial rule)
 
-### What it cannot tell us
+### What it cannot establish on its own
 
-### What to check locally
+### Questions worth investigating
 
-- The plan names a cooling space. Who opens it when the power goes off? (Common Shade's editorial rule)
+- Can people who work outdoors or in hot workplaces take a break in the hottest hours without losing income? (Common Shade's question, asked because this page describes the poverty–heat trap)
+- Which indoor spaces stay hot while people use them: rooms at home, classrooms, workshops? (Common Shade's question, asked because this page describes the cooling trap)
+- Where do people wait or work through the hottest hours, at bus stops, clinic queues and market stalls, and is there shade and somewhere to sit? (Common Shade's question, asked because this page describes the poverty–heat trap)
 
-[What to check here](https://beattheheat.asia/plan/field-check/?place=bhubaneswar)
+### Sources
+
+[Prepare a visit: What to check on the ground](https://beattheheat.asia/plan/field-check/?place=bhubaneswar)
 
 **Where heat's costs land here.** Checked records of where heat's costs fall in this place: on work and earnings, health and care, household budgets, public budgets and more.
 
@@ -400,7 +405,7 @@ Developments in India tracked on Signals, newest first, with the furthest step e
 
 ## Where to go next
 
-Terms used for this record in the shared language for heat: [Urban setting](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000224/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
+Terms used for this record in the Heat Taxonomy: [Urban setting](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000224/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
 
 ## What’s still missing here
 
@@ -436,6 +441,9 @@ Show every source and credit
 - [International Forum for Environment, Sustainability and Technology (iFOREST)](https://ommcomnews.com/odisha-news/bhubaneswar-launches-action-plan-to-beat-rising-heat-and-cooling-demands/) ommcomnews.com
 - [Singapore-ETH Centre](https://sec.ethz.ch/research/cs.html) sec.ethz.ch
 - [Integrated Research and Action for Development (IRADe)](https://irade.org/Rajkot-Heat-Action-Plan.pdf) irade.org
+- [How Extreme Heat is Impacting India: Assessing District-level Heat Risk](https://www.ceew.in/sites/default/files/ceew-madrehow-extreme-heat-is-impacting-india-final-web-file.pdf) ceew.in
+- [Critical Perspectives on Extreme Heat in India](https://clje.law.harvard.edu/app/uploads/2026/04/April-2026-Critical-Perspectives-on-Extreme-Heat-in-India_web.pdf) clje.law.harvard.edu
+- [CHAITRA - City Heat Action Intelligence and Risk Atlas: scaling data-driven heat action planning](https://iecc.gspp.berkeley.edu/wp-content/uploads/2026/09/IECC-CHAITRA-Report-SEP-26-web-FINAL.pdf) iecc.gspp.berkeley.edu
 - [ca2013.com, 2024](https://ca2013.com/?p=1551) ca2013.com
 - [Ministry of Corporate Affairs, India, 2021](https://ca2013.com/wp-content/uploads/2021/01/CSRAmendmentRules_22012021.pdf) ca2013.com
 

@@ -138,7 +138,7 @@ Related practical actions: [Outdoor and hot workplaces](https://beattheheat.asia
 
 ## Where to go next
 
-Terms used for this record in the shared language for heat: [Workplace](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000032/) (a setting the record names as possible). A term says what a record describes; it does not report delivery, use or results.
+Terms used for this record in the Heat Taxonomy: [Workplace](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000032/) (a setting the record names as possible). A term says what a record describes; it does not report delivery, use or results.
 
 ---
 Human edition: https://beattheheat.asia/solutions/active_pcm_ice_vest/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

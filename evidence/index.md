@@ -1,6 +1,6 @@
 Title: News and evidence
 Address: https://beattheheat.asia/evidence/
-Updated: 2026-12-19
+Updated: 2026-12-20
 Licence: CC BY 4.0
 
 > News and evidence on Common Shade: What the evidence says, how sure we are, and where every claim comes from.
@@ -28,7 +28,7 @@ What the evidence says, how sure we are, and where every claim comes from.
 - [Watch Common Shade growWhat we are learning, what changed, and what it took](https://beattheheat.asia/growing/)
 - [How heat is reportedWhat the coverage shows, across 10 languagesOn the path for: Research](https://beattheheat.asia/how-heat-is-reported/)
 - [Glossary96 terms, 85 with a short film](https://beattheheat.asia/glossary/)
-- [A shared language for heat New since the November 2026 editionA working vocabulary for heat, people, places, protection, money and results, with four tools and open downloads](https://beattheheat.asia/evidence/heat-taxonomy/)
+- [Heat Taxonomy New since the November 2026 editionA shared language for heat: a working vocabulary for heat, people, places, protection, money and results, with four tools and open downloads](https://beattheheat.asia/evidence/heat-taxonomy/)
 - [How Common Shade sees heatThe ideas and standards behind the site](https://beattheheat.asia/approach/)
 - [How heat harms health, read for action New since the November 2026 editionThe Lancet's 2021 review: the body, who carries more risk, work, sport and cities, with every reference checked](https://beattheheat.asia/heat-health-risks/)
 - [A Livable Future, read for action New since the November 2026 editionThe World Bank's 2026 report on heat and jobs in South Asia's cities: findings, its interventions and where to start](https://beattheheat.asia/a-livable-future/)
@@ -51,7 +51,7 @@ Short, guided routes for each kind of reader. Choose one, and the site points yo
 - [National government and regulatorsCountry snapshots, worked plans, the evidence and how protection is paid for.](https://beattheheat.asia/paths/national/)
 - [Journalists and researchersHow heat is reported, the evidence behind every claim, and the open questions.](https://beattheheat.asia/paths/research/)
 
-A shared language for heat
+Heat Taxonomy
 
 [Look up a word](https://beattheheat.asia/evidence/heat-taxonomy/explore/): Look up what a heat term means, what it includes and leaves out, and how it connects to people, places, protection and money.
 

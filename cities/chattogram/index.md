@@ -1,6 +1,6 @@
 Title: Extreme heat in Chattogram: plans, cycles and who is at work | Common Shade
 Address: https://beattheheat.asia/cities/chattogram/
-Updated: 2026-12-19
+Updated: 2026-12-20
 Licence: CC BY 4.0
 
 > Bangladesh’s port city, which had the country’s highest climate-driven heat exposure in a recent summer. Heat plan: no published city heat plan found.
@@ -190,21 +190,24 @@ Every change is checked before it appears. [What changed this month](https://bea
 
 Plans and law, warnings, rules for heat at work, cooling, money and other cities in Bangladesh: [the Bangladesh country snapshot](https://beattheheat.asia/countries/bangladesh/).
 
-## What to check here
+## What to check locally
 
-### What the map tells us
+### What the available information tells us
 
 - Each figure on this page names its level (country or city) and its date. A country figure is never read as the city's. (Common Shade's editorial rule)
 
-### What it cannot tell us
+### What it cannot establish on its own
 
-### What to check locally
+### Questions worth investigating
 
-- The plan names a cooling space. Who opens it when the power goes off? (Common Shade's editorial rule)
+- Where can people get safe drinking water in the hottest hours, and who pays for it? (Common Shade's question, asked because this page describes the overwhelmed-clinic loop)
+- Do homes cool down overnight, or does the heat stay in the rooms where people sleep? (Common Shade's question, asked because this page describes the energy-poverty trap)
+- Which indoor spaces stay hot while people use them: rooms at home, classrooms, workshops? (Common Shade's question, asked because this page describes the energy-poverty trap)
+- Where do people wait or work through the hottest hours, at bus stops, clinic queues and market stalls, and is there shade and somewhere to sit? (Common Shade's question, asked because this page describes the overwhelmed-clinic loop)
 
-These limits come from studies made in India. They describe how maps and readings work in general, so they apply here as questions to check, not as findings about this city.
+### Sources
 
-[What to check here](https://beattheheat.asia/plan/field-check/?place=chattogram)
+[Prepare a visit: What to check on the ground](https://beattheheat.asia/plan/field-check/?place=chattogram)
 
 **Where heat's costs land here.** Checked records of where heat's costs fall in this place: on work and earnings, health and care, household budgets, public budgets and more.
 
@@ -257,7 +260,7 @@ Developments in Bangladesh tracked on Signals, newest first, with the furthest s
 
 ## Where to go next
 
-Terms used for this record in the shared language for heat: [Urban setting](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000224/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
+Terms used for this record in the Heat Taxonomy: [Urban setting](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000224/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
 
 ## What’s still missing here
 
@@ -293,6 +296,7 @@ Show every source and credit
 - [Open the map editor at this city](https://www.openstreetmap.org/edit#map=15/22.36/91.78) openstreetmap.org
 - [A beginner's guide to mapping (LearnOSM)](https://learnosm.org/en/beginner/) learnosm.org
 - [How to tag a drinking water point](https://wiki.openstreetmap.org/wiki/Tag:amenity%3Ddrinking_water) wiki.openstreetmap.org
+- [How Extreme Heat is Impacting India: Assessing District-level Heat Risk](https://www.ceew.in/sites/default/files/ceew-madrehow-extreme-heat-is-impacting-india-final-web-file.pdf) ceew.in
 - [The Daily Star, 2022](https://www.thedailystar.net/node/2936676) thedailystar.net
 - [United News of Bangladesh, 2025](https://unb.com.bd/category/Business/bangladesh-bank-mandates-annual-csr-budget-submission-for-banks-and-financial-institutions/167821) unb.com.bd
 

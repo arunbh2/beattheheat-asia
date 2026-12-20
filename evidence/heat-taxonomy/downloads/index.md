@@ -1,9 +1,9 @@
-Title: Downloads · A shared language for heat
+Title: Downloads · Heat Taxonomy
 Address: https://beattheheat.asia/evidence/heat-taxonomy/downloads/
 Updated: 2026-12-20
 Licence: CC BY 4.0
 
-> Every file of A shared language for heat, working edition 0.1.0-beta.5, with SHA-256 hashes.
+> Every file of the Heat Taxonomy, working edition 0.1.0-beta.5, with SHA-256 hashes.
 
 [Working edition 0.1.0-beta.5, 2026-12-20](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 

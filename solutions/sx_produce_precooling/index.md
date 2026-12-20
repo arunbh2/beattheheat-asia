@@ -83,7 +83,7 @@ Each line above rests on words the source check found in the source. Area of wor
 
 ## Where to go next
 
-Terms used for this record in the shared language for heat: [Humid climate](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000221/) (what the record describes); [Dry climate](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000222/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
+Terms used for this record in the Heat Taxonomy: [Humid climate](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000221/) (what the record describes); [Dry climate](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000222/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
 
 ---
 Human edition: https://beattheheat.asia/solutions/sx_produce_precooling/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

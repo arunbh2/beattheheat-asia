@@ -1,4 +1,4 @@
-Title: Name what you still need to know · A shared language for heat
+Title: Name what you still need to know · Heat Taxonomy
 Address: https://beattheheat.asia/evidence/heat-taxonomy/gaps/
 Updated: 2026-12-20
 Licence: CC BY 4.0

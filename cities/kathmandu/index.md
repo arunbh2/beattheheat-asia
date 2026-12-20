@@ -1,6 +1,6 @@
 Title: Extreme heat in Kathmandu: plans, cycles and who is at work | Common Shade
 Address: https://beattheheat.asia/cities/kathmandu/
-Updated: 2026-12-19
+Updated: 2026-12-20
 Licence: CC BY 4.0
 
 > A valley city warming fast, below the Himalayan ice that feeds South Asia’s rivers. Heat plan: no published city heat plan found.
@@ -203,21 +203,24 @@ Listing does not imply partnership, affiliation or endorsement.
 
 Plans and law, warnings, rules for heat at work, cooling, money and other cities in Nepal: [the Nepal country snapshot](https://beattheheat.asia/countries/nepal/).
 
-## What to check here
+## What to check locally
 
-### What the map tells us
+### What the available information tells us
 
 - Each figure on this page names its level (country or city) and its date. A country figure is never read as the city's. (Common Shade's editorial rule)
 
-### What it cannot tell us
+### What it cannot establish on its own
 
-### What to check locally
+### Questions worth investigating
 
-- The plan names a cooling space. Who opens it when the power goes off? (Common Shade's editorial rule)
+- Can older persons and persons with disabilities reach a cool place, get in and stay as long as they need? (Common Shade's question, asked because this page describes the medical-debt trap)
+- Can people who work outdoors or in hot workplaces take a break in the hottest hours without losing income? (Common Shade's question, asked because this page describes the medical-debt trap)
+- Who looks after shade, trees and water points once they are in place, and who pays for that? (Common Shade's question, asked because this page describes the melting-ice loop)
+- Do homes cool down overnight, or does the heat stay in the rooms where people sleep? (Common Shade's question, asked because this page describes who is at higher risk: older persons)
 
-These limits come from studies made in India. They describe how maps and readings work in general, so they apply here as questions to check, not as findings about this city.
+### Sources
 
-[What to check here](https://beattheheat.asia/plan/field-check/?place=kathmandu)
+[Prepare a visit: What to check on the ground](https://beattheheat.asia/plan/field-check/?place=kathmandu)
 
 **Where heat's costs land here.** Checked records of where heat's costs fall in this place: on work and earnings, health and care, household budgets, public budgets and more.
 
@@ -262,7 +265,7 @@ Developments in Nepal tracked on Signals, newest first, with the furthest step e
 
 ## Where to go next
 
-Terms used for this record in the shared language for heat: [Urban setting](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000224/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
+Terms used for this record in the Heat Taxonomy: [Urban setting](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000224/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
 
 ## What’s still missing here
 
@@ -304,6 +307,7 @@ Show every source and credit
 - [People’s Courage International](https://www.weforum.org/organizations/peoples-courage-international/) weforum.org
 - [World Bank](https://www.worldbank.org/en/region/sar/publication/a-livable-future-protecting-jobs-and-growth-from-extreme-heat-in-south-asia-s-cities) worldbank.org
 - [UN-Habitat](https://unhabitat.org/handbook-on-urban-heat-management-in-the-global-south) unhabitat.org
+- [How Extreme Heat is Impacting India: Assessing District-level Heat Risk](https://www.ceew.in/sites/default/files/ceew-madrehow-extreme-heat-is-impacting-india-final-web-file.pdf) ceew.in
 - [Nepal Laws, 2020](https://nepallaws.com/Laws/industrial-enterprises-act-2076/chapter-9-miscellaneous/section-54-provisions-relating-to-corporate-social-responsibility/) nepallaws.com
 - [Government of Nepal (copy held by the Ministry of Foreign Affairs, Thailand), 2020](https://image.mfa.go.th/mfa/0/5bdN9SBnCZ/File_PDF/Industrial_Enterprises_Act__2020.pdf) image.mfa.go.th
 

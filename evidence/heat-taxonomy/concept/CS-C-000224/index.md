@@ -1,4 +1,4 @@
-Title: Urban setting · A shared language for heat
+Title: Urban setting · Heat Taxonomy
 Address: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000224/
 Updated: 2026-12-20
 Licence: CC BY 4.0

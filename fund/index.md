@@ -1,6 +1,6 @@
 Title: Fund and build
 Address: https://beattheheat.asia/fund/
-Updated: 2026-12-19
+Updated: 2026-12-20
 Licence: CC BY 4.0
 
 > Fund and build on Common Shade: Where money for protection comes from, where it reaches, and what to ask before funding.
@@ -46,7 +46,7 @@ Short, guided routes for each kind of reader. Choose one, and the site points yo
 - [Worker and community organisationsWho is exposed, what protection needs, and how to make it work together.](https://beattheheat.asia/paths/community/)
 - [National government and regulatorsCountry snapshots, worked plans, the evidence and how protection is paid for.](https://beattheheat.asia/paths/national/)
 
-A shared language for heat
+Heat Taxonomy
 
 [Check a heat investment](https://beattheheat.asia/evidence/heat-taxonomy/invest/): Ten questions on whether an investment protects people from heat, as a checklist you fill in yourself, with India's Climate Finance Taxonomy's own words beside them.
 

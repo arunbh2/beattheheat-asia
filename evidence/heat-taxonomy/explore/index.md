@@ -1,4 +1,4 @@
-Title: Explore the connections · A shared language for heat
+Title: Explore the connections · Heat Taxonomy
 Address: https://beattheheat.asia/evidence/heat-taxonomy/explore/
 Updated: 2026-12-20
 Licence: CC BY 4.0

@@ -1,4 +1,4 @@
-Title: Heat-related death · A shared language for heat
+Title: Heat-related death · Heat Taxonomy
 Address: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000072/
 Updated: 2026-12-20
 Licence: CC BY 4.0

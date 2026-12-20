@@ -188,23 +188,47 @@ const HANDOFF = {
   none: "No assessment saved in this browser yet. Start one in Assess a heat investment; the field sheet stays here.",
 };
 
-// "What the map tells us", "What it cannot tell us", "What to check locally" on city and atlas pages
+// "What to check locally" on city and atlas pages. Each line carries where it applies: `scope` ("universal" or "country"),
+// `countries` (exact country names from LIVE_CITIES, never a substring), `requires` (a dataset the page itself shows: grid,
+// station, districts, district-index, satellite) and, for a line resting on a study made elsewhere, `transfer`. A city whose
+// country is not listed never takes a country line, and a missing country is never read as India.
 const MAP = {
-  tells: { heading: "What the map tells us", items: [
-    { text: "Each figure on this page names its level (country, state, district or city) and its date. A city inside a district never takes the district's label.", elsewhere: "Each figure on this page names its level (country or city) and its date. A country figure is never read as the city's.", rule: "Common Shade's editorial rule" },
-    { text: "A national district index (CEEW, 2025) groups districts into classes for planning. A class compares districts; it is not a forecast or a warning.", claims: ["fc-a-hri", "fc-a-relative"], india: true },
+  heading: "What to check locally",
+  tells: { heading: "What the available information tells us", items: [
+    { text: "Each figure on this page names its level (country, state, district or city) and its date. A city inside a district never takes the district's label.", elsewhere: "Each figure on this page names its level (country or city) and its date. A country figure is never read as the city's.", rule: "Common Shade's editorial rule", scope: "universal" },
+    { text: "A national district index (CEEW, 2025) groups districts into classes for planning. A class compares districts; it is not a forecast or a warning.", claims: ["fc-a-hri", "fc-a-relative"], scope: "country", countries: ["India"], requires: "district-index" },
+    { text: "Heat over time on this page comes from one named weather station's daily record, read against that station's own past.", rule: "Common Shade's editorial rule", scope: "universal", requires: "station" },
   ] },
-  cannot: { heading: "What it cannot tell us", items: [
-    { text: "Gridded weather averages streets, roofs and fields into one cell, and a district figure averages again.", elsewhere: "Gridded weather averages streets, roofs and fields into one cell.", claims: ["fc-a-imdaa"] },
-    { text: "Satellite maps mostly show daytime surface temperature, which is not the air indoors at night.", claims: ["fc-e-lst"] },
-    { text: "Counts of where people live miss who is at work in the afternoon.", claims: ["fc-b-daytime"] },
-    { text: "A weather station's reading is not the heat inside a home or a workplace.", claims: ["fc-e-station"] },
+  cannot: { heading: "What it cannot establish on its own", items: [
+    { text: "Gridded weather averages streets, roofs and fields into one cell, and a district figure averages again.", elsewhere: "Gridded weather, like the estimate in Heat today, averages streets, roofs and fields into one cell.", claims: ["fc-a-imdaa"], scope: "universal", requires: "grid", transfer: true },
+    { text: "Satellite maps mostly show daytime surface temperature, which is not the air indoors at night.", claims: ["fc-e-lst"], scope: "universal", requires: "satellite", transfer: true },
+    { text: "Counts of where people live miss who is at work in the afternoon.", claims: ["fc-b-daytime"], scope: "universal", requires: "districts", transfer: true },
+    { text: "A weather station's reading is not the heat inside a home or a workplace.", claims: ["fc-e-station"], scope: "universal", requires: "station", transfer: true },
   ] },
-  check: { heading: "What to check locally", items: [
-    { text: "This estimate covers many neighbourhoods. Which rooms stay hot while people use them?", claims: ["fc-b-smooth"] },
-    { text: "A satellite sees a dark surface. Is it a roof, a road or a courtyard?", claims: ["fc-b-roof"] },
-    { text: "The plan names a cooling space. Who opens it when the power goes off?", rule: "Common Shade's editorial rule" },
+  check: { heading: "Questions worth investigating", items: [
+    { text: "This estimate covers many neighbourhoods. Which rooms stay hot while people use them?", claims: ["fc-b-smooth"], scope: "country", countries: ["India"], requires: "grid" },
+    { text: "A satellite sees a dark surface. Is it a roof, a road or a courtyard?", claims: ["fc-b-roof"], scope: "country", countries: ["India"], requires: "satellite" },
   ] },
+  // Common Shade's editorial questions, three or four chosen for each city from the cycles (`loops`) and the groups at
+  // higher risk (`risk`) its own profile names; `plan` only where the city's heat plan, as recorded, names cooling spaces
+  bank: [
+    { id: "plan", text: "The city's heat plan names cooling spaces. Who opens them, and what happens when the power goes off?", plan: /cooling (space|centre|center)/i },
+    { id: "night", text: "Do homes cool down overnight, or does the heat stay in the rooms where people sleep?", loops: ["sleep", "cooling", "energypoverty"], risk: ["older", "settlements"] },
+    { id: "breaks", text: "Can people who work outdoors or in hot workplaces take a break in the hottest hours without losing income?", loops: ["invisible", "poverty", "squeeze", "farmdebt", "debt"], risk: ["workers", "excluded"] },
+    { id: "indoor", text: "Which indoor spaces stay hot while people use them: rooms at home, classrooms, workshops?", loops: ["cooling", "school", "energypoverty", "global"], risk: ["settlements", "women"] },
+    { id: "wait", text: "Where do people wait or work through the hottest hours, at bus stops, clinic queues and market stalls, and is there shade and somewhere to sit?", loops: ["clinic", "school", "poverty"], risk: ["workers"] },
+    { id: "water", text: "Where can people get safe drinking water in the hottest hours, and who pays for it?", loops: ["pumping", "energywater", "clinic"], risk: ["workers", "settlements"] },
+    { id: "access", text: "Can older persons and persons with disabilities reach a cool place, get in and stay as long as they need?", loops: ["clinic", "debt"], risk: ["older", "disability"] },
+    { id: "upkeep", text: "Who looks after shade, trees and water points once they are in place, and who pays for that?", loops: ["deadgreen", "greendisplace", "ice", "reactive"] },
+  ],
+  fill: ["night", "access", "wait"],
+  asked: "Common Shade's question, asked because this page describes",
+  askedPlan: "Common Shade's question, asked because the plan recorded on this page names cooling spaces",
+  askedDefault: "Common Shade's question",
+  groups: { workers: "outdoor and informal workers", older: "older persons", settlements: "informal settlements", women: "women", excluded: "people left out of services", disability: "persons with disabilities", coastal: "coastal households" },
+  refs: "Sources",
+  transfer: "A study made in India, cited for how this kind of data works in general, not as a finding about this place.",
+  go: "Prepare a visit: What to check on the ground",
   link: "What to check here",
   elsewhere: "These limits come from studies made in India. They describe how maps and readings work in general, so they apply here as questions to check, not as findings about this city.",
   district: "The district panel on this page describes the whole district. The city sits inside it and does not take its figures.",

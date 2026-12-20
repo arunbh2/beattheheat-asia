@@ -1,4 +1,4 @@
-Title: Learning disruption · A shared language for heat
+Title: Learning disruption · Heat Taxonomy
 Address: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000077/
 Updated: 2026-12-20
 Licence: CC BY 4.0

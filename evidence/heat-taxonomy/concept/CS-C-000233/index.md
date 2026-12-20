@@ -1,4 +1,4 @@
-Title: Farm-gate cold storage · A shared language for heat
+Title: Farm-gate cold storage · Heat Taxonomy
 Address: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000233/
 Updated: 2026-12-20
 Licence: CC BY 4.0

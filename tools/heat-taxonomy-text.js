@@ -4,10 +4,20 @@
 "use strict";
 
 const BASE = "/evidence/heat-taxonomy/";
-const TITLE = "A shared language for heat";
+// the one name, used everywhere the vocabulary is named (pages, menu, breadcrumbs, search, share, metadata, llms files);
+// the site's voice uses "-" where the owner's brief wrote a long dash
+const NAME = { short: "Heat Taxonomy", subtitle: "A shared language for heat", full: "Heat Taxonomy - A shared language for heat" };
+const TITLE = NAME.short;
+const OPENING = [
+  "A municipal officer calls it shade. A public health practitioner calls it exposure reduction. A development bank calls it an adaptation investment. A street vendor might simply call it the difference between working and losing a day's income.",
+  "All four may be describing the same intervention.",
+  "The Heat Taxonomy brings these perspectives together, helping people working across disciplines, institutions and geographies describe, compare and connect their work on extreme heat."
+];
+const CLOSING = "The Heat Taxonomy is a working resource. It will evolve as new evidence, practical experience and perspectives become available. We welcome corrections, suggestions and examples from practice.";
 const QUESTION = "How does a hot market stall connect to a city budget?";
 const INTRO = "Explore how heat affects people, compare ways to protect them and identify what you still need to know about a project.";
-const DESC = "A shared language for heat: Common Shade's working vocabulary of terms for heat, people, places, protection, money and results, with definitions, connections, four tools and open downloads.";
+const HOME = { h: NAME.full, say: "How do researchers, communities, governments and investors describe the same heat problem? Explore a shared vocabulary for understanding risks, responses and investment.", cta: "Explore the Heat Taxonomy" };
+const DESC = "Heat Taxonomy, a shared language for heat: Common Shade's working vocabulary of terms for heat, people, places, protection, money and results, with definitions, connections, four tools and open downloads.";
 
 const ROUTES = [
   { id: "explore", path: "explore/", label: "Explore the connections", say: "Start with a person, a place, a kind of heat, a way to protect people, an institution, a way to pay or an outcome, and move one connection at a time." },
@@ -48,7 +58,7 @@ function edition(rel, n) {
 function md(SITE, rel, n) {
   if (!rel) return "";
   const e = edition(rel, n);
-  return `\n## ${TITLE} (heat taxonomy, ${rel.label.toLowerCase()})\n\n${SITE}${BASE}\n\n${QUESTION} ${INTRO}\n\n${WHY.h}: ${WHY.say.join(" ")}\n\n${ENABLES.h}: ${ENABLES.items.map(([k, v]) => `${k}. ${v}`).join(" ")} ${ENABLES.limit}\n\n${e.summary} ${e.scope}\n\n${e.notYet} ${UNKNOWN}\n\n${e.method} ${e.english}\n\n` +
+  return `\n## ${NAME.full} (${rel.label.toLowerCase()})\n\n${SITE}${BASE}\n\n${OPENING.join(" ")}\n\n${WHY.h}: ${WHY.say.join(" ")}\n\n${ENABLES.h}: ${ENABLES.items(n).map(([k, v]) => `${k}. ${v}`).join(" ")} ${ENABLES.limit}\n\n${CLOSING}\n\n${e.summary} ${e.scope}\n\n${e.notYet} ${UNKNOWN}\n\n${e.method} ${e.english}\n\n` +
     ROUTES.map(r => `- ${r.label} (${SITE}${BASE}${r.path}): ${r.say}`).join("\n") +
     `\n- ${CONNECT.title} (${SITE}${BASE}connections/): ${CONNECT.desc} Files: ${CONNECT.files.map(f => SITE + BASE + "connections/" + f[0]).join(", ")}.` +
     `\n- ${ASSERT.indexTitle} (${SITE}${BASE}assertion/): ${ASSERT.indexSay}\n- One page per term: ${SITE}${BASE}concept/<id>/\n- Downloads (CSV, JSON, JSON-LD, SKOS Turtle, XLSX, README, citation, version history and a SHA-256 manifest): ${SITE}${BASE}downloads/\n\n` +
@@ -116,25 +126,28 @@ const ASSERT = {
   corrSay: "Tell us what and where, with the source you are reading. Corrections are listed with their date and what changed.",
   corrLink: "Corrections"
 };
-// why the vocabulary was built and what it lets a reader do (the landing, its Markdown twin and llms-full.txt)
+// why the vocabulary was built and what it helps a reader do (the landing, its Markdown twin and llms-full.txt); each
+// capability says how far this edition supports it, from the snapshot's own counts
 const WHY = {
-  h: "Why it was developed",
+  h: "Why we built it",
   say: [
-    "People who plan for heat use the same word for different things. Cooling can mean a fan, a tree, a cooling centre or a payment that lets someone rest through the afternoon. A city team, a lender and a health worker reading the same proposal can each picture something else.",
-    "Common Shade grew in many collections, each with its own labels: solutions, local practices, city pages, heat action plans, businesses and more. This vocabulary gives them one set of defined terms, each with what it includes, what it leaves out, a near miss and the sources it was drawn from, so a record, a page and a download describe a situation in the same words."
+    "Extreme heat cuts across health, livelihoods, housing, infrastructure, energy, water and finance. Yet each sector uses its own language, measures different outcomes and often works with different definitions of risk and resilience.",
+    "This makes it difficult to compare interventions, identify gaps, connect research with practice and understand where investment is needed.",
+    "The Heat Taxonomy provides a common reference point while recognising that local conditions, lived experiences and institutional responsibilities differ."
   ]
 };
+const plural = (k, w) => `${k} ${w}${k === 1 ? "" : "s"}`;
 const ENABLES = {
-  h: "What it enables",
-  items: [
-    ["Find related work across collections", "One term leads to the solutions, practices, cities and plans classified with it by a recorded decision."],
-    ["Describe a project before money is committed", "Who is exposed, where, when, and what protects them, in terms a budget office and a field team read the same way."],
-    ["Check a heat investment", "Questions on whether people can act on a warning, who can change the design and whether a service holds up in the heat. No score."],
-    ["Name what is still unknown", "A worksheet for the gaps a project has not answered yet; an unknown is never counted as none."],
-    ["Trace a finding to its sources", "Each evidence statement has a permanent page with its sources, place, period and limitation."],
-    ["Reuse the terms in your own tools", "Open files in CSV, JSON, JSON-LD and SKOS Turtle, with a manifest of their hashes."]
+  h: "What it helps you do",
+  items: n => [
+    ["Understand the terms", `See what a term includes, what it excludes and where its boundaries lie. In this edition: ${n.concepts} terms, each with a definition, an example and a near miss.`],
+    ["Connect different perspectives", `Explore how heat risks, people, places, interventions, institutions and financing relate to one another. In this edition the links between terms are ways to move around the vocabulary (${n.hierarchy} broader links and ${n.related} related pairs), not evidence of cause.`],
+    ["Compare approaches", "Describe projects using consistent terminology across different sectors and geographies. Classify a project suggests terms from your own words; it does not score, rank or certify anything."],
+    ["Examine the evidence", `Distinguish intended protection, implementation and demonstrated outcomes. In this edition: ${plural(n.assertions || 0, "evidence statement")} and ${plural(n.assignments || 0, "record classification")}, each resting on a recorded decision; most terms have no evidence statement yet.`],
+    ["Identify what is missing", "Recognise unanswered questions and opportunities for further investigation. The worksheet records what a project still needs to know; an unknown is never counted as none."],
+    ["Reuse the knowledge", "Access structured terminology and available open data for research, planning and institutional use: CSV, JSON, JSON-LD and SKOS Turtle under CC BY 4.0, with English labels in this edition."]
   ],
-  limit: "A term describes. It does not certify, score or rank a project, a place or an organisation."
+  limit: "This is a working edition. It has not been independently validated, it does not cover every collection or place, and a term describes: it does not certify, score or rank a project, a place or an organisation."
 };
 const CITE = {
   h: "How to cite",
@@ -143,4 +156,4 @@ const CITE = {
   statementH: "How to cite this statement"
 };
 const gapLine = (n, t) => n ? `Not yet documented in the content reviewed so far for ${n} of the ${t} questions this vocabulary asks of a term.` : "Every question this vocabulary asks of a term has an answer here.";
-module.exports = { WHY, ENABLES, CITE, ASSERT, CONNECT, gapLine, BASE, TITLE, QUESTION, INTRO, DESC, ROUTES, RELATIONS, NO_MATCH, NOT_EVIDENCE, UNKNOWN, NOT_ADVICE, edition, md };
+module.exports = { NAME, OPENING, CLOSING, HOME, WHY, ENABLES, CITE, ASSERT, CONNECT, gapLine, BASE, TITLE, QUESTION, INTRO, DESC, ROUTES, RELATIONS, NO_MATCH, NOT_EVIDENCE, UNKNOWN, NOT_ADVICE, edition, md };

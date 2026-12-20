@@ -1,4 +1,4 @@
-Title: Night minimum temperature · A shared language for heat
+Title: Night minimum temperature · Heat Taxonomy
 Address: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000016/
 Updated: 2026-12-20
 Licence: CC BY 4.0

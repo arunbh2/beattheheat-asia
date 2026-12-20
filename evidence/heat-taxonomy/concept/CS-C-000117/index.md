@@ -1,4 +1,4 @@
-Title: Air conditioning and mechanical cooling · A shared language for heat
+Title: Air conditioning and mechanical cooling · Heat Taxonomy
 Address: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000117/
 Updated: 2026-12-20
 Licence: CC BY 4.0

@@ -1,4 +1,4 @@
-Title: Evidence statement ev4a-m01 · A shared language for heat
+Title: Evidence statement ev4a-m01 · Heat Taxonomy
 Address: https://beattheheat.asia/evidence/heat-taxonomy/assertion/ev4a-m01/
 Updated: 2026-12-20
 Licence: CC BY 4.0

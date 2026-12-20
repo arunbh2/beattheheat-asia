@@ -95,7 +95,7 @@ Carry what you learn into [Heat futures: 2035–2050](https://beattheheat.asia/h
 
 ## Where to go next
 
-Terms used for this record in the shared language for heat: [Air temperature](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000014/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
+Terms used for this record in the Heat Taxonomy: [Air temperature](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000014/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
 
 ---
 Human edition: https://beattheheat.asia/heat-tools/cil_gdpcir/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

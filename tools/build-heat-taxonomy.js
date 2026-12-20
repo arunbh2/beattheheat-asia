@@ -1,4 +1,4 @@
-// The heat taxonomy's working edition: /evidence/heat-taxonomy/ ("A shared language for heat"), Phase 6.0 Prompt 06 (D-0054).
+// The heat taxonomy's working edition: /evidence/heat-taxonomy/ ("Heat Taxonomy - A shared language for heat"), Phase 6.0 Prompt 06 (D-0054).
 //
 //   page({ page, write })  called by tools/build-pages.js. Writes, under evidence/heat-taxonomy/:
 //                            index.html            the landing: question, intro, the working edition label and what it
@@ -98,10 +98,10 @@ function shell(pg, slug, title, desc, body, { page: name, scripts = [] } = {}) {
 }
 
 function landing(rel, n, e) {
-  return `<header class="tx-head"><p class="tx-kick">Heat taxonomy</p><h1>${esc(H.TITLE)}</h1><p class="tx-qq">${esc(H.QUESTION)}</p><p class="tx-lede">${esc(H.INTRO)}</p></header>
-<ul class="tx-doors">${H.ROUTES.map(r => `<li><a href="${H.BASE}${r.path}"><strong>${esc(r.label)}</strong><span>${esc(r.say)}</span></a></li>`).join("")}</ul>
+  return `<header class="tx-head"><h1>${esc(H.NAME.short)}</h1><p class="tx-qq">${esc(H.NAME.subtitle)}</p>${H.OPENING.map(p => `<p class="tx-lede">${esc(p)}</p>`).join("")}</header>
+<ul class="tx-doors" aria-label="Four tools">${H.ROUTES.map(r => `<li><a href="${H.BASE}${r.path}"><strong>${esc(r.label)}</strong><span>${esc(r.say)}</span></a></li>`).join("")}</ul>
 <section aria-labelledby="why-h" id="why"><h2 id="why-h">${esc(H.WHY.h)}</h2>${H.WHY.say.map(p => `<p>${esc(p)}</p>`).join("")}</section>
-<section aria-labelledby="en-h" id="enables"><h2 id="en-h">${esc(H.ENABLES.h)}</h2><dl class="tx-rel">${H.ENABLES.items.map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join("")}</dl><p class="tx-sec">${esc(H.ENABLES.limit)}</p></section>
+<section aria-labelledby="en-h" id="enables"><h2 id="en-h">${esc(H.ENABLES.h)}</h2><ol class="tx-helps">${H.ENABLES.items(n).map(([k, v]) => { const i = v.indexOf(". "); return `<li><strong>${esc(k)}</strong> ${esc(v.slice(0, i + 1))}${i > 0 && i < v.length - 2 ? ` <span class="tx-sec">${esc(v.slice(i + 2))}</span>` : ""}</li>`; }).join("")}</ol><p class="tx-sec">${esc(H.ENABLES.limit)}</p></section>
 <section class="cs-card tx-edition" id="edition" aria-labelledby="ed-h"><h2 id="ed-h"><span class="tx-ed__l">${esc(e.label)}</span> What this edition is</h2>
 <p><strong>${esc(e.summary)}</strong> ${esc(e.scope)}</p>
 <p>${esc(e.notYet)} ${esc(H.UNKNOWN)}</p>
@@ -112,7 +112,8 @@ function landing(rel, n, e) {
 <p><a href="${H.BASE}downloads/">Downloads</a>: CSV, JSON, JSON-LD, SKOS Turtle, a spreadsheet, a README, a citation file, the version history and a SHA-256 manifest. <a href="/corrections/">Corrections</a>: ${esc(e.corrections)}</p></section>
 <section aria-labelledby="how-h"><h2 id="how-h">How terms connect, in plain words</h2><dl class="tx-rel">${H.RELATIONS.map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join("")}</dl><p class="tx-sec">${esc(H.NO_MATCH)}</p></section>
 <section aria-labelledby="ways-h"><h2 id="ways-h">Sixteen ways of looking</h2><p class="tx-sec">Each facet asks one question of a situation. Together they hold ${n.concepts} terms.</p>
-<ul class="tx-chips">${Object.keys(W.FACETS).map(d => `<li><a href="${H.BASE}facet/${d}/">${esc(W.FACETS[d].name)}</a></li>`).join("")}</ul></section>`;
+<ul class="tx-chips">${Object.keys(W.FACETS).map(d => `<li><a href="${H.BASE}facet/${d}/">${esc(W.FACETS[d].name)}</a></li>`).join("")}</ul></section>
+<p class="tx-close" id="working">${esc(H.CLOSING)} <a href="/corrections/">Send a correction</a> or <a href="/join/">share an example from practice</a>.</p>`;
 }
 
 function explorer(D, rel) {
@@ -138,7 +139,7 @@ function explorer(D, rel) {
     const kids = c => (GR.adj[c.id] || []).filter(r => r.kind === "narrower").map(r => by.get(r.other)).filter(k => k.d === d).sort((a, b) => a.l.localeCompare(b.l));
     const tree = (c, seen) => { if (seen.has(c.id)) return ""; seen.add(c.id); const k = kids(c); return `<li>${link(c.id)}${k.length ? `<ul>${k.map(x => tree(x, seen)).join("")}</ul>` : ""}</li>`; };
     const seen = new Set();
-    out[`facet/${d}`] = { title: W.FACETS[d].name, desc: `${W.FACETS[d].ask} ${list.length} terms in ${H.TITLE}.`, page: "facet",
+    out[`facet/${d}`] = { title: W.FACETS[d].name, desc: `${W.FACETS[d].ask} ${list.length} terms in the ${H.TITLE}.`, page: "facet",
       body: wrap(rel, [top, [H.BASE + "explore/", "Explore"], [null, W.FACETS[d].name]], `<p class="tx-kick">Facet ${esc(d)}</p><h1>${esc(W.FACETS[d].name)}</h1><p class="tx-qq">${esc(W.FACETS[d].ask)}</p>
 <p class="tx-sec">${list.length} terms, alphabetical, with narrower terms under the broader one. Choose one to see what it means and what it connects to.</p>
 <ul class="tx-tree">${roots.sort((a, b) => a.l.localeCompare(b.l)).map(c => tree(c, seen)).join("")}</ul>${readsHtml(facetReads(list), "The pages most of these terms were drawn from: further reading, not evidence about the terms.")}<p><a href="${H.BASE}explore/">Other ways in</a></p>`) };
@@ -174,9 +175,9 @@ ${open.length ? `<details><summary>The ${open.length} open questions</summary><u
   // A to Z
   const az = WALK.alphabetic(GR);
   const azHtml = Object.keys(az).map(k => `<h3>${esc(k)}</h3><ul class="tx-chips">${az[k].map(c => `<li>${link(c.id)}${(used[c.id] || []).length ? ` <span class="tx-sec">(${used[c.id].length} record${used[c.id].length === 1 ? "" : "s"})</span>` : ""}</li>`).join("")}</ul>`).join("");
-  out.concept = { title: "Every term, A to Z", desc: `Every term in ${H.TITLE}, from A to Z.`, page: "terms",
+  out.concept = { title: "Every term, A to Z", desc: `Every term in the ${H.TITLE}, from A to Z.`, page: "terms",
     body: wrap(rel, [top, [null, "Every term"]], `<h1>Every term, A to Z</h1><p class="tx-sec">${D.concepts.length} terms. Each has its own page with a definition and its connections.</p>${azHtml}`) };
-  out.facet = { title: "Sixteen ways of looking", desc: `The sixteen facets of ${H.TITLE}.`, page: "facets",
+  out.facet = { title: "Sixteen ways of looking", desc: `The sixteen facets of the ${H.TITLE}.`, page: "facets",
     body: wrap(rel, [top, [null, "Facets"]], `<h1>Sixteen ways of looking</h1><ul class="tx-doors">${Object.keys(W.FACETS).map(d => `<li><a href="${H.BASE}facet/${d}/"><strong>${esc(W.FACETS[d].name)}</strong><span>${esc(W.FACETS[d].ask)}</span></a></li>`).join("")}</ul>`) };
   out.explore = { title: "Explore the connections", desc: H.ROUTES[0].say, page: "explore", scripts: ["search-core.js", "txp.js", "ui.js"],
     body: wrap(rel, [top, [null, "Explore"]], `<h1>Explore the connections</h1>
@@ -214,7 +215,7 @@ ${keepNote}<p class="tx-sec">${esc(H.UNKNOWN)} What you write here stays yours: 
 function downloadsPage(rel, files) {
   const man = JSON.parse(files["manifest.json"].toString("utf8"));
   const rows = (man.files || []).map(f => `<tr><td><a href="${H.BASE}downloads/${esc(f.name || f.path)}" download>${esc(f.name || f.path)}</a></td><td>${esc(f.bytes != null ? f.bytes.toLocaleString("en") + " bytes" : "")}</td><td><code class="tx-hash">${esc(f.sha256)}</code></td></tr>`).join("");
-  return { title: "Downloads", desc: `Every file of ${H.TITLE}, ${rel.label.toLowerCase()} ${rel.version}, with SHA-256 hashes.`, page: "downloads",
+  return { title: "Downloads", desc: `Every file of the ${H.TITLE}, ${rel.label.toLowerCase()} ${rel.version}, with SHA-256 hashes.`, page: "downloads",
     body: wrap(rel, [top, [null, "Downloads"]], `<h1>Downloads</h1><p class="tx-lede">The same published snapshot in every format. ${esc(rel.licence)}. ${esc(rel.rights)}</p>
 <p class="tx-sec">${esc(rel.changes)} <a href="${H.BASE}downloads/manifest.json">manifest.json</a> lists every file with its SHA-256 hash and the snapshot it came from; <a href="${H.BASE}downloads/README.txt">README.txt</a> says what each holds.</p>
 <div class="w" role="region" aria-label="Files and hashes" tabindex="0"><table><thead><tr><th scope="col">File</th><th scope="col">Size</th><th scope="col">SHA-256</th></tr></thead><tbody>
@@ -342,6 +343,9 @@ const CSS = `/* The heat taxonomy's working edition (tools/build-heat-taxonomy.j
 .tx h3{font-size:var(--fs-18,1.125rem);line-height:1.15;margin:1.25rem 0 .4rem}
 .tx p,.tx li,.tx dd{max-width:68ch}
 .tx-lede{font-family:var(--font-serif,Georgia,serif);font-size:1.25rem;line-height:1.45;color:var(--grey-700)}
+.tx-helps{padding-left:1.4em;margin:.5rem 0}
+.tx-helps li{margin-bottom:.5rem;line-height:1.55}
+.tx-close{margin-top:2rem;padding-top:1rem;border-top:1px solid var(--line);font-size:var(--fs-14,.875rem);line-height:1.5;color:var(--grey-700)}
 .tx-qq{font-size:var(--fs-22,1.375rem);font-weight:700;line-height:1.15;margin:.25rem 0 .5rem}
 .tx-kick,.tx-kind,.tx-ed__l,.lab{font-size:var(--fs-12,.75rem);font-weight:700;letter-spacing:var(--label-track,.08em);text-transform:uppercase;color:var(--grey-700)}
 .tx-sec,.sec{font-size:var(--fs-14,.875rem);line-height:1.5;color:var(--grey-700)}
@@ -405,7 +409,7 @@ function page({ page: pg, write }) {
   // the assets: the shared cores, the page script and the data it reads
   fs.mkdirSync(path.join(OUT, "assets"), { recursive: true });
   for (const c of CORES) fs.copyFileSync(path.join(__dirname, "taxonomy", c), path.join(OUT, "assets", path.basename(c)));
-  const words = { COPY: Object.assign({}, W.COPY, { intro: H.INTRO }), FACETS: W.FACETS, START: W.START, QUESTIONS: W.QUESTIONS, EMPTY: W.EMPTY, STATES: W.STATES };
+  const words = { COPY: Object.assign({}, W.COPY, { intro: H.INTRO, title: H.TITLE }), FACETS: W.FACETS, START: W.START, QUESTIONS: W.QUESTIONS, EMPTY: W.EMPTY, STATES: W.STATES };
   const TXP = { edition: "public", mode: "public", conceptBase: H.BASE + "concept/", words,
     concepts: D.concepts.map(c => Object.assign({}, c, { refs: undefined })), ix: D.ix,
     icft: D.icft || { framework: { title: "India's Climate Finance Taxonomy", authority: "", published: "", version: "", legalStatus: "", url: "" }, provisions: [], activities: [], mappings: [], criteria: [] },
@@ -413,7 +417,7 @@ function page({ page: pg, write }) {
   fs.writeFileSync(path.join(OUT, "assets", "txp.js"), `window.TXP=${JSON.stringify(TXP).replace(/</g, "\\u003c")};\n`);
   fs.writeFileSync(path.join(OUT, "assets", "taxonomy.css"), CSS);
   // the pages
-  const pages = Object.assign({ "": { title: H.TITLE, desc: H.DESC, page: "home", body: `<article class="tx container">${badge(rel)}${landing(rel, n, e)}</article>` } },
+  const pages = Object.assign({ "": { title: H.NAME.full, desc: H.DESC, page: "home", body: `<article class="tx container">${badge(rel)}${landing(rel, n, e)}</article>` } },
     explorer(D, rel), tools(D, rel));
   // the downloads, from the same snapshot
   const files = R.files(snap); delete files["truth.nt"];
@@ -429,7 +433,7 @@ function page({ page: pg, write }) {
   Object.assign(pages, assertionPages(recordIndex(snap, rel), rel));
   for (const [k, p] of Object.entries(pages)) {
     const slug = k ? `${DIR}/${k}` : DIR;
-    write(slug, shell(pg, slug, p.title === H.TITLE ? p.title : `${p.title} · ${H.TITLE}`, p.desc, p.body, { page: p.page, scripts: p.scripts }));
+    write(slug, shell(pg, slug, p.title === H.NAME.full ? p.title : `${p.title} · ${H.TITLE}`, p.desc, p.body, { page: p.page, scripts: p.scripts }));
   }
   // the private audit, outside the checkout
   try { const a = path.join(STATE, "06"); fs.mkdirSync(a, { recursive: true }); fs.writeFileSync(path.join(a, "audit.json"), JSON.stringify(audit, null, 1) + "\n"); } catch (err) { /* a build without the state folder still builds */ }

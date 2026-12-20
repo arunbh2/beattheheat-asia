@@ -119,7 +119,7 @@
     },
     {
      "ask": "What does a heat term mean here?",
-     "say": "Look up a term in the shared language for heat",
+     "say": "Look up a term in the Heat Taxonomy",
      "to": "/evidence/heat-taxonomy/explore/",
      "why": "Definitions with what each term includes and leaves out."
     }
@@ -129,7 +129,7 @@
    "entries": [
     {
      "ask": "Which words does Common Shade use, and what do they mean?",
-     "say": "Look up a term in the shared language for heat",
+     "say": "Look up a term in the Heat Taxonomy",
      "to": "/evidence/heat-taxonomy/explore/",
      "why": "Definitions an assistant can quote with their limits."
     },

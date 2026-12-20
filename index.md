@@ -208,10 +208,15 @@ Lines resting on words not found stay off the pages until their source passes.
 
 [How Common Shade checks a claim](https://beattheheat.asia/approach/)
 
+### Heat Taxonomy - A shared language for heat
+
+How do researchers, communities, governments and investors describe the same heat problem? Explore a shared vocabulary for understanding risks, responses and investment.
+
+[Explore the Heat Taxonomy →](https://beattheheat.asia/evidence/heat-taxonomy/)
+
 - [63 questions nobody has answered yet](https://beattheheat.asia/evidence-map/#questions)
 - [Corrections, made in the open](https://beattheheat.asia/corrections/)
 - [Every source, listed](https://beattheheat.asia/sources/)
-- [A shared language for heat: why the terms were defined](https://beattheheat.asia/evidence/heat-taxonomy/#why)
 
 A day in the heat
 

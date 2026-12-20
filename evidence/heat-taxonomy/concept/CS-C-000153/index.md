@@ -1,4 +1,4 @@
-Title: Accountability body · A shared language for heat
+Title: Accountability body · Heat Taxonomy
 Address: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000153/
 Updated: 2026-12-20
 Licence: CC BY 4.0

@@ -1,6 +1,6 @@
 Title: Extreme heat in Nanded: plans, cycles and who is at work | Common Shade
 Address: https://beattheheat.asia/cities/nanded/
-Updated: 2026-12-19
+Updated: 2026-12-20
 Licence: CC BY 4.0
 
 > A Marathwada city where summer heat arrives as lakes and dams run low. Heat plan: no published city heat plan found.
@@ -239,21 +239,25 @@ Listing does not imply partnership, affiliation or endorsement.
 
 Plans and law, warnings, rules for heat at work, cooling, money and other cities in India: [the India country snapshot](https://beattheheat.asia/countries/india/).
 
-## What to check here
+## What to check locally
 
-### What the map tells us
+### What the available information tells us
 
 - Each figure on this page names its level (country, state, district or city) and its date. A city inside a district never takes the district's label. (Common Shade's editorial rule)
 
-### What it cannot tell us
+### What it cannot establish on its own
 
-### What to check locally
+### Questions worth investigating
 
-- The plan names a cooling space. Who opens it when the power goes off? (Common Shade's editorial rule)
+- Where can people get safe drinking water in the hottest hours, and who pays for it? (Common Shade's question, asked because this page describes the groundwater loop)
+- Do homes cool down overnight, or does the heat stay in the rooms where people sleep? (Common Shade's question)
+- Can older persons and persons with disabilities reach a cool place, get in and stay as long as they need? (Common Shade's question)
 
 The district panel on this page describes the whole district. The city sits inside it and does not take its figures.
 
-[What to check here](https://beattheheat.asia/plan/field-check/?place=nanded)
+### Sources
+
+[Prepare a visit: What to check on the ground](https://beattheheat.asia/plan/field-check/?place=nanded)
 
 ## Read on the newest pages
 
@@ -295,7 +299,7 @@ Developments in India tracked on Signals, newest first, with the furthest step e
 
 ## Where to go next
 
-Terms used for this record in the shared language for heat: [Urban setting](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000224/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
+Terms used for this record in the Heat Taxonomy: [Urban setting](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000224/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
 
 ## What’s still missing here
 
@@ -348,6 +352,8 @@ Show every source and credit
 - [All India Disaster Mitigation Institute (AIDMI)](https://aidmi.org/key-resources-on-extreme-heat-cooling/) aidmi.org
 - [Practical Action](https://practicalaction.org/news-stories/zurich-climate-resilience-alliance-to-expand-focus-on-destructive-extreme-heat/) practicalaction.org
 - [Sanskriti Samvardhan Mandal (SSM)](https://ssmandal.net/about-us/) ssmandal.net
+- [How Extreme Heat is Impacting India: Assessing District-level Heat Risk](https://www.ceew.in/sites/default/files/ceew-madrehow-extreme-heat-is-impacting-india-final-web-file.pdf) ceew.in
+- [CHAITRA - City Heat Action Intelligence and Risk Atlas: scaling data-driven heat action planning](https://iecc.gspp.berkeley.edu/wp-content/uploads/2026/09/IECC-CHAITRA-Report-SEP-26-web-FINAL.pdf) iecc.gspp.berkeley.edu
 - [IJAEES (Peer-Reviewed Field Evaluation), 2024](https://www.extensionjournal.com/article/view/712/7-6-36) extensionjournal.com
 - [Lok Sabha / Ministry of Agriculture &amp; Farmers Welfare, India, 2026](https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AS25_tpFUNy.pdf?source=lsapps) sansad.in
 - [ca2013.com, 2024](https://ca2013.com/?p=1551) ca2013.com

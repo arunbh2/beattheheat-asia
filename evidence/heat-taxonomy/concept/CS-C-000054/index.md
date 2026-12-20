@@ -1,4 +1,4 @@
-Title: Smallholder farmers and farm workers · A shared language for heat
+Title: Smallholder farmers and farm workers · Heat Taxonomy
 Address: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000054/
 Updated: 2026-12-20
 Licence: CC BY 4.0

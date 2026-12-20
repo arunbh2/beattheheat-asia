@@ -93,7 +93,7 @@
           ["Sources and references", "/sources/", "Find the original supporting material"],
           ["Cite and download data", "/cite/", "Check licences and reuse datasets"],
           ["Glossary", "/glossary/", "Understand terms in plain language", "glossaryTerms"],
-          ["How we work", "/approach/", "Understand how evidence is assessed"],
+          ["Heat Taxonomy", "/evidence/heat-taxonomy/", "A shared language for heat"],
           ["Corrections", "/corrections/", "See what changed and why"]
         ] }
       ],

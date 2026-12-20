@@ -1,4 +1,4 @@
-Title: Livestock heat measure · A shared language for heat
+Title: Livestock heat measure · Heat Taxonomy
 Address: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000234/
 Updated: 2026-12-20
 Licence: CC BY 4.0

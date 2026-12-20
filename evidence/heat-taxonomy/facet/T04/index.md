@@ -1,9 +1,9 @@
-Title: People and circumstances · A shared language for heat
+Title: People and circumstances · Heat Taxonomy
 Address: https://beattheheat.asia/evidence/heat-taxonomy/facet/T04/
 Updated: 2026-12-20
 Licence: CC BY 4.0
 
-> Who is exposed? 15 terms in A shared language for heat.
+> Who is exposed? 15 terms in the Heat Taxonomy.
 
 [Working edition 0.1.0-beta.5, 2026-12-20](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 

@@ -1,4 +1,4 @@
-Title: Outdoor workers · A shared language for heat
+Title: Outdoor workers · Heat Taxonomy
 Address: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000049/
 Updated: 2026-12-20
 Licence: CC BY 4.0

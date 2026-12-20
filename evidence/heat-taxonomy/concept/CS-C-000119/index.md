@@ -1,4 +1,4 @@
-Title: Paid rest break · A shared language for heat
+Title: Paid rest break · Heat Taxonomy
 Address: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000119/
 Updated: 2026-12-20
 Licence: CC BY 4.0

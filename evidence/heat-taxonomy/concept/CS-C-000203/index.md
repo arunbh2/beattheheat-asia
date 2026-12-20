@@ -1,4 +1,4 @@
-Title: Learning conditions · A shared language for heat
+Title: Learning conditions · Heat Taxonomy
 Address: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000203/
 Updated: 2026-12-20
 Licence: CC BY 4.0
