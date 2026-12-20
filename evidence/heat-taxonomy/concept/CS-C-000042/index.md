@@ -1,11 +1,11 @@
 Title: Transit stop and waiting area · A shared language for heat
 Address: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000042/
-Updated: 2026-12-19
+Updated: 2026-12-20
 Licence: CC BY 4.0
 
 > Transit stop and waiting area: Places where people wait for or ride public transport.
 
-[Working edition 0.1.0-beta.4, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.5, 2026-12-20](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 Places where people meet heat
 
@@ -78,7 +78,7 @@ Working on one of these for a project? [Name what you still need to know](https:
 
 **Also called**: bus stop
 
-**Version**: Term version 0.1.0, in working edition 0.1.0-beta.4.
+**Version**: Term version 0.1.0, in working edition 0.1.0-beta.5.
 
 **Permanent address**: [https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000042/](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000042/), identifier CS-C-000042
 

@@ -178,7 +178,7 @@
                 "example": {
                   "name": "Common Shade",
                   "url": "https://beattheheat.asia/",
-                  "updated": "2026-12-19",
+                  "updated": "2026-12-20",
                   "license": "CC BY 4.0"
                 }
               }
@@ -508,7 +508,7 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "Title: Common Shade · Extreme heat in Asia, an open evidence platform\nAddress: https://beattheheat.asia/\nUpdated: 2026-12-19\nLicence: CC BY 4.0\n\n> An open evidence platform on extreme heat in South and Southeast Asia: how heat breaks the systems people rely on, who it reaches first, and what helps."
+                "example": "Title: Common Shade · Extreme heat in Asia, an open evidence platform\nAddress: https://beattheheat.asia/\nUpdated: 2026-12-20\nLicence: CC BY 4.0\n\n> An open evidence platform on extreme heat in South and Southeast Asia: how heat breaks the systems people rely on, who it reaches first, and what helps."
               }
             }
           }
@@ -742,16 +742,16 @@
                   },
                   "counts": {
                     "altLabels": 157,
-                    "assertions": 1,
+                    "assertions": 2,
                     "assignments": 1229,
                     "concepts": 232,
                     "facets": 16,
                     "hierarchy": 211,
                     "mappings": 0,
-                    "qualifiers": 1,
+                    "qualifiers": 3,
                     "related": 118,
-                    "sources": 88,
-                    "triples": 10309
+                    "sources": 92,
+                    "triples": 10416
                   },
                   "idsHash": "ea3758c1585017fcea43a4ce7223ee90e7886fc7b7de7c3f597abf1b565a42b1",
                   "licence": "CC BY 4.0 for Common Shade's original words (definitions, notes, examples and structure)"
@@ -783,7 +783,7 @@
                 },
                 "example": {
                   "mappings": [],
-                  "snapshotHash": "3ec42fed3219aff49a69eb2adca459c609f16050b247733dd62e8517bae0e076"
+                  "snapshotHash": "409d35169a71e12cfe0d6e9ed4dc5673773d36968ffca972b7b46082751934ae"
                 }
               }
             }
@@ -833,7 +833,7 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "# Common Shade heat taxonomy. working edition 0.1.0-beta.4, published 2026-12-19. Snapshot 3ec42fed3219aff49a69eb2adca459c609f16050b247733dd62e8517bae0e076.\n@prefix skos: <http://www.w3.org/2004/02/skos/core#> .\n@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .\n@prefix dct: <http://purl.org/dc/terms/> .\n@prefix prov: <http://www.w3.org/ns/prov#> .\n"
+                "example": "# Common Shade heat taxonomy. working edition 0.1.0-beta.5, published 2026-12-20. Snapshot 409d35169a71e12cfe0d6e9ed4dc5673773d36968ffca972b7b46082751934ae.\n@prefix skos: <http://www.w3.org/2004/02/skos/core#> .\n@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .\n@prefix dct: <http://purl.org/dc/terms/> .\n@prefix prov: <http://www.w3.org/ns/prov#> .\n"
               }
             }
           }
@@ -883,13 +883,13 @@
                   ]
                 },
                 "example": {
-                  "edition": "0.1.0-beta.4",
+                  "edition": "0.1.0-beta.5",
                   "@context": {
                     "skos": "http://www.w3.org/2004/02/skos/core#",
                     "cs": "https://beattheheat.asia/evidence/heat-taxonomy/schema/#"
                   },
                   "id": "https://beattheheat.asia/evidence/heat-taxonomy/connections/application-schema.json",
-                  "version": "0.1.0-beta.1"
+                  "version": "0.1.0-beta.2"
                 }
               }
             }
@@ -921,8 +921,8 @@
                     "cs": "https://beattheheat.asia/evidence/heat-taxonomy/schema/#"
                   },
                   "title": "Heat Taxonomy: record index",
-                  "edition": "0.1.0-beta.4",
-                  "releaseDate": "2026-12-19"
+                  "edition": "0.1.0-beta.5",
+                  "releaseDate": "2026-12-20"
                 }
               }
             }

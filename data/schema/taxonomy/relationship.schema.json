@@ -31,7 +31,8 @@
     "operatesIn",
     "observedIn",
     "hasRole",
-    "studiedIn"
+    "studiedIn",
+    "activates"
    ]
   },
   "object": {
@@ -109,6 +110,40 @@
     "string",
     "null"
    ]
+  },
+  "activation": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "instrument",
+    "activatedOn",
+    "geography"
+   ],
+   "properties": {
+    "instrument": {
+     "type": "string",
+     "minLength": 1,
+     "pattern": "\\S"
+    },
+    "operation": {
+     "type": "string",
+     "minLength": 1,
+     "pattern": "\\S"
+    },
+    "activatedOn": {
+     "type": "string",
+     "format": "date"
+    },
+    "geography": {
+     "type": "string",
+     "minLength": 1,
+     "pattern": "\\S"
+    },
+    "timing": {
+     "type": "string",
+     "pattern": "^CS-C-[0-9]{6}$"
+    }
+   }
   }
  },
  "required": [
@@ -143,5 +178,31 @@
    }
   }
  },
+ "allOf": [
+  {
+   "if": {
+    "properties": {
+     "predicate": {
+      "const": "activates"
+     }
+    },
+    "required": [
+     "predicate"
+    ]
+   },
+   "then": {
+    "required": [
+     "activation"
+    ]
+   },
+   "else": {
+    "not": {
+     "required": [
+      "activation"
+     ]
+    }
+   }
+  }
+ ],
  "title": "Common Shade taxonomy: relationship"
 }

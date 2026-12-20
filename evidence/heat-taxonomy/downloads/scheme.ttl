@@ -1,4 +1,4 @@
-# Common Shade heat taxonomy. working edition 0.1.0-beta.4, published 2026-12-19. Snapshot 3ec42fed3219aff49a69eb2adca459c609f16050b247733dd62e8517bae0e076.
+# Common Shade heat taxonomy. working edition 0.1.0-beta.5, published 2026-12-20. Snapshot 409d35169a71e12cfe0d6e9ed4dc5673773d36968ffca972b7b46082751934ae.
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix dct: <http://purl.org/dc/terms/> .
@@ -7,6 +7,152 @@
 <https://beattheheat.asia/evidence/heat-taxonomy/>
     dct:title "Common Shade heat taxonomy"@en ;
     rdf:type skos:ConceptScheme .
+
+<https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Aev4a-b02>
+    rdf:type <https://beattheheat.asia/evidence/heat-taxonomy/vocab#Assertion> ;
+    prov:wasDerivedFrom "site:data/core/ORGANISATIONS.json" ;
+    prov:wasDerivedFrom "tx62c-bd032-act" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#activation> <https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Aev4a-b02#activation> ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#certainty> "documented" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#claim> "The Bangladesh Red Crescent Society activated its Heatwave Early Action Protocol EAP2023BD05 for Dhaka city on 21 April 2024 (IFRC operation MDRBD032)."@en ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#limitation> "A record of one activation of a pre-established protocol. It does not establish what was delivered, that people received it, any protective action taken, a measured outcome, the original financing institution, or that the Society runs a standing heat forecasting or warning service."@en ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#object> "instruments:eap2023bd05" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#period> "21 April 2024 (the trigger date in the activation notice)" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#predicate> "activates" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#scope> "Dhaka city, Bangladesh: one activation of the Heatwave Early Action Protocol EAP2023BD05, under the IFRC operation MDRBD032."@en ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#sourceReference> <https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Aev4a-b02#source-1> ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#sourceReference> <https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Aev4a-b02#source-2> ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#subjectRecord> "organisations:bdrcs" .
+
+<https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Aev4a-b02#activation>
+    rdf:type <https://beattheheat.asia/evidence/heat-taxonomy/vocab#Activation> ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#activatedOn> "2024-04-21" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#geography> "Dhaka city, Bangladesh"@en ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#instrument> "EAP2023BD05" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#operation> "MDRBD032" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#timing> <https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000136/> .
+
+<https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Aev4a-b02#qualifier-d61-b01-conditions>
+    rdf:type <https://beattheheat.asia/evidence/heat-taxonomy/vocab#Qualifier> ;
+    prov:wasDerivedFrom "tx62b-bd032-eap" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#about> "instrument" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#item> <https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Aev4a-b02#qualifier-d61-b01-conditions-item-1> ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#item> <https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Aev4a-b02#qualifier-d61-b01-conditions-item-2> ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#item> <https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Aev4a-b02#qualifier-d61-b01-conditions-item-3> ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#item> <https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Aev4a-b02#qualifier-d61-b01-conditions-item-4> ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#note> "The trigger conditions of the instrument EAP2023BD05, as the protocol writes them: the pre-activation stage and the activation stage, kept apart from each other and from the activation on 21 April 2024."@en ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#qualifierKind> "conditions" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#qualifies> <https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Aev4a-b02> ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#sourceReference> <https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Aev4a-b02#qualifier-d61-b01-conditions-source-1> .
+
+<https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Aev4a-b02#qualifier-d61-b01-conditions-item-1>
+    rdf:type <https://beattheheat.asia/evidence/heat-taxonomy/vocab#QualifierItem> ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#position> "1" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#role> "pre-activation" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#text> "When ECMWF and/or GFS forecast a temperature of at least 38°C (a 1 in 7-year return period) for 2 consecutive days or more, and the heat index is 38 or more for 2 consecutive days. The expected lead time is 5 to 7 days, and readiness actions start."@en .
+
+<https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Aev4a-b02#qualifier-d61-b01-conditions-item-2>
+    rdf:type <https://beattheheat.asia/evidence/heat-taxonomy/vocab#QualifierItem> ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#position> "2" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#role> "activation" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#text> "When BMD and either ECMWF or GFS forecast 38°C (a 1 in 7-year return period) for 2 consecutive days or more, with a heat index of 38. The expected lead time is 2 to 3 days."@en .
+
+<https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Aev4a-b02#qualifier-d61-b01-conditions-item-3>
+    rdf:type <https://beattheheat.asia/evidence/heat-taxonomy/vocab#QualifierItem> ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#position> "3" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#role> "unit" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#text> "Temperatures are in degrees Celsius. The protocol gives the heat index as 38 with no unit."@en .
+
+<https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Aev4a-b02#qualifier-d61-b01-conditions-item-4>
+    rdf:type <https://beattheheat.asia/evidence/heat-taxonomy/vocab#QualifierItem> ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#position> "4" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#role> "limitation" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#text> "These are the protocol's written conditions. They do not show which forecast was met on 21 April 2024, and a protocol is not an activation, a delivery or a measured outcome."@en .
+
+<https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Aev4a-b02#qualifier-d61-b01-conditions-source-1>
+    rdf:type <https://beattheheat.asia/evidence/heat-taxonomy/vocab#SourceReference> ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#locator> "trigger section, pre-activation and activation" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#sourceId> "tx62b-bd032-eap" .
+
+<https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Aev4a-b02#qualifier-d61-b03-delivery>
+    rdf:type <https://beattheheat.asia/evidence/heat-taxonomy/vocab#Qualifier> ;
+    prov:wasDerivedFrom "tx62b-bd032-fr" ;
+    prov:wasDerivedFrom "uhr-go-bd032-fr" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#about> "statement" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#item> <https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Aev4a-b02#qualifier-d61-b03-delivery-item-1> ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#item> <https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Aev4a-b02#qualifier-d61-b03-delivery-item-2> ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#item> <https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Aev4a-b02#qualifier-d61-b03-delivery-item-3> ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#item> <https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Aev4a-b02#qualifier-d61-b03-delivery-item-4> ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#item> <https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Aev4a-b02#qualifier-d61-b03-delivery-item-5> ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#item> <https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Aev4a-b02#qualifier-d61-b03-delivery-item-6> ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#item> <https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Aev4a-b02#qualifier-d61-b03-delivery-item-7> ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#note> "What the final report of MDRBD032 says was delivered after the activation, with the figures that differ between its sections kept side by side. Delivery as reported, not receipt confirmed by others, protective action or a measured outcome."@en ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#qualifierKind> "delivery" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#qualifies> <https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Aev4a-b02> ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#sourceReference> <https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Aev4a-b02#qualifier-d61-b03-delivery-source-1> ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#sourceReference> <https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Aev4a-b02#qualifier-d61-b03-delivery-source-2> .
+
+<https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Aev4a-b02#qualifier-d61-b03-delivery-item-1>
+    rdf:type <https://beattheheat.asia/evidence/heat-taxonomy/vocab#QualifierItem> ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#position> "1" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#role> "corroborated" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#text> "Stated in more than one section of the final report: multipurpose cash to 4,000 households, BDT 5,000 each, paid through a financial service provider by mobile money."@en .
+
+<https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Aev4a-b02#qualifier-d61-b03-delivery-item-2>
+    rdf:type <https://beattheheat.asia/evidence/heat-taxonomy/vocab#QualifierItem> ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#position> "2" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#role> "disagreement" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#text> "People reached: the summary gives 18,000 people (4,000 slum dwellers); the cash section gives 20,000 people. Both figures are kept; neither is chosen."@en .
+
+<https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Aev4a-b02#qualifier-d61-b03-delivery-item-3>
+    rdf:type <https://beattheheat.asia/evidence/heat-taxonomy/vocab#QualifierItem> ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#position> "3" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#role> "disagreement" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#text> "Additional transfers of BDT 2,500: 243 households in the summary, 200 households in the protection section. They are not added to the main transfer."@en .
+
+<https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Aev4a-b02#qualifier-d61-b03-delivery-item-4>
+    rdf:type <https://beattheheat.asia/evidence/heat-taxonomy/vocab#QualifierItem> ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#position> "4" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#role> "disagreement" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#text> "Unit: the summary counts 4,000 slum dwellers; the cash and protection sections count 4,000 households."@en .
+
+<https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Aev4a-b02#qualifier-d61-b03-delivery-item-5>
+    rdf:type <https://beattheheat.asia/evidence/heat-taxonomy/vocab#QualifierItem> ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#position> "5" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#role> "reader" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#text> "Why two figures: the report states different numbers in different sections, so each is shown with where it appears."@en .
+
+<https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Aev4a-b02#qualifier-d61-b03-delivery-item-6>
+    rdf:type <https://beattheheat.asia/evidence/heat-taxonomy/vocab#QualifierItem> ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#position> "6" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#role> "not" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#text> "Reported delivery is not independently confirmed receipt, not a protective action people took, and not a measured outcome such as better health, protected income or losses avoided."@en .
+
+<https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Aev4a-b02#qualifier-d61-b03-delivery-item-7>
+    rdf:type <https://beattheheat.asia/evidence/heat-taxonomy/vocab#QualifierItem> ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#position> "7" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#role> "limitation" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#text> "The National Society's own reporting. It does not establish receipt checked by others, how the money was used, a change in health, losses avoided or how the response was financed."@en .
+
+<https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Aev4a-b02#qualifier-d61-b03-delivery-source-1>
+    rdf:type <https://beattheheat.asia/evidence/heat-taxonomy/vocab#SourceReference> ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#locator> "summary; cash section; protection, gender and inclusion section" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#sourceId> "tx62b-bd032-fr" .
+
+<https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Aev4a-b02#qualifier-d61-b03-delivery-source-2>
+    rdf:type <https://beattheheat.asia/evidence/heat-taxonomy/vocab#SourceReference> ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#locator> "final report, key achievements" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#sourceId> "uhr-go-bd032-fr" .
+
+<https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Aev4a-b02#source-1>
+    rdf:type <https://beattheheat.asia/evidence/heat-taxonomy/vocab#SourceReference> ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#locator> "activation notice: header table (EAP №, Operation №, Trigger date) and the activation overview" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#sourceId> "tx62c-bd032-act" .
+
+<https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Aev4a-b02#source-2>
+    rdf:type <https://beattheheat.asia/evidence/heat-taxonomy/vocab#SourceReference> ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#locator> "id=bdrcs" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#sourceId> "site:data/core/ORGANISATIONS.json" .
 
 <https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Aev4a-m01>
     rdf:type <https://beattheheat.asia/evidence/heat-taxonomy/vocab#Assertion> ;
@@ -27,6 +173,7 @@
 <https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Aev4a-m01#qualifier-d61-m04-outcome>
     rdf:type <https://beattheheat.asia/evidence/heat-taxonomy/vocab#Qualifier> ;
     prov:wasDerivedFrom "tx62b-jareemit-mrt" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#about> "statement" ;
     <https://beattheheat.asia/evidence/heat-taxonomy/vocab#item> <https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Aev4a-m01#qualifier-d61-m04-outcome-item-1> ;
     <https://beattheheat.asia/evidence/heat-taxonomy/vocab#item> <https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Aev4a-m01#qualifier-d61-m04-outcome-item-2> ;
     <https://beattheheat.asia/evidence/heat-taxonomy/vocab#item> <https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Aev4a-m01#qualifier-d61-m04-outcome-item-3> ;

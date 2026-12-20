@@ -215,6 +215,26 @@
     }
    ],
    "checks": "qualifier fingerprint (tools/taxonomy/qualifiers-62b.js hash) and the fingerprint of the statement it qualifies; every source term re-checked through tools/source-gate.js found(); the owner did not perform source verification or second coding"
+  },
+  "D-0062": {
+   "date": "2026-12-20",
+   "scope": "Owner decision on ev4a-b02. The D-0061 form (organisations:bdrcs implements CS-C-000136) stays held as it is: a standing heat early warning service and the activation of a specific Early Action Protocol are different things, and implements is not widened. A backwards-compatible extension adds the non-transitive predicate activates (institutional actor to a pre-established instrument, with the instrument identifier, activation date and place required) and the entity type instrument, in data/taxonomy/predicates-ext.json, leaving the kit predicates and earlier contracts unchanged. ev4a-b02 is recorded as the Bangladesh Red Crescent Society activating the Heatwave Early Action Protocol EAP2023BD05 for Dhaka city on 21 April 2024 (IFRC operation MDRBD032), with Anticipatory action (CS-C-000136) as the timing classification. The b01 trigger conditions are a qualifier of the instrument, with the pre-activation and activation stages apart; the b03 delivery account is a separate delivery qualifier, its differing figures side by side and nothing chosen or added. Nothing records a forecasting service, receipt, protective action, measured outcome or financing institution.",
+   "by": "the site owner (non-personal record)",
+   "instruction": "owner message of 2026-12-20 on ev4a-b02 (D-0062), approving the corrected statement subject to verification against the original IFRC documentation and semantic validation",
+   "statements": [
+    "assertion:ev4a-b02"
+   ],
+   "qualifiers": [
+    "qualifier:d61-b01-conditions",
+    "qualifier:d61-b03-delivery"
+   ],
+   "held": [
+    {
+     "id": "assertion:ev4a-b02 (D-0061 form, implements CS-C-000136)",
+     "reason": "kept held by the owner; superseded by the activates form, not edited"
+    }
+   ],
+   "checks": "activation notice tx62c-bd032-act (batch 2026-12-taxonomy-d0062): every expected term found by verify-sources.yml through tools/source-gate.js found(); predicate signature and activation rules (tools/taxonomy/graph-schema-62a.js activationRules); statement fingerprint (tools/taxonomy/lib.js statementHash); the owner did not perform source verification or second coding"
   }
  },
  "concepts": {
@@ -9760,6 +9780,21 @@
    "decision": "D-0061",
    "kind": "qualifier",
    "hash": "4331eebf092d3b4850283418698571a0cf56a86d5fe3427e680fdc8ed70cbfff"
+  },
+  "assertion:ev4a-b02": {
+   "decision": "D-0062",
+   "kind": "statement",
+   "hash": "8842a9cbdbf3eb3b9ee9b834176df64e9921140596f82d6694a9d7c369aaad3c"
+  },
+  "qualifier:d61-b01-conditions": {
+   "decision": "D-0062",
+   "kind": "qualifier",
+   "hash": "2cbd7c555bef0eee2d3f7328a26d0251f0316221004818524648e20cbf887c7e"
+  },
+  "qualifier:d61-b03-delivery": {
+   "decision": "D-0062",
+   "kind": "qualifier",
+   "hash": "b6d76300896749dec41483c5fe09a54b474c21527eea3fc2cf22a5679077bd79"
   }
  }
 }

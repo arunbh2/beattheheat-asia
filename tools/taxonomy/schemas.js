@@ -20,6 +20,12 @@ W.mapping = extend(kit("mapping-schema.json"), { validFrom: date, validTo: { any
 // assignment (explicit tag on a record): kit fields + where the words were found
 W.assignment = extend(kit("assignment-schema.json"), { quote: str, meaning: str, collection: str, alsoSuggested: { type: "array", items: str } });
 W.relationship = extend(kit("relationship-schema.json"), {});
+// D-0062: the repository adds one predicate, activates (data/taxonomy/predicates-ext.json), and the fields an activation
+// needs; the kit's own contract in kit/ is unchanged and every kit predicate keeps its signature
+W.relationship.properties.predicate = { enum: [...W.relationship.properties.predicate.enum, "activates"] };
+W.relationship.properties.activation = { type: "object", additionalProperties: false, required: ["instrument", "activatedOn", "geography"], properties: {
+  instrument: str, operation: str, activatedOn: date, geography: str, timing: { type: "string", pattern: "^CS-C-[0-9]{6}$" } } };
+W.relationship.allOf = [{ if: { properties: { predicate: { const: "activates" } }, required: ["predicate"] }, then: { required: ["activation"] }, else: { not: { required: ["activation"] } } }];
 W["registry-entry"] = { $schema: S, type: "object", additionalProperties: false, required: ["id", "key", "dimension", "state", "successors", "uri", "events"], properties: {
   id: { type: "string", pattern: "^CS-C-[0-9]{6}$" }, key: str, dimension: kit("concept-schema.json").properties.dimension, state: { enum: ["active", "retired"] },
   successors: { type: "array", items: { type: "string", pattern: "^CS-C-[0-9]{6}$" }, uniqueItems: true }, tombstoneReason: str, uri,
@@ -29,7 +35,7 @@ W.source = { $schema: S, type: "object", additionalProperties: false, required: 
   id: str, kind: { enum: ["staged", "site-file"] }, title: str, publisher: str, year: { type: ["integer", "null"] }, url: uri, batch: str, file: str,
   checked: { enum: ["passed", "not passed", "not staged", "site file"] } } };
 W.entity = { $schema: S, type: "object", additionalProperties: false, required: ["id", "collection", "type", "label", "originalId", "source"], properties: {
-  id: str, collection: str, type: { enum: ["intervention", "finance", "study", "place", "project", "actor", "source", "claim", "consequence", "resource", "record"] }, label: str, originalId: str,
+  id: str, collection: str, type: { enum: ["intervention", "finance", "study", "place", "project", "actor", "source", "claim", "consequence", "resource", "record", "instrument"] }, label: str, originalId: str,
   source: { type: "object", additionalProperties: false, required: ["file", "locator"], properties: { file: str, locator: str } }, illustrative: { type: "boolean" } } };
 // Phase 6.0A.1: external frameworks
 W.framework = { $schema: S, type: "object", additionalProperties: false, required: ["id", "title", "jurisdiction", "authority", "published", "version", "effective", "legalStatus", "url", "sourceId",

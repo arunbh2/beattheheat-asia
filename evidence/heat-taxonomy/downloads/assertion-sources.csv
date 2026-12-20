@@ -1,4 +1,6 @@
 id,sourceId,locator
+assertion:ev4a-b02,tx62c-bd032-act,"activation notice: header table (EAP №, Operation №, Trigger date) and the activation overview"
+assertion:ev4a-b02,site:data/core/ORGANISATIONS.json,id=bdrcs
 assertion:ev4a-m01,src-mh-jareemit,abstract
 assertion:ev4a-m01,site:research/2026-10/passive_solutions.json,id=passive_public_shade_structures; field=effect[0].place
 assertion:ev4a-m01,site:research/2026-10/passive_solutions.json,id=passive_public_shade_structures; field=effect[0].limitations

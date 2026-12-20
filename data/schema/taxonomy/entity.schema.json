@@ -33,7 +33,8 @@
     "claim",
     "consequence",
     "resource",
-    "record"
+    "record",
+    "instrument"
    ]
   },
   "label": {

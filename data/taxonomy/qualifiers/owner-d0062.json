@@ -1,0 +1,112 @@
+{
+ "_meta": {
+  "what": "Qualifiers recorded under decision D-0062 (owner message of 2026-12-20): the protocol's trigger conditions as a qualifier of the instrument EAP2023BD05 (pre-activation and activation stages apart), and the delivery the final report describes, with its differing figures side by side. Both are keyed to the corrected assertion:ev4a-b02 by its fingerprint (tools/taxonomy/companion.js hashStatement) and bound in registry/approvals.json by tools/taxonomy/qualifiers-62b.js --bind. The chain is kept apart: forecast, protocol, trigger, activation, delivery, receipt, protective action and measured outcome are different things, and only the protocol's conditions, the activation and reported delivery are recorded here."
+ },
+ "records": [
+  {
+   "id": "qualifier:d61-b01-conditions",
+   "kind": "conditions",
+   "statement": "assertion:ev4a-b02",
+   "statementHash": "11bf0b02e3242797a85e83f299e41965c7a3745134f5e9c65df7d25c30fd6b9a",
+   "status": "approved",
+   "reviewRef": "D-0062",
+   "version": "0.1.0",
+   "note": "The trigger conditions of the instrument EAP2023BD05, as the protocol writes them: the pre-activation stage and the activation stage, kept apart from each other and from the activation on 21 April 2024.",
+   "items": [
+    {
+     "role": "pre-activation",
+     "text": "When ECMWF and/or GFS forecast a temperature of at least 38°C (a 1 in 7-year return period) for 2 consecutive days or more, and the heat index is 38 or more for 2 consecutive days. The expected lead time is 5 to 7 days, and readiness actions start."
+    },
+    {
+     "role": "activation",
+     "text": "When BMD and either ECMWF or GFS forecast 38°C (a 1 in 7-year return period) for 2 consecutive days or more, with a heat index of 38. The expected lead time is 2 to 3 days."
+    },
+    {
+     "role": "unit",
+     "text": "Temperatures are in degrees Celsius. The protocol gives the heat index as 38 with no unit."
+    },
+    {
+     "role": "limitation",
+     "text": "These are the protocol's written conditions. They do not show which forecast was met on 21 April 2024, and a protocol is not an activation, a delivery or a measured outcome."
+    }
+   ],
+   "refs": [
+    {
+     "sourceId": "tx62b-bd032-eap",
+     "locator": "trigger section, pre-activation and activation",
+     "terms": [
+      "forecast temperature of at least 38°C (1 in 7-year return period)",
+      "the heat index is 38 or more for 2 consecutive days",
+      "When BMD and either ECMWF or GFS",
+      "The expected lead time is 5-7 days",
+      "in the range of 2-3 days",
+      "start the readiness actions"
+     ]
+    }
+   ],
+   "about": "instrument"
+  },
+  {
+   "id": "qualifier:d61-b03-delivery",
+   "kind": "delivery",
+   "statement": "assertion:ev4a-b02",
+   "statementHash": "11bf0b02e3242797a85e83f299e41965c7a3745134f5e9c65df7d25c30fd6b9a",
+   "status": "approved",
+   "reviewRef": "D-0062",
+   "version": "0.1.0",
+   "note": "What the final report of MDRBD032 says was delivered after the activation, with the figures that differ between its sections kept side by side. Delivery as reported, not receipt confirmed by others, protective action or a measured outcome.",
+   "items": [
+    {
+     "role": "corroborated",
+     "text": "Stated in more than one section of the final report: multipurpose cash to 4,000 households, BDT 5,000 each, paid through a financial service provider by mobile money."
+    },
+    {
+     "role": "disagreement",
+     "text": "People reached: the summary gives 18,000 people (4,000 slum dwellers); the cash section gives 20,000 people. Both figures are kept; neither is chosen."
+    },
+    {
+     "role": "disagreement",
+     "text": "Additional transfers of BDT 2,500: 243 households in the summary, 200 households in the protection section. They are not added to the main transfer."
+    },
+    {
+     "role": "disagreement",
+     "text": "Unit: the summary counts 4,000 slum dwellers; the cash and protection sections count 4,000 households."
+    },
+    {
+     "role": "reader",
+     "text": "Why two figures: the report states different numbers in different sections, so each is shown with where it appears."
+    },
+    {
+     "role": "not",
+     "text": "Reported delivery is not independently confirmed receipt, not a protective action people took, and not a measured outcome such as better health, protected income or losses avoided."
+    },
+    {
+     "role": "limitation",
+     "text": "The National Society's own reporting. It does not establish receipt checked by others, how the money was used, a change in health, losses avoided or how the response was financed."
+    }
+   ],
+   "refs": [
+    {
+     "sourceId": "tx62b-bd032-fr",
+     "locator": "summary; cash section; protection, gender and inclusion section",
+     "terms": [
+      "4,000 slum dwellers (18,000 people)",
+      "20,000 people",
+      "4,000 households",
+      "243 households",
+      "200 households",
+      "BDT 2,500",
+      "mobile money"
+     ]
+    },
+    {
+     "sourceId": "uhr-go-bd032-fr",
+     "locator": "final report, key achievements",
+     "terms": [
+      "BDT 5,000"
+     ]
+    }
+   ]
+  }
+ ]
+}

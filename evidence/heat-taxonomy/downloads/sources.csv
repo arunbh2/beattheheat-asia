@@ -25,6 +25,7 @@ site:data/core/GLOSSARY.json,Common Shade data file: GLOSSARY.json,Common Shade,
 site:data/core/LEVERS.json,Common Shade data file: LEVERS.json,Common Shade,,https://github.com/arunbh2/beattheheat-asia/blob/main/data/core/LEVERS.json,site file
 site:data/core/LIVE_LEVELS.json,Common Shade data file: LIVE_LEVELS.json,Common Shade,,https://github.com/arunbh2/beattheheat-asia/blob/main/data/core/LIVE_LEVELS.json,site file
 site:data/core/LOOPS.json,Common Shade data file: LOOPS.json,Common Shade,,https://github.com/arunbh2/beattheheat-asia/blob/main/data/core/LOOPS.json,site file
+site:data/core/ORGANISATIONS.json,Common Shade data file: ORGANISATIONS.json,Common Shade,,https://github.com/arunbh2/beattheheat-asia/blob/main/data/core/ORGANISATIONS.json,site file
 site:data/core/ORG_ROLES.json,Common Shade data file: ORG_ROLES.json,Common Shade,,https://github.com/arunbh2/beattheheat-asia/blob/main/data/core/ORG_ROLES.json,site file
 site:data/core/PLAN_CONTINUITY.json,Common Shade data file: PLAN_CONTINUITY.json,Common Shade,,https://github.com/arunbh2/beattheheat-asia/blob/main/data/core/PLAN_CONTINUITY.json,site file
 site:data/core/PLAN_MECHANISMS.json,Common Shade data file: PLAN_MECHANISMS.json,Common Shade,,https://github.com/arunbh2/beattheheat-asia/blob/main/data/core/PLAN_MECHANISMS.json,site file
@@ -79,7 +80,10 @@ tx-ah-what-is-aa,What Is Anticipatory Action?,Anticipation Hub,2026,https://www.
 tx-ghhin-hap-assess,"An Assessment of Heat Action Plans: Global standards, good practices and partnerships",ClimaHealth (on the GHHIN library),2025,https://heathealth.info/wp-content/uploads/Assessment-of-Heat-Action-Plans-3.pdf,passed
 tx-ipcc-ar6-wg2-gloss,"Annex II: Glossary, Climate Change 2022: Impacts, Adaptation and Vulnerability",IPCC Working Group II,2022,https://www.ipcc.ch/report/ar6/wg2/downloads/report/IPCC_AR6_WGII_Annex-II.pdf,passed
 tx-mdb-adapt-method,Joint Methodology for Tracking Climate Change Adaptation Finance (extract of the 2021 Joint Report on MDBs' Climate Finance),Multilateral development banks (ADB copy),2023,https://www.adb.org/sites/default/files/institutional-document/913431/mdbs-joint-tracking-climate-change-adaptation-finance.pdf,passed
+tx62b-bd032-eap,"Bangladesh: Heatwave Early Action Protocol (EAP2023BD05, MDRBD032), trigger conditions",IFRC and Bangladesh Red Crescent Society,2023,https://go-api.ifrc.org/api/DownloadFile/85142/EAP2023BD05_MDRBD032,passed
+tx62b-bd032-fr,"Bangladesh: Heatwave Early Action Protocol activation, final report (MDRBD032), delivery figures",IFRC and Bangladesh Red Crescent Society,2025,https://go-api.ifrc.org/api/DownloadFile/87646/MDRBD032eapafr,passed
 tx62b-jareemit-mrt,A Comparative Study of Cooling Performance and Thermal Comfort under Street Market Shades and Tree Canopies in Tropical Savanna Climate,MDPI Sustainability,2022,https://www.mdpi.com/2071-1050/14/8/4653,passed
+tx62c-bd032-act,"Bangladesh: Heatwave Early Action Protocol activation (EAP2023BD05, MDRBD032), 21 April 2024",IFRC and Bangladesh Red Crescent Society,2024,https://go-api.ifrc.org/api/DownloadFile/87645/MDRBD032eapa,passed
 uhr-cse-delhi,Making Delhi Heat-Resilient: A roadmap with the focus on vulnerable groups,Centre for Science and Environment,2026,https://www.cseindia.org/content/downloadreports/13109,passed
 uhr-cse-toolkit,Reclaiming Heat-Resilient Public Spaces: A Simulation Toolkit for Urban Heat Mitigation,Centre for Science and Environment,2026,https://www.cseindia.org/content/downloadreports/13135,passed
 uhr-go-bd032-act,"Bangladesh: Heatwave Early Action Protocol activation (MDRBD032), 21 April 2024",IFRC and Bangladesh Red Crescent Society,2024,https://go-api.ifrc.org/api/DownloadFile/87645/MDRBD032eapa,passed

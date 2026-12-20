@@ -62,7 +62,7 @@ if (missing.length) bad("connections files missing: " + missing.join(", ")); els
   for (const f of files) { const t = fs.readFileSync(path.join(dir, f), "utf8"); const ids = [...new Set(t.match(/CS-C-\d{6}/g) || [])].filter(id => !pub.has(id)); if (ids.length) bad(`${f} names held ids: ${ids.join(", ")}`); if (/\/home\/|research\/2026|data\/taxonomy\//.test(t)) bad(`${f} names an internal path`); }
   ok("no held id or internal path in the connections files");
   const sc = JSON.parse(fs.readFileSync(path.join(dir, "application-schema.json"), "utf8"));
-  ((sc.predicates || []).length === 18) ? ok("application schema lists the eighteen predicates") : bad(`application schema lists ${(sc.predicates || []).length} predicates`);
+  ((sc.predicates || []).length === 18 + G.EXT.length && G.KIT.length === 18 && (sc.extensions || []).length === G.EXT.length) ? ok(`application schema lists the kit's eighteen predicates and ${G.EXT.length} named extension`) : bad(`application schema lists ${(sc.predicates || []).length} predicates`);
   /doorway|where to go next/i.test(JSON.stringify(sc.predicates || [])) ? bad("an editorial link is typed as a predicate") : ok("editorial links stay outside the predicates");
 }
 
@@ -137,7 +137,7 @@ if (fs.existsSync(cp)) { const links = (fs.readFileSync(cp, "utf8").match(/href=
   const st = snap.assertions || [], m01 = st.find(a => a.id === "assertion:ev4a-m01"), raw01 = T.assertions.find(a => a.id === "assertion:ev4a-m01");
   if (!d59 || !m01 || !raw01) bad("assertion:ev4a-m01 is not public under D-0059");
   else {
-    st.length === 1 ? ok("one statement is public: assertion:ev4a-m01 (D-0059)") : bad(`${st.length} statements are public; D-0059 approved one`);
+    st.length === 2 && st.some(a => a.id === "assertion:ev4a-b02") ? ok("two statements are public: assertion:ev4a-m01 (D-0059) and assertion:ev4a-b02 (D-0062)") : bad(`${st.length} statements are public; D-0059 and D-0062 approved one each`);
     ["Pathum Thani", "parking", "not an operating street market"].every(w => JSON.stringify(m01).includes(w)) && m01.limitation ? ok("the statement keeps its location, the parking-area setting and its limitation") : bad("the statement lost its setting or limitation");
     const Gt = require("./source-gate.js"), terms = (JSON.parse(fs.readFileSync(path.join(ROOT, "data", "taxonomy", "assertions", "owner-d0059.json"), "utf8"))._meta || {}).terms || {};
     Object.entries(terms).every(([id, t]) => Gt.found(id, t)) && Object.keys(terms).length ? ok("its source passed with every term it rests on") : bad("its source terms are not all found");
@@ -152,7 +152,8 @@ if (fs.existsSync(cp)) { const links = (fs.readFileSync(cp, "utf8").match(/href=
     const q4 = qs.find(q => q.id === "qualifier:d61-m04-outcome");
     q4 && q4.statement === "assertion:ev4a-m01" ? ok("the m04 finding is public as a qualifier on assertion:ev4a-m01 (D-0061)") : bad("the m04 qualifier is not public beside m01");
     q4 && ["mean radiant temperature", "1.1 m", "roof surface", "PET"].every(w => JSON.stringify(q4).includes(w)) && q4.items.some(i => i.role === "not") ? ok("it names the outcome measured and what it is not") : bad("the m04 qualifier lost its outcome or its not-this line");
-    !st.some(a => a.id === "assertion:ev4a-b02") && !qs.some(q => /d61-b0[13]/.test(q.id)) ? ok("b02 and its two qualifiers stay held while implements cannot point to a timing term") : bad("b02 or a qualifier on it is public");
+    const heldB02 = ((require(path.join(ROOT, "data", "taxonomy", "qualifiers", "owner-d0061.json"))._meta || {}).heldStatements || []).find(h => h.id === "assertion:ev4a-b02");
+    heldB02 && heldB02.predicate === "implements" && heldB02.object === "CS-C-000136" && heldB02.status === "held" && heldB02.supersededBy ? ok("the D-0061 form of b02 (implements Anticipatory action) stays recorded and held, superseded by D-0062") : bad("the D-0061 form of b02 was changed or lost");
     const Q = require("./taxonomy/qualifiers-62b.js"), raw4 = Q.load().find(q => q.id === "qualifier:d61-m04-outcome");
     const edited = Object.assign({}, raw4, { items: raw4.items.map((i, n) => n ? i : Object.assign({}, i, { text: i.text + " (edited)" })) });
     const T4 = Object.assign({}, T, { qualifiers: Q.load().map(q => q.id === raw4.id ? edited : q) });
@@ -160,6 +161,50 @@ if (fs.existsSync(cp)) { const links = (fs.readFileSync(cp, "utf8").match(/href=
     const b03 = Q.load().find(q => q.id === "qualifier:d61-b03-delivery");
     b03 && ["18,000", "20,000", "243", "200", "4,000", "5,000"].every(w => JSON.stringify(b03).includes(w)) && b03.items.some(i => i.role === "reader") ? ok("b03 keeps both figures of each pair side by side, with a reader's explanation") : bad("b03 lost a figure or its explanation");
   }
+}
+
+// D-0062: activates. An activation is one dated event for one place; it is not delivery, receipt, protective action,
+// a measured outcome or a standing service, and implements still never points to a timing term
+{
+  const d62 = (T.approvals.decisions || {})["D-0062"], st = snap.assertions || [], qs = snap.qualifiers || [];
+  const b02 = st.find(a => a.id === "assertion:ev4a-b02"), raw = T.assertions.find(a => a.id === "assertion:ev4a-b02");
+  if (!d62 || !b02 || !raw) bad("assertion:ev4a-b02 is not public under D-0062");
+  else {
+    b02.predicate === "activates" && b02.subject === "organisations:bdrcs" && b02.object === "instruments:eap2023bd05" && b02.activation && b02.activation.instrument === "EAP2023BD05" && b02.activation.activatedOn === "2024-04-21" && /Dhaka/.test(b02.activation.geography) && b02.activation.timing === "CS-C-000136"
+      ? ok("b02 reads: the Bangladesh Red Crescent Society activates EAP2023BD05, 2024-04-21, Dhaka, with Anticipatory action as its timing") : bad("b02 lost its activation fields: " + JSON.stringify(b02.activation));
+    const Gt = require("./source-gate.js"), terms = (require(path.join(ROOT, "data", "taxonomy", "assertions", "owner-d0062.json"))._meta || {}).terms || {};
+    Object.keys(terms).length && Object.entries(terms).every(([id, t]) => Gt.found(id, t)) ? ok("its activation notice passed the source check with every term it rests on") : bad("an activation term was not found in the IFRC notice");
+    const p = G.EXT.find(x => x.id === "activates"); p && p.transitive === false && G.KIT.every(k => k.id !== "activates") ? ok("activates is a non-transitive extension; the kit's predicates are unchanged") : bad("activates is missing, transitive or inside the kit list");
+    const impl = G.KIT.find(x => x.id === "implements"); impl && !impl.to.includes("timing") && !impl.to.includes("instrument") ? ok("implements is not widened: it reaches no timing term and no instrument") : bad("implements was widened");
+    const q1 = qs.find(q => q.id === "qualifier:d61-b01-conditions"), q3 = qs.find(q => q.id === "qualifier:d61-b03-delivery");
+    q1 && q1.about === "instrument" && q1.items.some(i => i.role === "pre-activation") && q1.items.some(i => i.role === "activation") ? ok("b01 is public as conditions of the instrument, pre-activation and activation apart") : bad("b01 is not public with its two trigger stages");
+    q3 && ["18,000", "20,000", "243", "200", "4,000", "5,000"].every(w => JSON.stringify(q3).includes(w)) && q3.items.some(i => i.role === "reader") && q3.items.some(i => i.role === "not") && !q3.items.some(i => i.role === "outcome" || i.role === "finding") ? ok("b03 is public as delivery as reported, both figures of each pair kept, nothing read as an outcome") : bad("b03 lost a figure, its explanation or its not-this line");
+    const Tn = (k, v) => Object.assign({}, T, { assertions: T.assertions.map(a => a.id === raw.id ? Object.assign({}, a, { activation: Object.assign({}, a.activation, { [k]: v }) }) : a) });
+    !R.publicSnapshot(Tn("activatedOn", "2024-04-22"), R.config()).snap.assertions.some(a => a.id === raw.id) ? ok("an activation whose date changes is held") : bad("an edited activation stays public");
+  }
+  // regression fixtures: each one must be refused
+  const fx = (sub, obj, extra) => Object.assign({ subject: { id: "x", class: sub }, object: { id: "y", class: obj }, refs: [{ sourceId: "s", locator: "p" }] }, extra);
+  const act = { claim: "An institution activated its protocol for one city on one date.", limitation: "One activation; not delivery or an outcome.", activation: { instrument: "X-1", activatedOn: "2024-04-21", geography: "A city" } };
+  const cases = [
+    ["implements pointing to a timing concept", Object.assign(fx("actor", "timing"), { predicate: "implements" })],
+    ["an activation read as delivery", Object.assign(fx("actor", "instrument", act), { predicate: "activates", claim: "The Society activated its protocol and delivered cash to 4,000 households." })],
+    ["an activation read as a measured impact", Object.assign(fx("actor", "instrument", act), { predicate: "activates", claim: "The activation reduced heat deaths in Dhaka." })],
+    ["one activation read as a standing forecasting service", Object.assign(fx("actor", "instrument", act), { predicate: "activates", claim: "The Society operates a heat forecasting and early warning service for Dhaka." })],
+    ["activates pointing to a timing concept", Object.assign(fx("actor", "timing", act), { predicate: "activates" })],
+    ["an activation with no date or place", Object.assign(fx("actor", "instrument", Object.assign({}, act, { activation: { instrument: "X-1" } })), { predicate: "activates" })],
+    ["activation fields on another predicate", Object.assign(fx("actor", "project", act), { predicate: "implements" })]
+  ];
+  for (const [n, c] of cases) G.validate(c).length ? ok(`refused: ${n}`) : bad(`accepted: ${n}`);
+  G.validate(Object.assign(fx("actor", "instrument", act), { predicate: "activates" })).length ? bad("a well-formed activation is refused") : ok("a well-formed activation passes");
+  // the stored graph: lib refuses implements to a timing term, an activation timing outside T10, and an activation claim of delivery
+  const Lt = (mut) => { const T2 = L.load(); T2.assertions = T2.assertions.map(a => a.id === "assertion:ev4a-b02" ? mut(JSON.parse(JSON.stringify(a))) : a); return L.validateAll(T2).filter(e => JSON.stringify(e).includes("ev4a-b02")); };
+  Lt(a => Object.assign(a, { predicate: "implements", object: "CS-C-000136", activation: undefined })).length ? ok("the registry refuses implements to Anticipatory action (a timing term)") : bad("the registry accepts implements to a timing term");
+  Lt(a => { a.activation.timing = "CS-C-000112"; return a; }).length ? ok("the registry refuses an activation timing outside the timing facet") : bad("the registry accepts a non-timing activation timing");
+  Lt(a => Object.assign(a, { claim: a.claim + " Cash was delivered to 4,000 households." })).length ? ok("the registry refuses an activation claim that speaks of delivery") : bad("the registry accepts delivery in an activation claim");
+  // qualifier rules: delivery is not measured impact; trigger stages only on conditions
+  const Q = require("./taxonomy/qualifiers-62b.js"), base = Q.load().find(q => q.id === "qualifier:d61-b03-delivery");
+  Q.shape(Object.assign({}, base, { items: base.items.concat([{ role: "outcome", text: "Fewer people fell ill." }]) })).length ? ok("refused: a delivery qualifier that reports a measured outcome") : bad("accepted: delivery read as measured impact");
+  Q.shape(Object.assign({}, base, { items: base.items.concat([{ role: "activation", text: "x" }]) })).length ? ok("refused: trigger stages on a delivery qualifier") : bad("accepted: trigger stages on delivery");
 }
 
 console.log(fail.length ? `\ngraph 62a: ${fail.length} failing` : "\ngraph 62a: all passed");

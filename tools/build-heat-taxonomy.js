@@ -255,6 +255,10 @@ function statements(snap, ix) {
   const SG = require("./source-gate.js"), sc = GS.schema();
   let reg = {}; try { reg = L.readJSON(path.join(L.DATA, "registry", "approvals.json")).records || {}; } catch (e) { /* none */ }
   const byRec = new Map((ix ? ix.records : []).map(r => [r.record, r]));
+  // labels of records that carry no classification yet (an organisation, an instrument), from the taxonomy's own entity records
+  let ents = new Map(); try { ents = new Map(L.load().entities.map(e => [e.id, e])); } catch (e) { /* none */ }
+  const entLabel = id => { const e = ents.get(id) || ents.get(String(id).replace(/^solutions:/, "solution:")); return e ? e.label : null; };
+  const conceptLabel = id => { const c = snap.concepts.find(x => x.id === id); return c ? c.prefLabel : null; };
   // a source; Common Shade's own record is named by its public page, never by the data file behind it
   const srcOf = (r, subj) => {
     if (/^site:/.test(r.sourceId)) return { id: null, title: subj ? `Common Shade record: ${subj.label}` : "Common Shade record", publisher: "Common Shade", year: null, url: subj && subj.page ? SITE_URL + subj.page : "", locator: r.locator || "", kind: kindOf(r.sourceId) };
@@ -264,14 +268,15 @@ function statements(snap, ix) {
   return snap.assertions.map(a => {
     const subj = byRec.get(a.subject), p = sc.predicates.find(x => x.id === a.predicate);
     const sid = String(a.object).replace(/^study:/, ""), st = /^study:/.test(a.object) ? SG.get(sid) : null;
-    return { id: a.id, uri: a.uri, subject: a.subject, subjectLabel: subj ? subj.label : a.subject, subjectPage: subj ? subj.page : null,
-      predicate: a.predicate, reads: p ? p.meaning : a.predicate, object: a.object,
+    return Object.assign({ id: a.id, uri: a.uri, subject: a.subject, subjectLabel: subj ? subj.label : (entLabel(a.subject) || a.subject), subjectPage: subj ? subj.page : null,
+      predicate: a.predicate, reads: p ? p.meaning : a.predicate, object: a.object, objectLabel: entLabel(a.object) || conceptLabel(a.object),
       study: st && st.ok ? { title: st.title, publisher: st.publisher, year: st.year, url: st.url } : null,
       claim: a.claim, scope: a.scope, period: a.period, certainty: a.certainty, limitation: a.limitation, decision: (reg[a.id] || {}).decision || null,
       page: assertionPath(a.id), concepts: subj ? subj.concepts.map(c => ({ id: c.id, label: c.label })) : [],
       sources: (a.refs || []).map(r => srcOf(r, subj)),
-      qualifiers: (snap.qualifiers || []).filter(q => q.statement === a.id).map(q => ({ id: q.id, uri: q.uri, anchor: q.id.replace(/:/g, "-"), kind: q.kind, note: q.note, items: q.items,
-        sources: q.refs.map(r => srcOf(r, subj)) })) };
+      qualifiers: (snap.qualifiers || []).filter(q => q.statement === a.id).map(q => ({ id: q.id, uri: q.uri, anchor: q.id.replace(/:/g, "-"), kind: q.kind, about: q.about || "statement", note: q.note, items: q.items,
+        sources: q.refs.map(r => srcOf(r, subj)) })) },
+      a.activation ? { activation: Object.assign({}, a.activation, { timingLabel: conceptLabel(a.activation.timing) }) } : {});
   });
 }
 // one address per published statement, without a colon in the folder name (a colon breaks some checkouts);
@@ -286,7 +291,8 @@ function assertionPages(ix, rel) {
     const qs = s.qualifiers.map(q => `<section class="cs-card" id="${esc(q.anchor)}" aria-labelledby="${esc(q.anchor)}-h"><h3 id="${esc(q.anchor)}-h">${esc(A.qkind[q.kind] || q.kind)}</h3><p class="tx-sec">${esc(q.note)}</p>
 <dl class="tx-dl">${q.items.map(i => `<dt>${esc(A.role[i.role] || i.role)}</dt><dd>${esc(i.text)}</dd>`).join("")}</dl><p class="tx-kind">Sources for this note</p><ul>${q.sources.map(srcHtml).join("")}</ul><p class="tx-sec">Permanent ID: <code>${esc(q.id)}</code></p></section>`).join("");
     const body = wrap(rel, [top, [H.BASE + "assertion/", A.indexTitle], [null, local]], `<p class="tx-kick">${esc(A.kick)}</p><h1>${esc(s.claim)}</h1>
-<p class="tx-lede">${s.subjectPage ? `<a href="${esc(s.subjectPage)}">${esc(s.subjectLabel)}</a>` : esc(s.subjectLabel)} ${esc(s.reads)} ${s.study ? `<a href="${esc(s.study.url)}" rel="noopener">${esc(s.study.title)}</a> (${esc(s.study.publisher)}, ${esc(s.study.year)})` : `<code>${esc(s.object)}</code>`}.</p>
+<p class="tx-lede">${s.subjectPage ? `<a href="${esc(s.subjectPage)}">${esc(s.subjectLabel)}</a>` : esc(s.subjectLabel)} ${esc(s.reads)} ${s.study ? `<a href="${esc(s.study.url)}" rel="noopener">${esc(s.study.title)}</a> (${esc(s.study.publisher)}, ${esc(s.study.year)})` : s.objectLabel ? esc(s.objectLabel) : `<code>${esc(s.object)}</code>`}.</p>
+${s.activation ? actHtml(s) : ""}
 <dl class="tx-dl"><dt>${esc(A.labels.subject)}</dt><dd><code>${esc(s.subject)}</code></dd><dt>${esc(A.labels.relation)}</dt><dd><code>${esc(s.predicate)}</code>: ${esc(s.reads)}</dd><dt>${esc(A.labels.entity)}</dt><dd><code>${esc(s.object)}</code></dd>
 <dt>${esc(A.labels.where)}</dt><dd>${esc(s.scope)}</dd><dt>${esc(A.labels.when)}</dt><dd>${esc(s.period)}</dd><dt>${esc(A.labels.certainty)}</dt><dd>${esc(A.certainty[s.certainty] || s.certainty)}</dd><dt>${esc(A.labels.limitation)}</dt><dd>${esc(s.limitation)}</dd>${s.decision ? `<dt>${esc(A.labels.decision)}</dt><dd>${esc(s.decision)}</dd>` : ""}</dl>
 <h2>${esc(A.sourcesH)}</h2><p class="tx-sec">${esc(A.sourcesSay)}</p><ul>${s.sources.map(srcHtml).join("")}</ul>
@@ -301,8 +307,16 @@ ${s.concepts.length ? `<h2>${esc(A.relatedH)}</h2><p class="tx-sec">${esc(A.rela
     body: wrap(rel, [top, [null, A.indexTitle]], `<h1>${esc(A.indexTitle)}</h1><p class="tx-lede">${esc(A.indexSay)}</p>${ix.assertions.length ? `<ul class="tx-st">${ix.assertions.map(s => `<li><p><a href="${esc(s.page)}"><strong>${esc(s.claim)}</strong></a></p><p class="tx-sec"><code>${esc(s.id)}</code>${s.qualifiers.length ? `; ${s.qualifiers.length} ${s.qualifiers.length === 1 ? "note" : "notes"} on what was measured` : ""}</p></li>`).join("")}</ul>` : `<p>${esc(A.none)}</p>`}`) };
   return out;
 }
+// D-0062: the activation's own fields, then the chain it sits in, each step named as recorded here or not
+function actHtml(s) {
+  const A = H.ASSERT, v = s.activation, L_ = A.labels;
+  const t = v.timing ? `<a href="${conceptUrl(v.timing)}">${esc(v.timingLabel || v.timing)}</a> (<code>${esc(v.timing)}</code>)` : "";
+  return `<section class="cs-card" aria-labelledby="act-h"><h2 id="act-h">${esc(A.actH)}</h2><p class="tx-sec">${esc(A.actSay)}</p>
+<dl class="tx-dl"><dt>${esc(L_.instrument)}</dt><dd>${esc(s.objectLabel || v.instrument)} (<code>${esc(v.instrument)}</code>)</dd>${v.operation ? `<dt>${esc(L_.operation)}</dt><dd><code>${esc(v.operation)}</code></dd>` : ""}<dt>${esc(L_.activatedOn)}</dt><dd><time datetime="${esc(v.activatedOn)}">${esc(v.activatedOn)}</time></dd><dt>${esc(L_.geography)}</dt><dd>${esc(v.geography)}</dd>${t ? `<dt>${esc(L_.timing)}</dt><dd>${t}</dd>` : ""}</dl>
+<h3>${esc(A.chainH)}</h3><ol class="tx-chain">${A.chain.map(k => `<li><strong>${esc(k)}</strong>: ${esc(A.chainHere[k] || A.chainNone)}</li>`).join("")}</ol><p class="tx-sec">${esc(A.chainSay)}</p></section>`;
+}
 const SITE_URL = "https://beattheheat.asia";
-const statementHtml = s => `<li><p><strong>${s.subjectPage ? `<a href="${esc(s.subjectPage)}">${esc(s.subjectLabel)}</a>` : esc(s.subjectLabel)}</strong> ${esc(s.reads)} ${s.study ? `<a href="${esc(s.study.url)}" rel="noopener">${esc(s.study.title)}</a> (${esc(s.study.publisher)}, ${esc(s.study.year)})` : `<code>${esc(s.object)}</code>`}.</p>
+const statementHtml = s => `<li><p><strong>${s.subjectPage ? `<a href="${esc(s.subjectPage)}">${esc(s.subjectLabel)}</a>` : esc(s.subjectLabel)}</strong> ${esc(s.reads)} ${s.study ? `<a href="${esc(s.study.url)}" rel="noopener">${esc(s.study.title)}</a> (${esc(s.study.publisher)}, ${esc(s.study.year)})` : s.objectLabel ? esc(s.objectLabel) : `<code>${esc(s.object)}</code>`}${s.activation ? ` (${esc(s.activation.activatedOn)}, ${esc(s.activation.geography)})` : ""}.</p>
 <p><a href="${esc(s.page)}">${esc(s.claim)}</a></p><dl class="tx-dl"><dt>Where and what</dt><dd>${esc(s.scope)}</dd><dt>When</dt><dd>${esc(s.period)}</dd><dt>Certainty</dt><dd>${esc(s.certainty)}</dd><dt>Limitation</dt><dd>${esc(s.limitation)}</dd>${s.decision ? `<dt>Recorded decision</dt><dd>${esc(s.decision)}</dd>` : ""}</dl></li>`;
 function connections(snap, rel, n) {
   const sc = GS.schema(), ix = recordIndex(snap, rel);

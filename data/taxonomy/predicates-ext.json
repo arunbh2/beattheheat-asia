@@ -1,0 +1,18 @@
+{
+ "_meta": {
+  "what": "Common Shade's extensions to the kit's predicates (data/taxonomy/predicates.json, which stays the kit's eighteen, unchanged). Each extension is additive: it names its decision and the edition it first appears in, it is non-transitive, and no kit predicate's signature changes. Read with the kit's predicates by tools/taxonomy/lib.js and tools/taxonomy/graph-schema-62a.js.",
+  "decision": "D-0062"
+ },
+ "predicates": [
+  {
+   "id": "activates",
+   "from": ["actor"],
+   "to": ["instrument"],
+   "transitive": false,
+   "decision": "D-0062",
+   "since": "0.1.0-beta.5",
+   "requires": ["activation.instrument", "activation.activatedOn", "activation.geography"],
+   "note": "An institution puts a documented, pre-established protocol or plan into effect on a stated date for a stated place. One activation is an event: it is not delivery, not receipt, not a protective action, not a measured outcome, and not evidence that the institution runs a standing forecasting or warning service."
+  }
+ ]
+}

@@ -16,6 +16,12 @@ assertion,certainty,"One of: documented, reported, proposed.",,,,,,,
 assertion,limitation,What the statement does not show.,,,,,,,
 assertion,refs,"Checked sources, each with a locator and the words it rests on.",,,,,,,
 assertion,validFrom / validTo / observedAt,When the statement holds or was observed.,,,,,,,
+assertion,activation.instrument,"activates only (D-0062): the identifier of the pre-established protocol or plan, as the source writes it.",,,,,,,
+assertion,activation.activatedOn,activates only: the date of activation (YYYY-MM-DD).,,,,,,,
+assertion,activation.geography,activates only: the place the activation covers.,,,,,,,
+assertion,activation.operation,"activates only, optional: the operation number the activation was recorded under.",,,,,,,
+assertion,activation.timing,"activates only, optional: a timing term (T10) classifying the event, never the thing activated.",,,,,,,
+qualifier,about,statement (the default) or instrument: a protocol's trigger conditions describe the instrument a statement names.,,,,,,,
 mapping,concept,The term's id.,,,,,,,
 mapping,predicate,skos:exactMatch or skos:closeMatch.,,,,,,,
 mapping,target,The other vocabulary's term address.,,,,,,,
@@ -41,3 +47,4 @@ predicate,operatesIn,works in,is where this works:,actor | project,place,false,f
 predicate,observedIn,was observed in,is where this was observed:,outcome,project,false,true,"validFrom, validTo, observedAt (required)",refs with locator; decision
 predicate,hasRole,takes the role of,is a role taken by,actor,role,false,false,"validFrom, validTo",refs with locator; decision
 predicate,studiedIn,was studied in,studied,intervention,study,false,false,"validFrom, validTo",refs with locator; decision
+predicate,activates,"put into effect, on a stated date for a stated place,",was put into effect by,actor,instrument,false,false,"validFrom, validTo",refs with locator; decision

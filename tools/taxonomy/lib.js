@@ -23,6 +23,8 @@ const CONCEPT_ID = /^CS-C-[0-9]{6}$/;
 // Typed, collection-qualified ids: "<collection>:<original id>". Concepts keep the kit's bare CS-C form.
 const COLLECTIONS = ["solution", "insurance-product", "funding-programme", "study", "place", "source", "assignment", "mapping", "assertion",
   "framework", "provision", "fmap", "safeguard", "criteria", "nic-2025", "isic-rev5", "illustrative", "site",
+  // D-0062: a documented, pre-established protocol or plan that an institution activates (an Early Action Protocol)
+  "instruments",
   // Phase 6.2A: every content collection classify.js reads (tools/taxonomy/collections.js), so a cohort decision can bind its records
   ...require("./collections.js").COLLECTIONS.map(c => c.name)];
 const collectionOf = id => CONCEPT_ID.test(id) ? "concept" : String(id).split(":")[0];
@@ -34,7 +36,8 @@ const sha = s => crypto.createHash("sha256").update(s).digest("hex");
 // The same fingerprint research/2026-12/heat-taxonomy/build.js binds an approval to.
 const contentHash = r => sha(JSON.stringify([r.dimension, r.label, r.definition, r.include, r.exclude, r.example, r.nearMiss, r.aliases, r.broader, r.related, r.refs]));
 // a relationship (assertion) is bound by every field that carries meaning, so a changed claim, limit or source is held
-const statementHash = r => sha(JSON.stringify([r.subject, r.predicate, r.object, r.scope, r.period, r.claim, r.certainty, r.limitation, r.refs, r.reviewRef]));
+// an activation's own fields (D-0062) join the fingerprint only when present, so every earlier statement keeps its hash
+const statementHash = r => sha(JSON.stringify([r.subject, r.predicate, r.object, r.scope, r.period, r.claim, r.certainty, r.limitation, r.refs, r.reviewRef].concat(r.activation ? [stable(r.activation)] : [])));
 const stable = v => Array.isArray(v) ? v.map(stable) : v && typeof v === "object" ? Object.fromEntries(Object.keys(v).sort().map(k => [k, stable(v[k])])) : v;
 const ser = v => JSON.stringify(v, null, 1) + "\n";
 
@@ -89,7 +92,7 @@ function load(dir = DATA) {
     frameworks: (r("frameworks/registry.json") || {}).frameworks || [], frameworkPredicates: (r("frameworks/predicates.json") || {}).predicates || [],
     provisions: fs.existsSync(path.join(dir, "frameworks/india")) ? fs.readdirSync(path.join(dir, "frameworks/india")).flatMap(v => (r(`frameworks/india/${v}/provisions.json`) || {}).provisions || []) : [],
     fmaps: list("framework-mappings"), activities: (r("economic-activities/classifications.json") || {}).entries || [],
-    criteria: list("screening-criteria"), homonyms: (r("homonyms.json") || {}).terms || [], predicates: (r("predicates.json") || {}).predicates || []
+    criteria: list("screening-criteria"), homonyms: (r("homonyms.json") || {}).terms || [], predicates: ((r("predicates.json") || {}).predicates || []).concat((r("predicates-ext.json") || {}).predicates || [])
   };
 }
 
@@ -182,6 +185,9 @@ function validateAll(T, opts = {}) {
     const ks = kindOfNode(r.subject), ko = kindOfNode(r.object);
     if (!p.from.includes(ks) || !p.to.includes(ko)) err("signature", r.id, `${r.predicate} takes ${p.from.join("/")} -> ${p.to.join("/")}, got ${ks} -> ${ko}`);
     for (const n of [r.subject, r.object]) if (byId.get(n)?.status === "retired") err("deprecated", r.id, `${n} is retired`);
+    // D-0062: an activation's timing is a timing term (T10) kept beside the event, never the thing activated
+    if (r.activation && r.activation.timing && !(byId.has(r.activation.timing) && kindOf(byId.get(r.activation.timing).dimension) === "timing")) err("activation", r.id, `activation timing ${r.activation.timing} is not a timing term (T10)`);
+    if (r.predicate === "activates") for (const x of require("./graph-schema-62a.js").activationRules({ claim: r.claim, limitation: r.limitation, activation: r.activation, facetOf: id => byId.get(id)?.dimension || null })) err("activation", r.id, x);
   }
   // SKOS mappings with validity periods
   for (const m of T.mappings) {

@@ -50,7 +50,10 @@ t("ids keep their research allocation", T.registry.ids.every(x => R("research/20
 
 // 5. kit interchange: every record converts to the kit contract and back without loss
 const kitSchema = n => R("data/schema/taxonomy/kit/" + n + "-schema.json");
-for (const [kind, list] of [["concept", [...T.approved, ...T.candidates]], ["mapping", T.mappings], ["assignment", T.assignments], ["relationship", T.assertions]]) {
+for (let [kind, list] of [["concept", [...T.approved, ...T.candidates]], ["mapping", T.mappings], ["assignment", T.assignments], ["relationship", T.assertions]]) {
+  // D-0062: an extension predicate (data/taxonomy/predicates-ext.json) is outside the kit's contract by design; it is held to the repository contract below
+  const EXT = kind === "relationship" ? new Set(R("data/taxonomy/predicates-ext.json").predicates.map(p => p.id)) : new Set();
+  if (kind === "relationship") { const ext = list.filter(r => EXT.has(r.predicate)), repo = R("data/schema/taxonomy/relationship.schema.json"); t("extension relationships meet the repository contract", ext.length > 0 && ext.every(r => !L.schema(repo, r).length), ext.map(r => r.id + ": " + L.schema(repo, r)[0]).join("; ")); list = list.filter(r => !EXT.has(r.predicate)); }
   const bad = list.filter(r => L.schema(kitSchema(kind), L.toKit(kind, r)).length), lossy = list.filter(r => JSON.stringify(L.fromKit(kind, L.toKit(kind, r), L.extras(kind, r))) !== JSON.stringify(L.fromKit(kind, r, {})));
   t(`kit ${kind} contract`, !bad.length, bad.slice(0, 3).map(r => r.id + ": " + L.schema(kitSchema(kind), L.toKit(kind, r))[0]).join("; "));
   t(`kit ${kind} round trip`, !lossy.length, lossy.slice(0, 3).map(r => r.id).join(", "));
@@ -86,7 +89,9 @@ t("a historical mapping is kept once closed", S["Keep a historical mapping"].whi
 // 9. adapters: original records untouched, ids qualified
 // cohort entities (D-0058) come from the collections, read through collections.js; the rest round-trip through their adapter
 const CLX = require("./collections.js"), colIds = new Map();
-for (const e of T.entities.filter(e => !A.ADAPTERS[e.collection])) {
+// D-0062: an instrument is documented in its staged source, not in a site collection
+for (const e of T.entities.filter(e => e.type === "instrument")) t(`instrument resolves in its source ${e.id}`, fs.existsSync(path.join(L.ROOT, e.source.file)) && fs.readFileSync(path.join(L.ROOT, e.source.file), "utf8").includes(e.originalId.toUpperCase()), "the instrument is not named in its source file");
+for (const e of T.entities.filter(e => !A.ADAPTERS[e.collection] && e.type !== "instrument")) {
   if (!colIds.has(e.collection)) { const c = CLX.COLLECTIONS.find(c => c.name === e.collection); colIds.set(e.collection, c ? new Set(c.load().rows.map(r => String(r.id))) : new Set()); }
   t(`collection record resolves ${e.id}`, colIds.get(e.collection).has(String(e.originalId)) && e.id === `${e.collection}:${e.originalId}`, "the record is no longer in its collection");
 }
@@ -715,7 +720,7 @@ t("legacy records unchanged by a taxonomy build", !mig.changed.length, mig.chang
   { const Q = require("./qualifiers-62b.js"), CO = require("./companion.js");
     const fx = S6.fictionT(), a = fx.T.assertions.find(x => x.id === "FX-S-1"), pid = a.refs[0].sourceId;
     const base = () => ({ id: "qualifier:fx-q1", kind: "delivery", statement: "assertion:fx-s-1", statementHash: CO.hashStatement(a), status: "approved", reviewRef: "D-FX",
-      items: [{ role: "corroborated", text: "Fictional: 40 lanes." }, { role: "disagreement", text: "Fictional: 18 or 20 stalls." }, { role: "reader", text: "Both figures are kept." }],
+      items: [{ role: "corroborated", text: "Fictional: 40 lanes." }, { role: "disagreement", text: "Fictional: 18 or 20 stalls." }, { role: "reader", text: "Both figures are kept." }, { role: "limitation", text: "Fictional: reported delivery only." }],
       refs: [{ sourceId: pid, locator: "p. 2; table 1", terms: ["fiction"] }] });
     const stm = new Map([["assertion:fx-s-1", a]]), pub = new Set(["assertion:fx-s-1"]);
     const appr = q => ({ decisions: { "D-FX": {} }, records: { [q.id]: { decision: "D-FX", kind: "qualifier", hash: Q.hash(q) } } });

@@ -1,11 +1,11 @@
 Title: Sixteen ways of looking · A shared language for heat
 Address: https://beattheheat.asia/evidence/heat-taxonomy/facet/
-Updated: 2026-12-19
+Updated: 2026-12-20
 Licence: CC BY 4.0
 
 > The sixteen facets of A shared language for heat.
 
-[Working edition 0.1.0-beta.4, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.5, 2026-12-20](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 # Sixteen ways of looking
 
