@@ -692,6 +692,53 @@ t("legacy records unchanged by a taxonomy build", !mig.changed.length, mig.chang
   t("06-prep: the Turtle reader refuses a malformed file", (() => { try { S6.readTurtle("@prefix skos: <x#> .\n<a> skos:b \"c\" ,"); return false; } catch (e) { return true; } })(), "malformed");
   const kid = require("child_process").spawnSync(process.execPath, [path.join(__dirname, "serialize-06.js"), "--out", path.join(L.ROOT, "tools", "x-out")], { encoding: "utf8" });
   t("06-prep: the serializer refuses to write anywhere in the checkout but the git-ignored preview folder", kid.status === 2 && !fs.existsSync(path.join(L.ROOT, "tools", "x-out")), "out dir");
+  // 6.2B: provenance stays structured from record to every format (fiction only)
+  { const prov = refs => { const fx = S6.fictionT(), a = fx.T.assertions.find(x => x.id === "FX-S-1"); a.refs = refs;
+      fx.T.sources = fx.T.sources.concat([{ id: "FX-SRC-UNI", title: "Étude fictive à São Paulo, ধারণা, ตัวอย่าง", publisher: "Fiction", year: 2026, url: "https://example.org/fiction/uni", checked: "passed" }]);
+      const sn = S6.snapshot(fx.T, fx.opt), fl = S6.build(sn); return { sn, fl, ck: S6.checks(sn, fl, { T: fx.T, sopt: fx.opt }) }; };
+    const allPass = c => c.ck.filter(r => /reads back|expands|rebuild/.test(r.name)).every(r => r.pass);
+    const pid = S6.fictionT().T.assertions.find(x => x.id === "FX-S-1").refs[0].sourceId;
+    const st = r => r.sn.assertions.find(x => x.id === "FX-S-1"), mf = r => JSON.parse(r.fl["manifest.json"]).counts.triples, rt = r => S6.readTurtle(r.fl["scheme.ttl"].toString("utf8"));
+    const dup = prov([{ sourceId: pid, locator: "id=x; field=a" }, { sourceId: pid, locator: "id=x; field=a" }]);
+    t("6.2B provenance: an identical source and locator given twice is kept once", st(dup) && st(dup).refs.length === 1 && dup.sn.excluded.duplicateProvenance === 1 && allPass(dup), "duplicate");
+    const many = prov([{ sourceId: pid, locator: "id=x; field=effect[0].place" }, { sourceId: pid, locator: "id=x; field=effect[0].limitations" }]);
+    t("6.2B provenance: two locators in one source stay two structured references", st(many).refs.length === 2 && st(many).refs.every(r => /; field=/.test(r.locator)) && allPass(many), "multiple locators");
+    t("6.2B provenance: a semicolon inside a locator never splits it", !rt(many).some(q => q[2].lit === "field=effect[0].place") && rt(many).filter(q => /#source-/.test(q[0]) && /locator$/.test(q[1])).length === 2, "semicolons");
+    t("6.2B provenance: the manifest counts the triples a reader finds", [dup, many].every(r => mf(r) === new Set(rt(r).map(q => q[0] + "|" + q[1] + "|" + JSON.stringify(q[2]))).size), "manifest");
+    const sev = prov([{ sourceId: pid, locator: "p. 3" }, { sourceId: "FX-SRC-UNI", locator: "Tableau 2, São Paulo" }]);
+    t("6.2B provenance: several sources each keep their own locator; a Unicode title travels", st(sev).refs.length === 2 && sev.sn.sources.some(x => /São Paulo/.test(x.title)) && allPass(sev) && /São Paulo/.test(sev.fl["assertion-sources.csv"].toString("utf8")), "several");
+    const none = prov([{ sourceId: pid }]);
+    t("6.2B provenance: a missing locator is allowed and writes no locator", st(none).refs[0].locator === "" && !rt(none).some(q => /locator$/.test(q[1])) && allPass(none), "missing");
+    const bad = prov([{ sourceId: pid, locator: "page\u00073" }]), bad2 = prov([{ sourceId: pid, locator: 12 }]), bad3 = prov([{ sourceId: "", locator: "p. 1" }]);
+    t("6.2B provenance: an invalid locator or source id holds the statement with its reason", [bad, bad2, bad3].every(r => !st(r) && (r.sn.excluded.assertionsInvalidRef || []).some(x => /^FX-S-1:/.test(x))), "invalid"); }
+  // 6.2B: qualifiers beside a published statement (fiction only)
+  { const Q = require("./qualifiers-62b.js"), CO = require("./companion.js");
+    const fx = S6.fictionT(), a = fx.T.assertions.find(x => x.id === "FX-S-1"), pid = a.refs[0].sourceId;
+    const base = () => ({ id: "qualifier:fx-q1", kind: "delivery", statement: "assertion:fx-s-1", statementHash: CO.hashStatement(a), status: "approved", reviewRef: "D-FX",
+      items: [{ role: "corroborated", text: "Fictional: 40 lanes." }, { role: "disagreement", text: "Fictional: 18 or 20 stalls." }, { role: "reader", text: "Both figures are kept." }],
+      refs: [{ sourceId: pid, locator: "p. 2; table 1", terms: ["fiction"] }] });
+    const stm = new Map([["assertion:fx-s-1", a]]), pub = new Set(["assertion:fx-s-1"]);
+    const appr = q => ({ decisions: { "D-FX": {} }, records: { [q.id]: { decision: "D-FX", kind: "qualifier", hash: Q.hash(q) } } });
+    const g = (q, o = {}) => Q.gate([q], Object.assign({ statements: stm, publicIds: pub, approvals: appr(q), found: () => true }, o));
+    const q0 = base();
+    t("6.2B qualifier: an approved, bound qualifier on a public statement is public", g(q0).public.length === 1, "public");
+    const q1 = base(); q1.items = q1.items.filter(i => i.role !== "reader");
+    t("6.2B qualifier: a disagreement without a reader's explanation is held", g(q1).held.some(h => h.why.some(w => /reader/.test(w))), "reader");
+    const a2 = Object.assign({}, a, { claim: a.claim + " Changed." });
+    t("6.2B qualifier: a changed statement holds the qualifier", g(q0, { statements: new Map([["assertion:fx-s-1", a2]]) }).held.some(h => h.why.some(w => /statement changed/.test(w))), "changed statement");
+    t("6.2B qualifier: an unpassed source holds it", g(q0, { found: () => false }).held.length === 1, "source");
+    t("6.2B qualifier: a statement not public in this edition holds it", g(q0, { publicIds: new Set() }).held.length === 1, "not public");
+    const q2 = base(); q2.items[0].text = "Fictional: 41 lanes.";
+    t("6.2B qualifier: an edit after approval holds it", g(q2, { approvals: appr(q0) }).held.some(h => h.why.includes("changed since approval")), "edited");
+    const q3 = base(); q3.status = "held"; q3.holdReason = "fixture";
+    t("6.2B qualifier: a held qualifier stays held, with its reason", g(q3).held.some(h => h.why.some(w => /fixture/.test(w))), "held");
+    // round trip through every format
+    const T2 = S6.fictionT(); const s2 = T2.T.assertions.find(x => x.id === "FX-S-1");
+    T2.T.qualifiers = [{ id: "qualifier:fx-q1", kind: "delivery", statement: "FX-S-1", note: "Fictional note; with a semicolon.", items: q0.items, refs: q0.refs }];
+    const sn = S6.snapshot(T2.T, T2.opt), fl = S6.build(sn), ck = S6.checks(sn, fl, { T: T2.T, sopt: T2.opt });
+    t("6.2B qualifier: it travels to every format and reads back the same", (sn.qualifiers || []).length === 1 && ck.filter(r => /reads back|expands|rebuild/.test(r.name)).every(r => r.pass) && /Fictional note; with a semicolon/.test(fl["qualifiers.csv"].toString("utf8")) && s2, "round trip");
+    T2.T.qualifiers[0].statement = "FX-S-404"; const sn2 = S6.snapshot(T2.T, T2.opt);
+    t("6.2B qualifier: one naming no published statement is left out with its reason", !(sn2.qualifiers || []).length && (sn2.excluded.qualifiersNoStatement || []).length === 1, "orphan"); }
 }
 
 console.log(`taxonomy tests: ${pass} passed, ${fails.length} failed`);

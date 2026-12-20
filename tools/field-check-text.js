@@ -191,11 +191,11 @@ const HANDOFF = {
 // "What the map tells us", "What it cannot tell us", "What to check locally" on city and atlas pages
 const MAP = {
   tells: { heading: "What the map tells us", items: [
-    { text: "Each figure on this page names its level (country, state, district or city) and its date. A city inside a district never takes the district's label.", rule: "Common Shade's editorial rule" },
-    { text: "A national district index (CEEW, 2025) groups districts into classes for planning. A class compares districts; it is not a forecast or a warning.", claims: ["fc-a-hri", "fc-a-relative"] },
+    { text: "Each figure on this page names its level (country, state, district or city) and its date. A city inside a district never takes the district's label.", elsewhere: "Each figure on this page names its level (country or city) and its date. A country figure is never read as the city's.", rule: "Common Shade's editorial rule" },
+    { text: "A national district index (CEEW, 2025) groups districts into classes for planning. A class compares districts; it is not a forecast or a warning.", claims: ["fc-a-hri", "fc-a-relative"], india: true },
   ] },
   cannot: { heading: "What it cannot tell us", items: [
-    { text: "Gridded weather averages streets, roofs and fields into one cell, and a district figure averages again.", claims: ["fc-a-imdaa"] },
+    { text: "Gridded weather averages streets, roofs and fields into one cell, and a district figure averages again.", elsewhere: "Gridded weather averages streets, roofs and fields into one cell.", claims: ["fc-a-imdaa"] },
     { text: "Satellite maps mostly show daytime surface temperature, which is not the air indoors at night.", claims: ["fc-e-lst"] },
     { text: "Counts of where people live miss who is at work in the afternoon.", claims: ["fc-b-daytime"] },
     { text: "A weather station's reading is not the heat inside a home or a workplace.", claims: ["fc-e-station"] },
@@ -206,6 +206,7 @@ const MAP = {
     { text: "The plan names a cooling space. Who opens it when the power goes off?", rule: "Common Shade's editorial rule" },
   ] },
   link: "What to check here",
+  elsewhere: "These limits come from studies made in India. They describe how maps and readings work in general, so they apply here as questions to check, not as findings about this city.",
   district: "The district panel on this page describes the whole district. The city sits inside it and does not take its figures.",
 };
 

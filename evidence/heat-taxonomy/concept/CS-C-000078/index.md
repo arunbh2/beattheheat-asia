@@ -5,7 +5,7 @@ Licence: CC BY 4.0
 
 > Added care work: Extra caring that heat creates, such as tending the sick, fetching water or sitting up with children at night.
 
-[Working edition 0.1.0-beta.3, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.4, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 What heat costs people
 
@@ -80,7 +80,7 @@ Working on one of these for a project? [Name what you still need to know](https:
 
 **Also called**: additional care
 
-**Version**: Term version 0.1.0, in working edition 0.1.0-beta.3.
+**Version**: Term version 0.1.0, in working edition 0.1.0-beta.4.
 
 **Permanent address**: [https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000078/](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000078/), identifier CS-C-000078
 

@@ -1,0 +1,4775 @@
+{
+ "_meta": {
+  "what": "Assignments resting on decision D-0060. Each is bound in registry/approvals.json; tools/taxonomy/assign-61.js holds a tag the moment its record, its field value, the lookup or the term changes. A tag classifies what a record describes; it is not evidence that anything was delivered or worked.",
+  "held": [
+   {
+    "concept": "CS-C-000030",
+    "cohort": "K-277",
+    "record": "solutions:active_public_cooling_centre",
+    "reason": "The solutions field places lists the places a measure serves, not the setting the record describes: a public cooling centre is a public facility people go to, not a dwelling (Dwelling excludes public buildings)."
+   },
+   {
+    "concept": "CS-C-000030",
+    "cohort": "K-277",
+    "record": "solutions:passive_street_geometry",
+    "reason": "The solutions field places lists the places a measure serves, not the setting the record describes: street geometry describes streets and open public space, not a dwelling."
+   },
+   {
+    "concept": "CS-C-000030",
+    "cohort": "K-277",
+    "record": "solutions:passive_urban_parks",
+    "reason": "The solutions field places lists the places a measure serves, not the setting the record describes: an urban park is open public space, not a dwelling."
+   },
+   {
+    "concept": "CS-C-000030",
+    "cohort": "K-277",
+    "record": "solutions:passive_urban_waterbodies",
+    "reason": "The solutions field places lists the places a measure serves, not the setting the record describes: urban water bodies are open public space, not a dwelling."
+   },
+   {
+    "concept": "CS-C-000032",
+    "cohort": "K-278",
+    "record": "solutions:system_freeze_preventive_transport",
+    "reason": "The record describes protecting vaccines from freezing in transport; it does not describe heat met by people while working, which is what Workplace classifies."
+   },
+   {
+    "concept": "CS-C-000034",
+    "cohort": "K-281",
+    "record": "solutions:passive_mobile_farmworker_shade",
+    "reason": "The solutions field places lists the places a measure serves, not the setting the record describes: mobile shade for farm workers describes a farm or field, not a market or vending area."
+   },
+   {
+    "concept": "CS-C-000034",
+    "cohort": "K-281",
+    "record": "solutions:system_worksite_wbgt_action",
+    "reason": "The solutions field places lists the places a measure serves, not the setting the record describes: worksite WBGT action describes workplaces in general, not a market or vending area."
+   },
+   {
+    "concept": "CS-C-000040",
+    "cohort": "K-282",
+    "record": "solutions:passive_urban_parks",
+    "reason": "The solutions field places lists the places a measure serves, not the setting the record describes: an urban park is open public space, not a school or childcare setting."
+   },
+   {
+    "concept": "CS-C-000037",
+    "cohort": "K-303",
+    "record": "solutions_sx:sx_produce_ice_pack_shipping",
+    "reason": "The record describes shipping produce with ice packs after harvest; cold stores and shipping are excluded from Farm and field."
+   },
+   {
+    "concept": "CS-C-000037",
+    "cohort": "K-303",
+    "record": "solutions_sx:sx_produce_thermal_camera_check",
+    "reason": "The record describes checking produce temperature in the cold chain after harvest; cold stores and shipping are excluded from Farm and field."
+   },
+   {
+    "concept": "CS-C-000037",
+    "cohort": "K-304",
+    "record": "solutions_sx:sx_produce_precooling",
+    "reason": "The record describes precooling produce in a packhouse, which Farm and field names as a near miss."
+   }
+  ]
+ },
+ "records": [
+  {
+   "id": "assignment:d-0060-k-009-001",
+   "record": "businesses:environmental-design",
+   "concept": "CS-C-000111",
+   "field": "segment",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-c/records.json",
+     "locator": "records[id=environmental-design]; field=segment"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "passive-buildings",
+   "meaning": "The record's own segment field reads \"passive-buildings\", which the lookup maps to Built-environment measure. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:d-0060-k-009-002",
+   "record": "businesses:greenjams",
+   "concept": "CS-C-000111",
+   "field": "segment",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=greenjams]; field=segment"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "passive-buildings",
+   "meaning": "The record's own segment field reads \"passive-buildings\", which the lookup maps to Built-environment measure. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:d-0060-k-009-003",
+   "record": "businesses:greentech-knowledge",
+   "concept": "CS-C-000111",
+   "field": "segment",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-c/records.json",
+     "locator": "records[id=greentech-knowledge]; field=segment"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "passive-buildings",
+   "meaning": "The record's own segment field reads \"passive-buildings\", which the lookup maps to Built-environment measure. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:d-0060-k-009-004",
+   "record": "businesses:gush",
+   "concept": "CS-C-000111",
+   "field": "segment",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=gush]; field=segment"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "passive-buildings",
+   "meaning": "The record's own segment field reads \"passive-buildings\", which the lookup maps to Built-environment measure. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:d-0060-k-009-005",
+   "record": "businesses:llumar",
+   "concept": "CS-C-000111",
+   "field": "segment",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-c/records.json",
+     "locator": "records[id=llumar]; field=segment"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "passive-buildings",
+   "meaning": "The record's own segment field reads \"passive-buildings\", which the lookup maps to Built-environment measure. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:d-0060-k-009-006",
+   "record": "businesses:owens-corning",
+   "concept": "CS-C-000111",
+   "field": "segment",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-c/records.json",
+     "locator": "records[id=owens-corning]; field=segment"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "passive-buildings",
+   "meaning": "The record's own segment field reads \"passive-buildings\", which the lookup maps to Built-environment measure. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:d-0060-k-009-007",
+   "record": "businesses:rockwool",
+   "concept": "CS-C-000111",
+   "field": "segment",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-c/records.json",
+     "locator": "records[id=rockwool]; field=segment"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "passive-buildings",
+   "meaning": "The record's own segment field reads \"passive-buildings\", which the lookup maps to Built-environment measure. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:d-0060-k-009-008",
+   "record": "businesses:saintgobain",
+   "concept": "CS-C-000111",
+   "field": "segment",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=saintgobain]; field=segment"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "passive-buildings",
+   "meaning": "The record's own segment field reads \"passive-buildings\", which the lookup maps to Built-environment measure. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:d-0060-k-009-009",
+   "record": "businesses:solar-gard",
+   "concept": "CS-C-000111",
+   "field": "segment",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-c/records.json",
+     "locator": "records[id=solar-gard]; field=segment"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "passive-buildings",
+   "meaning": "The record's own segment field reads \"passive-buildings\", which the lookup maps to Built-environment measure. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:d-0060-k-009-010",
+   "record": "businesses:v-kool",
+   "concept": "CS-C-000111",
+   "field": "segment",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-b/records.json",
+     "locator": "records[id=v-kool]; field=segment"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "passive-buildings",
+   "meaning": "The record's own segment field reads \"passive-buildings\", which the lookup maps to Built-environment measure. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:d-0060-k-010-001",
+   "record": "businesses:akzonobel",
+   "concept": "CS-C-000113",
+   "field": "segment",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=akzonobel]; field=segment"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "cool-roofs",
+   "meaning": "The record's own segment field reads \"cool-roofs\", which the lookup maps to Cool roof. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:d-0060-k-010-002",
+   "record": "businesses:asianpaints",
+   "concept": "CS-C-000113",
+   "field": "segment",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=asianpaints]; field=segment"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "cool-roofs",
+   "meaning": "The record's own segment field reads \"cool-roofs\", which the lookup maps to Cool roof. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:d-0060-k-010-003",
+   "record": "businesses:berger",
+   "concept": "CS-C-000113",
+   "field": "segment",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=berger]; field=segment"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "cool-roofs",
+   "meaning": "The record's own segment field reads \"cool-roofs\", which the lookup maps to Cool roof. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:d-0060-k-010-004",
+   "record": "businesses:everest-roofing",
+   "concept": "CS-C-000113",
+   "field": "segment",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-c/records.json",
+     "locator": "records[id=everest-roofing]; field=segment"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "cool-roofs",
+   "meaning": "The record's own segment field reads \"cool-roofs\", which the lookup maps to Cool roof. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:d-0060-k-010-005",
+   "record": "businesses:i2cool",
+   "concept": "CS-C-000113",
+   "field": "segment",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=i2cool]; field=segment"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "cool-roofs",
+   "meaning": "The record's own segment field reads \"cool-roofs\", which the lookup maps to Cool roof. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:d-0060-k-010-006",
+   "record": "businesses:indigo-paints",
+   "concept": "CS-C-000113",
+   "field": "segment",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-c/records.json",
+     "locator": "records[id=indigo-paints]; field=segment"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "cool-roofs",
+   "meaning": "The record's own segment field reads \"cool-roofs\", which the lookup maps to Cool roof. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:d-0060-k-010-007",
+   "record": "businesses:kansai-nerolac",
+   "concept": "CS-C-000113",
+   "field": "segment",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-c/records.json",
+     "locator": "records[id=kansai-nerolac]; field=segment"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "cool-roofs",
+   "meaning": "The record's own segment field reads \"cool-roofs\", which the lookup maps to Cool roof. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:d-0060-k-010-008",
+   "record": "businesses:mahila-housing-trust",
+   "concept": "CS-C-000113",
+   "field": "segment",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-c/records.json",
+     "locator": "records[id=mahila-housing-trust]; field=segment"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "cool-roofs",
+   "meaning": "The record's own segment field reads \"cool-roofs\", which the lookup maps to Cool roof. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:d-0060-k-010-009",
+   "record": "businesses:nippon",
+   "concept": "CS-C-000113",
+   "field": "segment",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=nippon]; field=segment"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "cool-roofs",
+   "meaning": "The record's own segment field reads \"cool-roofs\", which the lookup maps to Cool roof. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:d-0060-k-010-010",
+   "record": "businesses:pidilite",
+   "concept": "CS-C-000113",
+   "field": "segment",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=pidilite]; field=segment"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "cool-roofs",
+   "meaning": "The record's own segment field reads \"cool-roofs\", which the lookup maps to Cool roof. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:d-0060-k-010-011",
+   "record": "businesses:radi-cool",
+   "concept": "CS-C-000113",
+   "field": "segment",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-c/records.json",
+     "locator": "records[id=radi-cool]; field=segment"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "cool-roofs",
+   "meaning": "The record's own segment field reads \"cool-roofs\", which the lookup maps to Cool roof. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:d-0060-k-010-012",
+   "record": "businesses:spacecool",
+   "concept": "CS-C-000113",
+   "field": "segment",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=spacecool]; field=segment"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "cool-roofs",
+   "meaning": "The record's own segment field reads \"cool-roofs\", which the lookup maps to Cool roof. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:d-0060-k-010-013",
+   "record": "businesses:tata-steel-colors",
+   "concept": "CS-C-000113",
+   "field": "segment",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-c/records.json",
+     "locator": "records[id=tata-steel-colors]; field=segment"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "cool-roofs",
+   "meaning": "The record's own segment field reads \"cool-roofs\", which the lookup maps to Cool roof. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:d-0060-k-013-001",
+   "record": "businesses:abans",
+   "concept": "CS-C-000116",
+   "field": "segment",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-a/records.json",
+     "locator": "records[id=abans]; field=segment"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "efficient-fans",
+   "meaning": "The record's own segment field reads \"efficient-fans\", which the lookup maps to Fan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:d-0060-k-013-002",
+   "record": "businesses:arashi",
+   "concept": "CS-C-000116",
+   "field": "segment",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-b/records.json",
+     "locator": "records[id=arashi]; field=segment"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "efficient-fans",
+   "meaning": "The record's own segment field reads \"efficient-fans\", which the lookup maps to Fan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:d-0060-k-013-003",
+   "record": "businesses:atomberg",
+   "concept": "CS-C-000116",
+   "field": "segment",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=atomberg]; field=segment"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "efficient-fans",
+   "meaning": "The record's own segment field reads \"efficient-fans\", which the lookup maps to Fan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:d-0060-k-013-004",
+   "record": "businesses:bajaj",
+   "concept": "CS-C-000116",
+   "field": "segment",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=bajaj]; field=segment"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "efficient-fans",
+   "meaning": "The record's own segment field reads \"efficient-fans\", which the lookup maps to Fan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:d-0060-k-013-005",
+   "record": "businesses:big-ass-fans",
+   "concept": "CS-C-000116",
+   "field": "segment",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-c/records.json",
+     "locator": "records[id=big-ass-fans]; field=segment"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "efficient-fans",
+   "meaning": "The record's own segment field reads \"efficient-fans\", which the lookup maps to Fan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:d-0060-k-013-006",
+   "record": "businesses:climax-fans",
+   "concept": "CS-C-000116",
+   "field": "segment",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-a/records.json",
+     "locator": "records[id=climax-fans]; field=segment"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "efficient-fans",
+   "meaning": "The record's own segment field reads \"efficient-fans\", which the lookup maps to Fan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:d-0060-k-013-007",
+   "record": "businesses:crompton",
+   "concept": "CS-C-000116",
+   "field": "segment",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=crompton]; field=segment"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "efficient-fans",
+   "meaning": "The record's own segment field reads \"efficient-fans\", which the lookup maps to Fan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:d-0060-k-013-008",
+   "record": "businesses:dien-quang",
+   "concept": "CS-C-000116",
+   "field": "segment",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-b/records.json",
+     "locator": "records[id=dien-quang]; field=segment"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "efficient-fans",
+   "meaning": "The record's own segment field reads \"efficient-fans\", which the lookup maps to Fan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:d-0060-k-013-009",
+   "record": "businesses:fanco-sg",
+   "concept": "CS-C-000116",
+   "field": "segment",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-b/records.json",
+     "locator": "records[id=fanco-sg]; field=segment"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "efficient-fans",
+   "meaning": "The record's own segment field reads \"efficient-fans\", which the lookup maps to Fan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:d-0060-k-013-010",
+   "record": "businesses:hatari",
+   "concept": "CS-C-000116",
+   "field": "segment",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-b/records.json",
+     "locator": "records[id=hatari]; field=segment"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "efficient-fans",
+   "meaning": "The record's own segment field reads \"efficient-fans\", which the lookup maps to Fan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:d-0060-k-013-011",
+   "record": "businesses:havells",
+   "concept": "CS-C-000116",
+   "field": "segment",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=havells]; field=segment"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "efficient-fans",
+   "meaning": "The record's own segment field reads \"efficient-fans\", which the lookup maps to Fan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:d-0060-k-013-012",
+   "record": "businesses:kdk-my",
+   "concept": "CS-C-000116",
+   "field": "segment",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-b/records.json",
+     "locator": "records[id=kdk-my]; field=segment"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "efficient-fans",
+   "meaning": "The record's own segment field reads \"efficient-fans\", which the lookup maps to Fan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:d-0060-k-013-013",
+   "record": "businesses:khind",
+   "concept": "CS-C-000116",
+   "field": "segment",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=khind]; field=segment"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "efficient-fans",
+   "meaning": "The record's own segment field reads \"efficient-fans\", which the lookup maps to Fan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:d-0060-k-013-014",
+   "record": "businesses:minister-bd",
+   "concept": "CS-C-000116",
+   "field": "segment",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-a/records.json",
+     "locator": "records[id=minister-bd]; field=segment"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "efficient-fans",
+   "meaning": "The record's own segment field reads \"efficient-fans\", which the lookup maps to Fan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:d-0060-k-013-015",
+   "record": "businesses:miyako",
+   "concept": "CS-C-000116",
+   "field": "segment",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-b/records.json",
+     "locator": "records[id=miyako]; field=segment"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "efficient-fans",
+   "meaning": "The record's own segment field reads \"efficient-fans\", which the lookup maps to Fan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:d-0060-k-013-016",
+   "record": "businesses:orient",
+   "concept": "CS-C-000116",
+   "field": "segment",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=orient]; field=segment"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "efficient-fans",
+   "meaning": "The record's own segment field reads \"efficient-fans\", which the lookup maps to Fan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:d-0060-k-013-017",
+   "record": "businesses:pensonic",
+   "concept": "CS-C-000116",
+   "field": "segment",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-b/records.json",
+     "locator": "records[id=pensonic]; field=segment"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "efficient-fans",
+   "meaning": "The record's own segment field reads \"efficient-fans\", which the lookup maps to Fan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:d-0060-k-013-018",
+   "record": "businesses:sunhouse",
+   "concept": "CS-C-000116",
+   "field": "segment",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-b/records.json",
+     "locator": "records[id=sunhouse]; field=segment"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "efficient-fans",
+   "meaning": "The record's own segment field reads \"efficient-fans\", which the lookup maps to Fan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:d-0060-k-013-019",
+   "record": "businesses:superfan",
+   "concept": "CS-C-000116",
+   "field": "segment",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=superfan]; field=segment"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "efficient-fans",
+   "meaning": "The record's own segment field reads \"efficient-fans\", which the lookup maps to Fan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:d-0060-k-013-020",
+   "record": "businesses:tamoor-fans",
+   "concept": "CS-C-000116",
+   "field": "segment",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-a/records.json",
+     "locator": "records[id=tamoor-fans]; field=segment"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "efficient-fans",
+   "meaning": "The record's own segment field reads \"efficient-fans\", which the lookup maps to Fan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:d-0060-k-013-021",
+   "record": "businesses:usha",
+   "concept": "CS-C-000116",
+   "field": "segment",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=usha]; field=segment"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "efficient-fans",
+   "meaning": "The record's own segment field reads \"efficient-fans\", which the lookup maps to Fan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:d-0060-k-013-022",
+   "record": "businesses:vguard",
+   "concept": "CS-C-000116",
+   "field": "segment",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=vguard]; field=segment"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "efficient-fans",
+   "meaning": "The record's own segment field reads \"efficient-fans\", which the lookup maps to Fan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:d-0060-k-015-001",
+   "record": "businesses:acson-my",
+   "concept": "CS-C-000117",
+   "field": "segment",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-b/records.json",
+     "locator": "records[id=acson-my]; field=segment"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "efficient-ac",
+   "meaning": "The record's own segment field reads \"efficient-ac\", which the lookup maps to Air conditioning and mechanical cooling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:d-0060-k-015-002",
+   "record": "businesses:bluefrontier",
+   "concept": "CS-C-000117",
+   "field": "segment",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=bluefrontier]; field=segment"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "efficient-ac",
+   "meaning": "The record's own segment field reads \"efficient-ac\", which the lookup maps to Air conditioning and mechanical cooling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:d-0060-k-015-003",
+   "record": "businesses:bluestar",
+   "concept": "CS-C-000117",
+   "field": "segment",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=bluestar]; field=segment"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "efficient-ac",
+   "meaning": "The record's own segment field reads \"efficient-ac\", which the lookup maps to Air conditioning and mechanical cooling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:d-0060-k-015-004",
+   "record": "businesses:carrier",
+   "concept": "CS-C-000117",
+   "field": "segment",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=carrier]; field=segment"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "efficient-ac",
+   "meaning": "The record's own segment field reads \"efficient-ac\", which the lookup maps to Air conditioning and mechanical cooling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:d-0060-k-015-005",
+   "record": "businesses:carrier-ph",
+   "concept": "CS-C-000117",
+   "field": "segment",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-b/records.json",
+     "locator": "records[id=carrier-ph]; field=segment"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "efficient-ac",
+   "meaning": "The record's own segment field reads \"efficient-ac\", which the lookup maps to Air conditioning and mechanical cooling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:d-0060-k-015-006",
+   "record": "businesses:daikin",
+   "concept": "CS-C-000117",
+   "field": "segment",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=daikin]; field=segment"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "efficient-ac",
+   "meaning": "The record's own segment field reads \"efficient-ac\", which the lookup maps to Air conditioning and mechanical cooling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:d-0060-k-015-007",
+   "record": "businesses:daikin-vn",
+   "concept": "CS-C-000117",
+   "field": "segment",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-b/records.json",
+     "locator": "records[id=daikin-vn]; field=segment"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "efficient-ac",
+   "meaning": "The record's own segment field reads \"efficient-ac\", which the lookup maps to Air conditioning and mechanical cooling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:d-0060-k-015-008",
+   "record": "businesses:dawlance",
+   "concept": "CS-C-000117",
+   "field": "segment",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=dawlance]; field=segment"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "efficient-ac",
+   "meaning": "The record's own segment field reads \"efficient-ac\", which the lookup maps to Air conditioning and mechanical cooling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:d-0060-k-015-009",
+   "record": "businesses:funiki",
+   "concept": "CS-C-000117",
+   "field": "segment",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-b/records.json",
+     "locator": "records[id=funiki]; field=segment"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "efficient-ac",
+   "meaning": "The record's own segment field reads \"efficient-ac\", which the lookup maps to Air conditioning and mechanical cooling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:d-0060-k-015-010",
+   "record": "businesses:gradient",
+   "concept": "CS-C-000117",
+   "field": "segment",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-c/records.json",
+     "locator": "records[id=gradient]; field=segment"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "efficient-ac",
+   "meaning": "The record's own segment field reads \"efficient-ac\", which the lookup maps to Air conditioning and mechanical cooling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:d-0060-k-015-011",
+   "record": "businesses:gree",
+   "concept": "CS-C-000117",
+   "field": "segment",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=gree]; field=segment"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "efficient-ac",
+   "meaning": "The record's own segment field reads \"efficient-ac\", which the lookup maps to Air conditioning and mechanical cooling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:d-0060-k-015-012",
+   "record": "businesses:gree-id",
+   "concept": "CS-C-000117",
+   "field": "segment",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-b/records.json",
+     "locator": "records[id=gree-id]; field=segment"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "efficient-ac",
+   "meaning": "The record's own segment field reads \"efficient-ac\", which the lookup maps to Air conditioning and mechanical cooling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:d-0060-k-015-013",
+   "record": "businesses:haier",
+   "concept": "CS-C-000117",
+   "field": "segment",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=haier]; field=segment"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "efficient-ac",
+   "meaning": "The record's own segment field reads \"efficient-ac\", which the lookup maps to Air conditioning and mechanical cooling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:d-0060-k-015-014",
+   "record": "businesses:haier-pk",
+   "concept": "CS-C-000117",
+   "field": "segment",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-a/records.json",
+     "locator": "records[id=haier-pk]; field=segment"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "efficient-ac",
+   "meaning": "The record's own segment field reads \"efficient-ac\", which the lookup maps to Air conditioning and mechanical cooling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:d-0060-k-015-015",
+   "record": "businesses:haier-th",
+   "concept": "CS-C-000117",
+   "field": "segment",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-b/records.json",
+     "locator": "records[id=haier-th]; field=segment"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "efficient-ac",
+   "meaning": "The record's own segment field reads \"efficient-ac\", which the lookup maps to Air conditioning and mechanical cooling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:d-0060-k-015-016",
+   "record": "businesses:hayleys-fentons",
+   "concept": "CS-C-000117",
+   "field": "segment",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-a/records.json",
+     "locator": "records[id=hayleys-fentons]; field=segment"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "efficient-ac",
+   "meaning": "The record's own segment field reads \"efficient-ac\", which the lookup maps to Air conditioning and mechanical cooling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:d-0060-k-015-017",
+   "record": "businesses:himstar-np",
+   "concept": "CS-C-000117",
+   "field": "segment",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-a/records.json",
+     "locator": "records[id=himstar-np]; field=segment"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "efficient-ac",
+   "meaning": "The record's own segment field reads \"efficient-ac\", which the lookup maps to Air conditioning and mechanical cooling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:d-0060-k-015-018",
+   "record": "businesses:jci",
+   "concept": "CS-C-000117",
+   "field": "segment",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=jci]; field=segment"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "efficient-ac",
+   "meaning": "The record's own segment field reads \"efficient-ac\", which the lookup maps to Air conditioning and mechanical cooling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:d-0060-k-015-019",
+   "record": "businesses:koppel",
+   "concept": "CS-C-000117",
+   "field": "segment",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-b/records.json",
+     "locator": "records[id=koppel]; field=segment"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "efficient-ac",
+   "meaning": "The record's own segment field reads \"efficient-ac\", which the lookup maps to Air conditioning and mechanical cooling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:d-0060-k-015-020",
+   "record": "businesses:lg",
+   "concept": "CS-C-000117",
+   "field": "segment",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=lg]; field=segment"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "efficient-ac",
+   "meaning": "The record's own segment field reads \"efficient-ac\", which the lookup maps to Air conditioning and mechanical cooling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:d-0060-k-015-021",
+   "record": "businesses:midea",
+   "concept": "CS-C-000117",
+   "field": "segment",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=midea]; field=segment"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "efficient-ac",
+   "meaning": "The record's own segment field reads \"efficient-ac\", which the lookup maps to Air conditioning and mechanical cooling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:d-0060-k-015-022",
+   "record": "businesses:mitsubishi",
+   "concept": "CS-C-000117",
+   "field": "segment",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=mitsubishi]; field=segment"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "efficient-ac",
+   "meaning": "The record's own segment field reads \"efficient-ac\", which the lookup maps to Air conditioning and mechanical cooling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:d-0060-k-015-023",
+   "record": "businesses:nagakawa",
+   "concept": "CS-C-000117",
+   "field": "segment",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-b/records.json",
+     "locator": "records[id=nagakawa]; field=segment"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "efficient-ac",
+   "meaning": "The record's own segment field reads \"efficient-ac\", which the lookup maps to Air conditioning and mechanical cooling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:d-0060-k-015-024",
+   "record": "businesses:onida",
+   "concept": "CS-C-000117",
+   "field": "segment",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-c/records.json",
+     "locator": "records[id=onida]; field=segment"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "efficient-ac",
+   "meaning": "The record's own segment field reads \"efficient-ac\", which the lookup maps to Air conditioning and mechanical cooling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:d-0060-k-015-025",
+   "record": "businesses:orient-pk",
+   "concept": "CS-C-000117",
+   "field": "segment",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-a/records.json",
+     "locator": "records[id=orient-pk]; field=segment"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "efficient-ac",
+   "meaning": "The record's own segment field reads \"efficient-ac\", which the lookup maps to Air conditioning and mechanical cooling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:d-0060-k-015-026",
+   "record": "businesses:panasonic",
+   "concept": "CS-C-000117",
+   "field": "segment",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=panasonic]; field=segment"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "efficient-ac",
+   "meaning": "The record's own segment field reads \"efficient-ac\", which the lookup maps to Air conditioning and mechanical cooling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:d-0060-k-015-027",
+   "record": "businesses:polytron",
+   "concept": "CS-C-000117",
+   "field": "segment",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-b/records.json",
+     "locator": "records[id=polytron]; field=segment"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "efficient-ac",
+   "meaning": "The record's own segment field reads \"efficient-ac\", which the lookup maps to Air conditioning and mechanical cooling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:d-0060-k-015-028",
+   "record": "businesses:reetech",
+   "concept": "CS-C-000117",
+   "field": "segment",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=reetech]; field=segment"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "efficient-ac",
+   "meaning": "The record's own segment field reads \"efficient-ac\", which the lookup maps to Air conditioning and mechanical cooling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:d-0060-k-015-029",
+   "record": "businesses:saijo-denki",
+   "concept": "CS-C-000117",
+   "field": "segment",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-b/records.json",
+     "locator": "records[id=saijo-denki]; field=segment"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "efficient-ac",
+   "meaning": "The record's own segment field reads \"efficient-ac\", which the lookup maps to Air conditioning and mechanical cooling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:d-0060-k-015-030",
+   "record": "businesses:sharp-id",
+   "concept": "CS-C-000117",
+   "field": "segment",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-b/records.json",
+     "locator": "records[id=sharp-id]; field=segment"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "efficient-ac",
+   "meaning": "The record's own segment field reads \"efficient-ac\", which the lookup maps to Air conditioning and mechanical cooling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:d-0060-k-015-031",
+   "record": "businesses:tcl-pk",
+   "concept": "CS-C-000117",
+   "field": "segment",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-a/records.json",
+     "locator": "records[id=tcl-pk]; field=segment"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "efficient-ac",
+   "meaning": "The record's own segment field reads \"efficient-ac\", which the lookup maps to Air conditioning and mechanical cooling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:d-0060-k-015-032",
+   "record": "businesses:trane",
+   "concept": "CS-C-000117",
+   "field": "segment",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=trane]; field=segment"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "efficient-ac",
+   "meaning": "The record's own segment field reads \"efficient-ac\", which the lookup maps to Air conditioning and mechanical cooling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:d-0060-k-015-033",
+   "record": "businesses:transcom-digital",
+   "concept": "CS-C-000117",
+   "field": "segment",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-a/records.json",
+     "locator": "records[id=transcom-digital]; field=segment"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "efficient-ac",
+   "meaning": "The record's own segment field reads \"efficient-ac\", which the lookup maps to Air conditioning and mechanical cooling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:d-0060-k-015-034",
+   "record": "businesses:vision-rfl",
+   "concept": "CS-C-000117",
+   "field": "segment",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-a/records.json",
+     "locator": "records[id=vision-rfl]; field=segment"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "efficient-ac",
+   "meaning": "The record's own segment field reads \"efficient-ac\", which the lookup maps to Air conditioning and mechanical cooling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:d-0060-k-015-035",
+   "record": "businesses:voltas",
+   "concept": "CS-C-000117",
+   "field": "segment",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=voltas]; field=segment"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "efficient-ac",
+   "meaning": "The record's own segment field reads \"efficient-ac\", which the lookup maps to Air conditioning and mechanical cooling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:d-0060-k-015-036",
+   "record": "businesses:walton",
+   "concept": "CS-C-000117",
+   "field": "segment",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/economy/businesses.json",
+     "locator": "[id=walton]; field=segment"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "efficient-ac",
+   "meaning": "The record's own segment field reads \"efficient-ac\", which the lookup maps to Air conditioning and mechanical cooling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:d-0060-k-015-037",
+   "record": "businesses:windmill",
+   "concept": "CS-C-000117",
+   "field": "segment",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-c/records.json",
+     "locator": "records[id=windmill]; field=segment"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "efficient-ac",
+   "meaning": "The record's own segment field reads \"efficient-ac\", which the lookup maps to Air conditioning and mechanical cooling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:d-0060-k-018-001",
+   "record": "businesses:mahyco",
+   "concept": "CS-C-000231",
+   "field": "segment",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-a/records.json",
+     "locator": "records[id=mahyco]; field=segment"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "heat-resilient-agriculture",
+   "meaning": "The record's own segment field reads \"heat-resilient-agriculture\", which the lookup maps to Agricultural heat measure. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:d-0060-k-018-002",
+   "record": "businesses:netafim",
+   "concept": "CS-C-000231",
+   "field": "segment",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-a/records.json",
+     "locator": "records[id=netafim]; field=segment"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "heat-resilient-agriculture",
+   "meaning": "The record's own segment field reads \"heat-resilient-agriculture\", which the lookup maps to Agricultural heat measure. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:d-0060-k-018-003",
+   "record": "businesses:rivulis",
+   "concept": "CS-C-000231",
+   "field": "segment",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-12/heat-businesses/wave-a/records.json",
+     "locator": "records[id=rivulis]; field=segment"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "heat-resilient-agriculture",
+   "meaning": "The record's own segment field reads \"heat-resilient-agriculture\", which the lookup maps to Agricultural heat measure. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "businesses"
+  },
+  {
+   "id": "assignment:d-0060-k-035-001",
+   "record": "cool_places:homes",
+   "concept": "CS-C-000030",
+   "field": "id",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/core/COOL_PLACES.json",
+     "locator": "[id=homes]; field=id"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "homes",
+   "meaning": "The record's own id field reads \"homes\", which the lookup maps to Dwelling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "cool_places"
+  },
+  {
+   "id": "assignment:d-0060-k-036-001",
+   "record": "cool_places:work",
+   "concept": "CS-C-000032",
+   "field": "id",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/core/COOL_PLACES.json",
+     "locator": "[id=work]; field=id"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "work",
+   "meaning": "The record's own id field reads \"work\", which the lookup maps to Workplace. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "cool_places"
+  },
+  {
+   "id": "assignment:d-0060-k-037-001",
+   "record": "cool_places:markets",
+   "concept": "CS-C-000034",
+   "field": "id",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/core/COOL_PLACES.json",
+     "locator": "[id=markets]; field=id"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "markets",
+   "meaning": "The record's own id field reads \"markets\", which the lookup maps to Market or vending area. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "cool_places"
+  },
+  {
+   "id": "assignment:d-0060-k-038-001",
+   "record": "cool_places:schools",
+   "concept": "CS-C-000040",
+   "field": "id",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/core/COOL_PLACES.json",
+     "locator": "[id=schools]; field=id"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "schools",
+   "meaning": "The record's own id field reads \"schools\", which the lookup maps to School and childcare. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "cool_places"
+  },
+  {
+   "id": "assignment:d-0060-k-068-001",
+   "record": "glossary:heatwave",
+   "concept": "CS-C-000002",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/core/GLOSSARY.json, id=heatwave)",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=heatwave]; field=id"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "heatwave",
+   "meaning": "The record's own id field reads \"heatwave\", which the lookup maps to Heatwave. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "glossary"
+  },
+  {
+   "id": "assignment:d-0060-k-069-001",
+   "record": "glossary:hotnights",
+   "concept": "CS-C-000003",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/core/GLOSSARY.json, id=hotnights)",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=hotnights]; field=id"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "hotnights",
+   "meaning": "The record's own id field reads \"hotnights\", which the lookup maps to Hot night. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "glossary"
+  },
+  {
+   "id": "assignment:d-0060-k-071-001",
+   "record": "glossary:uhi",
+   "concept": "CS-C-000008",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/core/GLOSSARY.json, id=uhi)",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=uhi]; field=id"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "uhi; urban heat island",
+   "meaning": "The record's own id field reads \"uhi\" and \"urban heat island\", which the lookup maps to Urban heat island. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "glossary"
+  },
+  {
+   "id": "assignment:d-0060-k-075-001",
+   "record": "glossary:airtemp",
+   "concept": "CS-C-000014",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/core/GLOSSARY.json, id=airtemp)",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=airtemp]; field=id"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "air temperature; airtemp",
+   "meaning": "The record's own id field reads \"air temperature\" and \"airtemp\", which the lookup maps to Air temperature. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "glossary"
+  },
+  {
+   "id": "assignment:d-0060-k-077-001",
+   "record": "glossary:lst",
+   "concept": "CS-C-000018",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/core/GLOSSARY.json, id=lst)",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=lst]; field=id"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "land surface temperature; lst; surface temperature",
+   "meaning": "The record's own id field reads \"land surface temperature\" and \"lst\" and \"surface temperature\", which the lookup maps to Land surface temperature. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "glossary"
+  },
+  {
+   "id": "assignment:d-0060-k-078-001",
+   "record": "glossary:mrt",
+   "concept": "CS-C-000019",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/core/GLOSSARY.json, id=mrt)",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=mrt]; field=id"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "mean radiant temperature; mrt",
+   "meaning": "The record's own id field reads \"mean radiant temperature\" and \"mrt\", which the lookup maps to Mean radiant temperature. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "glossary"
+  },
+  {
+   "id": "assignment:d-0060-k-080-001",
+   "record": "glossary:wetbulb",
+   "concept": "CS-C-000022",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/core/GLOSSARY.json, id=wetbulb)",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=wetbulb]; field=id"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "wet-bulb temperature; wetbulb",
+   "meaning": "The record's own id field reads \"wet-bulb temperature\" and \"wetbulb\", which the lookup maps to Wet-bulb temperature. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "glossary"
+  },
+  {
+   "id": "assignment:d-0060-k-081-001",
+   "record": "glossary:wbgt",
+   "concept": "CS-C-000023",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/core/GLOSSARY.json, id=wbgt)",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=wbgt]; field=id"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "wbgt",
+   "meaning": "The record's own id field reads \"wbgt\", which the lookup maps to Wet bulb globe temperature (WBGT). The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "glossary"
+  },
+  {
+   "id": "assignment:d-0060-k-082-001",
+   "record": "glossary:heatindex",
+   "concept": "CS-C-000025",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/core/GLOSSARY.json, id=heatindex)",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=heatindex]; field=id"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "heat index; heatindex",
+   "meaning": "The record's own id field reads \"heat index\" and \"heatindex\", which the lookup maps to Heat index. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "glossary"
+  },
+  {
+   "id": "assignment:d-0060-k-090-001",
+   "record": "glossary:sleepheat",
+   "concept": "CS-C-000074",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/core/GLOSSARY.json, id=sleepheat)",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=sleepheat]; field=id"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "sleepheat",
+   "meaning": "The record's own id field reads \"sleepheat\", which the lookup maps to Sleep disruption. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "glossary"
+  },
+  {
+   "id": "assignment:d-0060-k-100-001",
+   "record": "glossary:nbs",
+   "concept": "CS-C-000109",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/core/GLOSSARY.json, id=nbs)",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=nbs]; field=id"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "nbs",
+   "meaning": "The record's own id field reads \"nbs\", which the lookup maps to Nature-based measure. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "glossary"
+  },
+  {
+   "id": "assignment:d-0060-k-101-001",
+   "record": "glossary:urbantrees",
+   "concept": "CS-C-000110",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/core/GLOSSARY.json, id=urbantrees)",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=urbantrees]; field=id"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "urbantrees",
+   "meaning": "The record's own id field reads \"urbantrees\", which the lookup maps to Urban trees and green cover. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "glossary"
+  },
+  {
+   "id": "assignment:d-0060-k-103-001",
+   "record": "glossary:coolroof",
+   "concept": "CS-C-000113",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/core/GLOSSARY.json, id=coolroof)",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=coolroof]; field=id"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "cool roof; coolroof",
+   "meaning": "The record's own id field reads \"cool roof\" and \"coolroof\", which the lookup maps to Cool roof. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "glossary"
+  },
+  {
+   "id": "assignment:d-0060-k-108-001",
+   "record": "glossary:coolingcentre",
+   "concept": "CS-C-000124",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/core/GLOSSARY.json, id=coolingcentre)",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=coolingcentre]; field=id"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "cooling centre; coolingcentre",
+   "meaning": "The record's own id field reads \"cooling centre\" and \"coolingcentre\", which the lookup maps to Cooling place. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "glossary"
+  },
+  {
+   "id": "assignment:d-0060-k-111-001",
+   "record": "glossary:hap",
+   "concept": "CS-C-000131",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/core/GLOSSARY.json, id=hap)",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=hap]; field=id"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "hap; heat action plan",
+   "meaning": "The record's own id field reads \"hap\" and \"heat action plan\", which the lookup maps to Heat action plan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "glossary"
+  },
+  {
+   "id": "assignment:d-0060-k-112-001",
+   "record": "glossary:anticipatory",
+   "concept": "CS-C-000136",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/core/GLOSSARY.json, id=anticipatory)",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=anticipatory]; field=id"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "anticipatory; anticipatory action",
+   "meaning": "The record's own id field reads \"anticipatory\" and \"anticipatory action\", which the lookup maps to Anticipatory action. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "glossary"
+  },
+  {
+   "id": "assignment:d-0060-k-114-001",
+   "record": "glossary:riskcarrier",
+   "concept": "CS-C-000152",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/core/GLOSSARY.json, id=riskcarrier)",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=riskcarrier]; field=id"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "risk carrier; riskcarrier",
+   "meaning": "The record's own id field reads \"risk carrier\" and \"riskcarrier\", which the lookup maps to Risk carrier. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "glossary"
+  },
+  {
+   "id": "assignment:d-0060-k-115-001",
+   "record": "glossary:parametric",
+   "concept": "CS-C-000160",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/core/GLOSSARY.json, id=parametric)",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=parametric]; field=id"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "parametric",
+   "meaning": "The record's own id field reads \"parametric\", which the lookup maps to Parametric insurance. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "glossary"
+  },
+  {
+   "id": "assignment:d-0060-k-119-001",
+   "record": "glossary:thermalcomfort",
+   "concept": "CS-C-000199",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/core/GLOSSARY.json, id=thermalcomfort)",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=thermalcomfort]; field=id"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "thermal comfort; thermalcomfort",
+   "meaning": "The record's own id field reads \"thermal comfort\" and \"thermalcomfort\", which the lookup maps to Thermal comfort. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "glossary"
+  },
+  {
+   "id": "assignment:d-0060-k-134-001",
+   "record": "heat_economy_flows:f-a-jodhpur-cooling-station",
+   "concept": "CS-C-000189",
+   "field": "method",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows-wave-a.json",
+     "locator": "flows[id=f-a-jodhpur-cooling-station]; field=method"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "administrative",
+   "meaning": "The record's own method field reads \"administrative\", which the lookup maps to Administrative record. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:d-0060-k-134-002",
+   "record": "heat_economy_flows:f-bd-narayanganj",
+   "concept": "CS-C-000189",
+   "field": "method",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows.json",
+     "locator": "flows[id=f-bd-narayanganj]; field=method"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "administrative",
+   "meaning": "The record's own method field reads \"administrative\", which the lookup maps to Administrative record. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:d-0060-k-134-003",
+   "record": "heat_economy_flows:f-bkk-public-goods",
+   "concept": "CS-C-000189",
+   "field": "method",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows.json",
+     "locator": "flows[id=f-bkk-public-goods]; field=method"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "administrative",
+   "meaning": "The record's own method field reads \"administrative\", which the lookup maps to Administrative record. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:d-0060-k-134-004",
+   "record": "heat_economy_flows:f-bkk-running-gap",
+   "concept": "CS-C-000189",
+   "field": "method",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows.json",
+     "locator": "flows[id=f-bkk-running-gap]; field=method"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "administrative",
+   "meaning": "The record's own method field reads \"administrative\", which the lookup maps to Administrative record. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:d-0060-k-134-005",
+   "record": "heat_economy_flows:f-c-world-health-plans",
+   "concept": "CS-C-000189",
+   "field": "method",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows-wave-c.json",
+     "locator": "flows[id=f-c-world-health-plans]; field=method"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "administrative",
+   "meaning": "The record's own method field reads \"administrative\", which the lookup maps to Administrative record. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:d-0060-k-134-006",
+   "record": "heat_economy_flows:f-d-in-heat-finance-architecture",
+   "concept": "CS-C-000189",
+   "field": "method",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows-wave-d.json",
+     "locator": "flows[id=f-d-in-heat-finance-architecture]; field=method"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "administrative",
+   "meaning": "The record's own method field reads \"administrative\", which the lookup maps to Administrative record. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:d-0060-k-134-007",
+   "record": "heat_economy_flows:f-d-in-maternal-plans-finance",
+   "concept": "CS-C-000189",
+   "field": "method",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows-wave-d.json",
+     "locator": "flows[id=f-d-in-maternal-plans-finance]; field=method"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "administrative",
+   "meaning": "The record's own method field reads \"administrative\", which the lookup maps to Administrative record. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:d-0060-k-134-008",
+   "record": "heat_economy_flows:f-d-in-sdrf-state-disasters",
+   "concept": "CS-C-000189",
+   "field": "method",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows-wave-d.json",
+     "locator": "flows[id=f-d-in-sdrf-state-disasters]; field=method"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "administrative",
+   "meaning": "The record's own method field reads \"administrative\", which the lookup maps to Administrative record. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:d-0060-k-134-009",
+   "record": "heat_economy_flows:f-d-sewa-2023-no-payout",
+   "concept": "CS-C-000189",
+   "field": "method",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows-wave-d.json",
+     "locator": "flows[id=f-d-sewa-2023-no-payout]; field=method"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "administrative",
+   "meaning": "The record's own method field reads \"administrative\", which the lookup maps to Administrative record. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:d-0060-k-134-010",
+   "record": "heat_economy_flows:f-d-sewa-2024-payouts",
+   "concept": "CS-C-000189",
+   "field": "method",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows-wave-d.json",
+     "locator": "flows[id=f-d-sewa-2024-payouts]; field=method"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "administrative",
+   "meaning": "The record's own method field reads \"administrative\", which the lookup maps to Administrative record. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:d-0060-k-134-011",
+   "record": "heat_economy_flows:f-in-disaster-funds",
+   "concept": "CS-C-000189",
+   "field": "method",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows.json",
+     "locator": "flows[id=f-in-disaster-funds]; field=method"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "administrative",
+   "meaning": "The record's own method field reads \"administrative\", which the lookup maps to Administrative record. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:d-0060-k-134-012",
+   "record": "heat_economy_flows:f-in-plans-finance",
+   "concept": "CS-C-000189",
+   "field": "method",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows.json",
+     "locator": "flows[id=f-in-plans-finance]; field=method"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "administrative",
+   "meaning": "The record's own method field reads \"administrative\", which the lookup maps to Administrative record. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:d-0060-k-134-013",
+   "record": "heat_economy_flows:f-sg-research-fund",
+   "concept": "CS-C-000189",
+   "field": "method",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows.json",
+     "locator": "flows[id=f-sg-research-fund]; field=method"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "administrative",
+   "meaning": "The record's own method field reads \"administrative\", which the lookup maps to Administrative record. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:d-0060-k-134-014",
+   "record": "heat_economy_flows:f-th-envfund",
+   "concept": "CS-C-000189",
+   "field": "method",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows.json",
+     "locator": "flows[id=f-th-envfund]; field=method"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "administrative",
+   "meaning": "The record's own method field reads \"administrative\", which the lookup maps to Administrative record. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:d-0060-k-134-015",
+   "record": "heat_economy_flows:f-world-adaptation-finance",
+   "concept": "CS-C-000189",
+   "field": "method",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-economy/flows.json",
+     "locator": "flows[id=f-world-adaptation-finance]; field=method"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "administrative",
+   "meaning": "The record's own method field reads \"administrative\", which the lookup maps to Administrative record. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "heat_economy_flows"
+  },
+  {
+   "id": "assignment:d-0060-k-135-001",
+   "record": "heat_tools:cckp",
+   "concept": "CS-C-000014",
+   "field": "heat_metrics",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-tools/catalogue.json",
+     "locator": "records[id=cckp]; field=heat_metrics"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "air_temperature",
+   "meaning": "The record's own heat_metrics field reads \"air_temperature\", which the lookup maps to Air temperature. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "heat_tools"
+  },
+  {
+   "id": "assignment:d-0060-k-135-002",
+   "record": "heat_tools:chirts_era5",
+   "concept": "CS-C-000014",
+   "field": "heat_metrics",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-tools/catalogue.json",
+     "locator": "records[id=chirts_era5]; field=heat_metrics"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "air_temperature",
+   "meaning": "The record's own heat_metrics field reads \"air_temperature\", which the lookup maps to Air temperature. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "heat_tools"
+  },
+  {
+   "id": "assignment:d-0060-k-135-003",
+   "record": "heat_tools:cil_gdpcir",
+   "concept": "CS-C-000014",
+   "field": "heat_metrics",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-tools/catalogue.json",
+     "locator": "records[id=cil_gdpcir]; field=heat_metrics"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "air_temperature",
+   "meaning": "The record's own heat_metrics field reads \"air_temperature\", which the lookup maps to Air temperature. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "heat_tools"
+  },
+  {
+   "id": "assignment:d-0060-k-135-004",
+   "record": "heat_tools:climate_shift_index",
+   "concept": "CS-C-000014",
+   "field": "heat_metrics",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-tools/catalogue.json",
+     "locator": "records[id=climate_shift_index]; field=heat_metrics"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "air_temperature",
+   "meaning": "The record's own heat_metrics field reads \"air_temperature\", which the lookup maps to Air temperature. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "heat_tools"
+  },
+  {
+   "id": "assignment:d-0060-k-136-001",
+   "record": "heat_tools:solweig",
+   "concept": "CS-C-000019",
+   "field": "heat_metrics",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-tools/catalogue.json",
+     "locator": "records[id=solweig]; field=heat_metrics"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "mean_radiant_temperature",
+   "meaning": "The record's own heat_metrics field reads \"mean_radiant_temperature\", which the lookup maps to Mean radiant temperature. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "heat_tools"
+  },
+  {
+   "id": "assignment:d-0060-k-137-001",
+   "record": "heat_tools:chirts_era5",
+   "concept": "CS-C-000023",
+   "field": "heat_metrics",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-tools/catalogue.json",
+     "locator": "records[id=chirts_era5]; field=heat_metrics"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "wbgt",
+   "meaning": "The record's own heat_metrics field reads \"wbgt\", which the lookup maps to Wet bulb globe temperature (WBGT). The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "heat_tools"
+  },
+  {
+   "id": "assignment:d-0060-k-137-002",
+   "record": "heat_tools:sg",
+   "concept": "CS-C-000023",
+   "field": "heat_metrics",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-tools/catalogue.json",
+     "locator": "records[id=sg]; field=heat_metrics"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "wbgt",
+   "meaning": "The record's own heat_metrics field reads \"wbgt\", which the lookup maps to Wet bulb globe temperature (WBGT). The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "heat_tools"
+  },
+  {
+   "id": "assignment:d-0060-k-137-003",
+   "record": "heat_tools:thinkhazard",
+   "concept": "CS-C-000023",
+   "field": "heat_metrics",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-tools/catalogue.json",
+     "locator": "records[id=thinkhazard]; field=heat_metrics"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "wbgt",
+   "meaning": "The record's own heat_metrics field reads \"wbgt\", which the lookup maps to Wet bulb globe temperature (WBGT). The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "heat_tools"
+  },
+  {
+   "id": "assignment:d-0060-k-137-004",
+   "record": "heat_tools:workheat",
+   "concept": "CS-C-000023",
+   "field": "heat_metrics",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-tools/catalogue.json",
+     "locator": "records[id=workheat]; field=heat_metrics"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "wbgt",
+   "meaning": "The record's own heat_metrics field reads \"wbgt\", which the lookup maps to Wet bulb globe temperature (WBGT). The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "heat_tools"
+  },
+  {
+   "id": "assignment:d-0060-k-138-001",
+   "record": "heat_tools:era5",
+   "concept": "CS-C-000024",
+   "field": "heat_metrics",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-tools/catalogue.json",
+     "locator": "records[id=era5]; field=heat_metrics"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "utci",
+   "meaning": "The record's own heat_metrics field reads \"utci\", which the lookup maps to Universal Thermal Climate Index (UTCI). The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "heat_tools"
+  },
+  {
+   "id": "assignment:d-0060-k-139-001",
+   "record": "heat_tools:chirts_era5",
+   "concept": "CS-C-000025",
+   "field": "heat_metrics",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-tools/catalogue.json",
+     "locator": "records[id=chirts_era5]; field=heat_metrics"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "heat_index",
+   "meaning": "The record's own heat_metrics field reads \"heat_index\", which the lookup maps to Heat index. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "heat_tools"
+  },
+  {
+   "id": "assignment:d-0060-k-139-002",
+   "record": "heat_tools:niosh",
+   "concept": "CS-C-000025",
+   "field": "heat_metrics",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-tools/catalogue.json",
+     "locator": "records[id=niosh]; field=heat_metrics"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "heat_index",
+   "meaning": "The record's own heat_metrics field reads \"heat_index\", which the lookup maps to Heat index. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "heat_tools"
+  },
+  {
+   "id": "assignment:d-0060-k-140-001",
+   "record": "heat_tools:bmd",
+   "concept": "CS-C-000122",
+   "field": "resource_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-tools/catalogue.json",
+     "locator": "records[id=bmd]; field=resource_type"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "warning_service",
+   "meaning": "The record's own resource_type field reads \"warning_service\", which the lookup maps to Heat early warning service. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "heat_tools"
+  },
+  {
+   "id": "assignment:d-0060-k-140-002",
+   "record": "heat_tools:dhm",
+   "concept": "CS-C-000122",
+   "field": "resource_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-tools/catalogue.json",
+     "locator": "records[id=dhm]; field=resource_type"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "warning_service",
+   "meaning": "The record's own resource_type field reads \"warning_service\", which the lookup maps to Heat early warning service. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "heat_tools"
+  },
+  {
+   "id": "assignment:d-0060-k-140-003",
+   "record": "heat_tools:imd",
+   "concept": "CS-C-000122",
+   "field": "resource_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-tools/catalogue.json",
+     "locator": "records[id=imd]; field=resource_type"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "warning_service",
+   "meaning": "The record's own resource_type field reads \"warning_service\", which the lookup maps to Heat early warning service. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "heat_tools"
+  },
+  {
+   "id": "assignment:d-0060-k-140-004",
+   "record": "heat_tools:imd_enso",
+   "concept": "CS-C-000122",
+   "field": "resource_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-tools/catalogue.json",
+     "locator": "records[id=imd_enso]; field=resource_type"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "warning_service",
+   "meaning": "The record's own resource_type field reads \"warning_service\", which the lookup maps to Heat early warning service. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "heat_tools"
+  },
+  {
+   "id": "assignment:d-0060-k-140-005",
+   "record": "heat_tools:imd_erf",
+   "concept": "CS-C-000122",
+   "field": "resource_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-tools/catalogue.json",
+     "locator": "records[id=imd_erf]; field=resource_type"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "warning_service",
+   "meaning": "The record's own resource_type field reads \"warning_service\", which the lookup maps to Heat early warning service. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "heat_tools"
+  },
+  {
+   "id": "assignment:d-0060-k-140-006",
+   "record": "heat_tools:noaa_enso",
+   "concept": "CS-C-000122",
+   "field": "resource_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-tools/catalogue.json",
+     "locator": "records[id=noaa_enso]; field=resource_type"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "warning_service",
+   "meaning": "The record's own resource_type field reads \"warning_service\", which the lookup maps to Heat early warning service. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "heat_tools"
+  },
+  {
+   "id": "assignment:d-0060-k-140-007",
+   "record": "heat_tools:sg",
+   "concept": "CS-C-000122",
+   "field": "resource_type",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-tools/catalogue.json",
+     "locator": "records[id=sg]; field=resource_type"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "warning_service",
+   "meaning": "The record's own resource_type field reads \"warning_service\", which the lookup maps to Heat early warning service. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "heat_tools"
+  },
+  {
+   "id": "assignment:d-0060-k-141-001",
+   "record": "heatwaves:ahmedabad2010",
+   "concept": "CS-C-000002",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a record in the site's list of heatwaves",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/core/HEATWAVES.json",
+     "locator": "[id=ahmedabad2010]; field=(collection)"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "heatwave; heatwaves",
+   "meaning": "Every record in this collection is a kind of Heatwave. The tag says what the record is; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "heatwaves"
+  },
+  {
+   "id": "assignment:d-0060-k-141-002",
+   "record": "heatwaves:odisha1998",
+   "concept": "CS-C-000002",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a record in the site's list of heatwaves",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/core/HEATWAVES.json",
+     "locator": "[id=odisha1998]; field=(collection)"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "heatwave; heatwaves",
+   "meaning": "Every record in this collection is a kind of Heatwave. The tag says what the record is; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "heatwaves"
+  },
+  {
+   "id": "assignment:d-0060-k-141-003",
+   "record": "heatwaves:southasia2015",
+   "concept": "CS-C-000002",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a record in the site's list of heatwaves",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/core/HEATWAVES.json",
+     "locator": "[id=southasia2015]; field=(collection)"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "heatwave; heatwaves",
+   "meaning": "Every record in this collection is a kind of Heatwave. The tag says what the record is; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "heatwaves"
+  },
+  {
+   "id": "assignment:d-0060-k-141-004",
+   "record": "heatwaves:southasia2026",
+   "concept": "CS-C-000002",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a record in the site's list of heatwaves",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/core/HEATWAVES.json",
+     "locator": "[id=southasia2026]; field=(collection)"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "heatwave; heatwaves",
+   "meaning": "Every record in this collection is a kind of Heatwave. The tag says what the record is; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "heatwaves"
+  },
+  {
+   "id": "assignment:d-0060-k-142-001",
+   "record": "heatwaves:ap2003",
+   "concept": "CS-C-000002",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a record in the site's list of heatwaves",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/core/HEATWAVES.json",
+     "locator": "[id=ap2003]; field=(collection)"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "heatwaves",
+   "meaning": "Every record in this collection is a kind of Heatwave. The tag says what the record is; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "heatwaves"
+  },
+  {
+   "id": "assignment:d-0060-k-142-002",
+   "record": "heatwaves:asia2023",
+   "concept": "CS-C-000002",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a record in the site's list of heatwaves",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/core/HEATWAVES.json",
+     "locator": "[id=asia2023]; field=(collection)"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "heatwaves",
+   "meaning": "Every record in this collection is a kind of Heatwave. The tag says what the record is; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "heatwaves"
+  },
+  {
+   "id": "assignment:d-0060-k-142-003",
+   "record": "heatwaves:asia2024",
+   "concept": "CS-C-000002",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a record in the site's list of heatwaves",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/core/HEATWAVES.json",
+     "locator": "[id=asia2024]; field=(collection)"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "heatwaves",
+   "meaning": "Every record in this collection is a kind of Heatwave. The tag says what the record is; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "heatwaves"
+  },
+  {
+   "id": "assignment:d-0060-k-142-004",
+   "record": "heatwaves:india2024",
+   "concept": "CS-C-000002",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a record in the site's list of heatwaves",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/core/HEATWAVES.json",
+     "locator": "[id=india2024]; field=(collection)"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "heatwaves",
+   "meaning": "Every record in this collection is a kind of Heatwave. The tag says what the record is; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "heatwaves"
+  },
+  {
+   "id": "assignment:d-0060-k-142-005",
+   "record": "heatwaves:sea2016",
+   "concept": "CS-C-000002",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a record in the site's list of heatwaves",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/core/HEATWAVES.json",
+     "locator": "[id=sea2016]; field=(collection)"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "heatwaves",
+   "meaning": "Every record in this collection is a kind of Heatwave. The tag says what the record is; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "heatwaves"
+  },
+  {
+   "id": "assignment:d-0060-k-142-006",
+   "record": "heatwaves:southasia2022",
+   "concept": "CS-C-000002",
+   "field": "(collection)",
+   "method": "direct",
+   "reason": "a record in the site's list of heatwaves",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/core/HEATWAVES.json",
+     "locator": "[id=southasia2022]; field=(collection)"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "heatwaves",
+   "meaning": "Every record in this collection is a kind of Heatwave. The tag says what the record is; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "heatwaves"
+  },
+  {
+   "id": "assignment:d-0060-k-210-001",
+   "record": "levers:efficientac",
+   "concept": "CS-C-000117",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/core/LEVERS.json, id=efficientac)",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LEVERS.json",
+     "locator": "[id=efficientac]; field=id"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "efficientac",
+   "meaning": "The record's own id field reads \"efficientac\", which the lookup maps to Air conditioning and mechanical cooling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "levers"
+  },
+  {
+   "id": "assignment:d-0060-k-211-001",
+   "record": "levers:coolingcentres",
+   "concept": "CS-C-000124",
+   "field": "id",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LEVERS.json",
+     "locator": "[id=coolingcentres]; field=id"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "coolingcentres",
+   "meaning": "The record's own id field reads \"coolingcentres\", which the lookup maps to Cooling place. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "levers"
+  },
+  {
+   "id": "assignment:d-0060-k-213-001",
+   "record": "levers:socialprotection",
+   "concept": "CS-C-000127",
+   "field": "id",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LEVERS.json",
+     "locator": "[id=socialprotection]; field=id"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "socialprotection",
+   "meaning": "The record's own id field reads \"socialprotection\", which the lookup maps to Social protection programme. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "levers"
+  },
+  {
+   "id": "assignment:d-0060-k-215-001",
+   "record": "levers:hap",
+   "concept": "CS-C-000131",
+   "field": "id",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LEVERS.json",
+     "locator": "[id=hap]; field=id"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "hap",
+   "meaning": "The record's own id field reads \"hap\", which the lookup maps to Heat action plan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "levers"
+  },
+  {
+   "id": "assignment:d-0060-k-216-001",
+   "record": "levers:anticipatory",
+   "concept": "CS-C-000136",
+   "field": "id",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LEVERS.json",
+     "locator": "[id=anticipatory]; field=id"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "anticipatory; anticipatory action",
+   "meaning": "The record's own id field reads \"anticipatory\" and \"anticipatory action\", which the lookup maps to Anticipatory action. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "levers"
+  },
+  {
+   "id": "assignment:d-0060-k-219-001",
+   "record": "levers:affordablecool",
+   "concept": "CS-C-000205",
+   "field": "id",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LEVERS.json",
+     "locator": "[id=affordablecool]; field=id"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "affordable cooling; affordablecool",
+   "meaning": "The record's own id field reads \"affordable cooling\" and \"affordablecool\", which the lookup maps to Affordable access to cooling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "levers"
+  },
+  {
+   "id": "assignment:d-0060-k-220-001",
+   "record": "levers:heatseed",
+   "concept": "CS-C-000232",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/core/LEVERS.json, id=heatseed)",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LEVERS.json",
+     "locator": "[id=heatseed]; field=id"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "heatseed",
+   "meaning": "The record's own id field reads \"heatseed\", which the lookup maps to Heat-tolerant crop variety. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "levers"
+  },
+  {
+   "id": "assignment:d-0060-k-221-001",
+   "record": "levers:farmgatecold",
+   "concept": "CS-C-000233",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/core/LEVERS.json, id=farmgatecold)",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LEVERS.json",
+     "locator": "[id=farmgatecold]; field=id"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "farmgatecold",
+   "meaning": "The record's own id field reads \"farmgatecold\", which the lookup maps to Farm-gate cold storage. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "levers"
+  },
+  {
+   "id": "assignment:d-0060-k-222-001",
+   "record": "levers:animalcool",
+   "concept": "CS-C-000234",
+   "field": "id",
+   "method": "direct",
+   "reason": "the codebook cites this record (data/core/LEVERS.json, id=animalcool)",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/core/LEVERS.json",
+     "locator": "[id=animalcool]; field=id"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "animalcool",
+   "meaning": "The record's own id field reads \"animalcool\", which the lookup maps to Livestock heat measure. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "levers"
+  },
+  {
+   "id": "assignment:d-0060-k-265-001",
+   "record": "solutions:passive_cool_roof_coating",
+   "concept": "CS-C-000111",
+   "field": "family",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_cool_roof_coating]; field=family"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "building_envelope_roofs",
+   "meaning": "The record's own family field reads \"building_envelope_roofs\", which the lookup maps to Built-environment measure. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:d-0060-k-265-002",
+   "record": "solutions:passive_cool_roof_membrane",
+   "concept": "CS-C-000111",
+   "field": "family",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_cool_roof_membrane]; field=family"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "building_envelope_roofs",
+   "meaning": "The record's own family field reads \"building_envelope_roofs\", which the lookup maps to Built-environment measure. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:d-0060-k-265-003",
+   "record": "solutions:passive_false_ceiling",
+   "concept": "CS-C-000111",
+   "field": "family",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_false_ceiling]; field=family"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "building_envelope_roofs",
+   "meaning": "The record's own family field reads \"building_envelope_roofs\", which the lookup maps to Built-environment measure. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:d-0060-k-265-004",
+   "record": "solutions:passive_green_roof",
+   "concept": "CS-C-000111",
+   "field": "family",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_green_roof]; field=family"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "building_envelope_roofs",
+   "meaning": "The record's own family field reads \"building_envelope_roofs\", which the lookup maps to Built-environment measure. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:d-0060-k-265-005",
+   "record": "solutions:passive_independent_roof_shade",
+   "concept": "CS-C-000111",
+   "field": "family",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_independent_roof_shade]; field=family"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "building_envelope_roofs",
+   "meaning": "The record's own family field reads \"building_envelope_roofs\", which the lookup maps to Built-environment measure. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:d-0060-k-265-006",
+   "record": "solutions:passive_radiant_barrier",
+   "concept": "CS-C-000111",
+   "field": "family",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_radiant_barrier]; field=family"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "building_envelope_roofs",
+   "meaning": "The record's own family field reads \"building_envelope_roofs\", which the lookup maps to Built-environment measure. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:d-0060-k-265-007",
+   "record": "solutions:passive_reflective_roof_tiles",
+   "concept": "CS-C-000111",
+   "field": "family",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_reflective_roof_tiles]; field=family"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "building_envelope_roofs",
+   "meaning": "The record's own family field reads \"building_envelope_roofs\", which the lookup maps to Built-environment measure. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:d-0060-k-265-008",
+   "record": "solutions:passive_roof_bulk_insulation",
+   "concept": "CS-C-000111",
+   "field": "family",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_roof_bulk_insulation]; field=family"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "building_envelope_roofs",
+   "meaning": "The record's own family field reads \"building_envelope_roofs\", which the lookup maps to Built-environment measure. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:d-0060-k-265-009",
+   "record": "solutions:passive_ventilated_double_roof",
+   "concept": "CS-C-000111",
+   "field": "family",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_ventilated_double_roof]; field=family"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "building_envelope_roofs",
+   "meaning": "The record's own family field reads \"building_envelope_roofs\", which the lookup maps to Built-environment measure. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:d-0060-k-266-001",
+   "record": "solutions:passive_climbing_green_facades",
+   "concept": "CS-C-000111",
+   "field": "family",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_climbing_green_facades]; field=family"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "Building envelope: facades, windows and external shading",
+   "meaning": "The record's own family field reads \"Building envelope: facades, windows and external shading\", which the lookup maps to Built-environment measure. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:d-0060-k-266-002",
+   "record": "solutions:passive_external_awnings",
+   "concept": "CS-C-000111",
+   "field": "family",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_external_awnings]; field=family"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "Building envelope: facades, windows and external shading",
+   "meaning": "The record's own family field reads \"Building envelope: facades, windows and external shading\", which the lookup maps to Built-environment measure. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:d-0060-k-266-003",
+   "record": "solutions:passive_external_fabric_screens",
+   "concept": "CS-C-000111",
+   "field": "family",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_external_fabric_screens]; field=family"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "Building envelope: facades, windows and external shading",
+   "meaning": "The record's own family field reads \"Building envelope: facades, windows and external shading\", which the lookup maps to Built-environment measure. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:d-0060-k-266-004",
+   "record": "solutions:passive_external_louvers",
+   "concept": "CS-C-000111",
+   "field": "family",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_external_louvers]; field=family"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "Building envelope: facades, windows and external shading",
+   "meaning": "The record's own family field reads \"Building envelope: facades, windows and external shading\", which the lookup maps to Built-environment measure. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:d-0060-k-266-005",
+   "record": "solutions:passive_external_shutters",
+   "concept": "CS-C-000111",
+   "field": "family",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_external_shutters]; field=family"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "Building envelope: facades, windows and external shading",
+   "meaning": "The record's own family field reads \"Building envelope: facades, windows and external shading\", which the lookup maps to Built-environment measure. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:d-0060-k-266-006",
+   "record": "solutions:passive_fixed_window_overhangs",
+   "concept": "CS-C-000111",
+   "field": "family",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_fixed_window_overhangs]; field=family"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "Building envelope: facades, windows and external shading",
+   "meaning": "The record's own family field reads \"Building envelope: facades, windows and external shading\", which the lookup maps to Built-environment measure. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:d-0060-k-266-007",
+   "record": "solutions:passive_jaali_perforated_screens",
+   "concept": "CS-C-000111",
+   "field": "family",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_jaali_perforated_screens]; field=family"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "Building envelope: facades, windows and external shading",
+   "meaning": "The record's own family field reads \"Building envelope: facades, windows and external shading\", which the lookup maps to Built-environment measure. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:d-0060-k-266-008",
+   "record": "solutions:passive_low_e_secondary_glazing",
+   "concept": "CS-C-000111",
+   "field": "family",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_low_e_secondary_glazing]; field=family"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "Building envelope: facades, windows and external shading",
+   "meaning": "The record's own family field reads \"Building envelope: facades, windows and external shading\", which the lookup maps to Built-environment measure. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:d-0060-k-266-009",
+   "record": "solutions:passive_reflective_walls",
+   "concept": "CS-C-000111",
+   "field": "family",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_reflective_walls]; field=family"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "Building envelope: facades, windows and external shading",
+   "meaning": "The record's own family field reads \"Building envelope: facades, windows and external shading\", which the lookup maps to Built-environment measure. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:d-0060-k-266-010",
+   "record": "solutions:passive_solar_control_window_films",
+   "concept": "CS-C-000111",
+   "field": "family",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_solar_control_window_films]; field=family"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "Building envelope: facades, windows and external shading",
+   "meaning": "The record's own family field reads \"Building envelope: facades, windows and external shading\", which the lookup maps to Built-environment measure. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:d-0060-k-266-011",
+   "record": "solutions:passive_window_area_orientation",
+   "concept": "CS-C-000111",
+   "field": "family",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_window_area_orientation]; field=family"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "Building envelope: facades, windows and external shading",
+   "meaning": "The record's own family field reads \"Building envelope: facades, windows and external shading\", which the lookup maps to Built-environment measure. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:d-0060-k-272-001",
+   "record": "solutions:active_bldc_ceiling_fan",
+   "concept": "CS-C-000116",
+   "field": "family",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/active_solutions.json",
+     "locator": "active_solutions[id=active_bldc_ceiling_fan]; field=family"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "Fans and fan-assisted cooling",
+   "meaning": "The record's own family field reads \"Fans and fan-assisted cooling\", which the lookup maps to Fan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:d-0060-k-272-002",
+   "record": "solutions:active_dc_table_pedestal_fan",
+   "concept": "CS-C-000116",
+   "field": "family",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/active_solutions.json",
+     "locator": "active_solutions[id=active_dc_table_pedestal_fan]; field=family"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "Fans and fan-assisted cooling",
+   "meaning": "The record's own family field reads \"Fans and fan-assisted cooling\", which the lookup maps to Fan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:d-0060-k-272-003",
+   "record": "solutions:active_fan_assisted_ac_control",
+   "concept": "CS-C-000116",
+   "field": "family",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/active_solutions.json",
+     "locator": "active_solutions[id=active_fan_assisted_ac_control]; field=family"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "Fans and fan-assisted cooling",
+   "meaning": "The record's own family field reads \"Fans and fan-assisted cooling\", which the lookup maps to Fan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:d-0060-k-273-001",
+   "record": "solutions:active_efficient_inverter_room_ac",
+   "concept": "CS-C-000117",
+   "field": "family",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/active_solutions.json",
+     "locator": "active_solutions[id=active_efficient_inverter_room_ac]; field=family"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "vapour_compression_cooling",
+   "meaning": "The record's own family field reads \"vapour_compression_cooling\", which the lookup maps to Air conditioning and mechanical cooling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:d-0060-k-275-001",
+   "record": "solutions:active_cooled_worker_rest_shelter",
+   "concept": "CS-C-000124",
+   "field": "family",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/active_solutions.json",
+     "locator": "active_solutions[id=active_cooled_worker_rest_shelter]; field=family"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "cooled places",
+   "meaning": "The record's own family field reads \"cooled places\", which the lookup maps to Cooling place. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:d-0060-k-276-001",
+   "record": "solutions:active_public_cooling_centre",
+   "concept": "CS-C-000124",
+   "field": "family",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/active_solutions.json",
+     "locator": "active_solutions[id=active_public_cooling_centre]; field=family"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "cooled places; cooling centre",
+   "meaning": "The record's own family field reads \"cooled places\" and \"cooling centre\", which the lookup maps to Cooling place. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "solutions"
+  },
+  {
+   "id": "assignment:d-0060-k-298-001",
+   "record": "solutions_sx:sx_dairy_rumen_bolus_monitoring",
+   "concept": "CS-C-000221",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_dairy_rumen_bolus_monitoring]; field=climates"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "hot-humid",
+   "meaning": "The record's own climates field reads \"hot-humid\", which the lookup maps to Humid climate. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "solutions_sx"
+  },
+  {
+   "id": "assignment:d-0060-k-298-002",
+   "record": "solutions_sx:sx_dairy_sprinkler_fan_cooling",
+   "concept": "CS-C-000221",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_dairy_sprinkler_fan_cooling]; field=climates"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "hot-humid",
+   "meaning": "The record's own climates field reads \"hot-humid\", which the lookup maps to Humid climate. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "solutions_sx"
+  },
+  {
+   "id": "assignment:d-0060-k-298-003",
+   "record": "solutions_sx:sx_field_refrigerant_cooling_device",
+   "concept": "CS-C-000221",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_field_refrigerant_cooling_device]; field=climates"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "hot-humid",
+   "meaning": "The record's own climates field reads \"hot-humid\", which the lookup maps to Humid climate. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "solutions_sx"
+  },
+  {
+   "id": "assignment:d-0060-k-298-004",
+   "record": "solutions_sx:sx_household_task_sharing_pregnancy",
+   "concept": "CS-C-000221",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_household_task_sharing_pregnancy]; field=climates"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "hot-humid",
+   "meaning": "The record's own climates field reads \"hot-humid\", which the lookup maps to Humid climate. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "solutions_sx"
+  },
+  {
+   "id": "assignment:d-0060-k-298-005",
+   "record": "solutions_sx:sx_kitchen_electric_cooking",
+   "concept": "CS-C-000221",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_kitchen_electric_cooking]; field=climates"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "hot-humid",
+   "meaning": "The record's own climates field reads \"hot-humid\", which the lookup maps to Humid climate. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "solutions_sx"
+  },
+  {
+   "id": "assignment:d-0060-k-298-006",
+   "record": "solutions_sx:sx_livestock_feeding_time",
+   "concept": "CS-C-000221",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_livestock_feeding_time]; field=climates"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "hot-humid",
+   "meaning": "The record's own climates field reads \"hot-humid\", which the lookup maps to Humid climate. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "solutions_sx"
+  },
+  {
+   "id": "assignment:d-0060-k-298-007",
+   "record": "solutions_sx:sx_onsite_cold_water_immersion",
+   "concept": "CS-C-000221",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_onsite_cold_water_immersion]; field=climates"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "hot-humid",
+   "meaning": "The record's own climates field reads \"hot-humid\", which the lookup maps to Humid climate. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "solutions_sx"
+  },
+  {
+   "id": "assignment:d-0060-k-298-008",
+   "record": "solutions_sx:sx_poultry_betaine_feed",
+   "concept": "CS-C-000221",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_poultry_betaine_feed]; field=climates"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "hot-humid",
+   "meaning": "The record's own climates field reads \"hot-humid\", which the lookup maps to Humid climate. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "solutions_sx"
+  },
+  {
+   "id": "assignment:d-0060-k-298-009",
+   "record": "solutions_sx:sx_ppe_recovery_cooling",
+   "concept": "CS-C-000221",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_ppe_recovery_cooling]; field=climates"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "hot-humid",
+   "meaning": "The record's own climates field reads \"hot-humid\", which the lookup maps to Humid climate. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "solutions_sx"
+  },
+  {
+   "id": "assignment:d-0060-k-298-010",
+   "record": "solutions_sx:sx_produce_ice_pack_shipping",
+   "concept": "CS-C-000221",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_produce_ice_pack_shipping]; field=climates"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "hot-humid",
+   "meaning": "The record's own climates field reads \"hot-humid\", which the lookup maps to Humid climate. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "solutions_sx"
+  },
+  {
+   "id": "assignment:d-0060-k-298-011",
+   "record": "solutions_sx:sx_produce_precooling",
+   "concept": "CS-C-000221",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_produce_precooling]; field=climates"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "hot-humid",
+   "meaning": "The record's own climates field reads \"hot-humid\", which the lookup maps to Humid climate. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "solutions_sx"
+  },
+  {
+   "id": "assignment:d-0060-k-298-012",
+   "record": "solutions_sx:sx_produce_thermal_camera_check",
+   "concept": "CS-C-000221",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_produce_thermal_camera_check]; field=climates"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "hot-humid",
+   "meaning": "The record's own climates field reads \"hot-humid\", which the lookup maps to Humid climate. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "solutions_sx"
+  },
+  {
+   "id": "assignment:d-0060-k-298-013",
+   "record": "solutions_sx:sx_public_drinking_water_points",
+   "concept": "CS-C-000221",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_public_drinking_water_points]; field=climates"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "hot-humid",
+   "meaning": "The record's own climates field reads \"hot-humid\", which the lookup maps to Humid climate. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "solutions_sx"
+  },
+  {
+   "id": "assignment:d-0060-k-298-014",
+   "record": "solutions_sx:sx_sowing_date_shift",
+   "concept": "CS-C-000221",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_sowing_date_shift]; field=climates"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "hot-humid",
+   "meaning": "The record's own climates field reads \"hot-humid\", which the lookup maps to Humid climate. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "solutions_sx"
+  },
+  {
+   "id": "assignment:d-0060-k-298-015",
+   "record": "solutions_sx:sx_worker_cold_drink_ice_slurry",
+   "concept": "CS-C-000221",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_worker_cold_drink_ice_slurry]; field=climates"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "hot-humid",
+   "meaning": "The record's own climates field reads \"hot-humid\", which the lookup maps to Humid climate. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "solutions_sx"
+  },
+  {
+   "id": "assignment:d-0060-k-299-001",
+   "record": "solutions_sx:sx_crop_particle_film",
+   "concept": "CS-C-000222",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_crop_particle_film]; field=climates"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "hot-dry",
+   "meaning": "The record's own climates field reads \"hot-dry\", which the lookup maps to Dry climate. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "solutions_sx"
+  },
+  {
+   "id": "assignment:d-0060-k-299-002",
+   "record": "solutions_sx:sx_dairy_rumen_bolus_monitoring",
+   "concept": "CS-C-000222",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_dairy_rumen_bolus_monitoring]; field=climates"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "hot-dry",
+   "meaning": "The record's own climates field reads \"hot-dry\", which the lookup maps to Dry climate. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "solutions_sx"
+  },
+  {
+   "id": "assignment:d-0060-k-299-003",
+   "record": "solutions_sx:sx_dairy_sprinkler_fan_cooling",
+   "concept": "CS-C-000222",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_dairy_sprinkler_fan_cooling]; field=climates"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "hot-dry",
+   "meaning": "The record's own climates field reads \"hot-dry\", which the lookup maps to Dry climate. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "solutions_sx"
+  },
+  {
+   "id": "assignment:d-0060-k-299-004",
+   "record": "solutions_sx:sx_doorstep_rations_heat_closure",
+   "concept": "CS-C-000222",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_doorstep_rations_heat_closure]; field=climates"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "hot-dry",
+   "meaning": "The record's own climates field reads \"hot-dry\", which the lookup maps to Dry climate. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "solutions_sx"
+  },
+  {
+   "id": "assignment:d-0060-k-299-005",
+   "record": "solutions_sx:sx_field_refrigerant_cooling_device",
+   "concept": "CS-C-000222",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_field_refrigerant_cooling_device]; field=climates"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "hot-dry",
+   "meaning": "The record's own climates field reads \"hot-dry\", which the lookup maps to Dry climate. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "solutions_sx"
+  },
+  {
+   "id": "assignment:d-0060-k-299-006",
+   "record": "solutions_sx:sx_onsite_cold_water_immersion",
+   "concept": "CS-C-000222",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_onsite_cold_water_immersion]; field=climates"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "hot-dry",
+   "meaning": "The record's own climates field reads \"hot-dry\", which the lookup maps to Dry climate. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "solutions_sx"
+  },
+  {
+   "id": "assignment:d-0060-k-299-007",
+   "record": "solutions_sx:sx_orchard_canopy_cooling",
+   "concept": "CS-C-000222",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_orchard_canopy_cooling]; field=climates"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "hot-dry",
+   "meaning": "The record's own climates field reads \"hot-dry\", which the lookup maps to Dry climate. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "solutions_sx"
+  },
+  {
+   "id": "assignment:d-0060-k-299-008",
+   "record": "solutions_sx:sx_poultry_betaine_feed",
+   "concept": "CS-C-000222",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_poultry_betaine_feed]; field=climates"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "hot-dry",
+   "meaning": "The record's own climates field reads \"hot-dry\", which the lookup maps to Dry climate. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "solutions_sx"
+  },
+  {
+   "id": "assignment:d-0060-k-299-009",
+   "record": "solutions_sx:sx_ppe_recovery_cooling",
+   "concept": "CS-C-000222",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_ppe_recovery_cooling]; field=climates"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "hot-dry",
+   "meaning": "The record's own climates field reads \"hot-dry\", which the lookup maps to Dry climate. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "solutions_sx"
+  },
+  {
+   "id": "assignment:d-0060-k-299-010",
+   "record": "solutions_sx:sx_produce_precooling",
+   "concept": "CS-C-000222",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_produce_precooling]; field=climates"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "hot-dry",
+   "meaning": "The record's own climates field reads \"hot-dry\", which the lookup maps to Dry climate. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "solutions_sx"
+  },
+  {
+   "id": "assignment:d-0060-k-299-011",
+   "record": "solutions_sx:sx_produce_thermal_camera_check",
+   "concept": "CS-C-000222",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_produce_thermal_camera_check]; field=climates"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "hot-dry",
+   "meaning": "The record's own climates field reads \"hot-dry\", which the lookup maps to Dry climate. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "solutions_sx"
+  },
+  {
+   "id": "assignment:d-0060-k-299-012",
+   "record": "solutions_sx:sx_public_drinking_water_points",
+   "concept": "CS-C-000222",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_public_drinking_water_points]; field=climates"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "hot-dry",
+   "meaning": "The record's own climates field reads \"hot-dry\", which the lookup maps to Dry climate. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "solutions_sx"
+  },
+  {
+   "id": "assignment:d-0060-k-299-013",
+   "record": "solutions_sx:sx_seed_priming_heat_stage",
+   "concept": "CS-C-000222",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_seed_priming_heat_stage]; field=climates"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "hot-dry",
+   "meaning": "The record's own climates field reads \"hot-dry\", which the lookup maps to Dry climate. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "solutions_sx"
+  },
+  {
+   "id": "assignment:d-0060-k-299-014",
+   "record": "solutions_sx:sx_skin_wetting_dry_heat",
+   "concept": "CS-C-000222",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_skin_wetting_dry_heat]; field=climates"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "hot-dry",
+   "meaning": "The record's own climates field reads \"hot-dry\", which the lookup maps to Dry climate. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "solutions_sx"
+  },
+  {
+   "id": "assignment:d-0060-k-299-015",
+   "record": "solutions_sx:sx_sowing_date_shift",
+   "concept": "CS-C-000222",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_sowing_date_shift]; field=climates"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "hot-dry",
+   "meaning": "The record's own climates field reads \"hot-dry\", which the lookup maps to Dry climate. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "solutions_sx"
+  },
+  {
+   "id": "assignment:d-0060-k-299-016",
+   "record": "solutions_sx:sx_worker_cold_drink_ice_slurry",
+   "concept": "CS-C-000222",
+   "field": "climates",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_worker_cold_drink_ice_slurry]; field=climates"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "hot-dry",
+   "meaning": "The record's own climates field reads \"hot-dry\", which the lookup maps to Dry climate. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "solutions_sx"
+  },
+  {
+   "id": "assignment:d-0060-k-300-001",
+   "record": "solutions_sx:sx_doorstep_rations_heat_closure",
+   "concept": "CS-C-000030",
+   "field": "setting",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_doorstep_rations_heat_closure]; field=setting"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "homes",
+   "meaning": "The record's own setting field reads \"homes\", which the lookup maps to Dwelling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "solutions_sx"
+  },
+  {
+   "id": "assignment:d-0060-k-300-002",
+   "record": "solutions_sx:sx_household_task_sharing_pregnancy",
+   "concept": "CS-C-000030",
+   "field": "setting",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_household_task_sharing_pregnancy]; field=setting"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "homes",
+   "meaning": "The record's own setting field reads \"homes\", which the lookup maps to Dwelling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "solutions_sx"
+  },
+  {
+   "id": "assignment:d-0060-k-300-003",
+   "record": "solutions_sx:sx_skin_wetting_dry_heat",
+   "concept": "CS-C-000030",
+   "field": "setting",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_skin_wetting_dry_heat]; field=setting"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "homes",
+   "meaning": "The record's own setting field reads \"homes\", which the lookup maps to Dwelling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "solutions_sx"
+  },
+  {
+   "id": "assignment:d-0060-k-301-001",
+   "record": "solutions_sx:sx_field_refrigerant_cooling_device",
+   "concept": "CS-C-000032",
+   "field": "setting",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_field_refrigerant_cooling_device]; field=setting"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "work",
+   "meaning": "The record's own setting field reads \"work\", which the lookup maps to Workplace. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "solutions_sx"
+  },
+  {
+   "id": "assignment:d-0060-k-301-002",
+   "record": "solutions_sx:sx_kitchen_electric_cooking",
+   "concept": "CS-C-000032",
+   "field": "setting",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_kitchen_electric_cooking]; field=setting"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "work",
+   "meaning": "The record's own setting field reads \"work\", which the lookup maps to Workplace. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "solutions_sx"
+  },
+  {
+   "id": "assignment:d-0060-k-301-003",
+   "record": "solutions_sx:sx_onsite_cold_water_immersion",
+   "concept": "CS-C-000032",
+   "field": "setting",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_onsite_cold_water_immersion]; field=setting"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "work",
+   "meaning": "The record's own setting field reads \"work\", which the lookup maps to Workplace. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "solutions_sx"
+  },
+  {
+   "id": "assignment:d-0060-k-302-001",
+   "record": "solutions_sx:sx_ppe_recovery_cooling",
+   "concept": "CS-C-000032",
+   "field": "setting",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_ppe_recovery_cooling]; field=setting"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "workplaces",
+   "meaning": "The record's own setting field reads \"workplaces\", which the lookup maps to Workplace. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "solutions_sx"
+  },
+  {
+   "id": "assignment:d-0060-k-302-002",
+   "record": "solutions_sx:sx_worker_cold_drink_ice_slurry",
+   "concept": "CS-C-000032",
+   "field": "setting",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_worker_cold_drink_ice_slurry]; field=setting"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "workplaces",
+   "meaning": "The record's own setting field reads \"workplaces\", which the lookup maps to Workplace. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "solutions_sx"
+  },
+  {
+   "id": "assignment:d-0060-k-303-001",
+   "record": "solutions_sx:sx_crop_particle_film",
+   "concept": "CS-C-000037",
+   "field": "setting",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_crop_particle_film]; field=setting"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "farms",
+   "meaning": "The record's own setting field reads \"farms\", which the lookup maps to Farm and field. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "solutions_sx"
+  },
+  {
+   "id": "assignment:d-0060-k-303-002",
+   "record": "solutions_sx:sx_dairy_rumen_bolus_monitoring",
+   "concept": "CS-C-000037",
+   "field": "setting",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_dairy_rumen_bolus_monitoring]; field=setting"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "farms",
+   "meaning": "The record's own setting field reads \"farms\", which the lookup maps to Farm and field. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "solutions_sx"
+  },
+  {
+   "id": "assignment:d-0060-k-303-003",
+   "record": "solutions_sx:sx_dairy_sprinkler_fan_cooling",
+   "concept": "CS-C-000037",
+   "field": "setting",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_dairy_sprinkler_fan_cooling]; field=setting"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "farms",
+   "meaning": "The record's own setting field reads \"farms\", which the lookup maps to Farm and field. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "solutions_sx"
+  },
+  {
+   "id": "assignment:d-0060-k-303-004",
+   "record": "solutions_sx:sx_livestock_feeding_time",
+   "concept": "CS-C-000037",
+   "field": "setting",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_livestock_feeding_time]; field=setting"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "farms",
+   "meaning": "The record's own setting field reads \"farms\", which the lookup maps to Farm and field. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "solutions_sx"
+  },
+  {
+   "id": "assignment:d-0060-k-303-005",
+   "record": "solutions_sx:sx_orchard_canopy_cooling",
+   "concept": "CS-C-000037",
+   "field": "setting",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_orchard_canopy_cooling]; field=setting"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "farms",
+   "meaning": "The record's own setting field reads \"farms\", which the lookup maps to Farm and field. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "solutions_sx"
+  },
+  {
+   "id": "assignment:d-0060-k-303-006",
+   "record": "solutions_sx:sx_poultry_betaine_feed",
+   "concept": "CS-C-000037",
+   "field": "setting",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_poultry_betaine_feed]; field=setting"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "farms",
+   "meaning": "The record's own setting field reads \"farms\", which the lookup maps to Farm and field. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "solutions_sx"
+  },
+  {
+   "id": "assignment:d-0060-k-303-009",
+   "record": "solutions_sx:sx_seed_priming_heat_stage",
+   "concept": "CS-C-000037",
+   "field": "setting",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_seed_priming_heat_stage]; field=setting"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "farms",
+   "meaning": "The record's own setting field reads \"farms\", which the lookup maps to Farm and field. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "solutions_sx"
+  },
+  {
+   "id": "assignment:d-0060-k-303-010",
+   "record": "solutions_sx:sx_sowing_date_shift",
+   "concept": "CS-C-000037",
+   "field": "setting",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_sowing_date_shift]; field=setting"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "farms",
+   "meaning": "The record's own setting field reads \"farms\", which the lookup maps to Farm and field. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "solutions_sx"
+  },
+  {
+   "id": "assignment:d-0060-k-305-001",
+   "record": "solutions_sx:sx_doorstep_rations_heat_closure",
+   "concept": "CS-C-000040",
+   "field": "setting",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "site:data/solutions/sx500.json",
+     "locator": "records[id=sx_doorstep_rations_heat_closure]; field=setting"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0060",
+   "quote": "schools",
+   "meaning": "The record's own setting field reads \"schools\", which the lookup maps to School and childcare. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
+   "collection": "solutions_sx"
+  }
+ ]
+}

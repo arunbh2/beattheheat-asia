@@ -3,14 +3,14 @@
   "cs": "https://beattheheat.asia/evidence/heat-taxonomy/schema/#"
  },
  "title": "Heat Taxonomy: record index",
- "edition": "0.1.0-beta.3",
+ "edition": "0.1.0-beta.4",
  "releaseDate": "2026-12-19",
- "contentVersion": "0.2.0+8ee57558f99c",
+ "contentVersion": "0.2.0+3ec42fed3219",
  "schema": "application-schema.json",
  "meaning": "Which records the public edition classifies with which terms, and the way back from a term to its records. A classification says what a record describes; it is not evidence that anything was delivered or worked. A collection marked not yet classified has not been reviewed; that is not the same as no match.",
  "counts": {
-  "records": 502,
-  "classifications": 994,
+  "records": 597,
+  "classifications": 1229,
   "assertions": 1,
   "mappings": 0
  },
@@ -19,8 +19,8 @@
    "collection": "levers",
    "name": "Actions (levers)",
    "recordsRead": 37,
-   "classified": 0,
-   "state": "not yet classified"
+   "classified": 9,
+   "state": "classified"
   },
   {
    "collection": "businesses",
@@ -54,8 +54,8 @@
    "collection": "cool_places",
    "name": "Cool places",
    "recordsRead": 8,
-   "classified": 0,
-   "state": "not yet classified"
+   "classified": 4,
+   "state": "classified"
   },
   {
    "collection": "national",
@@ -82,8 +82,8 @@
    "collection": "glossary",
    "name": "Glossary terms",
    "recordsRead": 96,
-   "classified": 0,
-   "state": "not yet classified"
+   "classified": 19,
+   "state": "classified"
   },
   {
    "collection": "opportunities",
@@ -96,8 +96,8 @@
    "collection": "heat_tools",
    "name": "Heat tools",
    "recordsRead": 40,
-   "classified": 0,
-   "state": "not yet classified"
+   "classified": 16,
+   "state": "classified"
   },
   {
    "collection": "hap_archive",
@@ -152,8 +152,8 @@
    "collection": "heatwaves",
    "name": "Past heatwaves",
    "recordsRead": 10,
-   "classified": 0,
-   "state": "not yet classified"
+   "classified": 10,
+   "state": "classified"
   },
   {
    "collection": "equity_people",
@@ -201,15 +201,15 @@
    "collection": "solutions",
    "name": "Solutions",
    "recordsRead": 131,
-   "classified": 110,
+   "classified": 112,
    "state": "classified"
   },
   {
    "collection": "solutions_sx",
    "name": "Solutions (later batches)",
    "recordsRead": 20,
-   "classified": 0,
-   "state": "not yet classified"
+   "classified": 20,
+   "state": "classified"
   },
   {
    "collection": "systems",
@@ -229,8 +229,8 @@
    "collection": "heat_economy_flows",
    "name": "Where heat's costs land",
    "recordsRead": 97,
-   "classified": 0,
-   "state": "not yet classified"
+   "classified": 15,
+   "state": "classified"
   },
   {
    "collection": "stalls",
@@ -316,6 +316,14 @@
      "field": "settings",
      "quote": "schools",
      "meaning": "The record's own settings field reads \"schools\", which the lookup maps to School and childcare. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000116",
+     "label": "Fan",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000116/",
+     "field": "segment",
+     "quote": "efficient-fans",
+     "meaning": "The record's own segment field reads \"efficient-fans\", which the lookup maps to Fan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -340,6 +348,14 @@
      "field": "settings",
      "quote": "work",
      "meaning": "The record's own settings field reads \"work\", which the lookup maps to Workplace. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000117",
+     "label": "Air conditioning and mechanical cooling",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000117/",
+     "field": "segment",
+     "quote": "efficient-ac",
+     "meaning": "The record's own segment field reads \"efficient-ac\", which the lookup maps to Air conditioning and mechanical cooling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -396,6 +412,14 @@
      "field": "settings",
      "quote": "clinics",
      "meaning": "The record's own settings field reads \"clinics\", which the lookup maps to Health facility. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000113",
+     "label": "Cool roof",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000113/",
+     "field": "segment",
+     "quote": "cool-roofs",
+     "meaning": "The record's own segment field reads \"cool-roofs\", which the lookup maps to Cool roof. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -444,6 +468,14 @@
      "field": "settings",
      "quote": "schools",
      "meaning": "The record's own settings field reads \"schools\", which the lookup maps to School and childcare. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000116",
+     "label": "Fan",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000116/",
+     "field": "segment",
+     "quote": "efficient-fans",
+     "meaning": "The record's own segment field reads \"efficient-fans\", which the lookup maps to Fan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -500,6 +532,14 @@
      "field": "settings",
      "quote": "clinics",
      "meaning": "The record's own settings field reads \"clinics\", which the lookup maps to Health facility. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000113",
+     "label": "Cool roof",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000113/",
+     "field": "segment",
+     "quote": "cool-roofs",
+     "meaning": "The record's own segment field reads \"cool-roofs\", which the lookup maps to Cool roof. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -532,6 +572,14 @@
      "field": "settings",
      "quote": "schools",
      "meaning": "The record's own settings field reads \"schools\", which the lookup maps to School and childcare. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000116",
+     "label": "Fan",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000116/",
+     "field": "segment",
+     "quote": "efficient-fans",
+     "meaning": "The record's own segment field reads \"efficient-fans\", which the lookup maps to Fan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -612,6 +660,14 @@
      "field": "settings",
      "quote": "schools",
      "meaning": "The record's own settings field reads \"schools\", which the lookup maps to School and childcare. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000116",
+     "label": "Fan",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000116/",
+     "field": "segment",
+     "quote": "efficient-fans",
+     "meaning": "The record's own segment field reads \"efficient-fans\", which the lookup maps to Fan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -700,6 +756,14 @@
      "field": "settings",
      "quote": "clinics",
      "meaning": "The record's own settings field reads \"clinics\", which the lookup maps to Health facility. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000113",
+     "label": "Cool roof",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000113/",
+     "field": "segment",
+     "quote": "cool-roofs",
+     "meaning": "The record's own segment field reads \"cool-roofs\", which the lookup maps to Cool roof. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -732,6 +796,14 @@
      "field": "settings",
      "quote": "schools",
      "meaning": "The record's own settings field reads \"schools\", which the lookup maps to School and childcare. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000116",
+     "label": "Fan",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000116/",
+     "field": "segment",
+     "quote": "efficient-fans",
+     "meaning": "The record's own segment field reads \"efficient-fans\", which the lookup maps to Fan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -788,6 +860,14 @@
      "field": "settings",
      "quote": "work",
      "meaning": "The record's own settings field reads \"work\", which the lookup maps to Workplace. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000117",
+     "label": "Air conditioning and mechanical cooling",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000117/",
+     "field": "segment",
+     "quote": "efficient-ac",
+     "meaning": "The record's own segment field reads \"efficient-ac\", which the lookup maps to Air conditioning and mechanical cooling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -812,6 +892,14 @@
      "field": "settings",
      "quote": "work",
      "meaning": "The record's own settings field reads \"work\", which the lookup maps to Workplace. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000117",
+     "label": "Air conditioning and mechanical cooling",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000117/",
+     "field": "segment",
+     "quote": "efficient-ac",
+     "meaning": "The record's own segment field reads \"efficient-ac\", which the lookup maps to Air conditioning and mechanical cooling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -860,6 +948,14 @@
      "field": "settings",
      "quote": "work",
      "meaning": "The record's own settings field reads \"work\", which the lookup maps to Workplace. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000117",
+     "label": "Air conditioning and mechanical cooling",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000117/",
+     "field": "segment",
+     "quote": "efficient-ac",
+     "meaning": "The record's own segment field reads \"efficient-ac\", which the lookup maps to Air conditioning and mechanical cooling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -884,6 +980,14 @@
      "field": "settings",
      "quote": "work",
      "meaning": "The record's own settings field reads \"work\", which the lookup maps to Workplace. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000117",
+     "label": "Air conditioning and mechanical cooling",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000117/",
+     "field": "segment",
+     "quote": "efficient-ac",
+     "meaning": "The record's own segment field reads \"efficient-ac\", which the lookup maps to Air conditioning and mechanical cooling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -916,6 +1020,14 @@
      "field": "settings",
      "quote": "schools",
      "meaning": "The record's own settings field reads \"schools\", which the lookup maps to School and childcare. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000116",
+     "label": "Fan",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000116/",
+     "field": "segment",
+     "quote": "efficient-fans",
+     "meaning": "The record's own segment field reads \"efficient-fans\", which the lookup maps to Fan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -1132,6 +1244,14 @@
      "field": "settings",
      "quote": "schools",
      "meaning": "The record's own settings field reads \"schools\", which the lookup maps to School and childcare. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000116",
+     "label": "Fan",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000116/",
+     "field": "segment",
+     "quote": "efficient-fans",
+     "meaning": "The record's own segment field reads \"efficient-fans\", which the lookup maps to Fan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -1156,6 +1276,14 @@
      "field": "settings",
      "quote": "work",
      "meaning": "The record's own settings field reads \"work\", which the lookup maps to Workplace. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000117",
+     "label": "Air conditioning and mechanical cooling",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000117/",
+     "field": "segment",
+     "quote": "efficient-ac",
+     "meaning": "The record's own segment field reads \"efficient-ac\", which the lookup maps to Air conditioning and mechanical cooling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -1180,6 +1308,14 @@
      "field": "settings",
      "quote": "work",
      "meaning": "The record's own settings field reads \"work\", which the lookup maps to Workplace. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000117",
+     "label": "Air conditioning and mechanical cooling",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000117/",
+     "field": "segment",
+     "quote": "efficient-ac",
+     "meaning": "The record's own segment field reads \"efficient-ac\", which the lookup maps to Air conditioning and mechanical cooling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -1204,6 +1340,14 @@
      "field": "settings",
      "quote": "work",
      "meaning": "The record's own settings field reads \"work\", which the lookup maps to Workplace. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000117",
+     "label": "Air conditioning and mechanical cooling",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000117/",
+     "field": "segment",
+     "quote": "efficient-ac",
+     "meaning": "The record's own segment field reads \"efficient-ac\", which the lookup maps to Air conditioning and mechanical cooling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -1268,6 +1412,14 @@
      "field": "settings",
      "quote": "schools",
      "meaning": "The record's own settings field reads \"schools\", which the lookup maps to School and childcare. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000116",
+     "label": "Fan",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000116/",
+     "field": "segment",
+     "quote": "efficient-fans",
+     "meaning": "The record's own segment field reads \"efficient-fans\", which the lookup maps to Fan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -1428,6 +1580,14 @@
      "field": "settings",
      "quote": "clinics",
      "meaning": "The record's own settings field reads \"clinics\", which the lookup maps to Health facility. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000111",
+     "label": "Built-environment measure",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000111/",
+     "field": "segment",
+     "quote": "passive-buildings",
+     "meaning": "The record's own segment field reads \"passive-buildings\", which the lookup maps to Built-environment measure. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -1500,6 +1660,14 @@
      "field": "settings",
      "quote": "clinics",
      "meaning": "The record's own settings field reads \"clinics\", which the lookup maps to Health facility. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000113",
+     "label": "Cool roof",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000113/",
+     "field": "segment",
+     "quote": "cool-roofs",
+     "meaning": "The record's own segment field reads \"cool-roofs\", which the lookup maps to Cool roof. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -1548,6 +1716,14 @@
      "field": "settings",
      "quote": "schools",
      "meaning": "The record's own settings field reads \"schools\", which the lookup maps to School and childcare. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000116",
+     "label": "Fan",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000116/",
+     "field": "segment",
+     "quote": "efficient-fans",
+     "meaning": "The record's own segment field reads \"efficient-fans\", which the lookup maps to Fan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -1588,6 +1764,14 @@
      "field": "settings",
      "quote": "work",
      "meaning": "The record's own settings field reads \"work\", which the lookup maps to Workplace. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000117",
+     "label": "Air conditioning and mechanical cooling",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000117/",
+     "field": "segment",
+     "quote": "efficient-ac",
+     "meaning": "The record's own segment field reads \"efficient-ac\", which the lookup maps to Air conditioning and mechanical cooling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -1644,6 +1828,14 @@
      "field": "settings",
      "quote": "work",
      "meaning": "The record's own settings field reads \"work\", which the lookup maps to Workplace. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000117",
+     "label": "Air conditioning and mechanical cooling",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000117/",
+     "field": "segment",
+     "quote": "efficient-ac",
+     "meaning": "The record's own segment field reads \"efficient-ac\", which the lookup maps to Air conditioning and mechanical cooling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -1668,6 +1860,14 @@
      "field": "settings",
      "quote": "work",
      "meaning": "The record's own settings field reads \"work\", which the lookup maps to Workplace. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000117",
+     "label": "Air conditioning and mechanical cooling",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000117/",
+     "field": "segment",
+     "quote": "efficient-ac",
+     "meaning": "The record's own segment field reads \"efficient-ac\", which the lookup maps to Air conditioning and mechanical cooling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -1692,6 +1892,14 @@
      "field": "settings",
      "quote": "work",
      "meaning": "The record's own settings field reads \"work\", which the lookup maps to Workplace. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000117",
+     "label": "Air conditioning and mechanical cooling",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000117/",
+     "field": "segment",
+     "quote": "efficient-ac",
+     "meaning": "The record's own segment field reads \"efficient-ac\", which the lookup maps to Air conditioning and mechanical cooling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -1732,6 +1940,14 @@
      "field": "settings",
      "quote": "clinics",
      "meaning": "The record's own settings field reads \"clinics\", which the lookup maps to Health facility. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000111",
+     "label": "Built-environment measure",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000111/",
+     "field": "segment",
+     "quote": "passive-buildings",
+     "meaning": "The record's own segment field reads \"passive-buildings\", which the lookup maps to Built-environment measure. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -1772,6 +1988,14 @@
      "field": "settings",
      "quote": "clinics",
      "meaning": "The record's own settings field reads \"clinics\", which the lookup maps to Health facility. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000111",
+     "label": "Built-environment measure",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000111/",
+     "field": "segment",
+     "quote": "passive-buildings",
+     "meaning": "The record's own segment field reads \"passive-buildings\", which the lookup maps to Built-environment measure. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -1812,6 +2036,14 @@
      "field": "settings",
      "quote": "clinics",
      "meaning": "The record's own settings field reads \"clinics\", which the lookup maps to Health facility. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000111",
+     "label": "Built-environment measure",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000111/",
+     "field": "segment",
+     "quote": "passive-buildings",
+     "meaning": "The record's own segment field reads \"passive-buildings\", which the lookup maps to Built-environment measure. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -1836,6 +2068,14 @@
      "field": "settings",
      "quote": "work",
      "meaning": "The record's own settings field reads \"work\", which the lookup maps to Workplace. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000117",
+     "label": "Air conditioning and mechanical cooling",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000117/",
+     "field": "segment",
+     "quote": "efficient-ac",
+     "meaning": "The record's own segment field reads \"efficient-ac\", which the lookup maps to Air conditioning and mechanical cooling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -1876,6 +2116,14 @@
      "field": "settings",
      "quote": "work",
      "meaning": "The record's own settings field reads \"work\", which the lookup maps to Workplace. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000117",
+     "label": "Air conditioning and mechanical cooling",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000117/",
+     "field": "segment",
+     "quote": "efficient-ac",
+     "meaning": "The record's own segment field reads \"efficient-ac\", which the lookup maps to Air conditioning and mechanical cooling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -1900,6 +2148,14 @@
      "field": "settings",
      "quote": "work",
      "meaning": "The record's own settings field reads \"work\", which the lookup maps to Workplace. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000117",
+     "label": "Air conditioning and mechanical cooling",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000117/",
+     "field": "segment",
+     "quote": "efficient-ac",
+     "meaning": "The record's own segment field reads \"efficient-ac\", which the lookup maps to Air conditioning and mechanical cooling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -1932,6 +2188,14 @@
      "field": "settings",
      "quote": "schools",
      "meaning": "The record's own settings field reads \"schools\", which the lookup maps to School and childcare. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000116",
+     "label": "Fan",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000116/",
+     "field": "segment",
+     "quote": "efficient-fans",
+     "meaning": "The record's own segment field reads \"efficient-fans\", which the lookup maps to Fan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -1964,6 +2228,14 @@
      "field": "settings",
      "quote": "schools",
      "meaning": "The record's own settings field reads \"schools\", which the lookup maps to School and childcare. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000116",
+     "label": "Fan",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000116/",
+     "field": "segment",
+     "quote": "efficient-fans",
+     "meaning": "The record's own segment field reads \"efficient-fans\", which the lookup maps to Fan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -1988,6 +2260,14 @@
      "field": "settings",
      "quote": "work",
      "meaning": "The record's own settings field reads \"work\", which the lookup maps to Workplace. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000117",
+     "label": "Air conditioning and mechanical cooling",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000117/",
+     "field": "segment",
+     "quote": "efficient-ac",
+     "meaning": "The record's own segment field reads \"efficient-ac\", which the lookup maps to Air conditioning and mechanical cooling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -2012,6 +2292,14 @@
      "field": "settings",
      "quote": "work",
      "meaning": "The record's own settings field reads \"work\", which the lookup maps to Workplace. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000117",
+     "label": "Air conditioning and mechanical cooling",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000117/",
+     "field": "segment",
+     "quote": "efficient-ac",
+     "meaning": "The record's own segment field reads \"efficient-ac\", which the lookup maps to Air conditioning and mechanical cooling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -2084,6 +2372,14 @@
      "field": "settings",
      "quote": "clinics",
      "meaning": "The record's own settings field reads \"clinics\", which the lookup maps to Health facility. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000113",
+     "label": "Cool roof",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000113/",
+     "field": "segment",
+     "quote": "cool-roofs",
+     "meaning": "The record's own segment field reads \"cool-roofs\", which the lookup maps to Cool roof. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -2172,6 +2468,14 @@
      "field": "settings",
      "quote": "clinics",
      "meaning": "The record's own settings field reads \"clinics\", which the lookup maps to Health facility. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000113",
+     "label": "Cool roof",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000113/",
+     "field": "segment",
+     "quote": "cool-roofs",
+     "meaning": "The record's own segment field reads \"cool-roofs\", which the lookup maps to Cool roof. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -2236,6 +2540,14 @@
      "field": "settings",
      "quote": "work",
      "meaning": "The record's own settings field reads \"work\", which the lookup maps to Workplace. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000117",
+     "label": "Air conditioning and mechanical cooling",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000117/",
+     "field": "segment",
+     "quote": "efficient-ac",
+     "meaning": "The record's own segment field reads \"efficient-ac\", which the lookup maps to Air conditioning and mechanical cooling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -2324,6 +2636,14 @@
      "field": "settings",
      "quote": "clinics",
      "meaning": "The record's own settings field reads \"clinics\", which the lookup maps to Health facility. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000113",
+     "label": "Cool roof",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000113/",
+     "field": "segment",
+     "quote": "cool-roofs",
+     "meaning": "The record's own segment field reads \"cool-roofs\", which the lookup maps to Cool roof. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -2356,6 +2676,14 @@
      "field": "settings",
      "quote": "schools",
      "meaning": "The record's own settings field reads \"schools\", which the lookup maps to School and childcare. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000116",
+     "label": "Fan",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000116/",
+     "field": "segment",
+     "quote": "efficient-fans",
+     "meaning": "The record's own segment field reads \"efficient-fans\", which the lookup maps to Fan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -2468,6 +2796,14 @@
      "field": "settings",
      "quote": "schools",
      "meaning": "The record's own settings field reads \"schools\", which the lookup maps to School and childcare. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000116",
+     "label": "Fan",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000116/",
+     "field": "segment",
+     "quote": "efficient-fans",
+     "meaning": "The record's own segment field reads \"efficient-fans\", which the lookup maps to Fan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -2564,6 +2900,14 @@
      "field": "settings",
      "quote": "work",
      "meaning": "The record's own settings field reads \"work\", which the lookup maps to Workplace. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000117",
+     "label": "Air conditioning and mechanical cooling",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000117/",
+     "field": "segment",
+     "quote": "efficient-ac",
+     "meaning": "The record's own segment field reads \"efficient-ac\", which the lookup maps to Air conditioning and mechanical cooling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -2604,6 +2948,14 @@
      "field": "settings",
      "quote": "work",
      "meaning": "The record's own settings field reads \"work\", which the lookup maps to Workplace. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000117",
+     "label": "Air conditioning and mechanical cooling",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000117/",
+     "field": "segment",
+     "quote": "efficient-ac",
+     "meaning": "The record's own segment field reads \"efficient-ac\", which the lookup maps to Air conditioning and mechanical cooling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -2644,6 +2996,14 @@
      "field": "settings",
      "quote": "clinics",
      "meaning": "The record's own settings field reads \"clinics\", which the lookup maps to Health facility. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000111",
+     "label": "Built-environment measure",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000111/",
+     "field": "segment",
+     "quote": "passive-buildings",
+     "meaning": "The record's own segment field reads \"passive-buildings\", which the lookup maps to Built-environment measure. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -2684,6 +3044,14 @@
      "field": "settings",
      "quote": "clinics",
      "meaning": "The record's own settings field reads \"clinics\", which the lookup maps to Health facility. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000113",
+     "label": "Cool roof",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000113/",
+     "field": "segment",
+     "quote": "cool-roofs",
+     "meaning": "The record's own segment field reads \"cool-roofs\", which the lookup maps to Cool roof. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -2700,6 +3068,14 @@
      "field": "settings",
      "quote": "work",
      "meaning": "The record's own settings field reads \"work\", which the lookup maps to Workplace. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000231",
+     "label": "Agricultural heat measure",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000231/",
+     "field": "segment",
+     "quote": "heat-resilient-agriculture",
+     "meaning": "The record's own segment field reads \"heat-resilient-agriculture\", which the lookup maps to Agricultural heat measure. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -2788,6 +3164,14 @@
      "field": "settings",
      "quote": "work",
      "meaning": "The record's own settings field reads \"work\", which the lookup maps to Workplace. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000117",
+     "label": "Air conditioning and mechanical cooling",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000117/",
+     "field": "segment",
+     "quote": "efficient-ac",
+     "meaning": "The record's own segment field reads \"efficient-ac\", which the lookup maps to Air conditioning and mechanical cooling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -2820,6 +3204,14 @@
      "field": "settings",
      "quote": "schools",
      "meaning": "The record's own settings field reads \"schools\", which the lookup maps to School and childcare. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000116",
+     "label": "Fan",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000116/",
+     "field": "segment",
+     "quote": "efficient-fans",
+     "meaning": "The record's own segment field reads \"efficient-fans\", which the lookup maps to Fan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -2844,6 +3236,14 @@
      "field": "settings",
      "quote": "work",
      "meaning": "The record's own settings field reads \"work\", which the lookup maps to Workplace. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000117",
+     "label": "Air conditioning and mechanical cooling",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000117/",
+     "field": "segment",
+     "quote": "efficient-ac",
+     "meaning": "The record's own segment field reads \"efficient-ac\", which the lookup maps to Air conditioning and mechanical cooling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -2876,6 +3276,14 @@
      "field": "settings",
      "quote": "schools",
      "meaning": "The record's own settings field reads \"schools\", which the lookup maps to School and childcare. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000116",
+     "label": "Fan",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000116/",
+     "field": "segment",
+     "quote": "efficient-fans",
+     "meaning": "The record's own segment field reads \"efficient-fans\", which the lookup maps to Fan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -2916,6 +3324,14 @@
      "field": "settings",
      "quote": "work",
      "meaning": "The record's own settings field reads \"work\", which the lookup maps to Workplace. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000117",
+     "label": "Air conditioning and mechanical cooling",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000117/",
+     "field": "segment",
+     "quote": "efficient-ac",
+     "meaning": "The record's own segment field reads \"efficient-ac\", which the lookup maps to Air conditioning and mechanical cooling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -2964,6 +3380,14 @@
      "field": "settings",
      "quote": "work",
      "meaning": "The record's own settings field reads \"work\", which the lookup maps to Workplace. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000231",
+     "label": "Agricultural heat measure",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000231/",
+     "field": "segment",
+     "quote": "heat-resilient-agriculture",
+     "meaning": "The record's own segment field reads \"heat-resilient-agriculture\", which the lookup maps to Agricultural heat measure. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -3036,6 +3460,14 @@
      "field": "settings",
      "quote": "clinics",
      "meaning": "The record's own settings field reads \"clinics\", which the lookup maps to Health facility. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000113",
+     "label": "Cool roof",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000113/",
+     "field": "segment",
+     "quote": "cool-roofs",
+     "meaning": "The record's own segment field reads \"cool-roofs\", which the lookup maps to Cool roof. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -3076,6 +3508,14 @@
      "field": "settings",
      "quote": "work",
      "meaning": "The record's own settings field reads \"work\", which the lookup maps to Workplace. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000117",
+     "label": "Air conditioning and mechanical cooling",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000117/",
+     "field": "segment",
+     "quote": "efficient-ac",
+     "meaning": "The record's own segment field reads \"efficient-ac\", which the lookup maps to Air conditioning and mechanical cooling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -3124,6 +3564,14 @@
      "field": "settings",
      "quote": "schools",
      "meaning": "The record's own settings field reads \"schools\", which the lookup maps to School and childcare. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000116",
+     "label": "Fan",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000116/",
+     "field": "segment",
+     "quote": "efficient-fans",
+     "meaning": "The record's own segment field reads \"efficient-fans\", which the lookup maps to Fan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -3148,6 +3596,14 @@
      "field": "settings",
      "quote": "work",
      "meaning": "The record's own settings field reads \"work\", which the lookup maps to Workplace. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000117",
+     "label": "Air conditioning and mechanical cooling",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000117/",
+     "field": "segment",
+     "quote": "efficient-ac",
+     "meaning": "The record's own segment field reads \"efficient-ac\", which the lookup maps to Air conditioning and mechanical cooling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -3188,6 +3644,14 @@
      "field": "settings",
      "quote": "clinics",
      "meaning": "The record's own settings field reads \"clinics\", which the lookup maps to Health facility. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000111",
+     "label": "Built-environment measure",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000111/",
+     "field": "segment",
+     "quote": "passive-buildings",
+     "meaning": "The record's own segment field reads \"passive-buildings\", which the lookup maps to Built-environment measure. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -3228,6 +3692,14 @@
      "field": "settings",
      "quote": "work",
      "meaning": "The record's own settings field reads \"work\", which the lookup maps to Workplace. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000117",
+     "label": "Air conditioning and mechanical cooling",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000117/",
+     "field": "segment",
+     "quote": "efficient-ac",
+     "meaning": "The record's own segment field reads \"efficient-ac\", which the lookup maps to Air conditioning and mechanical cooling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -3276,6 +3748,14 @@
      "field": "settings",
      "quote": "schools",
      "meaning": "The record's own settings field reads \"schools\", which the lookup maps to School and childcare. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000116",
+     "label": "Fan",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000116/",
+     "field": "segment",
+     "quote": "efficient-fans",
+     "meaning": "The record's own segment field reads \"efficient-fans\", which the lookup maps to Fan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -3340,6 +3820,14 @@
      "field": "settings",
      "quote": "clinics",
      "meaning": "The record's own settings field reads \"clinics\", which the lookup maps to Health facility. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000113",
+     "label": "Cool roof",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000113/",
+     "field": "segment",
+     "quote": "cool-roofs",
+     "meaning": "The record's own segment field reads \"cool-roofs\", which the lookup maps to Cool roof. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -3396,6 +3884,14 @@
      "field": "settings",
      "quote": "work",
      "meaning": "The record's own settings field reads \"work\", which the lookup maps to Workplace. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000117",
+     "label": "Air conditioning and mechanical cooling",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000117/",
+     "field": "segment",
+     "quote": "efficient-ac",
+     "meaning": "The record's own segment field reads \"efficient-ac\", which the lookup maps to Air conditioning and mechanical cooling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -3484,6 +3980,14 @@
      "field": "settings",
      "quote": "clinics",
      "meaning": "The record's own settings field reads \"clinics\", which the lookup maps to Health facility. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000113",
+     "label": "Cool roof",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000113/",
+     "field": "segment",
+     "quote": "cool-roofs",
+     "meaning": "The record's own segment field reads \"cool-roofs\", which the lookup maps to Cool roof. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -3556,6 +4060,14 @@
      "field": "settings",
      "quote": "work",
      "meaning": "The record's own settings field reads \"work\", which the lookup maps to Workplace. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000117",
+     "label": "Air conditioning and mechanical cooling",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000117/",
+     "field": "segment",
+     "quote": "efficient-ac",
+     "meaning": "The record's own segment field reads \"efficient-ac\", which the lookup maps to Air conditioning and mechanical cooling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -3572,6 +4084,14 @@
      "field": "settings",
      "quote": "work",
      "meaning": "The record's own settings field reads \"work\", which the lookup maps to Workplace. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000231",
+     "label": "Agricultural heat measure",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000231/",
+     "field": "segment",
+     "quote": "heat-resilient-agriculture",
+     "meaning": "The record's own segment field reads \"heat-resilient-agriculture\", which the lookup maps to Agricultural heat measure. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -3628,6 +4148,14 @@
      "field": "settings",
      "quote": "clinics",
      "meaning": "The record's own settings field reads \"clinics\", which the lookup maps to Health facility. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000111",
+     "label": "Built-environment measure",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000111/",
+     "field": "segment",
+     "quote": "passive-buildings",
+     "meaning": "The record's own segment field reads \"passive-buildings\", which the lookup maps to Built-environment measure. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -3668,6 +4196,14 @@
      "field": "settings",
      "quote": "work",
      "meaning": "The record's own settings field reads \"work\", which the lookup maps to Workplace. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000117",
+     "label": "Air conditioning and mechanical cooling",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000117/",
+     "field": "segment",
+     "quote": "efficient-ac",
+     "meaning": "The record's own segment field reads \"efficient-ac\", which the lookup maps to Air conditioning and mechanical cooling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -3708,6 +4244,14 @@
      "field": "settings",
      "quote": "clinics",
      "meaning": "The record's own settings field reads \"clinics\", which the lookup maps to Health facility. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000111",
+     "label": "Built-environment measure",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000111/",
+     "field": "segment",
+     "quote": "passive-buildings",
+     "meaning": "The record's own segment field reads \"passive-buildings\", which the lookup maps to Built-environment measure. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -3780,6 +4324,14 @@
      "field": "settings",
      "quote": "work",
      "meaning": "The record's own settings field reads \"work\", which the lookup maps to Workplace. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000117",
+     "label": "Air conditioning and mechanical cooling",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000117/",
+     "field": "segment",
+     "quote": "efficient-ac",
+     "meaning": "The record's own segment field reads \"efficient-ac\", which the lookup maps to Air conditioning and mechanical cooling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -3876,6 +4428,14 @@
      "field": "settings",
      "quote": "clinics",
      "meaning": "The record's own settings field reads \"clinics\", which the lookup maps to Health facility. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000111",
+     "label": "Built-environment measure",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000111/",
+     "field": "segment",
+     "quote": "passive-buildings",
+     "meaning": "The record's own segment field reads \"passive-buildings\", which the lookup maps to Built-environment measure. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -3916,6 +4476,14 @@
      "field": "settings",
      "quote": "clinics",
      "meaning": "The record's own settings field reads \"clinics\", which the lookup maps to Health facility. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000113",
+     "label": "Cool roof",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000113/",
+     "field": "segment",
+     "quote": "cool-roofs",
+     "meaning": "The record's own segment field reads \"cool-roofs\", which the lookup maps to Cool roof. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -4012,6 +4580,14 @@
      "field": "settings",
      "quote": "schools",
      "meaning": "The record's own settings field reads \"schools\", which the lookup maps to School and childcare. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000116",
+     "label": "Fan",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000116/",
+     "field": "segment",
+     "quote": "efficient-fans",
+     "meaning": "The record's own segment field reads \"efficient-fans\", which the lookup maps to Fan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -4044,6 +4620,14 @@
      "field": "settings",
      "quote": "schools",
      "meaning": "The record's own settings field reads \"schools\", which the lookup maps to School and childcare. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000116",
+     "label": "Fan",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000116/",
+     "field": "segment",
+     "quote": "efficient-fans",
+     "meaning": "The record's own segment field reads \"efficient-fans\", which the lookup maps to Fan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -4156,6 +4740,14 @@
      "field": "settings",
      "quote": "schools",
      "meaning": "The record's own settings field reads \"schools\", which the lookup maps to School and childcare. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000116",
+     "label": "Fan",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000116/",
+     "field": "segment",
+     "quote": "efficient-fans",
+     "meaning": "The record's own segment field reads \"efficient-fans\", which the lookup maps to Fan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -4220,6 +4812,14 @@
      "field": "settings",
      "quote": "clinics",
      "meaning": "The record's own settings field reads \"clinics\", which the lookup maps to Health facility. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000113",
+     "label": "Cool roof",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000113/",
+     "field": "segment",
+     "quote": "cool-roofs",
+     "meaning": "The record's own segment field reads \"cool-roofs\", which the lookup maps to Cool roof. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -4244,6 +4844,14 @@
      "field": "settings",
      "quote": "work",
      "meaning": "The record's own settings field reads \"work\", which the lookup maps to Workplace. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000117",
+     "label": "Air conditioning and mechanical cooling",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000117/",
+     "field": "segment",
+     "quote": "efficient-ac",
+     "meaning": "The record's own segment field reads \"efficient-ac\", which the lookup maps to Air conditioning and mechanical cooling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -4316,6 +4924,14 @@
      "field": "settings",
      "quote": "work",
      "meaning": "The record's own settings field reads \"work\", which the lookup maps to Workplace. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000117",
+     "label": "Air conditioning and mechanical cooling",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000117/",
+     "field": "segment",
+     "quote": "efficient-ac",
+     "meaning": "The record's own segment field reads \"efficient-ac\", which the lookup maps to Air conditioning and mechanical cooling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -4340,6 +4956,14 @@
      "field": "settings",
      "quote": "work",
      "meaning": "The record's own settings field reads \"work\", which the lookup maps to Workplace. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000117",
+     "label": "Air conditioning and mechanical cooling",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000117/",
+     "field": "segment",
+     "quote": "efficient-ac",
+     "meaning": "The record's own segment field reads \"efficient-ac\", which the lookup maps to Air conditioning and mechanical cooling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -4404,6 +5028,14 @@
      "field": "settings",
      "quote": "schools",
      "meaning": "The record's own settings field reads \"schools\", which the lookup maps to School and childcare. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000116",
+     "label": "Fan",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000116/",
+     "field": "segment",
+     "quote": "efficient-fans",
+     "meaning": "The record's own segment field reads \"efficient-fans\", which the lookup maps to Fan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -4444,6 +5076,14 @@
      "field": "settings",
      "quote": "clinics",
      "meaning": "The record's own settings field reads \"clinics\", which the lookup maps to Health facility. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000111",
+     "label": "Built-environment measure",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000111/",
+     "field": "segment",
+     "quote": "passive-buildings",
+     "meaning": "The record's own segment field reads \"passive-buildings\", which the lookup maps to Built-environment measure. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -4492,6 +5132,14 @@
      "field": "settings",
      "quote": "schools",
      "meaning": "The record's own settings field reads \"schools\", which the lookup maps to School and childcare. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000116",
+     "label": "Fan",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000116/",
+     "field": "segment",
+     "quote": "efficient-fans",
+     "meaning": "The record's own segment field reads \"efficient-fans\", which the lookup maps to Fan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -4516,6 +5164,14 @@
      "field": "settings",
      "quote": "work",
      "meaning": "The record's own settings field reads \"work\", which the lookup maps to Workplace. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000117",
+     "label": "Air conditioning and mechanical cooling",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000117/",
+     "field": "segment",
+     "quote": "efficient-ac",
+     "meaning": "The record's own segment field reads \"efficient-ac\", which the lookup maps to Air conditioning and mechanical cooling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -4540,6 +5196,14 @@
      "field": "settings",
      "quote": "work",
      "meaning": "The record's own settings field reads \"work\", which the lookup maps to Workplace. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000117",
+     "label": "Air conditioning and mechanical cooling",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000117/",
+     "field": "segment",
+     "quote": "efficient-ac",
+     "meaning": "The record's own segment field reads \"efficient-ac\", which the lookup maps to Air conditioning and mechanical cooling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -4564,6 +5228,14 @@
      "field": "settings",
      "quote": "work",
      "meaning": "The record's own settings field reads \"work\", which the lookup maps to Workplace. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000117",
+     "label": "Air conditioning and mechanical cooling",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000117/",
+     "field": "segment",
+     "quote": "efficient-ac",
+     "meaning": "The record's own segment field reads \"efficient-ac\", which the lookup maps to Air conditioning and mechanical cooling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -4604,6 +5276,14 @@
      "field": "settings",
      "quote": "work",
      "meaning": "The record's own settings field reads \"work\", which the lookup maps to Workplace. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000117",
+     "label": "Air conditioning and mechanical cooling",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000117/",
+     "field": "segment",
+     "quote": "efficient-ac",
+     "meaning": "The record's own segment field reads \"efficient-ac\", which the lookup maps to Air conditioning and mechanical cooling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -5004,6 +5684,374 @@
      "field": "(collection)",
      "quote": "cities",
      "meaning": "Every record in this collection is a kind of Urban setting. The tag says what the record is; it does not report delivery, effectiveness or measured outcomes."
+    }
+   ]
+  },
+  {
+   "record": "cool_places:homes",
+   "collection": "cool_places",
+   "label": "Homes",
+   "page": null,
+   "concepts": [
+    {
+     "id": "CS-C-000030",
+     "label": "Dwelling",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000030/",
+     "field": "id",
+     "quote": "homes",
+     "meaning": "The record's own id field reads \"homes\", which the lookup maps to Dwelling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    }
+   ]
+  },
+  {
+   "record": "cool_places:markets",
+   "collection": "cool_places",
+   "label": "Markets and street vending",
+   "page": null,
+   "concepts": [
+    {
+     "id": "CS-C-000034",
+     "label": "Market or vending area",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000034/",
+     "field": "id",
+     "quote": "markets",
+     "meaning": "The record's own id field reads \"markets\", which the lookup maps to Market or vending area. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    }
+   ]
+  },
+  {
+   "record": "cool_places:schools",
+   "collection": "cool_places",
+   "label": "Schools and childcare",
+   "page": null,
+   "concepts": [
+    {
+     "id": "CS-C-000040",
+     "label": "School and childcare",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000040/",
+     "field": "id",
+     "quote": "schools",
+     "meaning": "The record's own id field reads \"schools\", which the lookup maps to School and childcare. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    }
+   ]
+  },
+  {
+   "record": "cool_places:work",
+   "collection": "cool_places",
+   "label": "Outdoor work",
+   "page": null,
+   "concepts": [
+    {
+     "id": "CS-C-000032",
+     "label": "Workplace",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000032/",
+     "field": "id",
+     "quote": "work",
+     "meaning": "The record's own id field reads \"work\", which the lookup maps to Workplace. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    }
+   ]
+  },
+  {
+   "record": "glossary:airtemp",
+   "collection": "glossary",
+   "label": "Air temperature",
+   "page": "/glossary/#airtemp",
+   "concepts": [
+    {
+     "id": "CS-C-000014",
+     "label": "Air temperature",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000014/",
+     "field": "id",
+     "quote": "air temperature; airtemp",
+     "meaning": "The record's own id field reads \"air temperature\" and \"airtemp\", which the lookup maps to Air temperature. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    }
+   ]
+  },
+  {
+   "record": "glossary:anticipatory",
+   "collection": "glossary",
+   "label": "Anticipatory action",
+   "page": "/glossary/#anticipatory",
+   "concepts": [
+    {
+     "id": "CS-C-000136",
+     "label": "Anticipatory action",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000136/",
+     "field": "id",
+     "quote": "anticipatory; anticipatory action",
+     "meaning": "The record's own id field reads \"anticipatory\" and \"anticipatory action\", which the lookup maps to Anticipatory action. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    }
+   ]
+  },
+  {
+   "record": "glossary:coolingcentre",
+   "collection": "glossary",
+   "label": "Cooling centre",
+   "page": "/glossary/#coolingcentre",
+   "concepts": [
+    {
+     "id": "CS-C-000124",
+     "label": "Cooling place",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000124/",
+     "field": "id",
+     "quote": "cooling centre; coolingcentre",
+     "meaning": "The record's own id field reads \"cooling centre\" and \"coolingcentre\", which the lookup maps to Cooling place. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    }
+   ]
+  },
+  {
+   "record": "glossary:coolroof",
+   "collection": "glossary",
+   "label": "Cool roof",
+   "page": "/glossary/#coolroof",
+   "concepts": [
+    {
+     "id": "CS-C-000113",
+     "label": "Cool roof",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000113/",
+     "field": "id",
+     "quote": "cool roof; coolroof",
+     "meaning": "The record's own id field reads \"cool roof\" and \"coolroof\", which the lookup maps to Cool roof. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    }
+   ]
+  },
+  {
+   "record": "glossary:hap",
+   "collection": "glossary",
+   "label": "Heat action plan",
+   "page": "/glossary/#hap",
+   "concepts": [
+    {
+     "id": "CS-C-000131",
+     "label": "Heat action plan",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000131/",
+     "field": "id",
+     "quote": "hap; heat action plan",
+     "meaning": "The record's own id field reads \"hap\" and \"heat action plan\", which the lookup maps to Heat action plan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    }
+   ]
+  },
+  {
+   "record": "glossary:heatindex",
+   "collection": "glossary",
+   "label": "Heat index",
+   "page": "/glossary/#heatindex",
+   "concepts": [
+    {
+     "id": "CS-C-000025",
+     "label": "Heat index",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000025/",
+     "field": "id",
+     "quote": "heat index; heatindex",
+     "meaning": "The record's own id field reads \"heat index\" and \"heatindex\", which the lookup maps to Heat index. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    }
+   ]
+  },
+  {
+   "record": "glossary:heatwave",
+   "collection": "glossary",
+   "label": "Heatwave",
+   "page": "/glossary/#heatwave",
+   "concepts": [
+    {
+     "id": "CS-C-000002",
+     "label": "Heatwave",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000002/",
+     "field": "id",
+     "quote": "heatwave",
+     "meaning": "The record's own id field reads \"heatwave\", which the lookup maps to Heatwave. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    }
+   ]
+  },
+  {
+   "record": "glossary:hotnights",
+   "collection": "glossary",
+   "label": "Hot nights",
+   "page": "/glossary/#hotnights",
+   "concepts": [
+    {
+     "id": "CS-C-000003",
+     "label": "Hot night",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000003/",
+     "field": "id",
+     "quote": "hotnights",
+     "meaning": "The record's own id field reads \"hotnights\", which the lookup maps to Hot night. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    }
+   ]
+  },
+  {
+   "record": "glossary:lst",
+   "collection": "glossary",
+   "label": "Land surface temperature (LST)",
+   "page": "/glossary/#lst",
+   "concepts": [
+    {
+     "id": "CS-C-000018",
+     "label": "Land surface temperature",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000018/",
+     "field": "id",
+     "quote": "land surface temperature; lst; surface temperature",
+     "meaning": "The record's own id field reads \"land surface temperature\" and \"lst\" and \"surface temperature\", which the lookup maps to Land surface temperature. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    }
+   ]
+  },
+  {
+   "record": "glossary:mrt",
+   "collection": "glossary",
+   "label": "Mean radiant temperature",
+   "page": "/glossary/#mrt",
+   "concepts": [
+    {
+     "id": "CS-C-000019",
+     "label": "Mean radiant temperature",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000019/",
+     "field": "id",
+     "quote": "mean radiant temperature; mrt",
+     "meaning": "The record's own id field reads \"mean radiant temperature\" and \"mrt\", which the lookup maps to Mean radiant temperature. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    }
+   ]
+  },
+  {
+   "record": "glossary:nbs",
+   "collection": "glossary",
+   "label": "Nature-based solutions",
+   "page": "/glossary/#nbs",
+   "concepts": [
+    {
+     "id": "CS-C-000109",
+     "label": "Nature-based measure",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000109/",
+     "field": "id",
+     "quote": "nbs",
+     "meaning": "The record's own id field reads \"nbs\", which the lookup maps to Nature-based measure. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    }
+   ]
+  },
+  {
+   "record": "glossary:parametric",
+   "collection": "glossary",
+   "label": "Parametric insurance",
+   "page": "/glossary/#parametric",
+   "concepts": [
+    {
+     "id": "CS-C-000160",
+     "label": "Parametric insurance",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000160/",
+     "field": "id",
+     "quote": "parametric",
+     "meaning": "The record's own id field reads \"parametric\", which the lookup maps to Parametric insurance. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    }
+   ]
+  },
+  {
+   "record": "glossary:riskcarrier",
+   "collection": "glossary",
+   "label": "Risk carrier",
+   "page": "/glossary/#riskcarrier",
+   "concepts": [
+    {
+     "id": "CS-C-000152",
+     "label": "Risk carrier",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000152/",
+     "field": "id",
+     "quote": "risk carrier; riskcarrier",
+     "meaning": "The record's own id field reads \"risk carrier\" and \"riskcarrier\", which the lookup maps to Risk carrier. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    }
+   ]
+  },
+  {
+   "record": "glossary:sleepheat",
+   "collection": "glossary",
+   "label": "Sleep in the heat",
+   "page": "/glossary/#sleepheat",
+   "concepts": [
+    {
+     "id": "CS-C-000074",
+     "label": "Sleep disruption",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000074/",
+     "field": "id",
+     "quote": "sleepheat",
+     "meaning": "The record's own id field reads \"sleepheat\", which the lookup maps to Sleep disruption. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    }
+   ]
+  },
+  {
+   "record": "glossary:thermalcomfort",
+   "collection": "glossary",
+   "label": "Thermal comfort",
+   "page": "/glossary/#thermalcomfort",
+   "concepts": [
+    {
+     "id": "CS-C-000199",
+     "label": "Thermal comfort",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000199/",
+     "field": "id",
+     "quote": "thermal comfort; thermalcomfort",
+     "meaning": "The record's own id field reads \"thermal comfort\" and \"thermalcomfort\", which the lookup maps to Thermal comfort. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    }
+   ]
+  },
+  {
+   "record": "glossary:uhi",
+   "collection": "glossary",
+   "label": "Urban heat island",
+   "page": "/glossary/#uhi",
+   "concepts": [
+    {
+     "id": "CS-C-000008",
+     "label": "Urban heat island",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000008/",
+     "field": "id",
+     "quote": "uhi; urban heat island",
+     "meaning": "The record's own id field reads \"uhi\" and \"urban heat island\", which the lookup maps to Urban heat island. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    }
+   ]
+  },
+  {
+   "record": "glossary:urbantrees",
+   "collection": "glossary",
+   "label": "City trees under heat",
+   "page": "/glossary/#urbantrees",
+   "concepts": [
+    {
+     "id": "CS-C-000110",
+     "label": "Urban trees and green cover",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000110/",
+     "field": "id",
+     "quote": "urbantrees",
+     "meaning": "The record's own id field reads \"urbantrees\", which the lookup maps to Urban trees and green cover. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    }
+   ]
+  },
+  {
+   "record": "glossary:wbgt",
+   "collection": "glossary",
+   "label": "WBGT (wet-bulb globe temperature)",
+   "page": "/glossary/#wbgt",
+   "concepts": [
+    {
+     "id": "CS-C-000023",
+     "label": "Wet bulb globe temperature (WBGT)",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000023/",
+     "field": "id",
+     "quote": "wbgt",
+     "meaning": "The record's own id field reads \"wbgt\", which the lookup maps to Wet bulb globe temperature (WBGT). The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    }
+   ]
+  },
+  {
+   "record": "glossary:wetbulb",
+   "collection": "glossary",
+   "label": "Wet-bulb temperature",
+   "page": "/glossary/#wetbulb",
+   "concepts": [
+    {
+     "id": "CS-C-000022",
+     "label": "Wet-bulb temperature",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000022/",
+     "field": "id",
+     "quote": "wet-bulb temperature; wetbulb",
+     "meaning": "The record's own id field reads \"wet-bulb temperature\" and \"wetbulb\", which the lookup maps to Wet-bulb temperature. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -6364,6 +7412,830 @@
      "field": "document_type",
      "quote": "HAP",
      "meaning": "The record's own document_type field reads \"HAP\", which the lookup maps to Heat action plan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    }
+   ]
+  },
+  {
+   "record": "heat_economy_flows:f-a-jodhpur-cooling-station",
+   "collection": "heat_economy_flows",
+   "label": "f-a-jodhpur-cooling-station",
+   "page": null,
+   "concepts": [
+    {
+     "id": "CS-C-000189",
+     "label": "Administrative record",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000189/",
+     "field": "method",
+     "quote": "administrative",
+     "meaning": "The record's own method field reads \"administrative\", which the lookup maps to Administrative record. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    }
+   ]
+  },
+  {
+   "record": "heat_economy_flows:f-bd-narayanganj",
+   "collection": "heat_economy_flows",
+   "label": "f-bd-narayanganj",
+   "page": null,
+   "concepts": [
+    {
+     "id": "CS-C-000189",
+     "label": "Administrative record",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000189/",
+     "field": "method",
+     "quote": "administrative",
+     "meaning": "The record's own method field reads \"administrative\", which the lookup maps to Administrative record. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    }
+   ]
+  },
+  {
+   "record": "heat_economy_flows:f-bkk-public-goods",
+   "collection": "heat_economy_flows",
+   "label": "f-bkk-public-goods",
+   "page": null,
+   "concepts": [
+    {
+     "id": "CS-C-000189",
+     "label": "Administrative record",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000189/",
+     "field": "method",
+     "quote": "administrative",
+     "meaning": "The record's own method field reads \"administrative\", which the lookup maps to Administrative record. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    }
+   ]
+  },
+  {
+   "record": "heat_economy_flows:f-bkk-running-gap",
+   "collection": "heat_economy_flows",
+   "label": "f-bkk-running-gap",
+   "page": null,
+   "concepts": [
+    {
+     "id": "CS-C-000189",
+     "label": "Administrative record",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000189/",
+     "field": "method",
+     "quote": "administrative",
+     "meaning": "The record's own method field reads \"administrative\", which the lookup maps to Administrative record. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    }
+   ]
+  },
+  {
+   "record": "heat_economy_flows:f-c-world-health-plans",
+   "collection": "heat_economy_flows",
+   "label": "f-c-world-health-plans",
+   "page": null,
+   "concepts": [
+    {
+     "id": "CS-C-000189",
+     "label": "Administrative record",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000189/",
+     "field": "method",
+     "quote": "administrative",
+     "meaning": "The record's own method field reads \"administrative\", which the lookup maps to Administrative record. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    }
+   ]
+  },
+  {
+   "record": "heat_economy_flows:f-d-in-heat-finance-architecture",
+   "collection": "heat_economy_flows",
+   "label": "f-d-in-heat-finance-architecture",
+   "page": null,
+   "concepts": [
+    {
+     "id": "CS-C-000189",
+     "label": "Administrative record",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000189/",
+     "field": "method",
+     "quote": "administrative",
+     "meaning": "The record's own method field reads \"administrative\", which the lookup maps to Administrative record. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    }
+   ]
+  },
+  {
+   "record": "heat_economy_flows:f-d-in-maternal-plans-finance",
+   "collection": "heat_economy_flows",
+   "label": "f-d-in-maternal-plans-finance",
+   "page": null,
+   "concepts": [
+    {
+     "id": "CS-C-000189",
+     "label": "Administrative record",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000189/",
+     "field": "method",
+     "quote": "administrative",
+     "meaning": "The record's own method field reads \"administrative\", which the lookup maps to Administrative record. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    }
+   ]
+  },
+  {
+   "record": "heat_economy_flows:f-d-in-sdrf-state-disasters",
+   "collection": "heat_economy_flows",
+   "label": "f-d-in-sdrf-state-disasters",
+   "page": null,
+   "concepts": [
+    {
+     "id": "CS-C-000189",
+     "label": "Administrative record",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000189/",
+     "field": "method",
+     "quote": "administrative",
+     "meaning": "The record's own method field reads \"administrative\", which the lookup maps to Administrative record. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    }
+   ]
+  },
+  {
+   "record": "heat_economy_flows:f-d-sewa-2023-no-payout",
+   "collection": "heat_economy_flows",
+   "label": "f-d-sewa-2023-no-payout",
+   "page": null,
+   "concepts": [
+    {
+     "id": "CS-C-000189",
+     "label": "Administrative record",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000189/",
+     "field": "method",
+     "quote": "administrative",
+     "meaning": "The record's own method field reads \"administrative\", which the lookup maps to Administrative record. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    }
+   ]
+  },
+  {
+   "record": "heat_economy_flows:f-d-sewa-2024-payouts",
+   "collection": "heat_economy_flows",
+   "label": "f-d-sewa-2024-payouts",
+   "page": null,
+   "concepts": [
+    {
+     "id": "CS-C-000189",
+     "label": "Administrative record",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000189/",
+     "field": "method",
+     "quote": "administrative",
+     "meaning": "The record's own method field reads \"administrative\", which the lookup maps to Administrative record. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    }
+   ]
+  },
+  {
+   "record": "heat_economy_flows:f-in-disaster-funds",
+   "collection": "heat_economy_flows",
+   "label": "f-in-disaster-funds",
+   "page": null,
+   "concepts": [
+    {
+     "id": "CS-C-000189",
+     "label": "Administrative record",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000189/",
+     "field": "method",
+     "quote": "administrative",
+     "meaning": "The record's own method field reads \"administrative\", which the lookup maps to Administrative record. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    }
+   ]
+  },
+  {
+   "record": "heat_economy_flows:f-in-plans-finance",
+   "collection": "heat_economy_flows",
+   "label": "f-in-plans-finance",
+   "page": null,
+   "concepts": [
+    {
+     "id": "CS-C-000189",
+     "label": "Administrative record",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000189/",
+     "field": "method",
+     "quote": "administrative",
+     "meaning": "The record's own method field reads \"administrative\", which the lookup maps to Administrative record. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    }
+   ]
+  },
+  {
+   "record": "heat_economy_flows:f-sg-research-fund",
+   "collection": "heat_economy_flows",
+   "label": "f-sg-research-fund",
+   "page": null,
+   "concepts": [
+    {
+     "id": "CS-C-000189",
+     "label": "Administrative record",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000189/",
+     "field": "method",
+     "quote": "administrative",
+     "meaning": "The record's own method field reads \"administrative\", which the lookup maps to Administrative record. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    }
+   ]
+  },
+  {
+   "record": "heat_economy_flows:f-th-envfund",
+   "collection": "heat_economy_flows",
+   "label": "f-th-envfund",
+   "page": null,
+   "concepts": [
+    {
+     "id": "CS-C-000189",
+     "label": "Administrative record",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000189/",
+     "field": "method",
+     "quote": "administrative",
+     "meaning": "The record's own method field reads \"administrative\", which the lookup maps to Administrative record. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    }
+   ]
+  },
+  {
+   "record": "heat_economy_flows:f-world-adaptation-finance",
+   "collection": "heat_economy_flows",
+   "label": "f-world-adaptation-finance",
+   "page": null,
+   "concepts": [
+    {
+     "id": "CS-C-000189",
+     "label": "Administrative record",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000189/",
+     "field": "method",
+     "quote": "administrative",
+     "meaning": "The record's own method field reads \"administrative\", which the lookup maps to Administrative record. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    }
+   ]
+  },
+  {
+   "record": "heat_tools:bmd",
+   "collection": "heat_tools",
+   "label": "BMD Heat Wave Warnings",
+   "page": "/heat-tools/bmd/",
+   "concepts": [
+    {
+     "id": "CS-C-000122",
+     "label": "Heat early warning service",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000122/",
+     "field": "resource_type",
+     "quote": "warning_service",
+     "meaning": "The record's own resource_type field reads \"warning_service\", which the lookup maps to Heat early warning service. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    }
+   ]
+  },
+  {
+   "record": "heat_tools:cckp",
+   "collection": "heat_tools",
+   "label": "World Bank Climate Change Knowledge Portal",
+   "page": "/heat-tools/cckp/",
+   "concepts": [
+    {
+     "id": "CS-C-000014",
+     "label": "Air temperature",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000014/",
+     "field": "heat_metrics",
+     "quote": "air_temperature",
+     "meaning": "The record's own heat_metrics field reads \"air_temperature\", which the lookup maps to Air temperature. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    }
+   ]
+  },
+  {
+   "record": "heat_tools:chirts_era5",
+   "collection": "heat_tools",
+   "label": "CHIRTS-ERA5 daily temperature and heat data",
+   "page": "/heat-tools/chirts_era5/",
+   "concepts": [
+    {
+     "id": "CS-C-000014",
+     "label": "Air temperature",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000014/",
+     "field": "heat_metrics",
+     "quote": "air_temperature",
+     "meaning": "The record's own heat_metrics field reads \"air_temperature\", which the lookup maps to Air temperature. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000023",
+     "label": "Wet bulb globe temperature (WBGT)",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000023/",
+     "field": "heat_metrics",
+     "quote": "wbgt",
+     "meaning": "The record's own heat_metrics field reads \"wbgt\", which the lookup maps to Wet bulb globe temperature (WBGT). The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000025",
+     "label": "Heat index",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000025/",
+     "field": "heat_metrics",
+     "quote": "heat_index",
+     "meaning": "The record's own heat_metrics field reads \"heat_index\", which the lookup maps to Heat index. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    }
+   ]
+  },
+  {
+   "record": "heat_tools:cil_gdpcir",
+   "collection": "heat_tools",
+   "label": "Global Downscaled Projections for Climate Impacts Research (GDPCIR)",
+   "page": "/heat-tools/cil_gdpcir/",
+   "concepts": [
+    {
+     "id": "CS-C-000014",
+     "label": "Air temperature",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000014/",
+     "field": "heat_metrics",
+     "quote": "air_temperature",
+     "meaning": "The record's own heat_metrics field reads \"air_temperature\", which the lookup maps to Air temperature. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    }
+   ]
+  },
+  {
+   "record": "heat_tools:climate_shift_index",
+   "collection": "heat_tools",
+   "label": "Climate Shift Index",
+   "page": "/heat-tools/climate_shift_index/",
+   "concepts": [
+    {
+     "id": "CS-C-000014",
+     "label": "Air temperature",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000014/",
+     "field": "heat_metrics",
+     "quote": "air_temperature",
+     "meaning": "The record's own heat_metrics field reads \"air_temperature\", which the lookup maps to Air temperature. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    }
+   ]
+  },
+  {
+   "record": "heat_tools:dhm",
+   "collection": "heat_tools",
+   "label": "Nepal DHM Weather and Heat-Wave Bulletins",
+   "page": "/heat-tools/dhm/",
+   "concepts": [
+    {
+     "id": "CS-C-000122",
+     "label": "Heat early warning service",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000122/",
+     "field": "resource_type",
+     "quote": "warning_service",
+     "meaning": "The record's own resource_type field reads \"warning_service\", which the lookup maps to Heat early warning service. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    }
+   ]
+  },
+  {
+   "record": "heat_tools:era5",
+   "collection": "heat_tools",
+   "label": "Copernicus ERA5-HEAT",
+   "page": "/heat-tools/era5/",
+   "concepts": [
+    {
+     "id": "CS-C-000024",
+     "label": "Universal Thermal Climate Index (UTCI)",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000024/",
+     "field": "heat_metrics",
+     "quote": "utci",
+     "meaning": "The record's own heat_metrics field reads \"utci\", which the lookup maps to Universal Thermal Climate Index (UTCI). The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    }
+   ]
+  },
+  {
+   "record": "heat_tools:imd",
+   "collection": "heat_tools",
+   "label": "IMD Heat Wave Guidance",
+   "page": "/heat-tools/imd/",
+   "concepts": [
+    {
+     "id": "CS-C-000122",
+     "label": "Heat early warning service",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000122/",
+     "field": "resource_type",
+     "quote": "warning_service",
+     "meaning": "The record's own resource_type field reads \"warning_service\", which the lookup maps to Heat early warning service. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    }
+   ]
+  },
+  {
+   "record": "heat_tools:imd_enso",
+   "collection": "heat_tools",
+   "label": "IMD ENSO and IOD update bulletin",
+   "page": "/heat-tools/imd_enso/",
+   "concepts": [
+    {
+     "id": "CS-C-000122",
+     "label": "Heat early warning service",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000122/",
+     "field": "resource_type",
+     "quote": "warning_service",
+     "meaning": "The record's own resource_type field reads \"warning_service\", which the lookup maps to Heat early warning service. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    }
+   ]
+  },
+  {
+   "record": "heat_tools:imd_erf",
+   "collection": "heat_tools",
+   "label": "IMD extended range forecast",
+   "page": "/heat-tools/imd_erf/",
+   "concepts": [
+    {
+     "id": "CS-C-000122",
+     "label": "Heat early warning service",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000122/",
+     "field": "resource_type",
+     "quote": "warning_service",
+     "meaning": "The record's own resource_type field reads \"warning_service\", which the lookup maps to Heat early warning service. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    }
+   ]
+  },
+  {
+   "record": "heat_tools:niosh",
+   "collection": "heat_tools",
+   "label": "OSHA–NIOSH Heat Safety Tool",
+   "page": "/heat-tools/niosh/",
+   "concepts": [
+    {
+     "id": "CS-C-000025",
+     "label": "Heat index",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000025/",
+     "field": "heat_metrics",
+     "quote": "heat_index",
+     "meaning": "The record's own heat_metrics field reads \"heat_index\", which the lookup maps to Heat index. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    }
+   ]
+  },
+  {
+   "record": "heat_tools:noaa_enso",
+   "collection": "heat_tools",
+   "label": "NOAA ENSO Diagnostic Discussion and probabilities",
+   "page": "/heat-tools/noaa_enso/",
+   "concepts": [
+    {
+     "id": "CS-C-000122",
+     "label": "Heat early warning service",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000122/",
+     "field": "resource_type",
+     "quote": "warning_service",
+     "meaning": "The record's own resource_type field reads \"warning_service\", which the lookup maps to Heat early warning service. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    }
+   ]
+  },
+  {
+   "record": "heat_tools:sg",
+   "collection": "heat_tools",
+   "label": "Singapore Heat Stress Advisory",
+   "page": "/heat-tools/sg/",
+   "concepts": [
+    {
+     "id": "CS-C-000023",
+     "label": "Wet bulb globe temperature (WBGT)",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000023/",
+     "field": "heat_metrics",
+     "quote": "wbgt",
+     "meaning": "The record's own heat_metrics field reads \"wbgt\", which the lookup maps to Wet bulb globe temperature (WBGT). The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000122",
+     "label": "Heat early warning service",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000122/",
+     "field": "resource_type",
+     "quote": "warning_service",
+     "meaning": "The record's own resource_type field reads \"warning_service\", which the lookup maps to Heat early warning service. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    }
+   ]
+  },
+  {
+   "record": "heat_tools:solweig",
+   "collection": "heat_tools",
+   "label": "UMEP / SOLWEIG",
+   "page": "/heat-tools/solweig/",
+   "concepts": [
+    {
+     "id": "CS-C-000019",
+     "label": "Mean radiant temperature",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000019/",
+     "field": "heat_metrics",
+     "quote": "mean_radiant_temperature",
+     "meaning": "The record's own heat_metrics field reads \"mean_radiant_temperature\", which the lookup maps to Mean radiant temperature. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    }
+   ]
+  },
+  {
+   "record": "heat_tools:thinkhazard",
+   "collection": "heat_tools",
+   "label": "ThinkHazard!: extreme heat",
+   "page": "/heat-tools/thinkhazard/",
+   "concepts": [
+    {
+     "id": "CS-C-000023",
+     "label": "Wet bulb globe temperature (WBGT)",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000023/",
+     "field": "heat_metrics",
+     "quote": "wbgt",
+     "meaning": "The record's own heat_metrics field reads \"wbgt\", which the lookup maps to Wet bulb globe temperature (WBGT). The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    }
+   ]
+  },
+  {
+   "record": "heat_tools:workheat",
+   "collection": "heat_tools",
+   "label": "ClimateCHIP WorkHeat",
+   "page": "/heat-tools/workheat/",
+   "concepts": [
+    {
+     "id": "CS-C-000023",
+     "label": "Wet bulb globe temperature (WBGT)",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000023/",
+     "field": "heat_metrics",
+     "quote": "wbgt",
+     "meaning": "The record's own heat_metrics field reads \"wbgt\", which the lookup maps to Wet bulb globe temperature (WBGT). The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    }
+   ]
+  },
+  {
+   "record": "heatwaves:ahmedabad2010",
+   "collection": "heatwaves",
+   "label": "The heatwave behind South Asia’s first city heat plan",
+   "page": null,
+   "concepts": [
+    {
+     "id": "CS-C-000002",
+     "label": "Heatwave",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000002/",
+     "field": "(collection)",
+     "quote": "heatwave; heatwaves",
+     "meaning": "Every record in this collection is a kind of Heatwave. The tag says what the record is; it does not report delivery, effectiveness or measured outcomes."
+    }
+   ]
+  },
+  {
+   "record": "heatwaves:ap2003",
+   "collection": "heatwaves",
+   "label": "Three weeks that killed more than 1,300",
+   "page": null,
+   "concepts": [
+    {
+     "id": "CS-C-000002",
+     "label": "Heatwave",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000002/",
+     "field": "(collection)",
+     "quote": "heatwaves",
+     "meaning": "Every record in this collection is a kind of Heatwave. The tag says what the record is; it does not report delivery, effectiveness or measured outcomes."
+    }
+   ]
+  },
+  {
+   "record": "heatwaves:asia2023",
+   "collection": "heatwaves",
+   "label": "Humid heat that was near impossible without climate change",
+   "page": null,
+   "concepts": [
+    {
+     "id": "CS-C-000002",
+     "label": "Heatwave",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000002/",
+     "field": "(collection)",
+     "quote": "heatwaves",
+     "meaning": "Every record in this collection is a kind of Heatwave. The tag says what the record is; it does not report delivery, effectiveness or measured outcomes."
+    }
+   ]
+  },
+  {
+   "record": "heatwaves:asia2024",
+   "collection": "heatwaves",
+   "label": "Asia’s hottest April: schools shut from Dhaka to Manila",
+   "page": null,
+   "concepts": [
+    {
+     "id": "CS-C-000002",
+     "label": "Heatwave",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000002/",
+     "field": "(collection)",
+     "quote": "heatwaves",
+     "meaning": "Every record in this collection is a kind of Heatwave. The tag says what the record is; it does not report delivery, effectiveness or measured outcomes."
+    }
+   ]
+  },
+  {
+   "record": "heatwaves:india2024",
+   "collection": "heatwaves",
+   "label": "Weeks of record heat in the north",
+   "page": null,
+   "concepts": [
+    {
+     "id": "CS-C-000002",
+     "label": "Heatwave",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000002/",
+     "field": "(collection)",
+     "quote": "heatwaves",
+     "meaning": "Every record in this collection is a kind of Heatwave. The tag says what the record is; it does not report delivery, effectiveness or measured outcomes."
+    }
+   ]
+  },
+  {
+   "record": "heatwaves:odisha1998",
+   "collection": "heatwaves",
+   "label": "The heatwave that taught Odisha to plan",
+   "page": null,
+   "concepts": [
+    {
+     "id": "CS-C-000002",
+     "label": "Heatwave",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000002/",
+     "field": "(collection)",
+     "quote": "heatwave; heatwaves",
+     "meaning": "Every record in this collection is a kind of Heatwave. The tag says what the record is; it does not report delivery, effectiveness or measured outcomes."
+    }
+   ]
+  },
+  {
+   "record": "heatwaves:sea2016",
+   "collection": "heatwaves",
+   "label": "El Niño and warming break Southeast Asia’s records",
+   "page": null,
+   "concepts": [
+    {
+     "id": "CS-C-000002",
+     "label": "Heatwave",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000002/",
+     "field": "(collection)",
+     "quote": "heatwaves",
+     "meaning": "Every record in this collection is a kind of Heatwave. The tag says what the record is; it does not report delivery, effectiveness or measured outcomes."
+    }
+   ]
+  },
+  {
+   "record": "heatwaves:southasia2015",
+   "collection": "heatwaves",
+   "label": "South Asia’s deadliest recent heatwave",
+   "page": null,
+   "concepts": [
+    {
+     "id": "CS-C-000002",
+     "label": "Heatwave",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000002/",
+     "field": "(collection)",
+     "quote": "heatwave; heatwaves",
+     "meaning": "Every record in this collection is a kind of Heatwave. The tag says what the record is; it does not report delivery, effectiveness or measured outcomes."
+    }
+   ]
+  },
+  {
+   "record": "heatwaves:southasia2022",
+   "collection": "heatwaves",
+   "label": "The spring that came months too hot",
+   "page": null,
+   "concepts": [
+    {
+     "id": "CS-C-000002",
+     "label": "Heatwave",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000002/",
+     "field": "(collection)",
+     "quote": "heatwaves",
+     "meaning": "Every record in this collection is a kind of Heatwave. The tag says what the record is; it does not report delivery, effectiveness or measured outcomes."
+    }
+   ]
+  },
+  {
+   "record": "heatwaves:southasia2026",
+   "collection": "heatwaves",
+   "label": "A pre-monsoon heatwave made three times more likely",
+   "page": null,
+   "concepts": [
+    {
+     "id": "CS-C-000002",
+     "label": "Heatwave",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000002/",
+     "field": "(collection)",
+     "quote": "heatwave; heatwaves",
+     "meaning": "Every record in this collection is a kind of Heatwave. The tag says what the record is; it does not report delivery, effectiveness or measured outcomes."
+    }
+   ]
+  },
+  {
+   "record": "levers:affordablecool",
+   "collection": "levers",
+   "label": "Affordable cooling for the poorest",
+   "page": "/actions/#affordablecool",
+   "concepts": [
+    {
+     "id": "CS-C-000205",
+     "label": "Affordable access to cooling",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000205/",
+     "field": "id",
+     "quote": "affordable cooling; affordablecool",
+     "meaning": "The record's own id field reads \"affordable cooling\" and \"affordablecool\", which the lookup maps to Affordable access to cooling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    }
+   ]
+  },
+  {
+   "record": "levers:animalcool",
+   "collection": "levers",
+   "label": "Shade, water and cooling for animals",
+   "page": "/actions/#animalcool",
+   "concepts": [
+    {
+     "id": "CS-C-000234",
+     "label": "Livestock heat measure",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000234/",
+     "field": "id",
+     "quote": "animalcool",
+     "meaning": "The record's own id field reads \"animalcool\", which the lookup maps to Livestock heat measure. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    }
+   ]
+  },
+  {
+   "record": "levers:anticipatory",
+   "collection": "levers",
+   "label": "Anticipatory action",
+   "page": "/actions/#anticipatory",
+   "concepts": [
+    {
+     "id": "CS-C-000136",
+     "label": "Anticipatory action",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000136/",
+     "field": "id",
+     "quote": "anticipatory; anticipatory action",
+     "meaning": "The record's own id field reads \"anticipatory\" and \"anticipatory action\", which the lookup maps to Anticipatory action. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    }
+   ]
+  },
+  {
+   "record": "levers:coolingcentres",
+   "collection": "levers",
+   "label": "Cooling centres and check-ins",
+   "page": "/actions/#coolingcentres",
+   "concepts": [
+    {
+     "id": "CS-C-000124",
+     "label": "Cooling place",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000124/",
+     "field": "id",
+     "quote": "coolingcentres",
+     "meaning": "The record's own id field reads \"coolingcentres\", which the lookup maps to Cooling place. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    }
+   ]
+  },
+  {
+   "record": "levers:efficientac",
+   "collection": "levers",
+   "label": "Efficient air conditioners within reach",
+   "page": "/actions/#efficientac",
+   "concepts": [
+    {
+     "id": "CS-C-000117",
+     "label": "Air conditioning and mechanical cooling",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000117/",
+     "field": "id",
+     "quote": "efficientac",
+     "meaning": "The record's own id field reads \"efficientac\", which the lookup maps to Air conditioning and mechanical cooling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    }
+   ]
+  },
+  {
+   "record": "levers:farmgatecold",
+   "collection": "levers",
+   "label": "Shared cold rooms and storage at the farm gate",
+   "page": "/actions/#farmgatecold",
+   "concepts": [
+    {
+     "id": "CS-C-000233",
+     "label": "Farm-gate cold storage",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000233/",
+     "field": "id",
+     "quote": "farmgatecold",
+     "meaning": "The record's own id field reads \"farmgatecold\", which the lookup maps to Farm-gate cold storage. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    }
+   ]
+  },
+  {
+   "record": "levers:hap",
+   "collection": "levers",
+   "label": "Heat action plans",
+   "page": "/actions/#hap",
+   "concepts": [
+    {
+     "id": "CS-C-000131",
+     "label": "Heat action plan",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000131/",
+     "field": "id",
+     "quote": "hap",
+     "meaning": "The record's own id field reads \"hap\", which the lookup maps to Heat action plan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    }
+   ]
+  },
+  {
+   "record": "levers:heatseed",
+   "collection": "levers",
+   "label": "Heat-tolerant seed that farmers can get and want",
+   "page": "/actions/#heatseed",
+   "concepts": [
+    {
+     "id": "CS-C-000232",
+     "label": "Heat-tolerant crop variety",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000232/",
+     "field": "id",
+     "quote": "heatseed",
+     "meaning": "The record's own id field reads \"heatseed\", which the lookup maps to Heat-tolerant crop variety. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    }
+   ]
+  },
+  {
+   "record": "levers:socialprotection",
+   "collection": "levers",
+   "label": "Social protection floors",
+   "page": "/actions/#socialprotection",
+   "concepts": [
+    {
+     "id": "CS-C-000127",
+     "label": "Social protection programme",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000127/",
+     "field": "id",
+     "quote": "socialprotection",
+     "meaning": "The record's own id field reads \"socialprotection\", which the lookup maps to Social protection programme. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -9360,30 +11232,6 @@
    ]
   },
   {
-   "record": "solution:passive_public_shade_structures",
-   "collection": "solution",
-   "label": "Public shade structures, sails and market/queue canopies",
-   "page": "/solutions/passive_public_shade_structures/",
-   "concepts": [
-    {
-     "id": "CS-C-000112",
-     "label": "Shade structure",
-     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000112/",
-     "field": "name; mechanism.text",
-     "quote": "Public shade structures; blocks direct solar radiation",
-     "meaning": "Classifies the intervention the record describes. It does not report delivery, effectiveness or measured outcomes."
-    },
-    {
-     "id": "CS-C-000040",
-     "label": "School and childcare",
-     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000040/",
-     "field": "places; settings",
-     "quote": "schools; schools",
-     "meaning": "A setting the record names as possible. It does not report delivery, use there, effectiveness or measured outcomes, and says nothing about childcare provision."
-    }
-   ]
-  },
-  {
    "record": "solutions:active_bldc_ceiling_fan",
    "collection": "solutions",
    "label": "Efficient BLDC ceiling fans",
@@ -9404,6 +11252,14 @@
      "field": "settings",
      "quote": "schools",
      "meaning": "The record's own settings field reads \"schools\", which the lookup maps to School and childcare. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000116",
+     "label": "Fan",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000116/",
+     "field": "family",
+     "quote": "Fans and fan-assisted cooling",
+     "meaning": "The record's own family field reads \"Fans and fan-assisted cooling\", which the lookup maps to Fan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -9420,6 +11276,22 @@
      "field": "settings",
      "quote": "work",
      "meaning": "The record's own settings field reads \"work\", which the lookup maps to Workplace. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    }
+   ]
+  },
+  {
+   "record": "solutions:active_cooled_worker_rest_shelter",
+   "collection": "solutions",
+   "label": "Mechanically cooled worker rest shelter",
+   "page": "/solutions/active_cooled_worker_rest_shelter/",
+   "concepts": [
+    {
+     "id": "CS-C-000124",
+     "label": "Cooling place",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000124/",
+     "field": "family",
+     "quote": "cooled places",
+     "meaning": "The record's own family field reads \"cooled places\", which the lookup maps to Cooling place. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -9444,6 +11316,14 @@
      "field": "settings",
      "quote": "schools",
      "meaning": "The record's own settings field reads \"schools\", which the lookup maps to School and childcare. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000116",
+     "label": "Fan",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000116/",
+     "field": "family",
+     "quote": "Fans and fan-assisted cooling",
+     "meaning": "The record's own family field reads \"Fans and fan-assisted cooling\", which the lookup maps to Fan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -9540,6 +11420,14 @@
      "field": "settings",
      "quote": "clinics",
      "meaning": "The record's own settings field reads \"clinics\", which the lookup maps to Health facility. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000117",
+     "label": "Air conditioning and mechanical cooling",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000117/",
+     "field": "family",
+     "quote": "vapour_compression_cooling",
+     "meaning": "The record's own family field reads \"vapour_compression_cooling\", which the lookup maps to Air conditioning and mechanical cooling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -9564,6 +11452,14 @@
      "field": "settings",
      "quote": "schools",
      "meaning": "The record's own settings field reads \"schools\", which the lookup maps to School and childcare. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000116",
+     "label": "Fan",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000116/",
+     "field": "family",
+     "quote": "Fans and fan-assisted cooling",
+     "meaning": "The record's own family field reads \"Fans and fan-assisted cooling\", which the lookup maps to Fan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -9612,6 +11508,22 @@
      "field": "settings",
      "quote": "work",
      "meaning": "The record's own settings field reads \"work\", which the lookup maps to Workplace. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    }
+   ]
+  },
+  {
+   "record": "solutions:active_public_cooling_centre",
+   "collection": "solutions",
+   "label": "Public air-conditioned cooling centre or shared refuge",
+   "page": "/solutions/active_public_cooling_centre/",
+   "concepts": [
+    {
+     "id": "CS-C-000124",
+     "label": "Cooling place",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000124/",
+     "field": "family",
+     "quote": "cooled places; cooling centre",
+     "meaning": "The record's own family field reads \"cooled places\" and \"cooling centre\", which the lookup maps to Cooling place. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -10444,6 +12356,14 @@
      "field": "settings",
      "quote": "clinics",
      "meaning": "The record's own settings field reads \"clinics\", which the lookup maps to Health facility. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000111",
+     "label": "Built-environment measure",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000111/",
+     "field": "family",
+     "quote": "Building envelope: facades, windows and external shading",
+     "meaning": "The record's own family field reads \"Building envelope: facades, windows and external shading\", which the lookup maps to Built-environment measure. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -10508,6 +12428,14 @@
      "field": "settings",
      "quote": "clinics",
      "meaning": "The record's own settings field reads \"clinics\", which the lookup maps to Health facility. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000111",
+     "label": "Built-environment measure",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000111/",
+     "field": "family",
+     "quote": "building_envelope_roofs",
+     "meaning": "The record's own family field reads \"building_envelope_roofs\", which the lookup maps to Built-environment measure. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -10540,6 +12468,14 @@
      "field": "settings",
      "quote": "clinics",
      "meaning": "The record's own settings field reads \"clinics\", which the lookup maps to Health facility. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000111",
+     "label": "Built-environment measure",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000111/",
+     "field": "family",
+     "quote": "building_envelope_roofs",
+     "meaning": "The record's own family field reads \"building_envelope_roofs\", which the lookup maps to Built-environment measure. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -10724,6 +12660,14 @@
      "field": "settings",
      "quote": "schools",
      "meaning": "The record's own settings field reads \"schools\", which the lookup maps to School and childcare. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000111",
+     "label": "Built-environment measure",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000111/",
+     "field": "family",
+     "quote": "Building envelope: facades, windows and external shading",
+     "meaning": "The record's own family field reads \"Building envelope: facades, windows and external shading\", which the lookup maps to Built-environment measure. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -10764,6 +12708,14 @@
      "field": "settings",
      "quote": "clinics",
      "meaning": "The record's own settings field reads \"clinics\", which the lookup maps to Health facility. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000111",
+     "label": "Built-environment measure",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000111/",
+     "field": "family",
+     "quote": "Building envelope: facades, windows and external shading",
+     "meaning": "The record's own family field reads \"Building envelope: facades, windows and external shading\", which the lookup maps to Built-environment measure. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -10804,6 +12756,14 @@
      "field": "settings",
      "quote": "clinics",
      "meaning": "The record's own settings field reads \"clinics\", which the lookup maps to Health facility. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000111",
+     "label": "Built-environment measure",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000111/",
+     "field": "family",
+     "quote": "Building envelope: facades, windows and external shading",
+     "meaning": "The record's own family field reads \"Building envelope: facades, windows and external shading\", which the lookup maps to Built-environment measure. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -10844,6 +12804,14 @@
      "field": "settings",
      "quote": "clinics",
      "meaning": "The record's own settings field reads \"clinics\", which the lookup maps to Health facility. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000111",
+     "label": "Built-environment measure",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000111/",
+     "field": "family",
+     "quote": "Building envelope: facades, windows and external shading",
+     "meaning": "The record's own family field reads \"Building envelope: facades, windows and external shading\", which the lookup maps to Built-environment measure. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -10876,6 +12844,14 @@
      "field": "settings",
      "quote": "clinics",
      "meaning": "The record's own settings field reads \"clinics\", which the lookup maps to Health facility. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000111",
+     "label": "Built-environment measure",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000111/",
+     "field": "family",
+     "quote": "building_envelope_roofs",
+     "meaning": "The record's own family field reads \"building_envelope_roofs\", which the lookup maps to Built-environment measure. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -10916,6 +12892,14 @@
      "field": "settings",
      "quote": "clinics",
      "meaning": "The record's own settings field reads \"clinics\", which the lookup maps to Health facility. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000111",
+     "label": "Built-environment measure",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000111/",
+     "field": "family",
+     "quote": "Building envelope: facades, windows and external shading",
+     "meaning": "The record's own family field reads \"Building envelope: facades, windows and external shading\", which the lookup maps to Built-environment measure. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -10948,6 +12932,14 @@
      "field": "settings",
      "quote": "clinics",
      "meaning": "The record's own settings field reads \"clinics\", which the lookup maps to Health facility. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000111",
+     "label": "Built-environment measure",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000111/",
+     "field": "family",
+     "quote": "building_envelope_roofs",
+     "meaning": "The record's own family field reads \"building_envelope_roofs\", which the lookup maps to Built-environment measure. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -10980,6 +12972,14 @@
      "field": "settings",
      "quote": "clinics",
      "meaning": "The record's own settings field reads \"clinics\", which the lookup maps to Health facility. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000111",
+     "label": "Built-environment measure",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000111/",
+     "field": "family",
+     "quote": "building_envelope_roofs",
+     "meaning": "The record's own family field reads \"building_envelope_roofs\", which the lookup maps to Built-environment measure. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -11020,6 +13020,14 @@
      "field": "settings",
      "quote": "clinics",
      "meaning": "The record's own settings field reads \"clinics\", which the lookup maps to Health facility. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000111",
+     "label": "Built-environment measure",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000111/",
+     "field": "family",
+     "quote": "Building envelope: facades, windows and external shading",
+     "meaning": "The record's own family field reads \"Building envelope: facades, windows and external shading\", which the lookup maps to Built-environment measure. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -11076,6 +13084,14 @@
      "field": "settings",
      "quote": "clinics",
      "meaning": "The record's own settings field reads \"clinics\", which the lookup maps to Health facility. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000111",
+     "label": "Built-environment measure",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000111/",
+     "field": "family",
+     "quote": "Building envelope: facades, windows and external shading",
+     "meaning": "The record's own family field reads \"Building envelope: facades, windows and external shading\", which the lookup maps to Built-environment measure. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -11168,6 +13184,30 @@
    ]
   },
   {
+   "record": "solutions:passive_public_shade_structures",
+   "collection": "solutions",
+   "label": "Public shade structures, sails and market/queue canopies",
+   "page": "/solutions/passive_public_shade_structures/",
+   "concepts": [
+    {
+     "id": "CS-C-000112",
+     "label": "Shade structure",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000112/",
+     "field": "name; mechanism.text",
+     "quote": "Public shade structures; blocks direct solar radiation",
+     "meaning": "Classifies the intervention the record describes. It does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000040",
+     "label": "School and childcare",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000040/",
+     "field": "places; settings",
+     "quote": "schools; schools",
+     "meaning": "A setting the record names as possible. It does not report delivery, use there, effectiveness or measured outcomes, and says nothing about childcare provision."
+    }
+   ]
+  },
+  {
    "record": "solutions:passive_radiant_barrier",
    "collection": "solutions",
    "label": "Low-emissivity radiant barrier beneath roof or ceiling",
@@ -11196,6 +13236,14 @@
      "field": "settings",
      "quote": "clinics",
      "meaning": "The record's own settings field reads \"clinics\", which the lookup maps to Health facility. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000111",
+     "label": "Built-environment measure",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000111/",
+     "field": "family",
+     "quote": "building_envelope_roofs",
+     "meaning": "The record's own family field reads \"building_envelope_roofs\", which the lookup maps to Built-environment measure. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -11292,6 +13340,14 @@
      "field": "settings",
      "quote": "clinics",
      "meaning": "The record's own settings field reads \"clinics\", which the lookup maps to Health facility. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000111",
+     "label": "Built-environment measure",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000111/",
+     "field": "family",
+     "quote": "building_envelope_roofs",
+     "meaning": "The record's own family field reads \"building_envelope_roofs\", which the lookup maps to Built-environment measure. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -11332,6 +13388,14 @@
      "field": "settings",
      "quote": "clinics",
      "meaning": "The record's own settings field reads \"clinics\", which the lookup maps to Health facility. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000111",
+     "label": "Built-environment measure",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000111/",
+     "field": "family",
+     "quote": "Building envelope: facades, windows and external shading",
+     "meaning": "The record's own family field reads \"Building envelope: facades, windows and external shading\", which the lookup maps to Built-environment measure. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -11364,6 +13428,14 @@
      "field": "settings",
      "quote": "clinics",
      "meaning": "The record's own settings field reads \"clinics\", which the lookup maps to Health facility. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000111",
+     "label": "Built-environment measure",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000111/",
+     "field": "family",
+     "quote": "building_envelope_roofs",
+     "meaning": "The record's own family field reads \"building_envelope_roofs\", which the lookup maps to Built-environment measure. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -11436,6 +13508,14 @@
      "field": "settings",
      "quote": "clinics",
      "meaning": "The record's own settings field reads \"clinics\", which the lookup maps to Health facility. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000111",
+     "label": "Built-environment measure",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000111/",
+     "field": "family",
+     "quote": "Building envelope: facades, windows and external shading",
+     "meaning": "The record's own family field reads \"Building envelope: facades, windows and external shading\", which the lookup maps to Built-environment measure. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -11564,6 +13644,14 @@
      "field": "settings",
      "quote": "clinics",
      "meaning": "The record's own settings field reads \"clinics\", which the lookup maps to Health facility. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000111",
+     "label": "Built-environment measure",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000111/",
+     "field": "family",
+     "quote": "building_envelope_roofs",
+     "meaning": "The record's own family field reads \"building_envelope_roofs\", which the lookup maps to Built-environment measure. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -11636,6 +13724,14 @@
      "field": "settings",
      "quote": "clinics",
      "meaning": "The record's own settings field reads \"clinics\", which the lookup maps to Health facility. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000111",
+     "label": "Built-environment measure",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000111/",
+     "field": "family",
+     "quote": "Building envelope: facades, windows and external shading",
+     "meaning": "The record's own family field reads \"Building envelope: facades, windows and external shading\", which the lookup maps to Built-environment measure. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
   },
@@ -12222,6 +14318,550 @@
      "meaning": "The record's own settings field reads \"clinics\", which the lookup maps to Health facility. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
     }
    ]
+  },
+  {
+   "record": "solutions_sx:sx_crop_particle_film",
+   "collection": "solutions_sx",
+   "label": "Reflective mineral particle films (such as kaolin) on fruit crops",
+   "page": "/solutions/sx_crop_particle_film/",
+   "concepts": [
+    {
+     "id": "CS-C-000222",
+     "label": "Dry climate",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000222/",
+     "field": "climates",
+     "quote": "hot-dry",
+     "meaning": "The record's own climates field reads \"hot-dry\", which the lookup maps to Dry climate. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000037",
+     "label": "Farm and field",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000037/",
+     "field": "setting",
+     "quote": "farms",
+     "meaning": "The record's own setting field reads \"farms\", which the lookup maps to Farm and field. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    }
+   ]
+  },
+  {
+   "record": "solutions_sx:sx_dairy_rumen_bolus_monitoring",
+   "collection": "solutions_sx",
+   "label": "Rumen bolus sensors to detect heat stress in individual dairy cows",
+   "page": "/solutions/sx_dairy_rumen_bolus_monitoring/",
+   "concepts": [
+    {
+     "id": "CS-C-000221",
+     "label": "Humid climate",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000221/",
+     "field": "climates",
+     "quote": "hot-humid",
+     "meaning": "The record's own climates field reads \"hot-humid\", which the lookup maps to Humid climate. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000222",
+     "label": "Dry climate",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000222/",
+     "field": "climates",
+     "quote": "hot-dry",
+     "meaning": "The record's own climates field reads \"hot-dry\", which the lookup maps to Dry climate. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000037",
+     "label": "Farm and field",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000037/",
+     "field": "setting",
+     "quote": "farms",
+     "meaning": "The record's own setting field reads \"farms\", which the lookup maps to Farm and field. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    }
+   ]
+  },
+  {
+   "record": "solutions_sx:sx_dairy_sprinkler_fan_cooling",
+   "collection": "solutions_sx",
+   "label": "Sprinklers or soakers with fans for dairy cattle",
+   "page": "/solutions/sx_dairy_sprinkler_fan_cooling/",
+   "concepts": [
+    {
+     "id": "CS-C-000221",
+     "label": "Humid climate",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000221/",
+     "field": "climates",
+     "quote": "hot-humid",
+     "meaning": "The record's own climates field reads \"hot-humid\", which the lookup maps to Humid climate. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000222",
+     "label": "Dry climate",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000222/",
+     "field": "climates",
+     "quote": "hot-dry",
+     "meaning": "The record's own climates field reads \"hot-dry\", which the lookup maps to Dry climate. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000037",
+     "label": "Farm and field",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000037/",
+     "field": "setting",
+     "quote": "farms",
+     "meaning": "The record's own setting field reads \"farms\", which the lookup maps to Farm and field. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    }
+   ]
+  },
+  {
+   "record": "solutions_sx:sx_doorstep_rations_heat_closure",
+   "collection": "solutions_sx",
+   "label": "Doorstep rations when early-childhood centres close for heat",
+   "page": "/solutions/sx_doorstep_rations_heat_closure/",
+   "concepts": [
+    {
+     "id": "CS-C-000222",
+     "label": "Dry climate",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000222/",
+     "field": "climates",
+     "quote": "hot-dry",
+     "meaning": "The record's own climates field reads \"hot-dry\", which the lookup maps to Dry climate. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000030",
+     "label": "Dwelling",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000030/",
+     "field": "setting",
+     "quote": "homes",
+     "meaning": "The record's own setting field reads \"homes\", which the lookup maps to Dwelling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000040",
+     "label": "School and childcare",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000040/",
+     "field": "setting",
+     "quote": "schools",
+     "meaning": "The record's own setting field reads \"schools\", which the lookup maps to School and childcare. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    }
+   ]
+  },
+  {
+   "record": "solutions_sx:sx_field_refrigerant_cooling_device",
+   "collection": "solutions_sx",
+   "label": "Portable refrigerant-based cooling where cold-water immersion is not possible",
+   "page": "/solutions/sx_field_refrigerant_cooling_device/",
+   "concepts": [
+    {
+     "id": "CS-C-000221",
+     "label": "Humid climate",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000221/",
+     "field": "climates",
+     "quote": "hot-humid",
+     "meaning": "The record's own climates field reads \"hot-humid\", which the lookup maps to Humid climate. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000222",
+     "label": "Dry climate",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000222/",
+     "field": "climates",
+     "quote": "hot-dry",
+     "meaning": "The record's own climates field reads \"hot-dry\", which the lookup maps to Dry climate. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000032",
+     "label": "Workplace",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000032/",
+     "field": "setting",
+     "quote": "work",
+     "meaning": "The record's own setting field reads \"work\", which the lookup maps to Workplace. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    }
+   ]
+  },
+  {
+   "record": "solutions_sx:sx_household_task_sharing_pregnancy",
+   "collection": "solutions_sx",
+   "label": "Sharing heavy household work in hot weather during pregnancy and after birth",
+   "page": "/solutions/sx_household_task_sharing_pregnancy/",
+   "concepts": [
+    {
+     "id": "CS-C-000221",
+     "label": "Humid climate",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000221/",
+     "field": "climates",
+     "quote": "hot-humid",
+     "meaning": "The record's own climates field reads \"hot-humid\", which the lookup maps to Humid climate. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000030",
+     "label": "Dwelling",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000030/",
+     "field": "setting",
+     "quote": "homes",
+     "meaning": "The record's own setting field reads \"homes\", which the lookup maps to Dwelling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    }
+   ]
+  },
+  {
+   "record": "solutions_sx:sx_kitchen_electric_cooking",
+   "collection": "solutions_sx",
+   "label": "Electric cooking in institutional and commercial kitchens to reduce cooks' heat exposure",
+   "page": "/solutions/sx_kitchen_electric_cooking/",
+   "concepts": [
+    {
+     "id": "CS-C-000221",
+     "label": "Humid climate",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000221/",
+     "field": "climates",
+     "quote": "hot-humid",
+     "meaning": "The record's own climates field reads \"hot-humid\", which the lookup maps to Humid climate. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000032",
+     "label": "Workplace",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000032/",
+     "field": "setting",
+     "quote": "work",
+     "meaning": "The record's own setting field reads \"work\", which the lookup maps to Workplace. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    }
+   ]
+  },
+  {
+   "record": "solutions_sx:sx_livestock_feeding_time",
+   "collection": "solutions_sx",
+   "label": "Move livestock feeding to the cool hours",
+   "page": "/solutions/sx_livestock_feeding_time/",
+   "concepts": [
+    {
+     "id": "CS-C-000221",
+     "label": "Humid climate",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000221/",
+     "field": "climates",
+     "quote": "hot-humid",
+     "meaning": "The record's own climates field reads \"hot-humid\", which the lookup maps to Humid climate. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000037",
+     "label": "Farm and field",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000037/",
+     "field": "setting",
+     "quote": "farms",
+     "meaning": "The record's own setting field reads \"farms\", which the lookup maps to Farm and field. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    }
+   ]
+  },
+  {
+   "record": "solutions_sx:sx_onsite_cold_water_immersion",
+   "collection": "solutions_sx",
+   "label": "On-site cold-water immersion for exertional heat stroke",
+   "page": "/solutions/sx_onsite_cold_water_immersion/",
+   "concepts": [
+    {
+     "id": "CS-C-000221",
+     "label": "Humid climate",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000221/",
+     "field": "climates",
+     "quote": "hot-humid",
+     "meaning": "The record's own climates field reads \"hot-humid\", which the lookup maps to Humid climate. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000222",
+     "label": "Dry climate",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000222/",
+     "field": "climates",
+     "quote": "hot-dry",
+     "meaning": "The record's own climates field reads \"hot-dry\", which the lookup maps to Dry climate. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000032",
+     "label": "Workplace",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000032/",
+     "field": "setting",
+     "quote": "work",
+     "meaning": "The record's own setting field reads \"work\", which the lookup maps to Workplace. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    }
+   ]
+  },
+  {
+   "record": "solutions_sx:sx_orchard_canopy_cooling",
+   "collection": "solutions_sx",
+   "label": "Overhead sprinkler or mist cooling of orchard canopies during heatwaves",
+   "page": "/solutions/sx_orchard_canopy_cooling/",
+   "concepts": [
+    {
+     "id": "CS-C-000222",
+     "label": "Dry climate",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000222/",
+     "field": "climates",
+     "quote": "hot-dry",
+     "meaning": "The record's own climates field reads \"hot-dry\", which the lookup maps to Dry climate. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000037",
+     "label": "Farm and field",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000037/",
+     "field": "setting",
+     "quote": "farms",
+     "meaning": "The record's own setting field reads \"farms\", which the lookup maps to Farm and field. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    }
+   ]
+  },
+  {
+   "record": "solutions_sx:sx_poultry_betaine_feed",
+   "collection": "solutions_sx",
+   "label": "Betaine in the feed of heat-stressed poultry",
+   "page": "/solutions/sx_poultry_betaine_feed/",
+   "concepts": [
+    {
+     "id": "CS-C-000221",
+     "label": "Humid climate",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000221/",
+     "field": "climates",
+     "quote": "hot-humid",
+     "meaning": "The record's own climates field reads \"hot-humid\", which the lookup maps to Humid climate. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000222",
+     "label": "Dry climate",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000222/",
+     "field": "climates",
+     "quote": "hot-dry",
+     "meaning": "The record's own climates field reads \"hot-dry\", which the lookup maps to Dry climate. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000037",
+     "label": "Farm and field",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000037/",
+     "field": "setting",
+     "quote": "farms",
+     "meaning": "The record's own setting field reads \"farms\", which the lookup maps to Farm and field. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    }
+   ]
+  },
+  {
+   "record": "solutions_sx:sx_ppe_recovery_cooling",
+   "collection": "solutions_sx",
+   "label": "Recovery cooling between tasks for workers in heavy protective clothing",
+   "page": "/solutions/sx_ppe_recovery_cooling/",
+   "concepts": [
+    {
+     "id": "CS-C-000221",
+     "label": "Humid climate",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000221/",
+     "field": "climates",
+     "quote": "hot-humid",
+     "meaning": "The record's own climates field reads \"hot-humid\", which the lookup maps to Humid climate. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000222",
+     "label": "Dry climate",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000222/",
+     "field": "climates",
+     "quote": "hot-dry",
+     "meaning": "The record's own climates field reads \"hot-dry\", which the lookup maps to Dry climate. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000032",
+     "label": "Workplace",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000032/",
+     "field": "setting",
+     "quote": "workplaces",
+     "meaning": "The record's own setting field reads \"workplaces\", which the lookup maps to Workplace. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    }
+   ]
+  },
+  {
+   "record": "solutions_sx:sx_produce_ice_pack_shipping",
+   "collection": "solutions_sx",
+   "label": "Insulated boxes with ice packs for produce sent by parcel",
+   "page": "/solutions/sx_produce_ice_pack_shipping/",
+   "concepts": [
+    {
+     "id": "CS-C-000221",
+     "label": "Humid climate",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000221/",
+     "field": "climates",
+     "quote": "hot-humid",
+     "meaning": "The record's own climates field reads \"hot-humid\", which the lookup maps to Humid climate. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    }
+   ]
+  },
+  {
+   "record": "solutions_sx:sx_produce_precooling",
+   "collection": "solutions_sx",
+   "label": "Pre-cool fresh produce to remove field heat",
+   "page": "/solutions/sx_produce_precooling/",
+   "concepts": [
+    {
+     "id": "CS-C-000221",
+     "label": "Humid climate",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000221/",
+     "field": "climates",
+     "quote": "hot-humid",
+     "meaning": "The record's own climates field reads \"hot-humid\", which the lookup maps to Humid climate. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000222",
+     "label": "Dry climate",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000222/",
+     "field": "climates",
+     "quote": "hot-dry",
+     "meaning": "The record's own climates field reads \"hot-dry\", which the lookup maps to Dry climate. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    }
+   ]
+  },
+  {
+   "record": "solutions_sx:sx_produce_thermal_camera_check",
+   "collection": "solutions_sx",
+   "label": "Low-cost thermal camera checks of produce cooling and cold storage",
+   "page": "/solutions/sx_produce_thermal_camera_check/",
+   "concepts": [
+    {
+     "id": "CS-C-000221",
+     "label": "Humid climate",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000221/",
+     "field": "climates",
+     "quote": "hot-humid",
+     "meaning": "The record's own climates field reads \"hot-humid\", which the lookup maps to Humid climate. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000222",
+     "label": "Dry climate",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000222/",
+     "field": "climates",
+     "quote": "hot-dry",
+     "meaning": "The record's own climates field reads \"hot-dry\", which the lookup maps to Dry climate. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    }
+   ]
+  },
+  {
+   "record": "solutions_sx:sx_public_drinking_water_points",
+   "collection": "solutions_sx",
+   "label": "Free public drinking-water points at busy places during heatwaves",
+   "page": "/solutions/sx_public_drinking_water_points/",
+   "concepts": [
+    {
+     "id": "CS-C-000221",
+     "label": "Humid climate",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000221/",
+     "field": "climates",
+     "quote": "hot-humid",
+     "meaning": "The record's own climates field reads \"hot-humid\", which the lookup maps to Humid climate. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000222",
+     "label": "Dry climate",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000222/",
+     "field": "climates",
+     "quote": "hot-dry",
+     "meaning": "The record's own climates field reads \"hot-dry\", which the lookup maps to Dry climate. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    }
+   ]
+  },
+  {
+   "record": "solutions_sx:sx_seed_priming_heat_stage",
+   "collection": "solutions_sx",
+   "label": "Seed priming for crops that will meet heat at grain filling",
+   "page": "/solutions/sx_seed_priming_heat_stage/",
+   "concepts": [
+    {
+     "id": "CS-C-000222",
+     "label": "Dry climate",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000222/",
+     "field": "climates",
+     "quote": "hot-dry",
+     "meaning": "The record's own climates field reads \"hot-dry\", which the lookup maps to Dry climate. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000037",
+     "label": "Farm and field",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000037/",
+     "field": "setting",
+     "quote": "farms",
+     "meaning": "The record's own setting field reads \"farms\", which the lookup maps to Farm and field. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    }
+   ]
+  },
+  {
+   "record": "solutions_sx:sx_skin_wetting_dry_heat",
+   "collection": "solutions_sx",
+   "label": "Skin wetting instead of electric fans in very hot, dry heat",
+   "page": "/solutions/sx_skin_wetting_dry_heat/",
+   "concepts": [
+    {
+     "id": "CS-C-000222",
+     "label": "Dry climate",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000222/",
+     "field": "climates",
+     "quote": "hot-dry",
+     "meaning": "The record's own climates field reads \"hot-dry\", which the lookup maps to Dry climate. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000030",
+     "label": "Dwelling",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000030/",
+     "field": "setting",
+     "quote": "homes",
+     "meaning": "The record's own setting field reads \"homes\", which the lookup maps to Dwelling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    }
+   ]
+  },
+  {
+   "record": "solutions_sx:sx_sowing_date_shift",
+   "collection": "solutions_sx",
+   "label": "Shift sowing dates so the crop's sensitive stage avoids the hottest weeks",
+   "page": "/solutions/sx_sowing_date_shift/",
+   "concepts": [
+    {
+     "id": "CS-C-000221",
+     "label": "Humid climate",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000221/",
+     "field": "climates",
+     "quote": "hot-humid",
+     "meaning": "The record's own climates field reads \"hot-humid\", which the lookup maps to Humid climate. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000222",
+     "label": "Dry climate",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000222/",
+     "field": "climates",
+     "quote": "hot-dry",
+     "meaning": "The record's own climates field reads \"hot-dry\", which the lookup maps to Dry climate. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000037",
+     "label": "Farm and field",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000037/",
+     "field": "setting",
+     "quote": "farms",
+     "meaning": "The record's own setting field reads \"farms\", which the lookup maps to Farm and field. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    }
+   ]
+  },
+  {
+   "record": "solutions_sx:sx_worker_cold_drink_ice_slurry",
+   "collection": "solutions_sx",
+   "label": "Ice slurry or cold drinks for workers in the heat",
+   "page": "/solutions/sx_worker_cold_drink_ice_slurry/",
+   "concepts": [
+    {
+     "id": "CS-C-000221",
+     "label": "Humid climate",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000221/",
+     "field": "climates",
+     "quote": "hot-humid",
+     "meaning": "The record's own climates field reads \"hot-humid\", which the lookup maps to Humid climate. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000222",
+     "label": "Dry climate",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000222/",
+     "field": "climates",
+     "quote": "hot-dry",
+     "meaning": "The record's own climates field reads \"hot-dry\", which the lookup maps to Dry climate. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    },
+    {
+     "id": "CS-C-000032",
+     "label": "Workplace",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000032/",
+     "field": "setting",
+     "quote": "workplaces",
+     "meaning": "The record's own setting field reads \"workplaces\", which the lookup maps to Workplace. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes."
+    }
+   ]
   }
  ],
  "concepts": {
@@ -12401,6 +15041,7 @@
    "businesses:walton",
    "businesses:western-refrigeration",
    "businesses:windmill",
+   "cool_places:work",
    "lk_practices:bawku-food-cloth",
    "lk_practices:brickfield-rest",
    "lk_practices:chalivendram",
@@ -12482,7 +15123,12 @@
    "solutions:system_cooling_as_service",
    "solutions:system_district_cooling",
    "solutions:system_ice_thermal_storage",
-   "solutions:system_indoor_heat_monitoring_action"
+   "solutions:system_indoor_heat_monitoring_action",
+   "solutions_sx:sx_field_refrigerant_cooling_device",
+   "solutions_sx:sx_kitchen_electric_cooking",
+   "solutions_sx:sx_onsite_cold_water_immersion",
+   "solutions_sx:sx_ppe_recovery_cooling",
+   "solutions_sx:sx_worker_cold_drink_ice_slurry"
   ],
   "CS-C-000030": [
    "businesses:abans",
@@ -12575,6 +15221,7 @@
    "businesses:voltas",
    "businesses:walton",
    "businesses:windmill",
+   "cool_places:homes",
    "lk_practices:air-well-terrace",
    "lk_practices:bahay-kubo-strategies",
    "lk_practices:banco-roofs-burkina",
@@ -12699,7 +15346,10 @@
    "solutions:system_minimum_energy_performance_standards",
    "solutions:system_national_cooling_action_plans",
    "solutions:system_on_bill_finance",
-   "solutions:system_refrigerant_service_recovery"
+   "solutions:system_refrigerant_service_recovery",
+   "solutions_sx:sx_doorstep_rations_heat_closure",
+   "solutions_sx:sx_household_task_sharing_pregnancy",
+   "solutions_sx:sx_skin_wetting_dry_heat"
   ],
   "CS-C-000040": [
    "businesses:abans",
@@ -12760,7 +15410,7 @@
    "businesses:usha",
    "businesses:v-kool",
    "businesses:vguard",
-   "solution:passive_public_shade_structures",
+   "cool_places:schools",
    "solutions:active_bldc_ceiling_fan",
    "solutions:active_dc_table_pedestal_fan",
    "solutions:active_decoupled_latent_sensible_cooling",
@@ -12794,6 +15444,7 @@
    "solutions:passive_low_e_secondary_glazing",
    "solutions:passive_night_flushing",
    "solutions:passive_permeable_pavements",
+   "solutions:passive_public_shade_structures",
    "solutions:passive_radiant_barrier",
    "solutions:passive_radiative_film",
    "solutions:passive_radiative_paint",
@@ -12822,7 +15473,76 @@
    "solutions:system_minimum_energy_performance_standards",
    "solutions:system_national_cooling_action_plans",
    "solutions:system_on_bill_finance",
-   "solutions:system_refrigerant_service_recovery"
+   "solutions:system_refrigerant_service_recovery",
+   "solutions_sx:sx_doorstep_rations_heat_closure"
+  ],
+  "CS-C-000116": [
+   "businesses:abans",
+   "businesses:arashi",
+   "businesses:atomberg",
+   "businesses:bajaj",
+   "businesses:big-ass-fans",
+   "businesses:climax-fans",
+   "businesses:crompton",
+   "businesses:dien-quang",
+   "businesses:fanco-sg",
+   "businesses:hatari",
+   "businesses:havells",
+   "businesses:kdk-my",
+   "businesses:khind",
+   "businesses:minister-bd",
+   "businesses:miyako",
+   "businesses:orient",
+   "businesses:pensonic",
+   "businesses:sunhouse",
+   "businesses:superfan",
+   "businesses:tamoor-fans",
+   "businesses:usha",
+   "businesses:vguard",
+   "solutions:active_bldc_ceiling_fan",
+   "solutions:active_dc_table_pedestal_fan",
+   "solutions:active_fan_assisted_ac_control"
+  ],
+  "CS-C-000117": [
+   "businesses:acson-my",
+   "businesses:bluefrontier",
+   "businesses:bluestar",
+   "businesses:carrier",
+   "businesses:carrier-ph",
+   "businesses:daikin",
+   "businesses:daikin-vn",
+   "businesses:dawlance",
+   "businesses:funiki",
+   "businesses:gradient",
+   "businesses:gree",
+   "businesses:gree-id",
+   "businesses:haier",
+   "businesses:haier-pk",
+   "businesses:haier-th",
+   "businesses:hayleys-fentons",
+   "businesses:himstar-np",
+   "businesses:jci",
+   "businesses:koppel",
+   "businesses:lg",
+   "businesses:midea",
+   "businesses:mitsubishi",
+   "businesses:nagakawa",
+   "businesses:onida",
+   "businesses:orient-pk",
+   "businesses:panasonic",
+   "businesses:polytron",
+   "businesses:reetech",
+   "businesses:saijo-denki",
+   "businesses:sharp-id",
+   "businesses:tcl-pk",
+   "businesses:trane",
+   "businesses:transcom-digital",
+   "businesses:vision-rfl",
+   "businesses:voltas",
+   "businesses:walton",
+   "businesses:windmill",
+   "levers:efficientac",
+   "solutions:active_efficient_inverter_room_ac"
   ],
   "CS-C-000041": [
    "businesses:akzonobel",
@@ -12916,6 +15636,59 @@
    "solutions:system_refrigerant_service_recovery",
    "solutions:system_water_power_resilience"
   ],
+  "CS-C-000113": [
+   "businesses:akzonobel",
+   "businesses:asianpaints",
+   "businesses:berger",
+   "businesses:everest-roofing",
+   "businesses:i2cool",
+   "businesses:indigo-paints",
+   "businesses:kansai-nerolac",
+   "businesses:mahila-housing-trust",
+   "businesses:nippon",
+   "businesses:pidilite",
+   "businesses:radi-cool",
+   "businesses:spacecool",
+   "businesses:tata-steel-colors",
+   "glossary:coolroof"
+  ],
+  "CS-C-000111": [
+   "businesses:environmental-design",
+   "businesses:greenjams",
+   "businesses:greentech-knowledge",
+   "businesses:gush",
+   "businesses:llumar",
+   "businesses:owens-corning",
+   "businesses:rockwool",
+   "businesses:saintgobain",
+   "businesses:solar-gard",
+   "businesses:v-kool",
+   "solutions:passive_climbing_green_facades",
+   "solutions:passive_cool_roof_coating",
+   "solutions:passive_cool_roof_membrane",
+   "solutions:passive_external_awnings",
+   "solutions:passive_external_fabric_screens",
+   "solutions:passive_external_louvers",
+   "solutions:passive_external_shutters",
+   "solutions:passive_false_ceiling",
+   "solutions:passive_fixed_window_overhangs",
+   "solutions:passive_green_roof",
+   "solutions:passive_independent_roof_shade",
+   "solutions:passive_jaali_perforated_screens",
+   "solutions:passive_low_e_secondary_glazing",
+   "solutions:passive_radiant_barrier",
+   "solutions:passive_reflective_roof_tiles",
+   "solutions:passive_reflective_walls",
+   "solutions:passive_roof_bulk_insulation",
+   "solutions:passive_solar_control_window_films",
+   "solutions:passive_ventilated_double_roof",
+   "solutions:passive_window_area_orientation"
+  ],
+  "CS-C-000231": [
+   "businesses:mahyco",
+   "businesses:netafim",
+   "businesses:rivulis"
+  ],
   "CS-C-000224": [
    "cities:ahmedabad",
    "cities:akola",
@@ -12943,7 +15716,28 @@
    "cities:singapore",
    "cities:surabaya"
   ],
+  "CS-C-000034": [
+   "cool_places:markets"
+  ],
+  "CS-C-000014": [
+   "glossary:airtemp",
+   "heat_tools:cckp",
+   "heat_tools:chirts_era5",
+   "heat_tools:cil_gdpcir",
+   "heat_tools:climate_shift_index"
+  ],
+  "CS-C-000136": [
+   "glossary:anticipatory",
+   "levers:anticipatory"
+  ],
+  "CS-C-000124": [
+   "glossary:coolingcentre",
+   "levers:coolingcentres",
+   "solutions:active_cooled_worker_rest_shelter",
+   "solutions:active_public_cooling_centre"
+  ],
   "CS-C-000131": [
+   "glossary:hap",
    "hap_archive:IN-AP-DISTRICT-ANANTHAPURAMU-2025",
    "hap_archive:IN-AP-DISTRICT-ANANTHAPURAMU-2026",
    "hap_archive:IN-AP-STATE-AP-2016",
@@ -13028,7 +15822,115 @@
    "hap_archive:IN-UP-DISTRICT-SHAHJAHANPUR-2025",
    "hap_archive:IN-UP-DISTRICT-SHAHJAHANPUR-2026",
    "hap_archive:IN-UP-STATE-UP-2024",
-   "hap_archive:IN-WB-STATE-WB-2023"
+   "hap_archive:IN-WB-STATE-WB-2023",
+   "levers:hap"
+  ],
+  "CS-C-000025": [
+   "glossary:heatindex",
+   "heat_tools:chirts_era5",
+   "heat_tools:niosh"
+  ],
+  "CS-C-000002": [
+   "glossary:heatwave",
+   "heatwaves:ahmedabad2010",
+   "heatwaves:ap2003",
+   "heatwaves:asia2023",
+   "heatwaves:asia2024",
+   "heatwaves:india2024",
+   "heatwaves:odisha1998",
+   "heatwaves:sea2016",
+   "heatwaves:southasia2015",
+   "heatwaves:southasia2022",
+   "heatwaves:southasia2026"
+  ],
+  "CS-C-000003": [
+   "glossary:hotnights",
+   "lk_practices:faisalabad-rooftop-nights",
+   "lk_practices:floor-wetting",
+   "lk_practices:makassar-fans-nights",
+   "lk_practices:sleeping-cool"
+  ],
+  "CS-C-000018": [
+   "glossary:lst"
+  ],
+  "CS-C-000019": [
+   "glossary:mrt",
+   "heat_tools:solweig"
+  ],
+  "CS-C-000109": [
+   "glossary:nbs"
+  ],
+  "CS-C-000160": [
+   "glossary:parametric"
+  ],
+  "CS-C-000152": [
+   "glossary:riskcarrier"
+  ],
+  "CS-C-000074": [
+   "glossary:sleepheat"
+  ],
+  "CS-C-000199": [
+   "glossary:thermalcomfort"
+  ],
+  "CS-C-000008": [
+   "glossary:uhi"
+  ],
+  "CS-C-000110": [
+   "glossary:urbantrees"
+  ],
+  "CS-C-000023": [
+   "glossary:wbgt",
+   "heat_tools:chirts_era5",
+   "heat_tools:sg",
+   "heat_tools:thinkhazard",
+   "heat_tools:workheat"
+  ],
+  "CS-C-000022": [
+   "glossary:wetbulb"
+  ],
+  "CS-C-000189": [
+   "heat_economy_flows:f-a-jodhpur-cooling-station",
+   "heat_economy_flows:f-bd-narayanganj",
+   "heat_economy_flows:f-bkk-public-goods",
+   "heat_economy_flows:f-bkk-running-gap",
+   "heat_economy_flows:f-c-world-health-plans",
+   "heat_economy_flows:f-d-in-heat-finance-architecture",
+   "heat_economy_flows:f-d-in-maternal-plans-finance",
+   "heat_economy_flows:f-d-in-sdrf-state-disasters",
+   "heat_economy_flows:f-d-sewa-2023-no-payout",
+   "heat_economy_flows:f-d-sewa-2024-payouts",
+   "heat_economy_flows:f-in-disaster-funds",
+   "heat_economy_flows:f-in-plans-finance",
+   "heat_economy_flows:f-sg-research-fund",
+   "heat_economy_flows:f-th-envfund",
+   "heat_economy_flows:f-world-adaptation-finance"
+  ],
+  "CS-C-000122": [
+   "heat_tools:bmd",
+   "heat_tools:dhm",
+   "heat_tools:imd",
+   "heat_tools:imd_enso",
+   "heat_tools:imd_erf",
+   "heat_tools:noaa_enso",
+   "heat_tools:sg"
+  ],
+  "CS-C-000024": [
+   "heat_tools:era5"
+  ],
+  "CS-C-000205": [
+   "levers:affordablecool"
+  ],
+  "CS-C-000234": [
+   "levers:animalcool"
+  ],
+  "CS-C-000233": [
+   "levers:farmgatecold"
+  ],
+  "CS-C-000232": [
+   "levers:heatseed"
+  ],
+  "CS-C-000127": [
+   "levers:socialprotection"
   ],
   "CS-C-000221": [
    "lk_practices:air-well-terrace",
@@ -13074,7 +15976,22 @@
    "lk_practices:west-open-karachi",
    "lk_practices:work-timing",
    "lk_practices:work-water-bottles",
-   "lk_practices:yogya-water-cover"
+   "lk_practices:yogya-water-cover",
+   "solutions_sx:sx_dairy_rumen_bolus_monitoring",
+   "solutions_sx:sx_dairy_sprinkler_fan_cooling",
+   "solutions_sx:sx_field_refrigerant_cooling_device",
+   "solutions_sx:sx_household_task_sharing_pregnancy",
+   "solutions_sx:sx_kitchen_electric_cooking",
+   "solutions_sx:sx_livestock_feeding_time",
+   "solutions_sx:sx_onsite_cold_water_immersion",
+   "solutions_sx:sx_poultry_betaine_feed",
+   "solutions_sx:sx_ppe_recovery_cooling",
+   "solutions_sx:sx_produce_ice_pack_shipping",
+   "solutions_sx:sx_produce_precooling",
+   "solutions_sx:sx_produce_thermal_camera_check",
+   "solutions_sx:sx_public_drinking_water_points",
+   "solutions_sx:sx_sowing_date_shift",
+   "solutions_sx:sx_worker_cold_drink_ice_slurry"
   ],
   "CS-C-000004": [
    "lk_practices:air-well-terrace",
@@ -13167,7 +16084,23 @@
    "lk_practices:village-alert-group",
    "lk_practices:wet-jute-bottle",
    "lk_practices:wet-screens",
-   "lk_practices:work-timing"
+   "lk_practices:work-timing",
+   "solutions_sx:sx_crop_particle_film",
+   "solutions_sx:sx_dairy_rumen_bolus_monitoring",
+   "solutions_sx:sx_dairy_sprinkler_fan_cooling",
+   "solutions_sx:sx_doorstep_rations_heat_closure",
+   "solutions_sx:sx_field_refrigerant_cooling_device",
+   "solutions_sx:sx_onsite_cold_water_immersion",
+   "solutions_sx:sx_orchard_canopy_cooling",
+   "solutions_sx:sx_poultry_betaine_feed",
+   "solutions_sx:sx_ppe_recovery_cooling",
+   "solutions_sx:sx_produce_precooling",
+   "solutions_sx:sx_produce_thermal_camera_check",
+   "solutions_sx:sx_public_drinking_water_points",
+   "solutions_sx:sx_seed_priming_heat_stage",
+   "solutions_sx:sx_skin_wetting_dry_heat",
+   "solutions_sx:sx_sowing_date_shift",
+   "solutions_sx:sx_worker_cold_drink_ice_slurry"
   ],
   "CS-C-000005": [
    "lk_practices:banco-roofs-burkina",
@@ -13211,12 +16144,6 @@
    "lk_practices:wet-screens",
    "lk_practices:work-timing"
   ],
-  "CS-C-000003": [
-   "lk_practices:faisalabad-rooftop-nights",
-   "lk_practices:floor-wetting",
-   "lk_practices:makassar-fans-nights",
-   "lk_practices:sleeping-cool"
-  ],
   "CS-C-000223": [
    "lk_practices:homestead-shade-chakaria",
    "lk_practices:kilifi-mothers-shade",
@@ -13245,14 +16172,24 @@
    "loops:squeeze"
   ],
   "CS-C-000112": [
-   "solution:passive_public_shade_structures"
+   "solutions:passive_public_shade_structures"
+  ],
+  "CS-C-000037": [
+   "solutions_sx:sx_crop_particle_film",
+   "solutions_sx:sx_dairy_rumen_bolus_monitoring",
+   "solutions_sx:sx_dairy_sprinkler_fan_cooling",
+   "solutions_sx:sx_livestock_feeding_time",
+   "solutions_sx:sx_orchard_canopy_cooling",
+   "solutions_sx:sx_poultry_betaine_feed",
+   "solutions_sx:sx_seed_priming_heat_stage",
+   "solutions_sx:sx_sowing_date_shift"
   ]
  },
  "assertions": [
   {
    "id": "assertion:ev4a-m01",
    "uri": "https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Aev4a-m01",
-   "subject": "solution:passive_public_shade_structures",
+   "subject": "solutions:passive_public_shade_structures",
    "subjectLabel": "Public shade structures, sails and market/queue canopies",
    "subjectPage": "/solutions/passive_public_shade_structures/",
    "predicate": "studiedIn",
@@ -13269,7 +16206,98 @@
    "period": "Two seasons of the field trial, as the study reports",
    "certainty": "documented",
    "limitation": "One place, two seasons, 2 m by 2 m trial canopies on a parking lot (the record's own limitation), not a working market; not a general result.",
-   "decision": "D-0059"
+   "decision": "D-0059",
+   "page": "/evidence/heat-taxonomy/assertion/ev4a-m01/",
+   "concepts": [
+    {
+     "id": "CS-C-000112",
+     "label": "Shade structure"
+    },
+    {
+     "id": "CS-C-000040",
+     "label": "School and childcare"
+    }
+   ],
+   "sources": [
+    {
+     "id": "src-mh-jareemit",
+     "title": "A comparative study of cooling performance and thermal comfort under street market shades and tree canopies in tropical savanna climate",
+     "publisher": "Sustainability (MDPI)",
+     "year": 2022,
+     "url": "https://www.mdpi.com/2071-1050/14/8/4653",
+     "locator": "abstract",
+     "kind": "field trial"
+    },
+    {
+     "id": null,
+     "title": "Common Shade record: Public shade structures, sails and market/queue canopies",
+     "publisher": "Common Shade",
+     "year": null,
+     "url": "https://beattheheat.asia/solutions/passive_public_shade_structures/",
+     "locator": "id=passive_public_shade_structures; field=effect[0].place",
+     "kind": "Common Shade's own record"
+    },
+    {
+     "id": null,
+     "title": "Common Shade record: Public shade structures, sails and market/queue canopies",
+     "publisher": "Common Shade",
+     "year": null,
+     "url": "https://beattheheat.asia/solutions/passive_public_shade_structures/",
+     "locator": "id=passive_public_shade_structures; field=effect[0].limitations",
+     "kind": "Common Shade's own record"
+    }
+   ],
+   "qualifiers": [
+    {
+     "id": "qualifier:d61-m04-outcome",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Aev4a-m01#qualifier-d61-m04-outcome",
+     "anchor": "qualifier-d61-m04-outcome",
+     "kind": "finding",
+     "note": "What the field trial cited by the shade structure record measured, and what it found, in the study's own frame.",
+     "items": [
+      {
+       "n": "1",
+       "role": "outcome",
+       "text": "The outcome is mean radiant temperature at 1.1 m above the ground, calculated from air temperature, air velocity and globe temperature (ISO 7726)."
+      },
+      {
+       "n": "2",
+       "role": "finding",
+       "text": "Compared with the unshaded condition, the reduction in mean radiant temperature under the galvanized steel and HDPE tarpaulin sheets was 4.6 to 8.5 °C, larger than under the polycarbonate sheet. Of the two trees, the sparse canopy (Tree02) gave the smallest reduction."
+      },
+      {
+       "n": "3",
+       "role": "not",
+       "text": "This is not the roof surface temperature (a sensor fixed to the roof sheet), the air temperature, the modelled physiological equivalent temperature (PET) or hours of thermal comfort; the study reports each of those separately."
+      },
+      {
+       "n": "4",
+       "role": "limitation",
+       "text": "One trial site, 2 m by 2 m canopies on a parking area, two seasons. It does not show a change in health risk, and it does not establish that shade lowers exposure in a working market."
+      }
+     ],
+     "sources": [
+      {
+       "id": "tx62b-jareemit-mrt",
+       "title": "A Comparative Study of Cooling Performance and Thermal Comfort under Street Market Shades and Tree Canopies in Tropical Savanna Climate",
+       "publisher": "MDPI Sustainability",
+       "year": 2022,
+       "url": "https://www.mdpi.com/2071-1050/14/8/4653",
+       "locator": "results, mean radiant temperature under shades and tree canopies (Figure 7)",
+       "kind": "Peer-reviewed study"
+      },
+      {
+       "id": "tx62b-jareemit-mrt",
+       "title": "A Comparative Study of Cooling Performance and Thermal Comfort under Street Market Shades and Tree Canopies in Tropical Savanna Climate",
+       "publisher": "MDPI Sustainability",
+       "year": 2022,
+       "url": "https://www.mdpi.com/2071-1050/14/8/4653",
+       "locator": "methods, measurement set-up",
+       "kind": "Peer-reviewed study"
+      }
+     ]
+    }
+   ]
   }
  ]
 }

@@ -5,7 +5,7 @@ Licence: CC BY 4.0
 
 > Agricultural heat measure: A farm, livestock or food-chain measure that limits heat damage to crops, animals, produce or the people handling them.
 
-[Working edition 0.1.0-beta.3, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.4, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 Kinds of action
 
@@ -21,7 +21,16 @@ Kinds of action
 
 ## Where this term is used
 
-No record in this edition is classified with this term yet. That means not yet reviewed, not none.
+Records classified with this term by a recorded decision: 3 in all. A classification says what a record describes; it is not evidence that anything was delivered or worked.
+
+### Businesses (3)
+
+- [Mahyco](https://beattheheat.asia/heat-economy/businesses/mahyco/)
+The record's own segment field reads "heat-resilient-agriculture", which the lookup maps to Agricultural heat measure. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Netafim - greenhouse cooling](https://beattheheat.asia/heat-economy/businesses/netafim/)
+The record's own segment field reads "heat-resilient-agriculture", which the lookup maps to Agricultural heat measure. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Rivulis - greenhouse foggers](https://beattheheat.asia/heat-economy/businesses/rivulis/)
+The record's own segment field reads "heat-resilient-agriculture", which the lookup maps to Agricultural heat measure. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
 
 ## Connections
 
@@ -82,7 +91,7 @@ Working on one of these for a project? [Name what you still need to know](https:
 
 **Also called**: No other names recorded.
 
-**Version**: Term version 0.1.0, in working edition 0.1.0-beta.3.
+**Version**: Term version 0.1.0, in working edition 0.1.0-beta.4.
 
 **Permanent address**: [https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000231/](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000231/), identifier CS-C-000231
 

@@ -274,6 +274,42 @@
    "collection": "evidence_studies"
   },
   {
+   "id": "assignment:evidence_studies:dh-hfps-data/CS-C-000187",
+   "record": "evidence_studies:dh-hfps-data",
+   "concept": "CS-C-000187",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a measured result may come from field measurement, a laboratory or chamber trial, or routine records; the study decides which (D-0060 section 02: cohort K-063 not approved)",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-disability-heat.json",
+     "locator": "candidates[id=dh-hfps-data] review.result_kind=\"measured result\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:dh-id-wash/CS-C-000187",
+   "record": "evidence_studies:dh-id-wash",
+   "concept": "CS-C-000187",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a measured result may come from field measurement, a laboratory or chamber trial, or routine records; the study decides which (D-0060 section 02: cohort K-063 not approved)",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-disability-heat.json",
+     "locator": "candidates[id=dh-id-wash] review.result_kind=\"measured result\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
    "id": "assignment:evidence_studies:dh-iran-mobility/CS-C-000191",
    "record": "evidence_studies:dh-iran-mobility",
    "concept": "CS-C-000191",
@@ -692,6 +728,24 @@
    "collection": "evidence_studies"
   },
   {
+   "id": "assignment:evidence_studies:dh-nyc-outages/CS-C-000187",
+   "record": "evidence_studies:dh-nyc-outages",
+   "concept": "CS-C-000187",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a measured result may come from field measurement, a laboratory or chamber trial, or routine records; the study decides which (D-0060 section 02: cohort K-063 not approved)",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-disability-heat.json",
+     "locator": "candidates[id=dh-nyc-outages] review.result_kind=\"measured result\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
    "id": "assignment:evidence_studies:dh-older-mental-meta/CS-C-000195",
    "record": "evidence_studies:dh-older-mental-meta",
    "concept": "CS-C-000195",
@@ -908,6 +962,24 @@
    "collection": "evidence_studies"
   },
   {
+   "id": "assignment:evidence_studies:dh-spmi-education/CS-C-000187",
+   "record": "evidence_studies:dh-spmi-education",
+   "concept": "CS-C-000187",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a measured result may come from field measurement, a laboratory or chamber trial, or routine records; the study decides which (D-0060 section 02: cohort K-063 not approved)",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-disability-heat.json",
+     "locator": "candidates[id=dh-spmi-education] review.result_kind=\"measured result\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
    "id": "assignment:evidence_studies:dh-tn-caregiving/CS-C-000044",
    "record": "evidence_studies:dh-tn-caregiving",
    "concept": "CS-C-000044",
@@ -937,6 +1009,24 @@
     {
      "sourceId": "site:data/evidence/inbox/2026-12-disability-heat.json",
      "locator": "candidates[id=dh-us-outages] title=\"power\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:dh-us-outages/CS-C-000187",
+   "record": "evidence_studies:dh-us-outages",
+   "concept": "CS-C-000187",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a measured result may come from field measurement, a laboratory or chamber trial, or routine records; the study decides which (D-0060 section 02: cohort K-063 not approved)",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-disability-heat.json",
+     "locator": "candidates[id=dh-us-outages] review.result_kind=\"measured result\""
     }
    ],
    "version": "0.1.0",
@@ -991,6 +1081,24 @@
     {
      "sourceId": "site:data/evidence/inbox/2026-12-five-orgs-heat.json",
      "locator": "candidates[id=fo-wrii-surat] title=\"humid heat\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:fo-wrii-surat/CS-C-000187",
+   "record": "evidence_studies:fo-wrii-surat",
+   "concept": "CS-C-000187",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a measured result may come from field measurement, a laboratory or chamber trial, or routine records; the study decides which (D-0060 section 02: cohort K-063 not approved)",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-five-orgs-heat.json",
+     "locator": "candidates[id=fo-wrii-surat] review.result_kind=\"measured result\""
     }
    ],
    "version": "0.1.0",
@@ -1063,6 +1171,24 @@
     {
      "sourceId": "site:data/evidence/inbox/2026-12-heat-orgs-2.json",
      "locator": "candidates[id=h2-gli-news] review.result_kind=\"participant-reported experience\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:h2-gli-six/CS-C-000187",
+   "record": "evidence_studies:h2-gli-six",
+   "concept": "CS-C-000187",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a measured result may come from field measurement, a laboratory or chamber trial, or routine records; the study decides which (D-0060 section 02: cohort K-063 not approved)",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-heat-orgs-2.json",
+     "locator": "candidates[id=h2-gli-six] review.result_kind=\"measured result\""
     }
    ],
    "version": "0.1.0",
@@ -1304,6 +1430,96 @@
    "collection": "evidence_studies"
   },
   {
+   "id": "assignment:evidence_studies:pf-bkk-schoolboys/CS-C-000187",
+   "record": "evidence_studies:pf-bkk-schoolboys",
+   "concept": "CS-C-000187",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a measured result may come from field measurement, a laboratory or chamber trial, or routine records; the study decides which (D-0060 section 02: cohort K-063 not approved)",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers.json",
+     "locator": "candidates[id=pf-bkk-schoolboys] review.result_kind=\"measured result\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf-cccp-ap/CS-C-000187",
+   "record": "evidence_studies:pf-cccp-ap",
+   "concept": "CS-C-000187",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a measured result may come from field measurement, a laboratory or chamber trial, or routine records; the study decides which (D-0060 section 02: cohort K-063 not approved)",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers.json",
+     "locator": "candidates[id=pf-cccp-ap] review.result_kind=\"measured result\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf-gujarat-indoor/CS-C-000187",
+   "record": "evidence_studies:pf-gujarat-indoor",
+   "concept": "CS-C-000187",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a measured result may come from field measurement, a laboratory or chamber trial, or routine records; the study decides which (D-0060 section 02: cohort K-063 not approved)",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers.json",
+     "locator": "candidates[id=pf-gujarat-indoor] review.result_kind=\"measured result\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf-heat-ed-karachi/CS-C-000187",
+   "record": "evidence_studies:pf-heat-ed-karachi",
+   "concept": "CS-C-000187",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a measured result may come from field measurement, a laboratory or chamber trial, or routine records; the study decides which (D-0060 section 02: cohort K-063 not approved)",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers.json",
+     "locator": "candidates[id=pf-heat-ed-karachi] review.result_kind=\"measured result\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf-heat-ed-karachi-10y/CS-C-000187",
+   "record": "evidence_studies:pf-heat-ed-karachi-10y",
+   "concept": "CS-C-000187",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a measured result may come from field measurement, a laboratory or chamber trial, or routine records; the study decides which (D-0060 section 02: cohort K-063 not approved)",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers.json",
+     "locator": "candidates[id=pf-heat-ed-karachi-10y] review.result_kind=\"measured result\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
    "id": "assignment:evidence_studies:pf-home-births/CS-C-000002",
    "record": "evidence_studies:pf-home-births",
    "concept": "CS-C-000002",
@@ -1502,6 +1718,24 @@
    "collection": "evidence_studies"
   },
   {
+   "id": "assignment:evidence_studies:pf-isb-green/CS-C-000187",
+   "record": "evidence_studies:pf-isb-green",
+   "concept": "CS-C-000187",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a measured result may come from field measurement, a laboratory or chamber trial, or routine records; the study decides which (D-0060 section 02: cohort K-063 not approved)",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers.json",
+     "locator": "candidates[id=pf-isb-green] review.result_kind=\"measured result\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
    "id": "assignment:evidence_studies:pf-nepal-sanitation/CS-C-000191",
    "record": "evidence_studies:pf-nepal-sanitation",
    "concept": "CS-C-000191",
@@ -1603,6 +1837,24 @@
     {
      "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers.json",
      "locator": "candidates[id=pf-rmg-crossover] title=\"factory\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf-rmg-crossover/CS-C-000187",
+   "record": "evidence_studies:pf-rmg-crossover",
+   "concept": "CS-C-000187",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a measured result may come from field measurement, a laboratory or chamber trial, or routine records; the study decides which (D-0060 section 02: cohort K-063 not approved)",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers.json",
+     "locator": "candidates[id=pf-rmg-crossover] review.result_kind=\"measured result\""
     }
    ],
    "version": "0.1.0",
@@ -2143,6 +2395,24 @@
     {
      "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers-2.json",
      "locator": "candidates[id=pf2-cooling-centre-lab] title=\"heat wave\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:pf2-cooling-centre-lab/CS-C-000187",
+   "record": "evidence_studies:pf2-cooling-centre-lab",
+   "concept": "CS-C-000187",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a measured result may come from field measurement, a laboratory or chamber trial, or routine records; the study decides which (D-0060 section 02: cohort K-063 not approved)",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers-2.json",
+     "locator": "candidates[id=pf2-cooling-centre-lab] review.result_kind=\"measured result\""
     }
    ],
    "version": "0.1.0",
@@ -2870,6 +3140,24 @@
    "collection": "evidence_studies"
   },
   {
+   "id": "assignment:evidence_studies:pf2-refugee-settlements/CS-C-000187",
+   "record": "evidence_studies:pf2-refugee-settlements",
+   "concept": "CS-C-000187",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a measured result may come from field measurement, a laboratory or chamber trial, or routine records; the study decides which (D-0060 section 02: cohort K-063 not approved)",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers-2.json",
+     "locator": "candidates[id=pf2-refugee-settlements] review.result_kind=\"measured result\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
    "id": "assignment:evidence_studies:pf2-rome-isolation/CS-C-000072",
    "record": "evidence_studies:pf2-rome-isolation",
    "concept": "CS-C-000072",
@@ -3122,6 +3410,42 @@
    "collection": "evidence_studies"
   },
   {
+   "id": "assignment:evidence_studies:src-lk-makassar-settlements/CS-C-000187",
+   "record": "evidence_studies:src-lk-makassar-settlements",
+   "concept": "CS-C-000187",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a measured result may come from field measurement, a laboratory or chamber trial, or routine records; the study decides which (D-0060 section 02: cohort K-063 not approved)",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers-2.json",
+     "locator": "candidates[id=src-lk-makassar-settlements] review.result_kind=\"measured result\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:src-lk-wb-brickfields/CS-C-000187",
+   "record": "evidence_studies:src-lk-wb-brickfields",
+   "concept": "CS-C-000187",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a measured result may come from field measurement, a laboratory or chamber trial, or routine records; the study decides which (D-0060 section 02: cohort K-063 not approved)",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-heat-reports.json",
+     "locator": "candidates[id=src-lk-wb-brickfields] review.result_kind=\"measured result\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
    "id": "assignment:evidence_studies:url:https://en.evn.com.vn/d6/news/Ministry-of-Industry-and-Trade-informs-about-power-supply-situation-in-hot-season-66-163-3527.aspx/CS-C-000085",
    "record": "evidence_studies:url:https://en.evn.com.vn/d6/news/Ministry-of-Industry-and-Trade-informs-about-power-supply-situation-in-hot-season-66-163-3527.aspx",
    "concept": "CS-C-000085",
@@ -3277,6 +3601,24 @@
     {
      "sourceId": "site:data/evidence/inbox/2026-12-heat-orgs-3a.json",
      "locator": "candidates[id=w3a-brac-survey] review.result_kind=\"participant-reported experience\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:w3a-cane-th/CS-C-000187",
+   "record": "evidence_studies:w3a-cane-th",
+   "concept": "CS-C-000187",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a measured result may come from field measurement, a laboratory or chamber trial, or routine records; the study decides which (D-0060 section 02: cohort K-063 not approved)",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-heat-orgs-3a.json",
+     "locator": "candidates[id=w3a-cane-th] review.result_kind=\"measured result\""
     }
    ],
    "version": "0.1.0",

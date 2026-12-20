@@ -5,7 +5,7 @@ Licence: CC BY 4.0
 
 > Farm and field: Fields, orchards, pastures and farmyards where crops and animals are raised.
 
-[Working edition 0.1.0-beta.3, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.4, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 Places where people meet heat
 
@@ -21,7 +21,26 @@ Places where people meet heat
 
 ## Where this term is used
 
-No record in this edition is classified with this term yet. That means not yet reviewed, not none.
+Records classified with this term by a recorded decision: 8 in all. A classification says what a record describes; it is not evidence that anything was delivered or worked.
+
+### Other records (8)
+
+- [Reflective mineral particle films (such as kaolin) on fruit crops](https://beattheheat.asia/solutions/sx_crop_particle_film/)
+The record's own setting field reads "farms", which the lookup maps to Farm and field. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Rumen bolus sensors to detect heat stress in individual dairy cows](https://beattheheat.asia/solutions/sx_dairy_rumen_bolus_monitoring/)
+The record's own setting field reads "farms", which the lookup maps to Farm and field. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Sprinklers or soakers with fans for dairy cattle](https://beattheheat.asia/solutions/sx_dairy_sprinkler_fan_cooling/)
+The record's own setting field reads "farms", which the lookup maps to Farm and field. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Move livestock feeding to the cool hours](https://beattheheat.asia/solutions/sx_livestock_feeding_time/)
+The record's own setting field reads "farms", which the lookup maps to Farm and field. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Overhead sprinkler or mist cooling of orchard canopies during heatwaves](https://beattheheat.asia/solutions/sx_orchard_canopy_cooling/)
+The record's own setting field reads "farms", which the lookup maps to Farm and field. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Betaine in the feed of heat-stressed poultry](https://beattheheat.asia/solutions/sx_poultry_betaine_feed/)
+The record's own setting field reads "farms", which the lookup maps to Farm and field. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Seed priming for crops that will meet heat at grain filling](https://beattheheat.asia/solutions/sx_seed_priming_heat_stage/)
+The record's own setting field reads "farms", which the lookup maps to Farm and field. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Shift sowing dates so the crop's sensitive stage avoids the hottest weeks](https://beattheheat.asia/solutions/sx_sowing_date_shift/)
+The record's own setting field reads "farms", which the lookup maps to Farm and field. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
 
 ## Connections
 
@@ -78,7 +97,7 @@ Working on one of these for a project? [Name what you still need to know](https:
 
 **Also called**: field
 
-**Version**: Term version 0.1.0, in working edition 0.1.0-beta.3.
+**Version**: Term version 0.1.0, in working edition 0.1.0-beta.4.
 
 **Permanent address**: [https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000037/](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000037/), identifier CS-C-000037
 

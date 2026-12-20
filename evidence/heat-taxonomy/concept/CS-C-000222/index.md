@@ -5,7 +5,7 @@ Licence: CC BY 4.0
 
 > Dry climate: An arid or semi-arid climate where heat is usually dry.
 
-[Working edition 0.1.0-beta.3, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.4, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 Place and conditions
 
@@ -21,7 +21,7 @@ Place and conditions
 
 ## Where this term is used
 
-Records classified with this term by a recorded decision: 36 in all. A classification says what a record describes; it is not evidence that anything was delivered or worked.
+Records classified with this term by a recorded decision: 52 in all. A classification says what a record describes; it is not evidence that anything was delivered or worked.
 
 ### Local practices (36)
 
@@ -51,6 +51,35 @@ The record's own climates field reads "hot-dry", which the lookup maps to Dry cl
 The record's own climates field reads "hot-dry", which the lookup maps to Dry climate. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
 
 24 more in this group.
+
+### Other records (16)
+
+- [Reflective mineral particle films (such as kaolin) on fruit crops](https://beattheheat.asia/solutions/sx_crop_particle_film/)
+The record's own climates field reads "hot-dry", which the lookup maps to Dry climate. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Rumen bolus sensors to detect heat stress in individual dairy cows](https://beattheheat.asia/solutions/sx_dairy_rumen_bolus_monitoring/)
+The record's own climates field reads "hot-dry", which the lookup maps to Dry climate. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Sprinklers or soakers with fans for dairy cattle](https://beattheheat.asia/solutions/sx_dairy_sprinkler_fan_cooling/)
+The record's own climates field reads "hot-dry", which the lookup maps to Dry climate. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Doorstep rations when early-childhood centres close for heat](https://beattheheat.asia/solutions/sx_doorstep_rations_heat_closure/)
+The record's own climates field reads "hot-dry", which the lookup maps to Dry climate. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Portable refrigerant-based cooling where cold-water immersion is not possible](https://beattheheat.asia/solutions/sx_field_refrigerant_cooling_device/)
+The record's own climates field reads "hot-dry", which the lookup maps to Dry climate. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [On-site cold-water immersion for exertional heat stroke](https://beattheheat.asia/solutions/sx_onsite_cold_water_immersion/)
+The record's own climates field reads "hot-dry", which the lookup maps to Dry climate. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Overhead sprinkler or mist cooling of orchard canopies during heatwaves](https://beattheheat.asia/solutions/sx_orchard_canopy_cooling/)
+The record's own climates field reads "hot-dry", which the lookup maps to Dry climate. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Betaine in the feed of heat-stressed poultry](https://beattheheat.asia/solutions/sx_poultry_betaine_feed/)
+The record's own climates field reads "hot-dry", which the lookup maps to Dry climate. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Recovery cooling between tasks for workers in heavy protective clothing](https://beattheheat.asia/solutions/sx_ppe_recovery_cooling/)
+The record's own climates field reads "hot-dry", which the lookup maps to Dry climate. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Pre-cool fresh produce to remove field heat](https://beattheheat.asia/solutions/sx_produce_precooling/)
+The record's own climates field reads "hot-dry", which the lookup maps to Dry climate. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Low-cost thermal camera checks of produce cooling and cold storage](https://beattheheat.asia/solutions/sx_produce_thermal_camera_check/)
+The record's own climates field reads "hot-dry", which the lookup maps to Dry climate. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Free public drinking-water points at busy places during heatwaves](https://beattheheat.asia/solutions/sx_public_drinking_water_points/)
+The record's own climates field reads "hot-dry", which the lookup maps to Dry climate. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+
+4 more in this group.
 
 Every record is listed in the [record index](https://beattheheat.asia/evidence/heat-taxonomy/connections/record-index.json).
 
@@ -109,7 +138,7 @@ Working on one of these for a project? [Name what you still need to know](https:
 
 **Also called**: arid; semi-arid
 
-**Version**: Term version 0.1.0, in working edition 0.1.0-beta.3.
+**Version**: Term version 0.1.0, in working edition 0.1.0-beta.4.
 
 **Permanent address**: [https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000222/](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000222/), identifier CS-C-000222
 

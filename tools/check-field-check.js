@@ -155,6 +155,23 @@ function assessment() { const a = H.blankAssessment("as-test", "2026-01-05"); a.
   // a city never takes a district's label
   ok(/does not take its figures/.test(T.MAP.district), "G: the district line says the city does not take the district's figures");
   for (const c of ["akola", "nanded", "jalgaon"]) { const h = read(`cities/${c}/index.html`); ok(/<!--fc-map-->[\s\S]*does not take its figures[\s\S]*<!--\/fc-map-->/.test(h), "G: " + c + " carries the district line"); }
+  // geography: a city outside India shows no line that holds only in India; Singapore is the acceptance test
+  {
+    const indiaOnly = [T.MAP.tells, T.MAP.cannot, T.MAP.check].flatMap(p => p.items).filter(i => i.india).map(i => i.text);
+    const swapped = [T.MAP.tells, T.MAP.cannot, T.MAP.check].flatMap(p => p.items).filter(i => i.elsewhere).map(i => i.text);
+    ok(indiaOnly.length > 0, "G: some map lines are marked as holding only in India");
+    const panel = c => { const m = read(`cities/${c}/index.html`).match(/<!--fc-map-->[\s\S]*?<!--\/fc-map-->/); return m ? m[0].replace(/&#39;|&rsquo;/g, "'") : ""; };
+    for (const c of ["singapore", "dhaka", "bangkok"]) {
+      const p = panel(c);
+      ok(p && indiaOnly.concat(swapped).every(t => !p.includes(t)), "G: " + c + " carries no India-only line");
+      ok(p.includes(T.MAP.elsewhere), "G: " + c + " says where the limits' studies were made");
+    }
+    const sg = panel("singapore");
+    const cites = (sg.match(/\(([^()]|\([^()]*\))*\)/g) || []).filter(c => / p{1,2}\. \d/.test(c));
+    ok(cites.length > 0 && cites.every(c => { const docs = c.split("; ").map(x => x.replace(/,? pp?\. [\d, ]+\)?$/, "")); return new Set(docs).size === docs.length; }), "G: Singapore's citations name each document once");
+    const dl = panel("delhi");
+    ok(indiaOnly.every(t => dl.includes(t)) && !dl.includes(T.MAP.elsewhere), "G: an Indian city keeps the India lines without the note");
+  }
   // restricted documents: no line resting on them travels in CC BY exports, AI feeds, search or feeds
   const restricted = CL.CLAIMS.filter(c => c.exports === false || ((SRC.DOCS.find(d => d.id === c.parent) || {}).exports === false));
   ok(restricted.length > 0 && restricted.every(c => B.restricted(c.id)), "G: the builder treats every claim from a non-exportable document as restricted");

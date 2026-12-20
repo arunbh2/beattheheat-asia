@@ -5,7 +5,7 @@ Licence: CC BY 4.0
 
 > Implementation status: How far an action has gone, as the sources show at a date. Status is separate from how strong the evidence is that it works.
 
-[Working edition 0.1.0-beta.3, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.4, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 How far along it is
 
@@ -88,7 +88,7 @@ Working on one of these for a project? [Name what you still need to know](https:
 
 **Also called**: No other names recorded.
 
-**Version**: Term version 0.1.0, in working edition 0.1.0-beta.3.
+**Version**: Term version 0.1.0, in working edition 0.1.0-beta.4.
 
 **Permanent address**: [https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000208/](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000208/), identifier CS-C-000208
 

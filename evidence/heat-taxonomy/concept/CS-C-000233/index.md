@@ -5,7 +5,7 @@ Licence: CC BY 4.0
 
 > Farm-gate cold storage: Cooling and storage near the farm that keeps produce from spoiling in heat, so it need not be sold at once.
 
-[Working edition 0.1.0-beta.3, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.4, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 Kinds of action
 
@@ -21,7 +21,12 @@ Kinds of action
 
 ## Where this term is used
 
-No record in this edition is classified with this term yet. That means not yet reviewed, not none.
+Records classified with this term by a recorded decision: 1 in all. A classification says what a record describes; it is not evidence that anything was delivered or worked.
+
+### Other records (1)
+
+- [Shared cold rooms and storage at the farm gate](https://beattheheat.asia/actions/#farmgatecold)
+The record's own id field reads "farmgatecold", which the lookup maps to Farm-gate cold storage. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
 
 ## Connections
 
@@ -80,7 +85,7 @@ Working on one of these for a project? [Name what you still need to know](https:
 
 **Also called**: cold chain
 
-**Version**: Term version 0.1.0, in working edition 0.1.0-beta.3.
+**Version**: Term version 0.1.0, in working edition 0.1.0-beta.4.
 
 **Permanent address**: [https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000233/](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000233/), identifier CS-C-000233
 

@@ -138,6 +138,24 @@
    "collection": "glossary"
   },
   {
+   "id": "assignment:glossary:excessdeaths/CS-C-000072",
+   "record": "glossary:excessdeaths",
+   "concept": "CS-C-000072",
+   "field": "term",
+   "method": "inferred",
+   "reason": "label match in term: 'excess deaths'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=excessdeaths] term=\"excess deaths\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "glossary"
+  },
+  {
    "id": "assignment:glossary:firstaid/CS-C-000071",
    "record": "glossary:firstaid",
    "concept": "CS-C-000071",
@@ -311,6 +329,24 @@
     {
      "sourceId": "site:data/core/GLOSSARY.json",
      "locator": "[id=passivecooling] id=\"passivecooling\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "glossary"
+  },
+  {
+   "id": "assignment:glossary:shadegap/CS-C-000112",
+   "record": "glossary:shadegap",
+   "concept": "CS-C-000112",
+   "field": "term",
+   "method": "inferred",
+   "reason": "label match in term: 'shade'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=shadegap] term=\"shade\""
     }
    ],
    "version": "0.1.0",

@@ -60,7 +60,9 @@ function cohortSource(a, col, id) {
 }
 function source(a) {
   const [col, id] = String(a.record).split(/:(.+)/);
-  const ad = ADAPTERS[col]; if (!ad) return cohortSource(a, col, id);
+  // "solutions:" is the canonical collection id and "solution:" its alias (Phase 6.2B): a record approved under either resolves
+  if (!ADAPTERS[col]) { const r = cohortSource(a, col, id); if (r.why && col === "solutions" && ADAPTERS.solution) { const alt = source(Object.assign({}, a, { record: "solution:" + id })); if (!alt.why) return alt; } return r; }
+  const ad = ADAPTERS[col];
   const hit = ad.find(id); if (!hit) return { why: `record ${a.record} was not found (withdrawn or renamed)` };
   const { fields, quotes } = parts(a);
   if (!fields.length || fields.length !== quotes.length) return { why: "each field needs its own quoted words" };

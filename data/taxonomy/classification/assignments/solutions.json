@@ -5415,16 +5415,15 @@
    "refs": [
     {
      "sourceId": "site:research/2026-10/active_solutions.json",
-     "locator": "active_solutions[id=active_bldc_ceiling_fan] settings=\"neighbourhoods\""
-    },
-    {
-     "sourceId": "site:research/2026-10/active_solutions.json",
      "locator": "active_solutions[id=active_bldc_ceiling_fan] places=\"markets\""
     }
    ],
    "version": "0.1.0",
    "reviewRef": null,
-   "collection": "solutions"
+   "collection": "solutions",
+   "alsoSuggested": [
+    "settings=\"neighbourhoods\""
+   ]
   },
   {
    "id": "assignment:solutions:active_bldc_ceiling_fan/CS-C-000040",
@@ -5459,16 +5458,15 @@
    "refs": [
     {
      "sourceId": "site:research/2026-10/active_solutions.json",
-     "locator": "active_solutions[id=active_bldc_ceiling_fan] settings=\"neighbourhoods\""
-    },
-    {
-     "sourceId": "site:research/2026-10/active_solutions.json",
      "locator": "active_solutions[id=active_bldc_ceiling_fan] places=\"waiting\""
     }
    ],
    "version": "0.1.0",
    "reviewRef": null,
-   "collection": "solutions"
+   "collection": "solutions",
+   "alsoSuggested": [
+    "settings=\"neighbourhoods\""
+   ]
   },
   {
    "id": "assignment:solutions:active_bldc_ceiling_fan/CS-C-000085",
@@ -5647,16 +5645,15 @@
    "refs": [
     {
      "sourceId": "site:research/2026-10/active_solutions.json",
-     "locator": "active_solutions[id=active_cooled_worker_rest_shelter] settings=\"neighbourhoods\""
-    },
-    {
-     "sourceId": "site:research/2026-10/active_solutions.json",
      "locator": "active_solutions[id=active_cooled_worker_rest_shelter] places=\"markets\""
     }
    ],
    "version": "0.1.0",
    "reviewRef": null,
-   "collection": "solutions"
+   "collection": "solutions",
+   "alsoSuggested": [
+    "settings=\"neighbourhoods\""
+   ]
   },
   {
    "id": "assignment:solutions:active_cooled_worker_rest_shelter/CS-C-000085",
@@ -5781,16 +5778,15 @@
    "refs": [
     {
      "sourceId": "site:research/2026-10/active_solutions.json",
-     "locator": "active_solutions[id=active_dc_table_pedestal_fan] settings=\"neighbourhoods\""
-    },
-    {
-     "sourceId": "site:research/2026-10/active_solutions.json",
      "locator": "active_solutions[id=active_dc_table_pedestal_fan] places=\"markets\""
     }
    ],
    "version": "0.1.0",
    "reviewRef": null,
-   "collection": "solutions"
+   "collection": "solutions",
+   "alsoSuggested": [
+    "settings=\"neighbourhoods\""
+   ]
   },
   {
    "id": "assignment:solutions:active_dc_table_pedestal_fan/CS-C-000040",
@@ -5825,16 +5821,15 @@
    "refs": [
     {
      "sourceId": "site:research/2026-10/active_solutions.json",
-     "locator": "active_solutions[id=active_dc_table_pedestal_fan] settings=\"neighbourhoods\""
-    },
-    {
-     "sourceId": "site:research/2026-10/active_solutions.json",
      "locator": "active_solutions[id=active_dc_table_pedestal_fan] places=\"waiting\""
     }
    ],
    "version": "0.1.0",
    "reviewRef": null,
-   "collection": "solutions"
+   "collection": "solutions",
+   "alsoSuggested": [
+    "settings=\"neighbourhoods\""
+   ]
   },
   {
    "id": "assignment:solutions:active_dc_table_pedestal_fan/CS-C-000085",
@@ -5941,16 +5936,15 @@
    "refs": [
     {
      "sourceId": "site:research/2026-10/active_solutions.json",
-     "locator": "active_solutions[id=active_decoupled_latent_sensible_cooling] settings=\"neighbourhoods\""
-    },
-    {
-     "sourceId": "site:research/2026-10/active_solutions.json",
      "locator": "active_solutions[id=active_decoupled_latent_sensible_cooling] places=\"markets\""
     }
    ],
    "version": "0.1.0",
    "reviewRef": null,
-   "collection": "solutions"
+   "collection": "solutions",
+   "alsoSuggested": [
+    "settings=\"neighbourhoods\""
+   ]
   },
   {
    "id": "assignment:solutions:active_decoupled_latent_sensible_cooling/CS-C-000040",
@@ -6133,16 +6127,15 @@
    "refs": [
     {
      "sourceId": "site:research/2026-10/active_solutions.json",
-     "locator": "active_solutions[id=active_direct_evaporative_cooler] settings=\"neighbourhoods\""
-    },
-    {
-     "sourceId": "site:research/2026-10/active_solutions.json",
      "locator": "active_solutions[id=active_direct_evaporative_cooler] places=\"markets\""
     }
    ],
    "version": "0.1.0",
    "reviewRef": null,
-   "collection": "solutions"
+   "collection": "solutions",
+   "alsoSuggested": [
+    "settings=\"neighbourhoods\""
+   ]
   },
   {
    "id": "assignment:solutions:active_direct_evaporative_cooler/CS-C-000040",
@@ -6325,16 +6318,15 @@
    "refs": [
     {
      "sourceId": "site:research/2026-10/active_solutions.json",
-     "locator": "active_solutions[id=active_efficient_inverter_room_ac] settings=\"neighbourhoods\""
-    },
-    {
-     "sourceId": "site:research/2026-10/active_solutions.json",
      "locator": "active_solutions[id=active_efficient_inverter_room_ac] places=\"markets\""
     }
    ],
    "version": "0.1.0",
    "reviewRef": null,
-   "collection": "solutions"
+   "collection": "solutions",
+   "alsoSuggested": [
+    "settings=\"neighbourhoods\""
+   ]
   },
   {
    "id": "assignment:solutions:active_efficient_inverter_room_ac/CS-C-000040",
@@ -6517,16 +6509,15 @@
    "refs": [
     {
      "sourceId": "site:research/2026-10/active_solutions.json",
-     "locator": "active_solutions[id=active_fan_assisted_ac_control] settings=\"neighbourhoods\""
-    },
-    {
-     "sourceId": "site:research/2026-10/active_solutions.json",
      "locator": "active_solutions[id=active_fan_assisted_ac_control] places=\"markets\""
     }
    ],
    "version": "0.1.0",
    "reviewRef": null,
-   "collection": "solutions"
+   "collection": "solutions",
+   "alsoSuggested": [
+    "settings=\"neighbourhoods\""
+   ]
   },
   {
    "id": "assignment:solutions:active_fan_assisted_ac_control/CS-C-000040",
@@ -6561,16 +6552,15 @@
    "refs": [
     {
      "sourceId": "site:research/2026-10/active_solutions.json",
-     "locator": "active_solutions[id=active_fan_assisted_ac_control] settings=\"neighbourhoods\""
-    },
-    {
-     "sourceId": "site:research/2026-10/active_solutions.json",
      "locator": "active_solutions[id=active_fan_assisted_ac_control] places=\"waiting\""
     }
    ],
    "version": "0.1.0",
    "reviewRef": null,
-   "collection": "solutions"
+   "collection": "solutions",
+   "alsoSuggested": [
+    "settings=\"neighbourhoods\""
+   ]
   },
   {
    "id": "assignment:solutions:active_fan_assisted_ac_control/CS-C-000085",
@@ -6677,16 +6667,15 @@
    "refs": [
     {
      "sourceId": "site:research/2026-10/active_solutions.json",
-     "locator": "active_solutions[id=active_indirect_evaporative_cooler] settings=\"neighbourhoods\""
-    },
-    {
-     "sourceId": "site:research/2026-10/active_solutions.json",
      "locator": "active_solutions[id=active_indirect_evaporative_cooler] places=\"markets\""
     }
    ],
    "version": "0.1.0",
    "reviewRef": null,
-   "collection": "solutions"
+   "collection": "solutions",
+   "alsoSuggested": [
+    "settings=\"neighbourhoods\""
+   ]
   },
   {
    "id": "assignment:solutions:active_indirect_evaporative_cooler/CS-C-000040",
@@ -6959,16 +6948,15 @@
    "refs": [
     {
      "sourceId": "site:research/2026-10/active_solutions.json",
-     "locator": "active_solutions[id=active_public_cooling_centre] settings=\"neighbourhoods\""
-    },
-    {
-     "sourceId": "site:research/2026-10/active_solutions.json",
      "locator": "active_solutions[id=active_public_cooling_centre] places=\"markets\""
     }
    ],
    "version": "0.1.0",
    "reviewRef": null,
-   "collection": "solutions"
+   "collection": "solutions",
+   "alsoSuggested": [
+    "settings=\"neighbourhoods\""
+   ]
   },
   {
    "id": "assignment:solutions:active_public_cooling_centre/CS-C-000042",
@@ -6981,16 +6969,15 @@
    "refs": [
     {
      "sourceId": "site:research/2026-10/active_solutions.json",
-     "locator": "active_solutions[id=active_public_cooling_centre] settings=\"neighbourhoods\""
-    },
-    {
-     "sourceId": "site:research/2026-10/active_solutions.json",
      "locator": "active_solutions[id=active_public_cooling_centre] places=\"waiting\""
     }
    ],
    "version": "0.1.0",
    "reviewRef": null,
-   "collection": "solutions"
+   "collection": "solutions",
+   "alsoSuggested": [
+    "settings=\"neighbourhoods\""
+   ]
   },
   {
    "id": "assignment:solutions:active_public_cooling_centre/CS-C-000085",
@@ -7235,16 +7222,15 @@
    "refs": [
     {
      "sourceId": "site:research/2026-10/active_solutions.json",
-     "locator": "active_solutions[id=active_solar_community_cold_room] settings=\"neighbourhoods\""
-    },
-    {
-     "sourceId": "site:research/2026-10/active_solutions.json",
      "locator": "active_solutions[id=active_solar_community_cold_room] places=\"markets\""
     }
    ],
    "version": "0.1.0",
    "reviewRef": null,
-   "collection": "solutions"
+   "collection": "solutions",
+   "alsoSuggested": [
+    "settings=\"neighbourhoods\""
+   ]
   },
   {
    "id": "assignment:solutions:active_solar_community_cold_room/CS-C-000085",
@@ -10455,16 +10441,15 @@
    "refs": [
     {
      "sourceId": "site:research/2026-10/passive_solutions.json",
-     "locator": "passive_solutions[id=passive_bluegreen_corridors] settings=\"neighbourhoods\""
-    },
-    {
-     "sourceId": "site:research/2026-10/passive_solutions.json",
      "locator": "passive_solutions[id=passive_bluegreen_corridors] places=\"markets\""
     }
    ],
    "version": "0.1.0",
    "reviewRef": null,
-   "collection": "solutions"
+   "collection": "solutions",
+   "alsoSuggested": [
+    "settings=\"neighbourhoods\""
+   ]
   },
   {
    "id": "assignment:solutions:passive_bluegreen_corridors/CS-C-000085",
@@ -10567,16 +10552,15 @@
    "refs": [
     {
      "sourceId": "site:research/2026-10/passive_solutions.json",
-     "locator": "passive_solutions[id=passive_brick_evaporative_chamber] settings=\"neighbourhoods\""
-    },
-    {
-     "sourceId": "site:research/2026-10/passive_solutions.json",
      "locator": "passive_solutions[id=passive_brick_evaporative_chamber] places=\"markets\""
     }
    ],
    "version": "0.1.0",
    "reviewRef": null,
-   "collection": "solutions"
+   "collection": "solutions",
+   "alsoSuggested": [
+    "settings=\"neighbourhoods\""
+   ]
   },
   {
    "id": "assignment:solutions:passive_brick_evaporative_chamber/CS-C-000085",
@@ -10683,16 +10667,15 @@
    "refs": [
     {
      "sourceId": "site:research/2026-10/passive_solutions.json",
-     "locator": "passive_solutions[id=passive_clay_pot_produce] settings=\"neighbourhoods\""
-    },
-    {
-     "sourceId": "site:research/2026-10/passive_solutions.json",
      "locator": "passive_solutions[id=passive_clay_pot_produce] places=\"markets\""
     }
    ],
    "version": "0.1.0",
    "reviewRef": null,
-   "collection": "solutions"
+   "collection": "solutions",
+   "alsoSuggested": [
+    "settings=\"neighbourhoods\""
+   ]
   },
   {
    "id": "assignment:solutions:passive_clay_pot_produce/CS-C-000085",
@@ -11057,16 +11040,15 @@
    "refs": [
     {
      "sourceId": "site:research/2026-10/passive_solutions.json",
-     "locator": "passive_solutions[id=passive_cool_roof_coating] settings=\"neighbourhoods\""
-    },
-    {
-     "sourceId": "site:research/2026-10/passive_solutions.json",
      "locator": "passive_solutions[id=passive_cool_roof_coating] places=\"markets\""
     }
    ],
    "version": "0.1.0",
    "reviewRef": null,
-   "collection": "solutions"
+   "collection": "solutions",
+   "alsoSuggested": [
+    "settings=\"neighbourhoods\""
+   ]
   },
   {
    "id": "assignment:solutions:passive_cool_roof_coating/CS-C-000040",
@@ -11213,16 +11195,15 @@
    "refs": [
     {
      "sourceId": "site:research/2026-10/passive_solutions.json",
-     "locator": "passive_solutions[id=passive_cool_roof_membrane] settings=\"neighbourhoods\""
-    },
-    {
-     "sourceId": "site:research/2026-10/passive_solutions.json",
      "locator": "passive_solutions[id=passive_cool_roof_membrane] places=\"markets\""
     }
    ],
    "version": "0.1.0",
    "reviewRef": null,
-   "collection": "solutions"
+   "collection": "solutions",
+   "alsoSuggested": [
+    "settings=\"neighbourhoods\""
+   ]
   },
   {
    "id": "assignment:solutions:passive_cool_roof_membrane/CS-C-000040",
@@ -12037,16 +12018,15 @@
    "refs": [
     {
      "sourceId": "site:research/2026-10/passive_solutions.json",
-     "locator": "passive_solutions[id=passive_external_awnings] settings=\"neighbourhoods\""
-    },
-    {
-     "sourceId": "site:research/2026-10/passive_solutions.json",
      "locator": "passive_solutions[id=passive_external_awnings] places=\"markets\""
     }
    ],
    "version": "0.1.0",
    "reviewRef": null,
-   "collection": "solutions"
+   "collection": "solutions",
+   "alsoSuggested": [
+    "settings=\"neighbourhoods\""
+   ]
   },
   {
    "id": "assignment:solutions:passive_external_awnings/CS-C-000040",
@@ -12081,16 +12061,15 @@
    "refs": [
     {
      "sourceId": "site:research/2026-10/passive_solutions.json",
-     "locator": "passive_solutions[id=passive_external_awnings] settings=\"neighbourhoods\""
-    },
-    {
-     "sourceId": "site:research/2026-10/passive_solutions.json",
      "locator": "passive_solutions[id=passive_external_awnings] places=\"waiting\""
     }
    ],
    "version": "0.1.0",
    "reviewRef": null,
-   "collection": "solutions"
+   "collection": "solutions",
+   "alsoSuggested": [
+    "settings=\"neighbourhoods\""
+   ]
   },
   {
    "id": "assignment:solutions:passive_external_awnings/CS-C-000085",
@@ -12593,16 +12572,15 @@
    "refs": [
     {
      "sourceId": "site:research/2026-10/passive_solutions.json",
-     "locator": "passive_solutions[id=passive_false_ceiling] settings=\"neighbourhoods\""
-    },
-    {
-     "sourceId": "site:research/2026-10/passive_solutions.json",
      "locator": "passive_solutions[id=passive_false_ceiling] places=\"markets\""
     }
    ],
    "version": "0.1.0",
    "reviewRef": null,
-   "collection": "solutions"
+   "collection": "solutions",
+   "alsoSuggested": [
+    "settings=\"neighbourhoods\""
+   ]
   },
   {
    "id": "assignment:solutions:passive_false_ceiling/CS-C-000040",
@@ -12887,16 +12865,15 @@
    "refs": [
     {
      "sourceId": "site:research/2026-10/passive_solutions.json",
-     "locator": "passive_solutions[id=passive_green_roof] settings=\"neighbourhoods\""
-    },
-    {
-     "sourceId": "site:research/2026-10/passive_solutions.json",
      "locator": "passive_solutions[id=passive_green_roof] places=\"markets\""
     }
    ],
    "version": "0.1.0",
    "reviewRef": null,
-   "collection": "solutions"
+   "collection": "solutions",
+   "alsoSuggested": [
+    "settings=\"neighbourhoods\""
+   ]
   },
   {
    "id": "assignment:solutions:passive_green_roof/CS-C-000040",
@@ -13043,16 +13020,15 @@
    "refs": [
     {
      "sourceId": "site:research/2026-10/passive_solutions.json",
-     "locator": "passive_solutions[id=passive_independent_roof_shade] settings=\"neighbourhoods\""
-    },
-    {
-     "sourceId": "site:research/2026-10/passive_solutions.json",
      "locator": "passive_solutions[id=passive_independent_roof_shade] places=\"markets\""
     }
    ],
    "version": "0.1.0",
    "reviewRef": null,
-   "collection": "solutions"
+   "collection": "solutions",
+   "alsoSuggested": [
+    "settings=\"neighbourhoods\""
+   ]
   },
   {
    "id": "assignment:solutions:passive_independent_roof_shade/CS-C-000040",
@@ -13913,16 +13889,15 @@
    "refs": [
     {
      "sourceId": "site:research/2026-10/passive_solutions.json",
-     "locator": "passive_solutions[id=passive_permeable_pavements] settings=\"neighbourhoods\""
-    },
-    {
-     "sourceId": "site:research/2026-10/passive_solutions.json",
      "locator": "passive_solutions[id=passive_permeable_pavements] places=\"markets\""
     }
    ],
    "version": "0.1.0",
    "reviewRef": null,
-   "collection": "solutions"
+   "collection": "solutions",
+   "alsoSuggested": [
+    "settings=\"neighbourhoods\""
+   ]
   },
   {
    "id": "assignment:solutions:passive_permeable_pavements/CS-C-000040",
@@ -13957,16 +13932,15 @@
    "refs": [
     {
      "sourceId": "site:research/2026-10/passive_solutions.json",
-     "locator": "passive_solutions[id=passive_permeable_pavements] settings=\"neighbourhoods\""
-    },
-    {
-     "sourceId": "site:research/2026-10/passive_solutions.json",
      "locator": "passive_solutions[id=passive_permeable_pavements] places=\"waiting\""
     }
    ],
    "version": "0.1.0",
    "reviewRef": null,
-   "collection": "solutions"
+   "collection": "solutions",
+   "alsoSuggested": [
+    "settings=\"neighbourhoods\""
+   ]
   },
   {
    "id": "assignment:solutions:passive_permeable_pavements/CS-C-000085",
@@ -14069,10 +14043,6 @@
    "refs": [
     {
      "sourceId": "site:research/2026-10/passive_solutions.json",
-     "locator": "passive_solutions[id=passive_public_shade_structures] settings=\"neighbourhoods\""
-    },
-    {
-     "sourceId": "site:research/2026-10/passive_solutions.json",
      "locator": "passive_solutions[id=passive_public_shade_structures] places=\"markets\""
     },
     {
@@ -14082,7 +14052,10 @@
    ],
    "version": "0.1.0",
    "reviewRef": null,
-   "collection": "solutions"
+   "collection": "solutions",
+   "alsoSuggested": [
+    "settings=\"neighbourhoods\""
+   ]
   },
   {
    "id": "assignment:solutions:passive_public_shade_structures/CS-C-000040",
@@ -14117,16 +14090,15 @@
    "refs": [
     {
      "sourceId": "site:research/2026-10/passive_solutions.json",
-     "locator": "passive_solutions[id=passive_public_shade_structures] settings=\"neighbourhoods\""
-    },
-    {
-     "sourceId": "site:research/2026-10/passive_solutions.json",
      "locator": "passive_solutions[id=passive_public_shade_structures] places=\"waiting\""
     }
    ],
    "version": "0.1.0",
    "reviewRef": null,
-   "collection": "solutions"
+   "collection": "solutions",
+   "alsoSuggested": [
+    "settings=\"neighbourhoods\""
+   ]
   },
   {
    "id": "assignment:solutions:passive_public_shade_structures/CS-C-000085",
@@ -14251,16 +14223,15 @@
    "refs": [
     {
      "sourceId": "site:research/2026-10/passive_solutions.json",
-     "locator": "passive_solutions[id=passive_radiant_barrier] settings=\"neighbourhoods\""
-    },
-    {
-     "sourceId": "site:research/2026-10/passive_solutions.json",
      "locator": "passive_solutions[id=passive_radiant_barrier] places=\"markets\""
     }
    ],
    "version": "0.1.0",
    "reviewRef": null,
-   "collection": "solutions"
+   "collection": "solutions",
+   "alsoSuggested": [
+    "settings=\"neighbourhoods\""
+   ]
   },
   {
    "id": "assignment:solutions:passive_radiant_barrier/CS-C-000040",
@@ -14589,16 +14560,15 @@
    "refs": [
     {
      "sourceId": "site:research/2026-10/passive_solutions.json",
-     "locator": "passive_solutions[id=passive_reflective_pavements] settings=\"neighbourhoods\""
-    },
-    {
-     "sourceId": "site:research/2026-10/passive_solutions.json",
      "locator": "passive_solutions[id=passive_reflective_pavements] places=\"markets\""
     }
    ],
    "version": "0.1.0",
    "reviewRef": null,
-   "collection": "solutions"
+   "collection": "solutions",
+   "alsoSuggested": [
+    "settings=\"neighbourhoods\""
+   ]
   },
   {
    "id": "assignment:solutions:passive_reflective_pavements/CS-C-000042",
@@ -14611,16 +14581,15 @@
    "refs": [
     {
      "sourceId": "site:research/2026-10/passive_solutions.json",
-     "locator": "passive_solutions[id=passive_reflective_pavements] settings=\"neighbourhoods\""
-    },
-    {
-     "sourceId": "site:research/2026-10/passive_solutions.json",
      "locator": "passive_solutions[id=passive_reflective_pavements] places=\"waiting\""
     }
    ],
    "version": "0.1.0",
    "reviewRef": null,
-   "collection": "solutions"
+   "collection": "solutions",
+   "alsoSuggested": [
+    "settings=\"neighbourhoods\""
+   ]
   },
   {
    "id": "assignment:solutions:passive_reflective_pavements/CS-C-000085",
@@ -14745,16 +14714,15 @@
    "refs": [
     {
      "sourceId": "site:research/2026-10/passive_solutions.json",
-     "locator": "passive_solutions[id=passive_reflective_roof_tiles] settings=\"neighbourhoods\""
-    },
-    {
-     "sourceId": "site:research/2026-10/passive_solutions.json",
      "locator": "passive_solutions[id=passive_reflective_roof_tiles] places=\"markets\""
     }
    ],
    "version": "0.1.0",
    "reviewRef": null,
-   "collection": "solutions"
+   "collection": "solutions",
+   "alsoSuggested": [
+    "settings=\"neighbourhoods\""
+   ]
   },
   {
    "id": "assignment:solutions:passive_reflective_roof_tiles/CS-C-000040",
@@ -15039,16 +15007,15 @@
    "refs": [
     {
      "sourceId": "site:research/2026-10/passive_solutions.json",
-     "locator": "passive_solutions[id=passive_roof_bulk_insulation] settings=\"neighbourhoods\""
-    },
-    {
-     "sourceId": "site:research/2026-10/passive_solutions.json",
      "locator": "passive_solutions[id=passive_roof_bulk_insulation] places=\"markets\""
     }
    ],
    "version": "0.1.0",
    "reviewRef": null,
-   "collection": "solutions"
+   "collection": "solutions",
+   "alsoSuggested": [
+    "settings=\"neighbourhoods\""
+   ]
   },
   {
    "id": "assignment:solutions:passive_roof_bulk_insulation/CS-C-000040",
@@ -15655,16 +15622,15 @@
    "refs": [
     {
      "sourceId": "site:research/2026-10/passive_solutions.json",
-     "locator": "passive_solutions[id=passive_street_geometry] settings=\"neighbourhoods\""
-    },
-    {
-     "sourceId": "site:research/2026-10/passive_solutions.json",
      "locator": "passive_solutions[id=passive_street_geometry] places=\"markets\""
     }
    ],
    "version": "0.1.0",
    "reviewRef": null,
-   "collection": "solutions"
+   "collection": "solutions",
+   "alsoSuggested": [
+    "settings=\"neighbourhoods\""
+   ]
   },
   {
    "id": "assignment:solutions:passive_street_geometry/CS-C-000042",
@@ -15677,16 +15643,15 @@
    "refs": [
     {
      "sourceId": "site:research/2026-10/passive_solutions.json",
-     "locator": "passive_solutions[id=passive_street_geometry] settings=\"neighbourhoods\""
-    },
-    {
-     "sourceId": "site:research/2026-10/passive_solutions.json",
      "locator": "passive_solutions[id=passive_street_geometry] places=\"waiting\""
     }
    ],
    "version": "0.1.0",
    "reviewRef": null,
-   "collection": "solutions"
+   "collection": "solutions",
+   "alsoSuggested": [
+    "settings=\"neighbourhoods\""
+   ]
   },
   {
    "id": "assignment:solutions:passive_street_geometry/CS-C-000085",
@@ -15789,16 +15754,15 @@
    "refs": [
     {
      "sourceId": "site:research/2026-10/passive_solutions.json",
-     "locator": "passive_solutions[id=passive_street_trees] settings=\"neighbourhoods\""
-    },
-    {
-     "sourceId": "site:research/2026-10/passive_solutions.json",
      "locator": "passive_solutions[id=passive_street_trees] places=\"markets\""
     }
    ],
    "version": "0.1.0",
    "reviewRef": null,
-   "collection": "solutions"
+   "collection": "solutions",
+   "alsoSuggested": [
+    "settings=\"neighbourhoods\""
+   ]
   },
   {
    "id": "assignment:solutions:passive_street_trees/CS-C-000040",
@@ -15833,16 +15797,15 @@
    "refs": [
     {
      "sourceId": "site:research/2026-10/passive_solutions.json",
-     "locator": "passive_solutions[id=passive_street_trees] settings=\"neighbourhoods\""
-    },
-    {
-     "sourceId": "site:research/2026-10/passive_solutions.json",
      "locator": "passive_solutions[id=passive_street_trees] places=\"waiting\""
     }
    ],
    "version": "0.1.0",
    "reviewRef": null,
-   "collection": "solutions"
+   "collection": "solutions",
+   "alsoSuggested": [
+    "settings=\"neighbourhoods\""
+   ]
   },
   {
    "id": "assignment:solutions:passive_street_trees/CS-C-000085",
@@ -15967,16 +15930,15 @@
    "refs": [
     {
      "sourceId": "site:research/2026-10/passive_solutions.json",
-     "locator": "passive_solutions[id=passive_terracotta_evaporative_screen] settings=\"neighbourhoods\""
-    },
-    {
-     "sourceId": "site:research/2026-10/passive_solutions.json",
      "locator": "passive_solutions[id=passive_terracotta_evaporative_screen] places=\"markets\""
     }
    ],
    "version": "0.1.0",
    "reviewRef": null,
-   "collection": "solutions"
+   "collection": "solutions",
+   "alsoSuggested": [
+    "settings=\"neighbourhoods\""
+   ]
   },
   {
    "id": "assignment:solutions:passive_terracotta_evaporative_screen/CS-C-000042",
@@ -15989,16 +15951,15 @@
    "refs": [
     {
      "sourceId": "site:research/2026-10/passive_solutions.json",
-     "locator": "passive_solutions[id=passive_terracotta_evaporative_screen] settings=\"neighbourhoods\""
-    },
-    {
-     "sourceId": "site:research/2026-10/passive_solutions.json",
      "locator": "passive_solutions[id=passive_terracotta_evaporative_screen] places=\"waiting\""
     }
    ],
    "version": "0.1.0",
    "reviewRef": null,
-   "collection": "solutions"
+   "collection": "solutions",
+   "alsoSuggested": [
+    "settings=\"neighbourhoods\""
+   ]
   },
   {
    "id": "assignment:solutions:passive_terracotta_evaporative_screen/CS-C-000085",
@@ -16203,16 +16164,15 @@
    "refs": [
     {
      "sourceId": "site:research/2026-10/passive_solutions.json",
-     "locator": "passive_solutions[id=passive_urban_parks] settings=\"neighbourhoods\""
-    },
-    {
-     "sourceId": "site:research/2026-10/passive_solutions.json",
      "locator": "passive_solutions[id=passive_urban_parks] places=\"markets\""
     }
    ],
    "version": "0.1.0",
    "reviewRef": null,
-   "collection": "solutions"
+   "collection": "solutions",
+   "alsoSuggested": [
+    "settings=\"neighbourhoods\""
+   ]
   },
   {
    "id": "assignment:solutions:passive_urban_parks/CS-C-000040",
@@ -16351,16 +16311,15 @@
    "refs": [
     {
      "sourceId": "site:research/2026-10/passive_solutions.json",
-     "locator": "passive_solutions[id=passive_urban_waterbodies] settings=\"neighbourhoods\""
-    },
-    {
-     "sourceId": "site:research/2026-10/passive_solutions.json",
      "locator": "passive_solutions[id=passive_urban_waterbodies] places=\"markets\""
     }
    ],
    "version": "0.1.0",
    "reviewRef": null,
-   "collection": "solutions"
+   "collection": "solutions",
+   "alsoSuggested": [
+    "settings=\"neighbourhoods\""
+   ]
   },
   {
    "id": "assignment:solutions:passive_urban_waterbodies/CS-C-000085",
@@ -16485,16 +16444,15 @@
    "refs": [
     {
      "sourceId": "site:research/2026-10/passive_solutions.json",
-     "locator": "passive_solutions[id=passive_ventilated_double_roof] settings=\"neighbourhoods\""
-    },
-    {
-     "sourceId": "site:research/2026-10/passive_solutions.json",
      "locator": "passive_solutions[id=passive_ventilated_double_roof] places=\"markets\""
     }
    ],
    "version": "0.1.0",
    "reviewRef": null,
-   "collection": "solutions"
+   "collection": "solutions",
+   "alsoSuggested": [
+    "settings=\"neighbourhoods\""
+   ]
   },
   {
    "id": "assignment:solutions:passive_ventilated_double_roof/CS-C-000040",
@@ -16899,16 +16857,15 @@
    "refs": [
     {
      "sourceId": "site:research/2026-10/active_solutions.json",
-     "locator": "active_solutions[id=system_ac_commissioning_controls] settings=\"neighbourhoods\""
-    },
-    {
-     "sourceId": "site:research/2026-10/active_solutions.json",
      "locator": "active_solutions[id=system_ac_commissioning_controls] places=\"markets\""
     }
    ],
    "version": "0.1.0",
    "reviewRef": null,
-   "collection": "solutions"
+   "collection": "solutions",
+   "alsoSuggested": [
+    "settings=\"neighbourhoods\""
+   ]
   },
   {
    "id": "assignment:solutions:system_ac_commissioning_controls/CS-C-000040",
@@ -17073,16 +17030,15 @@
    "refs": [
     {
      "sourceId": "site:research/2026-10/active_solutions.json",
-     "locator": "active_solutions[id=system_appliance_energy_labels] settings=\"neighbourhoods\""
-    },
-    {
-     "sourceId": "site:research/2026-10/active_solutions.json",
      "locator": "active_solutions[id=system_appliance_energy_labels] places=\"markets\""
     }
    ],
    "version": "0.1.0",
    "reviewRef": null,
-   "collection": "solutions"
+   "collection": "solutions",
+   "alsoSuggested": [
+    "settings=\"neighbourhoods\""
+   ]
   },
   {
    "id": "assignment:solutions:system_appliance_energy_labels/CS-C-000040",
@@ -17229,16 +17185,15 @@
    "refs": [
     {
      "sourceId": "site:research/2026-10/active_solutions.json",
-     "locator": "active_solutions[id=system_building_energy_codes] settings=\"neighbourhoods\""
-    },
-    {
-     "sourceId": "site:research/2026-10/active_solutions.json",
      "locator": "active_solutions[id=system_building_energy_codes] places=\"markets\""
     }
    ],
    "version": "0.1.0",
    "reviewRef": null,
-   "collection": "solutions"
+   "collection": "solutions",
+   "alsoSuggested": [
+    "settings=\"neighbourhoods\""
+   ]
   },
   {
    "id": "assignment:solutions:system_building_energy_codes/CS-C-000040",
@@ -17385,16 +17340,15 @@
    "refs": [
     {
      "sourceId": "site:research/2026-10/active_solutions.json",
-     "locator": "active_solutions[id=system_bulk_procurement] settings=\"neighbourhoods\""
-    },
-    {
-     "sourceId": "site:research/2026-10/active_solutions.json",
      "locator": "active_solutions[id=system_bulk_procurement] places=\"markets\""
     }
    ],
    "version": "0.1.0",
    "reviewRef": null,
-   "collection": "solutions"
+   "collection": "solutions",
+   "alsoSuggested": [
+    "settings=\"neighbourhoods\""
+   ]
   },
   {
    "id": "assignment:solutions:system_bulk_procurement/CS-C-000040",
@@ -17697,16 +17651,15 @@
    "refs": [
     {
      "sourceId": "site:research/2026-10/active_solutions.json",
-     "locator": "active_solutions[id=system_cool_roof_policy] settings=\"neighbourhoods\""
-    },
-    {
-     "sourceId": "site:research/2026-10/active_solutions.json",
      "locator": "active_solutions[id=system_cool_roof_policy] places=\"markets\""
     }
    ],
    "version": "0.1.0",
    "reviewRef": null,
-   "collection": "solutions"
+   "collection": "solutions",
+   "alsoSuggested": [
+    "settings=\"neighbourhoods\""
+   ]
   },
   {
    "id": "assignment:solutions:system_cool_roof_policy/CS-C-000040",
@@ -18733,16 +18686,15 @@
    "refs": [
     {
      "sourceId": "site:research/2026-10/active_solutions.json",
-     "locator": "active_solutions[id=system_low_gwp_room_ac_transition] settings=\"neighbourhoods\""
-    },
-    {
-     "sourceId": "site:research/2026-10/active_solutions.json",
      "locator": "active_solutions[id=system_low_gwp_room_ac_transition] places=\"markets\""
     }
    ],
    "version": "0.1.0",
    "reviewRef": null,
-   "collection": "solutions"
+   "collection": "solutions",
+   "alsoSuggested": [
+    "settings=\"neighbourhoods\""
+   ]
   },
   {
    "id": "assignment:solutions:system_low_gwp_room_ac_transition/CS-C-000040",
@@ -18907,16 +18859,15 @@
    "refs": [
     {
      "sourceId": "site:research/2026-10/active_solutions.json",
-     "locator": "active_solutions[id=system_minimum_energy_performance_standards] settings=\"neighbourhoods\""
-    },
-    {
-     "sourceId": "site:research/2026-10/active_solutions.json",
      "locator": "active_solutions[id=system_minimum_energy_performance_standards] places=\"markets\""
     }
    ],
    "version": "0.1.0",
    "reviewRef": null,
-   "collection": "solutions"
+   "collection": "solutions",
+   "alsoSuggested": [
+    "settings=\"neighbourhoods\""
+   ]
   },
   {
    "id": "assignment:solutions:system_minimum_energy_performance_standards/CS-C-000040",
@@ -19063,16 +19014,15 @@
    "refs": [
     {
      "sourceId": "site:research/2026-10/active_solutions.json",
-     "locator": "active_solutions[id=system_national_cooling_action_plans] settings=\"neighbourhoods\""
-    },
-    {
-     "sourceId": "site:research/2026-10/active_solutions.json",
      "locator": "active_solutions[id=system_national_cooling_action_plans] places=\"markets\""
     }
    ],
    "version": "0.1.0",
    "reviewRef": null,
-   "collection": "solutions"
+   "collection": "solutions",
+   "alsoSuggested": [
+    "settings=\"neighbourhoods\""
+   ]
   },
   {
    "id": "assignment:solutions:system_national_cooling_action_plans/CS-C-000040",
@@ -19219,16 +19169,15 @@
    "refs": [
     {
      "sourceId": "site:research/2026-10/active_solutions.json",
-     "locator": "active_solutions[id=system_on_bill_finance] settings=\"neighbourhoods\""
-    },
-    {
-     "sourceId": "site:research/2026-10/active_solutions.json",
      "locator": "active_solutions[id=system_on_bill_finance] places=\"markets\""
     }
    ],
    "version": "0.1.0",
    "reviewRef": null,
-   "collection": "solutions"
+   "collection": "solutions",
+   "alsoSuggested": [
+    "settings=\"neighbourhoods\""
+   ]
   },
   {
    "id": "assignment:solutions:system_on_bill_finance/CS-C-000040",
@@ -19375,16 +19324,15 @@
    "refs": [
     {
      "sourceId": "site:research/2026-10/active_solutions.json",
-     "locator": "active_solutions[id=system_refrigerant_service_recovery] settings=\"neighbourhoods\""
-    },
-    {
-     "sourceId": "site:research/2026-10/active_solutions.json",
      "locator": "active_solutions[id=system_refrigerant_service_recovery] places=\"markets\""
     }
    ],
    "version": "0.1.0",
    "reviewRef": null,
-   "collection": "solutions"
+   "collection": "solutions",
+   "alsoSuggested": [
+    "settings=\"neighbourhoods\""
+   ]
   },
   {
    "id": "assignment:solutions:system_refrigerant_service_recovery/CS-C-000040",

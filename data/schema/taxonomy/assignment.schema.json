@@ -90,6 +90,14 @@
    "type": "string",
    "minLength": 1,
    "pattern": "\\S"
+  },
+  "alsoSuggested": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "minLength": 1,
+    "pattern": "\\S"
+   }
   }
  },
  "required": [

@@ -5,7 +5,7 @@ Licence: CC BY 4.0
 
 > Dwelling: A home where people sleep, rest and care for others.
 
-[Working edition 0.1.0-beta.3, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.4, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 Places where people meet heat
 
@@ -21,7 +21,7 @@ Places where people meet heat
 
 ## Where this term is used
 
-Records classified with this term by a recorded decision: 215 in all. A classification says what a record describes; it is not evidence that anything was delivered or worked.
+Records classified with this term by a recorded decision: 219 in all. A classification says what a record describes; it is not evidence that anything was delivered or worked.
 
 ### Solutions (77)
 
@@ -110,6 +110,17 @@ The record's own settings field reads "homes", which the lookup maps to Dwelling
 
 78 more in this group.
 
+### Other records (4)
+
+- Homes
+The record's own id field reads "homes", which the lookup maps to Dwelling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Doorstep rations when early-childhood centres close for heat](https://beattheheat.asia/solutions/sx_doorstep_rations_heat_closure/)
+The record's own setting field reads "homes", which the lookup maps to Dwelling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Sharing heavy household work in hot weather during pregnancy and after birth](https://beattheheat.asia/solutions/sx_household_task_sharing_pregnancy/)
+The record's own setting field reads "homes", which the lookup maps to Dwelling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Skin wetting instead of electric fans in very hot, dry heat](https://beattheheat.asia/solutions/sx_skin_wetting_dry_heat/)
+The record's own setting field reads "homes", which the lookup maps to Dwelling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+
 Every record is listed in the [record index](https://beattheheat.asia/evidence/heat-taxonomy/connections/record-index.json).
 
 ## Connections
@@ -168,7 +179,7 @@ Working on one of these for a project? [Name what you still need to know](https:
 
 **Also called**: home
 
-**Version**: Term version 0.1.0, in working edition 0.1.0-beta.3.
+**Version**: Term version 0.1.0, in working edition 0.1.0-beta.4.
 
 **Permanent address**: [https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000030/](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000030/), identifier CS-C-000030
 

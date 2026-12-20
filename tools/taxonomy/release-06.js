@@ -91,7 +91,20 @@ function publicSnapshot(T, cfg = config()) {
     audit[kind].push({ id: r.id, why: r.status === "approved" ? "status says approved but no matching approval record" : "not approved" }); return false;
   }).map(r => Object.assign({}, r, { status: "approved" }));
   const t = { approved: proj, candidates: [], sources: T.sources, assignments: pick(T.assignments, "assignments"), assertions: pick(T.assertions, "assertions"), mappingsFlat: pick(T.mappingsFlat, "mappings") };
+  // qualifiers (Phase 6.2B): only beside a statement published in this edition, with their sources found by the source check
+  const Q = require("./qualifiers-62b.js"), SG = require("../source-gate.js");
+  const qg = Q.gate(T.qualifiers || Q.load(), { statements: new Map((T.assertions || []).map(a => [a.id, a])), publicIds: new Set(t.assertions.map(a => a.id)), approvals: A, found: (id, terms) => SG.found(id, terms) });
+  audit.qualifiers = qg.held;
+  t.qualifiers = qg.public.map(q => ({ id: q.id, kind: q.kind, statement: q.statement, note: q.note || "", items: q.items, refs: q.refs.map(r => ({ sourceId: r.sourceId, locator: r.locator || "" })) }));
+  const known = new Set(t.sources.map(x => x.id));
+  for (const r of t.qualifiers.flatMap(q => q.refs)) if (!known.has(r.sourceId)) { const g = SG.get(r.sourceId) || {}; known.add(r.sourceId);
+    t.sources = t.sources.concat([{ id: r.sourceId, title: g.title || "", publisher: g.publisher || "", year: g.year || null, url: g.url || "", checked: SG.passed(r.sourceId) ? "passed" : "not passed" }]); }
+  // one collection name for solutions (Phase 6.2B): stored records keep the id they were approved under; the edition shows the canonical one
+  const canon = id => typeof id === "string" ? id.replace(/^solution:/, "solutions:") : id;
+  t.assignments = t.assignments.map(r => Object.assign({}, r, { record: canon(r.record) }));
+  t.assertions = t.assertions.map(r => Object.assign({}, r, { subject: canon(r.subject), object: canon(r.object) }));
   const snap = S.snapshot(t);
+  snap.aliases = [...new Set((T.assignments || []).map(r => r.record).concat((T.assertions || []).flatMap(r => [r.subject, r.object])).filter(x => /^solution:/.test(x || "")))].sort().map(x => ({ alias: x, canonical: canon(x) }));
   // the explicit guard for the withheld link (CS-C-000093 to CS-C-000027), whatever the data says
   const bad = snap.related.concat(snap.hierarchy.map(h => ({ from: h.narrower, to: h.broader }))).filter(r => [r.from, r.to].sort().join(" ") === "CS-C-000027 CS-C-000093");
   if (bad.length || snap.concepts.some(c => c.id === "CS-C-000027")) throw new Error("release-06: the withheld link reached the public snapshot");

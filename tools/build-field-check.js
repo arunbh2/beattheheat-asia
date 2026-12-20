@@ -42,7 +42,10 @@ function why(w) {
 const method = id => { if (/^fc-/.test(id)) return ok(id) ? cite(id) : null; const r = G.get(id); return r && G.passed(id) ? `${r.publisher ? r.publisher + ", " : ""}${r.title}${r.year ? ` (${r.year})` : ""}` : null; };
 const whyHtml = w => `<p class="fc-why"><span class="fc-why__l">${esc(T.WORDS.why)}:</span> ${w.src ? esc(w.src.join("; ")) : esc(w.rule)}</p>`;
 // a line with claims shows only when they passed; a line with `rule` shows as Common Shade's rule
-const line = x => x.claims ? (allOk(x.claims) ? { text: x.text, src: x.claims.map(cite), restricted: x.claims.some(restricted) } : null) : { text: x.text, rule: x.rule };
+// several claims from one document read as one citation with their pages together ("pp. 2, 3"), never the title twice
+const citeAll = ids => { const by = new Map(); for (const id of ids) { const c = claim(id), d = docOf(c) || {}, k = `${d.publisher}, ${d.title} (${d.year})`; const e = by.get(k) || []; if (c.at && c.at.printed && !e.includes(String(c.at.printed))) e.push(String(c.at.printed)); by.set(k, e); }
+  return [...by].map(([k, pp]) => pp.length ? `${k}, ${pp.length > 1 ? "pp." : "p."} ${pp.join(", ")}` : k); };
+const line = x => x.claims ? (allOk(x.claims) ? { text: x.text, src: citeAll(x.claims), restricted: x.claims.some(restricted) } : null) : { text: x.text, rule: x.rule };
 // words resting on a document that may not travel in CC BY exports (sources.js `exports: false`) sit between
 // <!--no-twin--> markers, which the Markdown twins leave out (toMd in tools/build-agent-files.js); the page keeps them
 const nt = (on, h) => on ? `<!--no-twin-->${h}<!--/no-twin-->` : h;
@@ -150,10 +153,14 @@ function page({ page: pg, write }) {
 // ---------- blocks on other pages ----------
 const strip = (h, m) => h.replace(new RegExp(`<!--${m}-->[\\s\\S]*?<!--/${m}-->\\n?`, "g"), "");
 const put = (h, m, block, at) => { const i = at(h); return i < 0 ? h : h.slice(0, i) + `<!--${m}-->${block}<!--/${m}-->\n` + h.slice(i); };
-function mapBlock(href, extra) {
-  const part = s => { const L = s.items.map(line).filter(Boolean); return L.length ? `<div class="fc-map__col"><h3>${esc(s.heading)}</h3><ul class="fc-list">${L.map(lineHtml).join("")}</ul></div>` : ""; };
+// a city outside India never shows a line that only holds in India (`india: true`: India's district index, its gridded
+// reanalysis); a line with `elsewhere` reads in those words there; the general limits stay, with a note on where their studies were made
+function mapBlock(href, extra, country) {
+  const home = !country || country === "India";
+  const pick = x => home ? x : x.india ? null : x.elsewhere ? Object.assign({}, x, { text: x.elsewhere }) : x;
+  const part = s => { const L = s.items.map(pick).filter(Boolean).map(line).filter(Boolean); return L.length ? `<div class="fc-map__col"><h3>${esc(s.heading)}</h3><ul class="fc-list">${L.map(lineHtml).join("")}</ul></div>` : ""; };
   return `<section class="cs-card fc-map" id="field-check" aria-labelledby="field-check-h"><h2 id="field-check-h">${esc(T.MAP.link)}</h2>
-    <div class="fc-map__cols">${part(T.MAP.tells)}${part(T.MAP.cannot)}${part(T.MAP.check)}</div>${extra ? `<p class="sol-note">${esc(extra)}</p>` : ""}
+    <div class="fc-map__cols">${part(T.MAP.tells)}${part(T.MAP.cannot)}${part(T.MAP.check)}</div>${extra ? `<p class="sol-note">${esc(extra)}</p>` : ""}${home ? "" : `<p class="sol-note">${esc(T.MAP.elsewhere)}</p>`}
     <p><a class="fc-map__go" href="${esc(href)}">${esc(T.MAP.link)}</a></p></section>`;
 }
 function sameBlock() {
@@ -187,7 +194,7 @@ function context() {
   const n = { city: 0, state: 0, sol: 0, plan: 0, same: 0, hap: 0, link: 0 };
   const rw = (rel, f) => { const file = path.join(ROOT, rel); if (!fs.existsSync(file)) return false; const a = fs.readFileSync(file, "utf8"), b = f(a); if (b !== a) fs.writeFileSync(file, b); return true; };
   const DIST = { akola: 1, nanded: 1, jalgaon: 1 };
-  for (const c of J("data/core/LIVE_CITIES.json")) if (rw(`cities/${c.id}/index.html`, h => put(strip(h, "fc-map"), "fc-map", mapBlock(T.FROM.city(c.id), DIST[c.id] ? T.MAP.district : ""), x => { const i = x.indexOf("<!--dz-gaps-->"); return i >= 0 ? i : x.lastIndexOf("</main>"); }))) n.city++;
+  for (const c of J("data/core/LIVE_CITIES.json")) if (rw(`cities/${c.id}/index.html`, h => put(strip(h, "fc-map"), "fc-map", mapBlock(T.FROM.city(c.id), DIST[c.id] ? T.MAP.district : "", c.country), x => { const i = x.indexOf("<!--dz-gaps-->"); return i >= 0 ? i : x.lastIndexOf("</main>"); }))) n.city++;
   for (const s of J("data/atlas-india/spine.json").states) if (s.id && rw(`atlas/india/${s.id}/index.html`, h => put(strip(h, "fc-map"), "fc-map", `<div class="br-s">${mapBlock(T.FROM.state(s.id))}</div>`, x => x.search(/<section class="br-s" id="method"/)))) n.state++;
   for (const d of fs.readdirSync(path.join(ROOT, "solutions"))) if (rw(`solutions/${d}/index.html`, h => !h.includes("<!--/card-->") ? h : put(strip(h, "fc-sol"), "fc-sol", `<p class="fc-sollink"><a href="${esc(T.FROM.solution(d))}">${esc(T.MAP.link)}</a></p>`, x => x.indexOf("<!--/card-->") + "<!--/card-->".length))) n.sol++;
   const planLine = (sec) => `<aside class="cs-card fc-planline"><p><strong>${esc(T.MAP.link)}</strong> ${esc(sec ? T.SECTORS[sec] : T.PAGE.short)}</p><p><a href="${esc(sec ? T.FROM.sector(sec) : T.PAGE.path)}">${esc(T.PAGE.title)}</a></p></aside>`;

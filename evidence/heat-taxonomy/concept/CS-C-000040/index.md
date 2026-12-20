@@ -1,11 +1,11 @@
 Title: School and childcare · A shared language for heat
 Address: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000040/
-Updated: 2026-12-19
+Updated: 2026-12-20
 Licence: CC BY 4.0
 
 > School and childcare: Places where children learn or are cared for.
 
-[Working edition 0.1.0-beta.3, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.4, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 Places where people meet heat
 
@@ -21,7 +21,7 @@ Places where people meet heat
 
 ## Where this term is used
 
-Records classified with this term by a recorded decision: 121 in all. A classification says what a record describes; it is not evidence that anything was delivered or worked.
+Records classified with this term by a recorded decision: 123 in all. A classification says what a record describes; it is not evidence that anything was delivered or worked.
 
 ### Solutions (63)
 
@@ -80,6 +80,13 @@ The record's own settings field reads "schools", which the lookup maps to School
 The record's own settings field reads "schools", which the lookup maps to School and childcare. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
 
 46 more in this group.
+
+### Other records (2)
+
+- Schools and childcare
+The record's own id field reads "schools", which the lookup maps to School and childcare. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Doorstep rations when early-childhood centres close for heat](https://beattheheat.asia/solutions/sx_doorstep_rations_heat_closure/)
+The record's own setting field reads "schools", which the lookup maps to School and childcare. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
 
 Every record is listed in the [record index](https://beattheheat.asia/evidence/heat-taxonomy/connections/record-index.json).
 
@@ -140,7 +147,7 @@ Working on one of these for a project? [Name what you still need to know](https:
 
 **Also called**: school; anganwadi (India, childcare centre)
 
-**Version**: Term version 0.1.0, in working edition 0.1.0-beta.3.
+**Version**: Term version 0.1.0, in working edition 0.1.0-beta.4.
 
 **Permanent address**: [https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000040/](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000040/), identifier CS-C-000040
 

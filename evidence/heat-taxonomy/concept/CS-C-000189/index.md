@@ -5,7 +5,7 @@ Licence: CC BY 4.0
 
 > Administrative record: Data from records kept for running services or budgets.
 
-[Working edition 0.1.0-beta.3, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.4, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 How we know
 
@@ -21,7 +21,38 @@ How we know
 
 ## Where this term is used
 
-No record in this edition is classified with this term yet. That means not yet reviewed, not none.
+Records classified with this term by a recorded decision: 15 in all. A classification says what a record describes; it is not evidence that anything was delivered or worked.
+
+### Other records (15)
+
+- f-a-jodhpur-cooling-station
+The record's own method field reads "administrative", which the lookup maps to Administrative record. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- f-bd-narayanganj
+The record's own method field reads "administrative", which the lookup maps to Administrative record. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- f-bkk-public-goods
+The record's own method field reads "administrative", which the lookup maps to Administrative record. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- f-bkk-running-gap
+The record's own method field reads "administrative", which the lookup maps to Administrative record. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- f-c-world-health-plans
+The record's own method field reads "administrative", which the lookup maps to Administrative record. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- f-d-in-heat-finance-architecture
+The record's own method field reads "administrative", which the lookup maps to Administrative record. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- f-d-in-maternal-plans-finance
+The record's own method field reads "administrative", which the lookup maps to Administrative record. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- f-d-in-sdrf-state-disasters
+The record's own method field reads "administrative", which the lookup maps to Administrative record. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- f-d-sewa-2023-no-payout
+The record's own method field reads "administrative", which the lookup maps to Administrative record. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- f-d-sewa-2024-payouts
+The record's own method field reads "administrative", which the lookup maps to Administrative record. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- f-in-disaster-funds
+The record's own method field reads "administrative", which the lookup maps to Administrative record. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- f-in-plans-finance
+The record's own method field reads "administrative", which the lookup maps to Administrative record. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+
+3 more in this group.
+
+Every record is listed in the [record index](https://beattheheat.asia/evidence/heat-taxonomy/connections/record-index.json).
 
 ## Connections
 
@@ -78,7 +109,7 @@ Working on one of these for a project? [Name what you still need to know](https:
 
 **Also called**: No other names recorded.
 
-**Version**: Term version 0.1.0, in working edition 0.1.0-beta.3.
+**Version**: Term version 0.1.0, in working edition 0.1.0-beta.4.
 
 **Permanent address**: [https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000189/](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000189/), identifier CS-C-000189
 

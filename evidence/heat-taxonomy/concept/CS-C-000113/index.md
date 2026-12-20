@@ -5,7 +5,7 @@ Licence: CC BY 4.0
 
 > Cool roof: A roof that reflects sunlight and releases heat, often by a light coating.
 
-[Working edition 0.1.0-beta.3, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.4, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 Kinds of action
 
@@ -21,7 +21,43 @@ Kinds of action
 
 ## Where this term is used
 
-No record in this edition is classified with this term yet. That means not yet reviewed, not none.
+Records classified with this term by a recorded decision: 14 in all. A classification says what a record describes; it is not evidence that anything was delivered or worked.
+
+### Businesses (13)
+
+- [AkzoNobel / Dulux - Singapore roof line](https://beattheheat.asia/heat-economy/businesses/akzonobel/)
+The record's own segment field reads "cool-roofs", which the lookup maps to Cool roof. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Asian Paints - SmartCare roof line](https://beattheheat.asia/heat-economy/businesses/asianpaints/)
+The record's own segment field reads "cool-roofs", which the lookup maps to Cool roof. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Berger Paints India - Roof Kool & Seal](https://beattheheat.asia/heat-economy/businesses/berger/)
+The record's own segment field reads "cool-roofs", which the lookup maps to Cool roof. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Everest Industries - cool roofing](https://beattheheat.asia/heat-economy/businesses/everest-roofing/)
+The record's own segment field reads "cool-roofs", which the lookup maps to Cool roof. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [i2Cool](https://beattheheat.asia/heat-economy/businesses/i2cool/)
+The record's own segment field reads "cool-roofs", which the lookup maps to Cool roof. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Indigo Paints - Leakproof Emulsion](https://beattheheat.asia/heat-economy/businesses/indigo-paints/)
+The record's own segment field reads "cool-roofs", which the lookup maps to Cool roof. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Kansai Nerolac - Perma No Heat](https://beattheheat.asia/heat-economy/businesses/kansai-nerolac/)
+The record's own segment field reads "cool-roofs", which the lookup maps to Cool roof. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Mahila Housing Trust - cool roofs](https://beattheheat.asia/heat-economy/businesses/mahila-housing-trust/)
+The record's own segment field reads "cool-roofs", which the lookup maps to Cool roof. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Nippon Paint - India cool-roof line](https://beattheheat.asia/heat-economy/businesses/nippon/)
+The record's own segment field reads "cool-roofs", which the lookup maps to Cool roof. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Pidilite Industries - Dr. Fixit Roofseal](https://beattheheat.asia/heat-economy/businesses/pidilite/)
+The record's own segment field reads "cool-roofs", which the lookup maps to Cool roof. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Radi-Cool](https://beattheheat.asia/heat-economy/businesses/radi-cool/)
+The record's own segment field reads "cool-roofs", which the lookup maps to Cool roof. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [SPACECOOL](https://beattheheat.asia/heat-economy/businesses/spacecool/)
+The record's own segment field reads "cool-roofs", which the lookup maps to Cool roof. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+
+1 more in this group.
+
+### Other records (1)
+
+- [Cool roof](https://beattheheat.asia/glossary/#coolroof)
+The record's own id field reads "cool roof" and "coolroof", which the lookup maps to Cool roof. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+
+Every record is listed in the [record index](https://beattheheat.asia/evidence/heat-taxonomy/connections/record-index.json).
 
 ## Connections
 
@@ -78,7 +114,7 @@ Working on one of these for a project? [Name what you still need to know](https:
 
 **Also called**: reflective roof
 
-**Version**: Term version 0.1.0, in working edition 0.1.0-beta.3.
+**Version**: Term version 0.1.0, in working edition 0.1.0-beta.4.
 
 **Permanent address**: [https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000113/](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000113/), identifier CS-C-000113
 

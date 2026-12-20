@@ -135,5 +135,9 @@ Related practical actions: [Markets and neighbourhoods](https://beattheheat.asia
 
 [Back to the solutions library](https://beattheheat.asia/solutions/) · [Every solution, page by page](https://beattheheat.asia/solutions/all/) · [Your shortlist](https://beattheheat.asia/solutions/#compare)
 
+## Where to go next
+
+Terms used for this record in the shared language for heat: [Cooling place](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000124/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
+
 ---
 Human edition: https://beattheheat.asia/solutions/active_public_cooling_centre/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

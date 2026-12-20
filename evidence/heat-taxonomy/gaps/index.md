@@ -5,7 +5,7 @@ Licence: CC BY 4.0
 
 > Write one evidence question about a population, a setting, a measure and an outcome, then print or save it with the evidence it needs and the next measurement.
 
-[Working edition 0.1.0-beta.3, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.4, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 # Name what you still need to know
 

@@ -133,7 +133,7 @@
   {
    "record": "evidence_studies:dh-hfps-data",
    "sourceHash": "cf95bad49f92d7d0",
-   "state": "supported",
+   "state": "partial",
    "answers": {
     "studied": true,
     "unit": true,
@@ -177,7 +177,7 @@
   {
    "record": "evidence_studies:dh-id-wash",
    "sourceHash": "7f68127a6f252f2c",
-   "state": "supported",
+   "state": "partial",
    "answers": {
     "studied": true,
     "unit": true,
@@ -329,7 +329,7 @@
   {
    "record": "evidence_studies:dh-nyc-outages",
    "sourceHash": "da3a210f4bad3402",
-   "state": "supported",
+   "state": "partial",
    "answers": {
     "studied": true,
     "unit": true,
@@ -536,7 +536,7 @@
   {
    "record": "evidence_studies:dh-spmi-education",
    "sourceHash": "43ec1a228ac9b3b1",
-   "state": "supported",
+   "state": "partial",
    "answers": {
     "studied": true,
     "unit": true,
@@ -580,7 +580,7 @@
   {
    "record": "evidence_studies:dh-us-outages",
    "sourceHash": "53835235257ca9ca",
-   "state": "supported",
+   "state": "partial",
    "answers": {
     "studied": true,
     "unit": true,
@@ -719,7 +719,7 @@
   {
    "record": "evidence_studies:fo-wrii-surat",
    "sourceHash": "0119a31cc9fbccf6",
-   "state": "supported",
+   "state": "partial",
    "answers": {
     "studied": true,
     "unit": false,
@@ -864,7 +864,7 @@
   {
    "record": "evidence_studies:h2-gli-six",
    "sourceHash": "148cb990affa42c6",
-   "state": "supported",
+   "state": "partial",
    "answers": {
     "studied": true,
     "unit": false,
@@ -984,7 +984,7 @@
   {
    "record": "evidence_studies:pf-bkk-schoolboys",
    "sourceHash": "cdfca84ba18cc823",
-   "state": "supported",
+   "state": "partial",
    "answers": {
     "studied": true,
     "unit": true,
@@ -1003,7 +1003,7 @@
   {
    "record": "evidence_studies:pf-cccp-ap",
    "sourceHash": "4fc94bd4a017e87a",
-   "state": "supported",
+   "state": "partial",
    "answers": {
     "studied": true,
     "unit": true,
@@ -1072,7 +1072,7 @@
   {
    "record": "evidence_studies:pf-gujarat-indoor",
    "sourceHash": "a109e4469f4c2bb7",
-   "state": "supported",
+   "state": "partial",
    "answers": {
     "studied": true,
     "unit": true,
@@ -1116,7 +1116,7 @@
   {
    "record": "evidence_studies:pf-heat-ed-karachi",
    "sourceHash": "effddf694c23d29c",
-   "state": "supported",
+   "state": "partial",
    "answers": {
     "studied": true,
     "unit": true,
@@ -1135,7 +1135,7 @@
   {
    "record": "evidence_studies:pf-heat-ed-karachi-10y",
    "sourceHash": "7d360a6f0bb42c16",
-   "state": "supported",
+   "state": "partial",
    "answers": {
     "studied": true,
     "unit": true,
@@ -1211,7 +1211,7 @@
   {
    "record": "evidence_studies:pf-isb-green",
    "sourceHash": "92321402e53a4483",
-   "state": "supported",
+   "state": "partial",
    "answers": {
     "studied": true,
     "unit": true,
@@ -1268,7 +1268,7 @@
   {
    "record": "evidence_studies:pf-rmg-crossover",
    "sourceHash": "12d7e8ac2a47923f",
-   "state": "supported",
+   "state": "partial",
    "answers": {
     "studied": true,
     "unit": true,
@@ -1496,7 +1496,7 @@
   {
    "record": "evidence_studies:pf2-cooling-centre-lab",
    "sourceHash": "260022207a768037",
-   "state": "supported",
+   "state": "partial",
    "answers": {
     "studied": true,
     "unit": true,
@@ -1787,7 +1787,7 @@
   {
    "record": "evidence_studies:pf2-refugee-settlements",
    "sourceHash": "a302988780537b5b",
-   "state": "supported",
+   "state": "partial",
    "answers": {
     "studied": true,
     "unit": true,
@@ -2088,7 +2088,7 @@
   {
    "record": "evidence_studies:src-lk-makassar-settlements",
    "sourceHash": "ab86d4971ce5f1d0",
-   "state": "supported",
+   "state": "partial",
    "answers": {
     "studied": true,
     "unit": true,
@@ -2107,7 +2107,7 @@
   {
    "record": "evidence_studies:src-lk-wb-brickfields",
    "sourceHash": "5996c7e7078ad3c0",
-   "state": "supported",
+   "state": "partial",
    "answers": {
     "studied": true,
     "unit": true,
@@ -2265,7 +2265,7 @@
   {
    "record": "evidence_studies:w3a-cane-th",
    "sourceHash": "3ad2ef3a8fd8c20c",
-   "state": "supported",
+   "state": "partial",
    "answers": {
     "studied": true,
     "unit": false,
@@ -2517,96 +2517,6 @@
  ],
  "assignments": [
   {
-   "id": "assignment:evidence_studies:dh-hfps-data/CS-C-000187",
-   "record": "evidence_studies:dh-hfps-data",
-   "concept": "CS-C-000187",
-   "field": "review.result_kind",
-   "method": "direct",
-   "reason": "exact controlled value",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:data/evidence/inbox/2026-12-disability-heat.json",
-     "locator": "candidates[id=dh-hfps-data] review.result_kind=\"measured result\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "evidence_studies"
-  },
-  {
-   "id": "assignment:evidence_studies:dh-id-wash/CS-C-000187",
-   "record": "evidence_studies:dh-id-wash",
-   "concept": "CS-C-000187",
-   "field": "review.result_kind",
-   "method": "direct",
-   "reason": "exact controlled value",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:data/evidence/inbox/2026-12-disability-heat.json",
-     "locator": "candidates[id=dh-id-wash] review.result_kind=\"measured result\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "evidence_studies"
-  },
-  {
-   "id": "assignment:evidence_studies:dh-nyc-outages/CS-C-000187",
-   "record": "evidence_studies:dh-nyc-outages",
-   "concept": "CS-C-000187",
-   "field": "review.result_kind",
-   "method": "direct",
-   "reason": "exact controlled value",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:data/evidence/inbox/2026-12-disability-heat.json",
-     "locator": "candidates[id=dh-nyc-outages] review.result_kind=\"measured result\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "evidence_studies"
-  },
-  {
-   "id": "assignment:evidence_studies:dh-spmi-education/CS-C-000187",
-   "record": "evidence_studies:dh-spmi-education",
-   "concept": "CS-C-000187",
-   "field": "review.result_kind",
-   "method": "direct",
-   "reason": "exact controlled value",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:data/evidence/inbox/2026-12-disability-heat.json",
-     "locator": "candidates[id=dh-spmi-education] review.result_kind=\"measured result\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "evidence_studies"
-  },
-  {
-   "id": "assignment:evidence_studies:dh-us-outages/CS-C-000187",
-   "record": "evidence_studies:dh-us-outages",
-   "concept": "CS-C-000187",
-   "field": "review.result_kind",
-   "method": "direct",
-   "reason": "exact controlled value",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:data/evidence/inbox/2026-12-disability-heat.json",
-     "locator": "candidates[id=dh-us-outages] review.result_kind=\"measured result\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "evidence_studies"
-  },
-  {
    "id": "assignment:evidence_studies:fo-ceew-hri/CS-C-000188",
    "record": "evidence_studies:fo-ceew-hri",
    "concept": "CS-C-000188",
@@ -2654,24 +2564,6 @@
     {
      "sourceId": "site:data/evidence/inbox/2026-12-five-orgs-heat.json",
      "locator": "candidates[id=fo-wrii-mp] review.result_kind=\"modelled result\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "evidence_studies"
-  },
-  {
-   "id": "assignment:evidence_studies:fo-wrii-surat/CS-C-000187",
-   "record": "evidence_studies:fo-wrii-surat",
-   "concept": "CS-C-000187",
-   "field": "review.result_kind",
-   "method": "direct",
-   "reason": "exact controlled value",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:data/evidence/inbox/2026-12-five-orgs-heat.json",
-     "locator": "candidates[id=fo-wrii-surat] review.result_kind=\"measured result\""
     }
    ],
    "version": "0.1.0",
@@ -2733,24 +2625,6 @@
    "collection": "evidence_studies"
   },
   {
-   "id": "assignment:evidence_studies:h2-gli-six/CS-C-000187",
-   "record": "evidence_studies:h2-gli-six",
-   "concept": "CS-C-000187",
-   "field": "review.result_kind",
-   "method": "direct",
-   "reason": "exact controlled value",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:data/evidence/inbox/2026-12-heat-orgs-2.json",
-     "locator": "candidates[id=h2-gli-six] review.result_kind=\"measured result\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "evidence_studies"
-  },
-  {
    "id": "assignment:evidence_studies:pf-ac-tradeoff/CS-C-000188",
    "record": "evidence_studies:pf-ac-tradeoff",
    "concept": "CS-C-000188",
@@ -2762,132 +2636,6 @@
     {
      "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers.json",
      "locator": "candidates[id=pf-ac-tradeoff] review.result_kind=\"modelled result\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "evidence_studies"
-  },
-  {
-   "id": "assignment:evidence_studies:pf-bkk-schoolboys/CS-C-000187",
-   "record": "evidence_studies:pf-bkk-schoolboys",
-   "concept": "CS-C-000187",
-   "field": "review.result_kind",
-   "method": "direct",
-   "reason": "exact controlled value",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers.json",
-     "locator": "candidates[id=pf-bkk-schoolboys] review.result_kind=\"measured result\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "evidence_studies"
-  },
-  {
-   "id": "assignment:evidence_studies:pf-cccp-ap/CS-C-000187",
-   "record": "evidence_studies:pf-cccp-ap",
-   "concept": "CS-C-000187",
-   "field": "review.result_kind",
-   "method": "direct",
-   "reason": "exact controlled value",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers.json",
-     "locator": "candidates[id=pf-cccp-ap] review.result_kind=\"measured result\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "evidence_studies"
-  },
-  {
-   "id": "assignment:evidence_studies:pf-gujarat-indoor/CS-C-000187",
-   "record": "evidence_studies:pf-gujarat-indoor",
-   "concept": "CS-C-000187",
-   "field": "review.result_kind",
-   "method": "direct",
-   "reason": "exact controlled value",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers.json",
-     "locator": "candidates[id=pf-gujarat-indoor] review.result_kind=\"measured result\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "evidence_studies"
-  },
-  {
-   "id": "assignment:evidence_studies:pf-heat-ed-karachi/CS-C-000187",
-   "record": "evidence_studies:pf-heat-ed-karachi",
-   "concept": "CS-C-000187",
-   "field": "review.result_kind",
-   "method": "direct",
-   "reason": "exact controlled value",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers.json",
-     "locator": "candidates[id=pf-heat-ed-karachi] review.result_kind=\"measured result\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "evidence_studies"
-  },
-  {
-   "id": "assignment:evidence_studies:pf-heat-ed-karachi-10y/CS-C-000187",
-   "record": "evidence_studies:pf-heat-ed-karachi-10y",
-   "concept": "CS-C-000187",
-   "field": "review.result_kind",
-   "method": "direct",
-   "reason": "exact controlled value",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers.json",
-     "locator": "candidates[id=pf-heat-ed-karachi-10y] review.result_kind=\"measured result\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "evidence_studies"
-  },
-  {
-   "id": "assignment:evidence_studies:pf-isb-green/CS-C-000187",
-   "record": "evidence_studies:pf-isb-green",
-   "concept": "CS-C-000187",
-   "field": "review.result_kind",
-   "method": "direct",
-   "reason": "exact controlled value",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers.json",
-     "locator": "candidates[id=pf-isb-green] review.result_kind=\"measured result\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "evidence_studies"
-  },
-  {
-   "id": "assignment:evidence_studies:pf-rmg-crossover/CS-C-000187",
-   "record": "evidence_studies:pf-rmg-crossover",
-   "concept": "CS-C-000187",
-   "field": "review.result_kind",
-   "method": "direct",
-   "reason": "exact controlled value",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers.json",
-     "locator": "candidates[id=pf-rmg-crossover] review.result_kind=\"measured result\""
     }
    ],
    "version": "0.1.0",
@@ -2949,24 +2697,6 @@
    "collection": "evidence_studies"
   },
   {
-   "id": "assignment:evidence_studies:pf2-cooling-centre-lab/CS-C-000187",
-   "record": "evidence_studies:pf2-cooling-centre-lab",
-   "concept": "CS-C-000187",
-   "field": "review.result_kind",
-   "method": "direct",
-   "reason": "exact controlled value",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers-2.json",
-     "locator": "candidates[id=pf2-cooling-centre-lab] review.result_kind=\"measured result\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "evidence_studies"
-  },
-  {
    "id": "assignment:evidence_studies:pf2-hot-polluted/CS-C-000188",
    "record": "evidence_studies:pf2-hot-polluted",
    "concept": "CS-C-000188",
@@ -3003,24 +2733,6 @@
    "collection": "evidence_studies"
   },
   {
-   "id": "assignment:evidence_studies:pf2-refugee-settlements/CS-C-000187",
-   "record": "evidence_studies:pf2-refugee-settlements",
-   "concept": "CS-C-000187",
-   "field": "review.result_kind",
-   "method": "direct",
-   "reason": "exact controlled value",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers-2.json",
-     "locator": "candidates[id=pf2-refugee-settlements] review.result_kind=\"measured result\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "evidence_studies"
-  },
-  {
    "id": "assignment:evidence_studies:se-gca/CS-C-000188",
    "record": "evidence_studies:se-gca",
    "concept": "CS-C-000188",
@@ -3032,60 +2744,6 @@
     {
      "sourceId": "site:data/evidence/inbox/2026-12-seforall-heat.json",
      "locator": "candidates[id=se-gca] review.result_kind=\"modelled result\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "evidence_studies"
-  },
-  {
-   "id": "assignment:evidence_studies:src-lk-makassar-settlements/CS-C-000187",
-   "record": "evidence_studies:src-lk-makassar-settlements",
-   "concept": "CS-C-000187",
-   "field": "review.result_kind",
-   "method": "direct",
-   "reason": "exact controlled value",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers-2.json",
-     "locator": "candidates[id=src-lk-makassar-settlements] review.result_kind=\"measured result\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "evidence_studies"
-  },
-  {
-   "id": "assignment:evidence_studies:src-lk-wb-brickfields/CS-C-000187",
-   "record": "evidence_studies:src-lk-wb-brickfields",
-   "concept": "CS-C-000187",
-   "field": "review.result_kind",
-   "method": "direct",
-   "reason": "exact controlled value",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:data/evidence/inbox/2026-12-heat-reports.json",
-     "locator": "candidates[id=src-lk-wb-brickfields] review.result_kind=\"measured result\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "evidence_studies"
-  },
-  {
-   "id": "assignment:evidence_studies:w3a-cane-th/CS-C-000187",
-   "record": "evidence_studies:w3a-cane-th",
-   "concept": "CS-C-000187",
-   "field": "review.result_kind",
-   "method": "direct",
-   "reason": "exact controlled value",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:data/evidence/inbox/2026-12-heat-orgs-3a.json",
-     "locator": "candidates[id=w3a-cane-th] review.result_kind=\"measured result\""
     }
    ],
    "version": "0.1.0",

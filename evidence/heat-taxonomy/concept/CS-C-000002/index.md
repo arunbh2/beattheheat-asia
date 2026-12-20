@@ -5,7 +5,7 @@ Licence: CC BY 4.0
 
 > Heatwave: A spell of unusually hot weather lasting at least two to three days with a noticeable effect on people, measured against local thresholds rather than one universal number.
 
-[Working edition 0.1.0-beta.3, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.4, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 Kinds of heat
 
@@ -21,7 +21,32 @@ Kinds of heat
 
 ## Where this term is used
 
-No record in this edition is classified with this term yet. That means not yet reviewed, not none.
+Records classified with this term by a recorded decision: 11 in all. A classification says what a record describes; it is not evidence that anything was delivered or worked.
+
+### Other records (11)
+
+- [Heatwave](https://beattheheat.asia/glossary/#heatwave)
+The record's own id field reads "heatwave", which the lookup maps to Heatwave. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- The heatwave behind South Asia’s first city heat plan
+Every record in this collection is a kind of Heatwave. The tag says what the record is; it does not report delivery, effectiveness or measured outcomes.
+- The heatwave that taught Odisha to plan
+Every record in this collection is a kind of Heatwave. The tag says what the record is; it does not report delivery, effectiveness or measured outcomes.
+- South Asia’s deadliest recent heatwave
+Every record in this collection is a kind of Heatwave. The tag says what the record is; it does not report delivery, effectiveness or measured outcomes.
+- A pre-monsoon heatwave made three times more likely
+Every record in this collection is a kind of Heatwave. The tag says what the record is; it does not report delivery, effectiveness or measured outcomes.
+- Three weeks that killed more than 1,300
+Every record in this collection is a kind of Heatwave. The tag says what the record is; it does not report delivery, effectiveness or measured outcomes.
+- Humid heat that was near impossible without climate change
+Every record in this collection is a kind of Heatwave. The tag says what the record is; it does not report delivery, effectiveness or measured outcomes.
+- Asia’s hottest April: schools shut from Dhaka to Manila
+Every record in this collection is a kind of Heatwave. The tag says what the record is; it does not report delivery, effectiveness or measured outcomes.
+- Weeks of record heat in the north
+Every record in this collection is a kind of Heatwave. The tag says what the record is; it does not report delivery, effectiveness or measured outcomes.
+- El Niño and warming break Southeast Asia’s records
+Every record in this collection is a kind of Heatwave. The tag says what the record is; it does not report delivery, effectiveness or measured outcomes.
+- The spring that came months too hot
+Every record in this collection is a kind of Heatwave. The tag says what the record is; it does not report delivery, effectiveness or measured outcomes.
 
 ## Connections
 
@@ -80,7 +105,7 @@ Working on one of these for a project? [Name what you still need to know](https:
 
 **Also called**: heat wave; heatwaves
 
-**Version**: Term version 0.1.0, in working edition 0.1.0-beta.3.
+**Version**: Term version 0.1.0, in working edition 0.1.0-beta.4.
 
 **Permanent address**: [https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000002/](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000002/), identifier CS-C-000002
 

@@ -5,7 +5,7 @@ Licence: CC BY 4.0
 
 > Heat action plan: A plan that sets out who does what before, during and after heat. A plan is an instrument; adoption is not proof of delivery.
 
-[Working edition 0.1.0-beta.3, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.4, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 Kinds of action
 
@@ -21,7 +21,7 @@ Kinds of action
 
 ## Where this term is used
 
-Records classified with this term by a recorded decision: 85 in all. A classification says what a record describes; it is not evidence that anything was delivered or worked.
+Records classified with this term by a recorded decision: 87 in all. A classification says what a record describes; it is not evidence that anything was delivered or worked.
 
 ### India heat action plans (85)
 
@@ -51,6 +51,13 @@ The record's own document_type field reads "HAP" and "heat action plan", which t
 The record's own document_type field reads "HAP" and "heat action plan", which the lookup maps to Heat action plan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
 
 73 more in this group.
+
+### Other records (2)
+
+- [Heat action plan](https://beattheheat.asia/glossary/#hap)
+The record's own id field reads "hap" and "heat action plan", which the lookup maps to Heat action plan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Heat action plans](https://beattheheat.asia/actions/#hap)
+The record's own id field reads "hap", which the lookup maps to Heat action plan. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
 
 Every record is listed in the [record index](https://beattheheat.asia/evidence/heat-taxonomy/connections/record-index.json).
 
@@ -110,7 +117,7 @@ Working on one of these for a project? [Name what you still need to know](https:
 
 **Also called**: HAP
 
-**Version**: Term version 0.1.0, in working edition 0.1.0-beta.3.
+**Version**: Term version 0.1.0, in working edition 0.1.0-beta.4.
 
 **Permanent address**: [https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000131/](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000131/), identifier CS-C-000131
 

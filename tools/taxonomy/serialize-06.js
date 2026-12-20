@@ -37,6 +37,22 @@ const byId = (a, b) => a.id < b.id ? -1 : a.id > b.id ? 1 : 0;
 // ---------- the snapshot ----------
 // One function decides what is in a release: approved concepts; links only between approved concepts; assignments
 // and assertions only when approved and resting on sources that passed. Everything left out is counted by reason.
+// Provenance stays structured ({ sourceId, locator }) from the record to every format; a locator may hold "; "
+// or any other punctuation, so nothing downstream ever splits a joined string. Identical pairs are kept once.
+const CTRL = /[\u0000-\u001F\u007F]/;
+function normRefs(refs) {
+  const out = [], seen = new Set(), invalid = []; let duplicates = 0;
+  for (const r of Array.isArray(refs) ? refs : []) {
+    const id = r && r.sourceId, loc = r && r.locator == null ? "" : r && r.locator;
+    if (typeof id !== "string" || !id.trim() || CTRL.test(id) || /\s@\s/.test(id)) { invalid.push("source id " + JSON.stringify(id)); continue; }
+    if (typeof loc !== "string" || CTRL.test(loc)) { invalid.push("locator of " + id + " " + JSON.stringify(loc)); continue; }
+    const k = id + "\u0001" + loc.trim(); if (seen.has(k)) { duplicates++; continue; }
+    seen.add(k); out.push({ sourceId: id, locator: loc.trim() });
+  }
+  return { refs: out, invalid, duplicates };
+}
+// for reading only: a joined form is presentation, never parsed back
+const refText = refs => refs.map(r => r.sourceId + (r.locator ? " @ " + r.locator : "")).join(" | ");
 function snapshot(T, opt = {}) {
   const fiction = !!opt.fiction, ok = fiction ? "fixture" : "approved";
   const schemeUri = fiction ? opt.schemeUri : `${L.ORIGIN}/evidence/heat-taxonomy/`;
@@ -71,18 +87,32 @@ function snapshot(T, opt = {}) {
   }
   for (const s of T.assertions || []) {
     if (s.status !== ok) { excluded.assertionsNotApproved++; continue; }
-    const bad = (s.refs || []).filter(r => !passed(r.sourceId)).map(r => r.sourceId);
-    if (bad.length || !(s.refs || []).length) { excluded.assertionsSourceNotPassed.push(s.id); continue; }
+    const nr = normRefs(s.refs);
+    if (nr.invalid.length) { (excluded.assertionsInvalidRef = excluded.assertionsInvalidRef || []).push(s.id + ": " + nr.invalid.join("; ")); continue; }
+    if (nr.duplicates) excluded.duplicateProvenance = (excluded.duplicateProvenance || 0) + nr.duplicates;
+    const bad = nr.refs.filter(r => !passed(r.sourceId)).map(r => r.sourceId);
+    if (bad.length || !nr.refs.length) { excluded.assertionsSourceNotPassed.push(s.id); continue; }
     assertions.push({ id: s.id, uri: schemeUri.replace(/\/?$/, "/") + "assertion/" + encodeURIComponent(s.id), subject: s.subject, predicate: s.predicate, object: s.object, claim: s.claim || "",
-      scope: s.scope || "", period: s.period || "", certainty: s.certainty || "", limitation: s.limitation || "", sources: (s.refs || []).map(r => r.sourceId + (r.locator ? " @ " + r.locator : "")).join("; ") });
+      scope: s.scope || "", period: s.period || "", certainty: s.certainty || "", limitation: s.limitation || "", refs: nr.refs, sources: refText(nr.refs) });
   }
-  const usedSources = [...new Set(concepts.flatMap(c => c.refs.map(r => r.sourceId)).concat(assertions.flatMap(a => a.sources.split("; ").map(x => x.split(" @ ")[0]))))].sort();
+  // qualifiers (Phase 6.2B): what a public statement measured, under which conditions, where its sources disagree.
+  // Each is addressed on its statement's own address (a fragment), so it never needs an address of its own.
+  const qualifiers = [], aUri = new Map(assertions.map(a => [a.id, a.uri]));
+  for (const q of T.qualifiers || []) {
+    if (!aUri.has(q.statement)) { (excluded.qualifiersNoStatement = excluded.qualifiersNoStatement || []).push(q.id); continue; }
+    const nr = normRefs(q.refs);
+    if (nr.invalid.length || !nr.refs.length || nr.refs.some(r => !passed(r.sourceId))) { (excluded.qualifiersSourceNotPassed = excluded.qualifiersSourceNotPassed || []).push(q.id); continue; }
+    qualifiers.push({ id: q.id, uri: aUri.get(q.statement) + "#" + String(q.id).replace(/:/g, "-"), statement: q.statement, kind: q.kind, note: q.note || "",
+      items: (q.items || []).map((x, i) => ({ n: String(i + 1), role: x.role, text: x.text })), refs: nr.refs, sources: refText(nr.refs) });
+  }
+  const usedSources = [...new Set(concepts.flatMap(c => c.refs.map(r => r.sourceId)).concat(assertions.flatMap(a => a.refs.map(r => r.sourceId)), qualifiers.flatMap(q => q.refs.map(r => r.sourceId))))].sort();
   const sources = usedSources.map(id => { const s = srcOf(id); return s ? { id, title: s.title || "", publisher: s.publisher || "", year: s.year || null, url: s.url || "", checked: s.checked || null } : { id, title: /^site:/.test(id) ? "Common Shade's own file: " + id.slice(5) : "", publisher: /^site:/.test(id) ? "Common Shade" : "", year: null, url: "", checked: /^site:/.test(id) ? "site file" : null }; });
   const snap = { scheme: { uri: schemeUri, title: fiction ? "Fictional heat taxonomy (test fixture)" : "Common Shade heat taxonomy", fiction, version: null, releaseDate: null,
       licence: fiction ? "Fiction for tests" : "CC-BY-4.0 (proposed: the site's open-data licence; not yet decided for this release)", status: "unreleased draft export, not published" },
     concepts, hierarchy: hierarchy.sort((a, b) => (a.narrower + a.broader).localeCompare(b.narrower + b.broader)), related: [...pairs.values()].sort((a, b) => (a.from + a.to).localeCompare(b.from + b.to)),
-    facets, mappings: mappings.sort(byId), assignments: assignments.sort(byId), assertions: assertions.sort(byId), sources, excluded };
-  snap.snapshotHash = sha(canon({ concepts: snap.concepts, hierarchy: snap.hierarchy, related: snap.related, facets: snap.facets, mappings: snap.mappings, assignments: snap.assignments, assertions: snap.assertions }));
+    facets, mappings: mappings.sort(byId), assignments: assignments.sort(byId), assertions: assertions.sort(byId), qualifiers: qualifiers.sort(byId), sources, excluded };
+  // the qualifier key joins the fingerprint only once there is one, so an edition without any keeps its earlier hash
+  snap.snapshotHash = sha(canon(Object.assign({ concepts: snap.concepts, hierarchy: snap.hierarchy, related: snap.related, facets: snap.facets, mappings: snap.mappings, assignments: snap.assignments, assertions: snap.assertions }, snap.qualifiers.length ? { qualifiers: snap.qualifiers } : {})));
   return snap;
 }
 
@@ -120,10 +150,21 @@ function triples(snap) {
     out.push([a.uri, NS.rdf + "type", I(cs + "Assertion")], [a.uri, cs + "subjectRecord", S(a.subject)], [a.uri, cs + "predicate", S(a.predicate)],
       [a.uri, cs + "object", u.has(a.object) ? I(u.get(a.object)) : S(a.object)], [a.uri, cs + "claim", S(a.claim, lang)], [a.uri, cs + "scope", S(a.scope, lang)],
       [a.uri, cs + "period", S(a.period)], [a.uri, cs + "certainty", S(a.certainty)], [a.uri, cs + "limitation", S(a.limitation, lang)]);
-    for (const s of a.sources.split("; ")) out.push([a.uri, NS.prov + "wasDerivedFrom", S(s)]);
+    const refs = a.refs || [];
+    for (const id of [...new Set(refs.map(r => r.sourceId))]) out.push([a.uri, NS.prov + "wasDerivedFrom", S(id)]);
+    refs.forEach((r, i) => { const n = a.uri + "#source-" + (i + 1); out.push([a.uri, cs + "sourceReference", I(n)], [n, NS.rdf + "type", I(cs + "SourceReference")], [n, cs + "sourceId", S(r.sourceId)]); if (r.locator) out.push([n, cs + "locator", S(r.locator)]); });
+  }
+  for (const q of snap.qualifiers || []) {
+    const st = snap.assertions.find(a => a.id === q.statement);
+    out.push([q.uri, NS.rdf + "type", I(cs + "Qualifier")], [q.uri, cs + "qualifies", I(st.uri)], [q.uri, cs + "qualifierKind", S(q.kind)]);
+    if (q.note) out.push([q.uri, cs + "note", S(q.note, lang)]);
+    for (const x of q.items) { const n = q.uri + "-item-" + x.n; out.push([q.uri, cs + "item", I(n)], [n, NS.rdf + "type", I(cs + "QualifierItem")], [n, cs + "position", S(x.n)], [n, cs + "role", S(x.role)], [n, cs + "text", S(x.text, lang)]); }
+    for (const id of [...new Set(q.refs.map(r => r.sourceId))]) out.push([q.uri, NS.prov + "wasDerivedFrom", S(id)]);
+    q.refs.forEach((r, i) => { const n = q.uri + "-source-" + (i + 1); out.push([q.uri, cs + "sourceReference", I(n)], [n, NS.rdf + "type", I(cs + "SourceReference")], [n, cs + "sourceId", S(r.sourceId)]); if (r.locator) out.push([n, cs + "locator", S(r.locator)]); });
   }
   for (const a of snap.assignments) { const n = S_.replace(/\/?$/, "/") + "assignment/" + encodeURIComponent(a.id); out.push([n, NS.rdf + "type", I(cs + "Assignment")], [n, cs + "record", S(a.record)], [n, cs + "concept", I(u.get(a.concept))], [n, cs + "field", S(a.field)], [n, cs + "quote", S(a.quote)], [n, cs + "meaning", S(a.meaning)]); }
-  return out;
+  // an RDF graph is a set: the count every manifest states is the count a parser finds
+  const seen = new Set(); return out.filter(t => { const k = tkey(t); if (seen.has(k)) return false; seen.add(k); return true; });
 }
 // a language tag from the script, for labels that are not English; never a guess about the people who use them
 function guessLang(s) {
@@ -147,7 +188,11 @@ const TABLES = {
   "sources.csv": { key: "id", cols: ["id", "title", "publisher", "year", "url", "checked"], rows: s => s.sources },
   "mappings.csv": { key: "id", cols: ["id", "concept", "predicate", "target"], rows: s => s.mappings },
   "assignments.csv": { key: "id", cols: ["id", "record", "concept", "field", "method", "quote", "meaning", "sources"], rows: s => s.assignments },
-  "assertions.csv": { key: "id", cols: ["id", "uri", "subject", "predicate", "object", "claim", "scope", "period", "certainty", "limitation", "sources"], rows: s => s.assertions }
+  "assertions.csv": { key: "id", cols: ["id", "uri", "subject", "predicate", "object", "claim", "scope", "period", "certainty", "limitation", "sources"], rows: s => s.assertions },
+  "assertion-sources.csv": { key: "id+sourceId+locator", cols: ["id", "sourceId", "locator"], rows: s => s.assertions.flatMap(a => (a.refs || []).map(r => ({ id: a.id, sourceId: r.sourceId, locator: r.locator }))) },
+  "qualifiers.csv": { key: "id", cols: ["id", "uri", "statement", "kind", "note", "sources"], rows: s => s.qualifiers || [] },
+  "qualifier-items.csv": { key: "id+n", cols: ["id", "n", "role", "text"], rows: s => (s.qualifiers || []).flatMap(q => q.items.map(x => ({ id: q.id, n: x.n, role: x.role, text: x.text }))) },
+  "qualifier-sources.csv": { key: "id+sourceId+locator", cols: ["id", "sourceId", "locator"], rows: s => (s.qualifiers || []).flatMap(q => q.refs.map(r => ({ id: q.id, sourceId: r.sourceId, locator: r.locator }))) }
 };
 const DICT = {
   id: "Stable concept id (CS-C-nnnnnn). Never reused or renumbered.", uri: "The address that identifies the item.", facet: "The facet (T01 to T16) the concept belongs to.",
@@ -156,8 +201,11 @@ const DICT = {
   narrower: "The narrower concept id.", broader: "The broader concept id.", from: "One concept id of a related pair.", to: "The other concept id of the pair.",
   facetLabel: "The facet's plain name.", concept: "A concept id.", sourceId: "The id of a source in sources.csv.", locator: "Where in the source.", title: "Title as recorded.",
   publisher: "Publisher as recorded.", year: "Year as recorded.", url: "Address as recorded.", checked: "Result of the source check.", predicate: "The relation named.", target: "An external concept address (concept targets only).",
-  record: "The id of the record tagged or described.", field: "The field the words were read from.", method: "How the tag was found.", quote: "The words read.", meaning: "What the tag says about the record, and what it does not say.", sources: "Source ids (and locators).",
-  subject: "The record the statement is about.", object: "What the statement links it to.", claim: "The statement in words.", scope: "Where and to what it applies.", period: "When.", certainty: "How it is known.", limitation: "What it does not show."
+  record: "The id of the record tagged or described.", field: "The field the words were read from.", method: "How the tag was found.", quote: "The words read.", meaning: "What the tag says about the record, and what it does not say.", sources: "Source ids and locators, joined for reading; assertion-sources.csv holds them one per row.",
+  subject: "The record the statement is about.", object: "What the statement links it to.", claim: "The statement in words.", scope: "Where and to what it applies.", period: "When.", certainty: "How it is known.", limitation: "What it does not show.",
+  statement: "The id of the published statement a qualifier belongs to.", note: "What the qualifier is about.", n: "The item's position within its qualifier.",
+  role: "What the item says: the outcome measured, a finding, a condition, a unit, a figure stated more than once, a disagreement between sources, why two figures are shown, what it is not, or a limitation.",
+  text: "The item in words. Disagreeing figures are kept side by side; none is chosen, added up or converted."
 };
 
 function toTurtle(snap) {
@@ -266,7 +314,7 @@ function readCsv(s) {
 // ---------- the package ----------
 function readme(snap) {
   const c = snap.concepts.length, R = snap.release;
-  const counts = `Snapshot ${snap.snapshotHash}: ${c} concepts, ${snap.hierarchy.length} broader links, ${snap.related.length} related pairs, ${snap.facets.length} facet collections, ${snap.mappings.length} external mappings, ${snap.assignments.length} assignments, ${snap.assertions.length} sourced assertions.`;
+  const counts = `Snapshot ${snap.snapshotHash}: ${c} concepts, ${snap.hierarchy.length} broader links, ${snap.related.length} related pairs, ${snap.facets.length} facet collections, ${snap.mappings.length} external mappings, ${snap.assignments.length} assignments, ${snap.assertions.length} sourced assertions${(snap.qualifiers || []).length ? `, ${snap.qualifiers.length} qualifiers` : ""}.`;
   const empty = snap.assignments.length || snap.assertions.length ? "Assignments and assertions are in their own tables." : "The assignment and assertion tables are empty because nothing in them has been reviewed yet. An empty table means not yet reviewed, not that no record concerns a concept.";
   if (R) return [`${snap.scheme.title}, ${R.label} ${R.version}, released ${R.releaseDate}.`,
     `What this is: a shared vocabulary of ${c} terms for talking about extreme heat, the people it affects, the ways to protect them and how protection is paid for, with each term's definition, what it includes and excludes, an example, a near miss and its broader and related terms. It is a working edition: it has not been independently assessed, and the terms may be refined in later versions.`,
@@ -283,7 +331,7 @@ function readme(snap) {
 function build(snap) {
   const files = {};
   for (const [name, t] of Object.entries(TABLES)) files[name] = Buffer.from(csv([t.cols].concat(t.rows(snap).map(r => t.cols.map(k => r[k])))), "utf8");
-  const jsonDoc = { snapshotHash: snap.snapshotHash, scheme: snap.scheme, concepts: snap.concepts, hierarchy: snap.hierarchy, related: snap.related, facets: snap.facets, mappings: snap.mappings, assignments: snap.assignments, assertions: snap.assertions, sources: snap.sources };
+  const jsonDoc = { snapshotHash: snap.snapshotHash, scheme: snap.scheme, concepts: snap.concepts, hierarchy: snap.hierarchy, related: snap.related, facets: snap.facets, mappings: snap.mappings, assignments: snap.assignments, assertions: snap.assertions, qualifiers: snap.qualifiers || [], sources: snap.sources };
   files["tables.schema.json"] = Buffer.from(canon({ $schema: "https://json-schema.org/draft/2020-12/schema", title: "Tables of the heat taxonomy export (one object per CSV row; every value a string)",
     $defs: Object.fromEntries(Object.entries(TABLES).map(([f, t]) => [f.replace(/\.csv$/, ""), { type: "object", key: t.key, required: t.cols, additionalProperties: false, properties: Object.fromEntries(t.cols.map(c => [c, { type: "string", description: DICT[c] || "" }])) }])) }) + "\n", "utf8");
   files["snapshot.json"] = Buffer.from(canon(jsonDoc) + "\n", "utf8");
@@ -296,7 +344,7 @@ function build(snap) {
   else files["CITATION.cff"] = Buffer.from(["cff-version: 1.2.0", 'message: "Draft citation, prepared for review. Not valid until a release is approved and dated."', `title: "${snap.scheme.title}"`, "authors:", "  - name: Common Shade", "version: null", "date-released: null", `identifiers:\n  - type: url\n    value: "${snap.scheme.uri}"`, `license: ${snap.scheme.fiction ? "NOASSERTION" : "CC-BY-4.0"}`, ""].join("\n"), "utf8");
   if (R) files["CHANGELOG.md"] = Buffer.from(["# Changelog", "", `## ${R.version} (${R.releaseDate})`, "", R.changes, "", ...(R.previous || []).flatMap(p => [`## ${p.version} (${p.releaseDate})`, "", p.changes, ""]), "## How versions work", "", "Versions follow three steps: a patch for a clarification that changes no meaning, a minor version for additions that keep every earlier id and meaning, and a major version for a change of meaning (a split, a merge, a narrower or wider definition). An id is never reused; a retired id stays as a pointer to what replaced it.", "", "A correction is reissued as a new version with its own date and a line here saying what changed and why; earlier versions stay where they were, so a past citation still resolves to the words it cited.", ""].join("\n"), "utf8");
   else files["CHANGELOG.md"] = Buffer.from(["# Changelog (draft)", "", "No version has been released. The first entry is written when a release is approved.", "", "Versions follow three steps: a patch for a clarification that changes no meaning, a minor version for additions that keep every earlier id and meaning, and a major version for a change of meaning (a split, a merge, a narrower or wider definition). An id is never reused; a retired id stays as a pointer to what replaced it.", "", "A correction is reissued as a new version with its own date and a line here saying what changed and why; earlier versions stay where they were, so a past citation still resolves to the words it cited.", ""].join("\n"), "utf8");
-  const counts = { concepts: snap.concepts.length, altLabels: snap.concepts.reduce((n, c) => n + c.altLabels.length, 0), hierarchy: snap.hierarchy.length, related: snap.related.length, facets: snap.facets.length, mappings: snap.mappings.length, assignments: snap.assignments.length, assertions: snap.assertions.length, sources: snap.sources.length, triples: triples(snap).length };
+  const counts = { concepts: snap.concepts.length, altLabels: snap.concepts.reduce((n, c) => n + c.altLabels.length, 0), hierarchy: snap.hierarchy.length, related: snap.related.length, facets: snap.facets.length, mappings: snap.mappings.length, assignments: snap.assignments.length, assertions: snap.assertions.length, qualifiers: (snap.qualifiers || []).length, sources: snap.sources.length, triples: triples(snap).length };
   const byFacet = Object.fromEntries(snap.facets.map(f => [f.id, f.members.length]));
   const list = Object.keys(files).sort().map(n => ({ name: n, bytes: files[n].length, sha256: sha(files[n]) }));
   // A public manifest is written from an explicit allowlist of keys: no exclusions, reasons or private ids reach it.
@@ -324,7 +372,9 @@ function checks(snap, files, opt = {}) {
     back.concepts = rows("concepts").map(c => Object.assign(c, { altLabels: labels.filter(l => l.id === c.id && l.kind === "altLabel").map(l => l.label), refs: refs.filter(r => r.id === c.id) }));
     back.hierarchy = rows("hierarchy"); back.related = rows("related"); const fm = rows("facets");
     back.facets = [...new Set(fm.map(f => f.facet))].map(id => ({ id, uri: snap.scheme.uri.replace(/\/?$/, "/") + "facet/" + id, label: fm.find(f => f.facet === id).facetLabel, members: fm.filter(f => f.facet === id).map(f => f.concept) }));
-    back.mappings = rows("mappings"); back.assignments = rows("assignments"); back.assertions = rows("assertions"); return back; };
+    back.mappings = rows("mappings"); back.assignments = rows("assignments"); const ar = rows("assertion-sources"); back.assertions = rows("assertions").map(a => Object.assign(a, { refs: ar.filter(r => r.id === a.id).map(r => ({ sourceId: r.sourceId, locator: r.locator })) }));
+    const qi = rows("qualifier-items"), qs = rows("qualifier-sources");
+    back.qualifiers = rows("qualifiers").map(q => Object.assign(q, { items: qi.filter(x => x.id === q.id).map(x => ({ n: x.n, role: x.role, text: x.text })), refs: qs.filter(r => r.id === q.id).map(r => ({ sourceId: r.sourceId, locator: r.locator })) })); return back; };
   const csvGet = n => readCsv(files[n + ".csv"].toString("utf8"));
   same("CSV tables rebuild the same triples", triples(fromTables(csvGet)));
   let xl = null; try { xl = readXlsx(files["heat-taxonomy.xlsx"]); same("XLSX sheets rebuild the same triples (ZIP and CRC read back)", triples(fromTables(n => xl.sheets[n]))); } catch (e) { ok("XLSX reads back", false, e.message); }
@@ -408,11 +458,11 @@ function main() {
     if (check) {
       const R = checks(snap, files, { T, sopt }).concat(external(dir));
       const id = job === "fiction" ? "FX-C-000003" : snap.concepts.find(c => /shade/i.test(c.prefLabel)).id;
-      const q = answer(snap, T, id); R.push({ name: `Join query on ${id}: answers, names unavailable sources, never "none" when unreviewed`, pass: job === "fiction" ? q.state === "answered" && q.rows.some(r => r.statements.length) && q.rows.some(r => r.unavailable.length) : q.state === "unknown", detail: JSON.stringify(q).slice(0, 240) });
+      const q = answer(snap, T, id); R.push({ name: `Join query on ${id}: answers, names unavailable sources, never "none" when unreviewed`, pass: job === "fiction" ? q.state === "answered" && q.rows.some(r => r.statements.length) && q.rows.some(r => r.unavailable.length) : (snap.assignments.length || snap.assertions.length ? q.state === "answered" : q.state === "unknown"), detail: JSON.stringify(q).slice(0, 240) });
       for (const r of R) { console.log(`  ${r.pass === true ? "pass" : r.pass === false ? "FAIL" : "n/a "}  ${r.name}: ${r.detail}`); if (r.pass === false) failed++; }
     }
   }
   if (failed) process.exit(1);
 }
 if (require.main === module) main();
-module.exports = { VERSION, snapshot, fictionT, triples, build, checks, answer, SPARQL, readTurtle, readJsonld, readXlsx, readCsv, toTurtle, toJsonld, cellText, uncell, canon, guessLang };
+module.exports = { VERSION, normRefs, refText, snapshot, fictionT, triples, build, checks, answer, SPARQL, readTurtle, readJsonld, readXlsx, readCsv, toTurtle, toJsonld, cellText, uncell, canon, guessLang };

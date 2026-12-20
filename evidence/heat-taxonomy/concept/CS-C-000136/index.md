@@ -5,7 +5,7 @@ Licence: CC BY 4.0
 
 > Anticipatory action: Action taken after a forecast and before the heat arrives or harm peaks.
 
-[Working edition 0.1.0-beta.3, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.4, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 When action happens
 
@@ -21,7 +21,14 @@ When action happens
 
 ## Where this term is used
 
-No record in this edition is classified with this term yet. That means not yet reviewed, not none.
+Records classified with this term by a recorded decision: 2 in all. A classification says what a record describes; it is not evidence that anything was delivered or worked.
+
+### Other records (2)
+
+- [Anticipatory action](https://beattheheat.asia/glossary/#anticipatory)
+The record's own id field reads "anticipatory" and "anticipatory action", which the lookup maps to Anticipatory action. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Anticipatory action](https://beattheheat.asia/actions/#anticipatory)
+The record's own id field reads "anticipatory" and "anticipatory action", which the lookup maps to Anticipatory action. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
 
 ## Connections
 
@@ -83,7 +90,7 @@ Working on one of these for a project? [Name what you still need to know](https:
 
 **Also called**: early action
 
-**Version**: Term version 0.1.0, in working edition 0.1.0-beta.3.
+**Version**: Term version 0.1.0, in working edition 0.1.0-beta.4.
 
 **Permanent address**: [https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000136/](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000136/), identifier CS-C-000136
 

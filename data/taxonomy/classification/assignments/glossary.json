@@ -409,7 +409,13 @@
    },
    "links": [],
    "flags": [],
-   "none": [],
+   "none": [
+    {
+     "field": "id",
+     "value": "excessdeaths",
+     "why": "cited by CS-C-000072 but not an identity: the entry defines excess mortality, deaths above an expected baseline from any cause; Heat-related death is mortality caused or brought forward by heat (cohort K-088 not approved)"
+    }
+   ],
    "notes": []
   },
   {
@@ -571,13 +577,19 @@
   {
    "record": "glossary:heatstress",
    "sourceHash": "2248e0ce016c873b",
-   "state": "supported",
+   "state": "unresolved",
    "answers": {
     "definition": true
    },
    "links": [],
    "flags": [],
-   "none": [],
+   "none": [
+    {
+     "field": "id",
+     "value": "heatstress",
+     "why": "cited by CS-C-000021 but not an identity: the entry defines heat stress, the strain on the body; Heat stress index is a combined measure of that strain (cohort K-079 not approved)"
+    }
+   ],
    "notes": []
   },
   {
@@ -931,13 +943,19 @@
   {
    "record": "glossary:shadegap",
    "sourceHash": "8c6eb051f7b5ddbb",
-   "state": "supported",
+   "state": "partial",
    "answers": {
     "definition": true
    },
    "links": [],
    "flags": [],
-   "none": [],
+   "none": [
+    {
+     "field": "id",
+     "value": "shadegap",
+     "why": "cited by CS-C-000112 but not an identity: the entry discusses unequal access to shade; Shade structure is built cover (cohort K-102 not approved)"
+    }
+   ],
    "notes": []
   },
   {
@@ -1355,28 +1373,6 @@
    "collection": "glossary"
   },
   {
-   "id": "assignment:glossary:excessdeaths/CS-C-000072",
-   "record": "glossary:excessdeaths",
-   "concept": "CS-C-000072",
-   "field": "id",
-   "method": "direct",
-   "reason": "the codebook cites this record (data/core/GLOSSARY.json, id=excessdeaths)",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:data/core/GLOSSARY.json",
-     "locator": "[id=excessdeaths] id=\"excessdeaths\""
-    },
-    {
-     "sourceId": "site:data/core/GLOSSARY.json",
-     "locator": "[id=excessdeaths] term=\"excess deaths\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "glossary"
-  },
-  {
    "id": "assignment:glossary:excessdeaths/CS-C-000200",
    "record": "glossary:excessdeaths",
    "concept": "CS-C-000200",
@@ -1522,24 +1518,6 @@
     {
      "sourceId": "site:data/core/GLOSSARY.json",
      "locator": "[id=heatindex] term=\"heat index\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "glossary"
-  },
-  {
-   "id": "assignment:glossary:heatstress/CS-C-000021",
-   "record": "glossary:heatstress",
-   "concept": "CS-C-000021",
-   "field": "id",
-   "method": "direct",
-   "reason": "the codebook cites this record (data/core/GLOSSARY.json, id=heatstress)",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:data/core/GLOSSARY.json",
-     "locator": "[id=heatstress] id=\"heatstress\""
     }
    ],
    "version": "0.1.0",
@@ -1924,28 +1902,6 @@
     {
      "sourceId": "site:data/core/GLOSSARY.json",
      "locator": "[id=riskcarrier] id=\"riskcarrier\""
-    }
-   ],
-   "version": "0.1.0",
-   "reviewRef": null,
-   "collection": "glossary"
-  },
-  {
-   "id": "assignment:glossary:shadegap/CS-C-000112",
-   "record": "glossary:shadegap",
-   "concept": "CS-C-000112",
-   "field": "id",
-   "method": "direct",
-   "reason": "the codebook cites this record (data/core/GLOSSARY.json, id=shadegap)",
-   "status": "draft",
-   "refs": [
-    {
-     "sourceId": "site:data/core/GLOSSARY.json",
-     "locator": "[id=shadegap] id=\"shadegap\""
-    },
-    {
-     "sourceId": "site:data/core/GLOSSARY.json",
-     "locator": "[id=shadegap] term=\"shade\""
     }
    ],
    "version": "0.1.0",

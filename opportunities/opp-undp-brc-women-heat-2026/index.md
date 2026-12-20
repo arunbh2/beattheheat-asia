@@ -1,6 +1,6 @@
 Title: UNDP request for proposals: heat stress, urban governance and gendered livelihood risks for women informal workers (Asia and the Pacific) (UNDP)
 Address: https://beattheheat.asia/opportunities/opp-undp-brc-women-heat-2026/
-Updated: 2026-12-13
+Updated: 2026-12-20
 Licence: CC BY 4.0
 
 > Consulting RFP or tender at UNDP. Asia and the Pacific.. Deadline: 23 September 2026, 06:00 EDT. Heat stress among women informal workers is the subject.
@@ -11,7 +11,7 @@ Licence: CC BY 4.0
 
 [UNDP](https://beattheheat.asia/heat-network/#org-undp) · Asia and the Pacific.
 
-Tenders and consulting contracts Deadline passed Verified
+Tenders and consulting contracts Deadline passed Review due
 
 Not openThe published deadline has passed. This listing is kept in the archive for the record.
 
@@ -31,7 +31,7 @@ Not openThe published deadline has passed. This listing is kept in the archive f
 
 **First deadline for a new applicant**: 23 September 2026, 06:00 EDTAs published: “23-Sep-2026 06:00 (GMT -4.00)”
 
-**Status and check**: Deadline passed: The published deadline has passed.Verification: Verified. Source checked 5 December 2026. Added to Common Shade date not recorded.
+**Status and check**: Deadline passed: The published deadline has passed.Verification: Review due. Source checked 5 December 2026. Added to Common Shade date not recorded.
 
 **Heat relevance and its limits**: Direct heat relevance. Heat stress among women informal workers is the subject.
 

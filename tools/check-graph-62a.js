@@ -104,9 +104,36 @@ if (fs.existsSync(cp)) { const links = (fs.readFileSync(cp, "utf8").match(/href=
   if (fs.existsSync(fp)) { const old = new Map(JSON.parse(fs.readFileSync(fp, "utf8")).cohorts.map(k => [k.id, [k.collection, k.field, k.values.join("|"), k.concept].join("§")]));
     const moved = r.cohorts.filter(k => old.has(k.id) && old.get(k.id) !== [k.collection, k.field, k.values.join("|"), k.concept].join("§")).map(k => k.id);
     !moved.length ? ok(`cohort ids keep the first packet's numbers (${r.cohorts.filter(k => old.has(k.id)).length} checked)`) : bad("cohort ids renumbered: " + moved.slice(0, 5).join(", ")); }
-  const SC = require("./taxonomy/screen-62a2.js").screen(r.ready);
-  !SC.missing.length && !SC.stale.length ? ok(`the second packet's screen places all ${r.ready.length} ready cohorts once`) : bad(`screen: missing ${SC.missing.join(", ")}; not ready ${SC.stale.join(", ")}`);
-  r.ready.some(k => dec && dec.cohorts.includes(k.id)) ? bad("an approved cohort is still in the second packet") : ok("no approved cohort is in the second packet");
+  // the second packet is frozen (D-0060): its screen is read against the cohorts as they stood in it
+  const F2 = JSON.parse(fs.readFileSync(path.join(ROOT, "data", "taxonomy", "cohorts", "packet-fb109187a6cc9f3f.json"), "utf8"));
+  const ready2 = F2.cohorts.filter(k => k.state.startsWith("ready") && k.open);
+  const SC = require("./taxonomy/screen-62a2.js").screen(ready2);
+  F2._meta.packet.hash === "fb109187a6cc9f3f" && !SC.missing.length && !SC.stale.length ? ok(`the frozen second packet's screen places all ${ready2.length} of its ready cohorts once`) : bad(`screen of the frozen second packet: missing ${SC.missing.join(", ")}; not ready ${SC.stale.join(", ")}`);
+  r.ready.some(k => dec && dec.cohorts.includes(k.id)) ? bad("a D-0058 cohort is ready for a decision again") : ok("no D-0058 cohort is ready for a decision again");
+  // D-0060: 64 cohorts of the frozen second packet, 246 proposed tags on 210 records, 11 members held with reasons
+  const d60 = (T.approvals.decisions || {})["D-0060"], M2 = path.join(ROOT, "docs", "architecture", "phase-6.2a", "packet-2", "cohort-members.csv");
+  if (!d60 || d60.packet !== "fb109187a6cc9f3f" || (d60.cohorts || []).length !== 64) bad("D-0060 is not recorded with packet fb109187a6cc9f3f and 64 cohorts");
+  else {
+    const want = new Set(d60.cohorts), rows = fs.readFileSync(M2, "utf8").trim().split("\n").slice(1).map(l => l.match(/("([^"]|"")*"|[^,]*)(,|$)/g).map(c => c.replace(/,$/, "").replace(/^"|"$/g, ""))).filter(c => want.has(c[0]));
+    const recs = new Set(rows.map(c => c[9]));
+    rows.length === 246 && recs.size === 210 ? ok("the 64 approved cohorts hold 246 proposed tags on 210 records in the frozen second packet") : bad(`D-0060 cohorts: ${rows.length} rows on ${recs.size} records, not 246 on 210`);
+    const held = d60.held || [], hk = new Set(held.map(h => h.cohort + " " + h.record));
+    held.length === 11 && held.every(h => h.reason && rows.some(c => c[0] === h.cohort && c[9] === h.record)) ? ok("11 members are held, each a member of its cohort with a reason") : bad(`D-0060 holds: ${held.length}, or one names no member or reason`);
+    const want60 = rows.filter(c => !hk.has(c[0] + " " + c[9])).map(c => c[9] + " " + c[7]);
+    const pub = new Map(); for (const a of snap.assignments) { const k = a.record.replace(/^solution:/, "solutions:") + " " + a.concept; pub.set(k, (pub.get(k) || 0) + 1); }
+    const gone = want60.filter(k => !pub.has(k)), dup = want60.filter(k => pub.get(k) > 1), leak = rows.filter(c => hk.has(c[0] + " " + c[9]) && snap.assignments.some(a => a.reviewRef === "D-0060" && a.record === c[9] && a.concept === c[7]));
+    !gone.length && !dup.length && !leak.length ? ok(`every D-0060 member not held is public once (${want60.length}), and no held member is published under it`) : bad(`D-0060: ${gone.length} not public, ${dup.length} twice, ${leak.length} held members published`);
+    for (const id of ["K-063", "K-079", "K-088", "K-102", "K-237", "K-238", "K-279", "K-280", "K-283"]) if (want.has(id)) bad(`${id} was approved; the owner held it for a lookup correction`);
+    const back = r.cohorts.filter(k => ["K-063", "K-079", "K-088", "K-102", "K-237", "K-238", "K-279", "K-280", "K-283"].includes(k.id));
+    !back.length ? ok("the nine weak cohorts are not reformed: their corrected lookups no longer produce those groups") : bad("a corrected cohort is back: " + back.map(k => k.id).join(", "));
+    const lk = require(path.join(ROOT, "research", "2026-12", "heat-taxonomy", "lookups.js"));
+    lk.LOOKUPS.result_kind["measured result"].kind === "candidate" && lk.LOOKUPS.lk_setting.public.kind === "candidate" && ["heatstress", "excessdeaths", "shadegap"].every(g => Object.keys(lk.REF_NOT["data/core/GLOSSARY.json"][g] || {}).length) ? ok("measured result and public are ambiguous, and three glossary citations are refused as identities") : bad("a section 02 lookup correction is missing");
+    const mixed = r.cohorts.filter(k => k.collection === "solutions" && k.field === "places" && k.values.some(v => /^neighbourhoods?$/.test(v)));
+    !mixed.length ? ok("no exact cohort rests on neighbourhoods: an ambiguous value never joins an exact tag's evidence") : bad("neighbourhoods is evidence for an exact cohort: " + mixed.map(k => k.id).join(", "));
+    const ap = new Map(F2.cohorts.map(k => [k.id, new Set(k.members.map(m => m.record))]));
+    const crept = r.ready.filter(k => want.has(k.id)).flatMap(k => k.members.filter(m => !m.alreadyPublic && !m.heldBy && ap.get(k.id) && ap.get(k.id).has(m.record)).map(m => k.id + " " + m.record));
+    !crept.length ? ok("an approved D-0060 cohort is open only for members it gained after the packet (never approved)") : bad("approved members still open: " + crept.slice(0, 3).join(", "));
+  }
   const st = snap.assertions || [], m01 = st.find(a => a.id === "assertion:ev4a-m01"), raw01 = T.assertions.find(a => a.id === "assertion:ev4a-m01");
   if (!d59 || !m01 || !raw01) bad("assertion:ev4a-m01 is not public under D-0059");
   else {
@@ -118,6 +145,20 @@ if (fs.existsSync(cp)) { const links = (fs.readFileSync(cp, "utf8").match(/href=
       const T3 = Object.assign({}, T, { assertions: T.assertions.map(a => a.id === raw01.id ? Object.assign({}, a, { [k]: v }) : a) });
       R.publicSnapshot(T3, R.config()).snap.assertions.some(a => a.id === raw01.id) ? bad(`a statement whose ${k} changed stays public`) : ok(`a statement whose ${k} changes is held`);
     }
+  }  // D-0061 (Phase 6.2B): the m04 finding is a qualifier beside m01; b02 waits on a signature the owner has not changed, and b01 and b03 wait with it
+  const d61 = (T.approvals.decisions || {})["D-0061"], qs = snap.qualifiers || [];
+  if (!d61) bad("D-0061 is not recorded");
+  else {
+    const q4 = qs.find(q => q.id === "qualifier:d61-m04-outcome");
+    q4 && q4.statement === "assertion:ev4a-m01" ? ok("the m04 finding is public as a qualifier on assertion:ev4a-m01 (D-0061)") : bad("the m04 qualifier is not public beside m01");
+    q4 && ["mean radiant temperature", "1.1 m", "roof surface", "PET"].every(w => JSON.stringify(q4).includes(w)) && q4.items.some(i => i.role === "not") ? ok("it names the outcome measured and what it is not") : bad("the m04 qualifier lost its outcome or its not-this line");
+    !st.some(a => a.id === "assertion:ev4a-b02") && !qs.some(q => /d61-b0[13]/.test(q.id)) ? ok("b02 and its two qualifiers stay held while implements cannot point to a timing term") : bad("b02 or a qualifier on it is public");
+    const Q = require("./taxonomy/qualifiers-62b.js"), raw4 = Q.load().find(q => q.id === "qualifier:d61-m04-outcome");
+    const edited = Object.assign({}, raw4, { items: raw4.items.map((i, n) => n ? i : Object.assign({}, i, { text: i.text + " (edited)" })) });
+    const T4 = Object.assign({}, T, { qualifiers: Q.load().map(q => q.id === raw4.id ? edited : q) });
+    !(R.publicSnapshot(T4, R.config()).snap.qualifiers || []).some(q => q.id === raw4.id) ? ok("a qualifier edited after its approval is held") : bad("an edited qualifier stays public");
+    const b03 = Q.load().find(q => q.id === "qualifier:d61-b03-delivery");
+    b03 && ["18,000", "20,000", "243", "200", "4,000", "5,000"].every(w => JSON.stringify(b03).includes(w)) && b03.items.some(i => i.role === "reader") ? ok("b03 keeps both figures of each pair side by side, with a reader's explanation") : bad("b03 lost a figure or its explanation");
   }
 }
 

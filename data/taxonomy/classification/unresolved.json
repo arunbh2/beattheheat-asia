@@ -1746,12 +1746,28 @@
    "next": "read the record and choose concepts, or record that none applies"
   },
   {
+   "record": "evidence_studies:dh-hfps-data",
+   "facet": "*",
+   "field": "",
+   "value": "",
+   "reason": "candidate tags only",
+   "next": "a person accepts or rejects the candidates"
+  },
+  {
    "record": "evidence_studies:dh-id-crisis",
    "facet": "*",
    "field": "",
    "value": "",
    "reason": "every controlled value maps to no concept or is not documented",
    "next": "read the record and choose concepts, or record that none applies"
+  },
+  {
+   "record": "evidence_studies:dh-id-wash",
+   "facet": "*",
+   "field": "",
+   "value": "",
+   "reason": "candidate tags only",
+   "next": "a person accepts or rejects the candidates"
   },
   {
    "record": "evidence_studies:dh-iran-mobility",
@@ -1803,6 +1819,14 @@
   },
   {
    "record": "evidence_studies:dh-ny-bhd",
+   "facet": "*",
+   "field": "",
+   "value": "",
+   "reason": "candidate tags only",
+   "next": "a person accepts or rejects the candidates"
+  },
+  {
+   "record": "evidence_studies:dh-nyc-outages",
    "facet": "*",
    "field": "",
    "value": "",
@@ -1874,7 +1898,23 @@
    "next": "a person accepts or rejects the candidates"
   },
   {
+   "record": "evidence_studies:dh-spmi-education",
+   "facet": "*",
+   "field": "",
+   "value": "",
+   "reason": "candidate tags only",
+   "next": "a person accepts or rejects the candidates"
+  },
+  {
    "record": "evidence_studies:dh-tn-caregiving",
+   "facet": "*",
+   "field": "",
+   "value": "",
+   "reason": "candidate tags only",
+   "next": "a person accepts or rejects the candidates"
+  },
+  {
+   "record": "evidence_studies:dh-us-outages",
    "facet": "*",
    "field": "",
    "value": "",
@@ -1906,6 +1946,14 @@
    "next": "a person accepts or rejects the candidates"
   },
   {
+   "record": "evidence_studies:fo-wrii-surat",
+   "facet": "*",
+   "field": "",
+   "value": "",
+   "reason": "candidate tags only",
+   "next": "a person accepts or rejects the candidates"
+  },
+  {
    "record": "evidence_studies:h2-cdri-power",
    "facet": "*",
    "field": "",
@@ -1923,6 +1971,14 @@
   },
   {
    "record": "evidence_studies:h2-gli-news",
+   "facet": "*",
+   "field": "",
+   "value": "",
+   "reason": "candidate tags only",
+   "next": "a person accepts or rejects the candidates"
+  },
+  {
+   "record": "evidence_studies:h2-gli-six",
    "facet": "*",
    "field": "",
    "value": "",
@@ -1962,6 +2018,22 @@
    "next": "a person accepts or rejects the candidates"
   },
   {
+   "record": "evidence_studies:pf-bkk-schoolboys",
+   "facet": "*",
+   "field": "",
+   "value": "",
+   "reason": "candidate tags only",
+   "next": "a person accepts or rejects the candidates"
+  },
+  {
+   "record": "evidence_studies:pf-cccp-ap",
+   "facet": "*",
+   "field": "",
+   "value": "",
+   "reason": "candidate tags only",
+   "next": "a person accepts or rejects the candidates"
+  },
+  {
    "record": "evidence_studies:pf-ckdu-against",
    "facet": "*",
    "field": "",
@@ -1978,12 +2050,36 @@
    "next": "read the record and choose concepts, or record that none applies"
   },
   {
+   "record": "evidence_studies:pf-gujarat-indoor",
+   "facet": "*",
+   "field": "",
+   "value": "",
+   "reason": "candidate tags only",
+   "next": "a person accepts or rejects the candidates"
+  },
+  {
    "record": "evidence_studies:pf-hap-eight-cities",
    "facet": "*",
    "field": "",
    "value": "",
    "reason": "every controlled value maps to no concept or is not documented",
    "next": "read the record and choose concepts, or record that none applies"
+  },
+  {
+   "record": "evidence_studies:pf-heat-ed-karachi",
+   "facet": "*",
+   "field": "",
+   "value": "",
+   "reason": "candidate tags only",
+   "next": "a person accepts or rejects the candidates"
+  },
+  {
+   "record": "evidence_studies:pf-heat-ed-karachi-10y",
+   "facet": "*",
+   "field": "",
+   "value": "",
+   "reason": "candidate tags only",
+   "next": "a person accepts or rejects the candidates"
   },
   {
    "record": "evidence_studies:pf-home-births",
@@ -2010,6 +2106,14 @@
    "next": "a person accepts or rejects the candidates"
   },
   {
+   "record": "evidence_studies:pf-isb-green",
+   "facet": "*",
+   "field": "",
+   "value": "",
+   "reason": "candidate tags only",
+   "next": "a person accepts or rejects the candidates"
+  },
+  {
    "record": "evidence_studies:pf-nepal-sanitation",
    "facet": "*",
    "field": "",
@@ -2019,6 +2123,14 @@
   },
   {
    "record": "evidence_studies:pf-pak-lbw",
+   "facet": "*",
+   "field": "",
+   "value": "",
+   "reason": "candidate tags only",
+   "next": "a person accepts or rejects the candidates"
+  },
+  {
+   "record": "evidence_studies:pf-rmg-crossover",
    "facet": "*",
    "field": "",
    "value": "",
@@ -2083,6 +2195,14 @@
   },
   {
    "record": "evidence_studies:pf2-ca-ac-svi",
+   "facet": "*",
+   "field": "",
+   "value": "",
+   "reason": "candidate tags only",
+   "next": "a person accepts or rejects the candidates"
+  },
+  {
+   "record": "evidence_studies:pf2-cooling-centre-lab",
    "facet": "*",
    "field": "",
    "value": "",
@@ -2186,6 +2306,14 @@
    "next": "a person accepts or rejects the candidates"
   },
   {
+   "record": "evidence_studies:pf2-refugee-settlements",
+   "facet": "*",
+   "field": "",
+   "value": "",
+   "reason": "candidate tags only",
+   "next": "a person accepts or rejects the candidates"
+  },
+  {
    "record": "evidence_studies:pf2-rome-isolation",
    "facet": "*",
    "field": "",
@@ -2274,6 +2402,22 @@
    "next": "a person accepts or rejects the candidates"
   },
   {
+   "record": "evidence_studies:src-lk-makassar-settlements",
+   "facet": "*",
+   "field": "",
+   "value": "",
+   "reason": "candidate tags only",
+   "next": "a person accepts or rejects the candidates"
+  },
+  {
+   "record": "evidence_studies:src-lk-wb-brickfields",
+   "facet": "*",
+   "field": "",
+   "value": "",
+   "reason": "candidate tags only",
+   "next": "a person accepts or rejects the candidates"
+  },
+  {
    "record": "evidence_studies:url:https://en.evn.com.vn/d6/news/Ministry-of-Industry-and-Trade-informs-about-power-supply-situation-in-hot-season-66-163-3527.aspx",
    "facet": "*",
    "field": "",
@@ -2323,6 +2467,14 @@
   },
   {
    "record": "evidence_studies:w3a-brac-survey",
+   "facet": "*",
+   "field": "",
+   "value": "",
+   "reason": "candidate tags only",
+   "next": "a person accepts or rejects the candidates"
+  },
+  {
+   "record": "evidence_studies:w3a-cane-th",
    "facet": "*",
    "field": "",
    "value": "",
@@ -9802,6 +9954,14 @@
    "next": "read the record and choose concepts, or record that none applies"
   },
   {
+   "record": "glossary:heatstress",
+   "facet": "*",
+   "field": "",
+   "value": "",
+   "reason": "every controlled value maps to no concept or is not documented",
+   "next": "read the record and choose concepts, or record that none applies"
+  },
+  {
    "record": "glossary:hotspot",
    "facet": "*",
    "field": "",
@@ -9912,6 +10072,14 @@
    "value": "",
    "reason": "no controlled field and no label in a title",
    "next": "read the record and choose concepts, or record that none applies"
+  },
+  {
+   "record": "glossary:shadegap",
+   "facet": "*",
+   "field": "",
+   "value": "",
+   "reason": "candidate tags only",
+   "next": "a person accepts or rejects the candidates"
   },
   {
    "record": "glossary:spongecity",

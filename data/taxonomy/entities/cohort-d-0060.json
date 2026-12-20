@@ -1,0 +1,1110 @@
+{
+ "_meta": {
+  "what": "Records and their site files classified under decision D-0060 (cohorts K-009, K-010, K-013, K-015, K-018, K-035, K-036, K-037, K-038, K-068, K-069, K-071, K-075, K-077, K-078, K-080, K-081, K-082, K-090, K-100, K-101, K-103, K-108, K-111, K-112, K-114, K-115, K-119, K-134, K-135, K-136, K-137, K-138, K-139, K-140, K-141, K-142, K-210, K-211, K-213, K-215, K-216, K-219, K-220, K-221, K-222, K-265, K-266, K-272, K-273, K-275, K-276, K-277, K-278, K-281, K-282, K-298, K-299, K-300, K-301, K-302, K-303, K-304, K-305, packet fb109187a6cc9f3f). Written by tools/taxonomy/cohorts-62a.js --apply; never edit by hand."
+ },
+ "entities": [
+  {
+   "id": "cool_places:homes",
+   "collection": "cool_places",
+   "type": "record",
+   "label": "Homes",
+   "originalId": "homes",
+   "source": {
+    "file": "data/core/COOL_PLACES.json",
+    "locator": "[id=homes]"
+   }
+  },
+  {
+   "id": "cool_places:work",
+   "collection": "cool_places",
+   "type": "record",
+   "label": "Outdoor work",
+   "originalId": "work",
+   "source": {
+    "file": "data/core/COOL_PLACES.json",
+    "locator": "[id=work]"
+   }
+  },
+  {
+   "id": "cool_places:markets",
+   "collection": "cool_places",
+   "type": "record",
+   "label": "Markets and street vending",
+   "originalId": "markets",
+   "source": {
+    "file": "data/core/COOL_PLACES.json",
+    "locator": "[id=markets]"
+   }
+  },
+  {
+   "id": "cool_places:schools",
+   "collection": "cool_places",
+   "type": "record",
+   "label": "Schools and childcare",
+   "originalId": "schools",
+   "source": {
+    "file": "data/core/COOL_PLACES.json",
+    "locator": "[id=schools]"
+   }
+  },
+  {
+   "id": "glossary:heatwave",
+   "collection": "glossary",
+   "type": "record",
+   "label": "Heatwave",
+   "originalId": "heatwave",
+   "source": {
+    "file": "data/core/GLOSSARY.json",
+    "locator": "[id=heatwave]"
+   }
+  },
+  {
+   "id": "glossary:hotnights",
+   "collection": "glossary",
+   "type": "record",
+   "label": "Hot nights",
+   "originalId": "hotnights",
+   "source": {
+    "file": "data/core/GLOSSARY.json",
+    "locator": "[id=hotnights]"
+   }
+  },
+  {
+   "id": "glossary:uhi",
+   "collection": "glossary",
+   "type": "record",
+   "label": "Urban heat island",
+   "originalId": "uhi",
+   "source": {
+    "file": "data/core/GLOSSARY.json",
+    "locator": "[id=uhi]"
+   }
+  },
+  {
+   "id": "glossary:airtemp",
+   "collection": "glossary",
+   "type": "record",
+   "label": "Air temperature",
+   "originalId": "airtemp",
+   "source": {
+    "file": "data/core/GLOSSARY.json",
+    "locator": "[id=airtemp]"
+   }
+  },
+  {
+   "id": "glossary:lst",
+   "collection": "glossary",
+   "type": "record",
+   "label": "Land surface temperature (LST)",
+   "originalId": "lst",
+   "source": {
+    "file": "data/core/GLOSSARY.json",
+    "locator": "[id=lst]"
+   }
+  },
+  {
+   "id": "glossary:mrt",
+   "collection": "glossary",
+   "type": "record",
+   "label": "Mean radiant temperature",
+   "originalId": "mrt",
+   "source": {
+    "file": "data/core/GLOSSARY.json",
+    "locator": "[id=mrt]"
+   }
+  },
+  {
+   "id": "glossary:wetbulb",
+   "collection": "glossary",
+   "type": "record",
+   "label": "Wet-bulb temperature",
+   "originalId": "wetbulb",
+   "source": {
+    "file": "data/core/GLOSSARY.json",
+    "locator": "[id=wetbulb]"
+   }
+  },
+  {
+   "id": "glossary:wbgt",
+   "collection": "glossary",
+   "type": "record",
+   "label": "WBGT (wet-bulb globe temperature)",
+   "originalId": "wbgt",
+   "source": {
+    "file": "data/core/GLOSSARY.json",
+    "locator": "[id=wbgt]"
+   }
+  },
+  {
+   "id": "glossary:heatindex",
+   "collection": "glossary",
+   "type": "record",
+   "label": "Heat index",
+   "originalId": "heatindex",
+   "source": {
+    "file": "data/core/GLOSSARY.json",
+    "locator": "[id=heatindex]"
+   }
+  },
+  {
+   "id": "glossary:sleepheat",
+   "collection": "glossary",
+   "type": "record",
+   "label": "Sleep in the heat",
+   "originalId": "sleepheat",
+   "source": {
+    "file": "data/core/GLOSSARY.json",
+    "locator": "[id=sleepheat]"
+   }
+  },
+  {
+   "id": "glossary:nbs",
+   "collection": "glossary",
+   "type": "record",
+   "label": "Nature-based solutions",
+   "originalId": "nbs",
+   "source": {
+    "file": "data/core/GLOSSARY.json",
+    "locator": "[id=nbs]"
+   }
+  },
+  {
+   "id": "glossary:urbantrees",
+   "collection": "glossary",
+   "type": "record",
+   "label": "City trees under heat",
+   "originalId": "urbantrees",
+   "source": {
+    "file": "data/core/GLOSSARY.json",
+    "locator": "[id=urbantrees]"
+   }
+  },
+  {
+   "id": "glossary:coolroof",
+   "collection": "glossary",
+   "type": "record",
+   "label": "Cool roof",
+   "originalId": "coolroof",
+   "source": {
+    "file": "data/core/GLOSSARY.json",
+    "locator": "[id=coolroof]"
+   }
+  },
+  {
+   "id": "glossary:coolingcentre",
+   "collection": "glossary",
+   "type": "record",
+   "label": "Cooling centre",
+   "originalId": "coolingcentre",
+   "source": {
+    "file": "data/core/GLOSSARY.json",
+    "locator": "[id=coolingcentre]"
+   }
+  },
+  {
+   "id": "glossary:hap",
+   "collection": "glossary",
+   "type": "record",
+   "label": "Heat action plan",
+   "originalId": "hap",
+   "source": {
+    "file": "data/core/GLOSSARY.json",
+    "locator": "[id=hap]"
+   }
+  },
+  {
+   "id": "glossary:anticipatory",
+   "collection": "glossary",
+   "type": "record",
+   "label": "Anticipatory action",
+   "originalId": "anticipatory",
+   "source": {
+    "file": "data/core/GLOSSARY.json",
+    "locator": "[id=anticipatory]"
+   }
+  },
+  {
+   "id": "glossary:riskcarrier",
+   "collection": "glossary",
+   "type": "record",
+   "label": "Risk carrier",
+   "originalId": "riskcarrier",
+   "source": {
+    "file": "data/core/GLOSSARY.json",
+    "locator": "[id=riskcarrier]"
+   }
+  },
+  {
+   "id": "glossary:parametric",
+   "collection": "glossary",
+   "type": "record",
+   "label": "Parametric insurance",
+   "originalId": "parametric",
+   "source": {
+    "file": "data/core/GLOSSARY.json",
+    "locator": "[id=parametric]"
+   }
+  },
+  {
+   "id": "glossary:thermalcomfort",
+   "collection": "glossary",
+   "type": "record",
+   "label": "Thermal comfort",
+   "originalId": "thermalcomfort",
+   "source": {
+    "file": "data/core/GLOSSARY.json",
+    "locator": "[id=thermalcomfort]"
+   }
+  },
+  {
+   "id": "heat_economy_flows:f-a-jodhpur-cooling-station",
+   "collection": "heat_economy_flows",
+   "type": "record",
+   "label": "f-a-jodhpur-cooling-station",
+   "originalId": "f-a-jodhpur-cooling-station",
+   "source": {
+    "file": "data/heat-economy/flows-wave-a.json",
+    "locator": "flows[id=f-a-jodhpur-cooling-station]"
+   }
+  },
+  {
+   "id": "heat_economy_flows:f-bd-narayanganj",
+   "collection": "heat_economy_flows",
+   "type": "record",
+   "label": "f-bd-narayanganj",
+   "originalId": "f-bd-narayanganj",
+   "source": {
+    "file": "data/heat-economy/flows.json",
+    "locator": "flows[id=f-bd-narayanganj]"
+   }
+  },
+  {
+   "id": "heat_economy_flows:f-bkk-public-goods",
+   "collection": "heat_economy_flows",
+   "type": "record",
+   "label": "f-bkk-public-goods",
+   "originalId": "f-bkk-public-goods",
+   "source": {
+    "file": "data/heat-economy/flows.json",
+    "locator": "flows[id=f-bkk-public-goods]"
+   }
+  },
+  {
+   "id": "heat_economy_flows:f-bkk-running-gap",
+   "collection": "heat_economy_flows",
+   "type": "record",
+   "label": "f-bkk-running-gap",
+   "originalId": "f-bkk-running-gap",
+   "source": {
+    "file": "data/heat-economy/flows.json",
+    "locator": "flows[id=f-bkk-running-gap]"
+   }
+  },
+  {
+   "id": "heat_economy_flows:f-c-world-health-plans",
+   "collection": "heat_economy_flows",
+   "type": "record",
+   "label": "f-c-world-health-plans",
+   "originalId": "f-c-world-health-plans",
+   "source": {
+    "file": "data/heat-economy/flows-wave-c.json",
+    "locator": "flows[id=f-c-world-health-plans]"
+   }
+  },
+  {
+   "id": "heat_economy_flows:f-d-in-heat-finance-architecture",
+   "collection": "heat_economy_flows",
+   "type": "record",
+   "label": "f-d-in-heat-finance-architecture",
+   "originalId": "f-d-in-heat-finance-architecture",
+   "source": {
+    "file": "data/heat-economy/flows-wave-d.json",
+    "locator": "flows[id=f-d-in-heat-finance-architecture]"
+   }
+  },
+  {
+   "id": "heat_economy_flows:f-d-in-maternal-plans-finance",
+   "collection": "heat_economy_flows",
+   "type": "record",
+   "label": "f-d-in-maternal-plans-finance",
+   "originalId": "f-d-in-maternal-plans-finance",
+   "source": {
+    "file": "data/heat-economy/flows-wave-d.json",
+    "locator": "flows[id=f-d-in-maternal-plans-finance]"
+   }
+  },
+  {
+   "id": "heat_economy_flows:f-d-in-sdrf-state-disasters",
+   "collection": "heat_economy_flows",
+   "type": "record",
+   "label": "f-d-in-sdrf-state-disasters",
+   "originalId": "f-d-in-sdrf-state-disasters",
+   "source": {
+    "file": "data/heat-economy/flows-wave-d.json",
+    "locator": "flows[id=f-d-in-sdrf-state-disasters]"
+   }
+  },
+  {
+   "id": "heat_economy_flows:f-d-sewa-2023-no-payout",
+   "collection": "heat_economy_flows",
+   "type": "record",
+   "label": "f-d-sewa-2023-no-payout",
+   "originalId": "f-d-sewa-2023-no-payout",
+   "source": {
+    "file": "data/heat-economy/flows-wave-d.json",
+    "locator": "flows[id=f-d-sewa-2023-no-payout]"
+   }
+  },
+  {
+   "id": "heat_economy_flows:f-d-sewa-2024-payouts",
+   "collection": "heat_economy_flows",
+   "type": "record",
+   "label": "f-d-sewa-2024-payouts",
+   "originalId": "f-d-sewa-2024-payouts",
+   "source": {
+    "file": "data/heat-economy/flows-wave-d.json",
+    "locator": "flows[id=f-d-sewa-2024-payouts]"
+   }
+  },
+  {
+   "id": "heat_economy_flows:f-in-disaster-funds",
+   "collection": "heat_economy_flows",
+   "type": "record",
+   "label": "f-in-disaster-funds",
+   "originalId": "f-in-disaster-funds",
+   "source": {
+    "file": "data/heat-economy/flows.json",
+    "locator": "flows[id=f-in-disaster-funds]"
+   }
+  },
+  {
+   "id": "heat_economy_flows:f-in-plans-finance",
+   "collection": "heat_economy_flows",
+   "type": "record",
+   "label": "f-in-plans-finance",
+   "originalId": "f-in-plans-finance",
+   "source": {
+    "file": "data/heat-economy/flows.json",
+    "locator": "flows[id=f-in-plans-finance]"
+   }
+  },
+  {
+   "id": "heat_economy_flows:f-sg-research-fund",
+   "collection": "heat_economy_flows",
+   "type": "record",
+   "label": "f-sg-research-fund",
+   "originalId": "f-sg-research-fund",
+   "source": {
+    "file": "data/heat-economy/flows.json",
+    "locator": "flows[id=f-sg-research-fund]"
+   }
+  },
+  {
+   "id": "heat_economy_flows:f-th-envfund",
+   "collection": "heat_economy_flows",
+   "type": "record",
+   "label": "f-th-envfund",
+   "originalId": "f-th-envfund",
+   "source": {
+    "file": "data/heat-economy/flows.json",
+    "locator": "flows[id=f-th-envfund]"
+   }
+  },
+  {
+   "id": "heat_economy_flows:f-world-adaptation-finance",
+   "collection": "heat_economy_flows",
+   "type": "record",
+   "label": "f-world-adaptation-finance",
+   "originalId": "f-world-adaptation-finance",
+   "source": {
+    "file": "data/heat-economy/flows.json",
+    "locator": "flows[id=f-world-adaptation-finance]"
+   }
+  },
+  {
+   "id": "heat_tools:cckp",
+   "collection": "heat_tools",
+   "type": "record",
+   "label": "World Bank Climate Change Knowledge Portal",
+   "originalId": "cckp",
+   "source": {
+    "file": "data/heat-tools/catalogue.json",
+    "locator": "records[id=cckp]"
+   }
+  },
+  {
+   "id": "heat_tools:chirts_era5",
+   "collection": "heat_tools",
+   "type": "record",
+   "label": "CHIRTS-ERA5 daily temperature and heat data",
+   "originalId": "chirts_era5",
+   "source": {
+    "file": "data/heat-tools/catalogue.json",
+    "locator": "records[id=chirts_era5]"
+   }
+  },
+  {
+   "id": "heat_tools:cil_gdpcir",
+   "collection": "heat_tools",
+   "type": "record",
+   "label": "Global Downscaled Projections for Climate Impacts Research (GDPCIR)",
+   "originalId": "cil_gdpcir",
+   "source": {
+    "file": "data/heat-tools/catalogue.json",
+    "locator": "records[id=cil_gdpcir]"
+   }
+  },
+  {
+   "id": "heat_tools:climate_shift_index",
+   "collection": "heat_tools",
+   "type": "record",
+   "label": "Climate Shift Index",
+   "originalId": "climate_shift_index",
+   "source": {
+    "file": "data/heat-tools/catalogue.json",
+    "locator": "records[id=climate_shift_index]"
+   }
+  },
+  {
+   "id": "heat_tools:solweig",
+   "collection": "heat_tools",
+   "type": "record",
+   "label": "UMEP / SOLWEIG",
+   "originalId": "solweig",
+   "source": {
+    "file": "data/heat-tools/catalogue.json",
+    "locator": "records[id=solweig]"
+   }
+  },
+  {
+   "id": "heat_tools:sg",
+   "collection": "heat_tools",
+   "type": "record",
+   "label": "Singapore Heat Stress Advisory",
+   "originalId": "sg",
+   "source": {
+    "file": "data/heat-tools/catalogue.json",
+    "locator": "records[id=sg]"
+   }
+  },
+  {
+   "id": "heat_tools:thinkhazard",
+   "collection": "heat_tools",
+   "type": "record",
+   "label": "ThinkHazard!: extreme heat",
+   "originalId": "thinkhazard",
+   "source": {
+    "file": "data/heat-tools/catalogue.json",
+    "locator": "records[id=thinkhazard]"
+   }
+  },
+  {
+   "id": "heat_tools:workheat",
+   "collection": "heat_tools",
+   "type": "record",
+   "label": "ClimateCHIP WorkHeat",
+   "originalId": "workheat",
+   "source": {
+    "file": "data/heat-tools/catalogue.json",
+    "locator": "records[id=workheat]"
+   }
+  },
+  {
+   "id": "heat_tools:era5",
+   "collection": "heat_tools",
+   "type": "record",
+   "label": "Copernicus ERA5-HEAT",
+   "originalId": "era5",
+   "source": {
+    "file": "data/heat-tools/catalogue.json",
+    "locator": "records[id=era5]"
+   }
+  },
+  {
+   "id": "heat_tools:niosh",
+   "collection": "heat_tools",
+   "type": "record",
+   "label": "OSHA–NIOSH Heat Safety Tool",
+   "originalId": "niosh",
+   "source": {
+    "file": "data/heat-tools/catalogue.json",
+    "locator": "records[id=niosh]"
+   }
+  },
+  {
+   "id": "heat_tools:bmd",
+   "collection": "heat_tools",
+   "type": "record",
+   "label": "BMD Heat Wave Warnings",
+   "originalId": "bmd",
+   "source": {
+    "file": "data/heat-tools/catalogue.json",
+    "locator": "records[id=bmd]"
+   }
+  },
+  {
+   "id": "heat_tools:dhm",
+   "collection": "heat_tools",
+   "type": "record",
+   "label": "Nepal DHM Weather and Heat-Wave Bulletins",
+   "originalId": "dhm",
+   "source": {
+    "file": "data/heat-tools/catalogue.json",
+    "locator": "records[id=dhm]"
+   }
+  },
+  {
+   "id": "heat_tools:imd",
+   "collection": "heat_tools",
+   "type": "record",
+   "label": "IMD Heat Wave Guidance",
+   "originalId": "imd",
+   "source": {
+    "file": "data/heat-tools/catalogue.json",
+    "locator": "records[id=imd]"
+   }
+  },
+  {
+   "id": "heat_tools:imd_enso",
+   "collection": "heat_tools",
+   "type": "record",
+   "label": "IMD ENSO and IOD update bulletin",
+   "originalId": "imd_enso",
+   "source": {
+    "file": "data/heat-tools/catalogue.json",
+    "locator": "records[id=imd_enso]"
+   }
+  },
+  {
+   "id": "heat_tools:imd_erf",
+   "collection": "heat_tools",
+   "type": "record",
+   "label": "IMD extended range forecast",
+   "originalId": "imd_erf",
+   "source": {
+    "file": "data/heat-tools/catalogue.json",
+    "locator": "records[id=imd_erf]"
+   }
+  },
+  {
+   "id": "heat_tools:noaa_enso",
+   "collection": "heat_tools",
+   "type": "record",
+   "label": "NOAA ENSO Diagnostic Discussion and probabilities",
+   "originalId": "noaa_enso",
+   "source": {
+    "file": "data/heat-tools/catalogue.json",
+    "locator": "records[id=noaa_enso]"
+   }
+  },
+  {
+   "id": "heatwaves:ahmedabad2010",
+   "collection": "heatwaves",
+   "type": "record",
+   "label": "The heatwave behind South Asia’s first city heat plan",
+   "originalId": "ahmedabad2010",
+   "source": {
+    "file": "data/core/HEATWAVES.json",
+    "locator": "[id=ahmedabad2010]"
+   }
+  },
+  {
+   "id": "heatwaves:odisha1998",
+   "collection": "heatwaves",
+   "type": "record",
+   "label": "The heatwave that taught Odisha to plan",
+   "originalId": "odisha1998",
+   "source": {
+    "file": "data/core/HEATWAVES.json",
+    "locator": "[id=odisha1998]"
+   }
+  },
+  {
+   "id": "heatwaves:southasia2015",
+   "collection": "heatwaves",
+   "type": "record",
+   "label": "South Asia’s deadliest recent heatwave",
+   "originalId": "southasia2015",
+   "source": {
+    "file": "data/core/HEATWAVES.json",
+    "locator": "[id=southasia2015]"
+   }
+  },
+  {
+   "id": "heatwaves:southasia2026",
+   "collection": "heatwaves",
+   "type": "record",
+   "label": "A pre-monsoon heatwave made three times more likely",
+   "originalId": "southasia2026",
+   "source": {
+    "file": "data/core/HEATWAVES.json",
+    "locator": "[id=southasia2026]"
+   }
+  },
+  {
+   "id": "heatwaves:ap2003",
+   "collection": "heatwaves",
+   "type": "record",
+   "label": "Three weeks that killed more than 1,300",
+   "originalId": "ap2003",
+   "source": {
+    "file": "data/core/HEATWAVES.json",
+    "locator": "[id=ap2003]"
+   }
+  },
+  {
+   "id": "heatwaves:asia2023",
+   "collection": "heatwaves",
+   "type": "record",
+   "label": "Humid heat that was near impossible without climate change",
+   "originalId": "asia2023",
+   "source": {
+    "file": "data/core/HEATWAVES.json",
+    "locator": "[id=asia2023]"
+   }
+  },
+  {
+   "id": "heatwaves:asia2024",
+   "collection": "heatwaves",
+   "type": "record",
+   "label": "Asia’s hottest April: schools shut from Dhaka to Manila",
+   "originalId": "asia2024",
+   "source": {
+    "file": "data/core/HEATWAVES.json",
+    "locator": "[id=asia2024]"
+   }
+  },
+  {
+   "id": "heatwaves:india2024",
+   "collection": "heatwaves",
+   "type": "record",
+   "label": "Weeks of record heat in the north",
+   "originalId": "india2024",
+   "source": {
+    "file": "data/core/HEATWAVES.json",
+    "locator": "[id=india2024]"
+   }
+  },
+  {
+   "id": "heatwaves:sea2016",
+   "collection": "heatwaves",
+   "type": "record",
+   "label": "El Niño and warming break Southeast Asia’s records",
+   "originalId": "sea2016",
+   "source": {
+    "file": "data/core/HEATWAVES.json",
+    "locator": "[id=sea2016]"
+   }
+  },
+  {
+   "id": "heatwaves:southasia2022",
+   "collection": "heatwaves",
+   "type": "record",
+   "label": "The spring that came months too hot",
+   "originalId": "southasia2022",
+   "source": {
+    "file": "data/core/HEATWAVES.json",
+    "locator": "[id=southasia2022]"
+   }
+  },
+  {
+   "id": "levers:efficientac",
+   "collection": "levers",
+   "type": "intervention",
+   "label": "Efficient air conditioners within reach",
+   "originalId": "efficientac",
+   "source": {
+    "file": "data/core/LEVERS.json",
+    "locator": "[id=efficientac]"
+   }
+  },
+  {
+   "id": "levers:coolingcentres",
+   "collection": "levers",
+   "type": "intervention",
+   "label": "Cooling centres and check-ins",
+   "originalId": "coolingcentres",
+   "source": {
+    "file": "data/core/LEVERS.json",
+    "locator": "[id=coolingcentres]"
+   }
+  },
+  {
+   "id": "levers:socialprotection",
+   "collection": "levers",
+   "type": "intervention",
+   "label": "Social protection floors",
+   "originalId": "socialprotection",
+   "source": {
+    "file": "data/core/LEVERS.json",
+    "locator": "[id=socialprotection]"
+   }
+  },
+  {
+   "id": "levers:hap",
+   "collection": "levers",
+   "type": "intervention",
+   "label": "Heat action plans",
+   "originalId": "hap",
+   "source": {
+    "file": "data/core/LEVERS.json",
+    "locator": "[id=hap]"
+   }
+  },
+  {
+   "id": "levers:anticipatory",
+   "collection": "levers",
+   "type": "intervention",
+   "label": "Anticipatory action",
+   "originalId": "anticipatory",
+   "source": {
+    "file": "data/core/LEVERS.json",
+    "locator": "[id=anticipatory]"
+   }
+  },
+  {
+   "id": "levers:affordablecool",
+   "collection": "levers",
+   "type": "intervention",
+   "label": "Affordable cooling for the poorest",
+   "originalId": "affordablecool",
+   "source": {
+    "file": "data/core/LEVERS.json",
+    "locator": "[id=affordablecool]"
+   }
+  },
+  {
+   "id": "levers:heatseed",
+   "collection": "levers",
+   "type": "intervention",
+   "label": "Heat-tolerant seed that farmers can get and want",
+   "originalId": "heatseed",
+   "source": {
+    "file": "data/core/LEVERS.json",
+    "locator": "[id=heatseed]"
+   }
+  },
+  {
+   "id": "levers:farmgatecold",
+   "collection": "levers",
+   "type": "intervention",
+   "label": "Shared cold rooms and storage at the farm gate",
+   "originalId": "farmgatecold",
+   "source": {
+    "file": "data/core/LEVERS.json",
+    "locator": "[id=farmgatecold]"
+   }
+  },
+  {
+   "id": "levers:animalcool",
+   "collection": "levers",
+   "type": "intervention",
+   "label": "Shade, water and cooling for animals",
+   "originalId": "animalcool",
+   "source": {
+    "file": "data/core/LEVERS.json",
+    "locator": "[id=animalcool]"
+   }
+  },
+  {
+   "id": "solutions:active_cooled_worker_rest_shelter",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "Mechanically cooled worker rest shelter",
+   "originalId": "active_cooled_worker_rest_shelter",
+   "source": {
+    "file": "research/2026-10/active_solutions.json",
+    "locator": "active_solutions[id=active_cooled_worker_rest_shelter]"
+   }
+  },
+  {
+   "id": "solutions:active_public_cooling_centre",
+   "collection": "solutions",
+   "type": "intervention",
+   "label": "Public air-conditioned cooling centre or shared refuge",
+   "originalId": "active_public_cooling_centre",
+   "source": {
+    "file": "research/2026-10/active_solutions.json",
+    "locator": "active_solutions[id=active_public_cooling_centre]"
+   }
+  },
+  {
+   "id": "solutions_sx:sx_dairy_rumen_bolus_monitoring",
+   "collection": "solutions_sx",
+   "type": "intervention",
+   "label": "Rumen bolus sensors to detect heat stress in individual dairy cows",
+   "originalId": "sx_dairy_rumen_bolus_monitoring",
+   "source": {
+    "file": "data/solutions/sx500.json",
+    "locator": "records[id=sx_dairy_rumen_bolus_monitoring]"
+   }
+  },
+  {
+   "id": "solutions_sx:sx_dairy_sprinkler_fan_cooling",
+   "collection": "solutions_sx",
+   "type": "intervention",
+   "label": "Sprinklers or soakers with fans for dairy cattle",
+   "originalId": "sx_dairy_sprinkler_fan_cooling",
+   "source": {
+    "file": "data/solutions/sx500.json",
+    "locator": "records[id=sx_dairy_sprinkler_fan_cooling]"
+   }
+  },
+  {
+   "id": "solutions_sx:sx_field_refrigerant_cooling_device",
+   "collection": "solutions_sx",
+   "type": "intervention",
+   "label": "Portable refrigerant-based cooling where cold-water immersion is not possible",
+   "originalId": "sx_field_refrigerant_cooling_device",
+   "source": {
+    "file": "data/solutions/sx500.json",
+    "locator": "records[id=sx_field_refrigerant_cooling_device]"
+   }
+  },
+  {
+   "id": "solutions_sx:sx_household_task_sharing_pregnancy",
+   "collection": "solutions_sx",
+   "type": "intervention",
+   "label": "Sharing heavy household work in hot weather during pregnancy and after birth",
+   "originalId": "sx_household_task_sharing_pregnancy",
+   "source": {
+    "file": "data/solutions/sx500.json",
+    "locator": "records[id=sx_household_task_sharing_pregnancy]"
+   }
+  },
+  {
+   "id": "solutions_sx:sx_kitchen_electric_cooking",
+   "collection": "solutions_sx",
+   "type": "intervention",
+   "label": "Electric cooking in institutional and commercial kitchens to reduce cooks' heat exposure",
+   "originalId": "sx_kitchen_electric_cooking",
+   "source": {
+    "file": "data/solutions/sx500.json",
+    "locator": "records[id=sx_kitchen_electric_cooking]"
+   }
+  },
+  {
+   "id": "solutions_sx:sx_livestock_feeding_time",
+   "collection": "solutions_sx",
+   "type": "intervention",
+   "label": "Move livestock feeding to the cool hours",
+   "originalId": "sx_livestock_feeding_time",
+   "source": {
+    "file": "data/solutions/sx500.json",
+    "locator": "records[id=sx_livestock_feeding_time]"
+   }
+  },
+  {
+   "id": "solutions_sx:sx_onsite_cold_water_immersion",
+   "collection": "solutions_sx",
+   "type": "intervention",
+   "label": "On-site cold-water immersion for exertional heat stroke",
+   "originalId": "sx_onsite_cold_water_immersion",
+   "source": {
+    "file": "data/solutions/sx500.json",
+    "locator": "records[id=sx_onsite_cold_water_immersion]"
+   }
+  },
+  {
+   "id": "solutions_sx:sx_poultry_betaine_feed",
+   "collection": "solutions_sx",
+   "type": "intervention",
+   "label": "Betaine in the feed of heat-stressed poultry",
+   "originalId": "sx_poultry_betaine_feed",
+   "source": {
+    "file": "data/solutions/sx500.json",
+    "locator": "records[id=sx_poultry_betaine_feed]"
+   }
+  },
+  {
+   "id": "solutions_sx:sx_ppe_recovery_cooling",
+   "collection": "solutions_sx",
+   "type": "intervention",
+   "label": "Recovery cooling between tasks for workers in heavy protective clothing",
+   "originalId": "sx_ppe_recovery_cooling",
+   "source": {
+    "file": "data/solutions/sx500.json",
+    "locator": "records[id=sx_ppe_recovery_cooling]"
+   }
+  },
+  {
+   "id": "solutions_sx:sx_produce_ice_pack_shipping",
+   "collection": "solutions_sx",
+   "type": "intervention",
+   "label": "Insulated boxes with ice packs for produce sent by parcel",
+   "originalId": "sx_produce_ice_pack_shipping",
+   "source": {
+    "file": "data/solutions/sx500.json",
+    "locator": "records[id=sx_produce_ice_pack_shipping]"
+   }
+  },
+  {
+   "id": "solutions_sx:sx_produce_precooling",
+   "collection": "solutions_sx",
+   "type": "intervention",
+   "label": "Pre-cool fresh produce to remove field heat",
+   "originalId": "sx_produce_precooling",
+   "source": {
+    "file": "data/solutions/sx500.json",
+    "locator": "records[id=sx_produce_precooling]"
+   }
+  },
+  {
+   "id": "solutions_sx:sx_produce_thermal_camera_check",
+   "collection": "solutions_sx",
+   "type": "intervention",
+   "label": "Low-cost thermal camera checks of produce cooling and cold storage",
+   "originalId": "sx_produce_thermal_camera_check",
+   "source": {
+    "file": "data/solutions/sx500.json",
+    "locator": "records[id=sx_produce_thermal_camera_check]"
+   }
+  },
+  {
+   "id": "solutions_sx:sx_public_drinking_water_points",
+   "collection": "solutions_sx",
+   "type": "intervention",
+   "label": "Free public drinking-water points at busy places during heatwaves",
+   "originalId": "sx_public_drinking_water_points",
+   "source": {
+    "file": "data/solutions/sx500.json",
+    "locator": "records[id=sx_public_drinking_water_points]"
+   }
+  },
+  {
+   "id": "solutions_sx:sx_sowing_date_shift",
+   "collection": "solutions_sx",
+   "type": "intervention",
+   "label": "Shift sowing dates so the crop's sensitive stage avoids the hottest weeks",
+   "originalId": "sx_sowing_date_shift",
+   "source": {
+    "file": "data/solutions/sx500.json",
+    "locator": "records[id=sx_sowing_date_shift]"
+   }
+  },
+  {
+   "id": "solutions_sx:sx_worker_cold_drink_ice_slurry",
+   "collection": "solutions_sx",
+   "type": "intervention",
+   "label": "Ice slurry or cold drinks for workers in the heat",
+   "originalId": "sx_worker_cold_drink_ice_slurry",
+   "source": {
+    "file": "data/solutions/sx500.json",
+    "locator": "records[id=sx_worker_cold_drink_ice_slurry]"
+   }
+  },
+  {
+   "id": "solutions_sx:sx_crop_particle_film",
+   "collection": "solutions_sx",
+   "type": "intervention",
+   "label": "Reflective mineral particle films (such as kaolin) on fruit crops",
+   "originalId": "sx_crop_particle_film",
+   "source": {
+    "file": "data/solutions/sx500.json",
+    "locator": "records[id=sx_crop_particle_film]"
+   }
+  },
+  {
+   "id": "solutions_sx:sx_doorstep_rations_heat_closure",
+   "collection": "solutions_sx",
+   "type": "intervention",
+   "label": "Doorstep rations when early-childhood centres close for heat",
+   "originalId": "sx_doorstep_rations_heat_closure",
+   "source": {
+    "file": "data/solutions/sx500.json",
+    "locator": "records[id=sx_doorstep_rations_heat_closure]"
+   }
+  },
+  {
+   "id": "solutions_sx:sx_orchard_canopy_cooling",
+   "collection": "solutions_sx",
+   "type": "intervention",
+   "label": "Overhead sprinkler or mist cooling of orchard canopies during heatwaves",
+   "originalId": "sx_orchard_canopy_cooling",
+   "source": {
+    "file": "data/solutions/sx500.json",
+    "locator": "records[id=sx_orchard_canopy_cooling]"
+   }
+  },
+  {
+   "id": "solutions_sx:sx_seed_priming_heat_stage",
+   "collection": "solutions_sx",
+   "type": "intervention",
+   "label": "Seed priming for crops that will meet heat at grain filling",
+   "originalId": "sx_seed_priming_heat_stage",
+   "source": {
+    "file": "data/solutions/sx500.json",
+    "locator": "records[id=sx_seed_priming_heat_stage]"
+   }
+  },
+  {
+   "id": "solutions_sx:sx_skin_wetting_dry_heat",
+   "collection": "solutions_sx",
+   "type": "intervention",
+   "label": "Skin wetting instead of electric fans in very hot, dry heat",
+   "originalId": "sx_skin_wetting_dry_heat",
+   "source": {
+    "file": "data/solutions/sx500.json",
+    "locator": "records[id=sx_skin_wetting_dry_heat]"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "site:data/core/COOL_PLACES.json",
+   "kind": "site-file",
+   "title": "data/core/COOL_PLACES.json",
+   "file": "data/core/COOL_PLACES.json",
+   "checked": "site file"
+  },
+  {
+   "id": "site:data/heat-economy/flows-wave-a.json",
+   "kind": "site-file",
+   "title": "data/heat-economy/flows-wave-a.json",
+   "file": "data/heat-economy/flows-wave-a.json",
+   "checked": "site file"
+  },
+  {
+   "id": "site:data/heat-economy/flows.json",
+   "kind": "site-file",
+   "title": "data/heat-economy/flows.json",
+   "file": "data/heat-economy/flows.json",
+   "checked": "site file"
+  },
+  {
+   "id": "site:data/heat-economy/flows-wave-c.json",
+   "kind": "site-file",
+   "title": "data/heat-economy/flows-wave-c.json",
+   "file": "data/heat-economy/flows-wave-c.json",
+   "checked": "site file"
+  },
+  {
+   "id": "site:data/heat-economy/flows-wave-d.json",
+   "kind": "site-file",
+   "title": "data/heat-economy/flows-wave-d.json",
+   "file": "data/heat-economy/flows-wave-d.json",
+   "checked": "site file"
+  },
+  {
+   "id": "site:data/heat-tools/catalogue.json",
+   "kind": "site-file",
+   "title": "data/heat-tools/catalogue.json",
+   "file": "data/heat-tools/catalogue.json",
+   "checked": "site file"
+  },
+  {
+   "id": "site:data/core/HEATWAVES.json",
+   "kind": "site-file",
+   "title": "data/core/HEATWAVES.json",
+   "file": "data/core/HEATWAVES.json",
+   "checked": "site file"
+  },
+  {
+   "id": "site:data/solutions/sx500.json",
+   "kind": "site-file",
+   "title": "data/solutions/sx500.json",
+   "file": "data/solutions/sx500.json",
+   "checked": "site file"
+  }
+ ]
+}

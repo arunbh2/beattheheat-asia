@@ -452,7 +452,9 @@ fs.writeFileSync(path.join(ROOT, "404.html"), page("", "Page not found", "This p
     <section class="container hub">
       <p class="path-start"><button type="button" class="hub-go hub-go--btn" data-csn-search>Search the site</button> <button type="button" class="hub-go hub-go--btn hub-go--quiet" data-csn-paths>Choose a path by role</button></p>
       <ul class="hub-paths">${NAVJ.groups.map(g => `<li><a href="${g.hub}"><b>${esc(g.h)}</b><span>${esc(g.intro)}</span></a></li>`).join("")}</ul>
-    </section>`).replace('<link rel="canonical" href="https://beattheheat.asia/">', ""));
+      <p>Looking for an evidence statement of the heat taxonomy? <a href="/evidence/heat-taxonomy/assertion/">Every evidence statement</a> has its own page there.</p>
+    </section>
+    <script>(function(){"use strict";var p;try{p=decodeURIComponent(location.pathname)}catch(e){return}var m=p.match(/^\\/evidence\\/heat-taxonomy\\/assertion\\/assertion:([a-z0-9-]+)\\/?$/);if(m)location.replace("/evidence/heat-taxonomy/assertion/"+m[1]+"/"+location.search+location.hash)})();</script>`).replace('<link rel="canonical" href="https://beattheheat.asia/">', ""));
 
 // ---- Paying when heat strikes: risk finance for heat (research/2026-10/riskfin, read by tools/riskfin-data.js) ----
 {

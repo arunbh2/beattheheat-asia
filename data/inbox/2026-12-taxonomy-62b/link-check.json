@@ -1,0 +1,38 @@
+{
+ "_terms": {
+  "https://go-api.ifrc.org/api/DownloadFile/87646/MDRBD032eapafr": {
+   "4,000 slum dwellers (18,000 people)": true,
+   "18,000 people": true,
+   "20,000 people": true,
+   "4,000 households": true,
+   "243 households": true,
+   "200 households": true,
+   "BDT 2,500": true,
+   "mobile money": true,
+   "post-distribution monitoring": true,
+   "people reached": true
+  },
+  "https://www.mdpi.com/2071-1050/14/8/4653": {
+   "mean radiant temperature": true,
+   "higher than that of the polycarbonate-roofing sheet": true,
+   "Tree02 had the lowest temperature reduction": true,
+   "ISO 7726": true,
+   "iButton": true,
+   "acceptable thermal comfort": true,
+   "4.6–8.5": true,
+   "globe temperature at 1.1 m in height were then used to calculate the mean radiant temperature": true,
+   "One iButton (DS1922L) was attached to the roof sheet materials": true
+  },
+  "https://go-api.ifrc.org/api/DownloadFile/85142/EAP2023BD05_MDRBD032": {
+   "forecast temperature of at least 38°C (1 in 7-year return period)": true,
+   "the heat index is 38 or more for 2 consecutive days": true,
+   "When BMD and either ECMWF or GFS": true,
+   "The expected lead time is 5-7 days": true,
+   "in the range of 2-3 days": true,
+   "start the readiness actions": true
+  }
+ },
+ "https://go-api.ifrc.org/api/DownloadFile/87646/MDRBD032eapafr": "OK",
+ "https://www.mdpi.com/2071-1050/14/8/4653": "OK",
+ "https://go-api.ifrc.org/api/DownloadFile/85142/EAP2023BD05_MDRBD032": "OK"
+}

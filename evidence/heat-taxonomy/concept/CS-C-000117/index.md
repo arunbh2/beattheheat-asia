@@ -5,7 +5,7 @@ Licence: CC BY 4.0
 
 > Air conditioning and mechanical cooling: Compressor-based cooling that removes heat from indoor air.
 
-[Working edition 0.1.0-beta.3, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.4, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 Kinds of action
 
@@ -21,7 +21,48 @@ Kinds of action
 
 ## Where this term is used
 
-No record in this edition is classified with this term yet. That means not yet reviewed, not none.
+Records classified with this term by a recorded decision: 39 in all. A classification says what a record describes; it is not evidence that anything was delivered or worked.
+
+### Solutions (1)
+
+- [Efficient variable-speed/inverter room air conditioner](https://beattheheat.asia/solutions/active_efficient_inverter_room_ac/)
+The record's own family field reads "vapour_compression_cooling", which the lookup maps to Air conditioning and mechanical cooling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+
+### Businesses (37)
+
+- [Acson Malaysia](https://beattheheat.asia/heat-economy/businesses/acson-my/)
+The record's own segment field reads "efficient-ac", which the lookup maps to Air conditioning and mechanical cooling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Blue Frontier](https://beattheheat.asia/heat-economy/businesses/bluefrontier/)
+The record's own segment field reads "efficient-ac", which the lookup maps to Air conditioning and mechanical cooling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Blue Star](https://beattheheat.asia/heat-economy/businesses/bluestar/)
+The record's own segment field reads "efficient-ac", which the lookup maps to Air conditioning and mechanical cooling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Carrier - India commercial HVAC](https://beattheheat.asia/heat-economy/businesses/carrier/)
+The record's own segment field reads "efficient-ac", which the lookup maps to Air conditioning and mechanical cooling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Carrier Philippines - air conditioning](https://beattheheat.asia/heat-economy/businesses/carrier-ph/)
+The record's own segment field reads "efficient-ac", which the lookup maps to Air conditioning and mechanical cooling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Daikin - India AC business](https://beattheheat.asia/heat-economy/businesses/daikin/)
+The record's own segment field reads "efficient-ac", which the lookup maps to Air conditioning and mechanical cooling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Daikin Air Conditioning (Vietnam)](https://beattheheat.asia/heat-economy/businesses/daikin-vn/)
+The record's own segment field reads "efficient-ac", which the lookup maps to Air conditioning and mechanical cooling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Dawlance - Pakistan air conditioning](https://beattheheat.asia/heat-economy/businesses/dawlance/)
+The record's own segment field reads "efficient-ac", which the lookup maps to Air conditioning and mechanical cooling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Funiki - air conditioning](https://beattheheat.asia/heat-economy/businesses/funiki/)
+The record's own segment field reads "efficient-ac", which the lookup maps to Air conditioning and mechanical cooling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Gradient - window heat pump](https://beattheheat.asia/heat-economy/businesses/gradient/)
+The record's own segment field reads "efficient-ac", which the lookup maps to Air conditioning and mechanical cooling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Gree Electric Appliances](https://beattheheat.asia/heat-economy/businesses/gree/)
+The record's own segment field reads "efficient-ac", which the lookup maps to Air conditioning and mechanical cooling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+- [Gree Indonesia](https://beattheheat.asia/heat-economy/businesses/gree-id/)
+The record's own segment field reads "efficient-ac", which the lookup maps to Air conditioning and mechanical cooling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+
+25 more in this group.
+
+### Other records (1)
+
+- [Efficient air conditioners within reach](https://beattheheat.asia/actions/#efficientac)
+The record's own id field reads "efficientac", which the lookup maps to Air conditioning and mechanical cooling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+
+Every record is listed in the [record index](https://beattheheat.asia/evidence/heat-taxonomy/connections/record-index.json).
 
 ## Connections
 
@@ -79,7 +120,7 @@ Working on one of these for a project? [Name what you still need to know](https:
 
 **Also called**: mechanical cooling; AC
 
-**Version**: Term version 0.1.0, in working edition 0.1.0-beta.3.
+**Version**: Term version 0.1.0, in working edition 0.1.0-beta.4.
 
 **Permanent address**: [https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000117/](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000117/), identifier CS-C-000117
 

@@ -1,6 +1,6 @@
 Title: What to check on the ground
 Address: https://beattheheat.asia/plan/field-check/
-Updated: 2026-12-17
+Updated: 2026-12-19
 Licence: CC BY 4.0
 
 > Prepare a short field visit for a place, a group of people and a decision: what the map tells you, what it cannot, three questions to take, a printable field sheet and a record of what changed after the visit.

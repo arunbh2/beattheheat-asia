@@ -5,7 +5,7 @@ Licence: CC BY 4.0
 
 > Heat intervention: A type of action intended to protect people from heat. The type says nothing about whether it was done in a place or whether it worked.
 
-[Working edition 0.1.0-beta.3, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.4, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 Kinds of action
 
@@ -88,7 +88,7 @@ Working on one of these for a project? [Name what you still need to know](https:
 
 **Also called**: measure; solution
 
-**Version**: Term version 0.1.0, in working edition 0.1.0-beta.3.
+**Version**: Term version 0.1.0, in working edition 0.1.0-beta.4.
 
 **Permanent address**: [https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000108/](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000108/), identifier CS-C-000108
 

@@ -1,8 +1,8 @@
 {
  "/": {
-  "hash": "20eec960db20eeff",
+  "hash": "5b7a77104d2593f9",
   "changed": "2026-12-19",
-  "t": "98a5e0d623e3ad63"
+  "t": "a2cea8750c6405fb"
  },
  "/.agents/skills/stick-scene/site/": {
   "hash": "8f7caeca0429bc3f",
@@ -16975,9 +16975,9 @@
   "t": "208fe7798e8667a1"
  },
  "/404/": {
-  "hash": "4559f59cb33f750f",
-  "changed": "2026-10-01",
-  "t": "1461d961558bc076"
+  "hash": "51910d77463ec859",
+  "changed": "2026-12-19",
+  "t": "2d68ab41d9345f5a"
  },
  "/a-city-under-strain/": {
   "hash": "d5658f8b69d51edf",
@@ -17030,9 +17030,9 @@
   "t": "fa4338842cc1b46f"
  },
  "/atlas/india/andaman-nicobar/": {
-  "hash": "5e9d93473197dab9",
-  "changed": "2026-12-15",
-  "t": "059d7ee2479b2db2"
+  "hash": "cb47b60cba1db123",
+  "changed": "2026-12-19",
+  "t": "e5e811c3e8d187a0"
  },
  "/atlas/india/andaman-nicobar/sub-districts/": {
   "hash": "ac8b8726eca4aaff",
@@ -17040,34 +17040,34 @@
   "t": "0feaee0b9cb20823"
  },
  "/atlas/india/andhra-pradesh/": {
-  "hash": "d2918b85b0353687",
-  "changed": "2026-12-15",
-  "t": "9c909b5d1336e1bb"
+  "hash": "671b07b3111d2804",
+  "changed": "2026-12-19",
+  "t": "d9620624337dc2bc"
  },
  "/atlas/india/arunachal-pradesh/": {
-  "hash": "dc95d988a489c80f",
-  "changed": "2026-12-15",
-  "t": "ab9b37e08a3e22b1"
+  "hash": "60f32fac63dbe625",
+  "changed": "2026-12-19",
+  "t": "fa33a55f275757cb"
  },
  "/atlas/india/assam/": {
-  "hash": "92f876d4a3e55147",
-  "changed": "2026-12-15",
-  "t": "1ddbbdcc7cd6c110"
+  "hash": "5be8042ee97189ec",
+  "changed": "2026-12-19",
+  "t": "8db44d1afc896de1"
  },
  "/atlas/india/bihar/": {
-  "hash": "fbb02d52c565b81f",
-  "changed": "2026-12-15",
-  "t": "46cdeeef7cabe338"
+  "hash": "d9f2ec58ab5f42f3",
+  "changed": "2026-12-19",
+  "t": "5f00efd2dc97d26a"
  },
  "/atlas/india/chandigarh/": {
-  "hash": "fd08342a224c0e59",
-  "changed": "2026-12-15",
-  "t": "6513e4f9588ee85f"
+  "hash": "ffdd2e5ef0f0b48c",
+  "changed": "2026-12-19",
+  "t": "7ab2c191962a1598"
  },
  "/atlas/india/chhattisgarh/": {
-  "hash": "11f505d963544ad2",
-  "changed": "2026-12-15",
-  "t": "5ce7ebdd60df4e63"
+  "hash": "4a639c1ae591f01d",
+  "changed": "2026-12-19",
+  "t": "4df5f6cb702d5be8"
  },
  "/atlas/india/chhattisgarh/sub-districts/": {
   "hash": "4231c938ea49e92f",
@@ -17075,74 +17075,74 @@
   "t": "e19d934ae4d1914f"
  },
  "/atlas/india/dadra-and-nagar-haveli-and-daman-and-diu/": {
-  "hash": "9acafc3f3ea513ff",
-  "changed": "2026-12-15",
-  "t": "013f308bb50d3900"
+  "hash": "02fa62ac2fb6935d",
+  "changed": "2026-12-19",
+  "t": "22dbc5bcf1e6e755"
  },
  "/atlas/india/delhi/": {
-  "hash": "c68d62d330effe4a",
-  "changed": "2026-12-15",
-  "t": "86b18cac729c762b"
+  "hash": "1037ce55cb2547c5",
+  "changed": "2026-12-19",
+  "t": "9375139a5bea0485"
  },
  "/atlas/india/goa/": {
-  "hash": "f6b6592e53cc61ca",
-  "changed": "2026-12-15",
-  "t": "4a1fc722ae6d27be"
+  "hash": "1c5dc336bc18cde6",
+  "changed": "2026-12-19",
+  "t": "cc50dc44d17b78c6"
  },
  "/atlas/india/gujarat/": {
-  "hash": "3406887e011c6eaf",
-  "changed": "2026-12-15",
-  "t": "b71988de81bf8965"
+  "hash": "6a283478dd91f70e",
+  "changed": "2026-12-19",
+  "t": "a9c6a6e721afbd72"
  },
  "/atlas/india/haryana/": {
-  "hash": "aa50e3713747445d",
-  "changed": "2026-12-15",
-  "t": "bdbe18d5fea6e164"
+  "hash": "29a05c241945cfc6",
+  "changed": "2026-12-19",
+  "t": "34c01a4137409bd0"
  },
  "/atlas/india/himachal-pradesh/": {
-  "hash": "aacc6d42bae81c78",
-  "changed": "2026-12-15",
-  "t": "a1b5fedcb648abbc"
+  "hash": "97de924fa0270299",
+  "changed": "2026-12-19",
+  "t": "5aa5abaa670f2e72"
  },
  "/atlas/india/jammu-kashmir/": {
-  "hash": "f7fc85494b9c9d28",
-  "changed": "2026-12-15",
-  "t": "04068c97afed3d77"
+  "hash": "99f9d4702b37ea3b",
+  "changed": "2026-12-19",
+  "t": "d604dc38a5900c50"
  },
  "/atlas/india/jharkhand/": {
-  "hash": "593f1c8b48a2ee88",
-  "changed": "2026-12-15",
-  "t": "bd6a16f73039cb71"
+  "hash": "bf5f6dfcc1f999bd",
+  "changed": "2026-12-19",
+  "t": "4b1aca2da3e6a0eb"
  },
  "/atlas/india/karnataka/": {
-  "hash": "617d1d586792d880",
-  "changed": "2026-12-15",
-  "t": "5930e1b27b265c70"
+  "hash": "b1fa381698aa6305",
+  "changed": "2026-12-19",
+  "t": "89f481ea1dd2c559"
  },
  "/atlas/india/kerala/": {
-  "hash": "012f83c7f8442815",
-  "changed": "2026-12-15",
-  "t": "46ea0346b7d3d7e2"
+  "hash": "25e203f148f71b7a",
+  "changed": "2026-12-19",
+  "t": "9de86f2d98f140f1"
  },
  "/atlas/india/ladakh/": {
-  "hash": "392cb08d509f156c",
-  "changed": "2026-12-15",
-  "t": "2db0681fcd399a74"
+  "hash": "75b7627f8ca01b3c",
+  "changed": "2026-12-19",
+  "t": "e48fd9f7b7e3d4a5"
  },
  "/atlas/india/lakshadweep/": {
-  "hash": "5d54231841538d0f",
-  "changed": "2026-12-15",
-  "t": "f2392a447b0f1ed6"
+  "hash": "d9613958c2f1ddcf",
+  "changed": "2026-12-19",
+  "t": "43cc5d05f184ef2d"
  },
  "/atlas/india/madhya-pradesh/": {
-  "hash": "990996bfc849665e",
-  "changed": "2026-12-15",
-  "t": "c33cbf6af4ce3a93"
+  "hash": "bb2a41553786bb82",
+  "changed": "2026-12-19",
+  "t": "4f0eb8aa58f7b22e"
  },
  "/atlas/india/maharashtra/": {
-  "hash": "746fc4703fe70c23",
-  "changed": "2026-12-15",
-  "t": "09e11e23952736e7"
+  "hash": "e57028d92f82f5ed",
+  "changed": "2026-12-19",
+  "t": "31ef01a5d1a33c0b"
  },
  "/atlas/india/maharashtra/sub-districts/": {
   "hash": "e4b14d92064915d9",
@@ -17150,79 +17150,79 @@
   "t": "678cfff3c9976877"
  },
  "/atlas/india/manipur/": {
-  "hash": "79b9b8e95996707a",
-  "changed": "2026-12-15",
-  "t": "c543191fe37aebc5"
+  "hash": "37740c0a348ba1e0",
+  "changed": "2026-12-19",
+  "t": "fa65401947e24a18"
  },
  "/atlas/india/meghalaya/": {
-  "hash": "36669ef989f37b0c",
-  "changed": "2026-12-15",
-  "t": "1d7aca119a958320"
+  "hash": "30c7126d72267c25",
+  "changed": "2026-12-19",
+  "t": "03ef477bbddcea65"
  },
  "/atlas/india/mizoram/": {
-  "hash": "89fb68fa7ac99101",
-  "changed": "2026-12-15",
-  "t": "3aeb0f2bd4f89c7c"
+  "hash": "9fa740d813d13cfa",
+  "changed": "2026-12-19",
+  "t": "e50ec03485fea185"
  },
  "/atlas/india/nagaland/": {
-  "hash": "72b83128b6d0d224",
-  "changed": "2026-12-15",
-  "t": "f0478a8da173a6dc"
+  "hash": "5babaad62a113f64",
+  "changed": "2026-12-19",
+  "t": "a1f94aef29db4230"
  },
  "/atlas/india/odisha/": {
-  "hash": "1af112f5f917a81f",
-  "changed": "2026-12-15",
-  "t": "a7fb7e0c977d3b96"
+  "hash": "3b37b0f3ce9dee9b",
+  "changed": "2026-12-19",
+  "t": "c305081da4846ba3"
  },
  "/atlas/india/puducherry/": {
-  "hash": "7adf866a390c334f",
-  "changed": "2026-12-15",
-  "t": "e94226939725810d"
+  "hash": "99270aa5fd27389d",
+  "changed": "2026-12-19",
+  "t": "757365a6752af1b1"
  },
  "/atlas/india/punjab/": {
-  "hash": "e073ee221e6c022c",
-  "changed": "2026-12-15",
-  "t": "b8f89081e132bcd2"
+  "hash": "15de0ce14e011d28",
+  "changed": "2026-12-19",
+  "t": "3f42fc635bf20de8"
  },
  "/atlas/india/rajasthan/": {
-  "hash": "38c8dcb4cd2eb590",
-  "changed": "2026-12-15",
-  "t": "c8428237a6d5418a"
+  "hash": "067baf1c3eb53620",
+  "changed": "2026-12-19",
+  "t": "0f1cc220f0491376"
  },
  "/atlas/india/sikkim/": {
-  "hash": "e5ad086e2cb55cff",
-  "changed": "2026-12-15",
-  "t": "d03ed7674ffed3bf"
+  "hash": "cb306a299f1cac7c",
+  "changed": "2026-12-19",
+  "t": "6301f2addd5508e2"
  },
  "/atlas/india/tamil-nadu/": {
-  "hash": "13279762ae2cf62f",
-  "changed": "2026-12-15",
-  "t": "143e6c4efc58c204"
+  "hash": "07faf24127a9b372",
+  "changed": "2026-12-19",
+  "t": "e1ecf30be219d01f"
  },
  "/atlas/india/telangana/": {
-  "hash": "5aa03007adb4785f",
-  "changed": "2026-12-15",
-  "t": "ade871237ad4c3bc"
+  "hash": "f275a533ac7c0e7d",
+  "changed": "2026-12-19",
+  "t": "2d55e2866d0ba8fd"
  },
  "/atlas/india/tripura/": {
-  "hash": "b12ebccb238bed59",
-  "changed": "2026-12-15",
-  "t": "812e269809eb05c0"
+  "hash": "39e8635a4a37bc6e",
+  "changed": "2026-12-19",
+  "t": "f7ad80ca2697316f"
  },
  "/atlas/india/uttar-pradesh/": {
-  "hash": "dcf28e3ea2114a71",
-  "changed": "2026-12-15",
-  "t": "13b0a49180e65e53"
+  "hash": "866d0574bcd2ce99",
+  "changed": "2026-12-19",
+  "t": "27351d730c517b81"
  },
  "/atlas/india/uttarakhand/": {
-  "hash": "9f24245193f20e81",
-  "changed": "2026-12-15",
-  "t": "3caf6615446e5f95"
+  "hash": "fb4a0e1cce858c4d",
+  "changed": "2026-12-19",
+  "t": "8a0e7d49fc80f5b7"
  },
  "/atlas/india/west-bengal/": {
-  "hash": "241bd77a7c41dbda",
-  "changed": "2026-12-15",
-  "t": "8dfc3b2b1423b6a9"
+  "hash": "8c212e04cfa00eef",
+  "changed": "2026-12-19",
+  "t": "ea186a8d4d063296"
  },
  "/brand/": {
   "hash": "52533eabf05b3dfa",
@@ -17265,9 +17265,9 @@
   "t": "1f6fea2493e829a3"
  },
  "/cities/ahmedabad/": {
-  "hash": "ce628ecba567b9dd",
+  "hash": "b4f5d8b2de284c55",
   "changed": "2026-12-19",
-  "t": "bb3eb638536adcdb"
+  "t": "6f8d3c086365a505"
  },
  "/cities/ahmedabad/who-is-doing-what/": {
   "hash": "c61084188aa6d14c",
@@ -17275,14 +17275,14 @@
   "t": "9b2de936d1231cf2"
  },
  "/cities/akola/": {
-  "hash": "a8f62622afcdea40",
+  "hash": "899f2c42dabb892e",
   "changed": "2026-12-19",
-  "t": "7612cb02d1502771"
+  "t": "ccd1a8b54dd42719"
  },
  "/cities/bangkok/": {
-  "hash": "4af0155b16db090b",
+  "hash": "69e8c0fc180c08cc",
   "changed": "2026-12-19",
-  "t": "1bad155f6640a16e"
+  "t": "d7eb5ec45a94893b"
  },
  "/cities/bangkok/who-is-doing-what/": {
   "hash": "99bd6c843f5a8964",
@@ -17290,9 +17290,9 @@
   "t": "642b849028cd0bd6"
  },
  "/cities/bengaluru/": {
-  "hash": "0caab99485148083",
+  "hash": "bb2227ec327902c4",
   "changed": "2026-12-19",
-  "t": "40ac57b5a7ceb923"
+  "t": "32e6f602f6af70db"
  },
  "/cities/bengaluru/who-is-doing-what/": {
   "hash": "8f5b91f35e997bb5",
@@ -17300,9 +17300,9 @@
   "t": "e77034ec2caa6b87"
  },
  "/cities/bhubaneswar/": {
-  "hash": "1267f09a91b2b018",
+  "hash": "9764332d5f956673",
   "changed": "2026-12-19",
-  "t": "65e867f9518e9395"
+  "t": "2314cd945f61d462"
  },
  "/cities/bhubaneswar/who-is-doing-what/": {
   "hash": "caa4eb2eac041438",
@@ -17310,14 +17310,14 @@
   "t": "93a22601be0a2d1d"
  },
  "/cities/chattogram/": {
-  "hash": "6f7f26817dc02084",
+  "hash": "2164f51238659dcf",
   "changed": "2026-12-19",
-  "t": "c32685af561536f8"
+  "t": "90587487571014f4"
  },
  "/cities/chennai/": {
-  "hash": "92a7b14e0ee74678",
+  "hash": "bbc86031703df9a8",
   "changed": "2026-12-19",
-  "t": "f84c04ec52a90761"
+  "t": "91392362d337e0ec"
  },
  "/cities/chennai/who-is-doing-what/": {
   "hash": "345653a8922cfb76",
@@ -17325,17 +17325,17 @@
   "t": "4700ee7006954750"
  },
  "/cities/chiangmai/": {
-  "hash": "0c8134e97213a29b",
+  "hash": "891dc487061b18f5",
   "changed": "2026-12-19",
-  "t": "731a6bdd6ab6d3f0"
+  "t": "436551549edae731"
  },
  "/cities/colombo/": {
-  "hash": "4e139b30ecfa838d",
+  "hash": "2c8c0022ed656c9c",
   "changed": "2026-12-19",
-  "t": "c4cfc76b26baafc4"
+  "t": "580e5c7d55de3267"
  },
  "/cities/delhi/": {
-  "hash": "84947c458f88a713",
+  "hash": "b23d6ab4c2ec47a1",
   "changed": "2026-12-19",
   "t": "014d0a66f3635a84"
  },
@@ -17345,9 +17345,9 @@
   "t": "5320a7292d24d861"
  },
  "/cities/dhaka/": {
-  "hash": "3f34b172f23cb0fe",
+  "hash": "ff6541edb6c5070c",
   "changed": "2026-12-19",
-  "t": "fcf87d7666504fe5"
+  "t": "4d27849155d493c7"
  },
  "/cities/dhaka/who-is-doing-what/": {
   "hash": "f895664fb0a29b62",
@@ -17355,19 +17355,19 @@
   "t": "875d3b06d71ec2f7"
  },
  "/cities/hanoi/": {
-  "hash": "d770a4c0f19b7e93",
+  "hash": "b6f767bf3260eeb9",
   "changed": "2026-12-19",
-  "t": "e45304a900973f54"
+  "t": "6a4fe1eac5b2b9d5"
  },
  "/cities/hochiminh/": {
-  "hash": "7083d567a59b3207",
+  "hash": "dc72822d18620d27",
   "changed": "2026-12-19",
-  "t": "970aeb0ac1e50a52"
+  "t": "6bc9d0fc3be3b350"
  },
  "/cities/hyderabad/": {
-  "hash": "9f0a636e1dbdaecc",
+  "hash": "7a616fa7b7e60cc9",
   "changed": "2026-12-19",
-  "t": "799a8d88c98df126"
+  "t": "3c0ed765b668aea7"
  },
  "/cities/hyderabad/who-is-doing-what/": {
   "hash": "44c6be62ded6e7ff",
@@ -17375,9 +17375,9 @@
   "t": "c6918584da488b46"
  },
  "/cities/jakarta/": {
-  "hash": "0bca2e3c7ade61a3",
+  "hash": "a24bef768cb79638",
   "changed": "2026-12-19",
-  "t": "923f624892ba1297"
+  "t": "737d6f6a2adaf484"
  },
  "/cities/jakarta/who-is-doing-what/": {
   "hash": "77ed594af17049bd",
@@ -17385,14 +17385,14 @@
   "t": "d209f4f2423140d3"
  },
  "/cities/jalgaon/": {
-  "hash": "c53b5607209a493b",
+  "hash": "741ffd45eb9dde1a",
   "changed": "2026-12-19",
-  "t": "b3546e2e696b6ad9"
+  "t": "dd4ab18199376417"
  },
  "/cities/kathmandu/": {
-  "hash": "2620cd9ebea25d28",
+  "hash": "61b4c1f4116849e9",
   "changed": "2026-12-19",
-  "t": "da2e7565369a5c82"
+  "t": "588eab67c26a58ff"
  },
  "/cities/kathmandu/who-is-doing-what/": {
   "hash": "60271a0f427a5ccf",
@@ -17400,9 +17400,9 @@
   "t": "6a9c1788aeaa6f16"
  },
  "/cities/kolkata/": {
-  "hash": "f51a1260365cae38",
+  "hash": "1da636931225056a",
   "changed": "2026-12-19",
-  "t": "1382321d2258eecd"
+  "t": "eca120b053239d7d"
  },
  "/cities/kolkata/who-is-doing-what/": {
   "hash": "8f7e4aadbae6e59a",
@@ -17410,14 +17410,14 @@
   "t": "d900d319cb2a3b72"
  },
  "/cities/manila/": {
-  "hash": "5266c198fdb61306",
+  "hash": "6a98862b81e42bcb",
   "changed": "2026-12-19",
-  "t": "ce57ea680fc69df9"
+  "t": "44b094c3c131399c"
  },
  "/cities/mumbai/": {
-  "hash": "0911a169dacfdcb2",
+  "hash": "10525af0b49afd6a",
   "changed": "2026-12-19",
-  "t": "6c39f3b6c35e288e"
+  "t": "941a41d31e1c4642"
  },
  "/cities/mumbai/who-is-doing-what/": {
   "hash": "041df37632ffe738",
@@ -17425,24 +17425,24 @@
   "t": "50d7de6e6b50b1fb"
  },
  "/cities/nanded/": {
-  "hash": "333a6a41a8f62879",
+  "hash": "182e4e8975aa3def",
   "changed": "2026-12-19",
-  "t": "2730ba0a3e3c3aac"
+  "t": "78f6ef02dddc7b6b"
  },
  "/cities/phnompenh/": {
-  "hash": "cbee640d32ce2db3",
+  "hash": "805e04c0f27d4afc",
   "changed": "2026-12-19",
-  "t": "677e2001e988cbdb"
+  "t": "4fd7f2e7b0970291"
  },
  "/cities/quezoncity/": {
-  "hash": "0ed236e3ebaea1dc",
+  "hash": "4c513f289d688c05",
   "changed": "2026-12-19",
-  "t": "470f067df0ad14fd"
+  "t": "aaea48d977b79b8b"
  },
  "/cities/singapore/": {
-  "hash": "b9ceece3ee32b8cf",
+  "hash": "f2c6b9815dc8e9af",
   "changed": "2026-12-19",
-  "t": "7ffe943c786489ec"
+  "t": "b5d18200975b4c29"
  },
  "/cities/singapore/who-is-doing-what/": {
   "hash": "67d2cfd2f7def236",
@@ -17450,9 +17450,9 @@
   "t": "faee6c472aa0ed4c"
  },
  "/cities/surabaya/": {
-  "hash": "8c5760530e890109",
+  "hash": "bd01f6d3164ae820",
   "changed": "2026-12-19",
-  "t": "cbd7cb639bd6a02d"
+  "t": "b03352e405f9726a"
  },
  "/community-cooling-spaces/": {
   "hash": "955d3f28f8193953",
@@ -17550,1289 +17550,1299 @@
   "t": "afb8cca7b5efe1c3"
  },
  "/evidence/heat-taxonomy/": {
-  "hash": "5ffd649cbf84891a",
+  "hash": "4f990d91ae44f6ee",
   "changed": "2026-12-19",
-  "t": "4c044421568a2ccb"
+  "t": "d5194b1752bc5ee5"
+ },
+ "/evidence/heat-taxonomy/assertion/": {
+  "hash": "dd427bd192231a29",
+  "changed": "2026-10-01",
+  "t": "b8b22cc4026fd6a1"
+ },
+ "/evidence/heat-taxonomy/assertion/ev4a-m01/": {
+  "hash": "d913189282b6ee7d",
+  "changed": "2026-12-19",
+  "t": "54c029159c62d427"
  },
  "/evidence/heat-taxonomy/classify/": {
-  "hash": "0a5ed4b8a6d664d4",
+  "hash": "55d957fcf44828a2",
   "changed": "2026-12-19",
-  "t": "5797fa17265b5a03"
+  "t": "6d9d67b6b9053c9a"
  },
  "/evidence/heat-taxonomy/concept/": {
-  "hash": "4b4220cb83fd2798",
+  "hash": "61a2477b8428b12f",
   "changed": "2026-12-19",
-  "t": "a2b3c76c596a0e6e"
+  "t": "241adf4a22b98ce6"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000001/": {
-  "hash": "e7b911872dec152f",
+  "hash": "5284af7be8be921c",
   "changed": "2026-12-19",
-  "t": "f3181037404e7d2a"
+  "t": "26b39f1136e9c6a5"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000002/": {
-  "hash": "af568fd22b6aa2e1",
+  "hash": "48067ef1eb304ad6",
   "changed": "2026-12-19",
-  "t": "71fa6764c7539b65"
+  "t": "96f20c152879f027"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000003/": {
-  "hash": "ec54fdc76be2cfaa",
+  "hash": "13f0709866d24f58",
   "changed": "2026-12-19",
-  "t": "b4e3eaf7a6be7091"
+  "t": "88fcdcaf1cd1f508"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000004/": {
-  "hash": "30b12c530ce285d2",
+  "hash": "6b685fa17ab7310e",
   "changed": "2026-12-19",
-  "t": "3235f935eea849a7"
+  "t": "e9e65ff49fa60e5f"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000005/": {
-  "hash": "8acfe219e2f2a88a",
+  "hash": "8688485e4e9faff4",
   "changed": "2026-12-19",
-  "t": "433732cfe9e3927c"
+  "t": "8b0eec1236ed2e09"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000006/": {
-  "hash": "ba0c1108b7b8ba09",
+  "hash": "435d47e208cbc872",
   "changed": "2026-12-19",
-  "t": "8ea7e5900bee238c"
+  "t": "a348f5ec67d1b047"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000007/": {
-  "hash": "4172c2d1e856b691",
+  "hash": "e37bd358ce517c7c",
   "changed": "2026-12-19",
-  "t": "8c7e1c0685ef36e4"
+  "t": "cf9a43fad72c2081"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000008/": {
-  "hash": "aac8ec9e842cd11a",
+  "hash": "471acd7c0f8300b5",
   "changed": "2026-12-19",
-  "t": "ceb965e50b2ce1bf"
+  "t": "785853eea23f9c06"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000009/": {
-  "hash": "5a7a201d7f85ba6c",
+  "hash": "2170c1f1acf5a736",
   "changed": "2026-12-19",
-  "t": "ebfe6c67470fe9b9"
+  "t": "4e1b31f37ebd6640"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000010/": {
-  "hash": "bdec5de1c1792ddd",
+  "hash": "3622403e7b04d7a6",
   "changed": "2026-12-19",
-  "t": "522a8955fad7f71a"
+  "t": "1c08177a4695ef1d"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000011/": {
-  "hash": "6be1840d24d48887",
+  "hash": "4fa7d7c1187a916e",
   "changed": "2026-12-19",
-  "t": "64033026a787692b"
+  "t": "0c8a8c005aa463b9"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000012/": {
-  "hash": "606a9983cf675319",
+  "hash": "a9faecdd66f8ea51",
   "changed": "2026-12-19",
-  "t": "9c4afee74407390f"
+  "t": "0a15d9a187c6a492"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000013/": {
-  "hash": "7787d927c413538d",
+  "hash": "5debeb51d7d63b49",
   "changed": "2026-12-19",
-  "t": "3ad883b7122f943d"
+  "t": "15eb00178210bb9e"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000014/": {
-  "hash": "1d988f67a5d75e6c",
+  "hash": "0f35ecba8f94ba28",
   "changed": "2026-12-19",
-  "t": "9cd8f5a542a09ce7"
+  "t": "86e9de70c1cdbff8"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000015/": {
-  "hash": "338e26bfa90810bc",
+  "hash": "3c61e2a6b7833db3",
   "changed": "2026-12-19",
-  "t": "2ca7c42acf8922bb"
+  "t": "42b8e5ee402d4932"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000016/": {
-  "hash": "d242e7ee00bab725",
+  "hash": "8b34645078d622e2",
   "changed": "2026-12-19",
-  "t": "7a641d2ca34bdc63"
+  "t": "4c8e2a0b3bc287f8"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000017/": {
-  "hash": "d9914fe2cd1330d3",
+  "hash": "561f77f35b6fbe1b",
   "changed": "2026-12-19",
-  "t": "80d89c1337e50dc9"
+  "t": "c5b293089fd4069f"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000018/": {
-  "hash": "0339f02f3829c51c",
+  "hash": "313d7841b964c8d7",
   "changed": "2026-12-19",
-  "t": "85a7d46ead7e3e5f"
+  "t": "b839be62465b3546"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000019/": {
-  "hash": "3d803a6f60559176",
+  "hash": "b5592dbfd224fef6",
   "changed": "2026-12-19",
-  "t": "bb603e0092b49ba9"
+  "t": "acff92d034ef899d"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000020/": {
-  "hash": "6863153074cf85ab",
+  "hash": "427685bee2108f89",
   "changed": "2026-12-19",
-  "t": "7f005ac7f85f14ac"
+  "t": "df5c84492ae2fdd3"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000021/": {
-  "hash": "1f52f10471428ec0",
+  "hash": "f1bc95ea1fa02de8",
   "changed": "2026-12-19",
-  "t": "35e8ab5db64346c1"
+  "t": "7176e2077559a5bd"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000022/": {
-  "hash": "62705be7f2633fa6",
+  "hash": "5114e24d89bba933",
   "changed": "2026-12-19",
-  "t": "1f92dc6f2f28d5aa"
+  "t": "488dd934df1eefb8"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000023/": {
-  "hash": "20b38fc8eeb16a59",
+  "hash": "1beb442650cacba4",
   "changed": "2026-12-19",
-  "t": "12792d2d0fea2b80"
+  "t": "aee9cd1c35eab94a"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000024/": {
-  "hash": "98efa5358016cc2c",
+  "hash": "ccb752c4ab9a2df7",
   "changed": "2026-12-19",
-  "t": "add968ea2854e84f"
+  "t": "d6b3c5389bcfa809"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000025/": {
-  "hash": "fe8fc913171722d6",
+  "hash": "cf8f0c380f89df55",
   "changed": "2026-12-19",
-  "t": "b27d79315fb304e3"
+  "t": "2e6dc54b154da5ad"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000026/": {
-  "hash": "7b369514d8c558c5",
+  "hash": "ce563062102cc56b",
   "changed": "2026-12-19",
-  "t": "4f901e9aac1563a4"
+  "t": "e25289fe1c48247c"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000028/": {
-  "hash": "b3e19577629a8d61",
+  "hash": "a7953017786e38c0",
   "changed": "2026-12-19",
-  "t": "39eec52b7c345615"
+  "t": "310f6ee020f13575"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000029/": {
-  "hash": "dfc034ffc97ec7f6",
+  "hash": "188990d6887e8ade",
   "changed": "2026-12-19",
-  "t": "902a612971b398b7"
+  "t": "5b0b1aae26d0a2ec"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000030/": {
-  "hash": "a918d3a61d78443b",
+  "hash": "8bcc726d3d5ea1dd",
   "changed": "2026-12-19",
-  "t": "4e3005fc353df682"
+  "t": "eccdd1fb5f4966a3"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000031/": {
-  "hash": "09b7b4540eadf4da",
+  "hash": "520244cc177362fd",
   "changed": "2026-12-19",
-  "t": "2c967f8d7e3c3df7"
+  "t": "e1540a2556f9d711"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000032/": {
-  "hash": "5ce040884cf3b339",
+  "hash": "d2dcaabe4911ae83",
   "changed": "2026-12-19",
-  "t": "6f2fa967914cb897"
+  "t": "d3f922952dabba92"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000033/": {
-  "hash": "2c74a5eb8a97b2dc",
+  "hash": "1103bbb25926065f",
   "changed": "2026-12-19",
-  "t": "9b0dcaba7349fc76"
+  "t": "814cce88e58553cd"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000034/": {
-  "hash": "61720f5f2a8ca501",
+  "hash": "9755a1ebe8e25af8",
   "changed": "2026-12-19",
-  "t": "6f450ed9b79aaa7b"
+  "t": "7c75b3190c5b7f56"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000035/": {
-  "hash": "2a4e1fb65806051a",
+  "hash": "2a0bb7b18f2a37d2",
   "changed": "2026-12-19",
-  "t": "429765748ca6805f"
+  "t": "b0e7c9dc2e180c47"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000036/": {
-  "hash": "46fb1e3e1dc4fc1c",
+  "hash": "c0ecbfaf2bf6a05b",
   "changed": "2026-12-19",
-  "t": "e39b7926f544e1f7"
+  "t": "24a8e942e16f3dde"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000037/": {
-  "hash": "209573927307b6ac",
+  "hash": "75acb6e90b87ec89",
   "changed": "2026-12-19",
-  "t": "80bc925bc39e7b9c"
+  "t": "f85a52191f9cb03d"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000038/": {
-  "hash": "8d9d1064241f26e2",
+  "hash": "27a779ae6d3557f0",
   "changed": "2026-12-19",
-  "t": "1ec17d6e1bd9819f"
+  "t": "4a4613bb25667278"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000039/": {
-  "hash": "44f28625c29ae078",
+  "hash": "f45059ae534aac61",
   "changed": "2026-12-19",
-  "t": "32745c046a25d41b"
+  "t": "53f5a9937d4856c6"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000040/": {
-  "hash": "55b6553c5b18acf0",
-  "changed": "2026-12-19",
-  "t": "6085b25c9c4e9403"
+  "hash": "b672778987e9fd17",
+  "changed": "2026-12-20",
+  "t": "7ba7542eb5540b37"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000041/": {
-  "hash": "c19c5e6f8baf86e8",
+  "hash": "67ceb73688f3a4cc",
   "changed": "2026-12-19",
-  "t": "1818332f0e571564"
+  "t": "42c021890c61fc1a"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000042/": {
-  "hash": "4915c72656f3404e",
+  "hash": "347227363ea7ce5f",
   "changed": "2026-12-19",
-  "t": "97aa298e4b9aa6f6"
+  "t": "8d1df72cde484d40"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000043/": {
-  "hash": "a5caaf4e4834c05e",
+  "hash": "b6abcc4b4e78df33",
   "changed": "2026-12-19",
-  "t": "1108703532f3d1da"
+  "t": "ac7bc078551d1414"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000044/": {
-  "hash": "c93487f5e6c97279",
+  "hash": "187626736aa1256d",
   "changed": "2026-12-19",
-  "t": "de999d74bc310b35"
+  "t": "e2e97ab4d0a4920e"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000045/": {
-  "hash": "91e274957bd50e06",
+  "hash": "b7e917a08f13a3cf",
   "changed": "2026-12-19",
-  "t": "5c651e911f0fdfdb"
+  "t": "bfbf3b1e6a7e25db"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000046/": {
-  "hash": "4166ccafa4f4991b",
+  "hash": "63af23439c4d730d",
   "changed": "2026-12-19",
-  "t": "0c7648b56bd2596d"
+  "t": "139466cb73ffe2f0"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000047/": {
-  "hash": "f3d7dc26913448ba",
+  "hash": "070192587d16735a",
   "changed": "2026-12-19",
-  "t": "1e6499d4a939ddb5"
+  "t": "af0d6477676049e9"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000048/": {
-  "hash": "ba8b236b945adc91",
+  "hash": "bcb36d2c90f15eff",
   "changed": "2026-12-19",
-  "t": "80ea55bb0d880863"
+  "t": "b59a1b0729b1ea98"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000049/": {
-  "hash": "56f5174e4461606f",
+  "hash": "ac902eec232f9d40",
   "changed": "2026-12-19",
-  "t": "d4b996f137c113fb"
+  "t": "17ade9303fa2d6a6"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000050/": {
-  "hash": "9337915a202d8a3c",
+  "hash": "a1161d4bc9b220b9",
   "changed": "2026-12-19",
-  "t": "1a9a74ad4c69f719"
+  "t": "92da07146e4c843f"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000051/": {
-  "hash": "7e3e9f3af7c426f3",
+  "hash": "3c4c0cbecf2e3214",
   "changed": "2026-12-19",
-  "t": "3cdf472effd22d81"
+  "t": "224bacfb602be754"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000052/": {
-  "hash": "30993cfef56e132f",
+  "hash": "404b6960a69b6ee7",
   "changed": "2026-12-19",
-  "t": "24e5a81731bd0731"
+  "t": "e162403b6ee396aa"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000053/": {
-  "hash": "15a4cd67ec0e6ef0",
+  "hash": "7c4301df9b73cb36",
   "changed": "2026-12-19",
-  "t": "985aac52e8694125"
+  "t": "9275f78b428f8072"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000054/": {
-  "hash": "aeed5d02d610b127",
+  "hash": "9acdca56b4bbceec",
   "changed": "2026-12-19",
-  "t": "3345c40772875b08"
+  "t": "8c6b297d90788721"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000055/": {
-  "hash": "19a3068e2509b6b8",
+  "hash": "7bb109833c495b84",
   "changed": "2026-12-19",
-  "t": "d742250c491f2a54"
+  "t": "c58f0b902d5fc482"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000056/": {
-  "hash": "02dcec483ecac61e",
+  "hash": "d833abccdfca883d",
   "changed": "2026-12-19",
-  "t": "c370b5fde4f5321e"
+  "t": "dfb35c5ee4193630"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000057/": {
-  "hash": "1faf9c419a8d2feb",
+  "hash": "6cc0bf47b1281071",
   "changed": "2026-12-19",
-  "t": "26e48aea89dd40d2"
+  "t": "0e6d0d2f433815f4"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000058/": {
-  "hash": "4635eb4a39f5ec42",
+  "hash": "ccffb076df3d5e9d",
   "changed": "2026-12-19",
-  "t": "fe61de861fbaa17d"
+  "t": "a536f3eed82cf639"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000059/": {
-  "hash": "026c5fe9e79bf62a",
+  "hash": "b3806cde130a3f8a",
   "changed": "2026-12-19",
-  "t": "e1cae56e45d80ac3"
+  "t": "d5991572e063cee7"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000060/": {
-  "hash": "1bc125ff9ba7be87",
+  "hash": "3f769daeee38e8a1",
   "changed": "2026-12-19",
-  "t": "90bafca5fe98c090"
+  "t": "9e90122322f67e79"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000061/": {
-  "hash": "79ab12ab702f115e",
+  "hash": "3f3530abd414dd19",
   "changed": "2026-12-19",
-  "t": "b0fc20d462089b03"
+  "t": "b414880ec754f456"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000062/": {
-  "hash": "f7a1df437c830d21",
+  "hash": "3db5503bf513d102",
   "changed": "2026-12-19",
-  "t": "47ccb31bb56f9075"
+  "t": "37a6b467c5000f1f"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000063/": {
-  "hash": "b49d467d70cff248",
+  "hash": "3fd7eec0c689797f",
   "changed": "2026-12-19",
-  "t": "ef6cd6bf379ce118"
+  "t": "acf452b803b84aa2"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000064/": {
-  "hash": "bca275deaa788a4d",
+  "hash": "f8c0adb675f26a34",
   "changed": "2026-12-19",
-  "t": "d617721f22d0a3ea"
+  "t": "cc0cc113507ce3e1"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000065/": {
-  "hash": "3b3cbf4dc7d07a9e",
+  "hash": "ddda8a6bb83560c6",
   "changed": "2026-12-19",
-  "t": "cc5ce42128d9f91b"
+  "t": "134f6ddfa0828730"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000066/": {
-  "hash": "f027ce352245c4fe",
+  "hash": "050d2e47990c0547",
   "changed": "2026-12-19",
-  "t": "ca111ad720ad6158"
+  "t": "ba3d9d6a5eb2994e"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000067/": {
-  "hash": "dbf8fd69dff5c42b",
+  "hash": "db06ab606c9b3d0b",
   "changed": "2026-12-19",
-  "t": "55ce021d573e5386"
+  "t": "73c60cb6a7d64c92"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000068/": {
-  "hash": "6e7a40ac6307920c",
+  "hash": "c4236facc55b9ec9",
   "changed": "2026-12-19",
-  "t": "2a99dc1aac759750"
+  "t": "b8987fe0224a9af3"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000069/": {
-  "hash": "a4c553b53b1a4761",
+  "hash": "b06e3390f327660b",
   "changed": "2026-12-19",
-  "t": "8aac564b3f10839f"
+  "t": "b67ce35ed33261ac"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000070/": {
-  "hash": "48960f95d73579ad",
+  "hash": "2fe2718b1e6f1857",
   "changed": "2026-12-19",
-  "t": "6e308ce28b3b8a52"
+  "t": "e3c485442ae43be3"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000071/": {
-  "hash": "6902b484acc7473b",
+  "hash": "4e3f40479f0e847e",
   "changed": "2026-12-19",
-  "t": "51d7af6cb9a6eb22"
+  "t": "fe37aaac82c68497"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000072/": {
-  "hash": "d5948fdf73209630",
+  "hash": "ff6e5ac0256a86f2",
   "changed": "2026-12-19",
-  "t": "011516a0b124cd43"
+  "t": "9a94b536bfe038fe"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000073/": {
-  "hash": "6b29bd2416d89bd1",
+  "hash": "bee450d21ebe3c6a",
   "changed": "2026-12-19",
-  "t": "dc33677b2681edad"
+  "t": "c34e4e64dc11045a"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000074/": {
-  "hash": "68178db0582e1ae2",
+  "hash": "353a4fbf139ca1b2",
   "changed": "2026-12-19",
-  "t": "11f172e80e15eb17"
+  "t": "e49d18dd4b7a7983"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000075/": {
-  "hash": "4b2804b28a097f6b",
+  "hash": "837419f2b79bd8e0",
   "changed": "2026-12-19",
-  "t": "2b135ca80348a603"
+  "t": "c5da88471a72e60a"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000076/": {
-  "hash": "7dc40ba7bd5eea8b",
+  "hash": "72eec2e6ae93b81b",
   "changed": "2026-12-19",
-  "t": "62e769825a27db77"
+  "t": "4fb8d686ed216c42"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000077/": {
-  "hash": "966b72c0b783d3ec",
+  "hash": "91faba33a908fd51",
   "changed": "2026-12-19",
-  "t": "257a8afce460fcfd"
+  "t": "9edfc6886932d30b"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000078/": {
-  "hash": "78342f32921e4d54",
+  "hash": "77d83c1e3de2c3b4",
   "changed": "2026-12-19",
-  "t": "51cc7944a15a72aa"
+  "t": "379726355a880c15"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000079/": {
-  "hash": "51f767a5347e9c98",
+  "hash": "405f5d7b42ac4469",
   "changed": "2026-12-19",
-  "t": "dfad2579310e9fae"
+  "t": "bf9de561db1115fe"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000080/": {
-  "hash": "fb050e7a0501d756",
+  "hash": "217800ee5b33f9e6",
   "changed": "2026-12-19",
-  "t": "3b49bd7f2f833099"
+  "t": "09b13e3097c34788"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000081/": {
-  "hash": "4da97a632f1ac9ec",
+  "hash": "d6091b7ce13c3aba",
   "changed": "2026-12-19",
-  "t": "f1c6d41a02592796"
+  "t": "3a0a4b9a9663541e"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000082/": {
-  "hash": "706f6ef0ef7e0d02",
+  "hash": "062697dccdc5e0d6",
   "changed": "2026-12-19",
-  "t": "758c6af84863de0d"
+  "t": "008f96c3cd4d9967"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000083/": {
-  "hash": "2a01fd7bb2f73cbc",
+  "hash": "c8007307e9683441",
   "changed": "2026-12-19",
-  "t": "7f9f22e91afc11cb"
+  "t": "682a8cdfa5c0f742"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000084/": {
-  "hash": "dd38329493dae85b",
+  "hash": "b7bbac0dd1679169",
   "changed": "2026-12-19",
-  "t": "ab7deba6cd9e527f"
+  "t": "0aa4ac89c0a9f107"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000085/": {
-  "hash": "785286000c341fd4",
+  "hash": "f52c661b15cf260e",
   "changed": "2026-12-19",
-  "t": "b2c2b740a1000597"
+  "t": "65d20f83bbe3375a"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000086/": {
-  "hash": "1d5d26c9c963b003",
+  "hash": "fa0cfd40805e0e42",
   "changed": "2026-12-19",
-  "t": "1706493471c64e71"
+  "t": "d6b769d38c3cb90f"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000087/": {
-  "hash": "fdf2b4b5d078a0e9",
+  "hash": "b0831dea7f1ecfe4",
   "changed": "2026-12-19",
-  "t": "6dd88f665ab054f9"
+  "t": "2dd93b45d4a21ac5"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000088/": {
-  "hash": "a4a26ced8b31819b",
+  "hash": "aaae0b831df3dffa",
   "changed": "2026-12-19",
-  "t": "10b8c154cdd56795"
+  "t": "d1dde571dc026c69"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000089/": {
-  "hash": "f810c5ff9685ca4c",
+  "hash": "d8f2b4d5070c7ea9",
   "changed": "2026-12-19",
-  "t": "00a3570eba39fac6"
+  "t": "81f8517bbf0048f6"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000090/": {
-  "hash": "5cc3042b6a4ed059",
+  "hash": "a975a510eb5bf69f",
   "changed": "2026-12-19",
-  "t": "544e6932a1bde9bb"
+  "t": "18044f3a30faa8f7"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000091/": {
-  "hash": "031da837c9a47c32",
+  "hash": "c13bd8fa20f8c836",
   "changed": "2026-12-19",
-  "t": "4500fbe19c9bcd97"
+  "t": "8d543ef6bc717958"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000092/": {
-  "hash": "bb3921124523338f",
+  "hash": "d439885b43cbc30e",
   "changed": "2026-12-19",
-  "t": "5488c97e649db49d"
+  "t": "cd3441b57e18fb7f"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000093/": {
-  "hash": "0dca2c5213663dcb",
+  "hash": "cc9ad317dc6eba6f",
   "changed": "2026-12-19",
-  "t": "fdf56b5ee929686b"
+  "t": "d90283b14074ac09"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000094/": {
-  "hash": "3457f1b6f97ac83a",
+  "hash": "ca294a54b9ab3054",
   "changed": "2026-12-19",
-  "t": "a288e26baee43d34"
+  "t": "783eb28dee8ccd18"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000096/": {
-  "hash": "d768161ed5a82035",
+  "hash": "27227e9ed513b776",
   "changed": "2026-12-19",
-  "t": "ed87f5a4c98ca7ae"
+  "t": "f24e497313354c28"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000097/": {
-  "hash": "45aed995ef3919c9",
+  "hash": "ff6dcba53c0f1023",
   "changed": "2026-12-19",
-  "t": "586b9565ea3917a1"
+  "t": "a1cc1d7040b598fe"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000098/": {
-  "hash": "efb3027beec8b536",
+  "hash": "77c233ea8612a744",
   "changed": "2026-12-19",
-  "t": "937cae9fa5ea9971"
+  "t": "bcfe591da5a9a569"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000099/": {
-  "hash": "691aff162530981b",
+  "hash": "050d9b14f80a687f",
   "changed": "2026-12-19",
-  "t": "e84901dc7fe8c29e"
+  "t": "8a9d8f41fd90ff74"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000100/": {
-  "hash": "5581082e26ef5d38",
+  "hash": "69fa116f95c197bc",
   "changed": "2026-12-19",
-  "t": "1c98b3f5e3a87427"
+  "t": "9ee0f0bf16f27343"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000101/": {
-  "hash": "df5b18f9772ef48b",
+  "hash": "899f476a9843eb9e",
   "changed": "2026-12-19",
-  "t": "33e3f423f2ed36d4"
+  "t": "fcac27e0045e9d2e"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000102/": {
-  "hash": "ca593ca9e8959e77",
+  "hash": "776a79825e9a85c2",
   "changed": "2026-12-19",
-  "t": "f95447a0aab0b86a"
+  "t": "53b5f2d2ad4c8f37"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000103/": {
-  "hash": "b88273fd3290854e",
+  "hash": "4fafd8fcf6c76992",
   "changed": "2026-12-19",
-  "t": "8eadafe6cf93b134"
+  "t": "b6f047ae92e1d5aa"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000104/": {
-  "hash": "17e83d988d3fce85",
+  "hash": "ee1443a09768512c",
   "changed": "2026-12-19",
-  "t": "c5fbb6bca2bb40a1"
+  "t": "34e0007adec3da36"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000105/": {
-  "hash": "ed68b91cab7d8da7",
+  "hash": "516a0c0d17aa8388",
   "changed": "2026-12-19",
-  "t": "bedc072057a93984"
+  "t": "75480be1ec378e38"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000106/": {
-  "hash": "a1f5a6b53b4cc67e",
+  "hash": "85b84d5640f4d9bf",
   "changed": "2026-12-19",
-  "t": "8bc172d3ec09be00"
+  "t": "a8c938ce190d5032"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000107/": {
-  "hash": "8c2b39d2f7067408",
+  "hash": "ce2fe157596be450",
   "changed": "2026-12-19",
-  "t": "2caee9e2cc874410"
+  "t": "53f8460944a82d48"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000108/": {
-  "hash": "81464930981054b0",
+  "hash": "e8598f23133d3373",
   "changed": "2026-12-19",
-  "t": "e60f0ef368a6394a"
+  "t": "b0241d7379bcb91f"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000109/": {
-  "hash": "d399682637bde78c",
+  "hash": "23e0889a1658e3a4",
   "changed": "2026-12-19",
-  "t": "f410923d8016265d"
+  "t": "6c92f2519ee70240"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000110/": {
-  "hash": "d951049200565c1e",
+  "hash": "f8d6e1cd1a5832ae",
   "changed": "2026-12-19",
-  "t": "c676a65676535207"
+  "t": "27a5daeff4c49db9"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000111/": {
-  "hash": "d48acfb479ad1579",
+  "hash": "5971236aa8260369",
   "changed": "2026-12-19",
-  "t": "b765fb7565ea9f1f"
+  "t": "c5139556a97346b3"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000112/": {
-  "hash": "659a251027c61634",
+  "hash": "99e42fe5bf33769b",
   "changed": "2026-12-19",
-  "t": "032776fba1d5eeff"
+  "t": "46055303a7ae77fd"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000113/": {
-  "hash": "f5c13fd3f4aa0e0c",
+  "hash": "620ea1761504dc2e",
   "changed": "2026-12-19",
-  "t": "adfa0eb0f1d8304a"
+  "t": "14d491de67d13853"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000114/": {
-  "hash": "fca5b9faacb06a96",
+  "hash": "3178c58d4fc6ff8c",
   "changed": "2026-12-19",
-  "t": "879e334a4164dc31"
+  "t": "0c07f420fcabce64"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000115/": {
-  "hash": "ee6793c29c010106",
+  "hash": "88fb162ba838884e",
   "changed": "2026-12-19",
-  "t": "f9e2f254579e4633"
+  "t": "fdda60df77617d61"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000116/": {
-  "hash": "37ae5ed695b5e14e",
+  "hash": "337a4206371a52ca",
   "changed": "2026-12-19",
-  "t": "64dfe05fafdef9e4"
+  "t": "84106917c25687f3"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000117/": {
-  "hash": "2f66f0e3a42edff2",
+  "hash": "c56f976ce488abff",
   "changed": "2026-12-19",
-  "t": "d099e256f4e06299"
+  "t": "b9b2f450f1624499"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000118/": {
-  "hash": "8fc7ec02dde9de7c",
+  "hash": "2c99bd6f050d4fec",
   "changed": "2026-12-19",
-  "t": "7780c615d00b7a41"
+  "t": "051216576cdf872f"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000119/": {
-  "hash": "3f6e5727d2fa143e",
+  "hash": "274230bbfc0d1d9d",
   "changed": "2026-12-19",
-  "t": "ec4f1ecc03723a75"
+  "t": "c3fd8a859d379992"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000120/": {
-  "hash": "65e18acc8b2c44ab",
+  "hash": "64fb41d93eafda01",
   "changed": "2026-12-19",
-  "t": "431ed5924711d2af"
+  "t": "861b3a7f41bd548e"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000121/": {
-  "hash": "a9ec3a6f4f3e88cb",
+  "hash": "47ab495dd994b1fb",
   "changed": "2026-12-19",
-  "t": "73a5f117b8b997e7"
+  "t": "c7774d37120ab89f"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000122/": {
-  "hash": "f1a0a25215d811cf",
+  "hash": "61beeda412902b0f",
   "changed": "2026-12-19",
-  "t": "74a3fe9fcac080df"
+  "t": "4b573b3adbb96ad6"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000123/": {
-  "hash": "09dfe9ca4f8838ee",
+  "hash": "7eae8ad96c788f7d",
   "changed": "2026-12-19",
-  "t": "a5788af4e6477d68"
+  "t": "2511dfee123e8f5d"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000124/": {
-  "hash": "ae633805bfb8307f",
+  "hash": "5e22d1dace335cad",
   "changed": "2026-12-19",
-  "t": "73d87de78390f0ad"
+  "t": "a73b3db613b49af4"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000125/": {
-  "hash": "985a0897139b6f7e",
+  "hash": "2e5e6021274fa3f6",
   "changed": "2026-12-19",
-  "t": "194e95c387dec0bc"
+  "t": "c6a379548c1025f1"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000126/": {
-  "hash": "f46a308a038b940c",
+  "hash": "979de62794e2fb0b",
   "changed": "2026-12-19",
-  "t": "6fe3f6e28336c314"
+  "t": "630d9f9d4384846e"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000127/": {
-  "hash": "f51a6472dcb55006",
+  "hash": "185fb77c52c77ea3",
   "changed": "2026-12-19",
-  "t": "bb047990101e8a7f"
+  "t": "0159c85cd37e87e0"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000128/": {
-  "hash": "c1701e3664e907bc",
+  "hash": "3b80ca5e86bdd0d9",
   "changed": "2026-12-19",
-  "t": "04fa8604e400ad9f"
+  "t": "d589a734d9cd5f7f"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000129/": {
-  "hash": "54fc3050fa82c137",
+  "hash": "5a00b18692b00427",
   "changed": "2026-12-19",
-  "t": "2f40b147bb3a818f"
+  "t": "51ff277d5ff3904c"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000130/": {
-  "hash": "9a1925a32264fa4c",
+  "hash": "40dabfa8a2e3e06f",
   "changed": "2026-12-19",
-  "t": "8a0f6709be90908d"
+  "t": "21613f79a751902e"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000131/": {
-  "hash": "2522e3894c73b5bc",
+  "hash": "97ccc5aafc80c848",
   "changed": "2026-12-19",
-  "t": "28125baf06582833"
+  "t": "44dec81de6a44594"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000132/": {
-  "hash": "66e976e26b46d19b",
+  "hash": "0f4b623bd6090e14",
   "changed": "2026-12-19",
-  "t": "6e97570a110fc52f"
+  "t": "577fab0e7d0341a9"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000133/": {
-  "hash": "17b7f51f4bbb42ea",
+  "hash": "6908bd4aaff8a118",
   "changed": "2026-12-19",
-  "t": "bfbdf23a1c698c5d"
+  "t": "27cfa774a6417b9f"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000134/": {
-  "hash": "2e4e5b659616cccb",
+  "hash": "d5d499851b691f17",
   "changed": "2026-12-19",
-  "t": "a18500e1e1eb2ed3"
+  "t": "0b42b24c21c5ee3c"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000135/": {
-  "hash": "9a5fc9b84d7a2b6d",
+  "hash": "4c66d0e8d952627f",
   "changed": "2026-12-19",
-  "t": "d7380110f0f4ecb9"
+  "t": "574ac5bc264fecd9"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000136/": {
-  "hash": "a9313987b44b0b08",
+  "hash": "dc11283d98d47e3b",
   "changed": "2026-12-19",
-  "t": "2022321dd74cc51f"
+  "t": "5f0430fde495a0da"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000137/": {
-  "hash": "c8f1660be9750cda",
+  "hash": "d8ad86b7de2455fd",
   "changed": "2026-12-19",
-  "t": "63d52f13df6564b8"
+  "t": "82a84d022aba24c3"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000138/": {
-  "hash": "adfd3894caee3ba9",
+  "hash": "63b86404c65c54be",
   "changed": "2026-12-19",
-  "t": "fc6254d86cb57953"
+  "t": "7f03840184ccc365"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000139/": {
-  "hash": "62f1843f1e0efa5e",
+  "hash": "cb2bc7ee1d3a49e4",
   "changed": "2026-12-19",
-  "t": "573dfb409db2951c"
+  "t": "511d3d4a78ed2623"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000140/": {
-  "hash": "9bbb70a5d6e7f22f",
+  "hash": "a86a520bd3a72b29",
   "changed": "2026-12-19",
-  "t": "0f925cb9c4716d05"
+  "t": "50d93b49fe2e194a"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000141/": {
-  "hash": "8becf114316bac28",
+  "hash": "a1ff80da1628fefd",
   "changed": "2026-12-19",
-  "t": "6587abd81464de60"
+  "t": "84f0908c62df2333"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000142/": {
-  "hash": "4807d785046d2d43",
+  "hash": "49cd9d5346f6f2e8",
   "changed": "2026-12-19",
-  "t": "7f5c355b7ecb75c6"
+  "t": "eb91d042c16f4533"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000143/": {
-  "hash": "9d4e4fd0c41ef52c",
+  "hash": "1e04a53e2f542a36",
   "changed": "2026-12-19",
-  "t": "671b7a160729cfc2"
+  "t": "71cc90ec949e55f6"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000144/": {
-  "hash": "bcf920d6b2222fbd",
+  "hash": "f8a80cf99dbc8112",
   "changed": "2026-12-19",
-  "t": "d9bc33eb1e5bc9c2"
+  "t": "63a385411e73e3f8"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000145/": {
-  "hash": "d51058a9e9b988a9",
+  "hash": "6791a6b0ddbdc128",
   "changed": "2026-12-19",
-  "t": "4d4398a1e842ad6e"
+  "t": "1b53df436db6f63d"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000146/": {
-  "hash": "8bab25c6797e8f67",
+  "hash": "baa409d134d3528f",
   "changed": "2026-12-19",
-  "t": "d475f7add1eb5ca0"
+  "t": "3a801a85566e0c63"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000147/": {
-  "hash": "4264a83bb034eb41",
+  "hash": "da8bfad36c04636f",
   "changed": "2026-12-19",
-  "t": "b127559740a01ceb"
+  "t": "8f624438bdd520bd"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000148/": {
-  "hash": "ae2f3f7fbb78dfba",
+  "hash": "563c4ede8545bfb2",
   "changed": "2026-12-19",
-  "t": "1bd8f12c4c857c28"
+  "t": "3885a662fb26e4bf"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000149/": {
-  "hash": "7e24f2c00cef8d9f",
+  "hash": "e1fff7e8911be898",
   "changed": "2026-12-19",
-  "t": "fa82ee003b6ba4ab"
+  "t": "585f065c5cbc3d0d"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000150/": {
-  "hash": "a70506a6858eef11",
+  "hash": "2f21d5764596a38a",
   "changed": "2026-12-19",
-  "t": "7e156f7386378009"
+  "t": "f778337bb77cdcc6"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000151/": {
-  "hash": "0b001451be3280be",
+  "hash": "48b6d5b2bf433341",
   "changed": "2026-12-19",
-  "t": "afdc9c1cdd613829"
+  "t": "6938c8532a764f74"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000152/": {
-  "hash": "c243bc10c01958af",
+  "hash": "bc04c19f80ac1632",
   "changed": "2026-12-19",
-  "t": "d777a3d33cadb184"
+  "t": "d51a9a3e181c8a36"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000153/": {
-  "hash": "d2dc90e058b8e739",
+  "hash": "3d26ed9336238c24",
   "changed": "2026-12-19",
-  "t": "5254c1502d172645"
+  "t": "8477caceeca5ad4e"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000154/": {
-  "hash": "f35f55b7287e7cdc",
+  "hash": "039e937c5d2e5c9e",
   "changed": "2026-12-19",
-  "t": "0c28243b36f65875"
+  "t": "49d9896df2a16110"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000155/": {
-  "hash": "e4562c658b0261ca",
+  "hash": "f1424a1609c4f6b5",
   "changed": "2026-12-19",
-  "t": "a989b838dc67e7ca"
+  "t": "daa65bae0f463437"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000156/": {
-  "hash": "ac979ac6936ff419",
+  "hash": "dc629b32949fe02a",
   "changed": "2026-12-19",
-  "t": "d6adce4c76e3960b"
+  "t": "ae7bc51dfbeaf6f4"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000157/": {
-  "hash": "b4166c58f6e9e1b6",
+  "hash": "3753baadd2251798",
   "changed": "2026-12-19",
-  "t": "8d4bd3ece793fd82"
+  "t": "3b3ac8fc2bbc0b4c"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000158/": {
-  "hash": "9b635e34439c7dc2",
+  "hash": "855f6c2a932f91c8",
   "changed": "2026-12-19",
-  "t": "b59fc59bba8150ae"
+  "t": "5e838f3123266a5f"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000159/": {
-  "hash": "035d35abfd88766f",
+  "hash": "28045fb472cafbe4",
   "changed": "2026-12-19",
-  "t": "9bd24b7aa4acac56"
+  "t": "19e0559358a1b6f4"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000160/": {
-  "hash": "2c73bf7573ef8ef8",
+  "hash": "dd36b2b7ae3fe9e3",
   "changed": "2026-12-19",
-  "t": "ce430cccd4f7243d"
+  "t": "31cb2514d1690510"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000161/": {
-  "hash": "b3257a10d21fb4f8",
+  "hash": "070f22fd72481b81",
   "changed": "2026-12-19",
-  "t": "4dd5f0047116c427"
+  "t": "f787cad26d82b07e"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000162/": {
-  "hash": "04dfcd66862e73a4",
+  "hash": "f4a9eefe10aa0c32",
   "changed": "2026-12-19",
-  "t": "61f3cf0ac73b70f8"
+  "t": "645404d93546eef0"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000163/": {
-  "hash": "5f77ad6cb98b8bf7",
+  "hash": "f4b5cfa698b120c2",
   "changed": "2026-12-19",
-  "t": "e543766fc1edb5f4"
+  "t": "f6b447f8e9bea33e"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000164/": {
-  "hash": "ab44fd64ccd96f4f",
+  "hash": "3b928306ac7023d6",
   "changed": "2026-12-19",
-  "t": "f60edb09941299b3"
+  "t": "12f9a870315ec356"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000165/": {
-  "hash": "7fc5c02255517b21",
+  "hash": "dd4922b3b78f30d6",
   "changed": "2026-12-19",
-  "t": "c5acfca7042da1fb"
+  "t": "43f2dfec88bd729e"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000166/": {
-  "hash": "5780226aafa6c5da",
+  "hash": "314ece19291b0c8e",
   "changed": "2026-12-19",
-  "t": "66bb2991bacffa03"
+  "t": "1a5a4f6af934b2f0"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000167/": {
-  "hash": "ee9ed7ca2d6e3a6c",
+  "hash": "dc0fd3e0cc1f9465",
   "changed": "2026-12-19",
-  "t": "e37c481d5111cd4a"
+  "t": "a8aa4b7d343659ee"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000168/": {
-  "hash": "b4804d2ae99377f2",
+  "hash": "fd9f6a45e4285ae6",
   "changed": "2026-12-19",
-  "t": "cadaa4ff8c880ac7"
+  "t": "5f165c828d87606e"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000169/": {
-  "hash": "bdb7e7e4b9eb9515",
+  "hash": "2439aa10cf7c3d38",
   "changed": "2026-12-19",
-  "t": "c038dd3693117f8b"
+  "t": "ed9fc82cc8a5bf92"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000170/": {
-  "hash": "1aacc6a3d60c6809",
+  "hash": "ad0e3e59bdf1a861",
   "changed": "2026-12-19",
-  "t": "2b247d3d70d792c1"
+  "t": "36996990de305be9"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000171/": {
-  "hash": "cbae47823ad98211",
+  "hash": "592b082994de5570",
   "changed": "2026-12-19",
-  "t": "12f799772ed02d63"
+  "t": "77ba450b70eef96a"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000172/": {
-  "hash": "d003e1787fa40dfc",
+  "hash": "a1cc9b9bfb0a495b",
   "changed": "2026-12-19",
-  "t": "06021c6fba1d8993"
+  "t": "0b40520414f06b56"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000173/": {
-  "hash": "fd83ca97ecd146d7",
+  "hash": "b6c445b057baa25a",
   "changed": "2026-12-19",
-  "t": "d0e102df9c7e74b7"
+  "t": "7314a4aad69555af"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000174/": {
-  "hash": "7856df9a9b42c687",
+  "hash": "46ff085c1729e3c3",
   "changed": "2026-12-19",
-  "t": "9b8aca2c6d3b8b63"
+  "t": "2e64442795e3f55b"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000175/": {
-  "hash": "cfa07c62148ba81e",
+  "hash": "780d4edddb7263c8",
   "changed": "2026-12-19",
-  "t": "cca468b121461f43"
+  "t": "f92df15668f5df75"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000176/": {
-  "hash": "70fb854d1a333ef5",
+  "hash": "dc5b2680548c85fe",
   "changed": "2026-12-19",
-  "t": "4a8fc42a20c3b5fe"
+  "t": "b19caad2d2994de5"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000177/": {
-  "hash": "16dfa0c5a08e04ca",
+  "hash": "885bec16361382b2",
   "changed": "2026-12-19",
-  "t": "ce1f9584cae2bf1d"
+  "t": "68abef3588172626"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000178/": {
-  "hash": "304f080a7720051b",
+  "hash": "db8bcf6f29160d7d",
   "changed": "2026-12-19",
-  "t": "0faa9c32eec5d88c"
+  "t": "9c03aeb79fa70cb1"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000179/": {
-  "hash": "f99f41c4ffe8a59e",
+  "hash": "3a88e8b8724e108d",
   "changed": "2026-12-19",
-  "t": "dc98b3843ba6652b"
+  "t": "547eda70c31aeeac"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000180/": {
-  "hash": "16d52fe8b7e09632",
+  "hash": "284e2181e1de3b27",
   "changed": "2026-12-19",
-  "t": "48454c432a4c2fd1"
+  "t": "4430edf28421dd32"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000181/": {
-  "hash": "76408ee2ff98fa40",
+  "hash": "467761282413e6d5",
   "changed": "2026-12-19",
-  "t": "c8d49819f8f5d174"
+  "t": "ce06e8fc8c625a03"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000182/": {
-  "hash": "8eeb809d79f3227a",
+  "hash": "10ff92d6f799188a",
   "changed": "2026-12-19",
-  "t": "a17f872a0a1c600b"
+  "t": "41c4ee0edda51623"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000183/": {
-  "hash": "a776e5e2ca059ed6",
+  "hash": "cfe5e604b5777270",
   "changed": "2026-12-19",
-  "t": "f1c768faa50c2004"
+  "t": "392f84fd6498c452"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000184/": {
-  "hash": "457f07899dfb02dd",
+  "hash": "e74a3c7325f297f1",
   "changed": "2026-12-19",
-  "t": "e88b6b74e884fd7a"
+  "t": "34c46633ad783b63"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000185/": {
-  "hash": "412631e27ae5e4e2",
+  "hash": "e2a9ca82db39d521",
   "changed": "2026-12-19",
-  "t": "f9d8e2df58a8b647"
+  "t": "2f81d5a662ccf211"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000186/": {
-  "hash": "1dd1255409998668",
+  "hash": "0a4309f6b656e059",
   "changed": "2026-12-19",
-  "t": "84e27d03fd73133b"
+  "t": "87844f4fe670054b"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000187/": {
-  "hash": "c0fa036489535c5e",
+  "hash": "bd2a40609d01c3c7",
   "changed": "2026-12-19",
-  "t": "c3607dda52a8cf45"
+  "t": "2700876cbb6f299f"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000188/": {
-  "hash": "c6068d05fa7508cd",
+  "hash": "10ecbe5effccb602",
   "changed": "2026-12-19",
-  "t": "c3dd587c205bcbc4"
+  "t": "74a1943ea7e13963"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000189/": {
-  "hash": "a9e0723633f8cf13",
+  "hash": "c2e189e177b7386b",
   "changed": "2026-12-19",
-  "t": "f0756693489ad10e"
+  "t": "09755699067b5f34"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000190/": {
-  "hash": "059e0814374079f7",
+  "hash": "c3a2d6e7e4316f33",
   "changed": "2026-12-19",
-  "t": "a7ad33305fca564a"
+  "t": "b2a8d1e9dcf3ba9b"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000191/": {
-  "hash": "b339259bd3015687",
+  "hash": "2d56fb5bedb420b7",
   "changed": "2026-12-19",
-  "t": "d3f9d13648a7c0e7"
+  "t": "75e046767c2f10ff"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000192/": {
-  "hash": "c7093ec00c7014e3",
+  "hash": "fbb9cf06b19f5206",
   "changed": "2026-12-19",
-  "t": "a835aac9577ed8e7"
+  "t": "204331d61f187458"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000193/": {
-  "hash": "c15e8d89745671e0",
+  "hash": "f53233eeab212a4d",
   "changed": "2026-12-19",
-  "t": "80dc49342e66192b"
+  "t": "196477354e5c6e52"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000194/": {
-  "hash": "8496d0d59f6bd241",
+  "hash": "083504672babb5b8",
   "changed": "2026-12-19",
-  "t": "bbdb2aa4e3000ee6"
+  "t": "10e2a67ddb7f8afc"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000195/": {
-  "hash": "8e0c46f4a34131d5",
+  "hash": "702a5efd34c60d9a",
   "changed": "2026-12-19",
-  "t": "fdafd657fccc3ac8"
+  "t": "f7e690d74da37e83"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000196/": {
-  "hash": "655529715ef7bcb0",
+  "hash": "e55d3e5c4e57f123",
   "changed": "2026-12-19",
-  "t": "54622e1eaa984792"
+  "t": "2db2c1af93b1dc3f"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000197/": {
-  "hash": "f7eda00d33ca705d",
+  "hash": "2836159c15816185",
   "changed": "2026-12-19",
-  "t": "9abf26b69f5f08f7"
+  "t": "73f61b7e155f5faa"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000198/": {
-  "hash": "df6c9cd454657972",
+  "hash": "8c83f24da0517bff",
   "changed": "2026-12-19",
-  "t": "39a24f804f8b8d8c"
+  "t": "fd1b24c93284bb11"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000199/": {
-  "hash": "1946aeb4b157bac4",
+  "hash": "bd08dfe3e54cc50f",
   "changed": "2026-12-19",
-  "t": "5d6b90758b528515"
+  "t": "97a8b36c3ee9485e"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000200/": {
-  "hash": "6335d41f14e3d9cd",
+  "hash": "0127edcb56ab6ab4",
   "changed": "2026-12-19",
-  "t": "ada66c02c7cf62b5"
+  "t": "2a5e5906a774dabf"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000201/": {
-  "hash": "ec0e88d6aec1f590",
+  "hash": "da9435d82de9375a",
   "changed": "2026-12-19",
-  "t": "c4bd4e9a3ef6c04d"
+  "t": "ef931c9f1af42d6f"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000202/": {
-  "hash": "6913ec59224670a8",
+  "hash": "8dad30a0fcc22e6e",
   "changed": "2026-12-19",
-  "t": "2809a3ec000415e7"
+  "t": "17aa4cbb96009bfd"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000203/": {
-  "hash": "ed7e35f9d8862aa6",
+  "hash": "7dd07e1541417d50",
   "changed": "2026-12-19",
-  "t": "22e11fb687bca8ef"
+  "t": "e98d11907b259dba"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000204/": {
-  "hash": "e29d542d521bbe5e",
+  "hash": "2a9e5a01b0b70d80",
   "changed": "2026-12-19",
-  "t": "b3456ceb7d184bb3"
+  "t": "5b417a10470f89cd"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000205/": {
-  "hash": "f7ce0419c411b576",
+  "hash": "0cf454f50cae38be",
   "changed": "2026-12-19",
-  "t": "001dac688997b815"
+  "t": "3f6006676322b4f9"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000206/": {
-  "hash": "fca95a39ec0036d1",
+  "hash": "10cf8afef896a410",
   "changed": "2026-12-19",
-  "t": "eb2526ef3c2f8170"
+  "t": "7d49ebe17e2b1b8d"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000207/": {
-  "hash": "b4a97464f5d8e89d",
+  "hash": "324a5910d91c84f1",
   "changed": "2026-12-19",
-  "t": "01a97ce8f59bee54"
+  "t": "06d5e73d119b858d"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000208/": {
-  "hash": "6e3d011c5967506a",
+  "hash": "337a54a5a6843a69",
   "changed": "2026-12-19",
-  "t": "d91efafcbc265b0b"
+  "t": "8cc387666f2206e4"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000209/": {
-  "hash": "4c17f4e097742dd1",
+  "hash": "e6e31e8108f01d39",
   "changed": "2026-12-19",
-  "t": "dd6d6bc4ccbf9d95"
+  "t": "6d617e04d60e8e0f"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000210/": {
-  "hash": "8b3f35628de661b4",
+  "hash": "e2c6e434da9eb21c",
   "changed": "2026-12-19",
-  "t": "370fbd3665569692"
+  "t": "6160473219c4f6a0"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000211/": {
-  "hash": "7f194b04efb23f07",
+  "hash": "f16580ac0a6d67ad",
   "changed": "2026-12-19",
-  "t": "3945a5b8e41f2655"
+  "t": "cc1c613b1de54fba"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000212/": {
-  "hash": "ba397f7cbaa27d87",
+  "hash": "8f8959d34da8ad06",
   "changed": "2026-12-19",
-  "t": "603407953127397a"
+  "t": "a3512a25f4c58fcd"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000213/": {
-  "hash": "2e3cf3b8c2e97b37",
+  "hash": "27264c6377627ba2",
   "changed": "2026-12-19",
-  "t": "0bb241fa30a3645d"
+  "t": "d079b5b4f4531e45"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000214/": {
-  "hash": "f308ef193bb7bc82",
+  "hash": "28cf415920fa06cf",
   "changed": "2026-12-19",
-  "t": "2354d3e573cdf3f8"
+  "t": "02716e3e028ae339"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000215/": {
-  "hash": "8ecd246433b841a0",
+  "hash": "d54a2bd147c3954e",
   "changed": "2026-12-19",
-  "t": "a10f89870bf83177"
+  "t": "9e119f5cafb7eb17"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000216/": {
-  "hash": "16d702e76ce69c4e",
+  "hash": "43ff55105a25ec1f",
   "changed": "2026-12-19",
-  "t": "3efaef5f539a3144"
+  "t": "b5ac7619febe839d"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000217/": {
-  "hash": "9082757bed472bb4",
+  "hash": "6b962bbcc626c06b",
   "changed": "2026-12-19",
-  "t": "66d5330852ee968c"
+  "t": "f2f9e1f5e561ddb1"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000218/": {
-  "hash": "bfdda31dd758fb33",
+  "hash": "4a0f9823ef380294",
   "changed": "2026-12-19",
-  "t": "5dd488fd29b1040c"
+  "t": "53f87072126ced52"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000219/": {
-  "hash": "c658426867426f85",
+  "hash": "ba88caa2ebdbcba0",
   "changed": "2026-12-19",
-  "t": "9bc1e4ecb7628d8e"
+  "t": "607a0ab6cede2239"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000220/": {
-  "hash": "466bc5c427a608b4",
+  "hash": "7a32d37d49a98294",
   "changed": "2026-12-19",
-  "t": "d60a24541d22d2a8"
+  "t": "0a7d2128fb4b95b1"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000221/": {
-  "hash": "bba8063807b1354d",
+  "hash": "b4f2cafc42ee178e",
   "changed": "2026-12-19",
-  "t": "8beae230c4ed8682"
+  "t": "a18046268daa36f5"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000222/": {
-  "hash": "0bfad00cbfe82a26",
+  "hash": "81306cbf68670823",
   "changed": "2026-12-19",
-  "t": "db0e3b3dec33778f"
+  "t": "e39b20de79cc1cfe"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000223/": {
-  "hash": "6ef3eeabef77c38b",
+  "hash": "7068bb7eb8d430c6",
   "changed": "2026-12-19",
-  "t": "61f889365f479673"
+  "t": "66b17e4f386579ae"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000224/": {
-  "hash": "978683b6f6c8ae4b",
+  "hash": "a94db8849bf24887",
   "changed": "2026-12-19",
-  "t": "45a1abed5f91e8c4"
+  "t": "9d18a9c94748bf65"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000225/": {
-  "hash": "eb1dac43637e8f3b",
+  "hash": "b71cf116367a36e1",
   "changed": "2026-12-19",
-  "t": "27b893abfecc9222"
+  "t": "29e7c491702ec392"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000226/": {
-  "hash": "086658267ce5e447",
+  "hash": "12d3421dcd687ffc",
   "changed": "2026-12-19",
-  "t": "c8cf7efd32b58e43"
+  "t": "74d37bfa114a6189"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000227/": {
-  "hash": "926a48c565206df2",
+  "hash": "e4d262016487fac4",
   "changed": "2026-12-19",
-  "t": "3480673b0cdaa667"
+  "t": "0728980c77579ee5"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000228/": {
-  "hash": "fc4137eed237dd48",
+  "hash": "1155e842642a67b6",
   "changed": "2026-12-19",
-  "t": "ac09fab361eea92e"
+  "t": "275768d71b473c68"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000229/": {
-  "hash": "bae56bc7a723e2c4",
+  "hash": "87a81511eae75a9f",
   "changed": "2026-12-19",
-  "t": "1f2280dc78240e91"
+  "t": "e6ea466f67c360c3"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000230/": {
-  "hash": "cd338dd4092d0c8e",
+  "hash": "7dd83d0de27397d7",
   "changed": "2026-12-19",
-  "t": "1931e1e20c0956a5"
+  "t": "a26cd506d5a78930"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000231/": {
-  "hash": "4cc4b801d88806af",
+  "hash": "bb159859b10e48ce",
   "changed": "2026-12-19",
-  "t": "28cda2cd98153408"
+  "t": "31d6f9ead640bb19"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000232/": {
-  "hash": "0263d1def041e9e8",
+  "hash": "f5e5e4fbd2152be1",
   "changed": "2026-12-19",
-  "t": "fa44ed677923737e"
+  "t": "99e90d2cd5816c25"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000233/": {
-  "hash": "0a254fb4b527de79",
+  "hash": "35b7ea69a998550d",
   "changed": "2026-12-19",
-  "t": "627fb18a1ee862d5"
+  "t": "2f518d80f4d74732"
  },
  "/evidence/heat-taxonomy/concept/CS-C-000234/": {
-  "hash": "c5fac255a0d61956",
+  "hash": "d16833478be44574",
   "changed": "2026-12-19",
-  "t": "e4d29dd4d0c770e8"
+  "t": "1b3e8ac981713113"
  },
  "/evidence/heat-taxonomy/connections/": {
-  "hash": "842d3f04e458e88a",
+  "hash": "8b05fded28feb093",
   "changed": "2026-12-19",
-  "t": "2a239ab911fc8d5a"
+  "t": "8a70e36b8cc5650d"
  },
  "/evidence/heat-taxonomy/downloads/": {
-  "hash": "cb2cff65a1cf596b",
+  "hash": "827a7dbe8ededc90",
   "changed": "2026-12-19",
-  "t": "7bef12f54b534d5b"
+  "t": "998add5b49a8c8c2"
  },
  "/evidence/heat-taxonomy/explore/": {
-  "hash": "69c6f888809a989f",
+  "hash": "a15a9f974a9326cc",
   "changed": "2026-12-19",
-  "t": "46fc8cb7dd8cbcde"
+  "t": "66149f255c9d6994"
  },
  "/evidence/heat-taxonomy/facet/": {
-  "hash": "a946fc87853c85b5",
+  "hash": "c29ffdafb4056692",
   "changed": "2026-12-19",
-  "t": "ea43891b99ccde89"
+  "t": "cc3ee6de9f2287c6"
  },
  "/evidence/heat-taxonomy/facet/T01/": {
-  "hash": "e17bb13c8db50466",
+  "hash": "af8ce0d12142ec39",
   "changed": "2026-12-19",
-  "t": "eb4fac953f51b90d"
+  "t": "7ee7ea048292dff0"
  },
  "/evidence/heat-taxonomy/facet/T02/": {
-  "hash": "60bffdf44154460f",
+  "hash": "3ab9973f65483601",
   "changed": "2026-12-19",
-  "t": "ef3cf2ded4a779fe"
+  "t": "a50b6966b7d3a1c8"
  },
  "/evidence/heat-taxonomy/facet/T03/": {
-  "hash": "21ba29a60a9f223d",
+  "hash": "de8e9cceb50b7ae2",
   "changed": "2026-12-19",
-  "t": "382c5022d51cafd2"
+  "t": "8882d15a8230972f"
  },
  "/evidence/heat-taxonomy/facet/T04/": {
-  "hash": "7291269a949b4ce1",
+  "hash": "3954e1f6d8f7c7ab",
   "changed": "2026-12-19",
-  "t": "96556ef0ef5800d5"
+  "t": "4e3655ea8c783da4"
  },
  "/evidence/heat-taxonomy/facet/T05/": {
-  "hash": "2b0b76b9956abcee",
+  "hash": "efc073e359e16f68",
   "changed": "2026-12-19",
-  "t": "34f220b828451f0f"
+  "t": "ae3e5f6d542f9e2c"
  },
  "/evidence/heat-taxonomy/facet/T06/": {
-  "hash": "2c2b8ad0ab2ecbf3",
+  "hash": "151e552521461e1e",
   "changed": "2026-12-19",
-  "t": "0510fe38a463fb3e"
+  "t": "5441fa2dadc2197f"
  },
  "/evidence/heat-taxonomy/facet/T07/": {
-  "hash": "e7fe1d2c2e28f93d",
+  "hash": "cc5d4dc3b0a2dc8d",
   "changed": "2026-12-19",
-  "t": "c4df2390b08e8c87"
+  "t": "296b17db0e497d4c"
  },
  "/evidence/heat-taxonomy/facet/T08/": {
-  "hash": "8176cf765af4d9bf",
+  "hash": "475a73c2575dce9c",
   "changed": "2026-12-19",
-  "t": "a5180808178e1c22"
+  "t": "583884da5ba547cc"
  },
  "/evidence/heat-taxonomy/facet/T09/": {
-  "hash": "9e2775f3987b98f0",
+  "hash": "8e4b2caef5af55f7",
   "changed": "2026-12-19",
-  "t": "1fe7dac108c0226a"
+  "t": "1e98c92fa7c89aab"
  },
  "/evidence/heat-taxonomy/facet/T10/": {
-  "hash": "0ab6a72c272d90b2",
+  "hash": "bba2d063bbfb7215",
   "changed": "2026-12-19",
-  "t": "a1c3d7a38df3ac8b"
+  "t": "c9062897e29ec82a"
  },
  "/evidence/heat-taxonomy/facet/T11/": {
-  "hash": "f7fa32246aed70d6",
+  "hash": "1f02e39555f495af",
   "changed": "2026-12-19",
-  "t": "e8ec59612d24d34e"
+  "t": "b59d439775c52b9d"
  },
  "/evidence/heat-taxonomy/facet/T12/": {
-  "hash": "d96da7cb51dc16b9",
+  "hash": "156c0630100c04e4",
   "changed": "2026-12-19",
-  "t": "9b3827abee8117ba"
+  "t": "e32cd2ef90a70b17"
  },
  "/evidence/heat-taxonomy/facet/T13/": {
-  "hash": "3538b3d6558bbc92",
+  "hash": "717e09ba0b62b3f3",
   "changed": "2026-12-19",
-  "t": "2d0fdd14d361ea75"
+  "t": "28311f8b617b61e4"
  },
  "/evidence/heat-taxonomy/facet/T14/": {
-  "hash": "840e1cd69a744c8c",
+  "hash": "bca11d471844a02b",
   "changed": "2026-12-19",
-  "t": "2219b49b92a0f43c"
+  "t": "ed067065dc69c9ca"
  },
  "/evidence/heat-taxonomy/facet/T15/": {
-  "hash": "edd37c1cdef3aed4",
+  "hash": "7609bb41b0a532b7",
   "changed": "2026-12-19",
-  "t": "03616df9efac269f"
+  "t": "5a563ece4aa472ff"
  },
  "/evidence/heat-taxonomy/facet/T16/": {
-  "hash": "237fd4923fd9c4ca",
+  "hash": "8b37cc385441aa68",
   "changed": "2026-12-19",
-  "t": "a164da8fc91b765e"
+  "t": "7f2d2b693011e627"
  },
  "/evidence/heat-taxonomy/gaps/": {
-  "hash": "c7bc89f8589a4874",
+  "hash": "a1c09b49c9e54455",
   "changed": "2026-12-19",
-  "t": "a2bb0d3a9d42b328"
+  "t": "ca9742bb27a22a42"
  },
  "/evidence/heat-taxonomy/invest/": {
-  "hash": "eb7885493302285e",
+  "hash": "70db63cc24111eca",
   "changed": "2026-12-19",
-  "t": "4e430f171d49040e"
+  "t": "e25d3c831004db0d"
  },
  "/factory-heat/": {
   "hash": "be2d628896cad5d2",
@@ -18850,9 +18860,9 @@
   "t": "b1b969395a8fe073"
  },
  "/for-ai/": {
-  "hash": "a972e06e74cbee0b",
-  "changed": "2026-12-19",
-  "t": "aef3c128e07fc339"
+  "hash": "26f866a82a25d202",
+  "changed": "2026-12-20",
+  "t": "9e9423767f9f7174"
  },
  "/fund/": {
   "hash": "aff9be1ebe1fe962",
@@ -20923,7 +20933,7 @@
   "t": "f44638d0123eb62f"
  },
  "/opportunities/": {
-  "hash": "d8aae1be98673b6b",
+  "hash": "4f81a053b82f7f6c",
   "changed": "2026-12-19",
   "t": "dfbd3a04b26793b7"
  },
@@ -20933,9 +20943,9 @@
   "t": "5f6465ce1d793694"
  },
  "/opportunities/car-hghi-burke-climate-2027/": {
-  "hash": "4c059a2e48694178",
-  "changed": "2026-12-19",
-  "t": "9898c1ce4092be36"
+  "hash": "8670a18d6fb1df71",
+  "changed": "2026-12-20",
+  "t": "635b1b35fe5b3b88"
  },
  "/opportunities/car-nrdcin-admin-assistant-2026/": {
   "hash": "ff380c82985f7e03",
@@ -20943,24 +20953,24 @@
   "t": "9c6dba8308e2f4e5"
  },
  "/opportunities/car-nrdcin-cehsc-analyst-2026/": {
-  "hash": "827b7222acb81f72",
-  "changed": "2026-12-12",
-  "t": "18932b9f683bc771"
+  "hash": "e58b49ecd9aacba1",
+  "changed": "2026-12-20",
+  "t": "c4e98168161fda59"
  },
  "/opportunities/car-nrdcin-cehsc-senior-analyst-2026/": {
-  "hash": "ac05660c6e881442",
-  "changed": "2026-12-12",
-  "t": "cb978bd48e571192"
+  "hash": "8786e805951c39bd",
+  "changed": "2026-12-20",
+  "t": "fb76c1ed7dc08cb6"
  },
  "/opportunities/car-nrdcin-climate-resilience-assoc-2026/": {
-  "hash": "92fb93f5835017c6",
-  "changed": "2026-12-05",
-  "t": "4e415a4b73034009"
+  "hash": "3319453442f96ee1",
+  "changed": "2026-12-20",
+  "t": "f84d188f3734390d"
  },
  "/opportunities/car-nrdcin-director-program-2026/": {
-  "hash": "bbecff8e69f6a9de",
-  "changed": "2026-12-05",
-  "t": "91fa1a7cb01e16ba"
+  "hash": "a0169d4e411919d5",
+  "changed": "2026-12-20",
+  "t": "9994147fc7640999"
  },
  "/opportunities/car-nus-coolnus-rf-35064/": {
   "hash": "d0ff5e735390e93d",
@@ -21033,14 +21043,14 @@
   "t": "858b8482ed84dd8a"
  },
  "/opportunities/car-unep-urban-heat-expert-287135/": {
-  "hash": "a68db71a10abab73",
-  "changed": "2026-12-05",
-  "t": "09e352828b0f8ef9"
+  "hash": "892c95d245129832",
+  "changed": "2026-12-20",
+  "t": "6de98026bdccf775"
  },
  "/opportunities/car-who-heat-aq-consultant-2026/": {
-  "hash": "4ac77950b6b2d8e3",
-  "changed": "2026-12-05",
-  "t": "16f81e9a5f94bc26"
+  "hash": "eb69053de9348e77",
+  "changed": "2026-12-20",
+  "t": "a1547bd74fb35754"
  },
  "/opportunities/coverage/": {
   "hash": "be415f47e377f837",
@@ -21048,14 +21058,14 @@
   "t": "96ffd5e023aa41fb"
  },
  "/opportunities/opp-apcrda-district-cooling-seed-road-2026/": {
-  "hash": "0841cf2eeea760ec",
-  "changed": "2026-12-16",
-  "t": "26fdfd953af0eb33"
+  "hash": "c2a610c435c5fa1c",
+  "changed": "2026-12-20",
+  "t": "7904a6fc90e84074"
  },
  "/opportunities/opp-c40-mumbai-heat-health-2026/": {
-  "hash": "04f8b8956bc01089",
-  "changed": "2026-12-13",
-  "t": "43dac63e7f228f79"
+  "hash": "e9d92fce0a0d8988",
+  "changed": "2026-12-20",
+  "t": "9cb73a3a4ba560ea"
  },
  "/opportunities/opp-ceew-incris-heat-insurance-broker-2026/": {
   "hash": "8eb8cde0ce4175cd",
@@ -21067,9 +21077,9 @@
   "changed": "2026-12-05"
  },
  "/opportunities/opp-cwf-2026/": {
-  "hash": "ebb9f3d57dc2bfd5",
-  "changed": "2026-12-13",
-  "t": "e1beae11e6ce6ab0"
+  "hash": "54710e5f8e4d5539",
+  "changed": "2026-12-20",
+  "t": "c7488b5bdb492591"
  },
  "/opportunities/opp-gcc-nexa-lighthouse-2026/": {
   "hash": "aad06893fb9a15c3",
@@ -21087,9 +21097,9 @@
   "t": "29535a1705b75bc8"
  },
  "/opportunities/opp-global-eba-small-2026/": {
-  "hash": "e244569071795218",
-  "changed": "2026-12-13",
-  "t": "9f9f051889724a99"
+  "hash": "404e75bf8473d0a9",
+  "changed": "2026-12-20",
+  "t": "d3e3ed80c49dc3d6"
  },
  "/opportunities/opp-grp-2026/": {
   "hash": "6cc9fcf0b5f964ff",
@@ -21127,14 +21137,14 @@
   "t": "cb9ecaa13312ace4"
  },
  "/opportunities/opp-undp-brc-women-heat-2026/": {
-  "hash": "206c7e811b18685a",
-  "changed": "2026-12-13",
-  "t": "120f8d7768b0da1a"
+  "hash": "6851a1fd7c346120",
+  "changed": "2026-12-20",
+  "t": "8a442a27a3bc60bd"
  },
  "/opportunities/opp-undp-ind-heatsmart-2026/": {
-  "hash": "d42dfa77a42eb660",
-  "changed": "2026-12-13",
-  "t": "bd22ab610a1169fb"
+  "hash": "e035ced144cd7e0f",
+  "changed": "2026-12-20",
+  "t": "2069708ace2b5f7e"
  },
  "/opportunities/opp-unicef-climate-health-2026/": {
   "hash": "b2aeb841e6f0029e",
@@ -21232,9 +21242,9 @@
   "t": "ad33b80ffdf0c0e3"
  },
  "/plan/field-check/": {
-  "hash": "814218b08866122f",
-  "changed": "2026-12-17",
-  "t": "4f607816ec1f3a9e"
+  "hash": "75755c1263ee4f16",
+  "changed": "2026-12-19",
+  "t": "776ddd5678d14a09"
  },
  "/plan/investment/": {
   "hash": "ab3660f0ea563d4c",
@@ -21327,9 +21337,9 @@
   "t": "2443546da95451d6"
  },
  "/print/": {
-  "hash": "3829d90c89dff913",
-  "changed": "2026-12-19",
-  "t": "f0940f600af38714"
+  "hash": "8ea667720509ee51",
+  "changed": "2026-12-20",
+  "t": "fb0227b8fa9463bc"
  },
  "/print/a-livable-future/": {
   "hash": "0f5ee90cf6741556",
@@ -21337,39 +21347,39 @@
   "t": "baa8a6b213cdbf46"
  },
  "/print/actions-clinics/": {
-  "hash": "7d16c8b3d2801fd4",
-  "changed": "2026-12-19",
-  "t": "06d84dbddd82e548"
+  "hash": "d11f13d192054ca7",
+  "changed": "2026-12-20",
+  "t": "c074919408202926"
  },
  "/print/actions-homes/": {
-  "hash": "3b6f7b877d95d5d2",
-  "changed": "2026-12-19",
-  "t": "560448d419569efc"
+  "hash": "df7284f813956dd8",
+  "changed": "2026-12-20",
+  "t": "98cb4cdc492975f1"
  },
  "/print/actions-neighbourhoods/": {
-  "hash": "5e6c035a708a0047",
-  "changed": "2026-12-19",
-  "t": "6c258359ff682acb"
+  "hash": "b8361fd0295dfb79",
+  "changed": "2026-12-20",
+  "t": "5093c7ef648a0999"
  },
  "/print/actions-schools/": {
-  "hash": "a566ab2fa525ed19",
-  "changed": "2026-12-19",
-  "t": "ca9e06e24a019898"
+  "hash": "96d4a22c3a483c72",
+  "changed": "2026-12-20",
+  "t": "abe41f337b36eeba"
  },
  "/print/actions-summer/": {
-  "hash": "d8b45e9625074113",
-  "changed": "2026-12-19",
-  "t": "faaf61e5c198366c"
+  "hash": "56fff879ee6d212e",
+  "changed": "2026-12-20",
+  "t": "456a570c392855d1"
  },
  "/print/actions-work-2/": {
-  "hash": "fec54af4370665f0",
-  "changed": "2026-12-19",
-  "t": "4e0eea6361c8bc23"
+  "hash": "d837ccbd9908df32",
+  "changed": "2026-12-20",
+  "t": "c81a8727ce41308f"
  },
  "/print/actions-work/": {
-  "hash": "796f730061a93530",
-  "changed": "2026-12-19",
-  "t": "93325fb935013b3f"
+  "hash": "440af1191956f153",
+  "changed": "2026-12-20",
+  "t": "6765a0e1140fa50b"
  },
  "/print/atlas-india-andaman-nicobar/": {
   "hash": "a74abd118e4ad41c",
@@ -21557,149 +21567,149 @@
   "t": "e4389d457e43ed52"
  },
  "/print/city-ahmedabad/": {
-  "hash": "31cd704b6c496caf",
-  "changed": "2026-12-19",
-  "t": "bbeed7d85c1c2b3b"
+  "hash": "6b19ce8b4fd79773",
+  "changed": "2026-12-20",
+  "t": "d3cfb72a6d5ef1b4"
  },
  "/print/city-akola/": {
-  "hash": "13b18dd80407512b",
-  "changed": "2026-12-19",
-  "t": "3b1ecbd6b12239e0"
+  "hash": "b05c3ebd84fa76b8",
+  "changed": "2026-12-20",
+  "t": "143852f7c951f1b5"
  },
  "/print/city-bangkok/": {
-  "hash": "dfc5d6ec19def6a3",
-  "changed": "2026-12-19",
-  "t": "6d753f4523bdb6a3"
+  "hash": "d6ccb4ba2eef9a8a",
+  "changed": "2026-12-20",
+  "t": "edd22e3076145071"
  },
  "/print/city-bengaluru/": {
-  "hash": "6767ce6d5ae7735f",
-  "changed": "2026-12-19",
-  "t": "6e3194f90f332eca"
+  "hash": "89d2224d03a624ae",
+  "changed": "2026-12-20",
+  "t": "617992aa6f4fbc0d"
  },
  "/print/city-bhubaneswar/": {
-  "hash": "791ff2ebbe8b9afa",
-  "changed": "2026-12-19",
-  "t": "03db5aed523ddf17"
+  "hash": "abb5f9078fa73b1b",
+  "changed": "2026-12-20",
+  "t": "e9a641206c59b915"
  },
  "/print/city-chattogram/": {
-  "hash": "c288c4a3a9c9100a",
-  "changed": "2026-12-19",
-  "t": "ffb033282998dcab"
+  "hash": "70207b80381131c2",
+  "changed": "2026-12-20",
+  "t": "3aee64e4435258d4"
  },
  "/print/city-chennai/": {
-  "hash": "13c75264cbb936cf",
-  "changed": "2026-12-19",
-  "t": "bf8f638b3a3c5086"
+  "hash": "d7dd755fbb67ffa5",
+  "changed": "2026-12-20",
+  "t": "e7efb4ea19822548"
  },
  "/print/city-chiangmai/": {
-  "hash": "3d13f6aad228f349",
-  "changed": "2026-12-19",
-  "t": "7fde3a54a34e7115"
+  "hash": "00d571b96293be70",
+  "changed": "2026-12-20",
+  "t": "a3a8c57eb678178a"
  },
  "/print/city-colombo/": {
-  "hash": "8916578655318ebc",
-  "changed": "2026-12-19",
-  "t": "6b1a6ad94282775a"
+  "hash": "2b196ddace18f933",
+  "changed": "2026-12-20",
+  "t": "5b948a8cc41fa3ef"
  },
  "/print/city-delhi/": {
-  "hash": "22eaa132f98fb19e",
-  "changed": "2026-12-19",
-  "t": "37c2fb83b815f380"
+  "hash": "ffa9bd2f06d42cae",
+  "changed": "2026-12-20",
+  "t": "bc7bfe85cb5ad7b2"
  },
  "/print/city-dhaka/": {
-  "hash": "2b48f2e1c4315659",
-  "changed": "2026-12-19",
-  "t": "0d01acaf148b58dd"
+  "hash": "7b610e16cfb96217",
+  "changed": "2026-12-20",
+  "t": "3fba1588442f2d16"
  },
  "/print/city-hanoi/": {
-  "hash": "40b7bba017e2c317",
-  "changed": "2026-12-19",
-  "t": "5893db3d519428a1"
+  "hash": "00c5db99eface045",
+  "changed": "2026-12-20",
+  "t": "403068d5a476e28c"
  },
  "/print/city-hochiminh/": {
-  "hash": "b699969d839335bd",
-  "changed": "2026-12-19",
-  "t": "23205a7a9705f09c"
+  "hash": "316791e6a2a51179",
+  "changed": "2026-12-20",
+  "t": "02b1f6e2612c2328"
  },
  "/print/city-hyderabad/": {
-  "hash": "1b59234752a685de",
-  "changed": "2026-12-19",
-  "t": "ebf477d8676ed621"
+  "hash": "03f5334a67e39b15",
+  "changed": "2026-12-20",
+  "t": "e1876e82ef391dbf"
  },
  "/print/city-jakarta/": {
-  "hash": "a0e14d6757edba67",
-  "changed": "2026-12-19",
-  "t": "120c68c739b287f6"
+  "hash": "bff6ca7847a975f3",
+  "changed": "2026-12-20",
+  "t": "f5719d25d2cac669"
  },
  "/print/city-jalgaon/": {
-  "hash": "79be1c6be2249ff1",
-  "changed": "2026-12-19",
-  "t": "08ccd485a51fe96f"
+  "hash": "1ecd79f871112784",
+  "changed": "2026-12-20",
+  "t": "8fa522160aa3a768"
  },
  "/print/city-kathmandu/": {
-  "hash": "6d8d3ba3c62edb91",
-  "changed": "2026-12-19",
-  "t": "2b519dd677aaa777"
+  "hash": "84fafe8e3e078139",
+  "changed": "2026-12-20",
+  "t": "d28aefb45954d958"
  },
  "/print/city-kolkata/": {
-  "hash": "19b2b6091b792a5e",
-  "changed": "2026-12-19",
-  "t": "576fdafec6ea8b39"
+  "hash": "bf185e1c7e94b155",
+  "changed": "2026-12-20",
+  "t": "2948a4eea6e4abf1"
  },
  "/print/city-manila/": {
-  "hash": "163674c7d8a06c4d",
-  "changed": "2026-12-19",
-  "t": "49faa336b12191dc"
+  "hash": "6e0290fe6ff3fbc0",
+  "changed": "2026-12-20",
+  "t": "88a797f8195c3387"
  },
  "/print/city-mumbai/": {
-  "hash": "407b51267eacbbad",
-  "changed": "2026-12-19",
-  "t": "34027e4fc2db7754"
+  "hash": "fd9aac627e082eff",
+  "changed": "2026-12-20",
+  "t": "6d231f2c2041895f"
  },
  "/print/city-nanded/": {
-  "hash": "23012e6f7df75caa",
-  "changed": "2026-12-19",
-  "t": "719c3bcf651b5d2f"
+  "hash": "f01d259a0a96ec6b",
+  "changed": "2026-12-20",
+  "t": "a03baa7174a9052a"
  },
  "/print/city-phnompenh/": {
-  "hash": "3b601a07d209a19c",
-  "changed": "2026-12-19",
-  "t": "811568bc6562afb0"
+  "hash": "6c8a66a730e76720",
+  "changed": "2026-12-20",
+  "t": "71e985e36910d85c"
  },
  "/print/city-quezoncity/": {
-  "hash": "8d10356fb281223a",
-  "changed": "2026-12-19",
-  "t": "288e9dd7db723f0d"
+  "hash": "4d73c87ed945b98f",
+  "changed": "2026-12-20",
+  "t": "8c2215d792da11c4"
  },
  "/print/city-singapore/": {
-  "hash": "a9ff83acabf20a69",
-  "changed": "2026-12-19",
-  "t": "8df524d37fd3898b"
+  "hash": "672e3c47d2749358",
+  "changed": "2026-12-20",
+  "t": "50e1416809cea15b"
  },
  "/print/city-surabaya/": {
-  "hash": "0bbf69c4ccbaa74a",
-  "changed": "2026-12-19",
-  "t": "640ab0a484307a50"
+  "hash": "a53d25bcdae3eb7a",
+  "changed": "2026-12-20",
+  "t": "8ab163854e58c769"
  },
  "/print/community-workshop-guide/": {
-  "hash": "3f4678086817b2d3",
-  "changed": "2026-12-19",
-  "t": "bb91e16601ccc59f"
+  "hash": "4e67998420d3e254",
+  "changed": "2026-12-20",
+  "t": "f2154a2ec50bbf9b"
  },
  "/print/cooling-dry/": {
-  "hash": "a51f591072c00197",
-  "changed": "2026-12-19",
-  "t": "5d7af3d482d62a81"
+  "hash": "3b624ebc1754faa7",
+  "changed": "2026-12-20",
+  "t": "43448aebb07772dd"
  },
  "/print/cooling-flood/": {
-  "hash": "1d47619d405d45d8",
-  "changed": "2026-12-19",
-  "t": "36b6449d18ad88c7"
+  "hash": "ee7de34640cc5936",
+  "changed": "2026-12-20",
+  "t": "31aa5a4aa27b1114"
  },
  "/print/cooling-homes/": {
-  "hash": "584b472762fa228b",
-  "changed": "2026-12-19",
-  "t": "3aba8910e7ce301e"
+  "hash": "332b37b082eeed8c",
+  "changed": "2026-12-20",
+  "t": "6968a64a882390d8"
  },
  "/print/cooling-investment-india/": {
   "hash": "d5d64f8e79c3f866",
@@ -21707,19 +21717,19 @@
   "t": "81378d0510f96002"
  },
  "/print/cooling-markets/": {
-  "hash": "91838f4af8a7ca51",
-  "changed": "2026-12-19",
-  "t": "b6a5791768ce9ada"
+  "hash": "37a4660d393e98cc",
+  "changed": "2026-12-20",
+  "t": "0e318ac5b21ae532"
  },
  "/print/cooling-schools/": {
-  "hash": "f22207eb68a4adb3",
-  "changed": "2026-12-19",
-  "t": "3f6c115c9b75c3e1"
+  "hash": "d580a304257f151f",
+  "changed": "2026-12-20",
+  "t": "26d147b6bfa7ebc7"
  },
  "/print/cooling-system/": {
-  "hash": "ca7f745898971757",
-  "changed": "2026-12-19",
-  "t": "baacd5e011cf421b"
+  "hash": "5942d1ebe2890fcf",
+  "changed": "2026-12-20",
+  "t": "0b930f78acaf5d6a"
  },
  "/print/cooling-trap/": {
   "hash": "295c4f53e3cddc0d",
@@ -21727,14 +21737,14 @@
   "t": "40bbe20cc958c10b"
  },
  "/print/cooling-waiting/": {
-  "hash": "2c6361cba75bdb00",
-  "changed": "2026-12-19",
-  "t": "925729490b7e2f05"
+  "hash": "a1162e1f02b6f427",
+  "changed": "2026-12-20",
+  "t": "2406a41d254e3cf6"
  },
  "/print/cooling-work/": {
-  "hash": "bd9e3cda852d8f2b",
-  "changed": "2026-12-19",
-  "t": "2d0c843dd4028757"
+  "hash": "af0f4b749b2de6f7",
+  "changed": "2026-12-20",
+  "t": "37d30f7008227c4e"
  },
  "/print/corporate-esg/": {
   "hash": "ffbea7b76aa41b21",
@@ -21782,9 +21792,9 @@
   "t": "9674f1b58473f106"
  },
  "/print/dry-and-humid-heat/": {
-  "hash": "b730d3f290ab3326",
-  "changed": "2026-12-19",
-  "t": "aca4c1e852f43478"
+  "hash": "e85e9d513321b5e7",
+  "changed": "2026-12-20",
+  "t": "e11e605675b42382"
  },
  "/print/el-nino-briefing/": {
   "hash": "0cdcdca9d96bb70a",
@@ -21802,9 +21812,9 @@
   "t": "5cb3c9ad827ae5d2"
  },
  "/print/four-heats/": {
-  "hash": "865eeff8ff06e015",
-  "changed": "2026-12-19",
-  "t": "4271164ca472cd65"
+  "hash": "1eb997d2e8f94064",
+  "changed": "2026-12-20",
+  "t": "66549d0c74db356e"
  },
  "/print/heat-and-security/": {
   "hash": "13153e7c877a6a1a",
@@ -21862,14 +21872,14 @@
   "t": "a21f4eeabccd6ad2"
  },
  "/print/heatwaves/": {
-  "hash": "43abac364de0de40",
-  "changed": "2026-12-19",
-  "t": "d23f9b0ae2b66073"
+  "hash": "4bd8db5cba54388b",
+  "changed": "2026-12-20",
+  "t": "63e6fdb8998d4030"
  },
  "/print/paying-for-protection/": {
-  "hash": "a6cf0881bc6988d8",
-  "changed": "2026-12-19",
-  "t": "bd023ee7c1226b3a"
+  "hash": "4ba194f1f1424160",
+  "changed": "2026-12-20",
+  "t": "b59c914b41395d32"
  },
  "/print/private-capital/": {
   "hash": "9f7edb6d6c294fe8",
@@ -21897,9 +21907,9 @@
   "t": "330dbbe748aa931b"
  },
  "/print/weather-work-person/": {
-  "hash": "e7291d115ba68c46",
-  "changed": "2026-12-19",
-  "t": "761ee822857e59de"
+  "hash": "11162f62592ebb8f",
+  "changed": "2026-12-20",
+  "t": "53e23ef0c63d26d0"
  },
  "/print/workplace-heat-law/": {
   "hash": "0bade93e07538dce",
@@ -21907,9 +21917,9 @@
   "t": "2cfd5143b6faad6f"
  },
  "/print/workshop-guide/": {
-  "hash": "046ddf47d45b2d6d",
-  "changed": "2026-12-19",
-  "t": "aa313eea1efeaf87"
+  "hash": "96c465a4a01b4999",
+  "changed": "2026-12-20",
+  "t": "a8e8bcc24e9b2d87"
  },
  "/privacy/": {
   "hash": "63fd385cae143959",

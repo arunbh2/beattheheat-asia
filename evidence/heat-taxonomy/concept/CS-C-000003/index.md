@@ -5,7 +5,7 @@ Licence: CC BY 4.0
 
 > Hot night: A night when the air does not cool enough for bodies and rooms to recover from the day's heat.
 
-[Working edition 0.1.0-beta.3, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.4, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 Kinds of heat
 
@@ -21,7 +21,7 @@ Kinds of heat
 
 ## Where this term is used
 
-Records classified with this term by a recorded decision: 4 in all. A classification says what a record describes; it is not evidence that anything was delivered or worked.
+Records classified with this term by a recorded decision: 5 in all. A classification says what a record describes; it is not evidence that anything was delivered or worked.
 
 ### Local practices (4)
 
@@ -33,6 +33,11 @@ The record's own heat_type field reads "hot-nights", which the lookup maps to Ho
 The record's own heat_type field reads "hot-nights", which the lookup maps to Hot night. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
 - [Sleeping on the floor or outdoors on hot nights](https://beattheheat.asia/living-knowledge/sleeping-cool/)
 The record's own heat_type field reads "hot-nights", which the lookup maps to Hot night. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
+
+### Other records (1)
+
+- [Hot nights](https://beattheheat.asia/glossary/#hotnights)
+The record's own id field reads "hotnights", which the lookup maps to Hot night. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.
 
 ## Connections
 
@@ -92,7 +97,7 @@ Working on one of these for a project? [Name what you still need to know](https:
 
 **Also called**: warm night; tropical night
 
-**Version**: Term version 0.1.0, in working edition 0.1.0-beta.3.
+**Version**: Term version 0.1.0, in working edition 0.1.0-beta.4.
 
 **Permanent address**: [https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000003/](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000003/), identifier CS-C-000003
 

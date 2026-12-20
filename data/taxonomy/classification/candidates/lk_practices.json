@@ -40,6 +40,42 @@
    "collection": "lk_practices"
   },
   {
+   "id": "assignment:lk_practices:central-vn-heat-info/CS-C-000035",
+   "record": "lk_practices:central-vn-heat-info",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a public setting may be a street or open space, or an indoor public facility such as a hall, clinic or station (D-0060 section 02: cohorts K-237 and K-238 not approved)",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=central-vn-heat-info] settings=\"public\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:chalivendram/CS-C-000035",
+   "record": "lk_practices:chalivendram",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a public setting may be a street or open space, or an indoor public facility such as a hall, clinic or station (D-0060 section 02: cohorts K-237 and K-238 not approved)",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=chalivendram] settings=\"public\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
    "id": "assignment:lk_practices:courtyards-lanes/CS-C-000035",
    "record": "lk_practices:courtyards-lanes",
    "concept": "CS-C-000035",
@@ -238,6 +274,24 @@
    "collection": "lk_practices"
   },
   {
+   "id": "assignment:lk_practices:isabela-campus/CS-C-000035",
+   "record": "lk_practices:isabela-campus",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a public setting may be a street or open space, or an indoor public facility such as a hall, clinic or station (D-0060 section 02: cohorts K-237 and K-238 not approved)",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=isabela-campus] settings=\"public\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
    "id": "assignment:lk_practices:isabela-campus/CS-C-000112",
    "record": "lk_practices:isabela-campus",
    "concept": "CS-C-000112",
@@ -346,6 +400,60 @@
    "collection": "lk_practices"
   },
   {
+   "id": "assignment:lk_practices:loose-cotton-clothing/CS-C-000035",
+   "record": "lk_practices:loose-cotton-clothing",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a public setting may be a street or open space, or an indoor public facility such as a hall, clinic or station (D-0060 section 02: cohorts K-237 and K-238 not approved)",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=loose-cotton-clothing] settings=\"public\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:matka/CS-C-000035",
+   "record": "lk_practices:matka",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a public setting may be a street or open space, or an indoor public facility such as a hall, clinic or station (D-0060 section 02: cohorts K-237 and K-238 not approved)",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=matka] settings=\"public\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:neighbour-warnings/CS-C-000035",
+   "record": "lk_practices:neighbour-warnings",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a public setting may be a street or open space, or an indoor public facility such as a hall, clinic or station (D-0060 section 02: cohorts K-237 and K-238 not approved)",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=neighbour-warnings] settings=\"public\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
    "id": "assignment:lk_practices:nepal-worker-shade/CS-C-000049",
    "record": "lk_practices:nepal-worker-shade",
    "concept": "CS-C-000049",
@@ -400,6 +508,60 @@
    "collection": "lk_practices"
   },
   {
+   "id": "assignment:lk_practices:public-water/CS-C-000035",
+   "record": "lk_practices:public-water",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a public setting may be a street or open space, or an indoor public facility such as a hall, clinic or station (D-0060 section 02: cohorts K-237 and K-238 not approved)",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=public-water] settings=\"public\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:rajasthani-garments/CS-C-000035",
+   "record": "lk_practices:rajasthani-garments",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a public setting may be a street or open space, or an indoor public facility such as a hall, clinic or station (D-0060 section 02: cohorts K-237 and K-238 not approved)",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=rajasthani-garments] settings=\"public\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:rickshaw-wet-towels/CS-C-000035",
+   "record": "lk_practices:rickshaw-wet-towels",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a public setting may be a street or open space, or an indoor public facility such as a hall, clinic or station (D-0060 section 02: cohorts K-237 and K-238 not approved)",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=rickshaw-wet-towels] settings=\"public\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
    "id": "assignment:lk_practices:rickshaw-wet-towels/CS-C-000112",
    "record": "lk_practices:rickshaw-wet-towels",
    "concept": "CS-C-000112",
@@ -411,6 +573,24 @@
     {
      "sourceId": "site:data/living-knowledge/practices.json",
      "locator": "records[id=rickshaw-wet-towels] title=\"shade\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:segamat-school-mapping/CS-C-000035",
+   "record": "lk_practices:segamat-school-mapping",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a public setting may be a street or open space, or an indoor public facility such as a hall, clinic or station (D-0060 section 02: cohorts K-237 and K-238 not approved)",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=segamat-school-mapping] settings=\"public\""
     }
    ],
    "version": "0.1.0",
@@ -501,6 +681,28 @@
     {
      "sourceId": "site:data/living-knowledge/practices.json",
      "locator": "records[id=stilt-house] climates=\"tropical\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:street-shade/CS-C-000035",
+   "record": "lk_practices:street-shade",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a neighbourhood may be streets or homes",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=street-shade] settings=\"neighbourhood\""
+    },
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=street-shade] settings=\"public\""
     }
    ],
    "version": "0.1.0",
@@ -634,6 +836,24 @@
    "collection": "lk_practices"
   },
   {
+   "id": "assignment:lk_practices:traffic-police-rest/CS-C-000035",
+   "record": "lk_practices:traffic-police-rest",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a public setting may be a street or open space, or an indoor public facility such as a hall, clinic or station (D-0060 section 02: cohorts K-237 and K-238 not approved)",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=traffic-police-rest] settings=\"public\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
    "id": "assignment:lk_practices:trees-shade/CS-C-000035",
    "record": "lk_practices:trees-shade",
    "concept": "CS-C-000035",
@@ -645,6 +865,24 @@
     {
      "sourceId": "site:data/living-knowledge/practices.json",
      "locator": "records[id=trees-shade] settings=\"neighbourhood\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:village-alert-group/CS-C-000035",
+   "record": "lk_practices:village-alert-group",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a public setting may be a street or open space, or an indoor public facility such as a hall, clinic or station (D-0060 section 02: cohorts K-237 and K-238 not approved)",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=village-alert-group] settings=\"public\""
     }
    ],
    "version": "0.1.0",
@@ -670,6 +908,24 @@
    "collection": "lk_practices"
   },
   {
+   "id": "assignment:lk_practices:wet-jute-bottle/CS-C-000035",
+   "record": "lk_practices:wet-jute-bottle",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a public setting may be a street or open space, or an indoor public facility such as a hall, clinic or station (D-0060 section 02: cohorts K-237 and K-238 not approved)",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=wet-jute-bottle] settings=\"public\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
    "id": "assignment:lk_practices:work-water-bottles/CS-C-000056",
    "record": "lk_practices:work-water-bottles",
    "concept": "CS-C-000056",
@@ -681,6 +937,24 @@
     {
      "sourceId": "site:data/living-knowledge/practices.json",
      "locator": "records[id=work-water-bottles] title=\"women\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
+   "id": "assignment:lk_practices:yogya-water-cover/CS-C-000035",
+   "record": "lk_practices:yogya-water-cover",
+   "concept": "CS-C-000035",
+   "field": "settings",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a public setting may be a street or open space, or an indoor public facility such as a hall, clinic or station (D-0060 section 02: cohorts K-237 and K-238 not approved)",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=yogya-water-cover] settings=\"public\""
     }
    ],
    "version": "0.1.0",

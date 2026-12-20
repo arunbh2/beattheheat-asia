@@ -54,7 +54,7 @@ FellowshipFor individualsRelated to heat resilienceStatus unclearVerified
 
 Harvard Global Health Institute
 
-**Deadline**: 3 January 2027, 23:59 ET · 15 days leftAs published: “January 3, 2027”
+**Deadline**: 3 January 2027, 23:59 ET · 14 days leftAs published: “January 3, 2027”
 
 **Location**: Harvard University; applicants need a Harvard faculty mentor whose department hosts the fellow.
 
@@ -77,7 +77,7 @@ Eligibility and source details
 **Sources**: [Harvard Global Health Institute: HGHI Burke Fellowship](https://globalhealth.harvard.edu/fellowships/hghi-burke-fellowship/)
 
 [View official listing](https://globalhealth.harvard.edu/fellowships/hghi-burke-fellowship/)
-[Share on WhatsApp](https://wa.me/?text=HGHI-Salata%20Burke%20Climate%20and%20Health%20Research%20Fellowship%2C%202027%20to%202028%20cohort%2C%20Harvard%20Global%20Health%20Institute%0ALocation%3A%20Harvard%20University%3B%20applicants%20need%20a%20Harvard%20faculty%20mentor%20whose%20department%20hosts%20the%20fellow.%0ADeadline%3A%203%20January%202027%2C%2023%3A59%20ET%20%C2%B7%2015%20days%20left%0ADetails%3A%20https%3A%2F%2Fbeattheheat.asia%2Fopportunities%2Fcar-hghi-burke-climate-2027%2F)
+[Share on WhatsApp](https://wa.me/?text=HGHI-Salata%20Burke%20Climate%20and%20Health%20Research%20Fellowship%2C%202027%20to%202028%20cohort%2C%20Harvard%20Global%20Health%20Institute%0ALocation%3A%20Harvard%20University%3B%20applicants%20need%20a%20Harvard%20faculty%20mentor%20whose%20department%20hosts%20the%20fellow.%0ADeadline%3A%203%20January%202027%2C%2023%3A59%20ET%20%C2%B7%2014%20days%20left%0ADetails%3A%20https%3A%2F%2Fbeattheheat.asia%2Fopportunities%2Fcar-hghi-burke-climate-2027%2F)
 
 Opportunity
 
@@ -698,7 +698,7 @@ Opportunity
 
 Amaravati Capital Region Development Authority (APCRDA) · Tender
 
-Tenders and consulting contracts Deadline passed Verified
+Tenders and consulting contracts Deadline passed Review due
 
 Funding
 
@@ -722,7 +722,7 @@ Related to heat resilience Source checked 5 December 2026
 
 [Review details](https://beattheheat.asia/opportunities/opp-apcrda-district-cooling-seed-road-2026/)
 
-Individual consultancyFor individualsDirect heat relevanceDeadline passedVerified
+Individual consultancyFor individualsDirect heat relevanceDeadline passedReview due
 
 ### [Analyst (Consultant) - Centre of Excellence for Heat Resilience and Sustainable Cooling (CEHSC)](https://beattheheat.asia/opportunities/car-nrdcin-cehsc-analyst-2026/)
 
@@ -822,7 +822,7 @@ Eligibility and source details
 [View the official listing (closed)](https://careers.un.org/jobSearchDescription/288890?language=en)
 [Share on WhatsApp](https://wa.me/?text=Energy%20Efficiency%20Specialist%3A%20ASEAN%20Cooling%20Strategy%20(United%20for%20Efficiency)%2C%20UN%20Environment%20Programme%0ALocation%3A%20Listed%20under%20the%20Paris%20duty%20station%2C%20with%20the%20work%20location%20given%20as%20remote.%0ADeadline%3A%2011%20December%202026%2C%2023%3A59%20ET%0ADetails%3A%20https%3A%2F%2Fbeattheheat.asia%2Fopportunities%2Fcar-unep-u4e-ee-specialist-288890%2F)
 
-Individual consultancyFor individualsDirect heat relevanceDeadline passedVerified
+Individual consultancyFor individualsDirect heat relevanceDeadline passedReview due
 
 ### [Senior Analyst (Consultant) - Centre of Excellence for Heat Resilience and Sustainable Cooling (CEHSC)](https://beattheheat.asia/opportunities/car-nrdcin-cehsc-senior-analyst-2026/)
 
@@ -889,7 +889,7 @@ Direct heat relevance Source checked 9 December 2026
 
 [Review details](https://beattheheat.asia/opportunities/opp-gcc-nexa-lighthouse-2026/)
 
-JobFor individualsHeat-network organisationDeadline passedVerified
+JobFor individualsHeat-network organisationDeadline passedReview due
 
 ### [Director of Program](https://beattheheat.asia/opportunities/car-nrdcin-director-program-2026/)
 
@@ -953,7 +953,7 @@ Eligibility and source details
 [View the official listing (closed)](https://careers.un.org/jobSearchDescription/287469?language=en)
 [Share on WhatsApp](https://wa.me/?text=Programme%20support%20and%20MEL%20expert%3A%20Sustainable%20Cooling%20and%20Cold%20Chain%20Solutions%20programme%2C%20UN%20Environment%20Programme%0ALocation%3A%20Listed%20under%20the%20Paris%20duty%20station%3B%20the%20posting%20names%20ACES%2C%20the%20programme's%20first%20Regional%20Centre%20of%20Excellence%2C%20among%20delivery%20partners%2C%20and%20does%20not%20name%20a%20country%20in%20Asia.%0ADeadline%3A%2022%20November%202026%2C%2023%3A59%20ET%0ADetails%3A%20https%3A%2F%2Fbeattheheat.asia%2Fopportunities%2Fcar-unep-scccs-mel-287469%2F)
 
-JobFor individualsDirect heat relevanceDeadline passedVerified
+JobFor individualsDirect heat relevanceDeadline passedReview due
 
 ### [Climate Resilience Associate (2 positions)](https://beattheheat.asia/opportunities/car-nrdcin-climate-resilience-assoc-2026/)
 
@@ -988,7 +988,7 @@ Eligibility and source details
 [View the official listing (closed)](https://www.nrdcindia.org/jobdetail/Climate-resilience-associate)
 [Share on WhatsApp](https://wa.me/?text=Climate%20Resilience%20Associate%20(2%20positions)%2C%20NRDC%20India%0ALocation%3A%20New%20Delhi%2C%20India%3B%20about%2030%25%20travel.%0ADeadline%3A%2020%20November%202026%20(cut-off%20time%20not%20published)%0ADetails%3A%20https%3A%2F%2Fbeattheheat.asia%2Fopportunities%2Fcar-nrdcin-climate-resilience-assoc-2026%2F)
 
-Individual consultancyFor individualsDirect heat relevanceDeadline passedVerified
+Individual consultancyFor individualsDirect heat relevanceDeadline passedReview due
 
 ### [Project Scientist II (Urban Heat Expert): urban heat assessments in 50 cities in India](https://beattheheat.asia/opportunities/car-unep-urban-heat-expert-287135/)
 
@@ -1057,7 +1057,7 @@ Opportunity
 
 Commonwealth Foundation · Grant call
 
-Grants and research calls Deadline passed Verified
+Grants and research calls Deadline passed Review due
 
 Funding
 
@@ -1087,7 +1087,7 @@ Opportunity
 
 [IUCN](https://beattheheat.asia/heat-network/#org-iucn) · Grant call
 
-Grants and research calls Deadline passed Verified
+Grants and research calls Deadline passed Review due
 
 Funding
 
@@ -1111,7 +1111,7 @@ Heat-network organisation Source checked 5 December 2026
 
 [Review details](https://beattheheat.asia/opportunities/opp-global-eba-small-2026/)
 
-Individual consultancyFor individualsDirect heat relevanceDeadline passedVerified
+Individual consultancyFor individualsDirect heat relevanceDeadline passedReview due
 
 ### [Consultant: health sector capacity on heat, air quality and health](https://beattheheat.asia/opportunities/car-who-heat-aq-consultant-2026/)
 
@@ -1148,7 +1148,7 @@ Opportunity
 
 [UNDP](https://beattheheat.asia/heat-network/#org-undp) · Request for proposals (firms)
 
-Tenders and consulting contracts Deadline passed Verified
+Tenders and consulting contracts Deadline passed Review due
 
 Funding
 
@@ -1178,7 +1178,7 @@ Opportunity
 
 [C40 Cities](https://beattheheat.asia/heat-network/#org-c40) · Request for proposals (firms)
 
-Tenders and consulting contracts Deadline passed Verified
+Tenders and consulting contracts Deadline passed Review due
 
 Funding
 
@@ -1208,7 +1208,7 @@ Opportunity
 
 [UNDP](https://beattheheat.asia/heat-network/#org-undp) · Request for proposals (firms)
 
-Tenders and consulting contracts Deadline passed Verified
+Tenders and consulting contracts Deadline passed Review due
 
 Funding
 
