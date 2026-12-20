@@ -1,6 +1,6 @@
 Title: Heat Opportunities
 Address: https://beattheheat.asia/opportunities/
-Updated: 2026-12-19
+Updated: 2026-12-20
 Licence: CC BY 4.0
 
 > Find work, research and funding opportunities to help protect people from extreme heat. 16 open with direct or related heat relevance, each checked against its official listing.
@@ -332,36 +332,6 @@ No deadline published (not the same as rolling)
 Related to heat resilience Source checked 5 December 2026
 
 [Review details](https://beattheheat.asia/opportunities/opp-he-envhlth-02-2027/)
-
-Opportunity
-
-### [IKI Small Grants: eighth call](https://beattheheat.asia/opportunities/opp-iki-small-2026/)
-
-GIZ · Grant call
-
-Grants and research calls Open Verified Verified open
-
-Funding
-
-Grant
-
-EUR 60,000 to EUR 200,000, per award
-
-Eligibility
-
-Sub-national, national and regional non-profit organisations in ODA-eligible countries.
-
-Geography
-
-ODA-eligible countries.
-
-Deadline
-
-No deadline published (not the same as rolling)
-
-Heat-network organisation Source checked 9 December 2026
-
-[Review details](https://beattheheat.asia/opportunities/opp-iki-small-2026/)
 
 Research positionFor individualsDirect heat relevanceOpenVerified
 
@@ -1324,6 +1294,36 @@ No deadline published (not the same as rolling)
 Heat-network organisation Source checked 9 December 2026
 
 [Review details](https://beattheheat.asia/opportunities/opp-iki-medium-2026/)
+
+Opportunity
+
+### [IKI Small Grants: eighth call](https://beattheheat.asia/opportunities/opp-iki-small-2026/)
+
+GIZ · Grant call
+
+Grants and research calls Closed by provider Verified
+
+Funding
+
+Grant
+
+EUR 60,000 to EUR 200,000, per award
+
+Eligibility
+
+Sub-national, national and regional non-profit organisations in ODA-eligible countries.
+
+Geography
+
+ODA-eligible countries.
+
+Deadline
+
+No deadline published (not the same as rolling)
+
+Heat-network organisation Source checked 9 December 2026
+
+[Review details](https://beattheheat.asia/opportunities/opp-iki-small-2026/)
 
 ## How to read these
 

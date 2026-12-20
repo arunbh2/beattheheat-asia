@@ -1,6 +1,6 @@
 Title: Extreme heat in 25 Asian cities | Common Shade
 Address: https://beattheheat.asia/cities/
-Updated: 2026-12-19
+Updated: 2026-12-20
 Licence: CC BY 4.0
 
 > What extreme heat is doing in 25 Asian cities: whether each has a heat plan, the vicious cycles the evidence ties to it, who is hit hardest and who is already at work.
@@ -293,9 +293,9 @@ Who is working on heat in Singapore, what exactly they are doing, which tools an
 
 Programmes and calls in the funding dataset whose published remit touches this topic. A programme is not an open call; each record says how it can be reached.
 
-- [IKI Small Grants: eighth call](https://beattheheat.asia/opportunities/opp-iki-small-2026/) Open · Grant call
 - [GCF Readiness support: proposals accepted at any time, recommended by 31 March 2027](https://beattheheat.asia/opportunities/opp-gcf-readiness-2027/) Rolling · Readiness support window
 - [GCF Readiness and Preparatory Support](https://beattheheat.asia/heat-economy/money/#fund-prog-gcf-readiness) Related remit with a clear heat application · Government nomination or endorsement
+- [GCF funding through accredited entities](https://beattheheat.asia/heat-economy/money/#fund-prog-gcf-accredited) Related remit with a clear heat application · Through accredited entities
 
 [Open calls on this topic](https://beattheheat.asia/opportunities/?view=funding&theme=municipal) · [The funding landscape](https://beattheheat.asia/heat-economy/money/#landscape) · [Jobs and consultancies](https://beattheheat.asia/opportunities/?view=jobs)
 

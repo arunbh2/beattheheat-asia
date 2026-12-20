@@ -98,7 +98,7 @@
   function amountText(a) {
     if (!a || (a.min == null && a.max == null)) return a && a.basis === "not-published" ? "Not published" : "Not published";
     const cur = a.currency || "", f = n => `${cur} ${Number(n).toLocaleString("en-GB")}`.trim();
-    const range = a.min != null && a.max != null && a.min !== a.max ? `${f(a.min)} to ${f(a.max)}` : a.max != null ? `Up to ${f(a.max)}` : `From ${f(a.min)}`;
+    const range = a.min != null && a.max != null ? (a.min === a.max ? f(a.max) : `${f(a.min)} to ${f(a.max)}`) : a.max != null ? `Up to ${f(a.max)}` : `From ${f(a.min)}`;   // a fixed published figure (min = max) is shown as itself, never "up to"
     return `${range}${a.basis === "programme-total" ? " (total budget, not per award)" : a.basis === "per-year" ? " per year" : a.basis === "per-award" ? " per award" : ""}`;
   }
 

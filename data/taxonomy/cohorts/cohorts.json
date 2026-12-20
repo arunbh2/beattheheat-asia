@@ -6,7 +6,7 @@
    "cohorts": 216,
    "members": 1301,
    "records": 887,
-   "hash": "44b8b339269357f2"
+   "hash": "9bcf42f046291ee6"
   }
  },
  "cohorts": [
@@ -16470,7 +16470,7 @@
     {
      "record": "opportunities:opp-iki-small-2026",
      "label": "IKI Small Grants: eighth call",
-     "sourceHash": "67205c20a33eb644"
+     "sourceHash": "52b4c5d4a3e4d995"
     },
     {
      "record": "opportunities:opp-liveability-cool-earth-2027",
@@ -16488,7 +16488,7 @@
    ],
    "nearMisses": [],
    "meaning": "The record's own instrument field reads \"grant\", which the lookup maps to Grant. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
-   "hash": "09eb5729bf876d35",
+   "hash": "5d1e90f4b241ca03",
    "open": 9
   },
   {

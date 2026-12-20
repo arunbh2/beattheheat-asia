@@ -201,10 +201,10 @@
 
   /* ---------------- Phase 4: one projection for funding decisions ----------------
      purpose: one primary kind of support for an organisational listing, read from the published type and instrument
-     together, never from the category alone. Precedence: unpaid contribution, procurement, prize or challenge, technical
+     together, never from the category alone. Precedence: unpaid contribution, loans and investment (debt or equity), procurement, prize or challenge, technical
      assistance and readiness, grants and research calls, otherwise "Other organisational listings" (logged for
      maintainers, never silently turned into a grant). Individual listings keep their own categories (null here). */
-  const PURPOSES = [["grant", "Grants and research calls"], ["readiness", "Technical assistance and readiness"], ["procurement", "Tenders and consulting contracts"], ["prize", "Prizes and challenges"], ["unpaid", "Unpaid contributions"], ["other", "Other organisational listings"]];
+  const PURPOSES = [["grant", "Grants and research calls"], ["readiness", "Technical assistance and readiness"], ["procurement", "Tenders and consulting contracts"], ["prize", "Prizes and challenges"], ["finance", "Loans and investment (repayable or equity, not grants)"], ["unpaid", "Unpaid contributions"], ["other", "Other organisational listings"]];
   const PURPOSE = Object.fromEntries(PURPOSES);
   const PROC = ["rfp", "rfq", "tender", "consultancy-firm"];
   function purposeOf(it) {
@@ -212,6 +212,7 @@
     const t = it.type || "", ins = it.instrument || "";
     if (ins === "none") return t === "contribution-call" || t === "" ? "unpaid" : "other";   // unpaid, unless the type says money: a contradiction
     if (t === "contribution-call") return "other";                                           // a contribution call that names money: unresolved
+    if (ins === "debt" || ins === "equity") return PROC.includes(t) ? "other" : "finance";     // a loan or equity is never a grant or a prize, whatever the programme is called
     if (PROC.includes(t)) return ins === "grant" ? "other" : "procurement";
     if (t === "eoi") return ins === "contract" ? "procurement" : "other";                     // an EOI is procurement only with a contract basis
     if (t === "prize" || t === "accelerator") return "prize";

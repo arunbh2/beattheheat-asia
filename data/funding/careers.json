@@ -1428,6 +1428,265 @@
     ]
    ],
    "published": "2026-11-23"
+  },
+  {
+   "id": "car-centa-2027-l13-ac-heat",
+   "title": "2027-L13 The role of air conditioning in both causing, and protecting against, extreme heat",
+   "aliases": [],
+   "employer": "CENTA, University of Leicester",
+   "network_id": null,
+   "role": "funded-phd",
+   "discipline": "Environmental epidemiology and Earth observation",
+   "contribution": "evidence",
+   "seniority": "Doctoral",
+   "level": "early",
+   "summary": {
+    "text": "A NERC-funded PhD on air conditioning in India: its protective health effects against heat in rural areas, and how it adds to urban heat islands in cities.",
+    "src": "centa-2027-l13",
+    "term": "importance of AC in India"
+   },
+   "location": {
+    "text": "CENTA, University of Leicester, United Kingdom.",
+    "src": "centa-2027-l13",
+    "term": "University of Leicester"
+   },
+   "countries": [
+    "GB"
+   ],
+   "cities": [],
+   "work_mode": "onsite",
+   "remote": false,
+   "remote_text": "Not stated",
+   "pay": "paid",
+   "deadlines": [
+    {
+     "stage": "Application",
+     "date": "2027-01-06",
+     "time": "23:59",
+     "tz": "GMT",
+     "wording": "Applications must be submitted by 23:59 GMT on Wednesday 6th January 2027",
+     "src": "centa-2027-l13",
+     "term": "23:59 GMT on Wednesday 6th January 2027"
+    }
+   ],
+   "stated_status": "open",
+   "official_url": "https://centa.ac.uk/studentship/2027-l13-the-role-of-air-conditioning-in-both-causing-and-protecting-against-extreme-heat/",
+   "application_url": null,
+   "relevance_strength": "direct",
+   "first_seen": "2026-12-20",
+   "published": null,
+   "themes": [],
+   "compensation": {
+    "disclosed": false,
+    "text": "A stipend and tuition at the UK Home rate for 3.5 years, as CENTA describes its studentships. International applicants (at most 30% of the cohort) need to cover the gap to the international fee; ask the supervisor about support. The 2027/28 stipend figure is not confirmed in the listing.",
+    "src": "centa-apply-2027",
+    "term": "Home fee level"
+   },
+   "contract": {
+    "text": "A 3.5-year studentship.",
+    "src": "centa-studentship-info",
+    "term": "3.5 years"
+   },
+   "apply": {
+    "text": "Two parts: the University of Leicester application, with the CENTA studentship application form and a CV attached; quote CENTA 2027-L13.",
+    "src": "centa-2027-l13",
+    "term": "2027-L13"
+   },
+   "relevance_why": "The project studies air conditioning as protection against extreme heat in India and as a cause of urban heat.",
+   "asia": true,
+   "sources": [
+    "centa-2027-l13",
+    "centa-apply-2027",
+    "centa-studentship-info"
+   ],
+   "core": [
+    [
+     "centa-2027-l13",
+     "2027-L13"
+    ],
+    [
+     "centa-2027-l13",
+     "23:59 GMT on Wednesday 6th January 2027"
+    ],
+    [
+     "centa-2027-l13",
+     "air conditioning"
+    ],
+    [
+     "centa-apply-2027",
+     "maximum of 30% of the cohort"
+    ]
+   ]
+  },
+  {
+   "id": "car-centa-2027-b13-heat-air-pollution",
+   "title": "2027-B13 Health risks from individual and synergistic heat and air pollution under climate change",
+   "aliases": [],
+   "employer": "CENTA, University of Birmingham",
+   "network_id": null,
+   "role": "funded-phd",
+   "discipline": "Environmental health and climate modelling",
+   "contribution": "evidence",
+   "seniority": "Doctoral",
+   "level": "early",
+   "summary": {
+    "text": "A NERC-funded PhD on how extreme heat and air pollution together affect mortality, using CMIP7 projections to estimate future compound risks.",
+    "src": "centa-2027-b13",
+    "term": "extreme heat and air pollution"
+   },
+   "location": {
+    "text": "CENTA, University of Birmingham, United Kingdom.",
+    "src": "centa-2027-b13",
+    "term": "University of Birmingham"
+   },
+   "countries": [
+    "GB"
+   ],
+   "cities": [],
+   "work_mode": "onsite",
+   "remote": false,
+   "remote_text": "Not stated",
+   "pay": "paid",
+   "deadlines": [
+    {
+     "stage": "Application",
+     "date": "2027-01-06",
+     "time": "23:59",
+     "tz": "GMT",
+     "wording": "Applications must be submitted by 23:59 GMT on Wednesday 6th January 2027",
+     "src": "centa-2027-b13",
+     "term": "23:59 GMT on Wednesday 6th January 2027"
+    }
+   ],
+   "stated_status": "open",
+   "official_url": "https://centa.ac.uk/studentship/2027-b13-health-risks-from-individual-and-synergistic-heat-and-air-pollution-under-climate-change/",
+   "application_url": null,
+   "relevance_strength": "direct",
+   "first_seen": "2026-12-20",
+   "published": null,
+   "themes": [],
+   "compensation": {
+    "disclosed": false,
+    "text": "A stipend and tuition at the UK Home rate for 3.5 years, as CENTA describes its studentships. International applicants (at most 30% of the cohort) need to cover the gap to the international fee; ask the supervisor about support. The 2027/28 stipend figure is not confirmed in the listing. Fee treatment at Birmingham is set by the university; check it there.",
+    "src": "centa-apply-2027",
+    "term": "Home fee level"
+   },
+   "contract": {
+    "text": "A 3.5-year studentship.",
+    "src": "centa-studentship-info",
+    "term": "3.5 years"
+   },
+   "apply": {
+    "text": "Two parts: the University of Birmingham application (PhD in Geography, CENTA, 2027 entry), with the CENTA studentship application form and a CV; quote CENTA 2027-B13.",
+    "src": "centa-2027-b13",
+    "term": "2027-B13"
+   },
+   "relevance_why": "The project studies the health risks of extreme heat, alone and together with air pollution.",
+   "asia": false,
+   "sources": [
+    "centa-2027-b13",
+    "centa-apply-2027",
+    "centa-studentship-info"
+   ],
+   "core": [
+    [
+     "centa-2027-b13",
+     "2027-B13"
+    ],
+    [
+     "centa-2027-b13",
+     "23:59 GMT on Wednesday 6th January 2027"
+    ],
+    [
+     "centa-2027-b13",
+     "extreme heat and air pollution"
+    ],
+    [
+     "centa-apply-2027",
+     "maximum of 30% of the cohort"
+    ]
+   ]
+  },
+  {
+   "id": "car-lboro-unequal-climate-resilience-2027",
+   "title": "Unequal Climate Resilience: AI-Enabled Flood and Heat Risk Intelligence for Equitable Adaptation",
+   "aliases": [],
+   "employer": "Loughborough University",
+   "network_id": null,
+   "role": "funded-phd",
+   "discipline": "Climate risk, GIS and urban planning",
+   "contribution": "evidence",
+   "seniority": "Doctoral",
+   "level": "early",
+   "summary": {
+    "text": "A funded PhD mapping how flood and heat risks meet social vulnerability and housing in Oxfordshire, working with county and district councils on planning choices.",
+    "src": "lboro-unequal-climate-resilience",
+    "term": "Oxfordshire County Council"
+   },
+   "location": {
+    "text": "Loughborough University, United Kingdom; the study area is Oxfordshire. Where the work is done does not limit who can apply.",
+    "src": "lboro-unequal-climate-resilience",
+    "term": "Oxfordshire County Council"
+   },
+   "countries": [
+    "GB"
+   ],
+   "cities": [],
+   "work_mode": "onsite",
+   "remote": false,
+   "remote_text": "Not stated",
+   "pay": "paid",
+   "deadlines": [
+    {
+     "stage": "Application",
+     "date": "2027-01-13",
+     "wording": "Application deadline 13 January 2027",
+     "src": "lboro-unequal-climate-resilience",
+     "term": "13 January 2027"
+    }
+   ],
+   "stated_status": "open",
+   "official_url": "https://www.lboro.ac.uk/study/postgraduate/research-degrees/phd-opportunities/unequal-climate-resilience/",
+   "application_url": null,
+   "relevance_strength": "direct",
+   "first_seen": "2026-12-20",
+   "published": null,
+   "themes": [],
+   "compensation": {
+    "disclosed": false,
+    "text": "A 3.5-year UKRI studentship with a tax-free stipend and UK-rate tuition, as the listing describes it; international candidates may receive a full fee waiver, but no more than 30% of the studentships can go to international candidates. The stipend figure given is the 2026/27 rate; the 2027/28 rate is not confirmed.",
+    "src": "lboro-unequal-climate-resilience",
+    "term": "no more than 30% of the studentships"
+   },
+   "contract": {
+    "text": "Starts October 2027; 3.5 years.",
+    "src": "lboro-unequal-climate-resilience",
+    "term": "October 2027"
+   },
+   "apply": {
+    "text": "Through Loughborough University's online application.",
+    "src": "lboro-unequal-climate-resilience",
+    "term": "Unequal Climate Resilience"
+   },
+   "relevance_why": "The project maps heat and flood risk against social vulnerability for local planning.",
+   "asia": false,
+   "sources": [
+    "lboro-unequal-climate-resilience"
+   ],
+   "core": [
+    [
+     "lboro-unequal-climate-resilience",
+     "Unequal Climate Resilience"
+    ],
+    [
+     "lboro-unequal-climate-resilience",
+     "13 January 2027"
+    ],
+    [
+     "lboro-unequal-climate-resilience",
+     "extreme heat"
+    ]
+   ]
   }
  ]
 }

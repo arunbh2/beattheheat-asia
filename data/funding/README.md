@@ -32,7 +32,7 @@ The records behind three connected views:
 
 Opportunity fields:
 
-- **The record:** `id` (stable, one per round), `title`, `org`, `co_orgs`, `programme`, `round`, `reference`, `type`, `instrument`.
+- **The record:** `id` (stable, one per round), `title`, `org`, `co_orgs`, `programme`, `round`, `reference`, `type`, `instrument`. An issuer that is not a funder record (`org: null`) names itself in `employer` and, only where one exists, its heat network record in `network_id`; a journal, university or award with neither keeps its own name and is not given a record so that its call can be listed.
 - **The call:** `purpose`, `relevance` (`label`, `why`), `eligibility` (`applicants`, `lead_countries`, `requires`, `text`), `geography` (`countries`, `text`), `partnership`.
 - **Money and terms:** `amount` (`min`, `max`, `currency`, `basis`), `budget`, `duration`, `cofinancing`, `costs`.
 - **Dates and stages:** `opens`, `deadlines` (one per stage: `stage`, `date`, `time`, `tz`, `wording`), `deadline_history`, `stages`.
@@ -163,7 +163,7 @@ Commands: `node tools/opportunities-sweep.js` (everything not yet attempted in t
 
 ## Funding decisions (Phase 4, December 2026)
 
-- **Kind of support.** Every organisational listing resolves to one kind, read from `type` and `instrument` together (`purposeOf()` in `opportunities/hub-core.js`): `instrument: "none"` with a contribution call is an unpaid contribution; an RFP, RFQ, tender or firm consultancy (an EOI only with a contract basis) is procurement; a prize or accelerator is a prize or challenge; a readiness window or TA call is technical assistance and readiness; a grant call or research call is a grant; anything else is "Other organisational listings" and is named in the build output to be fixed in the record, never guessed. `tools/check-funding-review.js` keeps an independent oracle of this rule.
+- **Kind of support.** Every organisational listing resolves to one kind, read from `type` and `instrument` together (`purposeOf()` in `opportunities/hub-core.js`): `instrument: "none"` with a contribution call is an unpaid contribution; a `debt` or `equity` instrument on any listing that is not procurement is loans and investment ("finance": repayable or equity, never counted as a grant or a prize, even when the programme calls itself an accelerator); an RFP, RFQ, tender or firm consultancy (an EOI only with a contract basis) is procurement; a prize or accelerator is a prize or challenge; a readiness window or TA call is technical assistance and readiness; a grant call or research call is a grant; anything else is "Other organisational listings" and is named in the build output to be fixed in the record, never guessed. `tools/check-funding-review.js` keeps an independent oracle of this rule.
 - **Payment, scope and access stay apart.** Payment is what the listing publishes (`terms()`): unpublished is "not published", never zero, and "No payment" only where the source says so. A country code list with ASIA or GLOBAL, or lead countries ANY, is "Regional or unconfirmed scope · check terms", never a country named. Nothing adds amounts together.
 - **Verified open** is open and verified at the moment of reading; it is what the menu's "confirmed open" and the "Verified open only" filter count.
 - **Rounds and programmes.** A round names its programme in `programme`; the build lists the round under that programme and writes both to `opportunities/funding-refs.json`. A programme is never closed because a round closed.

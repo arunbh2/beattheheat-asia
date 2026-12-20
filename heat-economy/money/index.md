@@ -1,6 +1,6 @@
 Title: Funding and support for protection from heat
 Address: https://beattheheat.asia/heat-economy/money/
-Updated: 2026-12-14
+Updated: 2026-12-20
 Licence: CC BY 4.0
 
 > The funding landscape and access routes, open calls and careers, plus 78 funders and investors, 52 pieces of funding traced and 24 accelerators, prizes and challenges in protection from extreme heat.
@@ -1322,7 +1322,7 @@ Read by script from this record's checked remit, recipients and geography. A pro
 
 **Source checked:** 5 December 2026 · [GEF Small Grants Programme (UNDP): How to Apply](https://sgp.undp.org/about-us-157/how-to-apply.html)
 
-IKI Small GrantsPotential connection requiring confirmationPeriodic competitive callsRound: OpenGIZ, with International Climate Initiative (IKI)
+IKI Small GrantsPotential connection requiring confirmationPeriodic competitive callsLinked round closed; programme continuesGIZ, with International Climate Initiative (IKI)
 
 #### What it supports
 
@@ -1354,7 +1354,7 @@ Grant
 
 #### Linked rounds in this collection
 
-- [IKI Small Grants: eighth call](https://beattheheat.asia/opportunities/opp-iki-small-2026/) · Open
+- [IKI Small Grants: eighth call](https://beattheheat.asia/opportunities/opp-iki-small-2026/) · Closed
 
 A round that closed does not close the programme.
 
@@ -1790,7 +1790,7 @@ Read by script from this record's checked remit, recipients and geography. A pro
 
 Each programme shows its access route, who can receive money, what kind of money it is, and how its remit connects to heat. The connection is labelled by how direct it is.
 
-[Open calls and tenders4 verified open now, with the archive of earlier rounds](https://beattheheat.asia/opportunities/?view=funding)
+[Open calls and tenders3 verified open now, with the archive of earlier rounds](https://beattheheat.asia/opportunities/?view=funding)
 [Careers23 listings, 12 verified open](https://beattheheat.asia/opportunities/?view=jobs)
 [What needs funding?Where this dataset has verified support, and where it has little](#needs)
 

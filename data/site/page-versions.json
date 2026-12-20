@@ -1,8 +1,8 @@
 {
  "/": {
-  "hash": "787852faae8bad3d",
+  "hash": "3d67db79ebe99d8d",
   "changed": "2026-12-20",
-  "t": "3f68250a752bef13"
+  "t": "e38cd6403b593332"
  },
  "/.agents/skills/stick-scene/site/": {
   "hash": "8f7caeca0429bc3f",
@@ -17010,7 +17010,7 @@
   "t": "4d170f49ef602dcf"
  },
  "/actions/": {
-  "hash": "a18d8e0d49c00f35",
+  "hash": "fc59fb64314c26a0",
   "changed": "2026-12-13",
   "t": "bf2f6071234dcb9f"
  },
@@ -17260,9 +17260,9 @@
   "t": "5369eccf2d3c2aa9"
  },
  "/cities/": {
-  "hash": "8bd25bd637cd3399",
-  "changed": "2026-12-19",
-  "t": "1f6fea2493e829a3"
+  "hash": "aba6085250749719",
+  "changed": "2026-12-20",
+  "t": "4018f7eb9da0585e"
  },
  "/cities/ahmedabad/": {
   "hash": "6e6afe9efd9f38dd",
@@ -17335,7 +17335,7 @@
   "t": "de9f8779654ed1aa"
  },
  "/cities/delhi/": {
-  "hash": "9acba10b8f75f1d1",
+  "hash": "1b7448a4e1c57493",
   "changed": "2026-12-20",
   "t": "15b07687a40c9506"
  },
@@ -19010,7 +19010,7 @@
   "t": "b5b500cee61b66b2"
  },
  "/fund/public-finance/": {
-  "hash": "5be6f7eb12367cb0",
+  "hash": "c8f1b23a5dc83e6a",
   "changed": "2026-12-17",
   "t": "324f1f4e686bb85d"
  },
@@ -19020,9 +19020,9 @@
   "t": "9ea2054e24b07250"
  },
  "/growing/": {
-  "hash": "d03bf88cf3fd144d",
-  "changed": "2026-12-17",
-  "t": "c3be9e41e2908d06"
+  "hash": "d692339a0337b870",
+  "changed": "2026-12-20",
+  "t": "2497d2a3b83efd70"
  },
  "/guide/": {
   "hash": "a25a159b1439020c",
@@ -19045,7 +19045,7 @@
   "t": "c00b7972f68c75a3"
  },
  "/heat-assembly/": {
-  "hash": "ec5d54095e107480",
+  "hash": "baa67f25bc9cb324",
   "changed": "2026-12-13",
   "t": "bce5c774ef498f47"
  },
@@ -20035,9 +20035,9 @@
   "t": "e7bb70f4b639eef6"
  },
  "/heat-economy/money/": {
-  "hash": "088942df1d4c93c7",
-  "changed": "2026-12-14",
-  "t": "7941aebe519850ef"
+  "hash": "6e53e77f407cbb77",
+  "changed": "2026-12-20",
+  "t": "ebe47c0375b5f13b"
  },
  "/heat-economy/money/careers/": {
   "hash": "40f6cb4a7eab6edd",
@@ -20083,7 +20083,7 @@
   "t": "a11e352dc5da2317"
  },
  "/heat-network/": {
-  "hash": "9bc8f73e124b43ac",
+  "hash": "fe8ade2931ea3988",
   "changed": "2026-12-15",
   "t": "b2dd3a3ca060f7b2"
  },
@@ -20343,7 +20343,7 @@
   "t": "e23ab9ced124e33d"
  },
  "/live-through-a-heatwave/": {
-  "hash": "0f7add4d52551d0d",
+  "hash": "ca6503183d0f44ff",
   "changed": "2026-12-13",
   "t": "3c93f17a0283637b"
  },
@@ -20938,9 +20938,9 @@
   "t": "f44638d0123eb62f"
  },
  "/opportunities/": {
-  "hash": "4f81a053b82f7f6c",
-  "changed": "2026-12-19",
-  "t": "dfbd3a04b26793b7"
+  "hash": "74768e265122ce03",
+  "changed": "2026-12-20",
+  "t": "382bd633b50a4eeb"
  },
  "/opportunities/car-clasp-associate-india/": {
   "hash": "35271f8c91bd1753",
@@ -21122,9 +21122,9 @@
   "t": "60ebe9b9c5113524"
  },
  "/opportunities/opp-iki-small-2026/": {
-  "hash": "bfbfb1ba81800e91",
-  "changed": "2026-12-13",
-  "t": "602318800823b6b9"
+  "hash": "241db4ba25989958",
+  "changed": "2026-12-20",
+  "t": "8fe911e5e6ee3bfb"
  },
  "/opportunities/opp-ilo-th-heat-review-2026/": {
   "hash": "a9c93555e8768e74",
@@ -21202,12 +21202,12 @@
   "t": "e9b4d420400a026f"
  },
  "/paying-when-heat-strikes/": {
-  "hash": "dda067aac9dac483",
+  "hash": "f2fcedc9234284af",
   "changed": "2026-12-17",
   "t": "424f1e630d2403aa"
  },
  "/paying-when-heat-strikes/insurance/": {
-  "hash": "f74a9d52c2c7db5c",
+  "hash": "36473acd1d6d2462",
   "changed": "2026-12-17",
   "t": "f76ea0de04ca432b"
  },
@@ -21237,7 +21237,7 @@
   "t": "985246fb0a66bfda"
  },
  "/paying-when-heat-strikes/insurance/tools/": {
-  "hash": "b95de9f85a5ee932",
+  "hash": "9d378b8da7f2e428",
   "changed": "2026-12-17",
   "t": "a1962d8ae03034aa"
  },
@@ -21247,7 +21247,7 @@
   "t": "ad33b80ffdf0c0e3"
  },
  "/plan/field-check/": {
-  "hash": "6bfe67b9b0a08ab5",
+  "hash": "61f0bcbda0a46f38",
   "changed": "2026-12-19",
   "t": "776ddd5678d14a09"
  },
@@ -21322,7 +21322,7 @@
   "t": "762f0836798d125d"
  },
  "/plan/investment/warnings/": {
-  "hash": "8752231e9fb3d279",
+  "hash": "1786159a3417f7ba",
   "changed": "2026-12-17",
   "t": "434242b4e4ba1c0c"
  },
@@ -21962,7 +21962,7 @@
   "t": "ab4ed29cddc4a4ab"
  },
  "/signals/": {
-  "hash": "f3fbc6e5be7f9b7b",
+  "hash": "6794057fcf1458ee",
   "changed": "2026-12-13",
   "t": "8fd4d345b5a59042"
  },

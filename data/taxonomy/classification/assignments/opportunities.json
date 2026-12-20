@@ -91,6 +91,46 @@
    "notes": []
   },
   {
+   "record": "opportunities:opp-climafii-india-cohort3-2027",
+   "sourceHash": "e2ac27df1eff14f8",
+   "state": "partial",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "opportunities:opp-commshealth-extreme-temperatures-2027",
+   "sourceHash": "88f9b36f42110887",
+   "state": "unresolved",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": false,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "instrument",
+     "value": "none",
+     "why": "the record says no instrument"
+    }
+   ],
+   "notes": []
+  },
+  {
    "record": "opportunities:opp-cool-bth-eoi",
    "sourceHash": "db70606575f9c6b6",
    "state": "unresolved",
@@ -154,6 +194,29 @@
    "notes": []
   },
   {
+   "record": "opportunities:opp-frontiers-heat-sports-2027",
+   "sourceHash": "80359f9bd1786263",
+   "state": "partial",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": false,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "instrument",
+     "value": "none",
+     "why": "the record says no instrument"
+    }
+   ],
+   "notes": []
+  },
+  {
    "record": "opportunities:opp-gcc-nexa-lighthouse-2026",
    "sourceHash": "ce0605ab9b6de543",
    "state": "unresolved",
@@ -174,6 +237,23 @@
    "record": "opportunities:opp-gcf-readiness-2027",
    "sourceHash": "549fa1215c849581",
    "state": "supported",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "opportunities:opp-gdeca-2027",
+   "sourceHash": "0982b5e38564cd2a",
+   "state": "unresolved",
    "answers": {
     "role_time": true,
     "geography": true,
@@ -280,7 +360,7 @@
   },
   {
    "record": "opportunities:opp-iki-small-2026",
-   "sourceHash": "67205c20a33eb644",
+   "sourceHash": "52b4c5d4a3e4d995",
    "state": "supported",
    "answers": {
     "role_time": false,
@@ -314,6 +394,29 @@
      "field": "instrument",
      "value": "contract",
      "why": "procurement, not a grant"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "opportunities:opp-ishw-2027-abstracts",
+   "sourceHash": "85813b4746c32464",
+   "state": "unresolved",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": false,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "instrument",
+     "value": "none",
+     "why": "the record says no instrument"
     }
    ],
    "notes": []
@@ -356,6 +459,23 @@
      "why": "the record says no instrument"
     }
    ],
+   "notes": []
+  },
+  {
+   "record": "opportunities:opp-solve-sanofi-youth-2027",
+   "sourceHash": "a07b660fceeee325",
+   "state": "unresolved",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
    "notes": []
   },
   {
@@ -425,6 +545,23 @@
      "why": "funding without equity: the record's own term"
     }
    ],
+   "notes": []
+  },
+  {
+   "record": "opportunities:opp-wri-prize-for-cities-2027",
+   "sourceHash": "e3c0eecd8427223b",
+   "state": "unresolved",
+   "answers": {
+    "role_time": true,
+    "geography": true,
+    "instrument": true,
+    "stage": true,
+    "risk_bearer": false,
+    "recipient": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [],
    "notes": []
   }
  ],
