@@ -1,6 +1,6 @@
 Title: India: heat country snapshot
 Address: https://beattheheat.asia/countries/india/
-Updated: 2026-12-16
+Updated: 2026-12-20
 Licence: CC BY 4.0
 
 > Extreme heat in India: plans, warnings, rules at work, cooling, money for protection, cities, programmes and who is working on it.
@@ -647,7 +647,7 @@ What each lever is expected to change comes from its own source; an evaluation, 
 
 [Turn this into budget lines: the national workbook](https://beattheheat.asia/plan/national/?country=india) [Print two pages for India](https://beattheheat.asia/print/stage-by-stage-india/)
 
-**Open heat opportunities in India:** [Consultant Project Architect - BE for Health](https://beattheheat.asia/opportunities/car-selco-architect-be-health/) (SELCO Foundation; No deadline published). [Heat Opportunities](https://beattheheat.asia/opportunities/?country=IN)
+**Open heat opportunities in India:** [ClimaFii Alliance, third cohort (India)](https://beattheheat.asia/opportunities/opp-climafii-india-cohort3-2027/) (Upaya Social Ventures, India partner of the ClimaFii Alliance; 15 January 2027); [Sanofi Foundation: Climate-Health Resilience for Youth Challenge](https://beattheheat.asia/opportunities/opp-solve-sanofi-youth-2027/) (MIT Solve with the Sanofi Foundation; 20 January 2027, 12:00 ET); [Consultant Project Architect - BE for Health](https://beattheheat.asia/opportunities/car-selco-architect-be-health/) (SELCO Foundation; No deadline published). [Heat Opportunities](https://beattheheat.asia/opportunities/?country=IN)
 
 **Where heat's costs land here.** Checked records of where heat's costs fall in this place: on work and earnings, health and care, household budgets, public budgets and more.
 

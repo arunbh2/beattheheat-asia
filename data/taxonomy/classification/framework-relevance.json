@@ -2,7 +2,7 @@
  "framework": "icft-2026-12",
  "note": "Analytical readings against India's Climate Finance Taxonomy, never an official classification: officialClassification is null and no tier is assigned. A reading says nothing about approval, compliance or eligibility.",
  "counts": {
-  "insufficient information": 683,
+  "insufficient information": 690,
   "outside assessed scope": 204,
   "sectoral guidance required": 8
  },
@@ -6365,6 +6365,32 @@
    "kind": "finance"
   },
   {
+   "id": "frel:opportunities:opp-climafii-india-cohort3-2027",
+   "record": "opportunities:opp-climafii-india-cohort3-2027",
+   "framework": "icft-2026-12",
+   "jurisdiction": "IN",
+   "assessment": "insufficient information",
+   "basis": [],
+   "reason": "no country stated in the record",
+   "officialClassification": null,
+   "reviewerStatus": "not reviewed",
+   "status": "draft",
+   "kind": "finance"
+  },
+  {
+   "id": "frel:opportunities:opp-commshealth-extreme-temperatures-2027",
+   "record": "opportunities:opp-commshealth-extreme-temperatures-2027",
+   "framework": "icft-2026-12",
+   "jurisdiction": "IN",
+   "assessment": "insufficient information",
+   "basis": [],
+   "reason": "no country stated in the record",
+   "officialClassification": null,
+   "reviewerStatus": "not reviewed",
+   "status": "draft",
+   "kind": "finance"
+  },
+  {
    "id": "frel:opportunities:opp-cool-bth-eoi",
    "record": "opportunities:opp-cool-bth-eoi",
    "framework": "icft-2026-12",
@@ -6404,6 +6430,19 @@
    "kind": "finance"
   },
   {
+   "id": "frel:opportunities:opp-frontiers-heat-sports-2027",
+   "record": "opportunities:opp-frontiers-heat-sports-2027",
+   "framework": "icft-2026-12",
+   "jurisdiction": "IN",
+   "assessment": "insufficient information",
+   "basis": [],
+   "reason": "no country stated in the record",
+   "officialClassification": null,
+   "reviewerStatus": "not reviewed",
+   "status": "draft",
+   "kind": "finance"
+  },
+  {
    "id": "frel:opportunities:opp-gcc-nexa-lighthouse-2026",
    "record": "opportunities:opp-gcc-nexa-lighthouse-2026",
    "framework": "icft-2026-12",
@@ -6419,6 +6458,19 @@
   {
    "id": "frel:opportunities:opp-gcf-readiness-2027",
    "record": "opportunities:opp-gcf-readiness-2027",
+   "framework": "icft-2026-12",
+   "jurisdiction": "IN",
+   "assessment": "insufficient information",
+   "basis": [],
+   "reason": "no country stated in the record",
+   "officialClassification": null,
+   "reviewerStatus": "not reviewed",
+   "status": "draft",
+   "kind": "finance"
+  },
+  {
+   "id": "frel:opportunities:opp-gdeca-2027",
+   "record": "opportunities:opp-gdeca-2027",
    "framework": "icft-2026-12",
    "jurisdiction": "IN",
    "assessment": "insufficient information",
@@ -6521,6 +6573,19 @@
    "kind": "finance"
   },
   {
+   "id": "frel:opportunities:opp-ishw-2027-abstracts",
+   "record": "opportunities:opp-ishw-2027-abstracts",
+   "framework": "icft-2026-12",
+   "jurisdiction": "IN",
+   "assessment": "insufficient information",
+   "basis": [],
+   "reason": "no country stated in the record",
+   "officialClassification": null,
+   "reviewerStatus": "not reviewed",
+   "status": "draft",
+   "kind": "finance"
+  },
+  {
    "id": "frel:opportunities:opp-liveability-cool-earth-2027",
    "record": "opportunities:opp-liveability-cool-earth-2027",
    "framework": "icft-2026-12",
@@ -6536,6 +6601,19 @@
   {
    "id": "frel:opportunities:opp-plos-climate-heat-health-2026",
    "record": "opportunities:opp-plos-climate-heat-health-2026",
+   "framework": "icft-2026-12",
+   "jurisdiction": "IN",
+   "assessment": "insufficient information",
+   "basis": [],
+   "reason": "no country stated in the record",
+   "officialClassification": null,
+   "reviewerStatus": "not reviewed",
+   "status": "draft",
+   "kind": "finance"
+  },
+  {
+   "id": "frel:opportunities:opp-solve-sanofi-youth-2027",
+   "record": "opportunities:opp-solve-sanofi-youth-2027",
    "framework": "icft-2026-12",
    "jurisdiction": "IN",
    "assessment": "insufficient information",
@@ -6575,6 +6653,19 @@
   {
    "id": "frel:opportunities:opp-unicef-climate-health-2026",
    "record": "opportunities:opp-unicef-climate-health-2026",
+   "framework": "icft-2026-12",
+   "jurisdiction": "IN",
+   "assessment": "insufficient information",
+   "basis": [],
+   "reason": "no country stated in the record",
+   "officialClassification": null,
+   "reviewerStatus": "not reviewed",
+   "status": "draft",
+   "kind": "finance"
+  },
+  {
+   "id": "frel:opportunities:opp-wri-prize-for-cities-2027",
+   "record": "opportunities:opp-wri-prize-for-cities-2027",
    "framework": "icft-2026-12",
    "jurisdiction": "IN",
    "assessment": "insufficient information",

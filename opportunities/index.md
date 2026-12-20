@@ -1,9 +1,9 @@
 Title: Heat Opportunities
 Address: https://beattheheat.asia/opportunities/
-Updated: 2026-12-19
+Updated: 2026-12-20
 Licence: CC BY 4.0
 
-> Find work, research and funding opportunities to help protect people from extreme heat. 16 open with direct or related heat relevance, each checked against its official listing.
+> Find work, research and funding opportunities to help protect people from extreme heat. 25 open with direct or related heat relevance, each checked against its official listing.
 
 Opportunities
 
@@ -64,7 +64,7 @@ Harvard Global Health Institute
 
 **Why this is relevant to heat**: Climate and health research; heat-related health is within its scope, though the fellowship is not heat-specific.
 
-**Source checked**: 9 December 2026
+**Source checked**: 20 December 2026
 
 Eligibility and source details
 
@@ -78,6 +78,249 @@ Eligibility and source details
 
 [View official listing](https://globalhealth.harvard.edu/fellowships/hghi-burke-fellowship/)
 [Share on WhatsApp](https://wa.me/?text=HGHI-Salata%20Burke%20Climate%20and%20Health%20Research%20Fellowship%2C%202027%20to%202028%20cohort%2C%20Harvard%20Global%20Health%20Institute%0ALocation%3A%20Harvard%20University%3B%20applicants%20need%20a%20Harvard%20faculty%20mentor%20whose%20department%20hosts%20the%20fellow.%0ADeadline%3A%203%20January%202027%2C%2023%3A59%20ET%20%C2%B7%2014%20days%20left%0ADetails%3A%20https%3A%2F%2Fbeattheheat.asia%2Fopportunities%2Fcar-hghi-burke-climate-2027%2F)
+
+Studentship or funded PhDFor individualsDirect heat relevanceOpenVerified
+
+### [2027-B13 Health risks from individual and synergistic heat and air pollution under climate change](https://beattheheat.asia/opportunities/car-centa-2027-b13-heat-air-pollution/)
+
+CENTA, University of Birmingham
+
+**Deadline**: 6 January 2027, 23:59 GMT · 17 days leftAs published: “Closes 23:59 GMT on Wednesday 6 January 2027”
+
+**Location**: CENTA, University of Birmingham, United Kingdom. On site
+
+**Pay**: A stipend and tuition at the UK Home rate for 3.5 years, as CENTA describes its studentships. International applicants (at most 30% of the cohort) need to cover the gap to the international fee; ask the supervisor about support. The 2027/28 stipend figure is not confirmed in the listing. Fee treatment at Birmingham is set by the university; check it there.
+
+**Who can apply and from where**: Not stated
+
+**Why this is relevant to heat**: The project studies the health risks of extreme heat, alone and together with air pollution.
+
+**Source checked**: 20 December 2026
+
+Eligibility and source details
+
+**Experience**: Doctoral
+
+**Contract or duration**: A 3.5-year studentship.
+
+**How to apply**: Two parts: the University of Birmingham application (PhD in Geography, CENTA, 2027 entry), with the CENTA studentship application form and a CV; quote CENTA 2027-B13.
+
+**Sources**: [CENTA (University of Birmingham): 2027-B13 Health risks from individual and synergistic heat and air pollution under climate change](https://centa.ac.uk/studentship/2027-b13-health-risks-from-individual-and-synergistic-heat-and-air-pollution-under-climate-change/) · [CENTA: Apply](https://centa.ac.uk/apply/) · [CENTA: CENTA Studentship Information](https://centa.ac.uk/apply/centa-studentship-information/)
+
+[View official listing](https://centa.ac.uk/studentship/2027-b13-health-risks-from-individual-and-synergistic-heat-and-air-pollution-under-climate-change/)
+[Share on WhatsApp](https://wa.me/?text=2027-B13%20Health%20risks%20from%20individual%20and%20synergistic%20heat%20and%20air%20pollution%20under%20climate%20change%2C%20CENTA%2C%20University%20of%20Birmingham%0ALocation%3A%20CENTA%2C%20University%20of%20Birmingham%2C%20United%20Kingdom.%0ADeadline%3A%206%20January%202027%2C%2023%3A59%20GMT%20%C2%B7%2017%20days%20left%0ADetails%3A%20https%3A%2F%2Fbeattheheat.asia%2Fopportunities%2Fcar-centa-2027-b13-heat-air-pollution%2F)
+
+Studentship or funded PhDFor individualsDirect heat relevanceOpenVerified
+
+### [2027-L13 The role of air conditioning in both causing, and protecting against, extreme heat](https://beattheheat.asia/opportunities/car-centa-2027-l13-ac-heat/)
+
+CENTA, University of Leicester
+
+**Deadline**: 6 January 2027, 23:59 GMT · 17 days leftAs published: “Closes 23:59 GMT on Wednesday 6 January 2027”
+
+**Location**: CENTA, University of Leicester, United Kingdom. On site
+
+**Pay**: A stipend and tuition at the UK Home rate for 3.5 years, as CENTA describes its studentships. International applicants (at most 30% of the cohort) need to cover the gap to the international fee; ask the supervisor about support. The 2027/28 stipend figure is not confirmed in the listing.
+
+**Who can apply and from where**: Not stated
+
+**Why this is relevant to heat**: The project studies air conditioning as protection against extreme heat in India and as a cause of urban heat.
+
+**Source checked**: 20 December 2026
+
+Eligibility and source details
+
+**Experience**: Doctoral
+
+**Contract or duration**: A 3.5-year studentship.
+
+**How to apply**: Two parts: the University of Leicester application, with the CENTA studentship application form and a CV attached; quote CENTA 2027-L13.
+
+**Sources**: [CENTA (University of Leicester): 2027-L13 The role of air conditioning in both causing, and protecting against, extreme heat](https://centa.ac.uk/studentship/2027-l13-the-role-of-air-conditioning-in-both-causing-and-protecting-against-extreme-heat/) · [CENTA: Apply](https://centa.ac.uk/apply/) · [CENTA: CENTA Studentship Information](https://centa.ac.uk/apply/centa-studentship-information/)
+
+[View official listing](https://centa.ac.uk/studentship/2027-l13-the-role-of-air-conditioning-in-both-causing-and-protecting-against-extreme-heat/)
+[Share on WhatsApp](https://wa.me/?text=2027-L13%20The%20role%20of%20air%20conditioning%20in%20both%20causing%2C%20and%20protecting%20against%2C%20extreme%20heat%2C%20CENTA%2C%20University%20of%20Leicester%0ALocation%3A%20CENTA%2C%20University%20of%20Leicester%2C%20United%20Kingdom.%0ADeadline%3A%206%20January%202027%2C%2023%3A59%20GMT%20%C2%B7%2017%20days%20left%0ADetails%3A%20https%3A%2F%2Fbeattheheat.asia%2Fopportunities%2Fcar-centa-2027-l13-ac-heat%2F)
+
+Studentship or funded PhDFor individualsDirect heat relevanceOpenVerified
+
+### [Unequal Climate Resilience: AI-Enabled Flood and Heat Risk Intelligence for Equitable Adaptation](https://beattheheat.asia/opportunities/car-lboro-unequal-climate-resilience-2027/)
+
+Loughborough University
+
+**Deadline**: 13 January 2027 (cut-off time not published)As published: “Application deadline 13 January 2027”
+
+**Location**: Loughborough University, United Kingdom; the study area is Oxfordshire. Where the work is done does not limit who can apply. On site
+
+**Pay**: A 3.5-year UKRI studentship with a tax-free stipend and UK-rate tuition, as the listing describes it; international candidates may receive a full fee waiver, but no more than 30% of the studentships can go to international candidates. The stipend figure given is the 2026/27 rate; the 2027/28 rate is not confirmed.
+
+**Who can apply and from where**: Not stated
+
+**Why this is relevant to heat**: The project maps heat and flood risk against social vulnerability for local planning.
+
+**Source checked**: 20 December 2026
+
+Eligibility and source details
+
+**Experience**: Doctoral
+
+**Contract or duration**: Starts October 2027; 3.5 years.
+
+**How to apply**: Through Loughborough University's online application.
+
+**Sources**: [Loughborough University: Unequal Climate Resilience: AI-Enabled Flood and Heat Risk Intelligence for Equitable Adaptation](https://www.lboro.ac.uk/study/postgraduate/research-degrees/phd-opportunities/unequal-climate-resilience/)
+
+[View official listing](https://www.lboro.ac.uk/study/postgraduate/research-degrees/phd-opportunities/unequal-climate-resilience/)
+[Share on WhatsApp](https://wa.me/?text=Unequal%20Climate%20Resilience%3A%20AI-Enabled%20Flood%20and%20Heat%20Risk%20Intelligence%20for%20Equitable%20Adaptation%2C%20Loughborough%20University%0ALocation%3A%20Loughborough%20University%2C%20United%20Kingdom%3B%20the%20study%20area%20is%20Oxfordshire.%20Where%20the%20work%20is%20done%20does%20not%20limit%20who%20can%20apply.%0ADeadline%3A%2013%20January%202027%20(cut-off%20time%20not%20published)%0ADetails%3A%20https%3A%2F%2Fbeattheheat.asia%2Fopportunities%2Fcar-lboro-unequal-climate-resilience-2027%2F)
+
+Opportunity
+
+### [WRI Ross Center Prize for Cities, 2027–2028 cycle](https://beattheheat.asia/opportunities/opp-wri-prize-for-cities-2027/)
+
+[WRI Ross Center for Sustainable Cities (World Resources Institute)](https://beattheheat.asia/heat-network/#org-wri) · Prize or challenge
+
+Prizes and challenges Open Verified Verified open
+
+Funding
+
+Prize or challenge
+
+USD 250,000, per award
+
+Eligibility
+
+Businesses, non-governmental organisations, community groups, local governments and partnerships from the public, private and not-for-profit sectors, with a project that is already delivering results.
+
+Geography
+
+Open to cities anywhere.
+
+Deadline
+
+13 January 2027, 23:59 ET · 24 days left
+
+Related to heat resilience Source checked 20 December 2026
+
+[Review details](https://beattheheat.asia/opportunities/opp-wri-prize-for-cities-2027/)
+
+Opportunity
+
+### [ClimaFii Alliance, third cohort (India)](https://beattheheat.asia/opportunities/opp-climafii-india-cohort3-2027/)
+
+[Upaya Social Ventures, India partner of the ClimaFii Alliance](https://beattheheat.asia/heat-network/#org-upaya) · Accelerator or support programme
+
+Loans and investment (repayable or equity, not grants) Open Verified Verified open
+
+Funding
+
+Loan or debt (not a grant)
+
+Up to USD 70,000, per award
+
+Eligibility
+
+For-profit, impact-first startups and SMEs registered and operating in India that create livelihoods for micro-entrepreneurs; preference for businesses with women founders, many women jobholders, or women micro-entrepreneurs as customers. Check the market-linkage and reach criteria on the official page.
+
+Geography
+
+India (this record is the India round only; the sub-Saharan Africa round has its own terms).
+
+Deadline
+
+15 January 2027 (cut-off time not published)
+
+Related to heat resilience Source checked 20 December 2026
+
+[Review details](https://beattheheat.asia/opportunities/opp-climafii-india-cohort3-2027/)
+
+Opportunity
+
+### [ISHW 2027: International Symposium on Heat Waves, call for abstracts](https://beattheheat.asia/opportunities/opp-ishw-2027-abstracts/)
+
+Istanbul Technical University · Call for contributions (unpaid)
+
+Unpaid contributions Open Verified Verified open
+
+Funding
+
+No payment
+
+No payment, as the listing states
+
+Eligibility
+
+Researchers and practitioners submitting an abstract; authors of accepted abstracts are invited to send a full paper.
+
+Geography
+
+Hybrid: in person at Istanbul Technical University, and online.
+
+Deadline
+
+15 January 2027 (cut-off time not published)
+
+Direct heat relevance Source checked 20 December 2026
+
+[Review details](https://beattheheat.asia/opportunities/opp-ishw-2027-abstracts/)
+
+Opportunity
+
+### [Sanofi Foundation: Climate-Health Resilience for Youth Challenge](https://beattheheat.asia/opportunities/opp-solve-sanofi-youth-2027/)
+
+MIT Solve with the Sanofi Foundation · Prize or challenge
+
+Prizes and challenges Open Verified Verified open
+
+Funding
+
+Prize or challenge
+
+USD 325,000, for the whole programme, not per award
+
+Eligibility
+
+Registered non-profit (preferred), for-profit or hybrid organisations whose solution is youth-led or youth-driven, with a team lead aged 18 or over; growth or scale stage preferred, or a pilot that has shown results and has a path to scale. Concept and prototype-stage solutions, government-led projects, and construction of public buildings are excluded; check the full list of exclusions.
+
+Geography
+
+Solutions based in and led from India and/or Brazil; solutions based elsewhere qualify only if already operating there or designed with and for local communities.
+
+Deadline
+
+20 January 2027, 12:00 ET
+
+Direct heat relevance Source checked 20 December 2026
+
+[Review details](https://beattheheat.asia/opportunities/opp-solve-sanofi-youth-2027/)
+
+Opportunity
+
+### [10th Global District Energy Climate Awards 2027](https://beattheheat.asia/opportunities/opp-gdeca-2027/)
+
+Global District Energy Climate Awards · Prize or challenge
+
+Prizes and challenges Open Verified Verified open
+
+Funding
+
+Prize or challenge
+
+Amount not published
+
+Eligibility
+
+Owners, operators, communities and organisations served by a district energy system; each entry goes to one of four categories.
+
+Geography
+
+Open to district energy systems anywhere; the ceremony is in Bangkok.
+
+Deadline
+
+22 January 2027, 23:59 CET
+
+Related to heat resilience Source checked 20 December 2026
+
+[Review details](https://beattheheat.asia/opportunities/opp-gdeca-2027/)
 
 Opportunity
 
@@ -140,6 +383,36 @@ Deadline
 Related to heat resilience Source checked 13 December 2026
 
 [Review details](https://beattheheat.asia/opportunities/opp-gcf-readiness-2027/)
+
+Opportunity
+
+### [Research Topic: Extreme Heat in Sports and Active Living: Prevention, Management, and Clinical Advances in Heat Stroke and Heat-Related Illness](https://beattheheat.asia/opportunities/opp-frontiers-heat-sports-2027/)
+
+Frontiers in Sports and Active Living · Call for contributions (unpaid)
+
+Unpaid contributions Open Verified Verified open
+
+Funding
+
+No payment
+
+No payment, as the listing states
+
+Eligibility
+
+Researchers submitting to the participating journal; check its article types and publishing fees before submitting.
+
+Geography
+
+Open to research from anywhere.
+
+Deadline
+
+22 July 2027 (cut-off time not published)
+
+Direct heat relevance Source checked 20 December 2026
+
+[Review details](https://beattheheat.asia/opportunities/opp-frontiers-heat-sports-2027/)
 
 JobFor individualsDirect heat relevanceOpenVerified
 
@@ -332,36 +605,6 @@ No deadline published (not the same as rolling)
 Related to heat resilience Source checked 5 December 2026
 
 [Review details](https://beattheheat.asia/opportunities/opp-he-envhlth-02-2027/)
-
-Opportunity
-
-### [IKI Small Grants: eighth call](https://beattheheat.asia/opportunities/opp-iki-small-2026/)
-
-GIZ · Grant call
-
-Grants and research calls Open Verified Verified open
-
-Funding
-
-Grant
-
-EUR 60,000 to EUR 200,000, per award
-
-Eligibility
-
-Sub-national, national and regional non-profit organisations in ODA-eligible countries.
-
-Geography
-
-ODA-eligible countries.
-
-Deadline
-
-No deadline published (not the same as rolling)
-
-Heat-network organisation Source checked 9 December 2026
-
-[Review details](https://beattheheat.asia/opportunities/opp-iki-small-2026/)
 
 Research positionFor individualsDirect heat relevanceOpenVerified
 
@@ -654,7 +897,7 @@ Eligibility and source details
 
 Jobs, individual consultancies, fellowships and research posts for people; grants, research calls, tenders and challenges for organisations. Each links to the official listing, says why it matters for heat, and shows when its source was last checked.
 
-[Jobs and consultancies5 current · Paid roles and individual consultancies, each linked to the employer's own listing.](?view=jobs)[For organisations4 current · Grants, research calls, tenders, readiness support, challenges and unpaid calls for contributions, each with what kind of support it offers.](?view=funding)[Fellowships and research7 current · Fellowships, studentships, internships, research posts and research funding calls.](?view=research)
+[Jobs and consultancies5 current · Paid roles and individual consultancies, each linked to the employer's own listing.](?view=jobs)[For organisations10 current · Grants, research calls, tenders, readiness support, challenges and unpaid calls for contributions, each with what kind of support it offers.](?view=funding)[Fellowships and research10 current · Fellowships, studentships, internships, research posts and research funding calls.](?view=research)
 
 Checked 116 of 389 network organisations in the latest review cycle (9 December 2026 to 15 December 2026). [How complete is this?](https://beattheheat.asia/opportunities/coverage/)
 
@@ -885,7 +1128,7 @@ Deadline
 
 8 December 2026, 14:00 ET
 
-Direct heat relevance Source checked 9 December 2026
+Direct heat relevance Source checked 20 December 2026
 
 [Review details](https://beattheheat.asia/opportunities/opp-gcc-nexa-lighthouse-2026/)
 
@@ -936,7 +1179,7 @@ Individual consultancyFor individualsRelated to heat resilienceDeadline passedVe
 
 **Why this is relevant to heat**: Sustainable cooling and cold chains are part of how people and supply chains are protected from heat, but this role builds monitoring and learning for the programme as a whole and the posting does not mention extreme heat or Asia.
 
-**Source checked**: 9 December 2026
+**Source checked**: 20 December 2026
 
 Eligibility and source details
 
@@ -1047,7 +1290,7 @@ Deadline
 
 2 November 2026, 17:00 GMT+1
 
-Direct heat relevance Source checked 9 December 2026
+Direct heat relevance Source checked 20 December 2026
 
 [Review details](https://beattheheat.asia/opportunities/opp-ilo-th-heat-review-2026/)
 
@@ -1258,7 +1501,7 @@ Deadline
 
 22 May 2026 (cut-off time not published)
 
-Heat-network organisation Source checked 9 December 2026
+Heat-network organisation Source checked 20 December 2026
 
 [Review details](https://beattheheat.asia/opportunities/opp-grp-2026/)
 
@@ -1288,7 +1531,7 @@ Deadline
 
 17 May 2026 (cut-off time not published)
 
-Direct heat relevance Source checked 9 December 2026
+Direct heat relevance Source checked 20 December 2026
 
 [Review details](https://beattheheat.asia/opportunities/opp-unicef-climate-health-2026/)
 
@@ -1321,9 +1564,39 @@ Deadline
 
 No deadline published (not the same as rolling)
 
-Heat-network organisation Source checked 9 December 2026
+Heat-network organisation Source checked 20 December 2026
 
 [Review details](https://beattheheat.asia/opportunities/opp-iki-medium-2026/)
+
+Opportunity
+
+### [IKI Small Grants: eighth call](https://beattheheat.asia/opportunities/opp-iki-small-2026/)
+
+GIZ · Grant call
+
+Grants and research calls Closed by provider Verified
+
+Funding
+
+Grant
+
+EUR 60,000 to EUR 200,000, per award
+
+Eligibility
+
+Sub-national, national and regional non-profit organisations in ODA-eligible countries.
+
+Geography
+
+ODA-eligible countries.
+
+Deadline
+
+No deadline published (not the same as rolling)
+
+Heat-network organisation Source checked 20 December 2026
+
+[Review details](https://beattheheat.asia/opportunities/opp-iki-small-2026/)
 
 ## How to read these
 

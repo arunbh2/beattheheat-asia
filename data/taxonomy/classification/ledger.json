@@ -2033,9 +2033,16 @@
     {
      "n": 1,
      "first": "opp-apcrda-district-cooling-seed-road-2026",
-     "last": "opp-unicef-climate-health-2026",
-     "count": 21,
-     "hash": "09c08d2bc14bad97"
+     "last": "opp-undp-brc-women-heat-2026",
+     "count": 25,
+     "hash": "3d8bd323af3d2db0"
+    },
+    {
+     "n": 2,
+     "first": "opp-undp-ind-heatsmart-2026",
+     "last": "opp-wri-prize-for-cities-2027",
+     "count": 3,
+     "hash": "1e9c382faa029313"
     }
    ],
    "records": {
@@ -2043,23 +2050,30 @@
     "opp-apn-2026": "38b51928c5002463",
     "opp-c40-mumbai-heat-health-2026": "0cdc68711eedc569",
     "opp-ceew-incris-heat-insurance-broker-2026": "bc8e2e6efb47a523",
+    "opp-climafii-india-cohort3-2027": "e2ac27df1eff14f8",
+    "opp-commshealth-extreme-temperatures-2027": "88f9b36f42110887",
     "opp-cool-bth-eoi": "db70606575f9c6b6",
     "opp-ctcn-ap-2026": "f42b28b1c6124c4f",
     "opp-cwf-2026": "60f0ec7bf398e0df",
+    "opp-frontiers-heat-sports-2027": "80359f9bd1786263",
     "opp-gcc-nexa-lighthouse-2026": "ce0605ab9b6de543",
     "opp-gcf-readiness-2027": "549fa1215c849581",
+    "opp-gdeca-2027": "0982b5e38564cd2a",
     "opp-ghhinsea-heritage-practices-2026": "e980d98718d1a5e6",
     "opp-global-eba-small-2026": "43a2b2a1048e4bd3",
     "opp-grp-2026": "af89da4703391407",
     "opp-he-envhlth-02-2027": "951a0a8a10b7ca79",
     "opp-iki-medium-2026": "afc09da539748096",
-    "opp-iki-small-2026": "67205c20a33eb644",
+    "opp-iki-small-2026": "52b4c5d4a3e4d995",
     "opp-ilo-th-heat-review-2026": "e2c56688d3b1ab72",
+    "opp-ishw-2027-abstracts": "85813b4746c32464",
     "opp-liveability-cool-earth-2027": "6c2725812e159870",
     "opp-plos-climate-heat-health-2026": "ae05044fb68b1de3",
+    "opp-solve-sanofi-youth-2027": "c5c02a399f3b614f",
     "opp-undp-brc-women-heat-2026": "25fc77da35aa1bdc",
     "opp-undp-ind-heatsmart-2026": "af4b9976facd4a56",
-    "opp-unicef-climate-health-2026": "e4bc73e90982358c"
+    "opp-unicef-climate-health-2026": "e4bc73e90982358c",
+    "opp-wri-prize-for-cities-2027": "e3c0eecd8427223b"
    }
   },
   "insurance_products": {

@@ -28,6 +28,7 @@ function oracle(r) {                                   // written from the brief
   const t = r.type || "", i = r.instrument || "";
   if (i === "none") return t === "" || t === "contribution-call" ? "unpaid" : "other";
   if (t === "contribution-call") return "other";
+  if (i === "debt" || i === "equity") return PROC.has(t) ? "other" : "finance";
   if (PROC.has(t)) return i === "grant" ? "other" : "procurement";
   if (t === "eoi") return i === "contract" ? "procurement" : "other";
   if (t === "prize" || t === "accelerator") return "prize";
@@ -109,6 +110,14 @@ need("opp-gcf-readiness-2027", r => H.purposeOf(r) === "readiness", "not technic
 need("opp-he-envhlth-02-2027", r => H.purposeOf(r) === "grant", "not a grant or research call");
 need("opp-liveability-cool-earth-2027", r => H.purposeOf(r) === "prize", "not a prize or challenge");
 ["opp-ghhinsea-heritage-practices-2026", "opp-plos-climate-heat-health-2026"].forEach(id => need(id, r => H.purposeOf(r) === "unpaid" && H.terms(r).unpaid, "not an unpaid contribution"));
+// December 2026 leads, read from the raw records so they hold before and after the source check
+const rawById = {}; RAW.forEach(r => { rawById[r.id] = r; });
+const rawNeed = (id, f, m) => { const r = rawById[id]; ok(r, `${id}: missing from opportunities.json`); if (r) ok(f(H.item(r, "call", {})), `${id}: ${m}`); };
+rawNeed("opp-climafii-india-cohort3-2027", r => H.purposeOf(r) === "finance" && H.terms(r).short === "Loan or debt (not a grant)" && !/grant/i.test(H.purposeOf(r)), "a no-interest loan is not kept apart from grants");
+ok(H.purposeOf(fx({ type: "grant-call", instrument: "debt" })) === "finance" && H.purposeOf(fx({ type: "accelerator", instrument: "equity" })) === "finance", "a loan or equity call is read as a grant or a prize");
+["opp-ishw-2027-abstracts", "opp-commshealth-extreme-temperatures-2027", "opp-frontiers-heat-sports-2027"].forEach(id => rawNeed(id, r => H.purposeOf(r) === "unpaid" && H.terms(r).unpaid, "a manuscript or abstract call is not an unpaid contribution"));
+rawNeed("opp-wri-prize-for-cities-2027", r => H.purposeOf(r) === "prize" && /^USD 250,000, per award$/.test(H.terms(r).amount), "the WRI prize amount is not shown as US$250,000 per award");
+rawNeed("opp-solve-sanofi-youth-2027", r => H.purposeOf(r) === "prize" && /^USD 325,000, for the whole programme/.test(H.terms(r).amount), "the Solve prize pool is not shown as US$325,000 for the whole programme");
 Object.values(prog).forEach(p => (p.rounds || []).forEach(id => ok(round[id] && round[id].programme === p.id, `${p.id} lists ${id}, which does not link back`)));
 refs.rounds.filter(r => r.programme).forEach(r => ok(prog[r.programme] && prog[r.programme].rounds.includes(r.id), `${r.id} names ${r.programme}, which does not list it`));
 // listing pages: the action and the separate review link

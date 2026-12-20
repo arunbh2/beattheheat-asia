@@ -22,6 +22,42 @@
    "collection": "opportunities"
   },
   {
+   "id": "assignment:opportunities:opp-climafii-india-cohort3-2027/CS-C-000156",
+   "record": "opportunities:opp-climafii-india-cohort3-2027",
+   "concept": "CS-C-000156",
+   "field": "instrument",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: debt not stated as concessional",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/funding/opportunities.json",
+     "locator": "records[id=opp-climafii-india-cohort3-2027] instrument=\"debt\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "opportunities"
+  },
+  {
+   "id": "assignment:opportunities:opp-frontiers-heat-sports-2027/CS-C-000071",
+   "record": "opportunities:opp-frontiers-heat-sports-2027",
+   "concept": "CS-C-000071",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'heat-related illness'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/funding/opportunities.json",
+     "locator": "records[id=opp-frontiers-heat-sports-2027] title=\"heat-related illness\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "opportunities"
+  },
+  {
    "id": "assignment:opportunities:opp-undp-brc-women-heat-2026/CS-C-000050",
    "record": "opportunities:opp-undp-brc-women-heat-2026",
    "concept": "CS-C-000050",

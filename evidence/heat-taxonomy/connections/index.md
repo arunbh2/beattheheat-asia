@@ -92,7 +92,7 @@ Country heat plans | 2 | 0 | not yet classified |
 Funders | 38 | 0 | not yet classified |
 Funding programmes | 32 | 0 | not yet classified |
 Glossary terms | 96 | 19 | classified |
-Heat opportunities | 21 | 0 | not yet classified |
+Heat opportunities | 28 | 0 | not yet classified |
 Heat tools | 40 | 16 | classified |
 India heat action plans | 147 | 85 | classified |
 Insurance products | 48 | 0 | not yet classified |

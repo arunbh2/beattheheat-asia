@@ -68,6 +68,7 @@ Works on: [Clean, efficient cooling](https://beattheheat.asia/actions/#cleancool
 - [World Resources Institute (WRI)](https://www.wri.org/data/cool-cities-lab) (Supply): Its Cool Cities Lab, a free, open-source platform launched in March 2026, maps urban heat risk block by block from open data and models how trees, shade structures and cool roofs would cool a street; its first cities include Bhopal, Gwalior, Indore and Jabalpur in India, and Jakarta. Its work in India runs through WRI India.
 Research bodyIndia, IndonesiaBuildings, cities and cooling
 Works on: [Green, cool cities](https://beattheheat.asia/actions/#greencity), [Cool by design](https://beattheheat.asia/actions/#coolbydesign)
+[Open opportunities listed on Common Shade (1)](https://beattheheat.asia/opportunities/?org=wri&rel=all)
 - [Climate Group (Under2 Coalition)](https://www.theclimategroup.org/our-work/publications/telanganas-cool-roof-policy-pilot-demonstration-policy-implementation) (Supply): Its Under2 Coalition of states and regions documents Telangana's Cool Roof Policy 2023-28, which mandates cool roofs for government, non-residential and commercial buildings and grew out of a pilot in Hyderabad.
 Network or allianceIndiaClimate, weather and urban heatBuildings, cities and coolingPolicy and governance
 Works on: [Cool by design](https://beattheheat.asia/actions/#coolbydesign)
@@ -962,6 +963,7 @@ Works on: [Dedicated heat budgets](https://beattheheat.asia/actions/#heatbudget)
 - [Upaya Social Ventures](https://www.wri.org/initiatives/keep-cool-innovation-challenge-cool-solutions-warming-world) (Supply): A partner, with WRI India, Social Alpha, ACT Grants and CARBSE at CEPT University, in the Keep Cool Innovation Challenge, a nationwide call in India for affordable cooling and thermal comfort for people most exposed to heat; its first phase runs April to December 2026.
 Insurer, lender or finance bodyIndiaBuildings, cities and cooling
 Works on: [Affordable cooling for the poorest](https://beattheheat.asia/actions/#affordablecool)
+[Open opportunities listed on Common Shade (1)](https://beattheheat.asia/opportunities/?org=upaya&rel=all)
 
 ## Banks, regulators and microfinance
 

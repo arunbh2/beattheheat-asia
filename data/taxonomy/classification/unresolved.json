@@ -6626,6 +6626,22 @@
    "next": "read the record and choose concepts, or record that none applies"
   },
   {
+   "record": "opportunities:opp-climafii-india-cohort3-2027",
+   "facet": "*",
+   "field": "",
+   "value": "",
+   "reason": "candidate tags only",
+   "next": "a person accepts or rejects the candidates"
+  },
+  {
+   "record": "opportunities:opp-commshealth-extreme-temperatures-2027",
+   "facet": "*",
+   "field": "",
+   "value": "",
+   "reason": "every controlled value maps to no concept or is not documented",
+   "next": "read the record and choose concepts, or record that none applies"
+  },
+  {
    "record": "opportunities:opp-cool-bth-eoi",
    "facet": "*",
    "field": "",
@@ -6642,12 +6658,28 @@
    "next": "read the record and choose concepts, or record that none applies"
   },
   {
+   "record": "opportunities:opp-frontiers-heat-sports-2027",
+   "facet": "*",
+   "field": "",
+   "value": "",
+   "reason": "candidate tags only",
+   "next": "a person accepts or rejects the candidates"
+  },
+  {
    "record": "opportunities:opp-gcc-nexa-lighthouse-2026",
    "facet": "?",
    "field": "instrument",
    "value": "mixed",
    "reason": "several instruments; read the record",
    "next": "a person decides which concept, if any, the value names"
+  },
+  {
+   "record": "opportunities:opp-gdeca-2027",
+   "facet": "?",
+   "field": "instrument",
+   "value": "prize",
+   "reason": "value not in the lookup table",
+   "next": "add the value to research/2026-12/heat-taxonomy/lookups.js as D, C, N, O or F"
   },
   {
    "record": "opportunities:opp-ghhinsea-heritage-practices-2026",
@@ -6666,12 +6698,28 @@
    "next": "read the record and choose concepts, or record that none applies"
   },
   {
+   "record": "opportunities:opp-ishw-2027-abstracts",
+   "facet": "*",
+   "field": "",
+   "value": "",
+   "reason": "every controlled value maps to no concept or is not documented",
+   "next": "read the record and choose concepts, or record that none applies"
+  },
+  {
    "record": "opportunities:opp-plos-climate-heat-health-2026",
    "facet": "*",
    "field": "",
    "value": "",
    "reason": "every controlled value maps to no concept or is not documented",
    "next": "read the record and choose concepts, or record that none applies"
+  },
+  {
+   "record": "opportunities:opp-solve-sanofi-youth-2027",
+   "facet": "?",
+   "field": "instrument",
+   "value": "prize",
+   "reason": "value not in the lookup table",
+   "next": "add the value to research/2026-12/heat-taxonomy/lookups.js as D, C, N, O or F"
   },
   {
    "record": "opportunities:opp-undp-brc-women-heat-2026",
@@ -6696,6 +6744,14 @@
    "value": "",
    "reason": "candidate tags only",
    "next": "a person accepts or rejects the candidates"
+  },
+  {
+   "record": "opportunities:opp-wri-prize-for-cities-2027",
+   "facet": "?",
+   "field": "instrument",
+   "value": "prize",
+   "reason": "value not in the lookup table",
+   "next": "add the value to research/2026-12/heat-taxonomy/lookups.js as D, C, N, O or F"
   },
   {
    "record": "opportunities:opp-ceew-incris-heat-insurance-broker-2026",

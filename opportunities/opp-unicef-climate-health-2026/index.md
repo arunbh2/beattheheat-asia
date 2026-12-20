@@ -1,6 +1,6 @@
 Title: UNICEF Venture Fund: funding frontier climate tech for children's health (UNICEF Venture Fund)
 Address: https://beattheheat.asia/opportunities/opp-unicef-climate-health-2026/
-Updated: 2026-12-13
+Updated: 2026-12-20
 Licence: CC BY 4.0
 
 > Grant or funding call at UNICEF Venture Fund. Programme countries, as the call defined.. Deadline: 17 May 2026 (cut-off time not published). The call cited children's exposure to extreme heat.
@@ -31,7 +31,7 @@ Not openThe deadline day has ended everywhere. This listing is kept in the archi
 
 **First deadline for a new applicant**: 17 May 2026 (cut-off time not published)As published: “17 May 2026”
 
-**Status and check**: Deadline passed: The deadline day has ended everywhere.Verification: Verified. Source checked 9 December 2026. Added to Common Shade date not recorded.
+**Status and check**: Deadline passed: The deadline day has ended everywhere.Verification: Verified. Source checked 20 December 2026. Added to Common Shade date not recorded.
 
 **Heat relevance and its limits**: Direct heat relevance. The call cited children's exposure to extreme heat.
 

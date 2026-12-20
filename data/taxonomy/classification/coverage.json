@@ -2,17 +2,17 @@
  "version": "0.1.0",
  "note": "Records and tags are counted apart. Assessment is not classification: an unresolved record was read and holds no tag. direct_share is the proportion of tags that rest directly on an exact controlled value.",
  "totals": {
-  "raw": 2339,
+  "raw": 2346,
   "duplicate_aliases": 29,
-  "unique_entities": 2310,
+  "unique_entities": 2317,
   "excluded": 26,
-  "eligible": 2284,
+  "eligible": 2291,
   "supported": 1299,
-  "partial": 407,
-  "unresolved": 578,
+  "partial": 409,
+  "unresolved": 583,
   "unassessed": 0,
   "direct_tags": 2541,
-  "inferred_tags": 1493
+  "inferred_tags": 1495
  },
  "collections": [
   {
@@ -734,29 +734,29 @@
   },
   {
    "collection": "opportunities",
-   "raw": 21,
+   "raw": 28,
    "duplicate_aliases": 0,
-   "unique_entities": 21,
+   "unique_entities": 28,
    "excluded": 0,
-   "eligible": 21,
+   "eligible": 28,
    "supported": 9,
-   "partial": 3,
-   "unresolved": 9,
+   "partial": 5,
+   "unresolved": 14,
    "unassessed": 0,
    "direct_tags": 9,
-   "inferred_tags": 5,
-   "source_hash": "fe3ebeb9372009b5",
-   "direct_share": 0.643,
+   "inferred_tags": 7,
+   "source_hash": "10b2b326fd7b5547",
+   "direct_share": 0.563,
    "records_with_direct_tag": 9,
    "questions": {
     "group": "actor",
     "answered": {
-     "role_time": 16,
-     "geography": 21,
-     "instrument": 19,
-     "stage": 20,
+     "role_time": 23,
+     "geography": 28,
+     "instrument": 23,
+     "stage": 27,
      "risk_bearer": 0,
-     "recipient": 21
+     "recipient": 28
     },
     "not_in_any_record": [
      "risk_bearer"
