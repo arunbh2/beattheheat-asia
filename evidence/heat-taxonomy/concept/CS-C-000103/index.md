@@ -1,11 +1,11 @@
 Title: Shorten exposure · A shared language for heat
 Address: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000103/
-Updated: 2026-12-19
+Updated: 2026-12-20
 Licence: CC BY 4.0
 
 > Shorten exposure: Reducing the time spent in heat, by changing hours, routes or tasks.
 
-[Working edition 0.1.0-beta.4, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.5, 2026-12-20](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 Ways to reduce harm
 
@@ -79,7 +79,7 @@ Working on one of these for a project? [Name what you still need to know](https:
 
 **Also called**: No other names recorded.
 
-**Version**: Term version 0.1.0, in working edition 0.1.0-beta.4.
+**Version**: Term version 0.1.0, in working edition 0.1.0-beta.5.
 
 **Permanent address**: [https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000103/](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000103/), identifier CS-C-000103
 

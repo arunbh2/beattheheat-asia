@@ -1,0 +1,48 @@
+{
+ "_meta": {
+  "what": "Records added under decision D-0062 (owner message of 2026-12-20 on assertion:ev4a-b02): the Bangladesh Red Crescent Society, already a heat network record, and its Heatwave Early Action Protocol EAP2023BD05, a pre-established instrument that the Society activated for Dhaka city. The instrument is a document with an identifier, not a service and not a measured result."
+ },
+ "entities": [
+  {
+   "id": "organisations:bdrcs",
+   "collection": "organisations",
+   "type": "actor",
+   "label": "Bangladesh Red Crescent Society",
+   "originalId": "bdrcs",
+   "source": {
+    "file": "data/core/ORGANISATIONS.json",
+    "locator": "[id=bdrcs]"
+   }
+  },
+  {
+   "id": "instruments:eap2023bd05",
+   "collection": "instruments",
+   "type": "instrument",
+   "label": "Heatwave Early Action Protocol EAP2023BD05 (Bangladesh Red Crescent Society, Dhaka city)",
+   "originalId": "eap2023bd05",
+   "source": {
+    "file": "data/inbox/2026-12-taxonomy-d0062/sources.json",
+    "locator": "[id=tx62c-bd032-act]; header table, EAP №"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "site:data/core/ORGANISATIONS.json",
+   "kind": "site-file",
+   "title": "data/core/ORGANISATIONS.json",
+   "file": "data/core/ORGANISATIONS.json",
+   "checked": "site file"
+  },
+  {
+   "id": "tx62c-bd032-act",
+   "kind": "staged",
+   "title": "Bangladesh: Heatwave Early Action Protocol activation (EAP2023BD05, MDRBD032), 21 April 2024",
+   "publisher": "IFRC and Bangladesh Red Crescent Society",
+   "year": 2024,
+   "url": "https://go-api.ifrc.org/api/DownloadFile/87645/MDRBD032eapa",
+   "batch": "2026-12-taxonomy-d0062",
+   "checked": "passed"
+  }
+ ]
+}

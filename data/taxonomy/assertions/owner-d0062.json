@@ -1,0 +1,46 @@
+{
+ "_meta": {
+  "what": "The corrected form of assertion:ev4a-b02, approved by the owner under D-0062 (owner message of 2026-12-20) subject to verification against the original IFRC activation notice and semantic validation. It replaces the held D-0061 form (organisations:bdrcs implements CS-C-000136), which stays recorded and held in qualifiers/owner-d0061.json. The predicate activates (data/taxonomy/predicates-ext.json) links an institution to a pre-established instrument it put into effect, on a stated date for a stated place. Anticipatory action (CS-C-000136) is kept as the activation's timing classification, not as the thing activated. Bound in registry/approvals.json by tools/taxonomy/lib.js statementHash and held the moment any field changes.",
+  "terms": {
+   "tx62c-bd032-act": [
+    "EAP2023BD05",
+    "MDRBD032",
+    "Trigger date: 21/04/2024",
+    "The Bangladesh Red Crescent Society (BDRCS) has activated its Early Action Protocol (EAP) for Heatwave for Dhaka city"
+   ]
+  }
+ },
+ "records": [
+  {
+   "id": "assertion:ev4a-b02",
+   "subject": "organisations:bdrcs",
+   "predicate": "activates",
+   "object": "instruments:eap2023bd05",
+   "scope": "Dhaka city, Bangladesh: one activation of the Heatwave Early Action Protocol EAP2023BD05, under the IFRC operation MDRBD032.",
+   "period": "21 April 2024 (the trigger date in the activation notice)",
+   "claim": "The Bangladesh Red Crescent Society activated its Heatwave Early Action Protocol EAP2023BD05 for Dhaka city on 21 April 2024 (IFRC operation MDRBD032).",
+   "certainty": "documented",
+   "limitation": "A record of one activation of a pre-established protocol. It does not establish what was delivered, that people received it, any protective action taken, a measured outcome, the original financing institution, or that the Society runs a standing heat forecasting or warning service.",
+   "activation": {
+    "instrument": "EAP2023BD05",
+    "operation": "MDRBD032",
+    "activatedOn": "2024-04-21",
+    "geography": "Dhaka city, Bangladesh",
+    "timing": "CS-C-000136"
+   },
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "tx62c-bd032-act",
+     "locator": "activation notice: header table (EAP №, Operation №, Trigger date) and the activation overview"
+    },
+    {
+     "sourceId": "site:data/core/ORGANISATIONS.json",
+     "locator": "id=bdrcs"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0062"
+  }
+ ]
+}

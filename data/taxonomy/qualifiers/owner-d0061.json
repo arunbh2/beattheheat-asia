@@ -25,9 +25,15 @@
     "version": "0.1.0",
     "reviewRef": "D-0061",
     "status": "held",
-    "holdReason": "The approved form links an actor (the National Society) to Anticipatory action (CS-C-000136) with implements. The graph's predicate signature lets implements point only to a project or an intervention, and Anticipatory action is a timing term (T10), so the statement cannot be published without a change of predicate, object or signature, which is the owner's decision."
+    "holdReason": "The approved form links an actor (the National Society) to Anticipatory action (CS-C-000136) with implements. The graph's predicate signature lets implements point only to a project or an intervention, and Anticipatory action is a timing term (T10), so the statement cannot be published without a change of predicate, object or signature, which is the owner's decision.",
+    "supersededBy": {
+     "decision": "D-0062",
+     "statement": "assertion:ev4a-b02",
+     "note": "Kept held in this form, as the owner instructed: a standing heat early warning service and the activation of a specific Early Action Protocol are different things, so Anticipatory action (CS-C-000136) is not the object of implements. D-0062 records the activation with the predicate activates (organisations:bdrcs activates instruments:eap2023bd05), with CS-C-000136 as its timing classification, in assertions/owner-d0062.json."
+    }
    }
-  ]
+  ],
+  "moved": "qualifier:d61-b01-conditions and qualifier:d61-b03-delivery, held here under D-0061 while their statement was held, are recorded in qualifiers/owner-d0062.json under D-0062, keyed to the corrected statement. They keep their ids."
  },
  "records": [
   {
@@ -74,108 +80,6 @@
       "globe temperature at 1.1 m in height were then used to calculate the mean radiant temperature",
       "One iButton (DS1922L) was attached to the roof sheet materials",
       "ISO 7726"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "qualifier:d61-b01-conditions",
-   "kind": "conditions",
-   "statement": "assertion:ev4a-b02",
-   "statementHash": "43bc07b70c1caa24201cbbd4b6c6529ca3269552f9f721ad50345fc43efa604c",
-   "status": "held",
-   "reviewRef": "D-0061",
-   "version": "0.1.0",
-   "holdReason": "the statement it qualifies (assertion:ev4a-b02) is held: The approved form links an actor (the National Society) to Anticipatory action (CS-C-000136) with implements. The graph's predicate signature lets implements point only to a project or an intervention, and Anticipatory action is a timing term (T10), so the statement cannot be published without a change of predicate, object or signature, which is the owner's decision.",
-   "note": "The protocol's two triggers, as written in EAP2023BD05 (ev4a-b01, kept as a qualifier only).",
-   "items": [
-    {
-     "role": "condition",
-     "text": "Pre-activation: when ECMWF and/or GFS forecast a temperature of at least 38°C (a 1 in 7-year return period) for 2 consecutive days or more, and the heat index is 38 or more for 2 consecutive days. The expected lead time is 5 to 7 days, and readiness actions start."
-    },
-    {
-     "role": "condition",
-     "text": "Activation: when BMD and either ECMWF or GFS forecast 38°C (a 1 in 7-year return period) for 2 consecutive days or more, with a heat index of 38. The expected lead time is 2 to 3 days."
-    },
-    {
-     "role": "unit",
-     "text": "Temperatures are in degrees Celsius. The protocol gives the heat index as 38 with no unit."
-    },
-    {
-     "role": "limitation",
-     "text": "A protocol sets when action starts. It is not an activation and not delivery."
-    }
-   ],
-   "refs": [
-    {
-     "sourceId": "tx62b-bd032-eap",
-     "locator": "trigger section, pre-activation and activation",
-     "terms": [
-      "forecast temperature of at least 38°C (1 in 7-year return period)",
-      "the heat index is 38 or more for 2 consecutive days",
-      "When BMD and either ECMWF or GFS",
-      "The expected lead time is 5-7 days",
-      "in the range of 2-3 days",
-      "start the readiness actions"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "qualifier:d61-b03-delivery",
-   "kind": "delivery",
-   "statement": "assertion:ev4a-b02",
-   "statementHash": "43bc07b70c1caa24201cbbd4b6c6529ca3269552f9f721ad50345fc43efa604c",
-   "status": "held",
-   "reviewRef": "D-0061",
-   "version": "0.1.0",
-   "holdReason": "the statement it qualifies (assertion:ev4a-b02) is held: The approved form links an actor (the National Society) to Anticipatory action (CS-C-000136) with implements. The graph's predicate signature lets implements point only to a project or an intervention, and Anticipatory action is a timing term (T10), so the statement cannot be published without a change of predicate, object or signature, which is the owner's decision.",
-   "note": "What the final report of MDRBD032 says was delivered, with the figures that differ between its sections kept side by side (ev4a-b03).",
-   "items": [
-    {
-     "role": "corroborated",
-     "text": "Stated in more than one section of the final report: multipurpose cash to 4,000 households, BDT 5,000 each, paid through a financial service provider by mobile money."
-    },
-    {
-     "role": "disagreement",
-     "text": "People reached: the summary gives 18,000 people (4,000 slum dwellers); the cash section gives 20,000 people. Both figures are kept; neither is chosen."
-    },
-    {
-     "role": "disagreement",
-     "text": "Additional transfers of BDT 2,500: 243 households in the summary, 200 households in the protection section. They are not added to the main transfer."
-    },
-    {
-     "role": "disagreement",
-     "text": "Unit: the summary counts 4,000 slum dwellers; the cash and protection sections count 4,000 households."
-    },
-    {
-     "role": "reader",
-     "text": "Why two figures: the report states different numbers in different sections, so each is shown with where it appears."
-    },
-    {
-     "role": "limitation",
-     "text": "The National Society's own reporting. It does not establish receipt checked by others, how the money was used, a change in health, losses avoided or how the response was financed."
-    }
-   ],
-   "refs": [
-    {
-     "sourceId": "tx62b-bd032-fr",
-     "locator": "summary; cash section; protection, gender and inclusion section",
-     "terms": [
-      "4,000 slum dwellers (18,000 people)",
-      "20,000 people",
-      "4,000 households",
-      "243 households",
-      "200 households",
-      "BDT 2,500",
-      "mobile money"
-     ]
-    },
-    {
-     "sourceId": "uhr-go-bd032-fr",
-     "locator": "final report, key achievements",
-     "terms": [
-      "BDT 5,000"
      ]
     }
    ]

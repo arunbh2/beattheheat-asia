@@ -1,4 +1,15 @@
 id,n,role,text
+qualifier:d61-b01-conditions,1,pre-activation,"When ECMWF and/or GFS forecast a temperature of at least 38°C (a 1 in 7-year return period) for 2 consecutive days or more, and the heat index is 38 or more for 2 consecutive days. The expected lead time is 5 to 7 days, and readiness actions start."
+qualifier:d61-b01-conditions,2,activation,"When BMD and either ECMWF or GFS forecast 38°C (a 1 in 7-year return period) for 2 consecutive days or more, with a heat index of 38. The expected lead time is 2 to 3 days."
+qualifier:d61-b01-conditions,3,unit,Temperatures are in degrees Celsius. The protocol gives the heat index as 38 with no unit.
+qualifier:d61-b01-conditions,4,limitation,"These are the protocol's written conditions. They do not show which forecast was met on 21 April 2024, and a protocol is not an activation, a delivery or a measured outcome."
+qualifier:d61-b03-delivery,1,corroborated,"Stated in more than one section of the final report: multipurpose cash to 4,000 households, BDT 5,000 each, paid through a financial service provider by mobile money."
+qualifier:d61-b03-delivery,2,disagreement,"People reached: the summary gives 18,000 people (4,000 slum dwellers); the cash section gives 20,000 people. Both figures are kept; neither is chosen."
+qualifier:d61-b03-delivery,3,disagreement,"Additional transfers of BDT 2,500: 243 households in the summary, 200 households in the protection section. They are not added to the main transfer."
+qualifier:d61-b03-delivery,4,disagreement,"Unit: the summary counts 4,000 slum dwellers; the cash and protection sections count 4,000 households."
+qualifier:d61-b03-delivery,5,reader,"Why two figures: the report states different numbers in different sections, so each is shown with where it appears."
+qualifier:d61-b03-delivery,6,not,"Reported delivery is not independently confirmed receipt, not a protective action people took, and not a measured outcome such as better health, protected income or losses avoided."
+qualifier:d61-b03-delivery,7,limitation,"The National Society's own reporting. It does not establish receipt checked by others, how the money was used, a change in health, losses avoided or how the response was financed."
 qualifier:d61-m04-outcome,1,outcome,"The outcome is mean radiant temperature at 1.1 m above the ground, calculated from air temperature, air velocity and globe temperature (ISO 7726)."
 qualifier:d61-m04-outcome,2,finding,"Compared with the unshaded condition, the reduction in mean radiant temperature under the galvanized steel and HDPE tarpaulin sheets was 4.6 to 8.5 °C, larger than under the polycarbonate sheet. Of the two trees, the sparse canopy (Tree02) gave the smallest reduction."
 qualifier:d61-m04-outcome,3,not,"This is not the roof surface temperature (a sensor fixed to the roof sheet), the air temperature, the modelled physiological equivalent temperature (PET) or hours of thermal comfort; the study reports each of those separately."

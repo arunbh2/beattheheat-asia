@@ -1,11 +1,11 @@
 Title: How heat is measured · A shared language for heat
 Address: https://beattheheat.asia/evidence/heat-taxonomy/facet/T02/
-Updated: 2026-12-19
+Updated: 2026-12-20
 Licence: CC BY 4.0
 
 > How is the heat measured? 15 terms in A shared language for heat.
 
-[Working edition 0.1.0-beta.4, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.5, 2026-12-20](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 Facet T02
 

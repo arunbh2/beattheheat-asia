@@ -1,11 +1,11 @@
 {
- "edition": "0.1.0-beta.4",
+ "edition": "0.1.0-beta.5",
  "@context": {
   "skos": "http://www.w3.org/2004/02/skos/core#",
   "cs": "https://beattheheat.asia/evidence/heat-taxonomy/schema/#"
  },
  "id": "https://beattheheat.asia/evidence/heat-taxonomy/connections/application-schema.json",
- "version": "0.1.0-beta.1",
+ "version": "0.1.0-beta.2",
  "title": "Heat Taxonomy: application schema for connections",
  "scope": "How Common Shade records a connection between a record, a term and a source. An application profile in JSON, separate from the SKOS vocabulary. No OWL and no inference: every predicate is non-transitive, a reversed statement is a different statement, and nothing is inferred from navigation links.",
  "kinds": [
@@ -85,7 +85,7 @@
    "intervention"
   ],
   "T10": [
-   "intervention"
+   "timing"
   ],
   "T11": [
    "role",
@@ -259,6 +259,22 @@
    ]
   },
   {
+   "id": "instrument",
+   "label": "Pre-established protocol or plan that is activated",
+   "facets": [],
+   "records": [
+    "instruments"
+   ]
+  },
+  {
+   "id": "timing",
+   "label": "When action happens",
+   "facets": [
+    "T10"
+   ],
+   "records": []
+  },
+  {
    "id": "claim",
    "label": "Evidence statement",
    "facets": [],
@@ -269,6 +285,19 @@
    "label": "Checked source",
    "facets": [],
    "records": []
+  }
+ ],
+ "extensions": [
+  {
+   "id": "activates",
+   "decision": "D-0062",
+   "since": "0.1.0-beta.5",
+   "requires": [
+    "activation.instrument",
+    "activation.activatedOn",
+    "activation.geography"
+   ],
+   "note": "An institution puts a documented, pre-established protocol or plan into effect on a stated date for a stated place. One activation is an event: it is not delivery, not receipt, not a protective action, not a measured outcome, and not evidence that the institution runs a standing forecasting or warning service."
   }
  ],
  "predicates": [
@@ -935,6 +964,46 @@
     "Never inferred from a reading link or from another statement",
     "A reversed statement is a separate statement and needs its own evidence"
    ]
+  },
+  {
+   "id": "activates",
+   "meaning": "put into effect, on a stated date for a stated place,",
+   "inverse": "was put into effect by",
+   "domain": [
+    "actor"
+   ],
+   "range": [
+    "instrument"
+   ],
+   "transitive": false,
+   "symmetric": false,
+   "evidence": {
+    "required": false,
+    "limitation": "required when the source names one"
+   },
+   "provenance": {
+    "refs": "at least one checked source, each with a locator and the words it rests on",
+    "decision": "the recorded decision that approved the statement"
+   },
+   "time": {
+    "validFrom": "optional date",
+    "validTo": "optional date",
+    "observedAt": "optional"
+   },
+   "exceptions": [
+    "Never inferred from a reading link or from another statement",
+    "A reversed statement is a separate statement and needs its own evidence"
+   ],
+   "extension": {
+    "decision": "D-0062",
+    "since": "0.1.0-beta.5",
+    "requires": [
+     "activation.instrument",
+     "activation.activatedOn",
+     "activation.geography"
+    ],
+    "note": "An institution puts a documented, pre-established protocol or plan into effect on a stated date for a stated place. One activation is an event: it is not delivery, not receipt, not a protective action, not a measured outcome, and not evidence that the institution runs a standing forecasting or warning service."
+   }
   }
  ],
  "structuredFields": {

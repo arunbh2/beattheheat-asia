@@ -1,0 +1,5 @@
+id,n,role,text
+qualifier:d61-m04-outcome,1,outcome,"The outcome is mean radiant temperature at 1.1 m above the ground, calculated from air temperature, air velocity and globe temperature (ISO 7726)."
+qualifier:d61-m04-outcome,2,finding,"Compared with the unshaded condition, the reduction in mean radiant temperature under the galvanized steel and HDPE tarpaulin sheets was 4.6 to 8.5 °C, larger than under the polycarbonate sheet. Of the two trees, the sparse canopy (Tree02) gave the smallest reduction."
+qualifier:d61-m04-outcome,3,not,"This is not the roof surface temperature (a sensor fixed to the roof sheet), the air temperature, the modelled physiological equivalent temperature (PET) or hours of thermal comfort; the study reports each of those separately."
+qualifier:d61-m04-outcome,4,limitation,"One trial site, 2 m by 2 m canopies on a parking area, two seasons. It does not show a change in health risk, and it does not establish that shade lowers exposure in a working market."

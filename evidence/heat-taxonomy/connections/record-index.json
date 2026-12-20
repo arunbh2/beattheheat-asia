@@ -3,15 +3,15 @@
   "cs": "https://beattheheat.asia/evidence/heat-taxonomy/schema/#"
  },
  "title": "Heat Taxonomy: record index",
- "edition": "0.1.0-beta.4",
- "releaseDate": "2026-12-19",
- "contentVersion": "0.2.0+3ec42fed3219",
+ "edition": "0.1.0-beta.5",
+ "releaseDate": "2026-12-20",
+ "contentVersion": "0.2.0+409d35169a71",
  "schema": "application-schema.json",
  "meaning": "Which records the public edition classifies with which terms, and the way back from a term to its records. A classification says what a record describes; it is not evidence that anything was delivered or worked. A collection marked not yet classified has not been reviewed; that is not the same as no match.",
  "counts": {
   "records": 597,
   "classifications": 1229,
-  "assertions": 1,
+  "assertions": 2,
   "mappings": 0
  },
  "collections": [
@@ -16187,6 +16187,162 @@
  },
  "assertions": [
   {
+   "id": "assertion:ev4a-b02",
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Aev4a-b02",
+   "subject": "organisations:bdrcs",
+   "subjectLabel": "Bangladesh Red Crescent Society",
+   "subjectPage": null,
+   "predicate": "activates",
+   "reads": "put into effect, on a stated date for a stated place,",
+   "object": "instruments:eap2023bd05",
+   "objectLabel": "Heatwave Early Action Protocol EAP2023BD05 (Bangladesh Red Crescent Society, Dhaka city)",
+   "study": null,
+   "claim": "The Bangladesh Red Crescent Society activated its Heatwave Early Action Protocol EAP2023BD05 for Dhaka city on 21 April 2024 (IFRC operation MDRBD032).",
+   "scope": "Dhaka city, Bangladesh: one activation of the Heatwave Early Action Protocol EAP2023BD05, under the IFRC operation MDRBD032.",
+   "period": "21 April 2024 (the trigger date in the activation notice)",
+   "certainty": "documented",
+   "limitation": "A record of one activation of a pre-established protocol. It does not establish what was delivered, that people received it, any protective action taken, a measured outcome, the original financing institution, or that the Society runs a standing heat forecasting or warning service.",
+   "decision": "D-0062",
+   "page": "/evidence/heat-taxonomy/assertion/ev4a-b02/",
+   "concepts": [],
+   "sources": [
+    {
+     "id": "tx62c-bd032-act",
+     "title": "Bangladesh: Heatwave Early Action Protocol activation (EAP2023BD05, MDRBD032), 21 April 2024",
+     "publisher": "IFRC and Bangladesh Red Crescent Society",
+     "year": 2024,
+     "url": "https://go-api.ifrc.org/api/DownloadFile/87645/MDRBD032eapa",
+     "locator": "activation notice: header table (EAP №, Operation №, Trigger date) and the activation overview",
+     "kind": "Early Action Protocol activation"
+    },
+    {
+     "id": null,
+     "title": "Common Shade record",
+     "publisher": "Common Shade",
+     "year": null,
+     "url": "",
+     "locator": "id=bdrcs",
+     "kind": "Common Shade's own record"
+    }
+   ],
+   "qualifiers": [
+    {
+     "id": "qualifier:d61-b01-conditions",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Aev4a-b02#qualifier-d61-b01-conditions",
+     "anchor": "qualifier-d61-b01-conditions",
+     "kind": "conditions",
+     "about": "instrument",
+     "note": "The trigger conditions of the instrument EAP2023BD05, as the protocol writes them: the pre-activation stage and the activation stage, kept apart from each other and from the activation on 21 April 2024.",
+     "items": [
+      {
+       "n": "1",
+       "role": "pre-activation",
+       "text": "When ECMWF and/or GFS forecast a temperature of at least 38°C (a 1 in 7-year return period) for 2 consecutive days or more, and the heat index is 38 or more for 2 consecutive days. The expected lead time is 5 to 7 days, and readiness actions start."
+      },
+      {
+       "n": "2",
+       "role": "activation",
+       "text": "When BMD and either ECMWF or GFS forecast 38°C (a 1 in 7-year return period) for 2 consecutive days or more, with a heat index of 38. The expected lead time is 2 to 3 days."
+      },
+      {
+       "n": "3",
+       "role": "unit",
+       "text": "Temperatures are in degrees Celsius. The protocol gives the heat index as 38 with no unit."
+      },
+      {
+       "n": "4",
+       "role": "limitation",
+       "text": "These are the protocol's written conditions. They do not show which forecast was met on 21 April 2024, and a protocol is not an activation, a delivery or a measured outcome."
+      }
+     ],
+     "sources": [
+      {
+       "id": "tx62b-bd032-eap",
+       "title": "Bangladesh: Heatwave Early Action Protocol (EAP2023BD05, MDRBD032), trigger conditions",
+       "publisher": "IFRC and Bangladesh Red Crescent Society",
+       "year": 2023,
+       "url": "https://go-api.ifrc.org/api/DownloadFile/85142/EAP2023BD05_MDRBD032",
+       "locator": "trigger section, pre-activation and activation",
+       "kind": "Early action protocol"
+      }
+     ]
+    },
+    {
+     "id": "qualifier:d61-b03-delivery",
+     "uri": "https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Aev4a-b02#qualifier-d61-b03-delivery",
+     "anchor": "qualifier-d61-b03-delivery",
+     "kind": "delivery",
+     "about": "statement",
+     "note": "What the final report of MDRBD032 says was delivered after the activation, with the figures that differ between its sections kept side by side. Delivery as reported, not receipt confirmed by others, protective action or a measured outcome.",
+     "items": [
+      {
+       "n": "1",
+       "role": "corroborated",
+       "text": "Stated in more than one section of the final report: multipurpose cash to 4,000 households, BDT 5,000 each, paid through a financial service provider by mobile money."
+      },
+      {
+       "n": "2",
+       "role": "disagreement",
+       "text": "People reached: the summary gives 18,000 people (4,000 slum dwellers); the cash section gives 20,000 people. Both figures are kept; neither is chosen."
+      },
+      {
+       "n": "3",
+       "role": "disagreement",
+       "text": "Additional transfers of BDT 2,500: 243 households in the summary, 200 households in the protection section. They are not added to the main transfer."
+      },
+      {
+       "n": "4",
+       "role": "disagreement",
+       "text": "Unit: the summary counts 4,000 slum dwellers; the cash and protection sections count 4,000 households."
+      },
+      {
+       "n": "5",
+       "role": "reader",
+       "text": "Why two figures: the report states different numbers in different sections, so each is shown with where it appears."
+      },
+      {
+       "n": "6",
+       "role": "not",
+       "text": "Reported delivery is not independently confirmed receipt, not a protective action people took, and not a measured outcome such as better health, protected income or losses avoided."
+      },
+      {
+       "n": "7",
+       "role": "limitation",
+       "text": "The National Society's own reporting. It does not establish receipt checked by others, how the money was used, a change in health, losses avoided or how the response was financed."
+      }
+     ],
+     "sources": [
+      {
+       "id": "tx62b-bd032-fr",
+       "title": "Bangladesh: Heatwave Early Action Protocol activation, final report (MDRBD032), delivery figures",
+       "publisher": "IFRC and Bangladesh Red Crescent Society",
+       "year": 2025,
+       "url": "https://go-api.ifrc.org/api/DownloadFile/87646/MDRBD032eapafr",
+       "locator": "summary; cash section; protection, gender and inclusion section",
+       "kind": "Activation final report"
+      },
+      {
+       "id": "uhr-go-bd032-fr",
+       "title": "Bangladesh: Heatwave Early Action Protocol activation, final report (MDRBD032)",
+       "publisher": "IFRC and Bangladesh Red Crescent Society",
+       "year": 2025,
+       "url": "https://go-api.ifrc.org/api/DownloadFile/87646/MDRBD032eapafr",
+       "locator": "final report, key achievements",
+       "kind": "Activation final report"
+      }
+     ]
+    }
+   ],
+   "activation": {
+    "instrument": "EAP2023BD05",
+    "operation": "MDRBD032",
+    "activatedOn": "2024-04-21",
+    "geography": "Dhaka city, Bangladesh",
+    "timing": "CS-C-000136",
+    "timingLabel": "Anticipatory action"
+   }
+  },
+  {
    "id": "assertion:ev4a-m01",
    "uri": "https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Aev4a-m01",
    "subject": "solutions:passive_public_shade_structures",
@@ -16195,6 +16351,7 @@
    "predicate": "studiedIn",
    "reads": "was studied in",
    "object": "study:src-mh-jareemit",
+   "objectLabel": "A comparative study of cooling performance and thermal comfort under street market shades and tree canopies in tropical savanna climate",
    "study": {
     "title": "A comparative study of cooling performance and thermal comfort under street market shades and tree canopies in tropical savanna climate",
     "publisher": "Sustainability (MDPI)",
@@ -16253,6 +16410,7 @@
      "uri": "https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Aev4a-m01#qualifier-d61-m04-outcome",
      "anchor": "qualifier-d61-m04-outcome",
      "kind": "finding",
+     "about": "statement",
      "note": "What the field trial cited by the shade structure record measured, and what it found, in the study's own frame.",
      "items": [
       {

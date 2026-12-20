@@ -1,11 +1,11 @@
 Title: How records connect to terms · A shared language for heat
 Address: https://beattheheat.asia/evidence/heat-taxonomy/connections/
-Updated: 2026-12-19
+Updated: 2026-12-20
 Licence: CC BY 4.0
 
 > Which Common Shade records the heat taxonomy classifies, the four kinds of connection kept apart, the eighteen typed predicates and the open files behind them.
 
-[Working edition 0.1.0-beta.4, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.5, 2026-12-20](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 # How records connect to terms
 
@@ -27,7 +27,7 @@ A recorded decision that a record describes something a term names, resting on t
 
 Evidence statements
 
-**1 evidence statement**
+**2 evidence statements**
 
 A typed statement between two ends, resting on checked sources, with its kind of evidence, certainty and limitation.
 
@@ -48,6 +48,20 @@ The record's own settings field reads "work", which the lookup maps to Workplace
 ## Evidence statements in this edition
 
 Each statement rests on a checked source and a recorded owner decision. It says what that source shows, where and when, and keeps its limitation beside it; it is not a general result, and it does not report delivery elsewhere, health benefits or income protection.
+
+- **Bangladesh Red Crescent Society** put into effect, on a stated date for a stated place, Heatwave Early Action Protocol EAP2023BD05 (Bangladesh Red Crescent Society, Dhaka city) (2024-04-21, Dhaka city, Bangladesh).
+
+[The Bangladesh Red Crescent Society activated its Heatwave Early Action Protocol EAP2023BD05 for Dhaka city on 21 April 2024 (IFRC operation MDRBD032).](https://beattheheat.asia/evidence/heat-taxonomy/assertion/ev4a-b02/)
+
+**Where and what**: Dhaka city, Bangladesh: one activation of the Heatwave Early Action Protocol EAP2023BD05, under the IFRC operation MDRBD032.
+
+**When**: 21 April 2024 (the trigger date in the activation notice)
+
+**Certainty**: documented
+
+**Limitation**: A record of one activation of a pre-established protocol. It does not establish what was delivered, that people received it, any protective action taken, a measured outcome, the original financing institution, or that the Society runs a standing heat forecasting or warning service.
+
+**Recorded decision**: D-0062
 
 - **[Public shade structures, sails and market/queue canopies](https://beattheheat.asia/solutions/passive_public_shade_structures/)** was studied in [A comparative study of cooling performance and thermal comfort under street market shades and tree canopies in tropical savanna climate](https://www.mdpi.com/2071-1050/14/8/4653) (Sustainability (MDPI), 2022).
 
@@ -126,6 +140,7 @@ operatesIn | works in | actor, project | place | when the source names one |
 observedIn | was observed in | outcome | project | yes |
 hasRole | takes the role of | actor | role | when the source names one |
 studiedIn | was studied in | intervention | study | when the source names one |
+activates | put into effect, on a stated date for a stated place, | actor | instrument | when the source names one |
 
 ## Open files
 

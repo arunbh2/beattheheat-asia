@@ -1,6 +1,6 @@
 Title: Common Shade · Extreme heat in Asia, an open evidence platform
 Address: https://beattheheat.asia/
-Updated: 2026-12-19
+Updated: 2026-12-20
 Licence: CC BY 4.0
 
 > An open evidence platform on extreme heat in South and Southeast Asia: how heat breaks the systems people rely on, who it reaches first, and what helps.
@@ -197,11 +197,11 @@ Studies on the evidence map, by kind, from each study's own description. It grad
 
 Source: Common Shade evidence map. [Download the studies (CSV)](https://beattheheat.asia/evidence-map/studies.csv) · [Open the evidence map](https://beattheheat.asia/evidence-map/)
 
-### 2,178 of the 3,379 sources put through an automated word-for-word check passed it
+### 2,179 of the 3,380 sources put through an automated word-for-word check passed it
 
 The automated check covers the sources staged for it, a part of all 2,697 sources cited. Each is read for the exact words a claim rests on; a page that only opened is not evidence.
 
-**2,178**
+**2,179**
 - **Not every word found, or the page could not be opened automatically**1,201**
 
 Lines resting on words not found stay off the pages until their source passes.

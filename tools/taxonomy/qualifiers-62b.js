@@ -18,11 +18,15 @@ const L = require("./lib.js");
 const C = require("./companion.js");
 
 const DIR = path.join(L.DATA, "qualifiers");
-const ROLES = ["outcome", "finding", "condition", "unit", "corroborated", "disagreement", "reader", "not", "limitation"];
+// D-0062 adds "pre-activation" and "activation": a protocol's two trigger stages, kept apart from each other and from the activation itself
+const ROLES = ["outcome", "finding", "condition", "pre-activation", "activation", "unit", "corroborated", "disagreement", "reader", "not", "limitation"];
+// what a qualifier is about: the statement itself (the default) or, for a protocol's conditions, the instrument the statement names (D-0062)
+const ABOUT = ["statement", "instrument"];
 const KINDS = ["finding", "conditions", "delivery"];
 
+// "about" joins the fingerprint only when present, so every earlier qualifier keeps its hash
 const hash = q => L.sha(JSON.stringify(L.stable([q.id, q.kind, q.statement, q.statementHash, q.note || "", (q.items || []).map(i => [i.role, i.text]),
-  (q.refs || []).map(r => [r.sourceId, r.locator || "", r.terms || []]), q.version || "0.1.0"])));
+  (q.refs || []).map(r => [r.sourceId, r.locator || "", r.terms || []]), q.version || "0.1.0"].concat(q.about ? [q.about] : []))));
 
 function load(dir = DIR) {
   if (!fs.existsSync(dir)) return [];
@@ -40,6 +44,15 @@ function shape(q) {
   if (!Array.isArray(q.refs) || !q.refs.length) bad.push("at least one source reference");
   for (const r of q.refs || []) { if (typeof r.sourceId !== "string" || !r.sourceId) bad.push("source id"); if (!Array.isArray(r.terms) || !r.terms.length) bad.push("each reference names the terms it rests on"); }
   if ((q.items || []).some(i => i.role === "disagreement") && !(q.items || []).some(i => i.role === "reader")) bad.push("a disagreement carries a reader's explanation");
+  const roles = new Set((q.items || []).map(i => i.role));
+  if (q.about !== undefined && !ABOUT.includes(q.about)) bad.push("about is one of " + ABOUT.join(", "));
+  if (q.about === "instrument" && q.kind !== "conditions") bad.push("only a conditions qualifier is about the instrument");
+  if ((roles.has("pre-activation") || roles.has("activation")) && q.kind !== "conditions") bad.push("trigger stages belong to a conditions qualifier");
+  // D-0062: delivery is not measured impact; a delivery qualifier reports what was delivered, never an outcome or finding
+  if (q.kind === "delivery") {
+    if (roles.has("outcome") || roles.has("finding")) bad.push("a delivery qualifier carries no outcome or finding: delivery is not measured impact");
+    if (!roles.has("limitation")) bad.push("a delivery qualifier names its limitation");
+  }
   return bad;
 }
 // statements: Map id -> the stored record (as approved); publicIds: ids public in this edition
@@ -58,6 +71,9 @@ function gate(list, { statements, publicIds, approvals, found }) {
     const st = statements.get(q.statement);
     if (!st) why.push("qualifies no known statement");
     else if (C.hashStatement(st) !== q.statementHash) why.push("the statement changed since the qualifier was written");
+    // D-0062: an activation is one event; a measured finding never hangs from it
+    if (st && st.predicate === "activates" && q.kind === "finding") why.push("an activation statement carries no measured finding");
+    if (st && q.about === "instrument" && st.predicate !== "activates") why.push("an instrument qualifier needs a statement that names an instrument");
     if (!publicIds.has(q.statement)) why.push("the statement it qualifies is not public in this edition");
     for (const r of q.refs || []) if (!found(r.sourceId, r.terms || [])) why.push(`source ${r.sourceId}: not every term was found`);
     if (why.length) held.push({ id: q.id, statement: q.statement, why: [...new Set(why)] }); else out.push(q);
@@ -89,4 +105,4 @@ if (require.main === module) {
   for (const h of r.held) console.log("  held   " + h.id + " -> " + h.statement + ": " + h.why.join("; "));
 }
 
-module.exports = { DIR, ROLES, KINDS, hash, load, shape, gate };
+module.exports = { ABOUT, DIR, ROLES, KINDS, hash, load, shape, gate };

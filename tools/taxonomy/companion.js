@@ -25,7 +25,7 @@ const FILE = path.join(DIR, "records-04a.json"), REPORT = path.join(DIR, "state-
 const AS_OF = "2026-12-18";   // the report's fixed reading date, so two builds give the same bytes
 
 // the immutable part of a statement: what a companion is keyed to
-const hashStatement = s => L.sha(JSON.stringify(L.stable([s.id, s.subject, s.predicate, s.object, s.scope || null, s.period || null, s.claim, s.certainty, s.limitation, (s.refs || []).map(r => [r.sourceId, r.locator]), s.version || "0.1.0"])));
+const hashStatement = s => L.sha(JSON.stringify(L.stable([s.id, s.subject, s.predicate, s.object, s.scope || null, s.period || null, s.claim, s.certainty, s.limitation, (s.refs || []).map(r => [r.sourceId, r.locator]), s.version || "0.1.0"].concat(s.activation ? [s.activation] : []))));
 
 function statements() {
   const out = new Map();

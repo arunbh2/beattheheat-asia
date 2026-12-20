@@ -13589,9 +13589,9 @@ Why it was developed: People who plan for heat use the same word for different t
 
 What it enables: Find related work across collections. One term leads to the solutions, practices, cities and plans classified with it by a recorded decision. Describe a project before money is committed. Who is exposed, where, when, and what protects them, in terms a budget office and a field team read the same way. Check a heat investment. Questions on whether people can act on a warning, who can change the design and whether a service holds up in the heat. No score. Name what is still unknown. A worksheet for the gaps a project has not answered yet; an unknown is never counted as none. Trace a finding to its sources. Each evidence statement has a permanent page with its sources, place, period and limitation. Reuse the terms in your own tools. Open files in CSV, JSON, JSON-LD and SKOS Turtle, with a manifest of their hashes. A term describes. It does not certify, score or rank a project, a place or an organisation.
 
-Working edition 0.1.0-beta.4, published 2026-12-19. 232 terms in 16 facets, with 211 broader links and 118 related pairs. Each term has a definition, what it includes and leaves out, an example and a near miss.
+Working edition 0.1.0-beta.5, published 2026-12-20. 232 terms in 16 facets, with 211 broader links and 118 related pairs. Each term has a definition, what it includes and leaves out, an example and a near miss.
 
-In this edition: 1229 record classifications and 1 evidence statement, each resting on a recorded owner decision. A classification says what a record describes; it is not evidence of delivery or effectiveness. Not in this edition yet: readings of external frameworks such as India's Climate Finance Taxonomy, and matches to other vocabularies; those tables are published empty, with their schemas, so tools can rely on their shape. Where a page shows no classified record, finding or reading of a framework for a term, the answer is unknown, not none: it has not been reviewed yet.
+In this edition: 1229 record classifications and 2 evidence statements, each resting on a recorded owner decision. A classification says what a record describes; it is not evidence of delivery or effectiveness. Not in this edition yet: readings of external frameworks such as India's Climate Finance Taxonomy, and matches to other vocabularies; those tables are published empty, with their schemas, so tools can rely on their shape. Where a page shows no classified record, finding or reading of a framework for a term, the answer is unknown, not none: it has not been reviewed yet.
 
 Each term is written from pages and sources Common Shade had already checked, and its sources are listed on its page. A term appears here only once it carries a recorded approval that matches its current words; a term whose words change waits until it is approved again. Names in other scripts wait until a speaker confirms them. Labels are in English in this edition.
 
@@ -13608,7 +13608,7 @@ How terms connect, in plain words: Broader: A wider idea this term sits inside. 
 
 No match means the vocabulary has no term for those words yet. It is different from no evidence.
 
-Cite as: Common Shade (2026). Common Shade heat taxonomy, working edition 0.1.0-beta.4 (2026-12-19). https://beattheheat.asia/evidence/heat-taxonomy/
+Cite as: Common Shade (2026). Common Shade heat taxonomy, working edition 0.1.0-beta.5 (2026-12-20). https://beattheheat.asia/evidence/heat-taxonomy/
 
 CC BY 4.0 for Common Shade's original words (definitions, notes, examples and structure). Source titles, publishers and any words quoted from a source keep their owners' rights; they are cited here, not relicensed.
 

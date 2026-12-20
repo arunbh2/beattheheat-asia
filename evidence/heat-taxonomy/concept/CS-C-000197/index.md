@@ -1,11 +1,11 @@
 Title: Outcome · A shared language for heat
 Address: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000197/
-Updated: 2026-12-19
+Updated: 2026-12-20
 Licence: CC BY 4.0
 
 > Outcome: A change that protection aims for or that a study measures. Intended and observed outcomes are kept apart.
 
-[Working edition 0.1.0-beta.4, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.5, 2026-12-20](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 Results to look for
 
@@ -87,7 +87,7 @@ Working on one of these for a project? [Name what you still need to know](https:
 
 **Also called**: No other names recorded.
 
-**Version**: Term version 0.1.0, in working edition 0.1.0-beta.4.
+**Version**: Term version 0.1.0, in working edition 0.1.0-beta.5.
 
 **Permanent address**: [https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000197/](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000197/), identifier CS-C-000197
 

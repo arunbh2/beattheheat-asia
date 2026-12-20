@@ -1,11 +1,11 @@
 Title: Heatwave · A shared language for heat
 Address: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000002/
-Updated: 2026-12-19
+Updated: 2026-12-20
 Licence: CC BY 4.0
 
 > Heatwave: A spell of unusually hot weather lasting at least two to three days with a noticeable effect on people, measured against local thresholds rather than one universal number.
 
-[Working edition 0.1.0-beta.4, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.5, 2026-12-20](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 Kinds of heat
 
@@ -105,7 +105,7 @@ Working on one of these for a project? [Name what you still need to know](https:
 
 **Also called**: heat wave; heatwaves
 
-**Version**: Term version 0.1.0, in working edition 0.1.0-beta.4.
+**Version**: Term version 0.1.0, in working edition 0.1.0-beta.5.
 
 **Permanent address**: [https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000002/](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000002/), identifier CS-C-000002
 

@@ -95,7 +95,7 @@ function publicSnapshot(T, cfg = config()) {
   const Q = require("./qualifiers-62b.js"), SG = require("../source-gate.js");
   const qg = Q.gate(T.qualifiers || Q.load(), { statements: new Map((T.assertions || []).map(a => [a.id, a])), publicIds: new Set(t.assertions.map(a => a.id)), approvals: A, found: (id, terms) => SG.found(id, terms) });
   audit.qualifiers = qg.held;
-  t.qualifiers = qg.public.map(q => ({ id: q.id, kind: q.kind, statement: q.statement, note: q.note || "", items: q.items, refs: q.refs.map(r => ({ sourceId: r.sourceId, locator: r.locator || "" })) }));
+  t.qualifiers = qg.public.map(q => ({ id: q.id, kind: q.kind, statement: q.statement, about: q.about || "statement", note: q.note || "", items: q.items, refs: q.refs.map(r => ({ sourceId: r.sourceId, locator: r.locator || "" })) }));
   const known = new Set(t.sources.map(x => x.id));
   for (const r of t.qualifiers.flatMap(q => q.refs)) if (!known.has(r.sourceId)) { const g = SG.get(r.sourceId) || {}; known.add(r.sourceId);
     t.sources = t.sources.concat([{ id: r.sourceId, title: g.title || "", publisher: g.publisher || "", year: g.year || null, url: g.url || "", checked: SG.passed(r.sourceId) ? "passed" : "not passed" }]); }

@@ -1,11 +1,11 @@
 Title: Results to look for · A shared language for heat
 Address: https://beattheheat.asia/evidence/heat-taxonomy/facet/T14/
-Updated: 2026-12-19
+Updated: 2026-12-20
 Licence: CC BY 4.0
 
 > What would change for people? 11 terms in A shared language for heat.
 
-[Working edition 0.1.0-beta.4, 2026-12-19](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.5, 2026-12-20](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 Facet T14
 

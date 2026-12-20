@@ -92,8 +92,10 @@ function snapshot(T, opt = {}) {
     if (nr.duplicates) excluded.duplicateProvenance = (excluded.duplicateProvenance || 0) + nr.duplicates;
     const bad = nr.refs.filter(r => !passed(r.sourceId)).map(r => r.sourceId);
     if (bad.length || !nr.refs.length) { excluded.assertionsSourceNotPassed.push(s.id); continue; }
-    assertions.push({ id: s.id, uri: schemeUri.replace(/\/?$/, "/") + "assertion/" + encodeURIComponent(s.id), subject: s.subject, predicate: s.predicate, object: s.object, claim: s.claim || "",
-      scope: s.scope || "", period: s.period || "", certainty: s.certainty || "", limitation: s.limitation || "", refs: nr.refs, sources: refText(nr.refs) });
+    assertions.push(Object.assign({ id: s.id, uri: schemeUri.replace(/\/?$/, "/") + "assertion/" + encodeURIComponent(s.id), subject: s.subject, predicate: s.predicate, object: s.object, claim: s.claim || "",
+      scope: s.scope || "", period: s.period || "", certainty: s.certainty || "", limitation: s.limitation || "", refs: nr.refs, sources: refText(nr.refs) },
+      // D-0062: an activation's own fields (instrument, date, place, timing classification), only on an activates statement
+      s.activation ? { activation: { instrument: s.activation.instrument || "", operation: s.activation.operation || "", activatedOn: s.activation.activatedOn || "", geography: s.activation.geography || "", timing: s.activation.timing || "" } } : {}));
   }
   // qualifiers (Phase 6.2B): what a public statement measured, under which conditions, where its sources disagree.
   // Each is addressed on its statement's own address (a fragment), so it never needs an address of its own.
@@ -102,7 +104,7 @@ function snapshot(T, opt = {}) {
     if (!aUri.has(q.statement)) { (excluded.qualifiersNoStatement = excluded.qualifiersNoStatement || []).push(q.id); continue; }
     const nr = normRefs(q.refs);
     if (nr.invalid.length || !nr.refs.length || nr.refs.some(r => !passed(r.sourceId))) { (excluded.qualifiersSourceNotPassed = excluded.qualifiersSourceNotPassed || []).push(q.id); continue; }
-    qualifiers.push({ id: q.id, uri: aUri.get(q.statement) + "#" + String(q.id).replace(/:/g, "-"), statement: q.statement, kind: q.kind, note: q.note || "",
+    qualifiers.push({ id: q.id, uri: aUri.get(q.statement) + "#" + String(q.id).replace(/:/g, "-"), statement: q.statement, kind: q.kind, about: q.about || "statement", note: q.note || "",
       items: (q.items || []).map((x, i) => ({ n: String(i + 1), role: x.role, text: x.text })), refs: nr.refs, sources: refText(nr.refs) });
   }
   const usedSources = [...new Set(concepts.flatMap(c => c.refs.map(r => r.sourceId)).concat(assertions.flatMap(a => a.refs.map(r => r.sourceId)), qualifiers.flatMap(q => q.refs.map(r => r.sourceId))))].sort();
@@ -153,10 +155,14 @@ function triples(snap) {
     const refs = a.refs || [];
     for (const id of [...new Set(refs.map(r => r.sourceId))]) out.push([a.uri, NS.prov + "wasDerivedFrom", S(id)]);
     refs.forEach((r, i) => { const n = a.uri + "#source-" + (i + 1); out.push([a.uri, cs + "sourceReference", I(n)], [n, NS.rdf + "type", I(cs + "SourceReference")], [n, cs + "sourceId", S(r.sourceId)]); if (r.locator) out.push([n, cs + "locator", S(r.locator)]); });
+    // D-0062: one activation is an event with its own node; the timing term is a classification of that event, never its object
+    const v = a.activation;
+    if (v && v.instrument) { const n = a.uri + "#activation"; out.push([a.uri, cs + "activation", I(n)], [n, NS.rdf + "type", I(cs + "Activation")], [n, cs + "instrument", S(v.instrument)], [n, cs + "activatedOn", S(v.activatedOn)], [n, cs + "geography", S(v.geography, lang)]);
+      if (v.operation) out.push([n, cs + "operation", S(v.operation)]); if (v.timing) out.push([n, cs + "timing", u.has(v.timing) ? I(u.get(v.timing)) : S(v.timing)]); }
   }
   for (const q of snap.qualifiers || []) {
     const st = snap.assertions.find(a => a.id === q.statement);
-    out.push([q.uri, NS.rdf + "type", I(cs + "Qualifier")], [q.uri, cs + "qualifies", I(st.uri)], [q.uri, cs + "qualifierKind", S(q.kind)]);
+    out.push([q.uri, NS.rdf + "type", I(cs + "Qualifier")], [q.uri, cs + "qualifies", I(st.uri)], [q.uri, cs + "qualifierKind", S(q.kind)], [q.uri, cs + "about", S(q.about || "statement")]);
     if (q.note) out.push([q.uri, cs + "note", S(q.note, lang)]);
     for (const x of q.items) { const n = q.uri + "-item-" + x.n; out.push([q.uri, cs + "item", I(n)], [n, NS.rdf + "type", I(cs + "QualifierItem")], [n, cs + "position", S(x.n)], [n, cs + "role", S(x.role)], [n, cs + "text", S(x.text, lang)]); }
     for (const id of [...new Set(q.refs.map(r => r.sourceId))]) out.push([q.uri, NS.prov + "wasDerivedFrom", S(id)]);
@@ -190,7 +196,8 @@ const TABLES = {
   "assignments.csv": { key: "id", cols: ["id", "record", "concept", "field", "method", "quote", "meaning", "sources"], rows: s => s.assignments },
   "assertions.csv": { key: "id", cols: ["id", "uri", "subject", "predicate", "object", "claim", "scope", "period", "certainty", "limitation", "sources"], rows: s => s.assertions },
   "assertion-sources.csv": { key: "id+sourceId+locator", cols: ["id", "sourceId", "locator"], rows: s => s.assertions.flatMap(a => (a.refs || []).map(r => ({ id: a.id, sourceId: r.sourceId, locator: r.locator }))) },
-  "qualifiers.csv": { key: "id", cols: ["id", "uri", "statement", "kind", "note", "sources"], rows: s => s.qualifiers || [] },
+  "activations.csv": { key: "id", cols: ["id", "instrument", "operation", "activatedOn", "geography", "timing"], rows: s => s.assertions.filter(a => a.activation).map(a => Object.assign({ id: a.id }, a.activation)) },
+  "qualifiers.csv": { key: "id", cols: ["id", "uri", "statement", "kind", "about", "note", "sources"], rows: s => s.qualifiers || [] },
   "qualifier-items.csv": { key: "id+n", cols: ["id", "n", "role", "text"], rows: s => (s.qualifiers || []).flatMap(q => q.items.map(x => ({ id: q.id, n: x.n, role: x.role, text: x.text }))) },
   "qualifier-sources.csv": { key: "id+sourceId+locator", cols: ["id", "sourceId", "locator"], rows: s => (s.qualifiers || []).flatMap(q => q.refs.map(r => ({ id: q.id, sourceId: r.sourceId, locator: r.locator }))) }
 };
@@ -204,7 +211,10 @@ const DICT = {
   record: "The id of the record tagged or described.", field: "The field the words were read from.", method: "How the tag was found.", quote: "The words read.", meaning: "What the tag says about the record, and what it does not say.", sources: "Source ids and locators, joined for reading; assertion-sources.csv holds them one per row.",
   subject: "The record the statement is about.", object: "What the statement links it to.", claim: "The statement in words.", scope: "Where and to what it applies.", period: "When.", certainty: "How it is known.", limitation: "What it does not show.",
   statement: "The id of the published statement a qualifier belongs to.", note: "What the qualifier is about.", n: "The item's position within its qualifier.",
-  role: "What the item says: the outcome measured, a finding, a condition, a unit, a figure stated more than once, a disagreement between sources, why two figures are shown, what it is not, or a limitation.",
+  instrument: "The identifier of the pre-established protocol or plan that was activated, as the source writes it.", operation: "The operation number the activation was recorded under, where the source gives one.",
+  activatedOn: "The date of activation (YYYY-MM-DD).", geography: "The place the activation covers.", timing: "A timing term (facet T10) classifying when the action happens; a classification of the event, not the thing activated.",
+  about: "What the qualifier describes: the statement itself, or the instrument the statement names (a protocol's trigger conditions).",
+  role: "What the item says: the outcome measured, a finding, a condition, a protocol's pre-activation or activation stage, a unit, a figure stated more than once, a disagreement between sources, why two figures are shown, what it is not, or a limitation.",
   text: "The item in words. Disagreeing figures are kept side by side; none is chosen, added up or converted."
 };
 
@@ -373,6 +383,7 @@ function checks(snap, files, opt = {}) {
     back.hierarchy = rows("hierarchy"); back.related = rows("related"); const fm = rows("facets");
     back.facets = [...new Set(fm.map(f => f.facet))].map(id => ({ id, uri: snap.scheme.uri.replace(/\/?$/, "/") + "facet/" + id, label: fm.find(f => f.facet === id).facetLabel, members: fm.filter(f => f.facet === id).map(f => f.concept) }));
     back.mappings = rows("mappings"); back.assignments = rows("assignments"); const ar = rows("assertion-sources"); back.assertions = rows("assertions").map(a => Object.assign(a, { refs: ar.filter(r => r.id === a.id).map(r => ({ sourceId: r.sourceId, locator: r.locator })) }));
+    const av = rows("activations"); back.assertions.forEach(a => { const v = av.find(x => x.id === a.id); if (v) { const o = Object.assign({}, v); delete o.id; a.activation = o; } });
     const qi = rows("qualifier-items"), qs = rows("qualifier-sources");
     back.qualifiers = rows("qualifiers").map(q => Object.assign(q, { items: qi.filter(x => x.id === q.id).map(x => ({ n: x.n, role: x.role, text: x.text })), refs: qs.filter(r => r.id === q.id).map(r => ({ sourceId: r.sourceId, locator: r.locator })) })); return back; };
   const csvGet = n => readCsv(files[n + ".csv"].toString("utf8"));

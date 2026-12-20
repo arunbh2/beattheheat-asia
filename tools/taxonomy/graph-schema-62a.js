@@ -7,8 +7,11 @@
 // validate() is the one check a statement passes before it can be published; fixtures() tests it.
 const fs = require("fs"), path = require("path");
 const ROOT = path.join(__dirname, "..", "..");
-const P = JSON.parse(fs.readFileSync(path.join(ROOT, "data", "taxonomy", "predicates.json"), "utf8")).predicates;
-const VERSION = "0.1.0-beta.1";
+const KIT = JSON.parse(fs.readFileSync(path.join(ROOT, "data", "taxonomy", "predicates.json"), "utf8")).predicates;
+// Common Shade's additive extensions (D-0062: activates); the kit's eighteen stay as they are
+const EXT = (() => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, "data", "taxonomy", "predicates-ext.json"), "utf8")).predicates; } catch (e) { return []; } })();
+const P = KIT.concat(EXT);
+const VERSION = "0.1.0-beta.2";
 
 // the classes at the ends of a statement: a facet of the vocabulary, or a kind of record the site publishes
 const CLASSES = {
@@ -28,6 +31,12 @@ const CLASSES = {
   outcome: { label: "Result to look for", facets: ["T14"] },
   place: { label: "Place and conditions", facets: ["T16"], records: ["cities", "national"] },
   project: { label: "Plan, programme or project", facets: [], records: ["hap_archive", "social_protection", "city_ecosystem_activities"] },
+  // D-0062: a documented, pre-established protocol or plan that an institution can activate (an Early Action Protocol);
+  // it is a document with an identifier, not a service, a project being delivered or a measured result
+  instrument: { label: "Pre-established protocol or plan that is activated", facets: [], records: ["instruments"] },
+  // D-0062: when action happens (facet T10, such as anticipatory action); a timing term classifies an event's timing and is
+  // never the thing carried out, paid for or kept running
+  timing: { label: "When action happens", facets: ["T10"] },
   claim: { label: "Evidence statement", facets: [] },
   source: { label: "Checked source", facets: [] }
 };
@@ -52,14 +61,15 @@ const MEANING = {
   operatesIn: ["works in", "is where this works:", false],
   observedIn: ["was observed in", "is where this was observed:", true],
   hasRole: ["takes the role of", "is a role taken by", false],
-  studiedIn: ["was studied in", "studied", false]
+  studiedIn: ["was studied in", "studied", false],
+  activates: ["put into effect, on a stated date for a stated place,", "was put into effect by", false]
 };
 // the evidence kinds and certainty words of the existing evidence gate (tools/taxonomy/evidence.js), reused unchanged
 const EVIDENCE_KINDS = require("./evidence.js").KINDS;
 const CERTAINTY = ["documented", "reported", "proposed"];
 // a term's facet says which classes it can stand for at either end of a statement
 const FACET_CLASSES = { T01: ["hazard"], T02: ["measure"], T03: ["setting"], T04: ["population"], T05: ["driver"], T06: ["consequence"], T07: ["resource"],
-  T08: ["intervention", "mechanism"], T09: ["intervention"], T10: ["intervention"], T11: ["role", "actor"], T12: ["finance"], T13: ["study"], T14: ["outcome"], T15: [], T16: ["place"] };
+  T08: ["intervention", "mechanism"], T09: ["intervention"], T10: ["timing"], T11: ["role", "actor"], T12: ["finance"], T13: ["study"], T14: ["outcome"], T15: [], T16: ["place"] };
 // a record's collection says which class it stands for
 const RECORD_CLASSES = Object.fromEntries(Object.entries(CLASSES).flatMap(([c, v]) => (v.records || []).map(r => [r, c])));
 Object.assign(RECORD_CLASSES, { solution: "intervention", "insurance-product": "finance", study: "study" });
@@ -86,11 +96,13 @@ function schema() {
     ],
     facetClasses: FACET_CLASSES,
     classes: Object.entries(CLASSES).map(([id, c]) => ({ id, label: c.label, facets: c.facets, records: c.records || [] })),
-    predicates: P.map(p => ({ id: p.id, meaning: MEANING[p.id][0], inverse: MEANING[p.id][1], domain: p.from, range: p.to, transitive: false, symmetric: false,
+    extensions: EXT.map(p => ({ id: p.id, decision: p.decision, since: p.since, requires: p.requires || [], note: p.note })),
+    predicates: P.map(p => Object.assign({ id: p.id, meaning: MEANING[p.id][0], inverse: MEANING[p.id][1], domain: p.from, range: p.to, transitive: false, symmetric: false,
       evidence: MEANING[p.id][2] ? { required: true, kinds: EVIDENCE_KINDS, certainty: CERTAINTY, limitation: "required" } : { required: false, limitation: "required when the source names one" },
       provenance: { refs: "at least one checked source, each with a locator and the words it rests on", decision: "the recorded decision that approved the statement" },
       time: { validFrom: "optional date", validTo: "optional date", observedAt: p.id === "observedIn" ? "required date or period" : "optional" },
-      exceptions: ["Never inferred from a reading link or from another statement", "A reversed statement is a separate statement and needs its own evidence"] })),
+      exceptions: ["Never inferred from a reading link or from another statement", "A reversed statement is a separate statement and needs its own evidence"] },
+      p.decision ? { extension: { decision: p.decision, since: p.since, requires: p.requires || [], note: p.note } } : {})),
     structuredFields: { concept: ["definition", "include", "exclude", "example", "nearMiss"], note: "Include, exclude, example and near miss are separate structured fields of each term, never folded into the definition." }
   };
 }
@@ -112,6 +124,27 @@ function validate(s) {
     if (!s.limitation || String(s.limitation).trim().length < 10) out.push(`${p.id} needs its limitation in words`);
   }
   if (p.id === "observedIn" && !s.observedAt) out.push("observedIn needs the date or period it was observed");
+  if (p.id === "activates") out.push(...activationRules(s));
+  else if (s.activation) out.push("only an activates statement carries activation fields");
+  return out;
+}
+
+// D-0062: an activation is one dated event for one place. It names the instrument by its own identifier, may carry a timing
+// term (T10) as a classification, and never reads as delivery, receipt, a measured outcome or a standing service.
+const DELIVERY = /\b(deliver(ed|s|y)?|distribut(ed|es|ion)|reached|transferr?ed|paid|cash|received|recipients?|beneficiar(y|ies))\b/i;
+const OUTCOME = /\b(reduc(ed|es|tion)|prevent(ed|s)|avert(ed|s)|saved|lives|deaths?|improv(ed|es|ement)|protected|losses? avoided|avoided)\b/i;
+const STANDING = /\b(operates|runs|maintains|provides)\b[^.]*\b(forecast(ing)?|early warning|warning service)\b/i;
+function activationRules(s) {
+  const out = [], a = s.activation || {}, facet = s.facetOf || (() => null);
+  if (!a.instrument || !String(a.instrument).trim()) out.push("an activation names the instrument by its own identifier");
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(a.activatedOn || "")) out.push("an activation has its date (YYYY-MM-DD)");
+  if (!a.geography || !String(a.geography).trim()) out.push("an activation names the place it covers");
+  if (a.timing && s.facetOf && facet(a.timing) !== "T10") out.push("an activation's timing is a timing term (T10)");
+  const words = [s.claim || ""].join(" ");
+  if (DELIVERY.test(words)) out.push("an activation is not delivery: the claim speaks of delivery or receipt");
+  if (OUTCOME.test(words)) out.push("an activation is not a measured outcome: the claim speaks of an effect");
+  if (STANDING.test(words)) out.push("one activation is not a standing forecasting or warning service");
+  if (!s.limitation || String(s.limitation).trim().length < 10) out.push("an activation needs its limitation in words");
   return out;
 }
 
@@ -121,7 +154,8 @@ function fixtures() {
   const res = [];
   for (const p of P) {
     const ev = MEANING[p.id][2] ? { evidenceKind: "association", certainty: "documented", limitation: "One place and one season; not a general result." } : {};
-    const ok = Object.assign({ subject: { id: "x:1", class: p.from[0] }, predicate: p.id, object: { id: "y:1", class: p.to[0] }, refs: [{ sourceId: "src", locator: "p. 1" }] }, ev, p.id === "observedIn" ? { observedAt: "2025" } : {});
+    const ok = Object.assign({ subject: { id: "x:1", class: p.from[0] }, predicate: p.id, object: { id: "y:1", class: p.to[0] }, refs: [{ sourceId: "src", locator: "p. 1" }] }, ev, p.id === "observedIn" ? { observedAt: "2025" } : {},
+      p.id === "activates" ? { claim: "Fictional: an institution activated its protocol.", limitation: "One activation; not delivery or an outcome.", activation: { instrument: "FX-1", activatedOn: "2025-01-01", geography: "Fictional city" } } : {});
     const rev = Object.assign({}, ok, { subject: ok.object, object: ok.subject });
     const uns = Object.assign({}, ok, { refs: [] });
     const wrongClass = Object.keys(CLASSES).find(c => !p.to.includes(c));
@@ -141,7 +175,12 @@ const FIELDS = [
   ["assertion", "subject", "The record or term the statement is about."], ["assertion", "predicate", "One of the predicates below."], ["assertion", "object", "What the statement links it to."],
   ["assertion", "claim", "The statement in words."], ["assertion", "evidenceKind", "One of: " + EVIDENCE_KINDS.join(", ") + "."], ["assertion", "certainty", "One of: " + CERTAINTY.join(", ") + "."],
   ["assertion", "limitation", "What the statement does not show."], ["assertion", "refs", "Checked sources, each with a locator and the words it rests on."],
-  ["assertion", "validFrom / validTo / observedAt", "When the statement holds or was observed."], ["mapping", "concept", "The term's id."],
+  ["assertion", "validFrom / validTo / observedAt", "When the statement holds or was observed."],
+  ["assertion", "activation.instrument", "activates only (D-0062): the identifier of the pre-established protocol or plan, as the source writes it."],
+  ["assertion", "activation.activatedOn", "activates only: the date of activation (YYYY-MM-DD)."], ["assertion", "activation.geography", "activates only: the place the activation covers."],
+  ["assertion", "activation.operation", "activates only, optional: the operation number the activation was recorded under."],
+  ["assertion", "activation.timing", "activates only, optional: a timing term (T10) classifying the event, never the thing activated."],
+  ["qualifier", "about", "statement (the default) or instrument: a protocol's trigger conditions describe the instrument a statement names."], ["mapping", "concept", "The term's id."],
   ["mapping", "predicate", "skos:exactMatch or skos:closeMatch."], ["mapping", "target", "The other vocabulary's term address."], ["mapping", "justification", "Why the two terms match, in words."],
   ["record-index", "collections[].state", "classified or not yet classified, for every collection read."], ["record-index", "records[].concepts[]", "The terms a record carries, each with its field, words, meaning and decision."],
   ["record-index", "concepts{}", "For each term, the records that carry it (the way back from a term to its records)."]
@@ -154,4 +193,4 @@ function dictionaryCsv(sc = schema()) {
   return rows.map(r => r.map(csvCell).join(",")).join("\n") + "\n";
 }
 
-module.exports = { schema, validate, fixtures, dictionaryCsv, FIELDS, classesOf, CLASSES, FACET_CLASSES, RECORD_CLASSES, MEANING, VERSION };
+module.exports = { KIT, EXT, activationRules, schema, validate, fixtures, dictionaryCsv, FIELDS, classesOf, CLASSES, FACET_CLASSES, RECORD_CLASSES, MEANING, VERSION };
