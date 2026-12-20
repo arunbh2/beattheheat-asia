@@ -184,7 +184,8 @@ ${bar([{ label: E.checks.parts[0], count: ok, c: TINT[0], lv: "c:ok" }, { label:
 <p class="hp-chart__note">${esc(E.checks.note)}</p>
 <p class="hp-chart__src">${a(E.checks.go[0], esc(E.checks.go[1]), "", "ev-approach")}</p></figure>
 </div>
-<ul class="hp-open-q">${E.open(n(C.learningQuestions)).concat((() => { try { return require("./taxonomy/release-06.js").config().open ? [E.lang] : []; } catch (e) { return []; } })()).map(([u, t]) => `<li>${a(u, esc(t), "", "ev-open")}</li>`).join("")}</ul>
+${(() => { try { return require("./taxonomy/release-06.js").config().open; } catch (e) { return false; } })() ? `<div class="hp-tax" id="heat-taxonomy"><h3>${esc(E.lang.h)}</h3><p>${esc(E.lang.say)}</p><p>${a(E.lang.href, esc(E.lang.cta) + " →", "hp-arrow", "taxonomy")}</p></div>` : ""}
+<ul class="hp-open-q">${E.open(n(C.learningQuestions)).map(([u, t]) => `<li>${a(u, esc(t), "", "ev-open")}</li>`).join("")}</ul>
 </div></section>`;
 
   // 6. spend a day in the heat: the hours as a list, or, with the Heat Clock on (CLOCK.on in tools/home-text.js),

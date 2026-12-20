@@ -1,4 +1,4 @@
-Title: Tenants and informal settlement residents · A shared language for heat
+Title: Tenants and informal settlement residents · Heat Taxonomy
 Address: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000057/
 Updated: 2026-12-20
 Licence: CC BY 4.0

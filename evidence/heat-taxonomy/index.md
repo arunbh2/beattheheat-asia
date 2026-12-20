@@ -1,46 +1,45 @@
-Title: A shared language for heat
+Title: Heat Taxonomy - A shared language for heat
 Address: https://beattheheat.asia/evidence/heat-taxonomy/
 Updated: 2026-12-20
 Licence: CC BY 4.0
 
-> A shared language for heat: Common Shade's working vocabulary of terms for heat, people, places, protection, money and results, with definitions, connections, four tools and open downloads.
+> Heat Taxonomy, a shared language for heat: Common Shade's working vocabulary of terms for heat, people, places, protection, money and results, with definitions, connections, four tools and open downloads.
 
 [Working edition 0.1.0-beta.5, 2026-12-20](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
-Heat taxonomy
+# Heat Taxonomy
 
-# A shared language for heat
+A shared language for heat
 
-How does a hot market stall connect to a city budget?
+A municipal officer calls it shade. A public health practitioner calls it exposure reduction. A development bank calls it an adaptation investment. A street vendor might simply call it the difference between working and losing a day's income.
 
-Explore how heat affects people, compare ways to protect them and identify what you still need to know about a project.
+All four may be describing the same intervention.
+
+The Heat Taxonomy brings these perspectives together, helping people working across disciplines, institutions and geographies describe, compare and connect their work on extreme heat.
 
 - [Explore the connectionsStart with a person, a place, a kind of heat, a way to protect people, an institution, a way to pay or an outcome, and move one connection at a time.](https://beattheheat.asia/evidence/heat-taxonomy/explore/)
 - [Classify a projectDescribe a project in your own words or choose terms field by field. Suggestions show the words that triggered them, and nothing leaves this browser.](https://beattheheat.asia/evidence/heat-taxonomy/classify/)
 - [Check a heat investmentTen questions on whether an investment protects people from heat, as a checklist you fill in yourself. No tier, rating, advice or eligibility finding.](https://beattheheat.asia/evidence/heat-taxonomy/invest/)
 - [Name what you still need to knowWrite one evidence question about a population, a setting, a measure and an outcome, then print or save it with the evidence it needs and the next measurement.](https://beattheheat.asia/evidence/heat-taxonomy/gaps/)
 
-## Why it was developed
+## Why we built it
 
-People who plan for heat use the same word for different things. Cooling can mean a fan, a tree, a cooling centre or a payment that lets someone rest through the afternoon. A city team, a lender and a health worker reading the same proposal can each picture something else.
+Extreme heat cuts across health, livelihoods, housing, infrastructure, energy, water and finance. Yet each sector uses its own language, measures different outcomes and often works with different definitions of risk and resilience.
 
-Common Shade grew in many collections, each with its own labels: solutions, local practices, city pages, heat action plans, businesses and more. This vocabulary gives them one set of defined terms, each with what it includes, what it leaves out, a near miss and the sources it was drawn from, so a record, a page and a download describe a situation in the same words.
+This makes it difficult to compare interventions, identify gaps, connect research with practice and understand where investment is needed.
 
-## What it enables
+The Heat Taxonomy provides a common reference point while recognising that local conditions, lived experiences and institutional responsibilities differ.
 
-**Find related work across collections**: One term leads to the solutions, practices, cities and plans classified with it by a recorded decision.
+## What it helps you do
 
-**Describe a project before money is committed**: Who is exposed, where, when, and what protects them, in terms a budget office and a field team read the same way.
+- **Understand the terms** See what a term includes, what it excludes and where its boundaries lie. In this edition: 232 terms, each with a definition, an example and a near miss.
+- **Connect different perspectives** Explore how heat risks, people, places, interventions, institutions and financing relate to one another. In this edition the links between terms are ways to move around the vocabulary (211 broader links and 118 related pairs), not evidence of cause.
+- **Compare approaches** Describe projects using consistent terminology across different sectors and geographies. Classify a project suggests terms from your own words; it does not score, rank or certify anything.
+- **Examine the evidence** Distinguish intended protection, implementation and demonstrated outcomes. In this edition: 2 evidence statements and 1229 record classifications, each resting on a recorded decision; most terms have no evidence statement yet.
+- **Identify what is missing** Recognise unanswered questions and opportunities for further investigation. The worksheet records what a project still needs to know; an unknown is never counted as none.
+- **Reuse the knowledge**
 
-**Check a heat investment**: Questions on whether people can act on a warning, who can change the design and whether a service holds up in the heat. No score.
-
-**Name what is still unknown**: A worksheet for the gaps a project has not answered yet; an unknown is never counted as none.
-
-**Trace a finding to its sources**: Each evidence statement has a permanent page with its sources, place, period and limitation.
-
-**Reuse the terms in your own tools**: Open files in CSV, JSON, JSON-LD and SKOS Turtle, with a manifest of their hashes.
-
-A term describes. It does not certify, score or rank a project, a place or an organisation.
+This is a working edition. It has not been independently validated, it does not cover every collection or place, and a term describes: it does not certify, score or rank a project, a place or an organisation.
 
 ## Working edition What this edition is
 
@@ -98,6 +97,8 @@ Each facet asks one question of a situation. Together they hold 232 terms.
 - [Results to look for](https://beattheheat.asia/evidence/heat-taxonomy/facet/T14/)
 - [How far along it is](https://beattheheat.asia/evidence/heat-taxonomy/facet/T15/)
 - [Place and conditions](https://beattheheat.asia/evidence/heat-taxonomy/facet/T16/)
+
+The Heat Taxonomy is a working resource. It will evolve as new evidence, practical experience and perspectives become available. We welcome corrections, suggestions and examples from practice. [Send a correction](https://beattheheat.asia/corrections/) or [share an example from practice](https://beattheheat.asia/join/).
 
 ## Where to go next
 

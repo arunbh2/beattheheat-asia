@@ -1,4 +1,4 @@
-Title: Check a heat investment · A shared language for heat
+Title: Check a heat investment · Heat Taxonomy
 Address: https://beattheheat.asia/evidence/heat-taxonomy/invest/
 Updated: 2026-12-20
 Licence: CC BY 4.0

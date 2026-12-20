@@ -1,6 +1,6 @@
 Title: Ladakh: how the hot season has changed
 Address: https://beattheheat.asia/atlas/india/ladakh/
-Updated: 2026-12-19
+Updated: 2026-12-20
 Licence: CC BY 4.0
 
 > Ladakh, district by district: days over 40 °C, warm nights and the hottest day, observed since 1981 and projected to 2060, each with its source and the check it passed.
@@ -193,19 +193,23 @@ Meeting both lines is not a measure of risk, need or any government's work, and 
 
 From the [India heat action plan archive](https://beattheheat.asia/resources/heat-action-plans/india/), as printed. A plan's presence here says nothing about how it is carried out.
 
-## What to check here
+## What to check locally
 
-### What the map tells us
+### What the available information tells us
 
 - Each figure on this page names its level (country, state, district or city) and its date. A city inside a district never takes the district's label. (Common Shade's editorial rule)
 
-### What it cannot tell us
+### What it cannot establish on its own
 
-### What to check locally
+### Questions worth investigating
 
-- The plan names a cooling space. Who opens it when the power goes off? (Common Shade's editorial rule)
+- Do homes cool down overnight, or does the heat stay in the rooms where people sleep? (Common Shade's question)
+- Can older persons and persons with disabilities reach a cool place, get in and stay as long as they need? (Common Shade's question)
+- Where do people wait or work through the hottest hours, at bus stops, clinic queues and market stalls, and is there shade and somewhere to sit? (Common Shade's question)
 
-[What to check here](https://beattheheat.asia/plan/field-check/?place=state-ladakh)
+### Sources
+
+[Prepare a visit: What to check on the ground](https://beattheheat.asia/plan/field-check/?place=state-ladakh)
 
 ## How the figures were made
 

@@ -1,4 +1,4 @@
-Title: Reduced exposure · A shared language for heat
+Title: Reduced exposure · Heat Taxonomy
 Address: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000198/
 Updated: 2026-12-20
 Licence: CC BY 4.0

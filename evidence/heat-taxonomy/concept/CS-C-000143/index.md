@@ -1,4 +1,4 @@
-Title: Decision maker · A shared language for heat
+Title: Decision maker · Heat Taxonomy
 Address: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000143/
 Updated: 2026-12-20
 Licence: CC BY 4.0

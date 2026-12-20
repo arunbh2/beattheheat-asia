@@ -1,6 +1,6 @@
 Title: Extreme heat in Bangkok: plans, cycles and who is at work | Common Shade
 Address: https://beattheheat.asia/cities/bangkok/
-Updated: 2026-12-19
+Updated: 2026-12-20
 Licence: CC BY 4.0
 
 > A tropical megacity where heat costs lives, livelihoods and a share of the city’s economy. Heat plan: heat plan in force.
@@ -329,21 +329,25 @@ Listing does not imply partnership, affiliation or endorsement.
 
 Plans and law, warnings, rules for heat at work, cooling, money and other cities in Thailand: [the Thailand country snapshot](https://beattheheat.asia/countries/thailand/).
 
-## What to check here
+## What to check locally
 
-### What the map tells us
+### What the available information tells us
 
 - Each figure on this page names its level (country or city) and its date. A country figure is never read as the city's. (Common Shade's editorial rule)
+- Heat over time on this page comes from one named weather station's daily record, read against that station's own past. (Common Shade's editorial rule)
 
-### What it cannot tell us
+### What it cannot establish on its own
 
-### What to check locally
+### Questions worth investigating
 
-- The plan names a cooling space. Who opens it when the power goes off? (Common Shade's editorial rule)
+- The city's heat plan names cooling spaces. Who opens them, and what happens when the power goes off? (Common Shade's question, asked because the plan recorded on this page names cooling spaces)
+- Who looks after shade, trees and water points once they are in place, and who pays for that? (Common Shade's question, asked because this page describes the green-displacement loop and the reactive-spending loop)
+- Do homes cool down overnight, or does the heat stay in the rooms where people sleep? (Common Shade's question, asked because this page describes the sleepless-nights loop)
+- Can people who work outdoors or in hot workplaces take a break in the hottest hours without losing income? (Common Shade's question, asked because this page describes the poverty–heat trap)
 
-These limits come from studies made in India. They describe how maps and readings work in general, so they apply here as questions to check, not as findings about this city.
+### Sources
 
-[What to check here](https://beattheheat.asia/plan/field-check/?place=bangkok)
+[Prepare a visit: What to check on the ground](https://beattheheat.asia/plan/field-check/?place=bangkok)
 
 **Where heat's costs land here.** Checked records of where heat's costs fall in this place: on work and earnings, health and care, household budgets, public budgets and more.
 
@@ -411,7 +415,7 @@ Developments in Thailand tracked on Signals, newest first, with the furthest ste
 
 ## Where to go next
 
-Terms used for this record in the shared language for heat: [Urban setting](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000224/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
+Terms used for this record in the Heat Taxonomy: [Urban setting](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000224/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
 
 ## What’s still missing here
 
@@ -454,6 +458,9 @@ Show every source and credit
 - [Bank of Thailand](https://www.bot.or.th/en/financial-innovation/sustainable-finance/green/FIPCS-internalizing_environmental_and_climate_change.html) bot.or.th
 - [United Nations Development Programme (UNDP)](https://www.undp.org/thailand/publications/bangkok-financing-strategy-tackling-urban-heat) undp.org
 - [Asian Development Bank](https://www.preventionweb.net/publication/beating-heat-investing-pro-poor-solutions-urban-resilience) preventionweb.net
+- [How Extreme Heat is Impacting India: Assessing District-level Heat Risk](https://www.ceew.in/sites/default/files/ceew-madrehow-extreme-heat-is-impacting-india-final-web-file.pdf) ceew.in
+- [CHAITRA - City Heat Action Intelligence and Risk Atlas: scaling data-driven heat action planning](https://iecc.gspp.berkeley.edu/wp-content/uploads/2026/09/IECC-CHAITRA-Report-SEP-26-web-FINAL.pdf) iecc.gspp.berkeley.edu
+- [Critical Perspectives on Extreme Heat in India](https://clje.law.harvard.edu/app/uploads/2026/04/April-2026-Critical-Perspectives-on-Extreme-Heat-in-India_web.pdf) clje.law.harvard.edu
 - [World Bank, 2025](https://documents1.worldbank.org/curated/en/099032525024532810/pdf/P181082-9cc5dd2a-bc60-49ed-a145-c3a8621dc1f4.pdf) documents1.worldbank.org
 - [Securities and Exchange Commission, Thailand, 2022](https://www.sec.or.th/TH/Documents/OneReport/OneReport-ESG.pdf) sec.or.th
 - [Tilleke &amp; Gibbins, 2021](https://www.tilleke.com/insights/thailands-sec-unifies-annual-report-listed-companies/35/) tilleke.com

@@ -161,4 +161,7 @@ a.dz-pill::after { content: ""; position: absolute; inset: -6px -4px; }
 .fc-list { padding-left: 1.15em; line-height: 1.55; margin: 0; }
 .fc-list li { margin-bottom: 8px; }
 .fc-src { font-size: var(--fs-14); color: var(--grey-700); }
+.fc-refs { margin-top: 16px; }
+.fc-refs ol { padding-left: 1.4em; margin: 0; font-size: var(--fs-14); line-height: 1.5; color: var(--grey-700); }
+.fc-refs li { margin-bottom: 4px; }
 .fc-map__go { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; }

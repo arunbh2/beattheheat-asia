@@ -1,4 +1,4 @@
-Title: How records connect to terms · A shared language for heat
+Title: How records connect to terms · Heat Taxonomy
 Address: https://beattheheat.asia/evidence/heat-taxonomy/connections/
 Updated: 2026-12-20
 Licence: CC BY 4.0

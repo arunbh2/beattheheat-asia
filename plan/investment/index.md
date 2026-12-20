@@ -1,6 +1,6 @@
 Title: Assess a heat investment
 Address: https://beattheheat.asia/plan/investment/
-Updated: 2026-12-19
+Updated: 2026-12-20
 Licence: CC BY 4.0
 
 > Check who can benefit from a heat investment, compare options and decide what still needs evidence. Five tasks, blank worksheets, answers kept in your browser only.
@@ -79,7 +79,7 @@ A structured aid for a team preparing or reviewing a heat investment. No worked 
 
 [What to check on the ground](https://beattheheat.asia/plan/field-check/)
 
-A shared language for heat
+Heat Taxonomy
 
 [Name what you still need to know](https://beattheheat.asia/evidence/heat-taxonomy/gaps/): Write one evidence question for this investment: population, setting, measure and outcome, with the evidence it needs and the next measurement.
 

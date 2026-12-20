@@ -1,4 +1,4 @@
-Title: Heat action plan · A shared language for heat
+Title: Heat action plan · Heat Taxonomy
 Address: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000131/
 Updated: 2026-12-20
 Licence: CC BY 4.0

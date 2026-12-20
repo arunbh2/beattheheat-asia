@@ -102,7 +102,7 @@ Each action pack holds what the action is, who acts, how it is measured, example
 
 ## Where to go next
 
-- Which words does Common Shade use, and what do they mean?[Look up a term in the shared language for heat](https://beattheheat.asia/evidence/heat-taxonomy/explore/)
+- Which words does Common Shade use, and what do they mean?[Look up a term in the Heat Taxonomy](https://beattheheat.asia/evidence/heat-taxonomy/explore/)
 - Where is the evidence behind a pack?[Open the evidence map](https://beattheheat.asia/evidence-map/)
 
 ---

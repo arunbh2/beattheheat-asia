@@ -1,9 +1,9 @@
-Title: How we know · A shared language for heat
+Title: How we know · Heat Taxonomy
 Address: https://beattheheat.asia/evidence/heat-taxonomy/facet/T13/
 Updated: 2026-12-20
 Licence: CC BY 4.0
 
-> How was it studied? 12 terms in A shared language for heat.
+> How was it studied? 12 terms in the Heat Taxonomy.
 
 [Working edition 0.1.0-beta.5, 2026-12-20](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 

@@ -1,6 +1,6 @@
 Title: Extreme heat in Delhi: plans, cycles and who is at work | Common Shade
 Address: https://beattheheat.asia/cities/delhi/
-Updated: 2026-12-19
+Updated: 2026-12-20
 Licence: CC BY 4.0
 
 > A capital of extreme pre-monsoon heat, street trade and falling groundwater. Heat plan: heat plan in force.
@@ -429,19 +429,24 @@ Listing does not imply partnership, affiliation or endorsement.
 
 Plans and law, warnings, rules for heat at work, cooling, money and other cities in India: [the India country snapshot](https://beattheheat.asia/countries/india/).
 
-## What to check here
+## What to check locally
 
-### What the map tells us
+### What the available information tells us
 
 - Each figure on this page names its level (country, state, district or city) and its date. A city inside a district never takes the district's label. (Common Shade's editorial rule)
+- Heat over time on this page comes from one named weather station's daily record, read against that station's own past. (Common Shade's editorial rule)
 
-### What it cannot tell us
+### What it cannot establish on its own
 
-### What to check locally
+### Questions worth investigating
 
-- The plan names a cooling space. Who opens it when the power goes off? (Common Shade's editorial rule)
+- Can people who work outdoors or in hot workplaces take a break in the hottest hours without losing income? (Common Shade's question, asked because this page describes the invisible-deaths loop and the heat credit squeeze)
+- Where can people get safe drinking water in the hottest hours, and who pays for it? (Common Shade's question, asked because this page describes the groundwater loop)
+- Who looks after shade, trees and water points once they are in place, and who pays for that? (Common Shade's question, asked because this page describes the dying-green loop)
 
-[What to check here](https://beattheheat.asia/plan/field-check/?place=delhi)
+### Sources
+
+[Prepare a visit: What to check on the ground](https://beattheheat.asia/plan/field-check/?place=delhi)
 
 **Where heat's costs land here.** Checked records of where heat's costs fall in this place: on work and earnings, health and care, household budgets, public budgets and more.
 
@@ -575,7 +580,7 @@ Developments in India tracked on Signals, newest first, with the furthest step e
 
 ## Where to go next
 
-Terms used for this record in the shared language for heat: [Urban setting](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000224/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
+Terms used for this record in the Heat Taxonomy: [Urban setting](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000224/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
 
 ## What’s still missing here
 
@@ -628,6 +633,9 @@ Show every source and credit
 - [Indo-Global Social Service Society (IGSSS)](https://india.mongabay.com/2025/01/when-heat-rises-incomes-fall-for-the-informal-workforce/) india.mongabay.com
 - [Mahila Housing Trust](https://citizenmatters.in/new-cool-roof-solutions-heat-in-informal-settlements/) citizenmatters.in
 - [Self Employed Women’s Association (SEWA)](https://www.swissre.com/our-business/public-sector-solutions/insights/parametric-structure-for-sewa-in-south-east-asia.html) swissre.com
+- [How Extreme Heat is Impacting India: Assessing District-level Heat Risk](https://www.ceew.in/sites/default/files/ceew-madrehow-extreme-heat-is-impacting-india-final-web-file.pdf) ceew.in
+- [CHAITRA - City Heat Action Intelligence and Risk Atlas: scaling data-driven heat action planning](https://iecc.gspp.berkeley.edu/wp-content/uploads/2026/09/IECC-CHAITRA-Report-SEP-26-web-FINAL.pdf) iecc.gspp.berkeley.edu
+- [Critical Perspectives on Extreme Heat in India](https://clje.law.harvard.edu/app/uploads/2026/04/April-2026-Critical-Perspectives-on-Extreme-Heat-in-India_web.pdf) clje.law.harvard.edu
 - [Delhi Electricity Regulatory Commission (DERC), 2025](https://www.derc.gov.in/sites/default/files/Order%20in%20Petition%20No.%2064_2024%20-%2018.06.2025.pdf) derc.gov.in
 - [International Institute for Environment and Development (IIED), 2026](https://www.iied.org/sites/default/files/pdfs/2026-07/22750iied.pdf) iied.org
 - [Mahila Housing Trust (MHT) / The Earthshot Prize, 2026](https://earthshotprize.org/winners-finalists/mahila-housing-trust/) earthshotprize.org

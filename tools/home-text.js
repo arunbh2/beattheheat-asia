@@ -128,7 +128,7 @@ const EVIDENCE = {
     go: ["/approach/", "How Common Shade checks a claim"],
   },
   // shown only while the Heat Taxonomy's working edition is published (data/taxonomy/release.json)
-  lang: ["/evidence/heat-taxonomy/#why", "A shared language for heat: why the terms were defined"],
+  lang: Object.assign({ href: "/evidence/heat-taxonomy/" }, require("./heat-taxonomy-text.js").HOME),
   open: (q) => [["/evidence-map/#questions", `${q} questions nobody has answered yet`], ["/corrections/", "Corrections, made in the open"], ["/sources/", "Every source, listed"]],
 };
 

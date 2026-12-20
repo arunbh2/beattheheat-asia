@@ -1,6 +1,6 @@
 Title: Extreme heat in Phnom Penh: plans, cycles and who is at work | Common Shade
 Address: https://beattheheat.asia/cities/phnompenh/
-Updated: 2026-12-19
+Updated: 2026-12-20
 Licence: CC BY 4.0
 
 > A fast-growing capital of garment factories and metal roofs, where the hot season peaks before the rains. Heat plan: no published city heat plan found.
@@ -228,21 +228,24 @@ Children pulled out of school earn less as adults, and poorer families pull more
 
 Listing does not imply partnership, affiliation or endorsement.
 
-## What to check here
+## What to check locally
 
-### What the map tells us
+### What the available information tells us
 
 - Each figure on this page names its level (country or city) and its date. A country figure is never read as the city's. (Common Shade's editorial rule)
 
-### What it cannot tell us
+### What it cannot establish on its own
 
-### What to check locally
+### Questions worth investigating
 
-- The plan names a cooling space. Who opens it when the power goes off? (Common Shade's editorial rule)
+- Which indoor spaces stay hot while people use them: rooms at home, classrooms, workshops? (Common Shade's question, asked because this page describes the cooling trap and the lost-schooling loop)
+- Where do people wait or work through the hottest hours, at bus stops, clinic queues and market stalls, and is there shade and somewhere to sit? (Common Shade's question, asked because this page describes the lost-schooling loop and the poverty–heat trap)
+- Do homes cool down overnight, or does the heat stay in the rooms where people sleep? (Common Shade's question, asked because this page describes the cooling trap)
+- Can people who work outdoors or in hot workplaces take a break in the hottest hours without losing income? (Common Shade's question, asked because this page describes the poverty–heat trap)
 
-These limits come from studies made in India. They describe how maps and readings work in general, so they apply here as questions to check, not as findings about this city.
+### Sources
 
-[What to check here](https://beattheheat.asia/plan/field-check/?place=phnompenh)
+[Prepare a visit: What to check on the ground](https://beattheheat.asia/plan/field-check/?place=phnompenh)
 
 **Businesses offering protection here.** Businesses that say they sell or deliver protection from heat in this country: cooling, cool roofs, cold storage, heat sensors, warnings, insurance and more.
 
@@ -267,7 +270,7 @@ Developments in Cambodia tracked on Signals, newest first, with the furthest ste
 
 ## Where to go next
 
-Terms used for this record in the shared language for heat: [Urban setting](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000224/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
+Terms used for this record in the Heat Taxonomy: [Urban setting](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000224/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
 
 ## What’s still missing here
 
@@ -308,6 +311,8 @@ Show every source and credit
 - [UN ESCAP](https://unescap.org/our-work/environment-development/cities-for-a-sustainable-future/addressing-urban-extreme-heat) unescap.org
 - [Asian Development Bank](https://www.preventionweb.net/publication/beating-heat-investing-pro-poor-solutions-urban-resilience) preventionweb.net
 - [World Bank](https://www.worldbank.org/en/region/sar/publication/a-livable-future-protecting-jobs-and-growth-from-extreme-heat-in-south-asia-s-cities) worldbank.org
+- [How Extreme Heat is Impacting India: Assessing District-level Heat Risk](https://www.ceew.in/sites/default/files/ceew-madrehow-extreme-heat-is-impacting-india-final-web-file.pdf) ceew.in
+- [CHAITRA - City Heat Action Intelligence and Risk Atlas: scaling data-driven heat action planning](https://iecc.gspp.berkeley.edu/wp-content/uploads/2026/09/IECC-CHAITRA-Report-SEP-26-web-FINAL.pdf) iecc.gspp.berkeley.edu
 
 Text and data © Common Shade contributors, CC BY 4.0; linked sources and data remain their owners'. [Every source Common Shade cites](https://beattheheat.asia/sources/) · [How to cite this page](https://beattheheat.asia/cite/)
 

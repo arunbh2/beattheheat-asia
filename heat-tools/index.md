@@ -1,6 +1,6 @@
 Title: Heat Tool Finder: which heat tool fits your decision
 Address: https://beattheheat.asia/heat-tools/
-Updated: 2026-12-19
+Updated: 2026-12-20
 Licence: CC BY 4.0
 
 > Find tools for heat warnings, risk assessment, cooling and protection planning in South and Southeast Asia. Compare what each needs, what it gives and where its limits matter.
@@ -940,7 +940,7 @@ Inspired by UNEP FI's approach to making risk tools easier to compare. Independe
 
 Measures [Same afternoon, different work](https://beattheheat.asia/wet-bulb-wall/#same-afternoon): the same weather read for light and heavy work, in shade and sun, and seven measures of heat side by side.
 
-A shared language for heat
+Heat Taxonomy
 
 [Classify a project in shared terms](https://beattheheat.asia/evidence/heat-taxonomy/classify/): Describe a project in your own words and get suggested terms with the words that triggered them; nothing leaves your browser.
 

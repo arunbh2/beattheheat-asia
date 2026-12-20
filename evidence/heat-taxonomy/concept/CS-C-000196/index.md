@@ -1,4 +1,4 @@
-Title: Economic modelling · A shared language for heat
+Title: Economic modelling · Heat Taxonomy
 Address: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000196/
 Updated: 2026-12-20
 Licence: CC BY 4.0

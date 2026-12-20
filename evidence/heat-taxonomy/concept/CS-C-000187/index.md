@@ -1,4 +1,4 @@
-Title: Field measurement and observation · A shared language for heat
+Title: Field measurement and observation · Heat Taxonomy
 Address: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000187/
 Updated: 2026-12-20
 Licence: CC BY 4.0

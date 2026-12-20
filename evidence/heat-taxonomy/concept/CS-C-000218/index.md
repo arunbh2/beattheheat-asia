@@ -1,4 +1,4 @@
-Title: Discontinued · A shared language for heat
+Title: Discontinued · Heat Taxonomy
 Address: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000218/
 Updated: 2026-12-20
 Licence: CC BY 4.0

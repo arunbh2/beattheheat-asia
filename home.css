@@ -169,6 +169,10 @@
 .hp-chart__src { margin: var(--s-3) 0 0; font-size: var(--fs-12); line-height: 1.5; color: var(--grey-700); }
 .hp-chart__src a { text-decoration: underline; text-decoration-color: var(--orange); text-underline-offset: 3px; }
 .hp-chart__note { margin: var(--s-3) 0 0; font-family: var(--font-serif); font-size: var(--fs-18); line-height: 1.55; }
+.hp-tax { margin: var(--s-6) 0 0; padding: var(--s-4) 0 0; border-top: 1px solid var(--line-strong); max-width: 46rem; }
+.hp-tax h3 { font-size: var(--fs-18); line-height: 1.15; margin: 0 0 var(--s-2); }
+.hp-tax p { margin: 0 0 var(--s-2); }
+.hp-tax .hp-arrow { display: inline-flex; align-items: center; min-height: 44px; }
 .hp-open-q { display: flex; flex-wrap: wrap; gap: var(--s-2) var(--s-5); margin: var(--s-6) 0 0; padding: var(--s-4) 0 0; border-top: 1px solid var(--line-strong); list-style: none; font-size: var(--fs-16); }
 .hp-open-q a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; text-decoration: underline; text-decoration-color: var(--orange); text-decoration-thickness: 2px; text-underline-offset: 4px; }
 

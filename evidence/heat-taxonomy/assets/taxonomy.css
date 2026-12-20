@@ -5,6 +5,9 @@
 .tx h3{font-size:var(--fs-18,1.125rem);line-height:1.15;margin:1.25rem 0 .4rem}
 .tx p,.tx li,.tx dd{max-width:68ch}
 .tx-lede{font-family:var(--font-serif,Georgia,serif);font-size:1.25rem;line-height:1.45;color:var(--grey-700)}
+.tx-helps{padding-left:1.4em;margin:.5rem 0}
+.tx-helps li{margin-bottom:.5rem;line-height:1.55}
+.tx-close{margin-top:2rem;padding-top:1rem;border-top:1px solid var(--line);font-size:var(--fs-14,.875rem);line-height:1.5;color:var(--grey-700)}
 .tx-qq{font-size:var(--fs-22,1.375rem);font-weight:700;line-height:1.15;margin:.25rem 0 .5rem}
 .tx-kick,.tx-kind,.tx-ed__l,.lab{font-size:var(--fs-12,.75rem);font-weight:700;letter-spacing:var(--label-track,.08em);text-transform:uppercase;color:var(--grey-700)}
 .tx-sec,.sec{font-size:var(--fs-14,.875rem);line-height:1.5;color:var(--grey-700)}

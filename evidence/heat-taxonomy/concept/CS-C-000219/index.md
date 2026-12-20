@@ -1,4 +1,4 @@
-Title: Status not documented · A shared language for heat
+Title: Status not documented · Heat Taxonomy
 Address: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000219/
 Updated: 2026-12-20
 Licence: CC BY 4.0

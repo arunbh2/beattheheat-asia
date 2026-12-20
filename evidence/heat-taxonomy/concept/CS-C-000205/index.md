@@ -1,4 +1,4 @@
-Title: Affordable access to cooling · A shared language for heat
+Title: Affordable access to cooling · Heat Taxonomy
 Address: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000205/
 Updated: 2026-12-20
 Licence: CC BY 4.0

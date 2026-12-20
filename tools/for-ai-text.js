@@ -52,7 +52,7 @@ const ENDPOINTS = [
   ...(require("fs").existsSync(require("path").join(__dirname, "..", "v1", "water", "pulse.json")) ? [["/v1/water/pulse.json", "the water pulse: modelled rain, drying power, soil moisture and river flow for every covered city, read daily, with local reports and data credits; figures only, never ranked", "JSON"]] : []),
   // the heat taxonomy's working edition, listed only while it is published (data/taxonomy/release.json)
   ...((() => { try { return require("./taxonomy/release-06.js").config().open; } catch (e) { return false; } })() ? [
-    ["/evidence/heat-taxonomy/", "A shared language for heat: the Heat Taxonomy's working edition, with a page per term and facet", "HTML"],
+    ["/evidence/heat-taxonomy/", "Heat Taxonomy - A shared language for heat: the working edition, with a page per term and facet", "HTML"],
     ["/evidence/heat-taxonomy/downloads/manifest.json", "the Heat Taxonomy's release manifest: edition, date, every download with its hash", "JSON"],
     ["/evidence/heat-taxonomy/downloads/snapshot.json", "the Heat Taxonomy's approved terms with definitions, includes, excludes, examples, near misses, sources, recorded classifications and approved evidence statements", "JSON"],
     ["/evidence/heat-taxonomy/downloads/scheme.jsonld", "the Heat Taxonomy as SKOS in JSON-LD", "JSON-LD"],

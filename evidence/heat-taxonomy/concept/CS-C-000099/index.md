@@ -1,4 +1,4 @@
-Title: Increase air movement · A shared language for heat
+Title: Increase air movement · Heat Taxonomy
 Address: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000099/
 Updated: 2026-12-20
 Licence: CC BY 4.0

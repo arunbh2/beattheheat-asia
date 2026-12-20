@@ -5467,7 +5467,7 @@ Services the site reads from as you use it.
 ## Where to go next
 
 - What do these sources show when read together?[Open the evidence map](https://beattheheat.asia/evidence-map/)
-- What does a heat term mean here?[Look up a term in the shared language for heat](https://beattheheat.asia/evidence/heat-taxonomy/explore/)
+- What does a heat term mean here?[Look up a term in the Heat Taxonomy](https://beattheheat.asia/evidence/heat-taxonomy/explore/)
 
 ---
 Human edition: https://beattheheat.asia/sources/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

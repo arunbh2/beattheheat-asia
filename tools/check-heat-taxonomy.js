@@ -38,6 +38,7 @@ const cfg = R.config();
 if (!cfg.open) {
   ok(!fs.existsSync(B.OUT), `the release flag is closed (${cfg.why}) but ${B.DIR}/ exists: rebuild so the folder is removed`);
   for (const [f] of B.SPOTS) if (fs.existsSync(path.join(ROOT, f))) ok(!/<!--htx-->[^]*?href="\/evidence\/heat-taxonomy/.test(read(f)), `${f}: the compact entry links to the edition while the flag is closed`);
+  ok(!/href="\/evidence\/heat-taxonomy\//.test((read("index.html").match(/<main[^]*?<\/main>/) || [""])[0]), "homepage: the <main> links to the edition while the flag is closed: rebuild");
   finish(`closed (${cfg.why}): nothing published, compact entries empty`);
 }
 
@@ -112,7 +113,13 @@ else {
 // ---------- 5. pages without JavaScript ----------
 const page = rel => { const p = path.join(B.OUT, rel, "index.html"); return fs.existsSync(p) ? fs.readFileSync(p, "utf8") : null; };
 const home = page("");
-ok(home && home.includes(`<h1>${H.TITLE}</h1>`) && home.includes(H.QUESTION) && home.includes(H.INTRO), "landing: the title, question or intro is missing");
+const esc = t => t.replace(/&/g, "&amp;").replace(/'/g, "&#39;").replace(/"/g, "&quot;");
+ok(home && home.includes(`<h1>${H.NAME.short}</h1>`) && home.includes(H.NAME.subtitle) && H.OPENING.every(t => home.includes(t) || home.includes(esc(t))), "landing: the name (Heat Taxonomy), the subtitle (A shared language for heat) or the opening is missing");
+ok(home && /<title>Heat Taxonomy - A shared language for heat/.test(home), "landing: the browser title is not 'Heat Taxonomy - A shared language for heat'");
+ok(home && home.includes(H.CLOSING.split(".")[0]) && /class="tx-close"[^]*?href="\/corrections\/"/.test(home), "landing: the closing statement or its corrections link is missing");
+{ const hm = read("index.html"), main = (hm.match(/<main[^]*?<\/main>/) || [""])[0];
+  ok(/href="\/evidence\/heat-taxonomy\/"/.test(main) && main.includes(H.HOME.h.replace(/&/g, "&amp;")), "homepage: the <main> has no Heat Taxonomy entry linking /evidence/heat-taxonomy/");
+  ok((main.match(/id="heat-taxonomy"/g) || []).length === 1, "homepage: the Heat Taxonomy entry is missing or written twice"); }
 ok(home && /id="edition"/.test(home) && home.includes(cfg.version) && home.includes(cfg.releaseDate) && home.includes("/corrections/") && home.includes("downloads/"), "landing: the working edition explanation (version, date, corrections, downloads) is missing");
 ok(home && /How to cite/.test(home) && home.includes(snap.release.cite.replace(/&/g, "&amp;")), "landing: the citation is missing");
 H.ROUTES.forEach(r => { const s = page(r.path.replace(/\/$/, "")); ok(s, `route ${r.path} is missing`); if (s) ok(/data-page="/.test(s) && /<h1>/.test(s), `route ${r.path}: no h1 or data-page`); });
@@ -128,6 +135,10 @@ for (const c of snap.concepts) {
   const s = page("concept/" + c.id); if (!s) { missing++; continue; }
   const d = c.definition.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
   if (!s.includes(d)) fail(`concept ${c.id}: the definition is not on its page`);
+  const lbl = c.prefLabel || "", e1 = lbl.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+  if (!lbl || ![e1, e1.replace(/'/g, "&#39;"), e1.replace(/"/g, "&quot;")].some(v => s.includes(`<h1>${v}</h1>`))) fail(`concept ${c.id}: its own name is not its H1`);
+  if (lbl && !new RegExp("<h1>" + lbl.replace(/&/g, "&amp;").replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "</h1>").test(s)) fail(`concept ${c.id}: its own name is not its H1`);
+  if (!/href="\/evidence\/heat-taxonomy\/"[^>]*>Heat Taxonomy</.test(s)) fail(`concept ${c.id}: the breadcrumb does not lead to Heat Taxonomy`);
   ok(c.uri === `${L.ORIGIN}${H.BASE}concept/${c.id}/`, `concept ${c.id}: its URI ${c.uri} is not its page`);
 }
 ok(!missing, `${missing} term pages are missing`);

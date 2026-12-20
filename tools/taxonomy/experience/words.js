@@ -4,7 +4,7 @@
 "use strict";
 
 const COPY = {
-  title: "A shared language for heat",
+  title: "Heat Taxonomy",
   question: "How does a hot market stall connect to a city budget?",
   intro: "Explore how extreme heat affects people, what can protect them, who makes it possible and what the evidence tells us.",
   doors: [

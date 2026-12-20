@@ -1,4 +1,4 @@
-Title: Mental health effects · A shared language for heat
+Title: Mental health effects · Heat Taxonomy
 Address: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000073/
 Updated: 2026-12-20
 Licence: CC BY 4.0

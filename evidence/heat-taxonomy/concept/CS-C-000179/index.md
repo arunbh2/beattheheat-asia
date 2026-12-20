@@ -1,4 +1,4 @@
-Title: Household receipt · A shared language for heat
+Title: Household receipt · Heat Taxonomy
 Address: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000179/
 Updated: 2026-12-20
 Licence: CC BY 4.0

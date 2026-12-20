@@ -1,4 +1,4 @@
-Title: Finance instrument · A shared language for heat
+Title: Finance instrument · Heat Taxonomy
 Address: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000154/
 Updated: 2026-12-20
 Licence: CC BY 4.0

@@ -1,4 +1,4 @@
-Title: Relative humidity · A shared language for heat
+Title: Relative humidity · Heat Taxonomy
 Address: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000020/
 Updated: 2026-12-20
 Licence: CC BY 4.0

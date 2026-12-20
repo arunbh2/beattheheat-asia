@@ -155,22 +155,41 @@ function assessment() { const a = H.blankAssessment("as-test", "2026-01-05"); a.
   // a city never takes a district's label
   ok(/does not take its figures/.test(T.MAP.district), "G: the district line says the city does not take the district's figures");
   for (const c of ["akola", "nanded", "jalgaon"]) { const h = read(`cities/${c}/index.html`); ok(/<!--fc-map-->[\s\S]*does not take its figures[\s\S]*<!--\/fc-map-->/.test(h), "G: " + c + " carries the district line"); }
-  // geography: a city outside India shows no line that holds only in India; Singapore is the acceptance test
+  // geography: lines apply by exact country and by the datasets a page shows; nothing defaults to India (Singapore is the acceptance test)
   {
-    const indiaOnly = [T.MAP.tells, T.MAP.cannot, T.MAP.check].flatMap(p => p.items).filter(i => i.india).map(i => i.text);
-    const swapped = [T.MAP.tells, T.MAP.cannot, T.MAP.check].flatMap(p => p.items).filter(i => i.elsewhere).map(i => i.text);
-    ok(indiaOnly.length > 0, "G: some map lines are marked as holding only in India");
+    const items = [T.MAP.tells, T.MAP.cannot, T.MAP.check].flatMap(p => p.items);
+    const indiaOnly = items.filter(i => i.scope === "country" && (i.countries || []).includes("India")).map(i => i.text);
+    const swapped = items.filter(i => i.elsewhere).map(i => i.text);
+    ok(indiaOnly.length > 0, "G: some map lines apply only in India");
+    ok(items.every(i => i.scope === "universal" || (i.scope === "country" && Array.isArray(i.countries) && i.countries.length)), "G: every map line states where it applies");
+    // unit: an unknown or missing country never falls back to India; a country line needs an exact name, never a substring
+    const ceew = items.find(i => i.claims && i.claims.includes("fc-a-hri"));
+    const all = new Set(["grid", "station", "districts", "district-index", "satellite"]);
+    ok(!B.applies(ceew, "", all) && !B.applies(ceew, undefined, all) && !B.applies(ceew, "British Indian Ocean Territory", all) && !B.applies(ceew, "india", all) && B.applies(ceew, "India", all), "G: a country line applies to its exact country only");
+    ok(!/data-fc-country="India"/.test(B.mapBlock("/x/", {})) && !B.mapBlock("/x/", {}).includes(indiaOnly[0]) && !B.mapBlock("/x/", { country: "Atlantis", has: all }).includes(indiaOnly[0]), "G: a panel with no country, or an unknown one, carries no India line");
+    ok(!B.applies({ scope: "universal", requires: "satellite" }, "India", new Set(["grid"])), "G: a line needing a dataset the page does not show is left out");
     const panel = c => { const m = read(`cities/${c}/index.html`).match(/<!--fc-map-->[\s\S]*?<!--\/fc-map-->/); return m ? m[0].replace(/&#39;|&rsquo;/g, "'") : ""; };
-    for (const c of ["singapore", "dhaka", "bangkok"]) {
-      const p = panel(c);
-      ok(p && indiaOnly.concat(swapped).every(t => !p.includes(t)), "G: " + c + " carries no India-only line");
-      ok(p.includes(T.MAP.elsewhere), "G: " + c + " says where the limits' studies were made");
+    const cities = JSON.parse(read("data/core/LIVE_CITIES.json"));
+    const leak = /CEEW, 2025\)|district index|district class|\bIMD\b|\bNDMA\b|CHAITRA[^<]*\[|₹|\bINR\b|\bRs\.? \d/;
+    for (const c of cities) {
+      const p = panel(c.id), text = p.replace(/<[^>]+>/g, " ");
+      ok(p && p.includes(`data-fc-country="${c.country}"`), "G: " + c.id + " has its panel with its own country");
+      ok(/<h2 id="field-check-h">What to check locally<\/h2>/.test(p) && /What the available information tells us/.test(p) && /What it cannot establish on its own/.test(p) && /Questions worth investigating/.test(p), "G: " + c.id + " has the three parts under What to check locally");
+      const heads = p.match(/<h3>[^<]*<\/h3>\s*<(ul|ol)[^>]*>\s*<\/\1>/g);
+      ok(!heads, "G: " + c.id + " has no empty heading");
+      const qs = (p.match(/Questions worth investigating<\/h3><ul class="fc-list">([\s\S]*?)<\/ul>/) || [, ""])[1].match(/<li>/g) || [];
+      ok(qs.length >= 3 && qs.length <= 4, "G: " + c.id + " asks three or four questions (" + qs.length + ")");
+      const marks = [...p.matchAll(/href="#fc-r(\d+)"/g)].map(m => m[1]), ids = [...p.matchAll(/id="fc-r(\d+)"/g)].map(m => m[1]);
+      ok(marks.every(n => ids.includes(n)) && ids.every(n => marks.includes(n)), "G: " + c.id + " numbers every citation with its full reference beside it");
+      ok(/<a class="fc-map__go" href="\/plan\/field-check\/\?/.test(p) && fs.existsSync(path.join(ROOT, "plan/field-check/index.html")), "G: " + c.id + " links to the field check tool");
+      if (c.country === "India") ok(indiaOnly.filter(t => !/satellite|Satellite/.test(t)).every(t => p.includes(t)), "G: " + c.id + " (India) keeps the India lines");
+      else {
+        ok(!leak.test(text) && indiaOnly.concat(swapped).every(t => !p.includes(t)), "G: " + c.id + " carries no India-only material");
+        ok(!ids.length || (p.match(/A study made in India/g) || []).length === ids.length, "G: " + c.id + " says each study was made in India");
+      }
     }
     const sg = panel("singapore");
-    const cites = (sg.match(/\(([^()]|\([^()]*\))*\)/g) || []).filter(c => / p{1,2}\. \d/.test(c));
-    ok(cites.length > 0 && cites.every(c => { const docs = c.split("; ").map(x => x.replace(/,? pp?\. [\d, ]+\)?$/, "")); return new Set(docs).size === docs.length; }), "G: Singapore's citations name each document once");
-    const dl = panel("delhi");
-    ok(indiaOnly.every(t => dl.includes(t)) && !dl.includes(T.MAP.elsewhere), "G: an Indian city keeps the India lines without the note");
+    ok(/cooling spaces/.test(sg) && !/CHAITRA/.test(sg), "G: Singapore asks about its plan's cooling spaces and carries no CHAITRA line");
   }
   // restricted documents: no line resting on them travels in CC BY exports, AI feeds, search or feeds
   const restricted = CL.CLAIMS.filter(c => c.exports === false || ((SRC.DOCS.find(d => d.id === c.parent) || {}).exports === false));

@@ -1,6 +1,6 @@
 Title: Extreme heat in Singapore: plans, cycles and who is at work | Common Shade
 Address: https://beattheheat.asia/cities/singapore/
-Updated: 2026-12-19
+Updated: 2026-12-20
 Licence: CC BY 4.0
 
 > A city-state with hot nights, dense towers and an early national heat stress advisory. Heat plan: heat plan in force.
@@ -310,21 +310,25 @@ City deep dive [Singapore: who is doing what about heat?](https://beattheheat.as
 
 Listing does not imply partnership, affiliation or endorsement.
 
-## What to check here
+## What to check locally
 
-### What the map tells us
+### What the available information tells us
 
 - Each figure on this page names its level (country or city) and its date. A country figure is never read as the city's. (Common Shade's editorial rule)
+- Heat over time on this page comes from one named weather station's daily record, read against that station's own past. (Common Shade's editorial rule)
 
-### What it cannot tell us
+### What it cannot establish on its own
 
-### What to check locally
+### Questions worth investigating
 
-- The plan names a cooling space. Who opens it when the power goes off? (Common Shade's editorial rule)
+- The city's heat plan names cooling spaces. Who opens them, and what happens when the power goes off? (Common Shade's question, asked because the plan recorded on this page names cooling spaces)
+- Do homes cool down overnight, or does the heat stay in the rooms where people sleep? (Common Shade's question, asked because this page describes the sleepless-nights loop and the cooling trap)
+- Can people who work outdoors or in hot workplaces take a break in the hottest hours without losing income? (Common Shade's question, asked because this page describes the invisible-deaths loop)
+- Which indoor spaces stay hot while people use them: rooms at home, classrooms, workshops? (Common Shade's question, asked because this page describes the cooling trap)
 
-These limits come from studies made in India. They describe how maps and readings work in general, so they apply here as questions to check, not as findings about this city.
+### Sources
 
-[What to check here](https://beattheheat.asia/plan/field-check/?place=singapore)
+[Prepare a visit: What to check on the ground](https://beattheheat.asia/plan/field-check/?place=singapore)
 
 **Where heat's costs land here.** Checked records of where heat's costs fall in this place: on work and earnings, health and care, household budgets, public budgets and more.
 
@@ -397,7 +401,7 @@ Developments in Singapore tracked on Signals, newest first, with the furthest st
 
 ## Where to go next
 
-Terms used for this record in the shared language for heat: [Urban setting](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000224/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
+Terms used for this record in the Heat Taxonomy: [Urban setting](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000224/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
 
 ## What’s still missing here
 
@@ -441,6 +445,8 @@ Show every source and credit
 - [Singapore Management University, Urban Institute](https://cityperspectives.smu.edu.sg/wcs-2026/pages/research/cooling-singapore-solutions-for-a-heat-resilient-city.html) cityperspectives.smu.edu.sg
 - [Monetary Authority of Singapore](https://www.mas.gov.sg/news/media-releases/2023/mas-launches-worlds-first-multi-sector-transition-taxonomy) mas.gov.sg
 - [C40 Cities](https://www.deccanherald.com/india/karnataka/bengaluru/bengaluru-joins-global-coalition-to-beat-extreme-heat-3786724) deccanherald.com
+- [How Extreme Heat is Impacting India: Assessing District-level Heat Risk](https://www.ceew.in/sites/default/files/ceew-madrehow-extreme-heat-is-impacting-india-final-web-file.pdf) ceew.in
+- [Critical Perspectives on Extreme Heat in India](https://clje.law.harvard.edu/app/uploads/2026/04/April-2026-Critical-Perspectives-on-Extreme-Heat-in-India_web.pdf) clje.law.harvard.edu
 - [Singapore Ministry of Defence (MINDEF / SAF), 2023](https://www.mindef.gov.sg/news-and-events/latest-releases/11jan23_fs/) mindef.gov.sg
 - [Accounting and Corporate Regulatory Authority and SGX RegCo, Singapore, 2025](https://www.acra.gov.sg/news-events/news-announcements/887/) acra.gov.sg
 - [Ministry of Manpower, 2026](https://www.mom.gov.sg/newsroom/press-releases/2026/0828-enhancements-to-heat-stress-framework) mom.gov.sg

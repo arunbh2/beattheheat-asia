@@ -1,4 +1,4 @@
-Title: Source of funds · A shared language for heat
+Title: Source of funds · Heat Taxonomy
 Address: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000163/
 Updated: 2026-12-20
 Licence: CC BY 4.0

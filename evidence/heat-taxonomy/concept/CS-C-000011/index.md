@@ -1,4 +1,4 @@
-Title: Heat during power outage · A shared language for heat
+Title: Heat during power outage · Heat Taxonomy
 Address: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000011/
 Updated: 2026-12-20
 Licence: CC BY 4.0

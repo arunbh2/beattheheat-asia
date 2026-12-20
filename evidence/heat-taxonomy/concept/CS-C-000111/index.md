@@ -1,4 +1,4 @@
-Title: Built-environment measure · A shared language for heat
+Title: Built-environment measure · Heat Taxonomy
 Address: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000111/
 Updated: 2026-12-20
 Licence: CC BY 4.0

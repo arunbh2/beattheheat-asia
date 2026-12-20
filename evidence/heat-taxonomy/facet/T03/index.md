@@ -1,9 +1,9 @@
-Title: Places where people meet heat · A shared language for heat
+Title: Places where people meet heat · Heat Taxonomy
 Address: https://beattheheat.asia/evidence/heat-taxonomy/facet/T03/
 Updated: 2026-12-20
 Licence: CC BY 4.0
 
-> Where are people exposed? 14 terms in A shared language for heat.
+> Where are people exposed? 14 terms in the Heat Taxonomy.
 
 [Working edition 0.1.0-beta.5, 2026-12-20](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 

@@ -153,15 +153,66 @@ function page({ page: pg, write }) {
 // ---------- blocks on other pages ----------
 const strip = (h, m) => h.replace(new RegExp(`<!--${m}-->[\\s\\S]*?<!--/${m}-->\\n?`, "g"), "");
 const put = (h, m, block, at) => { const i = at(h); return i < 0 ? h : h.slice(0, i) + `<!--${m}-->${block}<!--/${m}-->\n` + h.slice(i); };
-// a city outside India never shows a line that only holds in India (`india: true`: India's district index, its gridded
-// reanalysis); a line with `elsewhere` reads in those words there; the general limits stay, with a note on where their studies were made
-function mapBlock(href, extra, country) {
-  const home = !country || country === "India";
-  const pick = x => home ? x : x.india ? null : x.elsewhere ? Object.assign({}, x, { text: x.elsewhere }) : x;
-  const part = s => { const L = s.items.map(pick).filter(Boolean).map(line).filter(Boolean); return L.length ? `<div class="fc-map__col"><h3>${esc(s.heading)}</h3><ul class="fc-list">${L.map(lineHtml).join("")}</ul></div>` : ""; };
-  return `<section class="cs-card fc-map" id="field-check" aria-labelledby="field-check-h"><h2 id="field-check-h">${esc(T.MAP.link)}</h2>
-    <div class="fc-map__cols">${part(T.MAP.tells)}${part(T.MAP.cannot)}${part(T.MAP.check)}</div>${extra ? `<p class="sol-note">${esc(extra)}</p>` : ""}${home ? "" : `<p class="sol-note">${esc(T.MAP.elsewhere)}</p>`}
-    <p><a class="fc-map__go" href="${esc(href)}">${esc(T.MAP.link)}</a></p></section>`;
+// "What to check locally" on a city or India atlas page. A line applies only where its `scope` and `countries` allow
+// (an exact country name; a page with no country, or a country not listed, never takes a country line, and nothing
+// defaults to India) and where the page itself shows the dataset it `requires`. A line resting on a study made elsewhere
+// keeps its source with a transferability note. Citations are numbered markers with the full references beside them.
+const LOOPNAME = (() => { const L = J("data/core/LOOPS.json"); const a = Array.isArray(L) ? L : (L.data || Object.values(L)); const m = {}; for (const l of a) if (l && l.id) m[l.id] = l.name || l.title || l.id; return m; })();
+const applies = (x, country, has) => {
+  if (x.scope === "country" && !(x.countries || []).includes(country)) return false;
+  if (x.requires && !has.has(x.requires)) return false;
+  return true;
+};
+// what a built city page shows, read from its own HTML (never assumed)
+function datasets(h, country) {
+  const has = new Set();
+  if (/Heat today/.test(h)) has.add("grid");
+  if (/id="history" data-dz=/.test(h)) has.add("station");
+  if (/id="districts"/.test(h)) has.add("districts");
+  if (country === "India") has.add("district-index");
+  return has;
+}
+// three or four of Common Shade's questions, chosen from the cycles and the groups the city's own profile names
+function pickQuestions(profile, room) {
+  const loops = new Set((profile && profile.loops || []).map(l => l.id)), risk = new Set(profile && profile.risk || []);
+  const planText = profile && profile.hap && profile.hap.status === "plan" ? String(profile.hap.text || "") : "";
+  const out = [];
+  for (const q of T.MAP.bank) {
+    if (q.plan) { if (planText && q.plan.test(planText)) out.push({ q, score: 99, why: T.MAP.askedPlan }); continue; }
+    const hitL = (q.loops || []).filter(l => loops.has(l)), hitR = (q.risk || []).filter(r => risk.has(r));
+    const score = hitL.length * 2 + hitR.length;
+    if (!score) continue;
+    const why = hitL.length ? `${T.MAP.asked} ${hitL.map(l => LOOPNAME[l] ? LOOPNAME[l].replace(/^The /, "the ") : l).join(" and ")}` : `${T.MAP.asked} who is at higher risk: ${hitR.map(r => T.MAP.groups[r] || r).join(", ")}`;
+    out.push({ q, score, why });
+  }
+  out.sort((x, y) => y.score - x.score || T.MAP.bank.indexOf(x.q) - T.MAP.bank.indexOf(y.q));
+  const chosen = out.slice(0, room);
+  for (const id of T.MAP.fill) if (chosen.length < Math.min(3, room) && !chosen.some(c => c.q.id === id)) chosen.push({ q: T.MAP.bank.find(b => b.id === id), why: T.MAP.askedDefault });
+  return chosen;
+}
+function mapBlock(href, o) {
+  o = o || {};
+  const country = o.country || "", home = country === "India", has = o.has || new Set();
+  const refs = [], refOf = new Map();
+  const marker = ids => { const by = new Map();
+    for (const id of ids) { const c = claim(id), d = docOf(c) || {}; if (!refOf.has(d.id || c.parent)) { refs.push({ d, restricted: restricted(id) }); refOf.set(d.id || c.parent, refs.length); } const n = refOf.get(d.id || c.parent), e = by.get(n) || []; if (c.at && c.at.printed && !e.includes(String(c.at.printed))) e.push(String(c.at.printed)); by.set(n, e); }
+    return [...by].map(([n, pp]) => `<a href="#fc-r${n}">[${n}${pp.length ? `, ${pp.length > 1 ? "pp." : "p."} ${pp.join(", ")}` : ""}]</a>`).join(" "); };
+  const li = x => {
+    if (!applies(x, country, has)) return "";
+    const text = !home && x.elsewhere ? x.elsewhere : x.text;
+    if (x.claims) { if (!allOk(x.claims)) return ""; return nt(x.claims.some(restricted), `<li>${esc(text)} <span class="fc-src">${marker(x.claims)}</span></li>`); }
+    return `<li>${esc(text)} <span class="fc-src">(${esc(x.rule || x.why)})</span></li>`;
+  };
+  const part = (s, extra) => { const L = s.items.map(li).concat(extra || []).filter(Boolean); return L.length ? `<div class="fc-map__col"><h3>${esc(s.heading)}</h3><ul class="fc-list">${L.join("")}</ul></div>` : ""; };
+  const tells = part(T.MAP.tells), cannot = part(T.MAP.cannot);
+  const cited = T.MAP.check.items.map(li).filter(Boolean);
+  const asks = pickQuestions(o.profile, Math.max(0, 4 - cited.length)).map(c => `<li>${esc(c.q.text)} <span class="fc-src">(${esc(c.why)})</span></li>`);
+  const check = part(T.MAP.check, asks);
+  const away = refs.length && !home;
+  const refHtml = refs.length ? `<div class="fc-refs"><h3>${esc(T.MAP.refs)}</h3><ol>${refs.map((r, i) => nt(r.restricted, `<li id="fc-r${i + 1}">${esc(r.d.publisher)}, <a href="${esc(r.d.url)}">${esc(r.d.title)}</a> (${esc(r.d.year)}).${away ? ` ${esc(T.MAP.transfer)}` : ""}</li>`)).join("")}</ol></div>` : "";
+  return `<section class="cs-card fc-map" id="field-check" aria-labelledby="field-check-h" data-fc-country="${esc(country)}"><h2 id="field-check-h">${esc(T.MAP.heading)}</h2>
+    <div class="fc-map__cols">${tells}${cannot}${check}</div>${o.extra ? `<p class="sol-note">${esc(o.extra)}</p>` : ""}${refHtml}
+    <p><a class="fc-map__go" href="${esc(href)}">${esc(T.MAP.go)}</a></p></section>`;
 }
 function sameBlock() {
   const S = T.SAME, show = allOk(S.claims), nat = allOk(S.national.claims), M = T.MEASURES, rs = S.claims.some(restricted), rn = S.national.claims.some(restricted);
@@ -194,8 +245,9 @@ function context() {
   const n = { city: 0, state: 0, sol: 0, plan: 0, same: 0, hap: 0, link: 0 };
   const rw = (rel, f) => { const file = path.join(ROOT, rel); if (!fs.existsSync(file)) return false; const a = fs.readFileSync(file, "utf8"), b = f(a); if (b !== a) fs.writeFileSync(file, b); return true; };
   const DIST = { akola: 1, nanded: 1, jalgaon: 1 };
-  for (const c of J("data/core/LIVE_CITIES.json")) if (rw(`cities/${c.id}/index.html`, h => put(strip(h, "fc-map"), "fc-map", mapBlock(T.FROM.city(c.id), DIST[c.id] ? T.MAP.district : "", c.country), x => { const i = x.indexOf("<!--dz-gaps-->"); return i >= 0 ? i : x.lastIndexOf("</main>"); }))) n.city++;
-  for (const s of J("data/atlas-india/spine.json").states) if (s.id && rw(`atlas/india/${s.id}/index.html`, h => put(strip(h, "fc-map"), "fc-map", `<div class="br-s">${mapBlock(T.FROM.state(s.id))}</div>`, x => x.search(/<section class="br-s" id="method"/)))) n.state++;
+  const PROF = {}; for (const p of J("data/core/CITY_PROFILES.json")) PROF[p.id] = p;
+  for (const c of J("data/core/LIVE_CITIES.json")) if (rw(`cities/${c.id}/index.html`, h => put(strip(h, "fc-map"), "fc-map", mapBlock(T.FROM.city(c.id), { extra: DIST[c.id] ? T.MAP.district : "", country: c.country, has: datasets(strip(h, "fc-map"), c.country), profile: PROF[c.id] }), x => { const i = x.indexOf("<!--dz-gaps-->"); return i >= 0 ? i : x.lastIndexOf("</main>"); }))) n.city++;
+  for (const s of J("data/atlas-india/spine.json").states) if (s.id && rw(`atlas/india/${s.id}/index.html`, h => put(strip(h, "fc-map"), "fc-map", `<div class="br-s">${mapBlock(T.FROM.state(s.id), { country: "India", has: new Set(["grid", "district-index"]) })}</div>`, x => x.search(/<section class="br-s" id="method"/)))) n.state++;
   for (const d of fs.readdirSync(path.join(ROOT, "solutions"))) if (rw(`solutions/${d}/index.html`, h => !h.includes("<!--/card-->") ? h : put(strip(h, "fc-sol"), "fc-sol", `<p class="fc-sollink"><a href="${esc(T.FROM.solution(d))}">${esc(T.MAP.link)}</a></p>`, x => x.indexOf("<!--/card-->") + "<!--/card-->".length))) n.sol++;
   const planLine = (sec) => `<aside class="cs-card fc-planline"><p><strong>${esc(T.MAP.link)}</strong> ${esc(sec ? T.SECTORS[sec] : T.PAGE.short)}</p><p><a href="${esc(sec ? T.FROM.sector(sec) : T.PAGE.path)}">${esc(T.PAGE.title)}</a></p></aside>`;
   const end = x => x.lastIndexOf("</main>");
@@ -220,4 +272,4 @@ function md(site) {
   return out.join("\n");
 }
 
-module.exports = { page, context, md, defs, ok, restricted, sameBlock, mapBlock };
+module.exports = { page, context, md, defs, ok, restricted, sameBlock, mapBlock, pickQuestions, datasets, applies };

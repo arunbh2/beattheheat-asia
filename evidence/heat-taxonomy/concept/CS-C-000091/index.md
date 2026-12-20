@@ -1,4 +1,4 @@
-Title: Governance and public finance · A shared language for heat
+Title: Governance and public finance · Heat Taxonomy
 Address: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000091/
 Updated: 2026-12-20
 Licence: CC BY 4.0
