@@ -1,0 +1,12 @@
+{
+ "_terms": {
+  "https://go-api.ifrc.org/api/DownloadFile/87645/MDRBD032eapa": {
+   "EAP2023BD05": true,
+   "MDRBD032": true,
+   "Trigger date: 21/04/2024": true,
+   "The Bangladesh Red Crescent Society (BDRCS) has activated its Early Action Protocol (EAP) for Heatwave for Dhaka city": true,
+   "BDRCS has an approved EAP for Dhaka city": true
+  }
+ },
+ "https://go-api.ifrc.org/api/DownloadFile/87645/MDRBD032eapa": "OK"
+}
