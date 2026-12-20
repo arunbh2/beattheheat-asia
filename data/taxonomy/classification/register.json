@@ -3862,6 +3862,11 @@
    "reason": "site configuration, menus, counts, share words, growth log or page records"
   },
   {
+   "file": "data/site/asset-version.json",
+   "disposition": "excluded",
+   "reason": "site configuration, menus, counts, share words, growth log or page records"
+  },
+  {
    "file": "data/site/brand.json",
    "disposition": "excluded",
    "reason": "site configuration, menus, counts, share words, growth log or page records"

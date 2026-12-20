@@ -833,6 +833,14 @@ require("./build-print")().then(list => {
   // after the final sitemap and navigation: the machine-readable doors, Markdown twins and head links
   require("./build-agent-files.js");
   require("./build-use-with-ai.js").packs();   // after the Markdown twins, which the country packs reuse
+  // last of all: when a stylesheet, script or data file pages load with ?v=N has changed, N rises by one in every served
+  // file (tools/asset-version.js), and the site is built once more so every generated page takes it from index.html
+  const av = require("./asset-version.js").run();
+  if (av.bumped) {
+    if (process.env.CS_ASSET_REBUILD) throw new Error("asset-version: the version rose again during the rebuild, so a loaded file changes on every build; run node tools/asset-version.js --status to see which");
+    console.log("asset-version: building again so every generated page carries ?v=" + av.to);
+    require("child_process").execFileSync(process.execPath, [__filename], { stdio: "inherit", env: { ...process.env, CS_ASSET_REBUILD: "1" } });
+  }
 });
 console.log("Wrote", PAGES.length + CITY_PAGES.length, "pages, llms.txt, llms-full.txt, sitemap.xml and robots.txt");
 
