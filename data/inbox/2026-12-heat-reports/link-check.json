@@ -213,7 +213,7 @@
    "Quantifying excess deaths related to heatwaves": true
   },
   "https://doi.org/10.1088/1748-9326/aac4bd": {
-   "Health risks of warming of 1·5°C": false
+   "Health risks of warming of 1.5": false
   },
   "https://doi.org/10.1002/cphy.c130011": {
    "and mean body temperature during heat": true
@@ -414,7 +414,7 @@
    "Heat stress causes substantial labour productivity": false
   },
   "https://doi.org/10.1007/s00420-018-1376-6": {
-   "Heatwave and workrelated injuries and illnesses": false
+   "related injuries and illnesses in Adelaide": true
   },
   "https://doi.org/10.1080/15459624.2015.1043054": {
    "An evaluation of the physiological strain": true
@@ -643,6 +643,57 @@
   },
   "https://pib.gov.in/newsite/printrelease.asp": {
    "Environment Ministry announces major initiative for": false
+  },
+  "https://doi.org/10.1097/md.0000000000002259": {
+   "Risk of Emergency Transport Attributable to": true
+  },
+  "https://doi.org/10.1289/ehp634": {
+   "A Comparative Analysis of Modeling Methods": true
+  },
+  "https://doi.org/10.1016/j.jacc.2017.04.052": {
+   "National Burden of Cardiovascular Diseases": true
+  },
+  "https://doi.org/10.1152/jappl.1997.82.4.1229": {
+   "Dehydration markedly impairs cardiovascular function in": true
+  },
+  "https://doi.org/10.1002/cphy.c140017": {
+   "Heat stroke": true
+  },
+  "https://doi.org/10.1093/milmed/99.5.397": {
+   "pathologic study of 125 fatal": true
+  },
+  "https://doi.org/10.7326/0003-4819-129-3-199808010-00001": {
+   "Near-fatal heat stroke during the 1995": true
+  },
+  "https://doi.org/10.7326/0003-4819-136-11-200206040-00006": {
+   "induced hyperthermia in humans": true
+  },
+  "https://doi.org/10.7326/0003-4819-132-11-200006060-00008": {
+   "The alcohol hangover": true
+  },
+  "https://doi.org/10.1007/s12024-010-9149-x": {
+   "an analysis of 231 fatalities in": true
+  },
+  "https://doi.org/10.1016/j.jacc.2014.05.025": {
+   "is heat stroke more prevalent than": true
+  },
+  "https://doi.org/10.1123/jsr.2018-0364": {
+   "Epidemiology and Management of Exertional": true
+  },
+  "https://doi.org/10.1152/japplphysiol.00460.2010": {
+   "Thermoregulation in multiple sclerosis": true
+  },
+  "https://doi.org/10.1002/cphy.c130012": {
+   "factors of importance for hyperthermia": true
+  },
+  "https://doi.org/10.1016/j.uclim.2019.100541": {
+   "Is the Urban Heat Island intensity": false
+  },
+  "https://doi.org/10.1097/ede.0000000000000090": {
+   "Mortality related to air pollution with": true
+  },
+  "https://doi.org/10.1017/cbo9781139177245.006": {
+   "Changes in Climate Extremes and their": true
   }
  },
  "https://doi.org/10.1016/S0140-6736(21)01208-3": "REDIRECT",
@@ -672,7 +723,7 @@
  "https://doi.org/10.1029/2019ef001189": "BLOCKED",
  "https://doi.org/10.2151/sola.15a-002": "REDIRECT",
  "https://doi.org/10.1371/journal.pmed.1002629": "REDIRECT",
- "https://doi.org/10.1088/1748-9326/aac4bd": "REDIRECT",
+ "https://doi.org/10.1088/1748-9326/aac4bd": "BLOCKED",
  "https://doi.org/10.1002/cphy.c130011": "BLOCKED",
  "https://doi.org/10.1016/b978-0-444-53491-0.00007-9": "REDIRECT",
  "https://doi.org/10.1161/01.res.52.4.367": "BLOCKED",
@@ -799,10 +850,10 @@
  "http://nccd.gov.in/PDF/ComprehensiveNote.pdf": "FAIL",
  "https://www.medicalbuyer.co.in/india-begins-augmenting-its-cold-chain-capacity/": "BLOCKED",
  "https://www.itln.in/building-agile-and-scalable-pharma-cold-chain-logistics": "OK",
- "https://www.business-standard.com/article/economy-policy/cold-storage-capacity-expands-rs-21-000-crore-investment-lined-up-by-2023-119032200623_1.htm": "BLOCKED",
+ "https://www.business-standard.com/article/economy-policy/cold-storage-capacity-expands-rs-21-000-crore-investment-lined-up-by-2023-119032200623_1.htm": "OK",
  "https://www.nccd.gov.in/PDF/E&Y-Report-Reefer-Transport.pdf": "OK",
  "https://shaktifoundation.in/wp-content/uploads/2019/04/Cold-chain-in-India-Report.pdf": "OK",
- "https://pib.gov.in/PressReleseDetailm.asp": "FAIL",
+ "https://pib.gov.in/PressReleseDetailm.asp": "REDIRECT",
  "https://www.caas-initiative.org/news/cooling-as-a-service-facilitatingresilient-agriculture-and-crops-in-india/": "FAIL",
  "http://164.100.47.193/lsscommittee/Agriculture,%20Animal%20Husbandry%20and%20Food%20Processing/17_Agriculture_Animal_Husbandry_and_Food_Processing_33.pdf": "FAIL",
  "https://doi.org/10.1186/s13705-019-0232-1": "REDIRECT",
@@ -814,6 +865,23 @@
  "https://iea.blob.core.windows.net/assets/425608f4-4368-42ca-8faa-568d241ce7ea/Cooling_on_the_Move.pdf": "OK",
  "https://www.ccacoalition.org/en/news/greenautomobile-air-conditioner-technology-demonstration-project": "BLOCKED",
  "https://news.railanalysis.com/optimizing-quality-of-indoor-air-inmetro-trains/": "BLOCKED",
- "https://www.industryarc.com/Report/18273/india-ammonia-refrigerantmarket.htm": "OK",
- "https://pib.gov.in/newsite/printrelease.asp": "FAIL"
+ "https://www.industryarc.com/Report/18273/india-ammonia-refrigerantmarket.htm": "BLOCKED",
+ "https://pib.gov.in/newsite/printrelease.asp": "REDIRECT",
+ "https://doi.org/10.1097/md.0000000000002259": "BLOCKED",
+ "https://doi.org/10.1289/ehp634": "BLOCKED",
+ "https://doi.org/10.1016/j.jacc.2017.04.052": "REDIRECT",
+ "https://doi.org/10.1152/jappl.1997.82.4.1229": "BLOCKED",
+ "https://doi.org/10.1002/cphy.c140017": "BLOCKED",
+ "https://doi.org/10.1093/milmed/99.5.397": "BLOCKED",
+ "https://doi.org/10.7326/0003-4819-129-3-199808010-00001": "BLOCKED",
+ "https://doi.org/10.7326/0003-4819-136-11-200206040-00006": "BLOCKED",
+ "https://doi.org/10.7326/0003-4819-132-11-200006060-00008": "BLOCKED",
+ "https://doi.org/10.1007/s12024-010-9149-x": "REDIRECT",
+ "https://doi.org/10.1016/j.jacc.2014.05.025": "REDIRECT",
+ "https://doi.org/10.1123/jsr.2018-0364": "REDIRECT",
+ "https://doi.org/10.1152/japplphysiol.00460.2010": "BLOCKED",
+ "https://doi.org/10.1002/cphy.c130012": "BLOCKED",
+ "https://doi.org/10.1016/j.uclim.2019.100541": "REDIRECT",
+ "https://doi.org/10.1097/ede.0000000000000090": "BLOCKED",
+ "https://doi.org/10.1017/cbo9781139177245.006": "REDIRECT"
 }
