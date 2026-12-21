@@ -175,14 +175,14 @@ Developments Common Shade follows on Signals under Labour and cities, newest ste
 
 ## Every reference, checked one by one
 
-The paper cites studies from many countries and fields. A reference is linked once its source opened and its title was found there; the rest wait for a link or a further check. 101 of 138 are checked so far.
+The paper cites studies from many countries and fields. A reference is linked once its source opened and its title was found there; the rest wait for a link or a further check. 119 of 138 are checked so far.
 
-Opened and checked: 101 · Not yet confirmed: 32 · No link found: 5
+Opened and checked: 119 · Not yet confirmed: 14 · No link found: 5
 
 - [Mortality risk attributable to high and low ambient temperature: a multicountry observational study](https://doi.org/10.1016/s0140-6736(14)62114-0) 2015 · Opened and checked
 - CDC’s tracking network in action: extreme heat 2019 · Not yet confirmed
 - [Heatwaves and hospitalizations due to hyperthermia in defined climate regions in the conterminous USA](https://doi.org/10.1007/s10661-019-7412-5) 2019 · Opened and checked
-- All-cause and cause-specific risk of emergency transport attributable to temperature: a nationwide study 2015 · Not yet confirmed
+- [All-cause and cause-specific risk of emergency transport attributable to temperature: a nationwide study](https://doi.org/10.1097/md.0000000000002259) 2015 · Opened and checked
 - [New approach to identifying proper thresholds for a heat warning system using health risk increments](https://doi.org/10.1016/j.envres.2018.12.059) 2019 · Opened and checked
 - [Cardiorespiratory effects of heatwaves: a systematic review and meta-analysis of global epidemiological evidence](https://doi.org/10.1016/j.envres.2019.108610) 2019 · Opened and checked
 - [Associations between high ambient temperatures and heat waves with mental health outcomes: a systematic review](https://doi.org/10.1016/j.puhe.2018.06.008) 2018 · Opened and checked
@@ -201,7 +201,7 @@ Opened and checked: 101 · Not yet confirmed: 32 · No link found: 5
 - [The July 2018 high temperature event in Japan could not have happened without human-induced global warming](https://doi.org/10.2151/sola.15a-002) 2018 · Opened and checked
 - [Quantifying excess deaths related to heatwaves under climate change scenarios: a multicountry time series modelling study](https://doi.org/10.1371/journal.pmed.1002629) 2018 · Opened and checked
 - Health risks of warming of 1·5°C, 2°C, and higher, above pre-industrial temperatures 2018 · Not yet confirmed
-- Adaptation to climate change: a comparative analysis of modeling methods for heatrelated mortality 2017 · Not yet confirmed
+- [Adaptation to climate change: a comparative analysis of modeling methods for heatrelated mortality](https://doi.org/10.1289/ehp634) 2017 · Opened and checked
 - [Building resilience to climate change: pilot evaluation of the impact of India’s first heat action plan on all-cause mortality](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6236972/fullTextXML) 2018 · Opened and checked
 - [Reducing the health effects of hot weather and heat extremes: from personal cooling strategies to green cities](https://pubmed.ncbi.nlm.nih.gov/34419206/) 2021 · Opened and checked
 - [Thermometry, calorimetry, and mean body temperature during heat stress](https://doi.org/10.1002/cphy.c130011) 2013 · Opened and checked
@@ -214,17 +214,17 @@ Opened and checked: 101 · Not yet confirmed: 32 · No link found: 5
 - [Summer temperature variability and long-term survival among elderly people with chronic disease](https://doi.org/10.1073/pnas.1113070109) 2012 · Opened and checked
 - [Altered thermoregulatory responses in heart failure patients exercising in the heat](https://doi.org/10.14814/phy2.13022) 2016 · Opened and checked
 - [Thermoeffector responses at a fixed rate of heat production in heart failure patients](https://doi.org/10.1249/mss.0000000000001455) 2018 · Opened and checked
-- Global, regional, and national burden of cardiovascular diseases for 10 causes, 1990 to 2015 1990 · Not yet confirmed
-- Dehydration markedly impairs cardiovascular function in hyperthermic endurance athletes during exercise 1985 · Not yet confirmed
+- [Global, regional, and national burden of cardiovascular diseases for 10 causes, 1990 to 2015](https://doi.org/10.1016/j.jacc.2017.04.052) 1990 · Opened and checked
+- [Dehydration markedly impairs cardiovascular function in hyperthermic endurance athletes during exercise](https://doi.org/10.1152/jappl.1997.82.4.1229) 1985 · Opened and checked
 - [Mechanisms by which dehydration may lead to chronic kidney disease](https://doi.org/10.1159/000381239) 2015 · Opened and checked
 - [Climate change and the emergent epidemic of CKD from heat stress in rural communities: the case for heat stress nephropathy](https://doi.org/10.2215/cjn.13841215) 2016 · Opened and checked
 - [Cardiovascular outcomes and all-cause mortality: exploring the interaction between CKD and cardiovascular disease](https://doi.org/10.1053/j.ajkd.2006.05.021) 2006 · Opened and checked
 - [Heat stress, dehydration, and kidney function in sugarcane cutters in El Salvador - a cross-shift study of workers at risk of Mesoamerican nephropathy](https://doi.org/10.1016/j.envres.2015.07.007) 2015 · Opened and checked
-- Heat stroke 2015 · Not yet confirmed
+- [Heat stroke](https://doi.org/10.1002/cphy.c140017) 2015 · Opened and checked
 - [Components and mechanisms of thermal hyperpnea](https://doi.org/10.1152/japplphysiol.00210.2006) 2006 · Opened and checked
 - [The effects of air pollution and temperature on COPD](https://doi.org/10.3109/15412555.2015.1089846) 2016 · Opened and checked
-- Heat stroke; a clinicopathologic study of 125 fatal cases 1946 · Not yet confirmed
-- Near-fatal heat stroke during the 1995 heat wave in Chicago 1995 · Not yet confirmed
+- [Heat stroke; a clinicopathologic study of 125 fatal cases](https://doi.org/10.1093/milmed/99.5.397) 1946 · Opened and checked
+- [Near-fatal heat stroke during the 1995 heat wave in Chicago](https://doi.org/10.7326/0003-4819-129-3-199808010-00001) 1995 · Opened and checked
 - [Prior heat illness hospitalization and risk of early death](https://doi.org/10.1016/j.envres.2007.01.003) 2007 · Opened and checked
 - [Ambient temperature and mortality from unintentional cocaine overdose](https://doi.org/10.1001/jama.279.22.1795) 1998 · Opened and checked
 - [Heat-related deaths during the July 1995 heat wave in Chicago](https://doi.org/10.1056/nejm199607113350203) 1995 · Opened and checked
@@ -239,19 +239,19 @@ Opened and checked: 101 · Not yet confirmed: 32 · No link found: 5
 - [Excess mortality related to the August 2003 heat wave in France](https://doi.org/10.1007/s00420-006-0089-4) 2003 · Opened and checked
 - [Body temperature regulation in diabetes](https://doi.org/10.1080/23328940.2015.1131506) 2016 · Opened and checked
 - [Ad libitum water consumption off-sets the thermal and cardiovascular strain exacerbated by dehydration during a 3-h simulated heatwave](https://doi.org/10.1007/s00421-019-04283-7) 2020 · Opened and checked
-- Heat stroke 2015 · Not yet confirmed
+- [Heat stroke](https://doi.org/10.1002/cphy.c140017) 2015 · Opened and checked
 - [The rate-pressure product as an index of myocardial oxygen consumption during exercise in patients with angina pectoris](https://doi.org/10.1161/01.cir.57.3.549) 1978 · Opened and checked
 - [The impact of heat waves on children’s health: a systematic review](https://doi.org/10.1007/s00484-013-0655-x) 2014 · Opened and checked
 - [Thermoregulation during heat exposure of young children compared to their mothers](https://doi.org/10.1007/bf00964108) 1995 · Opened and checked
 - [Daily average temperature and mortality among the elderly: a meta-analysis and systematic review of epidemiological evidence](https://doi.org/10.1007/s00484-011-0497-3) 2012 · Opened and checked
 - [Nonuniform, age-related decrements in regional sweating and skin blood flow](https://doi.org/10.1152/ajpregu.00290.2013) 2013 · Opened and checked
 - [Cocaine’s appetite for fat and the consequences on body weight](https://doi.org/10.3109/00952990.2014.966196) 2015 · Opened and checked
-- Mechanism of cocaineinduced hyperthermia in humans 2002 · Not yet confirmed
+- [Mechanism of cocaineinduced hyperthermia in humans](https://doi.org/10.7326/0003-4819-136-11-200206040-00006) 2002 · Opened and checked
 - [Heat tolerance following diuretic induced dehydration](https://doi.org/10.1249/00005768-197600840-00008) 1976 · Opened and checked
 - [Thermoregulatory, cardiovascular, and psychophysical response to alcohol in men in 40 degrees C water](https://doi.org/10.1152/jappl.1992.72.6.2099) 1992 · Opened and checked
 - [Effects of alcohol on thermoregulation during mild heat exposure in humans](https://doi.org/10.1016/j.alcohol.2005.09.002) 2005 · Opened and checked
 - [Effects of ethanol on thermoregulation](https://doi.org/10.1016/0163-7258(83)90018-9) 1983 · Opened and checked
-- The alcohol hangover 2000 · Not yet confirmed
+- [The alcohol hangover](https://doi.org/10.7326/0003-4819-132-11-200006060-00008) 2000 · Opened and checked
 - [Decision-making deficits, linked to a dysfunctional ventromedial prefrontal cortex, revealed in alcohol and stimulant abusers](https://doi.org/10.1016/s0028-3932(00)00136-6) 2001 · Opened and checked
 - [Sudden death in young soldiers. High incidence of syncope prior to death](https://doi.org/10.1378/chest.93.2.345) 1988 · Opened and checked
 - [Human temperature regulation when given the opportunity to behave](https://doi.org/10.1007/s00421-012-2544-0) 2013 · Opened and checked
@@ -260,17 +260,17 @@ Opened and checked: 101 · Not yet confirmed: 32 · No link found: 5
 - [Independent influence of spinal cord injury level on thermoregulation during exercise](https://doi.org/10.1249/mss.0000000000001978) 2019 · Opened and checked
 - [A good night’s sleep and the habit of net use: perceptions of risk and reasons for bed net use in Bukoba and Zanzibar](https://doi.org/10.1186/1475-2875-12-203) 2013 · Opened and checked
 - [Reported reasons for not using a mosquito net when one is available: a review of the published literature](https://doi.org/10.1186/1475-2875-10-83) 2011 · Opened and checked
-- Hyperthermia deaths among children in parked vehicles: an analysis of 231 fatalities in the United States, 1999–2007 1999 · Not yet confirmed
+- [Hyperthermia deaths among children in parked vehicles: an analysis of 231 fatalities in the United States, 1999–2007](https://doi.org/10.1007/s12024-010-9149-x) 1999 · Opened and checked
 - [Simplicity lacks robustness when projecting heat-health outcomes in a changing climate](https://doi.org/10.1038/s41467-020-19994-1) 2020 · Opened and checked
-- Life-threatening events during endurance sports. Is heat stroke more prevalent than arrhythmic death? J Am Coll Cardiol 2014; 64: 463–69 2014 · Not yet confirmed
+- [Life-threatening events during endurance sports. Is heat stroke more prevalent than arrhythmic death? J Am Coll Cardiol 2014; 64: 463–69](https://doi.org/10.1016/j.jacc.2014.05.025) 2014 · Opened and checked
 - Heat balance when wearing protective clothing 1999 · Not yet confirmed
 - [Activity modification in heat: critical assessment of guidelines across athletic, occupational, and military settings in the USA](https://doi.org/10.1007/s00484-019-01673-6) 2019 · Opened and checked
-- The epidemiology and management of exertional heat illnesses in high school sports during the 2012/2013–2016/2017 academic years 2012 · Not yet confirmed
+- [The epidemiology and management of exertional heat illnesses in high school sports during the 2012/2013–2016/2017 academic years](https://doi.org/10.1123/jsr.2018-0364) 2012 · Opened and checked
 - [The last Summer Olympics? Climate change, health, and work outdoors](https://doi.org/10.1016/s0140-6736(16)31335-6) 2016 · Opened and checked
 - Amputees 2014 · No link found
 - [Infographic. Thermoregulatory impairment in athletes with a spinal cord injury](https://doi.org/10.1136/bjsports-2018-099853) 2019 · Opened and checked
 - [Heat-related issues and practical applications for Paralympic athletes at Tokyo 2020](https://doi.org/10.1080/23328940.2019.1617030) 2020 · Opened and checked
-- Thermoregulation in multiple sclerosis 1985 · Not yet confirmed
+- [Thermoregulation in multiple sclerosis](https://doi.org/10.1152/japplphysiol.00460.2010) 1985 · Opened and checked
 - [Australian community sport extreme heat policies: limitations and opportunities for improvement](https://doi.org/10.1016/j.jsams.2018.01.003) 2018 · Opened and checked
 - [Wet-bulb globe temperature (WBGT) - its history and its limitations](https://doi.org/10.1016/j.jsams.2007.07.003) 2008 · Opened and checked
 - [There is no ‘Swiss Army Knife’ of thermal indices: the importance of considering ‘why?’ and ‘for whom?’ when modelling heat stress in sport](https://doi.org/10.1136/bjsports-2020-102920) 2020 · Opened and checked
@@ -285,10 +285,10 @@ Opened and checked: 101 · Not yet confirmed: 32 · No link found: 5
 - [Time-motion analysis as a novel approach for evaluating the impact of environmental heat exposure on labor loss in agriculture workers](https://doi.org/10.1080/23328940.2017.1338210) 2017 · Opened and checked
 - [Prolonged self-paced exercise in the heat - environmental factors affecting performance](https://doi.org/10.1080/23328940.2016.1216257) 2016 · Opened and checked
 - Heat stress causes substantial labour productivity loss in Australia 2015 · Not yet confirmed
-- Heatwave and workrelated injuries and illnesses in Adelaide, Australia: a case-crossover analysis using the Excess Heat Factor (EHF) as a universal heatwave index 2019 · Not yet confirmed
+- [Heatwave and workrelated injuries and illnesses in Adelaide, Australia: a case-crossover analysis using the Excess Heat Factor (EHF) as a universal heatwave index](https://doi.org/10.1007/s00420-018-1376-6) 2019 · Opened and checked
 - [Effects of occupational heat exposure on female brick workers in West Bengal, India](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3914028/fullTextXML) 2014 · Opened and checked
 - [An evaluation of the physiological strain experienced by electrical utility workers in North America](https://doi.org/10.1080/15459624.2015.1043054) 2015 · Opened and checked
-- Performance in the heatphysiological factors of importance for hyperthermia-induced fatigue 2014 · Not yet confirmed
+- [Performance in the heatphysiological factors of importance for hyperthermia-induced fatigue](https://doi.org/10.1002/cphy.c130012) 2014 · Opened and checked
 - [Performance in complex motor tasks deteriorates in hyperthermic humans](https://doi.org/10.1080/23328940.2017.1368877) 2017 · Opened and checked
 - [Suppression of cognitive function in hyperthermia; from the viewpoint of executive and inhibitive cognitive processing](https://doi.org/10.1038/srep43528) 2017 · Opened and checked
 - [Workers’ health and productivity under occupational heat strain: a systematic review and meta-analysis](https://doi.org/10.1016/s2542-5196(18)30237-7) 2018 · Opened and checked
@@ -302,12 +302,12 @@ Opened and checked: 101 · Not yet confirmed: 32 · No link found: 5
 - [Contribution of air conditioning adoption to future energy use under global warming](https://doi.org/10.1073/pnas.1423558112) 2015 · Opened and checked
 - On the prediction of air and pollutant exchange rates in street canyons of different aspect ratios using large-eddy simulation 2005 · Not yet confirmed
 - Strategic guidelines for street canyon geometry to achieve sustainable street air quality 2001 · Not yet confirmed
-- Mortality related to air pollution with the Moscow heat wave and wildfire of 2010 2010 · Not yet confirmed
+- [Mortality related to air pollution with the Moscow heat wave and wildfire of 2010](https://doi.org/10.1097/ede.0000000000000090) 2010 · Opened and checked
 - [The human core of the shared socioeconomic pathways: population scenarios by age, sex and level of education for all countries to 2100](https://doi.org/10.1016/j.gloenvcha.2014.06.004) 2017 · Opened and checked
 - [The urban heat island: implications for health in a changing environment](https://doi.org/10.1007/s40572-017-0150-3) 2017 · Opened and checked
 - Rising temperatures, human health, and the role of adaptation 2015 · Not yet confirmed
 - [Half a degree and rapid socioeconomic development matter for heatwave risk](https://doi.org/10.1038/s41467-018-08070-4) 2019 · Opened and checked
-- Changes in climate extremes and their impacts on the natural physical environment 2012 · Not yet confirmed
+- [Changes in climate extremes and their impacts on the natural physical environment](https://doi.org/10.1017/cbo9781139177245.006) 2012 · Opened and checked
 - Impacts of 1·5°C global warming on natural and human systems 2018 · No link found
 - [State-of-the-art global models underestimate impacts from climate extremes](https://doi.org/10.1038/s41467-019-08745-6) 2019 · Opened and checked
 - [Increasing mitigation ambition to meet the Paris Agreement’s temperature goal avoids substantial heat-related mortality in US cities](https://doi.org/10.1126/sciadv.aau4373) 2019 · Opened and checked

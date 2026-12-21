@@ -44,3 +44,6 @@ The other lines rest on abstracts (Europe PMC or the publisher's record), except
 - Pune, 2004 to 2012: most temperature-linked deaths there were linked to cold; kept as a lead for the city's page, which would need its own review.
 - Personal advice on medicines, clothing or fluids.
 - Reference 4 of the review has a published erratum (2016; 95(42): e072e). No line on the site rests on that study.
+
+## The 2021 review's own references
+101 of 138 were confirmed before; 119 are now, after relinking 20 (two short titles had matched another work). Still open: 14 not confirmed and 5 with no link found, most of them web pages that moved and book chapters.

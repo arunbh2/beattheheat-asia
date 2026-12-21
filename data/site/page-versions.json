@@ -1,8 +1,8 @@
 {
  "/": {
-  "hash": "3c99d44fc5cd4ee5",
+  "hash": "68f4ab355e021bb0",
   "changed": "2026-12-21",
-  "t": "3fece1ed05cba20a"
+  "t": "670e5595fc5f88c1"
  },
  "/.agents/skills/stick-scene/site/": {
   "hash": "8f7caeca0429bc3f",
@@ -19020,7 +19020,7 @@
   "t": "9ea2054e24b07250"
  },
  "/growing/": {
-  "hash": "8f81d05cc3d0cb5c",
+  "hash": "7057bb3bc85524b0",
   "changed": "2026-12-21",
   "t": "6fe9754380f0ebaf"
  },
@@ -20078,9 +20078,9 @@
   "t": "b4afcabd44810d38"
  },
  "/heat-health-risks/": {
-  "hash": "ddf03d5ebba6bb87",
+  "hash": "3bba84a177632e88",
   "changed": "2026-12-21",
-  "t": "e0a0fdacb04050b9"
+  "t": "66cdef292fc828a6"
  },
  "/heat-network/": {
   "hash": "f0be2dabe33c6c33",
