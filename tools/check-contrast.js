@@ -11,7 +11,8 @@ const fs = require("fs"), path = require("path");
 const { chromium } = require("playwright");
 const ROOT = path.join(__dirname, ".."), a = process.argv.slice(2);
 const BASE = a.includes("--base") ? a[a.indexOf("--base") + 1] : "http://localhost:8765";
-const urls = [...fs.readFileSync(path.join(ROOT, "sitemap.xml"), "utf8").matchAll(/<loc>https:\/\/beattheheat\.asia([^<]*)<\/loc>/g)].map(m => m[1]).filter(u => u.endsWith("/") && !u.startsWith("/print/"));
+const only = a.includes("--page") ? a[a.indexOf("--page") + 1] : "";   // one page, e.g. --page /plan/
+const urls = only ? only.split(",") : [...fs.readFileSync(path.join(ROOT, "sitemap.xml"), "utf8").matchAll(/<loc>https:\/\/beattheheat\.asia([^<]*)<\/loc>/g)].map(m => m[1]).filter(u => u.endsWith("/") && !u.startsWith("/print/"));
 const lum = c => { const v = c.slice(0, 3).map(x => { x /= 255; return x <= .03928 ? x / 12.92 : Math.pow((x + .055) / 1.055, 2.4); }); return .2126 * v[0] + .7152 * v[1] + .0722 * v[2]; };
 const ratio = (x, y) => { const p = lum(x), q = lum(y); return (Math.max(p, q) + .05) / (Math.min(p, q) + .05); };
 const unopened = [];   // pages that did not load: a stopped server must fail the check, never pass it with nothing measured

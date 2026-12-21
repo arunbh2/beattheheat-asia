@@ -1,0 +1,38 @@
+{
+ "phase": "p63b-unep",
+ "render": false,
+ "concurrency": 4,
+ "sitemaps": [
+  "https://coolcoalition.org/sitemap.xml"
+ ],
+ "disallow": [
+  "/admin/",
+  "/search",
+  "/user/"
+ ],
+ "internal": "coolcoalition\\.org",
+ "families": {
+  "heat": "\\b(extreme heat|heat ?waves?|heat[- ]stress|hot nights?|heat[- ]island|heat[- ]risk|heat[- ]health|heatstroke|overheating|thermal comfort|heat[- ]related|urban heat|high temperatures?|rising temperatures|hot weather|wet[- ]bulb|WBGT|UTCI|heat action|heat resilien\\w+|hotter|chaleur|canicule|calor extremo|olas? de calor|ondas? de calor)\\b",
+  "cooling": "\\b(cooling|cool roofs?|cool pavements?|cool surfaces?|cooler|air[- ]?condition\\w*|refrigerants?|chillers?|cold chains?|shad(e|ing)|passive design|rafra\u00eechissement|refrigeraci\u00f3n|resfriamento)\\b",
+  "green": "\\b(tree canopy|street trees?|urban forest\\w*|green roofs?|urban trees|tree planting)\\b",
+  "policy": "\\b(national cooling action plans?|NCAPs?|minimum energy performance|MEPS|Kigali|refrigerants?|district cooling|cooling as a service|Global Cooling Pledge)\\b"
+ },
+ "core": [
+  "heat",
+  "cooling"
+ ],
+ "include_at": 10,
+ "maybe_at": 3,
+ "list": [
+  "https://www.unep.org/en/publications/report/global-cooling-watch-2025",
+  "https://www.unep.org/resources/report/global-cooling-watch-2025",
+  "https://www.unep.org/ndc/resources/report/beating-heat-sustainable-cooling-handbook-cities",
+  "https://wedocs.unep.org/items/507e8c47-db6c-424a-9b76-7805a6e1d669",
+  "https://wedocs.unep.org/items/850d68f1-7c77-4c44-82f0-56030074c31d",
+  {
+   "url": "https://ozone.unep.org/sites/default/files/2020-01/FAQs_Kigali_Amendment.pdf",
+   "kind": "file",
+   "title": "Kigali Amendment FAQs"
+  }
+ ]
+}

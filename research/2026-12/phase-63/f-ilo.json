@@ -1,0 +1,55 @@
+{
+ "phase": "p63f-ilo",
+ "render": false,
+ "concurrency": 4,
+ "sitemap_indexes": [
+  {
+   "url": "https://www.ilo.org/sitemap.xml",
+   "match": "(heat[-_ ]?(stress|work|wave|at)|\\bheat\\b|warmer|hot[-_](weather|work)|extreme-weather|cooler|climate-change-and-(occupational|safety|work)|chaleur|calor|excessive-heat|thermal)",
+   "skip": "(cheat|theat|heater|/es/|/fr/)"
+  }
+ ],
+ "disallow": [
+  "/search",
+  "/admin/",
+  "/user/"
+ ],
+ "internal": "$^",
+ "families": {
+  "heat": "\\b(extreme heat|heat ?waves?|heat[- ]stress|hot nights?|heat[- ]island|heat[- ]risk|heat[- ]health|heatstroke|overheating|thermal comfort|heat[- ]related|urban heat|high temperatures?|rising temperatures|hot weather|wet[- ]bulb|WBGT|UTCI|heat action|heat resilien\\w+|hotter|chaleur|canicule|calor extremo|olas? de calor|ondas? de calor)\\b",
+  "cooling": "\\b(cooling|cool roofs?|cool pavements?|cool surfaces?|cooler|air[- ]?condition\\w*|refrigerants?|chillers?|cold chains?|shad(e|ing)|passive design|rafra\u00eechissement|refrigeraci\u00f3n|resfriamento)\\b",
+  "green": "\\b(tree canopy|street trees?|urban forest\\w*|green roofs?|urban trees|tree planting)\\b",
+  "work": "\\b(occupational (safety|health)|rest breaks?|work-rest|piece[- ]rate|acclimati[sz]ation|labour inspect\\w+|working hours|WBGT|injur(y|ies)|collective agreement)\\b"
+ },
+ "core": [
+  "heat"
+ ],
+ "include_at": 5,
+ "maybe_at": 2,
+ "list": [
+  "https://www.ilo.org/publications/heat-work-implications-safety-and-health",
+  "https://www.who.int/publications/i/item/9789240099814",
+  "https://www.ilo.org/resource/news/cambodia-advances-action-protect-garment-sector-heat-risks",
+  "https://www.ilo.org/resource/news/sri-lanka-steps-action-protect-workers-heat-stress",
+  {
+   "url": "https://www.ilo.org/wcmsp5/groups/public/---dgreports/---dcomm/---publ/documents/publication/wcms_711919.pdf",
+   "kind": "file"
+  },
+  {
+   "url": "https://www.ilo.org/sites/default/files/2026-03/MEEWE-2026-EN.pdf",
+   "kind": "file"
+  },
+  {
+   "url": "https://www.ilo.org/sites/default/files/2024-06/Heat%20and%20OSH%20Policy%20Brief%202024_1.pdf",
+   "kind": "file"
+  },
+  {
+   "url": "https://www.ilo.org/sites/default/files/2026-10/SriLanka_Factsheet.pdf",
+   "kind": "file"
+  },
+  {
+   "url": "https://www.ilo.org/sites/default/files/2024-07/ILO_OSH_Heatstress-R16.pdf",
+   "kind": "file"
+  }
+ ]
+}
