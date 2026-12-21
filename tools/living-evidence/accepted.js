@@ -3,6 +3,7 @@
 // (the Evidence map) and tools/living-evidence/check.js. Pending and rejected candidates never leave the inbox.
 "use strict";
 const fs = require("fs"), path = require("path");
+const { held } = require("../source-gate.js"); // a study withdrawn by a recorded decision stays in its inbox and leaves the map
 const ROOT = path.join(__dirname, "..", ".."), INBOX = path.join(ROOT, "data", "evidence", "inbox");
 const LOOPS = JSON.parse(fs.readFileSync(path.join(ROOT, "data", "core", "LOOPS.json"), "utf8")).map(l => l.id);
 // the grade a reviewer gives, and how the Evidence map describes it (the map grades from these words)
@@ -23,7 +24,7 @@ function load() {
       const d = c.decision, at = `${f}: "${String(c.title).slice(0, 60)}"`;
       if (!["pending", "accept", "reject"].includes(d)) { problems.push(`${at}: decision is "${d}"; use accept, reject or pending`); continue; }
       counts[d]++;
-      if (d !== "accept") continue;
+      if (d !== "accept" || held(c.id, c.url)) continue;
       const r = c.review || {}, cycles = String(r.cycle || "").split(/[,;\s]+/).filter(Boolean);
       const miss = [];
       if (!cycles.length) miss.push("cycle"); cycles.filter(id => !LOOPS.includes(id)).forEach(id => miss.push(`cycle "${id}" (not a cycle id)`));

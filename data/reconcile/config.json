@@ -1,0 +1,10 @@
+{
+ "about": "Limits and switches for evidence reconciliation (tools/reconcile/). Set paused to true to stop the weekly job without touching the workflow; set a provider to false to leave it out. Guide: docs/evidence-reconciliation.md.",
+ "paused": false,
+ "providers": { "notices": true, "pages": true, "discover": true, "cites": true },
+ "due_days": { "sensitive": 45, "shown": 120, "unused": 365, "retry": 3 },
+ "cites_every_days": 28,
+ "discover_streams_per_run": 1,
+ "limits": { "pages": 90, "minutes": 14, "timeout_ms": 30000, "max_bytes": 26214400, "host_delay_ms": 1500, "retries": 2, "retry_wait_ms": 4000 },
+ "backlog_alert": 400
+}
