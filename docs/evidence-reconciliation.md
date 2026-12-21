@@ -68,3 +68,10 @@ Written by the tool: `state.json` (cursors), `events.json` (changes found), `lea
 ## If something goes wrong
 
 `node tools/reconcile/cli.js validate` names a broken record. `git checkout -- data/reconcile/<file>` restores one. Reverting the pull request that added a batch restores the site; `node tools/check-reconcile.js` runs every rule on fixtures.
+
+## The chain, tested on real records (21 December 2026)
+
+In a throwaway copy, with nothing published:
+
+- **One sentence corrected.** The prepared edit to the Singapore rest-break line changed `/practical-actions/`, its Markdown copy, `llms-full.txt` and the map's `data.js`. No other page's content changed. Undoing it gave back the same file, byte for byte.
+- **One source withdrawn.** Before the build, `impact p63-c40-maharashtra` named six pages and seven open files. After it, those six pages and seven files had changed, and so had the homepage's count of checked sources (2,252 to 2,251). Lifting the hold restored every word.

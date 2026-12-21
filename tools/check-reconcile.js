@@ -2,6 +2,7 @@
 // Common Shade: evidence reconciliation keeps its promises (tools/reconcile/, docs/evidence-reconciliation.md). Fixtures live in
 // a temporary folder and never touch the site's records; nothing here uses the network. Each failure says what to fix.
 "use strict";
+process.setMaxListeners(0);   // each opened store adds one exit hook, and this check opens many
 const fs = require("fs"), path = require("path"), os = require("os"), { execFileSync, spawnSync } = require("child_process"), ROOT = path.join(__dirname, "..");
 const C = require("./reconcile/core.js"), P = require("./reconcile/packet.js"), I = require("./reconcile/index.js"), F = require("./reconcile/fetch.js"), T = require("./reconcile/refresh.js"), L = require("./reconcile/cli.js"), S = require("./reconcile/store.js");
 let n = 0; const bad = [], ok = (c, m) => { n++; if (!c) bad.push(m); }, tmp = fs.mkdtempSync(path.join(os.tmpdir(), "check-reconcile-")), log = console.log, quiet = async f => { console.log = () => {}; try { return await f(); } finally { console.log = log; } };

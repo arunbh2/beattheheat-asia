@@ -152,7 +152,8 @@ function frameworkReading(cb, col, row, r) {
 
 // ---------- the run ----------
 const csv = rows => rows.map(r => r.map(v => { const s = v == null ? "" : String(v); return /[",\n]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s; }).join(",")).join("\n") + "\n";
-const tracked = () => cp.execFileSync("git", ["ls-files", "data", "research/2026-10", "research/india-hap-archive", "research/2026-12/heat-businesses", "research/2026-12/heat-insurance"], { cwd: lib.ROOT, encoding: "utf8", maxBuffer: 1 << 26 }).split("\n").filter(f => /\.(json|csv|md)$/.test(f) && !f.startsWith("data/taxonomy/"));
+// the evidence reconciliation records (data/reconcile/) are the weekly job's own state: files come and go there, and none is content to classify
+const tracked = () => cp.execFileSync("git", ["ls-files", "data", "research/2026-10", "research/india-hap-archive", "research/2026-12/heat-businesses", "research/2026-12/heat-insurance"], { cwd: lib.ROOT, encoding: "utf8", maxBuffer: 1 << 26 }).split("\n").filter(f => !/^data\/reconcile\//.test(f) && /\.(json|csv|md)$/.test(f) && !f.startsWith("data/taxonomy/"));
 
 function run(opts = {}) {
   const cb = codebook(), prior = opts.prior || readPrior();
@@ -210,7 +211,7 @@ function run(opts = {}) {
   }
   // the register: one disposition for every tracked data file
   const reg = tracked().map(f => { const m = CL.REGISTER.find(([re]) => re.test(f)); return m ? { file: f, disposition: m[1], reason: m[2] || null } : /^research\//.test(f) ? null : { file: f, disposition: "unregistered", reason: null }; }).filter(Boolean);
-  files["register.json"] = { note: "Every tracked file under data/ (the taxonomy's own folder aside) and every research file a collection reads: a collection (read by its loader in tools/taxonomy/collections.js) or a bounded exclusion with its reason.", files: reg };
+  files["register.json"] = { note: "Every tracked file under data/ (the taxonomy's own folder and the reconciliation job's records in data/reconcile/ aside) and every research file a collection reads: a collection (read by its loader in tools/taxonomy/collections.js) or a bounded exclusion with its reason.", files: reg };
   const tot = k => coverage.reduce((s, c) => s + (c[k] || 0), 0);
   files["coverage.json"] = { version: VERSION, note: "Records and tags are counted apart. Assessment is not classification: an unresolved record was read and holds no tag. direct_share is the proportion of tags that rest directly on an exact controlled value.",
     totals: Object.fromEntries(["raw", "duplicate_aliases", "unique_entities", "excluded", "eligible", "supported", "partial", "unresolved", "unassessed", "direct_tags", "inferred_tags"].map(k => [k, tot(k)])), collections: coverage };

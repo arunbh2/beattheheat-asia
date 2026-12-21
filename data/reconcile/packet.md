@@ -31,7 +31,7 @@ Also in: 16 open files, 5 data records, 1 lines of build code.
 
 Question: Does the new sentence still say what the line says?
 
-Prepared reading, not a decision: The ministry's page was reworded when its enhanced measures took effect on 1 December 2026. It lists 10 minutes an hour for heavy work from 32 °C as a requirement; 15 minutes at 33 °C stands without that label, as a recommended practice. Fourteen of the pages that cite it already say this or do not touch it. One sentence folds 15 minutes into what the framework requires and speaks of 1 December 2026 as still ahead.
+Prepared reading, not a decision: The ministry's page was reworded when its enhanced measures took effect on 1 December 2026. It lists 10 minutes an hour for heavy work from 32 °C as a requirement; 15 minutes at 33 °C stands without that label, as a recommended practice. The other pages that cite it either say this already or do not touch it. One sentence folds 15 minutes into what the framework requires and speaks of 1 December 2026 as still ahead.
 
 | Now | Suggested |
 | --- | --- |
@@ -255,7 +255,7 @@ Suggested: **investigate**
 - 3009 works; 1997 staged records shown on 586 of 1237 pages.
 - notices: last complete 2026-12-21
 - pages: last complete 2026-12-21
-- discover: not yet complete
+- discover: last complete 2026-12-21
 - cites: last complete 2026-12-21
 
 ## To decide
