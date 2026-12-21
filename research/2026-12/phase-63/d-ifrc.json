@@ -1,7 +1,7 @@
 {
  "phase": "p63d-ifrc",
  "render": false,
- "concurrency": 2,
+ "concurrency": 1,
  "sitemaps": [
   "https://www.anticipation-hub.org/sitemap-pages/sitemap.xml",
   "https://www.climatecentre.org/wp-sitemap-posts-post-1.xml",
@@ -18,7 +18,7 @@
  "internal": "(anticipation-hub|climatecentre)\\.org",
  "families": {
   "heat": "\\b(extreme heat|heat ?waves?|heat[- ]stress|hot nights?|heat[- ]island|heat[- ]risk|heat[- ]health|heatstroke|overheating|thermal comfort|heat[- ]related|urban heat|high temperatures?|rising temperatures|hot weather|wet[- ]bulb|WBGT|UTCI|heat action|heat resilien\\w+|hotter|chaleur|canicule|calor extremo|olas? de calor|ondas? de calor)\\b",
-  "cooling": "\\b(cooling|cool roofs?|cool pavements?|cool surfaces?|cooler|air[- ]?condition\\w*|refrigerants?|chillers?|cold chains?|shad(e|ing)|passive design|rafra\u00eechissement|refrigeraci\u00f3n|resfriamento)\\b",
+  "cooling": "\\b(cooling|cool roofs?|cool pavements?|cool surfaces?|cooler|air[- ]?condition\\w*|refrigerants?|chillers?|cold chains?|shad(e|ing)|passive design|rafraîchissement|refrigeración|resfriamento)\\b",
   "green": "\\b(tree canopy|street trees?|urban forest\\w*|green roofs?|urban trees|tree planting)\\b",
   "action": "\\b(anticipatory action|early action protocols?|forecast[- ]based|early warning|heat[- ]health|heat action day|activation|DREF|cash transfer)\\b"
  },
@@ -41,6 +41,6 @@
    "title": "IFRC document 827319"
   }
  ],
- "delay": 1500,
+ "delay": 4000,
  "first": "heat|hot|summer|temperature|early-(warning|action)|anticipat"
 }
