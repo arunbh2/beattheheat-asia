@@ -15,7 +15,10 @@
   "https://www.uncclearn.org/wp-content/uploads/library/Global_Cooling_Watch_2025.pdf": {
    "up to 8 degrees Celsius": true,
    "rechargeable model includes built-in batteries": true,
-   "runs for over 10 ho": true
+   "runs for over 10 ho": true,
+   "6.1 billion tons of carbon dioxide": true,
+   "7.2 billion": true,
+   "extreme heat events will affect the rate": true
   },
   "https://coolcoalition.org/download/file/8228309b-fa55-4f3b-b342-cd46d1f08495": {
    "passive cooling remains effective precisely when mechanical systems fail or become unaffordable": false,
@@ -149,6 +152,11 @@
    "Invested : May 26, 2022": true,
    "90,000 refrigeration tons": true,
    "proposed to be set up in Singapore": true
+  },
+  "https://www.c40knowledgehub.org/s/article/C40-mayoral-briefing-Protecting-residents-from-rising-indoor-temperatures?language=en_US": {
+   "maximum indoor temperature policies": true,
+   "protecting renters": true,
+   "Tokyo": true
   }
  },
  "https://www.c40knowledgehub.org/s/article/Scaling-urban-heat-resilience-Policy-driven-and-community-led-heat-action-in-Amravati-and-Chandrapur?language=en_US": "OK",
@@ -179,5 +187,6 @@
  "https://cgspace.cgiar.org/server/api/core/items/6a2cb051-0fca-4a3c-ad1f-105612d893ec": "OK",
  "https://cgspace.cgiar.org/server/api/core/items/f7c63f31-b27f-4ca8-970a-4b5271c60b0d": "OK",
  "https://cgspace.cgiar.org/server/api/core/items/d0511fde-077e-41dd-9bff-d00397c4d0aa": "OK",
- "https://disclosures.ifc.org/project-detail/SII/44700/tabreed-district-cooling-company": "OK"
+ "https://disclosures.ifc.org/project-detail/SII/44700/tabreed-district-cooling-company": "OK",
+ "https://www.c40knowledgehub.org/s/article/C40-mayoral-briefing-Protecting-residents-from-rising-indoor-temperatures?language=en_US": "OK"
 }
