@@ -1,6 +1,6 @@
 {
  "note": "Written by tools/asset-version.js after every build: the site's cache version (?v=N) and a fingerprint of each stylesheet and script pages load with it, the number blanked out. N rises by one only when one of these files changes. Never edit by hand.",
- "version": 310,
+ "version": 311,
  "files": {
   "/a-city-under-strain/cy.js": "d3e5fe37f78e1b91",
   "/a-livable-future/wb-heat.css": "20779dc77f4796cd",
@@ -30,7 +30,7 @@
   "/construction-heat/construction.css": "a810a80291f6ea7e",
   "/cotton-and-heat/cotton.css": "d6dbfbe1ce2c63f8",
   "/cotton-and-heat/cotton.js": "677b33b1075d9071",
-  "/data.js": "61bad8dce395a0b2",
+  "/data.js": "97aafd164abbb7e8",
   "/data/city-districts/bangkok.json": "a9d3b29fc8ce1324",
   "/data/city-districts/delhi.json": "950181867a8fbb28",
   "/data/city-districts/hochiminh.json": "c65a4118a0c58bcc",

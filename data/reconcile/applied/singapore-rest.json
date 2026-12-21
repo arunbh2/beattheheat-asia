@@ -1,0 +1,77 @@
+{
+ "batch": "singapore-rest",
+ "before": {
+  "data/core/HEAT_WEEK.json": "79d29eba9a1e5a45e56fbf510a465ab9a5ba614a92d518d2ae622ca9834b0de7",
+  "data/reconcile/holds.json": ""
+ },
+ "decisions": [
+  {
+   "binding": "8d0ee685c94194ed",
+   "by": "Site owner",
+   "change": "chg-1036ac911b",
+   "decision": "correct",
+   "receipt": "Message to Claude Code, 21 December 2026: \"I will go ahead with all your recommendations\""
+  },
+  {
+   "binding": "91b406eb89322c15",
+   "by": "Site owner",
+   "change": "chg-3e51186e7c",
+   "decision": "preserve",
+   "receipt": "Message to Claude Code, 21 December 2026: \"I will go ahead with all your recommendations\""
+  },
+  {
+   "binding": "265c37cfe906f143",
+   "by": "Site owner",
+   "change": "chg-764d19f235",
+   "decision": "preserve",
+   "receipt": "Message to Claude Code, 21 December 2026: \"I will go ahead with all your recommendations\""
+  },
+  {
+   "binding": "743f2d480a213337",
+   "by": "Site owner",
+   "change": "chg-7e15f06486",
+   "decision": "preserve",
+   "receipt": "Message to Claude Code, 21 December 2026: \"I will go ahead with all your recommendations\""
+  },
+  {
+   "binding": "615866e8fb9a59aa",
+   "by": "Site owner",
+   "change": "chg-ab40e5e637",
+   "decision": "preserve",
+   "receipt": "Message to Claude Code, 21 December 2026: \"I will go ahead with all your recommendations\""
+  },
+  {
+   "binding": "b75a16cb32713c0d",
+   "by": "Site owner",
+   "change": "chg-e553391118",
+   "decision": "investigate",
+   "receipt": "Message to Claude Code, 21 December 2026: \"I will go ahead with all your recommendations\""
+  },
+  {
+   "binding": "4d8b5677f0355504",
+   "by": "Site owner",
+   "change": "chg-76a28efc7e",
+   "decision": "defer",
+   "receipt": "Message to Claude Code, 21 December 2026: \"I will go ahead with all your recommendations\""
+  },
+  {
+   "binding": "5f66cfe45d752a37",
+   "by": "Site owner",
+   "change": "chg-89a533813f",
+   "decision": "defer",
+   "receipt": "Message to Claude Code, 21 December 2026: \"I will go ahead with all your recommendations\""
+  }
+ ],
+ "edits": [
+  {
+   "change": "chg-1036ac911b",
+   "file": "data/core/HEAT_WEEK.json",
+   "new": "at least a week of acclimatisation, with a rest break of at least 10 minutes every hour for heavy work from 32 °C WBGT. From 33 °C it recommends at least 15 minutes. Enhanced measures took effect on 1 December 2026.",
+   "old": "at least a week of acclimatisation, with hourly rest breaks of at least 15 minutes for heavy work in the highest heat stress. More measures become legal requirements from 1 December 2026."
+  }
+ ],
+ "finished": "2026-12-21",
+ "hold": [],
+ "started": "2026-12-21",
+ "status": "applied"
+}

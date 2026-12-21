@@ -1,6 +1,6 @@
 Title: Corrections
 Address: https://beattheheat.asia/corrections/
-Updated: 2026-12-11
+Updated: 2026-12-21
 Licence: CC BY 4.0
 
 > Common Shade is built together. When something here is wrong, unfair or unclear, we say sorry, correct it in the open and record what changed.
@@ -34,6 +34,14 @@ The page changes, the change is listed below, and older figures are kept as supe
 If you hold the rights to something shown on the site and have a concern about how it is used, the same form reaches us: name the page and the material. We will look at it promptly and, where the concern holds, remove the material or correct its credit.
 
 ## What we have corrected
+
+- 21 December 2026 · Practical actions: Singapore's heat stress framework
+
+**What was wrong.** A line said Singapore's framework for outdoor work requires hourly rest breaks of at least 15 minutes for heavy work in the highest heat stress. The ministry's page lists 10 minutes an hour from 32 °C WBGT as the requirement and 15 minutes from 33 °C as a recommendation. The line also spoke of measures taking effect on 1 December 2026 as still ahead.
+
+**What changed.** The line now gives both figures, says which is required and which is recommended, and says that the enhanced measures took effect on 1 December 2026.
+
+We are sorry. A supervisor or worker reading one line needs to know what the rule asks for and what is advised beyond it.
 
 - 10 December 2026 · Company giving and heat: what CSR can fund (the Philippines), Signals: the Philippines' SEC adopts sustainability disclosure standards
 

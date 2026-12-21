@@ -1,6 +1,6 @@
 Title: Practical actions against extreme heat, by setting | Common Shade
 Address: https://beattheheat.asia/practical-actions/
-Updated: 2026-12-13
+Updated: 2026-12-21
 Licence: CC BY 4.0
 
 > 35 practical actions against extreme heat in workplaces, homes, schools, health facilities, markets and neighbourhoods, and what municipalities can do before summer. Each answers eight questions: what to do, who it protects, where it suits, who acts, what it takes to run, the evidence, what could stop it, and what it only works with.
@@ -747,7 +747,7 @@ What is known:
 
 What is known:
 
-- Singapore’s heat stress framework for outdoor work requires rest under shade, regular drinking water and at least a week of acclimatisation, with hourly rest breaks of at least 15 minutes for heavy work in the highest heat stress. More measures become legal requirements from 1 December 2026. [Ministry of Manpower: heat stress measures for outdoor work](https://www.mom.gov.sg/heat-stress-measures-for-outdoor-work)
+- Singapore’s heat stress framework for outdoor work requires rest under shade, regular drinking water and at least a week of acclimatisation, with a rest break of at least 10 minutes every hour for heavy work from 32 °C WBGT. From 33 °C it recommends at least 15 minutes. Enhanced measures took effect on 1 December 2026. [Ministry of Manpower: heat stress measures for outdoor work](https://www.mom.gov.sg/heat-stress-measures-for-outdoor-work)
 - The Ministry of Manpower has taken enforcement action against workplaces found not meeting the heat measures, including for inadequate shaded rest breaks. [HRD Asia](https://www.hcamag.com/asia/specialisation/employment-law/more-than-75-worksites-found-non-compliant-with-singapores-enhanced-heat-stress-measures-report/499570)
 - Employers must pay for medical treatment of their Work Permit holders and hold at least S$60,000 of medical insurance a year for each. [Ministry of Manpower, written answer, 2025](https://www.mom.gov.sg/newsroom/parliament-questions-and-replies/2025/1106-written-answer-to-pq-on-unpaid-medical-bills-incurred-by-work-permit-and-s-pass-holders)
 - Standards for new dormitories, announced in 2021, cap rooms at 12 residents and require enough fans for air circulation; existing dormitories are to be upgraded over time. [Ministry of Manpower, 2021](https://www.mom.gov.sg/newsroom/press-releases/2021/0917-improved-standards-for-new-migrant-worker-dormitories)
