@@ -242,6 +242,22 @@
  ],
  "research": [
   {
+   "title": "Microclimates and indoor heat exposure: applying local climate zones to inform adaptation strategies in Ghana and South Africa.",
+   "url": "https://doi.org/10.1088/2752-5309/aec46d",
+   "journal": "Environmental research, health : ERH",
+   "date": "2026-12-18",
+   "firstAuthor": "Kapwata T",
+   "preprint": false
+  },
+  {
+   "title": "Heatwaves and children's future: a call for coordinated global action.",
+   "url": "https://doi.org/10.7189/jogh.16.03045",
+   "journal": "Journal of global health",
+   "date": "2026-12-18",
+   "firstAuthor": "Chaabane S",
+   "preprint": false
+  },
+  {
    "title": "Prenatal heatwave exposure and child wasting in rural Andhra Pradesh, India: evidence from NFHS-4 and ERA5-land data.",
    "url": "https://doi.org/10.1007/s00484-026-03404-0",
    "journal": "International journal of biometeorology",
@@ -2163,5 +2179,5 @@
    "preprint": false
   }
  ],
- "updated": "2026-12-18T13:03:31.672Z"
+ "updated": "2026-12-21T15:50:14.920Z"
 }
