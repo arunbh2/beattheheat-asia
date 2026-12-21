@@ -322,7 +322,7 @@
       "power": 0.5,
       "context": [
         {
-          "text": "Singapore’s heat stress framework for outdoor work requires rest under shade, regular drinking water and at least a week of acclimatisation, with hourly rest breaks of at least 15 minutes for heavy work in the highest heat stress. More measures become legal requirements from 1 December 2026.",
+          "text": "Singapore’s heat stress framework for outdoor work requires rest under shade, regular drinking water and at least a week of acclimatisation, with a rest break of at least 10 minutes every hour for heavy work from 32 °C WBGT. From 33 °C it recommends at least 15 minutes. Enhanced measures took effect on 1 December 2026.",
           "source": {
             "label": "Ministry of Manpower: heat stress measures for outdoor work",
             "url": "https://www.mom.gov.sg/heat-stress-measures-for-outdoor-work"

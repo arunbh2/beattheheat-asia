@@ -7116,7 +7116,7 @@ Follow one worker’s money through a heatwave week, build protection, then test
 
 - Kumar, Migrant construction worker: Kumar works on a building site and sleeps in a dormitory room. His basic pay is monthly; overtime is what he sends home. The law already gives him rest breaks and medical care.
 
-- Singapore’s heat stress framework for outdoor work requires rest under shade, regular drinking water and at least a week of acclimatisation, with hourly rest breaks of at least 15 minutes for heavy work in the highest heat stress. More measures become legal requirements from 1 December 2026. (Ministry of Manpower: heat stress measures for outdoor work, https://www.mom.gov.sg/heat-stress-measures-for-outdoor-work)
+- Singapore’s heat stress framework for outdoor work requires rest under shade, regular drinking water and at least a week of acclimatisation, with a rest break of at least 10 minutes every hour for heavy work from 32 °C WBGT. From 33 °C it recommends at least 15 minutes. Enhanced measures took effect on 1 December 2026. (Ministry of Manpower: heat stress measures for outdoor work, https://www.mom.gov.sg/heat-stress-measures-for-outdoor-work)
 
 - The Ministry of Manpower has taken enforcement action against workplaces found not meeting the heat measures, including for inadequate shaded rest breaks. (HRD Asia, https://www.hcamag.com/asia/specialisation/employment-law/more-than-75-worksites-found-non-compliant-with-singapores-enhanced-heat-stress-measures-report/499570)
 
