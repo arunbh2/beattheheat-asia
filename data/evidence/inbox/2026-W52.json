@@ -1,18 +1,18 @@
 {
  "week": "2026-W52",
- "harvested": "2026-12-21T22:47:15.426Z",
+ "harvested": "2026-12-21T22:50:12.405Z",
  "window": {
-  "from": "2026-12-13",
+  "from": "2026-11-21",
   "to": "2026-12-21"
  },
  "sources": {
   "europepmc": {
    "ok": true,
-   "found": 10
+   "found": 26
   },
   "crossref": {
    "ok": true,
-   "found": 106
+   "found": 116
   },
   "arxiv": {
    "ok": true,
@@ -36,11 +36,11 @@
   }
  },
  "counts": {
-  "found": 451,
-  "distinct": 330,
-  "new": 10,
-  "kept": 0,
-  "set_aside": 10,
+  "found": 477,
+  "distinct": 393,
+  "new": 82,
+  "kept": 1,
+  "set_aside": 81,
   "news_page_no_abstract": 116
  },
  "candidates": [
@@ -503,6 +503,68 @@
     ],
     "cycles": [
      "clinic"
+    ]
+   },
+   "decision": "pending",
+   "review": {
+    "cycle": "",
+    "finding": "",
+    "grade": "",
+    "where": "",
+    "sample_size": "",
+    "effect_size": "",
+    "unit_cost": "",
+    "agro_climatic_zone": "",
+    "failure_modes": "",
+    "limit": "",
+    "note": ""
+   }
+  },
+  {
+   "key": "doi:10.5271/sjweh/243611",
+   "title": "Occupational heat stress and productivity loss: methodological considerations and implications for worker protection. Response to: Tantipanjaporn et al. Effect of occupation-related heat stress exposure on productivity among sugarcane workers in Thailand",
+   "url": "https://doi.org/10.5271/sjweh/243611",
+   "doi": "10.5271/sjweh/243611",
+   "date": "2026-11-24",
+   "venue": "Scandinavian Journal of Work, Environment &amp; Health",
+   "kind": "article",
+   "first_author": "MOHD SUADI NATA",
+   "found_in": [
+    "Crossref"
+   ],
+   "streams": [
+    "heat-health"
+   ],
+   "suggested": {
+    "sample_size": null,
+    "geography": {
+     "value": "Thailand",
+     "quote": ""
+    },
+    "agro_climatic_zone": null,
+    "effect_size_c": {
+     "value": "1°C",
+     "quote": "The authors report that each 1°C rise in full-shift time-weighted average effective wet bulb globe temperature (WBGT) corresponds to 8.59 fewer sugarcane stalks harvested per hour (95% confidence interval -16.19– -0.99) (1)."
+    },
+    "effect_size_pct": null,
+    "unit_cost": null,
+    "failure_modes": [
+     {
+      "value": "challenges",
+      "quote": "It provides valuable field-based evidence of the challenges agricultural workers in tropical environments face, particularly as rising temperatures threaten both worker health and economic productivity."
+     },
+     {
+      "value": "However",
+      "quote": "However, several methodological and interpretive considerations deserve further attention before the findings can be translated into preventive strategies."
+     }
+    ],
+    "design": [
+     "cross-sectional survey"
+    ],
+    "cycles": [
+     "school",
+     "poverty",
+     "farmdebt"
     ]
    },
    "decision": "pending",
