@@ -11,7 +11,7 @@
  "fundingTraced": 52,
  "glossaryFilms": 85,
  "glossaryTerms": 96,
- "growthChanges": 184,
+ "growthChanges": 189,
  "growthDated": 1171,
  "growthRevised": 10,
  "hapVerified": 147,
@@ -20,7 +20,7 @@
  "ideas": 32,
  "instruments": 36,
  "lancetReferences": 397,
- "learningQuestions": 64,
+ "learningQuestions": 65,
  "levers": 37,
  "loops": 22,
  "mediaArticles": 71,
@@ -31,8 +31,8 @@
  "programmes": 24,
  "schemes": 98,
  "solutions": 151,
- "sources": 2701,
+ "sources": 2651,
  "spCountries": 6,
  "spSchemes": 55,
- "studies": 210
+ "studies": 218
 }

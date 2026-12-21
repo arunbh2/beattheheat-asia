@@ -3629,9 +3629,9 @@ What to watchA finding, not a commitment: watch for national cooling plans that 
 
 Sources and review
 
-- [UNEP & Cool Coalition, Global Cooling Watch 2025: The Free Degrees — How Sustainable, Passive-First Cooling Can Save Lives, Money and Food](https://www.uncclearn.org/wp-content/uploads/library/Global_Cooling_Watch_2025.pdf) Originalchecked 6 December 2026
+- [UNEP & Cool Coalition, Global Cooling Watch 2025: The Free Degrees — How Sustainable, Passive-First Cooling Can Save Lives, Money and Food](https://www.uncclearn.org/wp-content/uploads/library/Global_Cooling_Watch_2025.pdf) Originalchecked 21 December 2026
 
-ReviewRecord last reviewed 6 December 2026. Sources last checked 6 December 2026. Next review due 6 March 2027. [What a review covers](https://beattheheat.asia/signals/#sg-method)
+ReviewRecord last reviewed 6 December 2026. Sources last checked 21 December 2026. Next review due 6 March 2027. [What a review covers](https://beattheheat.asia/signals/#sg-method)
 
 Explore on Common Shade[The cooling trap](https://beattheheat.asia/understand/cooling-trap/#tiers)[Cool by design](https://beattheheat.asia/actions/#coolbydesign)[Clean, efficient cooling](https://beattheheat.asia/actions/#cleancool)
 

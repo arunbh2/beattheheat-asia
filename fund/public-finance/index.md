@@ -84,6 +84,8 @@ Money allocated is not money spent. Audits and reviews show where it slows.
 - For Thailand, an ADB report (June 2026) notes that climate finance for heat-specific measures such as cooling centres and green roofs remains scarce, and suggests consistent budget allocations written into five-year plans, added to by development, philanthropic and climate funds; it closes with a proposed road map toward a national heat action plan. [Asian Development Bank, 2026](https://www.adb.org/sites/default/files/publication/1155851/heat-crisis-thailand-southeast-asia.pdf)
 - In October 2026 HERA and the SEADRIF Insurance Company, part of a regional platform established and owned by ASEAN+3 countries, announced an Extreme Heat Insurance Accelerator to develop parametric insurance for extreme heat, drawing on HERA's HERInsura work and SEADRIF's experience placing parametric disaster insurance for ASEAN governments. An announcement describes intent; it is not a record of insurance placed. [HERA (Heat Resilience Action), 2026](https://heranow.org/hera-and-seadrif-partner-to-accelerate-solutions-to-extreme-heat-across-southeast-asia/)
 - A 2026 systematic review of 17 economic evaluations found that heat-health warning systems most consistently returned more than they cost. Results for greening and reflective surfaces were mixed, and workplace measures returned less than they cost in the first years and more later. Most of the evaluations are models. [Health Economics Review, 2026](https://doi.org/10.1186/s13561-026-00840-x)
+- A World Bank model of Lucknow, Chennai and Surat estimates benefits of about three times the cost for greening and more than fifty times for heat warnings. These are modelled ratios. They rest on warnings being acted on, and the paper itself says shifting work hours is hard in practice. [World Bank, 2024](https://documents1.worldbank.org/curated/en/099304410282418477/pdf/IDU-4636d4df-ab37-4460-8579-7779c8690438.pdf)
+- The same model assumes lime wash on a roof lasts two years and a membrane five, so a roof budget has a second-year line. [World Bank, 2024](https://documents1.worldbank.org/curated/en/099304410282418477/pdf/IDU-4636d4df-ab37-4460-8579-7779c8690438.pdf)
 
 ## India's heat resilient cities pilot, stage by stage
 
@@ -130,6 +132,62 @@ Source: [The Tribune, Ludhiana among 12 cities selected for heat-resilience pilo
 **What it does not show.** Plans prepared, not plans funded or carried out.
 
 Source: [Press Information Bureau, Ministry of Housing and Urban Affairs, Mitigating the urban heat island effect in Indian cities](https://pib.gov.in/PressReleasePage.aspx?PRID=2286772), release text.
+
+## What part of this budget protects people from heat, and who pays in year two?
+
+A housing loan can mention heatwaves on page forty and never say what the shade will cost. List the lines, mark which ones protect people from heat, and leave a gap where the document leaves one.
+
+An invented example
+
+An invented school budget. The roof has a price. The shade is described and has none, so no share is worked out, and nobody is named for year two.
+
+**Traced to heat protection:** BDT 120,000.
+
+**Described, with no published amount:** Shade over the yard. That is different from having no heat part.
+
+**Share of the budget:** held back: a heat part has no published amount (Shade over the yard).
+
+**Year two:** nobody is named yet. This is the question to take to the meeting.
+
+Try it with your own answers
+
+Answers stay in this browser tab. Nothing is saved or sent. Leave out names and anything that could point to one person or home.
+
+- A part described with no price is different from no heat part at all. The two are listed separately.
+- A part is not added to the line it sits inside, a cancelled line is left out, and different currencies or stages are never added together.
+- Women taking part and women deciding are also two different facts. Where a budget counts participants, ask who could change the design.
+
+### One loan over six years, and a wider look
+
+- One housing loan followed over time. In 2017 the appraisal of Indonesia's National Affordable Housing Program named heatwaves among the hazards to screen for, and counted all the lending for its first two components as climate adaptation co-benefits.
+
+Source: [World Bank, Indonesia National Affordable Housing Program: project appraisal document (P154948) (2017)](https://documents1.worldbank.org/curated/en/121201489975262694/pdf/Indonesia-NAHP-PAD-PAD1788-P154948-02282017.pdf)
+
+- Its 2023 completion report records US$400.6 million used and says better ventilation made homes healthier. We did not find an amount for heat in either document: a part that is described but not priced.
+
+Source: [World Bank, Indonesia National Affordable Housing Program: implementation completion report (P154948) (2023)](https://documents1.worldbank.org/curated/en/099091223091011615/pdf/BOSIB0b0e738ff0a20a40708cbc11a3a04c.pdf)
+
+- When the World Bank reviewed its own urban projects for heat, most fell into a group it calls heat-potential: activities that could lower heat, with no stated link to it.
+
+Source: [World Bank, Combating heat in cities: operationalizing the urban heat agenda at the World Bank (2024)](https://documents1.worldbank.org/curated/en/099102424152540155/pdf/P177977-03b0e906-115f-4b36-a877-ab599cdd37dc.pdf)
+
+### Four projects, and where each public trail ends
+
+Approved, signed, invested, built and used are five different facts. Here is how far the documents we read go.
+
+Project | What the document says about heat | An amount for heat? | How far the record goes | What we did not find |
+ADB technical assistance 59391-001 (Bangladesh, Thailand, Timor-Leste)
+[Asian Development Bank (2025)](https://www.adb.org/sites/default/files/project-documents/59391/59391-001-tar-en.pdf) | Heat is the whole subject: studies, tools and training | US$1 million, all of it | Approved, running to November 2027; its targets are not results yet | Spending so far; a school, street or home it has changed |
+ADB technical assistance 57051-001 (first Cambodia and Pakistan)
+[Asian Development Bank (2023)](https://www.adb.org/sites/default/files/project-documents/57051/57051-001-tar-en.pdf) | Women and heat stress; at least 200 women to take part in demonstrations | US$1 million, a separate project, never added to the one above | Approved in 2023, with targets for 2026 and 2027 | Who could change a design, beyond who took part |
+World Bank National Affordable Housing Program, P154948 (Indonesia)
+[World Bank (2023)](https://documents1.worldbank.org/curated/en/099091223091011615/pdf/BOSIB0b0e738ff0a20a40708cbc11a3a04c.pdf) | Heatwaves among the hazards to screen for; better ventilation at the end | None published: described, not priced | Completed, with US$400.6 million used across the whole program | The cost of the ventilation, and indoor temperatures before and after |
+IFC investment 44700, district cooling (registered in Singapore, first market India)
+[International Finance Corporation (2021)](https://disclosures.ifc.org/project-detail/SII/44700/tabreed-district-cooling-company) | Rising urban heat is one reason given for the demand | US$25 million of equity in a cooling company; not a sum for heat protection | Approved August 2021, signed December 2021, invested May 2022. About 90,000 refrigeration tons is the plan | Capacity built so far, and who gets the cooling |
+
+Sector totals, such as the size of a cooling market, are left out: an estimate of what could be invested is not a budget anyone can trace.
+
+[Open a blank sheet to print](https://beattheheat.asia/print/heat-check-budget/) · [Trace the share inside a full heat assessment](https://beattheheat.asia/plan/investment/review/)
 
 ## Buying cooling at public scale
 

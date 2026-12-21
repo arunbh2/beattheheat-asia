@@ -1,0 +1,11 @@
+/* Common Shade: the printable heat checks (tools/build-heat-checks.js), on top of urban-heat-risk/uhr.css. Tokens only. */
+.hc-out { margin: var(--s-3, 12px) 0; }
+.hc-out .hx-out { margin-top: var(--s-2, 8px); }
+.hc-form { margin: var(--s-3, 12px) 0; border: 1px solid var(--line); border-radius: var(--r-sm); background: #fff; }
+.hc-form > summary { padding: 12px 14px; min-height: 24px; font-weight: 700; font-size: var(--fs-16); cursor: pointer; }
+.hc-form > form, .hc-form > p { margin: 0 14px 14px; }
+.hc .hc-act { margin-top: var(--s-3, 12px); }
+.hc [hidden] { display: none !important; }
+.hc-go a { display: inline-block; padding: 6px 0; }
+.hc .uhr-tbl tbody th { font-weight: 700; }
+@media print { .hc-form > summary { display: none; } body.uhr-print .uhr-printing .hc-go { display: none; } }

@@ -53,7 +53,8 @@ for (const p of T.PAGES) {
   ok([1, 2, 3].every(k => txt.includes(T.TIERS[k].slice(0, 50))) && txt.includes(T.READ.advice.slice(0, 60)), `/${p.slug}/ carries the three kinds of document and the not-advice line`, BUILD);
   ok(H.includes('href="/understand/#lenses"') && /class="cs-kicker"><a href="\/understand\/#lenses">Understand <span aria-hidden="true">·<\/span>/.test(H), `/${p.slug}/ sits in Understand, with the kicker back to the lenses grid`, BUILD);
   ok(T.PAGES.filter(x => x !== p).every(x => H.includes(`href="/${x.slug}/"`)) && T.LINKS.every(([u]) => H.includes(`href="${u}"`)), `/${p.slug}/ links the other system lens, Heat and security, and the Fund lenses`, BUILD);
-  const tables = [...H.matchAll(/<table[\s\S]*?<\/table>/g)].map(m => m[0]), wraps = (H.match(/<div class="br-tablewrap" role="region" aria-label="[^"]+" tabindex="0">/g) || []).length;
+  const own = H.replace(/<!--hc-[\s\S]*?<!--\/hc-[^>]*-->/g, ""); // the heat check's own table is checked by tools/check-heat-checks.js
+  const tables = [...own.matchAll(/<table[\s\S]*?<\/table>/g)].map(m => m[0]), wraps = (H.match(/<div class="br-tablewrap" role="region" aria-label="[^"]+" tabindex="0">/g) || []).length;
   ok(tables.length > 0 && tables.every(t => /<th scope="col">/.test(t) && !/<th(?! scope="col")[ >]/.test(t)) && wraps === tables.length, `/${p.slug}/ tables have column headers with scope and a labelled, focusable scrolling region (${tables.length})`, BUILD);
   ok(/CC BY 4\.0/.test(H), `/${p.slug}/ states its licence`, BUILD);
   ok(!/\[span_\d+\]|\[cite|\(start_span\)|\(end_span\)/.test(H), `/${p.slug}/ carries no stray citation markers from the drafts`, TXT);

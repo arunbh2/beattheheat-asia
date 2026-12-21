@@ -26,6 +26,7 @@ for (const b of fs.readdirSync(IN)) {
     if (r.url !== s.url || r.batch === b) continue;
     r.terms = Object.assign({}, r.terms, Object.fromEntries(Object.entries(terms).filter(([, v]) => v === true)));
     r.opened = r.opened || opened;
+    r.expect = [...new Set((r.expect || []).concat(s.expect || []))]; // every term asked of this source, whichever batch asked (ok stays the first batch's)
   }
 }
 const passed = id => !!(BY[id] && BY[id].ok), get = id => BY[id] || null;

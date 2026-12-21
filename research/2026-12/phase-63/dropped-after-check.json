@@ -1,0 +1,22 @@
+[
+ {
+  "id": "p6Asean",
+  "page": "check-outage",
+  "src": "p63-asean-passive",
+  "text": "A roadmap for the ASEAN region says passive cooling keeps working precisely when mechanical systems fail or become unaffordable.",
+  "missing": [
+   "passive cooling remains effective precisely when mechanical systems fail or become unaffordable"
+  ]
+ },
+ {
+  "id": "p6AseanHours",
+  "page": "cooling-trap",
+  "src": "p63-asean-passive",
+  "text": "In a simulation in the ASEAN passive cooling roadmap, adding passive measures to an air-conditioned room cut the occupied hours that stayed too warm from 117 to 61. It is one modelled room, so a team's own readings would come first.",
+  "missing": [
+   "Unmet Hours during Occupied",
+   "117 Hours",
+   "61 Hours"
+  ]
+ }
+]

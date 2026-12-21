@@ -11,6 +11,16 @@ Licence: CC BY 4.0
 
 Single A4 pages from the map, for meetings, briefings and noticeboards. Each one is generated from the same sourced data as the site, lists its sources, and links back to the live page with a QR code. Open one and choose **Print or save as PDF**.
 
+## Heat checks to fill in by hand (two pages each)
+
+- [What still protects people when the electricity fails?](https://beattheheat.asia/print/heat-check-power-cut/)Schools, clinics, workplaces and the teams who fund them
+- [Who does what, by when, once the warning comes?](https://beattheheat.asia/print/heat-check-warning-action/)City teams, Red Cross and Red Crescent branches, unions and community groups
+- [Can workers take a safe break without losing pay?](https://beattheheat.asia/print/heat-check-paid-break/)Workers' groups, supervisors, buyers and vendors' associations
+- [How long do people wait in the sun?](https://beattheheat.asia/print/heat-check-waiting-in-the-sun/)Ward teams, clinics, schools and market committees
+- [One decision, through one hot season](https://beattheheat.asia/print/heat-check-season/)Farmer groups, extension workers and the programmes behind them
+- [Follow the payment](https://beattheheat.asia/print/heat-check-follow-the-payment/)Members of a scheme, the groups that run one and those thinking of buying
+- [What part of this budget protects people from heat, and who pays in year two?](https://beattheheat.asia/print/heat-check-budget/)Finance teams, councillors, journalists and civil society groups
+
 ## The newest pages, read for action (two pages each)
 
 - [The cooling trap: the two-page sheet](https://beattheheat.asia/print/cooling-trap/)Two pages, for meetings and noticeboards

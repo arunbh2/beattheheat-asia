@@ -2002,6 +2002,62 @@
    "next": "a person accepts or rejects the candidates"
   },
   {
+   "record": "evidence_studies:p63-cg-bd-fish",
+   "facet": "*",
+   "field": "",
+   "value": "",
+   "reason": "candidate tags only",
+   "next": "a person accepts or rejects the candidates"
+  },
+  {
+   "record": "evidence_studies:p63-cg-bd-school",
+   "facet": "*",
+   "field": "",
+   "value": "",
+   "reason": "candidate tags only",
+   "next": "a person accepts or rejects the candidates"
+  },
+  {
+   "record": "evidence_studies:p63-cg-bihar-wheat",
+   "facet": "*",
+   "field": "",
+   "value": "",
+   "reason": "candidate tags only",
+   "next": "a person accepts or rejects the candidates"
+  },
+  {
+   "record": "evidence_studies:p63-cg-nepal-maize",
+   "facet": "*",
+   "field": "",
+   "value": "",
+   "reason": "candidate tags only",
+   "next": "a person accepts or rejects the candidates"
+  },
+  {
+   "record": "evidence_studies:p63-wb-bd-health",
+   "facet": "*",
+   "field": "",
+   "value": "",
+   "reason": "candidate tags only",
+   "next": "a person accepts or rejects the candidates"
+  },
+  {
+   "record": "evidence_studies:p63-wb-firms",
+   "facet": "*",
+   "field": "",
+   "value": "",
+   "reason": "candidate tags only",
+   "next": "a person accepts or rejects the candidates"
+  },
+  {
+   "record": "evidence_studies:p63-wb-indonesia-homes",
+   "facet": "*",
+   "field": "",
+   "value": "",
+   "reason": "candidate tags only",
+   "next": "a person accepts or rejects the candidates"
+  },
+  {
    "record": "evidence_studies:pf-ac-identity",
    "facet": "*",
    "field": "",
@@ -9123,6 +9179,14 @@
   },
   {
    "record": "learning_questions:q-credit-squeeze",
+   "facet": "*",
+   "field": "",
+   "value": "",
+   "reason": "no controlled field and no label in a title",
+   "next": "read the record and choose concepts, or record that none applies"
+  },
+  {
+   "record": "learning_questions:q-crop-and-workers",
    "facet": "*",
    "field": "",
    "value": "",

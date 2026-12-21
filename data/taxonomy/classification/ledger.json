@@ -908,37 +908,37 @@
     {
      "n": 2,
      "first": "dh-spmi-education",
-     "last": "pf-ckdu-against",
+     "last": "p63-wb-firms",
      "count": 25,
-     "hash": "1586037b4ba26e21"
+     "hash": "b1ed798353ed48ec"
     },
     {
      "n": 3,
-     "first": "pf-gender-scoping",
-     "last": "pf2-cooling-centre-reach",
+     "first": "p63-wb-indonesia-homes",
+     "last": "pf-thatta-nutrition",
      "count": 25,
-     "hash": "0d15ba5a99a0112e"
+     "hash": "ec986c00cca0b82c"
     },
     {
      "n": 4,
-     "first": "pf2-cyp-heatwaves",
-     "last": "se-prospectus",
+     "first": "pf-tn-productivity",
+     "last": "se-cp-hva",
      "count": 25,
-     "hash": "95ceae84579cb66f"
+     "hash": "a7fce1be99d9c10e"
     },
     {
      "n": 5,
-     "first": "se-threads",
-     "last": "w3a-ghhin-np",
+     "first": "se-cp-kills",
+     "last": "url:https://www.aoemj.org/journal/view.php?doi=10.35371/aoem.2026.38.e3",
      "count": 25,
-     "hash": "abd19401df3124f3"
+     "hash": "7da6ed634d366438"
     },
     {
      "n": 6,
-     "first": "w3a-ilo-lk",
+     "first": "url:https://www.nature.com/articles/s41598-026-62477-4",
      "last": "w3f-hera-eval",
-     "count": 7,
-     "hash": "e9ab8c13bcedb609"
+     "count": 15,
+     "hash": "bfc4ddcf43609e4e"
     }
    ],
    "records": {
@@ -986,6 +986,14 @@
     "h2-gli-six": "148cb990affa42c6",
     "hr-esc-118": "4b09da268c0ae2b4",
     "hr-lan-10": "31a77358263efe7c",
+    "p63-cg-bd-fish": "b1b528b9b4835571",
+    "p63-cg-bd-school": "482a7c951b2ecb0f",
+    "p63-cg-bihar-wheat": "25fe39ab3d020a58",
+    "p63-cg-nepal-maize": "aa2e8e825e681468",
+    "p63-wb-bd-health": "df2eb7e18eafadc3",
+    "p63-wb-firms": "4ce03c0ebd70aaca",
+    "p63-wb-indonesia-homes": "77567786d42f1372",
+    "p63-wb-three-cities": "6a8c68e21cd3dddc",
     "pf-ac-identity": "3bb5fc681e965af1",
     "pf-ac-tradeoff": "cc24842291dcb5bd",
     "pf-ahmedabad-hap-eval": "860c3bba91af42e8",
@@ -2834,23 +2842,23 @@
     {
      "n": 1,
      "first": "q-adolescent-heat",
-     "last": "q-farm-debt",
+     "last": "q-elevation-health",
      "count": 25,
-     "hash": "70bf923d44cafccd"
+     "hash": "b21030366df4e948"
     },
     {
      "n": 2,
-     "first": "q-green-rents",
-     "last": "q-paid-rest-uptake",
+     "first": "q-farm-debt",
+     "last": "q-outer-islands",
      "count": 25,
-     "hash": "1508a9152e62adc6"
+     "hash": "ef4bebeff1dd2415"
     },
     {
      "n": 3,
-     "first": "q-postpartum-heat",
+     "first": "q-paid-rest-uptake",
      "last": "q-waste-heat",
-     "count": 13,
-     "hash": "76e17c96f3dac338"
+     "count": 14,
+     "hash": "2c31722c82dfc5f8"
     }
    ],
    "records": {
@@ -2859,7 +2867,7 @@
     "q-atlas-india-districts": "655364cb882ed0e6",
     "q-care-time": "da8d583971fadcd2",
     "q-child-diarrhoea": "e3c7361aed0b40db",
-    "q-classroom-heat": "9a163838893f5a8e",
+    "q-classroom-heat": "66645d36bfe411b4",
     "q-clinic-load": "49cf0b864fed1e59",
     "q-cold-storage-service": "1e9eaa4351eacc35",
     "q-cool-dealer-margins": "765baab07581a215",
@@ -2869,9 +2877,10 @@
     "q-cool-space-after": "489be16e949cad25",
     "q-cooling-access": "21f2fe9ca8df67ea",
     "q-cooling-debt": "7e8dfc0324ee5149",
-    "q-cooling-package": "28da281ef8ce2d0d",
+    "q-cooling-package": "6d42ac651ab23d1a",
     "q-cooling-spillover": "3b6cb231e83e529b",
     "q-credit-squeeze": "fae71353b9bb988b",
+    "q-crop-and-workers": "d06a66752d938d68",
     "q-csr-heat": "6b74a79004e7e732",
     "q-debt-duration": "4c7985803b0b28d4",
     "q-disability-counted": "663e8b395ce19613",

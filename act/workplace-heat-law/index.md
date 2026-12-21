@@ -1,6 +1,6 @@
 Title: Workplace heat law in Asia: a practical guide
 Address: https://beattheheat.asia/act/workplace-heat-law/
-Updated: 2026-12-15
+Updated: 2026-12-21
 Licence: CC BY 4.0
 
 > A general overview of workplace heat stress law in South and Southeast Asia: binding heat limits, general duties and advisories, how heat is measured (WBGT and the heat index), platform and contract workers, compensation and pay, in checked sources. Not legal advice.
@@ -28,6 +28,8 @@ What does the law say about working in heat? A general overview of workplace hea
 Choose a country, where the work happens and how it is arranged. The tool picks the checked lines on this page that speak of that workplace, and says what was not found in them.
 
 This tool needs JavaScript. Every line it draws on is listed below, country by country.
+
+A rule on paper and a break that is paid are two questions. Check the second with [Can workers take a safe break without losing pay?](https://beattheheat.asia/rest-without-losing-income/#a-break-without-losing-pay)
 
 ## Four kinds of rule
 

@@ -1347,6 +1347,11 @@
    "reason": null
   },
   {
+   "file": "data/evidence/inbox/2026-12-phase-63.json",
+   "disposition": "collection",
+   "reason": null
+  },
+  {
    "file": "data/evidence/inbox/2026-12-pmc-frontiers-2.json",
    "disposition": "collection",
    "reason": null
@@ -3333,6 +3338,26 @@
   },
   {
    "file": "data/inbox/2026-12-oecd-philanthropy/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-phase-63/README.md",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-phase-63/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-phase-63/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-phase-63/sources.json",
    "disposition": "excluded",
    "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
   },

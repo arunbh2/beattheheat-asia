@@ -27,6 +27,14 @@ async function get(u, ms = 30000) {
     return { ok: r.ok, status: r.status, url: r.url, body, headers: r.headers };
   } catch (e) { return { ok: false, status: e.name === "AbortError" ? "timeout" : (e.cause && e.cause.code) || e.message, url: u, body: "" }; } finally { clearTimeout(t); }
 }
+// A page built by scripts arrives without its words. A record marked "render": true is also read through the Chrome that
+// GitHub's runners already carry (no package): --dump-dom prints the page once its scripts have run.
+function rendered(u) {
+  for (const bin of [process.env.CHROME_BIN, "google-chrome", "chromium"].filter(Boolean)) {
+    try { return execFileSync(bin, ["--headless", "--no-sandbox", "--disable-gpu", "--virtual-time-budget=30000", "--timeout=45000", ...(process.env.CHROME_BIN && process.env.HTTPS_PROXY ? ["--proxy-server=" + process.env.HTTPS_PROXY] : []), "--dump-dom", u], { maxBuffer: 64 * 1024 * 1024, timeout: 90000, stdio: ["ignore", "pipe", "ignore"] }).toString("utf8"); } catch (e) {}
+  }
+  return "";
+}
 // a response as text: a PDF through pdftotext (its text is plain, so it is wrapped to pass through text() unchanged)
 function bodyText(buf, type) {
   if (!/pdf/i.test(type) && buf.subarray(0, 5).toString() !== "%PDF-") return buf.toString("utf8");
@@ -95,6 +103,7 @@ function around(body, nb, terms) {
       if (!r.archive) { const a = await archiveOf(r.url); if (a) { r.archive = a; changed = true; } }
       let body = page.ok ? text(page.body) : "";
       const has = b => (r.expect || []).some(t => norm(b).includes(norm(t)));
+      if (r.render && !has(body)) body += " " + text(rendered(r.url));
       // a site that answers with a wall (cookies, a robot check) gives text but not the page: then read the archived copy too
       if (!has(body) && r.archive) { const ar = await get(rawArchive(r.archive), 90000); if (ar.ok) body += " " + text(ar.body); }
       // PubMed, PMC and many journals turn robots away; Europe PMC serves the same record (title, journal, dates, abstract) openly, by PMID, PMCID or DOI

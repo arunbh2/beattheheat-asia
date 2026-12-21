@@ -3,7 +3,7 @@ Address: https://beattheheat.asia/growing/
 Updated: 2026-12-21
 Licence: CC BY 4.0
 
-> See what we are learning, what is changing, and how it connects to protection from extreme heat. 184 changes recorded since 23 October 2026, with what it took to add each one.
+> See what we are learning, what is changing, and how it connects to protection from extreme heat. 189 changes recorded since 23 October 2026, with what it took to add each one.
 
 News and evidence
 
@@ -11,7 +11,7 @@ News and evidence
 
 See what we are learning, what is changing, and how it connects to protection from extreme heat.
 
-184 changes recorded since 23 October 2026: 10 corrections or revised interpretations, 16 connections documented and 23 questions opened. Beneath them, 1,171 works the commons draws on carry a publication date, and 808 are still being dated.
+189 changes recorded since 23 October 2026: 10 corrections or revised interpretations, 16 connections documented and 26 questions opened. Beneath them, 1,171 works the commons draws on carry a publication date, and 808 are still being dated.
 
 This is a record of how the knowledge on Common Shade changes. Growth here means more is known and connected; it never means people protected, partnerships formed or impact delivered.
 
@@ -123,6 +123,111 @@ The question sits on this cycle.
 [Evidence map](https://beattheheat.asia/evidence-map/#ev-sleep)
 
 Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Does%20heat%20strain%20build%20up&ref=g-q-strain-builds-2026-12-21#way-share)
+
+Tool improved · Practical measures
+
+### Seven heat checks to fill in, on screen or on paper
+
+Added 21 December 2026 · Underlying work: dates vary; each source shows its own
+
+Why it matters our readingSeven short checks sit where the question comes up: a power cut, a warning, a paid break, a queue in the sun, a season, an insurance payment and a budget line. Each keeps two answers apart that are easy to merge, such as a machine bought and a room that stays cool.
+
+- South and Southeast Asia
+
+ReviewExamples are invented and say so; no check gives a score; answers stay in the browser tab. Reader testing has not taken place yet..
+
+[Try the power cut check](https://beattheheat.asia/plan/investment/compare/#when-power-fails)
+[A break without losing pay](https://beattheheat.asia/rest-without-losing-income/#a-break-without-losing-pay)[Follow the payment](https://beattheheat.asia/paying-when-heat-strikes/#follow-the-payment)[Trace a budget to heat](https://beattheheat.asia/fund/public-finance/#trace-the-budget)[Blank sheets to print](https://beattheheat.asia/print/)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Seven%20heat%20checks%20to%20fill%20in%2C%20on%20screen%20or%20on%20paper&ref=g-heat-checks#way-share)
+
+Evidence added · Evidence
+
+### What eight groups of institutions add on heat
+
+Added 21 December 2026 · Underlying work: dates vary; each source shows its own
+
+Why it matters our readingThe heat work of C40 Cities, UNEP, the Red Cross and Red Crescent, the World Bank, ILO, WRI, CGIAR and insurance bodies was read for what it adds to pages already here. New lines cover roofs in Chandrapur, girls' schooling in rural Bangladesh, and a housing loan whose heat part has no price.
+
+- South and Southeast Asia
+- India
+- Bangladesh
+- Indonesia
+- Nepal
+
+ReviewEach line shows only once its words were found in the document; simulated, measured and self-reported results are named as such..
+
+[See where four budgets' trails end](https://beattheheat.asia/fund/public-finance/#where-the-trail-ends)
+[Home is also the workplace](https://beattheheat.asia/home-is-also-the-workplace/)[Care through heat](https://beattheheat.asia/care-through-heat/)[The cooling trap](https://beattheheat.asia/understand/cooling-trap/)[From seed to plate](https://beattheheat.asia/understand/food-and-agriculture/)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=What%20eight%20groups%20of%20institutions%20add%20on%20heat&ref=g-institutions-read#way-share)
+
+Question advanced · Evidence
+
+### Heat and school
+
+Added 21 December 2026 · Question moved 21 December 2026
+
+Why it matters our readingDays above 36°C are linked with girls in rural Bangladesh missing school for work at home. A cooler classroom answers only part of that.
+
+- Bangladesh
+
+ReviewMoved by sources found in their documents by the content check; the question stays open..
+
+How it connects
+
+- [The lost-schooling loop](https://beattheheat.asia/loops/#school) Vicious cycle · from the site's records
+The question sits on this cycle.
+
+[Open questions](https://beattheheat.asia/evidence-map/)
+[Evidence map](https://beattheheat.asia/evidence-map/#ev-school)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Heat%20and%20school&ref=g-q-classroom-heat-2026-12-21#way-share)
+
+Question advanced · Evidence
+
+### Cooler homes, measured
+
+Added 21 December 2026 · Question moved 21 December 2026
+
+Why it matters our readingA short test in lived-in Indonesian homes measured what foil under a roof does. Sleep, strain and bills are the next things to measure.
+
+- Indonesia
+
+ReviewMoved by sources found in their documents by the content check; the question stays open..
+
+How it connects
+
+- [The energy-poverty trap](https://beattheheat.asia/loops/#energypoverty) Vicious cycle · from the site's records
+The question sits on this cycle.
+
+[Open questions](https://beattheheat.asia/evidence-map/)
+[Evidence map](https://beattheheat.asia/evidence-map/#ev-energypoverty)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Cooler%20homes%2C%20measured&ref=g-q-cooling-package-2026-12-21#way-share)
+
+Question opened · Evidence
+
+### A saved crop, and the people who saved it
+
+Added 21 December 2026 · Question opened 21 December 2026
+
+Why it matters our readingStudies in Bihar and Nepal show better harvests. None of them asks how the season was for the people in the field.
+
+- India
+- Nepal
+
+ReviewMoved by sources found in their documents by the content check; the question stays open..
+
+How it connects
+
+- [The farm-debt loop](https://beattheheat.asia/loops/#farmdebt) Vicious cycle · from the site's records
+The question sits on this cycle.
+
+[Open questions](https://beattheheat.asia/evidence-map/)
+[Evidence map](https://beattheheat.asia/evidence-map/#ev-farmdebt)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=A%20saved%20crop%2C%20and%20the%20people%20who%20saved%20it&ref=g-q-crop-and-workers-2026-12-21#way-share)
 
 Evidence added · Financing
 
@@ -5012,7 +5117,7 @@ Know something that would improve this? [Share evidence, experience or a correct
 
 Question opened · Evidence
 
-### A learning agenda: the questions the evidence has not yet answered (63 questions)
+### A learning agenda: the questions the evidence has not yet answered (64 questions)
 
 Added 31 October 2026 · Questions drawn from the limits studies state: dates vary; each source shows its own
 

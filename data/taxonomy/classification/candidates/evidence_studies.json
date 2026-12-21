@@ -1268,6 +1268,312 @@
    "collection": "evidence_studies"
   },
   {
+   "id": "assignment:evidence_studies:p63-cg-bd-fish/CS-C-000191",
+   "record": "evidence_studies:p63-cg-bd-fish",
+   "concept": "CS-C-000191",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-phase-63.json",
+     "locator": "candidates[id=p63-cg-bd-fish] review.result_kind=\"participant-reported experience\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:p63-cg-bd-fish/CS-C-000192",
+   "record": "evidence_studies:p63-cg-bd-fish",
+   "concept": "CS-C-000192",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-phase-63.json",
+     "locator": "candidates[id=p63-cg-bd-fish] review.result_kind=\"participant-reported experience\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:p63-cg-bd-school/CS-C-000187",
+   "record": "evidence_studies:p63-cg-bd-school",
+   "concept": "CS-C-000187",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-phase-63.json",
+     "locator": "candidates[id=p63-cg-bd-school] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:p63-cg-bd-school/CS-C-000189",
+   "record": "evidence_studies:p63-cg-bd-school",
+   "concept": "CS-C-000189",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-phase-63.json",
+     "locator": "candidates[id=p63-cg-bd-school] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:p63-cg-bd-school/CS-C-000192",
+   "record": "evidence_studies:p63-cg-bd-school",
+   "concept": "CS-C-000192",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-phase-63.json",
+     "locator": "candidates[id=p63-cg-bd-school] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:p63-cg-bihar-wheat/CS-C-000187",
+   "record": "evidence_studies:p63-cg-bihar-wheat",
+   "concept": "CS-C-000187",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-phase-63.json",
+     "locator": "candidates[id=p63-cg-bihar-wheat] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:p63-cg-bihar-wheat/CS-C-000189",
+   "record": "evidence_studies:p63-cg-bihar-wheat",
+   "concept": "CS-C-000189",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-phase-63.json",
+     "locator": "candidates[id=p63-cg-bihar-wheat] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:p63-cg-bihar-wheat/CS-C-000192",
+   "record": "evidence_studies:p63-cg-bihar-wheat",
+   "concept": "CS-C-000192",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-phase-63.json",
+     "locator": "candidates[id=p63-cg-bihar-wheat] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:p63-cg-nepal-maize/CS-C-000187",
+   "record": "evidence_studies:p63-cg-nepal-maize",
+   "concept": "CS-C-000187",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-phase-63.json",
+     "locator": "candidates[id=p63-cg-nepal-maize] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:p63-cg-nepal-maize/CS-C-000189",
+   "record": "evidence_studies:p63-cg-nepal-maize",
+   "concept": "CS-C-000189",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-phase-63.json",
+     "locator": "candidates[id=p63-cg-nepal-maize] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:p63-cg-nepal-maize/CS-C-000192",
+   "record": "evidence_studies:p63-cg-nepal-maize",
+   "concept": "CS-C-000192",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-phase-63.json",
+     "locator": "candidates[id=p63-cg-nepal-maize] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:p63-wb-bd-health/CS-C-000191",
+   "record": "evidence_studies:p63-wb-bd-health",
+   "concept": "CS-C-000191",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-phase-63.json",
+     "locator": "candidates[id=p63-wb-bd-health] review.result_kind=\"participant-reported experience\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:p63-wb-bd-health/CS-C-000192",
+   "record": "evidence_studies:p63-wb-bd-health",
+   "concept": "CS-C-000192",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: interviews or a survey",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-phase-63.json",
+     "locator": "candidates[id=p63-wb-bd-health] review.result_kind=\"participant-reported experience\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:p63-wb-firms/CS-C-000187",
+   "record": "evidence_studies:p63-wb-firms",
+   "concept": "CS-C-000187",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-phase-63.json",
+     "locator": "candidates[id=p63-wb-firms] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:p63-wb-firms/CS-C-000189",
+   "record": "evidence_studies:p63-wb-firms",
+   "concept": "CS-C-000189",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-phase-63.json",
+     "locator": "candidates[id=p63-wb-firms] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:p63-wb-firms/CS-C-000192",
+   "record": "evidence_studies:p63-wb-firms",
+   "concept": "CS-C-000192",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-phase-63.json",
+     "locator": "candidates[id=p63-wb-firms] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:p63-wb-indonesia-homes/CS-C-000187",
+   "record": "evidence_studies:p63-wb-indonesia-homes",
+   "concept": "CS-C-000187",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a measured result may come from field measurement, a laboratory or chamber trial, or routine records; the study decides which (D-0060 section 02: cohort K-063 not approved)",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-phase-63.json",
+     "locator": "candidates[id=p63-wb-indonesia-homes] review.result_kind=\"measured result\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
    "id": "assignment:evidence_studies:pf-ac-identity/CS-C-000191",
    "record": "evidence_studies:pf-ac-identity",
    "concept": "CS-C-000191",

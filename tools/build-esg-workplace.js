@@ -115,6 +115,7 @@ module.exports = function build({ page, write, esc, ROOT }) {
         <label>Where the work happens<select name="where">${opt(A.where, "Choose a place")}</select></label>
         <label>How the work is arranged<select name="who">${opt(A.who, "Choose an arrangement")}</select></label>
       </form><div data-wl-out></div></div>
+      <p class="sol-note">A rule on paper and a break that is paid are two questions. Check the second with <a href="/rest-without-losing-income/#a-break-without-losing-pay">Can workers take a safe break without losing pay?</a></p>
       <script>window.WLAW=${data};</script></section>`;
   };
 
