@@ -1,0 +1,170 @@
+[
+ {
+  "id": "p6Chandrapur",
+  "page": "home",
+  "src": "p63-c40-maharashtra",
+  "text": "In low-income settlements in Chandrapur, India, roofs came out as the place where a change does most: cool tiles, reflective coatings and lime plaster lowered indoor temperature by 2 to 6°C. That rests on audits and simulation, so a season of readings in homes people live in is the next step. The same homes face high bills and unreliable power."
+ },
+ {
+  "id": "p6Amravati",
+  "page": "cooling-trap",
+  "src": "p63-c40-maharashtra",
+  "text": "Amravati, in Maharashtra, turned a cool roof study into rules: its Cool Roof Bye-Laws 2025 require cool roofs on some new buildings and offer property tax rebates. The savings are projected to 2041; the account does not say how many roofs have been built."
+ },
+ {
+  "id": "p6CityWork",
+  "page": "check-break",
+  "src": "p63-c40-workers",
+  "text": "C40's guidance to cities names levers that a city holds itself: its own contracts and procurement, licences for workplaces, and places to rest."
+ },
+ {
+  "id": "p6Free8",
+  "page": "check-outage",
+  "src": "cool-2025-unep-global-cooling-watch",
+  "text": "UNEP's 2025 report puts the effect of passive cooling in buildings at up to 8°C lower indoors. That is the upper end, and it does not depend on the grid."
+ },
+ {
+  "id": "p6Fan",
+  "page": "check-outage",
+  "src": "cool-2025-unep-global-cooling-watch",
+  "text": "The same report describes a rechargeable fan with its own battery that runs for more than ten hours."
+ },
+ {
+  "id": "p6Centre",
+  "page": "check-outage",
+  "src": "p63-ccc-manual",
+  "text": "The Red Cross manual for community cooling centres lists a generator, spare parts, a fuel can and solar lamps among the equipment."
+ },
+ {
+  "id": "p6CentreHours",
+  "page": "cooling-spaces",
+  "src": "p63-ccc-manual",
+  "text": "The German and Viet Nam Red Cross manual asks two plain questions of any cooling centre: what are the opening hours, and is a centre always open when it is needed?"
+ },
+ {
+  "id": "p6DhakaInfo",
+  "page": "check-warning",
+  "src": "p63-dhaka-sim",
+  "text": "In a 2021 trial of early action in Dhaka, just over 62% of the people asked said the heat information had reached them. A warning sent is not yet a warning received."
+ },
+ {
+  "id": "p6DhakaIncome",
+  "page": "rest",
+  "src": "p63-dhaka-sim",
+  "text": "In a 2021 trial in Dhaka, households received 4,500 taka ahead of heat, during a lockdown. Asked 15 days later, about 45% said it made up for income lost to the heat alone. These are the recipients' own reports, with no comparison group."
+ },
+ {
+  "id": "p6Kyrgyz",
+  "page": "check-warning",
+  "src": "p63-kyrgyz-2025",
+  "text": "Learning from elsewhere: Kyrgyzstan's Red Crescent sets the trigger by place, at the 85th percentile of local temperature, so 35°C counts in one town and 40°C in another."
+ },
+ {
+  "id": "p6Greece",
+  "page": "check-warning",
+  "src": "p63-greece-2024",
+  "text": "Learning from elsewhere: a month before its June 2024 activation, the Hellenic Red Cross rehearsed for three hours, including how the money would move once the trigger was reached."
+ },
+ {
+  "id": "p6IndoFoil",
+  "page": "home",
+  "src": "p63-wb-indonesia-homes",
+  "text": "Sensors placed for 72 hours in low-income homes in Indonesia found the largest gap between outdoor and indoor heat under foil roof insulation, 2.35°C, against 0.86°C in an untreated home. The gain is the difference between the two, about 1.5°C, in a short test."
+ },
+ {
+  "id": "p6NahpStart",
+  "page": "check-budget",
+  "src": "p63-wb-nahp-pad",
+  "text": "One housing loan followed over time. In 2017 the appraisal of Indonesia's National Affordable Housing Program named heatwaves among the hazards to screen for, and counted all the lending for its first two components as climate adaptation co-benefits."
+ },
+ {
+  "id": "p6NahpEnd",
+  "page": "check-budget",
+  "src": "p63-wb-nahp-icr",
+  "text": "Its 2023 completion report records US$400.6 million used and says better ventilation made homes healthier. We did not find an amount for heat in either document: a part that is described but not priced."
+ },
+ {
+  "id": "p6Portfolio",
+  "page": "check-budget",
+  "src": "p63-wb-portfolio",
+  "text": "When the World Bank reviewed its own urban projects for heat, most fell into a group it calls heat-potential: activities that could lower heat, with no stated link to it."
+ },
+ {
+  "id": "p6ThreeCities",
+  "page": "public-finance",
+  "src": "p63-wb-three-cities",
+  "text": "A World Bank model of Lucknow, Chennai and Surat estimates benefits of about three times the cost for greening and more than fifty times for heat warnings. These are modelled ratios. They rest on warnings being acted on, and the paper itself says shifting work hours is hard in practice."
+ },
+ {
+  "id": "p6Limewash",
+  "page": "public-finance",
+  "src": "p63-wb-three-cities",
+  "text": "The same model assumes lime wash on a roof lasts two years and a membrane five, so a roof budget has a second-year line."
+ },
+ {
+  "id": "p6BusStop",
+  "page": "check-sun",
+  "src": "p63-wb-transport",
+  "text": "Learning from elsewhere: a World Bank review reports that bus shelters in Austin did not clearly offset the fall in passengers on hot days, while tree canopy was linked with a smaller fall, and that people in Houston felt hotter inside a shelter. A roof over a stop is not yet a cool stop."
+ },
+ {
+  "id": "p6BdMind",
+  "page": "care",
+  "src": "p63-wb-bd-health",
+  "text": "A two-round survey of more than 16,000 people in Bangladesh in 2024 found signs of depression in 20.0% in summer and 16.2% in winter. The report estimates 25 million workdays lost to heat-related illness that year. The seasons differ in more than heat."
+ },
+ {
+  "id": "p6Firms",
+  "page": "rest",
+  "src": "p63-wb-firms",
+  "text": "Using records of 42 million firms in India, a World Bank study links a 1°C hotter year with firms that are 11.6% smaller, and with workers moving to smaller, informal firms, where protection at work is harder to find."
+ },
+ {
+  "id": "p6IloWeather",
+  "page": "rest",
+  "src": "p63-ilo-social",
+  "text": "Learning from elsewhere: some countries insure the stoppage itself. ILO describes schemes that let employers stop work in dangerous weather while insurance covers wages; Italian employers can claim when it passes 35°C, or below that when humidity is high."
+ },
+ {
+  "id": "p6IloFloor",
+  "page": "check-break",
+  "src": "p63-ilo-social",
+  "text": "ILO notes that heat illness is hard to attribute to work, so protection that depends on proving the link leaves people out. It points to a basic floor of social protection."
+ },
+ {
+  "id": "p6Lst",
+  "page": "check-sun",
+  "src": "p63-wri-metrics",
+  "text": "WRI explains that a satellite map of surface temperature helps compare parts of a city, and says little about what a person feels: someone on cool grass still feels hot in the sun."
+ },
+ {
+  "id": "p6Maize",
+  "page": "food-and-agriculture",
+  "src": "p63-cg-nepal-maize",
+  "text": "In Nepal's Terai, a survey of 404 households links heat-tolerant maize with 16% higher yield and 44% higher income in the hot spring season. It asks how the crop did, not how the people working that season did."
+ },
+ {
+  "id": "p6Fish",
+  "page": "check-season",
+  "src": "p63-cg-bd-fish",
+  "text": "Fish farmers count too: a survey of 800 households in Bangladesh drew up a calendar of the pond decisions that heat affects, and asked how early a forecast would have to arrive to be of use."
+ },
+ {
+  "id": "p6Mht",
+  "page": "check-payment",
+  "src": "p63-min-mht",
+  "text": "Mahila Housing Trust's 2024 cover for 26,000 women in Ahmedabad, Surat and Vadodara reports all three amounts side by side: US$115,000 in premiums, up to US$650,000 insured and US$18,750 paid, to 2,000 women in Ahmedabad. That is about US$9 each on average, against a maximum of US$25."
+ },
+ {
+  "id": "p6MhtTrigger",
+  "page": "check-payment",
+  "src": "p63-min-mht",
+  "text": "Its triggers differ by city, set at a level expected about once in five years and a higher one about once in twenty, on two days in a row. The account does not say who paid the premium."
+ },
+ {
+  "id": "p6Axa",
+  "page": "check-payment",
+  "src": "p63-axa-hk",
+  "text": "In Hong Kong, a cover for outdoor workers announced in 2024 pays HKD 100, or a kit, after three days in a row above 36.0°C between August and October. That is an announcement; we have not found a payout record."
+ }
+]

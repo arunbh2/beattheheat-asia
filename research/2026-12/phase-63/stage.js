@@ -15,11 +15,12 @@ const missing = Object.keys(need).filter(id => !T.source(id));
 if (missing.length) throw new Error("lines cite sources not listed in claims.js: " + missing.join(", "));
 const unused = T.SOURCES.filter(s => !need[s.id]).map(s => s.id);
 if (unused.length) throw new Error("staged sources no line rests on: " + unused.join(", "));
-const out = T.SOURCES.map(s => ({ type: "source", id: s.id, title: s.title, publisher: s.publisher, year: s.year, date: s.date, kind: s.kind, tier: s.tier, url: s.url, render: s.render, expect: need[s.id], note: NOTE }));
+// `check`: the catalogue's own open record of the same document (CGSpace's public API), read where its page is built by scripts
+const out = T.SOURCES.map(s => ({ type: "source", id: s.id, title: s.title, publisher: s.publisher, year: s.year, date: s.date, kind: s.kind, tier: s.tier, url: s.check || s.url, render: s.render, expect: need[s.id], note: NOTE }));
 fs.mkdirSync(OUT, { recursive: true });
 const prevF = path.join(OUT, "sources.json"), prev = fs.existsSync(prevF) ? JSON.parse(fs.readFileSync(prevF, "utf8")) : [];
 const P = new Map(prev.map(s => [s.id, s]));
-const merged = out.map(s => { const p = P.get(s.id); return p ? Object.assign({}, s, { resolved: p.resolved, archive: p.archive }) : s; })
+const merged = out.map(s => { const p = P.get(s.id); return p && p.url === s.url ? Object.assign({}, s, { resolved: p.resolved, archive: p.archive }) : s; })
   .map(s => Object.fromEntries(Object.entries(s).filter(([, v]) => v !== undefined)));
 fs.writeFileSync(prevF, JSON.stringify(merged, null, 1) + "\n");
 fs.writeFileSync(path.join(OUT, "README.md"), `# ${BATCH}\n\nDocuments from the C40 Knowledge Hub, UNEP, IFRC, the World Bank, ILO, WRI, CGIAR and insurance bodies, staged by \`research/2026-12/phase-63/stage.js\` and checked by \`verify-sources.yml\` (\`month: ${BATCH}\`). Not published from here; a line reaches a page only when every term it rests on was found.\n`);
