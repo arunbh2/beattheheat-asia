@@ -1,6 +1,6 @@
 Title: Who can use the investment?
 Address: https://beattheheat.asia/plan/investment/gender/
-Updated: 2026-12-14
+Updated: 2026-12-21
 Licence: CC BY 4.0
 
 > Ten questions on who can use a heat investment, with design changes the team can accept or decline. No scores, no names.
@@ -83,7 +83,7 @@ Kind of response, and where this question comes from
 
 Add protection where exposure continues, such as indoor cooling for home-based work or a shaded route, and name who agrees to it.
 
-Common Shade design choice: heat does not stop at the workplace door, so the question follows people home and back.
+Common Shade design choice: A 2026 Personal View names heat at work and overlooked living settings among the blind spots of heat and health research; following people from work to home and back is Common Shade design choice.
 
 3 Care and time poverty
 Who would collect water, escort others or maintain equipment because of this investment?

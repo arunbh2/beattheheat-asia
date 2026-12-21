@@ -3446,6 +3446,600 @@
    "collection": "evidence_studies"
   },
   {
+   "id": "assignment:evidence_studies:st-ahmedabad-deaths/CS-C-000072",
+   "record": "evidence_studies:st-ahmedabad-deaths",
+   "concept": "CS-C-000072",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'mortality'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-study-updates.json",
+     "locator": "candidates[id=st-ahmedabad-deaths] title=\"mortality\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:st-ahmedabad-deaths/CS-C-000187",
+   "record": "evidence_studies:st-ahmedabad-deaths",
+   "concept": "CS-C-000187",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-study-updates.json",
+     "locator": "candidates[id=st-ahmedabad-deaths] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:st-ahmedabad-deaths/CS-C-000189",
+   "record": "evidence_studies:st-ahmedabad-deaths",
+   "concept": "CS-C-000189",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-study-updates.json",
+     "locator": "candidates[id=st-ahmedabad-deaths] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:st-ahmedabad-deaths/CS-C-000192",
+   "record": "evidence_studies:st-ahmedabad-deaths",
+   "concept": "CS-C-000192",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-study-updates.json",
+     "locator": "candidates[id=st-ahmedabad-deaths] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:st-consecutive-days/CS-C-000187",
+   "record": "evidence_studies:st-consecutive-days",
+   "concept": "CS-C-000187",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a measured result may come from field measurement, a laboratory or chamber trial, or routine records; the study decides which (D-0060 section 02: cohort K-063 not approved)",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-study-updates.json",
+     "locator": "candidates[id=st-consecutive-days] review.result_kind=\"measured result\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:st-consecutive-days/CS-C-000195",
+   "record": "evidence_studies:st-consecutive-days",
+   "concept": "CS-C-000195",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'systematic review'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-study-updates.json",
+     "locator": "candidates[id=st-consecutive-days] title=\"systematic review\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:st-econ-adaptation/CS-C-000195",
+   "record": "evidence_studies:st-econ-adaptation",
+   "concept": "CS-C-000195",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'systematic review'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-study-updates.json",
+     "locator": "candidates[id=st-econ-adaptation] title=\"systematic review\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:st-india-pm-heat/CS-C-000072",
+   "record": "evidence_studies:st-india-pm-heat",
+   "concept": "CS-C-000072",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'mortality'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-study-updates.json",
+     "locator": "candidates[id=st-india-pm-heat] title=\"mortality\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:st-india-pm-heat/CS-C-000187",
+   "record": "evidence_studies:st-india-pm-heat",
+   "concept": "CS-C-000187",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-study-updates.json",
+     "locator": "candidates[id=st-india-pm-heat] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:st-india-pm-heat/CS-C-000189",
+   "record": "evidence_studies:st-india-pm-heat",
+   "concept": "CS-C-000189",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-study-updates.json",
+     "locator": "candidates[id=st-india-pm-heat] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:st-india-pm-heat/CS-C-000192",
+   "record": "evidence_studies:st-india-pm-heat",
+   "concept": "CS-C-000192",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-study-updates.json",
+     "locator": "candidates[id=st-india-pm-heat] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:st-kolkata-older/CS-C-000045",
+   "record": "evidence_studies:st-kolkata-older",
+   "concept": "CS-C-000045",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'elderly'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-study-updates.json",
+     "locator": "candidates[id=st-kolkata-older] title=\"elderly\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:st-kolkata-older/CS-C-000187",
+   "record": "evidence_studies:st-kolkata-older",
+   "concept": "CS-C-000187",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: a measured result may come from field measurement, a laboratory or chamber trial, or routine records; the study decides which (D-0060 section 02: cohort K-063 not approved)",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-study-updates.json",
+     "locator": "candidates[id=st-kolkata-older] review.result_kind=\"measured result\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:st-maternal-198/CS-C-000046",
+   "record": "evidence_studies:st-maternal-198",
+   "concept": "CS-C-000046",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'maternal'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-study-updates.json",
+     "locator": "candidates[id=st-maternal-198] title=\"maternal\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:st-maternal-198/CS-C-000187",
+   "record": "evidence_studies:st-maternal-198",
+   "concept": "CS-C-000187",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-study-updates.json",
+     "locator": "candidates[id=st-maternal-198] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:st-maternal-198/CS-C-000189",
+   "record": "evidence_studies:st-maternal-198",
+   "concept": "CS-C-000189",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-study-updates.json",
+     "locator": "candidates[id=st-maternal-198] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:st-maternal-198/CS-C-000192",
+   "record": "evidence_studies:st-maternal-198",
+   "concept": "CS-C-000192",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-study-updates.json",
+     "locator": "candidates[id=st-maternal-198] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:st-maternal-198/CS-C-000195",
+   "record": "evidence_studies:st-maternal-198",
+   "concept": "CS-C-000195",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'systematic review'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-study-updates.json",
+     "locator": "candidates[id=st-maternal-198] title=\"systematic review\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:st-sindh-vaccines/CS-C-000187",
+   "record": "evidence_studies:st-sindh-vaccines",
+   "concept": "CS-C-000187",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-study-updates.json",
+     "locator": "candidates[id=st-sindh-vaccines] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:st-sindh-vaccines/CS-C-000189",
+   "record": "evidence_studies:st-sindh-vaccines",
+   "concept": "CS-C-000189",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-study-updates.json",
+     "locator": "candidates[id=st-sindh-vaccines] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:st-sindh-vaccines/CS-C-000192",
+   "record": "evidence_studies:st-sindh-vaccines",
+   "concept": "CS-C-000192",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-study-updates.json",
+     "locator": "candidates[id=st-sindh-vaccines] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:st-sleep-review/CS-C-000187",
+   "record": "evidence_studies:st-sleep-review",
+   "concept": "CS-C-000187",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-study-updates.json",
+     "locator": "candidates[id=st-sleep-review] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:st-sleep-review/CS-C-000189",
+   "record": "evidence_studies:st-sleep-review",
+   "concept": "CS-C-000189",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-study-updates.json",
+     "locator": "candidates[id=st-sleep-review] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:st-sleep-review/CS-C-000192",
+   "record": "evidence_studies:st-sleep-review",
+   "concept": "CS-C-000192",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-study-updates.json",
+     "locator": "candidates[id=st-sleep-review] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:st-sleep-review/CS-C-000195",
+   "record": "evidence_studies:st-sleep-review",
+   "concept": "CS-C-000195",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'systematic review'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-study-updates.json",
+     "locator": "candidates[id=st-sleep-review] title=\"systematic review\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:st-work-umbrella/CS-C-000187",
+   "record": "evidence_studies:st-work-umbrella",
+   "concept": "CS-C-000187",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-study-updates.json",
+     "locator": "candidates[id=st-work-umbrella] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:st-work-umbrella/CS-C-000189",
+   "record": "evidence_studies:st-work-umbrella",
+   "concept": "CS-C-000189",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-study-updates.json",
+     "locator": "candidates[id=st-work-umbrella] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:st-work-umbrella/CS-C-000192",
+   "record": "evidence_studies:st-work-umbrella",
+   "concept": "CS-C-000192",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-study-updates.json",
+     "locator": "candidates[id=st-work-umbrella] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:st-working-age/CS-C-000002",
+   "record": "evidence_studies:st-working-age",
+   "concept": "CS-C-000002",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'heatwaves'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-study-updates.json",
+     "locator": "candidates[id=st-working-age] title=\"heatwaves\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:st-working-age/CS-C-000187",
+   "record": "evidence_studies:st-working-age",
+   "concept": "CS-C-000187",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-study-updates.json",
+     "locator": "candidates[id=st-working-age] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:st-working-age/CS-C-000189",
+   "record": "evidence_studies:st-working-age",
+   "concept": "CS-C-000189",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-study-updates.json",
+     "locator": "candidates[id=st-working-age] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:st-working-age/CS-C-000192",
+   "record": "evidence_studies:st-working-age",
+   "concept": "CS-C-000192",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-study-updates.json",
+     "locator": "candidates[id=st-working-age] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:st-working-age/CS-C-000195",
+   "record": "evidence_studies:st-working-age",
+   "concept": "CS-C-000195",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'systematic review'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-study-updates.json",
+     "locator": "candidates[id=st-working-age] title=\"systematic review\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
    "id": "assignment:evidence_studies:url:https://en.evn.com.vn/d6/news/Ministry-of-Industry-and-Trade-informs-about-power-supply-situation-in-hot-season-66-163-3527.aspx/CS-C-000085",
    "record": "evidence_studies:url:https://en.evn.com.vn/d6/news/Ministry-of-Industry-and-Trade-informs-about-power-supply-situation-in-hot-season-66-163-3527.aspx",
    "concept": "CS-C-000085",

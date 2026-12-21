@@ -8109,6 +8109,194 @@
    "/plan/investment/"
   ],
   "links": []
+ },
+ {
+  "id": "g-study-updates",
+  "kind": "evidence",
+  "root": "evidence",
+  "added": "2026-12-21",
+  "pr": 557,
+  "title": "What studies since 2021 add on heat and health",
+  "why": "Two review papers were followed to their sources and to the works that cite them, so the page on how heat harms health now shows what later studies add or narrow. Lines on hot nights in a Kolkata slum, vaccination on hot days in Sindh and water and toilets for workers in Dhaka join the pages on home, care and rest.",
+  "places": [
+   "region",
+   "india",
+   "bangladesh"
+  ],
+  "people": [],
+  "topics": [],
+  "review": "Each line rests on the study's own words, found on its page or record; a paper that argues a case is named as an argument, with the measured evidence that tests it beside it.",
+  "pages": [
+   [
+    "/heat-health-risks/#since-2021",
+    "How heat harms health"
+   ],
+   [
+    "/home-is-also-the-workplace/",
+    "Home is also the workplace"
+   ],
+   [
+    "/care-through-heat/",
+    "Care through heat"
+   ],
+   [
+    "/rest-without-losing-income/",
+    "Rest without losing income"
+   ]
+  ],
+  "action": [
+   "Read what is new",
+   "/heat-health-risks/#since-2021"
+  ],
+  "links": []
+ },
+ {
+  "id": "g-q-clinic-load-2026-12-21",
+  "kind": "question-advanced",
+  "root": "evidence",
+  "added": "2026-12-21",
+  "pr": 557,
+  "question": "q-clinic-load",
+  "title": "Heat and clinics",
+  "why": "In Sindh, fewer children were vaccinated on hot days, most of all where vaccinators travel to families, so heat also takes away care that is not about heat.",
+  "places": [
+   "region"
+  ],
+  "people": [],
+  "topics": [],
+  "event": {
+   "what": "Question advanced",
+   "date": "2026-12-21"
+  },
+  "review": "Moved by studies found in their sources by the content check; the question stays open.",
+  "links": [
+   {
+    "to": "loop:clinic",
+    "why": "The question sits on this cycle.",
+    "basis": "record"
+   }
+  ],
+  "pages": [
+   [
+    "/evidence-map/#ev-clinic",
+    "Evidence map"
+   ]
+  ],
+  "action": [
+   "Open questions",
+   "/evidence-map/"
+  ]
+ },
+ {
+  "id": "g-q-prevention-pays-2026-12-21",
+  "kind": "question-advanced",
+  "root": "evidence",
+  "added": "2026-12-21",
+  "pr": 557,
+  "question": "q-prevention-pays",
+  "title": "Does prevention pay",
+  "why": "A review of 17 economic evaluations found that warning systems most consistently returned more than they cost, while greening and reflective surfaces were mixed. Most of the evaluations are models.",
+  "places": [
+   "region"
+  ],
+  "people": [],
+  "topics": [],
+  "event": {
+   "what": "Question advanced",
+   "date": "2026-12-21"
+  },
+  "review": "Moved by studies found in their sources by the content check; the question stays open.",
+  "links": [
+   {
+    "to": "loop:reactive",
+    "why": "The question sits on this cycle.",
+    "basis": "record"
+   }
+  ],
+  "pages": [
+   [
+    "/evidence-map/#ev-reactive",
+    "Evidence map"
+   ]
+  ],
+  "action": [
+   "Open questions",
+   "/evidence-map/"
+  ]
+ },
+ {
+  "id": "g-q-night-recovery-2026-12-21",
+  "kind": "question-advanced",
+  "root": "evidence",
+  "added": "2026-12-21",
+  "pr": 557,
+  "question": "q-night-recovery",
+  "title": "Recovering at night",
+  "why": "Monitors worn by older residents of a Kolkata slum recorded hotter air indoors than out, most of all at night, and a global review links heat to poorer sleep.",
+  "places": [
+   "region"
+  ],
+  "people": [],
+  "topics": [],
+  "event": {
+   "what": "Question advanced",
+   "date": "2026-12-21"
+  },
+  "review": "Moved by studies found in their sources by the content check; the question stays open.",
+  "links": [
+   {
+    "to": "loop:sleep",
+    "why": "The question sits on this cycle.",
+    "basis": "record"
+   }
+  ],
+  "pages": [
+   [
+    "/evidence-map/#ev-sleep",
+    "Evidence map"
+   ]
+  ],
+  "action": [
+   "Open questions",
+   "/evidence-map/"
+  ]
+ },
+ {
+  "id": "g-q-strain-builds-2026-12-21",
+  "kind": "question-opened",
+  "root": "evidence",
+  "added": "2026-12-21",
+  "pr": 557,
+  "question": "q-strain-builds",
+  "title": "Does heat strain build up",
+  "why": "Five closely controlled studies saw no build-up in the body over consecutive hot work days, and none followed people home. The question of recovery is now on the agenda.",
+  "places": [
+   "region"
+  ],
+  "people": [],
+  "topics": [],
+  "event": {
+   "what": "Question opened",
+   "date": "2026-12-21"
+  },
+  "review": "Moved by studies found in their sources by the content check; the question stays open.",
+  "links": [
+   {
+    "to": "loop:sleep",
+    "why": "The question sits on this cycle.",
+    "basis": "record"
+   }
+  ],
+  "pages": [
+   [
+    "/evidence-map/#ev-sleep",
+    "Evidence map"
+   ]
+  ],
+  "action": [
+   "Open questions",
+   "/evidence-map/"
+  ]
  }
  ]
 }

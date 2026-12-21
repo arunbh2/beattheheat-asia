@@ -1,0 +1,86 @@
+{
+ "phase": "p63i-reinsurance",
+ "render": false,
+ "concurrency": 3,
+ "internal": "$^",
+ "families": {
+  "heat": "\\b(extreme heat|heat ?waves?|heat[- ]stress|hot nights?|heat[- ]island|heat[- ]risk|heat[- ]health|heatstroke|overheating|thermal comfort|heat[- ]related|urban heat|high temperatures?|rising temperatures|hot weather|wet[- ]bulb|WBGT|UTCI|heat action|heat resilien\\w+|hotter|chaleur|canicule|calor extremo|olas? de calor|ondas? de calor)\\b",
+  "cooling": "\\b(cooling|cool roofs?|cool pavements?|cool surfaces?|cooler|air[- ]?condition\\w*|refrigerants?|chillers?|cold chains?|shad(e|ing)|passive design|rafra\u00eechissement|refrigeraci\u00f3n|resfriamento)\\b",
+  "cover": "\\b(parametric|index insurance|basis risk|trigger\\w*|payouts?|premiums?|reinsur\\w+|policyholders?|microinsurance|cat(astrophe)? bonds?)\\b"
+ },
+ "core": [
+  "heat"
+ ],
+ "include_at": 4,
+ "maybe_at": 2,
+ "sitemap_indexes": [
+  {
+   "url": "https://www.swissre.com/sitemap.xml",
+   "match": "(\\bheat|extreme-?heat|heatwave|hot-weather|parametric|sewa|women-workers|climate-(risk|resilience).*(india|asia)|microinsurance|index-insurance)",
+   "skip": "/(de|fr|es|it|pt|zh|ja|ko|jp|cn|brasil|mexico|colombia)/"
+  },
+  {
+   "url": "https://www.munichre.com/en.sitemap.xml",
+   "match": "(\\bheat|extreme-?heat|heatwave|hot-weather|parametric|sewa|women-workers|climate-(risk|resilience).*(india|asia)|microinsurance|index-insurance)",
+   "skip": "/(de|fr|es|it|pt|zh|ja|ko|jp|cn|brasil|mexico|colombia)/"
+  },
+  {
+   "url": "https://www.scor.com/en/sitemap.xml",
+   "match": "(\\bheat|extreme-?heat|heatwave|hot-weather|parametric|sewa|women-workers|climate-(risk|resilience).*(india|asia)|microinsurance|index-insurance)",
+   "skip": "/(de|fr|es|it|pt|zh|ja|ko|jp|cn|brasil|mexico|colombia)/"
+  },
+  {
+   "url": "https://www.iais.org/sitemap_index.xml",
+   "match": "(\\bheat|extreme-?heat|heatwave|hot-weather|parametric|sewa|women-workers|climate-(risk|resilience).*(india|asia)|microinsurance|index-insurance)",
+   "skip": "/(de|fr|es|it|pt|zh|ja|ko|jp|cn|brasil|mexico|colombia)/"
+  },
+  {
+   "url": "https://www.insuresilience.org/sitemap_index.xml",
+   "match": "(\\bheat|extreme-?heat|heatwave|hot-weather|parametric|sewa|women-workers|climate-(risk|resilience).*(india|asia)|microinsurance|index-insurance)",
+   "skip": "/(de|fr|es|it|pt|zh|ja|ko|jp|cn|brasil|mexico|colombia)/"
+  },
+  {
+   "url": "https://www.cgap.org/sitemap.xml",
+   "match": "(\\bheat|extreme-?heat|heatwave|hot-weather|parametric|sewa|women-workers|climate-(risk|resilience).*(india|asia)|microinsurance|index-insurance)",
+   "skip": "/(de|fr|es|it|pt|zh|ja|ko|jp|cn|brasil|mexico|colombia)/"
+  },
+  {
+   "url": "https://microinsurancenetwork.org/sitemap.xml",
+   "match": "(\\bheat|extreme-?heat|heatwave|hot-weather|parametric|sewa|women-workers|climate-(risk|resilience).*(india|asia)|microinsurance|index-insurance)",
+   "skip": "/(de|fr|es|it|pt|zh|ja|ko|jp|cn|brasil|mexico|colombia)/"
+  },
+  {
+   "url": "https://www.hannover-re.com/sitemap.xml",
+   "match": "(\\bheat|extreme-?heat|heatwave|hot-weather|parametric|sewa|women-workers|climate-(risk|resilience).*(india|asia)|microinsurance|index-insurance)",
+   "skip": "/(de|fr|es|it|pt|zh|ja|ko|jp|cn|brasil|mexico|colombia)/"
+  },
+  {
+   "url": "https://www.rgare.com/sitemap.xml",
+   "match": "(\\bheat|extreme-?heat|heatwave|hot-weather|parametric|sewa|women-workers|climate-(risk|resilience).*(india|asia)|microinsurance|index-insurance)",
+   "skip": "/(de|fr|es|it|pt|zh|ja|ko|jp|cn|brasil|mexico|colombia)/"
+  },
+  {
+   "url": "https://www.partnerre.com/sitemap_index.xml",
+   "match": "(\\bheat|extreme-?heat|heatwave|hot-weather|parametric|sewa|women-workers|climate-(risk|resilience).*(india|asia)|microinsurance|index-insurance)",
+   "skip": "/(de|fr|es|it|pt|zh|ja|ko|jp|cn|brasil|mexico|colombia)/"
+  },
+  {
+   "url": "https://www.gicre.in/sitemap.xml",
+   "match": "(\\bheat|extreme-?heat|heatwave|hot-weather|parametric|sewa|women-workers|climate-(risk|resilience).*(india|asia)|microinsurance|index-insurance)",
+   "skip": "/(de|fr|es|it|pt|zh|ja|ko|jp|cn|brasil|mexico|colombia)/"
+  },
+  {
+   "url": "https://www.artemis.bm/sitemap_index.xml",
+   "match": "(\\bheat|extreme-?heat|heatwave|hot-weather|parametric|sewa|women-workers|climate-(risk|resilience).*(india|asia)|microinsurance|index-insurance)",
+   "skip": "/(de|fr|es|it|pt|zh|ja|ko|jp|cn|brasil|mexico|colombia)/"
+  }
+ ],
+ "list": [
+  "https://www.swissre.com/our-business/public-sector-solutions/case-studies/india-extreme-heat-cover.html",
+  "https://www.swissre.com/our-business/public-sector-solutions/insights/parametric-structure-for-sewa-in-south-east-asia.html",
+  "https://www.swissre.com/our-business/public-sector-solutions/insights/financial-solutions-for-women-workers-india.html",
+  "https://www.cgap.org/research/publication/confronting-climate-and-health-nexus-lessons-self-employed-womens-association",
+  "https://microinsurancenetwork.org/posts/index-insurance-innovation-protecting-families-against-extreme-heat-in-india",
+  "https://www.munichre.com/en/solutions/for-industry-clients/parametric-solutions.item-98c2729e5de80f0a98c2db630009e707aeb7803f3f3775a0bd4bff81eb07e8.html"
+ ]
+}

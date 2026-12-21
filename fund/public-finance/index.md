@@ -1,6 +1,6 @@
 Title: Public finance and extreme heat: what budgets show, and what they do not yet see
 Address: https://beattheheat.asia/fund/public-finance/
-Updated: 2026-12-17
+Updated: 2026-12-21
 Licence: CC BY 4.0
 
 > How ministries of finance, finance commissions, cities and audits in South and Southeast Asia budget and buy for extreme heat, line by line in their own checked words, with Common Shade's reading of who public budgets do not yet reach, labelled proposals and every document with its check.
@@ -83,6 +83,7 @@ Money allocated is not money spent. Audits and reviews show where it slows.
 - Mercy Corps' 2025 policy brief on extreme heat in Nepal proposes that governments at all levels set aside pre-approved, dedicated resources for heat preparedness and response, and that the Disaster Management Fund, often used for floods, be expanded to heat-related hazards; it notes that local and provincial governments often lack staff to interpret weather information. [Mercy Corps, 2025](https://europe.mercycorps.org/sites/default/files/2025-09/extreme-heat-nepal-policy-brief.pdf)
 - For Thailand, an ADB report (June 2026) notes that climate finance for heat-specific measures such as cooling centres and green roofs remains scarce, and suggests consistent budget allocations written into five-year plans, added to by development, philanthropic and climate funds; it closes with a proposed road map toward a national heat action plan. [Asian Development Bank, 2026](https://www.adb.org/sites/default/files/publication/1155851/heat-crisis-thailand-southeast-asia.pdf)
 - In October 2026 HERA and the SEADRIF Insurance Company, part of a regional platform established and owned by ASEAN+3 countries, announced an Extreme Heat Insurance Accelerator to develop parametric insurance for extreme heat, drawing on HERA's HERInsura work and SEADRIF's experience placing parametric disaster insurance for ASEAN governments. An announcement describes intent; it is not a record of insurance placed. [HERA (Heat Resilience Action), 2026](https://heranow.org/hera-and-seadrif-partner-to-accelerate-solutions-to-extreme-heat-across-southeast-asia/)
+- A 2026 systematic review of 17 economic evaluations found that heat-health warning systems most consistently returned more than they cost. Results for greening and reflective surfaces were mixed, and workplace measures returned less than they cost in the first years and more later. Most of the evaluations are models. [Health Economics Review, 2026](https://doi.org/10.1186/s13561-026-00840-x)
 
 ## India's heat resilient cities pilot, stage by stage
 

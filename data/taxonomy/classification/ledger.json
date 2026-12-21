@@ -929,9 +929,16 @@
     {
      "n": 5,
      "first": "se-threads",
+     "last": "w3a-ghhin-np",
+     "count": 25,
+     "hash": "abd19401df3124f3"
+    },
+    {
+     "n": 6,
+     "first": "w3a-ilo-lk",
      "last": "w3f-hera-eval",
-     "count": 22,
-     "hash": "1494d37365855808"
+     "count": 7,
+     "hash": "e9ab8c13bcedb609"
     }
    ],
    "records": {
@@ -1038,6 +1045,16 @@
     "se-threads": "e1728ee53d90ad57",
     "src-lk-makassar-settlements": "ab86d4971ce5f1d0",
     "src-lk-wb-brickfields": "5996c7e7078ad3c0",
+    "st-ahmedabad-deaths": "bd4821a9bdfc016f",
+    "st-consecutive-days": "dc1e2f9fb935fc63",
+    "st-econ-adaptation": "17ad9201f7dc83ea",
+    "st-india-pm-heat": "4d8a4deeb2ed5c19",
+    "st-kolkata-older": "4021b4a5a6227366",
+    "st-maternal-198": "969f6bd20fb1f7f5",
+    "st-sindh-vaccines": "cc99509de0a8c594",
+    "st-sleep-review": "9a742cd973ecbca5",
+    "st-work-umbrella": "ca3840597348c463",
+    "st-working-age": "4dec97d96d2ca618",
     "url:https://en.evn.com.vn/d6/news/Ministry-of-Industry-and-Trade-informs-about-power-supply-situation-in-hot-season-66-163-3527.aspx": "4155d119e3db73e2",
     "url:https://ntrs.nasa.gov/citations/20180003614": "01aa2528983c9a8a",
     "url:https://pmc.ncbi.nlm.nih.gov/articles/PMC10329802/": "ac767a213ee6a279",
@@ -2819,21 +2836,21 @@
      "first": "q-adolescent-heat",
      "last": "q-farm-debt",
      "count": 25,
-     "hash": "fbe208c5dce4ce91"
+     "hash": "70bf923d44cafccd"
     },
     {
      "n": 2,
      "first": "q-green-rents",
      "last": "q-paid-rest-uptake",
      "count": 25,
-     "hash": "8737db8bf69111b7"
+     "hash": "1508a9152e62adc6"
     },
     {
      "n": 3,
      "first": "q-postpartum-heat",
      "last": "q-waste-heat",
-     "count": 12,
-     "hash": "d861446af1f7a3b7"
+     "count": 13,
+     "hash": "76e17c96f3dac338"
     }
    ],
    "records": {
@@ -2843,7 +2860,7 @@
     "q-care-time": "da8d583971fadcd2",
     "q-child-diarrhoea": "e3c7361aed0b40db",
     "q-classroom-heat": "9a163838893f5a8e",
-    "q-clinic-load": "b35c2c51dffd04f2",
+    "q-clinic-load": "49cf0b864fed1e59",
     "q-cold-storage-service": "1e9eaa4351eacc35",
     "q-cool-dealer-margins": "765baab07581a215",
     "q-cool-refrigerant-leaks": "28e87d91c3a749bc",
@@ -2882,7 +2899,7 @@
     "q-national-running-costs": "2bc04dcf041ab16c",
     "q-national-unit-costs": "70814885fe2bba61",
     "q-newborn-units": "9ba0242a7ea03cd3",
-    "q-night-recovery": "15c5a76a4c9b27fd",
+    "q-night-recovery": "ab3ebb29bf88bd2d",
     "q-outage-heat": "eec7e638846aad78",
     "q-outbreak-cooling": "508187f7fe266df2",
     "q-outer-islands": "428969de5c632d46",
@@ -2890,11 +2907,12 @@
     "q-postpartum-heat": "2800817ce5c0e512",
     "q-power-dependent": "809fa06cf39f73c2",
     "q-pregnancy-heat": "3644d2381d852214",
-    "q-prevention-pays": "98912d7b69b9b559",
+    "q-prevention-pays": "27471526b2e8be25",
     "q-protection-gap": "479eecf1959b962b",
     "q-rice-heat-adoption": "ce12812bbdf3b1a1",
     "q-short-nights": "872e0e014d011322",
     "q-soil-moisture": "3ff70927e0709ebe",
+    "q-strain-builds": "71bb2d59557c95d5",
     "q-street-trees": "01042711cdbc5ec8",
     "q-successive-shocks": "c72c57023f146867",
     "q-uncounted": "3b2e4dca8ce86736",

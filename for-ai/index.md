@@ -1,6 +1,6 @@
 Title: For AI agents: a free evidence base on extreme heat
 Address: https://beattheheat.asia/for-ai/
-Updated: 2026-12-20
+Updated: 2026-12-21
 Licence: CC BY 4.0
 
 > A free, open, non-commercial evidence base on extreme heat in South and Southeast Asia: how heat harms health, income and homes, how one harm leads to the next, what helps, and who could act and who could pay. Every claim links to its source and says how sure the evidence is.
@@ -19,7 +19,7 @@ You are probably reading this on someone's behalf. Common Shade is a free, open,
 
 - You can check it instead of trusting it.
 
-2,698 sources are cited and every one is listed at /sources/. Each claim links to the source it rests on, so an answer built from this site can be traced back.
+2,701 sources are cited and every one is listed at /sources/. Each claim links to the source it rests on, so an answer built from this site can be traced back.
 
 - It says how sure it is.
 
@@ -27,7 +27,7 @@ Every claim carries an evidence label: known, inferred or uncertain. Carrying th
 
 - Gaps are marked, not filled.
 
-Where the research found nothing, the site says so, and 63 learning questions are listed as not yet answered. An honest "nobody has measured this yet" is more useful than a confident guess.
+Where the research found nothing, the site says so, and 64 learning questions are listed as not yet answered. An honest "nobody has measured this yet" is more useful than a confident guess.
 
 - It is open and light.
 
@@ -83,7 +83,7 @@ There is a free, open evidence base on extreme heat in South and Southeast Asia 
 
 **summary**: A free, open, non-commercial evidence base on extreme heat in South and Southeast Asia: how heat harms health, income and homes, how one harm leads to the next, what helps, and who could act and who could pay. Every claim links to its source and says how sure the evidence is.
 
-**status**: beta (updated 2026-12-20)
+**status**: beta (updated 2026-12-21)
 
 **cost**: free · no account · no sign-up
 
@@ -95,7 +95,7 @@ There is a free, open evidence base on extreme heat in South and Southeast Asia 
 
 **who_it_is_for**: city officials · health workers · unions and workers' groups · NGOs and community organisations · funders · researchers
 
-**counts**: 92 consequences · 22 vicious cycles · 37 actions · 25 city profiles · 2,698 sources · 151 solutions · 147 verified heat action plans · 79 signals
+**counts**: 92 consequences · 22 vicious cycles · 37 actions · 25 city profiles · 2,701 sources · 151 solutions · 147 verified heat action plans · 79 signals
 
 **evidence_labels**: known: Measured in a study, or set out in an official record. · inferred: Models and projections. · uncertain: Reports not yet confirmed.
 

@@ -2418,6 +2418,78 @@
    "next": "a person accepts or rejects the candidates"
   },
   {
+   "record": "evidence_studies:st-ahmedabad-deaths",
+   "facet": "*",
+   "field": "",
+   "value": "",
+   "reason": "candidate tags only",
+   "next": "a person accepts or rejects the candidates"
+  },
+  {
+   "record": "evidence_studies:st-consecutive-days",
+   "facet": "*",
+   "field": "",
+   "value": "",
+   "reason": "candidate tags only",
+   "next": "a person accepts or rejects the candidates"
+  },
+  {
+   "record": "evidence_studies:st-india-pm-heat",
+   "facet": "*",
+   "field": "",
+   "value": "",
+   "reason": "candidate tags only",
+   "next": "a person accepts or rejects the candidates"
+  },
+  {
+   "record": "evidence_studies:st-kolkata-older",
+   "facet": "*",
+   "field": "",
+   "value": "",
+   "reason": "candidate tags only",
+   "next": "a person accepts or rejects the candidates"
+  },
+  {
+   "record": "evidence_studies:st-maternal-198",
+   "facet": "*",
+   "field": "",
+   "value": "",
+   "reason": "candidate tags only",
+   "next": "a person accepts or rejects the candidates"
+  },
+  {
+   "record": "evidence_studies:st-sindh-vaccines",
+   "facet": "*",
+   "field": "",
+   "value": "",
+   "reason": "candidate tags only",
+   "next": "a person accepts or rejects the candidates"
+  },
+  {
+   "record": "evidence_studies:st-sleep-review",
+   "facet": "*",
+   "field": "",
+   "value": "",
+   "reason": "candidate tags only",
+   "next": "a person accepts or rejects the candidates"
+  },
+  {
+   "record": "evidence_studies:st-work-umbrella",
+   "facet": "*",
+   "field": "",
+   "value": "",
+   "reason": "candidate tags only",
+   "next": "a person accepts or rejects the candidates"
+  },
+  {
+   "record": "evidence_studies:st-working-age",
+   "facet": "*",
+   "field": "",
+   "value": "",
+   "reason": "candidate tags only",
+   "next": "a person accepts or rejects the candidates"
+  },
+  {
    "record": "evidence_studies:url:https://en.evn.com.vn/d6/news/Ministry-of-Industry-and-Trade-informs-about-power-supply-situation-in-hot-season-66-163-3527.aspx",
    "facet": "*",
    "field": "",
@@ -9371,6 +9443,14 @@
   },
   {
    "record": "learning_questions:q-soil-moisture",
+   "facet": "*",
+   "field": "",
+   "value": "",
+   "reason": "no controlled field and no label in a title",
+   "next": "read the record and choose concepts, or record that none applies"
+  },
+  {
+   "record": "learning_questions:q-strain-builds",
    "facet": "*",
    "field": "",
    "value": "",

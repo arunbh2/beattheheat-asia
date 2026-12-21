@@ -96,7 +96,7 @@
   },
   {
    "record": "learning_questions:q-clinic-load",
-   "sourceHash": "b35c2c51dffd04f2",
+   "sourceHash": "49cf0b864fed1e59",
    "state": "unresolved",
    "answers": {
     "intent": true,
@@ -681,7 +681,7 @@
   },
   {
    "record": "learning_questions:q-night-recovery",
-   "sourceHash": "15c5a76a4c9b27fd",
+   "sourceHash": "ab3ebb29bf88bd2d",
    "state": "unresolved",
    "answers": {
     "intent": true,
@@ -801,7 +801,7 @@
   },
   {
    "record": "learning_questions:q-prevention-pays",
-   "sourceHash": "98912d7b69b9b559",
+   "sourceHash": "27471526b2e8be25",
    "state": "unresolved",
    "answers": {
     "intent": true,
@@ -869,6 +869,21 @@
    },
    "links": [
     "loops:soil"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "learning_questions:q-strain-builds",
+   "sourceHash": "71bb2d59557c95d5",
+   "state": "unresolved",
+   "answers": {
+    "intent": true,
+    "scope": true
+   },
+   "links": [
+    "loops:sleep"
    ],
    "flags": [],
    "none": [],

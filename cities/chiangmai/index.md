@@ -1,6 +1,6 @@
 Title: Extreme heat in Chiang Mai: plans, cycles and who is at work | Common Shade
 Address: https://beattheheat.asia/cities/chiangmai/
-Updated: 2026-12-20
+Updated: 2026-12-21
 Licence: CC BY 4.0
 
 > A northern Thai city where the hottest weeks of the year arrive with the haze season. Heat plan: no published city heat plan found.
@@ -160,13 +160,13 @@ Heat and dry spells often arrive together: rain stops, the air draws more water 
 
 ### Modelled figures
 
-- Rain in the last 30 days6.4 mmModelled for one point; showers vary from street to street.
-- Reference evapotranspiration, last 7 days24.3 mmHow much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
+- Rain in the last 30 days38.7 mmModelled for one point; showers vary from street to street.
+- Reference evapotranspiration, last 7 days24.2 mmHow much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
 - Highest vapour pressure deficit, last 7 days2.24 kPaHow dry the air was at its driest hour; higher means faster drying of soil and plants.
-- Soil moisture in the top metre0.333 m³/m³Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.
-- River flow at the nearest model river cell0.16 m³/sThe nearest cell in a global river model, which may not be the river a city draws its water from.
+- Soil moisture in the top metre0.359 m³/m³Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.
+- River flow at the nearest model river cell0.26 m³/sThe nearest cell in a global river model, which may not be the river a city draws its water from.
 
-Weather to 19 December 2026; soil moisture for 19 December 2026 (it is published a few days behind); river flow for 20 December 2026.
+Weather to 20 December 2026; soil moisture for 20 December 2026 (it is published a few days behind); river flow for 21 December 2026.
 
 What these figures are not
 
@@ -256,8 +256,8 @@ Plans and law, warnings, rules for heat at work, cooling, money and other cities
 
 - Do homes cool down overnight, or does the heat stay in the rooms where people sleep? (Common Shade's question, asked because this page describes who is at higher risk: older persons)
 - Can people who work outdoors or in hot workplaces take a break in the hottest hours without losing income? (Common Shade's question, asked because this page describes who is at higher risk: outdoor and informal workers)
+- After a hot shift, where can workers cool down, and what work still awaits them at home? (Common Shade's question, asked because this page describes who is at higher risk: outdoor and informal workers)
 - Where do people wait or work through the hottest hours, at bus stops, clinic queues and market stalls, and is there shade and somewhere to sit? (Common Shade's question, asked because this page describes who is at higher risk: outdoor and informal workers)
-- Where can people get safe drinking water in the hottest hours, and who pays for it? (Common Shade's question, asked because this page describes who is at higher risk: outdoor and informal workers)
 
 ### Sources
 

@@ -33,6 +33,13 @@ module.exports = function build({ page, write, esc, ROOT }) {
   }
 
   // ---------- /heat-health-risks/ ----------
+  // later studies: each line with its own source beside it, and how it meets the review
+  const cited = cs => `<ul class="br-ex">${cs.map(c => `<li>${c.rel ? `<b>${esc(c.rel)}.</b> ` : ""}${esc(c.text)} <span class="sol-note">${ext(c.cite.url, esc(c.cite.by))}</span></li>`).join("")}</ul>`;
+  const lt = T.gate(T.LAN_LATER).shown, bl = T.gate(T.LAN_BLIND).shown, ts = T.gate(T.LAN_TEST).shown;
+  const later = lt.length ? `<section class="br-s" id="since-2021"><h2>What studies since 2021 add</h2><p class="br-lede">${esc(T.LAN_LATER_LEDE)}</p>${cited(lt)}</section>` : "";
+  const blind = bl.length ? `<section class="br-s" id="blind-spots"><h2>The blind spots a 2026 paper names</h2><p class="br-lede">${esc(T.LAN_BLIND_LEDE)}</p>${cited(bl)}
+      ${ts.length ? `<div class="cs-note cs-note--limit"><p class="cs-note__label">What measured evidence says so far</p>${cited(ts)}</div>` : ""}
+      <p class="sol-note">${[["/plan/investment/warnings/", "Can people act on a warning?"], ["/rest-without-losing-income/", "Rest without losing income"]].map(link).join(" · ")}</p></section>` : "";
   const lan = `
   <article class="container br wbh">
     <header class="br-head"><p class="eyebrow">Read for action · The Lancet, 2021</p>
@@ -42,7 +49,7 @@ module.exports = function build({ page, write, esc, ROOT }) {
     </header>
     <nav class="br-s" aria-label="On this page"><ul class="sol-bar">
       <li><a href="#key">Key messages</a></li><li><a href="#body">The body</a></li><li><a href="#who">Who carries more risk</a></li><li><a href="#work">Work</a></li>
-      <li><a href="#sport">Sport and indices</a></li><li><a href="#cities">Cities</a></li><li><a href="#future">The future</a></li><li><a href="#reading">For South and Southeast Asia</a></li><li><a href="#references">References</a></li></ul></nav>
+      <li><a href="#sport">Sport and indices</a></li><li><a href="#cities">Cities</a></li><li><a href="#future">The future</a></li>${later ? `<li><a href="#since-2021">Since 2021</a></li>` : ""}${blind ? `<li><a href="#blind-spots">Blind spots</a></li>` : ""}<li><a href="#reading">For South and Southeast Asia</a></li><li><a href="#references">References</a></li></ul></nav>
     ${section("key", "Key messages", "", T.LAN_KEY)}
     ${section("body", "How heat harms the body", "", T.LAN_BODY)}
     ${section("who", "Who carries more of the risk", "Risk rises where the body's limits meet circumstances around a person: age, illness, isolation and care.", T.LAN_WHO)}
@@ -50,6 +57,7 @@ module.exports = function build({ page, write, esc, ROOT }) {
     ${section("sport", "Sport, and what heat indices miss", "", T.LAN_SPORT)}
     ${section("cities", "Heat in cities", "", T.LAN_CITY)}
     ${section("future", "What the future holds", "", T.LAN_FUTURE)}
+    ${later}${blind}
     <section class="br-s" id="reading"><h2>A reading for South and Southeast Asia</h2>
       <div class="cs-note cs-note--example"><p class="cs-note__label">Common Shade's reading, not the paper's</p>
       <ul>${T.LAN_READING.map(([t, l]) => `<li>${esc(t)} <span class="sol-note">${l.map(link).join(" · ")}</span></li>`).join("")}</ul></div></section>

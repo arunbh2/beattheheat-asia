@@ -1,6 +1,6 @@
 Title: Common Shade · Extreme heat in Asia, an open evidence platform
 Address: https://beattheheat.asia/
-Updated: 2026-12-20
+Updated: 2026-12-21
 Licence: CC BY 4.0
 
 > An open evidence platform on extreme heat in South and Southeast Asia: how heat breaks the systems people rely on, who it reaches first, and what helps.
@@ -17,8 +17,8 @@ How can one hot day lead to lost wages, power cuts or crowded clinics?
 
 - [25Cities](https://beattheheat.asia/cities/)
 - [151Solutions](https://beattheheat.asia/solutions/)
-- [200Studies](https://beattheheat.asia/evidence-map/)
-- [2,698Sources](https://beattheheat.asia/sources/)
+- [210Studies](https://beattheheat.asia/evidence-map/)
+- [2,701Sources](https://beattheheat.asia/sources/)
 
 - [Find my city](https://beattheheat.asia/cities/)
 - [Compare solutions](https://beattheheat.asia/solutions/)
@@ -161,11 +161,11 @@ One open evidence base, built source by source. Every figure opens its collectio
 
 ### The evidence
 
-- [2,698sourcescited, every one listed](https://beattheheat.asia/sources/)
-- [200studies gradedcycle by cycle, on the evidence map](https://beattheheat.asia/evidence-map/)
-- [63learning questionsnobody has answered yet](https://beattheheat.asia/evidence-map/#questions)
+- [2,701sourcescited, every one listed](https://beattheheat.asia/sources/)
+- [210studies gradedcycle by cycle, on the evidence map](https://beattheheat.asia/evidence-map/)
+- [64learning questionsnobody has answered yet](https://beattheheat.asia/evidence-map/#questions)
 - [397report referencesthe Lancet Countdown 2026, in plain language](https://beattheheat.asia/lancet-countdown-2026/)
-- [274news headlinesand 71 articles studied for how heat is reported](https://beattheheat.asia/news/)
+- [276news headlinesand 71 articles studied for how heat is reported](https://beattheheat.asia/news/)
 
 ### What helps
 
@@ -185,11 +185,11 @@ What we know and what we don't
 
 Every claim names its source. Where the evidence is thin, the pages say so, and missing public evidence is never read as missing action.
 
-### 104 of the 200 studies on the evidence map are peer-reviewed
+### 114 of the 210 studies on the evidence map are peer-reviewed
 
 Studies on the evidence map, by kind, from each study's own description. It grades the knowledge, never a place.
 
-**104**
+**114**
 - **Modelled or projected**19**
 - **Official and agency**11**
 - **Other studies and reports**55**
@@ -197,12 +197,12 @@ Studies on the evidence map, by kind, from each study's own description. It grad
 
 Source: Common Shade evidence map. [Download the studies (CSV)](https://beattheheat.asia/evidence-map/studies.csv) · [Open the evidence map](https://beattheheat.asia/evidence-map/)
 
-### 2,194 of the 3,395 sources put through an automated word-for-word check passed it
+### 2,225 of the 3,411 sources put through an automated word-for-word check passed it
 
-The automated check covers the sources staged for it, a part of all 2,698 sources cited. Each is read for the exact words a claim rests on; a page that only opened is not evidence.
+The automated check covers the sources staged for it, a part of all 2,701 sources cited. Each is read for the exact words a claim rests on; a page that only opened is not evidence.
 
-**2,194**
-- **Not every word found, or the page could not be opened automatically**1,201**
+**2,225**
+- **Not every word found, or the page could not be opened automatically**1,186**
 
 Lines resting on words not found stay off the pages until their source passes.
 
@@ -214,7 +214,7 @@ How do researchers, communities, governments and investors describe the same hea
 
 [Explore the Heat Taxonomy →](https://beattheheat.asia/evidence/heat-taxonomy/)
 
-- [63 questions nobody has answered yet](https://beattheheat.asia/evidence-map/#questions)
+- [64 questions nobody has answered yet](https://beattheheat.asia/evidence-map/#questions)
 - [Corrections, made in the open](https://beattheheat.asia/corrections/)
 - [Every source, listed](https://beattheheat.asia/sources/)
 

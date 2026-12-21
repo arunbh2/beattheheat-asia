@@ -215,6 +215,7 @@ const MAP = {
     { id: "plan", text: "The city's heat plan names cooling spaces. Who opens them, and what happens when the power goes off?", plan: /cooling (space|centre|center)/i },
     { id: "night", text: "Do homes cool down overnight, or does the heat stay in the rooms where people sleep?", loops: ["sleep", "cooling", "energypoverty"], risk: ["older", "settlements"] },
     { id: "breaks", text: "Can people who work outdoors or in hot workplaces take a break in the hottest hours without losing income?", loops: ["invisible", "poverty", "squeeze", "farmdebt", "debt"], risk: ["workers", "excluded"] },
+    { id: "recover", text: "After a hot shift, where can workers cool down, and what work still awaits them at home?", loops: ["sleep", "squeeze"], risk: ["workers", "women"] },
     { id: "indoor", text: "Which indoor spaces stay hot while people use them: rooms at home, classrooms, workshops?", loops: ["cooling", "school", "energypoverty", "global"], risk: ["settlements", "women"] },
     { id: "wait", text: "Where do people wait or work through the hottest hours, at bus stops, clinic queues and market stalls, and is there shade and somewhere to sit?", loops: ["clinic", "school", "poverty"], risk: ["workers"] },
     { id: "water", text: "Where can people get safe drinking water in the hottest hours, and who pays for it?", loops: ["pumping", "energywater", "clinic"], risk: ["workers", "settlements"] },

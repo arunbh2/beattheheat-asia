@@ -1,6 +1,6 @@
 Title: Extreme heat in Singapore: plans, cycles and who is at work | Common Shade
 Address: https://beattheheat.asia/cities/singapore/
-Updated: 2026-12-20
+Updated: 2026-12-21
 Licence: CC BY 4.0
 
 > A city-state with hot nights, dense towers and an early national heat stress advisory. Heat plan: heat plan in force.
@@ -194,13 +194,13 @@ Heat and dry spells often arrive together: rain stops, the air draws more water 
 
 ### Modelled figures
 
-- Rain in the last 30 days263 mmModelled for one point; showers vary from street to street.
-- Reference evapotranspiration, last 7 days24.5 mmHow much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
+- Rain in the last 30 days272.2 mmModelled for one point; showers vary from street to street.
+- Reference evapotranspiration, last 7 days22.4 mmHow much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
 - Highest vapour pressure deficit, last 7 days2.17 kPaHow dry the air was at its driest hour; higher means faster drying of soil and plants.
 - Soil moisture in the top metre0.485 m³/m³Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.
-- River flow at the nearest model river cell8.82 m³/sThe nearest cell in a global river model, which may not be the river a city draws its water from.
+- River flow at the nearest model river cell10.53 m³/sThe nearest cell in a global river model, which may not be the river a city draws its water from.
 
-Weather to 19 December 2026; soil moisture for 19 December 2026 (it is published a few days behind); river flow for 20 December 2026.
+Weather to 20 December 2026; soil moisture for 20 December 2026 (it is published a few days behind); river flow for 21 December 2026.
 
 What these figures are not
 
@@ -324,7 +324,7 @@ Listing does not imply partnership, affiliation or endorsement.
 - The city's heat plan names cooling spaces. Who opens them, and what happens when the power goes off? (Common Shade's question, asked because the plan recorded on this page names cooling spaces)
 - Do homes cool down overnight, or does the heat stay in the rooms where people sleep? (Common Shade's question, asked because this page describes the sleepless-nights loop and the cooling trap)
 - Can people who work outdoors or in hot workplaces take a break in the hottest hours without losing income? (Common Shade's question, asked because this page describes the invisible-deaths loop)
-- Which indoor spaces stay hot while people use them: rooms at home, classrooms, workshops? (Common Shade's question, asked because this page describes the cooling trap)
+- After a hot shift, where can workers cool down, and what work still awaits them at home? (Common Shade's question, asked because this page describes the sleepless-nights loop)
 
 ### Sources
 

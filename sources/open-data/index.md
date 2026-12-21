@@ -1,6 +1,6 @@
 Title: Open data feeds: Sources
 Address: https://beattheheat.asia/sources/open-data/
-Updated: 2026-12-19
+Updated: 2026-12-21
 Licence: CC BY 4.0
 
 > Health, work, electricity and sunshine figures for the countries and cities Common Shade covers, and official heat warnings, read on a schedule from open public sources. Each shows where it comes from, when it was fetched and what it misses.
@@ -26,9 +26,9 @@ Only services that send their warnings to the WMO register appear; many national
 
 No heat warning from a service in the region was in force in the register at the last check.
 
-Services in the region with any warning in the register at the last check: Indonesia (id-inatews-id). Content last changed 19 December 2026.
+Services in the region with any warning in the register at the last check: Indonesia (id-inatews-id). Content last changed 21 December 2026.
 
-Source: [World Meteorological Organization, Severe Weather Information Centre (CAP warnings from national services)](https://severeweather.wmo.int/). Licence: WMO Unified Data Policy (Resolution 1, Cg-Ext 2021); each warning stays its issuing service's. Read every six hours; content last changed 19 December 2026. [JSON](https://beattheheat.asia/data/live/wmo-warnings.json)
+Source: [World Meteorological Organization, Severe Weather Information Centre (CAP warnings from national services)](https://severeweather.wmo.int/). Licence: WMO Unified Data Policy (Resolution 1, Cg-Ext 2021); each warning stays its issuing service's. Read every six hours; content last changed 21 December 2026. [JSON](https://beattheheat.asia/data/live/wmo-warnings.json)
 
 ## Health baselines (WHO Global Health Observatory)
 

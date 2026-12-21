@@ -1,0 +1,98 @@
+[
+ {
+  "id": "stLimits",
+  "page": "health",
+  "src": "wb-vecellio-2023",
+  "text": "The review warns that the limits of heat tolerance will be reached regularly. A 2023 modelling study used a lower limit, measured with volunteers, in place of the 35°C wet-bulb limit long used in theory. It names the Indus River Valley among the places that would briefly pass that limit at 1.5°C of warming."
+ },
+ {
+  "id": "stWorkingAge",
+  "page": "health",
+  "src": "st-working-age",
+  "text": "The review describes risk rising with age. Pooling 138 studies, a 2026 systematic review found that people of working age are affected too: deaths rose by about 1.6% for each extra degree, with greater risk in lower-income countries."
+ },
+ {
+  "id": "stPmHeat",
+  "page": "health",
+  "src": "st-india-pm-heat",
+  "text": "The review notes missing data from parts of Asia. A study of about 3.6 million deaths in ten Indian cities found that fine-particle pollution was more strongly linked to deaths on hotter days, so heat and dirty air read separately can understate a day's risk."
+ },
+ {
+  "id": "stAhmedabad",
+  "page": "health",
+  "src": "st-ahmedabad-deaths",
+  "text": "In Ahmedabad's summers from 1987 to 2017, deaths were higher on days with a maximum above about 42°C and, separately, after nights that stayed above about 28°C. The rise was steeper for older people and in the zone where most slums were, and flatter in later years. These are associations in one city, not safety limits."
+ },
+ {
+  "id": "stUmbrella",
+  "page": "health",
+  "src": "st-work-umbrella",
+  "text": "An umbrella review of 14 systematic reviews agrees that heat at work is linked to illness, kidney harm and injuries, and rates the strength of that evidence as low to moderate, mostly because the studies observe rather than test."
+ },
+ {
+  "id": "stBlind",
+  "page": "health",
+  "src": "st-blindspots-2026",
+  "text": "The authors argue that heat is better understood as a strain that builds up, in the body and in a person's circumstances, than as a run of separate emergencies."
+ },
+ {
+  "id": "stBlindPlaces",
+  "page": "health",
+  "src": "st-blindspots-2026",
+  "text": "They name what research and policy tend to miss: overlooked places to live, heat as a hazard of work, how gender shapes exposure, and how heat and health are governed."
+ },
+ {
+  "id": "stConsecutive",
+  "page": "health",
+  "src": "st-consecutive-days",
+  "text": "Measured evidence on build-up is thin, and so far points the other way for one narrow question. A 2025 systematic review found only five studies that kept work and heat the same from day to day; none saw body temperature or heart rate climb over consecutive days. They measured the body during repeated work days, not sleep, care work, illness or income."
+ },
+ {
+  "id": "stKolkataNight",
+  "page": "home",
+  "src": "st-kolkata-older",
+  "text": "In a Kolkata slum, wearable monitors on older residents recorded hotter air indoors than out all day, and most of all at night. They were 4.3 times more likely than older villagers to meet dangerous heat levels."
+ },
+ {
+  "id": "stSleep",
+  "page": "home",
+  "src": "st-sleep-review",
+  "text": "A systematic review found that hotter days and nights, indoors or out, generally go with shorter and poorer sleep, most of all in the warmest regions, with little sign that people adapt quickly."
+ },
+ {
+  "id": "stSindh",
+  "page": "care",
+  "src": "st-sindh-vaccines",
+  "text": "In Sindh, Pakistan, records of 132.4 million doses show fewer children vaccinated on hot days: 5.8% fewer at fixed sites, and 13.6% to 21.2% fewer where vaccinators travel to families."
+ },
+ {
+  "id": "stMaternal",
+  "page": "care",
+  "src": "st-maternal-198",
+  "text": "A review of 198 studies in 66 countries, most of them high-income, found the odds of a complication in pregnancy or birth were 1.25 times higher during heat waves. Its pooled estimate for stillbirth was higher too, but its range includes no difference."
+ },
+ {
+  "id": "stCriWater",
+  "page": "rest",
+  "src": "st-cri-dhaka",
+  "text": "In interviews with 54 workers in Dhaka, some garment workers said they drank less because a trip to the toilet cost them output, and most construction and transport workers said their worksites had no toilet."
+ },
+ {
+  "id": "stConsecutiveRest",
+  "page": "rest",
+  "src": "st-consecutive-days",
+  "text": "Whether heat strain builds up over consecutive work days is still open: a systematic review found only five closely controlled studies, and none measured a build-up. None of them followed what happens at home between shifts."
+ },
+ {
+  "id": "stGovernance",
+  "page": "assessment",
+  "src": "st-heat-governance",
+  "text": "The Extreme Heat Risk Governance Framework and Toolkit (Global Heat Health Information Network, UNDRR and WMO, 2025) finds that in most countries no single agency or body is responsible for bringing heat work together. Its self-assessment asks how leadership and accountability for heat are assigned."
+ },
+ {
+  "id": "stEcon",
+  "page": "public-finance",
+  "src": "st-econ-adaptation",
+  "text": "A 2026 systematic review of 17 economic evaluations found that heat-health warning systems most consistently returned more than they cost. Results for greening and reflective surfaces were mixed, and workplace measures returned less than they cost in the first years and more later. Most of the evaluations are models."
+ }
+]

@@ -1,6 +1,6 @@
 Title: A Livable Future, read for action
 Address: https://beattheheat.asia/a-livable-future/
-Updated: 2026-12-13
+Updated: 2026-12-21
 Licence: CC BY 4.0
 
 > The World Bank's 2026 report A Livable Future, read for action: its findings on heat, jobs and growth in South Asia's cities with their limits, the fifteen interventions mapped to Common Shade, where to start, and the studies behind it.
@@ -283,7 +283,7 @@ Studies and data the two reports cite, each opened and checked before it is list
 - [Hot weather and heat extremes: health risks](https://doi.org/10.1016/S0140-6736(21)01208-3) The Lancet, 2021 · How heat harms health
 - [Increased labor losses and decreased adaptation potential in a warmer world](https://doi.org/10.1038/s41467-021-27328-y) Nature Communications, 2021 · Work lost to heat as the world warms
 - [Quantifying the impact of heat stress on labor productivity in outdoor workplaces in southern India amid a changing climate](https://doi.org/10.1038/s41598-026-41807-6) Scientific Reports, 2026 · Heat and outdoor work in southern India
-- [Greatly enhanced risk to humans as a consequence of empirically determined lower moist heat stress tolerance](https://doi.org/10.1073/pnas.2305427120) Proceedings of the National Academy of Sciences, 2023 · Lower limits of human heat tolerance
+- [Greatly enhanced risk to humans as a consequence of empirically determined lower moist heat stress tolerance](https://doi.org/10.1073/pnas.2305427120) PNAS, 2023 · Lower limits of human heat tolerance
 - [An adaptability limit to climate change due to heat stress](https://doi.org/10.1073/pnas.0913352107) Proceedings of the National Academy of Sciences, 2010 · A physical limit to adapting to heat
 - [Extreme heat exposure in the first 1,000 days: implications for childhood stunting in Bangladesh](https://doi.org/10.1016/j.puhe.2025.02.002) Public Health, 2025 · Heat in the first 1,000 days and childhood stunting in Bangladesh
 - [Heat stress and adverse pregnancy outcome: prospective cohort study](https://doi.org/10.1111/1471-0528.17680) BJOG, 2024 · Heat stress in pregnancy (India)

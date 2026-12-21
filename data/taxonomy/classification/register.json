@@ -1362,6 +1362,11 @@
    "reason": null
   },
   {
+   "file": "data/evidence/inbox/2026-12-study-updates.json",
+   "disposition": "collection",
+   "reason": null
+  },
+  {
    "file": "data/evidence/inbox/2026-W45.json",
    "disposition": "collection",
    "reason": null
@@ -3448,6 +3453,26 @@
   },
   {
    "file": "data/inbox/2026-12-signals-update/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-study-updates/README.md",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-study-updates/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-study-updates/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-study-updates/sources.json",
    "disposition": "excluded",
    "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
   },

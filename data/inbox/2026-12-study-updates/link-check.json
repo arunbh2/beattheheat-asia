@@ -1,0 +1,104 @@
+{
+ "_terms": {
+  "https://doi.org/10.1016/j.lanplh.2026.101575": {
+   "cumulative physiological and social stressor": true,
+   "social equity lens": true,
+   "overlooked living and social settings": true,
+   "gendered impacts and experiences": true
+  },
+  "https://www.thelancet.com/journals/lanplh/article/PIIS2542-5196(26)00147-6/fulltext": {
+   "consecutive hot days and nights": false,
+   "whether institutions and people can realistically act on them": false
+  },
+  "https://doi.org/10.1073/pnas.2305427120": {
+   "significantly lower maximum": true,
+   "only 1.5 °C warming": true,
+   "Indus River Valley": true
+  },
+  "https://doi.org/10.1139/apnm-2024-0391": {
+   "only five studies used standardized environmental and work conditions across days": true,
+   "None observed a cumulative impact on heat strain": true
+  },
+  "https://doi.org/10.1007/s00484-022-02264-8": {
+   "hotter indoor than outdoor conditions throughout the day, and particularly at night": true,
+   "4.3 times more likely": true
+  },
+  "https://doi.org/10.1016/j.vaccine.2025.127424": {
+   "132.4 million immunization doses": true,
+   "13.6 % and 21.2 % decline respectively": true,
+   "comparatively lower decline i.e. 5.8 %": true
+  },
+  "https://doi.org/10.1080/17477891.2026.2720079": {
+   "10,635 reported deaths": false,
+   "low and zero counts cannot be treated automatically as evidence of low risk": false
+  },
+  "https://doi.org/10.1016/j.envint.2025.109426": {
+   "ten cities in India": true,
+   "3.6 million deaths": true,
+   "particularly stronger beyond the 75th percentile of temperature": true
+  },
+  "https://doi.org/10.1016/j.envres.2021.111232": {
+   "maximum temperature at 42": true,
+   "minimum temperature at 28": true,
+   "most slums were located": true,
+   "flatter increases in mortality risk": true
+  },
+  "https://doi.org/10.1016/j.envint.2026.110142": {
+   "138 eligible for meta-analysis": true,
+   "1.6% increase in mortality": true,
+   "lower-income countries": true
+  },
+  "https://doi.org/10.1007/s40572-025-00520-8": {
+   "reduced eGFR": true,
+   "Fourteen systematic reviews and meta-analyses": true,
+   "low to moderate due to study heterogeneity": true
+  },
+  "https://doi.org/10.1038/s41591-024-03395-8": {
+   "198 studies across 66 countries": true,
+   "1.25 (95% CI = 1.09, 1.42": true,
+   "0.95, 1.34": true,
+   "predominantly high income": true
+  },
+  "https://doi.org/10.1016/j.smrv.2024.101915": {
+   "generally associated with degraded sleep quality and quantity": true,
+   "limited evidence of fast sleep adaptation": true
+  },
+  "https://doi.org/10.1186/s13561-026-00840-x": {
+   "Seventeen studies were included": true,
+   "Urban greening and reflective or vegetated surfaces yielded mixed results": true,
+   "below one in the first years after implementation": true,
+   "largely on model- and simulation-based evaluations": true
+  },
+  "https://doi.org/10.1016/j.nhres.2025.01.006": {
+   "field survey of 420 respondents": false,
+   "public cooling centers remain underutilized (15%)": false
+  },
+  "https://cri.org/reports/my-body-is-burning-extreme-heat-and-labor-rights-in-bangladesh/": {
+   "interviewed 64 people, including 54 workers": true,
+   "led some workers to restrict their intake of water": true,
+   "avoid drinking more water because of the workload": true,
+   "worksites lacked designated bathrooms": true
+  },
+  "https://heathealth.info/wp-content/uploads/heat-gov-framework-1.pdf": {
+   "Ambiguity over who is accountable for heat risk governance": true,
+   "no single agency or coordinating body responsible": true
+  }
+ },
+ "https://doi.org/10.1016/j.lanplh.2026.101575": "REDIRECT",
+ "https://www.thelancet.com/journals/lanplh/article/PIIS2542-5196(26)00147-6/fulltext": "BLOCKED",
+ "https://doi.org/10.1073/pnas.2305427120": "BLOCKED",
+ "https://doi.org/10.1139/apnm-2024-0391": "BLOCKED",
+ "https://doi.org/10.1007/s00484-022-02264-8": "REDIRECT",
+ "https://doi.org/10.1016/j.vaccine.2025.127424": "REDIRECT",
+ "https://doi.org/10.1080/17477891.2026.2720079": "BLOCKED",
+ "https://doi.org/10.1016/j.envint.2025.109426": "REDIRECT",
+ "https://doi.org/10.1016/j.envres.2021.111232": "REDIRECT",
+ "https://doi.org/10.1016/j.envint.2026.110142": "REDIRECT",
+ "https://doi.org/10.1007/s40572-025-00520-8": "REDIRECT",
+ "https://doi.org/10.1038/s41591-024-03395-8": "REDIRECT",
+ "https://doi.org/10.1016/j.smrv.2024.101915": "REDIRECT",
+ "https://doi.org/10.1186/s13561-026-00840-x": "REDIRECT",
+ "https://doi.org/10.1016/j.nhres.2025.01.006": "REDIRECT",
+ "https://cri.org/reports/my-body-is-burning-extreme-heat-and-labor-rights-in-bangladesh/": "OK",
+ "https://heathealth.info/wp-content/uploads/heat-gov-framework-1.pdf": "OK"
+}

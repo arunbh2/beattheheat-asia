@@ -34,9 +34,9 @@
   "cite": "Onozuka D, Hagihara A. All-cause and cause-specific risk of emergency transport attributable to temperature: a nationwide study. Medicine 2015; 94: e2259.",
   "title": "All-cause and cause-specific risk of emergency transport attributable to temperature: a nationwide study",
   "year": 2015,
-  "url": "",
+  "url": "https://doi.org/10.1097/md.0000000000002259",
   "kind": "article",
-  "term": "risk of emergency transport attributable to",
+  "term": "Risk of Emergency Transport Attributable to",
   "reuse": ""
  },
  {
@@ -216,7 +216,7 @@
   "year": 2018,
   "url": "",
   "kind": "article",
-  "term": "Health risks of warming of 1·5°C",
+  "term": "Health risks of warming of 1.5",
   "reuse": ""
  },
  {
@@ -224,9 +224,9 @@
   "cite": "Gosling SN, Hondula DM, Bunker A, et al. Adaptation to climate change: a comparative analysis of modeling methods for heatrelated mortality. Environ Health Perspect 2017; 125: 087008.",
   "title": "Adaptation to climate change: a comparative analysis of modeling methods for heatrelated mortality",
   "year": 2017,
-  "url": "",
+  "url": "https://doi.org/10.1289/ehp634",
   "kind": "article",
-  "term": "a comparative analysis of modeling methods",
+  "term": "A Comparative Analysis of Modeling Methods",
   "reuse": ""
  },
  {
@@ -354,9 +354,9 @@
   "cite": "Roth GA, Johnson C, Abajobir A, et al. Global, regional, and national burden of cardiovascular diseases for 10 causes, 1990 to 2015. J Am Coll Cardiol 2017; 70: 1–25.",
   "title": "Global, regional, and national burden of cardiovascular diseases for 10 causes, 1990 to 2015",
   "year": 1990,
-  "url": "",
+  "url": "https://doi.org/10.1016/j.jacc.2017.04.052",
   "kind": "article",
-  "term": "and national burden of cardiovascular diseases",
+  "term": "National Burden of Cardiovascular Diseases",
   "reuse": ""
  },
  {
@@ -364,7 +364,7 @@
   "cite": "González-Alonso J, Mora-Rodríguez R, Below P, Coyle E. Dehydration markedly impairs cardiovascular function in hyperthermic endurance athletes during exercise. J Appl Physiol (1985) 1997; 82: 1229–36.",
   "title": "Dehydration markedly impairs cardiovascular function in hyperthermic endurance athletes during exercise",
   "year": 1985,
-  "url": "",
+  "url": "https://doi.org/10.1152/jappl.1997.82.4.1229",
   "kind": "article",
   "term": "Dehydration markedly impairs cardiovascular function in",
   "reuse": ""
@@ -414,7 +414,7 @@
   "cite": "Leon L, Bouchama A. Heat stroke. Compr Physiol 2015; 5: 611.",
   "title": "Heat stroke",
   "year": 2015,
-  "url": "",
+  "url": "https://doi.org/10.1002/cphy.c140017",
   "kind": "article",
   "term": "Heat stroke",
   "reuse": ""
@@ -444,9 +444,9 @@
   "cite": "Malamud N, Haymaker W, Custer RP. Heat stroke; a clinicopathologic study of 125 fatal cases. Mil Surg 1946; 99: 397–449.",
   "title": "Heat stroke; a clinicopathologic study of 125 fatal cases",
   "year": 1946,
-  "url": "",
+  "url": "https://doi.org/10.1093/milmed/99.5.397",
   "kind": "article",
-  "term": "a clinicopathologic study of 125 fatal",
+  "term": "pathologic study of 125 fatal",
   "reuse": ""
  },
  {
@@ -454,7 +454,7 @@
   "cite": "Dematte JE, O’Mara K, Buescher J, et al. Near-fatal heat stroke during the 1995 heat wave in Chicago. Ann Intern Med 1998; 129: 173–81.",
   "title": "Near-fatal heat stroke during the 1995 heat wave in Chicago",
   "year": 1995,
-  "url": "",
+  "url": "https://doi.org/10.7326/0003-4819-129-3-199808010-00001",
   "kind": "article",
   "term": "Near-fatal heat stroke during the 1995",
   "reuse": ""
@@ -603,8 +603,8 @@
   "n": 61,
   "cite": "Leon LR, Bouchama A. Heat stroke. Compr Physiol 2011; 5: 611–47.",
   "title": "Heat stroke",
-  "year": 2011,
-  "url": "",
+  "year": 2015,
+  "url": "https://doi.org/10.1002/cphy.c140017",
   "kind": "article",
   "term": "Heat stroke",
   "reuse": ""
@@ -674,9 +674,9 @@
   "cite": "Crandall CG, Vongpatanasin W, Victor RG. Mechanism of cocaineinduced hyperthermia in humans. Ann Intern Med 2002; 136: 785–91.",
   "title": "Mechanism of cocaineinduced hyperthermia in humans",
   "year": 2002,
-  "url": "",
+  "url": "https://doi.org/10.7326/0003-4819-136-11-200206040-00006",
   "kind": "article",
-  "term": "Mechanism of cocaineinduced hyperthermia in humans",
+  "term": "induced hyperthermia in humans",
   "reuse": ""
  },
  {
@@ -724,7 +724,7 @@
   "cite": "Wiese JG, Shlipak MG, Browner WS. The alcohol hangover. Ann Intern Med 2000; 132: 897–902.",
   "title": "The alcohol hangover",
   "year": 2000,
-  "url": "",
+  "url": "https://doi.org/10.7326/0003-4819-132-11-200006060-00008",
   "kind": "article",
   "term": "The alcohol hangover",
   "reuse": ""
@@ -814,7 +814,7 @@
   "cite": "Booth JN, Davis GG, Waterbor J, McGwin G. Hyperthermia deaths among children in parked vehicles: an analysis of 231 fatalities in the United States, 1999–2007. Forensic Sci Med Pathol 2010; 6: 99–105.",
   "title": "Hyperthermia deaths among children in parked vehicles: an analysis of 231 fatalities in the United States, 1999–2007",
   "year": 1999,
-  "url": "",
+  "url": "https://doi.org/10.1007/s12024-010-9149-x",
   "kind": "article",
   "term": "an analysis of 231 fatalities in",
   "reuse": ""
@@ -834,9 +834,9 @@
   "cite": "Yankelson L, Sadeh B, Gershovitz L, et al. Life-threatening events during endurance sports. Is heat stroke more prevalent than arrhythmic death? J Am Coll Cardiol 2014; 64: 463–69.",
   "title": "Life-threatening events during endurance sports. Is heat stroke more prevalent than arrhythmic death? J Am Coll Cardiol 2014; 64: 463–69",
   "year": 2014,
-  "url": "",
+  "url": "https://doi.org/10.1016/j.jacc.2014.05.025",
   "kind": "article",
-  "term": "Is heat stroke more prevalent than",
+  "term": "is heat stroke more prevalent than",
   "reuse": ""
  },
  {
@@ -864,9 +864,9 @@
   "cite": "Kerr ZY, Yeargin SW, Hosokawa Y, Hirschhorn RM, Pierpoint LA, Casa DJ. The epidemiology and management of exertional heat illnesses in high school sports during the 2012/2013–2016/2017 academic years. J Sport Rehabil 2019; 1: 1–7.",
   "title": "The epidemiology and management of exertional heat illnesses in high school sports during the 2012/2013–2016/2017 academic years",
   "year": 2012,
-  "url": "",
+  "url": "https://doi.org/10.1123/jsr.2018-0364",
   "kind": "article",
-  "term": "The epidemiology and management of exertional",
+  "term": "Epidemiology and Management of Exertional",
   "reuse": ""
  },
  {
@@ -914,7 +914,7 @@
   "cite": "Davis SL, Wilson TE, White AT, Frohman EM. Thermoregulation in multiple sclerosis. J Appl Physiol (1985) 2010; 109: 1531–37.",
   "title": "Thermoregulation in multiple sclerosis",
   "year": 1985,
-  "url": "",
+  "url": "https://doi.org/10.1152/japplphysiol.00460.2010",
   "kind": "article",
   "term": "Thermoregulation in multiple sclerosis",
   "reuse": ""
@@ -1066,7 +1066,7 @@
   "year": 2019,
   "url": "",
   "kind": "article",
-  "term": "Heatwave and workrelated injuries and illnesses",
+  "term": "related injuries and illnesses in Adelaide",
   "reuse": ""
  },
  {
@@ -1094,9 +1094,9 @@
   "cite": "Nybo L, Rasmussen P, Sawka MN. Performance in the heatphysiological factors of importance for hyperthermia-induced fatigue. Compr Physiol 2014; 4: 657–89.",
   "title": "Performance in the heatphysiological factors of importance for hyperthermia-induced fatigue",
   "year": 2014,
-  "url": "",
+  "url": "https://doi.org/10.1002/cphy.c130012",
   "kind": "article",
-  "term": "Performance in the heatphysiological factors of",
+  "term": "factors of importance for hyperthermia",
   "reuse": ""
  },
  {
@@ -1164,9 +1164,9 @@
   "cite": "Martilli A, Krayenhoff ES, Nazarian N. Is the urban heat island intensity relevant for heat mitigation studies? Urban Clim 2020; 31: 100541.",
   "title": "Is the urban heat island intensity relevant for heat mitigation studies? Urban Clim 2020; 31: 100541",
   "year": 2020,
-  "url": "",
+  "url": "https://doi.org/10.1016/j.uclim.2019.100541",
   "kind": "article",
-  "term": "Is the urban heat island intensity",
+  "term": "Is the Urban Heat Island intensity",
   "reuse": ""
  },
  {
@@ -1234,7 +1234,7 @@
   "cite": "Shaposhnikov D, Revich B, Bellander T, et al. Mortality related to air pollution with the Moscow heat wave and wildfire of 2010. Epidemiology 2014; 25: 359–364.",
   "title": "Mortality related to air pollution with the Moscow heat wave and wildfire of 2010",
   "year": 2010,
-  "url": "",
+  "url": "https://doi.org/10.1097/ede.0000000000000090",
   "kind": "article",
   "term": "Mortality related to air pollution with",
   "reuse": ""
@@ -1284,9 +1284,9 @@
   "cite": "Seneviratne SI, Nicholls N, Easterling D, et al. Changes in climate extremes and their impacts on the natural physical environment. In: Field CB, Barros V, Stocke TF, et al, eds. Managing the risks of extreme events and disasters to advance climate change adaptation. Cambridge and New York, NY: Cambridge University Press, 2012: 109–230.",
   "title": "Changes in climate extremes and their impacts on the natural physical environment",
   "year": 2012,
-  "url": "",
+  "url": "https://doi.org/10.1017/cbo9781139177245.006",
   "kind": "book",
-  "term": "Changes in climate extremes and their",
+  "term": "Changes in Climate Extremes and their",
   "reuse": ""
  },
  {

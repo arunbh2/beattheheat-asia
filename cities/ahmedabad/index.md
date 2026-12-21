@@ -1,6 +1,6 @@
 Title: Extreme heat in Ahmedabad: plans, cycles and who is at work | Common Shade
 Address: https://beattheheat.asia/cities/ahmedabad/
-Updated: 2026-12-20
+Updated: 2026-12-21
 Licence: CC BY 4.0
 
 > Where South Asia’s first heat action plan began, and where its results were measured. Heat plan: heat plan in force.
@@ -112,12 +112,12 @@ Heat and dry spells often arrive together: rain stops, the air draws more water 
 ### Modelled figures
 
 - Rain in the last 30 days0 mmModelled for one point; showers vary from street to street.
-- Reference evapotranspiration, last 7 days28.2 mmHow much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
+- Reference evapotranspiration, last 7 days27.5 mmHow much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
 - Highest vapour pressure deficit, last 7 days3.13 kPaHow dry the air was at its driest hour; higher means faster drying of soil and plants.
 - Soil moisture in the top metre0.217 m³/m³Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.
 - River flow at the nearest model river cell0 m³/sThe nearest cell in a global river model, which may not be the river a city draws its water from.
 
-Weather to 19 December 2026; soil moisture for 19 December 2026 (it is published a few days behind); river flow for 20 December 2026.
+Weather to 20 December 2026; soil moisture for 20 December 2026 (it is published a few days behind); river flow for 21 December 2026.
 
 What these figures are not
 
@@ -335,7 +335,7 @@ No record names this city; these are listed for India as a whole. Companies desc
 
 ## Read on the newest pages
 
-The lines on Common Shade's newest pages that name this place, each in its document's own checked words. 5 of the 14 newest pages name Ahmedabad.
+The lines on Common Shade's newest pages that name this place, each in its document's own checked words. 6 of the 14 newest pages name Ahmedabad.
 
 - [The cooling trap](https://beattheheat.asia/understand/cooling-trap/)
 - Passive envelope, Roof trials in informal settlements: In a field study in Ahmedabad's informal settlements, a translucent Airlite ventilation roof made homes hotter than plain tin and asbestos roofs, while an insulated modular roof kept them cooler: what works depends on the roof it goes on. Source: [pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC7227734/)
@@ -346,6 +346,9 @@ The lines on Common Shade's newest pages that name this place, each in its docum
 
 - [Assessing a city's heat risk](https://beattheheat.asia/heat-risk-assessment/)
 - A process that repeats. Assessment is not done once: each hot season is a chance to take stock of harm and refine the response. Ahmedabad prepared a detailed plan, then revisited and improved it in later years. Source: [documents.worldbank.org](https://documents.worldbank.org/curated/en/099031726234541428/pdf/P505939-032b4045-c67e-4040-888a-da710e1d9f76.pdf)
+
+- [How heat harms health, read for action](https://beattheheat.asia/heat-health-risks/)
+- In Ahmedabad's summers from 1987 to 2017, deaths were higher on days with a maximum above about 42°C and, separately, after nights that stayed above about 28°C. The rise was steeper for older people and in the zone where most slums were, and flatter in later years. These are associations in one city, not safety limits. Source: [doi.org](https://doi.org/10.1016/j.envres.2021.111232)
 
 - [Heat as an economic risk, read for action](https://beattheheat.asia/heat-economic-risk/)
 - It recalls that India's first heat action plan followed a 2010 heatwave in Ahmedabad that brought a 43% increase in mortality. Source: [reports.weforum.org](https://reports.weforum.org/docs/WEF_Insuring_Against_Extreme_Heat_Navigating_Risks_in_a_Warming_World_2025.pdf)
@@ -429,6 +432,7 @@ Show every source and credit
 - [Vellingiri et al., 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC7227734/) pmc.ncbi.nlm.nih.gov
 - [World Bank, 2026](https://documents.worldbank.org/curated/en/099072226125517919/pdf/P500527-52dcf4df-7abb-43bc-9997-15db1fca9153.pdf) documents.worldbank.org
 - [World Bank (City Climate Finance Gap Fund), 2026](https://documents.worldbank.org/curated/en/099031726234541428/pdf/P505939-032b4045-c67e-4040-888a-da710e1d9f76.pdf) documents.worldbank.org
+- [Environmental Research, 2021](https://doi.org/10.1016/j.envres.2021.111232) doi.org
 - [World Economic Forum, with Allianz, 2025](https://reports.weforum.org/docs/WEF_Insuring_Against_Extreme_Heat_Navigating_Risks_in_a_Warming_World_2025.pdf) reports.weforum.org
 - [United Nations Economic and Social Commission for Asia and the Pacific (ESCAP), 2025](https://repository.unescap.org/bitstreams/e55f8a9e-2e7a-414e-8e2e-4eb004248335/download) repository.unescap.org
 - [ca2013.com, 2024](https://ca2013.com/?p=1551) ca2013.com

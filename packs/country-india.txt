@@ -1,5 +1,5 @@
 Common Shade evidence pack: India
-Country · https://beattheheat.asia/countries/india/ · built 2026-12-20
+Country · https://beattheheat.asia/countries/india/ · built 2026-12-21
 Licence: CC BY 4.0. Credit Common Shade and link to beattheheat.asia; cite each figure's original source too.
 
 HOW TO USE THIS PACK
@@ -832,6 +832,7 @@ On the page: [9 more lines](https://beattheheat.asia/a-livable-future/)
 
 - [How heat harms health, read for action](https://beattheheat.asia/heat-health-risks/)
 - Sweating without enough water strains the heart and can injure the kidneys. Repeated dehydration can lead to chronic kidney disease, a concern for outdoor workers in India, Mesoamerica and other regions. Source: [The Lancet, 2021](https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(21)01208-3/fulltext)
+- The review notes missing data from parts of Asia. A study of about 3.6 million deaths in ten Indian cities found that fine-particle pollution was more strongly linked to deaths on hotter days, so heat and dirty air read separately can understate a day's risk. Source: [Environment International, 2025](https://doi.org/10.1016/j.envint.2025.109426)
 
 - [Cooling India, read for action](https://beattheheat.asia/cooling-investment-india/)
 - Only 8 percent of Indian households own an air conditioner, according to analysis in the India Cooling Action Plan, and a unit can cost between US$260 and US$500 in a country where two-thirds of people live on less than US$2 a day. Source: [World Bank, 2022](https://documents1.worldbank.org/curated/en/099920011222212474/pdf/P15743300f4cc10380b9f6051f8e7ed1147.pdf)

@@ -1,0 +1,96 @@
+{
+ "phase": "p63e-mdb",
+ "render": false,
+ "concurrency": 3,
+ "delay": 600,
+ "internal": "$^",
+ "families": {
+  "heat": "\\b(extreme heat|heat ?waves?|heat[- ]stress|hot nights?|heat[- ]island|heat[- ]risk|heat[- ]health|heatstroke|overheating|thermal comfort|heat[- ]related|urban heat|high temperatures?|rising temperatures|hot weather|wet[- ]bulb|WBGT|UTCI|heat action|heat resilien\\w+|hotter|chaleur|canicule|calor extremo|olas? de calor|ondas? de calor)\\b",
+  "cooling": "\\b(cooling|cool roofs?|cool pavements?|cool surfaces?|cooler|air[- ]?condition\\w*|refrigerants?|chillers?|cold chains?|shad(e|ing)|passive design|rafra\u00eechissement|refrigeraci\u00f3n|resfriamento)\\b",
+  "green": "\\b(tree canopy|street trees?|urban forest\\w*|green roofs?|urban trees|tree planting)\\b"
+ },
+ "core": [
+  "heat",
+  "cooling"
+ ],
+ "include_at": 3,
+ "maybe_at": 1,
+ "apis": [
+  {
+   "name": "World Bank Documents & Reports",
+   "url": "https://search.worldbank.org/api/v3/wds?format=json&qterm={q}&rows=100&os={offset}&fl=docdt,docty,count,display_title,url,projectid,abstracts,repnb,lang,pdfurl,majdocty",
+   "rows": 100,
+   "cap": 1500,
+   "total": "total",
+   "items": "documents",
+   "record": true,
+   "fields": {
+    "title": "display_title",
+    "url": "url",
+    "date": "docdt",
+    "type": "docty",
+    "country": "count",
+    "project": "projectid",
+    "abstract": "abstracts",
+    "report": "repnb",
+    "language": "lang",
+    "pdf": "pdfurl"
+   },
+   "queries": [
+    "\"extreme heat\"",
+    "\"heat wave\"",
+    "\"heat stress\"",
+    "\"urban heat\"",
+    "\"heat action plan\"",
+    "\"sustainable cooling\"",
+    "\"space cooling\"",
+    "\"passive cooling\"",
+    "\"cool roofs\"",
+    "\"district cooling\"",
+    "\"thermal comfort\" school",
+    "\"heat resilience\"",
+    "\"cold storage\" women",
+    "\"heat\" \"occupational\" workers temperature"
+   ]
+  },
+  {
+   "name": "World Bank Projects",
+   "url": "https://search.worldbank.org/api/v2/projects?format=json&qterm={q}&rows=100&os={offset}&source=IBRD",
+   "rows": 100,
+   "cap": 600,
+   "total": "total",
+   "items": "projects",
+   "record": true,
+   "base": "https://projects.worldbank.org/en/projects-operations/project-detail/",
+   "fields": {
+    "key": "id",
+    "title": "project_name",
+    "status": "projectstatusdisplay",
+    "country": "countryshortname",
+    "approval": "boardapprovaldate",
+    "close": "closingdate",
+    "amount": "totalamt",
+    "abstract": "project_abstract",
+    "agency": "impagency"
+   },
+   "queries": [
+    "extreme heat",
+    "urban heat",
+    "heat stress",
+    "heat wave",
+    "cooling",
+    "cold chain",
+    "heat resilience"
+   ]
+  }
+ ],
+ "list": [
+  "https://www.adb.org/projects/59391-001/main",
+  "https://www.adb.org/projects/documents/reg-59391-001-tar",
+  "https://www.adb.org/projects/57051-001/main",
+  "https://www.adb.org/documents/mdbs-joint-tracking-climate-change-adaptation-finance",
+  "https://www.ifc.org/en/what-we-do/programs-projects/sustainable-cooling",
+  "https://www.ifc.org/en/insights-reports/2024/mobilizing-investment-for-the-developing-world-s-sustainable-cooling-needs",
+  "https://disclosures.ifc.org/project-detail/SII/44700/tabreed-district-cooling-company"
+ ]
+}
