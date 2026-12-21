@@ -84,6 +84,12 @@
   "text": "Its 2023 completion report records US$400.6 million used and says better ventilation made homes healthier. We did not find an amount for heat in either document: a part that is described but not priced."
  },
  {
+  "id": "p6Ifc",
+  "page": "check-budget",
+  "src": "p63-ifc-44700",
+  "text": "IFC's record for a district cooling company registered in Singapore, with India as its first market, shows US$25 million of equity approved in August 2021 and invested in May 2022. Around 90,000 refrigeration tons is the plan; the record does not say how much has been built."
+ },
+ {
   "id": "p6Portfolio",
   "page": "check-budget",
   "src": "p63-wb-portfolio",
@@ -144,10 +150,28 @@
   "text": "In Nepal's Terai, a survey of 404 households links heat-tolerant maize with 16% higher yield and 44% higher income in the hot spring season. It asks how the crop did, not how the people working that season did."
  },
  {
+  "id": "p6Wheat",
+  "page": "check-season",
+  "src": "p63-cg-bihar-wheat",
+  "text": "In seven districts of Bihar, two years of field data link early sowing with 0.5 to 0.6 tonnes more wheat per hectare. Late wheat met 12 to 15 days above 30°C while the grain filled. The date that decides it is in November, months before the heat."
+ },
+ {
   "id": "p6Fish",
   "page": "check-season",
   "src": "p63-cg-bd-fish",
   "text": "Fish farmers count too: a survey of 800 households in Bangladesh drew up a calendar of the pond decisions that heat affects, and asked how early a forecast would have to arrive to be of use."
+ },
+ {
+  "id": "p6Girls",
+  "page": "care",
+  "src": "p63-cg-bd-school",
+  "text": "In rural Bangladesh, each extra day above 36°C is linked with school attendance 3.1 percentage points lower and more child labour. The effect falls mostly on girls, who take on more work at home."
+ },
+ {
+  "id": "p6Odisha",
+  "page": "food-and-agriculture",
+  "src": "p63-cg-odisha",
+  "text": "In Ganjam district, Odisha, three workshops in 2024 with women farmers covered heat in the field and in work at home. The account describes the training; what changed after it is not reported."
  },
  {
   "id": "p6Mht",

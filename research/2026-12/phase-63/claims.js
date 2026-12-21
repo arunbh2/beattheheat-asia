@@ -11,6 +11,7 @@ const S = (id, title, publisher, year, kind, url, o) => Object.assign({ id, titl
 const WB = "https://documents1.worldbank.org/curated/en/", WBG = "World Bank";
 const SOURCES = [
   S("p63-c40-maharashtra", "Scaling urban heat resilience: policy-driven and community-led heat action in Amravati and Chandrapur", "C40 Cities", 2026, "City roadmaps (surveys, demonstrations and simulation)", "https://www.c40knowledgehub.org/s/article/Scaling-urban-heat-resilience-Policy-driven-and-community-led-heat-action-in-Amravati-and-Chandrapur?language=en_US", { render: true }),
+  S("p63-c40-indoor", "Mayoral briefing: protecting residents from rising indoor temperatures", "C40 Cities", 2026, "Policy briefing", "https://www.c40knowledgehub.org/s/article/C40-mayoral-briefing-Protecting-residents-from-rising-indoor-temperatures?language=en_US", { render: true }),
   S("p63-c40-workers", "How cities can support workers in extreme heat", "C40 Cities", 2026, "Guidance", "https://www.c40knowledgehub.org/s/article/How-cities-can-support-workers-in-extreme-heat?language=en_US", { render: true }),
   S("cool-2025-unep-global-cooling-watch", "Global Cooling Watch 2025", "UN Environment Programme", 2025, "Report", "https://www.uncclearn.org/wp-content/uploads/library/Global_Cooling_Watch_2025.pdf", { again: true }),
   S("p63-asean-passive", "Roadmap for extreme heat protection through passive cooling in ASEAN region", "ASEAN Centre for Energy", 2026, "Regional roadmap", "https://coolcoalition.org/download/file/8228309b-fa55-4f3b-b342-cd46d1f08495"),
@@ -46,6 +47,8 @@ const LINES = [
     "Amravati, in Maharashtra, turned a cool roof study into rules: its Cool Roof Bye-Laws 2025 require cool roofs on some new buildings and offer property tax rebates. The savings are projected to 2041; the account does not say how many roofs have been built."),
   L("p6CityWork", "c40", "check-break", "", "p63-c40-workers", ["informal workers", "procurement"],
     "C40's guidance to cities names levers that a city holds itself: its own contracts and procurement, licences for workplaces, and places to rest."),
+  L("p6Renters", "c40", "cooling-trap", "standards", "p63-c40-indoor", ["maximum indoor temperature policies", "protecting renters", "Tokyo"],
+    "Learning from elsewhere: a C40 briefing for mayors describes cities passing rules on how hot a rented home may get, so the question moves from what a tenant can buy to what a landlord provides. It names Austin, Chicago, Washington D.C. and Tokyo among them."),
   // ---- UNEP and the Cool Coalition ----
   L("p6Free8", "b", "check-outage", "", "cool-2025-unep-global-cooling-watch", ["up to 8 degrees Celsius"],
     "UNEP's 2025 report puts the effect of passive cooling in buildings at up to 8°C lower indoors. That is the upper end, and it does not depend on the grid."),

@@ -128,6 +128,27 @@
    "HKD 19.9": true,
    "36.0": true,
    "three consecutive days": true
+  },
+  "https://cgspace.cgiar.org/server/api/core/items/6a2cb051-0fca-4a3c-ad1f-105612d893ec": {
+   "36": true,
+   "3.1 percentage points": true,
+   "girls": true
+  },
+  "https://cgspace.cgiar.org/server/api/core/items/f7c63f31-b27f-4ca8-970a-4b5271c60b0d": {
+   "seven districts of Bihar": true,
+   "15 November": true,
+   "above 30": true
+  },
+  "https://cgspace.cgiar.org/server/api/core/items/d0511fde-077e-41dd-9bff-d00397c4d0aa": {
+   "Ganjam district": true,
+   "women farmers": true,
+   "domestic activities": true
+  },
+  "https://disclosures.ifc.org/project-detail/SII/44700/tabreed-district-cooling-company": {
+   "Approved : Aug 6, 2021": true,
+   "Invested : May 26, 2022": true,
+   "90,000 refrigeration tons": true,
+   "proposed to be set up in Singapore": true
   }
  },
  "https://www.c40knowledgehub.org/s/article/Scaling-urban-heat-resilience-Policy-driven-and-community-led-heat-action-in-Amravati-and-Chandrapur?language=en_US": "OK",
@@ -154,5 +175,9 @@
  "https://doi.org/10.3389/fsufs.2021.677069": "REDIRECT",
  "https://hdl.handle.net/10568/175496": "REDIRECT",
  "https://microinsurancenetwork.org/posts/index-insurance-innovation-protecting-families-against-extreme-heat-in-india": "OK",
- "https://www.artemis.bm/news/axa-launches-heatwave-parametric-insurance-in-hong-kong/": "OK"
+ "https://www.artemis.bm/news/axa-launches-heatwave-parametric-insurance-in-hong-kong/": "OK",
+ "https://cgspace.cgiar.org/server/api/core/items/6a2cb051-0fca-4a3c-ad1f-105612d893ec": "OK",
+ "https://cgspace.cgiar.org/server/api/core/items/f7c63f31-b27f-4ca8-970a-4b5271c60b0d": "OK",
+ "https://cgspace.cgiar.org/server/api/core/items/d0511fde-077e-41dd-9bff-d00397c4d0aa": "OK",
+ "https://disclosures.ifc.org/project-detail/SII/44700/tabreed-district-cooling-company": "OK"
 }

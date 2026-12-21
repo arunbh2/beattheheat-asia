@@ -1,5 +1,16 @@
 [
  {
+  "id": "p6Renters",
+  "page": "cooling-trap",
+  "src": "p63-c40-indoor",
+  "text": "Learning from elsewhere: a C40 briefing for mayors describes cities passing rules on how hot a rented home may get, so the question moves from what a tenant can buy to what a landlord provides. It names Austin, Chicago, Washington D.C. and Tokyo among them.",
+  "missing": [
+   "maximum indoor temperature policies",
+   "protecting renters",
+   "Tokyo"
+  ]
+ },
+ {
   "id": "p6Asean",
   "page": "check-outage",
   "src": "p63-asean-passive",
@@ -28,51 +39,6 @@
    "6.1 billion tons of carbon dioxide",
    "7.2 billion",
    "extreme heat events will affect the rate"
-  ]
- },
- {
-  "id": "p6Ifc",
-  "page": "check-budget",
-  "src": "p63-ifc-44700",
-  "text": "IFC's record for a district cooling company registered in Singapore, with India as its first market, shows US$25 million of equity approved in August 2021 and invested in May 2022. Around 90,000 refrigeration tons is the plan; the record does not say how much has been built.",
-  "missing": [
-   "Approved : Aug 6, 2021",
-   "Invested : May 26, 2022",
-   "90,000 refrigeration tons",
-   "proposed to be set up in Singapore"
-  ]
- },
- {
-  "id": "p6Wheat",
-  "page": "check-season",
-  "src": "p63-cg-bihar-wheat",
-  "text": "In seven districts of Bihar, two years of field data link early sowing with 0.5 to 0.6 tonnes more wheat per hectare. Late wheat met 12 to 15 days above 30°C while the grain filled. The date that decides it is in November, months before the heat.",
-  "missing": [
-   "seven districts of Bihar",
-   "15 November",
-   "above 30"
-  ]
- },
- {
-  "id": "p6Girls",
-  "page": "care",
-  "src": "p63-cg-bd-school",
-  "text": "In rural Bangladesh, each extra day above 36°C is linked with school attendance 3.1 percentage points lower and more child labour. The effect falls mostly on girls, who take on more work at home.",
-  "missing": [
-   "36",
-   "3.1 percentage points",
-   "girls"
-  ]
- },
- {
-  "id": "p6Odisha",
-  "page": "food-and-agriculture",
-  "src": "p63-cg-odisha",
-  "text": "In Ganjam district, Odisha, three workshops in 2024 with women farmers covered heat in the field and in work at home. The account describes the training; what changed after it is not reported.",
-  "missing": [
-   "Ganjam district",
-   "women farmers",
-   "domestic activities"
   ]
  }
 ]
