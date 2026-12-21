@@ -125,7 +125,7 @@
   "url": "https://openknowledge.worldbank.org/bitstreams/404a7569-d53b-5a29-9b3f-3c56bf067312/download",
   "status": "BLOCKED",
   "http": 403,
-  "checked": "2026-12-05",
+  "checked": "2026-12-21",
   "archive": "",
   "title": "",
   "found": {
@@ -262,14 +262,14 @@
   "url": "https://www.cdc.gov/nceh/features/trackingheat/index.html",
   "status": "BLOCKED",
   "http": 403,
-  "checked": "2026-12-05",
+  "checked": "2026-12-21",
   "archive": "https://web.archive.org/web/20240419004019/https://www.cdc.gov/nceh/features/trackingheat/index.html",
   "title": "",
   "found": {
    "CDC’s tracking network in action": false
   },
   "around": [],
-  "opening": " Tracking in Action: Extreme Heat | Environmental Health Features Skip directly to site content Skip directly to search Español | Other Languages Centers for Disease Control and Prevention. CDC twenty four seven. Saving Lives, Protecting People Centers for Disease Control and Prevention. CDC twenty four seven. Saving Lives, Protecting People Search Submit National Center for Environmental Health Tracking in Action: Extreme Heat Español (Spanish) Print Minus Related Pages Extremely hot weather can make you sick. Stay cool, stay hydrated, and stay informed to protect yourself. The Tracking Network provides data and tools that you can use to see how extreme heat may affect your health. CDC’s Environmental Public Health Tracking Network (Tracking Network) is a dynamic surveillance system that provides information and data about environmental hazards and the health problems that may be related to them. It presents what we know about where environmental hazards exist, where exposures happen, and how targeted action can protect health, reduce illness, and save lives. The Tracking Network is a unique resource that brings together environmental and health information that cannot be found, or is hard to find, anywhere else. Extreme Heat and Your Health Extreme heat events, or heat waves, are one of the leading causes of weather-related deaths in the United States. When temperatures rise in the summer, extremely hot weather can cause sickness or even death. Heat stress is heat-related i"
+  "opening": ""
  },
  "hr-lan-3": {
   "url": "https://doi.org/10.1007/s10661-019-7412-5",
@@ -473,7 +473,7 @@
   "url": "https://www.worldweatherattribution.org/human-contribution-tothe-record-breaking-july-2019-heat-wave-in-western-europe/",
   "status": "FAIL",
   "http": 404,
-  "checked": "2026-12-05",
+  "checked": "2026-12-21",
   "archive": "",
   "title": "",
   "found": {
@@ -486,7 +486,7 @@
   "url": "https://www.worldweatherattribution.org/siberianheatwave-of-2020-almost-impossible-without-climate-change/",
   "status": "FAIL",
   "http": 404,
-  "checked": "2026-12-05",
+  "checked": "2026-12-21",
   "archive": "",
   "title": "",
   "found": {
@@ -544,16 +544,16 @@
  },
  "hr-lan-22": {
   "url": "https://doi.org/10.1088/1748-9326/aac4bd",
-  "status": "REDIRECT",
-  "http": 200,
-  "checked": "2026-12-05",
+  "status": "BLOCKED",
+  "http": 403,
+  "checked": "2026-12-21",
   "archive": "",
-  "title": "Health risks of warming of 1.5 °C, 2 °C, and higher, above pre-industrial temperatures - IOPscience",
+  "title": "",
   "found": {
-   "Health risks of warming of 1·5°C": false
+   "Health risks of warming of 1.5": false
   },
   "around": [],
-  "opening": "Health risks of warming of 1.5 °C, 2 °C, and higher, above pre-industrial temperatures - IOPscience Skip to content IOP Science home Accessibility Help Search Search all IOPscience content Search Article Lookup Journals Journals list Browse more than 100 science journal titles Subject collections Read the very best research published in IOP journals Publishing partners Partner organisations and publications Open access IOP Publishing open access policy guide IOP Conference Series Read open access proceedings from science conferences worldwide Books Publishing Support Login IOPscience login / Sign Up Purpose-led Publishing is a coalition of three not-for-profit publishers in the field of physical sciences: AIP Publishing, the American Physical Society and IOP Publishing. Together, as publishers that will always put purpose above profit, we have defined a set of industry standards that underpin high-quality, ethical scholarly communications. We are proudly declaring that science is our only shareholder. Topical Review The following article is Open access Health risks of warming of 1.5 °C, 2 °C, and higher, above pre-industrial temperatures Kristie L Ebi , Tomoko Hasegawa , Katie Hayes , Andrew Monaghan , Shlomit Paz and Peter Berry Published 14 June 2018 © 2018 The Author(s). Published by IOP Publishing Ltd Environmental Research Letters , Volume 13 , Number 6 Citation Kristie L Ebi et al 2018 Environ. Res. Lett. 13 063007 DOI 10.1088/1748-9326/aac4bd PDF Opens in a new tab. Au"
+  "opening": ""
  },
  "hr-lan-26": {
   "url": "https://doi.org/10.1002/cphy.c130011",
@@ -751,17 +751,19 @@
   "opening": "Redirecting Heat stress, dehydration, and kidney function in sugarcane cutters in El Salvador--A cross-shift study of workers at risk of Mesoamerican nephropathy. García-Trabanino R, Jarquín E, Wesseling C, Johnson RJ, González-Quiroz M, Weiss I, Glaser J, José Vindell J, Stockfelt L, Roncal C, Harra T, Barregard L. Environmental research 2015 2015-07-23 2015-07-23  Background An epidemic of progressive kidney failure afflicts sugarcane workers in Central America. Repeated high-intensity work in hot environments is a possible cause. Objectives To assess heat stress, dehydration, biomarkers of renal function and their possible associations. A secondary aim was to evaluate the prevalence of pre-shift renal damage and possible causal factors. Methods Sugarcane cutters (N=189, aged 18-49 years, 168 of them male) from three regions in El Salvador were examined before and after shift. Cross-shift changes in markers of dehydration and renal function were examined and associations with temperature, work time, region, and fluid intake were assessed. Pre-shift glomerular filtration rate was estimated (eGFR) from serum creatinine. Results The mean work-time was 4 (1.4-11) hours. Mean workday temperature was 34-36 °C before noon, and 39-42 °C at noon. The mean liquid intake during work was 0.8L per hour. There were statistically significant changes across shift. The mean urine specific gravity, urine osmolality and creatinine increased, and urinary pH decreased. Serum creatinine, uric ac"
  },
  "hr-lan-42": {
-  "url": "https://doi.org/10.1016/b978-1-4557-0306-7.00149-5",
-  "status": "REDIRECT",
-  "http": 200,
-  "checked": "2026-12-05",
+  "url": "https://doi.org/10.1002/cphy.c140017",
+  "status": "BLOCKED",
+  "http": 403,
+  "checked": "2026-12-21",
   "archive": "",
-  "title": "Redirecting",
+  "title": "",
   "found": {
-   "Heat stroke": false
+   "Heat stroke": true
   },
-  "around": [],
-  "opening": "Redirecting"
+  "around": [
+   " Heat stroke. Leon LR, Bouchama A. Comprehensive physiology 2015 2015-04-01 Heat stroke is a life-threatening condition clinically diagnosed as a severe elevation in body temperature with central nervous system dysfunction that often includes combativeness, delirium, seizures, and coma. Classic heat stroke primarily occurs in immunocompromised individuals during annual heat waves. Exertional heat stroke is observed in young fit individuals performing strenuous physical activity in hot or temperature environments. Long-term consequences of heat stroke are thought to be due to a systemic inflammatory response syndrome. This article provides a comprehensive review of recent advances in the identification of risk factors that predispose to heat stroke, the role of endotoxin and cytokines in mediation of multi-organ damage, the incidence of hypothermia and fever during heat stroke recovery, clinical biomarkers of organ damage severity, and protective cooling strategies. Risk factors include environmental factors, medications, drug use, compromised health status, and genetic conditions. The role of endotoxin and cytokines is discussed in the framework of research conducted over 30 years ago that requires reassessment to more clearly identify the role of these factors in the systemic inflammatory response syndrome. We challenge the notion that hypothalamic damage is responsible for thermoregulatory disturbances during heat stroke recovery and highlight recent advances in our understanding of the regulated nature of these responses. The need for more sensitive clinical biomarkers of organ damage is examined. Conventional and emerging cooling methods are discussed with reference to protection against peripheral organ damage and selective brain cooling."
+  ],
+  "opening": " Heat stroke. Leon LR, Bouchama A. Comprehensive physiology 2015 2015-04-01 Heat stroke is a life-threatening condition clinically diagnosed as a severe elevation in body temperature with central nervous system dysfunction that often includes combativeness, delirium, seizures, and coma. Classic heat stroke primarily occurs in immunocompromised individuals during annual heat waves. Exertional heat stroke is observed in young fit individuals performing strenuous physical activity in hot or temperature environments. Long-term consequences of heat stroke are thought to be due to a systemic inflammatory response syndrome. This article provides a comprehensive review of recent advances in the identification of risk factors that predispose to heat stroke, the role of endotoxin and cytokines in mediation of multi-organ damage, the incidence of hypothermia and fever during heat stroke recovery, clinical biomarkers of organ damage severity, and protective cooling strategies. Risk factors include environmental factors, medications, drug use, compromised health status, and genetic conditions. The role of endotoxin and cytokines is discussed in the framework of research conducted over 30 years ago that requires reassessment to more clearly identify the role of these factors in the systemic inflammatory response syndrome. We challenge the notion that hypothalamic damage is responsible for thermoregulatory disturbances during heat stroke recovery and highlight recent advances in our underst"
  },
  "hr-lan-43": {
   "url": "https://doi.org/10.1152/japplphysiol.00210.2006",
@@ -974,17 +976,19 @@
   "opening": "Client Challenge A required part of this site couldn’t load. This may be due to a browser extension, network issues, or browser settings. Please check your connection, disable any ad blockers, or try using a different browser. Ad libitum water consumption off-sets the thermal and cardiovascular strain exacerbated by dehydration during a 3-h simulated heatwave. Graham C, Morris NB, Harwood AE, Jay O. European journal of applied physiology 2020 2019-12-10 2019-12-10  Purpose To assess whether ad libitum water ingestion of different temperatures is sufficient to prevent dehydration-related exacerbations of thermal and cardiovascular strain, during exposure to conditions representative of a heatwave. Methods Twelve participants (mean ± SD; 25 ± 4 years) exercised for 180 min at 3 METs in 40.1 ± 0.6 °C, 40.4 ± 2.1%RH four times: (i) consuming 20 °C water ad libitum (AL20); (ii) consuming 4 °C water ad libitum (AL4); (iii) replacing no fluids (NOFR); (iv) replacing sweat losses (FULLFR). Fluid consumption (FC), dehydration (%DEH), rectal temperature (T re ), rate-pressure product (RPP), forearm blood flow (FBF), mean skin temperature (T sk ), and local sweat rate (LSR) were measured/determined. Results FC was greater in AL20 (1.30 ± 0.41 L) than AL4 (1.03 ± 0.32 L; P = 0.003). %DEH was lower (P  re  were greater (P  sk  or LSR were observed among trials, but FBF was lower in NOFR compared to FULLFR (2.84 ± 0.69 vs. 3.52 ± 0.96 ml/100 ml/min; P = 0.029). Conclusion 4 °C or 20 °C ad "
  },
  "hr-lan-61": {
-  "url": "https://doi.org/10.1007/springerreference_300884",
-  "status": "FAIL",
-  "http": "UND_ERR_CONNECT_TIMEOUT",
-  "checked": "2026-12-05",
+  "url": "https://doi.org/10.1002/cphy.c140017",
+  "status": "BLOCKED",
+  "http": 403,
+  "checked": "2026-12-21",
   "archive": "",
   "title": "",
   "found": {
-   "Heat stroke": false
+   "Heat stroke": true
   },
-  "around": [],
-  "opening": ""
+  "around": [
+   " Heat stroke. Leon LR, Bouchama A. Comprehensive physiology 2015 2015-04-01 Heat stroke is a life-threatening condition clinically diagnosed as a severe elevation in body temperature with central nervous system dysfunction that often includes combativeness, delirium, seizures, and coma. Classic heat stroke primarily occurs in immunocompromised individuals during annual heat waves. Exertional heat stroke is observed in young fit individuals performing strenuous physical activity in hot or temperature environments. Long-term consequences of heat stroke are thought to be due to a systemic inflammatory response syndrome. This article provides a comprehensive review of recent advances in the identification of risk factors that predispose to heat stroke, the role of endotoxin and cytokines in mediation of multi-organ damage, the incidence of hypothermia and fever during heat stroke recovery, clinical biomarkers of organ damage severity, and protective cooling strategies. Risk factors include environmental factors, medications, drug use, compromised health status, and genetic conditions. The role of endotoxin and cytokines is discussed in the framework of research conducted over 30 years ago that requires reassessment to more clearly identify the role of these factors in the systemic inflammatory response syndrome. We challenge the notion that hypothalamic damage is responsible for thermoregulatory disturbances during heat stroke recovery and highlight recent advances in our understanding of the regulated nature of these responses. The need for more sensitive clinical biomarkers of organ damage is examined. Conventional and emerging cooling methods are discussed with reference to protection against peripheral organ damage and selective brain cooling."
+  ],
+  "opening": " Heat stroke. Leon LR, Bouchama A. Comprehensive physiology 2015 2015-04-01 Heat stroke is a life-threatening condition clinically diagnosed as a severe elevation in body temperature with central nervous system dysfunction that often includes combativeness, delirium, seizures, and coma. Classic heat stroke primarily occurs in immunocompromised individuals during annual heat waves. Exertional heat stroke is observed in young fit individuals performing strenuous physical activity in hot or temperature environments. Long-term consequences of heat stroke are thought to be due to a systemic inflammatory response syndrome. This article provides a comprehensive review of recent advances in the identification of risk factors that predispose to heat stroke, the role of endotoxin and cytokines in mediation of multi-organ damage, the incidence of hypothermia and fever during heat stroke recovery, clinical biomarkers of organ damage severity, and protective cooling strategies. Risk factors include environmental factors, medications, drug use, compromised health status, and genetic conditions. The role of endotoxin and cytokines is discussed in the framework of research conducted over 30 years ago that requires reassessment to more clearly identify the role of these factors in the systemic inflammatory response syndrome. We challenge the notion that hypothalamic damage is responsible for thermoregulatory disturbances during heat stroke recovery and highlight recent advances in our underst"
  },
  "hr-lan-62": {
   "url": "https://doi.org/10.1161/01.cir.57.3.549",
@@ -1275,7 +1279,7 @@
   "url": "https://doi.org/10.1093/annhyg/43.5.289",
   "status": "BLOCKED",
   "http": 403,
-  "checked": "2026-12-05",
+  "checked": "2026-12-21",
   "archive": "https://web.archive.org/web/20261205184208/https://doi.org/10.1093/annhyg/43.5.289",
   "title": "",
   "found": {
@@ -1393,7 +1397,7 @@
   "url": "https://doi.org/10.1249/mss.0000000000001439",
   "status": "REDIRECT",
   "http": 200,
-  "checked": "2026-12-05",
+  "checked": "2026-12-21",
   "archive": "https://web.archive.org/web/20261205154903/https://www.ovid.com/jnls/acsm-msse/abstract/10.1249/mss.0000000000001439~maximum-skin-wettedness-after-aerobic-training-with-and?redirectionsource=fulltextview",
   "title": "Maximum Skin Wettedness after Aerobic Training... : Medicine &amp; Science in Sports &amp; Exercise",
   "found": {
@@ -1527,7 +1531,7 @@
   "url": "https://doi.org/10.1038/nclimate2623",
   "status": "REDIRECT",
   "http": 200,
-  "checked": "2026-12-05",
+  "checked": "2026-12-21",
   "archive": "",
   "title": "Client Challenge",
   "found": {
@@ -1540,13 +1544,15 @@
   "url": "https://doi.org/10.1007/s00420-018-1376-6",
   "status": "REDIRECT",
   "http": 200,
-  "checked": "2026-12-05",
+  "checked": "2026-12-21",
   "archive": "",
   "title": "Client Challenge",
   "found": {
-   "Heatwave and workrelated injuries and illnesses": false
+   "related injuries and illnesses in Adelaide": true
   },
-  "around": [],
+  "around": [
+   "Client Challenge A required part of this site couldn’t load. This may be due to a browser extension, network issues, or browser settings. Please check your connection, disable any ad blockers, or try using a different browser. Heatwave and work-related injuries and illnesses in Adelaide, Australia: a case-crossover analysis using the Excess Heat Factor (EHF) as a universal heatwave index. Varghese BM, Hansen A, Nitschke M, Nairn J, Hanson-Easey S, Bi P, Pisaniello D. International archives of occupational and environmental health 2019 2018-11-07 2018-11-07  Purpose Heatwaves, or extended periods of extreme heat, are predicted to increase in frequency, intensity and duration with climate change, but their impact on occupational injury has not been extensively studied. We examined the relationship between heatwaves of varying severity and work-related injuries and illnesses. We used a newly proposed metric of heatwave severity, the Excess Heat Factor (EHF), which accounts for local climate characteristics and acclimatization and compared it with heatwaves defined by daily maximum temperature. Methods Work-related injuries and ill"
+  ],
   "opening": "Client Challenge A required part of this site couldn’t load. This may be due to a browser extension, network issues, or browser settings. Please check your connection, disable any ad blockers, or try using a different browser. Heatwave and work-related injuries and illnesses in Adelaide, Australia: a case-crossover analysis using the Excess Heat Factor (EHF) as a universal heatwave index. Varghese BM, Hansen A, Nitschke M, Nairn J, Hanson-Easey S, Bi P, Pisaniello D. International archives of occupational and environmental health 2019 2018-11-07 2018-11-07  Purpose Heatwaves, or extended periods of extreme heat, are predicted to increase in frequency, intensity and duration with climate change, but their impact on occupational injury has not been extensively studied. We examined the relationship between heatwaves of varying severity and work-related injuries and illnesses. We used a newly proposed metric of heatwave severity, the Excess Heat Factor (EHF), which accounts for local climate characteristics and acclimatization and compared it with heatwaves defined by daily maximum temperature. Methods Work-related injuries and illnesses were identified from two administrative data sources: workers' compensation claims and work-related ambulance call-outs for the years 2003-2013 in Adelaide, Australia. The EHF metrics were obtained from the Australian Bureau of Meteorology. A time-stratified case-crossover regression model was used to examine associations between heatwaves of thr"
  },
  "hr-lan-109": {
@@ -1647,7 +1653,7 @@
   "url": "https://doi.org/10.1002/joc.859",
   "status": "BLOCKED",
   "http": 403,
-  "checked": "2026-12-05",
+  "checked": "2026-12-21",
   "archive": "https://web.archive.org/web/20261205151359/https://doi.org/10.1002/joc.859",
   "title": "",
   "found": {
@@ -1660,7 +1666,7 @@
   "url": "https://doi.org/10.1016/j.uclim.2017.09.001",
   "status": "REDIRECT",
   "http": 200,
-  "checked": "2026-12-05",
+  "checked": "2026-12-21",
   "archive": "https://web.archive.org/web/20261205184830/https://www.sciencedirect.com/science/article/pii/S2212095517300779?via%3Dihub",
   "title": "Redirecting",
   "found": {
@@ -1689,7 +1695,7 @@
   "url": "https://doi.org/10.1016/j.apenergy.2013.11.057",
   "status": "REDIRECT",
   "http": 200,
-  "checked": "2026-12-05",
+  "checked": "2026-12-21",
   "archive": "",
   "title": "Redirecting",
   "found": {
@@ -1717,8 +1723,8 @@
   "url": "https://doi.org/10.1016/j.atmosenv.2004.08.036",
   "status": "REDIRECT",
   "http": 200,
-  "checked": "2026-12-05",
-  "archive": "",
+  "checked": "2026-12-21",
+  "archive": "https://web.archive.org/web/20261221205008/https://www.sciencedirect.com/science/article/pii/S1352231004007897?via%3Dihub",
   "title": "Redirecting",
   "found": {
    "On the prediction of air and": false
@@ -1730,8 +1736,8 @@
   "url": "https://doi.org/10.1016/s1352-2310(01)00212-6",
   "status": "REDIRECT",
   "http": 200,
-  "checked": "2026-12-05",
-  "archive": "",
+  "checked": "2026-12-21",
+  "archive": "https://web.archive.org/web/20261221205029/https://www.sciencedirect.com/science/article/pii/S1352231001002126?via%3Dihub",
   "title": "Redirecting",
   "found": {
    "Strategic guidelines for street canyon geometry": false
@@ -1773,7 +1779,7 @@
   "url": "https://doi.org/10.1007/s40641-015-0016-4",
   "status": "REDIRECT",
   "http": 200,
-  "checked": "2026-12-05",
+  "checked": "2026-12-21",
   "archive": "",
   "title": "Client Challenge",
   "found": {
@@ -1923,7 +1929,7 @@
   "url": "https://doi.org/10.1163/9789004322714_cclc_2021-0258-876",
   "status": "REDIRECT",
   "http": 202,
-  "checked": "2026-12-05",
+  "checked": "2026-12-21",
   "archive": "",
   "title": "",
   "found": {
@@ -1954,7 +1960,7 @@
   "url": "https://doi.org/10.1163/9789004322714_cclc_2019-0196-546",
   "status": "REDIRECT",
   "http": 202,
-  "checked": "2026-12-05",
+  "checked": "2026-12-21",
   "archive": "",
   "title": "",
   "found": {
@@ -1982,7 +1988,7 @@
   "url": "https://pib.gov.in/PressReleaseIframePage.asp",
   "status": "FAIL",
   "http": 404,
-  "checked": "2026-12-05",
+  "checked": "2026-12-21",
   "archive": "https://web.archive.org/web/20251108220543/https://www.pib.gov.in/PressReleaseIframePage.asp?",
   "title": "",
   "found": {
@@ -1995,7 +2001,7 @@
   "url": "https://www.rediff.com/business/column/neelkanth-mishra-india-must-build-10-millionhouses-a-year/20211223.htm",
   "status": "FAIL",
   "http": 404,
-  "checked": "2026-12-05",
+  "checked": "2026-12-21",
   "archive": "",
   "title": "",
   "found": {
@@ -2025,7 +2031,7 @@
   "url": "https://pib.gov.in/PressReleasePage.asp",
   "status": "FAIL",
   "http": 404,
-  "checked": "2026-12-05",
+  "checked": "2026-12-21",
   "archive": "https://web.archive.org/web/20221225185246/https://www.pib.gov.in/PressReleasePage.asp",
   "title": "",
   "found": {
@@ -2038,7 +2044,7 @@
   "url": "https://doi.org/10.1016/j.envsci.2019.04.014",
   "status": "REDIRECT",
   "http": 200,
-  "checked": "2026-12-05",
+  "checked": "2026-12-21",
   "archive": "",
   "title": "Redirecting",
   "found": {
@@ -2066,7 +2072,7 @@
   "url": "https://www.nccd.gov.in/PDF/CCSG_Final%20Report_Web.pdf",
   "status": "OK",
   "http": 200,
-  "checked": "2026-12-05",
+  "checked": "2026-12-21",
   "archive": "https://web.archive.org/web/20260901002038/https://nccd.gov.in/PDF/CCSG_Final%20Report_Web.pdf",
   "title": "NCCD",
   "found": {
@@ -2079,7 +2085,7 @@
   "url": "https://aspirecircle.org/wp-content/uploads/2022/01/Cold-Chain-ICEAGRI.pdf",
   "status": "FAIL",
   "http": 404,
-  "checked": "2026-12-05",
+  "checked": "2026-12-21",
   "archive": "",
   "title": "",
   "found": {
@@ -2107,7 +2113,7 @@
   "url": "https://eeslindia.org/en/ourujala/NewDelhi:AllianceforanEnergyEfficientEconomy",
   "status": "FAIL",
   "http": "UND_ERR_CONNECT_TIMEOUT",
-  "checked": "2026-12-05",
+  "checked": "2026-12-21",
   "archive": "",
   "title": "",
   "found": {
@@ -2135,7 +2141,7 @@
   "url": "https://doi.org/10.1016/j.solener.2010.11.002",
   "status": "REDIRECT",
   "http": 200,
-  "checked": "2026-12-05",
+  "checked": "2026-12-21",
   "archive": "",
   "title": "Redirecting",
   "found": {
@@ -2148,7 +2154,7 @@
   "url": "https://www.energy.gov/eere/wap/weatherization-assistance-program",
   "status": "OK",
   "http": 200,
-  "checked": "2026-12-05",
+  "checked": "2026-12-21",
   "archive": "https://web.archive.org/web/20230103150719/https://www.energy.gov/eere/wap/weatherization-assistance-program",
   "title": "Weatherization Assistance Program | Department of Energy",
   "found": {
@@ -2161,7 +2167,7 @@
   "url": "https://powerline.net.in/2018/10/19/interview-saurabh-kumar-2/",
   "status": "OK",
   "http": 200,
-  "checked": "2026-12-05",
+  "checked": "2026-12-21",
   "archive": "https://web.archive.org/web/20230607194205/https://powerline.net.in/2018/10/19/interview-saurabh-kumar-2/",
   "title": "Interview with Saurabh Kumar: “EESL is in a strong position today to transform the market for trigeneration”",
   "found": {
@@ -2174,7 +2180,7 @@
   "url": "https://www.powergen-india.com/live-webinar-trigeneration-catalysingdecarbonisation-energy-efficiency",
   "status": "FAIL",
   "http": 400,
-  "checked": "2026-12-05",
+  "checked": "2026-12-21",
   "archive": "",
   "title": "",
   "found": {
@@ -2187,7 +2193,7 @@
   "url": "https://doi.org/10.1016/j.energy.2017.03.095",
   "status": "REDIRECT",
   "http": 200,
-  "checked": "2026-12-05",
+  "checked": "2026-12-21",
   "archive": "",
   "title": "Redirecting",
   "found": {
@@ -2200,8 +2206,8 @@
   "url": "https://doi.org/10.1016/j.solener.2012.07.003",
   "status": "REDIRECT",
   "http": 200,
-  "checked": "2026-12-05",
-  "archive": "",
+  "checked": "2026-12-21",
+  "archive": "https://web.archive.org/web/20261221205502/https://www.sciencedirect.com/science/article/pii/S0038092X12002447?via%3Dihub",
   "title": "Redirecting",
   "found": {
    "heat island and improve comfort in": false
@@ -2213,7 +2219,7 @@
   "url": "https://www.rockefellerfoundation.org/blog/reduce-heat-stress-indoredevelops-cool/",
   "status": "FAIL",
   "http": 404,
-  "checked": "2026-12-05",
+  "checked": "2026-12-21",
   "archive": "",
   "title": "",
   "found": {
@@ -2226,7 +2232,7 @@
   "url": "https://www.preventionweb.net/news/india-keeping-it-cool-models-city-cool-roofprograms",
   "status": "BLOCKED",
   "http": 403,
-  "checked": "2026-12-05",
+  "checked": "2026-12-21",
   "archive": "https://web.archive.org/web/20261205190131/https://www.preventionweb.net/news/india-keeping-it-cool-models-city-cool-roofprograms",
   "title": "",
   "found": {
@@ -2255,7 +2261,7 @@
   "url": "https://www.nrdc.org/sites/default/files/ahmedabad-heataction-plan-2018.pdf",
   "status": "FAIL",
   "http": 404,
-  "checked": "2026-12-05",
+  "checked": "2026-12-21",
   "archive": "",
   "title": "",
   "found": {
@@ -2268,7 +2274,7 @@
   "url": "https://ndma.gov.in/sites/default/files/2020-08/heatwave-report-dec2019.pdf",
   "status": "FAIL",
   "http": "UND_ERR_CONNECT_TIMEOUT",
-  "checked": "2026-12-05",
+  "checked": "2026-12-21",
   "archive": "https://web.archive.org/web/20250502174344/https://www.ndma.gov.in/sites/default/files/2020-08/heatwave-report-dec2019.pdf",
   "title": "",
   "found": {
@@ -2327,7 +2333,7 @@
   "url": "https://terrepolicycentre.com/Warje-Urban-Forestry.asp",
   "status": "FAIL",
   "http": 404,
-  "checked": "2026-12-05",
+  "checked": "2026-12-21",
   "archive": "https://web.archive.org/web/20230324033504/https://terrepolicycentre.com/Warje-Urban-Forestry.asp",
   "title": "",
   "found": {
@@ -2400,22 +2406,22 @@
  },
  "hr-cool-80": {
   "url": "https://www.business-standard.com/article/economy-policy/cold-storage-capacity-expands-rs-21-000-crore-investment-lined-up-by-2023-119032200623_1.htm",
-  "status": "BLOCKED",
-  "http": 403,
-  "checked": "2026-12-05",
+  "status": "OK",
+  "http": 200,
+  "checked": "2026-12-21",
   "archive": "",
-  "title": "",
+  "title": "Economy News Today: Latest News on Indian Economy, GDP Growth Forecast | Business Standard",
   "found": {
    "000 crore investment lined up by": false
   },
   "around": [],
-  "opening": ""
+  "opening": "Economy News Today: Latest News on Indian Economy, GDP Growth Forecast | Business Standard Tuesday, December 22, 2026 | 02:19 AM IST हिंदी में पढें Home Economy Uttar Pradesh E-Paper Decoded Opinion India News Latest News Home / Economy Economy Samriddhi 2026: Policymakers to deliberate on UP s next growth phase Samriddhi 2026 to examine UP s $1 trillion economy target, infrastructure push and investment plans ahead of Assembly polls Updated On : 22 Dec 2026 | 12:54 AM IST Pharma exporters ramp up Europe, Brazil play to offset American dip Growth in European and Latin American markets, along with bulk drug shipments, offsets weakness in US exports as India targets $33 billion in FY27 Updated On : 22 Dec 2026 | 12:43 AM IST Centre seeks Parliament nod for ₹1.10 trillion additional spending in FY27 The supplementary demands for grants include ₹34,437 crore for food and fertiliser subsidies, ₹30,614 crore for renewable energy schemes and ₹13,674 crore for defence services Updated On : 21 Dec 2026 | 11:26 PM IST Trade deals with US, Canada, EU open access to $60 trn market: Piyush Goyal Piyush Goyal said the three trade agreements connect Indian businesses to nearly half of global GDP and open markets worth over $1 trillion in labour-intensive sectors alone Updated On : 21 Dec 2026 | 11:19 PM IST Core sector growth hits 6-month low of 4.5% in Nov on broad-based slowdown Output growth slowed across eight of the nine core sectors in November, with electricity, coal and iron ore los"
  },
  "hr-cool-81": {
   "url": "https://www.nccd.gov.in/PDF/E&Y-Report-Reefer-Transport.pdf",
   "status": "OK",
   "http": 200,
-  "checked": "2026-12-05",
+  "checked": "2026-12-21",
   "archive": "https://web.archive.org/web/20251212011609/https://nccd.gov.in/PDF/E&Y-Report-Reefer-Transport.pdf",
   "title": "NCCD",
   "found": {
@@ -2444,22 +2450,22 @@
  },
  "hr-cool-85": {
   "url": "https://pib.gov.in/PressReleseDetailm.asp",
-  "status": "FAIL",
-  "http": 404,
-  "checked": "2026-12-05",
+  "status": "REDIRECT",
+  "http": 200,
+  "checked": "2026-12-21",
   "archive": "https://web.archive.org/web/20240709005404/https://www.pib.gov.in/PressReleseDetailm.asp",
-  "title": "",
+  "title": "Untitled Page",
   "found": {
    "Development of Agricultural Marketing Infrastructure": false
   },
   "around": [],
-  "opening": ""
+  "opening": "Untitled Page The Page you have requested is not available at present. Sorry for your Inconvenience. Click here to go back If the problem persists, please contact admin."
  },
  "hr-cool-88": {
   "url": "https://www.caas-initiative.org/news/cooling-as-a-service-facilitatingresilient-agriculture-and-crops-in-india/",
   "status": "FAIL",
   "http": 404,
-  "checked": "2026-12-05",
+  "checked": "2026-12-21",
   "archive": "",
   "title": "",
   "found": {
@@ -2472,7 +2478,7 @@
   "url": "http://164.100.47.193/lsscommittee/Agriculture,%20Animal%20Husbandry%20and%20Food%20Processing/17_Agriculture_Animal_Husbandry_and_Food_Processing_33.pdf",
   "status": "FAIL",
   "http": "UND_ERR_CONNECT_TIMEOUT",
-  "checked": "2026-12-05",
+  "checked": "2026-12-21",
   "archive": "https://web.archive.org/web/20220803195224/http://164.100.47.193/lsscommittee/Agriculture,%20Animal%20Husbandry%20and%20Food%20Processing/17_Agriculture_Animal_Husbandry_and_Food_Processing_33.pdf",
   "title": "",
   "found": {
@@ -2532,7 +2538,7 @@
   "url": "https://www.nationalskillsnetwork.in/rac-service-technician-skills-training/",
   "status": "REDIRECT",
   "http": 200,
-  "checked": "2026-12-05",
+  "checked": "2026-12-21",
   "archive": "https://web.archive.org/web/20260712112757/https://nationalskillsnetwork.in/rac-service-technician-skills-training/",
   "title": "Skill India invests 40 crores to skill 100000 RAC Service Technician under PMKVY",
   "found": {
@@ -2600,7 +2606,7 @@
   "url": "https://www.ccacoalition.org/en/news/greenautomobile-air-conditioner-technology-demonstration-project",
   "status": "BLOCKED",
   "http": 403,
-  "checked": "2026-12-05",
+  "checked": "2026-12-21",
   "archive": "https://web.archive.org/web/20261205160847/https://www.ccacoalition.org/en/news/greenautomobile-air-conditioner-technology-demonstration-project",
   "title": "",
   "found": {
@@ -2613,7 +2619,7 @@
   "url": "https://news.railanalysis.com/optimizing-quality-of-indoor-air-inmetro-trains/",
   "status": "BLOCKED",
   "http": 403,
-  "checked": "2026-12-05",
+  "checked": "2026-12-21",
   "archive": "",
   "title": "",
   "found": {
@@ -2624,28 +2630,269 @@
  },
  "hr-cool-117": {
   "url": "https://www.industryarc.com/Report/18273/india-ammonia-refrigerantmarket.htm",
-  "status": "OK",
-  "http": 200,
-  "checked": "2026-12-05",
+  "status": "BLOCKED",
+  "http": 403,
+  "checked": "2026-12-21",
   "archive": "",
-  "title": "India Ammonia Refrigerant Market | IndustryARC",
+  "title": "",
   "found": {
    "India Ammonia Refrigerant Market - Forecast": false
   },
   "around": [],
-  "opening": "India Ammonia Refrigerant Market | IndustryARC US: +1 518 282 4727 India: +91 40 6817 0000 Contact us Login search person description search keyboard search Menu close Get in touch call US +1 518 282 4727 call India +91 40 6817 0000 download Sample Request person Login home Home menu_book Market Reports expand_more category Browse by Industry agriculture Agriculture directions_car Automotive science Chemicals and Materials battery_charging_full Energy and Power restaurant Food and Beverage memory Information and Communications Technology medical_services Lifesciences and Healthcare devices Electronics directions_car Automation and Instrumentation shopping_bag Consumer Products and Services flight Aerospace and Defense analytics Education 17,962 reports · 12 verticals · since 2014 Discounted Reports sell View all Reports arrow_forward sell Offers trending_up Trending strategy Consulting expand_more corporate_fare Consulting practices record_voice_over Voice of the Customer (VOC) bar_chart Trade, Pricing & Market-Entry Analysis local_shipping Distributor & Supplier Analysis search Competitive Intelligence analytics Market Sizing & Forecast Modelling science Custom Research Strategic advisory - fixed-fee scoping Scope a project description Consulting hub arrow_forward local_library Knowledge Store expand_more Explore hub Industry Topic Clusters campaign Press Releases article Articles smart_display Webinars file_download White Papers info About expand_more business About Company"
+  "opening": ""
  },
  "hr-cool-122": {
   "url": "https://pib.gov.in/newsite/printrelease.asp",
-  "status": "FAIL",
-  "http": 404,
-  "checked": "2026-12-05",
+  "status": "REDIRECT",
+  "http": 200,
+  "checked": "2026-12-21",
   "archive": "https://web.archive.org/web/20251206191835/https://www.pib.gov.in/newsite/PrintRelease.asp",
-  "title": "",
+  "title": "Untitled Page",
   "found": {
    "Environment Ministry announces major initiative for": false
   },
   "around": [],
-  "opening": ""
+  "opening": "Untitled Page The Page you have requested is not available at present. Sorry for your Inconvenience. Click here to go back If the problem persists, please contact admin."
+ },
+ "hr-lan-4": {
+  "url": "https://doi.org/10.1097/md.0000000000002259",
+  "status": "BLOCKED",
+  "http": 403,
+  "checked": "2026-12-21",
+  "archive": "",
+  "title": "",
+  "found": {
+   "Risk of Emergency Transport Attributable to": true
+  },
+  "around": [
+   " All-Cause and Cause-Specific Risk of Emergency Transport Attributable to Temperature: A Nationwide Study. Onozuka D, Hagihara A. Medicine 2015 2015-12-01 Although several studies have estimated the associations between mortality or morbidity and extreme temperatures in terms of relative risk, few studies have investigated the risk of emergency transport attributable to the whole temperature range nationwide.We acquired data on daily emergency ambulance dispatches in all 47 prefectures of Japan from 2007 to 2010. We examined the relationship between emergency transport and temperature for each prefecture using a Poisson regression model in a distributed lag nonlinear model with adjustment for time trends. A random-effect multivariate meta-analysis was then applied to pool the estimates at the national level. Attributable morbidity was calculated for high and low temperatures, which were defined as those above or below the optimum temperature (ie, the minimum morbidity temperature) and for moderate and also extreme temperatures, which were defined using cutoffs at the 2.5th and 97.5th temperature percentiles.A total of 15,868,086 cases of emergency transport met the inclusion criteria. The emergency transport w"
+  ],
+  "opening": " All-Cause and Cause-Specific Risk of Emergency Transport Attributable to Temperature: A Nationwide Study. Onozuka D, Hagihara A. Medicine 2015 2015-12-01 Although several studies have estimated the associations between mortality or morbidity and extreme temperatures in terms of relative risk, few studies have investigated the risk of emergency transport attributable to the whole temperature range nationwide.We acquired data on daily emergency ambulance dispatches in all 47 prefectures of Japan from 2007 to 2010. We examined the relationship between emergency transport and temperature for each prefecture using a Poisson regression model in a distributed lag nonlinear model with adjustment for time trends. A random-effect multivariate meta-analysis was then applied to pool the estimates at the national level. Attributable morbidity was calculated for high and low temperatures, which were defined as those above or below the optimum temperature (ie, the minimum morbidity temperature) and for moderate and also extreme temperatures, which were defined using cutoffs at the 2.5th and 97.5th temperature percentiles.A total of 15,868,086 cases of emergency transport met the inclusion criteria. The emergency transport was attributable to nonoptimal temperature. The median minimum morbidity percentile was in the 79th percentile for all causes, the 96th percentile for cardiovascular disease, and the 92th percentile for respiratory disease. The fraction attributable to low temperature was"
+ },
+ "hr-lan-23": {
+  "url": "https://doi.org/10.1289/ehp634",
+  "status": "BLOCKED",
+  "http": 403,
+  "checked": "2026-12-21",
+  "archive": "",
+  "title": "",
+  "found": {
+   "A Comparative Analysis of Modeling Methods": true
+  },
+  "around": [
+   " Adaptation to Climate Change: A Comparative Analysis of Modeling Methods for Heat-Related Mortality. Gosling SN, Hondula DM, Bunker A, Ibarreta D, Liu J, Zhang X, Sauerborn R. Environmental health perspectives 2017 2017-08-16 2017-08-16  Background Multiple methods are employed for modeling adaptation when projecting the impact of climate change on heat-related mortality. The sensitivity of impacts to each is unknown because they have never been systematically compared. In addition, little is known about the relative sensitivity of impacts to \"adaptation uncertainty\" (i.e., the inclusion/exclusion of adaptation modeling) relative to using multiple climate models and emissions scenarios. Objectives This study had three aims:  a ) Compare the range in projected impacts that arises from using different adaptation modeling methods;  b ) compare the range in impacts that arises from adaptation uncertainty with ranges from"
+  ],
+  "opening": " Adaptation to Climate Change: A Comparative Analysis of Modeling Methods for Heat-Related Mortality. Gosling SN, Hondula DM, Bunker A, Ibarreta D, Liu J, Zhang X, Sauerborn R. Environmental health perspectives 2017 2017-08-16 2017-08-16  Background Multiple methods are employed for modeling adaptation when projecting the impact of climate change on heat-related mortality. The sensitivity of impacts to each is unknown because they have never been systematically compared. In addition, little is known about the relative sensitivity of impacts to \"adaptation uncertainty\" (i.e., the inclusion/exclusion of adaptation modeling) relative to using multiple climate models and emissions scenarios. Objectives This study had three aims:  a ) Compare the range in projected impacts that arises from using different adaptation modeling methods;  b ) compare the range in impacts that arises from adaptation uncertainty with ranges from using multiple climate models and emissions scenarios;  c ) recommend modeling method(s) to use in future impact assessments. Methods We estimated impacts for 2070-2099 for 14 European cities, applying six different methods for modeling adaptation; we also estimated impacts with five climate models run under two emissions scenarios to explore the relative effects of climate modeling and emissions uncertainty. Results The range of the difference (percent) in impacts between including and excluding adaptation, irrespective of climate modeling and emissions uncerta"
+ },
+ "hr-lan-36": {
+  "url": "https://doi.org/10.1016/j.jacc.2017.04.052",
+  "status": "REDIRECT",
+  "http": 200,
+  "checked": "2026-12-21",
+  "archive": "",
+  "title": "Redirecting",
+  "found": {
+   "National Burden of Cardiovascular Diseases": true
+  },
+  "around": [
+   "Redirecting Global, Regional, and National Burden of Cardiovascular Diseases for 10 Causes, 1990 to 2015. Roth GA, Johnson C, Abajobir A, Abd-Allah F, Abera SF, Abyu G, Ahmed M, Aksut B, Alam T, Alam K, Alla F, Alvis-Guzman N, Amrock S, Ansari H, Ärnlöv J, Asayesh H, Atey TM, Avila-Burgos L, Awasthi A, Banerjee A, Barac A, Bärnighausen T, Barregard L, Bedi N, Belay Ketema E, Bennett D, Berhe G, Bhutta Z, Bitew S, Carapetis J, Carrero JJ, Malta DC, Castañeda-Orjuela CA, Castillo-Rivas J, Catalá-López F, Choi JY, Christensen H, Cirillo M, Cooper L, Criqui M, Cundiff D, Damasceno A, Dandona L, Dandona R, Davletov K, Dharmaratne S, Dorairaj P, Dubey M, Ehrenkranz R, El Sayed Zaki M, Faraon EJA, Esteghamati A, Farid T, Farvid M, Feigin V, Ding EL, Fowkes G, Gebrehiwot T, Gillum R, Gold A, Gona P, Gupta R, Habtewold TD, Hafezi-Nejad N, Hailu T, Hailu GB, Hankey G, Hassen HY, Abate KH, Havmoeller R, Hay SI, Horino M, Hotez PJ, "
+  ],
+  "opening": "Redirecting Global, Regional, and National Burden of Cardiovascular Diseases for 10 Causes, 1990 to 2015. Roth GA, Johnson C, Abajobir A, Abd-Allah F, Abera SF, Abyu G, Ahmed M, Aksut B, Alam T, Alam K, Alla F, Alvis-Guzman N, Amrock S, Ansari H, Ärnlöv J, Asayesh H, Atey TM, Avila-Burgos L, Awasthi A, Banerjee A, Barac A, Bärnighausen T, Barregard L, Bedi N, Belay Ketema E, Bennett D, Berhe G, Bhutta Z, Bitew S, Carapetis J, Carrero JJ, Malta DC, Castañeda-Orjuela CA, Castillo-Rivas J, Catalá-López F, Choi JY, Christensen H, Cirillo M, Cooper L, Criqui M, Cundiff D, Damasceno A, Dandona L, Dandona R, Davletov K, Dharmaratne S, Dorairaj P, Dubey M, Ehrenkranz R, El Sayed Zaki M, Faraon EJA, Esteghamati A, Farid T, Farvid M, Feigin V, Ding EL, Fowkes G, Gebrehiwot T, Gillum R, Gold A, Gona P, Gupta R, Habtewold TD, Hafezi-Nejad N, Hailu T, Hailu GB, Hankey G, Hassen HY, Abate KH, Havmoeller R, Hay SI, Horino M, Hotez PJ, Jacobsen K, James S, Javanbakht M, Jeemon P, John D, Jonas J, Kalkonde Y, Karimkhani C, Kasaeian A, Khader Y, Khan A, Khang YH, Khera S, Khoja AT, Khubchandani J, Kim D, Kolte D, Kosen S, Krohn KJ, Kumar GA, Kwan GF, Lal DK, Larsson A, Linn S, Lopez A, Lotufo PA, El Razek HMA, Malekzadeh R, Mazidi M, Meier T, Meles KG, Mensah G, Meretoja A, Mezgebe H, Miller T, Mirrakhimov E, Mohammed S, Moran AE, Musa KI, Narula J, Neal B, Ngalesoni F, Nguyen G, Obermeyer CM, Owolabi M, Patton G, Pedro J, Qato D, Qorbani M, Rahimi K, Rai RK, Rawaf S, Ribeiro A, Safiri S, Salo"
+ },
+ "hr-lan-37": {
+  "url": "https://doi.org/10.1152/jappl.1997.82.4.1229",
+  "status": "BLOCKED",
+  "http": 403,
+  "checked": "2026-12-21",
+  "archive": "",
+  "title": "",
+  "found": {
+   "Dehydration markedly impairs cardiovascular function in": true
+  },
+  "around": [
+   " Dehydration markedly impairs cardiovascular function in hyperthermic endurance athletes during exercise. González-Alonso J, Mora-Rodríguez R, Below PR, Coyle EF. Journal of applied physiology (Bethesda, Md. : 1985) 1997 1997-04-01 We identified the cardiovascular stress encountered by superimposing dehydration on hyperthermia during exercise in the heat and the mechanisms contributing to the dehydration-mediated stroke volume (SV) reduction. Fifteen endurance-trained cyclists [maximal O2 consumption (VO2max) = 4.5 l/min] exercised in the heat for 100-120 min and either became dehydrated by 4% body weight or remained euhydrated by drinking fluids. Measurements were made after they continued exercise at 71% VO2max for 30 min while 1) euhydrated with an esophageal temperature (T(es)) of 38.1-38.3 degrees C (control); 2) euhydrated and hyperthermic (39.3 degrees C); 3) dehydrated and hyperth"
+  ],
+  "opening": " Dehydration markedly impairs cardiovascular function in hyperthermic endurance athletes during exercise. González-Alonso J, Mora-Rodríguez R, Below PR, Coyle EF. Journal of applied physiology (Bethesda, Md. : 1985) 1997 1997-04-01 We identified the cardiovascular stress encountered by superimposing dehydration on hyperthermia during exercise in the heat and the mechanisms contributing to the dehydration-mediated stroke volume (SV) reduction. Fifteen endurance-trained cyclists [maximal O2 consumption (VO2max) = 4.5 l/min] exercised in the heat for 100-120 min and either became dehydrated by 4% body weight or remained euhydrated by drinking fluids. Measurements were made after they continued exercise at 71% VO2max for 30 min while 1) euhydrated with an esophageal temperature (T(es)) of 38.1-38.3 degrees C (control); 2) euhydrated and hyperthermic (39.3 degrees C); 3) dehydrated and hyperthermic with skin temperature (T(sk)) of 34 degrees C; 4) dehydrated with T(es) of 38.1 degrees C and T(sk) of 21 degrees C; and 5) condition 4 followed by restored blood volume. Compared with control, hyperthermia (1 degrees C T(es) increase) and dehydration (4% body weight loss) each separately lowered SV 7-8% (11 +/- 3 ml/beat; P < 0.05) and increased heart rate sufficiently to prevent significant declines in cardiac output. However, when dehydration was superimposed on hyperthermia, the reductions in SV were significantly (P < 0.05) greater (26 +/- 3 ml/beat), and cardiac output declined 13"
+ },
+ "hr-lan-45": {
+  "url": "https://doi.org/10.1093/milmed/99.5.397",
+  "status": "BLOCKED",
+  "http": 403,
+  "checked": "2026-12-21",
+  "archive": "",
+  "title": "",
+  "found": {
+   "pathologic study of 125 fatal": true
+  },
+  "around": [
+   " Heat stroke; a clinico-pathologic study of 125 fatal cases. MALAMUD N, HAYMAKER W, CUSTER RP. Military surgeon 1946 1946-11-01"
+  ],
+  "opening": " Heat stroke; a clinico-pathologic study of 125 fatal cases. MALAMUD N, HAYMAKER W, CUSTER RP. Military surgeon 1946 1946-11-01"
+ },
+ "hr-lan-46": {
+  "url": "https://doi.org/10.7326/0003-4819-129-3-199808010-00001",
+  "status": "BLOCKED",
+  "http": 403,
+  "checked": "2026-12-21",
+  "archive": "",
+  "title": "",
+  "found": {
+   "Near-fatal heat stroke during the 1995": true
+  },
+  "around": [
+   " Near-fatal heat stroke during the 1995 heat wave in Chicago. Dematte JE, O'Mara K, Buescher J, Whitney CG, Forsythe S, McNamee T, Adiga RB, Ndukwu IM. Annals of internal medicine 1998 1998-08-01  Background In July 1995, Chicago sustained a heat wave that resulted in more than 600 excess deaths, 3300 excess emergency department visits, and a substantial number of intensive care unit admissions for near-fatal heat stroke. Objective To describe the clinical features of patients admitted to an intensive care unit with near-fatal classic heat stroke. Patients were followed for 1 year to assess delayed functional outcome and mortality. Design Observational study. Setting Intensive care units in the Chicago area. Patients 58 patients admitted to the hospital from 12 July to 20 July 1995 who met the case definition of classic heat stroke. Measurements The data collection tool was designed to co"
+  ],
+  "opening": " Near-fatal heat stroke during the 1995 heat wave in Chicago. Dematte JE, O'Mara K, Buescher J, Whitney CG, Forsythe S, McNamee T, Adiga RB, Ndukwu IM. Annals of internal medicine 1998 1998-08-01  Background In July 1995, Chicago sustained a heat wave that resulted in more than 600 excess deaths, 3300 excess emergency department visits, and a substantial number of intensive care unit admissions for near-fatal heat stroke. Objective To describe the clinical features of patients admitted to an intensive care unit with near-fatal classic heat stroke. Patients were followed for 1 year to assess delayed functional outcome and mortality. Design Observational study. Setting Intensive care units in the Chicago area. Patients 58 patients admitted to the hospital from 12 July to 20 July 1995 who met the case definition of classic heat stroke. Measurements The data collection tool was designed to compile demographic and survival data and to permit analysis of organ system function by abstracting data on physical examination findings, electrocardiography and echocardiography results, fluid resuscitation, radiography results, and laboratory findings. Data on functional status at discharge and at 1 year were collected by using a modified Stanford Health Assessment Questionnaire. Results Patients experienced multiorgan dysfunction with neurologic impairment (100%), moderate to severe renal insufficiency (53%), disseminated intravascular coagulation (45%), and the acute respiratory distress "
+ },
+ "hr-lan-68": {
+  "url": "https://doi.org/10.7326/0003-4819-136-11-200206040-00006",
+  "status": "BLOCKED",
+  "http": 403,
+  "checked": "2026-12-21",
+  "archive": "",
+  "title": "",
+  "found": {
+   "induced hyperthermia in humans": true
+  },
+  "around": [
+   " Mechanism of cocaine-induced hyperthermia in humans. Crandall CG, Vongpatanasin W, Victor RG. Annals of internal medicine 2002 2002-06-01  Background The lethal effects of cocaine are unique among those of other illicit drugs because cocaine has the propensity to cause hyperthermia. The traditional view is that cocaine causes a hypermetabolic state with increased heat production. However, because cocaine-induced hyperthermia occurs primarily in hot weather, it is hypothesized that cocaine also impairs thermoregulatory adjustments that mediate heat dissipation. Objective To test the effects of cocaine on body temperature regulation in humans. Design Randomized, double-blind, placebo-controlled crossover trial. Setting A cardiovascular physiology laboratory in Dallas, Texas. Participants 7 healthy, cocaine-naive volunteers. Intervention Progressive passive heat stress, during which each participant received in"
+  ],
+  "opening": " Mechanism of cocaine-induced hyperthermia in humans. Crandall CG, Vongpatanasin W, Victor RG. Annals of internal medicine 2002 2002-06-01  Background The lethal effects of cocaine are unique among those of other illicit drugs because cocaine has the propensity to cause hyperthermia. The traditional view is that cocaine causes a hypermetabolic state with increased heat production. However, because cocaine-induced hyperthermia occurs primarily in hot weather, it is hypothesized that cocaine also impairs thermoregulatory adjustments that mediate heat dissipation. Objective To test the effects of cocaine on body temperature regulation in humans. Design Randomized, double-blind, placebo-controlled crossover trial. Setting A cardiovascular physiology laboratory in Dallas, Texas. Participants 7 healthy, cocaine-naive volunteers. Intervention Progressive passive heat stress, during which each participant received intranasal cocaine (2 mg/kg of body weight) or placebo (lidocaine, 2 mg/kg). Measurements Esophageal temperature, skin blood flow, sweat rate, and perceived thermal sensation. Results Three major new findings were noted. First, cocaine substantially augmented the progressive increase in esophageal temperature during heat stress (P  Conclusions In humans, impaired heat dissipation is a major mechanism by which cocaine elevates body temperature. When healthy, cocaine-naive persons are subjected to passive heating, pretreatment with even a small dose of intranasal cocaine impa"
+ },
+ "hr-lan-73": {
+  "url": "https://doi.org/10.7326/0003-4819-132-11-200006060-00008",
+  "status": "BLOCKED",
+  "http": 403,
+  "checked": "2026-12-21",
+  "archive": "",
+  "title": "",
+  "found": {
+   "The alcohol hangover": true
+  },
+  "around": [
+   " The alcohol hangover. Wiese JG, Shlipak MG, Browner WS. Annals of internal medicine 2000 2000-06-01  Purpose To review the cause, pathophysiologic characteristics, cost, and treatment of alcohol-induced hangover. Data sources A MEDLINE search of English-language reports (1966 to 1999) and a manual search of bibliographies of relevant papers. Study selection Related experimental, clinical, and basic research studies. Data extraction Data in relevant articles were reviewed, and relevant clinical information was extracted. Data synthesis The alcohol hangover is characterized by headache, tremulousness, nausea, diarrhea, and fatigue combined with decreased occupational, cognitive, or visual-spatial skill performance. In the United States, related absenteeism and poor job performance cost $148 billion annually (average annual cost per working adult, $2000). Although hangover is associated with alcoholism, most of its cost is incurred by the light-to-moderate drinker. Patients with hangover may pose substantial risk to themselves and others despite having a normal blood alcohol level. Hangover may also be an independent risk factor for cardiac death. Symptoms of hangover seem to be caused by dehydration, hormonal alterations, dysregulated cytokine pathways, and toxic effects of alcohol. Physiologic characteristics include increased cardiac work with normal peripheral resistance, diffuse slowing on electroencephalography, a"
+  ],
+  "opening": " The alcohol hangover. Wiese JG, Shlipak MG, Browner WS. Annals of internal medicine 2000 2000-06-01  Purpose To review the cause, pathophysiologic characteristics, cost, and treatment of alcohol-induced hangover. Data sources A MEDLINE search of English-language reports (1966 to 1999) and a manual search of bibliographies of relevant papers. Study selection Related experimental, clinical, and basic research studies. Data extraction Data in relevant articles were reviewed, and relevant clinical information was extracted. Data synthesis The alcohol hangover is characterized by headache, tremulousness, nausea, diarrhea, and fatigue combined with decreased occupational, cognitive, or visual-spatial skill performance. In the United States, related absenteeism and poor job performance cost $148 billion annually (average annual cost per working adult, $2000). Although hangover is associated with alcoholism, most of its cost is incurred by the light-to-moderate drinker. Patients with hangover may pose substantial risk to themselves and others despite having a normal blood alcohol level. Hangover may also be an independent risk factor for cardiac death. Symptoms of hangover seem to be caused by dehydration, hormonal alterations, dysregulated cytokine pathways, and toxic effects of alcohol. Physiologic characteristics include increased cardiac work with normal peripheral resistance, diffuse slowing on electroencephalography, and increased levels of antidiuretic hormone. Effective inte"
+ },
+ "hr-lan-82": {
+  "url": "https://doi.org/10.1007/s12024-010-9149-x",
+  "status": "REDIRECT",
+  "http": 200,
+  "checked": "2026-12-21",
+  "archive": "",
+  "title": "Client Challenge",
+  "found": {
+   "an analysis of 231 fatalities in": true
+  },
+  "around": [
+   "Client Challenge A required part of this site couldn’t load. This may be due to a browser extension, network issues, or browser settings. Please check your connection, disable any ad blockers, or try using a different browser. Hyperthermia deaths among children in parked vehicles: an analysis of 231 fatalities in the United States, 1999-2007. Booth JN, Davis GG, Waterbor J, McGwin G. Forensic science, medicine, and pathology 2010 2010-03-04 2010-03-04 Motor vehicle-related child hyperthermia fatalities (MVRCHF) have risen slightly in the past decade, but little research has been done investigating the circumstances surrounding MVRCHF. In order to address gaps in our understanding, the current study describes MVRCHF circumstances among children  80% of cases, 25% of victims were playing at the time of death, and 60% were male. On average, the core body temperature was 107.2 degrees F after being left inside the vehicle for an average of 4.6 h. The largest number of deaths occurred in the South, followed by the West, Midwest, and Northeast. Parents were found to be accountable for 2/3 of the hyperthermia deaths. The geographic distribution of incidence may be attrib"
+  ],
+  "opening": "Client Challenge A required part of this site couldn’t load. This may be due to a browser extension, network issues, or browser settings. Please check your connection, disable any ad blockers, or try using a different browser. Hyperthermia deaths among children in parked vehicles: an analysis of 231 fatalities in the United States, 1999-2007. Booth JN, Davis GG, Waterbor J, McGwin G. Forensic science, medicine, and pathology 2010 2010-03-04 2010-03-04 Motor vehicle-related child hyperthermia fatalities (MVRCHF) have risen slightly in the past decade, but little research has been done investigating the circumstances surrounding MVRCHF. In order to address gaps in our understanding, the current study describes MVRCHF circumstances among children  80% of cases, 25% of victims were playing at the time of death, and 60% were male. On average, the core body temperature was 107.2 degrees F after being left inside the vehicle for an average of 4.6 h. The largest number of deaths occurred in the South, followed by the West, Midwest, and Northeast. Parents were found to be accountable for 2/3 of the hyperthermia deaths. The geographic distribution of incidence may be attributable to two major influences: (1) regional climate differences; and (2) population characteristics. The accountability of parents for MVRCHF is likely due to the exposure-risk concept, in which the situation/circumstances increase the injury probability."
+ },
+ "hr-lan-84": {
+  "url": "https://doi.org/10.1016/j.jacc.2014.05.025",
+  "status": "REDIRECT",
+  "http": 200,
+  "checked": "2026-12-21",
+  "archive": "",
+  "title": "Redirecting",
+  "found": {
+   "is heat stroke more prevalent than": true
+  },
+  "around": [
+   "Redirecting Life-threatening events during endurance sports: is heat stroke more prevalent than arrhythmic death? Yankelson L, Sadeh B, Gershovitz L, Werthein J, Heller K, Halpern P, Halkin A, Adler A, Steinvil A, Viskin S. Journal of the American College of Cardiology 2014 2014-08-01  Background Two important causes of sudden death during endurance races are arrhythmic death and heat stroke. However, \"arrhythmic death\" has caught practically all the attention of the medical community whereas the importance of heat stroke is less appreciated. Objectives The study sought to determine what percentage of life-threatening events during endurance races are due to heat stroke or cardiac causes. Methods This retrospective study examined all the long distance popular races that took place in Tel Aviv from March 2007 to November 2013. The number of athletes at risk was known. The number of athletes developing serious sport-related events and requiring hosp"
+  ],
+  "opening": "Redirecting Life-threatening events during endurance sports: is heat stroke more prevalent than arrhythmic death? Yankelson L, Sadeh B, Gershovitz L, Werthein J, Heller K, Halpern P, Halkin A, Adler A, Steinvil A, Viskin S. Journal of the American College of Cardiology 2014 2014-08-01  Background Two important causes of sudden death during endurance races are arrhythmic death and heat stroke. However, \"arrhythmic death\" has caught practically all the attention of the medical community whereas the importance of heat stroke is less appreciated. Objectives The study sought to determine what percentage of life-threatening events during endurance races are due to heat stroke or cardiac causes. Methods This retrospective study examined all the long distance popular races that took place in Tel Aviv from March 2007 to November 2013. The number of athletes at risk was known. The number of athletes developing serious sport-related events and requiring hospitalization was known. Life-threatening events were those requiring mechanical ventilation and hospitalization in intensive care units. Results Overall, 137,580 runners participated in long distance races during the study period. There were only 2 serious cardiac events (1 myocardial infarction and 1 hypotensive supraventricular tachyarrhythmia), neither of which were fatal or life threatening. In contrast, there were 21 serious cases of heat stroke, including 2 that were fatal and 12 that were life threatening. One of the heat strok"
+ },
+ "hr-lan-87": {
+  "url": "https://doi.org/10.1123/jsr.2018-0364",
+  "status": "REDIRECT",
+  "http": 200,
+  "checked": "2026-12-21",
+  "archive": "",
+  "title": "hk",
+  "found": {
+   "Epidemiology and Management of Exertional": true
+  },
+  "around": [
+   "hk The Epidemiology and Management of Exertional Heat Illnesses in High School Sports During the 2012/2013–2016/2017 Academic Years. Kerr ZY, Yeargin SW, Hosokawa Y, Hirschhorn RM, Pierpoint LA, Casa DJ. Journal of sport rehabilitation 2020 2019-06-06 2019-06-06   Context :  Recent data on exertional heat illness (EHI) in high school sports are limited yet warranted to identify specific settings with the highest risk of EHI.   Objective :  To describe the epidemiology of EHI in high school sports during the 2012/2013-2016/2017 academic years.   Design:   Descriptive epidemiology study.   Setting :  Aggregate injury and exposure data collected from athletic trainers working in high school sports in the United States.   Patients or Other Participants :  High school athletes during the 2012/2013-2016/2017 academic years.   Intervention :  High School Reporting Information Online surveillance syste"
+  ],
+  "opening": "hk The Epidemiology and Management of Exertional Heat Illnesses in High School Sports During the 2012/2013–2016/2017 Academic Years. Kerr ZY, Yeargin SW, Hosokawa Y, Hirschhorn RM, Pierpoint LA, Casa DJ. Journal of sport rehabilitation 2020 2019-06-06 2019-06-06   Context :  Recent data on exertional heat illness (EHI) in high school sports are limited yet warranted to identify specific settings with the highest risk of EHI.   Objective :  To describe the epidemiology of EHI in high school sports during the 2012/2013-2016/2017 academic years.   Design:   Descriptive epidemiology study.   Setting :  Aggregate injury and exposure data collected from athletic trainers working in high school sports in the United States.   Patients or Other Participants :  High school athletes during the 2012/2013-2016/2017 academic years.   Intervention :  High School Reporting Information Online surveillance system data from the 2012/2013-2016/2017 academic years were analyzed.   Main Outcome Measures :  EHI counts, rates per 10,000 athlete exposures (AEs), and distributions were examined by sport, event type, and US census region. EHI management strategies provided by athletic trainers were analyzed. Injury rate ratios with 95% confidence intervals (CIs) compared EHI rates.   Results :  Overall, 300 EHIs were reported for an overall rate of 0.13/10,000 AE (95% CI, 0.11 to 0.14). Of these, 44.3% occurred in American football preseason practices; 20.7% occurred in American football preseason prac"
+ },
+ "hr-lan-92": {
+  "url": "https://doi.org/10.1152/japplphysiol.00460.2010",
+  "status": "BLOCKED",
+  "http": 403,
+  "checked": "2026-12-21",
+  "archive": "",
+  "title": "",
+  "found": {
+   "Thermoregulation in multiple sclerosis": true
+  },
+  "around": [
+   " Thermoregulation in multiple sclerosis. Davis SL, Wilson TE, White AT, Frohman EM. Journal of applied physiology (Bethesda, Md. : 1985) 2010 2010-07-29 2010-07-29 Multiple sclerosis (MS) is a progressive neurological disorder that disrupts axonal myelin in the central nervous system. Demyelination produces alterations in saltatory conduction, slowed conduction velocity, and a predisposition to conduction block. An estimated 60-80% of MS patients experience temporary worsening of clinical signs and neurological symptoms with heat exposure. Additionally, MS may produce impaired neural control of autonomic and endocrine functions. This review focuses on five main themes regarding the current understanding of thermoregulatory dysfunction in MS: 1) heat sensitivity; 2) central regulation of body temperature; 3) thermoregulatory effector responses; 4) heat-induced fatigue; and 5) countermeasur"
+  ],
+  "opening": " Thermoregulation in multiple sclerosis. Davis SL, Wilson TE, White AT, Frohman EM. Journal of applied physiology (Bethesda, Md. : 1985) 2010 2010-07-29 2010-07-29 Multiple sclerosis (MS) is a progressive neurological disorder that disrupts axonal myelin in the central nervous system. Demyelination produces alterations in saltatory conduction, slowed conduction velocity, and a predisposition to conduction block. An estimated 60-80% of MS patients experience temporary worsening of clinical signs and neurological symptoms with heat exposure. Additionally, MS may produce impaired neural control of autonomic and endocrine functions. This review focuses on five main themes regarding the current understanding of thermoregulatory dysfunction in MS: 1) heat sensitivity; 2) central regulation of body temperature; 3) thermoregulatory effector responses; 4) heat-induced fatigue; and 5) countermeasures to improve or maintain function during thermal stress. Heat sensitivity in MS is related to the detrimental effects of increased temperature on action potential propagation in demyelinated axons, resulting in conduction slowing and/or block, which can be quantitatively characterized using precise measurements of ocular movements. MS lesions can also occur in areas of the brain responsible for the control and regulation of body temperature and thermoregulatory effector responses, resulting in impaired neural control of sudomotor pathways or neural-induced changes in eccrine sweat glands, as"
+ },
+ "hr-lan-110": {
+  "url": "https://doi.org/10.1002/cphy.c130012",
+  "status": "BLOCKED",
+  "http": 403,
+  "checked": "2026-12-21",
+  "archive": "",
+  "title": "",
+  "found": {
+   "factors of importance for hyperthermia": true
+  },
+  "around": [
+   " Performance in the heat-physiological factors of importance for hyperthermia-induced fatigue. Nybo L, Rasmussen P, Sawka MN. Comprehensive Physiology 2014 2014-04-01 This article presents a historical overview and an up-to-date review of hyperthermia-induced fatigue during exercise in the heat. Exercise in the heat is associated with a thermoregulatory burden which mediates cardiovascular challenges and influence the cerebral function, increase the pulmonary ventilation, and alter muscle metabolism; which all potentially may contribute to fatigue and impair the ability to sustain power output during aerobic exercise. For maximal intensity exercise, the performance impairment is clearly influenced by cardiovascular limitations to simultaneously support thermoregulation and oxygen delivery to the active skeletal muscle. In contrast, during submaximal intensity exercise at a fixed intensity, muscle blood flow and oxygen consump"
+  ],
+  "opening": " Performance in the heat-physiological factors of importance for hyperthermia-induced fatigue. Nybo L, Rasmussen P, Sawka MN. Comprehensive Physiology 2014 2014-04-01 This article presents a historical overview and an up-to-date review of hyperthermia-induced fatigue during exercise in the heat. Exercise in the heat is associated with a thermoregulatory burden which mediates cardiovascular challenges and influence the cerebral function, increase the pulmonary ventilation, and alter muscle metabolism; which all potentially may contribute to fatigue and impair the ability to sustain power output during aerobic exercise. For maximal intensity exercise, the performance impairment is clearly influenced by cardiovascular limitations to simultaneously support thermoregulation and oxygen delivery to the active skeletal muscle. In contrast, during submaximal intensity exercise at a fixed intensity, muscle blood flow and oxygen consumption remain unchanged and the potential influence from cardiovascular stressing and/or high skin temperature is not related to decreased oxygen delivery to the skeletal muscles. Regardless, performance is markedly deteriorated and exercise-induced hyperthermia is associated with central fatigue as indicated by impaired ability to sustain maximal muscle activation during sustained contractions. The central fatigue appears to be influenced by neurotransmitter activity of the dopaminergic system, but inhibitory signals from thermoreceptors arising secondary "
+ },
+ "hr-lan-117": {
+  "url": "https://doi.org/10.1016/j.uclim.2019.100541",
+  "status": "REDIRECT",
+  "http": 200,
+  "checked": "2026-12-21",
+  "archive": "",
+  "title": "Redirecting",
+  "found": {
+   "Is the Urban Heat Island intensity": false
+  },
+  "around": [],
+  "opening": "Redirecting"
+ },
+ "hr-lan-124": {
+  "url": "https://doi.org/10.1097/ede.0000000000000090",
+  "status": "BLOCKED",
+  "http": 403,
+  "checked": "2026-12-21",
+  "archive": "",
+  "title": "",
+  "found": {
+   "Mortality related to air pollution with": true
+  },
+  "around": [
+   " Mortality related to air pollution with the moscow heat wave and wildfire of 2010. Shaposhnikov D, Revich B, Bellander T, Bedada GB, Bottai M, Kharkova T, Kvasha E, Lezina E, Lind T, Semutnikova E, Pershagen G. Epidemiology (Cambridge, Mass.) 2014 2014-05-01  Background Prolonged high temperatures and air pollution from wildfires often occur together, and the two may interact in their effects on mortality. However, there are few data on such possible interactions. Methods We analyzed day-to-day variations in the number of deaths in Moscow, Russia, in relation to air pollution levels and temperature during the disastrous heat wave and wildfire of 2010. Corresponding data for the period 2006-2009 were used for comparison. Daily average levels of PM10 and ozone were obtained from several continuous measurement stations. The daily number of nonaccidental deaths from specific causes was extra"
+  ],
+  "opening": " Mortality related to air pollution with the moscow heat wave and wildfire of 2010. Shaposhnikov D, Revich B, Bellander T, Bedada GB, Bottai M, Kharkova T, Kvasha E, Lezina E, Lind T, Semutnikova E, Pershagen G. Epidemiology (Cambridge, Mass.) 2014 2014-05-01  Background Prolonged high temperatures and air pollution from wildfires often occur together, and the two may interact in their effects on mortality. However, there are few data on such possible interactions. Methods We analyzed day-to-day variations in the number of deaths in Moscow, Russia, in relation to air pollution levels and temperature during the disastrous heat wave and wildfire of 2010. Corresponding data for the period 2006-2009 were used for comparison. Daily average levels of PM10 and ozone were obtained from several continuous measurement stations. The daily number of nonaccidental deaths from specific causes was extracted from official records. Analyses of interactions considered the main effect of temperature as well as the added effect of prolonged high temperatures and the interaction with PM10. Results The major heat wave lasted for 44 days, with 24-hour average temperatures ranging from 24°C to 31°C and PM10 levels exceeding 300 μg/m on several days. There were close to 11,000 excess deaths from nonaccidental causes during this period, mainly among those older than 65 years. Increased risks also occurred in younger age groups. The most pronounced effects were for deaths from cardiovascular, respirato"
+ },
+ "hr-lan-129": {
+  "url": "https://doi.org/10.1017/cbo9781139177245.006",
+  "status": "REDIRECT",
+  "http": 200,
+  "checked": "2026-12-21",
+  "archive": "",
+  "title": "Changes in Climate Extremes and their Impacts on the Natural Physical Environment (Chapter 3) - Managing the Risks of Extreme Events and Disasters to Advance Climate Change Adaptation",
+  "found": {
+   "Changes in Climate Extremes and their": true
+  },
+  "around": [
+   "nal Document E-mail List under your Personal Document Settings on the Manage Your Content and Devices page of your Amazon account. Then enter the ‘name’ part of your Kindle email address below. Find out more about saving to your Kindle . Note you can select to save to either the @free.kindle.com or @kindle.com variations. ‘@free.kindle.com’ emails are free but can only be saved to your device when it is connected to wi-fi. ‘@kindle.com’ emails can be delivered even when you are not connected to wi-fi, but note that service fees apply. Find out more about the Kindle Personal Document Service . Changes in Climate Extremes and their Impacts on the Natural Physical Environment By Sonia I. Seneviratne , Neville Nicholls , David Easterling , Clare M. Goodess , Shinjiro Kanae , James Kossin , Yali Luo , Jose Marengo , Kathleen McInnes , Mohammad Rahimi , Markus Reichstein , Asgeir Sorteberg , Carolina Vera , Xuebin Zhang , Matilde Rusticucci , Vladimir Semenov , Lisa V. Alexander , Simon Allen , Gerardo Benito , Tereza Cavazos , John Clague , Declan Conway , Paul M. Della-Marta , Markus Gerber , Sunling Gong , B. N. Goswami , Mark Hemer , Christian Huggel , Bart van den Hurk , Viatcheslav V. Kharin , Akio Kitoh , Albert M.G. Klein Tank , Guilong Li , Simon Mason , William McGuire , Geert Jan van Oldenborgh , Boris Orlowsky , Sharon Smith , Wassila Thiaw , Adonis Velegrakis , Pascal Yiou , Tingjun Zhang , Tianjun Zhou , Francis W. Zwiers Edited by Christopher B. Field , Vicente Barro",
+   "fees apply ) Available formats PDF Please select a format to save. By using this service, you agree that you will only keep content for personal use, and will not openly distribute them via Dropbox, Google Drive or other file sharing services Please confirm that you accept the terms of use. Cancel Save × Save book to Dropbox To save content items to your account, please confirm that you agree to abide by our usage policies. If this is the first time you use this feature, you will be asked to authorise Cambridge Core to connect with your account. Find out more about saving content to Dropbox . Changes in Climate Extremes and their Impacts on the Natural Physical Environment By Sonia I. Seneviratne , Neville Nicholls , David Easterling , Clare M. Goodess , Shinjiro Kanae , James Kossin , Yali Luo , Jose Marengo , Kathleen McInnes , Mohammad Rahimi , Markus Reichstein , Asgeir Sorteberg , Carolina Vera , Xuebin Zhang , Matilde Rusticucci , Vladimir Semenov , Lisa V. Alexander , Simon Allen , Gerardo Benito , Tereza Cavazos , John Clague , Declan Conway , Paul M. Della-Marta , Markus Gerber , Sunling Gong , B. N. Goswami , Mark Hemer , Christian Huggel , Bart van den Hurk , Viatcheslav V. Kharin , Akio Kitoh , Albert M.G. Klein Tank , Guilong Li , Simon Mason , William McGuire , Geert Jan van Oldenborgh , Boris Orlowsky , Sharon Smith , Wassila Thiaw , Adonis Velegrakis , Pascal Yiou , Tingjun Zhang , Tianjun Zhou , Francis W. Zwiers Edited by Christopher B. Field , Vicente Barro",
+   "06 Available formats PDF Please select a format to save. By using this service, you agree that you will only keep content for personal use, and will not openly distribute them via Dropbox, Google Drive or other file sharing services Please confirm that you accept the terms of use. Cancel Save × Save book to Google Drive To save content items to your account, please confirm that you agree to abide by our usage policies. If this is the first time you use this feature, you will be asked to authorise Cambridge Core to connect with your account. Find out more about saving content to Google Drive . Changes in Climate Extremes and their Impacts on the Natural Physical Environment By Sonia I. Seneviratne , Neville Nicholls , David Easterling , Clare M. Goodess , Shinjiro Kanae , James Kossin , Yali Luo , Jose Marengo , Kathleen McInnes , Mohammad Rahimi , Markus Reichstein , Asgeir Sorteberg , Carolina Vera , Xuebin Zhang , Matilde Rusticucci , Vladimir Semenov , Lisa V. Alexander , Simon Allen , Gerardo Benito , Tereza Cavazos , John Clague , Declan Conway , Paul M. Della-Marta , Markus Gerber , Sunling Gong , B. N. Goswami , Mark Hemer , Christian Huggel , Bart van den Hurk , Viatcheslav V. Kharin , Akio Kitoh , Albert M.G. Klein Tank , Guilong Li , Simon Mason , William McGuire , Geert Jan van Oldenborgh , Boris Orlowsky , Sharon Smith , Wassila Thiaw , Adonis Velegrakis , Pascal Yiou , Tingjun Zhang , Tianjun Zhou , Francis W. Zwiers Edited by Christopher B. Field , Vicente Barro",
+   "Changes in Climate Extremes and their Impacts on the Natural Physical Environment (Chapter 3) - Managing the Risks of Extreme Events and Disasters to Advance Climate Change Adaptation Skip to main content Accessibility help Login Alert Cancel Log in × Discover Content Products and Services Register Log In (0) Cart Logo for Cambridge Core from Cambridge University Press. Click to return to homepage. Search Logo for Cambridge Core from Cambridge University Press. Click to return to homepage. Browse Services Open research Institution Login Search Hostname: page-component-f976c6488-2gg8k Total loading time: 0 Render date: 2026-12-21T13:54:55.635Z Has data issue: false hasContentIssue false Home Books Managing the Risks of Extreme Events and Disasters to Advance Climate Change Adaptation Changes in Climate Extremes and their Impacts on the Natural Physical Environment Managing the Risks of Extreme Events and Disasters to Advance Climate Change Adaptation Special Report of the Intergovernmental Panel on Climate Change Buy print or eBook [Opens in a new window] Read book online Book contents Frontmatter Contents Section I Section II Section III Chapter 1 Climate Change: New Dimensions in Disaster Risk, Exposure, Vulnerability, and Resilience Chapter 2 Determinants of Risk: Exposure and Vulnerability Chapter 3 Changes in Climate Extremes and their Impacts on the Natural Physical Environment Chapter 4 Changes in Impacts of Climate Extremes: Human Systems and Ecosystems Chapter 5 Managing the Risks from Climate Extremes at the Local Level Chapter 6 National Systems for Managing the Risks from Climate Extremes and Disasters Chapter 7 Managing the Risks: International Level and Integration across Scales Chapter 8 Toward a Sustainable and Resilient Future Chapter 9 Case Studies Section IV Index References Chapter 3 - Changes in Climate Extremes and their Impacts on the Natural Physical Environment from Section III Published online by Cambridge University Press: 05 August 2012 By Sonia I. Seneviratne , Neville Nicholls , David Easterling , Clare M. Goodess , Shinjiro Kanae , James Kossin , Yali Luo , Jose Marengo , Kathleen McInnes and Mohammad Rahimi ...Show all authors Edited by Christopher B. Field , Vicente Barros , Thomas F. Stocker and Qin Dahe Show author details Christopher B. Field Affiliation: Co-Chair IPCC Working Group II, Carnegie Institution for Science Vicente Barros Affiliation: Co-Chair IPCC Working Group II, Universidad de Buenos Aires Thomas F. Stocker Affiliation: Co-Chair IPCC Working Group I, University of Bern Qin Dahe Affiliation: Co-Chair IPCC Working Group I, China Meteorological Administration Chapter Accessibility Book contents Frontmatter Contents Section I Section II Section III Chapter 1 Climate Change: New Dimensions in Disaster Risk, Exposure, Vulnerability, and Resilience Chapter 2 Determinants of Risk: Exposure and Vulnerability Chapter 3 Changes in Climate Extremes and their Impacts on the Natural Physical Environment Chapter 4 Changes in Impacts of Climate Extremes: Human Systems and Ecosystems Chapter 5 Managing the Risks from Climate Extremes at the Local Level Chapter 6 National Systems for Managing the Risks from Climate Extremes and Disasters Chapter 7 Managing the Risks: International Level and Integration across Scales Chapter 8 Toward a Sustainable and Resilient Future Chapter 9 Case Studies Section IV Index References Get access Share Cite Summary Executive Summary This chapter addresses changes in weather and climate events relevant to extreme impacts and disasters . An extreme (weather or climate) event is generally defined as the occurrence of a value of a weather or climate variable above (or below) a threshold value near the upper (or lower) ends (‘tails’) of the range of observed values of the variable. S"
+  ],
+  "opening": "Changes in Climate Extremes and their Impacts on the Natural Physical Environment (Chapter 3) - Managing the Risks of Extreme Events and Disasters to Advance Climate Change Adaptation Skip to main content Accessibility help Login Alert Cancel Log in × Discover Content Products and Services Register Log In (0) Cart Logo for Cambridge Core from Cambridge University Press. Click to return to homepage. Search Logo for Cambridge Core from Cambridge University Press. Click to return to homepage. Browse Services Open research Institution Login Search Hostname: page-component-f976c6488-2gg8k Total loading time: 0 Render date: 2026-12-21T13:54:55.635Z Has data issue: false hasContentIssue false Home Books Managing the Risks of Extreme Events and Disasters to Advance Climate Change Adaptation Changes in Climate Extremes and their Impacts on the Natural Physical Environment Managing the Risks of Extreme Events and Disasters to Advance Climate Change Adaptation Special Report of the Intergovernmental Panel on Climate Change Buy print or eBook [Opens in a new window] Read book online Book contents Frontmatter Contents Section I Section II Section III Chapter 1 Climate Change: New Dimensions in Disaster Risk, Exposure, Vulnerability, and Resilience Chapter 2 Determinants of Risk: Exposure and Vulnerability Chapter 3 Changes in Climate Extremes and their Impacts on the Natural Physical Environment Chapter 4 Changes in Impacts of Climate Extremes: Human Systems and Ecosystems Chapter 5 Manag"
  }
 }
