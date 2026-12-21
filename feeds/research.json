@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T05:21:24.661Z",
+ "updated": "2026-12-21T15:50:14.812Z",
  "days": 120,
  "source": "Europe PMC",
  "items": [
@@ -13,6 +13,26 @@
    "url": "https://doi.org/10.1016/j.lanplh.2026.101575",
    "firstAuthor": "Baumgart N",
    "issue": "2027-12-14"
+  },
+  {
+   "title": "Microclimates and indoor heat exposure: applying local climate zones to inform adaptation strategies in Ghana and South Africa.",
+   "journal": "Environmental research, health : ERH",
+   "date": "2026-12-18",
+   "doi": "10.1088/2752-5309/aec46d",
+   "pmid": "43214142",
+   "preprint": false,
+   "url": "https://doi.org/10.1088/2752-5309/aec46d",
+   "firstAuthor": "Kapwata T"
+  },
+  {
+   "title": "Heatwaves and children's future: a call for coordinated global action.",
+   "journal": "Journal of global health",
+   "date": "2026-12-18",
+   "doi": "10.7189/jogh.16.03045",
+   "pmid": "43209768",
+   "preprint": false,
+   "url": "https://doi.org/10.7189/jogh.16.03045",
+   "firstAuthor": "Chaabane S"
   },
   {
    "title": "Prenatal heatwave exposure and child wasting in rural Andhra Pradesh, India: evidence from NFHS-4 and ERA5-land data.",
@@ -583,26 +603,6 @@
    "preprint": false,
    "url": "https://doi.org/10.1007/s11250-026-05414-x",
    "firstAuthor": "Anjali"
-  },
-  {
-   "title": "Integrating Heat Stress into Circular Livestock Production and Life Cycle Assessment: Toward a Heat-Stress Circularity Index.",
-   "journal": "Animals : an open access journal from MDPI",
-   "date": "2026-10-19",
-   "doi": "10.3390/ani16203290",
-   "pmid": "42939222",
-   "preprint": false,
-   "url": "https://doi.org/10.3390/ani16203290",
-   "firstAuthor": "Papatsiros VG"
-  },
-  {
-   "title": "The association between extreme heat and sperm quality in a chronically heat-exposed population: An observational study in Singapore.",
-   "journal": "Environmental epidemiology (Philadelphia, Pa.)",
-   "date": "2026-10-15",
-   "doi": "10.1097/ee9.0000000000000533",
-   "pmid": "42891456",
-   "preprint": false,
-   "url": "https://doi.org/10.1097/ee9.0000000000000533",
-   "firstAuthor": "Gunther SH"
   }
  ]
 }
