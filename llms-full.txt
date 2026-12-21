@@ -12967,6 +12967,7 @@ Where records are thin: Most heat deaths in the region are not recorded as heat.
 - Learning from elsewhere: in September 2025 HERA named Accra, Paynesville, Monrovia and Kassa as the first cities in its African Urban Heat Resilience Grant Program, each to receive $40,000 for heat quantification and planning, including urban heat island and vulnerability mapping and a community heat awareness campaign. A grant announced is not a plan delivered. (Four African cities awarded HERA's African Urban Heat Resilience Grants)
 - Learning from elsewhere: HERA and Freetown City Council co-hosted the first African Urban Heat Summit in February 2025, where Freetown launched its first Heat Action Plan; HERA describes it as Africa's first and offers it as a model for other cities' plans. (African Heat Initiative launched at first African Urban Heat Summit in Freetown)
 - The Extreme Heat Risk Governance Framework and Toolkit (Global Heat Health Information Network, UNDRR and WMO, 2025) finds that in most countries no single agency or body is responsible for bringing heat work together. Its self-assessment asks how leadership and accountability for heat are assigned. (Extreme Heat Risk Governance Framework and Toolkit)
+- The measure decides what a plan sees. In April and May 2024 Delhi had more hours of extreme heat stress (98, against 34 in Chennai), while Chennai had more hours of moderate stress or worse (1,464, against 926 in Delhi), WRI India reports. It puts the difference down to nights that cool Delhi and humid air that keeps Chennai hot. (Unpacking urban heat dynamics)
 Limits: The note offers methods, not a standard, and describes cities as examples. Where Common Shade suggests a starting point, that is the site's own reading: its data are city-wide or modelled and do not replace a local assessment.
 
 ## How heat harms health, read for action
@@ -14376,6 +14377,7 @@ What the documents say:
 - UNEP's 2025 report puts the effect of passive cooling in buildings at up to 8°C lower indoors. That is the upper end, and it does not depend on the grid. (UN Environment Programme: https://www.uncclearn.org/wp-content/uploads/library/Global_Cooling_Watch_2025.pdf)
 - The same report describes a rechargeable fan with its own battery that runs for more than ten hours. (UN Environment Programme: https://www.uncclearn.org/wp-content/uploads/library/Global_Cooling_Watch_2025.pdf)
 - The Red Cross manual for community cooling centres lists a generator, spare parts, a fuel can and solar lamps among the equipment. (German Red Cross and Viet Nam Red Cross: https://www.drk.de/fileadmin/user_upload/02_Hilfe_weltweit/023_Was_wir_tun/Gesundheit/Community_Cooling_Centre_Manual.pdf)
+- In Jharkhand, heat, patient numbers and what each service needs electricity for were put together to shortlist 31 of 197 community health centres for solar power. That is a shortlist; the account does not say which centres have been fitted. (WRI India: https://wri-india.org/perspectives/heat-stress-health-security-prioritising-solar-powered-health-facilities-jharkhand)
 
 ### Who does what, by when, once the warning comes?
 
@@ -14672,7 +14674,7 @@ Heat pushed into the street and the night:
 - Air conditioners move heat outside, raising local temperatures in densely built settlements, and surging demand from cooling appliances can strain distribution grids and cause outages, WRI India notes; power cuts fall hardest on lower-income households, where backup power is rare.
 - Cooling appliances drive much of India's peak electricity demand, CLASP notes, and the sharpest peaks come for only a few hours a year during heat waves; building capacity for them is paid for through tariffs, a hidden cost of inefficient air conditioners.
 - Extreme heat raises electricity demand, especially for cooling, while transmission and distribution networks lose capacity and suffer faults, and thermal, solar and wind plants all generate less efficiently, a CDRI and Prayas (Energy Group) scoping note on India's power sector finds.
-- Amravati, in Maharashtra, turned a cool roof study into rules: its Cool Roof Bye-Laws 2025 require cool roofs on some new buildings and offer property tax rebates. The savings are projected to 2041; the account does not say how many roofs have been built.
+- Amravati, in Maharashtra, turned a cool roof study into rules: its Cool Roof Bye-Laws 2025 require cool roofs on some new buildings and offer property tax rebates. The savings come from an analysis of what wide use could do; the account does not say how many roofs have been built.
 Standards, refrigerants and servicing:
 - By 2030, India's new air conditioner efficiency standards could reduce peak electricity load by 8–10 GW, CLASP estimates.
 - The ASEAN regional roadmap set a target equivalent to 6.09 Wh/Wh CSPF by 2025, and models meeting it are already available, with more than 400 qualifying models in several segments, the ASEAN Centre for Energy finds.

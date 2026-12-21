@@ -77,6 +77,10 @@ Source: [UN Environment Programme, Global Cooling Watch 2025 (2025)](https://www
 
 Source: [German Red Cross and Viet Nam Red Cross, Installation and management of community cooling centres (2021)](https://www.drk.de/fileadmin/user_upload/02_Hilfe_weltweit/023_Was_wir_tun/Gesundheit/Community_Cooling_Centre_Manual.pdf)
 
+- In Jharkhand, heat, patient numbers and what each service needs electricity for were put together to shortlist 31 of 197 community health centres for solar power. That is a shortlist; the account does not say which centres have been fitted.
+
+Source: [WRI India, From heat stress to health security: prioritising solar-powered health facilities in Jharkhand (2026)](https://wri-india.org/perspectives/heat-stress-health-security-prioritising-solar-powered-health-facilities-jharkhand)
+
 ### Six measures, side by side
 
 What each one leans on, and what to measure before trusting it. The evidence column comes from checked documents; the other columns are Common Shade's reading, to be corrected by what you find.

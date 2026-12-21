@@ -23,7 +23,7 @@ const CHECKS = [
     example: { occFrom: "08:00", occTo: "15:00", outFrom: "12:30", outTo: "15:30", bought: "yes", grid: "yes", backup: "none", payer: "", water: "No", upkeep: "The school's caretaker", measure: "Classroom temperature every half hour from noon to three, on five hot school days" },
     exampleNote: "An invented school. Six efficient units arrived on time, and the afternoon class still sits through the power cut.",
     notes: ["This check stands beside the comparison above. It changes no weight and no result there; copy anything useful into your evidence notes."],
-    lines: ["p6Free8", "p6Fan", "p6Asean", "p6Centre"]
+    lines: ["p6Free8", "p6Fan", "p6Asean", "p6Centre", "p6Jharkhand"]
   },
   {
     id: "warning", sec: "who-does-what-by-when", slug: "heat-check-warning-action", page: "plan/investment/warnings", anchor: '<section class="br-s" aria-labelledby="hia-w-4"', cls: "br-s",

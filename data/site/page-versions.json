@@ -1,8 +1,8 @@
 {
  "/": {
-  "hash": "02509ec0469ea016",
+  "hash": "dd474ce552f057a5",
   "changed": "2026-12-21",
-  "t": "f36b4fba1294d4bb"
+  "t": "7808ef7c6bd2a4c1"
  },
  "/.agents/skills/stick-scene/site/": {
   "hash": "8f7caeca0429bc3f",
@@ -17275,9 +17275,9 @@
   "t": "9b2de936d1231cf2"
  },
  "/cities/akola/": {
-  "hash": "c1232f8d62c81609",
+  "hash": "d7ad0f7a936806c9",
   "changed": "2026-12-21",
-  "t": "a047242e6afc42be"
+  "t": "a0cffff3bd2578e8"
  },
  "/cities/bangkok/": {
   "hash": "e5e2c1b81801f8c8",
@@ -17385,9 +17385,9 @@
   "t": "d209f4f2423140d3"
  },
  "/cities/jalgaon/": {
-  "hash": "87700d59870b2f28",
+  "hash": "dd252b1a22e80ca5",
   "changed": "2026-12-21",
-  "t": "344d9389ede603d7"
+  "t": "b5cd9246ecee5c8e"
  },
  "/cities/kathmandu/": {
   "hash": "c2cc61343723584e",
@@ -17425,9 +17425,9 @@
   "t": "50d7de6e6b50b1fb"
  },
  "/cities/nanded/": {
-  "hash": "ad088ac4e2e4f979",
+  "hash": "56549f47ce08f3cf",
   "changed": "2026-12-21",
-  "t": "869851d15a41807b"
+  "t": "c84ddf8c8a4804d9"
  },
  "/cities/phnompenh/": {
   "hash": "22511a5cbbb4f0bf",
@@ -20088,9 +20088,9 @@
   "t": "b2dd3a3ca060f7b2"
  },
  "/heat-risk-assessment/": {
-  "hash": "c3fd142825716896",
+  "hash": "2ce39905f0fa54ad",
   "changed": "2026-12-21",
-  "t": "77b4770e3de3ff3a"
+  "t": "d224081d6f8f662b"
  },
  "/heat-tools/": {
   "hash": "89f8dae5a29bfed1",
@@ -21302,9 +21302,9 @@
   "t": "c193cfdc729f7aad"
  },
  "/plan/investment/compare/": {
-  "hash": "b90b2bd668ed5346",
+  "hash": "3652ee89da0872e8",
   "changed": "2026-12-21",
-  "t": "0556a3dae85c569b"
+  "t": "7695c3102033bfb2"
  },
  "/plan/investment/gender/": {
   "hash": "c8c15772a61ceaa4",
@@ -21887,9 +21887,9 @@
   "t": "4f7c6a5f9056d9ca"
  },
  "/print/heat-check-power-cut/": {
-  "hash": "c7ef7b5a71392da3",
-  "changed": "2026-10-01",
-  "t": "bfddeabb80c19c13"
+  "hash": "d876468eddcacd34",
+  "changed": "2026-12-21",
+  "t": "ef640310e3f77e62"
  },
  "/print/heat-check-season/": {
   "hash": "a6371cc9ca5e693c",
@@ -22882,9 +22882,9 @@
   "t": "4f25760c8b2674e9"
  },
  "/understand/cooling-trap/": {
-  "hash": "7df50fda130d942c",
+  "hash": "7e8ca4d780ad093e",
   "changed": "2026-12-21",
-  "t": "5a82981fcd300918"
+  "t": "bfac41020ab0190d"
  },
  "/understand/corporate-esg/": {
   "hash": "82416e83d9c695ab",
