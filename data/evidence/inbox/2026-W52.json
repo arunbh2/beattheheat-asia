@@ -1,6 +1,6 @@
 {
  "week": "2026-W52",
- "harvested": "2026-12-21T10:41:13.073Z",
+ "harvested": "2026-12-21T22:47:15.426Z",
  "window": {
   "from": "2026-12-13",
   "to": "2026-12-21"
@@ -12,7 +12,7 @@
   },
   "crossref": {
    "ok": true,
-   "found": 105
+   "found": 106
   },
   "arxiv": {
    "ok": true,
@@ -28,7 +28,7 @@
   },
   "newsfeed": {
    "ok": true,
-   "found": 182
+   "found": 186
   },
   "who": {
    "ok": true,
@@ -36,12 +36,12 @@
   }
  },
  "counts": {
-  "found": 446,
-  "distinct": 320,
-  "new": 227,
-  "kept": 9,
-  "set_aside": 218,
-  "news_page_no_abstract": 118
+  "found": 451,
+  "distinct": 330,
+  "new": 10,
+  "kept": 0,
+  "set_aside": 10,
+  "news_page_no_abstract": 116
  },
  "candidates": [
   {
