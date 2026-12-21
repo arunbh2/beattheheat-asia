@@ -4,9 +4,9 @@
   "packet": {
    "version": "6.2A-2",
    "cohorts": 216,
-   "members": 1302,
-   "records": 888,
-   "hash": "a6b6bbaec88b209e"
+   "members": 1303,
+   "records": 889,
+   "hash": "ba96f4324fde2196"
   }
  },
  "cohorts": [
@@ -5988,6 +5988,11 @@
      "sourceHash": "795257fe4bfef6bc"
     },
     {
+     "record": "evidence_studies:p63-wb-three-cities",
+     "label": "Prioritizing heat mitigation actions in Indian cities: a cost-benefit analysis under climate change scenarios",
+     "sourceHash": "6a8c68e21cd3dddc"
+    },
+    {
      "record": "evidence_studies:pf-ac-tradeoff",
      "label": "Air-conditioning adoption and electricity demand highlight climate change mitigation-adaptation tradeoffs",
      "sourceHash": "cc24842291dcb5bd"
@@ -6035,7 +6040,7 @@
    ],
    "controls": [],
    "id": "K-064",
-   "count": 15,
+   "count": 16,
    "examples": [
     "How Extreme Heat is Impacting India: Assessing District-level Heat Risk",
     "New Global Platform Maps Urban Heat Risks Block by Block, and Shows Cities How to Cool Them",
@@ -6043,8 +6048,8 @@
    ],
    "nearMisses": [],
    "meaning": "The record's own review.result_kind field reads \"modelled result\", which the lookup maps to Simulation modelling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
-   "hash": "4c634101396e82a2",
-   "open": 15
+   "hash": "d5af949e7eebd6d9",
+   "open": 16
   },
   {
    "collection": "funding_organisations",

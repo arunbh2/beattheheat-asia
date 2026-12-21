@@ -449,6 +449,12 @@ async function build() {
       await sheet({ slug: d.slug, kind: require("./page-follow-text.js").SHEET.kind, title: d.title, lede: d.lede, body: d.body, live: `/${d.page}/`, sources: d.sources, undated: true, pages: 2 }));
   }
 
+  // the seven heat checks as blank sheets to fill in by hand (tools/build-heat-checks.js, words in tools/heat-checks-text.js)
+  for (const d of require("./build-heat-checks.js").sheets()) {
+    add(d.slug, { kind: "Heat check", title: d.title, for: d.for, group: "checks" },
+      await sheet({ slug: d.slug, kind: "A heat check to fill in", title: d.title, lede: d.lede, body: d.body, live: d.live, sources: d.sources, undated: true, pages: 2 }));
+  }
+
   // heat resilience, stage by stage: two pages for each country read lever by lever (tools/build-national-scaffold.js)
   for (const d of require("./build-national-scaffold.js").sheets()) {
     add(d.slug, { kind: "Stage by stage", title: d.title, for: "Two pages, for national and city teams", group: "national" },
@@ -490,7 +496,7 @@ h1{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;
 footer{margin-top:40px;font-size:.85rem;color:#5E6570;border-top:1px solid #E6DFD4;padding-top:12px}</style></head>
 <body><main><a class="brand" href="/"><i></i>COMMON SHADE</a>
 <h1>Printable one-pagers</h1><p>Single A4 pages from the map, for meetings, briefings and noticeboards. Each one is generated from the same sourced data as the site, lists its sources, and links back to the live page with a QR code. Open one and choose <b>Print or save as PDF</b>.</p>
-${group("newest", "The newest pages, read for action (two pages each)")}${group("national", "Heat resilience, stage by stage, by country (two pages each)")}${group("money", "How public money can reach a heat action, by country (two pages each)")}${group("csr", "Company giving (CSR) and heat, by country (two pages each)")}${list.some(x => x.group === "atlas") ? group("atlas", "India's heat, district by district, by state (two pages each)") : ""}${group("actions", "Practical actions, by setting")}${group("", "Briefs")}${group("city", "City briefs")}${group("cooling", "Cooling options, by place")}
+${group("checks", "Heat checks to fill in by hand (two pages each)")}${group("newest", "The newest pages, read for action (two pages each)")}${group("national", "Heat resilience, stage by stage, by country (two pages each)")}${group("money", "How public money can reach a heat action, by country (two pages each)")}${group("csr", "Company giving (CSR) and heat, by country (two pages each)")}${list.some(x => x.group === "atlas") ? group("atlas", "India's heat, district by district, by state (two pages each)") : ""}${group("actions", "Practical actions, by setting")}${group("", "Briefs")}${group("city", "City briefs")}${group("cooling", "Cooling options, by place")}
 <footer><p>Common Shade is in beta, currently at beattheheat.asia. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.</p>
 <p>© Common Shade contributors. Shared under <a rel="license" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>: copy, adapt, translate and share, with credit and a link to beattheheat.asia. Sources cited remain their owners’. Generated ${TODAY}.</p></footer></main></body></html>
 `);

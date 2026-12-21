@@ -35,8 +35,9 @@
     "q": "Who cannot afford to keep cool, measured directly rather than estimated?",
     "have": "A global model that estimates the risk of lacking cooling from income, power and heat data.",
     "could": "Add a few cooling questions to an existing national household survey.", "scale": "One country, one survey round" },
-  { "id": "q-classroom-heat", "loop": "school", "status": "open",
-    "history": [{ "date": "2026-10-31", "status": "open", "note": "Opened on the learning agenda" }],
+  { "id": "q-classroom-heat", "loop": "school", "status": "advanced",
+    "history": [{ "date": "2026-10-31", "status": "open", "note": "Opened on the learning agenda" },
+      {"date":"2026-12-21","status":"advanced","note":"In rural Bangladesh, days above 36°C are linked with girls missing school to do more work at home, so a cooler classroom is only part of the answer; learning itself was not measured","records":["p63-cg-bd-school"]}],
     "q": "How much learning do children lose in hot classrooms and heat closures in Asia?",
     "have": "Strong evidence from schools in the United States, and counts of closures in Asia that measure days lost rather than learning lost.",
     "could": "Compare learning results with classroom temperatures over a school year.", "scale": "One country, one school year" },
@@ -201,8 +202,9 @@
     "q": "How many heat-related clinic visits can a linked reporting pilot find where national profiles leave the field empty?",
     "have": "Timor-Leste's profile leaves heat-related deaths and illness unspecified, alongside an approved health adaptation plan.",
     "could": "Pilot agreed case definitions, daily weather links and record checks in a few facilities.", "scale": "Illustrative: four health facilities for six months" },
-  { "id": "q-cooling-package", "loop": "energypoverty", "status": "open",
-    "history": [{ "date": "2026-11-07", "status": "open", "note": "Opened on the learning agenda" }],
+  { "id": "q-cooling-package", "loop": "energypoverty", "status": "advanced",
+    "history": [{ "date": "2026-11-07", "status": "open", "note": "Opened on the learning agenda" },
+      {"date":"2026-12-21","status":"advanced","note":"A 72-hour test in lived-in Indonesian homes measured about 1.5°C from foil under the roof; strain, sleep and bills were not measured","records":["p63-wb-indonesia-homes"]}],
     "underway": [{ "since": "2026-11-30", "text": "A cluster randomised trial in urban Pakistan (SHAPES) is testing education with reflective paint, shade, ventilation and power against heat illness and indoor heat; results are not yet published.", "source": ["BMJ Open: Structural heat adaptation and education in urban settings (SHAPES trial): study protocol for a cluster randomised controlled trial, 2026", "https://pmc.ncbi.nlm.nih.gov/articles/PMC13475081/"] }],
     "q": "Does cooling matched to local heat reduce strain in homes without adding bills people cannot afford?",
     "have": "Short laboratory trials show fans help in some conditions and not others; there is no household evidence in the region.",
@@ -321,6 +323,7 @@
     "q": "When company CSR money pays for heat protection, does anyone keep it running once the CSR period ends?",
     "have": "Rules on what CSR can fund; few published accounts of what happens to the protection afterwards.",
     "could": "Follow a set of CSR-funded water points, shade or cooling spaces for two hot seasons after the money ends.", "scale": "One district, two hot seasons" },
-  {"id":"q-strain-builds","loop":"sleep","status":"open","history":[{"date":"2026-12-21","status":"open","note":"Opened on the learning agenda"}],"q":"Does heat strain build up over a run of hot work days and nights at home, and what lets people recover?","have":"Five closely controlled studies saw no build-up in body temperature or heart rate over consecutive work days; none followed sleep, care work, illness or pay.","could":"Follow the same workers through a hot fortnight, at work and at home, with body, bedroom and time-use measurements, and compare those who reach a cooler place to sleep.","scale":"Illustrative: about a hundred workers in two settings over one hot season"}
+  {"id":"q-strain-builds","loop":"sleep","status":"open","history":[{"date":"2026-12-21","status":"open","note":"Opened on the learning agenda"}],"q":"Does heat strain build up over a run of hot work days and nights at home, and what lets people recover?","have":"Five closely controlled studies saw no build-up in body temperature or heart rate over consecutive work days; none followed sleep, care work, illness or pay.","could":"Follow the same workers through a hot fortnight, at work and at home, with body, bedroom and time-use measurements, and compare those who reach a cooler place to sleep.","scale":"Illustrative: about a hundred workers in two settings over one hot season"},
+  {"id":"q-crop-and-workers","loop":"farmdebt","status":"open","history":[{"date":"2026-12-21","status":"open","note":"Opened on the learning agenda"}],"q":"When a new sowing date or seed saves a crop from heat, what happens to the people who work that season?","have":"Studies in Bihar and Nepal's Terai record better yields; neither records the hours, heat or pay of the people weeding and harvesting.","could":"Add three questions to a yield trial: who worked, at what hours, and what they earned, for the old calendar and the new one.","scale":"Illustrative: two villages and two seasons, alongside a trial that already measures yield."}
  ]
 }

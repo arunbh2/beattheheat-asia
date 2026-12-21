@@ -18,6 +18,12 @@
   "text": "C40's guidance to cities names levers that a city holds itself: its own contracts and procurement, licences for workplaces, and places to rest."
  },
  {
+  "id": "p6Renters",
+  "page": "cooling-trap",
+  "src": "p63-c40-indoor",
+  "text": "Learning from elsewhere: a C40 briefing for mayors describes cities passing rules on how hot a rented home may get, so the question moves from what a tenant can buy to what a landlord provides. It names Austin, Chicago, Washington D.C. and Tokyo among them."
+ },
+ {
   "id": "p6Free8",
   "page": "check-outage",
   "src": "cool-2025-unep-global-cooling-watch",
@@ -40,6 +46,12 @@
   "page": "cooling-spaces",
   "src": "p63-ccc-manual",
   "text": "The German and Viet Nam Red Cross manual asks two plain questions of any cooling centre: what are the opening hours, and is a centre always open when it is needed?"
+ },
+ {
+  "id": "p6Editions",
+  "page": "cooling-trap",
+  "src": "cool-2025-unep-global-cooling-watch",
+  "text": "Two editions of UNEP's Global Cooling Watch give different totals for cooling emissions in 2050 if nothing changes: 6.1 billion tons in 2023 and 7.2 billion in 2025. The model changed between them, and now counts how extreme heat speeds up buying. So the gap is not a two-year trend."
  },
  {
   "id": "p6DhakaInfo",

@@ -111,7 +111,7 @@ function rankingSection() {
   return `<section class="cty-s uhr" id="${R.id}" aria-labelledby="${R.id}-h"><h2 id="${R.id}-h">${esc(R.h)}</h2><p>${esc(R.lede)}</p>${list(R.keys)}
 ${table("Six questions for each reinsurance group", ["Group", "AM Best list"].concat(T.QUESTIONS), rows)}<p class="uhr-limit">${esc(R.note)}</p>
 ${yrs.length ? `<h3 id="${Y.id}">${esc(Y.h)}</h3><p>${esc(Y.lede)}</p>${table("The SEWA heat cover by policy year", Y.cols, yrs)}${list(Y.keys)}<p class="uhr-limit">${esc(Y.note)}</p>` : ""}
-<p class="uhr-src">Search the comparison of every mechanism in <a href="/paying-when-heat-strikes/#who-carries-heat-risk">Who carries the heat risk?</a>, or work through a trigger in <a href="/paying-when-heat-strikes/insurance/tools/#pay-when">Would the protection pay when the loss occurs?</a></p></section>`;
+<p class="uhr-src">Search the comparison of every mechanism in <a href="/paying-when-heat-strikes/#who-carries-heat-risk">Who carries the heat risk?</a>, or work through a trigger in <a href="/paying-when-heat-strikes/insurance/tools/#pay-when">Would the protection pay when the loss occurs?</a> To write down what one household received, use <a href="/paying-when-heat-strikes/#follow-the-payment">Follow the payment</a>.</p></section>`;
 }
 
 // ---- comparison and humanitarian (paying-when-heat-strikes) ----

@@ -589,6 +589,7 @@ Parks, temples, water points and camps can join indoor centres into a network of
 - In Bengaluru, Jan Sahas and the Migrants Resilience Collaborative report that over 20 cooling centres are expected to reach more than 20,000 workers this year, alongside hydration pilots; these are the implementer's own planned figures, not an evaluation. [India Climate Collaborative, 2026](https://indiaclimatecollaborative.org/blog/centering-workers-in-heat-resilience-from-lived-experience-to-systemic-action)
 - Upgrading transit stops with shade, cooling and real-time information is one of the actions a CDRI community of practice on extreme heat in public transport puts to policymakers, beside retrofitting vehicles with cooling and planning for vulnerable passengers. [Coalition for Disaster Resilient Infrastructure (CDRI) (Community of Practice), 2025](https://cdri.world/community-of-practice-for-extreme-heat-management-in-public-transport-systems-policymakers-summary/)
 - Nepalgunj's heat action plan, Nepal's first at city level, was developed in 2023 by the sub-metropolitan city with the Nepal Red Cross Society; its measures include community-level cooling centres and restored green spaces. [Global Heat Health Information Network (GHHIN) South Asia Hub, 2026](https://www.ceew.in/sites/default/files/ceew-nepal-warming-world-heat-health-action.pdf)
+- The German and Viet Nam Red Cross manual asks two plain questions of any cooling centre: what are the opening hours, and is a centre always open when it is needed? [German Red Cross and Viet Nam Red Cross, 2021](https://www.drk.de/fileadmin/user_upload/02_Hilfe_weltweit/023_Was_wir_tun/Gesundheit/Community_Cooling_Centre_Manual.pdf)
 
 ## Two pilots to propose
 
@@ -643,7 +644,7 @@ Read beside this: [Cooling options by place](https://beattheheat.asia/cooling-op
 
 ## Sources, checked one by one
 
-A source is linked once it opened and the words its lines rest on were found there. 41 of 44 are checked so far.
+A source is linked once it opened and the words its lines rest on were found there. 42 of 45 are checked so far.
 
 - [Cooling Centers and Heat Waves: Can Current Data Inform Guidance?](https://pmc.ncbi.nlm.nih.gov/articles/PMC10234499/) Environmental Health Perspectives · 2023 · Peer-reviewed commentary on a laboratory trial · Opened and checked
 - No Reprieve: Extreme Heat at Night Contributes to Heat Wave Mortality Environmental Health Perspectives · 2023 · Research summary of a national study in Japan · Not yet confirmed
@@ -689,6 +690,7 @@ A source is linked once it opened and the words its lines rest on were found the
 - [Living with Heat in Nepal: Heat-health Risks, Vulnerability, and Emerging Responses](https://www.ceew.in/sites/default/files/ceew-nepal-warming-world-heat-health-action.pdf) Global Heat Health Information Network (GHHIN) South Asia Hub · 2026 · Report · Opened and checked
 - [Sierra Leone: cooling Freetown's markets](https://heranow.org/case-studies/sierra-leone/) HERA (Heat Resilience Action) · 2026 · Programme page · Opened and checked
 - Heat wave adaptation strategies among informal workers in an urban setting: A study in dhaka city, Bangladesh Natural Hazards Research · 2025 · Peer-reviewed article · Not yet confirmed
+- [Installation and management of community cooling centres](https://www.drk.de/fileadmin/user_upload/02_Hilfe_weltweit/023_Was_wir_tun/Gesundheit/Community_Cooling_Centre_Manual.pdf) German Red Cross and Viet Nam Red Cross · 2021 · Manual · Opened and checked
 
 ---
 Human edition: https://beattheheat.asia/community-cooling-spaces/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

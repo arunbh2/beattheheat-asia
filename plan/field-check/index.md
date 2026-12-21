@@ -1,6 +1,6 @@
 Title: What to check on the ground
 Address: https://beattheheat.asia/plan/field-check/
-Updated: 2026-12-19
+Updated: 2026-12-21
 Licence: CC BY 4.0
 
 > Prepare a short field visit for a place, a group of people and a decision: what the map tells you, what it cannot, three questions to take, a printable field sheet and a record of what changed after the visit.
@@ -259,6 +259,58 @@ Worked example (invented figures): 10 people for 30 minutes with 4 in shade, the
 **Using it elsewhere.** To use this in a smaller city in Maharashtra, such as a weekly market in a district town, count your own market on your own hottest afternoons. Delhi's figures describe Delhi's markets as a satellite overlay; they are not a starting value for anywhere else.
 
 Coverage describes the minutes you counted, not the whole day or the whole season, and shade changes the heat people feel more than it changes air temperature.
+
+## How long do people wait in the sun?
+
+A bus stop can have a roof and still leave its queue in full sun at three in the afternoon. Stand at the site for an hour, count where people wait, and compare two or three sites on one sheet before choosing where the shade goes.
+
+An invented example
+
+An invented clinic queue, watched for 20 minutes. Five people stood behind a wall, so they are counted as not seen.
+
+**Share of waiting time in direct sun:** 66.7% (240 of 360 person-minutes).
+
+**Not seen:** 100 person-minutes, kept out of the share and not counted as shade.
+
+**What this is:** a count of where people stood. It is not a heat dose and says nothing about what is safe.
+
+Try it with your own answers
+
+Answers stay in this browser tab. Nothing is saved or sent. Leave out names and anything that could point to one person or home.
+
+- Share in the sun = person-minutes in direct sun, divided by person-minutes where someone could see. People who were out of view stay out of the share.
+- Count groups, not people. Keep the site to a street or a building type if naming it could point to homes where people are at risk.
+
+### What the documents say
+
+- Learning from elsewhere: a World Bank review reports that bus shelters in Austin did not clearly offset the fall in passengers on hot days, while tree canopy was linked with a smaller fall, and that people in Houston felt hotter inside a shelter. A roof over a stop is not yet a cool stop.
+
+Source: [World Bank, Preparing resilient transportation systems for heatwaves (2025)](https://documents1.worldbank.org/curated/en/099091325152519620/pdf/P177201-49413aff-c813-459d-b0c0-c35bbb61e01d.pdf)
+
+- WRI explains that a satellite map of surface temperature helps compare parts of a city, and says little about what a person feels: someone on cool grass still feels hot in the sun.
+
+Source: [World Resources Institute, Beyond the thermometer: 5 heat metrics that drive better decision-making (2025)](https://www.wri.org/insights/beyond-thermometer-measuring-heat)
+
+### Compare sites on one sheet
+
+Three kinds of place, as questions to carry. None of these are findings.
+
+What to write down | Market | Clinic | School |
+Site | Which row of stalls? | Which queue: tickets, medicine or tests? | The gate, the yard or the classroom? |
+Observation window | Which hours sell most? | When is the line longest? | Arrival, lunch or the end of the day? |
+People present | Vendors, shoppers, loaders? | Patients, and who came with them? | Which ages, and who waits outside? |
+What they cannot leave | The stock and the sale? | Their place in the line? | The lesson, or a child to collect? |
+Shade at the point of use | Over the seller, or only the goods? | Over the line, or only the door? | Over the play area at noon? |
+Time exposed | Person-minutes in the sun? | Person-minutes in the sun? | Person-minutes in the sun? |
+Accessibility | Can a wheelchair pass under it? | Is there a seat for someone who cannot stand? | Can every child reach it? |
+Water reliability | Does the tap run at two in the afternoon? | Is there water without losing a place? | Are the toilets open and working? |
+Evidence source | Who counted, and when? | Who counted, and when? | Who counted, and when? |
+Proposed change | Move the shade, or the hours? | Shade, seats or a number to call? | Trees, shade or a different timetable? |
+Responsible body | Market office or city? | Hospital or city? | School or education office? |
+Maintenance | Who mends it after the wind? | Whose budget line? | Who waters the trees in the holidays? |
+Recheck | Same hour, next hot week? | Same hour, next hot week? | Same hour, next hot week? |
+
+[Open a blank sheet to print](https://beattheheat.asia/print/heat-check-waiting-in-the-sun/) · [Work out how much of a space is in shade](#shade-time)
 
 ## After the visit
 

@@ -925,6 +925,158 @@
    "notes": []
   },
   {
+   "record": "evidence_studies:p63-cg-bd-fish",
+   "sourceHash": "b1b528b9b4835571",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:farmdebt"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:p63-cg-bd-school",
+   "sourceHash": "482a7c951b2ecb0f",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:school"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:p63-cg-bihar-wheat",
+   "sourceHash": "25fe39ab3d020a58",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:farmdebt"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:p63-cg-nepal-maize",
+   "sourceHash": "aa2e8e825e681468",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:farmdebt"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:p63-wb-bd-health",
+   "sourceHash": "df2eb7e18eafadc3",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:poverty"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:p63-wb-firms",
+   "sourceHash": "4ce03c0ebd70aaca",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:squeeze"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:p63-wb-indonesia-homes",
+   "sourceHash": "77567786d42f1372",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:energypoverty"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:p63-wb-three-cities",
+   "sourceHash": "6a8c68e21cd3dddc",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:reactive"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
    "record": "evidence_studies:pf-ac-identity",
    "sourceHash": "3bb5fc681e965af1",
    "state": "partial",
@@ -2808,6 +2960,24 @@
     {
      "sourceId": "site:data/evidence/inbox/2026-12-heat-orgs-2.json",
      "locator": "candidates[id=h2-clasp-gap] review.result_kind=\"modelled result\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:p63-wb-three-cities/CS-C-000188",
+   "record": "evidence_studies:p63-wb-three-cities",
+   "concept": "CS-C-000188",
+   "field": "review.result_kind",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-phase-63.json",
+     "locator": "candidates[id=p63-wb-three-cities] review.result_kind=\"modelled result\""
     }
    ],
    "version": "0.1.0",

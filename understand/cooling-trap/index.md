@@ -1,6 +1,6 @@
 Title: The cooling trap: air conditioners, refrigerants and passive cooling across South and Southeast Asia
 Address: https://beattheheat.asia/understand/cooling-trap/
-Updated: 2026-12-13
+Updated: 2026-12-21
 Licence: CC BY 4.0
 
 > How air conditioning markets, efficiency standards, refrigerants, power grids and passive cooling interact across South and Southeast Asia, line by line in the documents' own checked words, with three tiers of cooling, Common Shade's reading of who the market leaves out, labelled proposals, open questions and every document with its check.
@@ -72,6 +72,7 @@ Cooling demand peaks after sunset, when solar output has stopped and people most
 - Air conditioners move heat outside, raising local temperatures in densely built settlements, and surging demand from cooling appliances can strain distribution grids and cause outages, WRI India notes; power cuts fall hardest on lower-income households, where backup power is rare. [WRI India, 2026](https://wri-india.org/perspectives/indias-heat-divide-rethinking-thermal-comfort-equity)
 - Cooling appliances drive much of India's peak electricity demand, CLASP notes, and the sharpest peaks come for only a few hours a year during heat waves; building capacity for them is paid for through tariffs, a hidden cost of inefficient air conditioners. [CLASP, 2026](https://www.clasp.ngo/about/insights/to-combat-extreme-heat-india-is-becoming-a-global-leader-in-ac-efficiency/)
 - Extreme heat raises electricity demand, especially for cooling, while transmission and distribution networks lose capacity and suffer faults, and thermal, solar and wind plants all generate less efficiently, a CDRI and Prayas (Energy Group) scoping note on India's power sector finds. [Coalition for Disaster Resilient Infrastructure (CDRI) with Prayas (Energy Group), 2025](https://cdri.world/navigating-the-indian-power-sector-in-the-face-of-extreme-heat-a-scoping-note/)
+- Amravati, in Maharashtra, turned a cool roof study into rules: its Cool Roof Bye-Laws 2025 require cool roofs on some new buildings and offer property tax rebates. The savings are projected to 2041; the account does not say how many roofs have been built. [C40 Cities, 2026](https://www.c40knowledgehub.org/s/article/Scaling-urban-heat-resilience-Policy-driven-and-community-led-heat-action-in-Amravati-and-Chandrapur?language=en_US)
 
 ## Standards, refrigerants and servicing
 
@@ -95,6 +96,7 @@ Efficiency is set by standards, decided at the shop counter and kept or lost in 
 - Sri Lanka had air conditioner efficiency standards but no facility to test against them; a test laboratory opened in November 2024, and the energy authority expects a mandatory label for air conditioners to follow. [Sri Lanka Sustainable Energy Authority (SLSEA), 2025](https://asiacleanenergyforum.adb.org/wp-content/uploads/2025/06/1.3_ACEF-Korea-Sri-Lanka-Cooperation-02Jun2025.pdf)
 - In a survey of 435 households in Bangladesh, IEEFA found fewer than 2% using efficient brushless (BLDC) fans; an efficient fan cost BDT 5,000 to 6,300 against about BDT 2,000 for an ordinary one, and the report suggests the energy authority finalise standards and labels for fans. Its savings figures are estimates. [Institute for Energy Economics and Financial Analysis (IEEFA), 2026](https://ieefa.org/sites/default/files/2026-11/Household%20space%20cooling%20energy%20demand%20in%20Bangladesh.pdf)
 - India's star labelling rules require every star-labelled room air conditioner to ship with a default temperature setting of 24 °C, as BEE's 2021 schedule for light commercial air conditioners restates. [Bureau of Energy Efficiency (BEE), India, 2021](https://beeindia.gov.in/sites/default/files/Schedule_24_LCAC.pdf)
+- Learning from elsewhere: a C40 briefing for mayors describes cities passing rules on how hot a rented home may get, so the question moves from what a tenant can buy to what a landlord provides. It names Austin, Chicago, Washington D.C. and Tokyo among them. [C40 Cities, 2026](https://www.c40knowledgehub.org/s/article/C40-mayoral-briefing-Protecting-residents-from-rising-indoor-temperatures?language=en_US)
 
 ## Where money in cooling goes
 
@@ -103,6 +105,7 @@ Most private money in cooling follows air conditioners and large buildings; pass
 - Voltas, an Indian air conditioner maker, reported consolidated revenue from operations of ₹15,413 crores in 2024-25, according to its annual report. [Voltas Limited, 2025](https://www.voltas.in/file-uploads/financial-snapshot/Annual-reports/VoltasAnnualReport2024-2025.pdf) · Official
 - District cooling at GIFT City, Gandhinagar, has a planned capacity of 180,000 TR, which India's district cooling roadmap cites as a proof of concept; planned capacity is not capacity in use. [Bureau of Energy Efficiency (BEE) & GIZ India, 2025](https://beeindia.gov.in/WriteReadData/L45218/0610832472181383.pdf) · Official
 - WRI India, with Social Alpha, ACT Grants, Upaya and CARBSE at CEPT University, launched the Keep Cool Innovation Challenge, a nationwide call in India for affordable cooling and thermal comfort for the people most exposed to heat. Its first phase, April to December 2026, tests solutions with low-income and informal settlements, gig and outdoor workers, small and marginal farmers, public health facilities and small enterprises, judged on how far they reduce heat stress, their price, whether they work off-grid or on a weak grid, and their potential for scale. A challenge selects solutions to test; it is not an evaluation. [World Resources Institute (WRI India, with Social Alpha, ACT Grants, Upaya and CARBSE at CEPT University), 2026](https://www.wri.org/initiatives/keep-cool-innovation-challenge-cool-solutions-warming-world)
+- Two editions of UNEP's Global Cooling Watch give different totals for cooling emissions in 2050 if nothing changes: 6.1 billion tons in 2023 and 7.2 billion in 2025. The model changed between them, and now counts how extreme heat speeds up buying. So the gap is not a two-year trend. [UNEP & Cool Coalition, 2025](https://www.uncclearn.org/wp-content/uploads/library/Global_Cooling_Watch_2025.pdf) · Multilateral or industry
 
 ## On the map
 

@@ -9,6 +9,8 @@
 //   wave D: research/2026-12/heat-orgs-3d (batch 2026-12-heat-orgs-3d), IBM, PATH, Upaya, Social Alpha and India Water Portal
 //   wave E: research/2026-12/heat-orgs-3e (batch 2026-12-heat-orgs-3e), IBM's heat work in India and, labelled, elsewhere
 //   st: research/2026-12/study-updates (batch 2026-12-study-updates), studies read through /ingest-study
+//   p6: research/2026-12/phase-63 (batch 2026-12-phase-63), the C40 Knowledge Hub and seven groups of institutions;
+//       its "check-<id>" lines stand inside the printable checks (tools/build-heat-checks.js), not in a page's list
 "use strict";
 // `typed`: the wave's health-equity keys are already written into tools/build-health-equity.js by hand; later waves
 // are added there from `later()`, which keeps only lines whose terms were found, so a held line never enters a page's
@@ -23,6 +25,7 @@ const WAVES = [
   { id: "e3", claims: require("../research/2026-12/heat-orgs-3e/claims.js") },
   { id: "f3", claims: require("../research/2026-12/heat-orgs-3f/claims.js") },
   { id: "st", claims: require("../research/2026-12/study-updates/claims.js") },
+  { id: "p6", claims: require("../research/2026-12/phase-63/claims.js") },
 ];
 const on = page => WAVES.flatMap(w => w.claims.on(page));
 const later = page => WAVES.filter(w => !w.typed).flatMap(w => w.claims.on(page)).filter(l => G.found(l.src, l.terms));

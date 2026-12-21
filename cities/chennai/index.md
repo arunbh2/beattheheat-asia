@@ -393,7 +393,10 @@ No record names this city; these are listed for India as a whole. Companies desc
 
 ## Read on the newest pages
 
-The lines on Common Shade's newest pages that name this place, each in its document's own checked words. None of the 14 newest pages names Chennai yet.
+The lines on Common Shade's newest pages that name this place, each in its document's own checked words. 1 of the 14 newest pages name Chennai.
+
+- [Public finance and procurement](https://beattheheat.asia/fund/public-finance/)
+- A World Bank model of Lucknow, Chennai and Surat estimates benefits of about three times the cost for greening and more than fifty times for heat warnings. These are modelled ratios. They rest on warnings being acted on, and the paper itself says shifting work hours is hard in practice. Source: [documents1.worldbank.org](https://documents1.worldbank.org/curated/en/099304410282418477/pdf/IDU-4636d4df-ab37-4460-8579-7779c8690438.pdf)
 
 ## Company giving rules in India
 
@@ -470,6 +473,7 @@ Show every source and credit
 - [How Extreme Heat is Impacting India: Assessing District-level Heat Risk](https://www.ceew.in/sites/default/files/ceew-madrehow-extreme-heat-is-impacting-india-final-web-file.pdf) ceew.in
 - [Critical Perspectives on Extreme Heat in India](https://clje.law.harvard.edu/app/uploads/2026/04/April-2026-Critical-Perspectives-on-Extreme-Heat-in-India_web.pdf) clje.law.harvard.edu
 - [CHAITRA - City Heat Action Intelligence and Risk Atlas: scaling data-driven heat action planning](https://iecc.gspp.berkeley.edu/wp-content/uploads/2026/09/IECC-CHAITRA-Report-SEP-26-web-FINAL.pdf) iecc.gspp.berkeley.edu
+- [World Bank, 2024](https://documents1.worldbank.org/curated/en/099304410282418477/pdf/IDU-4636d4df-ab37-4460-8579-7779c8690438.pdf) documents1.worldbank.org
 - [ca2013.com, 2024](https://ca2013.com/?p=1551) ca2013.com
 - [Ministry of Corporate Affairs, India, 2021](https://ca2013.com/wp-content/uploads/2021/01/CSRAmendmentRules_22012021.pdf) ca2013.com
 

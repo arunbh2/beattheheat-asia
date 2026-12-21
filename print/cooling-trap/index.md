@@ -1,6 +1,6 @@
 Title: The cooling trap: the two-page sheet | Common Shade two-page sheet
 Address: https://beattheheat.asia/print/cooling-trap/
-Updated: 2026-12-10
+Updated: 2026-12-21
 Licence: CC BY 4.0
 
 > Heat sells air conditioners, and air conditioners heat the street. This page reads what markets, efficiency standards, refrigerant rules and power grids say about cooling, in their own checked words, with three tiers of cooling, passive first, and a tool to choose a tier for a place.
@@ -67,7 +67,7 @@ The first lines of the page, each with its source number. The page holds the res
 - Institute for Energy Economics and Financial Analysis (IEEFA), 2025. [ieefa.org/sites/default/files/2025-07/Meeting%20India%E2%80%99s%20Peak%20Power%20Demand%20with%20Clean%20Energy_0.pdf](https://ieefa.org/sites/default/files/2025-07/Meeting%20India%E2%80%99s%20Peak%20Power%20Demand%20with%20Clean%20Energy_0.pdf)
 - India Energy and Climate Center, UC Berkeley, 2026. [iecc.gspp.berkeley.edu/wp-content/uploads/2026/05/IECC-Beating-the-Heat-AC-Efficiency-Report-May26.pdf](https://iecc.gspp.berkeley.edu/wp-content/uploads/2026/05/IECC-Beating-the-Heat-AC-Efficiency-Report-May26.pdf)
 - Ministry of Environment, Forest and Climate Change (MoEFCC), India, 2019. [ozonecell.nic.in/wp-content/uploads/2019/03/INDIA-COOLING-ACTION-PLAN-e-circulation-version080319.pdf](https://ozonecell.nic.in/wp-content/uploads/2019/03/INDIA-COOLING-ACTION-PLAN-e-circulation-version080319.pdf)
-- UNEP & Cool Coalition, 2025. [uncclearn.org/wp-content/uploads/library/Global_Cooling_Watch_2025.pdf](https://www.uncclearn.org/wp-content/uploads/library/Global_Cooling_Watch_2025.pdf)
+- UN Environment Programme, 2025. [uncclearn.org/wp-content/uploads/library/Global_Cooling_Watch_2025.pdf](https://www.uncclearn.org/wp-content/uploads/library/Global_Cooling_Watch_2025.pdf)
 - Sustainable Energy for All (SEforALL), 2026. [seforall.org/global-cooling-access](https://www.seforall.org/global-cooling-access)
 - WRI India, 2026. [wri-india.org/perspectives/indias-heat-divide-rethinking-thermal-comfort-equity](https://wri-india.org/perspectives/indias-heat-divide-rethinking-thermal-comfort-equity)
 - CLASP, 2026. [clasp.ngo/about/insights/to-combat-extreme-heat-india-is-becoming-a-global-leader-in-ac-efficiency](https://www.clasp.ngo/about/insights/to-combat-extreme-heat-india-is-becoming-a-global-leader-in-ac-efficiency/)

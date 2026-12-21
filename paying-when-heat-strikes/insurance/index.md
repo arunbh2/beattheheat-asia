@@ -1,6 +1,6 @@
 Title: Heat insurance and financial protection: Paying when heat strikes
 Address: https://beattheheat.asia/paying-when-heat-strikes/insurance/
-Updated: 2026-12-17
+Updated: 2026-12-21
 Licence: CC BY 4.0
 
 > Insurance is one possible instrument. These pages explain when heat insurance helps, when it fails, and when another instrument, or a combination, fits better: with the products documented so far, what each contract says, and what is still not known.
@@ -158,7 +158,7 @@ Source: [Centre for Science and Environment, Making Delhi Heat-Resilient: A road
 
 A payout shows the contract worked as written, not that lost income was covered. Amounts stay in their own currency and year and are never added across years.
 
-Search the comparison of every mechanism in [Who carries the heat risk?](https://beattheheat.asia/paying-when-heat-strikes/#who-carries-heat-risk), or work through a trigger in [Would the protection pay when the loss occurs?](https://beattheheat.asia/paying-when-heat-strikes/insurance/tools/#pay-when)
+Search the comparison of every mechanism in [Who carries the heat risk?](https://beattheheat.asia/paying-when-heat-strikes/#who-carries-heat-risk), or work through a trigger in [Would the protection pay when the loss occurs?](https://beattheheat.asia/paying-when-heat-strikes/insurance/tools/#pay-when) To write down what one household received, use [Follow the payment](https://beattheheat.asia/paying-when-heat-strikes/#follow-the-payment).
 
 A teaching case
 

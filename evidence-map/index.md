@@ -3,11 +3,11 @@ Address: https://beattheheat.asia/evidence-map/
 Updated: 2026-12-21
 Licence: CC BY 4.0
 
-> How sure we are, cycle by cycle: 210 studies graded by kind, where evidence looks stronger than the funding we traced, and 64 questions nobody has answered yet.
+> How sure we are, cycle by cycle: 218 studies graded by kind, where evidence looks stronger than the funding we traced, and 65 questions nobody has answered yet.
 
 What is still unknown?
 
-64 questions the evidence has not yet answered, each sized for one well-designed study, and where evidence looks stronger than the funding we traced.
+65 questions the evidence has not yet answered, each sized for one well-designed study, and where evidence looks stronger than the funding we traced.
 
 **Read first:** [Questions nobody has answered yet](#questions) · [Stronger evidence, little funding traced](#stronger)
 
@@ -17,7 +17,7 @@ What is still unknown?
 
 How sure are we, and what is still unknown?
 
-Every study graded by kind, cycle by cycle, and 64 questions nobody has answered yet.
+Every study graded by kind, cycle by cycle, and 65 questions nobody has answered yet.
 
 **Read first:** [Questions nobody has answered yet](#questions)
 
@@ -33,7 +33,7 @@ A map of what the evidence shows firmly, what it suggests, and what nobody has m
 
 ## Cycle by cycle
 
-22 vicious cycles, 210 studies. 13 cycles rest on evidence that is still emerging; they come first. Each square is one study, coloured by its kind; select a cycle to see every study and the limits it states.
+22 vicious cycles, 218 studies. 13 cycles rest on evidence that is still emerging; they come first. Each square is one study, coloured by its kind; select a cycle to see every study and the limits it states.
 
 - **Peer-reviewed
 - **Modelled or projected
@@ -99,8 +99,8 @@ Open question: [How often does heat illness lead households to borrow, and how m
 [See this cycle on the map](https://beattheheat.asia/story/#loop-debt)
 
 The energy-poverty trapEvidence emerging
-*****A*****
-5 studies · 3 peer-reviewed · 1 from the region
+*****A**A*****
+6 studies · 3 peer-reviewed · 2 from the region
 
 People who can’t afford to cool fall ill. Illness brings debt, and debt puts cooling even further out of reach.
 
@@ -113,6 +113,9 @@ Its limit: Risk of lacking cooling, estimated from income, power and heat data, 
 - Peer-reviewed **[The role of human thermoregulation in thermal discomfort in lower-limb prosthetics: A scoping review](https://pmc.ncbi.nlm.nih.gov/articles/PMC12404349/)** Edwards et al., Canadian Prosthetics & Orthotics Journal, 2025 · global · Sample: 8 articles
 Many lower-limb prosthesis users report heat discomfort from the socket and liner, yet few studies measure how wearing a prosthesis affects the body's temperature control. **What was measured:** thermal comfort, physiological strain **Kind of result:** author interpretation **How far it travels:** Needs local assessment before use
 Its limit: Eight studies; none in hot climates of the region.
+- Other studies and reports **[Thermal resilience by design: combatting extreme heat with passive design solutions for low-income housing](https://documents1.worldbank.org/curated/en/099101325100012491/pdf/P179408-8be195bb-5c2f-4f8e-9373-8eac56af3ab9.pdf)** World Bank, 2025 · Indonesia ·
+Sensors in low-income homes people were living in recorded the largest indoor and outdoor gap under foil roof insulation, about 1.5°C more than in an untreated home. **Effect:** 2.35°C cooler indoors than out under foil insulation, against 0.86°C in an untreated home **What was measured:** indoor temperature **Kind of result:** measured result **How far it travels:** Evidence from the place studied
+Its limit: A 72-hour test; says nothing yet about a whole season, sleep or bills.
 - Peer-reviewed **[Air-conditioning and the adaptation cooling deficit in emerging economies](https://pmc.ncbi.nlm.nih.gov/articles/PMC8578436/)** Pavanello et al., Nature Communications, 2021 · Brazil, India, Indonesia and Mexico · Sample: national household surveys
 In India and Indonesia, as in Brazil and Mexico, households with higher incomes, better dwellings, urban homes and more education were more likely to own air conditioning. The authors project that by 2040, 64 to 100 million families with electricity in these four countries will still lack the cooling they need: an 'adaptation cooling deficit'. **What was measured:** energy and water consumption, income and financial security **Kind of result:** observational association **How far it travels:** Evidence from the place studied
 Its limit: Projections depend on income and climate scenarios; ownership is not use, and fans are not modelled as cooling. An author correction was published (PMC8989946).
@@ -128,8 +131,8 @@ Open question: [Who cannot afford to keep cool, measured directly rather than es
 [See this cycle on the map](https://beattheheat.asia/story/#loop-energypoverty)
 
 The heat credit squeezeEvidence emerging
-*****A**A**A**A*
-6 studies · 1 peer-reviewed · 4 from the region
+*****A**A**A**A**A*
+7 studies · 1 peer-reviewed · 5 from the region
 
 Heat empties shops and small firms miss repayments. Banks tighten credit, so firms can’t afford to adapt, and the next heatwave hits harder.
 
@@ -149,39 +152,13 @@ Its limit: About climate shocks in general, not heat alone.
 Its limit: Self-reported, from one city in one season.
 - News reports **[Passenger vehicle retail sales dip 7% in June as heatwave curtails showroom visits](https://www.orissapost.com/passenger-vehicle-retail-sales-dip-7-in-june-as-heatwave-curtails-showroom-visits/amp/)** Federation of Automobile Dealers Associations, reported by Orissa Post, 2024 · India · National car retail, one month
 Its limit: Dealers’ own account; the link to their loans is not measured.
+- Other studies and reports **[Heat, informality, and misallocation: firm adaptation in the short and long run](https://documents1.worldbank.org/curated/en/099458501082642499/pdf/IDU-f25e6153-5245-489e-abe5-5782be51cc52.pdf)** World Bank, 2026 · India · Sample: records of 42 million firms
+Hotter years are linked with smaller firms and with workers moving into smaller, informal ones. **Effect:** firms 11.6% smaller in a year 1°C hotter **What was measured:** firm size and informality **Kind of result:** observational association **How far it travels:** Evidence from the place studied
+Its limit: A working paper; an association across firms, which does not follow any one worker's pay.
 
 Open question: [How do small firms and their lenders in Asia respond when a heatwave empties streets and shops?](#q-credit-squeeze)
 
 [See this cycle on the map](https://beattheheat.asia/story/#loop-squeeze)
-
-The lost-schooling loopEvidence emerging
-*****A**A****A*
-6 studies · 3 peer-reviewed · 3 from the region
-
-Children pulled out of school earn less as adults, and poorer families pull more children out of school.
-
-**A girl in her early teens**When heat closes her school for weeks and money is tight at home, she starts helping her mother instead. She falls behind, and each year it becomes harder for her family to send her back.
-
-A composite, drawn from the evidence for this cycle. Not a real person.
-
-- Peer-reviewed **[Heat and Learning](https://www.aeaweb.org/doi/10.1257/pol.20180612)** Park, Goodman, Hurwitz and Smith, American Economic Journal: Economic Policy, 2020 · United States · 10 million students
-Its limit: US schools and tests; the size of the effect in Asian classrooms is not known.
-- Official and agency **[Learning interrupted: global snapshot of climate-related school disruptions in 2024](https://www.unicef.org/reports/learning-interrupted-global-snapshot-2024)** UNICEF, 2025 · Global, by region · Global count from news and official reports
-Its limit: Counts students affected by closures or shorter days, not learning lost.
-- News reports **[Thousands of Philippine schools suspend in-person classes due to heat](https://www.malaymail.com/news/world/2024/04/05/thousands-of-philippine-schools-suspend-in-person-classes-due-to-heat-says-education-dept/127511)** AFP via Malay Mail, April 2024 · Philippines · 5,288 schools, April 2024
-Its limit: A snapshot of one week, from official figures quoted in the press.
-- News reports **[Extreme heat forces school closures across Asia, affecting millions of students](https://www.nbcnews.com/news/world/schools-close-extreme-heat-philippines-bangladesh-asia-rcna149485)** NBC News, 2024 · Bangladesh and Cambodia · National, April 2024
-Its limit: News figures from official announcements.
-- Peer-reviewed **[Living through the heat: How urban children and young people experience and envision healthier cities](https://pmc.ncbi.nlm.nih.gov/articles/PMC12571289/)** Bwire et al., PLOS Global Public Health, 2025 · Accra, Kumasi, Ouagadougou, Port Harcourt, Manila and Dar es Salaam · Sample: 2,269 responses
-In six cities including Manila, young people and parents described the health symptoms and disruption to daily life that heat waves brought, and named the changes they wanted in their cities. **What was measured:** clinical health outcome, learning or work performance **Kind of result:** participant-reported experience **How far it travels:** Evidence from a comparable setting
-Its limit: An online survey recruited through advertisements, so it misses people without internet access; one Asian city.
-- Peer-reviewed **[Heat illness surveillance in schoolboys participating in physical education class in tropical climate: an analytical prospective descriptive study](https://pmc.ncbi.nlm.nih.gov/articles/PMC3400060/)** Somboonwong et al., BMJ Open, 2012 · a primary school in Bangkok, Thailand · Sample: 457 schoolboys
-Ear temperature, heart rate and hydration were measured in outdoor physical education in Bangkok; heat illness was more likely among children who were overweight or poorly hydrated. Lessons can be timed and planned around this. **What was measured:** physiological strain, clinical health outcome **Kind of result:** measured result **How far it travels:** Evidence from the place studied
-Its limit: One school, boys only, convenience sample, ear temperature rather than core.
-
-Open question: [How much learning do children lose in hot classrooms and heat closures in Asia?](#q-classroom-heat)
-
-[See this cycle on the map](https://beattheheat.asia/story/#loop-school)
 
 The displacement loopEvidence emerging
 *A****A******A*
@@ -214,6 +191,38 @@ Open question: [Does heat, on its own, push people to move within Asian countrie
 
 [See this cycle on the map](https://beattheheat.asia/story/#loop-displacement)
 
+The lost-schooling loopEvidence emerging
+*****A**A**A****A*
+7 studies · 3 peer-reviewed · 4 from the region
+
+Children pulled out of school earn less as adults, and poorer families pull more children out of school.
+
+**A girl in her early teens**When heat closes her school for weeks and money is tight at home, she starts helping her mother instead. She falls behind, and each year it becomes harder for her family to send her back.
+
+A composite, drawn from the evidence for this cycle. Not a real person.
+
+- Peer-reviewed **[Heat and Learning](https://www.aeaweb.org/doi/10.1257/pol.20180612)** Park, Goodman, Hurwitz and Smith, American Economic Journal: Economic Policy, 2020 · United States · 10 million students
+Its limit: US schools and tests; the size of the effect in Asian classrooms is not known.
+- Official and agency **[Learning interrupted: global snapshot of climate-related school disruptions in 2024](https://www.unicef.org/reports/learning-interrupted-global-snapshot-2024)** UNICEF, 2025 · Global, by region · Global count from news and official reports
+Its limit: Counts students affected by closures or shorter days, not learning lost.
+- News reports **[Thousands of Philippine schools suspend in-person classes due to heat](https://www.malaymail.com/news/world/2024/04/05/thousands-of-philippine-schools-suspend-in-person-classes-due-to-heat-says-education-dept/127511)** AFP via Malay Mail, April 2024 · Philippines · 5,288 schools, April 2024
+Its limit: A snapshot of one week, from official figures quoted in the press.
+- News reports **[Extreme heat forces school closures across Asia, affecting millions of students](https://www.nbcnews.com/news/world/schools-close-extreme-heat-philippines-bangladesh-asia-rcna149485)** NBC News, 2024 · Bangladesh and Cambodia · National, April 2024
+Its limit: News figures from official announcements.
+- Other studies and reports **[Threshold effects of extreme heat on schooling and child labor in rural Bangladesh](https://hdl.handle.net/10568/180558)** CGIAR, 2025 · Rural Bangladesh ·
+Beyond 36°C, more hot days are linked with less school and more child labour, mostly for girls who take on more housework. **Effect:** 3.1 percentage points lower attendance for each extra day above 36°C **What was measured:** schooling and child labour **Kind of result:** observational association **How far it travels:** Evidence from the place studied
+Its limit: A working paper; an association that does not show which protection would keep a girl in class.
+- Peer-reviewed **[Living through the heat: How urban children and young people experience and envision healthier cities](https://pmc.ncbi.nlm.nih.gov/articles/PMC12571289/)** Bwire et al., PLOS Global Public Health, 2025 · Accra, Kumasi, Ouagadougou, Port Harcourt, Manila and Dar es Salaam · Sample: 2,269 responses
+In six cities including Manila, young people and parents described the health symptoms and disruption to daily life that heat waves brought, and named the changes they wanted in their cities. **What was measured:** clinical health outcome, learning or work performance **Kind of result:** participant-reported experience **How far it travels:** Evidence from a comparable setting
+Its limit: An online survey recruited through advertisements, so it misses people without internet access; one Asian city.
+- Peer-reviewed **[Heat illness surveillance in schoolboys participating in physical education class in tropical climate: an analytical prospective descriptive study](https://pmc.ncbi.nlm.nih.gov/articles/PMC3400060/)** Somboonwong et al., BMJ Open, 2012 · a primary school in Bangkok, Thailand · Sample: 457 schoolboys
+Ear temperature, heart rate and hydration were measured in outdoor physical education in Bangkok; heat illness was more likely among children who were overweight or poorly hydrated. Lessons can be timed and planned around this. **What was measured:** physiological strain, clinical health outcome **Kind of result:** measured result **How far it travels:** Evidence from the place studied
+Its limit: One school, boys only, convenience sample, ear temperature rather than core.
+
+Open question: [How much learning do children lose in hot classrooms and heat closures in Asia?](#q-classroom-heat)
+
+[See this cycle on the map](https://beattheheat.asia/story/#loop-school)
+
 The dying-green loopEvidence emerging
 ***A****A**A*
 5 studies · 5 peer-reviewed · 3 from the region
@@ -240,33 +249,6 @@ Its limit: Snowball sample of people fluent in English, Hindi or Tamil.
 Open question: [Which street trees in humid Asian cities survive repeated heatwaves, and what care keeps them alive?](#q-street-trees)
 
 [See this cycle on the map](https://beattheheat.asia/story/#loop-deadgreen)
-
-The farm-debt loopEvidence emerging
-*A**A**A****A**A*
-6 studies · 3 peer-reviewed · 5 from the region
-
-A failed harvest pushes farmers into debt. Debt leaves less for seed, water and fertiliser, so the next harvest fails more easily.
-
-**A wheat farmer before the harvest**A heatwave at the wrong moment shrinks the grain, and the harvest does not cover what he borrowed. With the loan still open, he buys less seed and fertiliser, and the next crop is more fragile.
-
-A composite, drawn from the evidence for this cycle. Not a real person.
-
-- Peer-reviewed **[Crop-damaging temperatures increase suicide rates in India](https://pmc.ncbi.nlm.nih.gov/articles/PMC5565417/)** Carleton, PNAS, 2017 · India · National, 1967–2013
-Its limit: An association that has been debated; it does not prove debt is the cause.
-- Peer-reviewed **[Extreme heat effects on wheat senescence in India](https://fsi.stanford.edu/node/26622)** Lobell, Sibley and Ortiz-Monasterio, Nature Climate Change, 2012 · Northern India · Wheat region, satellite records
-Its limit: About wheat only; it shows how models can miss losses.
-- Peer-reviewed **[Rice yields decline with higher night temperature from global warming](https://doi.org/10.1073/pnas.0403720101)** Peng et al., PNAS, 2004 · Los Baños, Philippines · One research farm, 1992–2003
-Its limit: One site; later studies find varied effects across regions.
-- Other studies and reports **[Extreme Heat and Agriculture — FAO-WMO Joint Report](https://www.un.org/climatesecuritymechanism/sites/default/files/2026-05/FAO-WMO-Extreme-Heat-Report-2026_en.pdf)** FAO and WMO, 2026 · Worldwide · Global, since 1961
-Its limit: A global estimate; it does not trace farm debt in South or Southeast Asia.
-- Other studies and reports **[Heat Wave 2022: Causes, Impacts and Way Forward for Indian Agriculture (Technical Bulletin No. 01/2022)](https://www.icar-crida.res.in/assets/img/Technicalblletins/Heat%20wave%202022%20-%20Causes%20Impacts%20and%20way%20forward%20for%20Indian%20Agriculture.pdf)** ICAR-CRIDA, 2022 · Bathinda and Faridkot, Punjab, India · District field observations, 2022 heatwave
-Its limit: Reported by the research body that promotes the technologies; not an independent evaluation.
-- Other studies and reports **[Wheat Versus Heat](https://www.cimmyt.org/blogs/wheat-versus-heat/)** CIMMYT, 2022 · North-Western Plains, India · Regional reading of the 2022 season
-Its limit: An expert reading of one season, not a measured trial.
-
-Open question: [When heat cuts a harvest, how often does debt follow, and what helps farmers recover?](#q-farm-debt)
-
-[See this cycle on the map](https://beattheheat.asia/story/#loop-farmdebt)
 
 The green-displacement loopEvidence emerging
 *****A******A**A*
@@ -300,9 +282,45 @@ Open question: [When Asian cities add parks and trees, do rents rise and do resi
 
 [See this cycle on the map](https://beattheheat.asia/story/#loop-greendisplace)
 
+The farm-debt loopEvidence emerging
+*A**A**A****A**A**A**A**A*
+9 studies · 5 peer-reviewed · 8 from the region
+
+A failed harvest pushes farmers into debt. Debt leaves less for seed, water and fertiliser, so the next harvest fails more easily.
+
+**A wheat farmer before the harvest**A heatwave at the wrong moment shrinks the grain, and the harvest does not cover what he borrowed. With the loan still open, he buys less seed and fertiliser, and the next crop is more fragile.
+
+A composite, drawn from the evidence for this cycle. Not a real person.
+
+- Peer-reviewed **[Crop-damaging temperatures increase suicide rates in India](https://pmc.ncbi.nlm.nih.gov/articles/PMC5565417/)** Carleton, PNAS, 2017 · India · National, 1967–2013
+Its limit: An association that has been debated; it does not prove debt is the cause.
+- Peer-reviewed **[Extreme heat effects on wheat senescence in India](https://fsi.stanford.edu/node/26622)** Lobell, Sibley and Ortiz-Monasterio, Nature Climate Change, 2012 · Northern India · Wheat region, satellite records
+Its limit: About wheat only; it shows how models can miss losses.
+- Peer-reviewed **[Rice yields decline with higher night temperature from global warming](https://doi.org/10.1073/pnas.0403720101)** Peng et al., PNAS, 2004 · Los Baños, Philippines · One research farm, 1992–2003
+Its limit: One site; later studies find varied effects across regions.
+- Other studies and reports **[Extreme Heat and Agriculture — FAO-WMO Joint Report](https://www.un.org/climatesecuritymechanism/sites/default/files/2026-05/FAO-WMO-Extreme-Heat-Report-2026_en.pdf)** FAO and WMO, 2026 · Worldwide · Global, since 1961
+Its limit: A global estimate; it does not trace farm debt in South or Southeast Asia.
+- Other studies and reports **[Heat Wave 2022: Causes, Impacts and Way Forward for Indian Agriculture (Technical Bulletin No. 01/2022)](https://www.icar-crida.res.in/assets/img/Technicalblletins/Heat%20wave%202022%20-%20Causes%20Impacts%20and%20way%20forward%20for%20Indian%20Agriculture.pdf)** ICAR-CRIDA, 2022 · Bathinda and Faridkot, Punjab, India · District field observations, 2022 heatwave
+Its limit: Reported by the research body that promotes the technologies; not an independent evaluation.
+- Other studies and reports **[Wheat Versus Heat](https://www.cimmyt.org/blogs/wheat-versus-heat/)** CIMMYT, 2022 · North-Western Plains, India · Regional reading of the 2022 season
+Its limit: An expert reading of one season, not a measured trial.
+- Peer-reviewed **[Impact of adoption of heat-stress tolerant maize hybrid on yield and profitability: evidence from Terai region of Nepal](https://doi.org/10.3389/fsufs.2023.1101717)** Frontiers in Sustainable Food Systems, 2023 · Terai, Nepal · Sample: 404 households
+Households that grew heat-tolerant maize in the hot spring season reported higher yields and income than similar households that did not. **Effect:** 16% higher yield and 44% higher income **What was measured:** yield and income **Kind of result:** observational association **How far it travels:** Evidence from the place studied
+Its limit: Compares adopters with others; does not record the heat or hours of the people working the crop.
+- Other studies and reports **[Sowing time matters: advancing rice and wheat sowing shape system productivity](https://hdl.handle.net/10568/178987)** CGIAR, 2025 · Seven districts of Bihar, India · Sample: two years of field data
+Wheat sown early avoided most of the days above 30°C that late wheat met while the grain filled. **Effect:** 0.5 to 0.6 tonnes more wheat per hectare with early sowing **What was measured:** yield **Kind of result:** observational association **How far it travels:** Evidence from the place studied
+Its limit: A working paper on yield; does not record what the earlier calendar asked of the people doing the work.
+- Peer-reviewed **[Developing climate information services for aquaculture in Bangladesh: a decision framework for managing temperature and rainfall variability-induced risks](https://doi.org/10.3389/fsufs.2021.677069)** Frontiers in Sustainable Food Systems, 2021 · Bangladesh · Sample: 800 fish-farming households
+Fish farmers named the pond decisions that heat and rain affect, month by month, and how early a forecast would have to arrive to change them. **What was measured:** climate information needs **Kind of result:** participant-reported experience **How far it travels:** Evidence from the place studied
+Its limit: Shows which information would help, not whether using it saved fish or income.
+
+Open question: [When heat cuts a harvest, how often does debt follow, and what helps farmers recover?](#q-farm-debt)
+
+[See this cycle on the map](https://beattheheat.asia/story/#loop-farmdebt)
+
 The reactive-spending loopEvidence emerging
-*A******A**A**A**A**A**A**A**A*******
-14 studies · 5 peer-reviewed · 9 from the region
+*A******A**A**A**A**A**A**A**A**A*******
+15 studies · 5 peer-reviewed · 10 from the region
 
 Stretched budgets skimp on prevention. Emergencies multiply, and costly emergency response stretches budgets further.
 
@@ -332,6 +350,9 @@ Its limit: A report; its road map is a proposal.
 - Peer-reviewed **[How are Indian cities adapting to extreme heat? Insights on heat risk governance and incremental adaptation from ten urban Heat Action Plans](https://doi.org/10.1371/journal.pclm.0000484)** Singh et al., PLOS Climate, 2024 · ten Indian cities with Heat Action Plans · Sample: ten Heat Action Plans; 25 in-depth interviews with plan designers, funders and implementers
 A review of ten city Heat Action Plans and 25 interviews finds heat planning in Indian cities largely incremental: governance, capacities and finance carry the institutional thinness of climate governance and a hangover of relief-oriented disaster management, and actions such as water kiosks and awareness campaigns are rarely joined by system-wide measures such as heat-resilient building codes. **What was measured:** institutional uptake and sustained operation **Kind of result:** author interpretation **How far it travels:** Evidence from a comparable setting
 Its limit: A document review and interviews; describes plans and governance, not health outcomes.
+- Modelled or projected **[Prioritizing heat mitigation actions in Indian cities: a cost-benefit analysis under climate change scenarios](https://documents1.worldbank.org/curated/en/099304410282418477/pdf/IDU-4636d4df-ab37-4460-8579-7779c8690438.pdf)** World Bank, 2024 · Lucknow, Chennai and Surat, India ·
+A cost and benefit model finds the largest ratios for early warning and lower, steadier ones for greening. **Effect:** about 3 to 1 for urban greening; more than 50 to 1 for early warning **What was measured:** costs and benefits **Kind of result:** modelled result **How far it travels:** Evidence from the place studied
+Its limit: Modelled. The warning ratio depends on people being able to act, and the paper says moving work hours is hard in practice.
 - Peer-reviewed **[Building Resilience to Climate Change: Pilot Evaluation of the Impact of India's First Heat Action Plan on All-Cause Mortality](https://pmc.ncbi.nlm.nih.gov/articles/PMC6236972/)** Hess et al., Journal of Environmental and Public Health, 2018 · Ahmedabad, India · Sample: daily all-cause deaths
 After Ahmedabad adopted its heat action plan, hot days were associated with fewer excess deaths than before, with the largest declines at the highest temperatures. A before and after comparison cannot separate the plan from other changes in the city. **Effect:** an estimated 1,190 (95% CI 162 to 2,218) deaths avoided a year; the authors call it a pilot evaluation **What was measured:** clinical health outcome, institutional uptake and sustained operation **Kind of result:** observational association **How far it travels:** Evidence from the place studied
 Its limit: Two summers after; no control city; other changes in those years.
@@ -814,8 +835,8 @@ Open question: [Does a practical cooling package for workers' dormitories improv
 [See this cycle on the map](https://beattheheat.asia/story/#loop-sleep)
 
 The poverty–heat trapWell established
-*A****A******A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A****A*****
-32 studies · 13 peer-reviewed · 26 from the region
+*A****A******A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A****A*****
+33 studies · 13 peer-reviewed · 27 from the region
 
 People who can’t afford to stop working fall ill. Illness costs income, and lost income makes stopping even less affordable.
 
@@ -874,6 +895,9 @@ Its limit: A case study by CGAP drawing on programme records; not an impact eval
 - Peer-reviewed **[Effects of occupational heat exposure on female brick workers in West Bengal, India](https://doi.org/10.3402/gha.v7.21923)** Sett et al., Global Health Action, 2014 · brickfields in West Bengal, India · Sample: 120 women (questionnaire); 40 (cardiac strain and walking speed)
 Over eight months in brickfields, women moulding bricks showed higher cardiac strain on hotter days; women carrying bricks slowed their walking to cope, and so lost part of their piece-rate earnings. **Effect:** about 2% of productivity lost for every degree of temperature rise; weekly productivity fell linearly above a maximum air temperature of 34.9°C **What was measured:** physiological strain, income and financial security **Kind of result:** measured result **How far it travels:** Evidence from the place studied
 Its limit: A small sample in one district's brickfields; productivity from weekly records, not wages paid.
+- Other studies and reports **[An unsustainable life: the impact of heat on health and the economy of Bangladesh](https://documents1.worldbank.org/curated/en/099111024033034518/pdf/P168901-70ed6ce2-aaea-42b2-afab-8484b7b75125.pdf)** World Bank, 2024 · Bangladesh · Sample: more than 16,000 people in two rounds, 2024
+A two-season survey found more signs of depression and more lost workdays in the hot season. **Effect:** signs of depression in 20.0% in summer and 16.2% in winter **What was measured:** mental health and workdays **Kind of result:** participant-reported experience **How far it travels:** Evidence from the place studied
+Its limit: Self-reported, one year; summer and winter differ in more than heat.
 - Peer-reviewed **[Association between Ambient Temperature and Severe Diarrhoea in the National Capital Region, Philippines](https://pmc.ncbi.nlm.nih.gov/articles/PMC8346076/)** Chua et al., International Journal of Environmental Research and Public Health, 2021 · three districts of the National Capital Region (Philippines) · Sample: 12 years of weekly cases
 In Metro Manila, deaths from severe diarrhoea were 53% higher in the hottest weeks than at the minimum-risk temperature, and hospital admissions with dehydration 27% higher. **Effect:** 53.3% (95% CI 29.4% to 81.7%); 27.1% (0.7% to 60.4%) **What was measured:** clinical health outcome **Kind of result:** observational association **How far it travels:** Evidence from the place studied
 Its limit: Ecological weekly data; water supply and sanitation were not measured, so how much they offset the risk is unknown.
@@ -1060,11 +1084,11 @@ Opened 31 October 2026 · Advanced 1 December 2026: Household surveys in India a
 
 **Scale**: One country, one survey round
 
-- The lost-schooling loop · Uncertain
+- The lost-schooling loop · Advanced, not answered
 
 ### How much learning do children lose in hot classrooms and heat closures in Asia?
 
-Opened 31 October 2026. [How the commons is growing](https://beattheheat.asia/growing/)
+Opened 31 October 2026 · Advanced 21 December 2026: In rural Bangladesh, days above 36°C are linked with girls missing school to do more work at home, so a cooler classroom is only part of the answer; learning itself was not measured. [How the commons is growing](https://beattheheat.asia/growing/)
 
 **What we have**: Strong evidence from schools in the United States, and counts of closures in Asia that measure days lost rather than learning lost. [The studies](#ev-school)
 
@@ -1456,11 +1480,11 @@ Opened 7 November 2026. [How the commons is growing](https://beattheheat.asia/gr
 
 **Scale**: Illustrative: four health facilities for six months
 
-- The energy-poverty trap · Uncertain
+- The energy-poverty trap · Advanced, not answered
 
 ### Does cooling matched to local heat reduce strain in homes without adding bills people cannot afford?
 
-Opened 7 November 2026. [How the commons is growing](https://beattheheat.asia/growing/)
+Opened 7 November 2026 · Advanced 21 December 2026: A 72-hour test in lived-in Indonesian homes measured about 1.5°C from foil under the roof; strain, sleep and bills were not measured. [How the commons is growing](https://beattheheat.asia/growing/)
 
 **What we have**: Short laboratory trials show fans help in some conditions and not others; there is no household evidence in the region. [The studies](#ev-energypoverty)
 
@@ -1746,6 +1770,18 @@ Opened 21 December 2026. [How the commons is growing](https://beattheheat.asia/g
 
 **Scale**: Illustrative: about a hundred workers in two settings over one hot season
 
+- The farm-debt loop · Uncertain
+
+### When a new sowing date or seed saves a crop from heat, what happens to the people who work that season?
+
+Opened 21 December 2026. [How the commons is growing](https://beattheheat.asia/growing/)
+
+**What we have**: Studies in Bihar and Nepal's Terai record better yields; neither records the hours, heat or pay of the people weeding and harvesting. [The studies](#ev-farmdebt)
+
+**What could answer it (our suggestion)**: Add three questions to a yield trial: who worked, at what hours, and what they earned, for the old calendar and the new one.
+
+**Scale**: Illustrative: two villages and two seasons, alongside a trial that already measures yield.
+
 - The reactive-spending loop · Uncertain
 
 ### How do heat-health pilots in Southeast Asia keep their institutional footing once their first funding ends?
@@ -1762,7 +1798,7 @@ Know of a study that answers one of these, or a better question? [Tell us](https
 
 This map keeps growing. Each week, a harvest asks open research services for new studies on heat and health, passive cooling and heat finance in South and Southeast Asia: Europe PMC (which includes PubMed and preprints), Crossref (including SSRN, World Bank and ADB papers), arXiv, OpenAlex (including university repositories), the World Bank’s document library and WHO’s repository. Studies set in the region that report new data are queued, with their sample size, place, climate zone, effect size, unit cost and shortcomings copied from the abstract where the abstract states them.
 
-Nothing reaches this map until a reviewer has read the study, written its finding in their own words, graded it and chosen the cycle it speaks to. So far, 132 studies have been added this way; each is marked in its cycle above. Studies that were queued but not added are not judged here: many are simply outside what this map covers.
+Nothing reaches this map until a reviewer has read the study, written its finding in their own words, graded it and chosen the cycle it speaks to. So far, 140 studies have been added this way; each is marked in its cycle above. Studies that were queued but not added are not judged here: many are simply outside what this map covers.
 
 - **[Economic evaluation of adaptation interventions to reduce the adverse health effects of temperature extremes: a systematic review](https://doi.org/10.1186/s13561-026-00840-x)** Peer-reviewed study · Many countries (17 evaluations) · [The reactive-spending loop](#ev-reactive) · 2026-12-study-updates
 - **[A systematic review of ambient heat and sleep in a warming climate](https://doi.org/10.1016/j.smrv.2024.101915)** Peer-reviewed study · Worldwide · [The sleepless-nights loop](#ev-sleep) · 2026-12-study-updates

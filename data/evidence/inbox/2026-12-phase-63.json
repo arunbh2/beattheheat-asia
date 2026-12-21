@@ -1,0 +1,170 @@
+{
+ "week": "2026-12-phase-63",
+ "note": "Studies, field tests and models found while reading the C40 Knowledge Hub and seven groups of institutions (research/2026-12/phase-63/); sources checked in data/inbox/2026-12-phase-63/; reviewed in a Claude Code session; merging the pull request is the sign-off. No expert has reviewed these entries.",
+ "candidates": [
+  {
+   "id": "p63-wb-indonesia-homes",
+   "decision": "accept",
+   "title": "Thermal resilience by design: combatting extreme heat with passive design solutions for low-income housing",
+   "url": "https://documents1.worldbank.org/curated/en/099101325100012491/pdf/P179408-8be195bb-5c2f-4f8e-9373-8eac56af3ab9.pdf",
+   "first_author": "World Bank",
+   "venue": "",
+   "date": "2025",
+   "review": {
+    "cycle": "energypoverty",
+    "grade": "other",
+    "where": "Indonesia",
+    "effect_size": "2.35°C cooler indoors than out under foil insulation, against 0.86°C in an untreated home",
+    "finding": "Sensors in low-income homes people were living in recorded the largest indoor and outdoor gap under foil roof insulation, about 1.5°C more than in an untreated home.",
+    "limit": "A 72-hour test; says nothing yet about a whole season, sleep or bills.",
+    "outcome": "indoor temperature",
+    "result_kind": "measured result",
+    "transfer": "local"
+   }
+  },
+  {
+   "id": "p63-wb-three-cities",
+   "decision": "accept",
+   "title": "Prioritizing heat mitigation actions in Indian cities: a cost-benefit analysis under climate change scenarios",
+   "url": "https://documents1.worldbank.org/curated/en/099304410282418477/pdf/IDU-4636d4df-ab37-4460-8579-7779c8690438.pdf",
+   "first_author": "World Bank",
+   "venue": "",
+   "date": "2024",
+   "review": {
+    "cycle": "reactive",
+    "grade": "model",
+    "where": "Lucknow, Chennai and Surat, India",
+    "effect_size": "about 3 to 1 for urban greening; more than 50 to 1 for early warning",
+    "finding": "A cost and benefit model finds the largest ratios for early warning and lower, steadier ones for greening.",
+    "limit": "Modelled. The warning ratio depends on people being able to act, and the paper says moving work hours is hard in practice.",
+    "outcome": "costs and benefits",
+    "result_kind": "modelled result",
+    "transfer": "local"
+   }
+  },
+  {
+   "id": "p63-wb-bd-health",
+   "decision": "accept",
+   "title": "An unsustainable life: the impact of heat on health and the economy of Bangladesh",
+   "url": "https://documents1.worldbank.org/curated/en/099111024033034518/pdf/P168901-70ed6ce2-aaea-42b2-afab-8484b7b75125.pdf",
+   "first_author": "World Bank",
+   "venue": "",
+   "date": "2024",
+   "review": {
+    "cycle": "poverty",
+    "grade": "other",
+    "where": "Bangladesh",
+    "sample_size": "more than 16,000 people in two rounds, 2024",
+    "effect_size": "signs of depression in 20.0% in summer and 16.2% in winter",
+    "finding": "A two-season survey found more signs of depression and more lost workdays in the hot season.",
+    "limit": "Self-reported, one year; summer and winter differ in more than heat.",
+    "outcome": "mental health and workdays",
+    "result_kind": "participant-reported experience",
+    "transfer": "local"
+   }
+  },
+  {
+   "id": "p63-wb-firms",
+   "decision": "accept",
+   "title": "Heat, informality, and misallocation: firm adaptation in the short and long run",
+   "url": "https://documents1.worldbank.org/curated/en/099458501082642499/pdf/IDU-f25e6153-5245-489e-abe5-5782be51cc52.pdf",
+   "first_author": "World Bank",
+   "venue": "",
+   "date": "2026",
+   "review": {
+    "cycle": "squeeze",
+    "grade": "other",
+    "where": "India",
+    "sample_size": "records of 42 million firms",
+    "effect_size": "firms 11.6% smaller in a year 1°C hotter",
+    "finding": "Hotter years are linked with smaller firms and with workers moving into smaller, informal ones.",
+    "limit": "A working paper; an association across firms, which does not follow any one worker's pay.",
+    "outcome": "firm size and informality",
+    "result_kind": "observational association",
+    "transfer": "local"
+   }
+  },
+  {
+   "id": "p63-cg-bd-school",
+   "decision": "accept",
+   "title": "Threshold effects of extreme heat on schooling and child labor in rural Bangladesh",
+   "url": "https://hdl.handle.net/10568/180558",
+   "first_author": "CGIAR",
+   "venue": "",
+   "date": "2025",
+   "review": {
+    "cycle": "school",
+    "grade": "other",
+    "where": "Rural Bangladesh",
+    "effect_size": "3.1 percentage points lower attendance for each extra day above 36°C",
+    "finding": "Beyond 36°C, more hot days are linked with less school and more child labour, mostly for girls who take on more housework.",
+    "limit": "A working paper; an association that does not show which protection would keep a girl in class.",
+    "outcome": "schooling and child labour",
+    "result_kind": "observational association",
+    "transfer": "local"
+   }
+  },
+  {
+   "id": "p63-cg-nepal-maize",
+   "decision": "accept",
+   "title": "Impact of adoption of heat-stress tolerant maize hybrid on yield and profitability: evidence from Terai region of Nepal",
+   "url": "https://doi.org/10.3389/fsufs.2023.1101717",
+   "first_author": "Frontiers in Sustainable Food Systems",
+   "venue": "",
+   "date": "2023",
+   "review": {
+    "cycle": "farmdebt",
+    "grade": "peer",
+    "where": "Terai, Nepal",
+    "sample_size": "404 households",
+    "effect_size": "16% higher yield and 44% higher income",
+    "finding": "Households that grew heat-tolerant maize in the hot spring season reported higher yields and income than similar households that did not.",
+    "limit": "Compares adopters with others; does not record the heat or hours of the people working the crop.",
+    "outcome": "yield and income",
+    "result_kind": "observational association",
+    "transfer": "local"
+   }
+  },
+  {
+   "id": "p63-cg-bihar-wheat",
+   "decision": "accept",
+   "title": "Sowing time matters: advancing rice and wheat sowing shape system productivity",
+   "url": "https://hdl.handle.net/10568/178987",
+   "first_author": "CGIAR",
+   "venue": "",
+   "date": "2025",
+   "review": {
+    "cycle": "farmdebt",
+    "grade": "other",
+    "where": "Seven districts of Bihar, India",
+    "sample_size": "two years of field data",
+    "effect_size": "0.5 to 0.6 tonnes more wheat per hectare with early sowing",
+    "finding": "Wheat sown early avoided most of the days above 30°C that late wheat met while the grain filled.",
+    "limit": "A working paper on yield; does not record what the earlier calendar asked of the people doing the work.",
+    "outcome": "yield",
+    "result_kind": "observational association",
+    "transfer": "local"
+   }
+  },
+  {
+   "id": "p63-cg-bd-fish",
+   "decision": "accept",
+   "title": "Developing climate information services for aquaculture in Bangladesh: a decision framework for managing temperature and rainfall variability-induced risks",
+   "url": "https://doi.org/10.3389/fsufs.2021.677069",
+   "first_author": "Frontiers in Sustainable Food Systems",
+   "venue": "",
+   "date": "2021",
+   "review": {
+    "cycle": "farmdebt",
+    "grade": "peer",
+    "where": "Bangladesh",
+    "sample_size": "800 fish-farming households",
+    "finding": "Fish farmers named the pond decisions that heat and rain affect, month by month, and how early a forecast would have to arrive to change them.",
+    "limit": "Shows which information would help, not whether using it saved fish or income.",
+    "outcome": "climate information needs",
+    "result_kind": "participant-reported experience",
+    "transfer": "local"
+   }
+  }
+ ]
+}

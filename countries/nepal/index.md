@@ -1,6 +1,6 @@
 Title: Nepal: heat country snapshot
 Address: https://beattheheat.asia/countries/nepal/
-Updated: 2026-12-13
+Updated: 2026-12-21
 Licence: CC BY 4.0
 
 > Extreme heat in Nepal: plans, warnings, rules at work, cooling, money for protection, cities, programmes and who is working on it.
@@ -650,7 +650,10 @@ Companies describe their own products; being listed is not a recommendation. A s
 
 ## Read on the newest pages
 
-The lines on Common Shade's newest pages that name this place, each in its document's own checked words. 3 of the 14 newest pages name Nepal.
+The lines on Common Shade's newest pages that name this place, each in its document's own checked words. 4 of the 14 newest pages name Nepal.
+
+- [From seed to plate](https://beattheheat.asia/understand/food-and-agriculture/)
+- In Nepal's Terai, a survey of 404 households links heat-tolerant maize with 16% higher yield and 44% higher income in the hot spring season. It asks how the crop did, not how the people working that season did. Source: [Frontiers in Sustainable Food Systems, 2023](https://doi.org/10.3389/fsufs.2023.1101717)
 
 - [Workplace heat law in Asia](https://beattheheat.asia/act/workplace-heat-law/)
 - Nepal's Labour Act, 2017 requires employers to formulate and implement a policy on safety and health at the workplace, and to make a safe environment for work through appropriate safety and health arrangements. Source: [Nepal Law Commission (FAOLEX copy), 2017](https://faolex.fao.org/docs/pdf/NEP225978.pdf)

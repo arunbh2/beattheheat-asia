@@ -52,6 +52,9 @@ What would make advice to stop working possible to follow?
 - Implementer or industry report The Prudence Foundation, HERA's partner in Thailand, reports HERA's findings from workshops with 299 women workers across eight provinces, who described headaches, dizziness, fainting and heat rashes they link to extreme heat; the two counts come from HERA's page and the foundation's article and are not added together. (What participants reported) [Prudence Foundation (Prudential plc)](https://www.prudentialplc.com/en/sustainability-social-impact/prudence-foundation/news-and-publications/How-Extreme-Heat-is-Reshaping-Womens-Lives-in-Thailand/), 2026
 - Qualitative study In interviews with 54 workers in Dhaka, some garment workers said they drank less because a trip to the toilet cost them output, and most construction and transport workers said their worksites had no toilet. (What participants reported) [Climate Rights International](https://cri.org/reports/my-body-is-burning-extreme-heat-and-labor-rights-in-bangladesh/), 2025
 - Systematic review Whether heat strain builds up over consecutive work days is still open: a systematic review found only five closely controlled studies, and none measured a build-up. None of them followed what happens at home between shifts. (A review's reading of other studies) [Applied Physiology, Nutrition, and Metabolism](https://doi.org/10.1139/apnm-2024-0391), 2025
+- Study In a 2021 trial in Dhaka, households received 4,500 taka ahead of heat, during a lockdown. Asked 15 days later, about 45% said it made up for income lost to the heat alone. These are the recipients' own reports, with no comparison group. (What participants reported) [Anticipation Hub](https://www.anticipation-hub.org/news/the-story-of-heatwave-anticipatory-action-in-dhaka-bangladesh), 2021
+- Study Using records of 42 million firms in India, a World Bank study links a 1°C hotter year with firms that are 11.6% smaller, and with workers moving to smaller, informal firms, where protection at work is harder to find. (Observational association, not proof of cause) [World Bank](https://documents1.worldbank.org/curated/en/099458501082642499/pdf/IDU-f25e6153-5245-489e-abe5-5782be51cc52.pdf), 2026
+- Systematic review Learning from elsewhere: some countries insure the stoppage itself. ILO describes schemes that let employers stop work in dangerous weather while insurance covers wages; Italian employers can claim when it passes 35°C, or below that when humidity is high. (A review's reading of other studies) [International Labour Organization](https://www.ilo.org/resource/article/addressing-impacts-extreme-heat-through-social-protection), 2026
 
 Each line says what kind of evidence it is. Guidance recommends; a study observes; a report describes what an organisation did. None of them alone shows that a measure improved health.
 
@@ -66,6 +69,41 @@ The physical measure stays the same: **A shaded rest area with drinking water at
 - **Output targets:** Rest does not mean falling behind. Workers make up rest time later, or skip it. *What would change it: Targets and delivery dates that move in heat, agreed with buyers where they set them.*
 - **Care around the shift:** Breaks can be taken as planned. Skipping breaks to finish early becomes the only way to meet care needs. *What would change it: Hours that fit care, or childcare that stays open in heat.*
 - **Getting to and from work:** Changing hours to cooler times is workable. Moving work to early morning or evening may mean travelling in the dark or with no transport at all. *What would change it: Transport at the new hours, and safe routes, before schedules change.*
+
+## Can workers take a safe break without losing pay?
+
+A notice on the wall says rest when you feel unwell. The target for the day has not moved. Permission is one answer and pay is another, so this check writes them down apart.
+
+An invented example
+
+An invented sewing floor. Rest is allowed and the piece target is unchanged, so this is not written down as a paid break. The next question is about take-home earnings.
+
+**Permission:** breaks are allowed.
+
+**Target:** unchanged. A break against the same target may come out of the worker's own time or earnings.
+
+**Pay:** not known, so this is not recorded as a paid break. The question to ask: what did people take home on a hot day, beside an ordinary one?
+
+**Still open:** who covers the task.
+
+Try it with your own answers
+
+Answers stay in this browser tab. Nothing is saved or sent. Leave out names and anything that could point to one person or home.
+
+- Ask in groups and write down totals. No names, no employee numbers, and nothing here ranks one employer against another.
+- Not legal advice. The checked lines on the law, country by country, are on the workplace heat law page.
+
+### What the documents say
+
+- C40's guidance to cities names levers that a city holds itself: its own contracts and procurement, licences for workplaces, and places to rest.
+
+Source: [C40 Cities, How cities can support workers in extreme heat (2026)](https://www.c40knowledgehub.org/s/article/How-cities-can-support-workers-in-extreme-heat?language=en_US)
+
+- ILO notes that heat illness is hard to attribute to work, so protection that depends on proving the link leaves people out. It points to a basic floor of social protection.
+
+Source: [International Labour Organization, Addressing the impacts of extreme heat through social protection (2026)](https://www.ilo.org/resource/article/addressing-impacts-extreme-heat-through-social-protection)
+
+[Open a blank sheet to print](https://beattheheat.asia/print/heat-check-paid-break/) · [What the law says where you work](https://beattheheat.asia/act/workplace-heat-law/)
 
 ## Arrangements that make rest possible
 

@@ -13,6 +13,8 @@ exclude:
 # The study importer behind /ingest-study and its working notes (its private ledger lives outside the repository).
   - tools/ingest-study
   - research/2026-12/study-updates
+  - research/2026-12/phase-63
+  - research/2026-12/c40
 # The heat taxonomy's working registries (drafts, candidates, framework readings, fixtures): never served until a reviewed
 # public view is built under /evidence/heat-taxonomy/ (Phase 6.0, Prompt 03).
   - data/taxonomy

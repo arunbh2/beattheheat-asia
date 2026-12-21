@@ -1,6 +1,6 @@
 Title: Compare investment options
 Address: https://beattheheat.asia/plan/investment/compare/
-Updated: 2026-12-14
+Updated: 2026-12-21
 Licence: CC BY 4.0
 
 > Compare two or three heat investment options with current practice: conditions first, fixed anchors, swing weights, and the tests that could change the order.
@@ -38,6 +38,57 @@ An option that does not meet one of these is redesigned or set aside, never bala
 - **Safety or mandatory local requirements**: Is any safety issue or mandatory local requirement unresolved? This page does not decide legal or technical compliance.
 - **Critical service dependency**: Does the option depend on a service that is not secured?
 - **Hard affordability limit**: Does the option exceed a limit the budget holder or users cannot pass?
+
+## What still protects people when the electricity fails?
+
+An efficient air conditioner can be a good purchase and still leave a room hot at two in the afternoon, if that is when the power goes. This check keeps the two apart: what was bought, and what works in the hours people are there.
+
+An invented example
+
+An invented school. Six efficient units arrived on time, and the afternoon class still sits through the power cut.
+
+**Buying:** the equipment is there. That records a purchase, not a cooler room.
+
+**Hours without power while people are there:** 2 hours 30 minutes of 7 hours.
+
+**Protection in those hours:** none recorded. The equipment stops with the grid and no backup is named, so this stays open even though the purchase went through.
+
+**Still open:** who pays for the electricity or fuel.
+
+**To measure:** Classroom temperature every half hour from noon to three, on five hot school days
+
+Try it with your own answers
+
+Answers stay in this browser tab. Nothing is saved or sent. Leave out names and anything that could point to one person or home.
+
+- This check stands beside the comparison above. It changes no weight and no result there; copy anything useful into your evidence notes.
+
+### What the documents say
+
+- UNEP's 2025 report puts the effect of passive cooling in buildings at up to 8°C lower indoors. That is the upper end, and it does not depend on the grid.
+
+Source: [UN Environment Programme, Global Cooling Watch 2025 (2025)](https://www.uncclearn.org/wp-content/uploads/library/Global_Cooling_Watch_2025.pdf)
+
+- The same report describes a rechargeable fan with its own battery that runs for more than ten hours.
+
+Source: [UN Environment Programme, Global Cooling Watch 2025 (2025)](https://www.uncclearn.org/wp-content/uploads/library/Global_Cooling_Watch_2025.pdf)
+
+- The Red Cross manual for community cooling centres lists a generator, spare parts, a fuel can and solar lamps among the equipment.
+
+Source: [German Red Cross and Viet Nam Red Cross, Installation and management of community cooling centres (2021)](https://www.drk.de/fileadmin/user_upload/02_Hilfe_weltweit/023_Was_wir_tun/Gesundheit/Community_Cooling_Centre_Manual.pdf)
+
+### Six measures, side by side
+
+What each one leans on, and what to measure before trusting it. The evidence column comes from checked documents; the other columns are Common Shade's reading, to be corrected by what you find.
+
+Measure | Whom it protects | Evidence | What it depends on | Who carries the cost | What to measure locally |
+White coating or lime wash on the roof | People on the top floor or in one-storey homes | Simulated: 2 to 6°C lower indoors, with tiles and plaster included. [C40 Cities (2026)](https://www.c40knowledgehub.org/s/article/Scaling-urban-heat-resilience-Policy-driven-and-community-led-heat-action-in-Amravati-and-Chandrapur?language=en_US) | Repainting, sometimes after two years; a landlord's yes. No power. | The owner of the roof, often not the person under it | The same hours under a treated and an untreated roof |
+Foil insulation under the roof | The same people, where the roof is thin metal | Measured over 72 hours in lived-in homes: about 1.5°C better than an untreated one. [World Bank (2025)](https://documents1.worldbank.org/curated/en/099101325100012491/pdf/P179408-8be195bb-5c2f-4f8e-9373-8eac56af3ab9.pdf) | Good fixing and an air gap. No power. | The household, or a housing programme | Night as well as afternoon, for at least a week |
+Shade, airflow and building design | Everyone in the building | Up to 8°C lower indoors, the upper end of a global report. [UN Environment Programme (2025)](https://www.uncclearn.org/wp-content/uploads/library/Global_Cooling_Watch_2025.pdf) | Choices made before building, or space to add them later. No power. | The builder first; whoever sweeps, waters and mends after that | Hours above the temperature people say they can work or sleep in |
+A fan with its own battery | One or two people close to it | Described as running more than ten hours on a charge. [UN Environment Programme (2025)](https://www.uncclearn.org/wp-content/uploads/library/Global_Cooling_Watch_2025.pdf) | A charged battery, and a new one when it wears out | The user | Hours it ran in the last three outages |
+A community cooling space | People who can reach it and stay | A manual that plans for a generator and lamps; no measured result. [German Red Cross and Viet Nam Red Cross (2021)](https://www.drk.de/fileadmin/user_upload/02_Hilfe_weltweit/023_Was_wir_tun/Gesundheit/Community_Cooling_Centre_Manual.pdf) | Staff, water, opening hours and backup power | The host, long after the opening day | Who came, who did not, and why |
+
+[Open a blank sheet to print](https://beattheheat.asia/print/heat-check-power-cut/)
 
 ## 3. Evidence for each criterion
 

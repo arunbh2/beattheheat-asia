@@ -81,7 +81,7 @@
   },
   {
    "record": "learning_questions:q-classroom-heat",
-   "sourceHash": "9a163838893f5a8e",
+   "sourceHash": "66645d36bfe411b4",
    "state": "unresolved",
    "answers": {
     "intent": true,
@@ -231,7 +231,7 @@
   },
   {
    "record": "learning_questions:q-cooling-package",
-   "sourceHash": "28da281ef8ce2d0d",
+   "sourceHash": "6d42ac651ab23d1a",
    "state": "unresolved",
    "answers": {
     "intent": true,
@@ -269,6 +269,21 @@
    },
    "links": [
     "loops:squeeze"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "learning_questions:q-crop-and-workers",
+   "sourceHash": "d06a66752d938d68",
+   "state": "unresolved",
+   "answers": {
+    "intent": true,
+    "scope": true
+   },
+   "links": [
+    "loops:farmdebt"
    ],
    "flags": [],
    "none": [],

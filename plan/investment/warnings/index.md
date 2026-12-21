@@ -1,6 +1,6 @@
 Title: Can people act on a warning?
 Address: https://beattheheat.asia/plan/investment/warnings/
-Updated: 2026-12-17
+Updated: 2026-12-21
 Licence: CC BY 4.0
 
 > Follow one heat warning to one protective action in six steps, find the earliest step not yet arranged, and draft an action protocol for local approval.
@@ -203,6 +203,48 @@ Synthetic data: invented figures to show how the rules behave. Nothing is saved 
 Worked example (invented figures): a forecast 36 hours before the heat, then authorisation 4 hours, release 8 hours, and mobilisation and delivery 20 hours, one after another: 32 hours needed, a margin of 4 hours. Add a 6-hour delay and delivery comes 2 hours after the heat arrives.
 
 A planning exercise. It sends no alerts, reads no live forecast, and a margin on paper is not delivery on the day.
+
+## Who does what, by when, once the warning comes?
+
+A street vendor can read the warning and still go to work, because a day without sales is a day without dinner. Walk one warning through its six links. The first link without evidence is the one to work on.
+
+An invented example
+
+An invented market. The message arrived. Nobody has asked yet whether a vendor could afford to act on it.
+
+**First link without evidence:** Being able to act on it. Nobody has confirmed it either way. The fallback written down: Shade and water at the stalls, and a later market.
+
+**Seen, with evidence:** Knowing who is at risk, Forecasting the heat and Getting the message to people.
+
+**Not known:** Being able to act on it and Checking what happened.
+
+**No record available:** The protection being there.
+
+**No responsible person or role yet:** Checking what happened.
+
+Try it with your own answers
+
+Answers stay in this browser tab. Nothing is saved or sent. Leave out names and anything that could point to one person or home.
+
+- Four answers stay apart on purpose: not known, no record available, does not apply, and did not happen. A missing record does not show that something failed.
+- There is no readiness score. Six links with evidence describe one warning, and the next one starts again.
+- This check sets no alert level. The official warning in your area decides that.
+
+### What the documents say
+
+- In a 2021 trial of early action in Dhaka, just over 62% of the people asked said the heat information had reached them. A warning sent is not yet a warning received.
+
+Source: [Anticipation Hub, The story of heatwave anticipatory action in Dhaka, Bangladesh (2021)](https://www.anticipation-hub.org/news/the-story-of-heatwave-anticipatory-action-in-dhaka-bangladesh)
+
+- Learning from elsewhere: a month before its June 2024 activation, the Hellenic Red Cross rehearsed for three hours, including how the money would move once the trigger was reached.
+
+Source: [Anticipation Hub, The Hellenic Red Cross acts ahead of extreme heat in Greece (2024)](https://www.anticipation-hub.org/news/the-hellenic-red-cross-acts-ahead-of-extreme-heat-in-greece)
+
+- Learning from elsewhere: Kyrgyzstan's Red Crescent sets the trigger by place, at the 85th percentile of local temperature, so 35°C counts in one town and 40°C in another.
+
+Source: [Red Crescent Society of Kyrgyzstan and IFRC, Early Action Protocol activation, heatwave, Kyrgyzstan (MDRKG016) (2025)](https://www.anticipation-hub.org/Documents/EAPs/EAP_activation_Kyrgyzstan_heatwave2025.pdf)
+
+[Open a blank sheet to print](https://beattheheat.asia/print/heat-check-warning-action/) · [An early action plan in Bangladesh, from protocol to activation](https://beattheheat.asia/paying-when-heat-strikes/#early-action-heat)
 
 ## Who was reached
 

@@ -1,6 +1,6 @@
 Title: From seed to plate: extreme heat across South and Southeast Asia's food system
 Address: https://beattheheat.asia/understand/food-and-agriculture/
-Updated: 2026-12-16
+Updated: 2026-12-21
 Licence: CC BY 4.0
 
 > How extreme heat moves through South and Southeast Asia's food system, from seeds, crops, livestock and fish ponds to cold chains, farm debt, food prices and city households, line by line in the documents' own checked words, with Common Shade's reading, labelled proposals, open questions and every document with its check.
@@ -73,6 +73,54 @@ The losses are measured across whole farm systems, and they fall on the people w
 - Extrapolated nationally, heat exposure costs India's informal workforce 15.59 billion workdays and US$78.02 billion in lost wages each year, close to 2% of GDP, IIED estimates. [International Institute for Environment and Development (IIED), 2026](https://www.iied.org/sites/default/files/pdfs/2026-07/22750iied.pdf) · Independent
 - In India's March and April 2022 heatwave, wheat yields fell by 9 to 34 percent across affected states such as Punjab and Haryana, dairy animals' milk yields by up to 15 percent, and mortality among laying hens rose to nearly eight times the usual monthly average, India Water Portal reports from the FAO and WMO report on extreme heat and agriculture. [India Water Portal, 2026](https://www.indiawaterportal.org/agriculture/food-water-and-livelihoods-how-extreme-heat-is-reshaping-indias-agrifood-system)
 - Heat stress may cost India 1.8 million tonnes of milk a year, almost 2% of production, an estimate from earlier research cited in a landscape review of heat and human and animal health, India Water Portal reports; the review finds research on livestock and heat in India limited. [India Water Portal, 2026](https://www.indiawaterportal.org/climate-change/rethinking-indias-heat-action-plans-protect-people-workers-and-livestock)
+- In Nepal's Terai, a survey of 404 households links heat-tolerant maize with 16% higher yield and 44% higher income in the hot spring season. It asks how the crop did, not how the people working that season did. [Frontiers in Sustainable Food Systems, 2023](https://doi.org/10.3389/fsufs.2023.1101717)
+- In Ganjam district, Odisha, three workshops in 2024 with women farmers covered heat in the field and in work at home. The account describes the training; what changed after it is not reported. [CGIAR, 2024](https://cgspace.cgiar.org/server/api/core/items/d0511fde-077e-41dd-9bff-d00397c4d0aa)
+
+## One decision, through one hot season
+
+Sow a week earlier and the wheat may miss the worst heat. Someone still has to weed it, and that person may now be working in it. Pick one crop, one pond, one shed or one store, and ask two questions at the end instead of one.
+
+An invented example
+
+An invented farm. The yield went up. Nobody recorded what the season was like for the people who weeded it.
+
+**The date that matters:** 15 November, for this choice: sow two weeks earlier, after a quicker rice variety.
+
+**Did the crop, animal or catch benefit?** yes, on what was recorded.
+
+**Did the people doing the work benefit?** not known yet.
+
+**Two answers:** a better harvest does not answer the second question.
+
+**Still open:** the extra cost and who pays it.
+
+Try it with your own answers
+
+Answers stay in this browser tab. Nothing is saved or sent. Leave out names and anything that could point to one person or home.
+
+- No calculator here, on purpose: sowing dates and heat limits depend on the variety, the soil and the place. The local extension service holds those.
+- The two answers can differ, and a sheet that shows yes and no is a useful one.
+
+### What the documents say
+
+- In seven districts of Bihar, two years of field data link early sowing with 0.5 to 0.6 tonnes more wheat per hectare. Late wheat met 12 to 15 days above 30°C while the grain filled. The date that decides it is in November, months before the heat.
+
+Source: [CGIAR, Sowing time matters: advancing rice and wheat sowing shape system productivity (2025)](https://hdl.handle.net/10568/178987)
+
+- Fish farmers count too: a survey of 800 households in Bangladesh drew up a calendar of the pond decisions that heat affects, and asked how early a forecast would have to arrive to be of use.
+
+Source: [Frontiers in Sustainable Food Systems, Developing climate information services for aquaculture in Bangladesh: a decision framework for managing temperature and rainfall variability-induced risks (2021)](https://doi.org/10.3389/fsufs.2021.677069)
+
+### What the documents read do not yet say
+
+Question | Crops | Animals and fish | After harvest |
+Did the harvest or catch gain? | Yield is often measured | Losses are counted more often than gains | Spoilage is estimated more often than weighed |
+Who worked in the heat to get it? | Seldom recorded | Seldom recorded | Seldom recorded |
+Who paid, and what was left over? | Sometimes, as average income | Seldom | Seldom after the project ends |
+
+Common Shade's reading of the documents on this page. It describes what was written down, not what happened.
+
+[Open a blank sheet to print](https://beattheheat.asia/print/heat-check-season/) · [Follow one crop from seed to plate](#follow-a-crop)
 
 ## Seeds, and why a good variety is not enough
 

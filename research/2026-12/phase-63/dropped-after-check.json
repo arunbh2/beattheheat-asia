@@ -1,16 +1,5 @@
 [
  {
-  "id": "p6Renters",
-  "page": "cooling-trap",
-  "src": "p63-c40-indoor",
-  "text": "Learning from elsewhere: a C40 briefing for mayors describes cities passing rules on how hot a rented home may get, so the question moves from what a tenant can buy to what a landlord provides. It names Austin, Chicago, Washington D.C. and Tokyo among them.",
-  "missing": [
-   "maximum indoor temperature policies",
-   "protecting renters",
-   "Tokyo"
-  ]
- },
- {
   "id": "p6Asean",
   "page": "check-outage",
   "src": "p63-asean-passive",
@@ -28,17 +17,6 @@
    "Unmet Hours during Occupied",
    "117 Hours",
    "61 Hours"
-  ]
- },
- {
-  "id": "p6Editions",
-  "page": "cooling-trap",
-  "src": "cool-2025-unep-global-cooling-watch",
-  "text": "Two editions of UNEP's Global Cooling Watch give different totals for cooling emissions in 2050 if nothing changes: 6.1 billion tons in 2023 and 7.2 billion in 2025. The model changed between them, and now counts how extreme heat speeds up buying. So the gap is not a two-year trend.",
-  "missing": [
-   "6.1 billion tons of carbon dioxide",
-   "7.2 billion",
-   "extreme heat events will affect the rate"
   ]
  }
 ]
