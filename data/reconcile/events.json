@@ -1,0 +1,501 @@
+{
+ "items": {
+  "chg-0ce4506536": {
+   "event": "moved",
+   "evidence": {
+    "from": "https://ccohs.gc.ca/oshanswers/psychosocial/wh/reproductive-health-pregnancy-in-the-workplace.html",
+    "to": "https://www.ccohs.ca/oshanswers/psychosocial/wh/reproductive-health-pregnancy-in-the-workplace.html"
+   },
+   "fingerprint": "ccohs.ca/oshanswers/psychosocial/wh/reproductive-health-pregnancy-in-the-workplace.html",
+   "first_seen": "2026-12-21",
+   "id": "chg-0ce4506536",
+   "last_seen": "2026-12-21",
+   "pages": [
+    "/care-through-heat/",
+    "/factory-heat/"
+   ],
+   "priority": 3,
+   "source": "src-fh-ccohs"
+  },
+  "chg-0cead67459": {
+   "event": "correction",
+   "evidence": {
+    "date": "2018-03-12",
+    "notice": "https://doi.org/10.1038/s41598-018-23085-z",
+    "said_by": "the publisher, through Crossref",
+    "work": "https://doi.org/10.1038/s41598-017-12520-2"
+   },
+   "fingerprint": "10.1038/s41598-018-23085-z|correction",
+   "first_seen": "2026-12-21",
+   "id": "chg-0cead67459",
+   "last_seen": "2026-12-21",
+   "pages": [],
+   "priority": 3,
+   "source": "ihr-bh-145"
+  },
+  "chg-1036ac911b": {
+   "event": "passage-changed",
+   "evidence": {
+    "passages": [
+     {
+      "before": "Rest & Shade Provide hourly rest breaks of a minimum of 15 minutes for heavy physical work activity, with longer rest periods as WBGT increases.",
+      "changed": [
+       "a number, unit or sign"
+      ],
+      "now": "Provide hourly rest breaks of a minimum of 15 minutes for heavy physical work activity when WBGT reaches 33 C, with longer rest periods as WBGT increases.",
+      "state": "changed",
+      "words": "minimum of 15 minutes"
+     }
+    ],
+    "read": "https://www.mom.gov.sg/heat-stress-measures-for-outdoor-work",
+    "read_twice": false,
+    "still_there": 4
+   },
+   "fingerprint": "f8fc889df292",
+   "first_seen": "2026-12-21",
+   "id": "chg-1036ac911b",
+   "last_seen": "2026-12-21",
+   "material": true,
+   "pages": [
+    "/act/workplace-heat-law/",
+    "/cities/singapore/",
+    "/construction-heat/",
+    "/heat-economy/conditions/",
+    "/heat-economy/who-keeps-it-running/",
+    "/practical-actions/",
+    "/print/workplace-heat-law/",
+    "/signals/",
+    "/signals/all/",
+    "/solutions/nonphysical_acclimatisation/",
+    "/solutions/nonphysical_impact_based_warning/",
+    "/solutions/nonphysical_occupational_standard/",
+    "/solutions/system_worksite_wbgt_action/",
+    "/sources/",
+    "/worked-plans/"
+   ],
+   "priority": 1,
+   "source": "src-sg-mom-page"
+  },
+  "chg-2c3184b5d7": {
+   "event": "erratum",
+   "evidence": {
+    "date": "2021-01-09",
+    "notice": "https://doi.org/10.1016/s0140-6736(20)32681-7",
+    "said_by": "the publisher, through Crossref",
+    "work": "https://doi.org/10.1016/s0140-6736(20)32290-x"
+   },
+   "fingerprint": "10.1016/s0140-6736(20)32681-7|erratum",
+   "first_seen": "2026-12-21",
+   "id": "chg-2c3184b5d7",
+   "last_seen": "2026-12-21",
+   "pages": [],
+   "priority": 3,
+   "source": "ihr-bh-194"
+  },
+  "chg-3e51186e7c": {
+   "event": "support-missing",
+   "evidence": {
+    "passages": [
+     {
+      "before": "The researchers use a randomized encouragement design, incentivizing SEWA officers to promote enrollment in 2,821 treatment villages, while 2,821 control villages receive no targeted outreach.",
+      "changed": [],
+      "now": "",
+      "state": "missing",
+      "words": "2,821"
+     },
+     {
+      "before": "The researchers use a randomized encouragement design, incentivizing SEWA officers to promote enrollment in 2,821 treatment villages, while 2,821 control villages receive no targeted outreach. Panel survey data – combined with high-frequency measurement during the hot season – will be used to estimate impacts on labor supply, financial decisions, health, con",
+      "changed": [
+       "a number, unit or sign",
+       "a negation"
+      ],
+      "now": "The researchers evaluate an innovative intervention in India that offers automatic daily wage payments to low-income workers when temperatures exceed a predetermined threshold. Panel survey data – combined with high-frequency measurement during the hot season – will be used to estimate impacts on labor supply, financial decisions, health, consumption, and ad",
+      "state": "changed",
+      "words": "Panel survey"
+     }
+    ],
+    "read": "https://www.povertyactionlab.org/initiative-project/insuring-against-extreme-heat-randomised-evaluation",
+    "read_twice": true,
+    "still_there": 1
+   },
+   "fingerprint": "dbfea3485ab7",
+   "first_seen": "2026-12-21",
+   "id": "chg-3e51186e7c",
+   "last_seen": "2026-12-21",
+   "material": true,
+   "pages": [
+    "/paying-when-heat-strikes/",
+    "/paying-when-heat-strikes/insurance/evidence/",
+    "/social-protection/",
+    "/sources/"
+   ],
+   "priority": 1,
+   "source": "sp-india-s24"
+  },
+  "chg-479747cd5a": {
+   "event": "correction",
+   "evidence": {
+    "date": "2024-10-14",
+    "notice": "https://doi.org/10.1038/s41598-024-75132-7",
+    "said_by": "the publisher, through Crossref",
+    "work": "https://doi.org/10.1038/s41598-024-67110-w"
+   },
+   "fingerprint": "10.1038/s41598-024-75132-7|correction",
+   "first_seen": "2026-12-21",
+   "id": "chg-479747cd5a",
+   "last_seen": "2026-12-21",
+   "pages": [],
+   "priority": 3,
+   "source": "pf2-klang-valley"
+  },
+  "chg-4fe5965057": {
+   "event": "moved",
+   "evidence": {
+    "from": "https://www.nature.com/articles/s41467-026-76822-8",
+    "to": "https://www.nature.com/articles/s41467-026-76822-8?error=cookies_not_supported&code=e408310a-a1e2-4521-8dd4-4bac96365a22"
+   },
+   "fingerprint": "nature.com/articles/s41467-026-76822-8?error=cookies_not_supported&code=e408310a-a1e2-4521-8dd4-4bac96365a22",
+   "first_seen": "2026-12-21",
+   "id": "chg-4fe5965057",
+   "last_seen": "2026-12-21",
+   "pages": [
+    "/care-through-heat/"
+   ],
+   "priority": 3,
+   "source": "src-gl-l1-s3"
+  },
+  "chg-52ed520f49": {
+   "event": "moved",
+   "evidence": {
+    "from": "https://india.un.org/en/node/295625",
+    "to": "https://india.un.org/en/295625-amid-scorching-temperatures-india-turns-ideas-both-old-and-new-beat-heat"
+   },
+   "fingerprint": "india.un.org/en/295625-amid-scorching-temperatures-india-turns-ideas-both-old-and-new-beat-heat",
+   "first_seen": "2026-12-21",
+   "id": "chg-52ed520f49",
+   "last_seen": "2026-12-21",
+   "pages": [
+    "/cities/chennai/who-is-doing-what/"
+   ],
+   "priority": 3,
+   "source": "src-ce-che-un"
+  },
+  "chg-54ff9a4d13": {
+   "event": "correction",
+   "evidence": {
+    "date": "2023-10-24",
+    "notice": "https://doi.org/10.1038/s41591-023-02649-1",
+    "said_by": "the publisher, through Crossref",
+    "work": "https://doi.org/10.1038/s41591-023-02419-z"
+   },
+   "fingerprint": "10.1038/s41591-023-02649-1|correction",
+   "first_seen": "2026-12-21",
+   "id": "chg-54ff9a4d13",
+   "last_seen": "2026-12-21",
+   "pages": [],
+   "priority": 3,
+   "source": "ihr-wp-9"
+  },
+  "chg-5866d00222": {
+   "event": "correction",
+   "evidence": {
+    "date": "2018-06-20",
+    "notice": "https://doi.org/10.1038/s41558-018-0220-z",
+    "said_by": "the publisher, through Crossref",
+    "work": "https://doi.org/10.1038/s41558-018-0156-3"
+   },
+   "fingerprint": "10.1038/s41558-018-0220-z|correction",
+   "first_seen": "2026-12-21",
+   "id": "chg-5866d00222",
+   "last_seen": "2026-12-21",
+   "pages": [],
+   "priority": 3,
+   "source": "ihr-wp-196"
+  },
+  "chg-59ee10cec1": {
+   "event": "moved",
+   "evidence": {
+    "from": "https://www.ilo.org/global/publications/books/WCMS_711919/lang--en/index.htm",
+    "to": "https://www.ilo.org/publications/major-publications/working-warmer-planet-effect-heat-stress-productivity-and-decent-work"
+   },
+   "fingerprint": "ilo.org/publications/major-publications/working-warmer-planet-effect-heat-stress-productivity-and-decent-work",
+   "first_seen": "2026-12-21",
+   "id": "chg-59ee10cec1",
+   "last_seen": "2026-12-21",
+   "pages": [
+    "/heat-health-risks/"
+   ],
+   "priority": 3,
+   "source": "hr-lan-102"
+  },
+  "chg-5bdffa39f4": {
+   "event": "correction",
+   "evidence": {
+    "date": "2026-05-08",
+    "notice": "https://doi.org/10.3389/fpubh.2026.1833094",
+    "said_by": "the publisher, through Crossref",
+    "work": "https://doi.org/10.3389/fpubh.2025.1657267"
+   },
+   "fingerprint": "10.3389/fpubh.2026.1833094|correction",
+   "first_seen": "2026-12-21",
+   "id": "chg-5bdffa39f4",
+   "last_seen": "2026-12-21",
+   "pages": [],
+   "priority": 3,
+   "source": "src-lk-madhesh-household-heat"
+  },
+  "chg-6bf67e6f0d": {
+   "event": "passage-changed",
+   "evidence": {
+    "passages": [
+     {
+      "before": "Data from Feb 2025 to Nov 2026 Updated every 15 minutes See API uptime Download API Specs (13.4 KB) Data from Feb 2025 to Nov 2026 Updated every 15 minutes See API uptime Adding an API key gives you higher rate limits and priority support.",
+      "changed": [],
+      "now": "Data from Feb 2025 to Dec 2026 Updated every 15 minutes See API uptime Download API Specs (13.4 KB) Data from Feb 2025 to Dec 2026 Updated every 15 minutes See API uptime Adding an API key gives you higher rate limits and priority support.",
+      "state": "changed",
+      "words": "Feb 2025"
+     }
+    ],
+    "read": "https://data.gov.sg/datasets/d_87884af1f85d702d4f74c6af13b4853d/view",
+    "read_twice": false,
+    "still_there": 2
+   },
+   "fingerprint": "e525f62c0279",
+   "first_seen": "2026-12-21",
+   "id": "chg-6bf67e6f0d",
+   "last_seen": "2026-12-21",
+   "material": false,
+   "pages": [
+    "/paying-when-heat-strikes/",
+    "/social-protection/",
+    "/sources/"
+   ],
+   "priority": 3,
+   "source": "sp-singapore-s28"
+  },
+  "chg-764d19f235": {
+   "event": "support-missing",
+   "evidence": {
+    "passages": [
+     {
+      "before": "Registration on eShram portal is totally free.",
+      "changed": [],
+      "now": "",
+      "state": "missing",
+      "words": "totally free"
+     },
+     {
+      "before": "UAN or Universal Account Number is a 12-digit number uniquely assigned to each unorganised worker after registration on eShram portal.",
+      "changed": [],
+      "now": "UAN or Universal Account Number is a 12 digit number uniquely assigned to each unorganised worker after registration on e-Shram portal.",
+      "state": "changed",
+      "words": "Universal Account Number"
+     }
+    ],
+    "read": "https://eshram.gov.in/faqs",
+    "read_twice": true,
+    "still_there": 1
+   },
+   "fingerprint": "79a94a4bfc55",
+   "first_seen": "2026-12-21",
+   "id": "chg-764d19f235",
+   "last_seen": "2026-12-21",
+   "material": true,
+   "pages": [
+    "/paying-when-heat-strikes/",
+    "/social-protection/",
+    "/sources/"
+   ],
+   "priority": 1,
+   "source": "sp-india-s1"
+  },
+  "chg-7e15f06486": {
+   "event": "correction",
+   "evidence": {
+    "date": "2024-10-31",
+    "notice": "https://doi.org/10.1038/s41467-024-53876-0",
+    "said_by": "the publisher, through Crossref",
+    "work": "https://doi.org/10.1038/s41467-024-52028-8"
+   },
+   "fingerprint": "10.1038/s41467-024-53876-0|correction",
+   "first_seen": "2026-12-21",
+   "id": "chg-7e15f06486",
+   "last_seen": "2026-12-21",
+   "pages": [
+    "/heat-economy/where-costs-land/"
+   ],
+   "priority": 2,
+   "source": "hx-b-cooling-inequality"
+  },
+  "chg-83dd1f898f": {
+   "event": "moved",
+   "evidence": {
+    "from": "https://documents.worldbank.org/curated/en/099072226125517919/pdf/P500527-52dcf4df-7abb-43bc-9997-15db1fca9153.pdf",
+    "to": "https://documents1.worldbank.org/curated/en/099072226125517919/pdf/P500527-52dcf4df-7abb-43bc-9997-15db1fca9153.pdf"
+   },
+   "fingerprint": "documents1.worldbank.org/curated/en/099072226125517919/pdf/P500527-52dcf4df-7abb-43bc-9997-15db1fca9153.pdf",
+   "first_seen": "2026-12-21",
+   "id": "chg-83dd1f898f",
+   "last_seen": "2026-12-21",
+   "pages": [
+    "/a-livable-future/",
+    "/cities/ahmedabad/",
+    "/cities/colombo/",
+    "/cities/dhaka/",
+    "/cities/kathmandu/",
+    "/cities/phnompenh/",
+    "/countries/bangladesh/",
+    "/countries/india/",
+    "/countries/nepal/",
+    "/countries/sri-lanka/",
+    "/fund/private-capital/",
+    "/fund/public-finance/",
+    "/heat-network/",
+    "/print/a-livable-future/",
+    "/print/corporate-esg/",
+    "/print/private-capital/",
+    "/signals/all/",
+    "/sources/",
+    "/understand/corporate-esg/"
+   ],
+   "priority": 3,
+   "source": "wb-lf"
+  },
+  "chg-96d780451d": {
+   "event": "correction",
+   "evidence": {
+    "date": "2023-10-27",
+    "notice": "https://doi.org/10.1126/sciadv.adl1082",
+    "said_by": "the publisher, through Crossref",
+    "work": "https://doi.org/10.1126/sciadv.add3726"
+   },
+   "fingerprint": "10.1126/sciadv.adl1082|correction",
+   "first_seen": "2026-12-21",
+   "id": "chg-96d780451d",
+   "last_seen": "2026-12-21",
+   "pages": [],
+   "priority": 3,
+   "source": "gc-r008"
+  },
+  "chg-9c7b0352fa": {
+   "event": "correction",
+   "evidence": {
+    "date": "2023-08-01",
+    "notice": "https://doi.org/10.1038/s43247-023-00939-7",
+    "said_by": "the publisher, through Crossref",
+    "work": "https://doi.org/10.1038/s43247-023-00897-0"
+   },
+   "fingerprint": "10.1038/s43247-023-00939-7|correction",
+   "first_seen": "2026-12-21",
+   "id": "chg-9c7b0352fa",
+   "last_seen": "2026-12-21",
+   "pages": [],
+   "priority": 3,
+   "source": "ihr-wp-79"
+  },
+  "chg-9e651ba06d": {
+   "event": "correction",
+   "evidence": {
+    "date": "2022-04-07",
+    "notice": "https://doi.org/10.1038/s41467-022-29692-9",
+    "said_by": "the publisher, through Crossref",
+    "work": "https://doi.org/10.1038/s41467-021-26592-2"
+   },
+   "fingerprint": "10.1038/s41467-022-29692-9|correction",
+   "first_seen": "2026-12-21",
+   "id": "chg-9e651ba06d",
+   "last_seen": "2026-12-21",
+   "pages": [],
+   "priority": 3,
+   "source": "pf2-ac-deficit"
+  },
+  "chg-a96f9b0fb2": {
+   "event": "moved",
+   "evidence": {
+    "from": "https://earthobservations.org/news/ibm-c40-cities-and-group-earth-observations-collaborate-new-ai-project-resilient-cities",
+    "to": "https://earthobservations.org/about-us/news/ibm-c40-cities-and-group-earth-observations-collaborate-new-ai-project-resilient-cities"
+   },
+   "fingerprint": "earthobservations.org/about-us/news/ibm-c40-cities-and-group-earth-observations-collaborate-new-ai-project-resilient-cities",
+   "first_seen": "2026-12-21",
+   "id": "chg-a96f9b0fb2",
+   "last_seen": "2026-12-21",
+   "pages": [
+    "/heat-risk-assessment/"
+   ],
+   "priority": 3,
+   "source": "w3e-geo-c40"
+  },
+  "chg-ab40e5e637": {
+   "event": "erratum",
+   "evidence": {
+    "date": "2020-06-06",
+    "notice": "https://doi.org/10.1016/s0140-6736(20)31196-x",
+    "said_by": "the publisher, through Crossref",
+    "work": "https://doi.org/10.1016/s0140-6736(18)32594-7"
+   },
+   "fingerprint": "10.1016/s0140-6736(20)31196-x|erratum",
+   "first_seen": "2026-12-21",
+   "id": "chg-ab40e5e637",
+   "last_seen": "2026-12-21",
+   "pages": [
+    "/how-heat-became-visible/",
+    "/sources/"
+   ],
+   "priority": 2,
+   "source": "src-hv-s19"
+  },
+  "chg-bfef46f7fe": {
+   "event": "erratum",
+   "evidence": {
+    "date": "2025-08-01",
+    "notice": "https://doi.org/10.1016/j.envint.2025.109613",
+    "said_by": "the publisher, through Crossref",
+    "work": "https://doi.org/10.1016/j.envint.2023.108005"
+   },
+   "fingerprint": "10.1016/j.envint.2025.109613|erratum",
+   "first_seen": "2026-12-21",
+   "id": "chg-bfef46f7fe",
+   "last_seen": "2026-12-21",
+   "pages": [],
+   "priority": 3,
+   "source": "gc-r226"
+  },
+  "chg-d59894913e": {
+   "event": "erratum",
+   "evidence": {
+    "date": "2022-08-01",
+    "notice": "https://doi.org/10.1016/s2542-5196(22)00167-x",
+    "said_by": "the publisher, through Crossref",
+    "work": "https://doi.org/10.1016/s2542-5196(22)00117-6"
+   },
+   "fingerprint": "10.1016/s2542-5196(22)00167-x|erratum",
+   "first_seen": "2026-12-21",
+   "id": "chg-d59894913e",
+   "last_seen": "2026-12-21",
+   "pages": [],
+   "priority": 3,
+   "source": "gc-r257"
+  },
+  "chg-e553391118": {
+   "event": "erratum",
+   "evidence": {
+    "date": "2025-12-13",
+    "notice": "https://doi.org/10.1016/s0140-6736(25)02475-4",
+    "said_by": "the publisher, through Crossref",
+    "work": "https://doi.org/10.1016/s0140-6736(25)01919-1"
+   },
+   "fingerprint": "10.1016/s0140-6736(25)02475-4|erratum",
+   "first_seen": "2026-12-21",
+   "id": "chg-e553391118",
+   "last_seen": "2026-12-21",
+   "pages": [
+    "/a-livable-future/",
+    "/lancet-countdown-2026/",
+    "/sources/"
+   ],
+   "priority": 2,
+   "source": "wb-romanello-2025"
+  }
+ },
+ "schema": 1
+}

@@ -22,7 +22,7 @@ function doiOf(u) {
   const n = s.match(/nature\.com\/articles\/(s\d{5}-\d{3}-\d+-\w+)/i); return n ? "10.1038/" + n[1].toLowerCase() : "";
 }
 const pmcOf = u => (String(u || "").match(/\b(PMC\d{4,})\b/i) || [, ""])[1].toUpperCase();
-const pmidOf = u => (String(u || "").match(/pubmed\.ncbi\.nlm\.nih\.gov\/(\d+)/) || String(u || "").match(/europepmc\.org\/article\/MED\/(\d+)/i) || [, ""])[1];
+const pmidOf = u => (String(u || "").match(/pubmed\.ncbi\.nlm\.nih\.gov\/(\d+)/) || String(u || "").match(/europepmc\.org\/article\/MED\/(\d+)/i) || String(u || "").match(/EXT_ID(?::|%3A)(\d+)/i) || [, ""])[1];
 function keysOf(s) {   // every identifier a record carries; a verified identifier comes before an address
   const k = [], d = doiOf(s.doi || "") || doiOf(s.url), p = pmcOf(s.url), m = s.pmid || pmidOf(s.url);
   if (d) k.push("doi:" + d); if (p) k.push("pmc:" + p); if (m) k.push("pmid:" + m); const u = normUrl(s.url); if (u) k.push("url:" + u);

@@ -1,0 +1,89 @@
+# Evidence reconciliation (tools/reconcile/, guide docs/evidence-reconciliation.md). Every Thursday: are the studies behind
+# the site corrected or retracted, do the oldest due pages still hold the words our lines rest on, what do one institution's
+# lists hold now that they did not, and (every four weeks) what new work cites a study we show? It decides nothing and changes
+# no public file: it keeps its place on the branch reconcile-state and opens one pull request only when something is new.
+# Free services only, no keys. Pause: "paused": true in data/reconcile/config.json, or disable this workflow in Actions.
+name: Evidence reconciliation
+on:
+  schedule:
+    - cron: "41 2 * * 4"
+  workflow_dispatch:
+    inputs:
+      what:
+        description: notices, pages, discover, cites or all
+        default: all
+      stream:
+        description: One stream only, A to I (optional)
+        default: ""
+      limit:
+        description: Pages to read at most (optional)
+        default: ""
+      dry_run:
+        description: Say what would be read, and read nothing
+        type: boolean
+        default: false
+permissions:
+  contents: write
+  pull-requests: write
+concurrency:
+  group: evidence-reconcile
+  cancel-in-progress: false
+jobs:
+  reconcile:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          filter: blob:none
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 22
+      - name: Text from PDFs
+        run: command -v pdftotext || (sudo apt-get update -q && sudo apt-get install -y -q poppler-utils)
+      - name: Take up the saved position
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git rev-parse -q --verify origin/reconcile-state >/dev/null; then
+            git checkout -q -B reconcile-state origin/reconcile-state
+            git merge -q --no-edit -X ours "origin/${{ github.event.repository.default_branch }}"
+            node tools/reconcile/cli.js sync "origin/${{ github.event.repository.default_branch }}"
+          else git checkout -q -B reconcile-state; fi
+      - name: Read what is due
+        id: r
+        env:
+          WHAT: ${{ inputs.what || 'all' }}
+          STREAM: ${{ inputs.stream }}
+          LIMIT: ${{ inputs.limit }}
+          DRY: ${{ inputs.dry_run }}
+        run: |
+          [[ "$WHAT" =~ ^(notices|pages|discover|cites|all)$ ]] || { echo "::error::what: notices, pages, discover, cites or all"; exit 1; }
+          A=("$WHAT"); [[ "$STREAM" =~ ^[A-I]$ ]] && A+=(--stream "$STREAM"); [[ "$LIMIT" =~ ^[0-9]{1,3}$ ]] && A+=(--limit "$LIMIT"); [ "$DRY" = "true" ] && A+=(--dry-run)
+          node tools/reconcile/cli.js refresh "${A[@]}" | tee run.log
+          node tools/reconcile/cli.js validate | tee -a run.log
+          { echo "## Evidence reconciliation"; echo '```'; cat run.log; echo '```'; [ -f data/reconcile/NEXT.md ] && cat data/reconcile/NEXT.md; } >> "$GITHUB_STEP_SUMMARY"; rm run.log
+      - name: Keep the position, and ask for a review only when something is new
+        if: ${{ !inputs.dry_run }}
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          FRESH: ${{ steps.r.outputs.fresh }}
+          URGENT: ${{ steps.r.outputs.urgent }}
+          OPEN: ${{ steps.r.outputs.open }}
+          LEADS: ${{ steps.r.outputs.new_leads }}
+        run: |
+          git add data/reconcile
+          if ! git diff --cached --quiet; then git commit -q -m "Evidence reconciliation: ${FRESH:-0} new changes, ${LEADS:-0} new leads"; fi
+          git push -q origin reconcile-state
+          if [ "${FRESH:-0}" = "0" ] && [ "${LEADS:-0}" = "0" ]; then echo "Nothing new to review; no pull request."; exit 0; fi
+          BASE="${{ github.event.repository.default_branch }}"
+          N=$(gh api "repos/$GITHUB_REPOSITORY/pulls?state=open&head=$GITHUB_REPOSITORY_OWNER:reconcile-state" --jq '.[0].number // empty')
+          TITLE="Evidence to review: ${URGENT:-0} urgent, ${OPEN:-0} open"
+          printf '%s\n' "**${FRESH:-0} new changes** in the sources behind the site and **${LEADS:-0} new leads**, found by script. Nothing on the site has changed." "" \
+            "Read \`data/reconcile/packet.md\` on this branch: it opens with what could change a line readers use." "" \
+            "To decide, add entries to \`data/reconcile/decisions.json\` as the packet's last section says. Merging this pull request keeps the record; it approves nothing by itself." "" \
+            "Guide: \`docs/evidence-reconciliation.md\`" > body.md
+          if [ -n "$N" ]; then gh api -X PATCH "repos/$GITHUB_REPOSITORY/pulls/$N" -f title="$TITLE" -F body=@body.md --jq .html_url
+          else gh api -X POST "repos/$GITHUB_REPOSITORY/pulls" -f title="$TITLE" -F body=@body.md -f head=reconcile-state -f base="$BASE" --jq .html_url \
+            || echo "::warning::Could not open the pull request (allow Actions to create pull requests in the repository settings). The packet is on the branch reconcile-state."; fi

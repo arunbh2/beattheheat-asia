@@ -13,7 +13,14 @@ const usesBy = ix => { const u = {}; ix.uses.forEach(x => { const s = x.source ?
 const pagesOf = (ix, U, id) => [...(U[ix.workOf[id] || id] || [])].sort();
 function event(X, ev) { ev.pages = pagesOf(X.ix, X.U, ev.source); ev.priority = C.priority(ev); ev.id = C.changeId(ev); const had = X.events.items[ev.id]; X.events.items[ev.id] = Object.assign({ first_seen: day() }, had, ev, { last_seen: day() }); if (!had) X.fresh.push(ev.id); return ev; }
 
+// a study cited by its PubMed or PMC number carries no DOI, so the notices check would miss it: Europe PMC gives the pair once
+async function ids(X) {
+  const M = X.st.read("ids.json", { about: "PubMed and PMC numbers to DOIs, from Europe PMC; an empty value means Europe PMC lists none. Written by tools/reconcile/refresh.js.", doi: {} }), want = [...new Set(X.ix.sources.filter(s => !C.doiOf(s.doi || "") && !C.doiOf(s.url)).map(s => s.pmid || C.pmidOf(s.url) || C.pmcOf(s.url)).filter(Boolean).map(String))].filter(k => !(k in M.doi)); let got = 0;
+  for (let i = 0; i < want.length && !X.late(); i += 25) { const part = want.slice(i, i + 25), q = part.map(k => /^PMC/.test(k) ? `PMCID:${k}` : `(EXT_ID:${k} AND SRC:MED)`).join(" OR "); X.count("europepmc"); const j = await F.json("https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=lite&pageSize=100&query=" + encodeURIComponent(q), X.lim), R1 = j.resultList.result; part.forEach(k => { const r = R1.find(r => r.pmid === k || r.pmcid === k); if (r) { M.doi[k] = String(r.doi || "").toLowerCase(); if (r.doi) got++; } }); X.st.write("ids.json", M); await F.sleep(300); }
+  X.ix.sources.forEach(s => { if (!C.doiOf(s.doi || "") && !C.doiOf(s.url)) s.doi = M.doi[s.pmid || C.pmidOf(s.url)] || M.doi[C.pmcOf(s.url)] || s.doi; }); if (want.length) X.say(`ids: ${got} of ${want.length} PubMed and PMC numbers have a DOI`);
+}
 async function notices(X) {
+  try { await ids(X); } catch (e) { X.say("ids: Europe PMC did not answer (" + e.message + "); studies cited only by number wait for the next run"); }
   const P = X.state.providers.notices = X.state.providers.notices || {}, by = {}; X.ix.sources.forEach(s => { const d = C.doiOf(s.doi || "") || C.doiOf(s.url); if (d && !/[,|]/.test(d)) (by[d] = by[d] || []).push(s.id); });
   const all = Object.keys(by).sort(), q = P.queue && P.queue.length ? P.queue : all.slice(), B = 40; if (!P.queue || !P.queue.length) { P.answered = 0; P.unknown = []; } P.asked = all.length;
   while (q.length) { if (X.late()) { P.queue = q; X.save(); X.say(`notices: stopped at the time limit, ${q.length} left`); return; }
@@ -62,16 +69,19 @@ async function discover(X, o) {
     saveKnown(X, s.id, k); ok(z, { listed: items.length, new: base ? null : fresh.length, changed: base ? null : later.length, partial: /"incomplete":true|"failed":\["/.test(log) }); X.save(); X.say(`discover ${s.id}: ${items.length} listed, ${base ? "first list kept as the baseline" : fresh.length + " new, " + later.length + " changed since"}${z.partial ? "; some lists did not answer" : ""}`); }
   if (pick.length && pick.every(s => !(P.streams[s.id] || {}).error)) ok(P);
 }
+// a citation alone is a weak reason to read: keep work on heat about a covered place, or that draws on three studies we show
+const HEAT = /heat|\bhot\b|wbgt|cool(ing|er)?\b|thermal|temperature/i, PLACE = /india|bangladesh|nepal|sri lanka|pakistan|myanmar|thai|cambodia|\blao|viet ?nam|malaysia|singapore|indonesia|philippin|south asia|southeast asia|delhi|mumbai|dhaka|karachi|jakarta|bangkok|manila|hanoi|kolkata|chennai|ahmedabad|gujarat|bengal|maharashtra|odisha|kerala|punjab|tamil/i;
+const near = (title, n) => HEAT.test(title) && (PLACE.test(title) || n >= 3);
 async function cites(X, o) {
   const P = X.state.providers.cites = X.state.providers.cites || {}, T = day(); if (!o.force && !(P.queue || []).length && P.last_ok && plus(P.last_ok, X.cfg.cites_every_days) > T) { X.say(`cites: next due ${plus(P.last_ok, X.cfg.cites_every_days)}`); return; }
   const by = {}; X.ix.sources.forEach(s => { const d = C.doiOf(s.doi || "") || C.doiOf(s.url); if (d && !/[,|]/.test(d) && pagesOf(X.ix, X.U, s.id).length) by[d] = s.id; });
-  const q = P.queue && P.queue.length ? P.queue : Object.keys(by).sort(), from = P.queue && P.queue.length ? P.from : P.last_ok ? plus(P.last_ok, -14) : o.since || plus(T, -60); P.from = from; if (X.dry) { X.say(`cites: would ask for work since ${from} citing ${q.length} studies`); return; }
+  const q = P.queue && P.queue.length ? P.queue : Object.keys(by).sort(), from = P.queue && P.queue.length ? P.from : P.last_ok ? plus(P.last_ok, -14) : o.since || plus(T, -60); P.from = from; if (!(P.queue || []).length) P.set_aside = 0; if (X.dry) { X.say(`cites: would ask for work since ${from} citing ${q.length} studies`); return; }
   while (q.length) { if (X.late()) { P.queue = q; X.save(); X.say(`cites: stopped at the time limit, ${q.length} left`); return; } const part = q.slice(0, 40); let more = true, page = 1;
     try { X.count("openalex"); const w = await F.json("https://api.openalex.org/works?per-page=50&select=id,doi&filter=doi:" + part.map(encodeURIComponent).join("|"), X.lim), id = Object.fromEntries((w.results || []).map(r => [r.id.split("/").pop(), String(r.doi || "").replace("https://doi.org/", "").toLowerCase()])), ks = Object.keys(id);
       while (ks.length && more && page < 6) { X.count("openalex"); const j = await F.json(`https://api.openalex.org/works?per-page=100&page=${page}&select=id,doi,title,publication_date,referenced_works,type&filter=cites:${ks.join("|")},from_publication_date:${from},to_publication_date:${T},title_and_abstract.search:${encodeURIComponent('heat OR heatwave OR "thermal comfort" OR WBGT')}`, X.lim);
-        (j.results || []).forEach(r => { const c = (r.referenced_works || []).map(x => id[x.split("/").pop()]).filter(Boolean); if (r.title && c.length) X.lead({ kind: "cites a study we show", url: r.doi || r.id, title: r.title.slice(0, 200), listed: r.publication_date, cites: [...new Set(c.map(d => by[d]).filter(Boolean))].sort().slice(0, 8), found: T }); }); more = (j.results || []).length === 100; page++; } }
+        (j.results || []).forEach(r => { const c = (r.referenced_works || []).map(x => id[x.split("/").pop()]).filter(Boolean); if (r.title && c.length) { if (!near(r.title, c.length)) { P.set_aside = (P.set_aside || 0) + 1; return; } X.lead({ kind: "cites a study we show", url: r.doi || r.id, title: r.title.slice(0, 200), listed: r.publication_date, cites: [...new Set(c.map(d => by[d]).filter(Boolean))].sort().slice(0, 8), found: T }); } }); more = (j.results || []).length === 100; page++; } }
     catch (e) { bad(P, e, 3); P.queue = q; X.save(); X.say("cites: " + e.message + "; the queue is kept"); return; }
     q.splice(0, 40); P.queue = q; X.save(); await F.sleep(400); }
-  delete P.queue; ok(P); X.save(); X.say(`cites: asked for work since ${from}`);
+  delete P.queue; ok(P); X.save(); X.say(`cites: asked for work since ${from}; ${P.set_aside} on other places set aside`);
 }
-module.exports = { notices, pages, discover, cites, due, usesBy, pagesOf, known, saveKnown, event, day, plus };
+module.exports = { near, notices, pages, discover, cites, due, usesBy, pagesOf, known, saveKnown, event, day, plus };

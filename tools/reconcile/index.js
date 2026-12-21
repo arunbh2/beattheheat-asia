@@ -13,19 +13,20 @@ const ent = s => s.replace(/&amp;/g, "&").replace(/&#39;|&#x27;/g, "'").replace(
 const strip = h => ent(h.replace(/<(script|style|svg)\b[\s\S]*?<\/\1>/gi, " ").replace(/<[^>]+>/g, " ")).replace(/\s+/g, " ").trim();
 const words = s => C.norm(s).replace(/[^\p{L}\p{N}.%°]+/gu, " ").replace(/\.(?=\s|$)/g, "").trim().split(" ");
 function files(root) {
-  try { return execFileSync("git", ["ls-files", "-z", "--cached", "--others", "--exclude-standard"], { cwd: root, maxBuffer: 64e6 }).toString().split("\0").filter(Boolean); }
+  try { return execFileSync("git", ["ls-files", "-z", "--cached", "--others", "--exclude-standard"], { cwd: root, maxBuffer: 64e6, stdio: ["ignore", "pipe", "ignore"] }).toString().split("\0").filter(Boolean); }
   catch (e) { const w = d => fs.readdirSync(path.join(root, d), { withFileTypes: true }).flatMap(x => x.isDirectory() ? w(path.join(d, x.name)) : [path.join(d, x.name)]); return w("."); }
 }
 const readJ = f => { try { return JSON.parse(fs.readFileSync(f, "utf8")); } catch (e) { return null; } };
 
 function staged(root) {   // every staged record of every batch: a source staged twice keeps both, so nothing hides a second check
-  const dir = path.join(root, "data/inbox"), out = [], byId = {};
+  const dir = path.join(root, "data/inbox"), out = [], byId = {}, IDS = (readJ(path.join(root, "data/reconcile/ids.json")) || { doi: {} }).doi; // PubMed and PMC numbers to DOIs, as Europe PMC lists them
   for (const b of fs.existsSync(dir) ? fs.readdirSync(dir).sort() : []) {
     const S = readJ(path.join(dir, b, "sources.json")); if (!Array.isArray(S)) continue;
     const L = readJ(path.join(dir, b, "link-check.json")) || {}, E = readJ(path.join(dir, b, "_excerpts.json")) || {};
     for (const s of S) { if (!s || !s.id) continue; const x = E[s.id] || {}, t = (L._terms || {})[s.url] || {};
       const r = { id: s.id, batch: b, url: s.url || "", archive: s.archive || "", title: s.title || "", publisher: s.publisher || "", year: s.year || "", doi: s.doi || "", pmid: s.pmid || "", kind: s.kind || s.source_kind || "", render: !!s.render,
         expect: s.expect || [], terms: t, link: L[s.url] || "not checked", checked: x.checked || "", around: x.around || [] };
+      if (!C.doiOf(r.doi) && !C.doiOf(r.url)) r.doi = IDS[r.pmid || C.pmidOf(r.url)] || IDS[C.pmcOf(r.url)] || r.doi;
       if (!byId[s.id]) { byId[s.id] = r; out.push(r); } else { const p = byId[s.id]; (p.also = p.also || []).push(b); if (p.url === r.url) { r.expect.forEach(e => { if (!p.expect.includes(e)) p.expect.push(e); }); Object.entries(t).forEach(([k, v]) => { if (v || !(k in p.terms)) p.terms[k] = v; }); p.around = p.around.concat(r.around); if (r.checked > p.checked) p.checked = r.checked; } } }
   }
   return out;
