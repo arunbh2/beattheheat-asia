@@ -29,3 +29,4 @@ research/2026-12/solutions-500/.cache/
 .claude/skills/motionsites-web-builder/examples/
 .claude/skills/motionsites-web-builder/media/
 tools/taxonomy/rdf/.venv/
+data/reconcile/.lock

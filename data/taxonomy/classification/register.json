@@ -1,5 +1,5 @@
 {
- "note": "Every tracked file under data/ (the taxonomy's own folder aside) and every research file a collection reads: a collection (read by its loader in tools/taxonomy/collections.js) or a bounded exclusion with its reason.",
+ "note": "Every tracked file under data/ (the taxonomy's own folder and the reconciliation job's records in data/reconcile/ aside) and every research file a collection reads: a collection (read by its loader in tools/taxonomy/collections.js) or a bounded exclusion with its reason.",
  "files": [
   {
    "file": "data/README.md",

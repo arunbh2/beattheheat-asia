@@ -11,11 +11,12 @@ on:
   workflow_dispatch:
     inputs:
       days:
-        description: How many days back to look
-        default: "8"
+        description: How many days back to look (empty - back to the last run that finished, with two days of overlap)
+        default: ""
 permissions:
   contents: write
   pull-requests: write
+  actions: read
 concurrency:
   group: evidence-weekly
   cancel-in-progress: false
@@ -30,12 +31,27 @@ jobs:
           node-version: 22
       - name: Harvest, screen and pre-fill
         id: h
-        # inputs reach the shell as variables, never as script text, and are checked before use
+        # inputs reach the shell as variables, never as script text, and are checked before use. A week that did not finish
+        # is searched again: the window starts at the last run that did, so an outage never leaves a silent gap.
         run: |
+          if [ -z "$DAYS" ]; then
+            LAST=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/evidence-weekly.yml/runs?status=success&per_page=1" --jq '.workflow_runs[0].created_at // empty' || true)
+            DAYS=8; if [ -n "$LAST" ]; then DAYS=$(( ($(date +%s) - $(date -d "$LAST" +%s)) / 86400 + 3 )); fi
+            [ "$DAYS" -lt 8 ] && DAYS=8; [ "$DAYS" -gt 60 ] && DAYS=60
+          fi
           [[ "$DAYS" =~ ^[0-9]{1,3}$ ]] || { echo "::error::days must be a whole number of days"; exit 1; }
-          node tools/living-evidence/harvest.js --days "$DAYS"
+          echo "Looking back $DAYS days"
+          # queues still open for review: their studies are not queued again, and this week's queue keeps a reviewer's work
+          WEEK=$(date -u +%G-W%V); export EVIDENCE_SEEN_DIR="$RUNNER_TEMP/seen"; mkdir -p "$EVIDENCE_SEEN_DIR"
+          git fetch -q origin "+refs/heads/evidence/*:refs/remotes/origin/evidence/*" || true
+          for B in $(gh api "repos/$GITHUB_REPOSITORY/pulls?state=open&per_page=100" --jq '.[].head.ref | select(startswith("evidence/"))'); do
+            git show "origin/$B:data/evidence/seen.json" > "$EVIDENCE_SEEN_DIR/${B//\//-}.json" || true
+            if [ "$B" = "evidence/$WEEK" ]; then git show "origin/$B:data/evidence/inbox/$WEEK.json" > "data/evidence/inbox/$WEEK.json" || true; fi
+          done
+          node tools/living-evidence/harvest.js --days "$DAYS" --week "$WEEK"
         env:
-          DAYS: ${{ inputs.days || '8' }}
+          DAYS: ${{ inputs.days }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           # optional and free: an OpenAlex API key (openalex.org) raises its request limit
           OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
       - name: Open the review pull request
@@ -47,11 +63,17 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           BR="evidence/$WEEK"
-          git checkout -B "$BR"
+          # onto the open queue when there is one, never over it
+          cp "data/evidence/inbox/$WEEK.json" "$RUNNER_TEMP/queue.json"; cp data/evidence/seen.json "$RUNNER_TEMP/seen-now.json"
+          OPEN=$(gh api "repos/$GITHUB_REPOSITORY/pulls?state=open&per_page=100" --jq ".[].head.ref | select(. == \"$BR\")")
+          git checkout -q -- data/evidence; git clean -fdq data/evidence
+          if [ -n "$OPEN" ]; then git checkout -q -B "$BR" "origin/$BR"; else git checkout -q -B "$BR"; fi
+          cp "$RUNNER_TEMP/queue.json" "data/evidence/inbox/$WEEK.json"; cp "$RUNNER_TEMP/seen-now.json" data/evidence/seen.json
           git add data/evidence
           if git diff --cached --quiet; then echo "Nothing new this week."; exit 0; fi
           git commit -m "Evidence review queue for $WEEK ($QUEUED studies)"
-          git push -f origin "$BR"
+          if [ -n "$OPEN" ]; then git push origin "$BR"; echo "Added to the open review pull request."; exit 0; fi
+          git push -f origin "$BR"   # no open pull request uses this name: a branch left by an earlier, closed week
           BODY=$(printf '%s\n' \
             "**$QUEUED studies** queued for review this week, in \`data/evidence/inbox/$WEEK.json\`." "" \
             "For each study: read it (the link, and the abstract in this run's log), then set \`decision\` to \`accept\` or \`reject\`." \

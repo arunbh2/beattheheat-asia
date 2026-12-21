@@ -18,6 +18,7 @@ const arg = (k, d) => { const i = process.argv.indexOf(k); return i > -1 ? proce
 const DAYS = +arg("--days", 8), MAX = 60;
 const UA = { "User-Agent": "CommonShade-LivingEvidence/1.0 (https://beattheheat.asia; mailto:hello@beattheheat.asia)", "Accept": "application/json, application/atom+xml;q=0.9, */*;q=0.5" };
 const sleep = ms => new Promise(r => setTimeout(r, ms));
+const STARTED = Date.now(), NEWS_MINUTES = 5, STOP_MINUTES = 13;   // the queue is written well inside the workflow's 20 minutes, whatever a service does
 const NOABS = [];   // news-page papers left unscreened this week because no abstract could be found
 const clean = t => String(t || "").replace(/<[^>]+>/g, " ").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&").replace(/\s+/g, " ").trim();
 
@@ -29,6 +30,7 @@ function isoWeek(d) {
 // polite retries: services that are busy (429, 503) are given time, and their Retry-After is honoured
 async function get(url, as = "json", tries = 5) {
   for (let i = 1; i <= tries; i++) {
+    if (Date.now() - STARTED > STOP_MINUTES * 60000) throw new Error("time limit reached before this service answered");
     try {
       const r = await fetch(url, { headers: UA, signal: AbortSignal.timeout(60000) });
       if (r.status === 429 || r.status >= 500) { const ra = +r.headers.get("retry-after") || 0, body = (await r.text().catch(() => "")).replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim().slice(0, 160); throw Object.assign(new Error("HTTP " + r.status + (body ? ": " + body : "")), { wait: Math.min(ra * 1000, 60000) }); }
@@ -36,6 +38,12 @@ async function get(url, as = "json", tries = 5) {
       return as === "json" ? await r.json() : await r.text();
     } catch (e) { if (i === tries || e.final) throw e; await sleep(e.wait || 8000 * i); }
   }
+}
+// keys already screened: on this branch, and in the review queues still open on other branches (EVIDENCE_SEEN_DIR, set by the
+// workflow), so a study waiting for a reviewer is never queued twice
+function seenKeys() {
+  const fs1 = [SEEN], d = process.env.EVIDENCE_SEEN_DIR; if (d && fs.existsSync(d)) fs.readdirSync(d).forEach(f => fs1.push(path.join(d, f)));
+  return new Set(fs1.flatMap(f => { try { return JSON.parse(fs.readFileSync(f, "utf8")).keys || []; } catch (e) { return []; } }));
 }
 const TERMS = ["heatwave", "heat wave", "extreme heat", "heat stress", "heat-related", "heat exposure", "heat illness", "heatstroke", "cool roof", "passive cooling", "urban heat island", "thermal comfort", "parametric insurance heat"];
 const PLACES = ["India", "Bangladesh", "Nepal", "Sri Lanka", "Pakistan", "Myanmar", "Thailand", "Cambodia", "Laos", "Vietnam", "Malaysia", "Singapore", "Indonesia", "Philippines", "South Asia", "Southeast Asia"];
@@ -95,13 +103,13 @@ const SOURCES = {
   async newsfeed() {
     const read = f => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, f), "utf8")); } catch (e) { return {}; } };
     const items = [...(read("feeds/archive.json").research || []), ...(read("feeds/research.json").items || [])];
-    const seen = new Set((read("data/evidence/seen.json").keys) || []), out = [];
+    const seen = seenKeys(), out = [], until = Date.now() + NEWS_MINUTES * 60000;
     for (const x of items.filter(x => x && x.title && x.url)) {
       const doi = (x.doi || (String(x.url).match(/doi\.org\/(.+)$/) || [])[1] || "").toLowerCase();
       const y = { title: clean(x.title), abstract: clean(x.abstract || ""), date: x.date || "", doi, url: x.url, venue: x.journal || "",
         kind: x.preprint ? "preprint" : "article", by: (x.firstAuthor || "").split(" ")[0], via: "Common Shade news page" };
       // the archive keeps no abstracts, and the screen needs one: fetch it by DOI for papers not yet screened
-      if (!y.abstract && doi && !seen.has("doi:" + doi)) {
+      if (!y.abstract && doi && !seen.has("doi:" + doi) && Date.now() < until) {
         try { const j = await get("https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&pageSize=1&query=" + encodeURIComponent(`DOI:"${doi}"`), "json", 2);
           const r = ((j.resultList || {}).result || [])[0]; if (r && r.abstractText) y.abstract = clean(r.abstractText); } catch (e) {}
         await sleep(300);
@@ -124,7 +132,7 @@ const SOURCES = {
 (async () => {
   const now = new Date(), to = now.toISOString().slice(0, 10), from = new Date(now - DAYS * 864e5).toISOString().slice(0, 10), week = arg("--week", isoWeek(now));
   fs.mkdirSync(INBOX, { recursive: true });
-  const seen = new Set(fs.existsSync(SEEN) ? JSON.parse(fs.readFileSync(SEEN, "utf8")).keys : []);
+  const seen = seenKeys();
   const status = {}, all = [];
   for (const [name, fn] of Object.entries(SOURCES)) {
     try { const got = await fn(from, to); status[name] = { ok: true, found: got.length }; all.push(...got); console.log(`${name}: ${got.length}`); }

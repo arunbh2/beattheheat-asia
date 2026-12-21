@@ -12,6 +12,8 @@ exclude:
   - workers
 # The study importer behind /ingest-study and its working notes (its private ledger lives outside the repository).
   - tools/ingest-study
+  - tools/reconcile
+  - data/reconcile
   - research/2026-12/study-updates
   - research/2026-12/phase-63
   - research/2026-12/c40

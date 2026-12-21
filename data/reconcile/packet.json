@@ -1,0 +1,2145 @@
+{
+ "items": [
+  {
+   "binding": "8d0ee685c94194ed",
+   "event": "passage-changed",
+   "evidence": {
+    "passages": [
+     {
+      "before": "Rest & Shade Provide hourly rest breaks of a minimum of 15 minutes for heavy physical work activity, with longer rest periods as WBGT increases.",
+      "changed": [
+       "a number, unit or sign"
+      ],
+      "now": "Provide hourly rest breaks of a minimum of 15 minutes for heavy physical work activity when WBGT reaches 33 C, with longer rest periods as WBGT increases.",
+      "state": "changed",
+      "words": "minimum of 15 minutes"
+     }
+    ],
+    "read": "https://www.mom.gov.sg/heat-stress-measures-for-outdoor-work",
+    "read_twice": false,
+    "still_there": 4
+   },
+   "first_seen": "2026-12-21",
+   "id": "chg-1036ac911b",
+   "note": {
+    "current": "Singapore’s heat stress framework for outdoor work requires rest under shade, regular drinking water and at least a week of acclimatisation, with hourly rest breaks of at least 15 minutes for heavy work in the highest heat stress. More measures become legal requirements from 1 December 2026.",
+    "edits": [
+     {
+      "file": "data/core/HEAT_WEEK.json",
+      "new": "at least a week of acclimatisation, with a rest break of at least 10 minutes every hour for heavy work from 32 °C WBGT. From 33 °C it recommends at least 15 minutes. Enhanced measures took effect on 1 December 2026.",
+      "old": "at least a week of acclimatisation, with hourly rest breaks of at least 15 minutes for heavy work in the highest heat stress. More measures become legal requirements from 1 December 2026."
+     }
+    ],
+    "prepared": "2026-12-21",
+    "proposed": "Singapore’s heat stress framework for outdoor work requires rest under shade, regular drinking water and at least a week of acclimatisation, with a rest break of at least 10 minutes every hour for heavy work from 32 °C WBGT. From 33 °C it recommends at least 15 minutes. Enhanced measures took effect on 1 December 2026.",
+    "reading": "The ministry's page was reworded when its enhanced measures took effect on 1 December 2026. It lists 10 minutes an hour for heavy work from 32 °C as a requirement; 15 minutes at 33 °C stands without that label, as a recommended practice. The other pages that cite it either say this already or do not touch it. One sentence folds 15 minutes into what the framework requires and speaks of 1 December 2026 as still ahead.",
+    "suggest": "correct",
+    "would_change": "A supervisor reading one card on /practical-actions/ could take 15 minutes as the legal minimum and could miss that 10 minutes an hour is required from 32 °C."
+   },
+   "priority": 1,
+   "question": "Does the new sentence still say what the line says?",
+   "sources": [
+    {
+     "archive": "https://web.archive.org/web/20260815171210/https://www.mom.gov.sg/heat-stress-measures-for-outdoor-work",
+     "id": "src-sg-mom-page",
+     "publisher": "Ministry of Manpower, Singapore",
+     "title": "Heat stress measures for outdoor work",
+     "url": "https://www.mom.gov.sg/heat-stress-measures-for-outdoor-work",
+     "year": 2024
+    }
+   ],
+   "uses": {
+    "claims": [
+     {
+      "id": "research/2026-11/city-ecosystems/claims.json#c-sg-mom",
+      "text": "The Ministry of Manpower requires employers to apply heat stress measures by WBGT band, including acclimatisation over at least 7 days, a buddy system, and hourly rest breaks of at least 15 minutes for heavy work at 33°C WBGT; enhanced measures took effect on 1 December 2026.",
+      "version": "1ea9d2a3e3"
+     },
+     {
+      "id": "research/2026-11/singapore-brief/claims.json#c-rules-2024",
+      "text": "In September 2024 the rules were revised to follow the advisory's three levels: at 33 °C or above, at least 15 minutes' rest an hour is recommended for heavy work; new workers acclimatise over at least 7 days; and construction sites with contracts of S$5 million or more, shipyards and process plants keep their own WBGT meters.",
+      "version": "cf54f53576"
+     },
+     {
+      "id": "research/2026-12/construction-heat/claims.json#c-ch-sg-acclim",
+      "text": "Singapore's guidance asks employers to build up new workers' heat exposure over 7 days and names shipyards among the sites that measure heat on site.",
+      "version": "4fa6c4d49e"
+     },
+     {
+      "id": "research/2026-12/construction-heat/claims.json#c-ch-sg-shade",
+      "text": "Singapore also introduces a recommended practice of shaded rest areas that are well ventilated and well insulated or cooled.",
+      "version": "435a984233"
+     }
+    ],
+    "code": [
+     "tools/esg-workplace-text.js:17"
+    ],
+    "data": [
+     "data/core/HEAT_WEEK.json#sg",
+     "data/core/PLAN_TRIGGER_BASES.json#wbgt",
+     "data/core/WORKED_EXAMPLES.json#singapore",
+     "data/site/growth-dates.json#/sources/1977/url",
+     "data/site/signals.json#mom-measures"
+    ],
+    "files": [
+     "act/workplace-heat-law/index.md",
+     "cities/singapore/index.md",
+     "cities/singapore/who-is-doing-what/index.md",
+     "construction-heat/index.md",
+     "heat-economy/conditions/index.md",
+     "llms-full.txt",
+     "practical-actions/index.md",
+     "print/workplace-heat-law/index.md",
+     "signals/all/index.md",
+     "signals/index.md",
+     "solutions/city-options.json",
+     "solutions/nonphysical_acclimatisation/index.md",
+     "solutions/nonphysical_impact_based_warning/index.md",
+     "solutions/nonphysical_occupational_standard/index.md",
+     "solutions/system_worksite_wbgt_action/index.md",
+     "worked-plans/index.md"
+    ],
+    "pages": [
+     {
+      "anchor": "singapore",
+      "how": "cited",
+      "page": "/act/workplace-heat-law/",
+      "text": "The guidance also requires employers to acclimatise workers new to Singapore or back from long leave over at least 7 days, and to monitor WBGT every hour, with meters on site at shipyards and larger construction sites. Ministry of Manpower, Singapore, 2024 (opens in a new tab)"
+     },
+     {
+      "anchor": "newest-pages",
+      "how": "cited",
+      "page": "/cities/singapore/",
+      "text": "The guidance also requires employers to acclimatise workers new to Singapore or back from long leave over at least 7 days, and to monitor WBGT every hour, with meters on site at shipyards and larger construction sites. Source: mom.gov.sg (opens in a new tab)"
+     },
+     {
+      "anchor": "sg-work",
+      "how": "cited",
+      "page": "/cities/singapore/who-is-doing-what/",
+      "text": "Underway Worker and livelihood protection Heat stress measures at work Employers apply measures by WBGT band, including acclimatisation over at least 7 days, a buddy system and hourly rest breaks of at least 15 minutes for heavy work at 33°C WBGT. Enhanced measures took effect on 1 December 2026. The council counted 29 high heat stress days in 2025, up from 21 in 2024. Lead Ministry of Manpower With Workplace Safety "
+     },
+     {
+      "anchor": "auth-hdb",
+      "how": "cited",
+      "page": "/cities/singapore/who-is-doing-what/",
+      "text": "Sources: Ministry of Sustainability and the Environment: Written reply to parliamentary question on heat preparedness, 2026 · Ministry of Sustainability and the Environment: New Heat Stress Advisory launched to guide public on minimising risk of heat-related illnesses, 2023 · Ministry of Sustainability and the Environment: Written reply to parliamentary question on the Mercury Task Force, 2026 · Ministry of Manpower:"
+     },
+     {
+      "anchor": "rec-acclimatise",
+      "how": "cited",
+      "page": "/construction-heat/",
+      "text": "A rule or official guidance. Singapore's guidance asks employers to build up new workers' heat exposure over 7 days and names shipyards among the sites that measure heat on site. Ministry of Manpower, Singapore, 2026 (opens in a new tab)"
+     },
+     {
+      "anchor": "",
+      "how": "claim words",
+      "page": "/construction-heat/",
+      "text": "Singapore's guidance asks employers to build up new workers' heat exposure over 7 days and names shipyards among the sites that measure heat on site."
+     },
+     {
+      "anchor": "rules",
+      "how": "cited",
+      "page": "/heat-economy/conditions/",
+      "text": "Singapore: rules for outdoor work in the heat, with four more practices becoming mandatory on 1 December 2026. MOM current outdoor heat measures (opens in a new tab) ↗ · Singapore MOM announced heat-framework enhancements (opens in a new tab) ↗"
+     },
+     {
+      "anchor": "obstacles",
+      "how": "cited",
+      "page": "/heat-economy/conditions/",
+      "text": "Rules only work with enough inspectors and follow-up. IFC/UNEP Cooler Finance original report (opens in a new tab) ↗ · MOM current outdoor heat measures (opens in a new tab) ↗"
+     },
+     {
+      "anchor": "",
+      "how": "claim words",
+      "page": "/heat-economy/who-keeps-it-running/",
+      "text": "In September 2024 the rules were revised to follow the advisory's three levels: at 33 °C or above, at least 15 minutes' rest an hour is recommended for heavy work; new workers acclimatise over at least 7 days; and construction sites with contracts of S$5 million or more, shipyards and process plants keep their own WBGT meters."
+     },
+     {
+      "anchor": "heatweek-sg",
+      "how": "cited",
+      "page": "/practical-actions/",
+      "text": "Singapore’s heat stress framework for outdoor work requires rest under shade, regular drinking water and at least a week of acclimatisation, with hourly rest breaks of at least 15 minutes for heavy work in the highest heat stress. More measures become legal requirements from 1 December 2026. Ministry of Manpower: heat stress measures for outdoor work"
+     },
+     {
+      "anchor": "sig-singapore-mandatory-heat-measures-2026--d-rule--m-effective",
+      "how": "cited",
+      "page": "/signals/all/",
+      "text": "Ministry of Manpower, Singapore, 2026: Heat stress measures for outdoor work (opens in a new tab) Original The ministry's guidance page states that the enhanced measures are effective from 1 December 2026. ✓ original checked: checked 11 December 2026 for “enhancements made to the heat stress measures which are effective from 1 December 2026”, “Provide suitable clothing that can mitigate or protect workers from excess"
+     },
+     {
+      "anchor": "sig-singapore-mandatory-heat-measures-2026--d-rule--m-effective",
+      "how": "cited",
+      "page": "/signals/",
+      "text": "Ministry of Manpower, Singapore, 2026: Heat stress measures for outdoor work (opens in a new tab) Original The ministry's guidance page states that the enhanced measures are effective from 1 December 2026. ✓ original checked: checked 11 December 2026 for “enhancements made to the heat stress measures which are effective from 1 December 2026”, “Provide suitable clothing that can mitigate or protect workers from excess"
+     },
+     {
+      "anchor": "nonphysical_acclimatisation-use",
+      "how": "cited",
+      "page": "/solutions/nonphysical_acclimatisation/",
+      "text": "Official guidance or data Singapore, Current page; distinguishes1December2026changes. Framework requires acclimatisation for new or returning outdoor workers. MOM Singapore heat-stress framework (opens in a new tab) ↗"
+     },
+     {
+      "anchor": "nonphysical_impact_based_warning-use",
+      "how": "cited",
+      "page": "/solutions/nonphysical_impact_based_warning/",
+      "text": "Official guidance or data Singapore, Current page; distinguishes1December2026changes. WBGT bands are linked to specified outdoor-work measures. MOM Singapore heat-stress framework (opens in a new tab) ↗"
+     },
+     {
+      "anchor": "nonphysical_occupational_standard-use",
+      "how": "cited",
+      "page": "/solutions/nonphysical_occupational_standard/",
+      "text": "Official guidance or data Singapore, Current page; distinguishes1December2026changes. Framework identifies required measures under employer/occupier WSH duties. MOM Singapore heat-stress framework (opens in a new tab) ↗"
+     },
+     {
+      "anchor": "system_worksite_wbgt_action-use",
+      "how": "cited",
+      "page": "/solutions/system_worksite_wbgt_action/",
+      "text": "Official guidance or data Singapore outdoor workplaces, Frameworkcurrent27October2026; four additional mandatory practices announced for1December2026. Official framework connects WBGT monitoring with graduated protection and emergency planning. This is a verified policy mechanism, not evidence that every worksite has complied or an independent outcome evaluation. On-site meters required for specified construction, sh"
+     },
+     {
+      "anchor": "system_worksite_wbgt_action-use",
+      "how": "cited",
+      "page": "/solutions/system_worksite_wbgt_action/",
+      "text": "Official guidance or data Singapore ministry specifies WBGT monitoring and protection measures; the page distinguishes existing requirements from changes effective1December2026. Singapore Ministry of Manpower: heat stress measures for outdoor work (opens in a new tab) ↗"
+     },
+     {
+      "anchor": "research-h",
+      "how": "cited",
+      "page": "/sources/",
+      "text": "Ministry of Manpower: heat stress measures for outdoor work (opens in a new tab) mom.gov.sg Used on: A week in the heat · Plan a response · The heat economy: what makes markets work"
+     },
+     {
+      "anchor": "singapore",
+      "how": "cited",
+      "page": "/worked-plans/",
+      "text": "Sources: Ministry of Sustainability and the Environment: Heat Stress Advisory, 2023 · Ministry of Manpower: enhanced heat stress measures, 2023 · HRD Asia: 78 of 250 worksites non-compliant, 2024 · Ministry of Manpower: revised heat stress framework, 2024 · Ministry of Manpower: heat stress measures for outdoor work · NUS Project HeatSafe, 2024 · Cooling Singapore"
+     },
+     {
+      "anchor": "sources",
+      "how": "listed",
+      "page": "/act/workplace-heat-law/",
+      "text": "Heat stress measures for outdoor work (opens in a new tab) Ministry of Manpower, Singapore · 2024 · Opened and checked"
+     },
+     {
+      "anchor": "dz-sources",
+      "how": "listed",
+      "page": "/cities/singapore/",
+      "text": "Ministry of Manpower, Singapore, 2024 (opens in a new tab) mom.gov.sg"
+     },
+     {
+      "anchor": "evidence",
+      "how": "listed",
+      "page": "/construction-heat/",
+      "text": "Ministry of Manpower, Singapore: Heat stress measures for outdoor work (2026) (opens in a new tab) guidance Singapore 1"
+     },
+     {
+      "anchor": "main",
+      "how": "listed",
+      "page": "/print/workplace-heat-law/",
+      "text": "Ministry of Manpower, Singapore, 2024. mom.gov.sg/heat-stress-measures-for-outdoor-work"
+     },
+     {
+      "anchor": "nonphysical_acclimatisation-use",
+      "how": "listed",
+      "page": "/solutions/nonphysical_acclimatisation/",
+      "text": "Official guidance or data Framework requires acclimatisation for new or returning outdoor workers. MOM Singapore heat-stress framework (opens in a new tab) ↗"
+     },
+     {
+      "anchor": "nonphysical_impact_based_warning-use",
+      "how": "listed",
+      "page": "/solutions/nonphysical_impact_based_warning/",
+      "text": "Official guidance or data WBGT bands are linked to specified outdoor-work measures. MOM Singapore heat-stress framework (opens in a new tab) ↗"
+     },
+     {
+      "anchor": "nonphysical_occupational_standard-use",
+      "how": "listed",
+      "page": "/solutions/nonphysical_occupational_standard/",
+      "text": "Official guidance or data Framework identifies required measures under employer/occupier WSH duties. MOM Singapore heat-stress framework (opens in a new tab) ↗"
+     }
+    ],
+    "records": [
+     "src-ce-sg-mom",
+     "src-ch-mom-page",
+     "src-sg-mom-page",
+     "su-mom-measures"
+    ]
+   },
+   "what": "A sentence a line rests on now reads differently"
+  },
+  {
+   "binding": "91b406eb89322c15",
+   "event": "support-missing",
+   "evidence": {
+    "passages": [
+     {
+      "before": "The researchers use a randomized encouragement design, incentivizing SEWA officers to promote enrollment in 2,821 treatment villages, while 2,821 control villages receive no targeted outreach.",
+      "changed": [],
+      "now": "",
+      "state": "missing",
+      "words": "2,821"
+     },
+     {
+      "before": "The researchers use a randomized encouragement design, incentivizing SEWA officers to promote enrollment in 2,821 treatment villages, while 2,821 control villages receive no targeted outreach. Panel survey data – combined with high-frequency measurement during the hot season – will be used to estimate impacts on labor supply, financial decisions, health, con",
+      "changed": [
+       "a number, unit or sign",
+       "a negation"
+      ],
+      "now": "The researchers evaluate an innovative intervention in India that offers automatic daily wage payments to low-income workers when temperatures exceed a predetermined threshold. Panel survey data – combined with high-frequency measurement during the hot season – will be used to estimate impacts on labor supply, financial decisions, health, consumption, and ad",
+      "state": "changed",
+      "words": "Panel survey"
+     }
+    ],
+    "read": "https://www.povertyactionlab.org/initiative-project/insuring-against-extreme-heat-randomised-evaluation",
+    "read_twice": true,
+    "still_there": 1
+   },
+   "first_seen": "2026-12-21",
+   "id": "chg-3e51186e7c",
+   "note": {
+    "prepared": "2026-12-21",
+    "reading": "J-PAL's page no longer gives the design (2,821 treatment and 2,821 control villages) and now describes the evaluation in general terms. That can mean a changed design or a shorter page; the page does not say which. No page here prints the village numbers.",
+    "suggest": "preserve",
+    "would_change": "Nothing yet. Pages here use this page only to say that the trial exists and has no results; both still hold."
+   },
+   "priority": 1,
+   "question": "Did the finding change, or only the page? Read the archived copy beside today's.",
+   "sources": [
+    {
+     "archive": "https://web.archive.org/web/20260714161406/https://www.povertyactionlab.org/initiative-project/insuring-against-extreme-heat-randomised-evaluation",
+     "id": "sp-india-s24",
+     "publisher": "Abdul Latif Jameel Poverty Action Lab",
+     "title": "Insuring Against Extreme Heat: A Randomised Evaluation",
+     "url": "https://www.povertyactionlab.org/initiative-project/insuring-against-extreme-heat-randomised-evaluation",
+     "year": 2025
+    }
+   ],
+   "uses": {
+    "claims": [],
+    "code": [],
+    "data": [
+     "data/site/growth-dates.json#/sources/2116/url",
+     "data/social-protection/india.json#/evidence/1/sources/0/url",
+     "data/social-protection/india.json#/evidence/1/url",
+     "data/social-protection/india.json#in-route-sewa"
+    ],
+    "files": [
+     "llms-full.txt",
+     "paying-when-heat-strikes/data/actors.csv",
+     "paying-when-heat-strikes/data/heat-risk-finance.json",
+     "paying-when-heat-strikes/insurance/evidence/index.md",
+     "paying-when-heat-strikes/insurance/products.json",
+     "social-protection/index.md"
+    ],
+    "pages": [
+     {
+      "anchor": "org-jpal",
+      "how": "cited",
+      "page": "/paying-when-heat-strikes/insurance/evidence/",
+      "text": "A J-PAL funded study evaluates an intervention in India that makes automatic daily wage payments to low-income workers when temperatures pass a set threshold. ( Insuring against extreme heat: a randomised evaluation, J-PAL, 2026 (opens in a new tab) )"
+     },
+     {
+      "anchor": "why-h",
+      "how": "cited",
+      "page": "/social-protection/",
+      "text": "India: KNOWN: project page describes planned measurement of labour supply, financial decisions, health, consumption and adaptation; no completed effects. unclear Limit: Design rather than results; SEWA-linked insurance is not a public entitlement. Sources: Abdul Latif Jameel Poverty Action Lab, 2025: Insuring Against Extreme Heat: A Randomised Evaluation (opens in a new tab) ↗"
+     },
+     {
+      "anchor": "india-routes-h",
+      "how": "cited",
+      "page": "/social-protection/",
+      "text": "Self Employed Women's Association union Provides organising and enrolment routes for informal women workers in the heat-insurance initiative. India; precise current footprint not verified. What it says about itself No independently checked membership or insurance reach retained. What independent studies found External page specifies a planned encouragement study; no results. Insuring Against Extreme Heat: A Randomise"
+     },
+     {
+      "anchor": "who-h",
+      "how": "listed",
+      "page": "/paying-when-heat-strikes/",
+      "text": "J-PAL (opens in a new tab) Registered/funded evaluation description; impact results not established here."
+     },
+     {
+      "anchor": "sources-h",
+      "how": "listed",
+      "page": "/social-protection/",
+      "text": "Abdul Latif Jameel Poverty Action Lab, 2025: Insuring Against Extreme Heat: A Randomised Evaluation (opens in a new tab) ↗"
+     },
+     {
+      "anchor": "research-h",
+      "how": "listed",
+      "page": "/sources/",
+      "text": "Insuring Against Extreme Heat: A Randomised Evaluation (opens in a new tab) povertyactionlab.org Used on: Who could help a household through a hot season"
+     }
+    ],
+    "records": [
+     "hi-a-jpal-rct",
+     "sp-india-s24"
+    ]
+   },
+   "what": "Words a line rests on are no longer on the source's page"
+  },
+  {
+   "binding": "265c37cfe906f143",
+   "event": "support-missing",
+   "evidence": {
+    "passages": [
+     {
+      "before": "Registration on eShram portal is totally free.",
+      "changed": [],
+      "now": "",
+      "state": "missing",
+      "words": "totally free"
+     },
+     {
+      "before": "UAN or Universal Account Number is a 12-digit number uniquely assigned to each unorganised worker after registration on eShram portal.",
+      "changed": [],
+      "now": "UAN or Universal Account Number is a 12 digit number uniquely assigned to each unorganised worker after registration on e-Shram portal.",
+      "state": "changed",
+      "words": "Universal Account Number"
+     }
+    ],
+    "read": "https://eshram.gov.in/faqs",
+    "read_twice": true,
+    "still_there": 1
+   },
+   "first_seen": "2026-12-21",
+   "id": "chg-764d19f235",
+   "note": {
+    "prepared": "2026-12-21",
+    "reading": "The e-Shram answers were rewritten and the words \"totally free\" are gone from the page. A missing word is not a new fee; the page names none.",
+    "suggest": "preserve",
+    "would_change": "Nothing. No page here says that registration is free in this source's name."
+   },
+   "priority": 1,
+   "question": "Did the finding change, or only the page? Read the archived copy beside today's.",
+   "sources": [
+    {
+     "archive": "https://web.archive.org/web/20260606074325/https://eshram.gov.in/faqs",
+     "id": "sp-india-s1",
+     "publisher": "Ministry of Labour and Employment",
+     "title": "FAQs",
+     "url": "https://eshram.gov.in/faqs",
+     "year": ""
+    }
+   ],
+   "uses": {
+    "claims": [],
+    "code": [],
+    "data": [
+     "data/core/PLAN_CHECKLIST_SOURCES.json#/12/url",
+     "data/site/growth-dates.json#/sources/604/url",
+     "data/social-protection/india.json#in-route-csc",
+     "data/social-protection/india.json#in-route-eshram"
+    ],
+    "files": [
+     "llms-full.txt",
+     "paying-when-heat-strikes/data/actors.csv",
+     "paying-when-heat-strikes/data/heat-risk-finance.json",
+     "social-protection/index.md"
+    ],
+    "pages": [
+     {
+      "anchor": "who-h",
+      "how": "cited",
+      "page": "/paying-when-heat-strikes/",
+      "text": "e-Shram (opens in a new tab) Registry and scheme-discovery infrastructure for unorganized workers. Registration is not itself a heat payment or proof of eligibility for every linked scheme."
+     },
+     {
+      "anchor": "india-routes-h",
+      "how": "cited",
+      "page": "/social-protection/",
+      "text": "Common Service Centres government Provide assisted registration, authentication and applications for specified schemes. India What it says about itself No consistently dated reach figure retained. What independent studies found No independent study found in the sources checked. Sources: Ministry of Labour and Employment: FAQs (opens in a new tab) ↗ · Ministry of Labour and Employment, 2025: Pradhan Mantri Shram Yogi "
+     },
+     {
+      "anchor": "india-routes-h",
+      "how": "cited",
+      "page": "/social-protection/",
+      "text": "e-Shram digital platform Registers unorganised workers and connects specified scheme information; registration is not a payment. India What it says about itself No dated registration total retained. What independent studies found No independent study found in the sources checked. Sources: Ministry of Labour and Employment: FAQs (opens in a new tab) ↗"
+     },
+     {
+      "anchor": "sources-h",
+      "how": "cited",
+      "page": "/social-protection/",
+      "text": "Ministry of Labour and Employment: FAQs (opens in a new tab) ↗"
+     },
+     {
+      "anchor": "research-h",
+      "how": "cited",
+      "page": "/sources/",
+      "text": "e-Shram FAQs, Ministry of Labour and Employment, India (opens in a new tab) eshram.gov.in Used on: Plan a response · Who could help a household through a hot season"
+     }
+    ],
+    "records": [
+     "sp-india-s1"
+    ]
+   },
+   "what": "Words a line rests on are no longer on the source's page"
+  },
+  {
+   "binding": "4d8b5677f0355504",
+   "event": "conflict",
+   "evidence": {
+    "a": "hi-a-sr-wcs-case",
+    "b": "hi-a-sr-women-workers",
+    "what": "One Swiss Re page says approximately 90% of enrolled women received claims in 2024; another says 92% of 50,000.",
+    "why": "The gap may be rounding or two dates of count. Pages here keep each figure with its own source and never average them."
+   },
+   "first_seen": "",
+   "id": "chg-76a28efc7e",
+   "note": null,
+   "priority": 2,
+   "question": "Do the two measure the same thing, in the same place and time?",
+   "sources": [
+    {
+     "archive": "https://web.archive.org/web/20260326063506/https://www.swissre.com/our-business/public-sector-solutions/case-studies/india-extreme-heat-cover.html",
+     "id": "hi-a-sr-wcs-case",
+     "publisher": "Swiss Re",
+     "title": "Protecting women workers in India against extreme heat (case study)",
+     "url": "https://www.swissre.com/our-business/public-sector-solutions/case-studies/india-extreme-heat-cover.html",
+     "year": 2024
+    },
+    {
+     "archive": "https://web.archive.org/web/20261027082908/https://www.swissre.com/our-business/public-sector-solutions/insights/financial-solutions-for-women-workers-india.html",
+     "id": "hi-a-sr-women-workers",
+     "publisher": "Swiss Re",
+     "title": "Financial solutions for women workers in India",
+     "url": "https://www.swissre.com/our-business/public-sector-solutions/insights/financial-solutions-for-women-workers-india.html",
+     "year": 2024
+    }
+   ],
+   "uses": {
+    "claims": [
+     {
+      "id": "research/2026-12/urban-heat-risk/claims.js#s-2024-sr",
+      "text": "Swiss Re reports that 92 percent of the 50,000 enrolled workers received insurance payments after the May 2024 heat.",
+      "version": "1ad275007b"
+     }
+    ],
+    "code": [
+     "tools/fund-lenses-text.js:16"
+    ],
+    "data": [
+     "data/national/india.json#hi-a-sr-wcs-case",
+     "data/site/growth-dates.json#/sources/2248/url",
+     "data/site/growth-dates.json#/sources/2249/url"
+    ],
+    "files": [
+     "countries/india/index.md",
+     "data/static/finance-and-banking-sources.json",
+     "data/static/who-carries-heat-risk.json",
+     "fund/private-capital/index.md",
+     "heat-economy/businesses/index.md",
+     "heat-economy/businesses/swissre/index.md",
+     "heat-economy/data/businesses.json",
+     "heat-economy/opportunities/index.md",
+     "packs/country-india.txt",
+     "paying-when-heat-strikes/insurance/evidence/index.md",
+     "paying-when-heat-strikes/insurance/products.json",
+     "paying-when-heat-strikes/insurance/products/index.md",
+     "plan/national/scaffold.json",
+     "print/private-capital/index.md",
+     "print/stage-by-stage-india/index.md"
+    ],
+    "pages": [
+     {
+      "anchor": "nhs-protect",
+      "how": "cited",
+      "page": "/countries/india/",
+      "text": "A parametric product for women workers measures daily maximum temperature in 22 districts and pays an amount based on daily income. Held by: Swiss Re and ICICI Lombard (the source names them as co-designers). Swiss Re, 2024 (opens in a new tab)"
+     },
+     {
+      "anchor": "risk",
+      "how": "cited",
+      "page": "/fund/private-capital/",
+      "text": "In 2024, 92% of the 50,000 workers enrolled in a women's climate shock insurance initiative with SEWA received insurance payments after extreme heat, Swiss Re reports. Swiss Re, Climate Resilience for All (CRA) & SEWA, 2024 (opens in a new tab) · Multilateral or industry"
+     },
+     {
+      "anchor": "risk",
+      "how": "cited",
+      "page": "/fund/private-capital/",
+      "text": "The workers in that initiative earn an average of three dollars a day. Swiss Re, Climate Resilience for All (CRA) & SEWA, 2024 (opens in a new tab) · Multilateral or industry"
+     },
+     {
+      "anchor": "documents",
+      "how": "cited",
+      "page": "/fund/private-capital/",
+      "text": "Extreme heat triggers novel payout for over 46,000 at-risk workers in India (opens in a new tab) Swiss Re, Climate Resilience for All (CRA) & SEWA · 2024 · Multilateral or industry · Opened and checked"
+     },
+     {
+      "anchor": "main",
+      "how": "cited",
+      "page": "/heat-economy/businesses/swissre/",
+      "text": "Reinsurance/risk-transfer involvement in a documented India extreme-heat insurance initiative. The source documents this product/service and intended cooling or heat-risk use. No independently checked company-specific effect size, health effect or poorest-quintile reach is established in this record. Swiss Re - original source (opens in a new tab) ↗"
+     },
+     {
+      "anchor": "org-swiss-re",
+      "how": "cited",
+      "page": "/paying-when-heat-strikes/insurance/evidence/",
+      "text": "Swiss Re co-designed the heat cover of the Women's Climate Shock and Insurance and Livelihoods Initiative (WCS) in India with ICICI Lombard, as Swiss Re describes it. ( Protecting women workers in India against extreme heat (case study), Swiss Re, 2024 (opens in a new tab) )"
+     },
+     {
+      "anchor": "prod-sewa_wcs_2024",
+      "how": "cited",
+      "page": "/paying-when-heat-strikes/insurance/products/",
+      "text": "A Swiss Re article of June 2024 states 92% of the 50,000 enrolled at-risk workers received insurance payments. ( Financial solutions for women workers in India, Swiss Re, 2024 (opens in a new tab) )"
+     },
+     {
+      "anchor": "fund-lenses-h",
+      "how": "cited",
+      "page": "/sources/",
+      "text": "Extreme heat triggers novel payout for over 46,000 at-risk workers in India (opens in a new tab) Swiss Re, Climate Resilience for All (CRA) & SEWA · 2024 · Multilateral or industry · swissre.com Used on: Private capital and markets · The heat economy: what could come up"
+     },
+     {
+      "anchor": "swissre",
+      "how": "listed",
+      "page": "/heat-economy/businesses/",
+      "text": "Swiss Re - original source (opens in a new tab) ↗"
+     },
+     {
+      "anchor": "main",
+      "how": "listed",
+      "page": "/heat-economy/businesses/swissre/",
+      "text": "www.swissre.com/our-business/public-sector-solutions/case-studies/india-extreme-heat-cover.html (opens in a new tab) ↗"
+     },
+     {
+      "anchor": "g5-poverty-income",
+      "how": "listed",
+      "page": "/heat-economy/opportunities/",
+      "text": "CGAP SEWA climate-health lessons (opens in a new tab) ↗ · Swiss Re SEWA parametric income protection India (opens in a new tab) ↗"
+     },
+     {
+      "anchor": "org-icici-lombard",
+      "how": "listed",
+      "page": "/paying-when-heat-strikes/insurance/evidence/",
+      "text": "ICICI Lombard co-designed the WCS heat cover with Swiss Re, as Swiss Re describes it. ( Protecting women workers in India against extreme heat (case study), Swiss Re, 2024 (opens in a new tab) )"
+     },
+     {
+      "anchor": "prod-sewa_wcs_2024",
+      "how": "listed",
+      "page": "/paying-when-heat-strikes/insurance/products/",
+      "text": "The WCS heat cover was co-designed by Swiss Re and ICICI Lombard. ( Protecting women workers in India against extreme heat (case study), Swiss Re, 2024 (opens in a new tab) )"
+     },
+     {
+      "anchor": "prod-sewa_wcs_2024",
+      "how": "listed",
+      "page": "/paying-when-heat-strikes/insurance/products/",
+      "text": "Swiss Re describes a gridded design across 22 districts that measures daily maximum temperature. ( Protecting women workers in India against extreme heat (case study), Swiss Re, 2024 (opens in a new tab) )"
+     },
+     {
+      "anchor": "prod-sewa_wcs_2024",
+      "how": "listed",
+      "page": "/paying-when-heat-strikes/insurance/products/",
+      "text": "The payout amount is based on daily income per at-risk worker. ( Protecting women workers in India against extreme heat (case study), Swiss Re, 2024 (opens in a new tab) )"
+     },
+     {
+      "anchor": "prod-sewa_wcs_2024",
+      "how": "listed",
+      "page": "/paying-when-heat-strikes/insurance/products/",
+      "text": "Swiss Re's case study states that about 90% of women enrolled received claims in 2024. ( Protecting women workers in India against extreme heat (case study), Swiss Re, 2024 (opens in a new tab) )"
+     },
+     {
+      "anchor": "prod-sewa_wcs_2024",
+      "how": "listed",
+      "page": "/paying-when-heat-strikes/insurance/products/",
+      "text": "Enrolled workers earn an average of three dollars a day, as Swiss Re reports. ( Financial solutions for women workers in India, Swiss Re, 2024 (opens in a new tab) )"
+     },
+     {
+      "anchor": "main",
+      "how": "listed",
+      "page": "/print/private-capital/",
+      "text": "Swiss Re, 2024. swissre.com/our-business/public-sector-solutions/insights/financial-solutions-for-women-workers-india.html"
+     },
+     {
+      "anchor": "main",
+      "how": "listed",
+      "page": "/print/stage-by-stage-india/",
+      "text": "Swiss Re, 2024: Protecting women workers in India against extreme heat (case study). swissre.com/our-business/public-sector-solutions/case-studies/india-extreme-heat-cover.html"
+     },
+     {
+      "anchor": "research-h",
+      "how": "listed",
+      "page": "/sources/",
+      "text": "Swiss Re - original source (opens in a new tab) swissre.com Used on: The heat economy: businesses"
+     }
+    ],
+    "records": [
+     "hi-a-sr-wcs-case",
+     "hi-a-sr-women-workers"
+    ]
+   },
+   "what": "Two sources give different answers"
+  },
+  {
+   "binding": "743f2d480a213337",
+   "event": "correction",
+   "evidence": {
+    "date": "2024-10-31",
+    "notice": "https://doi.org/10.1038/s41467-024-53876-0",
+    "said_by": "the publisher, through Crossref",
+    "work": "https://doi.org/10.1038/s41467-024-52028-8"
+   },
+   "first_seen": "2026-12-21",
+   "id": "chg-7e15f06486",
+   "note": {
+    "prepared": "2026-12-21",
+    "reading": "The notice of 31 October 2024 replaces Figure 5b, which showed wrong numbers. The three lines on /heat-economy/where-costs-land/ quote sentences from the text and take nothing from Figure 5.",
+    "suggest": "preserve",
+    "would_change": "Nothing. The lines here rest on the article's text, read in 2026 after the journal had put the correction in."
+   },
+   "priority": 2,
+   "question": "Does the notice touch the figure or words this line uses?",
+   "sources": [
+    {
+     "archive": "",
+     "id": "hx-b-cooling-inequality",
+     "publisher": "Nature Communications",
+     "title": "Inequalities in global residential cooling energy use to 2050",
+     "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11405700/fullTextXML",
+     "year": 2024
+    }
+   ],
+   "uses": {
+    "claims": [],
+    "code": [],
+    "data": [
+     "data/heat-economy/flows-wave-b.json#f-b-sa-regressive",
+     "data/heat-economy/flows-wave-b.json#f-b-world-ac-quintiles",
+     "data/heat-economy/flows-wave-b.json#f-b-world-lack-ac"
+    ],
+    "files": [
+     "heat-economy/data/costs-land.csv",
+     "heat-economy/data/costs-land.json",
+     "heat-economy/where-costs-land/index.md",
+     "llms-full.txt"
+    ],
+    "pages": [
+     {
+      "anchor": "f-b-world-ac-quintiles",
+      "how": "cited",
+      "page": "/heat-economy/where-costs-land/",
+      "text": "Worldwide Modelled or projected Documented in a study or report, not routinely counted Globally, the lowest quintile of income AC penetration is expected to grow from a mean of about 17%, while the highest grows from a mean of 52%; the AC availability gap between the top and lowest income quintiles is projected to enlarge in sub-Saharan Africa and South Asia. Figures, in the source's own frame Figure What it measures"
+     },
+     {
+      "anchor": "f-b-sa-regressive",
+      "how": "cited",
+      "page": "/heat-economy/where-costs-land/",
+      "text": "Several countries in Asia Modelled or projected Documented in a study or report, not routinely counted Large areas of Bangladesh and Pakistan are both low-income and heat exposed. Families in low-income quintiles were found to be consuming similar or higher quantities of electricity to families in higher quintiles within their region, a significant regressive effect on household energy expenditure. First falls on: Ho"
+     }
+    ],
+    "records": [
+     "hx-b-cooling-inequality"
+    ]
+   },
+   "what": "The study was corrected"
+  },
+  {
+   "binding": "5f66cfe45d752a37",
+   "event": "conflict",
+   "evidence": {
+    "a": "hi-a-sr-structure",
+    "b": "hi-a-sr-wcs-case",
+    "what": "One Swiss Re page speaks of 23 participating cities and communities, another of 22 districts.",
+    "why": "A place is not a district, so both can be true; no source read says how the two lists map."
+   },
+   "first_seen": "",
+   "id": "chg-89a533813f",
+   "note": null,
+   "priority": 2,
+   "question": "Do the two measure the same thing, in the same place and time?",
+   "sources": [
+    {
+     "archive": "https://web.archive.org/web/20260326063635/https://www.swissre.com/our-business/public-sector-solutions/insights/parametric-structure-for-sewa-in-south-east-asia.html",
+     "id": "hi-a-sr-structure",
+     "publisher": "Swiss Re",
+     "title": "A parametric structure for SEWA",
+     "url": "https://www.swissre.com/our-business/public-sector-solutions/insights/parametric-structure-for-sewa-in-south-east-asia.html",
+     "year": 2024
+    },
+    {
+     "archive": "https://web.archive.org/web/20260326063506/https://www.swissre.com/our-business/public-sector-solutions/case-studies/india-extreme-heat-cover.html",
+     "id": "hi-a-sr-wcs-case",
+     "publisher": "Swiss Re",
+     "title": "Protecting women workers in India against extreme heat (case study)",
+     "url": "https://www.swissre.com/our-business/public-sector-solutions/case-studies/india-extreme-heat-cover.html",
+     "year": 2024
+    }
+   ],
+   "uses": {
+    "claims": [
+     {
+      "id": "research/2026-12/urban-heat-risk/claims.js#s-trigger",
+      "text": "Swiss Re describes thresholds set as a percentile of each place's own temperature history from a reanalysis data set, so places with different climates have similar chances of a payout.",
+      "version": "9045d713d1"
+     }
+    ],
+    "code": [
+     "tools/cooling-spaces-text.js:143",
+     "tools/cooling-spaces-text.js:60"
+    ],
+    "data": [
+     "data/core/FINANCE.json#wcsi",
+     "data/core/ORGANISATIONS.json#sewa",
+     "data/core/ORGANISATIONS.json#swissre",
+     "data/national/india.json#hi-a-sr-wcs-case",
+     "data/site/growth-dates.json#/sources/2248/url",
+     "data/site/growth-dates.json#/sources/2250/url"
+    ],
+    "files": [
+     "cities/delhi/index.md",
+     "community-cooling-spaces/index.md",
+     "countries/india/index.md",
+     "data/static/who-carries-heat-risk.json",
+     "heat-economy/businesses/index.md",
+     "heat-economy/businesses/swissre/index.md",
+     "heat-economy/data/businesses.json",
+     "heat-economy/data/deals.csv",
+     "heat-economy/money/index.md",
+     "heat-network/index.md",
+     "llms-full.txt",
+     "packs/country-india.txt",
+     "paying-for-protection/index.md",
+     "paying-when-heat-strikes/insurance/evidence/index.md",
+     "paying-when-heat-strikes/insurance/products.json",
+     "paying-when-heat-strikes/insurance/products/index.md",
+     "plan/national/scaffold.json",
+     "print/stage-by-stage-india/index.md"
+    ],
+    "pages": [
+     {
+      "anchor": "orgs",
+      "how": "cited",
+      "page": "/cities/delhi/",
+      "text": "Self Employed Women’s Association (SEWA) : Protects women informal workers’ income in heatwaves. After the May 2024 heatwaves, more than 46,000 members received insurance payouts."
+     },
+     {
+      "anchor": "day",
+      "how": "cited",
+      "page": "/community-cooling-spaces/",
+      "text": "Its trigger was set as a percentile for each of the 23 places covered, so it follows each place's own climate. Swiss Re, 2024 (opens in a new tab)"
+     },
+     {
+      "anchor": "nhs-protect",
+      "how": "cited",
+      "page": "/countries/india/",
+      "text": "A parametric product for women workers measures daily maximum temperature in 22 districts and pays an amount based on daily income. Held by: Swiss Re and ICICI Lombard (the source names them as co-designers). Swiss Re, 2024 (opens in a new tab)"
+     },
+     {
+      "anchor": "main",
+      "how": "cited",
+      "page": "/heat-economy/businesses/swissre/",
+      "text": "Reinsurance/risk-transfer involvement in a documented India extreme-heat insurance initiative. The source documents this product/service and intended cooling or heat-risk use. No independently checked company-specific effect size, health effect or poorest-quintile reach is established in this record. Swiss Re - original source (opens in a new tab) ↗"
+     },
+     {
+      "anchor": "org-sewa",
+      "how": "cited",
+      "page": "/heat-network/",
+      "text": "Self Employed Women’s Association (SEWA) (Demand) : Protects women informal workers’ income in heatwaves. After the May 2024 heatwaves, more than 46,000 members received insurance payouts. Worker organisation India Work and the body Link not confirmed: the site turned the check away Works on: Income protection in heatwaves"
+     },
+     {
+      "anchor": "org-swissre",
+      "how": "cited",
+      "page": "/heat-network/",
+      "text": "Swiss Re (Supply) : Designed heat insurance for SEWA members with payout triggers set for each of 23 locations’ own climate. Insurer, lender or finance body Place not stated in the listing Climate, weather and urban heat Link not confirmed: the site turned the check away Works on: Income protection in heatwaves"
+     },
+     {
+      "anchor": "wcsi",
+      "how": "cited",
+      "page": "/paying-for-protection/",
+      "text": "Sources: Global Asia Insurance Partnership, Physical risks on the insurance industry, 2026, p. 13 · Swiss Re: the structure behind a parametric solution for SEWA · NPR, 16 July 2025: on super hot days, this insurance plan pays out cash for lost wages"
+     },
+     {
+      "anchor": "org-swiss-re",
+      "how": "cited",
+      "page": "/paying-when-heat-strikes/insurance/evidence/",
+      "text": "Swiss Re co-designed the heat cover of the Women's Climate Shock and Insurance and Livelihoods Initiative (WCS) in India with ICICI Lombard, as Swiss Re describes it. ( Protecting women workers in India against extreme heat (case study), Swiss Re, 2024 (opens in a new tab) )"
+     },
+     {
+      "anchor": "prod-sewa_wcs_2024",
+      "how": "cited",
+      "page": "/paying-when-heat-strikes/insurance/products/",
+      "text": "A Swiss Re article of August 2024 describes an individual percentile threshold for each of 23 participating cities or communities in northwestern India, based on de-trended data. ( A parametric structure for SEWA, Swiss Re, 2024 (opens in a new tab) )"
+     },
+     {
+      "anchor": "research-h",
+      "how": "cited",
+      "page": "/sources/",
+      "text": "Self Employed Women’s Association (SEWA) (opens in a new tab) swissre.com Used on: Paying for protection · The heat economy: money and support · The heat network"
+     },
+     {
+      "anchor": "dz-sources",
+      "how": "listed",
+      "page": "/cities/delhi/",
+      "text": "Self Employed Women’s Association (SEWA) (opens in a new tab) swissre.com"
+     },
+     {
+      "anchor": "sources",
+      "how": "listed",
+      "page": "/community-cooling-spaces/",
+      "text": "A parametric structure for SEWA (opens in a new tab) Swiss Re · 2024 · provider · Opened and checked"
+     },
+     {
+      "anchor": "swissre",
+      "how": "listed",
+      "page": "/heat-economy/businesses/",
+      "text": "Swiss Re - original source (opens in a new tab) ↗"
+     },
+     {
+      "anchor": "main",
+      "how": "listed",
+      "page": "/heat-economy/businesses/swissre/",
+      "text": "www.swissre.com/our-business/public-sector-solutions/case-studies/india-extreme-heat-cover.html (opens in a new tab) ↗"
+     },
+     {
+      "anchor": "deal-swissre-sewa-2024",
+      "how": "listed",
+      "page": "/heat-economy/money/",
+      "text": "2024 SEWA heat income cover Swiss Re not published Insurance capital Not clear Heat insurance India Source (opens in a new tab) ↗"
+     },
+     {
+      "anchor": "org-icici-lombard",
+      "how": "listed",
+      "page": "/paying-when-heat-strikes/insurance/evidence/",
+      "text": "ICICI Lombard co-designed the WCS heat cover with Swiss Re, as Swiss Re describes it. ( Protecting women workers in India against extreme heat (case study), Swiss Re, 2024 (opens in a new tab) )"
+     },
+     {
+      "anchor": "prod-sewa_wcs_2024",
+      "how": "listed",
+      "page": "/paying-when-heat-strikes/insurance/products/",
+      "text": "The WCS heat cover was co-designed by Swiss Re and ICICI Lombard. ( Protecting women workers in India against extreme heat (case study), Swiss Re, 2024 (opens in a new tab) )"
+     },
+     {
+      "anchor": "prod-sewa_wcs_2024",
+      "how": "listed",
+      "page": "/paying-when-heat-strikes/insurance/products/",
+      "text": "Swiss Re describes a gridded design across 22 districts that measures daily maximum temperature. ( Protecting women workers in India against extreme heat (case study), Swiss Re, 2024 (opens in a new tab) )"
+     },
+     {
+      "anchor": "prod-sewa_wcs_2024",
+      "how": "listed",
+      "page": "/paying-when-heat-strikes/insurance/products/",
+      "text": "The payout amount is based on daily income per at-risk worker. ( Protecting women workers in India against extreme heat (case study), Swiss Re, 2024 (opens in a new tab) )"
+     },
+     {
+      "anchor": "prod-sewa_wcs_2024",
+      "how": "listed",
+      "page": "/paying-when-heat-strikes/insurance/products/",
+      "text": "Swiss Re's case study states that about 90% of women enrolled received claims in 2024. ( Protecting women workers in India against extreme heat (case study), Swiss Re, 2024 (opens in a new tab) )"
+     },
+     {
+      "anchor": "main",
+      "how": "listed",
+      "page": "/print/stage-by-stage-india/",
+      "text": "Swiss Re, 2024: Protecting women workers in India against extreme heat (case study). swissre.com/our-business/public-sector-solutions/case-studies/india-extreme-heat-cover.html"
+     },
+     {
+      "anchor": "research-h",
+      "how": "listed",
+      "page": "/sources/",
+      "text": "Swiss Re - original source (opens in a new tab) swissre.com Used on: The heat economy: businesses"
+     }
+    ],
+    "records": [
+     "csd9-sewa-swissre",
+     "hi-a-sr-structure",
+     "hi-a-sr-wcs-case"
+    ]
+   },
+   "what": "Two sources give different answers"
+  },
+  {
+   "binding": "615866e8fb9a59aa",
+   "event": "erratum",
+   "evidence": {
+    "date": "2020-06-06",
+    "notice": "https://doi.org/10.1016/s0140-6736(20)31196-x",
+    "said_by": "the publisher, through Crossref",
+    "work": "https://doi.org/10.1016/s0140-6736(18)32594-7"
+   },
+   "first_seen": "2026-12-21",
+   "id": "chg-ab40e5e637",
+   "note": {
+    "prepared": "2026-12-21",
+    "reading": "The Lancet printed an erratum on 6 June 2020; its text could not be read here.",
+    "suggest": "preserve",
+    "would_change": "Nothing is known to change. The page uses the 2018 report to show that yearly heat indicators began, and prints no figure from it."
+   },
+   "priority": 2,
+   "question": "Does the notice touch the figure or words this line uses?",
+   "sources": [
+    {
+     "archive": "https://web.archive.org/web/20261004200847/https://pubmed.ncbi.nlm.nih.gov/30503045/",
+     "id": "src-hv-s19",
+     "publisher": "Watts et al.",
+     "title": "The 2018 report of the Lancet Countdown on health and climate change: shaping the health of nations for centuries to come",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/30503045/",
+     "year": 2018
+    }
+   ],
+   "uses": {
+    "claims": [],
+    "code": [],
+    "data": [
+     "data/core/HEAT_VISIBILITY.json#S19",
+     "data/site/growth-dates.json#/sources/1092/url"
+    ],
+    "files": [
+     "how-heat-became-visible/index.md",
+     "llms-full.txt"
+    ],
+    "pages": [
+     {
+      "anchor": "era-2011-2019",
+      "how": "cited",
+      "page": "/how-heat-became-visible/",
+      "text": "The 2018 report of the Lancet Countdown on health and climate change: shaping the health of nations for centuries to come (opens in a new tab) Watts et al., 2018 archived copy of The 2018 report of the Lancet Countdown on health and climate change: shaping the health of nations for centuries to come (opens in a new tab)"
+     },
+     {
+      "anchor": "research-h",
+      "how": "listed",
+      "page": "/sources/",
+      "text": "The 2018 report of the Lancet Countdown on health and climate change: shaping the health of nations for centuries to come (opens in a new tab) pubmed.ncbi.nlm.nih.gov Used on: How heat became visible"
+     }
+    ],
+    "records": [
+     "src-hv-s19"
+    ]
+   },
+   "what": "The study has an erratum"
+  },
+  {
+   "binding": "b75a16cb32713c0d",
+   "event": "erratum",
+   "evidence": {
+    "date": "2025-12-13",
+    "notice": "https://doi.org/10.1016/s0140-6736(25)02475-4",
+    "said_by": "the publisher, through Crossref",
+    "work": "https://doi.org/10.1016/s0140-6736(25)01919-1"
+   },
+   "first_seen": "2026-12-21",
+   "id": "chg-e553391118",
+   "note": {
+    "prepared": "2026-12-21",
+    "reading": "The Lancet printed an erratum on 13 December 2025. Its text sits behind a sign-in and could not be read, so what it corrects is unknown here.",
+    "suggest": "investigate",
+    "would_change": "Nothing is known to change. Both pages list the 2025 report among their references and print no figure in its name."
+   },
+   "priority": 2,
+   "question": "Does the notice touch the figure or words this line uses?",
+   "sources": [
+    {
+     "archive": "https://web.archive.org/web/20261205105714/https://www.thelancet.com/retrieve/pii/S0140673625019191",
+     "id": "wb-romanello-2025",
+     "publisher": "The Lancet",
+     "title": "The 2025 report of the Lancet Countdown on health and climate change",
+     "url": "https://doi.org/10.1016/S0140-6736(25)01919-1",
+     "year": 2025
+    }
+   ],
+   "uses": {
+    "claims": [],
+    "code": [
+     "tools/wb-heat-text.js:190"
+    ],
+    "data": [
+     "data/site/growth-dates.json#/sources/331/url"
+    ],
+    "files": [
+     "a-livable-future/index.md",
+     "lancet-countdown-2026/index.md",
+     "llms-full.txt"
+    ],
+    "pages": [
+     {
+      "anchor": "ref-21",
+      "how": "cited",
+      "page": "/lancet-countdown-2026/",
+      "text": "Romanello M, Walawender M, Hsu SC, et al. (2025). The 2025 report of the Lancet Countdown: climate change action offers a lifeline. Lancet 406: 2804–2857. (opens in a new tab)"
+     },
+     {
+      "anchor": "lancet-h",
+      "how": "cited",
+      "page": "/sources/",
+      "text": "21 Romanello M, Walawender M, Hsu SC, et al. (2025). The 2025 report of the Lancet Countdown: climate change action offers a lifeline. Lancet 406: 2804–2857. (opens in a new tab) doi.org Used on: Lancet Countdown 2026, in plain language"
+     },
+     {
+      "anchor": "studies",
+      "how": "listed",
+      "page": "/a-livable-future/",
+      "text": "The 2025 report of the Lancet Countdown on health and climate change (opens in a new tab) The Lancet, 2025 · The Lancet Countdown, 2025"
+     }
+    ],
+    "records": [
+     "wb-romanello-2025"
+    ]
+   },
+   "what": "The study has an erratum"
+  },
+  {
+   "binding": "e048584ddfbfd70a",
+   "event": "moved",
+   "evidence": {
+    "from": "https://ccohs.gc.ca/oshanswers/psychosocial/wh/reproductive-health-pregnancy-in-the-workplace.html",
+    "to": "https://www.ccohs.ca/oshanswers/psychosocial/wh/reproductive-health-pregnancy-in-the-workplace.html"
+   },
+   "first_seen": "2026-12-21",
+   "id": "chg-0ce4506536",
+   "note": null,
+   "priority": 3,
+   "question": "Is it the same document at the new address?",
+   "sources": [
+    {
+     "archive": "https://web.archive.org/web/20260217143912/https://www.ccohs.ca/oshanswers/psychosocial/wh/reproductive-health-pregnancy-in-the-workplace.html",
+     "id": "src-fh-ccohs",
+     "publisher": "Canadian Centre for Occupational Health and Safety (CCOHS)",
+     "title": "Reproductive health: pregnancy in the workplace",
+     "url": "https://ccohs.gc.ca/oshanswers/psychosocial/wh/reproductive-health-pregnancy-in-the-workplace.html",
+     "year": 2024
+    }
+   ],
+   "uses": {
+    "claims": [
+     {
+      "id": "research/2026-11/factory-heat/claims.json#c-ccohs",
+      "text": "Canada's CCOHS notes that extreme heat raises the risk of dehydration and heat exhaustion in pregnancy and can affect the fetus if core body temperature rises above 38 °C, and suggests tasks earlier in the day or in cooler places, with work-rest cycles.",
+      "version": "b7904c32cd"
+     }
+    ],
+    "code": [
+     "tools/health-equity-text.js:26"
+    ],
+    "data": [],
+    "files": [
+     "care-through-heat/index.md",
+     "factory-heat/index.md"
+    ],
+    "pages": [
+     {
+      "anchor": "pr-h",
+      "how": "cited",
+      "page": "/care-through-heat/",
+      "text": "Guidance Occupational guidance on pregnancy at work names a rise in core body temperature above 38 °C as a concern and points to work-rest cycles. Canadian Centre for Occupational Health and Safety (CCOHS) (opens in a new tab) , 2024"
+     },
+     {
+      "anchor": "rec-reschedule",
+      "how": "cited",
+      "page": "/factory-heat/",
+      "text": "Authoritative occupational guidance. Guidance on pregnant workers suggests completing tasks earlier in the day. Canadian Centre for Occupational Health and Safety (CCOHS), 2024 (opens in a new tab)"
+     },
+     {
+      "anchor": "rec-pregnancy-accom",
+      "how": "cited",
+      "page": "/factory-heat/",
+      "text": "Authoritative occupational guidance. Canadian Centre for Occupational Health and Safety (CCOHS), 2024 (opens in a new tab) ; Ministry of Health and Family Welfare and UNFPA India, 2026 (opens in a new tab) ; Canadian Centre for Occupational Health and Safety (CCOHS), 2026 (opens in a new tab)"
+     },
+     {
+      "anchor": "women-voice",
+      "how": "listed",
+      "page": "/factory-heat/",
+      "text": "Canadian Centre for Occupational Health and Safety (CCOHS): Reproductive health: pregnancy in the workplace (2024) (opens in a new tab) Occupational guidance · Canada"
+     }
+    ],
+    "records": [
+     "src-fh-ccohs"
+    ]
+   },
+   "what": "The page has moved"
+  },
+  {
+   "binding": "f348d7765d103c35",
+   "event": "correction",
+   "evidence": {
+    "date": "2018-03-12",
+    "notice": "https://doi.org/10.1038/s41598-018-23085-z",
+    "said_by": "the publisher, through Crossref",
+    "work": "https://doi.org/10.1038/s41598-017-12520-2"
+   },
+   "first_seen": "2026-12-21",
+   "id": "chg-0cead67459",
+   "note": null,
+   "priority": 3,
+   "question": "Does the notice touch the figure or words this line uses?",
+   "sources": [
+    {
+     "archive": "",
+     "id": "ihr-bh-145",
+     "publisher": "Perkins-Kirkpatrick, S.E., and P.B. Gibson; Beating the Heat (ADB, 2022), references",
+     "title": "Changes in Regional Heatwave Characteristics as a Function of Increasing Global Temperature",
+     "url": "https://doi.org/10.1038/s41598-017-12520-2",
+     "year": 2017
+    }
+   ],
+   "uses": {
+    "claims": [],
+    "code": [],
+    "data": [],
+    "files": [],
+    "pages": [],
+    "records": [
+     "ihr-bh-145"
+    ]
+   },
+   "what": "The study was corrected"
+  },
+  {
+   "binding": "a47da65dee0e74a5",
+   "event": "erratum",
+   "evidence": {
+    "date": "2021-01-09",
+    "notice": "https://doi.org/10.1016/s0140-6736(20)32681-7",
+    "said_by": "the publisher, through Crossref",
+    "work": "https://doi.org/10.1016/s0140-6736(20)32290-x"
+   },
+   "first_seen": "2026-12-21",
+   "id": "chg-2c3184b5d7",
+   "note": null,
+   "priority": 3,
+   "question": "Does the notice touch the figure or words this line uses?",
+   "sources": [
+    {
+     "archive": "",
+     "id": "ihr-bh-194",
+     "publisher": "Watts, N. et al; Beating the Heat (ADB, 2022), references",
+     "title": "The 2020 Report of The Lancet Countdown on Health and Climate Change: Responding to Converging Crises",
+     "url": "https://doi.org/10.1016/s0140-6736(20)32290-x",
+     "year": 2021
+    }
+   ],
+   "uses": {
+    "claims": [],
+    "code": [],
+    "data": [],
+    "files": [],
+    "pages": [],
+    "records": [
+     "ihr-bh-194"
+    ]
+   },
+   "what": "The study has an erratum"
+  },
+  {
+   "binding": "902eea3eed2ca13e",
+   "event": "correction",
+   "evidence": {
+    "date": "2024-10-14",
+    "notice": "https://doi.org/10.1038/s41598-024-75132-7",
+    "said_by": "the publisher, through Crossref",
+    "work": "https://doi.org/10.1038/s41598-024-67110-w"
+   },
+   "first_seen": "2026-12-21",
+   "id": "chg-479747cd5a",
+   "note": null,
+   "priority": 3,
+   "question": "Does the notice touch the figure or words this line uses?",
+   "sources": [
+    {
+     "archive": "",
+     "id": "pf2-klang-valley",
+     "publisher": "Scientific Reports",
+     "title": "Assessment of heat stress contributing factors in the indoor environment among vulnerable populations in Klang Valley using principal component analysis",
+     "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11251149/fullTextXML",
+     "year": 2024
+    }
+   ],
+   "uses": {
+    "claims": [],
+    "code": [],
+    "data": [
+     "data/evidence/inbox/2026-12-pmc-frontiers-2.json#pf2-klang-valley"
+    ],
+    "files": [],
+    "pages": [],
+    "records": [
+     "pf2-klang-valley"
+    ]
+   },
+   "what": "The study was corrected"
+  },
+  {
+   "binding": "a42bf993f89599fb",
+   "event": "moved",
+   "evidence": {
+    "from": "https://www.nature.com/articles/s41467-026-76822-8",
+    "to": "https://www.nature.com/articles/s41467-026-76822-8?error=cookies_not_supported&code=e408310a-a1e2-4521-8dd4-4bac96365a22"
+   },
+   "first_seen": "2026-12-21",
+   "id": "chg-4fe5965057",
+   "note": null,
+   "priority": 3,
+   "question": "Is it the same document at the new address?",
+   "sources": [
+    {
+     "archive": "https://web.archive.org/web/20261107093215/https://www.nature.com/articles/s41467-026-76822-8?error=cookies_not_supported&code=70c0ba72-afd4-40ba-a5a6-f141154f9a26",
+     "id": "src-gl-l1-s3",
+     "publisher": "Heil et al.",
+     "title": "A systematic review and meta-analysis on heat thresholds for maternal health and birth outcomes",
+     "url": "https://www.nature.com/articles/s41467-026-76822-8",
+     "year": 2026
+    }
+   ],
+   "uses": {
+    "claims": [],
+    "code": [
+     "tools/health-equity-text.js:29"
+    ],
+    "data": [],
+    "files": [
+     "care-through-heat/index.md"
+    ],
+    "pages": [
+     {
+      "anchor": "pr-h",
+      "how": "cited",
+      "page": "/care-through-heat/",
+      "text": "Systematic review A 2026 systematic review and meta-analysis of 103 studies examined heat thresholds for maternal and postnatal health; one person did the quality assessment, a limitation the authors note. Heil et al. (opens in a new tab) , 2026"
+     }
+    ],
+    "records": [
+     "src-gl-l1-s3"
+    ]
+   },
+   "what": "The page has moved"
+  },
+  {
+   "binding": "00c884b9635fbc38",
+   "event": "moved",
+   "evidence": {
+    "from": "https://india.un.org/en/node/295625",
+    "to": "https://india.un.org/en/295625-amid-scorching-temperatures-india-turns-ideas-both-old-and-new-beat-heat"
+   },
+   "first_seen": "2026-12-21",
+   "id": "chg-52ed520f49",
+   "note": null,
+   "priority": 3,
+   "question": "Is it the same document at the new address?",
+   "sources": [
+    {
+     "archive": "https://web.archive.org/web/20261128115646/https://india.un.org/en/295625-amid-scorching-temperatures-india-turns-ideas-both-old-and-new-beat-heat",
+     "id": "src-ce-che-un",
+     "publisher": "United Nations in India (from UNEP)",
+     "title": "Amid scorching temperatures, India turns to ideas both old and new to beat the heat",
+     "url": "https://india.un.org/en/node/295625",
+     "year": 2025
+    }
+   ],
+   "uses": {
+    "claims": [
+     {
+      "id": "research/2026-11/city-ecosystems/claims.json#c-che-cept",
+      "text": "UNEP's Cool Coalition and CEPT University mapped the city's heat; their recommendations, projected to reduce urban heat by up to 4°C, are being integrated into the master plan.",
+      "version": "931f8121ea"
+     },
+     {
+      "id": "research/2026-11/city-ecosystems/claims.json#c-che-funders",
+      "text": "That work was supported by the Swiss Agency for Development and Cooperation, the Government of Denmark, the Clean Cooling Collaborative and the World Bank.",
+      "version": "d8bed34613"
+     },
+     {
+      "id": "research/2026-11/city-ecosystems/claims.json#c-che-disaster",
+      "text": "Tamil Nadu's government has declared heat a disaster.",
+      "version": "6c16724f16"
+     }
+    ],
+    "code": [],
+    "data": [],
+    "files": [
+     "cities/chennai/who-is-doing-what/index.md",
+     "llms-full.txt"
+    ],
+    "pages": [
+     {
+      "anchor": "che-heat-map",
+      "how": "cited",
+      "page": "/cities/chennai/who-is-doing-what/",
+      "text": "Underway Risk intelligence and early warning Buildings, shade and public space City heat mapping for the master plan A map of the city's hottest areas and recommendations being integrated into the master plan. Lead UNEP and its Cool Coalition With CEPT University (mapped the city) Where Chennai (City-wide) People Residents When Start not stated Outputs Heat map and recommendations Evaluation The 4°C figure is a proje"
+     },
+     {
+      "anchor": "org-unep",
+      "how": "cited",
+      "page": "/cities/chennai/who-is-doing-what/",
+      "text": "UNEP and its Cool Coalition Also written: United Nations Environment Programme International or UN agency Based: International Partner on the school cool roofs, and mapped the city's heat with CEPT University. Activities: Cool roofs on 55 schools ; City heat mapping for the master plan Website : UNEP and its Cool Coalition · In the heat network Sources: DT Next: Chennai Corporation expands cool roof initiative to 55 "
+     },
+     {
+      "anchor": "org-cept",
+      "how": "cited",
+      "page": "/cities/chennai/who-is-doing-what/",
+      "text": "CEPT University Research or think tank Based: Ahmedabad Mapped Chennai's heat with UNEP's Cool Coalition. Activities: City heat mapping for the master plan Website : CEPT University · In the heat network Sources: United Nations in India (from UNEP): Amid scorching temperatures, India turns to ideas both old and new to beat the heat, 2025"
+     },
+     {
+      "anchor": "auth-tn",
+      "how": "cited",
+      "page": "/cities/chennai/who-is-doing-what/",
+      "text": "Sources: DT Next: Chennai Corporation expands cool roof initiative to 55 schools, 2026 · DT Next: GCC partners with CEEW to boost city's extreme heat resilience, 2026 · United Nations in India (from UNEP): Amid scorching temperatures, India turns to ideas both old and new to beat the heat, 2025"
+     }
+    ],
+    "records": [
+     "src-ce-che-un"
+    ]
+   },
+   "what": "The page has moved"
+  },
+  {
+   "binding": "14d9ab371c2fcd4f",
+   "event": "correction",
+   "evidence": {
+    "date": "2023-10-24",
+    "notice": "https://doi.org/10.1038/s41591-023-02649-1",
+    "said_by": "the publisher, through Crossref",
+    "work": "https://doi.org/10.1038/s41591-023-02419-z"
+   },
+   "first_seen": "2026-12-21",
+   "id": "chg-54ff9a4d13",
+   "note": null,
+   "priority": 3,
+   "question": "Does the notice touch the figure or words this line uses?",
+   "sources": [
+    {
+     "archive": "",
+     "id": "ihr-wp-9",
+     "publisher": "Ballester, J., M. Quijal-Zamorano, R. F. Méndez Turrubiates, et al; ADB Sustainable Development Working Paper 114, references",
+     "title": "Heat-Related Mortality in Europe During the Summer of 2022",
+     "url": "https://doi.org/10.1038/s41591-023-02419-z",
+     "year": 2023
+    }
+   ],
+   "uses": {
+    "claims": [],
+    "code": [],
+    "data": [],
+    "files": [],
+    "pages": [],
+    "records": [
+     "ihr-wp-9"
+    ]
+   },
+   "what": "The study was corrected"
+  },
+  {
+   "binding": "4bb73215f5a9e679",
+   "event": "correction",
+   "evidence": {
+    "date": "2018-06-20",
+    "notice": "https://doi.org/10.1038/s41558-018-0220-z",
+    "said_by": "the publisher, through Crossref",
+    "work": "https://doi.org/10.1038/s41558-018-0156-3"
+   },
+   "first_seen": "2026-12-21",
+   "id": "chg-5866d00222",
+   "note": null,
+   "priority": 3,
+   "question": "Does the notice touch the figure or words this line uses?",
+   "sources": [
+    {
+     "archive": "",
+     "id": "ihr-wp-196",
+     "publisher": "Zscheischler, J., S. Westra, B. van den Hurk, et al; ADB Sustainable Development Working Paper 114, references",
+     "title": "Future Climate Risk from Compound Events",
+     "url": "https://doi.org/10.1038/s41558-018-0156-3",
+     "year": 2018
+    }
+   ],
+   "uses": {
+    "claims": [],
+    "code": [],
+    "data": [],
+    "files": [],
+    "pages": [],
+    "records": [
+     "ihr-bh-211",
+     "ihr-wp-196"
+    ]
+   },
+   "what": "The study was corrected"
+  },
+  {
+   "binding": "5fd8faf241266314",
+   "event": "moved",
+   "evidence": {
+    "from": "https://www.ilo.org/global/publications/books/WCMS_711919/lang--en/index.htm",
+    "to": "https://www.ilo.org/publications/major-publications/working-warmer-planet-effect-heat-stress-productivity-and-decent-work"
+   },
+   "first_seen": "2026-12-21",
+   "id": "chg-59ee10cec1",
+   "note": null,
+   "priority": 3,
+   "question": "Is it the same document at the new address?",
+   "sources": [
+    {
+     "archive": "https://web.archive.org/web/20240305153922/https://www.ilo.org/global/publications/books/WCMS_711919/lang--en/index.htm",
+     "id": "hr-lan-102",
+     "publisher": "The Lancet, 2021, reference 102",
+     "title": "Working on a warmer planet: the effect of heat stress on productivity and decent work",
+     "url": "https://www.ilo.org/global/publications/books/WCMS_711919/lang--en/index.htm",
+     "year": 2019
+    }
+   ],
+   "uses": {
+    "claims": [],
+    "code": [],
+    "data": [],
+    "files": [
+     "heat-health-risks/index.md",
+     "llms-full.txt"
+    ],
+    "pages": [
+     {
+      "anchor": "ref-102",
+      "how": "listed",
+      "page": "/heat-health-risks/",
+      "text": "Working on a warmer planet: the effect of heat stress on productivity and decent work (opens in a new tab) 2019 · Opened and checked"
+     }
+    ],
+    "records": [
+     "hr-lan-102"
+    ]
+   },
+   "what": "The page has moved"
+  },
+  {
+   "binding": "0e384239e58b9128",
+   "event": "correction",
+   "evidence": {
+    "date": "2026-05-08",
+    "notice": "https://doi.org/10.3389/fpubh.2026.1833094",
+    "said_by": "the publisher, through Crossref",
+    "work": "https://doi.org/10.3389/fpubh.2025.1657267"
+   },
+   "first_seen": "2026-12-21",
+   "id": "chg-5bdffa39f4",
+   "note": null,
+   "priority": 3,
+   "question": "Does the notice touch the figure or words this line uses?",
+   "sources": [
+    {
+     "archive": "",
+     "id": "src-lk-madhesh-household-heat",
+     "publisher": "Frontiers in Public Health",
+     "title": "Negotiating household heat: thermal labor, energy justice, and women's health in Nepal's Madhesh Province",
+     "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12328437/fullTextXML",
+     "year": 2026
+    }
+   ],
+   "uses": {
+    "claims": [],
+    "code": [
+     "tools/economy-inclusion-text.js:17",
+     "tools/health-equity-text.js:40"
+    ],
+    "data": [
+     "data/living-knowledge/sources.json#madhesh-household-heat"
+    ],
+    "files": [],
+    "pages": [],
+    "records": [
+     "src-lk-madhesh-household-heat"
+    ]
+   },
+   "what": "The study was corrected"
+  },
+  {
+   "binding": "43ce69f90cc58832",
+   "event": "passage-changed",
+   "evidence": {
+    "passages": [
+     {
+      "before": "Data from Feb 2025 to Nov 2026 Updated every 15 minutes See API uptime Download API Specs (13.4 KB) Data from Feb 2025 to Nov 2026 Updated every 15 minutes See API uptime Adding an API key gives you higher rate limits and priority support.",
+      "changed": [],
+      "now": "Data from Feb 2025 to Dec 2026 Updated every 15 minutes See API uptime Download API Specs (13.4 KB) Data from Feb 2025 to Dec 2026 Updated every 15 minutes See API uptime Adding an API key gives you higher rate limits and priority support.",
+      "state": "changed",
+      "words": "Feb 2025"
+     }
+    ],
+    "read": "https://data.gov.sg/datasets/d_87884af1f85d702d4f74c6af13b4853d/view",
+    "read_twice": false,
+    "still_there": 2
+   },
+   "first_seen": "2026-12-21",
+   "id": "chg-6bf67e6f0d",
+   "note": null,
+   "priority": 3,
+   "question": "Does the new sentence still say what the line says?",
+   "sources": [
+    {
+     "archive": "https://web.archive.org/web/20251226194553/https://data.gov.sg/datasets/d_87884af1f85d702d4f74c6af13b4853d/view",
+     "id": "sp-singapore-s28",
+     "publisher": "National Environment Agency",
+     "title": "Wet Bulb Globe Temperature (WBGT) Observations",
+     "url": "https://data.gov.sg/datasets/d_87884af1f85d702d4f74c6af13b4853d/view",
+     "year": 2025
+    }
+   ],
+   "uses": {
+    "claims": [],
+    "code": [],
+    "data": [
+     "data/core/LIVE_SOURCES.json#/wbgt/url",
+     "data/site/growth-dates.json#/sources/242/url",
+     "data/social-protection/singapore.json#sg",
+     "data/social-protection/singapore.json#sg-wbgt",
+     "data/social-protection/singapore.json#sg-wbgtshare"
+    ],
+    "files": [
+     "llms-full.txt",
+     "paying-when-heat-strikes/data/actors.csv",
+     "paying-when-heat-strikes/data/heat-risk-finance.json",
+     "social-protection/index.md"
+    ],
+    "pages": [
+     {
+      "anchor": "research-h",
+      "how": "cited",
+      "page": "/sources/",
+      "text": "Wet-bulb globe temperature: National Environment Agency, Singapore, via data.gov.sg (opens in a new tab) data.gov.sg Used on: Heat right now · Who could help a household through a hot season"
+     },
+     {
+      "anchor": "who-h",
+      "how": "listed",
+      "page": "/paying-when-heat-strikes/",
+      "text": "MSS / NEA Singapore (opens in a new tab) Measured WBGT data and heat-stress information."
+     },
+     {
+      "anchor": "singapore-maps-h",
+      "how": "listed",
+      "page": "/social-protection/",
+      "text": "Station WBGT observations (opens in a new tab) ↗ National Environment Agency city, 2026 Yes Not established"
+     },
+     {
+      "anchor": "singapore-maps-h",
+      "how": "listed",
+      "page": "/social-protection/",
+      "text": "Share of valid observations classified high heat stress (opens in a new tab) ↗ National Environment Agency; project derivation"
+     },
+     {
+      "anchor": "sources-h",
+      "how": "listed",
+      "page": "/social-protection/",
+      "text": "National Environment Agency, 2025: Wet Bulb Globe Temperature (WBGT) Observations (opens in a new tab) ↗"
+     }
+    ],
+    "records": [
+     "sp-singapore-s28"
+    ]
+   },
+   "what": "A sentence a line rests on now reads differently"
+  },
+  {
+   "binding": "c0b6f0e41fc7899e",
+   "event": "moved",
+   "evidence": {
+    "from": "https://documents.worldbank.org/curated/en/099072226125517919/pdf/P500527-52dcf4df-7abb-43bc-9997-15db1fca9153.pdf",
+    "to": "https://documents1.worldbank.org/curated/en/099072226125517919/pdf/P500527-52dcf4df-7abb-43bc-9997-15db1fca9153.pdf"
+   },
+   "first_seen": "2026-12-21",
+   "id": "chg-83dd1f898f",
+   "note": null,
+   "priority": 3,
+   "question": "Is it the same document at the new address?",
+   "sources": [
+    {
+     "archive": "https://web.archive.org/web/20261205104859/https://documents1.worldbank.org/curated/en/099072226125517919/pdf/P500527-52dcf4df-7abb-43bc-9997-15db1fca9153.pdf",
+     "id": "wb-lf",
+     "publisher": "World Bank",
+     "title": "A Livable Future: Protecting Jobs and Growth from Extreme Heat in South Asia's Cities",
+     "url": "https://documents.worldbank.org/curated/en/099072226125517919/pdf/P500527-52dcf4df-7abb-43bc-9997-15db1fca9153.pdf",
+     "year": 2026
+    }
+   ],
+   "uses": {
+    "claims": [],
+    "code": [
+     "tools/esg-workplace-text.js:19",
+     "tools/fund-lenses-text.js:118",
+     "tools/fund-lenses-text.js:120",
+     "tools/fund-lenses-text.js:122",
+     "tools/fund-lenses-text.js:258",
+     "tools/fund-lenses-text.js:260",
+     "tools/wb-heat-text.js:13"
+    ],
+    "data": [
+     "data/core/ORGANISATIONS.json#worldbank",
+     "data/site/growth-dates.json#/sources/2467/url",
+     "data/site/signals.json#wb-lf",
+     "data/site/signals.json#world-bank"
+    ],
+    "files": [
+     "a-livable-future/index.md",
+     "cities/ahmedabad/index.md",
+     "cities/colombo/index.md",
+     "cities/dhaka/index.md",
+     "cities/kathmandu/index.md",
+     "cities/phnompenh/index.md",
+     "countries/bangladesh/index.md",
+     "countries/india/index.md",
+     "countries/nepal/index.md",
+     "countries/sri-lanka/index.md",
+     "data/static/public-finance-sources.json",
+     "fund/private-capital/index.md",
+     "fund/public-finance/index.md",
+     "heat-network/index.md",
+     "home-lively.json",
+     "llms-full.txt",
+     "packs/country-bangladesh.txt",
+     "packs/country-india.txt",
+     "packs/country-nepal.txt",
+     "packs/country-sri-lanka.txt",
+     "print/a-livable-future/index.md",
+     "print/corporate-esg/index.md",
+     "print/private-capital/index.md",
+     "signals/all/index.md",
+     "signals/cards.json",
+     "understand/corporate-esg/index.md"
+    ],
+    "pages": [
+     {
+      "anchor": "main",
+      "how": "cited",
+      "page": "/a-livable-future/",
+      "text": "The report: A Livable Future: Protecting Jobs and Growth from Extreme Heat in South Asia's Cities (PDF) (opens in a new tab) · publication page (opens in a new tab) · The method behind it for cities: Assessing a city's heat risk"
+     },
+     {
+      "anchor": "newest-pages",
+      "how": "cited",
+      "page": "/cities/ahmedabad/",
+      "text": "Ahmedabad has kept a heat action plan with authority across departments since 2013. The report says it is estimated to have cut peak-heat mortality by 47% and saved 2,380 lives in its first two years, citing a pilot evaluation (Hess and others, 2018). Source: documents.worldbank.org (opens in a new tab)"
+     },
+     {
+      "anchor": "newest-pages",
+      "how": "cited",
+      "page": "/cities/colombo/",
+      "text": "Colombo: in one assessment, the city's restored wetlands measured some 10°C cooler than nearby built-up areas at the hottest time of day. Source: documents.worldbank.org (opens in a new tab)"
+     },
+     {
+      "anchor": "orgs",
+      "how": "cited",
+      "page": "/cities/kathmandu/",
+      "text": "World Bank : Its 2026 report A Livable Future finds extreme heat already costs South Asia the equivalent of about 31 million full-time jobs a year, and sets out how cities can protect jobs and growth."
+     },
+     {
+      "anchor": "orgs",
+      "how": "cited",
+      "page": "/cities/phnompenh/",
+      "text": "World Bank : Its 2026 report A Livable Future finds extreme heat already costs South Asia the equivalent of about 31 million full-time jobs a year, and sets out how cities can protect jobs and growth."
+     },
+     {
+      "anchor": "newest-pages",
+      "how": "cited",
+      "page": "/countries/bangladesh/",
+      "text": "Bangladesh's producers sold some 550,000 air conditioners in 2025, three times the figure of five years earlier. Source: World Bank, 2026 (opens in a new tab)"
+     },
+     {
+      "anchor": "newest-pages",
+      "how": "cited",
+      "page": "/countries/bangladesh/",
+      "text": "Public employment and public works, such as Nepal's National Employment Promotion Program and the rural employment guarantees in India and Bangladesh: during heat alerts, working hours could move away from the hottest part of the day, with shade, water and rest at worksites. Source: World Bank, 2026 (opens in a new tab)"
+     },
+     {
+      "anchor": "newest-pages",
+      "how": "cited",
+      "page": "/countries/india/",
+      "text": "It projects the sustainable cooling market across developing economies to exceed US$600 billion a year by 2050, with India alone an estimated US$1.6 trillion opportunity by 2040. Source: World Bank, 2026 (opens in a new tab)"
+     },
+     {
+      "anchor": "newest-pages",
+      "how": "cited",
+      "page": "/countries/india/",
+      "text": "About 30,000: deaths associated with a single five-day heatwave in India. An excess-mortality association for one heatwave, not a yearly total and not a count of certified heat deaths. Source: World Bank, 2026 (opens in a new tab)"
+     },
+     {
+      "anchor": "newest-pages",
+      "how": "cited",
+      "page": "/countries/india/",
+      "text": "About 40%: fall in informal workers' earnings during a heatwave. The figure comes from one study of informal-sector workers in India (Das and Somanathan, 2024). Source: World Bank, 2026 (opens in a new tab)"
+     },
+     {
+      "anchor": "newest-pages",
+      "how": "cited",
+      "page": "/countries/nepal/",
+      "text": "Public employment and public works, such as Nepal's National Employment Promotion Program and the rural employment guarantees in India and Bangladesh: during heat alerts, working hours could move away from the hottest part of the day, with shade, water and rest at worksites. Source: World Bank, 2026 (opens in a new tab)"
+     },
+     {
+      "anchor": "newest-pages",
+      "how": "cited",
+      "page": "/countries/nepal/",
+      "text": "Community health workers (accredited social health activists in India, female community health volunteers in Nepal, government and NGO networks in Bangladesh): heat warnings, referral and care through the protocols they already use, reaching people a mass-media alert misses. Source: World Bank, 2026 (opens in a new tab)"
+     },
+     {
+      "anchor": "newest-pages",
+      "how": "cited",
+      "page": "/countries/sri-lanka/",
+      "text": "Public housing, such as India's Pradhan Mantri Awas Yojana and grant schemes in Bangladesh and Sri Lanka: reflective roofing, ventilation and shading written into scheme-funded construction fix thermal performance for decades at a small cost per home. Source: World Bank, 2026 (opens in a new tab)"
+     },
+     {
+      "anchor": "models",
+      "how": "cited",
+      "page": "/fund/private-capital/",
+      "text": "The World Bank's A Livable Future estimates that extreme heat already erases the equivalent of 31 million full-time jobs a year in South Asia. World Bank, 2026 (opens in a new tab) · Multilateral or industry"
+     },
+     {
+      "anchor": "models",
+      "how": "cited",
+      "page": "/fund/private-capital/",
+      "text": "It projects the sustainable cooling market across developing economies to exceed US$600 billion a year by 2050, with India alone an estimated US$1.6 trillion opportunity by 2040. World Bank, 2026 (opens in a new tab) · Multilateral or industry"
+     },
+     {
+      "anchor": "missed",
+      "how": "cited",
+      "page": "/fund/public-finance/",
+      "text": "The World Bank's A Livable Future reports that informal workers' earnings fall about 40 percent during a heatwave. World Bank, 2026 (opens in a new tab) · Multilateral or industry"
+     },
+     {
+      "anchor": "missed",
+      "how": "cited",
+      "page": "/fund/public-finance/",
+      "text": "It finds that almost 250 million people across South Asia live in informal housing that provides essentially no protection from heat. World Bank, 2026 (opens in a new tab) · Multilateral or industry"
+     },
+     {
+      "anchor": "missed",
+      "how": "cited",
+      "page": "/fund/public-finance/",
+      "text": "It reports that heat early warning systems have a benefit-cost ratio of 50:1 in Indian cities. World Bank, 2026 (opens in a new tab) · Multilateral or industry"
+     },
+     {
+      "anchor": "org-worldbank",
+      "how": "cited",
+      "page": "/heat-network/",
+      "text": "World Bank (Supply) : Its 2026 report A Livable Future finds extreme heat already costs South Asia the equivalent of about 31 million full-time jobs a year, and sets out how cities can protect jobs and growth. UN or multilateral body Across the region Work and the body Works on: Green, cool cities , Dedicated heat budgets"
+     },
+     {
+      "anchor": "chains",
+      "how": "cited",
+      "page": "/understand/corporate-esg/",
+      "text": "The World Bank's 2026 report on heat in South Asia's cities finds that earnings fall about 40 percent during a heatwave. World Bank, 2026 (opens in a new tab)"
+     },
+     {
+      "anchor": "newest-pages",
+      "how": "listed",
+      "page": "/cities/ahmedabad/",
+      "text": "Dhaka North appointed a Chief Heat Officer, a step the report sets beside Ahmedabad's. Source: documents.worldbank.org (opens in a new tab)"
+     },
+     {
+      "anchor": "dz-sources",
+      "how": "listed",
+      "page": "/cities/ahmedabad/",
+      "text": "World Bank, 2026 (opens in a new tab) documents.worldbank.org"
+     },
+     {
+      "anchor": "dz-sources",
+      "how": "listed",
+      "page": "/cities/colombo/",
+      "text": "World Bank, 2026 (opens in a new tab) documents.worldbank.org"
+     },
+     {
+      "anchor": "newest-pages",
+      "how": "listed",
+      "page": "/cities/dhaka/",
+      "text": "Dhaka North appointed a Chief Heat Officer, a step the report sets beside Ahmedabad's. Source: documents.worldbank.org (opens in a new tab)"
+     },
+     {
+      "anchor": "dz-sources",
+      "how": "listed",
+      "page": "/cities/dhaka/",
+      "text": "World Bank, 2026 (opens in a new tab) documents.worldbank.org"
+     },
+     {
+      "anchor": "dz-sources",
+      "how": "listed",
+      "page": "/cities/kathmandu/",
+      "text": "World Bank (opens in a new tab) worldbank.org"
+     },
+     {
+      "anchor": "dz-sources",
+      "how": "listed",
+      "page": "/cities/phnompenh/",
+      "text": "World Bank (opens in a new tab) worldbank.org"
+     },
+     {
+      "anchor": "documents",
+      "how": "listed",
+      "page": "/fund/public-finance/",
+      "text": "A Livable Future: Protecting Jobs and Growth from Extreme Heat in South Asia's Cities (opens in a new tab) World Bank · 2026 · Multilateral or industry · Opened and checked"
+     },
+     {
+      "anchor": "main",
+      "how": "listed",
+      "page": "/print/a-livable-future/",
+      "text": "World Bank, 2026. documents.worldbank.org/curated/en/099072226125517919/pdf/P500527-52dcf4df-7abb-43bc-9997-15db1fca9153.pdf"
+     },
+     {
+      "anchor": "main",
+      "how": "listed",
+      "page": "/print/corporate-esg/",
+      "text": "World Bank, 2026. documents1.worldbank.org/curated/en/099072226125517919/pdf/P500527-52dcf4df-7abb-43bc-9997-15db1fca9153.pdf"
+     },
+     {
+      "anchor": "main",
+      "how": "listed",
+      "page": "/print/private-capital/",
+      "text": "World Bank, 2026. documents1.worldbank.org/curated/en/099072226125517919/pdf/P500527-52dcf4df-7abb-43bc-9997-15db1fca9153.pdf"
+     },
+     {
+      "anchor": "sig-world-bank-livable-future-2026",
+      "how": "listed",
+      "page": "/signals/all/",
+      "text": "World Bank, 2026: A livable future: protecting jobs and growth from extreme heat in South Asia's cities (opens in a new tab) Original checked 5 December 2026"
+     },
+     {
+      "anchor": "fund-lenses-h",
+      "how": "listed",
+      "page": "/sources/",
+      "text": "A Livable Future: Protecting Jobs and Growth from Extreme Heat in South Asia's Cities (opens in a new tab) World Bank · 2026 · Multilateral or industry · documents1.worldbank.org Used on: Public finance and procurement"
+     },
+     {
+      "anchor": "organisations-h",
+      "how": "listed",
+      "page": "/sources/",
+      "text": "World Bank (opens in a new tab) worldbank.org Used on: The heat network"
+     },
+     {
+      "anchor": "sources",
+      "how": "listed",
+      "page": "/understand/corporate-esg/",
+      "text": "A Livable Future: Protecting Jobs and Growth from Extreme Heat in South Asia's Cities (opens in a new tab) World Bank · 2026 · Opened and checked"
+     }
+    ],
+    "records": [
+     "csd9-wb-livable",
+     "pub-2026-wb-livable-future",
+     "src-fo-wb-heat-report",
+     "wb-lf"
+    ]
+   },
+   "what": "The page has moved"
+  },
+  {
+   "binding": "ed61545fa3d4195e",
+   "event": "correction",
+   "evidence": {
+    "date": "2023-10-27",
+    "notice": "https://doi.org/10.1126/sciadv.adl1082",
+    "said_by": "the publisher, through Crossref",
+    "work": "https://doi.org/10.1126/sciadv.add3726"
+   },
+   "first_seen": "2026-12-21",
+   "id": "chg-96d780451d",
+   "note": null,
+   "priority": 3,
+   "question": "Does the notice touch the figure or words this line uses?",
+   "sources": [
+    {
+     "archive": "",
+     "id": "gc-r008",
+     "publisher": "cited in A8",
+     "title": "Globally Unequal Effect of Extreme Heat on Economic Growth",
+     "url": "https://api.crossref.org/works/10.1126/sciadv.add3726",
+     "year": 2022
+    }
+   ],
+   "uses": {
+    "claims": [],
+    "code": [],
+    "data": [],
+    "files": [],
+    "pages": [],
+    "records": [
+     "gc-r008"
+    ]
+   },
+   "what": "The study was corrected"
+  },
+  {
+   "binding": "8a3bd053aa6ce291",
+   "event": "correction",
+   "evidence": {
+    "date": "2023-08-01",
+    "notice": "https://doi.org/10.1038/s43247-023-00939-7",
+    "said_by": "the publisher, through Crossref",
+    "work": "https://doi.org/10.1038/s43247-023-00897-0"
+   },
+   "first_seen": "2026-12-21",
+   "id": "chg-9c7b0352fa",
+   "note": null,
+   "priority": 3,
+   "question": "Does the notice touch the figure or words this line uses?",
+   "sources": [
+    {
+     "archive": "https://web.archive.org/web/20261214072310/https://www.nature.com/articles/s43247-023-00897-0",
+     "id": "ihr-wp-79",
+     "publisher": "Justine, J., J. M. Monteiro, H. Shah, and N. Rao; ADB Sustainable Development Working Paper 114, references",
+     "title": "The Diurnal Variation of Wet Bulb Temperatures and Exceedance of Physiological Thresholds Relevant to Human Health in South Asia",
+     "url": "https://doi.org/10.1038/s43247-023-00897-0",
+     "year": 2023
+    }
+   ],
+   "uses": {
+    "claims": [],
+    "code": [],
+    "data": [],
+    "files": [],
+    "pages": [],
+    "records": [
+     "ihr-wp-79"
+    ]
+   },
+   "what": "The study was corrected"
+  },
+  {
+   "binding": "2d3feda72aa499f1",
+   "event": "correction",
+   "evidence": {
+    "date": "2022-04-07",
+    "notice": "https://doi.org/10.1038/s41467-022-29692-9",
+    "said_by": "the publisher, through Crossref",
+    "work": "https://doi.org/10.1038/s41467-021-26592-2"
+   },
+   "first_seen": "2026-12-21",
+   "id": "chg-9e651ba06d",
+   "note": null,
+   "priority": 3,
+   "question": "Does the notice touch the figure or words this line uses?",
+   "sources": [
+    {
+     "archive": "",
+     "id": "pf2-ac-deficit",
+     "publisher": "Nature Communications",
+     "title": "Air-conditioning and the adaptation cooling deficit in emerging economies",
+     "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8578436/fullTextXML",
+     "year": 2021
+    }
+   ],
+   "uses": {
+    "claims": [],
+    "code": [],
+    "data": [
+     "data/evidence/inbox/2026-12-pmc-frontiers-2.json#pf2-ac-deficit",
+     "data/site/learning.json#q-cooling-access"
+    ],
+    "files": [],
+    "pages": [],
+    "records": [
+     "pf2-ac-deficit"
+    ]
+   },
+   "what": "The study was corrected"
+  },
+  {
+   "binding": "cf078b9b87c3f67e",
+   "event": "moved",
+   "evidence": {
+    "from": "https://earthobservations.org/news/ibm-c40-cities-and-group-earth-observations-collaborate-new-ai-project-resilient-cities",
+    "to": "https://earthobservations.org/about-us/news/ibm-c40-cities-and-group-earth-observations-collaborate-new-ai-project-resilient-cities"
+   },
+   "first_seen": "2026-12-21",
+   "id": "chg-a96f9b0fb2",
+   "note": null,
+   "priority": 3,
+   "question": "Is it the same document at the new address?",
+   "sources": [
+    {
+     "archive": "https://web.archive.org/web/20250420041812/https://earthobservations.org/news/ibm-c40-cities-and-group-earth-observations-collaborate-new-ai-project-resilient-cities",
+     "id": "w3e-geo-c40",
+     "publisher": "Group on Earth Observations",
+     "title": "IBM, C40 Cities and the Group on Earth Observations collaborate on a new AI project for resilient cities",
+     "url": "https://earthobservations.org/news/ibm-c40-cities-and-group-earth-observations-collaborate-new-ai-project-resilient-cities",
+     "year": 2025
+    }
+   ],
+   "uses": {
+    "claims": [
+     {
+      "id": "research/2026-12/heat-orgs-3e/claims.js#e3GeoService",
+      "text": "The collaboration behind it was announced in February 2025 through the IBM Sustainability Accelerator, to help cities analyse risks from extreme heat and the urban heat island effect; the Group on Earth Observations said it would test initial ideas from its Global Heat Resilience Service. Each organisation selected for the accelerator was to receive up to US$3 million in cash and in-kind technology and services, the release says; that is an offer, not money spent.",
+      "version": "7c5c470ef9"
+     }
+    ],
+    "code": [],
+    "data": [],
+    "files": [
+     "heat-risk-assessment/index.md"
+    ],
+    "pages": [
+     {
+      "anchor": "thin-records",
+      "how": "cited",
+      "page": "/heat-risk-assessment/",
+      "text": "The collaboration behind it was announced in February 2025 through the IBM Sustainability Accelerator, to help cities analyse risks from extreme heat and the urban heat island effect; the Group on Earth Observations said it would test initial ideas from its Global Heat Resilience Service. Each organisation selected for the accelerator was to receive up to US$3 million in cash and in-kind technology and services, the "
+     }
+    ],
+    "records": [
+     "w3e-geo-c40"
+    ]
+   },
+   "what": "The page has moved"
+  },
+  {
+   "binding": "1c6423a990868c10",
+   "event": "erratum",
+   "evidence": {
+    "date": "2025-08-01",
+    "notice": "https://doi.org/10.1016/j.envint.2025.109613",
+    "said_by": "the publisher, through Crossref",
+    "work": "https://doi.org/10.1016/j.envint.2023.108005"
+   },
+   "first_seen": "2026-12-21",
+   "id": "chg-bfef46f7fe",
+   "note": null,
+   "priority": 3,
+   "question": "Does the notice touch the figure or words this line uses?",
+   "sources": [
+    {
+     "archive": "https://web.archive.org/web/20261215015145/https://www.sciencedirect.com/science/article/pii/S0160412023002787?via%3Dihub",
+     "id": "gc-r226",
+     "publisher": "cited in D20",
+     "title": "Urban heat island impacts on heat-related cardiovascular morbidity: a time series analysis of older adults in US metropolitan areas",
+     "url": "https://doi.org/10.1016/j.envint.2023.108005",
+     "year": 2023
+    }
+   ],
+   "uses": {
+    "claims": [],
+    "code": [],
+    "data": [],
+    "files": [],
+    "pages": [],
+    "records": [
+     "gc-r226"
+    ]
+   },
+   "what": "The study has an erratum"
+  },
+  {
+   "binding": "0a81b9560ff26442",
+   "event": "erratum",
+   "evidence": {
+    "date": "2022-08-01",
+    "notice": "https://doi.org/10.1016/s2542-5196(22)00167-x",
+    "said_by": "the publisher, through Crossref",
+    "work": "https://doi.org/10.1016/s2542-5196(22)00117-6"
+   },
+   "first_seen": "2026-12-21",
+   "id": "chg-d59894913e",
+   "note": null,
+   "priority": 3,
+   "question": "Does the notice touch the figure or words this line uses?",
+   "sources": [
+    {
+     "archive": "https://web.archive.org/web/20261215021412/https://www.thelancet.com/retrieve/pii/S2542519622001176",
+     "id": "gc-r257",
+     "publisher": "cited in D52",
+     "title": "Heat exposure and cardiovascular health outcomes: a systematic review and meta-analysis Lancet",
+     "url": "https://doi.org/10.1016/s2542-5196(22)00117-6",
+     "year": 2022
+    }
+   ],
+   "uses": {
+    "claims": [],
+    "code": [],
+    "data": [],
+    "files": [],
+    "pages": [],
+    "records": [
+     "gc-r257"
+    ]
+   },
+   "what": "The study has an erratum"
+  }
+ ],
+ "leads": 84,
+ "prepared": "2026-12-21",
+ "schema": 1
+}

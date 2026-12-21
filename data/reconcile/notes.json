@@ -1,0 +1,47 @@
+{
+ "chg-1036ac911b": {
+  "prepared": "2026-12-21",
+  "would_change": "A supervisor reading one card on /practical-actions/ could take 15 minutes as the legal minimum and could miss that 10 minutes an hour is required from 32 °C.",
+  "reading": "The ministry's page was reworded when its enhanced measures took effect on 1 December 2026. It lists 10 minutes an hour for heavy work from 32 °C as a requirement; 15 minutes at 33 °C stands without that label, as a recommended practice. The other pages that cite it either say this already or do not touch it. One sentence folds 15 minutes into what the framework requires and speaks of 1 December 2026 as still ahead.",
+  "current": "Singapore’s heat stress framework for outdoor work requires rest under shade, regular drinking water and at least a week of acclimatisation, with hourly rest breaks of at least 15 minutes for heavy work in the highest heat stress. More measures become legal requirements from 1 December 2026.",
+  "proposed": "Singapore’s heat stress framework for outdoor work requires rest under shade, regular drinking water and at least a week of acclimatisation, with a rest break of at least 10 minutes every hour for heavy work from 32 °C WBGT. From 33 °C it recommends at least 15 minutes. Enhanced measures took effect on 1 December 2026.",
+  "suggest": "correct",
+  "edits": [
+   {
+    "file": "data/core/HEAT_WEEK.json",
+    "old": "at least a week of acclimatisation, with hourly rest breaks of at least 15 minutes for heavy work in the highest heat stress. More measures become legal requirements from 1 December 2026.",
+    "new": "at least a week of acclimatisation, with a rest break of at least 10 minutes every hour for heavy work from 32 °C WBGT. From 33 °C it recommends at least 15 minutes. Enhanced measures took effect on 1 December 2026."
+   }
+  ]
+ },
+ "chg-3e51186e7c": {
+  "prepared": "2026-12-21",
+  "would_change": "Nothing yet. Pages here use this page only to say that the trial exists and has no results; both still hold.",
+  "reading": "J-PAL's page no longer gives the design (2,821 treatment and 2,821 control villages) and now describes the evaluation in general terms. That can mean a changed design or a shorter page; the page does not say which. No page here prints the village numbers.",
+  "suggest": "preserve"
+ },
+ "chg-764d19f235": {
+  "prepared": "2026-12-21",
+  "would_change": "Nothing. No page here says that registration is free in this source's name.",
+  "reading": "The e-Shram answers were rewritten and the words \"totally free\" are gone from the page. A missing word is not a new fee; the page names none.",
+  "suggest": "preserve"
+ },
+ "chg-e553391118": {
+  "prepared": "2026-12-21",
+  "would_change": "Nothing is known to change. Both pages list the 2025 report among their references and print no figure in its name.",
+  "reading": "The Lancet printed an erratum on 13 December 2025. Its text sits behind a sign-in and could not be read, so what it corrects is unknown here.",
+  "suggest": "investigate"
+ },
+ "chg-7e15f06486": {
+  "prepared": "2026-12-21",
+  "would_change": "Nothing. The lines here rest on the article's text, read in 2026 after the journal had put the correction in.",
+  "reading": "The notice of 31 October 2024 replaces Figure 5b, which showed wrong numbers. The three lines on /heat-economy/where-costs-land/ quote sentences from the text and take nothing from Figure 5.",
+  "suggest": "preserve"
+ },
+ "chg-ab40e5e637": {
+  "prepared": "2026-12-21",
+  "would_change": "Nothing is known to change. The page uses the 2018 report to show that yearly heat indicators began, and prints no figure from it.",
+  "reading": "The Lancet printed an erratum on 6 June 2020; its text could not be read here.",
+  "suggest": "preserve"
+ }
+}

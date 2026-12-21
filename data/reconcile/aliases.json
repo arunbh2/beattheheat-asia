@@ -1,0 +1,29 @@
+{
+ "about": "Records that are one work under different addresses, and records that look alike and are not. Merging joins what each supports; it never edits a source record. A split wins over every automatic match, so a wrong merge is undone by moving its entry from merge to split. basis says what shows it; all of these are bibliographic matches read from titles, publishers and dates, not judgements about findings.",
+ "merge": [
+  { "ids": ["wb-lf", "csd9-wb-livable", "src-fo-wb-heat-report", "pub-2026-wb-livable-future"], "why": "The World Bank's July 2026 report: its publication page and its PDF", "basis": "same title and publisher; report number P500527" },
+  { "ids": ["cool-2025-wb-cooler-bangkok", "src-ce-bk-wbpub"], "why": "Shaping a cooler Bangkok: its PDF and its publication page", "basis": "same title, publisher and year" },
+  { "ids": ["ccs-leaflet-audit", "src-ce-de-leaf"], "why": "One article at its phone address and its standard address", "basis": "same outlet and address apart from /amp/" },
+  { "ids": ["src-ce-sg-mom", "src-ch-mom-page", "su-mom-measures"], "why": "Singapore's outdoor work heat stress measures page, one of them reached through a maintenance address", "basis": "same page name at one ministry" },
+  { "ids": ["csd9-sewa-cgap", "w3f-cgap-sewa"], "why": "CGAP's case study of SEWA: its page and its PDF", "basis": "same title and publisher" },
+  { "ids": ["src-fh-npdf", "src-fh-spdf"], "why": "One article's PDF at two publisher addresses", "basis": "same article number, s41467-026-76809-5" },
+  { "ids": ["sp-india-s23", "sp-india-s30", "src-gl-l3-s5"], "why": "Temperature and Human Capital in India: the journal page and a deposited copy", "basis": "same title and year; the copy may be an accepted version, so quote figures from the journal" },
+  { "ids": ["src-hi-ipcc-spm", "src-hv-s24"], "why": "The IPCC's 2021 summary for policymakers at the IPCC and at a UN library", "basis": "same title and file name" },
+  { "ids": ["pub-2023-cpr-hap-audit", "src-run-cpr-hap"], "why": "CPR's assessment of India's heat action plans at its publisher and at PreventionWeb", "basis": "same title and year" },
+  { "ids": ["hia-who-hhws", "src-hv-s8"], "why": "WHO and WMO guidance on warning systems: its page and its PDF", "basis": "same title and publisher" },
+  { "ids": ["fo-ceew-hri", "gc-ceew-hri", "hr-esc-97"], "why": "CEEW's district heat risk study: its page and its PDF", "basis": "same title and publisher" },
+  { "ids": ["hia-bh", "ihr-bh", "ihr-wp-7"], "why": "ADB's Beating the Heat (2022): two addresses and one printed reference", "basis": "same ADB publication number, 815696" },
+  { "ids": ["src-re2-chfc-launch", "src-re2-chfc-rf"], "why": "One joint announcement on two funders' sites", "basis": "same title and date" },
+  { "ids": ["su-ilo-conclusions", "su-ilo-record"], "why": "Conclusions of one ILO meeting of experts: its page and its PDF", "basis": "same meeting and title" },
+  { "ids": ["src-ce-sg-pw", "src-sg-brief"], "why": "One policy brief on two networks' sites", "basis": "same title" },
+  { "ids": ["ch-h-era5", "sp-bangladesh-b14"], "why": "One dataset page at two tabs", "basis": "same dataset name" },
+  { "ids": ["src-hip-cp-page", "src-hip-cp-pdf"], "why": "One NIUA study: its page and its PDF", "basis": "same title and publisher" },
+  { "ids": ["ew-iso-7243", "tx-iso-7243"], "why": "ISO 7243:2017: the standard's page and a teaching copy", "basis": "same standard number and edition; link the ISO page" }
+ ],
+ "split": [
+  { "ids": ["src-ensu-noaa-disc-dec", "su-noaa-dec"], "why": "The first address changes every month; the second keeps the December 2026 issue", "basis": "address pattern" },
+  { "ids": ["hn-agakhanuniversity", "re-agakhanuniversity"], "why": "Two pages of one university about two programmes", "basis": "different institutes in the address" },
+  { "ids": ["ch-bbs-post", "ch-bbs-week"], "why": "Two newspapers that ran one wire story: two addresses, one report", "basis": "wire label in the second address; see relations.json" },
+  { "ids": ["hr-esc-117", "src-ce-sg-hsa"], "why": "Two agencies' own releases of one announcement", "basis": "different publishers; see relations.json" }
+ ]
+}

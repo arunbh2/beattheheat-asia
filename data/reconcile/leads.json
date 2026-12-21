@@ -1,0 +1,894 @@
+{
+ "leads": [
+  {
+   "cites": [
+    "ihr-bh-91"
+   ],
+   "found": "2026-12-21",
+   "kind": "cites a study we show",
+   "listed": "2026-12-08",
+   "title": "Too Hot to Slow Down: Extreme Heat, Working Hours, and Constrained Adaptation in Punjab, Pakistan",
+   "url": "https://doi.org/10.1007/s41885-026-00220-z"
+  },
+  {
+   "cites": [
+    "src-kh-chennai"
+   ],
+   "found": "2026-12-21",
+   "kind": "cites a study we show",
+   "listed": "2026-12-15",
+   "title": "Physiological strain and hydration responses to occupational heat exposure among male brick molders in eastern India",
+   "url": "https://doi.org/10.1080/15459624.2026.2763468"
+  },
+  {
+   "cites": [
+    "src-kh-chennai"
+   ],
+   "found": "2026-12-21",
+   "kind": "cites a study we show",
+   "listed": "2026-11-30",
+   "title": "Beyond the heat: unveiling occupational risk factors for chronic renal illness among South Indian workers",
+   "url": "https://doi.org/10.3126/ijosh.v16i3.90544"
+  },
+  {
+   "cites": [
+    "ihr-bh-91"
+   ],
+   "found": "2026-12-21",
+   "kind": "cites a study we show",
+   "listed": "2026-10-28",
+   "title": "Spatio-temporal dynamics of thermal stress across districts of Uttar Pradesh, India: multi-decadal evidence from combined biometeorological indices",
+   "url": "https://doi.org/10.1007/s00484-026-03352-9"
+  },
+  {
+   "cites": [
+    "hr-lan-126"
+   ],
+   "found": "2026-12-21",
+   "kind": "cites a study we show",
+   "listed": "2026-10-29",
+   "title": "Multi-sensor fusion of Landsat and Sentinel-1 SAR for spatiotemporal land use/land cover change mapping and land surface temperature projection in Dhaka Industrial Area",
+   "url": "https://doi.org/10.1080/10106049.2026.2700930"
+  },
+  {
+   "cites": [
+    "st-work-umbrella"
+   ],
+   "found": "2026-12-21",
+   "kind": "cites a study we show",
+   "listed": "2026-12-15",
+   "title": "A meteorological assessment of seasonal patterns and temporal variability of thermal discomfort in Hyderabad India from 2005 to 2025",
+   "url": "https://doi.org/10.21203/rs.3.rs-11599303/v1"
+  },
+  {
+   "cites": [
+    "st-working-age",
+    "wb-debont-2024"
+   ],
+   "found": "2026-12-21",
+   "kind": "cites a study we show",
+   "listed": "2026-11-23",
+   "title": "Health and occupational implications of heatwave exposure in Southern India",
+   "url": "https://doi.org/10.21203/rs.3.rs-11611210/v1"
+  },
+  {
+   "cites": [
+    "pf-rmg-roofs-model"
+   ],
+   "found": "2026-12-21",
+   "kind": "cites a study we show",
+   "listed": "2026-11-03",
+   "title": "Indoor heatwave risk in Bangladeshi buildings and Rohingya shelters to 2050",
+   "url": "https://doi.org/10.5281/zenodo.23924731"
+  },
+  {
+   "cites": [
+    "hr-lan-11"
+   ],
+   "found": "2026-12-21",
+   "kind": "cites a study we show",
+   "listed": "2026-11-28",
+   "title": "Evidence of sequentially compound heatwave and extreme precipitation events in Pakistan",
+   "url": "https://doi.org/10.1038/s41598-026-82408-7"
+  },
+  {
+   "cites": [
+    "wb-debont-2024"
+   ],
+   "found": "2026-12-21",
+   "kind": "cites a study we show",
+   "listed": "2026-12-01",
+   "title": "Heatwave-air pollution coupling in Delhi: a case study of May 2022",
+   "url": "https://doi.org/10.1088/2515-7620/aec108"
+  },
+  {
+   "cites": [
+    "wb-debont-2024"
+   ],
+   "found": "2026-12-21",
+   "kind": "cites a study we show",
+   "listed": "2026-11-13",
+   "title": "Heatwave exposure and diabetes mortality in India based on a two decade state level panel analysis",
+   "url": "https://doi.org/10.1186/s12982-026-03329-4"
+  },
+  {
+   "cites": [
+    "hr-lan-94"
+   ],
+   "found": "2026-12-21",
+   "kind": "cites a study we show",
+   "listed": "2026-12-09",
+   "title": "Multi-scale spatiotemporal dynamics of human heat stress across north india using the india heat index (IHI)",
+   "url": "https://doi.org/10.1007/s10708-026-11765-7"
+  },
+  {
+   "cites": [
+    "hr-lan-11",
+    "hr-lan-15",
+    "st-working-age"
+   ],
+   "found": "2026-12-21",
+   "kind": "cites a study we show",
+   "listed": "2026-11-12",
+   "title": "Excess Heat and Excess Deaths: Application of Heat-Health Metrics to Assess Mortality Risk in the Limpopo Province of South Africa",
+   "url": "https://doi.org/10.3390/ijerph23111409"
+  },
+  {
+   "cites": [
+    "wb-debont-2024"
+   ],
+   "found": "2026-12-21",
+   "kind": "cites a study we show",
+   "listed": "2026-12-04",
+   "title": "Carbon-Aware Is Not Heat-Aware: A Heat-Warning Signal for Deferrable Compute in India's Data Centres",
+   "url": "https://doi.org/10.5281/zenodo.24828236"
+  },
+  {
+   "cites": [
+    "hr-lan-11"
+   ],
+   "found": "2026-12-21",
+   "kind": "cites a study we show",
+   "listed": "2026-11-25",
+   "title": "Detection and Analysis of Extreme Heat Events in the Chuadanga District of Southwestern Bangladesh",
+   "url": "https://doi.org/10.3390/eesp2026047013"
+  },
+  {
+   "cites": [
+    "wb-debont-2024"
+   ],
+   "found": "2026-12-21",
+   "kind": "cites a study we show",
+   "listed": "2026-11-10",
+   "title": "Data-driven estimation of the onset of heat-related mortality in five Indian cities",
+   "url": "https://doi.org/10.64898/2026.11.08.26367540"
+  },
+  {
+   "cites": [
+    "wb-debont-2024"
+   ],
+   "found": "2026-12-21",
+   "kind": "cites a study we show",
+   "listed": "2026-11-20",
+   "title": "Mapping heat health risk in Madhya Pradesh and Odisha using a hazard exposure and vulnerability framework",
+   "url": "https://doi.org/10.1007/s44475-026-00083-8"
+  },
+  {
+   "cites": [
+    "hr-lan-134"
+   ],
+   "found": "2026-12-21",
+   "kind": "cites a study we show",
+   "listed": "2026-10-28",
+   "title": "Ambient temperature and non-communicable disease presentations and mortality in a Pakistani ED",
+   "url": "https://doi.org/10.1016/j.joclim.2026.100768"
+  },
+  {
+   "cites": [
+    "hr-lan-1",
+    "src-fh-jay",
+    "wb-ebi-2021"
+   ],
+   "found": "2026-12-21",
+   "kind": "cites a study we show",
+   "listed": "2026-11-01",
+   "title": "Quantifying older adults’ outdoor heat exposure during heatwaves: a Shanghai case study",
+   "url": "https://doi.org/10.1016/j.scs.2026.108139"
+  },
+  {
+   "cites": [
+    "src-fh-jay"
+   ],
+   "found": "2026-12-21",
+   "kind": "cites a study we show",
+   "listed": "2026-12-15",
+   "title": "Spatiotemporal dynamics of heatwaves, dangerous humid heat, and population exposure in Southeast Asia (1990–2025)",
+   "url": "https://doi.org/10.1038/s41598-026-84516-w"
+  },
+  {
+   "cites": [
+    "wb-ebi-2021"
+   ],
+   "found": "2026-12-21",
+   "kind": "cites a study we show",
+   "listed": "2026-11-13",
+   "title": "Intensification of heatwave persistence and asymmetric diurnal warming in Malaysia: a 31-year terrestrial reanalysis (1995–2025)",
+   "url": "https://doi.org/10.1007/s42865-026-00152-2"
+  },
+  {
+   "cites": [
+    "dh-china-dementia",
+    "st-sleep-review",
+    "wb-ebi-2021"
+   ],
+   "found": "2026-12-21",
+   "kind": "cites a study we show",
+   "listed": "2026-11-01",
+   "title": "Increased stillbirth risk associated with heatwave exposure in late pregnancy: evidence from a 3.8 million mother-infant birth cohort",
+   "url": "https://doi.org/10.1016/j.envint.2026.110592"
+  },
+  {
+   "cites": [
+    "hr-esc-33",
+    "ihr-wp-188",
+    "src-fh-jay",
+    "wb-romanello-2025"
+   ],
+   "found": "2026-12-21",
+   "kind": "cites a study we show",
+   "listed": "2026-10-28",
+   "title": "Heatwave Exposure and Body Mass Index among Chinese Children and Young Adults: Modification by Socioeconomic Development and Air Pollution, 1985–2019",
+   "url": "https://doi.org/10.1021/envhealth.6c00456"
+  },
+  {
+   "cites": [
+    "hr-lan-7",
+    "wb-romanello-2025"
+   ],
+   "found": "2026-12-21",
+   "kind": "cites a study we show",
+   "listed": "2026-12-01",
+   "title": "Heat on the Horizon: Ambient Heat Exposure and Perinatal Mental Health—An Integrative Systematic Review and Agenda for Mental Health Nursing in the Philippines",
+   "url": "https://doi.org/10.1111/inm.70420"
+  },
+  {
+   "cites": [
+    "hr-lan-7",
+    "hr-lan-9",
+    "src-fh-jay",
+    "wb-ebi-2021"
+   ],
+   "found": "2026-12-21",
+   "kind": "cites a study we show",
+   "listed": "2026-11-23",
+   "title": "Socioeconomic Disparities in Heat-Related Illness in Korea: A Nationwide 10-Year Study",
+   "url": "https://doi.org/10.3346/jkms.2026.41.e292"
+  },
+  {
+   "cites": [
+    "hr-lan-1",
+    "hr-lan-50",
+    "wb-ebi-2021",
+    "wb-zhao-2021"
+   ],
+   "found": "2026-12-21",
+   "kind": "cites a study we show",
+   "listed": "2026-12-01",
+   "title": "Extreme heat, socioenvironmental gradients and respiratory mortality in central Brazil",
+   "url": "https://doi.org/10.1007/s00484-026-03398-9"
+  },
+  {
+   "cites": [
+    "hr-lan-1"
+   ],
+   "found": "2026-12-21",
+   "kind": "cites a study we show",
+   "listed": "2026-12-03",
+   "title": "Anthropogenic Aerosols Modulate Pre‐Monsoon Extreme Heat in South Asia",
+   "url": "https://doi.org/10.1029/2026gl125548"
+  },
+  {
+   "cites": [
+    "ihr-bh-46"
+   ],
+   "found": "2026-12-21",
+   "kind": "cites a study we show",
+   "listed": "2026-11-21",
+   "title": "From Thermal Hotspots to Spatial Priorities: Attribution and Sensitivity of Urban Heat Screening in Jakarta",
+   "url": "https://doi.org/10.5281/zenodo.24414265"
+  },
+  {
+   "cites": [
+    "src-fh-jay",
+    "wb-ebi-2021",
+    "wb-zhao-2021"
+   ],
+   "found": "2026-12-21",
+   "kind": "cites a study we show",
+   "listed": "2026-11-27",
+   "title": "The role of humidity in heat-related health outcomes: a systematic review of outdoor exposure studies",
+   "url": "https://doi.org/10.1007/s11869-026-02170-7"
+  },
+  {
+   "cites": [
+    "wb-ebi-2021",
+    "wb-romanello-2025",
+    "wb-zhao-2021"
+   ],
+   "found": "2026-12-21",
+   "kind": "cites a study we show",
+   "listed": "2026-12-01",
+   "title": "Climate vulnerability, distributive justice and nurses’ ethical prioritisation during extreme-heat events",
+   "url": "https://doi.org/10.1177/09697330261511132"
+  },
+  {
+   "cites": [
+    "hr-lan-113",
+    "wb-ebi-2021"
+   ],
+   "found": "2026-12-21",
+   "kind": "cites a study we show",
+   "listed": "2026-11-19",
+   "title": "BEATING THE HEAT AT WORK: HOW ADAPTATION PRACTICES REDUCE PRODUCTIVITY AND ABSENTEEISM LOSSES IN PAKISTAN",
+   "url": "https://doi.org/10.5281/zenodo.24364593"
+  },
+  {
+   "cites": [
+    "hr-lan-1",
+    "hr-lan-7",
+    "wb-ebi-2021"
+   ],
+   "found": "2026-12-21",
+   "kind": "cites a study we show",
+   "listed": "2026-10-30",
+   "title": "Heat health risk assessment of major Chinese urban agglomerations considering inter-city interactions",
+   "url": "https://doi.org/10.1016/j.cities.2026.107711"
+  },
+  {
+   "cites": [
+    "hr-lan-1"
+   ],
+   "found": "2026-12-21",
+   "kind": "cites a study we show",
+   "listed": "2026-11-11",
+   "title": "Heat Index Exposure and Cardiovascular Disease Burden in India: Population-Attributable Risk and Economic Implications",
+   "url": "https://doi.org/10.21203/rs.3.rs-11384191/v1"
+  },
+  {
+   "cites": [
+    "hr-esc-49"
+   ],
+   "found": "2026-12-21",
+   "kind": "cites a study we show",
+   "listed": "2026-11-24",
+   "title": "Urban heat islands, climate change, and evolving disease landscapes in India: A public health review",
+   "url": "https://doi.org/10.18231/j.jpmhh.19756.1792575629"
+  },
+  {
+   "cites": [
+    "wb-ebi-2021"
+   ],
+   "found": "2026-12-21",
+   "kind": "cites a study we show",
+   "listed": "2026-11-23",
+   "title": "Extreme heat and informal urban workers’ health – lessons for Latin America and the Caribbean from South Asia",
+   "url": "https://doi.org/10.3389/phrs.2026.1610226"
+  },
+  {
+   "cites": [
+    "wb-ebi-2021"
+   ],
+   "found": "2026-12-21",
+   "kind": "cites a study we show",
+   "listed": "2026-12-01",
+   "title": "Shifting Surface Urban Heat Island Clusters in Makassar City, Indonesia, 2015-2025: A Spatial Autocorrelation Analysis",
+   "url": "https://doi.org/10.35877/454ri.jinav5013"
+  },
+  {
+   "cites": [
+    "hr-esc-49"
+   ],
+   "found": "2026-12-21",
+   "kind": "cites a study we show",
+   "listed": "2026-11-06",
+   "title": "Shared policy, unequal protection: climate justice and household vulnerability in four flood- and heat-exposed districts of Pakistan",
+   "url": "https://doi.org/10.21203/rs.3.rs-11630833/v1"
+  },
+  {
+   "cites": [
+    "hr-esc-33",
+    "st-sleep-review",
+    "wb-ebi-2021"
+   ],
+   "found": "2026-12-21",
+   "kind": "cites a study we show",
+   "listed": "2026-11-01",
+   "title": "Apparent temperature, heat waves, and unintentional injury-related emergency medical service calls: A case-crossover study",
+   "url": "https://doi.org/10.1016/j.ecoenv.2026.121044"
+  },
+  {
+   "cites": [
+    "hr-esc-49"
+   ],
+   "found": "2026-12-21",
+   "kind": "cites a study we show",
+   "listed": "2026-12-14",
+   "title": "Bridging methodological and operational gaps in urban heat Island research through a chronological and comparative analysis of global and Indian perspectives",
+   "url": "https://doi.org/10.1007/s44274-026-01301-2"
+  },
+  {
+   "cites": [
+    "wb-ebi-2021"
+   ],
+   "found": "2026-12-21",
+   "kind": "cites a study we show",
+   "listed": "2026-11-13",
+   "title": "Building a Household Heat Vulnerability Index for Farming Communities: Evidence from Two Case Study Sites in Rural Bangladesh",
+   "url": "https://doi.org/10.21203/rs.3.rs-11418903/v1"
+  },
+  {
+   "cites": [
+    "hr-lan-113",
+    "src-re2-fan-jay2021",
+    "wb-ebi-2021",
+    "wb-zhao-2021"
+   ],
+   "found": "2026-12-21",
+   "kind": "cites a study we show",
+   "listed": "2026-12-03",
+   "title": "Cooling Behavior of Fan-Equipped Workwear With and Without a Ceramic-Based Coating Under Simulated Severe Heat Conditions: A Manikin Study",
+   "url": "https://doi.org/10.1093/joccuh/uiag080"
+  },
+  {
+   "cites": [
+    "ihr-bh-46"
+   ],
+   "found": "2026-12-21",
+   "kind": "cites a study we show",
+   "listed": "2026-12-09",
+   "title": "A multi-model geospatial framework for assessing urban vegetation, surface heat dynamics, and cooling priorities in Sylhet City Corporation, Bangladesh",
+   "url": "https://doi.org/10.1016/j.scs.2026.108199"
+  },
+  {
+   "cites": [
+    "wb-ebi-2021"
+   ],
+   "found": "2026-12-21",
+   "kind": "cites a study we show",
+   "listed": "2026-11-16",
+   "title": "Tropical Uplift: Re-imagining Housing in Singapore Through the Lens of Passive and Sustainable Cooling",
+   "url": "https://doi.org/10.26868/30805880.2026.367"
+  },
+  {
+   "cites": [
+    "hr-esc-49"
+   ],
+   "found": "2026-12-21",
+   "kind": "cites a study we show",
+   "listed": "2026-11-05",
+   "title": "Effect of High Ambient Temperature Exposure Risk and Vulnerability on Pre-Eclampsia During Late Pregnancy in Nepal- Prospective Cohort Design",
+   "url": "https://doi.org/10.1007/s12061-026-10060-9"
+  },
+  {
+   "cites": [
+    "hr-lan-1",
+    "hx-c-th-admissions",
+    "wb-ebi-2021",
+    "wb-zhao-2021"
+   ],
+   "found": "2026-12-21",
+   "kind": "cites a study we show",
+   "listed": "2026-12-02",
+   "title": "Short-term effects of extreme temperatures on emergency hospital admissions in Germany: Regional risk and resilience factors",
+   "url": "https://doi.org/10.1016/j.envres.2026.126336"
+  },
+  {
+   "cites": [
+    "hr-esc-33",
+    "hr-lan-1",
+    "wb-ebi-2021",
+    "wb-zhao-2021"
+   ],
+   "found": "2026-12-21",
+   "kind": "cites a study we show",
+   "listed": "2026-12-01",
+   "title": "Mortality and economic burden of non-optimal temperatures in the Western Pacific region: a multi-country time-series study",
+   "url": "https://doi.org/10.1016/j.lanwpc.2026.102040"
+  },
+  {
+   "cites": [
+    "ihr-bh-46"
+   ],
+   "found": "2026-12-21",
+   "kind": "cites a study we show",
+   "listed": "2026-10-30",
+   "title": "Quantifying cooling effects of urban green spaces: An empirical study from primary parks in Bangkok metropolis",
+   "url": "https://doi.org/10.1016/b978-0-443-33076-6.00023-4"
+  },
+  {
+   "cites": [
+    "hr-lan-1",
+    "hr-lan-7",
+    "st-sleep-review"
+   ],
+   "found": "2026-12-21",
+   "kind": "cites a study we show",
+   "listed": "2026-12-03",
+   "title": "Extreme temperatures and psychiatric hospital admissions: evidence from a time-series study in Yazd, Iran",
+   "url": "https://doi.org/10.1007/s11356-026-38402-7"
+  },
+  {
+   "cites": [
+    "hr-lan-1",
+    "hr-lan-113",
+    "wb-zhao-2021"
+   ],
+   "found": "2026-12-21",
+   "kind": "cites a study we show",
+   "listed": "2026-12-18",
+   "title": "Temperature and mortality in Qatar",
+   "url": "https://doi.org/10.3389/fpubh.2026.1948678"
+  },
+  {
+   "cites": [
+    "wb-ebi-2021"
+   ],
+   "found": "2026-12-21",
+   "kind": "cites a study we show",
+   "listed": "2026-11-07",
+   "title": "LST-based emerging hot spot and cold spot patterns across National Capital Region of India from 2003 to 2024",
+   "url": "https://doi.org/10.1016/j.uclim.2026.103219"
+  },
+  {
+   "cites": [
+    "src-fh-jay",
+    "wb-ebi-2021",
+    "wb-romanello-2025"
+   ],
+   "found": "2026-12-21",
+   "kind": "cites a study we show",
+   "listed": "2026-11-25",
+   "title": "Extreme temperatures and allergies and asthma",
+   "url": "https://doi.org/10.1007/s00281-026-01096-7"
+  },
+  {
+   "cites": [
+    "src-re2-fan-jay2021"
+   ],
+   "found": "2026-12-21",
+   "kind": "cites a study we show",
+   "listed": "2026-11-05",
+   "title": "Thermal and Indoor Air Quality Trade-offs in Southeast Asian Apartments During Power Outages: A Coupled Simulation Study for Property Due Diligence and Retrofit Planning",
+   "url": "https://doi.org/10.5281/zenodo.23983749"
+  },
+  {
+   "cites": [
+    "hr-lan-113",
+    "st-sleep-review",
+    "wb-ebi-2021"
+   ],
+   "found": "2026-12-21",
+   "kind": "cites a study we show",
+   "listed": "2026-10-27",
+   "title": "Rising temperatures – deteriorating productivity: An examination into day-to-day dynamics of temperature, sleep, and perceived productivity",
+   "url": "https://doi.org/10.1016/j.jenvp.2026.103270"
+  },
+  {
+   "cites": [
+    "ihr-bh-46"
+   ],
+   "found": "2026-12-21",
+   "kind": "cites a study we show",
+   "listed": "2026-12-11",
+   "title": "Temporal Analysis in Land Surface Temperature and Normalized Difference Water Index in the Coastal Divisions of Bangladesh",
+   "url": "https://doi.org/10.3329/jbip.v18i1.95763"
+  },
+  {
+   "cites": [
+    "ihr-bh-46",
+    "ihr-wp-188",
+    "wb-romanello-2025"
+   ],
+   "found": "2026-12-21",
+   "kind": "cites a study we show",
+   "listed": "2026-12-01",
+   "title": "Green infrastructure optimization for spatiotemporal matching between future urban cooling demand and persistent cooling supply: A case study of Xi’an, China",
+   "url": "https://doi.org/10.1016/j.scs.2026.108189"
+  },
+  {
+   "cites": [
+    "hr-esc-49"
+   ],
+   "found": "2026-12-21",
+   "kind": "cites a study we show",
+   "listed": "2026-10-28",
+   "title": "INTENTION TO ADOPT CLIMATE-RESILIENT AGRICULTURAL PRACTICES AMONG WHEAT FARMERS IN PUNJAB, PAKISTAN: AN EXTENDED THEORY OF PLANNED BEHAVIOUR",
+   "url": "https://doi.org/10.31413/nat.v14i4.21612"
+  },
+  {
+   "cites": [
+    "iha-kishore-2022"
+   ],
+   "found": "2026-12-21",
+   "kind": "cites a study we show",
+   "listed": "2026-12-01",
+   "title": "Diagnostic analysis of the prolonged 2022 South Asia heatwave",
+   "url": "https://doi.org/10.1088/1748-9326/aec4f6"
+  },
+  {
+   "cites": [
+    "iha-kishore-2022"
+   ],
+   "found": "2026-12-21",
+   "kind": "cites a study we show",
+   "listed": "2026-12-10",
+   "title": "Divergent regimes of summer heatwaves over South Asia: drying in the west vs. moistening in the east and asynchronous onset",
+   "url": "https://doi.org/10.1088/1748-9326/aeccfa"
+  },
+  {
+   "cites": [
+    "iha-shah-2025"
+   ],
+   "found": "2026-12-21",
+   "kind": "cites a study we show",
+   "listed": "2026-12-16",
+   "title": "Prenatal heatwave exposure and child wasting in rural Andhra Pradesh, India: evidence from NFHS-4 and ERA5-land data",
+   "url": "https://doi.org/10.1007/s00484-026-03404-0"
+  },
+  {
+   "cites": [
+    "iha-kishore-2022"
+   ],
+   "found": "2026-12-21",
+   "kind": "cites a study we show",
+   "listed": "2026-10-29",
+   "title": "Characterisation and forecasting of heatwaves using HWMId: Change-point based time series intervention modelling with machine learning for Western Maharashtra, India",
+   "url": "https://doi.org/10.1007/s00704-026-06698-7"
+  },
+  {
+   "cites": [
+    "ihr-wp-165"
+   ],
+   "found": "2026-12-21",
+   "kind": "cites a study we show",
+   "listed": "2026-11-27",
+   "title": "Heat Indices of Selected Buildings at the University of Northern Philippines",
+   "url": "https://doi.org/10.38124/ijisrt/26nov1106"
+  },
+  {
+   "cites": [
+    "ihr-wp-165"
+   ],
+   "found": "2026-12-21",
+   "kind": "cites a study we show",
+   "listed": "2026-12-08",
+   "title": "Greenhouse gases overtake aerosols in driving moist heat variability in India during the summer monsoon",
+   "url": "https://doi.org/10.1038/s43247-026-04182-8"
+  },
+  {
+   "cites": [
+    "hx-b-cooling-inequality"
+   ],
+   "found": "2026-12-21",
+   "kind": "cites a study we show",
+   "listed": "2026-10-26",
+   "title": "Compound effects of land-use and climate change on future heat and heavy monsoon precipitation in Metro Manila",
+   "url": "https://doi.org/10.1007/s00704-026-06677-y"
+  },
+  {
+   "cites": [
+    "st-maternal-198"
+   ],
+   "found": "2026-12-21",
+   "kind": "cites a study we show",
+   "listed": "2026-12-02",
+   "title": "Heat, haze and adverse birth outcomes in the humid tropics: joint effects and an antenatal adaptation package in Segamat, Malaysia",
+   "url": "https://doi.org/10.5281/zenodo.25033522"
+  },
+  {
+   "cites": [
+    "wb-nex-gddp-2022"
+   ],
+   "found": "2026-12-21",
+   "kind": "cites a study we show",
+   "listed": "2026-10-31",
+   "title": "Projected intensification of livestock heat stress in leading dairy states of India: a CMIP6 multi-model assessment of the temperature-humidity index under SSP2-4.5 and SSP5-8.5 scenarios",
+   "url": "https://doi.org/10.1007/s10584-026-04332-z"
+  },
+  {
+   "cites": [
+    "hx-b-cooling-inequality"
+   ],
+   "found": "2026-12-21",
+   "kind": "cites a study we show",
+   "listed": "2026-12-02",
+   "title": "Diagnosing passive cooling vulnerability in tropical mass housing: a building adaptation study from Palembang, Indonesia",
+   "url": "https://doi.org/10.1108/ijbpa-05-2026-0153"
+  },
+  {
+   "cites": [
+    "hr-lan-83"
+   ],
+   "found": "2026-12-21",
+   "kind": "cites a study we show",
+   "listed": "2026-12-15",
+   "title": "Daily human thermal index dataset for India (HiTIC-India) at 1 km spatial resolution (2003–2020)",
+   "url": "https://doi.org/10.5194/essd-18-9663-2026"
+  },
+  {
+   "cites": [
+    "wb-nex-gddp-2022"
+   ],
+   "found": "2026-12-21",
+   "kind": "cites a study we show",
+   "listed": "2026-12-01",
+   "title": "Multi-Decadal Climate Change in the Indian Sundarbans: Seasonal Thermal Amplification, Hydroclimatic Variability, and CMIP6 Projections",
+   "url": "https://doi.org/10.1016/j.dynatmoce.2026.101731"
+  },
+  {
+   "cites": [
+    "iha-ratnam-2016",
+    "src-enc-rohini-xml"
+   ],
+   "found": "2026-12-21",
+   "kind": "cites a study we show",
+   "listed": "2026-11-14",
+   "title": "Mechanisms driving compound drought-heatwave in India",
+   "url": "https://doi.org/10.1016/j.atmosres.2026.109452"
+  },
+  {
+   "cites": [
+    "src-enc-rohini-xml"
+   ],
+   "found": "2026-12-21",
+   "kind": "cites a study we show",
+   "listed": "2026-11-26",
+   "title": "Contrasting dynamical and thermodynamical pathways shaped the 2024 North-Central Indian heatwave",
+   "url": "https://doi.org/10.1088/2752-5295/aec0c2"
+  },
+  {
+   "cites": [
+    "iha-ratnam-2016",
+    "src-enc-rohini-xml"
+   ],
+   "found": "2026-12-21",
+   "kind": "cites a study we show",
+   "listed": "2026-11-25",
+   "title": "Uncertainty-aware heatwave hazard zoning for India from two gridded temperature records",
+   "url": "https://doi.org/10.21203/rs.3.rs-11616642/v1"
+  },
+  {
+   "cites": [
+    "src-enc-rohini-xml"
+   ],
+   "found": "2026-12-21",
+   "kind": "cites a study we show",
+   "listed": "2026-12-13",
+   "title": "Heatwaves, hydroclimatic extremes and their associations with crop productivity in the eastern Himalayan foothills: Evidence from Assam, India",
+   "url": "https://doi.org/10.1016/j.agsy.2026.105115"
+  },
+  {
+   "cites": [
+    "ihr-bh-121"
+   ],
+   "found": "2026-12-21",
+   "kind": "cites a study we show",
+   "listed": "2026-12-15",
+   "title": "Intensifying urban heat island hotspots and adaptation priorities in Delhi",
+   "url": "https://doi.org/10.1007/s00704-026-06809-4"
+  },
+  {
+   "cites": [
+    "iha-ratnam-2016",
+    "src-enc-rohini-xml"
+   ],
+   "found": "2026-12-21",
+   "kind": "cites a study we show",
+   "listed": "2026-11-13",
+   "title": "El Niño, La Niña and recorded heat deaths in India: index choice and early-warning value in a warming climate",
+   "url": "https://doi.org/10.21203/rs.3.rs-11543192/v1"
+  },
+  {
+   "cites": [
+    "wb-sherwood-2010"
+   ],
+   "found": "2026-12-21",
+   "kind": "cites a study we show",
+   "listed": "2026-11-17",
+   "title": "Wet-Bulb Heat over South Asia: Enthalpy Budgets at Jacobabad and the Margin Below the 35-Degree Survivability Limit",
+   "url": "https://doi.org/10.5281/zenodo.24296999"
+  },
+  {
+   "cites": [
+    "iha-ratnam-2016"
+   ],
+   "found": "2026-12-21",
+   "kind": "cites a study we show",
+   "listed": "2026-11-01",
+   "title": "Historical warming and projected changes in pre-monsoon extreme heat frequency over Central India: A multi-model CMIP6 assessment under SSP5-8.5",
+   "url": "https://doi.org/10.22271/27067483.2026.v8.i11a.91188"
+  },
+  {
+   "cites": [
+    "src-enc-rohini-xml"
+   ],
+   "found": "2026-12-21",
+   "kind": "cites a study we show",
+   "listed": "2026-11-12",
+   "title": "Urban Thermal Dynamics in the Indian Subcontinent: A Multicity Analysis of Land Surface Temperature and Implications for Sustainable Planning",
+   "url": "https://doi.org/10.1061/jupddm.upeng-6577"
+  },
+  {
+   "cites": [
+    "iha-ratnam-2016",
+    "src-enc-rohini-xml"
+   ],
+   "found": "2026-12-21",
+   "kind": "cites a study we show",
+   "listed": "2026-12-10",
+   "title": "Spatio-temporal analysis of temperature extremes over India during April–June (1996–2025)",
+   "url": "https://doi.org/10.1038/s41598-026-80844-z"
+  },
+  {
+   "cites": [
+    "src-hv-s23"
+   ],
+   "found": "2026-12-21",
+   "kind": "cites a study we show",
+   "listed": "2026-10-28",
+   "title": "Air Pollution Amplifies Humid Heat Anomalies in India",
+   "url": "https://doi.org/10.1175/bams-d-25-0097.1"
+  },
+  {
+   "cites": [
+    "src-hv-s23"
+   ],
+   "found": "2026-12-21",
+   "kind": "cites a study we show",
+   "listed": "2026-11-27",
+   "title": "Multi-Hazard Climate Early Warning Systems: Evaluating Humidity-Adjusted Heat Stress and IMD-Standard Rainfall & Flood Risks Across Seven Indian Cities",
+   "url": "https://doi.org/10.31223/x5cj8c"
+  },
+  {
+   "cites": [
+    "wb-hess-2018"
+   ],
+   "found": "2026-12-21",
+   "kind": "cites a study we show",
+   "listed": "2026-12-03",
+   "title": "Evaluating the Implementation Gaps of Municipal Heat Action Plans (HAPs) in Semi-Arid Tier-2 Indian Cities: A Policy and Institutional Analysis",
+   "url": "https://doi.org/10.5281/zenodo.24787558"
+  },
+  {
+   "cites": [
+    "src-gl-l1-s4"
+   ],
+   "found": "2026-12-21",
+   "kind": "cites a study we show",
+   "listed": "2026-11-19",
+   "title": "Heatwaves spell to consequent heavy rainfall in a changing climate over Bangladesh",
+   "url": "https://doi.org/10.1371/journal.pone.0362951"
+  },
+  {
+   "cites": [
+    "src-ch-gujarat"
+   ],
+   "found": "2026-12-21",
+   "kind": "cites a study we show",
+   "listed": "2026-12-08",
+   "title": "PERCEIVED HEAT STRESS AND MENTAL FATIGUE AMONG HIGH-RISE CONSTRUCTION WORKERS IN MALAYSIA",
+   "url": "https://doi.org/10.35631/ijepc.1165030"
+  },
+  {
+   "cites": [
+    "ihr-wp-64"
+   ],
+   "found": "2026-12-21",
+   "kind": "cites a study we show",
+   "listed": "2026-10-22",
+   "title": "Marine heatwaves in the Northern Indian Ocean as an emerging driver of Indian Summer Monsoon variability",
+   "url": "https://doi.org/10.1007/s10584-026-04322-1"
+  }
+ ],
+ "schema": 1
+}

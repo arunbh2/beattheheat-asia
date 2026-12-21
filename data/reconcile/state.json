@@ -1,0 +1,802 @@
+{
+ "providers": {
+  "cites": {
+   "failures": 0,
+   "from": "2026-10-22",
+   "last_ok": "2026-12-21",
+   "set_aside": 825
+  },
+  "discover": {
+   "failures": 0,
+   "last_ok": "2026-12-21",
+   "streams": {
+    "A": {
+     "changed": 0,
+     "failures": 0,
+     "last_ok": "2026-12-21",
+     "listed": 965,
+     "new": 0,
+     "partial": false
+    },
+    "F": {
+     "changed": 0,
+     "failures": 0,
+     "last_ok": "2026-12-21",
+     "listed": 91,
+     "new": 0,
+     "partial": false
+    }
+   }
+  },
+  "notices": {
+   "answered": 1013,
+   "asked": 1026,
+   "failures": 0,
+   "last_ok": "2026-12-21",
+   "unknown": [
+    "10.1007/s43995-024-00078-w.pdf",
+    "10.1038/s41467-026-76809-5.pdf",
+    "10.1038/s41558020-00958-8",
+    "10.1080/02640414.2019.163",
+    "10.1136/bm-jph-2024-002332",
+    "10.1175/1520-0450(1979)018",
+    "10.1175/1520-0450(1984)023",
+    "10.25424/cmcc/g20_climaterisk",
+    "10.2905/9f06f36f-4b11-47ec-abb0-4f8b7b1d72ea",
+    "10.48550/arxiv.2509.16568",
+    "10.5258/soton/wp00671",
+    "10.5281/zenodo.7254221",
+    "10.54302/mausam.v64i4.742.56"
+   ]
+  },
+  "pages": {
+   "failures": 0,
+   "last_ok": "2026-12-21",
+   "overdue": 0
+  }
+ },
+ "runs": [
+  {
+   "calls": {
+    "crossref": 23
+   },
+   "commit": "038d99fc",
+   "id": "2026-12-21T22-17-34",
+   "new_events": 11,
+   "seconds": 115
+  },
+  {
+   "calls": {
+    "pages": 33
+   },
+   "commit": "038d99fc",
+   "id": "2026-12-21T22-19-22",
+   "new_events": 6,
+   "seconds": 101
+  },
+  {
+   "calls": {
+    "crossref": 26,
+    "europepmc": 7
+   },
+   "commit": "038d99fc",
+   "id": "2026-12-21T22-22-27",
+   "new_events": 3,
+   "seconds": 112
+  },
+  {
+   "calls": {
+    "openalex": 29
+   },
+   "commit": "038d99fc",
+   "id": "2026-12-21T22-23-15",
+   "new_events": 0,
+   "seconds": 43
+  },
+  {
+   "calls": {
+    "pages": 6
+   },
+   "commit": "038d99fc",
+   "id": "2026-12-21T22-24-38",
+   "new_events": 1,
+   "seconds": 22
+  },
+  {
+   "calls": {
+    "pages": 7
+   },
+   "commit": "038d99fc",
+   "id": "2026-12-21T22-24-50",
+   "new_events": 1,
+   "seconds": 7
+  },
+  {
+   "calls": {
+    "pages": 7
+   },
+   "commit": "038d99fc",
+   "id": "2026-12-21T22-25-02",
+   "new_events": 0,
+   "seconds": 7
+  },
+  {
+   "calls": {
+    "pages": 7
+   },
+   "commit": "038d99fc",
+   "id": "2026-12-21T22-25-21",
+   "new_events": 0,
+   "seconds": 13
+  },
+  {
+   "calls": {
+    "pages": 7
+   },
+   "commit": "038d99fc",
+   "id": "2026-12-21T22-25-32",
+   "new_events": 1,
+   "seconds": 5
+  },
+  {
+   "calls": {
+    "pages": 7
+   },
+   "commit": "038d99fc",
+   "id": "2026-12-21T22-25-46",
+   "new_events": 1,
+   "seconds": 9
+  },
+  {
+   "calls": {
+    "pages": 7
+   },
+   "commit": "038d99fc",
+   "id": "2026-12-21T22-26-00",
+   "new_events": 0,
+   "seconds": 9
+  },
+  {
+   "calls": {
+    "pages": 7
+   },
+   "commit": "038d99fc",
+   "id": "2026-12-21T22-26-11",
+   "new_events": 0,
+   "seconds": 6
+  },
+  {
+   "calls": {
+    "pages": 7
+   },
+   "commit": "038d99fc",
+   "id": "2026-12-21T22-26-21",
+   "new_events": 0,
+   "seconds": 5
+  },
+  {
+   "calls": {
+    "discover": 1
+   },
+   "commit": "038d99fc",
+   "id": "2026-12-21T22-26-32",
+   "new_events": 0,
+   "seconds": 6
+  },
+  {
+   "calls": {
+    "discover": 1
+   },
+   "commit": "038d99fc",
+   "id": "2026-12-21T22-26-39",
+   "new_events": 0,
+   "seconds": 1
+  }
+ ],
+ "schema": 1,
+ "sources": {
+  "agri-2022-cimmyt-wheat-vs-heat": {
+   "hash": "e58b0ff6ec3012fc",
+   "read": "2026-12-21",
+   "result": "unchanged",
+   "tried": "2026-12-21"
+  },
+  "agri-2024-ifpri-rice-export-ban": {
+   "fails": 1,
+   "result": "blocked",
+   "tried": "2026-12-21",
+   "why": "200"
+  },
+  "agri-2024-wb-esmap-offgrid-cooling": {
+   "hash": "4e9345f656e0e427",
+   "modified": "Sat, 19 Dec 2026 22:38:09 GMT",
+   "read": "2026-12-21",
+   "result": "unchanged",
+   "tried": "2026-12-21"
+  },
+  "agri-2025-cgiar-odisha-seeds": {
+   "hash": "994cdee2177a5cd4",
+   "modified": "Fri, 18 Dec 2026 10:48:31 GMT",
+   "read": "2026-12-21",
+   "result": "unchanged",
+   "tried": "2026-12-21"
+  },
+  "ccs-sewa-ilo": {
+   "etag": "\"6a3bc0a0-2623fd\"",
+   "hash": "c367b1332b0f1189",
+   "modified": "Wed, 24 Jun 2026 11:33:52 GMT",
+   "read": "2026-12-21",
+   "result": "unchanged",
+   "tried": "2026-12-21"
+  },
+  "csd9-ilo-2019": {
+   "hash": "fafc64f9e86d2394",
+   "modified": "Mon, 21 Dec 2026 11:06:28 GMT",
+   "read": "2026-12-21",
+   "result": "unchanged",
+   "tried": "2026-12-21"
+  },
+  "csd9-ph-dole-comp": {
+   "etag": "W/\"gvx6j83qa06an2\"",
+   "hash": "c7eac443c4e13787",
+   "read": "2026-12-21",
+   "result": "unchanged",
+   "tried": "2026-12-21"
+  },
+  "csd9-sewa-cgap": {
+   "etag": "W/\"1797883834\"",
+   "hash": "39ea8bf0a7e74512",
+   "modified": "Mon, 21 Dec 2026 20:10:34 GMT",
+   "read": "2026-12-21",
+   "result": "unchanged",
+   "tried": "2026-12-21"
+  },
+  "csd9-sewa-ilo": {
+   "etag": "\"6a3bc0a0-2623fd\"",
+   "hash": "c367b1332b0f1189",
+   "modified": "Wed, 24 Jun 2026 11:33:52 GMT",
+   "read": "2026-12-21",
+   "result": "unchanged",
+   "tried": "2026-12-21"
+  },
+  "csd9-sg-mom-2026": {
+   "hash": "251878a4aef6f6ff",
+   "read": "2026-12-21",
+   "result": "unchanged",
+   "tried": "2026-12-21"
+  },
+  "csd9-un-whowmo-2025": {
+   "etag": "W/\"1797891470\"",
+   "hash": "ba9f86e415465412",
+   "modified": "Mon, 21 Dec 2026 22:17:50 GMT",
+   "read": "2026-12-21",
+   "result": "unchanged",
+   "tried": "2026-12-21"
+  },
+  "csd9-wb-livable": {
+   "hash": "60c45a1520f5c25b",
+   "modified": "Wed, 16 Dec 2026 05:29:41 GMT",
+   "read": "2026-12-21",
+   "result": "unchanged",
+   "tried": "2026-12-21"
+  },
+  "ew-ilo-c193": {
+   "hash": "fe9822ba4ab6eb6b",
+   "modified": "Mon, 15 Jun 2026 13:28:06 GMT",
+   "read": "2026-12-21",
+   "result": "unchanged",
+   "tried": "2026-12-21"
+  },
+  "ew-pk-factories": {
+   "fails": 1,
+   "result": "blocked",
+   "tried": "2026-12-21",
+   "why": "403"
+  },
+  "fin-2024-adb-ifcap": {
+   "hash": "65e02ef10ca35632",
+   "modified": "Mon, 21 Dec 2026 07:13:57 GMT",
+   "read": "2026-12-21",
+   "result": "unchanged",
+   "tried": "2026-12-21"
+  },
+  "fin-2024-ifc-tabreed-asia": {
+   "hash": "2dc283a0fa51e42a",
+   "modified": "Mon, 21 Dec 2026 22:25:31 GMT",
+   "read": "2026-12-21",
+   "result": "unchanged",
+   "tried": "2026-12-21"
+  },
+  "fin-2025-adb-ventures-fund-2": {
+   "hash": "d387635991cd651f",
+   "modified": "Mon, 21 Dec 2026 15:42:02 GMT",
+   "read": "2026-12-21",
+   "result": "unchanged",
+   "tried": "2026-12-21"
+  },
+  "fin-2026-ilo-sewa-resilience": {
+   "hash": "1894fcf5263c8f6c",
+   "modified": "Thu, 11 Jun 2026 10:26:26 GMT",
+   "read": "2026-12-21",
+   "result": "unchanged",
+   "tried": "2026-12-21"
+  },
+  "fo-ceew-lwh": {
+   "etag": "W/\"1bc7fc-65d9f90718e5f\"",
+   "hash": "c8bec714a7062179",
+   "modified": "Mon, 12 Oct 2026 07:22:44 GMT",
+   "read": "2026-12-21",
+   "result": "unchanged",
+   "tried": "2026-12-21"
+  },
+  "hi-a-celsiuspro-toolkit": {
+   "etag": "W/\"ecdfc5ed72930f7b673f81bc4d8d2a07\"",
+   "hash": "081b4ada049afb29",
+   "read": "2026-12-21",
+   "result": "unchanged",
+   "tried": "2026-12-21"
+  },
+  "hi-a-dte-2026": {
+   "hash": "2b8fc3047250ed92",
+   "read": "2026-12-21",
+   "result": "unchanged",
+   "tried": "2026-12-21"
+  },
+  "hi-a-esewa": {
+   "hash": "78d499d419650c19",
+   "read": "2026-12-21",
+   "result": "unchanged",
+   "tried": "2026-12-21"
+  },
+  "hi-a-homenet-th": {
+   "hash": "1a67cb307feb5c81",
+   "modified": "Mon, 21 Dec 2026 22:17:46 GMT",
+   "read": "2026-12-21",
+   "result": "unchanged",
+   "tried": "2026-12-21"
+  },
+  "hn-directorategeneralofheal": {
+   "hash": "97bd73c2842f41c0",
+   "modified": "Mon, 21 Dec 2026 22:17:51 GMT",
+   "read": "2026-12-21",
+   "result": "unchanged",
+   "tried": "2026-12-21"
+  },
+  "hn-internationalfoodpolicyr": {
+   "fails": 1,
+   "result": "blocked",
+   "tried": "2026-12-21",
+   "why": "200"
+  },
+  "hn-keralastatedisastermanag": {
+   "hash": "bd03493cd656b0e4",
+   "read": "2026-12-21",
+   "result": "unchanged",
+   "tried": "2026-12-21"
+  },
+  "hn-ministryoflabourandemplo": {
+   "etag": "XXXXXXXX",
+   "hash": "9661a82362d906fa",
+   "read": "2026-12-21",
+   "result": "unchanged",
+   "tried": "2026-12-21"
+  },
+  "hn-unenvironmentprogramme": {
+   "fails": 1,
+   "result": "blocked",
+   "tried": "2026-12-21",
+   "why": "403"
+  },
+  "hr-cool-31": {
+   "fails": 1,
+   "result": "broken-link",
+   "tried": "2026-12-21",
+   "why": "404"
+  },
+  "hr-lan-102": {
+   "hash": "4ae0f142cef1b2fd",
+   "modified": "Mon, 21 Dec 2026 15:42:32 GMT",
+   "read": "2026-12-21",
+   "result": "moved",
+   "tried": "2026-12-21"
+  },
+  "nx-ilo-gig-872": {
+   "hash": "85725e9b03b99e7d",
+   "modified": "Mon, 21 Dec 2026 22:25:44 GMT",
+   "read": "2026-12-21",
+   "result": "unchanged",
+   "tried": "2026-12-21"
+  },
+  "nx-np-labour": {
+   "etag": "\"4d5bf23cb399da1:0\"",
+   "hash": "b960d8488ab7d5d6",
+   "modified": "Sun, 28 Apr 2024 21:30:06 GMT",
+   "read": "2026-12-21",
+   "result": "unchanged",
+   "tried": "2026-12-21"
+  },
+  "p63-c40-indoor": {
+   "hash": "32a2d29d46608712",
+   "modified": "Sun, 21 Dec 2025 22:24:20 GMT",
+   "read": "2026-12-21",
+   "result": "unchanged",
+   "tried": "2026-12-21"
+  },
+  "p63-c40-maharashtra": {
+   "hash": "41e8fe94db5fc0c2",
+   "modified": "Sun, 21 Dec 2025 22:24:28 GMT",
+   "read": "2026-12-21",
+   "result": "unchanged",
+   "tried": "2026-12-21"
+  },
+  "p63-c40-workers": {
+   "hash": "cb9a307ea95aa13f",
+   "modified": "Sun, 21 Dec 2025 22:24:33 GMT",
+   "read": "2026-12-21",
+   "result": "unchanged",
+   "tried": "2026-12-21"
+  },
+  "p63-ccc-manual": {
+   "etag": "\"66057b2c-281e61\"",
+   "hash": "79b18371b1ec57e5",
+   "modified": "Thu, 28 Mar 2024 14:14:04 GMT",
+   "read": "2026-12-21",
+   "result": "unchanged",
+   "tried": "2026-12-21"
+  },
+  "p63-cg-bd-school": {
+   "hash": "032311109bccfb39",
+   "read": "2026-12-21",
+   "result": "unchanged",
+   "tried": "2026-12-21"
+  },
+  "phla-newswatch": {
+   "etag": "\"5ed3dfc0f77fb1fd7aa6514822948b1d\"",
+   "hash": "b47388ab3d78e2f2",
+   "modified": "Mon, 21 Dec 2026 22:18:00 GMT",
+   "read": "2026-12-21",
+   "result": "unchanged",
+   "tried": "2026-12-21"
+  },
+  "sp-india-s1": {
+   "hash": "389fe812d55398e6",
+   "read": "2026-12-21",
+   "result": "support-missing",
+   "tried": "2026-12-21"
+  },
+  "sp-india-s15": {
+   "etag": "XXXXXXXX",
+   "hash": "2fea156b1175d2f2",
+   "read": "2026-12-21",
+   "result": "unchanged",
+   "tried": "2026-12-21"
+  },
+  "sp-india-s19": {
+   "etag": "W/\"69574ed1-2b65\"",
+   "hash": "eabe5edbabda8003",
+   "modified": "Fri, 02 Jan 2026 04:51:29 GMT",
+   "read": "2026-12-21",
+   "result": "unchanged",
+   "tried": "2026-12-21"
+  },
+  "sp-india-s24": {
+   "hash": "32d24462ce2c04c9",
+   "modified": "Mon, 21 Dec 2026 22:18:13 GMT",
+   "read": "2026-12-21",
+   "result": "support-missing",
+   "tried": "2026-12-21"
+  },
+  "sp-nepal-n12": {
+   "hash": "1de6db7e2c1f403e",
+   "read": "2026-12-21",
+   "result": "unchanged",
+   "tried": "2026-12-21"
+  },
+  "sp-singapore-s13": {
+   "hash": "d9795f5b5c35624a",
+   "read": "2026-12-21",
+   "result": "unchanged",
+   "tried": "2026-12-21"
+  },
+  "sp-singapore-s14": {
+   "hash": "08fd62f1512a38a0",
+   "read": "2026-12-21",
+   "result": "unchanged",
+   "tried": "2026-12-21"
+  },
+  "sp-singapore-s28": {
+   "hash": "11b1f96abf50134c",
+   "read": "2026-12-21",
+   "result": "passage-changed",
+   "tried": "2026-12-21"
+  },
+  "sp-thailand-t15": {
+   "hash": "1a67cb307feb5c81",
+   "modified": "Mon, 21 Dec 2026 22:17:46 GMT",
+   "read": "2026-12-21",
+   "result": "unchanged",
+   "tried": "2026-12-21"
+  },
+  "src-blr-c40-rfp": {
+   "fails": 1,
+   "result": "blocked",
+   "tried": "2026-12-21",
+   "why": "403"
+  },
+  "src-blr-grove-launch-raw": {
+   "hash": "9bc4efa98bc33dfa",
+   "read": "2026-12-21",
+   "result": "unchanged",
+   "tried": "2026-12-21"
+  },
+  "src-blr-grove-p12": {
+   "hash": "9d03744c78dca0c6",
+   "read": "2026-12-21",
+   "result": "unchanged",
+   "tried": "2026-12-21"
+  },
+  "src-blr-grove-p18": {
+   "hash": "f5fc8fef3682b42c",
+   "read": "2026-12-21",
+   "result": "unchanged",
+   "tried": "2026-12-21"
+  },
+  "src-blr-grove-p9": {
+   "hash": "23a14a0a6592f2dc",
+   "read": "2026-12-21",
+   "result": "unchanged",
+   "tried": "2026-12-21"
+  },
+  "src-blr-grove-updates": {
+   "fails": 1,
+   "result": "blocked",
+   "tried": "2026-12-21",
+   "why": "200"
+  },
+  "src-blr-wri-launch": {
+   "hash": "e517aa63d52779cf",
+   "modified": "Mon, 21 Dec 2026 09:07:50 GMT",
+   "read": "2026-12-21",
+   "result": "unchanged",
+   "tried": "2026-12-21"
+  },
+  "src-ce-che-un": {
+   "etag": "W/\"1797891886\"",
+   "hash": "4a98c31bd2100019",
+   "modified": "Mon, 21 Dec 2026 22:24:46 GMT",
+   "read": "2026-12-21",
+   "result": "moved",
+   "tried": "2026-12-21"
+  },
+  "src-ce-dha-ah": {
+   "hash": "1752293551528459",
+   "read": "2026-12-21",
+   "result": "unchanged",
+   "tried": "2026-12-21"
+  },
+  "src-ce-ktm-post25": {
+   "hash": "166c9222bf64e6f1",
+   "modified": "Tue, 22 Dec 2026 04:10:59 +0545 GMT",
+   "read": "2026-12-21",
+   "result": "unchanged",
+   "tried": "2026-12-21"
+  },
+  "src-chirts-chc-499": {
+   "etag": "W/\"1797891502-0\"",
+   "hash": "61dc973a978ca088",
+   "modified": "Mon, 21 Dec 2026 22:18:22 GMT",
+   "read": "2026-12-21",
+   "result": "unchanged",
+   "tried": "2026-12-21"
+  },
+  "src-cop31b-pbl-egr": {
+   "etag": "W/\"1797891574\"",
+   "hash": "2fd0186131d9f44b",
+   "modified": "Mon, 21 Dec 2026 22:19:34 GMT",
+   "read": "2026-12-21",
+   "result": "unchanged",
+   "tried": "2026-12-21"
+  },
+  "src-cop31c-unep-pr": {
+   "fails": 1,
+   "result": "blocked",
+   "tried": "2026-12-21",
+   "why": "403"
+  },
+  "src-cop31e-unep-pr": {
+   "fails": 1,
+   "result": "blocked",
+   "tried": "2026-12-21",
+   "why": "403"
+  },
+  "src-fh-ccohs": {
+   "hash": "e46bb8ffc5602a37",
+   "read": "2026-12-21",
+   "result": "moved",
+   "tried": "2026-12-21"
+  },
+  "src-fh-jay": {
+   "hash": "d3a2dd2c3c658d97",
+   "read": "2026-12-21",
+   "result": "unchanged",
+   "tried": "2026-12-21"
+  },
+  "src-fh-mohfw": {
+   "etag": "W/\"1797891505\"",
+   "hash": "6acec5ff6289afa5",
+   "modified": "Mon, 21 Dec 2026 22:18:25 GMT",
+   "read": "2026-12-21",
+   "result": "unchanged",
+   "tried": "2026-12-21"
+  },
+  "src-fo-c40-mumbai-heat-health-rfp": {
+   "fails": 1,
+   "result": "blocked",
+   "tried": "2026-12-21",
+   "why": "403"
+  },
+  "src-fo-plos-climate-heat-call": {
+   "hash": "b2b79fa558cb0e86",
+   "modified": "Mon, 21 Dec 2026 22:24:57 GMT",
+   "read": "2026-12-21",
+   "result": "unchanged",
+   "tried": "2026-12-21"
+  },
+  "src-gl-l1-s1": {
+   "fails": 1,
+   "result": "blocked",
+   "tried": "2026-12-21",
+   "why": "200"
+  },
+  "src-gl-l1-s16": {
+   "hash": "289ebcfebd869714",
+   "modified": "Tue, 09 May 2023 20:55:08 GMT",
+   "read": "2026-12-21",
+   "result": "unchanged",
+   "tried": "2026-12-21"
+  },
+  "src-gl-l1-s3": {
+   "hash": "1b8da9f1cb6c34b3",
+   "read": "2026-12-21",
+   "result": "moved",
+   "tried": "2026-12-21"
+  },
+  "src-gl-l1-s6": {
+   "hash": "28b118607cd51316",
+   "read": "2026-12-21",
+   "result": "unchanged",
+   "tried": "2026-12-21"
+  },
+  "src-gl-l6-s1": {
+   "fails": 1,
+   "result": "blocked",
+   "tried": "2026-12-21",
+   "why": "200"
+  },
+  "src-gl-l6-s3": {
+   "fails": 2,
+   "result": "blocked",
+   "tried": "2026-12-21",
+   "why": "403"
+  },
+  "src-he-who-heat": {
+   "hash": "0ac613f9b2e9e42f",
+   "modified": "Mon, 21 Dec 2026 17:59:19 GMT",
+   "read": "2026-12-21",
+   "result": "unchanged",
+   "tried": "2026-12-21"
+  },
+  "src-he-who-work": {
+   "hash": "69723a3eeff41d69",
+   "modified": "Sun, 20 Dec 2026 20:19:34 GMT",
+   "read": "2026-12-21",
+   "result": "unchanged",
+   "tried": "2026-12-21"
+  },
+  "src-hv-s1": {
+   "fails": 1,
+   "result": "blocked",
+   "tried": "2026-12-21",
+   "why": "403"
+  },
+  "src-hv-s32": {
+   "hash": "ab44cf2dae7312aa",
+   "read": "2026-12-21",
+   "result": "unchanged",
+   "tried": "2026-12-21"
+  },
+  "src-hv-s48": {
+   "hash": "c4d4525a8e062a29",
+   "modified": "Mon, 21 Dec 2026 22:17:49 GMT",
+   "read": "2026-12-21",
+   "result": "unchanged",
+   "tried": "2026-12-21"
+  },
+  "src-hv-s60": {
+   "hash": "bd2631e26aaee72d",
+   "read": "2026-12-21",
+   "result": "unchanged",
+   "tried": "2026-12-21"
+  },
+  "src-lk-churu": {
+   "etag": "\"6835f1f3-32a286\"",
+   "hash": "d1df96c7d87ea57e",
+   "modified": "Tue, 27 May 2025 17:10:11 GMT",
+   "read": "2026-12-21",
+   "result": "unchanged",
+   "tried": "2026-12-21"
+  },
+  "src-lk-who-heat": {
+   "hash": "0ac613f9b2e9e42f",
+   "modified": "Mon, 21 Dec 2026 17:59:19 GMT",
+   "read": "2026-12-21",
+   "result": "unchanged",
+   "tried": "2026-12-21"
+  },
+  "src-sg-mom-page": {
+   "hash": "027656d60f2b8f59",
+   "read": "2026-12-21",
+   "result": "passage-changed",
+   "tried": "2026-12-21"
+  },
+  "uhr-go-bd032-act": {
+   "hash": "221ea427a24d1cd4",
+   "read": "2026-12-21",
+   "result": "unchanged",
+   "tried": "2026-12-21"
+  },
+  "uhr-go-bd032-eap": {
+   "hash": "05d28a3268e2fd6a",
+   "read": "2026-12-21",
+   "result": "unchanged",
+   "tried": "2026-12-21"
+  },
+  "uhr-go-bd032-fr": {
+   "hash": "af082dbb58a98886",
+   "read": "2026-12-21",
+   "result": "unchanged",
+   "tried": "2026-12-21"
+  },
+  "uhr-go-bd034-fr": {
+   "hash": "558e9f4b005c5535",
+   "read": "2026-12-21",
+   "result": "unchanged",
+   "tried": "2026-12-21"
+  },
+  "uhr-go-heat-appeals": {
+   "hash": "a8fc2264275dcd55",
+   "read": "2026-12-21",
+   "result": "unchanged",
+   "tried": "2026-12-21"
+  },
+  "w3a-dghs-hri": {
+   "etag": "\"667cc926-7eee9b\"",
+   "hash": "97957becb3834e57",
+   "modified": "Thu, 27 Jun 2024 02:06:30 GMT",
+   "read": "2026-12-21",
+   "result": "unchanged",
+   "tried": "2026-12-21"
+  },
+  "w3a-ghhin-np": {
+   "etag": "W/\"5dde61-65d9f9070c340\"",
+   "hash": "c7e01ca07ace2e3f",
+   "modified": "Mon, 12 Oct 2026 07:22:44 GMT",
+   "read": "2026-12-21",
+   "result": "unchanged",
+   "tried": "2026-12-21"
+  },
+  "w3e-geo-c40": {
+   "hash": "9ae5fc513b3aaa8f",
+   "read": "2026-12-21",
+   "result": "moved",
+   "tried": "2026-12-21"
+  },
+  "wb-lf": {
+   "hash": "e139096c3551d76c",
+   "modified": "Tue, 15 Dec 2026 17:45:57 GMT",
+   "read": "2026-12-21",
+   "result": "moved",
+   "tried": "2026-12-21"
+  }
+ }
+}

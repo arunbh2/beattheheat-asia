@@ -117,8 +117,9 @@ t("slice extract matches the committed file", fs.existsSync(path.join(L.DATA, "e
 const mig = require("./migrate.js").dryRun();
 // Prompt 06 (D-0054): the working edition is a separate public path behind data/taxonomy/release.json; integration
 // (sidecars on existing records) stays off, and only the release builder, its check and the page list that calls it read the taxonomy
-// the release builder, its checks, and readers of the release switch alone (for-ai discovery, the homepage link)
-const RELEASE_READERS = ["tools/build-heat-taxonomy.js", "tools/build-pages.js", "tools/check-heat-taxonomy.js", "tools/check-graph-62a.js", "tools/for-ai-text.js", "tools/home-text.js"];
+// the release builder, its checks, and readers of the release switch alone (for-ai discovery, the homepage link),
+// and the evidence reconciliation index, which lists where a source is used and publishes nothing
+const RELEASE_READERS = ["tools/build-heat-taxonomy.js", "tools/build-pages.js", "tools/check-heat-taxonomy.js", "tools/check-graph-62a.js", "tools/for-ai-text.js", "tools/home-text.js", "tools/reconcile/index.js", "tools/check-reconcile.js"];
 t("integration is off and only the release path reads the taxonomy", mig.integration === false && mig.readers.every(r => RELEASE_READERS.includes(r)), `readers: ${mig.readers.join(", ")}`);
 t("legacy records unchanged by a taxonomy build", !mig.changed.length, mig.changed.join(", "));
 
