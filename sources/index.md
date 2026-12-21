@@ -3,7 +3,7 @@ Address: https://beattheheat.asia/sources/
 Updated: 2026-12-21
 Licence: CC BY 4.0
 
-> Every paper, report, dataset and organisation cited on Common Shade, in one list you can search: 2699 sources, each with where it is used on the site.
+> Every paper, report, dataset and organisation cited on Common Shade, in one list you can search: 2701 sources, each with where it is used on the site.
 
 Where does every claim come from?
 
@@ -22,7 +22,7 @@ Every claim on Common Shade links to its source. Each entry below shows who publ
 
 Search sources
 
-2,699 sources
+2,701 sources
 
 Browse by source type
 
@@ -30,9 +30,13 @@ Watch the introduction
 
 **Watch: Every claim, linked** · 0:26 · narrated, captions in the picture
 
-## Heat in the news 274
+## Heat in the news 276
 
 Every headline and new paper that has appeared on Heat in the news, newest first. The live page shows the latest two weeks of news and four months of research; this list keeps them all. Headlines are the outlets’ own; listing one is not an endorsement of its framing.
+
+- [Non-renewable groundwater depletion triggers abrupt heatwave rebounds across global breadbaskets](https://doi.org/10.5281/zenodo.25156758)Yuntong Li et al. · Zenodo (CERN European Organization for Nuclear Research) · 13 Dec 2026 · doi.orgUsed on: Heat in the news: new research
+
+- [Heat exposure and adverse pregnancy outcomes: Evidence from humans and other viviparous species](https://doi.org/10.1016/j.onehlt.2026.101691)Sofia Samoylova et al. · One Health · 12 Dec 2026 · doi.orgUsed on: Heat in the news: new research
 
 - [WRF cumulus schemes in four monsoon-season heatwaves over Bangladesh: configuration and analysis code](https://doi.org/10.5281/zenodo.25120897)Rabiul Awal et al. · Zenodo (CERN European Organization for Nuclear Research) · 12 Dec 2026 · doi.orgUsed on: Heat in the news: new research
 
@@ -474,6 +478,10 @@ Every headline and new paper that has appeared on Heat in the news, newest first
 
 - [Indonesia faces ‘double threat’ of wildfire smoke and heatwaves, according to new study](https://www.eco-business.com/news/indonesia-faces-double-threat-of-wildfire-smoke-and-heatwaves-according-to-new-study/)Eco-Business · Indonesia · 30 Nov 2026 · eco-business.comUsed on: Heat in the news: headlines
 
+- [Microclimates and indoor heat exposure: applying local climate zones to inform adaptation strategies in Ghana and South Africa](https://doi.org/10.1088/2752-5309/aec46d)Kapwata T et al. · Environmental research, health : ERH · 18 Dec 2026 · doi.orgUsed on: Heat in the news: new research
+
+- [Heatwaves and children's future: a call for coordinated global action](https://doi.org/10.7189/jogh.16.03045)Chaabane S et al. · Journal of global health · 18 Dec 2026 · doi.orgUsed on: Heat in the news: new research
+
 - [Prenatal heatwave exposure and child wasting in rural Andhra Pradesh, India: evidence from NFHS-4 and ERA5-land data](https://doi.org/10.1007/s00484-026-03404-0)Nisha et al. · International journal of biometeorology · 16 Dec 2026 · doi.orgUsed on: Heat in the news: new research
 
 - [Physiological strain and hydration responses to occupational heat exposure among male brick molders in eastern India](https://doi.org/10.1080/15459624.2026.2763468)A.R.S. Badari Nath et al. · Journal of Occupational and Environmental Hygiene · 15 Dec 2026 · doi.orgUsed on: Heat in the news: new research
@@ -501,10 +509,6 @@ Every headline and new paper that has appeared on Heat in the news, newest first
 - [Moving without cooling: residential mobility and persistent heat exposure in Vienna](https://doi.org/10.1016/j.ecolecon.2026.109353)Michael Friesenecker et al. · Ecological Economics · 14 Dec 2026 · doi.orgUsed on: Heat in the news: new research
 
 - [The March 2026 North American heat wave was magnified by an unusual early-season atmospheric resonance event](https://doi.org/10.1073/pnas.2629360123)Xueke Li et al. · Proceedings of the National Academy of Sciences · 14 Dec 2026 · doi.orgUsed on: Heat in the news: new research
-
-- [Non-renewable groundwater depletion triggers abrupt heatwave rebounds across global breadbaskets](https://doi.org/10.5281/zenodo.25156758)Yuntong Li et al. · Zenodo (CERN European Organization for Nuclear Research) · 13 Dec 2026 · doi.orgUsed on: Heat in the news: new research
-
-- [Heat exposure and adverse pregnancy outcomes: Evidence from humans and other viviparous species](https://doi.org/10.1016/j.onehlt.2026.101691)Sofia Samoylova et al. · One Health · 12 Dec 2026 · doi.orgUsed on: Heat in the news: new research
 
 - [Dangerous heat index hits 5 areas on Thursday](https://newsinfo.inquirer.net/2347779/dangerous-heat-index-hits-5-areas-on-thursday)Inquirer · Philippines · 26 Nov 2026 · newsinfo.inquirer.netUsed on: Heat in the news: headlines
 
@@ -670,6 +674,10 @@ News articles on extreme heat in South and Southeast Asia, read on How heat is r
 
 - [India Tries to Adapt to Extreme Heat but Is Paying a Heavy Price](https://www.washingtonpost.com/world/2022/05/09/india-heat-wave-climate-change/)The Washington Post · 2022 · washingtonpost.comUsed on: How heat is reported
 
+- [What It's Like to Toil in India's Dangerous, Unrelenting Heat](https://www.washingtonpost.com/world/interactive/2022/india-extreme-heat-climate-change/)The Washington Post · 2022 · washingtonpost.comUsed on: How heat is reported
+
+- [Too Hot to Handle: Heatwaves Cause Death and Destruction in Northern Hemisphere](https://www.straitstimes.com/world/too-hot-to-handle-heatwaves-cause-death-and-destruction-in-northern-hemisphere)The Straits Times · 2018 · straitstimes.comUsed on: How heat is reported
+
 - [Pakar ITS ingatkan risiko kesehatan akibat gelombang panas](https://www.antaranews.com/berita/5801589/pakar-its-ingatkan-risiko-kesehatan-akibat-gelombang-panas)ANTARA News · 2026 · Indonesian · antaranews.comUsed on: How heat is reported
 
 - [Matinding init, puwede bang gamiting dahilan ng manggagawa para 'di pumasok sa trabaho?](https://www.gmanetwork.com/news/balitambayan/trending/1006565/matinding-init-puwede-bang-gamiting-dahilan-ng-manggagawa-para-di-pumasok-sa-trabaho/story/)GMA News / Balitambayan · 2026 · Filipino · gmanetwork.comUsed on: How heat is reported
@@ -747,10 +755,6 @@ News articles on extreme heat in South and Southeast Asia, read on How heat is r
 - [Mentally, You Just Have to Push Through: Delivery Riders Endure Longer Hours, Hotter Days](https://www.straitstimes.com/singapore/mentally-you-just-have-to-push-through-delivery-riders-endure-longer-hours-hotter-days)The Straits Times · 2024 · straitstimes.comUsed on: How heat is reported
 
 - [The Dangers of Heat Stress: A Sudden Strike or a Slow Burn](https://www.straitstimes.com/singapore/the-dangers-of-heat-stress-a-sudden-strike-or-a-slow-burn)The Straits Times · 2024 · straitstimes.comUsed on: How heat is reported
-
-- [What It's Like to Toil in India's Dangerous, Unrelenting Heat](https://www.washingtonpost.com/world/interactive/2022/india-extreme-heat-climate-change/)The Washington Post · 2022 · washingtonpost.comUsed on: How heat is reported
-
-- [Too Hot to Handle: Heatwaves Cause Death and Destruction in Northern Hemisphere](https://www.straitstimes.com/world/too-hot-to-handle-heatwaves-cause-death-and-destruction-in-northern-hemisphere)The Straits Times · 2018 · straitstimes.comUsed on: How heat is reported
 
 - [Can parametric insurance really put a price on extreme heat - and protect India’s informal workers from its growing economic toll?](https://www.downtoearth.org.in/climate-change/can-parametric-insurance-really-put-a-price-on-extreme-heat-and-protect-indias-informal-workers-from-its-growing-economic-toll)Down To Earth · 2026 · English · downtoearth.org.inUsed on: How heat is reported
 

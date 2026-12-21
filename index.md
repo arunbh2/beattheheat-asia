@@ -18,7 +18,7 @@ How can one hot day lead to lost wages, power cuts or crowded clinics?
 - [25Cities](https://beattheheat.asia/cities/)
 - [151Solutions](https://beattheheat.asia/solutions/)
 - [210Studies](https://beattheheat.asia/evidence-map/)
-- [2,699Sources](https://beattheheat.asia/sources/)
+- [2,701Sources](https://beattheheat.asia/sources/)
 
 - [Find my city](https://beattheheat.asia/cities/)
 - [Compare solutions](https://beattheheat.asia/solutions/)
@@ -161,11 +161,11 @@ One open evidence base, built source by source. Every figure opens its collectio
 
 ### The evidence
 
-- [2,699sourcescited, every one listed](https://beattheheat.asia/sources/)
+- [2,701sourcescited, every one listed](https://beattheheat.asia/sources/)
 - [210studies gradedcycle by cycle, on the evidence map](https://beattheheat.asia/evidence-map/)
 - [64learning questionsnobody has answered yet](https://beattheheat.asia/evidence-map/#questions)
 - [397report referencesthe Lancet Countdown 2026, in plain language](https://beattheheat.asia/lancet-countdown-2026/)
-- [274news headlinesand 71 articles studied for how heat is reported](https://beattheheat.asia/news/)
+- [276news headlinesand 71 articles studied for how heat is reported](https://beattheheat.asia/news/)
 
 ### What helps
 
@@ -199,7 +199,7 @@ Source: Common Shade evidence map. [Download the studies (CSV)](https://beattheh
 
 ### 2,225 of the 3,411 sources put through an automated word-for-word check passed it
 
-The automated check covers the sources staged for it, a part of all 2,699 sources cited. Each is read for the exact words a claim rests on; a page that only opened is not evidence.
+The automated check covers the sources staged for it, a part of all 2,701 sources cited. Each is read for the exact words a claim rests on; a page that only opened is not evidence.
 
 **2,225**
 - **Not every word found, or the page could not be opened automatically**1,186**

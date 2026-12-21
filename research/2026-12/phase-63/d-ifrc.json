@@ -1,7 +1,7 @@
 {
  "phase": "p63d-ifrc",
  "render": false,
- "concurrency": 4,
+ "concurrency": 2,
  "sitemaps": [
   "https://www.anticipation-hub.org/sitemap-pages/sitemap.xml",
   "https://www.climatecentre.org/wp-sitemap-posts-post-1.xml",
@@ -40,5 +40,7 @@
    "kind": "file",
    "title": "IFRC document 827319"
   }
- ]
+ ],
+ "delay": 1500,
+ "first": "heat|hot|summer|temperature|early-(warning|action)|anticipat"
 }

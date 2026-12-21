@@ -1,6 +1,6 @@
 Title: Extreme heat in Nanded: plans, cycles and who is at work | Common Shade
 Address: https://beattheheat.asia/cities/nanded/
-Updated: 2026-12-20
+Updated: 2026-12-21
 Licence: CC BY 4.0
 
 > A Marathwada city where summer heat arrives as lakes and dams run low. Heat plan: no published city heat plan found.
@@ -156,12 +156,12 @@ Heat and dry spells often arrive together: rain stops, the air draws more water 
 ### Modelled figures
 
 - Rain in the last 30 days1.5 mmModelled for one point; showers vary from street to street.
-- Reference evapotranspiration, last 7 days28.4 mmHow much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
+- Reference evapotranspiration, last 7 days28.1 mmHow much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
 - Highest vapour pressure deficit, last 7 days3.35 kPaHow dry the air was at its driest hour; higher means faster drying of soil and plants.
-- Soil moisture in the top metre0.366 m³/m³Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.
-- River flow at the nearest model river cell1.98 m³/sThe nearest cell in a global river model, which may not be the river a city draws its water from.
+- Soil moisture in the top metre0.377 m³/m³Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.
+- River flow at the nearest model river cell1.86 m³/sThe nearest cell in a global river model, which may not be the river a city draws its water from.
 
-Weather to 19 December 2026; soil moisture for 19 December 2026 (it is published a few days behind); river flow for 20 December 2026.
+Weather to 20 December 2026; soil moisture for 20 December 2026 (it is published a few days behind); river flow for 21 December 2026.
 
 What these figures are not
 

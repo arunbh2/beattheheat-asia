@@ -1,0 +1,71 @@
+{
+ "phase": "p63h-fao-cgiar",
+ "render": false,
+ "concurrency": 2,
+ "delay": 800,
+ "internal": "$^",
+ "disallow": [
+  "/search",
+  "/browse/",
+  "/statistics"
+ ],
+ "families": {
+  "heat": "\\b(extreme heat|heat ?waves?|heat[- ]stress|hot nights?|heat[- ]island|heat[- ]risk|heat[- ]health|heatstroke|overheating|thermal comfort|heat[- ]related|urban heat|high temperatures?|rising temperatures|hot weather|wet[- ]bulb|WBGT|UTCI|heat action|heat resilien\\w+|hotter|chaleur|canicule|calor extremo|olas? de calor|ondas? de calor|heat[- ]toleran\\w+|terminal heat|temperature[- ]humidity index|THI)\\b",
+  "farm": "\\b(wheat|rice|maize|dairy|livestock|poultry|aquaculture|fisher\\w*|horticultur\\w+|smallholders?|cold storage|post-?harvest|farm ?workers?)\\b",
+  "asia": "\\b(India|Bangladesh|Nepal|Pakistan|Sri Lanka|Indonesia|Philippines|Viet ?nam|Cambodia|Thailand|Myanmar|South Asia|Southeast Asia|Indo-Gangetic|Mekong)\\b"
+ },
+ "core": [
+  "heat"
+ ],
+ "include_at": 3,
+ "maybe_at": 1,
+ "apis": [
+  {
+   "name": "CGSpace",
+   "url": "https://cgspace.cgiar.org/server/api/discover/search/objects?query={q}&size=100&page={page}&dsoType=item",
+   "rows": 100,
+   "cap": 400,
+   "total": "_embedded|searchResult|page|totalElements",
+   "items": "_embedded|searchResult|_embedded|objects",
+   "record": true,
+   "fields": {
+    "title": "_embedded|indexableObject|metadata|dc.title|0|value",
+    "url": "_embedded|indexableObject|metadata|dc.identifier.uri|0|value",
+    "date": "_embedded|indexableObject|metadata|dcterms.issued|0|value",
+    "type": "_embedded|indexableObject|metadata|dcterms.type|0|value",
+    "country": "_embedded|indexableObject|metadata|cg.coverage.country",
+    "licence": "_embedded|indexableObject|metadata|dcterms.license|0|value",
+    "doi": "_embedded|indexableObject|metadata|cg.identifier.doi|0|value",
+    "access": "_embedded|indexableObject|metadata|dcterms.accessRights|0|value",
+    "affiliation": "_embedded|indexableObject|metadata|cg.contributor.affiliation|0|value",
+    "abstract": "_embedded|indexableObject|metadata|dcterms.abstract|0|value"
+   },
+   "queries": [
+    "\"heat stress\" wheat",
+    "\"heat stress\" rice",
+    "\"terminal heat\"",
+    "\"heat tolerant\" seed",
+    "\"heat stress\" livestock",
+    "\"heat stress\" dairy",
+    "\"heat stress\" aquaculture",
+    "\"heat stress\" labour",
+    "heatwave farmers India",
+    "heatwave Bangladesh",
+    "\"extreme heat\" agriculture",
+    "\"temperature humidity index\"",
+    "\"cold storage\" smallholder",
+    "heat stress women agriculture",
+    "\"heat stress\" Pakistan",
+    "\"heat stress\" Vietnam",
+    "\"heat stress\" Nepal"
+   ]
+  }
+ ],
+ "list": [
+  "https://www.fao.org/newsroom/detail/extreme-heat-is-pushing-agrifood-systems-to-the-brink-worldwide/en",
+  "https://ricetoday.irri.org/rice-feels-the-heat/",
+  "https://www.ilri.org/knowledge/publications/digital-twin-tropical-dairy-cattle-reveals-impact-temperature-stress-feeding",
+  "https://www.ilri.org/knowledge/publications/seasonal-variations-and-its-impacts-livestock-production-systems-special",
+  "https://doi.org/10.4060/cd9394en"
+ ]
+}

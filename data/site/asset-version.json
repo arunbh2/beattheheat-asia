@@ -1,6 +1,6 @@
 {
  "note": "Written by tools/asset-version.js after every build: the site's cache version (?v=N) and a fingerprint of each stylesheet and script pages load with it, the number blanked out. N rises by one only when one of these files changes. Never edit by hand.",
- "version": 305,
+ "version": 306,
  "files": {
   "/a-city-under-strain/cy.js": "d3e5fe37f78e1b91",
   "/a-livable-future/wb-heat.css": "20779dc77f4796cd",
@@ -40,7 +40,7 @@
   "/el-nino/el-nino.css": "5d25732761efa576",
   "/el-nino/el-nino.js": "fde014226b25c070",
   "/el-nino/watch.css": "9345985b17f8e534",
-  "/everything.js": "64de2667e5f29727",
+  "/everything.js": "c87c7455a5a81595",
   "/evidence-map/evidence-map.js": "86dcbb4b8f30c451",
   "/evidence/heat-taxonomy/assets/classify-core.js": "e72275cf7b13d0f6",
   "/evidence/heat-taxonomy/assets/finance-core.js": "30dcd35d40d700bd",
