@@ -319,6 +319,37 @@
  },
  {
   "type": "source",
+  "id": "p63-wri-jharkhand",
+  "title": "From heat stress to health security: prioritising solar-powered health facilities in Jharkhand",
+  "publisher": "WRI India",
+  "year": 2026,
+  "kind": "Institution's account of its own work",
+  "url": "https://wri-india.org/perspectives/heat-stress-health-security-prioritising-solar-powered-health-facilities-jharkhand",
+  "expect": [
+   "31 CHCs",
+   "out of 197, for solarisation",
+   "institutional delivery requires reliable electricity"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "p63-wri-hours",
+  "title": "Unpacking urban heat dynamics",
+  "publisher": "WRI India",
+  "year": 2026,
+  "kind": "Data note",
+  "url": "https://wri-india.org/data/unpacking-urban-heat-dynamics",
+  "expect": [
+   "98 hours of extreme heat stress",
+   "Chennai faced 34 hours",
+   "1,464 hours",
+   "926 hours"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
   "id": "p63-cg-bd-school",
   "title": "Threshold effects of extreme heat on schooling and child labor in rural Bangladesh",
   "publisher": "CGIAR",

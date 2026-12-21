@@ -29,6 +29,8 @@ const SOURCES = [
   S("p63-wb-firms", "Heat, informality, and misallocation: firm adaptation in the short and long run", WBG, 2026, "Working paper (observational)", WB + "099458501082642499/pdf/IDU-f25e6153-5245-489e-abe5-5782be51cc52.pdf"),
   S("p63-ilo-social", "Addressing the impacts of extreme heat through social protection", "International Labour Organization", 2026, "Institution's account", "https://www.ilo.org/resource/article/addressing-impacts-extreme-heat-through-social-protection"),
   S("p63-wri-metrics", "Beyond the thermometer: 5 heat metrics that drive better decision-making", "World Resources Institute", 2025, "Explainer", "https://www.wri.org/insights/beyond-thermometer-measuring-heat"),
+  S("p63-wri-jharkhand", "From heat stress to health security: prioritising solar-powered health facilities in Jharkhand", "WRI India", 2026, "Institution's account of its own work", "https://wri-india.org/perspectives/heat-stress-health-security-prioritising-solar-powered-health-facilities-jharkhand"),
+  S("p63-wri-hours", "Unpacking urban heat dynamics", "WRI India", 2026, "Data note", "https://wri-india.org/data/unpacking-urban-heat-dynamics"),
   S("p63-cg-bd-school", "Threshold effects of extreme heat on schooling and child labor in rural Bangladesh", "CGIAR", 2025, "Observational study", "https://hdl.handle.net/10568/180558", { check: "https://cgspace.cgiar.org/server/api/core/items/6a2cb051-0fca-4a3c-ad1f-105612d893ec" }),
   S("p63-cg-nepal-maize", "Impact of adoption of heat-stress tolerant maize hybrid on yield and profitability: evidence from Terai region of Nepal", "Frontiers in Sustainable Food Systems", 2023, "Observational study", "https://doi.org/10.3389/fsufs.2023.1101717"),
   S("p63-cg-bihar-wheat", "Sowing time matters: advancing rice and wheat sowing shape system productivity", "CGIAR", 2025, "Field data and satellite study", "https://hdl.handle.net/10568/178987", { check: "https://cgspace.cgiar.org/server/api/core/items/f7c63f31-b27f-4ca8-970a-4b5271c60b0d" }),
@@ -100,6 +102,10 @@ const LINES = [
   L("p6IloFloor", "f", "check-break", "", "p63-ilo-social", ["ability to attribute injuries and illnesses to work", "social protection floor"],
     "ILO notes that heat illness is hard to attribute to work, so protection that depends on proving the link leaves people out. It points to a basic floor of social protection."),
   // ---- WRI ----
+  L("p6Jharkhand", "g", "check-outage", "", "p63-wri-jharkhand", ["31 CHCs", "out of 197, for solarisation", "institutional delivery requires reliable electricity"],
+    "In Jharkhand, heat, patient numbers and what each service needs electricity for were put together to shortlist 31 of 197 community health centres for solar power. That is a shortlist; the account does not say which centres have been fitted."),
+  L("p6HeatHours", "g", "assessment", "", "p63-wri-hours", ["98 hours of extreme heat stress", "Chennai faced 34 hours", "1,464 hours", "926 hours"],
+    "The measure decides what a plan sees. In April and May 2024 Delhi had more hours of extreme heat stress (98, against 34 in Chennai), while Chennai had more hours of moderate stress or worse (1,464, against 926 in Delhi), WRI India reports. It puts the difference down to nights that cool Delhi and humid air that keeps Chennai hot."),
   L("p6Lst", "g", "check-sun", "", "p63-wri-metrics", ["Land Surface Temperature", "understanding people", "standing on cool grass"],
     "WRI explains that a satellite map of surface temperature helps compare parts of a city, and says little about what a person feels: someone on cool grass still feels hot in the sun."),
   // ---- CGIAR ----
