@@ -6,7 +6,8 @@
    "unreliable power supply": true,
    "Cool Roof Bye-Laws 2025": true,
    "mandate cool roofs for select new building categories": true,
-   "property tax rebates": true
+   "property tax rebates": true,
+   "analysis shows that large-scale adoption": true
   },
   "https://www.c40knowledgehub.org/s/article/How-cities-can-support-workers-in-extreme-heat?language=en_US": {
    "informal workers": true,
@@ -43,7 +44,9 @@
   "https://www.anticipation-hub.org/Documents/EAPs/EAP_activation_Kyrgyzstan_heatwave2025.pdf": {
    "85th percentile": true,
    "Jalal-Abad": true,
-   "Razzakov": true
+   "Razzakov": true,
+   "40°C, KaraSuu": true,
+   "35°C, and Markaz": true
   },
   "https://www.anticipation-hub.org/news/the-hellenic-red-cross-acts-ahead-of-extreme-heat-in-greece": {
    "three-hour simulation exercise": true,
@@ -52,7 +55,8 @@
   "https://documents1.worldbank.org/curated/en/099101325100012491/pdf/P179408-8be195bb-5c2f-4f8e-9373-8eac56af3ab9.pdf": {
    "72-hour period": true,
    "Aluminum foil": true,
-   "2.35": true
+   "2.35": true,
+   "Baseline 0.86°C": true
   },
   "https://documents1.worldbank.org/curated/en/121201489975262694/pdf/Indonesia-NAHP-PAD-PAD1788-P154948-02282017.pdf": {
    "more frequent heatwaves": true,
@@ -78,11 +82,13 @@
   },
   "https://documents1.worldbank.org/curated/en/099111024033034518/pdf/P168901-70ed6ce2-aaea-42b2-afab-8484b7b75125.pdf": {
    "16.2 percent in winter to 20.0 percent in summer": true,
-   "25 million lost workdays": true
+   "25 million lost workdays": true,
+   "over 16,000 individuals in 2024": true
   },
   "https://documents1.worldbank.org/curated/en/099458501082642499/pdf/IDU-f25e6153-5245-489e-abe5-5782be51cc52.pdf": {
    "11.6 percent": true,
-   "Displaced workers reallocate to smaller, informal firms": true
+   "Displaced workers reallocate to smaller, informal firms": true,
+   "42 million establishments": true
   },
   "https://www.ilo.org/resource/article/addressing-impacts-extreme-heat-through-social-protection": {
    "adverse weather unemployment schemes": true,
@@ -124,13 +130,17 @@
    "$115,000": true,
    "$18,750": true,
    "2,000": true,
+   "$650,000": true,
+   "maximum of $25": true,
+   "2,000 women in Ahmedabad": true,
    "five-year return": true,
    "two consecutive days": true
   },
   "https://www.artemis.bm/news/axa-launches-heatwave-parametric-insurance-in-hong-kong/": {
    "HKD 19.9": true,
    "36.0": true,
-   "three consecutive days": true
+   "three consecutive days": true,
+   "HKD100 per insured individual": true
   },
   "https://cgspace.cgiar.org/server/api/core/items/6a2cb051-0fca-4a3c-ad1f-105612d893ec": {
    "36": true,
@@ -140,7 +150,9 @@
   "https://cgspace.cgiar.org/server/api/core/items/f7c63f31-b27f-4ca8-970a-4b5271c60b0d": {
    "seven districts of Bihar": true,
    "15 November": true,
-   "above 30": true
+   "above 30": true,
+   "t/ha in wheat": true,
+   "12–15 days with mean temperatures above 30": true
   },
   "https://cgspace.cgiar.org/server/api/core/items/d0511fde-077e-41dd-9bff-d00397c4d0aa": {
    "Ganjam district": true,
@@ -151,7 +163,8 @@
    "Approved : Aug 6, 2021": true,
    "Invested : May 26, 2022": true,
    "90,000 refrigeration tons": true,
-   "proposed to be set up in Singapore": true
+   "proposed to be set up in Singapore": true,
+   "US$25 million by IFC": true
   },
   "https://www.c40knowledgehub.org/s/article/C40-mayoral-briefing-Protecting-residents-from-rising-indoor-temperatures?language=en_US": {
    "maximum indoor temperature policies": true,
