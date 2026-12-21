@@ -170,6 +170,17 @@
    "maximum indoor temperature policies": true,
    "protecting renters": true,
    "Tokyo": true
+  },
+  "https://wri-india.org/perspectives/heat-stress-health-security-prioritising-solar-powered-health-facilities-jharkhand": {
+   "31 CHCs": true,
+   "out of 197, for solarisation": true,
+   "institutional delivery requires reliable electricity": true
+  },
+  "https://wri-india.org/data/unpacking-urban-heat-dynamics": {
+   "98 hours of extreme heat stress": true,
+   "Chennai faced 34 hours": true,
+   "1,464 hours": true,
+   "926 hours": true
   }
  },
  "https://www.c40knowledgehub.org/s/article/Scaling-urban-heat-resilience-Policy-driven-and-community-led-heat-action-in-Amravati-and-Chandrapur?language=en_US": "OK",
@@ -201,5 +212,7 @@
  "https://cgspace.cgiar.org/server/api/core/items/f7c63f31-b27f-4ca8-970a-4b5271c60b0d": "OK",
  "https://cgspace.cgiar.org/server/api/core/items/d0511fde-077e-41dd-9bff-d00397c4d0aa": "OK",
  "https://disclosures.ifc.org/project-detail/SII/44700/tabreed-district-cooling-company": "OK",
- "https://www.c40knowledgehub.org/s/article/C40-mayoral-briefing-Protecting-residents-from-rising-indoor-temperatures?language=en_US": "OK"
+ "https://www.c40knowledgehub.org/s/article/C40-mayoral-briefing-Protecting-residents-from-rising-indoor-temperatures?language=en_US": "OK",
+ "https://wri-india.org/perspectives/heat-stress-health-security-prioritising-solar-powered-health-facilities-jharkhand": "OK",
+ "https://wri-india.org/data/unpacking-urban-heat-dynamics": "OK"
 }
