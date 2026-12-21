@@ -1,9 +1,9 @@
 Title: Watch Common Shade grow
 Address: https://beattheheat.asia/growing/
-Updated: 2026-12-20
+Updated: 2026-12-21
 Licence: CC BY 4.0
 
-> See what we are learning, what is changing, and how it connects to protection from extreme heat. 179 changes recorded since 23 October 2026, with what it took to add each one.
+> See what we are learning, what is changing, and how it connects to protection from extreme heat. 184 changes recorded since 23 October 2026, with what it took to add each one.
 
 News and evidence
 
@@ -11,11 +11,118 @@ News and evidence
 
 See what we are learning, what is changing, and how it connects to protection from extreme heat.
 
-179 changes recorded since 23 October 2026: 10 corrections or revised interpretations, 16 connections documented and 19 questions opened. Beneath them, 1,171 works the commons draws on carry a publication date, and 808 are still being dated.
+184 changes recorded since 23 October 2026: 10 corrections or revised interpretations, 16 connections documented and 23 questions opened. Beneath them, 1,171 works the commons draws on carry a publication date, and 808 are still being dated.
 
 This is a record of how the knowledge on Common Shade changes. Growth here means more is known and connected; it never means people protected, partnerships formed or impact delivered.
 
 ## Updates, newest first
+
+Evidence added · Evidence
+
+### What studies since 2021 add on heat and health
+
+Added 21 December 2026 · Underlying work: dates vary; each source shows its own
+
+Why it matters our readingTwo review papers were followed to their sources and to the works that cite them, so the page on how heat harms health now shows what later studies add or narrow. Lines on hot nights in a Kolkata slum, vaccination on hot days in Sindh and water and toilets for workers in Dhaka join the pages on home, care and rest.
+
+- South and Southeast Asia
+- India
+- Bangladesh
+
+ReviewEach line rests on the study's own words, found on its page or record; a paper that argues a case is named as an argument, with the measured evidence that tests it beside it..
+
+[Read what is new](https://beattheheat.asia/heat-health-risks/#since-2021)
+[Home is also the workplace](https://beattheheat.asia/home-is-also-the-workplace/)[Care through heat](https://beattheheat.asia/care-through-heat/)[Rest without losing income](https://beattheheat.asia/rest-without-losing-income/)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=What%20studies%20since%202021%20add%20on%20heat%20and%20health&ref=g-study-updates#way-share)
+
+Question advanced · Evidence
+
+### Heat and clinics
+
+Added 21 December 2026 · Question advanced 21 December 2026
+
+Why it matters our readingIn Sindh, fewer children were vaccinated on hot days, most of all where vaccinators travel to families, so heat also takes away care that is not about heat.
+
+- South and Southeast Asia
+
+ReviewMoved by studies found in their sources by the content check; the question stays open..
+
+How it connects
+
+- [The overwhelmed-clinic loop](https://beattheheat.asia/loops/#clinic) Vicious cycle · from the site's records
+The question sits on this cycle.
+
+[Open questions](https://beattheheat.asia/evidence-map/)
+[Evidence map](https://beattheheat.asia/evidence-map/#ev-clinic)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Heat%20and%20clinics&ref=g-q-clinic-load-2026-12-21#way-share)
+
+Question advanced · Evidence
+
+### Does prevention pay
+
+Added 21 December 2026 · Question advanced 21 December 2026
+
+Why it matters our readingA review of 17 economic evaluations found that warning systems most consistently returned more than they cost, while greening and reflective surfaces were mixed. Most of the evaluations are models.
+
+- South and Southeast Asia
+
+ReviewMoved by studies found in their sources by the content check; the question stays open..
+
+How it connects
+
+- [The reactive-spending loop](https://beattheheat.asia/loops/#reactive) Vicious cycle · from the site's records
+The question sits on this cycle.
+
+[Open questions](https://beattheheat.asia/evidence-map/)
+[Evidence map](https://beattheheat.asia/evidence-map/#ev-reactive)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Does%20prevention%20pay&ref=g-q-prevention-pays-2026-12-21#way-share)
+
+Question advanced · Evidence
+
+### Recovering at night
+
+Added 21 December 2026 · Question advanced 21 December 2026
+
+Why it matters our readingMonitors worn by older residents of a Kolkata slum recorded hotter air indoors than out, most of all at night, and a global review links heat to poorer sleep.
+
+- South and Southeast Asia
+
+ReviewMoved by studies found in their sources by the content check; the question stays open..
+
+How it connects
+
+- [The sleepless-nights loop](https://beattheheat.asia/loops/#sleep) Vicious cycle · from the site's records
+The question sits on this cycle.
+
+[Open questions](https://beattheheat.asia/evidence-map/)
+[Evidence map](https://beattheheat.asia/evidence-map/#ev-sleep)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Recovering%20at%20night&ref=g-q-night-recovery-2026-12-21#way-share)
+
+Question opened · Evidence
+
+### Does heat strain build up
+
+Added 21 December 2026 · Question opened 21 December 2026
+
+Why it matters our readingFive closely controlled studies saw no build-up in the body over consecutive hot work days, and none followed people home. The question of recovery is now on the agenda.
+
+- South and Southeast Asia
+
+ReviewMoved by studies found in their sources by the content check; the question stays open..
+
+How it connects
+
+- [The sleepless-nights loop](https://beattheheat.asia/loops/#sleep) Vicious cycle · from the site's records
+The question sits on this cycle.
+
+[Open questions](https://beattheheat.asia/evidence-map/)
+[Evidence map](https://beattheheat.asia/evidence-map/#ev-sleep)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Does%20heat%20strain%20build%20up&ref=g-q-strain-builds-2026-12-21#way-share)
 
 Evidence added · Financing
 
@@ -4905,7 +5012,7 @@ Know something that would improve this? [Share evidence, experience or a correct
 
 Question opened · Evidence
 
-### A learning agenda: the questions the evidence has not yet answered (62 questions)
+### A learning agenda: the questions the evidence has not yet answered (63 questions)
 
 Added 31 October 2026 · Questions drawn from the limits studies state: dates vary; each source shows its own
 

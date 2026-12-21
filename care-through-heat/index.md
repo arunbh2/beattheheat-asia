@@ -1,6 +1,6 @@
 Title: Care that continues through heat
 Address: https://beattheheat.asia/care-through-heat/
-Updated: 2026-12-11
+Updated: 2026-12-21
 Licence: CC BY 4.0
 
 > Who takes on the work when someone becomes ill or a service closes? Childcare, eldercare, disability support, care workers, pregnancy and newborn care, schools, and what keeps care going in heat.
@@ -34,6 +34,8 @@ Heat adds care: a child home from a closed school, an older relative who needs c
 - Implementer or industry report PATH's Climate x Health Challenge, a platform for climate solutions in public health settings in India, named among its winners an Indian company's low-power cooling system for health facilities and for emergency use during heat waves. A challenge award is not a record of use in clinics. [PATH](https://www.path.org/our-impact/media-center/join-the-climate-x-health-challenge/), 2023
 - Implementer or industry report Learning from elsewhere: in Massachusetts, United States, IBM and the health system Mass General Brigham developed Heat Alert, an AI tool that helps health systems forecast heat events and find the patient groups most at risk, so that providers can reach those patients with timely information before a heat wave, IBM reports. IBM's page describes the tool; it is not an evaluation. [IBM](https://www.ibm.com/responsibility/programs/ibm-impact-accelerator), 2026
 - Implementer or industry report HERA Materna, announced by HERA in June 2026, is heat insurance for pregnancy: payouts are set to trigger at lower temperatures than standard heat cover, alongside early warnings, solar-powered fans and maternal health education. HERA says it will launch in the 2027 heat season with Mahila Housing Trust and its members in Gujarat and Delhi, with women enrolling through the clinics where they receive prenatal care. Announced, not yet in use. [HERA (Heat Resilience Action)](https://heranow.org/hera-launches-the-worlds-first-heat-pregnancy-insurance-to-protect-expectant-mothers-from-extreme-heat/), 2026
+- Study In Sindh, Pakistan, records of 132.4 million doses show fewer children vaccinated on hot days: 5.8% fewer at fixed sites, and 13.6% to 21.2% fewer where vaccinators travel to families. (Observational association, not proof of cause) [Vaccine](https://doi.org/10.1016/j.vaccine.2025.127424), 2025
+- Systematic review A review of 198 studies in 66 countries, most of them high-income, found the odds of a complication in pregnancy or birth were 1.25 times higher during heat waves. Its pooled estimate for stillbirth was higher too, but its range includes no difference. (A review's reading of other studies) [Nature Medicine](https://doi.org/10.1038/s41591-024-03395-8), 2025
 
 Each line says what kind of evidence it is. Guidance recommends; a study observes; a report describes what an organisation did. None of them alone shows that a measure improved health.
 

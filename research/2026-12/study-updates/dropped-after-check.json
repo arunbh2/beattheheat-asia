@@ -1,0 +1,32 @@
+[
+ {
+  "id": "stDeaths",
+  "page": "health",
+  "src": "st-india-deaths",
+  "text": "Official records in India list 10,635 heat deaths from 2013 to 2022. The study that compiled them says this is not the full toll, and that low or zero counts cannot be read as low risk.",
+  "missing": [
+   "10,635 reported deaths",
+   "low and zero counts cannot be treated automatically as evidence of low risk"
+  ]
+ },
+ {
+  "id": "stBlindWarn",
+  "page": "health",
+  "src": "st-blindspots-2026-full",
+  "text": "On warnings, they write that where dangerous heat lasts for weeks, triggers that count consecutive hot days and nights may matter as much as day-ahead alerts, and that the test is whether institutions and people can realistically act.",
+  "missing": [
+   "consecutive hot days and nights",
+   "whether institutions and people can realistically act on them"
+  ]
+ },
+ {
+  "id": "stDhakaCooling",
+  "page": "cooling-spaces",
+  "src": "st-dhaka-adaptation",
+  "text": "In a survey of 420 informal workers in Dhaka, 15% used public cooling centres, while most drank more and opened windows. The survey does not say why the rest did not go.",
+  "missing": [
+   "field survey of 420 respondents",
+   "public cooling centers remain underutilized (15%)"
+  ]
+ }
+]

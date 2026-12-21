@@ -1,6 +1,6 @@
 Title: Extreme heat in Mumbai: plans, cycles and who is at work | Common Shade
 Address: https://beattheheat.asia/cities/mumbai/
-Updated: 2026-12-20
+Updated: 2026-12-21
 Licence: CC BY 4.0
 
 > A coastal megacity where the nights are heating faster than the days. Heat plan: parts in place, no full plan found.
@@ -305,7 +305,7 @@ Plans and law, warnings, rules for heat at work, cooling, money and other cities
 
 - Do homes cool down overnight, or does the heat stay in the rooms where people sleep? (Common Shade's question, asked because this page describes the sleepless-nights loop and the energy-poverty trap)
 - Can people who work outdoors or in hot workplaces take a break in the hottest hours without losing income? (Common Shade's question, asked because this page describes the invisible-deaths loop)
-- Which indoor spaces stay hot while people use them: rooms at home, classrooms, workshops? (Common Shade's question, asked because this page describes the energy-poverty trap)
+- After a hot shift, where can workers cool down, and what work still awaits them at home? (Common Shade's question, asked because this page describes the sleepless-nights loop)
 
 ### Sources
 

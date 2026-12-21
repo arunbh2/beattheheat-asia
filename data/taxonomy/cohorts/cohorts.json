@@ -4,9 +4,9 @@
   "packet": {
    "version": "6.2A-2",
    "cohorts": 216,
-   "members": 1301,
-   "records": 887,
-   "hash": "9bcf42f046291ee6"
+   "members": 1302,
+   "records": 888,
+   "hash": "a6b6bbaec88b209e"
   }
  },
  "cohorts": [
@@ -6023,6 +6023,11 @@
      "sourceHash": "4bb512ecb55b49e4"
     },
     {
+     "record": "evidence_studies:st-econ-adaptation",
+     "label": "Economic evaluation of adaptation interventions to reduce the adverse health effects of temperature extremes: a systemat",
+     "sourceHash": "17ad9201f7dc83ea"
+    },
+    {
      "record": "evidence_studies:w3a-ilo-lk",
      "label": "Impacts of heat stress on jobs and productivity in Sri Lanka",
      "sourceHash": "c09a16b7162fd06f"
@@ -6030,7 +6035,7 @@
    ],
    "controls": [],
    "id": "K-064",
-   "count": 14,
+   "count": 15,
    "examples": [
     "How Extreme Heat is Impacting India: Assessing District-level Heat Risk",
     "New Global Platform Maps Urban Heat Risks Block by Block, and Shows Cities How to Cool Them",
@@ -6038,8 +6043,8 @@
    ],
    "nearMisses": [],
    "meaning": "The record's own review.result_kind field reads \"modelled result\", which the lookup maps to Simulation modelling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
-   "hash": "68fe56e5d788c629",
-   "open": 14
+   "hash": "4c634101396e82a2",
+   "open": 15
   },
   {
    "collection": "funding_organisations",

@@ -2,17 +2,17 @@
  "version": "0.1.0",
  "note": "Records and tags are counted apart. Assessment is not classification: an unresolved record was read and holds no tag. direct_share is the proportion of tags that rest directly on an exact controlled value.",
  "totals": {
-  "raw": 2346,
+  "raw": 2357,
   "duplicate_aliases": 29,
-  "unique_entities": 2317,
+  "unique_entities": 2328,
   "excluded": 26,
-  "eligible": 2291,
-  "supported": 1299,
-  "partial": 409,
-  "unresolved": 583,
+  "eligible": 2302,
+  "supported": 1300,
+  "partial": 418,
+  "unresolved": 584,
   "unassessed": 0,
-  "direct_tags": 2541,
-  "inferred_tags": 1495
+  "direct_tags": 2542,
+  "inferred_tags": 1528
  },
  "collections": [
   {
@@ -326,29 +326,29 @@
   },
   {
    "collection": "evidence_studies",
-   "raw": 132,
+   "raw": 142,
    "duplicate_aliases": 0,
-   "unique_entities": 132,
+   "unique_entities": 142,
    "excluded": 10,
-   "eligible": 122,
-   "supported": 14,
-   "partial": 85,
+   "eligible": 132,
+   "supported": 15,
+   "partial": 94,
    "unresolved": 23,
    "unassessed": 0,
-   "direct_tags": 14,
-   "inferred_tags": 215,
-   "source_hash": "8457da07eb30dbaf",
-   "direct_share": 0.061,
-   "records_with_direct_tag": 14,
+   "direct_tags": 15,
+   "inferred_tags": 248,
+   "source_hash": "36a971c5c559d6d2",
+   "direct_share": 0.057,
+   "records_with_direct_tag": 15,
    "questions": {
     "group": "research",
     "answered": {
-     "studied": 122,
-     "unit": 81,
-     "method": 116,
+     "studied": 132,
+     "unit": 90,
+     "method": 126,
      "population": 0,
-     "place": 122,
-     "endpoint": 122
+     "place": 132,
+     "endpoint": 132
     },
     "not_in_any_record": [
      "population"
@@ -1019,25 +1019,25 @@
   },
   {
    "collection": "learning_questions",
-   "raw": 62,
+   "raw": 63,
    "duplicate_aliases": 0,
-   "unique_entities": 62,
+   "unique_entities": 63,
    "excluded": 0,
-   "eligible": 62,
+   "eligible": 63,
    "supported": 0,
    "partial": 0,
-   "unresolved": 62,
+   "unresolved": 63,
    "unassessed": 0,
    "direct_tags": 0,
    "inferred_tags": 0,
-   "source_hash": "6dbc006c962a097e",
+   "source_hash": "d3938c1e4f6c42d7",
    "direct_share": null,
    "records_with_direct_tag": 0,
    "questions": {
     "group": "learning",
     "answered": {
-     "intent": 62,
-     "scope": 62
+     "intent": 63,
+     "scope": 63
     },
     "not_in_any_record": []
    },

@@ -1,6 +1,6 @@
 Title: Rest without losing income
 Address: https://beattheheat.asia/rest-without-losing-income/
-Updated: 2026-12-11
+Updated: 2026-12-21
 Licence: CC BY 4.0
 
 > What would make advice to stop working possible to follow? Pay, permission, targets, care and travel for vendors, day-wage, home-based and agricultural workers, with water, toilets and dignity at work.
@@ -50,6 +50,8 @@ What would make advice to stop working possible to follow?
 - Implementer or industry report The evaluation report describes a quasi-experimental case-control design with two study arms, one that received direct cash assistance and/or parametric heat insurance and one that did not; it is not a randomised trial, and its findings rest on what women reported. [George Washington University Center of Excellence in Maternal and Child Health, for HERA](https://heranow.org/wp-content/uploads/2026/11/HERInsura-Evaluation-Study.pdf), 2026
 - Implementer or industry report In Thailand, HERA and grassroots partners such as HomeNet held 20 workshops and focus groups with more than 260 women informal workers, who described their own ways of lessening the heat, such as working at night, wetting clothing, taking extra baths and seeking shade; HERA says these accounts are shaping income protection, workplace adaptation and community health responses. (What participants reported) [HERA (Heat Resilience Action)](https://heranow.org/case-studies/thailand/), 2026
 - Implementer or industry report The Prudence Foundation, HERA's partner in Thailand, reports HERA's findings from workshops with 299 women workers across eight provinces, who described headaches, dizziness, fainting and heat rashes they link to extreme heat; the two counts come from HERA's page and the foundation's article and are not added together. (What participants reported) [Prudence Foundation (Prudential plc)](https://www.prudentialplc.com/en/sustainability-social-impact/prudence-foundation/news-and-publications/How-Extreme-Heat-is-Reshaping-Womens-Lives-in-Thailand/), 2026
+- Qualitative study In interviews with 54 workers in Dhaka, some garment workers said they drank less because a trip to the toilet cost them output, and most construction and transport workers said their worksites had no toilet. (What participants reported) [Climate Rights International](https://cri.org/reports/my-body-is-burning-extreme-heat-and-labor-rights-in-bangladesh/), 2025
+- Systematic review Whether heat strain builds up over consecutive work days is still open: a systematic review found only five closely controlled studies, and none measured a build-up. None of them followed what happens at home between shifts. (A review's reading of other studies) [Applied Physiology, Nutrition, and Metabolism](https://doi.org/10.1139/apnm-2024-0391), 2025
 
 Each line says what kind of evidence it is. Guidance recommends; a study observes; a report describes what an organisation did. None of them alone shows that a measure improved health.
 

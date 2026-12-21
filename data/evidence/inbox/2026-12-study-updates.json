@@ -1,0 +1,211 @@
+{
+ "week": "2026-12-study-updates",
+ "note": "Studies published since The Lancet's 2021 review of heat and health, found through its citing works and through the 2026 Personal View on blind spots; sources checked in data/inbox/2026-12-study-updates/; findings written from the studies' own abstracts; reviewed in a Claude Code session; merging the pull request is the sign-off. No expert has reviewed these entries.",
+ "candidates": [
+  {
+   "id": "st-kolkata-older",
+   "decision": "accept",
+   "title": "Individually experienced heat stress among elderly residents of an urban slum and rural village in India",
+   "url": "https://doi.org/10.1007/s00484-022-02264-8",
+   "first_author": "Weitz et al.",
+   "venue": "International Journal of Biometeorology",
+   "date": "2022",
+   "review": {
+    "cycle": "sleep",
+    "grade": "peer",
+    "where": "Kolkata and villages about 75 km south, India",
+    "sample_size": "130 older slum residents and 180 older village residents",
+    "effect_size": "4.3 times more likely to meet a heat index of 45°C or more",
+    "finding": "Wearable monitors over 24 hours in the hot months recorded hotter air indoors than out in the slum, most of all at night; in the village, older women met dangerous heat about four times as often as older men in the hottest hours.",
+    "limit": "Measures the air around a person, not illness; short monitoring periods in one city and nearby villages.",
+    "outcome": "personal heat exposure",
+    "result_kind": "measured result",
+    "transfer": "local"
+   }
+  },
+  {
+   "id": "st-sindh-vaccines",
+   "decision": "accept",
+   "title": "Assessing the impact of heat waves on childhood immunization coverage in Sindh, Pakistan: Insights from 132.4 million doses recorded in the provincial electronic immunization registry (2018-2024)",
+   "url": "https://doi.org/10.1016/j.vaccine.2025.127424",
+   "first_author": "Siddiqi et al.",
+   "venue": "Vaccine",
+   "date": "2025",
+   "review": {
+    "cycle": "clinic",
+    "grade": "peer",
+    "where": "Sindh, Pakistan",
+    "sample_size": "132.4 million immunisation doses, 2018 to 2024",
+    "effect_size": "5.8% fewer at fixed sites; 13.6% and 21.2% fewer in routine and enhanced outreach",
+    "finding": "On hot days and in heat waves, fewer childhood vaccinations were recorded, with the largest falls where vaccinators travel to families.",
+    "limit": "Registry data; shows doses recorded, not illness that followed or whether a missed dose was given later.",
+    "outcome": "health service delivery",
+    "result_kind": "observational association",
+    "transfer": "local"
+   }
+  },
+  {
+   "id": "st-india-pm-heat",
+   "decision": "accept",
+   "title": "Synergistic associations of ambient air pollution and heat on daily mortality in India",
+   "url": "https://doi.org/10.1016/j.envint.2025.109426",
+   "first_author": "de Bont et al.",
+   "venue": "Environment International",
+   "date": "2025",
+   "review": {
+    "cycle": "invisible",
+    "grade": "peer",
+    "where": "Ten cities in India",
+    "sample_size": "about 3.6 million deaths, 2008 to 2019",
+    "effect_size": "PM2.5 linked to 0.8% more deaths per 10 μg/m³ at the 75th temperature percentile, 4.6% at the 99th",
+    "finding": "The link between fine-particle pollution and daily deaths was stronger on hotter days.",
+    "limit": "City-wide modelled exposure; a time-series association, not proof of cause.",
+    "outcome": "mortality",
+    "result_kind": "observational association",
+    "transfer": "local"
+   }
+  },
+  {
+   "id": "st-ahmedabad-deaths",
+   "decision": "accept",
+   "title": "Assessing mortality risk attributable to high ambient temperatures in Ahmedabad, 1987 to 2017",
+   "url": "https://doi.org/10.1016/j.envres.2021.111232",
+   "first_author": "Wei et al.",
+   "venue": "Environmental Research",
+   "date": "2021",
+   "review": {
+    "cycle": "invisible",
+    "grade": "peer",
+    "where": "Ahmedabad, India",
+    "sample_size": "summers of 1987 to 2017",
+    "effect_size": "9.56% higher mortality risk per degree of daily maximum from 42°C; 9.82% per degree of daily minimum from 28°C",
+    "finding": "Hot days and hot nights were each associated with more deaths, more steeply for people aged 65 and over and in the zone where most slums were; the rise was flatter in 2003 to 2017 than before.",
+    "limit": "One city; an association that does not show which protections explain the later change, and not a safety limit.",
+    "outcome": "mortality",
+    "result_kind": "observational association",
+    "transfer": "local"
+   }
+  },
+  {
+   "id": "st-working-age",
+   "decision": "accept",
+   "title": "The impact of high temperatures and heatwaves on health outcomes among working-age adults (15-64 years): a systematic review and meta-analysis",
+   "url": "https://doi.org/10.1016/j.envint.2026.110142",
+   "first_author": "Li et al.",
+   "venue": "Environment International",
+   "date": "2026",
+   "review": {
+    "cycle": "poverty",
+    "grade": "peer",
+    "where": "Many countries (165 studies)",
+    "sample_size": "165 studies, 138 in the meta-analysis",
+    "effect_size": "relative risk per 1°C 1.016 for death and 1.023 for illness",
+    "finding": "Heat was associated with illness and death among people aged 15 to 64, not only older people, with greater risk in lower-income countries.",
+    "limit": "Study results vary widely; pooled associations across different settings.",
+    "outcome": "mortality and morbidity",
+    "result_kind": "observational association",
+    "transfer": "global"
+   }
+  },
+  {
+   "id": "st-work-umbrella",
+   "decision": "accept",
+   "title": "An Umbrella Review of Systematic Reviews and Meta-Analyses on Occupational Heat Exposure, Health Risks, and Productivity Losses Globally",
+   "url": "https://doi.org/10.1007/s40572-025-00520-8",
+   "first_author": "Nath et al.",
+   "venue": "Current Environmental Health Reports",
+   "date": "2026",
+   "review": {
+    "cycle": "poverty",
+    "grade": "peer",
+    "where": "Many countries (14 reviews)",
+    "sample_size": "14 systematic reviews and meta-analyses",
+    "finding": "Heat at work is consistently linked to heat illness, kidney impairment and injuries; the evidence is rated low to moderate.",
+    "limit": "Reviews overlap in the studies they include; most designs are observational.",
+    "outcome": "worker health and output",
+    "result_kind": "observational association",
+    "transfer": "global"
+   }
+  },
+  {
+   "id": "st-consecutive-days",
+   "decision": "accept",
+   "title": "The cumulative effects of consecutive days of prolonged, physical work or activity on heat strain and physical performance: a systematic review",
+   "url": "https://doi.org/10.1139/apnm-2024-0391",
+   "first_author": "Moore et al.",
+   "venue": "Applied Physiology, Nutrition, and Metabolism",
+   "date": "2025",
+   "review": {
+    "cycle": "sleep",
+    "grade": "peer",
+    "where": "Laboratory and field studies, several countries",
+    "sample_size": "33 studies; five with the same work and heat each day",
+    "finding": "In the five closely controlled studies, core temperature, heart rate and physical performance did not worsen over consecutive days of long work.",
+    "limit": "Very few studies, which do not follow sleep, work at home, illness or pay; the authors call the evidence sparse.",
+    "outcome": "heat strain",
+    "result_kind": "measured result",
+    "transfer": "global"
+   }
+  },
+  {
+   "id": "st-maternal-198",
+   "decision": "accept",
+   "title": "A systematic review and meta-analysis of heat exposure impacts on maternal, fetal and neonatal health",
+   "url": "https://doi.org/10.1038/s41591-024-03395-8",
+   "first_author": "Lakhoo et al.",
+   "venue": "Nature Medicine",
+   "date": "2025",
+   "review": {
+    "cycle": "clinic",
+    "grade": "peer",
+    "where": "66 countries, most of them high-income",
+    "sample_size": "198 studies",
+    "effect_size": "odds ratio 1.25 (95% CI 1.09 to 1.42) for any obstetric complication in heat waves; 1.13 (0.95 to 1.34) for stillbirth",
+    "finding": "Heat was associated with preterm birth, some birth defects, gestational diabetes and obstetric complications; the stillbirth estimate's interval includes no difference.",
+    "limit": "Different measures of heat and mostly cooler, richer countries; associations.",
+    "outcome": "maternal and newborn health",
+    "result_kind": "observational association",
+    "transfer": "global"
+   }
+  },
+  {
+   "id": "st-sleep-review",
+   "decision": "accept",
+   "title": "A systematic review of ambient heat and sleep in a warming climate",
+   "url": "https://doi.org/10.1016/j.smrv.2024.101915",
+   "first_author": "Chevance et al.",
+   "venue": "Sleep Medicine Reviews",
+   "date": "2024",
+   "review": {
+    "cycle": "sleep",
+    "grade": "peer",
+    "where": "Worldwide",
+    "finding": "Higher indoor or outdoor temperatures were generally associated with shorter and poorer sleep in real-world settings, more strongly in the warmest regions, with limited sign of quick adaptation.",
+    "limit": "Narrative synthesis of varied sleep measures.",
+    "outcome": "sleep",
+    "result_kind": "observational association",
+    "transfer": "global"
+   }
+  },
+  {
+   "id": "st-econ-adaptation",
+   "decision": "accept",
+   "title": "Economic evaluation of adaptation interventions to reduce the adverse health effects of temperature extremes: a systematic review",
+   "url": "https://doi.org/10.1186/s13561-026-00840-x",
+   "first_author": "Sabater Mezquita et al.",
+   "venue": "Health Economics Review",
+   "date": "2026",
+   "review": {
+    "cycle": "reactive",
+    "grade": "peer",
+    "where": "Many countries (17 evaluations)",
+    "sample_size": "17 full economic evaluations",
+    "finding": "Heat-health warning systems most consistently returned more than they cost; mechanical cooling generally did; greening and reflective surfaces gave mixed results; workplace measures returned less than they cost at first and more later.",
+    "limit": "Largely model-based evaluations; results depend on discounting, targeting and whether deaths avoided are valued.",
+    "outcome": "costs and benefits",
+    "result_kind": "modelled result",
+    "transfer": "global"
+   }
+  }
+ ]
+}

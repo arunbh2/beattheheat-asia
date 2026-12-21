@@ -1,13 +1,13 @@
 Title: Evidence map
 Address: https://beattheheat.asia/evidence-map/
-Updated: 2026-12-13
+Updated: 2026-12-21
 Licence: CC BY 4.0
 
-> How sure we are, cycle by cycle: 200 studies graded by kind, where evidence looks stronger than the funding we traced, and 63 questions nobody has answered yet.
+> How sure we are, cycle by cycle: 210 studies graded by kind, where evidence looks stronger than the funding we traced, and 64 questions nobody has answered yet.
 
 What is still unknown?
 
-63 questions the evidence has not yet answered, each sized for one well-designed study, and where evidence looks stronger than the funding we traced.
+64 questions the evidence has not yet answered, each sized for one well-designed study, and where evidence looks stronger than the funding we traced.
 
 **Read first:** [Questions nobody has answered yet](#questions) · [Stronger evidence, little funding traced](#stronger)
 
@@ -17,7 +17,7 @@ What is still unknown?
 
 How sure are we, and what is still unknown?
 
-Every study graded by kind, cycle by cycle, and 63 questions nobody has answered yet.
+Every study graded by kind, cycle by cycle, and 64 questions nobody has answered yet.
 
 **Read first:** [Questions nobody has answered yet](#questions)
 
@@ -33,7 +33,7 @@ A map of what the evidence shows firmly, what it suggests, and what nobody has m
 
 ## Cycle by cycle
 
-22 vicious cycles, 200 studies. 13 cycles rest on evidence that is still emerging; they come first. Each square is one study, coloured by its kind; select a cycle to see every study and the limits it states.
+22 vicious cycles, 210 studies. 13 cycles rest on evidence that is still emerging; they come first. Each square is one study, coloured by its kind; select a cycle to see every study and the limits it states.
 
 - **Peer-reviewed
 - **Modelled or projected
@@ -301,8 +301,8 @@ Open question: [When Asian cities add parks and trees, do rents rise and do resi
 [See this cycle on the map](https://beattheheat.asia/story/#loop-greendisplace)
 
 The reactive-spending loopEvidence emerging
-*A******A**A**A**A**A**A**A**A*****
-13 studies · 4 peer-reviewed · 9 from the region
+*A******A**A**A**A**A**A**A**A*******
+14 studies · 5 peer-reviewed · 9 from the region
 
 Stretched budgets skimp on prevention. Emergencies multiply, and costly emergency response stretches budgets further.
 
@@ -344,14 +344,17 @@ Its limit: A synthesis and argument, not an evaluation.
 - Other studies and reports **[Investment Prospectus Guide for Heat and Cooling Action Plans](https://www.seforall.org/publications/investment-prospectus-guide-for-heat-and-cooling-action-plans)** Sustainable Energy for All (SEforALL), Guide (knowledge brief), 2026 · County and city governments; informed by work in Kenya ·
 A five-step method for turning heat action plan priorities into costed, finance-ready proposals, noting that finance-ready does not mean commercially bankable and that running costs are estimated each year over an asset's life. **What was measured:** financing heat action plans **Kind of result:** author interpretation **How far it travels:** Evidence from a comparable setting
 Its limit: A guidance method; it does not report outcomes for people.
+- Peer-reviewed **[Economic evaluation of adaptation interventions to reduce the adverse health effects of temperature extremes: a systematic review](https://doi.org/10.1186/s13561-026-00840-x)** Sabater Mezquita et al., Health Economics Review, 2026 · Many countries (17 evaluations) · Sample: 17 full economic evaluations
+Heat-health warning systems most consistently returned more than they cost; mechanical cooling generally did; greening and reflective surfaces gave mixed results; workplace measures returned less than they cost at first and more later. **What was measured:** costs and benefits **Kind of result:** modelled result **How far it travels:** Needs local assessment before use
+Its limit: Largely model-based evaluations; results depend on discounting, targeting and whether deaths avoided are valued.
 
 Open question: [Does money spent on prevention before summer reduce what is spent during heatwaves?](#q-prevention-pays)
 
 [See this cycle on the map](https://beattheheat.asia/story/#loop-reactive)
 
 The invisible-deaths loopEvidence emerging
-*A**A**A**A**A******A********A**A**A**A**A**A**A**A**A**A**A**A**A*
-24 studies · 10 peer-reviewed · 19 from the region
+*A**A**A**A**A******A********A**A**A**A**A**A**A**A**A**A**A**A**A**A**A*
+26 studies · 12 peer-reviewed · 21 from the region
 
 Heat deaths go uncounted, so heat protection goes unfunded, so more people die uncounted.
 
@@ -426,14 +429,20 @@ Its limit: A review chapter of other studies and reports, not new measurement.
 - Other studies and reports **[Chilling Prospects data story: Heat vulnerability assessments in low-income countries and cities](https://www.seforall.org/data-stories/chilling-prospects-data-story-heat-vulnerability-assessments-in-low-income-countries)** Sustainable Energy for All (SEforALL), Data analysis, 2026 · Low-income countries and cities, with examples from India, Kenya, Nigeria and Uganda ·
 A simple, transparent heat vulnerability index built from a few strong indicators is often more actionable than a complex model; validation of such indices remains limited, but where tested they generally correlate with heat-related illness and death. **What was measured:** heat vulnerability assessment **Kind of result:** author interpretation **How far it travels:** Needs local assessment before use
 Its limit: A review of practice and tools, not a validation study.
+- Peer-reviewed **[Synergistic associations of ambient air pollution and heat on daily mortality in India](https://doi.org/10.1016/j.envint.2025.109426)** de Bont et al., Environment International, 2025 · Ten cities in India · Sample: about 3.6 million deaths, 2008 to 2019
+The link between fine-particle pollution and daily deaths was stronger on hotter days. **Effect:** PM2.5 linked to 0.8% more deaths per 10 μg/m³ at the 75th temperature percentile, 4.6% at the 99th **What was measured:** mortality **Kind of result:** observational association **How far it travels:** Evidence from the place studied
+Its limit: City-wide modelled exposure; a time-series association, not proof of cause.
+- Peer-reviewed **[Assessing mortality risk attributable to high ambient temperatures in Ahmedabad, 1987 to 2017](https://doi.org/10.1016/j.envres.2021.111232)** Wei et al., Environmental Research, 2021 · Ahmedabad, India · Sample: summers of 1987 to 2017
+Hot days and hot nights were each associated with more deaths, more steeply for people aged 65 and over and in the zone where most slums were; the rise was flatter in 2003 to 2017 than before. **Effect:** 9.56% higher mortality risk per degree of daily maximum from 42°C; 9.82% per degree of daily minimum from 28°C **What was measured:** mortality **Kind of result:** observational association **How far it travels:** Evidence from the place studied
+Its limit: One city; an association that does not show which protections explain the later change, and not a safety limit.
 
 Open question: [How many heat deaths go uncounted, and which ways of counting close the gap?](#q-uncounted)
 
 [See this cycle on the map](https://beattheheat.asia/story/#loop-invisible)
 
 The overwhelmed-clinic loopEvidence emerging
-***A******************************A**A******A**A**A******A**A**A**A**A**A**A*
-32 studies · 29 peer-reviewed · 13 from the region
+***A******************************A**A******A**A**A******A**A**A**A**A**A**A**A***
+34 studies · 31 peer-reviewed · 14 from the region
 
 Heat illness floods clinics. Overwhelmed clinics treat people later, and more cases become severe.
 
@@ -535,6 +544,12 @@ Its limit: Survey-based place of birth; heat assigned from grids to the home, no
 - Peer-reviewed **[Heat stress and maternal complications in India: A nationwide analysis using the universal thermal climate index](https://pmc.ncbi.nlm.nih.gov/articles/PMC13602254/)** Chaudhary et al., iScience, 2026 · India (national) · Sample: 176,193 women
 Higher average heat load across pregnancy was modestly associated with reported complications, most in the second trimester, while daily maximum heat showed the opposite association. Mixed results like these call for care before drawing a single threshold. **Effect:** aOR 1.004 (95% CI 1.000 to 1.008) per 1 K mean UTCI **What was measured:** clinical health outcome **Kind of result:** observational association **How far it travels:** Evidence from the place studied
 Its limit: Self-reported complications recalled over five years; district-level exposure; live births only.
+- Peer-reviewed **[Assessing the impact of heat waves on childhood immunization coverage in Sindh, Pakistan: Insights from 132.4 million doses recorded in the provincial electronic immunization registry (2018-2024)](https://doi.org/10.1016/j.vaccine.2025.127424)** Siddiqi et al., Vaccine, 2025 · Sindh, Pakistan · Sample: 132.4 million immunisation doses, 2018 to 2024
+On hot days and in heat waves, fewer childhood vaccinations were recorded, with the largest falls where vaccinators travel to families. **Effect:** 5.8% fewer at fixed sites; 13.6% and 21.2% fewer in routine and enhanced outreach **What was measured:** health service delivery **Kind of result:** observational association **How far it travels:** Evidence from the place studied
+Its limit: Registry data; shows doses recorded, not illness that followed or whether a missed dose was given later.
+- Peer-reviewed **[A systematic review and meta-analysis of heat exposure impacts on maternal, fetal and neonatal health](https://doi.org/10.1038/s41591-024-03395-8)** Lakhoo et al., Nature Medicine, 2025 · 66 countries, most of them high-income · Sample: 198 studies
+Heat was associated with preterm birth, some birth defects, gestational diabetes and obstetric complications; the stillbirth estimate's interval includes no difference. **Effect:** odds ratio 1.25 (95% CI 1.09 to 1.42) for any obstetric complication in heat waves; 1.13 (0.95 to 1.34) for stillbirth **What was measured:** maternal and newborn health **Kind of result:** observational association **How far it travels:** Needs local assessment before use
+Its limit: Different measures of heat and mostly cooler, richer countries; associations.
 
 Open question: [How much of the load on clinics in South and Southeast Asia during a heatwave is heat illness, and which early actions lower it?](#q-clinic-load)
 
@@ -674,55 +689,6 @@ Open question: [How much extra heat do people face when the power fails during a
 
 [See this cycle on the map](https://beattheheat.asia/story/#loop-energywater)
 
-The sleepless-nights loopWell established
-*A******A**A**A**A**A**A**A**A**A***
-13 studies · 8 peer-reviewed · 10 from the region
-
-Hot nights wreck sleep. Poor sleep frays mental health, and stress makes sleep harder still.
-
-**A garment worker on night shifts**Her room never cools down, even after midnight, so she sleeps in short, restless stretches. Tired and anxious, she finds sleep harder to come by, and each night feels longer than the last.
-
-A composite, drawn from the evidence for this cycle. Not a real person.
-
-- Official and agency **[Singapore’s Third National Climate Change Study (V3)](https://www.nea.gov.sg/media/news/news/index/latest-climate-projections-for-singapore-show-intensifying-urban-heat-and-more-wet-dry-extremes)** National Environment Agency, Singapore, 2024 · Singapore · National, with projections
-Its limit: End-of-century figures depend on the emissions scenario.
-- Peer-reviewed **[Rising temperatures erode human sleep globally](https://orbit.dtu.dk/en/publications/rising-temperatures-erode-human-sleep-globally/)** Minor et al., One Earth, 2022 · 68 countries · 47,628 people, sleep wristbands
-Its limit: Most wearers live in higher-income countries; the poorest, who sleep hottest, are under-represented.
-- Peer-reviewed **[Ambient temperature and mental health: a systematic review and meta-analysis](https://www.imperial.ac.uk/news/246058/rising-temperatures-associated-with-poorer-mental/)** Thompson et al., The Lancet Planetary Health, 2023 (summary by Imperial College London) · Global · 114 studies
-Its limit: Shows an association, not proof of cause.
-- Other studies and reports **[How Extreme Heat is Impacting India: Assessing District-level Heat Risk](https://www.ceew.in/sites/default/files/ceew-how-extreme-heat-is-impacting-india-final-web-file.pdf)** Council on Energy, Environment and Water (CEEW), 2025 · India, by district · All districts, 1982–2022
-Its limit: Based on reanalysis data, which can miss very local differences.
-- Official and agency **[Beating the Heat: Tamil Nadu Heat Mitigation Strategy](https://spc.tn.gov.in/wp-content/uploads/Heat_Mitigation_Strategy.pdf)** Tamil Nadu State Planning Commission, 2024 · Tamil Nadu, India · State-wide
-Its limit: State-level averages; neighbourhoods differ.
-- Peer-reviewed **[“My young life, finished already?”: a qualitative study of embedded social stressors and their effects on mental health of low-wage male migrant workers in Singapore](https://pmc.ncbi.nlm.nih.gov/articles/PMC10329802/)** Farwin et al., 2023 · Singapore · Sample: 21 individual and 2 group interviews
-Low-wage migrant workers linked hot, crowded dormitories with poor sleep and fatigue, alongside other stressors on their mental health. It supports the sleep part of the cycle, not the whole loop.
-Its limit: Recruited through one support organisation, mainly Indian and Bangladeshi workers; interviews describe experience, not measured sleep.
-- Peer-reviewed **[Impacts of heat on sleep quality among heat-exposed workers: a systematic review](https://www.aoemj.org/journal/view.php?doi=10.35371/aoem.2026.38.e3)** Raja et al., Annals of Occupational and Environmental Medicine, 2026 · Global, including Asian settings · Sample: 11 studies
-Across 11 studies, heat was linked to poorer sleep among people who work in it. This supports the heat and sleep part of the cycle; few studies follow heat built up over a season.
-Its limit: Mostly cross-sectional studies with different measures, so the results were not pooled.
-- Peer-reviewed **[Chronic heat stress in tropical urban informal settlements](https://pmc.ncbi.nlm.nih.gov/articles/PMC8609203/)** Ramsay et al., iScience, 2021 · Makassar (Indonesia) · Sample: 12 settlements
-Sensors in 12 informal settlements in Makassar showed chronic heat stress inside and outside homes that the weather stations underestimated; wet bulb globe temperatures regularly exceeded recommended limits for physical activity. **What was measured:** indoor air temperature, humidity and airflow **Kind of result:** measured result **How far it travels:** Evidence from the place studied
-Its limit: Measures heat, not health; one city.
-- Peer-reviewed **[Assessment of heat stress contributing factors in the indoor environment among vulnerable populations in Klang Valley using principal component analysis](https://pmc.ncbi.nlm.nih.gov/articles/PMC11251149/)** Muhamad et al., Scientific Reports, 2024 · Klang Valley (Malaysia), urban and rural · Sample: 108 respondents
-Among 108 vulnerable residents of Klang Valley, the housing features that mattered most for heat were a missing ceiling, a roof that conducts heat, low ceilings and older buildings, alongside illness, medicines, age and outdoor work. **Effect:** principal components explained 64.3% (urban) and 71.5% (rural) of variability **What was measured:** indoor air temperature, physiological strain **Kind of result:** participant-reported experience **How far it travels:** Evidence from the place studied
-Its limit: A small sample and self-reported factors; no indoor temperature was measured.
-- Peer-reviewed **[I cannot live without air conditioning! The role of identity, values and situational factors on cooling consumption patterns in India](https://pmc.ncbi.nlm.nih.gov/articles/PMC7274127/)** Osunmuyiwa et al., Energy Research & Social Science, 2020 · an intentional community in India · Sample: 20 interviews
-Even residents with strong environmental views described comfort and sleep as reasons to use air conditioning, with cost and function deciding which machine they chose. Sleep is part of why cooling demand is hard to shift. **What was measured:** energy and water use, sleep and recovery **Kind of result:** participant-reported experience **How far it travels:** Evidence from the place studied
-Its limit: 20 people in one unusual community.
-- Modelled or projected **[Passive and low-energy strategies to improve sleep thermal comfort and energy resilience during heat waves and cold snaps](https://pmc.ncbi.nlm.nih.gov/articles/PMC11143215/)** Aijazi et al., Scientific Reports, 2024 · laboratory; extrapolated to the 2015 Pakistan heat wave · Sample: not applicable
-A heated-manikin experiment found that combining passive changes with ceiling or pedestal fans tripled the cooling effect of fans alone, using far less energy than air conditioning. A manikin is not a sleeping person in a humid room. **What was measured:** thermal comfort, energy and water use **Kind of result:** modelled result **How far it travels:** Needs local assessment before use
-Its limit: Manikin, not people; extrapolation to Karachi 2015 is a model.
-- Peer-reviewed **[Spatiotemporal patterns of urban heat in indoor and outdoor microclimates](https://pmc.ncbi.nlm.nih.gov/articles/PMC12560947/)** Jamal et al., Environmental Research Letters, 2025 · Ahmedabad and Surat, India · Sample: 48 homes in Ahmedabad and 45 in Surat
-Indoor and outdoor heat followed different daily patterns in Ahmedabad and Surat homes, and land cover acted differently indoors: vegetation was linked to cooler minimum temperatures, mainly outdoors, but to warmer maximum temperatures, mainly indoors. A street-level map is not a home-level map. **What was measured:** indoor air temperature, humidity and airflow **Kind of result:** measured result **How far it travels:** Evidence from the place studied
-Its limit: Air temperature and humidity only, no people or health outcomes; two cities.
-- Other studies and reports **[Chilling Prospects Special: How heat kills and who is at risk](https://www.seforall.org/chilling-prospects-special-edition-data-story/how-heat-kills-who-is-at-risk)** Sustainable Energy for All (SEforALL), Data analysis, 2026 · Global, with indicative city examples including Karachi ·
-Sets out indicative night-time recovery zones (below 25 °C recovery, 25 to 28 °C impaired sleep, above 28 °C significantly impaired recovery) and reads existing heat mortality figures as a floor, not a ceiling. **What was measured:** night-time recovery and heat mortality **Kind of result:** author interpretation **How far it travels:** Needs local assessment before use
-Its limit: The zones are indicative, drawn from other studies; city examples use monthly averages.
-
-Open question: [Does a practical cooling package for workers' dormitories improve sleep after hot shifts?](#q-dormitory-nights)
-
-[See this cycle on the map](https://beattheheat.asia/story/#loop-sleep)
-
 The cooling trapWell established
 *****A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A*
 19 studies · 4 peer-reviewed · 17 from the region
@@ -789,9 +755,67 @@ Open question: [Does moving air conditioner condensers lower street heat and lat
 
 [See this cycle on the map](https://beattheheat.asia/story/#loop-cooling)
 
+The sleepless-nights loopWell established
+*A******A**A**A**A**A**A**A**A**A****A*****
+16 studies · 11 peer-reviewed · 11 from the region
+
+Hot nights wreck sleep. Poor sleep frays mental health, and stress makes sleep harder still.
+
+**A garment worker on night shifts**Her room never cools down, even after midnight, so she sleeps in short, restless stretches. Tired and anxious, she finds sleep harder to come by, and each night feels longer than the last.
+
+A composite, drawn from the evidence for this cycle. Not a real person.
+
+- Official and agency **[Singapore’s Third National Climate Change Study (V3)](https://www.nea.gov.sg/media/news/news/index/latest-climate-projections-for-singapore-show-intensifying-urban-heat-and-more-wet-dry-extremes)** National Environment Agency, Singapore, 2024 · Singapore · National, with projections
+Its limit: End-of-century figures depend on the emissions scenario.
+- Peer-reviewed **[Rising temperatures erode human sleep globally](https://orbit.dtu.dk/en/publications/rising-temperatures-erode-human-sleep-globally/)** Minor et al., One Earth, 2022 · 68 countries · 47,628 people, sleep wristbands
+Its limit: Most wearers live in higher-income countries; the poorest, who sleep hottest, are under-represented.
+- Peer-reviewed **[Ambient temperature and mental health: a systematic review and meta-analysis](https://www.imperial.ac.uk/news/246058/rising-temperatures-associated-with-poorer-mental/)** Thompson et al., The Lancet Planetary Health, 2023 (summary by Imperial College London) · Global · 114 studies
+Its limit: Shows an association, not proof of cause.
+- Other studies and reports **[How Extreme Heat is Impacting India: Assessing District-level Heat Risk](https://www.ceew.in/sites/default/files/ceew-how-extreme-heat-is-impacting-india-final-web-file.pdf)** Council on Energy, Environment and Water (CEEW), 2025 · India, by district · All districts, 1982–2022
+Its limit: Based on reanalysis data, which can miss very local differences.
+- Official and agency **[Beating the Heat: Tamil Nadu Heat Mitigation Strategy](https://spc.tn.gov.in/wp-content/uploads/Heat_Mitigation_Strategy.pdf)** Tamil Nadu State Planning Commission, 2024 · Tamil Nadu, India · State-wide
+Its limit: State-level averages; neighbourhoods differ.
+- Peer-reviewed **[“My young life, finished already?”: a qualitative study of embedded social stressors and their effects on mental health of low-wage male migrant workers in Singapore](https://pmc.ncbi.nlm.nih.gov/articles/PMC10329802/)** Farwin et al., 2023 · Singapore · Sample: 21 individual and 2 group interviews
+Low-wage migrant workers linked hot, crowded dormitories with poor sleep and fatigue, alongside other stressors on their mental health. It supports the sleep part of the cycle, not the whole loop.
+Its limit: Recruited through one support organisation, mainly Indian and Bangladeshi workers; interviews describe experience, not measured sleep.
+- Peer-reviewed **[Impacts of heat on sleep quality among heat-exposed workers: a systematic review](https://www.aoemj.org/journal/view.php?doi=10.35371/aoem.2026.38.e3)** Raja et al., Annals of Occupational and Environmental Medicine, 2026 · Global, including Asian settings · Sample: 11 studies
+Across 11 studies, heat was linked to poorer sleep among people who work in it. This supports the heat and sleep part of the cycle; few studies follow heat built up over a season.
+Its limit: Mostly cross-sectional studies with different measures, so the results were not pooled.
+- Peer-reviewed **[Chronic heat stress in tropical urban informal settlements](https://pmc.ncbi.nlm.nih.gov/articles/PMC8609203/)** Ramsay et al., iScience, 2021 · Makassar (Indonesia) · Sample: 12 settlements
+Sensors in 12 informal settlements in Makassar showed chronic heat stress inside and outside homes that the weather stations underestimated; wet bulb globe temperatures regularly exceeded recommended limits for physical activity. **What was measured:** indoor air temperature, humidity and airflow **Kind of result:** measured result **How far it travels:** Evidence from the place studied
+Its limit: Measures heat, not health; one city.
+- Peer-reviewed **[Assessment of heat stress contributing factors in the indoor environment among vulnerable populations in Klang Valley using principal component analysis](https://pmc.ncbi.nlm.nih.gov/articles/PMC11251149/)** Muhamad et al., Scientific Reports, 2024 · Klang Valley (Malaysia), urban and rural · Sample: 108 respondents
+Among 108 vulnerable residents of Klang Valley, the housing features that mattered most for heat were a missing ceiling, a roof that conducts heat, low ceilings and older buildings, alongside illness, medicines, age and outdoor work. **Effect:** principal components explained 64.3% (urban) and 71.5% (rural) of variability **What was measured:** indoor air temperature, physiological strain **Kind of result:** participant-reported experience **How far it travels:** Evidence from the place studied
+Its limit: A small sample and self-reported factors; no indoor temperature was measured.
+- Peer-reviewed **[I cannot live without air conditioning! The role of identity, values and situational factors on cooling consumption patterns in India](https://pmc.ncbi.nlm.nih.gov/articles/PMC7274127/)** Osunmuyiwa et al., Energy Research & Social Science, 2020 · an intentional community in India · Sample: 20 interviews
+Even residents with strong environmental views described comfort and sleep as reasons to use air conditioning, with cost and function deciding which machine they chose. Sleep is part of why cooling demand is hard to shift. **What was measured:** energy and water use, sleep and recovery **Kind of result:** participant-reported experience **How far it travels:** Evidence from the place studied
+Its limit: 20 people in one unusual community.
+- Modelled or projected **[Passive and low-energy strategies to improve sleep thermal comfort and energy resilience during heat waves and cold snaps](https://pmc.ncbi.nlm.nih.gov/articles/PMC11143215/)** Aijazi et al., Scientific Reports, 2024 · laboratory; extrapolated to the 2015 Pakistan heat wave · Sample: not applicable
+A heated-manikin experiment found that combining passive changes with ceiling or pedestal fans tripled the cooling effect of fans alone, using far less energy than air conditioning. A manikin is not a sleeping person in a humid room. **What was measured:** thermal comfort, energy and water use **Kind of result:** modelled result **How far it travels:** Needs local assessment before use
+Its limit: Manikin, not people; extrapolation to Karachi 2015 is a model.
+- Peer-reviewed **[Spatiotemporal patterns of urban heat in indoor and outdoor microclimates](https://pmc.ncbi.nlm.nih.gov/articles/PMC12560947/)** Jamal et al., Environmental Research Letters, 2025 · Ahmedabad and Surat, India · Sample: 48 homes in Ahmedabad and 45 in Surat
+Indoor and outdoor heat followed different daily patterns in Ahmedabad and Surat homes, and land cover acted differently indoors: vegetation was linked to cooler minimum temperatures, mainly outdoors, but to warmer maximum temperatures, mainly indoors. A street-level map is not a home-level map. **What was measured:** indoor air temperature, humidity and airflow **Kind of result:** measured result **How far it travels:** Evidence from the place studied
+Its limit: Air temperature and humidity only, no people or health outcomes; two cities.
+- Other studies and reports **[Chilling Prospects Special: How heat kills and who is at risk](https://www.seforall.org/chilling-prospects-special-edition-data-story/how-heat-kills-who-is-at-risk)** Sustainable Energy for All (SEforALL), Data analysis, 2026 · Global, with indicative city examples including Karachi ·
+Sets out indicative night-time recovery zones (below 25 °C recovery, 25 to 28 °C impaired sleep, above 28 °C significantly impaired recovery) and reads existing heat mortality figures as a floor, not a ceiling. **What was measured:** night-time recovery and heat mortality **Kind of result:** author interpretation **How far it travels:** Needs local assessment before use
+Its limit: The zones are indicative, drawn from other studies; city examples use monthly averages.
+- Peer-reviewed **[Individually experienced heat stress among elderly residents of an urban slum and rural village in India](https://doi.org/10.1007/s00484-022-02264-8)** Weitz et al., International Journal of Biometeorology, 2022 · Kolkata and villages about 75 km south, India · Sample: 130 older slum residents and 180 older village residents
+Wearable monitors over 24 hours in the hot months recorded hotter air indoors than out in the slum, most of all at night; in the village, older women met dangerous heat about four times as often as older men in the hottest hours. **Effect:** 4.3 times more likely to meet a heat index of 45°C or more **What was measured:** personal heat exposure **Kind of result:** measured result **How far it travels:** Evidence from the place studied
+Its limit: Measures the air around a person, not illness; short monitoring periods in one city and nearby villages.
+- Peer-reviewed **[The cumulative effects of consecutive days of prolonged, physical work or activity on heat strain and physical performance: a systematic review](https://doi.org/10.1139/apnm-2024-0391)** Moore et al., Applied Physiology, Nutrition, and Metabolism, 2025 · Laboratory and field studies, several countries · Sample: 33 studies; five with the same work and heat each day
+In the five closely controlled studies, core temperature, heart rate and physical performance did not worsen over consecutive days of long work. **What was measured:** heat strain **Kind of result:** measured result **How far it travels:** Needs local assessment before use
+Its limit: Very few studies, which do not follow sleep, work at home, illness or pay; the authors call the evidence sparse.
+- Peer-reviewed **[A systematic review of ambient heat and sleep in a warming climate](https://doi.org/10.1016/j.smrv.2024.101915)** Chevance et al., Sleep Medicine Reviews, 2024 · Worldwide ·
+Higher indoor or outdoor temperatures were generally associated with shorter and poorer sleep in real-world settings, more strongly in the warmest regions, with limited sign of quick adaptation. **What was measured:** sleep **Kind of result:** observational association **How far it travels:** Needs local assessment before use
+Its limit: Narrative synthesis of varied sleep measures.
+
+Open question: [Does a practical cooling package for workers' dormitories improve sleep after hot shifts?](#q-dormitory-nights)
+
+[See this cycle on the map](https://beattheheat.asia/story/#loop-sleep)
+
 The poverty–heat trapWell established
-*A****A******A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A****A*
-30 studies · 11 peer-reviewed · 26 from the region
+*A****A******A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A****A*****
+32 studies · 13 peer-reviewed · 26 from the region
 
 People who can’t afford to stop working fall ill. Illness costs income, and lost income makes stopping even less affordable.
 
@@ -883,6 +907,12 @@ Its limit: A data story drawing on other sources; recommendations are not evalua
 - Other studies and reports **[Threads of Transformation: Fashion, energy and women at the intersection of climate action](https://www.seforall.org/publications/threads-of-transformation-fashion-energy-women-at-the-intersection-of-climate-action)** Sustainable Energy for All (SEforALL), Research report, 2025 · Garment-producing countries, including Bangladesh ·
 Reports, citing a Bangladesh study, that upper garment factory floors in Dhaka often exceed 30 °C and top 35 °C on an average of 110 days a year, with women forming most of the workforce. **What was measured:** heat in garment factories **Kind of result:** author interpretation **How far it travels:** Evidence from the place studied
 Its limit: A report drawing on other sources for its heat figures.
+- Peer-reviewed **[The impact of high temperatures and heatwaves on health outcomes among working-age adults (15-64 years): a systematic review and meta-analysis](https://doi.org/10.1016/j.envint.2026.110142)** Li et al., Environment International, 2026 · Many countries (165 studies) · Sample: 165 studies, 138 in the meta-analysis
+Heat was associated with illness and death among people aged 15 to 64, not only older people, with greater risk in lower-income countries. **Effect:** relative risk per 1°C 1.016 for death and 1.023 for illness **What was measured:** mortality and morbidity **Kind of result:** observational association **How far it travels:** Needs local assessment before use
+Its limit: Study results vary widely; pooled associations across different settings.
+- Peer-reviewed **[An Umbrella Review of Systematic Reviews and Meta-Analyses on Occupational Heat Exposure, Health Risks, and Productivity Losses Globally](https://doi.org/10.1007/s40572-025-00520-8)** Nath et al., Current Environmental Health Reports, 2026 · Many countries (14 reviews) · Sample: 14 systematic reviews and meta-analyses
+Heat at work is consistently linked to heat illness, kidney impairment and injuries; the evidence is rated low to moderate. **What was measured:** worker health and output **Kind of result:** observational association **How far it travels:** Needs local assessment before use
+Its limit: Reviews overlap in the studies they include; most designs are observational.
 
 Open question: [Which protections lower heat risks in pregnancy in South and Southeast Asia: rest and lighter work, cooler homes, antenatal advice, or cash that lets women stop work?](#q-pregnancy-heat)
 
@@ -958,7 +988,7 @@ Five of these questions, on pregnancy, newborns, children, mental health and vio
 
 ### How much of the load on clinics in South and Southeast Asia during a heatwave is heat illness, and which early actions lower it?
 
-Opened 31 October 2026 · Advanced 30 November 2026: Training studies in Karachi emergency departments and an Andhra Pradesh district found staff recognised heat illness more often afterwards; neither measured fewer severe cases. [How the commons is growing](https://beattheheat.asia/growing/)
+Opened 31 October 2026 · Advanced 30 November 2026: Training studies in Karachi emergency departments and an Andhra Pradesh district found staff recognised heat illness more often afterwards; neither measured fewer severe cases · Advanced 21 December 2026: In Sindh, fewer children were vaccinated on hot days, most of all where vaccinators travel to families, so heat also takes away care that is not about heat; clinic visits were not measured. [How the commons is growing](https://beattheheat.asia/growing/)
 
 **What we have**: A global health assessment that does not give Asia’s share, and one before-and-after evaluation in Ahmedabad where other changes may explain part of the effect. [The studies](#ev-clinic)
 
@@ -980,11 +1010,11 @@ Opened 31 October 2026 · Advanced 1 December 2026: In four Philippine cities, m
 
 **Scale**: A few districts, one or two seasons
 
-- The reactive-spending loop · Uncertain
+- The reactive-spending loop · Advanced, not answered
 
 ### Does money spent on prevention before summer reduce what is spent during heatwaves?
 
-Opened 31 October 2026. [How the commons is growing](https://beattheheat.asia/growing/)
+Opened 31 October 2026 · Advanced 21 December 2026: A review of 17 economic evaluations found warning systems most consistently returned more than they cost, while greening and reflective surfaces were mixed; most evaluations are models, and none tracks one city's spending over seasons. [How the commons is growing](https://beattheheat.asia/growing/)
 
 **What we have**: One modelled estimate for Bangkok, multi-hazard estimates, and a review of heat plans as they stood in 2023. [The studies](#ev-reactive)
 
@@ -1250,7 +1280,7 @@ Opened 7 November 2026. [How the commons is growing](https://beattheheat.asia/gr
 
 ### Does a cooler night help people recover for the next day's work without adding costs they cannot afford?
 
-Opened 7 November 2026 · Advanced 1 December 2026: Sensors in 12 informal settlements in Makassar showed chronic heat stress inside homes that weather stations underestimated; sleep and next-day work were not measured. [How the commons is growing](https://beattheheat.asia/growing/)
+Opened 7 November 2026 · Advanced 1 December 2026: Sensors in 12 informal settlements in Makassar showed chronic heat stress inside homes that weather stations underestimated; sleep and next-day work were not measured · Advanced 21 December 2026: Monitors worn by older residents of a Kolkata slum recorded the hottest indoor air at night, and a global review links heat to poorer sleep; neither followed people into the next day's work. [How the commons is growing](https://beattheheat.asia/growing/)
 
 **What we have**: Studies link heat with poorer sleep, and small roof comparisons measured daytime heat; the two have not been tested together in the region. [The studies](#ev-sleep)
 
@@ -1704,6 +1734,18 @@ Opened 9 December 2026 · Opened 10 December 2026. [How the commons is growing](
 
 **Scale**: One district, two hot seasons
 
+- The sleepless-nights loop · Uncertain
+
+### Does heat strain build up over a run of hot work days and nights at home, and what lets people recover?
+
+Opened 21 December 2026. [How the commons is growing](https://beattheheat.asia/growing/)
+
+**What we have**: Five closely controlled studies saw no build-up in body temperature or heart rate over consecutive work days; none followed sleep, care work, illness or pay. [The studies](#ev-sleep)
+
+**What could answer it (our suggestion)**: Follow the same workers through a hot fortnight, at work and at home, with body, bedroom and time-use measurements, and compare those who reach a cooler place to sleep.
+
+**Scale**: Illustrative: about a hundred workers in two settings over one hot season
+
 - The reactive-spending loop · Uncertain
 
 ### How do heat-health pilots in Southeast Asia keep their institutional footing once their first funding ends?
@@ -1720,16 +1762,16 @@ Know of a study that answers one of these, or a better question? [Tell us](https
 
 This map keeps growing. Each week, a harvest asks open research services for new studies on heat and health, passive cooling and heat finance in South and Southeast Asia: Europe PMC (which includes PubMed and preprints), Crossref (including SSRN, World Bank and ADB papers), arXiv, OpenAlex (including university repositories), the World Bank’s document library and WHO’s repository. Studies set in the region that report new data are queued, with their sample size, place, climate zone, effect size, unit cost and shortcomings copied from the abstract where the abstract states them.
 
-Nothing reaches this map until a reviewer has read the study, written its finding in their own words, graded it and chosen the cycle it speaks to. So far, 122 studies have been added this way; each is marked in its cycle above. Studies that were queued but not added are not judged here: many are simply outside what this map covers.
+Nothing reaches this map until a reviewer has read the study, written its finding in their own words, graded it and chosen the cycle it speaks to. So far, 132 studies have been added this way; each is marked in its cycle above. Studies that were queued but not added are not judged here: many are simply outside what this map covers.
 
-- **[Threads of Transformation: Fashion, energy and women at the intersection of climate action](https://www.seforall.org/publications/threads-of-transformation-fashion-energy-women-at-the-intersection-of-climate-action)** Working paper or research report · Garment-producing countries, including Bangladesh · [The poverty–heat trap](#ev-poverty) · 2026-12-seforall-heat
-- **[Investment Prospectus Guide for Heat and Cooling Action Plans](https://www.seforall.org/publications/investment-prospectus-guide-for-heat-and-cooling-action-plans)** Working paper or research report · County and city governments; informed by work in Kenya · [The reactive-spending loop](#ev-reactive) · 2026-12-seforall-heat
-- **[Chilling Prospects data story: Addressing the dangers of heat for outdoor workers](https://www.seforall.org/data-stories/chilling-prospects-data-story-addressing-the-dangers-of-heat-for-outdoor-workers)** Working paper or research report · Global · [The poverty–heat trap](#ev-poverty) · 2026-12-seforall-heat
-- **[Global Cooling Access Dashboard](https://www.seforall.org/global-cooling-access)** Working paper or research report · Over 130 countries, by country and region · [The energy-poverty trap](#ev-energypoverty) · 2026-12-seforall-heat
-- **[Chilling Prospects data story: Heat vulnerability assessments in low-income countries and cities](https://www.seforall.org/data-stories/chilling-prospects-data-story-heat-vulnerability-assessments-in-low-income-countries)** Working paper or research report · Low-income countries and cities, with examples from India, Kenya, Nigeria and Uganda · [The invisible-deaths loop](#ev-invisible) · 2026-12-seforall-heat
-- **[Chilling Prospects Special: Heat resilience, cooling access and mortality](https://www.seforall.org/chilling-prospects-special-edition-data-story/heat-resilience-cooling-access)** Working paper or research report · Global · [The reactive-spending loop](#ev-reactive) · 2026-12-seforall-heat
-- **[Chilling Prospects Special: Passive and nature-based cooling](https://www.seforall.org/chilling-prospects-special-edition-data-story/passive-and-nature-based-cooling)** Working paper or research report · Global, with Jodhpur (India), Manila and Rio de Janeiro examples · [The cooling trap](#ev-cooling) · 2026-12-seforall-heat
-- **[Chilling Prospects Special: Low-energy and mechanical solutions](https://www.seforall.org/chilling-prospects-special-edition-data-story/low-energy-solutions)** Working paper or research report · Global, with India, West Africa and Mexico examples · [The cooling trap](#ev-cooling) · 2026-12-seforall-heat
+- **[Economic evaluation of adaptation interventions to reduce the adverse health effects of temperature extremes: a systematic review](https://doi.org/10.1186/s13561-026-00840-x)** Peer-reviewed study · Many countries (17 evaluations) · [The reactive-spending loop](#ev-reactive) · 2026-12-study-updates
+- **[A systematic review of ambient heat and sleep in a warming climate](https://doi.org/10.1016/j.smrv.2024.101915)** Peer-reviewed study · Worldwide · [The sleepless-nights loop](#ev-sleep) · 2026-12-study-updates
+- **[A systematic review and meta-analysis of heat exposure impacts on maternal, fetal and neonatal health](https://doi.org/10.1038/s41591-024-03395-8)** Peer-reviewed study · 66 countries, most of them high-income · [The overwhelmed-clinic loop](#ev-clinic) · 2026-12-study-updates
+- **[The cumulative effects of consecutive days of prolonged, physical work or activity on heat strain and physical performance: a systematic review](https://doi.org/10.1139/apnm-2024-0391)** Peer-reviewed study · Laboratory and field studies, several countries · [The sleepless-nights loop](#ev-sleep) · 2026-12-study-updates
+- **[An Umbrella Review of Systematic Reviews and Meta-Analyses on Occupational Heat Exposure, Health Risks, and Productivity Losses Globally](https://doi.org/10.1007/s40572-025-00520-8)** Peer-reviewed study · Many countries (14 reviews) · [The poverty–heat trap](#ev-poverty) · 2026-12-study-updates
+- **[The impact of high temperatures and heatwaves on health outcomes among working-age adults (15-64 years): a systematic review and meta-analysis](https://doi.org/10.1016/j.envint.2026.110142)** Peer-reviewed study · Many countries (165 studies) · [The poverty–heat trap](#ev-poverty) · 2026-12-study-updates
+- **[Assessing mortality risk attributable to high ambient temperatures in Ahmedabad, 1987 to 2017](https://doi.org/10.1016/j.envres.2021.111232)** Peer-reviewed study · Ahmedabad, India · [The invisible-deaths loop](#ev-invisible) · 2026-12-study-updates
+- **[Synergistic associations of ambient air pollution and heat on daily mortality in India](https://doi.org/10.1016/j.envint.2025.109426)** Peer-reviewed study · Ten cities in India · [The invisible-deaths loop](#ev-invisible) · 2026-12-study-updates
 
 ## AIDMI's heat issues: a practitioner series beside the studies
 

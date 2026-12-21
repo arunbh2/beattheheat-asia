@@ -1,6 +1,6 @@
 Title: How records connect to terms · Heat Taxonomy
 Address: https://beattheheat.asia/evidence/heat-taxonomy/connections/
-Updated: 2026-12-20
+Updated: 2026-12-21
 Licence: CC BY 4.0
 
 > Which Common Shade records the heat taxonomy classifies, the four kinds of connection kept apart, the eighteen typed predicates and the open files behind them.
@@ -99,13 +99,13 @@ Insurance products | 48 | 0 | not yet classified |
 Knowledge base records | 43 | 0 | not yet classified |
 Local practice findings | 250 | 0 | not yet classified |
 Local practices | 80 | 80 | classified |
-Open questions | 62 | 0 | not yet classified |
+Open questions | 63 | 0 | not yet classified |
 Organisations | 389 | 0 | not yet classified |
 Past heatwaves | 10 | 10 | classified |
 People and settings (equity) | 10 | 0 | not yet classified |
 People at risk | 10 | 0 | not yet classified |
 Provisions (equity) | 10 | 0 | not yet classified |
-Research studies | 122 | 0 | not yet classified |
+Research studies | 132 | 0 | not yet classified |
 Signals | 79 | 0 | not yet classified |
 Social protection schemes | 55 | 0 | not yet classified |
 Solutions | 131 | 112 | classified |

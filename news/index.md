@@ -1,6 +1,6 @@
 Title: Heat in the news, and new research | Common Shade
 Address: https://beattheheat.asia/news/
-Updated: 2026-12-19
+Updated: 2026-12-21
 Licence: CC BY 4.0
 
 > Recent headlines about extreme heat in South and Southeast Asia, and new research papers and preprints, refreshed automatically from open sources.
@@ -28,7 +28,7 @@ How the region’s media covers heat, and what it leaves less visible: [How heat
 
 ## Behind the newest pages: reports, laws, policies and briefings
 
-The documents dated 2025 or later that Common Shade's newest pages read directly, from the pages first published in the week to 12 December 2026. Each one opened when checked, and the words its lines rest on were found there. Grouped by section, newest first, each with the pages that read it. Commitments among them are followed step by step on Signals. 184 documents in all.
+The documents dated 2025 or later that Common Shade's newest pages read directly, from the pages first published in the week to 12 December 2026. Each one opened when checked, and the words its lines rest on were found there. Grouped by section, newest first, each with the pages that read it. Commitments among them are followed step by step on Signals. 185 documents in all.
 
 **Understand** 91 documents
 
@@ -182,12 +182,13 @@ Read on: [Workplace heat law in Asia: a practical guide](https://beattheheat.asi
 - [Staying cool: experiences and challenges using cooling centres in Metro Vancouver](https://heathealth.info/wp-content/uploads/Yoon_2025_Environ._Res.__Health_3_015011.pdf) Study · Environmental Research: Health · 2025
 - [Workplace heat stress (questions and answers)](https://www.who.int/news-room/questions-and-answers/item/workplace-heat-stress) Policy, plan or guidance · World Health Organization · 2025
 
-**Fund** 42 documents
+**Fund** 43 documents
 
 Read on: [Banks, microfinance and regulators: how financial supervision sees extreme heat](https://beattheheat.asia/fund/banks-regulators/) · [Private capital and extreme heat: what investors price, and what they cannot yet see](https://beattheheat.asia/fund/private-capital/) · [Public finance and extreme heat: what budgets show, and what they do not yet see](https://beattheheat.asia/fund/public-finance/)
 
 - [Chilling Prospects Special: Heat resilience, cooling access and mortality](https://www.seforall.org/chilling-prospects-special-edition-data-story/heat-resilience-cooling-access) Report or briefing · Sustainable Energy for All (SEforALL) · 2026
 - [Climate Risk and Banking Resilience Assessment (CBRA 2026) & CRMS Banking Guideline 2026](https://ojk.go.id/en/Publikasi/Roadmap-dan-Pedoman/Perbankan/Pages/Climate-Risk-and-Banking-Resilience-Assessment-2026.aspx) Policy, plan or guidance · Otoritas Jasa Keuangan (OJK, Indonesia) · 2026 · [Followed on Signals](https://beattheheat.asia/signals/#sig-ojk-climate-risk-banking-2026)
+- [Economic evaluation of adaptation interventions to reduce the adverse health effects of temperature extremes: a systematic review](https://doi.org/10.1186/s13561-026-00840-x) Report or briefing · Health Economics Review · 2026
 - [Explanatory Memorandum on the Recommendations of the Sixteenth Finance Commission (2026-31)](https://www.indiabudget.gov.in/doc/16fc.pdf) Report or briefing · Ministry of Finance, Government of India · 2026
 - [Guidelines on Environmental Risk Management — Transition Planning (Banks, Insurers & Asset Managers)](https://www.mas.gov.sg/news/media-releases/2026/guidelines-on-transition-planning) Policy, plan or guidance · Monetary Authority of Singapore (MAS) · 2026
 - [Heat Shield: City Experiences and Strategies for Tackling Heat](https://www.cseindia.org/training-programme-heat-shield-13329) Policy, plan or guidance · Centre for Science and Environment · 2026

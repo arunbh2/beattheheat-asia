@@ -1,6 +1,6 @@
 Title: Assessing a city's heat risk
 Address: https://beattheheat.asia/heat-risk-assessment/
-Updated: 2026-12-11
+Updated: 2026-12-21
 Licence: CC BY 4.0
 
 > Three levels of city heat risk assessment from a World Bank technical note (2026): the questions to ask about heat hazard, health, work and infrastructure, the methods that answer them, and where to start on Common Shade.
@@ -182,6 +182,7 @@ Most heat deaths in the region are not recorded as heat. Work read beside the no
 - HERA's Heat Science Hotline is a free, rapid-response service that puts questions from practitioners, policymakers, community organisations, the media and donors to a multidisciplinary board of experts, and adds every answer to a searchable public library. [Heat Science Hotline: expert answers for a hotter world](https://heranow.org/heat-science-hotline-expert-answers-for-a-hotter-world/)
 - Learning from elsewhere: in September 2025 HERA named Accra, Paynesville, Monrovia and Kassa as the first cities in its African Urban Heat Resilience Grant Program, each to receive $40,000 for heat quantification and planning, including urban heat island and vulnerability mapping and a community heat awareness campaign. A grant announced is not a plan delivered. [Four African cities awarded HERA's African Urban Heat Resilience Grants](https://heranow.org/four-african-cities-awarded-heras-african-urban-heat-resilience-grants/)
 - Learning from elsewhere: HERA and Freetown City Council co-hosted the first African Urban Heat Summit in February 2025, where Freetown launched its first Heat Action Plan; HERA describes it as Africa's first and offers it as a model for other cities' plans. [African Heat Initiative launched at first African Urban Heat Summit in Freetown](https://heranow.org/african-heat-initiative-launched-at-first-african-urban-heat-summit-in-freetown/)
+- The Extreme Heat Risk Governance Framework and Toolkit (Global Heat Health Information Network, UNDRR and WMO, 2025) finds that in most countries no single agency or body is responsible for bringing heat work together. Its self-assessment asks how leadership and accountability for heat are assigned. [Extreme Heat Risk Governance Framework and Toolkit](https://heathealth.info/wp-content/uploads/heat-gov-framework-1.pdf)
 
 ## In numbers, for your country
 

@@ -1,6 +1,6 @@
 Title: Extreme heat in Hanoi: plans, cycles and who is at work | Common Shade
 Address: https://beattheheat.asia/cities/hanoi/
-Updated: 2026-12-20
+Updated: 2026-12-21
 Licence: CC BY 4.0
 
 > A fast-growing northern capital whose power and water strain together in the heat. Heat plan: no published city heat plan found.
@@ -270,7 +270,7 @@ Listing does not imply partnership, affiliation or endorsement.
 - Where can people get safe drinking water in the hottest hours, and who pays for it? (Common Shade's question, asked because this page describes the energy–water loop)
 - Which indoor spaces stay hot while people use them: rooms at home, classrooms, workshops? (Common Shade's question, asked because this page describes the global cooling loop)
 - Can people who work outdoors or in hot workplaces take a break in the hottest hours without losing income? (Common Shade's question, asked because this page describes who is at higher risk: outdoor and informal workers)
-- Where do people wait or work through the hottest hours, at bus stops, clinic queues and market stalls, and is there shade and somewhere to sit? (Common Shade's question, asked because this page describes who is at higher risk: outdoor and informal workers)
+- After a hot shift, where can workers cool down, and what work still awaits them at home? (Common Shade's question, asked because this page describes who is at higher risk: outdoor and informal workers)
 
 ### Sources
 

@@ -74,12 +74,20 @@ const LAN_FUTURE = [
   C("Information is missing from Africa and parts of Asia, so the risks there are probably underestimates.", ["missing information from Africa and parts of Asia"], S.lan),
   C("Heat action plans with early warning and response systems reduce vulnerability, the paper notes; keeping people safe in a hotter future takes more of them, at greater scale.", ["Heat action plans that incorporate early warning and response systems are essential"], S.lan),
 ];
+// Studies since 2021 and the 2026 Personal View, read through /ingest-study (research/2026-12/study-updates/claims.js): each
+// line rests on its own source, says how it meets the review (rel), and links that source beside it
+const SU = require("../research/2026-12/study-updates/claims.js");
+const SU_AT = at => SU.on("health").filter(l => l.at === at).map(l => Object.assign(C(l.text, l.terms, [l.src]), { rel: l.rel || "", cite: (s => ({ url: s.url, by: `${s.publisher}, ${s.year}` }))(SU.source(l.src)) }));
+const LAN_LATER = SU_AT("later"), LAN_BLIND = SU_AT("blind"), LAN_TEST = SU_AT("test");
+const LAN_LATER_LEDE = "A selection from studies that cite the review and later work on the region, each read in its own words. \"Narrows\" means a later study changes how a line above is best read.";
+const LAN_BLIND_LEDE = "A Personal View in The Lancet Planetary Health (2026) builds on this review. It is its authors' argument, drawn from a symposium, not a new measurement.";
 // Common Shade's own reading for South and Southeast Asia (labelled as such on the page)
 const LAN_READING = [
   ["The paper's gap in Asian data is the region's own gap: counting heat deaths and illness where they happen is a first step.", [["/actions/#countdeaths", "Count every heat death"], ["/evidence-map/", "Evidence map"]]],
   ["Work set by someone else's pace, paid by the piece, is common across the region's farms, kilns, factories and building sites.", [["/factory-heat/", "Heat inside factories"], ["/rest-without-losing-income/", "Rest without losing income"]]],
   ["The night-time heat island and dense pockets of urban heat point to the neighbourhood, not the city average.", [["/cities/", "City pages"], ["/heat-risk-assessment/", "Assessing a city's heat risk"]]],
   ["Risk that rises with living alone, being confined to bed or living with a disability depends on care and on barriers around a person, which others can change.", [["/heat-and-disability/", "Disability and extreme heat"], ["/care-through-heat/", "Care through heat"]]],
+  ["Whether or not strain builds up in the body from day to day, recovery depends on the hours after work: a cooler room, a full night, and who does the cooking, water and care.", [["/home-is-also-the-workplace/", "Home is also the workplace"], ["/plan/field-check/", "What to check on the ground"]]],
   ["An estimated heat index that leaves out the sun reads low for people in the open; local measurements and their limits matter.", [["/wet-bulb-wall/", "The wet-bulb wall"], ["/heat-tools/", "Heat Tool Finder"]]],
 ];
 
@@ -141,6 +149,7 @@ const COOL_LIMITS = [
 ];
 const LAN_LIMITS = [
   "This is a review of studies from many countries; few of them were set in South or Southeast Asia, as the paper itself notes.",
+  "The later studies are a selection, not every study published since 2021. An association in one city or register does not show cause, and does not carry over to another place unchecked.",
   "The paper is general guidance on risk, not personal medical advice. No single temperature threshold suits everyone.",
   "Lines on this page are Common Shade's reading of the paper, with short quotes; the paper's own wording decides.",
 ];
@@ -295,7 +304,7 @@ function references(which) {
 const STATUS = { checked: "Opened and checked", "not confirmed": "Not yet confirmed", "no link found": "No link found", "not staged": "Not staged" };
 
 function gate(list) { const shown = [], held = []; list.forEach(c => (ok(c) ? shown : held).push(c)); return { shown, held }; }
-const ALL_LAN = () => [...LAN_KEY, ...LAN_BODY, ...LAN_WHO, ...LAN_WORK, ...LAN_SPORT, ...LAN_CITY, ...LAN_FUTURE];
+const ALL_LAN = () => [...LAN_KEY, ...LAN_BODY, ...LAN_WHO, ...LAN_WORK, ...LAN_SPORT, ...LAN_CITY, ...LAN_FUTURE, ...LAN_LATER, ...LAN_BLIND, ...LAN_TEST];
 const ALL_ECON = () => [...ECON_WORLD, ...ECON_GROWTH, ...ECON_ASIA, ...ECON_INDIA, ...ECON_INS, ...SECURITY];
 const ALL_COOL = () => [...COOL_WHY, ...COOL_CHAIN, ...COOL_ICAP, ...COOL_SECTORS.flatMap(s => [...s.lines, ...s.figs]), COOL_EIGHT, COOL_LAB, COOL_PR];
 function heldBack() { return [...ALL_LAN(), ...ALL_COOL(), ...ALL_ECON(), ...GFDRR, ...ALL_ESC()].filter(c => !ok(c)).map(c => `${c.src[0]}: ${c.terms.join(" + ")}`); }
@@ -308,7 +317,7 @@ function md(site = SITE) {
   const count = which => { const R = references(which); return `${R.filter(r => r.status === "checked").length} of ${R.length}`; };
   return [`## ${LAN.title}`, `${site}/${LAN.slug}/ · the paper: ${LAN.doi}`, LAN.lede,
     ...sec("Key messages:", LAN_KEY), ...sec("How heat harms the body:", LAN_BODY), ...sec("Who carries more of the risk:", LAN_WHO),
-    ...sec("Work:", LAN_WORK), ...sec("Sport and heat indices:", LAN_SPORT), ...sec("Cities:", LAN_CITY), ...sec("The future:", LAN_FUTURE),
+    ...sec("Work:", LAN_WORK), ...sec("Sport and heat indices:", LAN_SPORT), ...sec("Cities:", LAN_CITY), ...sec("The future:", LAN_FUTURE), ...sec("What studies since 2021 add (a selection):", LAN_LATER), ...sec("Blind spots, as a 2026 Personal View argues (its authors' argument, not a measurement):", LAN_BLIND), ...sec("What measured evidence says so far:", LAN_TEST),
     "A reading for South and Southeast Asia (Common Shade's, not the paper's):", ...LAN_READING.map(([t, l]) => `- ${t} See: ${l.map(([u, x]) => `${x} ${site}${u}`).join("; ")}`),
     "Limits:", ...LAN_LIMITS.map(t => `- ${t}`),
     `References checked (${count("lancet")}): ${rl("lancet")}`,
@@ -340,5 +349,5 @@ function hubNote(esc) {
 }
 
 module.exports = { ESC, ESC_KEY, ESC_CITY, ESC_WORK, ESC_POWER, ESC_WARN, ESC_PLAN, ESC_INIT, ESC_READING, ESC_LIMITS, ALL_ESC, ESC_TERMS, SECURITY, SECURITY_NOTE, hubNote, ECON, DOCS, ECON_WORLD, ECON_GROWTH, ECON_ASIA, ECON_INDIA, ECON_INS, ECON_LINKS, ECON_LIMITS, ALL_ECON, SITE, LAN, COOL, S, ok, via, gate, strip, heldBack, md, references, STATUS,
-  LAN_KEY, LAN_BODY, LAN_WHO, LAN_WORK, LAN_SPORT, LAN_CITY, LAN_FUTURE, LAN_READING, LAN_LIMITS,
+  LAN_KEY, LAN_BODY, LAN_WHO, LAN_WORK, LAN_SPORT, LAN_CITY, LAN_FUTURE, LAN_LATER, LAN_BLIND, LAN_TEST, LAN_LATER_LEDE, LAN_BLIND_LEDE, LAN_READING, LAN_LIMITS,
   COOL_WHY, COOL_CHAIN, COOL_ICAP, COOL_SECTORS, COOL_EIGHT, COOL_LAB, COOL_PR, COOL_READING, COOL_LINKS, COOL_LIMITS, GFDRR, ALL_LAN, ALL_COOL };

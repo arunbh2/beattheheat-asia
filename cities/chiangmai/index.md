@@ -1,6 +1,6 @@
 Title: Extreme heat in Chiang Mai: plans, cycles and who is at work | Common Shade
 Address: https://beattheheat.asia/cities/chiangmai/
-Updated: 2026-12-20
+Updated: 2026-12-21
 Licence: CC BY 4.0
 
 > A northern Thai city where the hottest weeks of the year arrive with the haze season. Heat plan: no published city heat plan found.
@@ -256,8 +256,8 @@ Plans and law, warnings, rules for heat at work, cooling, money and other cities
 
 - Do homes cool down overnight, or does the heat stay in the rooms where people sleep? (Common Shade's question, asked because this page describes who is at higher risk: older persons)
 - Can people who work outdoors or in hot workplaces take a break in the hottest hours without losing income? (Common Shade's question, asked because this page describes who is at higher risk: outdoor and informal workers)
+- After a hot shift, where can workers cool down, and what work still awaits them at home? (Common Shade's question, asked because this page describes who is at higher risk: outdoor and informal workers)
 - Where do people wait or work through the hottest hours, at bus stops, clinic queues and market stalls, and is there shade and somewhere to sit? (Common Shade's question, asked because this page describes who is at higher risk: outdoor and informal workers)
-- Where can people get safe drinking water in the hottest hours, and who pays for it? (Common Shade's question, asked because this page describes who is at higher risk: outdoor and informal workers)
 
 ### Sources
 

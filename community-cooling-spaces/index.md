@@ -1,6 +1,6 @@
 Title: Community cooling spaces: a masterclass in cool hours
 Address: https://beattheheat.asia/community-cooling-spaces/
-Updated: 2026-12-11
+Updated: 2026-12-21
 Licence: CC BY 4.0
 
 > A practical masterclass on community cooling spaces for extreme heat in South and Southeast Asia: why cool rooms stand empty, the night and daytime problems in checked evidence, seven design principles, 21 ideas to test in public space, risks, two pilots to propose and a tool to design your own experiment.
@@ -643,7 +643,7 @@ Read beside this: [Cooling options by place](https://beattheheat.asia/cooling-op
 
 ## Sources, checked one by one
 
-A source is linked once it opened and the words its lines rest on were found there. 41 of 43 are checked so far.
+A source is linked once it opened and the words its lines rest on were found there. 41 of 44 are checked so far.
 
 - [Cooling Centers and Heat Waves: Can Current Data Inform Guidance?](https://pmc.ncbi.nlm.nih.gov/articles/PMC10234499/) Environmental Health Perspectives · 2023 · Peer-reviewed commentary on a laboratory trial · Opened and checked
 - No Reprieve: Extreme Heat at Night Contributes to Heat Wave Mortality Environmental Health Perspectives · 2023 · Research summary of a national study in Japan · Not yet confirmed
@@ -688,6 +688,7 @@ A source is linked once it opened and the words its lines rest on were found the
 - [Community of Practice for Extreme Heat Management in Public Transport Systems: Policymakers' Summary](https://cdri.world/community-of-practice-for-extreme-heat-management-in-public-transport-systems-policymakers-summary/) Coalition for Disaster Resilient Infrastructure (CDRI) (Community of Practice) · 2025 · Policymakers' summary of a community of practice · Opened and checked
 - [Living with Heat in Nepal: Heat-health Risks, Vulnerability, and Emerging Responses](https://www.ceew.in/sites/default/files/ceew-nepal-warming-world-heat-health-action.pdf) Global Heat Health Information Network (GHHIN) South Asia Hub · 2026 · Report · Opened and checked
 - [Sierra Leone: cooling Freetown's markets](https://heranow.org/case-studies/sierra-leone/) HERA (Heat Resilience Action) · 2026 · Programme page · Opened and checked
+- Heat wave adaptation strategies among informal workers in an urban setting: A study in dhaka city, Bangladesh Natural Hazards Research · 2025 · Peer-reviewed article · Not yet confirmed
 
 ---
 Human edition: https://beattheheat.asia/community-cooling-spaces/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

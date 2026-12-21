@@ -1,0 +1,14 @@
+{
+ "phase": "c40",
+ "sitemaps": ["https://www.c40knowledgehub.org/s/sitemap-topicarticle-1.xml"],
+ "disallow": ["/s/detail/", "/s/initiatives-networks/", "/s/account/", "/s/feed/", "/s/webinar-workshop/", "/s/relatedlist/", "/s/article/ka0", "/s/profile/", "/s/testdaniel", "/s/Better-Urban-Systems"],
+ "concurrency": 5,
+ "internal": "c40knowledgehub\\.org",
+ "cut": ["\\nRelated [Aa]rticles\\n[\\s\\S]{0,40}\\n", "\\nWe’d love your feedback", "\\nOUR LATEST CONTENT"],
+ "families": {
+  "heat": "\\b(extreme heat|heat ?waves?|heat[- ]stress|hot nights?|heat[- ]island|heat[- ]risk|heat[- ]health|heatstroke|overheating|thermal comfort|heat[- ]related|urban heat|high temperatures?|rising temperatures|hot weather|wet[- ]bulb|WBGT|UTCI|heat action|heat resilien\\w+|hotter|chaleur|canicule|calor extremo|olas? de calor|ondas? de calor)\\b",
+  "cooling": "\\b(cooling|cool roofs?|cool pavements?|cool surfaces?|cooler|air[- ]?condition\\w*|refrigerants?|chillers?|cold chains?|shad(e|ing)|passive design|rafraîchissement|refrigeración|resfriamento)\\b",
+  "green": "\\b(tree canopy|street trees?|urban forest\\w*|green roofs?|urban trees|tree planting)\\b"
+ },
+ "core": ["heat", "cooling"], "include_at": 12, "maybe_at": 3
+}

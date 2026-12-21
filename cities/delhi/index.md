@@ -1,6 +1,6 @@
 Title: Extreme heat in Delhi: plans, cycles and who is at work | Common Shade
 Address: https://beattheheat.asia/cities/delhi/
-Updated: 2026-12-20
+Updated: 2026-12-21
 Licence: CC BY 4.0
 
 > A capital of extreme pre-monsoon heat, street trade and falling groundwater. Heat plan: heat plan in force.
@@ -442,7 +442,7 @@ Plans and law, warnings, rules for heat at work, cooling, money and other cities
 
 - Can people who work outdoors or in hot workplaces take a break in the hottest hours without losing income? (Common Shade's question, asked because this page describes the invisible-deaths loop and the heat credit squeeze)
 - Where can people get safe drinking water in the hottest hours, and who pays for it? (Common Shade's question, asked because this page describes the groundwater loop)
-- Who looks after shade, trees and water points once they are in place, and who pays for that? (Common Shade's question, asked because this page describes the dying-green loop)
+- After a hot shift, where can workers cool down, and what work still awaits them at home? (Common Shade's question, asked because this page describes the heat credit squeeze)
 
 ### Sources
 
