@@ -1,6 +1,6 @@
 Title: A fallback funding layer when an index misses real harm
 Address: https://beattheheat.asia/solutions/nonphysical_basis_risk_fallback/
-Updated: 2026-12-15
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Provide an explicit non-index route for eligible harm that a forecast or insurance trigger fails to capture.

@@ -1,6 +1,6 @@
 Title: Symphony: evaporative coolers
 Address: https://beattheheat.asia/heat-economy/businesses/symphony/
-Updated: 2026-12-12
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Direct evaporative room/desert coolers; it also sells tower fans.

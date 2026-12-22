@@ -1,6 +1,6 @@
 Title: Shelter and cooling for livestock: Living Knowledge
 Address: https://beattheheat.asia/living-knowledge/family/animal-shelter/
-Updated: 2026-11-29
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Sheds, shade, water and cooling for animals in heat; animal outcomes say nothing about the people who care for them.

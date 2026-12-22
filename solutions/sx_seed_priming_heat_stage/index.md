@@ -1,6 +1,6 @@
 Title: Seed priming for crops that will meet heat at grain filling
 Address: https://beattheheat.asia/solutions/sx_seed_priming_heat_stage/
-Updated: 2026-12-15
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Treat seed before sowing (soaking or priming with water, zinc, proline or plant extracts) when late sowing will push grain filling into hot weather.

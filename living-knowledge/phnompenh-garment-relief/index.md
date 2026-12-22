@@ -1,6 +1,6 @@
 Title: Water, fans and water over the head among garment workers in Phnom Penh: Living Knowledge
 Address: https://beattheheat.asia/living-knowledge/phnompenh-garment-relief/
-Updated: 2026-11-30
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Women garment workers in three Phnom Penh factories most often coped with heat by drinking more water; some rested in front of a fan or poured water over their heads. Air-conditioned rooms were reserved for offices and meetings, and piece-rate contracts kept workers at their mach

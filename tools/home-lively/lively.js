@@ -1,4 +1,4 @@
-/* The browser half of tools/home-lively/build.js: sample records behind the evidence bars, the pulse on the security
+/* The browser half of tools/home-lively/build.js: sample records behind the evidence bars, the links on the security
    card, and a snapshot of any city in the live ticker. Everything stays in the browser: the snapshot reads the readings
    the ticker already saved (localStorage "bth-live-v1"), and the samples come from /home-lively.json on this site. */
 (function () {
@@ -9,7 +9,7 @@
   var F = function (t) { var a = arguments; return String(t).replace(/\{(\d)\}/g, function (m, i) { return a[+i + 1]; }); };
   var $ = function (s, r) { return (r || document).querySelector(s); }, $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
 
-  /* 1. the security card's pulse plays once, the first time the card is seen, and again on hover or focus */
+  /* 1. the security card's links draw themselves once, the first time the card is seen */
   var flow = $(".lv-svg--flow");
   if (flow && !reduce && "IntersectionObserver" in window) {
     var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { flow.classList.add("is-seen"); io.disconnect(); } }); }, { threshold: 0.6 });
@@ -35,8 +35,7 @@
       while (li.firstChild) b.appendChild(li.firstChild); li.appendChild(b);
       b.addEventListener("click", function () { show(li.getAttribute("data-lv"), b); });
     });
-    $$(".hp-bar li[data-lv]", fig).forEach(function (seg) { seg.addEventListener("click", function () { var k = seg.getAttribute("data-lv"), b = $('.lv-key[data-lv="' + k + '"]', fig); if (b) b.click(); }); });
-    function press(b) { $$(".lv-key", fig).forEach(function (x) { x.setAttribute("aria-pressed", String(x === b)); }); $$(".hp-bar li", fig).forEach(function (s) { s.classList.toggle("is-on", !!b && s.getAttribute("data-lv") === (b && b.getAttribute("data-lv"))); }); }
+    function press(b) { $$(".lv-key", fig).forEach(function (x) { x.setAttribute("aria-pressed", String(x === b)); }); }
     function close() { box.hidden = true; box.innerHTML = ""; var b = open; open = null; press(null); if (b) b.focus(); }
     function show(k, b) {
       if (open === b) { close(); return; }

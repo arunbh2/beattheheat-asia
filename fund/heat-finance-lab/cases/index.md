@@ -1,6 +1,6 @@
 Title: Six financing challenges · The Heat Finance Lab
 Address: https://beattheheat.asia/fund/heat-finance-lab/cases/
-Updated: 2026-12-16
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Six fictional teaching cases for climate project finance: a market, a school, cold storage, a factory, rented housing and heat warnings with insurance.

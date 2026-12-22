@@ -1,6 +1,6 @@
 Title: Oizom - weather monitoring: heat sensors
 Address: https://beattheheat.asia/heat-economy/businesses/oizom/
-Updated: 2026-12-12
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Automatic weather stations measuring temperature and wind, alongside air quality monitors.

@@ -1,6 +1,6 @@
 Title: IMD extended range forecast: Heat Tool Finder
 Address: https://beattheheat.asia/heat-tools/imd_erf/
-Updated: 2026-12-10
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > IMD extended range forecast (India Meteorological Department) helps you prepare for el niño and seasonal risk. Important limit: Weeks ahead are less certain than days ahead; local action follows the district warning.

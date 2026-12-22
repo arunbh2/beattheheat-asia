@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Common Shade: checks the homepage (tools/build-home.js). Fails, naming what to do, when:
-//  - the map snapshot (tools/home-map/map.svg) no longer matches the map's data (a consequence, break point or link
+//  - the captured positions (tools/home-map/geometry.json) no longer match the map's data (a consequence, break point or link
 //    added or removed since the capture): rerun node tools/home-map/render.js against a local server
 //  - a number on the page is not the build's figure (counts.json, data.js), or a link points to a page that does not exist
 //  - the old homepage's addresses no longer forward to /story/, or the story lost its map, its acts or its day
@@ -11,19 +11,27 @@ const fs = require("fs"), path = require("path"), vm = require("vm");
 const ROOT = path.join(__dirname, ".."), bad = [];
 const html = fs.readFileSync(path.join(ROOT, "index.html"), "utf8");
 const story = fs.readFileSync(path.join(ROOT, "story", "index.html"), "utf8");
-const svg = fs.readFileSync(path.join(__dirname, "home-map", "map.svg"), "utf8");
+const GEO = JSON.parse(fs.readFileSync(path.join(__dirname, "home-map", "geometry.json"), "utf8"));
+const T0 = require("./home-text.js");
 const ctx = {}; vm.createContext(ctx);
 vm.runInContext(fs.readFileSync(path.join(ROOT, "data.js"), "utf8") + ";Object.assign(this,{SYSTEMS,CONSEQUENCES,LOOPS,LEVERS,HEATWAVE_DAY})", ctx);
 const C = require("./site-counts.js").all(), n = x => Number(x).toLocaleString("en-GB");
 
 // 1. the map snapshot against the data
-const meta = JSON.parse((svg.match(/^<!--home-map (\{.*\})-->/) || [, "{}"])[1]);
+const keys = o => Array.isArray(o) ? o.map(x => x.id || x) : Object.keys(o || {}), meta = { nodes: keys(GEO.nodes), levers: keys(GEO.levers) };
 const want = new Set(["heat", ...ctx.SYSTEMS.map(s => s.id), ...ctx.CONSEQUENCES.map(c => c.id)]), got = new Set(meta.nodes || []);
 const lev = new Set(ctx.LEVERS.map(l => l.id)), gotL = new Set(meta.levers || []);
 const diff = (a, b) => [...a].filter(x => !b.has(x));
 if (diff(want, got).length || diff(got, want).length) bad.push(`the homepage map shows different dots from the data (missing ${diff(want, got).join(", ") || "none"}; extra ${diff(got, want).join(", ") || "none"}). Run node tools/home-map/render.js, then rebuild.`);
 if (diff(lev, gotL).length || diff(gotL, lev).length) bad.push(`the homepage map shows different break points from the data (missing ${diff(lev, gotL).join(", ") || "none"}; extra ${diff(gotL, lev).join(", ") || "none"}). Run node tools/home-map/render.js, then rebuild.`);
-if (!html.includes('<svg class="hm"')) bad.push("index.html has no map: rebuild with node tools/build-static.js");
+const mapAt = html.indexOf('<svg class="hm"'), map = mapAt < 0 ? "" : html.slice(mapAt, html.indexOf("</svg>", mapAt));
+if (!map) bad.push("index.html has no map: rebuild with node tools/build-static.js");
+else {
+  // each path a reader can follow is on the map, and every stop it names is a dot the data holds
+  Object.entries(T0.MAP.paths).map(([id, p]) => Object.assign({ id }, p)).forEach(p => { if (!map.includes(`hr-${p.id}`)) bad.push(`the map does not draw the path "${p.id}" (MAP.paths in tools/home-text.js): rebuild`);
+    p.stops.forEach(([s]) => { if (!got.has(s)) bad.push(`the path "${p.id}" stops at "${s}", which is not on the map`); });
+    if (!html.includes(`data-ex="${p.id}"`)) bad.push(`the path "${p.id}" has no sentence under the map: rebuild`); });
+}
 
 // 2. numbers come from the build
 const nums = [...html.matchAll(/class="hp-num">([\d,]+)</g)].map(m => m[1]);
@@ -33,7 +41,20 @@ if (!html.includes(`${ctx.CONSEQUENCES.length} consequences`)) bad.push(`the map
 const fs2 = require("fs"), P2 = require("path");
 [["sources/index.html", `${n(C.sources)} sources`], ["for-ai/index.html", `${n(C.sources)} sources`]].forEach(([f, want]) => {
   const t = fs2.readFileSync(P2.join(__dirname, "..", f), "utf8"); if (!t.includes(want)) bad.push(`${f} does not show "${want}", the homepage's figure from counts.json: rebuild`); });
-if (!html.includes(`a part of all ${n(C.sources)} sources cited`)) bad.push(`the word-for-word chart does not say it covers part of all ${n(C.sources)} sources: rebuild`);
+// the records the word check read and the sources the site cites are two populations: neither holds the other, so the
+// chart never reads as "X of all the sources cited"
+const addr = u => String(u || "").replace(/^https?:\/\/(www\.)?/, "").replace(/[#].*$/, "").replace(/\/$/, "").toLowerCase();
+const stagedU = new Set(), inbox = path.join(ROOT, "data", "inbox");
+fs.readdirSync(inbox).forEach(b => { const f = path.join(inbox, b, "sources.json"); if (!fs.existsSync(f)) return; const j = JSON.parse(fs.readFileSync(f, "utf8")); (Array.isArray(j) ? j : j.sources || []).forEach(s => s && s.url && stagedU.add(addr(s.url))); });
+const src = fs.readFileSync(path.join(ROOT, "sources", "index.html"), "utf8"), citedU = new Set([...src.matchAll(/href="(https?:[^"]+)"/g)].map(m => addr(m[1].replace(/&amp;/g, "&"))));
+if (stagedU.size > 500 && ![...stagedU].some(u => !citedU.has(u))) bad.push("every record in the word check is now a cited source: the chart's note (EVID in tools/home-text.js) can say so");
+if (![...citedU].some(u => !stagedU.has(u))) bad.push("every cited source is now in the word check: the chart's note (EVID in tools/home-text.js) can say so");
+if (!html.includes(`Counted separately: ${n(C.sources)} sources are cited across the site`)) bad.push(`the word-for-word chart does not keep the ${n(C.sources)} sources cited apart from the records it read: rebuild`);
+if (/part of all [\d,]+ sources|of the [\d,]+ sources (?:cited )?passed/.test(html)) bad.push("the word-for-word chart reads its records as a share of the sources cited; they are two populations");
+// the market drawing tells the truth about its light: the customer is in the canopy's shade, the vendor is not
+const MK = require("./home-draw/market.js"), sh = k => MK.shade(MK.people[k].x, MK.people[k].y);
+if (!sh("customer") || sh("vendor")) bad.push(`the market drawing no longer matches its caption: customer in shade ${sh("customer")}, vendor in shade ${sh("vendor")} (tools/home-draw/market.js)`);
+if (fs.readFileSync(path.join(ROOT, "images", "home", "market-shade.svg"), "utf8") !== MK.svg()) bad.push("images/home/market-shade.svg is not what tools/home-draw/market.js draws: rebuild");
 if (!/id="day"[^>]*data-invite-after/.test(html)) bad.push("the day band lost data-invite-after, so the invitation could cover the sector cards: rebuild");
 if (!html.includes(`of the ${n(C.studies)} studies`)) bad.push(`the evidence chart does not count ${n(C.studies)} studies: rebuild`);
 
@@ -56,7 +77,7 @@ if (/src="\/(data|script)\.js/.test(html)) bad.push("index.html loads data.js or
 if (!/data-goatcounter-click="home-/.test(html)) bad.push("the homepage's doors carry no data-goatcounter-click names");
 const kb = Buffer.byteLength(html) / 1024;
 // 220 KB since the Heat Clock (the owner's decision, 13 December 2026: the homepage may go over 200 KB)
-if (kb > 220) bad.push(`index.html is ${Math.round(kb)} KB: keep it under 220 KB (the map is inlined; check tools/home-map/map.svg)`);
+if (kb > 220) bad.push(`index.html is ${Math.round(kb)} KB: keep it under 220 KB (the map is inlined; check tools/home-map/draw.js)`);
 
 // 6. every hour of A day in the heat carries a fact, and each fact added on 13 December 2026 rests on terms the source
 //    check found in a staged source at the same address (tools/source-gate.js); the earlier facts predate staging

@@ -1,6 +1,6 @@
 Title: Use Common Shade with your own AI
 Address: https://beattheheat.asia/use-with-ai/
-Updated: 2026-12-06
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Evidence packs on extreme heat in South and Southeast Asia, one plain-text file per country, vicious cycle and action, to load into the AI assistant or notebook tool you already use.

@@ -1,6 +1,6 @@
 Title: A Livable Future, read for action
 Address: https://beattheheat.asia/a-livable-future/
-Updated: 2026-12-21
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > The World Bank's 2026 report A Livable Future, read for action: its findings on heat, jobs and growth in South Asia's cities with their limits, the fifteen interventions mapped to Common Shade, where to start, and the studies behind it.

@@ -1,6 +1,6 @@
 Title: National cooling action plans and cross-sector implementation roadmaps
 Address: https://beattheheat.asia/solutions/system_national_cooling_action_plans/
-Updated: 2026-12-15
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Bring building demand, refrigeration, efficiency, refrigerant transition and institutional responsibilities into a coordinated national strategy; a plan is…

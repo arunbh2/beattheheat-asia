@@ -1,6 +1,6 @@
 Title: Bio-based phase-change thermal storage in wall panels (emerging)
 Address: https://beattheheat.asia/solutions/passive_bio_pcm_wall/
-Updated: 2026-12-15
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > A phase-change material absorbs heat while melting and releases it while solidifying.

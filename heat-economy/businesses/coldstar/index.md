@@ -1,6 +1,6 @@
 Title: ColdStar Logistics: cold storage for food and medicine
 Address: https://beattheheat.asia/heat-economy/businesses/coldstar/
-Updated: 2026-12-12
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Cold storage, refrigerated transport and monitored handling for food, retail and healthcare across India.

@@ -1,6 +1,6 @@
 Title: Extreme heat in Jalgaon: plans, cycles and who is at work | Common Shade
 Address: https://beattheheat.asia/cities/jalgaon/
-Updated: 2026-12-21
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > A Khandesh city whose new climate action plan proposes passing a heat action plan. Heat plan: parts in place, no full plan found.

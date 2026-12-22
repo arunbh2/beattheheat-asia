@@ -1,6 +1,6 @@
 Title: Greentech Knowledge Solutions: cooler building design
 Address: https://beattheheat.asia/heat-economy/businesses/greentech-knowledge/
-Updated: 2026-12-12
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Consultancy on passive cooling: external shading, insulation, natural ventilation and low-energy cooling.

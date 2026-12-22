@@ -1,6 +1,6 @@
 Title: Efficient variable-speed/inverter room air conditioner
 Address: https://beattheheat.asia/solutions/active_efficient_inverter_room_ac/
-Updated: 2026-12-15
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > A compressor-driven refrigerant circuit moves indoor heat outdoors.

@@ -1,6 +1,6 @@
 Title: Extreme heat in Surabaya: plans, cycles and who is at work | Common Shade
 Address: https://beattheheat.asia/cities/surabaya/
-Updated: 2026-12-21
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Indonesia’s second city, long known for its heat, which put in public parks where others put in buildings. Heat plan: no published city heat plan found.

@@ -1,6 +1,6 @@
 Title: Demand response and scheduled flexible loads to relieve heat-period peaks
 Address: https://beattheheat.asia/solutions/system_demand_flexibility/
-Updated: 2026-12-15
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Operators shift flexible electricity use away from constrained hours or reward reductions, preserving grid headroom.

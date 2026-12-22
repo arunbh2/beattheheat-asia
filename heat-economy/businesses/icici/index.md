@@ -1,6 +1,6 @@
 Title: ICICI Lombard - Heat Index Cover: heat insurance
 Address: https://beattheheat.asia/heat-economy/businesses/icici/
-Updated: 2026-12-12
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Heat Index Cover described for women associated with SEWA in its FY2025 ESG report.

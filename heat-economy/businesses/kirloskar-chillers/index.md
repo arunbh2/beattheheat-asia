@@ -1,6 +1,6 @@
 Title: Kirloskar Chillers: shared cooling networks
 Address: https://beattheheat.asia/heat-economy/businesses/kirloskar-chillers/
-Updated: 2026-12-12
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Centrifugal, screw and scroll chillers and heat pumps for hospitals, airports, data centres and industry, with rental chillers.

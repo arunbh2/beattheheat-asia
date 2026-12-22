@@ -1,6 +1,6 @@
 Title: Orient Electronics - Pakistan air conditioning: efficient air conditioning
 Address: https://beattheheat.asia/heat-economy/businesses/orient-pk/
-Updated: 2026-12-12
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Inverter air conditioners for the Pakistan market.

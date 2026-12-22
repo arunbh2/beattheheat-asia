@@ -1,6 +1,6 @@
 Title: Lessons from Asia’s heatwaves, 1998–2026 | Common Shade one-pager
 Address: https://beattheheat.asia/print/heatwaves/
-Updated: 2026-12-21
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > 10 heatwaves across South and Southeast Asia: what they cost, what changed afterwards, and what they teach.
@@ -55,7 +55,7 @@ Recorded deaths are a floor, not a total: many heat deaths are never counted as 
 
 Common Shade is in beta, currently at beattheheat.asia. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
 
-**Licence:** © Common Shade contributors. Shared under Creative Commons Attribution 4.0 (CC BY 4.0, creativecommons.org/licenses/by/4.0): you may copy, adapt, translate and share this sheet, with credit to Common Shade and a link to beattheheat.asia. Sources cited remain their owners’. Printed from the map’s data on 2026-12-21; check the live page for updates.
+**Licence:** © Common Shade contributors. Shared under Creative Commons Attribution 4.0 (CC BY 4.0, creativecommons.org/licenses/by/4.0): you may copy, adapt, translate and share this sheet, with credit to Common Shade and a link to beattheheat.asia. Sources cited remain their owners’. Printed from the map’s data on 2026-12-22; check the live page for updates.
 
 beattheheat.asia/story/#heatwaves
 

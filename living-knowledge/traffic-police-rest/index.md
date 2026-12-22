@@ -1,6 +1,6 @@
 Title: Rest breaks, lassi and buttermilk among Ahmedabad's traffic police, with no extra breaks in the heat season: Living Knowledge
 Address: https://beattheheat.asia/living-knowledge/traffic-police-rest/
-Updated: 2026-11-30
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Traffic police at four Ahmedabad junctions, measured above recommended heat limits in June and July 2015, said they cope with heat exhaustion by resting (94%) and by drinking a cold drink like lassi or buttermilk (31%). No extra breaks were set for the heat season, half said wate

@@ -16,81 +16,72 @@ const G = require("../source-gate.js");
 function tpl(o) { const r = {}; for (const k in o) { const v = o[k]; r[k] = typeof v === "function" ? v("{0}", "{1}") : v && typeof v === "object" ? tpl(v) : v; } return r; }
 module.exports = function lively({ D, C, L, esc, ROOT, V, S, G: GATE, ORDER }) {
   const held = [], visuals = {};
-  const W = 240, H = 64;
-  const svg = (inner, cls = "") => `<svg class="lv-svg${cls ? " " + cls : ""}" viewBox="0 0 ${W} ${H}" aria-hidden="true" focusable="false">${inner}</svg>`;
-  const txt = (x, y, s, anchor = "middle", cls = "") => `<text x="${x}" y="${y}" text-anchor="${anchor}"${cls ? ` class="${cls}"` : ""}>${esc(s)}</text>`;
-  const tint = p => `color-mix(in srgb, var(--ink) ${p}%, var(--canvas))`;
+  // one frame for all six (320 x 150, text at 13 to 14 units so it stays readable at 320px), six different forms: each
+  // form follows what its figure is. Words that qualify it (projection, illustrative, on record) are the caption's label.
+  const svg = (inner, cls = "") => `<svg class="lv-svg${cls ? " " + cls : ""}" viewBox="0 0 320 150" aria-hidden="true" focusable="false">${inner}</svg>`;
+  const txt = (x, y, s, cls = "", anchor = "") => `<text x="${x}" y="${y}"${anchor ? ` text-anchor="${anchor}"` : ""}${cls ? ` class="${cls}"` : ""}>${esc(s)}</text>`;
+  const f1 = v => +v.toFixed(1), cap = (c, t) => [c.k, t || c.t];
 
-  // 1. the cooling trap: the projection the source check found, as two points on a dashed line
+  // 1. the cooling trap: the projection the source check found, as two bars from zero; dashed, since neither is observed
   (() => {
     const id = "nx-iecc-ac-paper", term = "AC-driven peak demand could reach 120 GW by 2030 and 180 GW by 2035";
     const m = G.found(id, [term]) && term.match(/(\d+) GW by (\d{4}) and (\d+) GW by (\d{4})/);
     if (!m) return held.push("cooling trap: the projection's terms are not confirmed");
-    const [, a, y1, b, y2] = m, x0 = 20, x1 = 150, ya = 40, yb = 14;
-    visuals["/understand/cooling-trap/"] = { cap: L.cap.cooling(a, b, y1, y2), svg: svg(
-      `<line x1="8" y1="62" x2="232" y2="62" class="lv-base"/><line x1="${x0}" y1="${ya}" x2="${x1}" y2="${yb}" class="lv-proj"/>` +
-      `<circle cx="${x0}" cy="${ya}" r="5" class="lv-hot"/><circle cx="${x1}" cy="${yb}" r="5" class="lv-hot"/>` +
-      txt(x0 + 8, ya + 15, `${a} GW · ${y1}`, "start", "lv-num") + txt(x1 + 11, yb + 4, `${b} GW · ${y2}`, "start", "lv-num")) };
+    const rows = [[m[2], +m[1]], [m[4], +m[3]]], top = Math.max(...rows.map(r => r[1])), w = 196;
+    visuals["/understand/cooling-trap/"] = { cap: cap(L.cap.cooling), svg: svg(rows.map(([y, v], i) => { const yy = 18 + i * 58;
+      return txt(0, yy + 27, y, "lv-lab") + `<rect x="44" y="${yy}" width="${f1(w * v / top)}" height="42" class="lv-proj"/>` + txt(44 + w * v / top + 8, yy + 28, `${v} GW`, "lv-big"); }).join("") + `<path d="M44 10V126" class="lv-axis"/>` + txt(44, 144, "0", "", "middle")) };
   })();
 
-  // 2. food, seeds and cold chains: the chain, with the packhouse the source counts marked
+  // 2. food, seeds and cold chains: four places a harvest passes, with the packhouse the source counts brought forward
   (() => {
     const id = "agri-2025-nccd-cold-chain-transition", term = "which recorded 249 packhouses at that time";
     const line = (fs.readFileSync(path.join(__dirname, "..", "system-lenses-text.js"), "utf8").match(/recorded (\d+) packhouses in (\d{4})/) || []);
     const n = (term.match(/(\d+) packhouses/) || [])[1];
     if (!G.found(id, [term]) || !line[1] || line[1] !== n) return held.push("food: the packhouse count is not confirmed, or the page line and the checked term differ");
-    const xs = [14, 84, 156, 226], y = 22, at = ["start", "middle", "middle", "end"], dx = [-6, 0, 0, 6];
-    visuals["/understand/food-and-agriculture/"] = { cap: L.cap.food(n, line[2]), svg: svg(
-      `<line x1="${xs[0]}" y1="${y}" x2="${xs[3]}" y2="${y}" class="lv-link"/>` +
-      xs.map((x, i) => `<circle cx="${x}" cy="${y}" r="${i === 1 ? 9 : 6}" class="${i === 1 ? "lv-hot" : "lv-node"}"/>` + txt(x + dx[i], 52, L.chain[i], at[i], i === 1 ? "lv-strong" : "")).join("")) };
+    visuals["/understand/food-and-agriculture/"] = { cap: cap(L.cap.food, L.cap.food.t(line[2])), svg: svg(
+      `<path d="M0 118H320" class="lv-axis"/><path d="M4 118q8 -20 16 0M20 118q8 -26 16 0M36 118q8 -20 16 0M12 104v-16M28 100v-20M44 104v-16M12 94l-6 -6M12 94l6 -6M28 88l-7 -7M28 88l7 -7M44 94l-6 -6M44 94l6 -6" class="lv-line"/>` +
+      `<path d="M82 118V76L118 56L154 76V118Z" class="lv-hotbox"/><path d="M104 118V92H132V118M90 82H146" class="lv-line"/>` +
+      `<path d="M190 118V78H238V118M190 78l6 -8h36l6 8M200 118V92h28v26M214 98v14M208 101l12 8M220 101l-12 8" class="lv-line"/>` +
+      `<path d="M270 118V86M314 118V86M266 86h52l-6 -14h-40zM274 104h36" class="lv-line"/><g class="lv-line lv-arr">${[[58, 16], [162, 18], [246, 14]].map(([x, w]) => `<path d="M${x} 108h${w}" marker-end="url(#lv-a)"/>`).join("")}</g><defs><marker id="lv-a" viewBox="0 0 8 8" refX="6" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0l8 4-8 4z"/></marker></defs>` +
+      txt(118, 42, n, "lv-huge", "middle") + [[26, 0], [118, 1], [214, 2], [292, 3]].map(([x, i]) => txt(x, 140, L.chain[i], i === 1 ? "lv-lab" : "", "middle")).join("")) };
   })();
 
-  // 3. heat and security: an illustration, labelled so, of a failure travelling along four links; the pulse plays once
-  (() => {
-    const xs = [14, 84, 156, 226], y = 22, at = ["start", "middle", "middle", "end"], dx = [-6, 0, 0, 6];
-    visuals["/heat-and-security/"] = { cap: L.cap.security, svg: svg(
-      `<line x1="${xs[0]}" y1="${y}" x2="${xs[3]}" y2="${y}" class="lv-link"/>` +
-      xs.map((x, i) => `<circle cx="${x}" cy="${y}" r="6" class="lv-node"/>` + txt(x, 52, L.flow[i])).join("") +
-      `<circle cx="${xs[0]}" cy="${y}" r="6" class="lv-pulse"/>`, "lv-svg--flow") };
-  })();
+  // 3. heat and security: an illustration, labelled so: one failure and the three services that lean on it. The links draw
+  // themselves once when first seen; without motion they are simply there
+  visuals["/heat-and-security/"] = { cap: cap(L.cap.security), svg: svg(
+    `<path d="M20 116L34 52H46L60 116M26 90H54M31 68H49M22 52H58M24 60v-8M56 60v-8M34 52L49 68M46 52L31 68M31 68L54 90M49 68L26 90M26 90L60 116M54 90L20 116" class="lv-line"/>` + txt(40, 140, L.flow[0], "lv-lab", "middle") +
+    [24, 74, 124].map((y, i) => `<path d="M70 ${84 + (i - 1) * 6}C120 ${84 + (i - 1) * 6} 130 ${y} 178 ${y}" pathLength="1" class="lv-dep"/><path d="M178 ${y - 6}l11 6l-11 6z" class="lv-tip"/>` + txt(238, y + 5, L.flow[i + 1], "lv-lab")).join("") +
+    `<path d="M212 10c-7 10 -10 14 -10 19a10 10 0 0 0 20 0c0 -5 -3 -9 -10 -19M207 62h10v8h8v10h-8v8h-10v-8h-8v-10h8zM199 114h26v22h-26zM199 121h26M209 114v7M215 114v7" class="lv-line"/>`, "lv-svg--flow") };
 
-  // 4. public finance: the review of plans, one cell per plan, from the record the map already shows
+  // 4. public finance: the review of plans, one page per plan, from the record the map already shows
   (() => {
     const st = JSON.parse(fs.readFileSync(path.join(ROOT, "data", "core", "STALLS.json"), "utf8")).find(s => s.id === "money");
     const m = st && st.fact.match(/Of the (\d+) plans, (\d+) discussed funding/), y = st && (st.source.label.match(/(\d{4})/) || [])[1];
     if (!m || !y) return held.push("public finance: the review's figures are no longer in STALLS (money)");
-    const n = +m[1], k = +m[2], gap = 2, w = (W - 16 - gap * (n - 1)) / n;
-    visuals["/fund/public-finance/"] = { cap: L.cap.finance(k, n, y), svg: svg(
-      Array.from({ length: n }, (_, i) => `<rect x="${(8 + i * (w + gap)).toFixed(2)}" y="12" width="${w.toFixed(2)}" height="28" rx="1" class="${i < k ? "lv-on" : "lv-off"}"/>`).join("") +
-      txt(8, 58, `${k}`, "start", "lv-num") + txt(W - 8, 58, `${n}`, "end", "lv-num lv-soft")) };
+    const n = +m[1], k = +m[2], per = Math.ceil(n / 3), g = 320 / per, F = L.cap.finance;
+    visuals["/fund/public-finance/"] = { cap: cap(F, F.t(n, y)), svg: svg(Array.from({ length: n }, (_, i) => { const x = f1((i % per) * g + 1), yy = 2 + Math.floor(i / per) * 36;
+      return `<path d="M${x} ${yy}h13l6 6v22h-19z" class="${i < k ? "lv-on" : "lv-off"}"/>`; }).join("") +
+      txt(0, 138, String(k), "lv-huge") + txt(String(k).length * 17 + 6, 138, F.on, "lv-lab") + txt(178, 138, String(n - k), "lv-big") + txt(178 + String(n - k).length * 11 + 6, 138, F.off)) };
   })();
 
-  // 5. banks, microfinance and regulators: every document the lens reads, one dot each, by who wrote it (never a score)
+  // 5. banks, microfinance and regulators: every document the lens reads, one dot each, a row for each kind of author
   (() => {
     const all = JSON.parse(fs.readFileSync(path.join(ROOT, "data", "static", "finance-and-banking-sources.json"), "utf8")).sources
       .filter(s => /\/fund\/banks-regulators\/$/.test(s.page));
     if (!all.length) return held.push("banks: no documents for the lens in finance-and-banking-sources.json");
-    const kinds = [...new Set(all.map(s => s.kind))], TONE = [100, 60, 32];
-    let x = 10, dots = "";
-    const r = 3.4, step = Math.min(8.2, (W - 20 - (kinds.length - 1) * 12) / all.length);
-    kinds.forEach((k, ki) => { all.filter(s => s.kind === k).forEach(s => { const ok = s.check === "checked";
-      dots += `<circle cx="${x.toFixed(2)}" cy="22" r="${r}" style="${ok ? `fill:${tint(TONE[ki] || 32)}` : `fill:none;stroke:${tint(TONE[ki] || 32)}`}"/>`; x += step; });
-      const cnt = all.filter(s => s.kind === k).length;
-      dots += txt((x - step - (cnt - 1) * step / 2).toFixed(2), 52, String(cnt), "middle", "lv-num"); x += 12; });
-    const parts = kinds.map(k => `${all.filter(s => s.kind === k).length} ${k.toLowerCase()}`).join(", ");
-    visuals["/fund/banks-regulators/"] = { cap: L.cap.banks(parts, all.filter(s => s.check === "checked").length), svg: svg(dots) };
+    const kinds = [...new Set(all.map(s => s.kind))].map(k => [k, all.filter(s => s.kind === k).length]), top = Math.max(...kinds.map(k => k[1])), step = Math.min(15, 286 / top);
+    visuals["/fund/banks-regulators/"] = { cap: cap(L.cap.banks, L.cap.banks.t(all.filter(s => s.check === "checked").length, all.length)), svg: svg(kinds.map(([k, c], i) => { const y = 14 + i * 49;
+      return txt(0, y, k, "lv-lab") + Array.from({ length: c }, (_, j) => `<circle cx="${f1(6 + j * step)}" cy="${y + 16}" r="5" class="lv-on"/>`).join("") + txt(f1(6 + (c - 1) * step + 14), y + 21, String(c), "lv-big"); }).join("")) };
   })();
 
-  // 6. private capital and markets: the risk-finance schemes on record, by whether a payout was traced
+  // 6. private capital and markets: the risk-finance schemes on record, one tick each, by whether a payout was traced
   (() => {
-    const R = require("../riskfin-data.js"), sc = R.schemes, order = ["paid", "activated", "never", "unknown"];
+    const sc = require("../riskfin-data.js").schemes, KNOWN = ["paid", "activated", "never", "unknown"], Q = L.cap.capital;
     if (sc.length !== C.schemes) return held.push(`private capital: riskfin has ${sc.length} schemes, counts.json says ${C.schemes}`);
-    const cnt = order.map(o => sc.filter(s => s.paid === o).length);
-    if (cnt.reduce((a, b) => a + b, 0) !== sc.length) return held.push("private capital: a scheme has a payout state outside PAYS");
-    const fill = ["var(--ink)", tint(52), tint(32), "var(--line)"];
-    let x = 8, segs = ""; const span = W - 16;
-    cnt.forEach((c, i) => { const w = span * c / sc.length; if (w) segs += `<rect x="${x.toFixed(2)}" y="14" width="${Math.max(0, w - 2).toFixed(2)}" height="22" rx="2" style="fill:${fill[i]}"/>`; x += w; });
-    visuals["/fund/private-capital/"] = { cap: L.cap.capital(cnt[0], sc.length), svg: svg(segs + txt(8, 56, String(cnt[0]), "start", "lv-num") + txt(W - 8, 56, String(sc.length), "end", "lv-num lv-soft")) };
+    if (sc.some(s => !KNOWN.includes(s.paid))) return held.push("private capital: a scheme has a payout state outside PAYS");
+    const paid = sc.filter(s => s.paid === "paid").length, per = Math.ceil(sc.length / 2), g = 320 / per, tick = (a, b) => { let d = ""; for (let i = a; i < b; i++) d += `M${f1((i % per) * g + 2)} ${4 + Math.floor(i / per) * 48}v36`; return d; };
+    visuals["/fund/private-capital/"] = { cap: cap(Q, Q.t(sc.length)), svg: svg(`<path d="${tick(0, paid)}" class="lv-tick"/><path d="${tick(paid, sc.length)}" class="lv-tick lv-tick--no"/>` +
+      txt(0, 138, String(paid), "lv-huge") + txt(String(paid).length * 17 + 6, 138, Q.on, "lv-lab") + txt(178, 138, String(sc.length - paid), "lv-big") + txt(178 + String(sc.length - paid).length * 11 + 6, 138, Q.off)) };
   })();
 
   // the evidence samples: real records only, the same ones the bars count, in a fixed order that changes only with the data

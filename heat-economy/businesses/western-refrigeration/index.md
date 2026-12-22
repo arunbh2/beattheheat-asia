@@ -1,6 +1,6 @@
 Title: Western Refrigeration: cold storage for food and medicine
 Address: https://beattheheat.asia/heat-economy/businesses/western-refrigeration/
-Updated: 2026-12-12
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Commercial refrigeration, including visi coolers, deep freezers and medical refrigeration.

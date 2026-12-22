@@ -1,6 +1,6 @@
 Title: Local ways of passing on heat warnings: Living Knowledge
 Address: https://beattheheat.asia/living-knowledge/family/local-warning/
-Updated: 2026-11-29
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Village and community channels that turn an official warning into local action. Reach depends on who has phones and who is in the group.

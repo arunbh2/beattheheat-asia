@@ -1,6 +1,6 @@
 Title: Arashi - fans: efficient fans
 Address: https://beattheheat.asia/heat-economy/businesses/arashi/
-Updated: 2026-12-12
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Stand, wall, desk and multi-purpose fans for Indonesian homes.

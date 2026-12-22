@@ -1,6 +1,6 @@
 Title: Saint-Gobain - India thermal-comfort materials: cooler building design
 Address: https://beattheheat.asia/heat-economy/businesses/saintgobain/
-Updated: 2026-12-12
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Building materials and glazing/insulation-related thermal-comfort solutions documented on its India site.

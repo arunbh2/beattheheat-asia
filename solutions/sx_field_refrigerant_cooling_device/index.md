@@ -1,6 +1,6 @@
 Title: Portable refrigerant-based cooling where cold-water immersion is not possible
 Address: https://beattheheat.asia/solutions/sx_field_refrigerant_cooling_device/
-Updated: 2026-12-15
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Equip field medical teams at events, worksites and training grounds with portable refrigerant-based external cooling for exertional hyperthermia where…

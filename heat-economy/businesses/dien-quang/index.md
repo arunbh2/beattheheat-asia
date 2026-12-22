@@ -1,6 +1,6 @@
 Title: Dien Quang - fans: efficient fans
 Address: https://beattheheat.asia/heat-economy/businesses/dien-quang/
-Updated: 2026-12-12
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Rechargeable handheld mini fans that the company presents for people moving about outdoors in hot weather.

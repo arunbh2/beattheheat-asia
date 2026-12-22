@@ -1,6 +1,6 @@
 Title: Worker stop-work rights and heat grievance channels
 Address: https://beattheheat.asia/solutions/nonphysical_stopwork_grievance/
-Updated: 2026-12-15
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Provide an accessible route to pause unsafe work and seek remedy without retaliation.

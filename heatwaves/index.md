@@ -1,6 +1,6 @@
 Title: Heatwaves that shaped South and Southeast Asia, 1998 to 2026 | Common Shade
 Address: https://beattheheat.asia/heatwaves/
-Updated: 2026-12-13
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > 10 major heatwaves across South and Southeast Asia, from Odisha in 1998 to 2026: what happened, what it cost and what changed afterwards. Recorded deaths are a floor, not a total: many heat deaths are never counted as heat deaths. Where no solid count exists, the timeline says so.

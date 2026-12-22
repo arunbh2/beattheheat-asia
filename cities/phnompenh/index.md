@@ -1,6 +1,6 @@
 Title: Extreme heat in Phnom Penh: plans, cycles and who is at work | Common Shade
 Address: https://beattheheat.asia/cities/phnompenh/
-Updated: 2026-12-21
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > A fast-growing capital of garment factories and metal roofs, where the hot season peaks before the rains. Heat plan: no published city heat plan found.

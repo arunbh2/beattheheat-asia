@@ -1,6 +1,6 @@
 Title: Cool-roof policies linked to building permissions and product performance
 Address: https://beattheheat.asia/solutions/system_cool_roof_policy/
-Updated: 2026-12-15
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Use policy and compliance processes to specify roof performance and encourage or require eligible cool-roof installation; this is distinct from the physical…

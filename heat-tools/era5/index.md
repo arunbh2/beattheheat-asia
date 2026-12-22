@@ -1,6 +1,6 @@
 Title: Copernicus ERA5-HEAT: Heat Tool Finder
 Address: https://beattheheat.asia/heat-tools/era5/
-Updated: 2026-12-10
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Copernicus ERA5-HEAT (Copernicus / ECMWF) helps you analyse heat exposure. Important limit: Reanalysis is not a local measurement; outdoor grid estimates do not describe indoor rooms or specific workloads.

@@ -1,6 +1,6 @@
 Title: Extreme heat in Kathmandu: plans, cycles and who is at work | Common Shade
 Address: https://beattheheat.asia/cities/kathmandu/
-Updated: 2026-12-21
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > A valley city warming fast, below the Himalayan ice that feeds South Asia’s rivers. Heat plan: no published city heat plan found.

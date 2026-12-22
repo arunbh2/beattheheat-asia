@@ -1,6 +1,6 @@
 Title: Resting in tree shade at West Bengal brickfields, and who gets to rest after work: Living Knowledge
 Address: https://beattheheat.asia/living-knowledge/brickfield-rest/
-Updated: 2026-11-30
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Female brick carriers and moulders in West Bengal worked until they were fully exhausted, then rested 10 to 15 minutes in the shade of trees before starting again, and slowed their pace as heat rose, which cut their output and income. After work, men went back to rest while women

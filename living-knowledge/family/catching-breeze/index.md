@@ -1,6 +1,6 @@
 Title: Catching the cooling breeze: Living Knowledge
 Address: https://beattheheat.asia/living-knowledge/family/catching-breeze/
-Updated: 2026-11-29
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Turning houses, windows and towers toward the prevailing cool wind so air moves through rooms. Depends on the local wind, on neighbouring buildings, and on whether people can keep openings open.

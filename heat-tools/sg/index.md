@@ -1,6 +1,6 @@
 Title: Singapore Heat Stress Advisory: Heat Tool Finder
 Address: https://beattheheat.asia/heat-tools/sg/
-Updated: 2026-12-10
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Singapore Heat Stress Advisory (Meteorological Service Singapore) helps you check official warnings. Important limit: General-population outdoor advisory; local workplace conditions and occupational requirements need separate assessment.

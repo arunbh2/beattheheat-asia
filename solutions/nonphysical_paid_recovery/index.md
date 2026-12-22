@@ -1,6 +1,6 @@
 Title: Paid rest, shade and drinking-water protocols
 Address: https://beattheheat.asia/solutions/nonphysical_paid_recovery/
-Updated: 2026-12-15
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Make recovery practically usable by linking breaks and facilities to work organisation and pay.

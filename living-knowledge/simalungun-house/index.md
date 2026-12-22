@@ -1,6 +1,6 @@
 Title: Simalungun traditional houses: Living Knowledge
 Address: https://beattheheat.asia/living-knowledge/simalungun-house/
-Updated: 2026-11-30
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Temperature and humidity were measured in a Simalungun traditional house in North Sumatra and compared with a simulation; the authors describe its comfort as optimal but the abstract gives no numbers.

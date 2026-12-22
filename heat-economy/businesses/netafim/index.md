@@ -1,6 +1,6 @@
 Title: Netafim - greenhouse cooling: heat-tolerant farming
 Address: https://beattheheat.asia/heat-economy/businesses/netafim/
-Updated: 2026-12-12
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Climate-controlled greenhouse systems, including cooling systems with pads and fans and screen systems.

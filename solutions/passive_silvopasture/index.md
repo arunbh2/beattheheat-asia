@@ -1,6 +1,6 @@
 Title: Silvopasture: trees integrated with grazing livestock
 Address: https://beattheheat.asia/solutions/passive_silvopasture/
-Updated: 2026-12-15
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Trees shade animals from solar radiation and provide a different grazing microclimate from open pasture.

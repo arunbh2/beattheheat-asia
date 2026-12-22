@@ -1,6 +1,6 @@
 Title: Kenzen: workplace heat safety
 Address: https://beattheheat.asia/heat-economy/businesses/kenzen/
-Updated: 2026-12-12
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Wearable monitoring with predictive insights so employers can intervene before heat stress puts workers at risk.

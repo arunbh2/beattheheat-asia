@@ -1,6 +1,6 @@
 Title: Efficient DC table/pedestal fans, including solar-home-system operation
 Address: https://beattheheat.asia/solutions/active_dc_table_pedestal_fan/
-Updated: 2026-12-15
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Local air movement can be directed at occupied positions; efficient motors reduce power demand, while a solar/battery supply changes electricity access…

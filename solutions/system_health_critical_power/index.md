@@ -1,6 +1,6 @@
 Title: Resilient power for health-facility cooling and cold-chain loads
 Address: https://beattheheat.asia/solutions/system_health_critical_power/
-Updated: 2026-12-15
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Solar and suitably designed backup supply can support essential electrical loads during unreliable power.

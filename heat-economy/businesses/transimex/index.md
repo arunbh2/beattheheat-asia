@@ -1,6 +1,6 @@
 Title: Transimex - cold storage: cold storage for food and medicine
 Address: https://beattheheat.asia/heat-economy/businesses/transimex/
-Updated: 2026-12-12
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Logistics centres with cold and cool storage alongside bonded and distribution warehouses.

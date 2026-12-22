@@ -1,6 +1,6 @@
 Title: SkyCool Systems: power for cooling
 Address: https://beattheheat.asia/heat-economy/businesses/skycool/
-Updated: 2026-12-12
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Radiative-cooling panels and roof products intended to reduce mechanical cooling loads.

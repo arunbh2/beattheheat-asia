@@ -1,6 +1,6 @@
 Title: Hosing and sprinkling dairy buffaloes in Punjab's summers, as wallowing ponds disappear: Living Knowledge
 Address: https://beattheheat.asia/living-knowledge/buffalo-sprinkling/
-Updated: 2026-11-30
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > In Pakistan, farmers spray buffaloes with handheld hoses in summer, partly because the ponds and potholes buffaloes once wallowed in are disappearing. At a research station in Punjab, buffaloes sprinkled five times a day gave 1.6 and 3.2 kg more milk daily than those sprinkled th

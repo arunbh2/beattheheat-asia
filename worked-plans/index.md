@@ -1,6 +1,6 @@
 Title: Worked heat action plans from Asia | Common Shade
 Address: https://beattheheat.asia/worked-plans/
-Updated: 2026-12-13
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > How places in Asia have turned heat risk into a plan: what happened, what they decided, what changed, and who leads each action.

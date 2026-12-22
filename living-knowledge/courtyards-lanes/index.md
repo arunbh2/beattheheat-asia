@@ -1,6 +1,6 @@
 Title: Courtyards, dense lanes and shaded façades in old Rajasthan towns: Living Knowledge
 Address: https://beattheheat.asia/living-knowledge/courtyards-lanes/
-Updated: 2026-11-30
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > In Bikaner's old walled city, narrow streets, internal courtyards and dense building put more of the street and walls in shade than the wide roads of the newer extension. The study describes this but reports no measurements that isolate it.

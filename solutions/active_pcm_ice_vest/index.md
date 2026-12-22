@@ -1,6 +1,6 @@
 Title: PCM or ice-pack cooling vest
 Address: https://beattheheat.asia/solutions/active_pcm_ice_vest/
-Updated: 2026-12-15
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Cold or phase-changing packs absorb body heat through conduction; the cooling supply is finite and needs regenerating.

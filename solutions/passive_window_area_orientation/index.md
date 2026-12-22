@@ -1,6 +1,6 @@
 Title: Climate-responsive window area and placement
 Address: https://beattheheat.asia/solutions/passive_window_area_orientation/
-Updated: 2026-12-15
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Window area and orientation change solar exposure, while openable area affects ventilation potential.

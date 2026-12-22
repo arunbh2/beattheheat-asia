@@ -1,6 +1,6 @@
 Title: Elanpro: drinking water in the heat
 Address: https://beattheheat.asia/heat-economy/businesses/elanpro/
-Updated: 2026-12-12
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Commercial stainless steel water coolers, alongside commercial refrigeration and pharmacy and vaccine coolers.

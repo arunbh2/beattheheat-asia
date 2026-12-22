@@ -1,6 +1,6 @@
 Title: Indonesia: heat country snapshot
 Address: https://beattheheat.asia/countries/indonesia/
-Updated: 2026-12-13
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Extreme heat in Indonesia: plans, warnings, rules at work, cooling, money for protection, cities, programmes and who is working on it.

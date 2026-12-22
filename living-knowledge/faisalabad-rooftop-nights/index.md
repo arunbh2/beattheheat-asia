@@ -1,6 +1,6 @@
 Title: Summer nights on rooftops and lawns, and tree shade by day, in Faisalabad's low-income neighbourhoods: Living Knowledge
 Address: https://beattheheat.asia/living-knowledge/faisalabad-rooftop-nights/
-Updated: 2026-11-30
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > In five low-income communities of Faisalabad, residents described spending summer nights outside on lawns or rooftops and staying in tree shade outside their homes in the hottest hours. Indoor loggers in 52 houses found discomfort highest in homes exposed to sun and without venti

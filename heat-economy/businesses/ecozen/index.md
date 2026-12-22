@@ -1,6 +1,6 @@
 Title: Ecozen - Ecofrost: cold storage for food and medicine
 Address: https://beattheheat.asia/heat-economy/businesses/ecozen/
-Updated: 2026-12-12
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Solar-powered modular cold storage with thermal storage for horticultural produce.

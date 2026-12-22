@@ -1,6 +1,6 @@
 Title: Walton - Bangladesh air conditioning: efficient air conditioning
 Address: https://beattheheat.asia/heat-economy/businesses/walton/
-Updated: 2026-12-12
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Split and commercial/industrial air-conditioning products listed for the Bangladesh market.

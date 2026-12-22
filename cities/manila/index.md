@@ -1,6 +1,6 @@
 Title: Extreme heat in Manila: plans, cycles and who is at work | Common Shade
 Address: https://beattheheat.asia/cities/manila/
-Updated: 2026-12-21
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > A dense, humid metropolis where heat closes schools and pushes the heat index into danger. Heat plan: parts in place, no full plan found.

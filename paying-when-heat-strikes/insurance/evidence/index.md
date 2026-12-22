@@ -1,6 +1,6 @@
 Title: Organisations, rules, data and evaluations: Heat insurance
 Address: https://beattheheat.asia/paying-when-heat-strikes/insurance/evidence/
-Updated: 2026-12-05
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Who builds, sells, funds and studies heat insurance, the rules found, candidate datasets and independent evaluations, each line content-checked.

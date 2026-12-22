@@ -1,6 +1,6 @@
 Title: Cooking early and late, and stoves outside: Living Knowledge
 Address: https://beattheheat.asia/living-knowledge/cooking-timing/
-Updated: 2026-11-30
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Households in Jodhpur district cook very early and late in the day, store food for the afternoon, and place stoves in setbacks outside the house, to keep kitchen heat out during the hottest hours. Cooking indoors in hot weather is a heat exposure WHO notes for women.

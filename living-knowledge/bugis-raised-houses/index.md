@@ -1,6 +1,6 @@
 Title: Traditional Bugis raised houses in South Sulawesi: Living Knowledge
 Address: https://beattheheat.asia/living-knowledge/bugis-raised-houses/
-Updated: 2026-11-30
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Indoor temperature and humidity were measured in 18 traditional Bugis houses in South Sulawesi. Houses facing north-south, with double-sloped roofs and lower ceilings, were hotter inside.

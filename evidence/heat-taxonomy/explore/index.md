@@ -1,6 +1,6 @@
 Title: Explore the connections · Heat Taxonomy
 Address: https://beattheheat.asia/evidence/heat-taxonomy/explore/
-Updated: 2026-12-20
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Start with a person, a place, a kind of heat, a way to protect people, an institution, a way to pay or an outcome, and move one connection at a time.

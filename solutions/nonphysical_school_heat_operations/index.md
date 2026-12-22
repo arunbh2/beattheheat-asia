@@ -1,6 +1,6 @@
 Title: School heat operating plans, water access and escalation
 Address: https://beattheheat.asia/solutions/nonphysical_school_heat_operations/
-Updated: 2026-12-15
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Give staff and learners clear responsibilities for safe activities, access to water, checks and escalation.

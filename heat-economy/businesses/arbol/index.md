@@ -1,6 +1,6 @@
 Title: Arbol: heat insurance
 Address: https://beattheheat.asia/heat-economy/businesses/arbol/
-Updated: 2026-12-12
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Parametric insurance and derivatives for agriculture and energy, including cover the company describes for heat stress.

@@ -1,6 +1,6 @@
 Title: Check a heat investment · Heat Taxonomy
 Address: https://beattheheat.asia/evidence/heat-taxonomy/invest/
-Updated: 2026-12-20
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Ten questions on whether an investment protects people from heat, as a checklist you fill in yourself. No tier, rating, advice or eligibility finding.

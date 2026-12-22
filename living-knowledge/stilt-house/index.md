@@ -1,6 +1,6 @@
 Title: Vernacular stilt houses: Living Knowledge
 Address: https://beattheheat.asia/living-knowledge/stilt-house/
-Updated: 2026-11-30
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Measurements in one vernacular stilt house in Palu City recorded an outdoor peak of 36.8 °C and an indoor peak of 32 °C on the first floor, with upper rooms varying between 29.5 and 34.6 °C depending on ceiling height, roof and openings.

@@ -1,6 +1,6 @@
 Title: Public air-conditioned cooling centre or shared refuge
 Address: https://beattheheat.asia/solutions/active_public_cooling_centre/
-Updated: 2026-12-15
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > A cooled shared indoor place temporarily reduces exposure for people without adequate cooling at home or work.

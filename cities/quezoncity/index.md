@@ -1,6 +1,6 @@
 Title: Extreme heat in Quezon City: plans, cycles and who is at work | Common Shade
 Address: https://beattheheat.asia/cities/quezoncity/
-Updated: 2026-12-21
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > A Metro Manila city that has set up its own heat action team and opened libraries as cooling centres. Heat plan: parts in place, no full plan found.

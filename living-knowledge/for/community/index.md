@@ -1,6 +1,6 @@
 Title: Communities and knowledge holders: Living Knowledge
 Address: https://beattheheat.asia/living-knowledge/for/community/
-Updated: 2026-11-30
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > What communities and knowledge holders could do with each documented local heat practice, with the evidence, limits and enabling conditions.

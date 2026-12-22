@@ -1,6 +1,6 @@
 Title: Affordable cooling for low-income housing · The Heat Finance Lab
 Address: https://beattheheat.asia/fund/heat-finance-lab/cases/housing/
-Updated: 2026-12-16
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Who pays to cool the block? An illustrative teaching case with invented figures: the setting, the model, stress tests, ways to pay and who carries the cost.

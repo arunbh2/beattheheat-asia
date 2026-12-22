@@ -1,6 +1,6 @@
 Title: Lemonade and lassi in a Karachi squatter settlement: Living Knowledge
 Address: https://beattheheat.asia/living-knowledge/karachi-lemonade-lassi/
-Updated: 2026-11-30
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Residents of an urban squatter settlement in Karachi described drinking lemonade and lassi in hot weather, and mothers making lemonade for children back from school. They also said plain water is enough when it is available, but water came and went with the electricity, so famili

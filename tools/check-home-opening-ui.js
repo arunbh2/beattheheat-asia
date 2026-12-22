@@ -1,13 +1,15 @@
 // Common Shade: the homepage's opening in a real browser (Phase 5A, December 2026). Every saved item here is synthetic.
-//   1. 390 x 844, a new reader with the ordinary notice: the My Common Shade link, the title, the question, a usable
-//      search, the whole map, its orange action and all four measures with their labels sit inside the first screen,
-//      each unobscured (the element under its middle is itself), with no sideways scroll; the same at 1440 x 900 with
-//      the six tasks and the three named consequences, and the map action and counts at 1280 x 800
-//   2. the other widths keep their priorities: 360 x 800 search and map action, 320 x 640 search and the start of the map,
-//      1024 x 768 search, map action and counts; nothing scrolls sideways at any of them, nor at 959 and 960
+//   1. 390 x 844, a new reader with the ordinary notice: the My Common Shade link, the title, the question, the whole
+//      map, its orange action and the three named consequences sit inside the first screen, each unobscured (the element
+//      under its middle is itself), with no sideways scroll; at 1440 x 900 and 1280 x 800 the same and the search (the
+//      visual brief, December 2026: the map leads, then the consequences, search, counts and tasks)
+//   2. the other widths keep their priorities: 1024 x 768 the question, map action and search, 360 x 800 the map and its
+//      action, 320 x 640 the question and the start of the map; nothing scrolls sideways at any of them, nor at 959 and
+//      960; every label the map shows is at least 12px on the screen and none is cut off
 //   3. the orange action and a real pointer press on the map's centre land on /story/#map-stage with the stage under the
 //      header and most of it in view, the map drawn; Back returns to the homepage
-//   4. "Lost wages" opens the consequence's own panel; hovering a named consequence rings its dot
+//   4. "Lost wages" opens the consequence's own panel; hovering a named consequence draws its path,
+//      rings its dot and shows its sentence, and one path is always drawn at rest
 //   5. a returning reader with a saved city reads "Continue my work", in the same place, and nothing saved appears in the
 //      page or any request; a broken store, a blank plan and visits alone keep "My Common Shade"; reading the homepage
 //      leaves every stored value as it was
@@ -47,15 +49,19 @@ const quiet = ctx => ctx.addInitScript(() => { try { sessionStorage.setItem("bth
   const noSideways = async (p, label) => { const w = await p.evaluate(() => document.documentElement.scrollWidth - innerWidth); ok(w <= 0, `${label}: the page scrolls sideways by ${w}px`); };
 
   // 1 and 2: the first screen at each size
-  const FIRST = ["[data-hp-my]", "#hp-h", ".hp-q", "#hp-q", ".hp-search button", ".hp-fig__map", ".hp-fig__go .btn"];
-  const COUNTS = [1, 2, 3, 4].map(i => `.hp-counts li:nth-child(${i}) b`).concat([1, 2, 3, 4].map(i => `.hp-counts li:nth-child(${i}) span`));
-  const SIZES = [[390, 844, FIRST.concat(COUNTS)], [1440, 900, FIRST.concat(COUNTS, [".hp-tasks li:last-child a", ".hp-eg li:last-child a"])],
-    [1280, 800, [".hp-fig__go .btn"].concat(COUNTS)], [1024, 768, ["#hp-q", ".hp-fig__go .btn"].concat(COUNTS)], [360, 800, ["#hp-q", ".hp-fig__go .btn"]],
-    [320, 640, ["#hp-q"]], [430, 932, FIRST.concat(COUNTS)], [768, 1024, FIRST], [959, 900, []], [960, 900, []], [844, 390, []], [2560, 1440, []]];
+  const FIRST = ["[data-hp-my]", "#hp-h", ".hp-q", ".hp-fig__map", ".hp-fig__go .btn", ".hp-eg li:first-child a", ".hp-eg li:last-child a"], FIND = ["#hp-q", ".hp-search button"];
+  const SIZES = [[390, 844, FIRST], [1440, 900, FIRST.concat(FIND)], [1280, 800, FIRST.concat(FIND)], [1024, 768, [".hp-q", ".hp-fig__go .btn", "#hp-q"]],
+    [360, 800, [".hp-q", ".hp-fig__map", ".hp-fig__go .btn"]], [320, 640, ["#hp-h", ".hp-q"]], [430, 932, FIRST], [768, 1024, FIRST], [959, 900, []], [960, 900, []], [844, 390, []], [2560, 1440, []]];
   for (const [w, h, must] of SIZES) {
     const { ctx, p } = await page(w, h); await open(p);
     for (const s of must) await inView(p, s, `${w}x${h}: ${s}`, h);
     await noSideways(p, `${w}x${h}`);
+    // the map's words: every one shown is 12px or more as drawn, and inside the page; one path is drawn before anyone points
+    const lab = await p.evaluate(() => { const s = document.querySelector("svg.hm"), k = s.getScreenCTM().a, out = [], seen = e => { for (let x = e; x && x !== s; x = x.parentNode) { const c = getComputedStyle(x); if (c.display === "none" || c.visibility === "hidden" || +c.opacity === 0) return false; } return true; };
+      const t = [...s.querySelectorAll("text")].filter(seen); t.forEach(e => { const px = parseFloat(getComputedStyle(e).fontSize) * k, r = e.getBoundingClientRect(); if (px < 11.95) out.push(`"${e.textContent}" at ${px.toFixed(1)}px`); if (r.left < -0.5 || r.right > innerWidth + 0.5) out.push(`"${e.textContent}" cut off`); });
+      return { n: t.length, out, paths: [...s.querySelectorAll(".hr")].filter(seen).length }; });
+    ok(!lab.out.length, `${w}x${h}: map labels too small or cut off: ${lab.out.slice(0, 4).join(", ")}`); ok(lab.n >= 11, `${w}x${h}: the map shows ${lab.n} labels, fewer than its ten systems and centre`);
+    ok(lab.paths === 1, `${w}x${h}: the map shows ${lab.paths} paths at rest, not one`);
     if (w === 320) { const top = await p.evaluate(() => document.querySelector(".hp-fig__map").getBoundingClientRect().top); ok(top < 640, `320x640: the map starts at ${Math.round(top)}, below the first screen`); }
     if (w >= 1440) { const mw = await p.evaluate(() => document.querySelector(".hp-fig__map").getBoundingClientRect().width); ok(mw <= 720.5, `${w}x${h}: the map grew to ${Math.round(mw)}px, past 720`); }
     if (w === 1440) { const top = await p.evaluate(() => document.getElementById("hp-h").getBoundingClientRect().top); ok(top < 260, `1440x900: the title starts at ${Math.round(top)}, leaving dead space above it`); }
@@ -88,6 +94,9 @@ const quiet = ctx => ctx.addInitScript(() => { try { sessionStorage.setItem("bth
     await p.hover('[data-eg="lost"]');
     const ring = await p.evaluate(() => { const c = document.querySelector('.hm a[data-id="lost"] circle'); return c ? getComputedStyle(c).strokeWidth : ""; });
     ok(ring === "14px", `hovering Lost wages does not ring its dot (stroke ${ring || "none"})`);
+    for (const id of ["power", "hsys", "lost"]) { await p.hover(`[data-eg="${id}"]`); await p.waitForTimeout(250);
+      const on = await p.evaluate(() => [[...document.querySelectorAll(".hm .hr")].filter(e => getComputedStyle(e).visibility === "visible").map(e => e.getAttribute("class")).join(), [...document.querySelectorAll("[data-ex]")].filter(e => getComputedStyle(e).visibility === "visible").map(e => e.dataset.ex).join()]);
+      ok(on[0].includes(`hr-${id}`) && !on[0].includes(",") && on[1] === id, `pointing at ${id} shows the path "${on[0]}" and the sentence "${on[1]}"`); }
     await p.mouse.move(5, 5);
     await p.click('[data-eg="lost"]'); await p.waitForURL(/#lost$/, { timeout: 8000 }).catch(() => {}); await p.waitForTimeout(1500);
     const panel = await p.evaluate(() => { const t = document.querySelector("#panel-body .panel__title"); return t && t.getBoundingClientRect().height > 0 ? t.textContent : "no open panel"; });
