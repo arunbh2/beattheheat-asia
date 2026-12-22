@@ -208,7 +208,7 @@
   "url": "https://www.greenclimate.fund/sites/default/files/documents/2026-06/guide-accessing-readiness-support-country-support-modality.pdf",
   "status": "OK",
   "http": 200,
-  "checked": "2026-12-13",
+  "checked": "2026-12-22",
   "archive": "https://web.archive.org/web/20261128124910/https://www.greenclimate.fund/sites/default/files/documents/2026-06/guide-accessing-readiness-support-country-support-modality.pdf",
   "title": "",
   "found": {
@@ -321,7 +321,7 @@
   "url": "https://www.ctc-n.org/whats-happening/news/call-proposals-climate-adaptation-innovation-asia-pacific",
   "status": "BLOCKED",
   "http": 403,
-  "checked": "2026-12-20",
+  "checked": "2026-12-22",
   "archive": "https://web.archive.org/web/20260713190249/https://www.ctc-n.org/whats-happening/news/call-proposals-climate-adaptation-innovation-asia-pacific",
   "title": "",
   "found": {
@@ -535,7 +535,7 @@
   "url": "https://www.adb.org/work-with-us/consultants",
   "status": "FAIL",
   "http": 404,
-  "checked": "2026-12-20",
+  "checked": "2026-12-22",
   "archive": "https://web.archive.org/web/20261219083601/https://www.adb.org/work-with-us/consultants",
   "title": "",
   "found": {
@@ -583,8 +583,8 @@
  "src-fo-cerf-aa": {
   "url": "https://cerf.un.org/what-we-do/anticipatory-action",
   "status": "FAIL",
-  "http": 404,
-  "checked": "2026-12-20",
+  "http": 406,
+  "checked": "2026-12-22",
   "archive": "",
   "title": "",
   "found": {
@@ -599,7 +599,7 @@
   "url": "https://startnetwork.org/funds/start-fund",
   "status": "FAIL",
   "http": 404,
-  "checked": "2026-12-20",
+  "checked": "2026-12-22",
   "archive": "",
   "title": "",
   "found": {
@@ -953,7 +953,7 @@
   "url": "https://careers.nus.edu.sg/job/Research-Fellow-%28Urban-Microclimate-Modeling-and-Graph-Neural-Networks%29/33563-en_GB",
   "status": "OK",
   "http": 200,
-  "checked": "2026-12-13",
+  "checked": "2026-12-22",
   "archive": "https://web.archive.org/web/20261201195935/https://careers.nus.edu.sg/job/Research-Fellow-(Urban-Microclimate-Modeling-and-Graph-Neural-Networks)/33563-en_GB",
   "title": "Research Fellow (Urban Microclimate Modeling and Graph Neural Networks) Job Details | National University of Singapore",
   "found": {
@@ -972,7 +972,7 @@
   "url": "https://careers.nus.edu.sg/job/Research-Fellow-%28Data-Science-HRPC%29/30161-en_GB",
   "status": "OK",
   "http": 200,
-  "checked": "2026-12-20",
+  "checked": "2026-12-22",
   "archive": "https://web.archive.org/web/20261201195955/https://careers.nus.edu.sg/job/Research-Fellow-(Data-Science-HRPC)/30161-en_GB",
   "title": "Job Details | National University of Singapore",
   "found": {
@@ -1004,7 +1004,7 @@
   "url": "https://www.ifrc.org/jobs",
   "status": "BLOCKED",
   "http": 403,
-  "checked": "2026-12-20",
+  "checked": "2026-12-22",
   "archive": "https://web.archive.org/web/20250608061818/https://www.ifrc.org/jobs",
   "title": "",
   "found": {
@@ -1255,7 +1255,7 @@
   "url": "https://www.gsma.com/solutions-and-impact/connectivity-for-good/mobile-for-development/gsma-innovation-fund/",
   "status": "BLOCKED",
   "http": 403,
-  "checked": "2026-12-20",
+  "checked": "2026-12-22",
   "archive": "https://web.archive.org/web/20261202003745/https://www.gsma.com/solutions-and-impact/connectivity-for-good/mobile-for-development/gsma-innovation-fund/",
   "title": "",
   "found": {
@@ -1391,7 +1391,7 @@
   "url": "https://coolcoalition.org/projects/nature-cooling-challenge",
   "status": "BLOCKED",
   "http": 403,
-  "checked": "2026-12-20",
+  "checked": "2026-12-22",
   "archive": "https://web.archive.org/web/20261121123436/https://coolcoalition.org/projects/nature-cooling-challenge",
   "title": "",
   "found": {
@@ -1471,7 +1471,7 @@
   "url": "https://coolcoalition.org/pilot-projects/beat-the-heat-in-cities",
   "status": "BLOCKED",
   "http": 403,
-  "checked": "2026-12-20",
+  "checked": "2026-12-22",
   "archive": "https://web.archive.org/web/20251215012715/https://coolcoalition.org/pilot-projects/beat-the-heat-in-cities/",
   "title": "",
   "found": {
@@ -1489,7 +1489,7 @@
   "url": "https://careers.un.org/jobSearchDescription/287135?language=en",
   "status": "OK",
   "http": 200,
-  "checked": "2026-12-20",
+  "checked": "2026-12-22",
   "archive": "https://web.archive.org/web/20261128125408/https://careers.un.org/jobSearchDescription/287135?language=en",
   "title": "UN Careers",
   "found": {
@@ -1523,7 +1523,7 @@
   "url": "https://careers.nus.edu.sg/job/Research-Assistant-%28Urban-Microclimate-Modeling-and-Graph-Neural-Networks%29/33562-en_GB/",
   "status": "OK",
   "http": 200,
-  "checked": "2026-12-13",
+  "checked": "2026-12-22",
   "archive": "https://web.archive.org/web/20261128125610/https://careers.nus.edu.sg/job/Research-Assistant-(Urban-Microclimate-Modeling-and-Graph-Neural-Networks)/33562-en_GB/",
   "title": "Research Assistant (Urban Microclimate Modeling and Graph Neural Networks) Job Details | National University of Singapore",
   "found": {
@@ -1560,7 +1560,7 @@
   "url": "https://unhabitat.org/join-us",
   "status": "OK",
   "http": 200,
-  "checked": "2026-12-20",
+  "checked": "2026-12-22",
   "archive": "https://web.archive.org/web/20261003045525/https://unhabitat.org/join-us",
   "title": "Junior professional officers | UN-Habitat",
   "found": {
@@ -1575,8 +1575,8 @@
   "url": "https://careers.nus.edu.sg/NUS/job/YONG-LOO-LIN-SCH-OF-MEDICINE-Programme-Manager%2C-Heat-Resilience-&-Performance-Centre-%282-year-contract%29-Kent/58818644/",
   "status": "OK",
   "http": 200,
-  "checked": "2026-12-13",
-  "archive": "https://web.archive.org/web/20261213164348/https://careers.nus.edu.sg/job/Programme-Manager%2C-Heat-Resilience-&-Performance-Centre-%282-year-contract%29/30485-en_GB/",
+  "checked": "2026-12-22",
+  "archive": "https://web.archive.org/web/20261222093521/https://careers.nus.edu.sg/job/Programme-Manager%2C-Heat-Resilience-&-Performance-Centre-%282-year-contract%29/30485-en_GB/",
   "title": "Programme Manager, Heat Resilience &amp; Performance Centre (2-year contract) Job Details | National University of Singapore",
   "found": {
    "Programme Manager": true,
@@ -1595,8 +1595,8 @@
   "url": "https://careers.nus.edu.sg/NUS/job/ARTS-&-SOC-SC-Postdoctoral-Fellow-in-Urban-and-Regional-Climate-Modeling-Kent/61477544/",
   "status": "OK",
   "http": 200,
-  "checked": "2026-12-13",
-  "archive": "https://web.archive.org/web/20261213164414/https://careers.nus.edu.sg/job/Postdoctoral-Fellow-in-Urban-and-Regional-Climate-Modeling/34983-en_GB/",
+  "checked": "2026-12-22",
+  "archive": "https://web.archive.org/web/20261222093546/https://careers.nus.edu.sg/job/Postdoctoral-Fellow-in-Urban-and-Regional-Climate-Modeling/34983-en_GB/",
   "title": "Postdoctoral Fellow in Urban and Regional Climate Modeling Job Details | National University of Singapore",
   "found": {
    "Postdoctoral Fellow": true,
@@ -1615,8 +1615,8 @@
   "url": "https://careers.nus.edu.sg/NUS/job/COLLEGE-OF-DESIGN-&-ENG-Research-EngineerAssistant-%28Environmental-and-Thermal-Sensing%29-Kent/57408144/",
   "status": "OK",
   "http": 200,
-  "checked": "2026-12-13",
-  "archive": "https://web.archive.org/web/20261213164435/https://careers.nus.edu.sg/job/Research-EngineerAssistant-%28Environmental-and-Thermal-Sensing%29/33561-en_GB/",
+  "checked": "2026-12-22",
+  "archive": "https://web.archive.org/web/20261222093606/https://careers.nus.edu.sg/job/Research-EngineerAssistant-%28Environmental-and-Thermal-Sensing%29/33561-en_GB/",
   "title": "Research Engineer/Assistant (Environmental and Thermal Sensing) Job Details | National University of Singapore",
   "found": {
    "Research Engineer": true,
@@ -1636,8 +1636,8 @@
   "url": "https://careers.nus.edu.sg/NUS/job/YONG-LOO-LIN-SCH-OF-MEDICINE-Assistant-Professor-NUS/59328944/",
   "status": "OK",
   "http": 200,
-  "checked": "2026-12-13",
-  "archive": "https://web.archive.org/web/20261213164456/https://careers.nus.edu.sg/job/Assistant-Professor/34266-en_GB/",
+  "checked": "2026-12-22",
+  "archive": "https://web.archive.org/web/20261222093626/https://careers.nus.edu.sg/job/Assistant-Professor/34266-en_GB/",
   "title": "Assistant Professor Job Details | National University of Singapore",
   "found": {
    "Assistant Professor": true,
@@ -1758,7 +1758,7 @@
   "url": "https://www.nrdcindia.org/jobdetail/Administrative-assistant",
   "status": "OK",
   "http": 200,
-  "checked": "2026-12-13",
+  "checked": "2026-12-22",
   "archive": "https://web.archive.org/web/20260814152516/https://www.nrdcindia.org/jobdetail/administrative-assistant",
   "title": "NRDC",
   "found": {
@@ -1825,7 +1825,7 @@
   "url": "https://selcofoundation.org/careers/consultant-project-architect-be-for-health/",
   "status": "OK",
   "http": 200,
-  "checked": "2026-12-13",
+  "checked": "2026-12-22",
   "archive": "https://web.archive.org/web/20260813182022/https://selcofoundation.org/careers/consultant-project-architect-be-for-health/",
   "title": "Selco Foundation - Home",
   "found": {
@@ -1845,7 +1845,7 @@
   "url": "https://selcofoundation.org/careers/program-manager-disaster-climate-resilience/",
   "status": "OK",
   "http": 200,
-  "checked": "2026-12-13",
+  "checked": "2026-12-22",
   "archive": "https://web.archive.org/web/20261129110510/https://selcofoundation.org/careers/program-manager-disaster-climate-resilience/",
   "title": "Selco Foundation - Home",
   "found": {
@@ -1865,7 +1865,7 @@
   "url": "https://www.clasp.ngo/associate-india-program/",
   "status": "OK",
   "http": 200,
-  "checked": "2026-12-13",
+  "checked": "2026-12-22",
   "archive": "https://web.archive.org/web/20260815043247/https://www.clasp.ngo/associate-india-program/",
   "title": "Associates (2 Positions), India Program - CLASP",
   "found": {
@@ -1877,9 +1877,9 @@
    "competitive compensation": true
   },
   "around": [
-   "ng the efficiency of ten key appliances has substantial benefits for both people and the planet. Learn why we focus on these ten appliances . Air Conditioners Electric Cooking Appliances Fans Heat Pumps LED Lighting Motors Refrigerators Solar Water Pumps Televisions Water Heaters Tools News & Events News Events Press Page Where We Work Global Africa Asia-Pacific Europe North America South America About What We Do Work with Us Our Team Board of Directors Donors Financials Contact Us Enter keyword Seatch Get our solutions, research, and tools Sign up for our newsletter Associates (2 Positions), India Program CLASP seeks Associates (2 Positions) to help plan and execute our portfolio of energy efficiency programs and projects in India. New Delhi, India About the Organization CLASP is the leading global authority on efficient appliances’ role in fighting climate change and improving people’s lives. With 25 years of expertise, CLASP collaborates with policymakers, industry leaders, and other experts to deliver clear pathways to a more sustainable world for people and the planet. CLASP is a global nonprofit with offices in Brazil, Europe, India, Indonesia, Kenya, and the United States. We have worked in over 90 countries since our inception in 1999. We are mission-driven and committed to a culture of diversity, transparency, collaboration, and impactful work. Find out more about CLASP. CLASP’s Climate Team CLASP’s Climate program supports ambitious efforts to mitigate climate change through appliance and equipment energy efficiency. We work in partnership with policymakers and other key stakeholders in dozens of countries—from Brazil to Indonesia, the EU to China—with support from a diverse group of funders. Our team provides world-class technical and policy advisory services directly to governments to develop and implement the most ambitious and cost-effective appliance efficiency policies all over the world. We accelerate the development of energy-efficient product markets through minimum energy performance standards, informative product labeling, and identification and promotion of the most efficient appliances, both on and off the grid. Our programs are designed to maximize impacts by targeting high emitters, raising the bar through ground-breaking policies, and advancing technologies to meet sustainable development aspirations around the world. In India, CLASP works closely with policymakers in supporting development and implementation of appliance energy efficiency policies. In partnership with key national and state level stakeholders, we advance policy compliance, market transformation, and outreach initiatives to foster an ecosystem for resource-efficient appliances and equipment. CLASP India has recently launched new programs that focus on policy implementation and clean energy transition at the sub national level. About the Role We are seeking highly motivated and collaborative individuals to join our India Program team. In this role, you will help us plan and execute our portfolio of energy efficiency programs and projects in India. The Program Associates will work closely with CLASP’s program team in New Delhi, and with colleagues around the world, conducting research, data analysis, and other tasks to ensure the creation of quality outputs such as reports, memos, and presentations that support the advancement of our portfolio of energy efficiency projects in India. Key Responsibilities Your responsibilities will include: Executing critical program implementation tasks: Conduct a variety of tasks in support of program implementation, including research, analysis, report and memo writing, and delivering presentations: Lead research and analysis for existing projects or proposals for building new projects Lead policy and data analysis work, such as comparing policies with international best practices and modeling potential greenhouse gas emissions reductions from various policy scenarios Create quality project deliverables by writing thorough market assessment reports, donors reporting, crafting concise policy memos, and preparing presentations on research findings Support the expansion of our modelling tool that analyzes the economic and emissions impacts of product efficiency policy Provide program management support by drafting terms of reference and request for proposal for technical studies, participate in the review and assessment of proposals, and track and monitor programmatic activities and outcomes to ensure the highest quality work and outputs. Engaging and collaborating with team members and partners in India and around the world: Maintain communication with relevant partners, researchers, and stakeholders to understand existing energy efficiency initiatives and challenges. Work closely with team members and policymakers to support the dissemination of best practices in energy efficiency policy: Support the successful execution of projects; share and discuss research findings and options for advancing energy efficiency policy and programs Develop and share materials that explain best practices in energy efficiency policy Assist the team in building and coordinating support among key constituents, including industry leaders, industry associations, implementing partners, research institutions, civil societies, government agencies, and donor organizations for energy efficiency policy development and implementation Collaborate across teams such as Climate, Clean Energy Access, operations and communications team to support execution of projects. Represent CLASP at conferences, workshops and other events Qualifications Three to four years of professional experience in in energy efficiency, clean energy or energy in the Indian context. Bachelor’s degree in a relevant field (e.g., engineering, environmental science and policy, economics, energy studies) required. Masters’ degree preferred Strong analytical skills, including experience with Excel and/or other analytical software and the ability to translate analysis into policy recommendations is highly preferred. Collaborative, solutions-oriented team member who is comfortable working across geographies and time zones. Project management capabilities with demonstrated track record of managing projects Persuasive communication skills, both verbal and written; excellent written and spoken English a must. Strong work ethic and an ability to take initiative; a drive to learn and grow on the job. A commitment to diversity and inclusion. You’re always asking: \"whose voice is not at the table?\" You have experience working with diverse teams and successfully navigating cross-cultural communication in both local and global contexts, and you deeply value creating a workplace that is supportive of difference. Compensation and Location CLASP offers competitive compensation commensurate with experience, including fully paid health insurance for individuals and their families/dependents, provident fund and includes a collegial office environment that supports wellness and flexible telecommuting options after a certain period of employment. This position will be based in the organization’s New Delhi office. The candidate may also be required to spend time in Government and private sector partners’ office both at the national and sub national level. Early morning or evening hours are sometimes necessary to accommodate international collaboration; national and international travel of up to 20% of the time or on an occasional basis may be required. Some weekend hours may also be required. Recruitment Process To Apply : Please use the following link and enter all required details. Applications will be considered on a rolling basis until the position is closed, though early applications are strongly encouraged. CLASP is an equal opportunity employer. We celebrate diversity and are committed to creating an inclusive environment for all employees. Our goal is to be a diverse workforce that is representative, at all job levels, of the citizens we serve. Each person is evaluated based on personal skill and merit. Clasp CLASP is a global nonprofit with offices in Brazil, Europe, India, Indonesia, Kenya, and the United States. Get our solutions, research, and tools Sign up for our newsletter linkedin youtube bluesky instagram email CLASP: Efficient Appliances for People, Prosperity, and the Planet. Check out our global collaborations: Contact us | Work with us © 2026 CLASP | Website Terms of Use | Privacy Policy"
+   "ng the efficiency of ten key appliances has substantial benefits for both people and the planet. Learn why we focus on these ten appliances . Air Conditioners Electric Cooking Appliances Fans Heat Pumps LED Lighting Motors Refrigerators Solar Water Pumps Televisions Water Heaters Tools News & Events News Events Press Page Where We Work Global Africa Asia-Pacific Europe North America South America About What We Do Work with Us Our Team Board of Directors Donors Financials Contact Us Enter keyword Seatch Get our solutions, research, and tools Sign up for our newsletter Associates (2 Positions), India Program CLASP seeks Associates (2 Positions) to help plan and execute our portfolio of energy efficiency programs and projects in India. New Delhi, India About the Organization CLASP is the leading global authority on efficient appliances’ role in fighting climate change and improving people’s lives. With 25 years of expertise, CLASP collaborates with policymakers, industry leaders, and other experts to deliver clear pathways to a more sustainable world for people and the planet. CLASP is a global nonprofit with offices in Brazil, Europe, India, Indonesia, Kenya, and the United States. We have worked in over 90 countries since our inception in 1999. We are mission-driven and committed to a culture of diversity, transparency, collaboration, and impactful work. Find out more about CLASP. CLASP’s Climate Team CLASP’s Climate program supports ambitious efforts to mitigate climate change through appliance and equipment energy efficiency. We work in partnership with policymakers and other key stakeholders in dozens of countries—from Brazil to Indonesia, the EU to China—with support from a diverse group of funders. Our team provides world-class technical and policy advisory services directly to governments to develop and implement the most ambitious and cost-effective appliance efficiency policies all over the world. We accelerate the development of energy-efficient product markets through minimum energy performance standards, informative product labeling, and identification and promotion of the most efficient appliances, both on and off the grid. Our programs are designed to maximize impacts by targeting high emitters, raising the bar through ground-breaking policies, and advancing technologies to meet sustainable development aspirations around the world. In India, CLASP works closely with policymakers in supporting development and implementation of appliance energy efficiency policies. In partnership with key national and state level stakeholders, we advance policy compliance, market transformation, and outreach initiatives to foster an ecosystem for resource-efficient appliances and equipment. CLASP India has recently launched new programs that focus on policy implementation and clean energy transition at the sub national level. About the Role We are seeking highly motivated and collaborative individuals to join our India Program team. In this role, you will help us plan and execute our portfolio of energy efficiency programs and projects in India. The Program Associates will work closely with CLASP’s program team in New Delhi, and with colleagues around the world, conducting research, data analysis, and other tasks to ensure the creation of quality outputs such as reports, memos, and presentations that support the advancement of our portfolio of energy efficiency projects in India. Key Responsibilities Your responsibilities will include: Executing critical program implementation tasks: Conduct a variety of tasks in support of program implementation, including research, analysis, report and memo writing, and delivering presentations: Lead research and analysis for existing projects or proposals for building new projects Lead policy and data analysis work, such as comparing policies with international best practices and modeling potential greenhouse gas emissions reductions from various policy scenarios Create quality project deliverables by writing thorough market assessment reports, donors reporting, crafting concise policy memos, and preparing presentations on research findings Support the expansion of our modelling tool that analyzes the economic and emissions impacts of product efficiency policy Provide program management support by drafting terms of reference and request for proposal for technical studies, participate in the review and assessment of proposals, and track and monitor programmatic activities and outcomes to ensure the highest quality work and outputs. Engaging and collaborating with team members and partners in India and around the world: Maintain communication with relevant partners, researchers, and stakeholders to understand existing energy efficiency initiatives and challenges. Work closely with team members and policymakers to support the dissemination of best practices in energy efficiency policy: Support the successful execution of projects; share and discuss research findings and options for advancing energy efficiency policy and programs Develop and share materials that explain best practices in energy efficiency policy Assist the team in building and coordinating support among key constituents, including industry leaders, industry associations, implementing partners, research institutions, civil societies, government agencies, and donor organizations for energy efficiency policy development and implementation Collaborate across teams such as Climate, Clean Energy Access, operations and communications team to support execution of projects. Represent CLASP at conferences, workshops and other events Qualifications Three to four years of professional experience in in energy efficiency, clean energy or energy in the Indian context. Bachelor’s degree in a relevant field (e.g., engineering, environmental science and policy, economics, energy studies) required. Masters’ degree preferred Strong analytical skills, including experience with Excel and/or other analytical software and the ability to translate analysis into policy recommendations is highly preferred. Collaborative, solutions-oriented team member who is comfortable working across geographies and time zones. Project management capabilities with demonstrated track record of managing projects Persuasive communication skills, both verbal and written; excellent written and spoken English a must. Strong work ethic and an ability to take initiative; a drive to learn and grow on the job. A commitment to diversity and inclusion. You’re always asking: \"whose voice is not at the table?\" You have experience working with diverse teams and successfully navigating cross-cultural communication in both local and global contexts, and you deeply value creating a workplace that is supportive of difference. Compensation and Location CLASP offers competitive compensation commensurate with experience, including fully paid health insurance for individuals and their families/dependents, provident fund and includes a collegial office environment that supports wellness and flexible telecommuting options after a certain period of employment. This position will be based in the organization’s New Delhi office. The candidate may also be required to spend time in Government and private sector partners’ office both at the national and sub national level. Early morning or evening hours are sometimes necessary to accommodate international collaboration; national and international travel of up to 20% of the time or on an occasional basis may be required. Some weekend hours may also be required. Recruitment Process To Apply : Please use the following link and enter all required details. Applications will be considered on a rolling basis until the position is closed, though early applications are strongly encouraged. CLASP is an equal opportunity employer. We celebrate diversity and are committed to creating an inclusive environment for all employees. Our goal is to be a diverse workforce that is representative, at all job levels, of the citizens we serve. Each person is evaluated based on personal skill and merit. Clasp CLASP is a global nonprofit with offices in Brazil, Europe, India, Indonesia, Kenya, and the United States. Get our solutions, research, and tools Sign up for our newsletter linkedin youtube instagram email CLASP: Efficient Appliances for People, Prosperity, and the Planet. Check out our global collaborations: Contact us | Work with us © 2026 CLASP | Website Terms of Use | Privacy Policy"
   ],
-  "opening": "Associates (2 Positions), India Program - CLASP CLASP Skip to navigation [n] Skip to content [c] Skip to footer [f] Menu Impact Areas of Focus Agriculture Climate Adaptation Climate Mitigation Energy Access Equity Green Jobs & Livelihoods Health Humanitarian Aid Pollution & Waste Programs The Clean Lighting Coalition Efficiency for Access Electrifying Cooking in Europe Energy Access Institutions Facility Global LEAP Awards Modern Energy Cooking Services Productive Use Financing Facility VeraSol Research & Insights Explore our research library of over 400 publications related to appliance efficiency, spanning topics like climate, energy access, and more. Research Reports Fact Sheets Take a look at our insights library for the latest feature articles, in-depth interviews, and compelling videos. Insights Articles Impact Stories Videos Appliances Improving the efficiency of ten key appliances has substantial benefits for both people and the planet. Learn why we focus on these ten appliances . Air Conditioners Electric Cooking Appliances Fans Heat Pumps LED Lighting Motors Refrigerators Solar Water Pumps Televisions Water Heaters Tools News & Events News Events Press Page Search [s] Where We Work Global Africa Asia-Pacific Europe North America South America About What We Do Work with Us Our Team Board of Directors Donors Financials Contact Us Search the Site Enter keyword Search Explore popular topics Clean Energy Access Climate About Us Publication Library Economic Empowerment Ag"
+  "opening": "Associates (2 Positions), India Program - CLASP CLASP Skip to navigation [n] Skip to content [c] Skip to footer [f] Menu Impact Areas of Focus Agriculture Climate Adaptation Climate Mitigation Energy Access Equity Green Jobs & Livelihoods Health Humanitarian Aid Pollution & Waste Programs The Clean Lighting Coalition Efficiency for Access Electrifying Cooking in Europe Energy Access Institutions Facility Global LEAP Awards Modern Energy Cooking Services Productive Use Financing Facility VeraSol Research & Insights Explore our research library of over 400 publications related to appliance efficiency, spanning topics like climate, energy access, and more. Research Reports Fact Sheets Research Papers Take a look at our insights library for the latest feature articles, in-depth interviews, and compelling videos. Insights Articles Impact Stories Videos Appliances Improving the efficiency of ten key appliances has substantial benefits for both people and the planet. Learn why we focus on these ten appliances . Air Conditioners Electric Cooking Appliances Fans Heat Pumps LED Lighting Motors Refrigerators Solar Water Pumps Televisions Water Heaters Tools News & Events News Events Press Page Search [s] Where We Work Global Africa Asia-Pacific Europe North America South America About What We Do Work with Us Our Team Board of Directors Donors Financials Contact Us Search the Site Enter keyword Search Explore popular topics Clean Energy Access Climate About Us Publication Library Economi"
  },
  "src-fo-ghhinsea-heritage-call": {
   "url": "https://heathealth.info/news/new-regional-initiative-documenting-traditional-cultural-practices-of-heat-management-in-southeast-asia/",
@@ -1964,7 +1964,7 @@
   "url": "https://www.ceew.in/careers/insurance-broker-parametric-heat-insurance-pilot",
   "status": "BLOCKED",
   "http": 403,
-  "checked": "2026-12-20",
+  "checked": "2026-12-22",
   "archive": "https://web.archive.org/web/20261209080304/https://www.ceew.in/careers/insurance-broker-parametric-heat-insurance-pilot",
   "title": "",
   "found": {
@@ -2007,8 +2007,8 @@
   "url": "https://careers.nus.edu.sg/NUS/job/YONG-LOO-LIN-SCH-OF-MEDICINE-Research-Assistant-%28Heat-Resilience-and-Performance-Centre%29-Kent/58192044/",
   "status": "OK",
   "http": 200,
-  "checked": "2026-12-09",
-  "archive": "",
+  "checked": "2026-12-22",
+  "archive": "https://web.archive.org/web/20261222093654/https://careers.nus.edu.sg/job/Research-Assistant-%28Heat-Resilience-and-Performance-Centre%29/33856-en_GB/",
   "title": "Research Assistant (Heat Resilience and Performance Centre) Job Details | National University of Singapore",
   "found": {
    "33856": true,
@@ -2029,8 +2029,8 @@
   "url": "https://careers.nus.edu.sg/NUS/job/YONG-LOO-LIN-SCH-OF-MEDICINE-Project-Officer%2C-Policy-&-ASEAN-Engagement-%281-year-contract%29-Kent/61938444/",
   "status": "OK",
   "http": 200,
-  "checked": "2026-12-09",
-  "archive": "https://web.archive.org/web/20261209181937/https://careers.nus.edu.sg/job/Project-Officer%2C-Policy-&-ASEAN-Engagement-%281-year-contract%29/35104-en_GB/",
+  "checked": "2026-12-22",
+  "archive": "https://web.archive.org/web/20261222093716/https://careers.nus.edu.sg/job/Project-Officer%2C-Policy-&-ASEAN-Engagement-%281-year-contract%29/35104-en_GB/",
   "title": "Project Officer, Policy &amp; ASEAN Engagement (1-year contract) Job Details | National University of Singapore",
   "found": {
    "35104": true,
@@ -2052,8 +2052,8 @@
   "url": "https://careers.nus.edu.sg/NUS/job/YONG-LOO-LIN-SCH-OF-MEDICINE-Assistant-Manager%2C-Communications-&-Engagement-%281-year-contract%29-Kent/61938344/",
   "status": "OK",
   "http": 200,
-  "checked": "2026-12-09",
-  "archive": "https://web.archive.org/web/20261209182008/https://careers.nus.edu.sg/job/Assistant-Manager%2C-Communications-&-Engagement-%281-year-contract%29/35102-en_GB/",
+  "checked": "2026-12-22",
+  "archive": "https://web.archive.org/web/20261222093747/https://careers.nus.edu.sg/job/Assistant-Manager%2C-Communications-&-Engagement-%281-year-contract%29/35102-en_GB/",
   "title": "Assistant Manager, Communications &amp; Engagement (1-year contract) Job Details | National University of Singapore",
   "found": {
    "35102": true,
@@ -2074,8 +2074,8 @@
   "url": "https://careers.nus.edu.sg/NUS/job/COLLEGE-OF-DESIGN-&-ENG-Research-Fellow-%28Environmental%2C-Energy-and-Thermal-Simulation%29-Kent/61760544/",
   "status": "OK",
   "http": 200,
-  "checked": "2026-12-09",
-  "archive": "",
+  "checked": "2026-12-22",
+  "archive": "https://web.archive.org/web/20261222093813/https://careers.nus.edu.sg/job/Research-Fellow-%28Environmental%2C-Energy-and-Thermal-Simulation%29/35064-en_GB/",
   "title": "Research Fellow (Environmental, Energy and Thermal Simulation) Job Details | National University of Singapore",
   "found": {
    "35064": true,
@@ -2097,7 +2097,7 @@
   "url": "https://heathealth.info/resources/plos-climate-call-for-submissions-on-heat-and-health/",
   "status": "OK",
   "http": 200,
-  "checked": "2026-12-09",
+  "checked": "2026-12-22",
   "archive": "https://web.archive.org/web/20260214145142/https://heathealth.info/resources/plos-climate-call-for-submissions-on-heat-and-health/",
   "title": "PLOS Climate: call for submissions on heat and health | Global Heat Health Information Network",
   "found": {
@@ -2109,16 +2109,16 @@
    "Research4Life": true
   },
   "around": [
-   "at Work Heat at Home Heat in the Environment Heat in Sports Heat COVID-19 Glossary Act Advocate Public Health Advice Heat Policy Planning Communicating Heat Risk Reporting on Extreme Heat Our Network About Us Management Committee Partners Regional Hubs South Asia Southeast Asia Key Activities Heat Governance Evidence Synthesis Indoor heat risks Tracking impacts Extreme Heat Photo Contest Resources Resource Library Tools, Products Services Expert Directory E-Learning Courses Masterclasses Dialogues Projects Studies Events News Global Heat Forum Events News Subscribe All Resources Opportunities PLOS Climate: call for submissions on heat and health Organization: PLOS Climate The editors of PLOS Climate ’s Health section are calling for submissions on the theme of heat and health . As the impacts of climate change intensify at global, regional and local levels, there is an urgent need for a comprehensive and actionable evidence base on the health implications of rising temperatures and episodes of extreme heat. With this in mind, the editors of PLOS Climate ’s Health section are calling for submissions that address the intersection of heat and human health, with a focus on work that can support evidence-based practice and decision-making. Members of the editorial team supporting this project include: Joacim Rocklöv- Section Editor (University of Heidelberg, Germany) Masahiro Hashizume- Section Editor (University of Tokyo, Japan) Tarik Benmarhnia (UC San Diego, USA) Kai Chen (Yale University, USA) Elizabet Estallo (CONICET, Argentina) Sherilee Harper (University of Alberta, Canada) Alina Herrmann (University of Heidelberg, Germany) Sari Kovats (LSHTM, UK) Shandy Li (Monash University, Australia) Shlomit Paz (University of Haifa, Israel) Potential topics include (but are not limited to): Impacts of extreme heat events Heat in urban environments Heat and occupational health Effects of heat on infectious and zoonotic diseases Heat Health Alerts and Early warning systems, and use of seasonal forecasts for managing heat risks Heat resilience in healthcare systems Submissions on this theme will be highlighted to PLOS Climate ’s broad and interdisciplinary readership on an ongoing basis through a variety of channels and forums. We encourage submissions of original Research Articles through PLOS Climate ‘s Editorial Manager portal . We also welcome proposals for submissions of Reviews, Opinions and Essays, which should be addressed to Executive Editor Dr Jamie Males . Publication fees for Research Articles are automatically waived for corresponding authors whose primary affiliation is to an institution in a Group A or B Research4Life country , or whose institution has a partnership with PLOS . There are no publication fees for Reviews, Opinions or Essays. Ready to submit your work to PLOS Climate ? Follow our step-by-step guide to the submission process ! Read More --> Legal Contact Contribute Glossary Subscribe 2026 Global Heat Health Information Network Developed and maintained by ACW Legal Contact Contribute Glossary Subscribe 2026 Global Heat Health Information Network Developed and maintained by ACW",
-   "PLOS Climate: call for submissions on heat and health | Global Heat Health Information Network Search Site Search Go Press esc to exit About Us Contribute Site Search Go --> Understand Global evidence for action Understanding Heat Heat Health Impact Areas Heat in the Body Heat in the City Heat at Work Heat at Home Heat in the Environment Heat in Sports Heat COVID-19 Glossary Act Advocate Public Health Advice Heat Policy Planning Communicating Heat Risk Reporting on Extreme Heat Our Network About Us Management Committee Partners Regional Hubs South Asia Southeast Asia Key Activities Heat Governance Evidence Synthesis Indoor heat risks Tracking impacts Extreme Heat Photo Contest Resources Resource Library Tools, Products Services Expert Directory E-Learning Courses Masterclasses Dialogues Projects Studies Events News Global Heat Forum Events News Subscribe Page Search About Us Contribute Understand Global evidence for action U"
+   "Environment Heat in Sports Heat COVID-19 Glossary Act Advocate Public Health Advice Heat Policy Planning Communicating Heat Risk Reporting on Extreme Heat Our Network About Us Management Committee Partners Regional Hubs South Asia Southeast Asia Key Activities Project: What Works Against Heat Heat Governance Evidence Synthesis Indoor heat risks Tracking impacts Extreme Heat Photo Contest Resources Resource Library Tools, Products Services Expert Directory E-Learning Courses Masterclasses Dialogues Projects Studies Events News Global Heat Forum Events News Subscribe All Resources Opportunities PLOS Climate: call for submissions on heat and health Organization: PLOS Climate The editors of PLOS Climate ’s Health section are calling for submissions on the theme of heat and health . As the impacts of climate change intensify at global, regional and local levels, there is an urgent need for a comprehensive and actionable evidence base on the health implications of rising temperatures and episodes of extreme heat. With this in mind, the editors of PLOS Climate ’s Health section are calling for submissions that address the intersection of heat and human health, with a focus on work that can support evidence-based practice and decision-making. Members of the editorial team supporting this project include: Joacim Rocklöv- Section Editor (University of Heidelberg, Germany) Masahiro Hashizume- Section Editor (University of Tokyo, Japan) Tarik Benmarhnia (UC San Diego, USA) Kai Chen (Yale University, USA) Elizabet Estallo (CONICET, Argentina) Sherilee Harper (University of Alberta, Canada) Alina Herrmann (University of Heidelberg, Germany) Sari Kovats (LSHTM, UK) Shandy Li (Monash University, Australia) Shlomit Paz (University of Haifa, Israel) Potential topics include (but are not limited to): Impacts of extreme heat events Heat in urban environments Heat and occupational health Effects of heat on infectious and zoonotic diseases Heat Health Alerts and Early warning systems, and use of seasonal forecasts for managing heat risks Heat resilience in healthcare systems Submissions on this theme will be highlighted to PLOS Climate ’s broad and interdisciplinary readership on an ongoing basis through a variety of channels and forums. We encourage submissions of original Research Articles through PLOS Climate ‘s Editorial Manager portal . We also welcome proposals for submissions of Reviews, Opinions and Essays, which should be addressed to Executive Editor Dr Jamie Males . Publication fees for Research Articles are automatically waived for corresponding authors whose primary affiliation is to an institution in a Group A or B Research4Life country , or whose institution has a partnership with PLOS . There are no publication fees for Reviews, Opinions or Essays. Ready to submit your work to PLOS Climate ? Follow our step-by-step guide to the submission process ! Read More --> Legal Contact Contribute Glossary Subscribe 2026 Global Heat Health Information Network Developed and maintained by ACW Legal Contact Contribute Glossary Subscribe 2026 Global Heat Health Information Network Developed and maintained by ACW",
+   "PLOS Climate: call for submissions on heat and health | Global Heat Health Information Network Search Site Search Go Press esc to exit About Us Contribute Site Search Go --> Understand Global evidence for action Understanding Heat Heat Health Impact Areas Heat in the Body Heat in the City Heat at Work Heat at Home Heat in the Environment Heat in Sports Heat COVID-19 Glossary Act Advocate Public Health Advice Heat Policy Planning Communicating Heat Risk Reporting on Extreme Heat Our Network About Us Management Committee Partners Regional Hubs South Asia Southeast Asia Key Activities Project: What Works Against Heat Heat Governance Evidence Synthesis Indoor heat risks Tracking impacts Extreme Heat Photo Contest Resources Resource Library Tools, Products Services Expert Directory E-Learning Courses Masterclasses Dialogues Projects Studies Events News Global Heat Forum Events News Subscribe Page Search About Us Contribute Unders"
   ],
-  "opening": "PLOS Climate: call for submissions on heat and health | Global Heat Health Information Network Search Site Search Go Press esc to exit About Us Contribute Site Search Go --> Understand Global evidence for action Understanding Heat Heat Health Impact Areas Heat in the Body Heat in the City Heat at Work Heat at Home Heat in the Environment Heat in Sports Heat COVID-19 Glossary Act Advocate Public Health Advice Heat Policy Planning Communicating Heat Risk Reporting on Extreme Heat Our Network About Us Management Committee Partners Regional Hubs South Asia Southeast Asia Key Activities Heat Governance Evidence Synthesis Indoor heat risks Tracking impacts Extreme Heat Photo Contest Resources Resource Library Tools, Products Services Expert Directory E-Learning Courses Masterclasses Dialogues Projects Studies Events News Global Heat Forum Events News Subscribe Page Search About Us Contribute Understand Global evidence for action Understanding Heat Heat Health Impact Areas Heat in the Body Heat in the City Heat at Work Heat at Home Heat in the Environment Heat in Sports Heat COVID-19 Glossary Act Advocate Public Health Advice Heat Policy Planning Communicating Heat Risk Reporting on Extreme Heat Our Network About Us Management Committee Partners Regional Hubs South Asia Southeast Asia Key Activities Heat Governance Evidence Synthesis Indoor heat risks Tracking impacts Extreme Heat Photo Contest Resources Resource Library Tools, Products Services Expert Directory E-Learning Courses M"
+  "opening": "PLOS Climate: call for submissions on heat and health | Global Heat Health Information Network Search Site Search Go Press esc to exit About Us Contribute Site Search Go --> Understand Global evidence for action Understanding Heat Heat Health Impact Areas Heat in the Body Heat in the City Heat at Work Heat at Home Heat in the Environment Heat in Sports Heat COVID-19 Glossary Act Advocate Public Health Advice Heat Policy Planning Communicating Heat Risk Reporting on Extreme Heat Our Network About Us Management Committee Partners Regional Hubs South Asia Southeast Asia Key Activities Project: What Works Against Heat Heat Governance Evidence Synthesis Indoor heat risks Tracking impacts Extreme Heat Photo Contest Resources Resource Library Tools, Products Services Expert Directory E-Learning Courses Masterclasses Dialogues Projects Studies Events News Global Heat Forum Events News Subscribe Page Search About Us Contribute Understand Global evidence for action Understanding Heat Heat Health Impact Areas Heat in the Body Heat in the City Heat at Work Heat at Home Heat in the Environment Heat in Sports Heat COVID-19 Glossary Act Advocate Public Health Advice Heat Policy Planning Communicating Heat Risk Reporting on Extreme Heat Our Network About Us Management Committee Partners Regional Hubs South Asia Southeast Asia Key Activities Project: What Works Against Heat Heat Governance Evidence Synthesis Indoor heat risks Tracking impacts Extreme Heat Photo Contest Resources Resource Libr"
  },
  "src-fo-liveability-cool-earth": {
   "url": "https://www.theliveabilitychallenge.org/cool-earth",
   "status": "OK",
   "http": 200,
-  "checked": "2026-12-20",
+  "checked": "2026-12-22",
   "archive": "https://web.archive.org/web/20260930004659/https://www.theliveabilitychallenge.org/cool-earth",
   "title": "Cool Earth Track",
   "found": {
@@ -2138,7 +2138,7 @@
   "url": "https://www.theliveabilitychallenge.org/",
   "status": "OK",
   "http": 200,
-  "checked": "2026-12-09",
+  "checked": "2026-12-22",
   "archive": "https://web.archive.org/web/20261006005028/https://www.theliveabilitychallenge.org/",
   "title": "The Liveability Challenge is a global call for viable, groundbreaking solutions to some of the greatest problems facing cities in the tropics in the 21st century.",
   "found": {
@@ -2151,9 +2151,9 @@
    "S$1 million": true
   },
   "around": [
-   "The Liveability Challenge is a global call for viable, groundbreaking solutions to some of the greatest problems facing cities in the tropics in the 21st century. Submission deadline extended until 18th February TLC 2027 Challenge Statement Submission FAQ Submit your solution What s Happening Challenge Updates Submission Updates Past Winners TLC in the News General FAQ Partners Co-Presenters Strategic partner Partner FAQ Join us as a Partner FAQ Submission FAQ Partners FAQ General FAQ Editions 2027 2026 2025 2024 2023 2022 2021 2020 2019 2018 SUBMIT YOUR SOLUTION Asia s largest sustainability innovation challenge is back Bigger Than Before! Be part of the tenth edition of The Liveability Challenge — Asia’s largest sustainability solutions platform.​ With more than S$5.5 million in grant funding, investments and development opportunities, this promises to be one of our most exciting editions yet.​ Submit your application Can you save the world through Decarbonisation? We are looking for disruptive deep-tech solutions including, but not limited to: waste-to-resource, renewable energy, and energy efficiency, that provide scalable and impactful solutions to reduce carbon emissions across diverse industries. View the full Decarbonisation Statement​ Do you have the key towards a Cool Earth? We are seeking groundbreaking innovations including, but not limited to: heat mitigation, nature-based solutions, that specifically address the challenges posed by climate-induced extreme weather conditions.​ View the full Cool Earth Statement Oceans We seek out pioneering solutions across maritime decarbonisation, green port infrastructure, ocean-based renewable energy, biodiversity and restoration, circular resources and sustainable aquaculture and marine biotechnology. The top solution from the Oceans theme will receive S$1 Million in grant funding. View the full Oceans Statement Follow The Liveability Challenge Together, we can drive the success and growth of impactful sustainability solutions worldwide. Your support and participation matters to us. Stay connected by following and engaging with us on our platforms. We can’t wait to welcome you at the Grand Finale of Ecosperity 2027! Follow TLC on LinkedIn Partner us at The Liveability Challenge From a record-breaking 1,500 entries from more than 100 countries, the 2026 battle to win S$4 million in funding was awarded to innovations in electrified carbon capture and methanol-to-power technologies. Our tenth edition will offer more than S$5.5 million in funding and attract ever more global innovations. Be part of our 2027 edition and join us as an official TLC partner!​ Partner with TLC! About TLC The Liveability Challenge (TLC) is an annual global initiative that seeks innovative, groundbreaking solutions to address urban challenges in the tropics. It crowd-sources the world for the best sustainability solutions and provides both the funding and ecosystem support required to take these ideas from laboratory to market. Presented by Temasek Foundation and organised by Eco-Business, TLC was established in 2018 and has since grown to become Asia s largest sustainability solutions platform with a global reach and a reputation for helping companies — whose innovations are disrupting industries to create significant positive impact for society and planet — achieve success. Now in its tenth edition, TLC has attracted thousands of applications globally, shortlisted and incubated 61 start-ups, and deployed nearly S$18 million in funding to help these startups, who have gone on to raise hundreds of millions more. TLC 2027 launched with a record pledge of S$5.5 million in catalytic funding and support to accelerate sustainability innovations from lab to market. Submissions under the three themes — Decarbonisation, Cool Earth and Oceans — officially close on 12 February 2027. Selected finalists will pitch live at the Grand Finale during Ecosperity Week 2027 in Singapore.​ Take Action From a record-breaking 1000 entries from more than 100 countries, the 2024 battle to win S$2.5 million in funding saw innovations such as sustainable aviation fuel and cricket-derived protein making the shortlist for the first time. Be part of our 2025 edition and win grants and funding that can help take your idea to reality. Submit your solution here, or join us as an official TLC partner. I want to submit a solution I want to be a TLC partner Follow the Action We can all play a part in supporting the success and scaling of impactful sustainability solutions across the world. Your action and participation means a lot to us - follow our news here, by engaging with us on our platforms, supporting the start-ups and joining us for our grand finale in May 2025 at Ecosperity Week. Catch up on what s happening on the Liveability Challenge What s Happening? Event & Social Updates ‘We need solutions’: Southeast Asia’s climate risks sharpen case for ocean investment As Southeast Asia’s climate risks intensify, The Liveability Challenge is backing ocean-based innovations to help close the region’s funding gap for climate resilience and emissions reduction. Event & Social Updates The Liveability Challenge marks 10th edition with a record more than S$5.5 million to scale climate tech solutions for growing urban risks The Liveability Challenge (TLC), Asia’s largest sustainability solutions platform presented by Temasek Foundation, launched its milestone 10th edition today with a record of over S$5.5 million in catalytic funding for 2027 – its largest funding pool yet – as it adds a new Oceans track to address mounting climate and liveability risks across the region. Event & Social Updates Solutions to beat the heat must be scalable and green to attract funding: Panel SINGAPORE – In the search for cooling solutions in the sizzling tropics, there is no shortage of innovations, but the challenge is to ensure that the solutions reach the people who need them the most, as soon as possible. Submission Updates Despite US rollbacks, Asia’s climate innovators push ‘hard tech’ forward In the latest episode of the Climate Tech in Asia series, we speak to Breakthrough Energy and Green COP about what the shifting geopolitical landscape means for the climate tech ecosystem in Asia. Submission Updates Submissions for The Liveability Challenge 2026 have closed The evaluation process begins, with shortlisting and finalist selection to follow. Submission Updates Deadline for submission extended to 23 February 2026! Due to strong interest in The Liveability Challenge 2026 and requests for more time, the submission deadline has been extended to 23 February 2026. Past Winners Survey finds cost can hinder climate action. How can businesses close that gap? Cost is both the biggest draw and obstacle to adopting sustainable or climate-friendly actions in Singapore, a survey suggests Past Winners Cost among top drivers – and barriers – to climate action in S’pore, survey finds Survey finds cost as both the biggest draw and obstacle to adopting climate-friendly actions in Singapore Past Winners TurtleTree bags new capital to scale lactoferrin output TurtleTree, a California-based biotech startup that produces an animal-free version of the milk protein lactoferrin, has secured an undisclosed amount of funding from global biotech firm Novonesis and Japan’s Mitsui Chemicals. TLC in the news ‘We need solutions’: Southeast Asia’s climate risks sharpen case for ocean investment As Southeast Asia’s climate risks intensify, The Liveability Challenge is backing ocean-based innovations to help close the region’s funding gap for climate resilience and emissions reduction. TLC in the news The Liveability Challenge marks 10th edition with a record more than S$5.5 million to scale climate tech solutions for growing urban risks The Liveability Challenge (TLC), Asia’s largest sustainability solutions platform presented by Temasek Foundation, launched its milestone 10th edition today with a record of over S$5.5 million in catalytic funding for 2027 – its largest funding pool yet – as it adds a new Oceans track to address mounting climate and liveability risks across the region. TLC in the news Survey finds cost can hinder climate action. How can businesses close that gap? Cost is both the biggest draw and obstacle to adopting sustainable or climate-friendly actions in Singapore, a survey suggests TLC 2027 Partners"
+   "The Liveability Challenge is a global call for viable, groundbreaking solutions to some of the greatest problems facing cities in the tropics in the 21st century. TLC 2027 Challenge Statement Submission FAQ Submit your solution What s Happening Challenge Updates Submission Updates Past Winners TLC in the News General FAQ Partners Co-Presenters Strategic partner Partner FAQ Join us as a Partner FAQ Submission FAQ Partners FAQ General FAQ Editions 2027 2026 2025 2024 2023 2022 2021 2020 2019 2018 SUBMIT YOUR SOLUTION Asia s largest sustainability innovation challenge is back Bigger Than Before! Be part of the tenth edition of The Liveability Challenge — Asia’s largest sustainability solutions platform.​ With more than S$5.5 million in grant funding, investments and development opportunities, this promises to be one of our most exciting editions yet.​ Submit your application Can you save the world through Decarbonisation? We are looking for disruptive deep-tech solutions including, but not limited to: waste-to-resource, renewable energy, and energy efficiency, that provide scalable and impactful solutions to reduce carbon emissions across diverse industries. View the full Decarbonisation Statement​ Do you have the key towards a Cool Earth? We are seeking groundbreaking innovations including, but not limited to: heat mitigation, nature-based solutions, that specifically address the challenges posed by climate-induced extreme weather conditions.​ View the full Cool Earth Statement Oceans We seek out pioneering solutions across maritime decarbonisation, green port infrastructure, ocean-based renewable energy, biodiversity and restoration, circular resources and sustainable aquaculture and marine biotechnology. The top solution from the Oceans theme will receive S$1 Million in grant funding. View the full Oceans Statement Follow The Liveability Challenge Together, we can drive the success and growth of impactful sustainability solutions worldwide. Your support and participation matters to us. Stay connected by following and engaging with us on our platforms. We can’t wait to welcome you at the Grand Finale of The Liveability Challenge 2027! Follow TLC on LinkedIn Partner us at The Liveability Challenge From a record-breaking 1,500 entries from more than 100 countries, the 2026 battle to win S$4 million in funding was awarded to innovations in electrified carbon capture and methanol-to-power technologies. Our tenth edition will offer more than S$5.5 million in funding and attract ever more global innovations. Be part of our 2027 edition and join us as an official TLC partner!​ Partner with TLC! About TLC The Liveability Challenge (TLC) is an annual global initiative that seeks innovative, groundbreaking solutions to address urban challenges in the tropics. It crowd-sources the world for the best sustainability solutions and provides both the funding and ecosystem support required to take these ideas from laboratory to market. Presented by Temasek Foundation and organised by Eco-Business, TLC was established in 2018 and has since grown to become Asia s largest sustainability solutions platform with a global reach and a reputation for helping companies — whose innovations are disrupting industries to create significant positive impact for society and planet — achieve success. Now in its tenth edition, TLC has attracted thousands of applications globally, shortlisted and incubated 61 start-ups, and deployed nearly S$18 million in funding to help these startups, who have gone on to raise hundreds of millions more. TLC 2027 launched with a record pledge of S$5.5 million in catalytic funding and support to accelerate sustainability innovations from lab to market. Submissions under the three themes — Decarbonisation, Cool Earth and Oceans — officially close on 12 February 2027. Selected finalists will pitch live at the Grand Finale during Ecosperity Week 2027 in Singapore.​ Take Action From a record-breaking 1000 entries from more than 100 countries, the 2024 battle to win S$2.5 million in funding saw innovations such as sustainable aviation fuel and cricket-derived protein making the shortlist for the first time. Be part of our 2025 edition and win grants and funding that can help take your idea to reality. Submit your solution here, or join us as an official TLC partner. I want to submit a solution I want to be a TLC partner Follow the Action We can all play a part in supporting the success and scaling of impactful sustainability solutions across the world. Your action and participation means a lot to us - follow our news here, by engaging with us on our platforms, supporting the start-ups and joining us for our grand finale in May 2025 at Ecosperity Week. Catch up on what s happening on the Liveability Challenge What s Happening? Event & Social Updates ‘We need solutions’: Southeast Asia’s climate risks sharpen case for ocean investment As Southeast Asia’s climate risks intensify, The Liveability Challenge is backing ocean-based innovations to help close the region’s funding gap for climate resilience and emissions reduction. Event & Social Updates The Liveability Challenge marks 10th edition with a record more than S$5.5 million to scale climate tech solutions for growing urban risks The Liveability Challenge (TLC), Asia’s largest sustainability solutions platform presented by Temasek Foundation, launched its milestone 10th edition today with a record of over S$5.5 million in catalytic funding for 2027 – its largest funding pool yet – as it adds a new Oceans track to address mounting climate and liveability risks across the region. Event & Social Updates Solutions to beat the heat must be scalable and green to attract funding: Panel SINGAPORE – In the search for cooling solutions in the sizzling tropics, there is no shortage of innovations, but the challenge is to ensure that the solutions reach the people who need them the most, as soon as possible. Submission Updates Despite US rollbacks, Asia’s climate innovators push ‘hard tech’ forward In the latest episode of the Climate Tech in Asia series, we speak to Breakthrough Energy and Green COP about what the shifting geopolitical landscape means for the climate tech ecosystem in Asia. Submission Updates Submissions for The Liveability Challenge 2026 have closed The evaluation process begins, with shortlisting and finalist selection to follow. Submission Updates Deadline for submission extended to 23 February 2026! Due to strong interest in The Liveability Challenge 2026 and requests for more time, the submission deadline has been extended to 23 February 2026. Past Winners Survey finds cost can hinder climate action. How can businesses close that gap? Cost is both the biggest draw and obstacle to adopting sustainable or climate-friendly actions in Singapore, a survey suggests Past Winners Cost among top drivers – and barriers – to climate action in S’pore, survey finds Survey finds cost as both the biggest draw and obstacle to adopting climate-friendly actions in Singapore Past Winners TurtleTree bags new capital to scale lactoferrin output TurtleTree, a California-based biotech startup that produces an animal-free version of the milk protein lactoferrin, has secured an undisclosed amount of funding from global biotech firm Novonesis and Japan’s Mitsui Chemicals. TLC in the news ‘We need solutions’: Southeast Asia’s climate risks sharpen case for ocean investment As Southeast Asia’s climate risks intensify, The Liveability Challenge is backing ocean-based innovations to help close the region’s funding gap for climate resilience and emissions reduction. TLC in the news The Liveability Challenge marks 10th edition with a record more than S$5.5 million to scale climate tech solutions for growing urban risks The Liveability Challenge (TLC), Asia’s largest sustainability solutions platform presented by Temasek Foundation, launched its milestone 10th edition today with a record of over S$5.5 million in catalytic funding for 2027 – its largest funding pool yet – as it adds a new Oceans track to address mounting climate and liveability risks across the region. TLC in the news Survey finds cost can hinder climate action. How can businesses close that gap? Cost is both the biggest draw and obstacle to adopting sustainable or climate-friendly actions in Singapore, a survey suggests TLC 2027 Partners"
   ],
-  "opening": "The Liveability Challenge is a global call for viable, groundbreaking solutions to some of the greatest problems facing cities in the tropics in the 21st century. Submission deadline extended until 18th February TLC 2027 Challenge Statement Submission FAQ Submit your solution What s Happening Challenge Updates Submission Updates Past Winners TLC in the News General FAQ Partners Co-Presenters Strategic partner Partner FAQ Join us as a Partner FAQ Submission FAQ Partners FAQ General FAQ Editions 2027 2026 2025 2024 2023 2022 2021 2020 2019 2018 SUBMIT YOUR SOLUTION Asia s largest sustainability innovation challenge is back Bigger Than Before! Be part of the tenth edition of The Liveability Challenge — Asia’s largest sustainability solutions platform.​ With more than S$5.5 million in grant funding, investments and development opportunities, this promises to be one of our most exciting editions yet.​ Submit your application Can you save the world through Decarbonisation? We are looking for disruptive deep-tech solutions including, but not limited to: waste-to-resource, renewable energy, and energy efficiency, that provide scalable and impactful solutions to reduce carbon emissions across diverse industries. View the full Decarbonisation Statement​ Do you have the key towards a Cool Earth? We are seeking groundbreaking innovations including, but not limited to: heat mitigation, nature-based solutions, that specifically address the challenges posed by climate-induced extreme weathe"
+  "opening": "The Liveability Challenge is a global call for viable, groundbreaking solutions to some of the greatest problems facing cities in the tropics in the 21st century. TLC 2027 Challenge Statement Submission FAQ Submit your solution What s Happening Challenge Updates Submission Updates Past Winners TLC in the News General FAQ Partners Co-Presenters Strategic partner Partner FAQ Join us as a Partner FAQ Submission FAQ Partners FAQ General FAQ Editions 2027 2026 2025 2024 2023 2022 2021 2020 2019 2018 SUBMIT YOUR SOLUTION Asia s largest sustainability innovation challenge is back Bigger Than Before! Be part of the tenth edition of The Liveability Challenge — Asia’s largest sustainability solutions platform.​ With more than S$5.5 million in grant funding, investments and development opportunities, this promises to be one of our most exciting editions yet.​ Submit your application Can you save the world through Decarbonisation? We are looking for disruptive deep-tech solutions including, but not limited to: waste-to-resource, renewable energy, and energy efficiency, that provide scalable and impactful solutions to reduce carbon emissions across diverse industries. View the full Decarbonisation Statement​ Do you have the key towards a Cool Earth? We are seeking groundbreaking innovations including, but not limited to: heat mitigation, nature-based solutions, that specifically address the challenges posed by climate-induced extreme weather conditions.​ View the full Cool Earth Statement"
  },
  "src-fo-solve-sanofi-youth": {
   "url": "https://solve.mit.edu/challenges/climate-health-resilience-for-youth",
@@ -2425,8 +2425,8 @@
   "url": "https://www.nature.com/collections/jfgahgfhdc",
   "status": "REDIRECT",
   "http": 200,
-  "checked": "2026-12-20",
-  "archive": "",
+  "checked": "2026-12-22",
+  "archive": "https://web.archive.org/web/20261222093835/https://www.nature.com/collections/jfgahgfhdc",
   "title": "Client Challenge",
   "found": {
    "Extreme temperatures and health": false,
