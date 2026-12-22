@@ -223,7 +223,7 @@
 .hp-chart__src a { text-decoration: underline; text-decoration-color: var(--orange); text-underline-offset: 3px; }
 .hp-chart__note { margin: var(--s-4) 0 0; font-family: var(--font-serif); font-size: var(--fs-18); line-height: 1.55; }
 .hp-chart + .hp-chart__note, .hp-charts + p { margin-top: var(--s-5); }
-.hp-tax { display: grid; gap: var(--s-5) var(--s-7); margin: var(--s-7) 0 0; padding: var(--s-5) 0 0; border-top: 1px solid var(--ink); }
+.hp-tax { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--s-5) var(--s-7); margin: var(--s-7) 0 0; padding: var(--s-5) 0 0; border-top: 1px solid var(--ink); }
 .hp-tax h3 { font-size: var(--fs-22); line-height: 1.15; margin: 0 0 var(--s-2); }
 .hp-tax p { margin: 0 0 var(--s-2); font-size: var(--fs-16); line-height: 1.55; }
 .hp-tax a:not(.hp-arrow) { display: inline-flex; align-items: center; min-height: 32px; text-decoration: underline; text-decoration-color: var(--line-strong); text-underline-offset: 4px; }
@@ -236,8 +236,8 @@
 .hp-tax__eg li { position: relative; display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 var(--s-3); padding: var(--s-1) 0 var(--s-1) var(--s-6); }
 .hp-tax__eg li::before { content: ""; position: absolute; left: 0; top: 50%; width: 24px; border-top: 1px solid var(--ink); }
 .hp-tax__eg li:last-child::after { content: ""; position: absolute; left: -1px; top: calc(50% + 1px); bottom: 0; width: 1px; background: var(--sand-50); }
-.hp-tax__eg li span { min-width: 9.5rem; font-size: var(--fs-14); color: var(--grey-700); }
-.hp-tax__eg li a { font-weight: 700; }
+.hp-tax__eg li span { min-width: min(100%, 9.5rem); font-size: var(--fs-14); color: var(--grey-700); }
+.hp-tax__eg li a { font-weight: 700; min-width: 0; overflow-wrap: anywhere; }
 .hp-tax__eg .hp-tax__n { margin: 0; font-size: var(--fs-14); line-height: 1.5; color: var(--grey-700); }
 .hp-open-q { display: flex; flex-wrap: wrap; gap: var(--s-2) var(--s-5); margin: var(--s-6) 0 0; padding: var(--s-4) 0 0; border-top: 1px solid var(--line-strong); list-style: none; font-size: var(--fs-16); }
 .hp-open-q a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; text-decoration: underline; text-decoration-color: var(--orange); text-decoration-thickness: 2px; text-underline-offset: 4px; }

@@ -1,6 +1,6 @@
 {
  "note": "Written by tools/asset-version.js after every build: the site's cache version (?v=N) and a fingerprint of each stylesheet and script pages load with it, the number blanked out. N rises by one only when one of these files changes. Never edit by hand.",
- "version": 319,
+ "version": 320,
  "files": {
   "/a-city-under-strain/cy.js": "d3e5fe37f78e1b91",
   "/a-livable-future/wb-heat.css": "20779dc77f4796cd",
@@ -92,7 +92,7 @@
   "/home-clock.js": "89ae7f76be648bcc",
   "/home-lively.css": "2fbde0f88884d6d8",
   "/home-lively.js": "fc51c3b832078dc6",
-  "/home.css": "4e68a5d5cd3704c7",
+  "/home.css": "258a8f05c173a939",
   "/how-heat-became-visible/visibility.css": "b6bc3607019b4f1c",
   "/how-heat-became-visible/visibility.js": "6d024278fa8bc1d3",
   "/how-heat-is-reported/media.css": "07834d1ffce71e4e",

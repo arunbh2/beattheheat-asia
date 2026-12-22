@@ -105,7 +105,7 @@ Past heatwaves | 10 | 10 | classified |
 People and settings (equity) | 10 | 0 | not yet classified |
 People at risk | 10 | 0 | not yet classified |
 Provisions (equity) | 10 | 0 | not yet classified |
-Research studies | 140 | 0 | not yet classified |
+Research studies | 147 | 0 | not yet classified |
 Signals | 79 | 0 | not yet classified |
 Social protection schemes | 55 | 0 | not yet classified |
 Solutions | 131 | 112 | classified |
