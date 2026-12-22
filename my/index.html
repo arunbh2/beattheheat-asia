@@ -10,8 +10,8 @@
   <link rel="canonical" href="https://beattheheat.asia/my/">
   <link rel="license" href="https://creativecommons.org/licenses/by/4.0/">
   <link rel="stylesheet" href="/fonts/fonts.css?v=1">
-  <link rel="stylesheet" href="/styles.css?v=328">
-  <link rel="stylesheet" href="/my/my.css?v=328">
+  <link rel="stylesheet" href="/styles.css?v=329">
+  <link rel="stylesheet" href="/my/my.css?v=329">
   <meta name="robots" content="noindex">
 <!--csn--><style id="csn-css">
 /* the header sizes its boxes the same on every page, including pages that do not load styles.css (city dossiers) */
@@ -291,7 +291,7 @@ nav.tools .cs-sh{background:#fff;color:#16202B;border:2px solid #16202B}
 .ticker[hidden] { display: none; }
 /* the ticker stays on top while the page scrolls; everything that sits under the header moves down by its height while it shows */
 html:has(> body > .ticker:not([hidden])) { --tk-h: 34px; }
-.ticker__k { flex: none; display: inline-flex; align-items: center; gap: 6px; color: var(--canvas); font-weight: 700; letter-spacing: var(--label-track); text-transform: uppercase; font-size: var(--fs-12); text-decoration: none; }
+.ticker__k { flex: none; min-height: 34px; display: inline-flex; align-items: center; gap: 6px; color: var(--canvas); font-weight: 700; letter-spacing: var(--label-track); text-transform: uppercase; font-size: var(--fs-12); text-decoration: none; }
 .ticker__dot { width: 8px; height: 8px; border-radius: 50%; background: #E0442B; box-shadow: 0 0 0 3px rgba(224,68,43,.25); }
 .ticker__view { flex: 1; min-width: 0; overflow: hidden; margin: 0 4px; -webkit-mask-image: linear-gradient(90deg, transparent, #000 36px, #000 calc(100% - 36px), transparent); mask-image: linear-gradient(90deg, transparent, #000 36px, #000 calc(100% - 36px), transparent); }
 .ticker__view:has(.ticker__wait) { -webkit-mask-image: none; mask-image: none; }
@@ -426,7 +426,7 @@ if(!n.length)return;var d=document.createElement("div");d.className="csn-new";d.
       <div data-my-preview hidden></div><p class="my-status" role="status" data-my-transfer-status></p></section>
   </div>
 </div>
-<script src="/plan-state.js?v=328" defer></script><script src="/my/core.js?v=328" defer></script><script src="/plan/investment/core.js?v=328" defer></script><script src="/my/my.js?v=328" defer></script>
+<script src="/plan-state.js?v=329" defer></script><script src="/my/core.js?v=329" defer></script><script src="/plan/investment/core.js?v=329" defer></script><script src="/my/my.js?v=329" defer></script>
   </main>
   <!--csn--><nav class="csf" aria-label="Site map">
   <div class="csf__in">
@@ -622,7 +622,7 @@ $$("[data-check]").forEach(function(box){var key=box.getAttribute("data-check"),
     (navigator.clipboard?navigator.clipboard.writeText(note):Promise.reject()).catch(function(){});
     if(form)window.open(form,"_blank","noopener");remember({a:"no",d:today});done(thanksNo)})})}});
 $$("[data-csn-copy]").forEach(function(b){b.addEventListener("click",function(){var t=$("[data-csn-cite]").textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent="Copied"},function(){b.textContent="Select and copy"})})});
-})();</script><script src="/ticker.js?v=328" defer></script><script>addEventListener("load",function(){setTimeout(function(){["/join.js?v=328","/everything.js?v=328"].forEach(function(s){var e=document.createElement("script");e.src=s;document.body.appendChild(e)})},2500)})</script><!--/csn-->
+})();</script><script src="/ticker.js?v=329" defer></script><script>addEventListener("load",function(){setTimeout(function(){["/join.js?v=329","/everything.js?v=329"].forEach(function(s){var e=document.createElement("script");e.src=s;document.body.appendChild(e)})},2500)})</script><!--/csn-->
 <footer class="wkp-foot"><div class="container"><p>Common Shade · Text: <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="/sources/">All sources</a></p></div></footer>
 </body>
 </html>

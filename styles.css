@@ -2086,7 +2086,7 @@ body.film-open { overflow: hidden; }
 .ticker[hidden] { display: none; }
 /* the ticker stays on top while the page scrolls; everything that sits under the header moves down by its height while it shows */
 html:has(> body > .ticker:not([hidden])) { --tk-h: 34px; }
-.ticker__k { flex: none; display: inline-flex; align-items: center; gap: 6px; color: var(--canvas); font-weight: 700; letter-spacing: var(--label-track); text-transform: uppercase; font-size: var(--fs-12); text-decoration: none; }
+.ticker__k { flex: none; min-height: 34px; display: inline-flex; align-items: center; gap: 6px; color: var(--canvas); font-weight: 700; letter-spacing: var(--label-track); text-transform: uppercase; font-size: var(--fs-12); text-decoration: none; }
 .ticker__dot { width: 8px; height: 8px; border-radius: 50%; background: #E0442B; box-shadow: 0 0 0 3px rgba(224,68,43,.25); }
 .ticker__view { flex: 1; min-width: 0; overflow: hidden; margin: 0 4px; -webkit-mask-image: linear-gradient(90deg, transparent, #000 36px, #000 calc(100% - 36px), transparent); mask-image: linear-gradient(90deg, transparent, #000 36px, #000 calc(100% - 36px), transparent); }
 .ticker__view:has(.ticker__wait) { -webkit-mask-image: none; mask-image: none; }
