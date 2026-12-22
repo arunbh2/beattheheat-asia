@@ -300,6 +300,486 @@
     }
    ],
    "notTagged": []
+  },
+  {
+   "id": "study:p63-ev-us",
+   "originalId": "p63-ev-us",
+   "collection": "study",
+   "label": "Effectiveness of heat alerts in 2,817 counties of the United States",
+   "source": {
+    "file": "data/inbox/2026-12-phase-63/sources.json",
+    "locator": "id=p63-ev-us"
+   },
+   "originalUnchanged": true,
+   "tags": [],
+   "inferredAncestors": [],
+   "relationships": [
+    {
+     "subject": "CS-C-000122",
+     "predicate": "studiedIn",
+     "object": "study:p63-ev-us",
+     "certainty": "documented",
+     "limitation": "An association in one country among older insured people; hospital stays may rise because more people seek care. The statement says where the service was studied; it is not a statement that it lowers deaths, exposure or illness.",
+     "status": "approved"
+    }
+   ],
+   "notTagged": []
+  },
+  {
+   "id": "study:pf2-cooling-centre-lab",
+   "originalId": "pf2-cooling-centre-lab",
+   "collection": "study",
+   "label": "Efficacy of Cooling Centers for Mitigating Physiological Strain in Older Adults during Daylong Heat Exposure: A Laboratory-Based Heat Wave Simulation",
+   "source": {
+    "file": "data/inbox/2026-12-pmc-frontiers-2/sources.json",
+    "locator": "id=pf2-cooling-centre-lab"
+   },
+   "originalUnchanged": true,
+   "tags": [],
+   "inferredAncestors": [],
+   "relationships": [
+    {
+     "subject": "CS-C-000124",
+     "predicate": "studiedIn",
+     "object": "study:pf2-cooling-centre-lab",
+     "certainty": "documented",
+     "limitation": "A laboratory room, not a working cooling centre; the difference narrowed after people returned to the heat. It did not measure illness or whether people can reach a centre. This says where the measure was studied; it is not a statement that the measure works.",
+     "status": "approved"
+    }
+   ],
+   "notTagged": []
+  },
+  {
+   "id": "study:pf-hap-eight-cities",
+   "originalId": "pf-hap-eight-cities",
+   "collection": "study",
+   "label": "Heat action plans in eight Indian cities: Knowledge gaps & opportunities for intersectoral heat governance",
+   "source": {
+    "file": "data/inbox/2026-12-pmc-frontiers/sources.json",
+    "locator": "id=pf-hap-eight-cities"
+   },
+   "originalUnchanged": true,
+   "tags": [],
+   "inferredAncestors": [],
+   "relationships": [
+    {
+     "subject": "CS-C-000131",
+     "predicate": "studiedIn",
+     "object": "study:pf-hap-eight-cities",
+     "certainty": "documented",
+     "limitation": "It read what plans say, not what was carried out or whether anyone was protected. This says where the measure was studied; it is not a statement that the measure works.",
+     "status": "approved"
+    }
+   ],
+   "notTagged": []
+  },
+  {
+   "id": "study:src-enc-hess",
+   "originalId": "src-enc-hess",
+   "collection": "study",
+   "label": "Building Resilience to Climate Change: Pilot Evaluation of the Impact of India's First Heat Action Plan on All-Cause Mortality",
+   "source": {
+    "file": "data/inbox/2026-11-el-nino-cities/sources.json",
+    "locator": "id=src-enc-hess"
+   },
+   "originalUnchanged": true,
+   "tags": [],
+   "inferredAncestors": [],
+   "relationships": [
+    {
+     "subject": "CS-C-000131",
+     "predicate": "studiedIn",
+     "object": "study:src-enc-hess",
+     "certainty": "documented",
+     "limitation": "A before-and-after comparison; the authors could not rule out other reasons. The statement says where the service was studied; it is not a statement that it lowers deaths, exposure or illness.",
+     "status": "approved"
+    }
+   ],
+   "notTagged": []
+  },
+  {
+   "id": "study:src-lk-karachi-heat-education",
+   "originalId": "src-lk-karachi-heat-education",
+   "collection": "study",
+   "label": "Impact of community education on heat-related health outcomes and heat literacy among low-income communities in Karachi, Pakistan: a randomised controlled trial",
+   "source": {
+    "file": "data/inbox/2026-11-lk-wave2-south-asia/sources.json",
+    "locator": "id=src-lk-karachi-heat-education"
+   },
+   "originalUnchanged": true,
+   "tags": [],
+   "inferredAncestors": [],
+   "relationships": [
+    {
+     "subject": "CS-C-000123",
+     "predicate": "studiedIn",
+     "object": "study:src-lk-karachi-heat-education",
+     "certainty": "documented",
+     "limitation": "One city; fewer hospital visits were found and deaths did not differ significantly. This says where the measure was studied; it is not a statement that the measure works.",
+     "status": "approved"
+    }
+   ],
+   "notTagged": []
+  },
+  {
+   "id": "study:pf-rmg-crossover",
+   "originalId": "pf-rmg-crossover",
+   "collection": "study",
+   "label": "Sustainable cooling strategies for workers in the ready-made garment factory industry in Bangladesh under simulated extreme heat: a randomised crossover trial",
+   "source": {
+    "file": "data/inbox/2026-12-pmc-frontiers/sources.json",
+    "locator": "id=pf-rmg-crossover"
+   },
+   "originalUnchanged": true,
+   "tags": [],
+   "inferredAncestors": [],
+   "relationships": [
+    {
+     "subject": "CS-C-000116",
+     "predicate": "studiedIn",
+     "object": "study:pf-rmg-crossover",
+     "certainty": "documented",
+     "limitation": "A chamber in Sydney with volunteers, not workers in a factory in Bangladesh; results differ between women and men. This says where the measure was studied; it is not a statement that the measure works.",
+     "status": "approved"
+    }
+   ],
+   "notTagged": []
+  },
+  {
+   "id": "study:p63-cg-nepal-maize",
+   "originalId": "p63-cg-nepal-maize",
+   "collection": "study",
+   "label": "Impact of adoption of heat-stress tolerant maize hybrid on yield and profitability: evidence from Terai region of Nepal",
+   "source": {
+    "file": "data/inbox/2026-12-phase-63/sources.json",
+    "locator": "id=p63-cg-nepal-maize"
+   },
+   "originalUnchanged": true,
+   "tags": [],
+   "inferredAncestors": [],
+   "relationships": [
+    {
+     "subject": "CS-C-000232",
+     "predicate": "studiedIn",
+     "object": "study:p63-cg-nepal-maize",
+     "certainty": "documented",
+     "limitation": "Growers chose the seed, so other differences may remain; it measured the crop and income, not the heat people met in the field. This says where the measure was studied; it is not a statement that the measure works.",
+     "status": "approved"
+    }
+   ],
+   "notTagged": []
+  },
+  {
+   "id": "study:p63-wb-indonesia-homes",
+   "originalId": "p63-wb-indonesia-homes",
+   "collection": "study",
+   "label": "Thermal resilience by design: combatting extreme heat with passive design solutions for low-income housing",
+   "source": {
+    "file": "data/inbox/2026-12-phase-63/sources.json",
+    "locator": "id=p63-wb-indonesia-homes"
+   },
+   "originalUnchanged": true,
+   "tags": [],
+   "inferredAncestors": [],
+   "relationships": [
+    {
+     "subject": "CS-C-000114",
+     "predicate": "studiedIn",
+     "object": "study:p63-wb-indonesia-homes",
+     "certainty": "documented",
+     "limitation": "Three days in a few homes; homes differ in more than their roofs, and no health outcome was measured. This says where the measure was studied; it is not a statement that the measure works.",
+     "status": "approved"
+    }
+   ],
+   "notTagged": []
+  },
+  {
+   "id": "study:pf2-cooling-centre-reach",
+   "originalId": "pf2-cooling-centre-reach",
+   "collection": "study",
+   "label": "Accessibility of cooling centers to heat-vulnerable populations in New York State",
+   "source": {
+    "file": "data/inbox/2026-12-pmc-frontiers-2/sources.json",
+    "locator": "id=pf2-cooling-centre-reach"
+   },
+   "originalUnchanged": true,
+   "tags": [],
+   "inferredAncestors": [],
+   "relationships": [
+    {
+     "subject": "CS-C-000124",
+     "predicate": "studiedIn",
+     "object": "study:pf2-cooling-centre-reach",
+     "certainty": "documented",
+     "limitation": "Distance is not use: the study did not count visits or measure health. This says where the measure was studied; it is not a statement that the measure works.",
+     "status": "approved"
+    }
+   ],
+   "notTagged": []
+  },
+  {
+   "id": "study:p63-ev-europe",
+   "originalId": "p63-ev-europe",
+   "collection": "study",
+   "label": "The effectiveness of heat prevention plans in reducing heat-related mortality across Europe",
+   "source": {
+    "file": "data/inbox/2026-12-phase-63/sources.json",
+    "locator": "id=p63-ev-europe"
+   },
+   "originalUnchanged": true,
+   "tags": [],
+   "inferredAncestors": [],
+   "relationships": [
+    {
+     "subject": "CS-C-000131",
+     "predicate": "studiedIn",
+     "object": "study:p63-ev-europe",
+     "certainty": "documented",
+     "limitation": "The comparison world is modelled, not observed, and plans differ between places. This says where the measure was studied; it is not a statement that the measure works.",
+     "status": "approved"
+    }
+   ],
+   "notTagged": []
+  },
+  {
+   "id": "study:p63-ev-adelaide",
+   "originalId": "p63-ev-adelaide",
+   "collection": "study",
+   "label": "Evaluation of a heat warning system in Adelaide, South Australia, using case-series analysis",
+   "source": {
+    "file": "data/inbox/2026-12-phase-63/sources.json",
+    "locator": "id=p63-ev-adelaide"
+   },
+   "originalUnchanged": true,
+   "tags": [],
+   "inferredAncestors": [],
+   "relationships": [
+    {
+     "subject": "CS-C-000122",
+     "predicate": "studiedIn",
+     "object": "study:p63-ev-adelaide",
+     "certainty": "documented",
+     "limitation": "Two events that were not identical; call-outs and emergency visits fell for some causes, deaths did not. This says where the measure was studied; it is not a statement that the measure works.",
+     "status": "approved"
+    }
+   ],
+   "notTagged": []
+  },
+  {
+   "id": "study:p63-ev-sandiego",
+   "originalId": "p63-ev-sandiego",
+   "collection": "study",
+   "label": "Heat alerts and emergency department utilization: evidence from San Diego County, California",
+   "source": {
+    "file": "data/inbox/2026-12-phase-63/sources.json",
+    "locator": "id=p63-ev-sandiego"
+   },
+   "originalUnchanged": true,
+   "tags": [],
+   "inferredAncestors": [],
+   "relationships": [
+    {
+     "subject": "CS-C-000122",
+     "predicate": "studiedIn",
+     "object": "study:p63-ev-sandiego",
+     "certainty": "documented",
+     "limitation": "One hospital group; the authors say the design precludes causal interpretation, and more visits may mean more people sought care. This says where the measure was studied; it is not a statement that the measure works.",
+     "status": "approved"
+    }
+   ],
+   "notTagged": []
+  },
+  {
+   "id": "study:p63-ev-germany",
+   "originalId": "p63-ev-germany",
+   "collection": "study",
+   "label": "Effectiveness of heat alerts in preventing mortality in 15 German cities",
+   "source": {
+    "file": "data/inbox/2026-12-phase-63/sources.json",
+    "locator": "id=p63-ev-germany"
+   },
+   "originalUnchanged": true,
+   "tags": [],
+   "inferredAncestors": [],
+   "relationships": [
+    {
+     "subject": "CS-C-000122",
+     "predicate": "studiedIn",
+     "object": "study:p63-ev-germany",
+     "certainty": "documented",
+     "limitation": "Results varied widely between cities, and the main result and the adjusted one differ. The statement says where the service was studied; it is not a statement that it lowers deaths, exposure or illness.",
+     "status": "approved"
+    }
+   ],
+   "notTagged": []
+  },
+  {
+   "id": "study:p63-ev-montreal",
+   "originalId": "p63-ev-montreal",
+   "collection": "study",
+   "label": "Evaluating Montreal's heat action plan with a difference-in-differences design",
+   "source": {
+    "file": "data/inbox/2026-12-phase-63/sources.json",
+    "locator": "id=p63-ev-montreal"
+   },
+   "originalUnchanged": true,
+   "tags": [],
+   "inferredAncestors": [],
+   "relationships": [
+    {
+     "subject": "CS-C-000131",
+     "predicate": "studiedIn",
+     "object": "study:p63-ev-montreal",
+     "certainty": "documented",
+     "limitation": "The range includes no change; one city outside Asia. The statement says where the service was studied; it is not a statement that it lowers deaths, exposure or illness.",
+     "status": "approved"
+    }
+   ],
+   "notTagged": []
+  },
+  {
+   "id": "study:p63-ev-korea",
+   "originalId": "p63-ev-korea",
+   "collection": "study",
+   "label": "The use of a quasi-experimental study on the mortality effect of a heat wave warning system in Korea",
+   "source": {
+    "file": "data/inbox/2026-12-phase-63/sources.json",
+    "locator": "id=p63-ev-korea"
+   },
+   "originalUnchanged": true,
+   "tags": [],
+   "inferredAncestors": [],
+   "relationships": [
+    {
+     "subject": "CS-C-000122",
+     "predicate": "studiedIn",
+     "object": "study:p63-ev-korea",
+     "certainty": "documented",
+     "limitation": "No evidence of fewer deaths overall; results differ by group. The statement says where the service was studied; it is not a statement that it lowers deaths, exposure or illness.",
+     "status": "approved"
+    }
+   ],
+   "notTagged": []
+  },
+  {
+   "id": "study:hr-esc-118",
+   "originalId": "hr-esc-118",
+   "collection": "study",
+   "label": "How are Indian cities adapting to extreme heat? Insights on heat risk governance and incremental adaptation from ten urban Heat Action Plans",
+   "source": {
+    "file": "data/inbox/2026-12-escap-heat/sources.json",
+    "locator": "id=hr-esc-118"
+   },
+   "originalUnchanged": true,
+   "tags": [],
+   "inferredAncestors": [],
+   "relationships": [
+    {
+     "subject": "CS-C-000131",
+     "predicate": "studiedIn",
+     "object": "study:hr-esc-118",
+     "certainty": "documented",
+     "limitation": "It read plans, not delivery or outcomes. This says where the measure was studied; it is not a statement that the measure works.",
+     "status": "approved"
+    }
+   ],
+   "notTagged": []
+  },
+  {
+   "id": "study:pf-cccp-ap",
+   "originalId": "pf-cccp-ap",
+   "collection": "study",
+   "label": "Building heat resilience through district-wide training of frontline health workers in India: a pre-post evaluation of the climate care champions programme in Ananthapuramu district",
+   "source": {
+    "file": "data/inbox/2026-12-pmc-frontiers/sources.json",
+    "locator": "id=pf-cccp-ap"
+   },
+   "originalUnchanged": true,
+   "tags": [],
+   "inferredAncestors": [],
+   "relationships": [
+    {
+     "subject": "CS-C-000123",
+     "predicate": "studiedIn",
+     "object": "study:pf-cccp-ap",
+     "certainty": "documented",
+     "limitation": "It measured what workers knew, not illness prevented or care given; no comparison group. This says where the measure was studied; it is not a statement that the measure works.",
+     "status": "approved"
+    }
+   ],
+   "notTagged": []
+  },
+  {
+   "id": "study:h2-cdri-nepal",
+   "originalId": "h2-cdri-nepal",
+   "collection": "study",
+   "label": "Urban Cooling: Green Spaces and Water Bodies' Effectiveness in Nepal",
+   "source": {
+    "file": "data/inbox/2026-12-heat-orgs-2/sources.json",
+    "locator": "id=h2-cdri-nepal"
+   },
+   "originalUnchanged": true,
+   "tags": [],
+   "inferredAncestors": [],
+   "relationships": [
+    {
+     "subject": "CS-C-000109",
+     "predicate": "studiedIn",
+     "object": "study:h2-cdri-nepal",
+     "certainty": "documented",
+     "limitation": "A satellite reads the surface of the ground and roofs, not the air people stand in; no health outcome or access was measured. This says where the measure was studied; it is not a statement that the measure works.",
+     "status": "approved"
+    }
+   ],
+   "notTagged": []
+  },
+  {
+   "id": "study:pf-heat-ed-karachi",
+   "originalId": "pf-heat-ed-karachi",
+   "collection": "study",
+   "label": "Improvement in the diagnosis and practices of emergency healthcare providers for heat emergencies after HEAT (heat emergency awareness & treatment) an educational intervention: a multicenter quasi-experimental study",
+   "source": {
+    "file": "data/inbox/2026-12-pmc-frontiers/sources.json",
+    "locator": "id=pf-heat-ed-karachi"
+   },
+   "originalUnchanged": true,
+   "tags": [],
+   "inferredAncestors": [],
+   "relationships": [
+    {
+     "subject": "CS-C-000123",
+     "predicate": "studiedIn",
+     "object": "study:pf-heat-ed-karachi",
+     "certainty": "documented",
+     "limitation": "The authors say causation is difficult to prove; it measured practice in four hospitals. This says where the measure was studied; it is not a statement that the measure works.",
+     "status": "approved"
+    }
+   ],
+   "notTagged": []
+  },
+  {
+   "id": "study:pf2-ca-ac-svi",
+   "originalId": "pf2-ca-ac-svi",
+   "collection": "study",
+   "label": "The effects of residential air conditioning and social vulnerability on heat-related hospitalizations in California",
+   "source": {
+    "file": "data/inbox/2026-12-pmc-frontiers-2/sources.json",
+    "locator": "id=pf2-ca-ac-svi"
+   },
+   "originalUnchanged": true,
+   "tags": [],
+   "inferredAncestors": [],
+   "relationships": [
+    {
+     "subject": "CS-C-000117",
+     "predicate": "studiedIn",
+     "object": "study:pf2-ca-ac-svi",
+     "certainty": "documented",
+     "limitation": "Areas were compared, not people, and wealth and air conditioning travel together. This says where the measure was studied; it is not a statement that the measure works.",
+     "status": "approved"
+    }
+   ],
+   "notTagged": []
   }
  ],
  "lookups": [

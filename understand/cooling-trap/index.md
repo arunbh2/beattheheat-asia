@@ -264,5 +264,27 @@ Every document behind this page, with its kind. A document is linked once it ope
 - India's Electricity Demand Grows at Night: Managing Rising Cooling Demand International Energy Agency (IEA) · 2026 · Multilateral or industry · Not yet confirmed: could not be checked automatically
 - [Scenarios Towards Viksit Bharat and Net Zero: Sectoral Insights — Buildings](https://www.niti.gov.in/sites/default/files/2026-02/Scenarios-Towards-Viksit-Bharat-and-Net-Zero-Sectoral-Insights-Buildings.pdf) NITI Aayog, Government of India · 2026 · Official · Opened and checked
 
+## What the evidence connects
+
+About [Air conditioning and mechanical cooling](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000117/)
+
+### Home air conditioning was studied against hospital stays on hot days in 1,582 postcode areas of California.
+
+**What it does not show.** Areas were compared, not people, and wealth and air conditioning travel together. This says where the measure was studied; it is not a statement that the measure works.
+
+As the 2025 study reports. Source: [The effects of residential air conditioning and social vulnerability on heat-related hospitalizations in California](https://europepmc.org/article/PMC/PMC12519414), Environment International, 2025; methods and results. [How this statement is recorded](https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-ac-california/).
+
+Who can pay to run the cooling they own? [Compare the options, running costs included](https://beattheheat.asia/plan/investment/compare/)
+
+About [Fan](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000116/)
+
+### Fans for garment workers were studied in a climate chamber that simulated a factory in Bangladesh, with 42 participants. In women, core temperature fell only with air conditioning.
+
+**What it does not show.** A chamber in Sydney with volunteers, not workers in a factory in Bangladesh; results differ between women and men. This says where the measure was studied; it is not a statement that the measure works.
+
+Data collection completed in December 2023. Source: [Sustainable cooling strategies for workers in the ready-made garment factory industry in Bangladesh under simulated extreme heat: a randomised crossover trial](https://europepmc.org/article/PMC/PMC7618560), The Lancet Planetary Health, 2025; results. [How this statement is recorded](https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-fan-rmg/).
+
+Where on your factory floor does the heat come from? [Heat inside factories](https://beattheheat.asia/factory-heat/)
+
 ---
 Human edition: https://beattheheat.asia/understand/cooling-trap/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

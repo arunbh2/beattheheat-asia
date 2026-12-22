@@ -68,8 +68,10 @@ refuse(role({ predicate: "finances", roleQuote: "The Test Fund paid for the pilo
 // ---- 3. the pipeline, in a folder of its own ----
 const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "cs-p64-")), cli = (d, ...a) => spawnSync(process.execPath, [path.join(ROOT, "tools/taxonomy/phase64.js"), ...a], { env: Object.assign({}, process.env, { PHASE64_STATE: d }), encoding: "utf8" });
 {
+  // a real staged study that no published statement uses, so a new edition never turns the invented proposals into repeats
+  const used = new Set([...B.published().values()].map(a => a.object)), FREE = P.L.readJSON(path.join(ROOT, "data/inbox/2026-12-phase-63/sources.json")).map(s => P.SG.get(s.id)).find(s => s && s.ok && !used.has("study:" + s.id) && Object.values(s.terms || {}).some(Boolean) && P.endpoint("study:" + s.id));
   const one = i => `Object.assign({}, G, { id: "c64-t${i}", subject: "CS-C-${["000122", "000131", "000123", "000124", "000116", "000117", "000113", "000112", "000119", "000125", "000232", "000233"][i]}" })`;
-  const src = `const G = ${JSON.stringify(Object.assign({}, good, { claim: "An invented proposal for the test.", estimate: null, period: "test", value: 1, risk: "low", refs: [{ sourceId: "p63-ev-us", locator: "abstract", terms: [Object.keys(P.SG.get("p63-ev-us").terms).find(t => P.SG.get("p63-ev-us").terms[t])] }] }))};\nmodule.exports = { C: [${[...Array(12).keys()].map(one).join(", ")}], terms: [] };\n`;
+  const src = `const G = ${JSON.stringify(Object.assign({}, good, { claim: "An invented proposal for the test.", estimate: null, period: "test", object: "study:" + FREE.id, value: 1, risk: "low", refs: [{ sourceId: FREE.id, locator: "abstract", terms: [Object.keys(P.SG.get(FREE.id).terms).find(t => P.SG.get(FREE.id).terms[t])] }] }))};\nmodule.exports = { C: [${[...Array(12).keys()].map(one).join(", ")}], terms: [{ id: "mt-t0", near: ["CS-C-000042"], label: "Invented term", definition: "An invented term for the test.", why: "Test." }] };\n`;
   const mk = d => { fs.mkdirSync(path.join(tmp, d, "input"), { recursive: true }); fs.writeFileSync(path.join(tmp, d, "input/candidates-src.js"), src); return path.join(tmp, d); }, bare = d => JSON.stringify(JSON.parse(fs.readFileSync(path.join(d, "candidates.json"), "utf8")).rows.map(r => [r.id, r.fingerprint]));
   const a = mk("clean"), b = mk("stopped");
   for (const s of ["candidates", "validate", "packet"]) { const r = cli(a, s); ok(r.status === 0, `pipeline: ${s} failed: ${r.stderr}`); }
@@ -81,6 +83,8 @@ const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "cs-p64-")), cli = (d, ...a) =
   fs.writeFileSync(path.join(b, "lock.json"), JSON.stringify({ pid: process.pid, at: new Date().toISOString() })); ok(cli(b, "candidates").status !== 0, "pipeline: two runs could hold the lock at once"); fs.unlinkSync(path.join(b, "lock.json"));
   const pk = JSON.parse(fs.readFileSync(path.join(a, "packet.json"), "utf8")), rf = path.join(a, "r.json"), ans = (o, d) => { fs.writeFileSync(rf, JSON.stringify(Object.assign({ packet: pk.fingerprint, decidedBy: "test role", decidedOn: "2026-01-01", where: "a test", decisions: { "c64-t0": { choice: "accept" } } }, o))); return cli(a, "apply", rf, "--decision", d || "D-0062"); };
   r = ans({}); ok(r.status === 0 && /1 statements accepted/.test(r.stdout), "pipeline: a sound response did not pass its dry run: " + r.stderr);
+  r = ans({ decisions: { "c64-t0": { choice: "accept" }, "mt-t0": { choice: "accept" } } }); ok(r.status === 0 && /1 statements accepted/.test(r.stdout), "pipeline: an unchanged missing term could not be decided: " + r.stderr);
+  { const cf = path.join(a, "candidates.json"), was = fs.readFileSync(cf, "utf8"); fs.writeFileSync(cf, was.replace("An invented term for the test.", "A changed definition.")); ok(ans({ decisions: { "mt-t0": { choice: "accept" } } }).status !== 0, "pipeline: a missing term changed after the packet was accepted"); fs.writeFileSync(cf, was); n += 2; }
   ok(ans({}, "D-9999").status !== 0, "pipeline: a decision missing from the log was accepted"); fs.copyFileSync(path.join(a, "response-template.json"), rf); ok(cli(a, "apply", rf, "--decision", "D-0062").status !== 0, "pipeline: the blank template was accepted"); n += 5;
   r = spawnSync(process.execPath, [path.join(ROOT, "tools/taxonomy/phase64.js"), "status"], { env: Object.assign({}, process.env, { PHASE64_STATE: path.join(ROOT, "data") }), encoding: "utf8" }); ok(r.status !== 0, "pipeline: its working folder could sit inside the checkout");
 }
@@ -119,7 +123,11 @@ for (const [k, list] of Object.entries(dry.plan)) { const s = fs.readFileSync(pa
   const m = by.get("assertion:ev4a-m01"); if (m) { const r = spawnSync(process.execPath, [path.join(ROOT, "tools/reconcile/cli.js"), "impact", m.sources[0].id], { encoding: "utf8" }).stdout; for (const [k, l] of Object.entries(dry.plan)) if (l.some(e => e.statement === m.id)) ok(r.includes(`/${k}/#ec-h`), `reconcile: a change in ${m.sources[0].id} would not flag /${k}/`); ok(r.includes("/assertion/ev4a-m01/"), "reconcile: a changed source would not flag its statement"); n++; }
 }
 // ---- 5. nothing private is served ----
-{ const r = spawnSync("git", ["grep", "-lE", "\"c64-|>c64-|phase6-state", "--", "*.html", "*.json", "*.txt", "*.md", "*.csv", ":!docs/", ":!tools/", ":!CLAUDE.md", ":!PHASE-6-*", ":!workers/"], { cwd: ROOT, encoding: "utf8" }); ok(!r.stdout.trim(), "private: a served file names a private proposal or its folder: " + r.stdout.trim().split("\n").slice(0, 4).join(", ")); }
+{ // a proposal keeps its short name once a decision publishes it; any other short name in a served file is a leak
+  const r = spawnSync("git", ["grep", "-noE", "[\">]c64-[a-z0-9-]+|phase6-state", "--", "*.html", "*.json", "*.txt", "*.md", "*.csv", ":!docs/", ":!tools/", ":!CLAUDE.md", ":!PHASE-6-*", ":!workers/"], { cwd: ROOT, encoding: "utf8", maxBuffer: 1 << 26 });
+  const isPublic = x => by.has("assertion:" + x.slice(1)), leaks = r.stdout.trim().split("\n").filter(Boolean).filter(l => !isPublic(l.split(":").slice(2).join(":")));
+  ok(!isPublic('"c64-never-decided'), "private: an undecided short name would pass"); n++;
+  ok(!leaks.length, "private: a served file names a private proposal or its folder: " + leaks.slice(0, 4).join(", ")); }
 
 if (fails.length) { console.error("Phase 6.4:\n  - " + fails.join("\n  - ")); process.exit(1); }
 console.log(`Phase 6.4: ${n} refusals and recoveries tested, ${by.size} published statements shown on ${Object.keys(dry.plan).length} pages, lookups agree both ways, nothing private served`);

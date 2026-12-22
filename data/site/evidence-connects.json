@@ -6,26 +6,106 @@
  "on": true,
  "pages": {
   "solutions/passive_public_shade_structures": [
-   { "statement": "assertion:ev4a-m01", "next": { "ask": "Who would keep the shade clean, repaired and paid for?", "say": "See who keeps protections running, and where no one is named", "to": "/heat-economy/who-keeps-it-running/" } }
+   {"statement": "assertion:ev4a-m01", "next": {"ask": "Who would keep the shade clean, repaired and paid for?", "say": "See who keeps protections running, and where no one is named", "to": "/heat-economy/who-keeps-it-running/"}}
   ],
   "market-heat": [
-   { "statement": "assertion:ev4a-m01", "next": { "ask": "How long do people wait in direct sun here, and can they step into shade?", "say": "Time the wait on the ground", "to": "/plan/field-check/#waiting-in-the-sun" } }
+   {"statement": "assertion:ev4a-m01", "next": {"ask": "How long do people wait in direct sun here, and can they step into shade?", "say": "Time the wait on the ground", "to": "/plan/field-check/#waiting-in-the-sun"}}
   ],
   "plan/field-check": [
-   { "statement": "assertion:ev4a-m01", "next": { "ask": "Which kinds of shade have been tried, and with what limits?", "say": "Public shade structures in the solutions library", "to": "/solutions/passive_public_shade_structures/" } }
+   {"statement": "assertion:ev4a-m01", "next": {"ask": "Which kinds of shade have been tried, and with what limits?", "say": "Public shade structures in the solutions library", "to": "/solutions/passive_public_shade_structures/"}}
   ],
   "countries/bangladesh": [
-   { "statement": "assertion:ev4a-b02", "next": { "ask": "After a warning, who does what, and by when?", "say": "Follow a warning from alert to action", "to": "/plan/investment/warnings/#who-does-what-by-when" } }
+   {"statement": "assertion:ev4a-b02", "next": {"ask": "After a warning, who does what, and by when?", "say": "Follow a warning from alert to action", "to": "/plan/investment/warnings/#who-does-what-by-when"}}
   ],
   "cities/dhaka": [
-   { "statement": "assertion:ev4a-b02", "next": { "ask": "After a warning, who does what, and by when?", "say": "Follow a warning from alert to action", "to": "/plan/investment/warnings/#who-does-what-by-when" } }
+   {"statement": "assertion:ev4a-b02", "next": {"ask": "After a warning, who does what, and by when?", "say": "Follow a warning from alert to action", "to": "/plan/investment/warnings/#who-does-what-by-when"}},
+   {"statement": "assertion:c64-fin-dha-eap", "next": {"ask": "Did the money arrive in time to be used?", "say": "Follow the payment", "to": "/paying-when-heat-strikes/#follow-the-payment"}}
   ],
   "plan/investment/warnings": [
-   { "statement": "assertion:ev4a-b02", "next": { "ask": "What else is recorded about heat in Bangladesh?", "say": "Bangladesh country page", "to": "/countries/bangladesh/" } }
+   {"statement": "assertion:ev4a-b02", "next": {"ask": "What else is recorded about heat in Bangladesh?", "say": "Bangladesh country page", "to": "/countries/bangladesh/"}},
+   {"statement": "assertion:h63c-05", "next": {"ask": "Some studies found fewer deaths and others found none avoided. How do they compare?", "say": "The studies, side by side", "to": "/plan/investment/warnings/#do-warnings-save-lives"}},
+   {"statement": "assertion:h63c-01", "next": {"ask": "Who gets the message, and cannot act on it?", "say": "Follow a warning from alert to action", "to": "/plan/investment/warnings/#who-does-what-by-when"}}
   ],
   "evidence-map": [
-   { "statement": "assertion:ev4a-m01", "next": { "ask": "What would this mean in a working market?", "say": "Heat in markets and street vending", "to": "/market-heat/" } },
-   { "statement": "assertion:ev4a-b02", "next": { "ask": "After a warning, who does what, and by when?", "say": "Follow a warning from alert to action", "to": "/plan/investment/warnings/#who-does-what-by-when" } }
+   {"statement": "assertion:ev4a-m01", "next": {"ask": "What would this mean in a working market?", "say": "Heat in markets and street vending", "to": "/market-heat/"}},
+   {"statement": "assertion:ev4a-b02", "next": {"ask": "After a warning, who does what, and by when?", "say": "Follow a warning from alert to action", "to": "/plan/investment/warnings/#who-does-what-by-when"}}
+  ],
+  "cities/ahmedabad": [
+   {"statement": "assertion:h63c-03", "next": {"ask": "Who is doing what in Ahmedabad now?", "say": "Ahmedabad: who is doing what about heat", "to": "/cities/ahmedabad/who-is-doing-what/"}},
+   {"statement": "assertion:c64-impl-ahm-roofs", "next": {"ask": "Who would recoat the roofs, and who would pay?", "say": "See who keeps protections running, and where no one is named", "to": "/heat-economy/who-keeps-it-running/"}},
+   {"statement": "assertion:c64-impl-ahm-busstop", "next": {"ask": "How long do people wait in direct sun, and can they step into shade?", "say": "Time the wait on the ground", "to": "/plan/field-check/#waiting-in-the-sun"}}
+  ],
+  "cities/bengaluru": [
+   {"statement": "assertion:c64-impl-blr-centres", "next": {"ask": "Can people reach a cool place without losing a day's pay?", "say": "Cooling spaces people can reach, day and night", "to": "/community-cooling-spaces/"}},
+   {"statement": "assertion:c64-for-blr-centres", "next": {"ask": "What does an hour away from work cost the person who comes?", "say": "Rest without losing income", "to": "/rest-without-losing-income/"}},
+   {"statement": "assertion:c64-fin-blr-deft", "next": {"ask": "Who else is working on heat in Bengaluru?", "say": "Bengaluru: who is doing what about heat", "to": "/cities/bengaluru/who-is-doing-what/"}}
+  ],
+  "cities/delhi": [
+   {"statement": "assertion:c64-impl-del-panels", "next": {"ask": "Which materials for walls and roofs have been tried, and with what limits?", "say": "Search the solutions library", "to": "/solutions/"}}
+  ],
+  "cities/hyderabad": [
+   {"statement": "assertion:c64-impl-hyd-roofs", "next": {"ask": "Who would keep the roofs white, and who would pay?", "say": "See who keeps protections running, and where no one is named", "to": "/heat-economy/who-keeps-it-running/"}}
+  ],
+  "cities/bangkok": [
+   {"statement": "assertion:c64-impl-bkk-centres", "next": {"ask": "Is a centre open at the hours people need it?", "say": "Cooling spaces people can reach, day and night", "to": "/community-cooling-spaces/"}}
+  ],
+  "cities/kolkata": [
+   {"statement": "assertion:c64-kolkata-homes", "next": {"ask": "What keeps a home hot after dark, and what can be changed?", "say": "Home is also the workplace", "to": "/home-is-also-the-workplace/"}}
+  ],
+  "cities/kathmandu": [
+   {"statement": "assertion:c64-nature-nepal", "next": {"ask": "Is there shade where people walk and wait?", "say": "Check it on the ground", "to": "/plan/field-check/"}}
+  ],
+  "countries/nepal": [
+   {"statement": "assertion:c64-maize-nepal", "next": {"ask": "How was the season for the people in the field?", "say": "Heat, crops and the people who grow them", "to": "/understand/food-and-agriculture/"}},
+   {"statement": "assertion:c64-nature-nepal", "next": {"ask": "Is there shade where people walk and wait?", "say": "Check it on the ground", "to": "/plan/field-check/"}}
+  ],
+  "countries/indonesia": [
+   {"statement": "assertion:c64-roof-indonesia", "next": {"ask": "What would a roof change for people who work at home?", "say": "Home is also the workplace", "to": "/home-is-also-the-workplace/"}}
+  ],
+  "countries/india": [
+   {"statement": "assertion:c64-plan-eight-cities", "next": {"ask": "What does your city's own plan say, and who pays for it?", "say": "India's heat action plans on file", "to": "/resources/heat-action-plans/india/"}},
+   {"statement": "assertion:c64-plan-ten-cities", "next": {"ask": "Who decides, who pays and who carries it out?", "say": "Assess a heat investment", "to": "/plan/investment/"}}
+  ],
+  "solutions/nonphysical_heat_action_plan": [
+   {"statement": "assertion:h63c-03", "next": {"ask": "What did other evaluations find?", "say": "The studies, side by side", "to": "/plan/investment/warnings/#do-warnings-save-lives"}},
+   {"statement": "assertion:h63c-04", "next": {"ask": "Who can say go when the trigger is reached?", "say": "Follow a warning from alert to action", "to": "/plan/investment/warnings/#who-does-what-by-when"}},
+   {"statement": "assertion:c64-plan-europe", "next": {"ask": "Is the estimate counted, or worked out against a modelled world?", "say": "The studies, side by side", "to": "/plan/investment/warnings/#do-warnings-save-lives"}}
+  ],
+  "solutions/active_public_cooling_centre": [
+   {"statement": "assertion:c64-cool-lab", "next": {"ask": "What happens on the way back out into the heat?", "say": "Cooling spaces people can reach, day and night", "to": "/community-cooling-spaces/"}},
+   {"statement": "assertion:c64-cool-reach", "next": {"ask": "Who lives close enough, and can still not go?", "say": "Heat and disability: the barriers on the way", "to": "/heat-and-disability/"}},
+   {"statement": "assertion:c64-impl-bkk-centres", "next": {"ask": "Is a centre open at the hours people need it?", "say": "Cooling spaces people can reach, day and night", "to": "/community-cooling-spaces/"}}
+  ],
+  "solutions/nonphysical_community_heat_education": [
+   {"statement": "assertion:c64-educ-karachi", "next": {"ask": "Which part of the advice could a household act on?", "say": "Care through heat", "to": "/care-through-heat/"}}
+  ],
+  "solutions/passive_cool_roof_coating": [
+   {"statement": "assertion:c64-impl-ahm-roofs", "next": {"ask": "Who would recoat the roofs, and who would pay?", "say": "See who keeps protections running, and where no one is named", "to": "/heat-economy/who-keeps-it-running/"}},
+   {"statement": "assertion:c64-impl-hyd-roofs", "next": {"ask": "Who would keep the roofs white, and who would pay?", "say": "See who keeps protections running, and where no one is named", "to": "/heat-economy/who-keeps-it-running/"}}
+  ],
+  "home-is-also-the-workplace": [
+   {"statement": "assertion:c64-kolkata-homes", "next": {"ask": "What else is recorded about heat in Kolkata?", "say": "Kolkata city page", "to": "/cities/kolkata/"}},
+   {"statement": "assertion:c64-roof-indonesia", "next": {"ask": "What else is recorded about heat in Indonesia?", "say": "Indonesia country page", "to": "/countries/indonesia/"}}
+  ],
+  "factory-heat": [
+   {"statement": "assertion:c64-fan-rmg", "next": {"ask": "Which cooling fits this heat and this humidity?", "say": "The cooling trap", "to": "/understand/cooling-trap/"}}
+  ],
+  "understand/cooling-trap": [
+   {"statement": "assertion:c64-ac-california", "next": {"ask": "Who can pay to run the cooling they own?", "say": "Compare the options, running costs included", "to": "/plan/investment/compare/"}},
+   {"statement": "assertion:c64-fan-rmg", "next": {"ask": "Where on your factory floor does the heat come from?", "say": "Heat inside factories", "to": "/factory-heat/"}}
+  ],
+  "understand/food-and-agriculture": [
+   {"statement": "assertion:c64-maize-nepal", "next": {"ask": "What else is recorded about heat in Nepal?", "say": "Nepal country page", "to": "/countries/nepal/"}}
+  ],
+  "community-cooling-spaces": [
+   {"statement": "assertion:c64-cool-lab", "next": {"ask": "What would a public cooling centre need?", "say": "Public cooling centres in the solutions library", "to": "/solutions/active_public_cooling_centre/"}},
+   {"statement": "assertion:c64-cool-reach", "next": {"ask": "Who lives close enough, and can still not go?", "say": "Heat and disability: the barriers on the way", "to": "/heat-and-disability/"}},
+   {"statement": "assertion:c64-impl-blr-centres", "next": {"ask": "Who else is working on heat in Bengaluru?", "say": "Bengaluru: who is doing what about heat", "to": "/cities/bengaluru/who-is-doing-what/"}}
+  ],
+  "care-through-heat": [
+   {"statement": "assertion:c64-educ-karachi", "next": {"ask": "What has been tried in community heat education?", "say": "Community heat education in the solutions library", "to": "/solutions/nonphysical_community_heat_education/"}},
+   {"statement": "assertion:c64-train-cccp", "next": {"ask": "Once staff know what to do, do they have the time, water and beds to do it?", "say": "Follow a warning from alert to action", "to": "/plan/investment/warnings/#who-does-what-by-when"}},
+   {"statement": "assertion:c64-train-ed-karachi", "next": {"ask": "How does heat harm health, and what helps?", "say": "How heat harms health, read for action", "to": "/heat-health-risks/"}}
   ]
  }
 }

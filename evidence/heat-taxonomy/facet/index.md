@@ -5,7 +5,7 @@ Licence: CC BY 4.0
 
 > The sixteen facets of the Heat Taxonomy.
 
-[Working edition 0.1.0-beta.5, 2026-12-20](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.6, 2026-12-22](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 # Sixteen ways of looking
 

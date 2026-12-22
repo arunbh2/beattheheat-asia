@@ -1,11 +1,11 @@
 Title: Evidence provider · Heat Taxonomy
 Address: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000150/
-Updated: 2026-12-20
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Evidence provider: A body that produces data, research or evaluation.
 
-[Working edition 0.1.0-beta.5, 2026-12-20](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.6, 2026-12-22](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 Who decides, pays and acts
 
@@ -78,7 +78,7 @@ Working on one of these for a project? [Name what you still need to know](https:
 
 **Also called**: research provider
 
-**Version**: Term version 0.1.0, in working edition 0.1.0-beta.5.
+**Version**: Term version 0.1.0, in working edition 0.1.0-beta.6.
 
 **Permanent address**: [https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000150/](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000150/), identifier CS-C-000150
 

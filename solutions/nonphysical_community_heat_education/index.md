@@ -139,6 +139,18 @@ Related practical actions: [Homes](https://beattheheat.asia/practical/#practical
 
 [Back to the solutions library](https://beattheheat.asia/solutions/) · [Every solution, page by page](https://beattheheat.asia/solutions/all/) · [Your shortlist](https://beattheheat.asia/solutions/#compare)
 
+## What the evidence connects
+
+About [Heat awareness and training](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000123/)
+
+### Home visits on heat by community health workers were studied in a randomised trial in Karachi. There was no significant difference in all-cause mortality.
+
+**What it does not show.** One city; fewer hospital visits were found and deaths did not differ significantly. This says where the measure was studied; it is not a statement that the measure works.
+
+One trial, as the study reports. Source: [Impact of community education on heat-related health outcomes and heat literacy among low-income communities in Karachi, Pakistan: a randomised controlled trial](https://europepmc.org/article/PMC/PMC8804631), BMJ Global Health, 2026; abstract. [How this statement is recorded](https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-educ-karachi/).
+
+Which part of the advice could a household act on? [Care through heat](https://beattheheat.asia/care-through-heat/)
+
 ## Where to go next
 
 Terms used for this record in the Heat Taxonomy: [Dwelling](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000030/) (a setting the record names as possible). A term says what a record describes; it does not report delivery, use or results.

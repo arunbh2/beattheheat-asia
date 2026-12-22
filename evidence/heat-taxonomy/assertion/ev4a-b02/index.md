@@ -1,11 +1,11 @@
-Title: Evidence statement ev4a-b02 · Heat Taxonomy
+Title: The Bangladesh Red Crescent Society activated its Heatwave Early Action… · Heat Taxonomy
 Address: https://beattheheat.asia/evidence/heat-taxonomy/assertion/ev4a-b02/
-Updated: 2026-12-20
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > The Bangladesh Red Crescent Society activated its Heatwave Early Action Protocol EAP2023BD05 for Dhaka city on 21 April 2024 (IFRC operation MDRBD032).
 
-[Working edition 0.1.0-beta.5, 2026-12-20](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.6, 2026-12-22](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 Evidence statement
 
@@ -122,7 +122,7 @@ The ID and URI stay the same in every edition. A change to the statement's words
 
 ## How to cite this statement
 
-Common Shade (2026). Evidence statement ev4a-b02. Common Shade heat taxonomy, working edition 0.1.0-beta.5 (2026-12-20). https://beattheheat.asia/evidence/heat-taxonomy/assertion/ev4a-b02/
+Common Shade (2026). Evidence statement ev4a-b02. Common Shade heat taxonomy, working edition 0.1.0-beta.6 (2026-12-22). https://beattheheat.asia/evidence/heat-taxonomy/assertion/ev4a-b02/
 
 ## If something here is wrong
 

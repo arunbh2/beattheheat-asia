@@ -218,7 +218,7 @@ function run() {
   const builtR = S.build(ixR);
   const files = {};
   const put = (p, v) => { files[p] = L.ser(v); };
-  put("manifest.json", { _meta: { what: "Release-safe heat taxonomy graph and search snapshot (Prompt 04). Approved concepts and their declared hierarchy only. No draft concept, draft tag, candidate or unapproved statement is in this folder.", version: VERSION, publicRoute: null, why: "config.json integration: false (D-0025); data/taxonomy is kept off GitHub Pages; the Explorer route is Prompt 05. Empty public links are suppressed (D-0032)." },
+  put("manifest.json", { _meta: { what: "Release-safe heat taxonomy graph and search snapshot (Prompt 04). Approved concepts, their declared hierarchy and any approved statement between two terms. No draft concept, draft tag, candidate or unapproved statement is in this folder.", version: VERSION, publicRoute: null, why: "config.json integration: false (D-0025); data/taxonomy is kept off GitHub Pages; the Explorer route is Prompt 05. Empty public links are suppressed (D-0032)." },
     counts: G.counts(Gr), excluded: { draftConcepts: T.candidates.length, draftTags: records.reduce((n, r) => n + r.tags.length, 0), candidateTags: records.reduce((n, r) => n + r.candidates.length, 0), draftStatements: T.assertions.filter(a => a.status !== "approved").length } });
   put("index.json", { _meta: { what: "Concept index for the search core (tools/taxonomy/search-core.js). Synonyms are the solutions library's editorial dictionary." }, ...ixR });
   const post = S.postings(builtR);

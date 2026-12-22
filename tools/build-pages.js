@@ -773,6 +773,7 @@ function family(u) {
   if (m[0] === "heat-economy" && m[1] === "businesses" && m.length === 3) return ["Businesses", 1, "business company"];
   if (m[0] === "heat-tools" && m.length === 2) return ["Tools", 1.5, "tool"];
   if (m[0] === "evidence" && m[1] === "heat-taxonomy" && (m[2] === "concept" || m[2] === "facet") && m.length === 4) return ["Heat taxonomy terms", 1, "term definition taxonomy"];
+  if (m[0] === "evidence" && m[1] === "heat-taxonomy" && m[2] === "assertion" && m.length === 4) return ["Evidence statements", 1.5, "evidence statement study"];
   if (m[0] === "opportunities" && m.length === 2) return ["Opportunities", 1, "opportunity job call"];
   if (m[0] === "living-knowledge" && ((m.length === 2 && !LK_PAGES.has(m[1])) || (m[1] === "family" && m.length === 3))) return ["Local practices", 1.5, "practice local"];
   return null;

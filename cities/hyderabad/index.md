@@ -408,6 +408,16 @@ Developments in India tracked on Signals, newest first, with the furthest step e
 
 [All 25 for India on Signals](https://beattheheat.asia/signals/?place=india) · [24 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
 
+## What the evidence connects
+
+### Greater Hyderabad Municipal Corporation, with partners, carried out a cool roof pilot on 25 roofs in one low-income neighbourhood.
+
+**What it does not show.** An account by one of the partners. It shows the pilot was done, not that the roofs are kept white today; no one is named for upkeep.
+
+2017 pilot, as described in 2018. Source: [Keeping It Cool: Models for City Cool Roof Programs](https://www.nrdc.org/bio/anjali-jaiswal/keeping-it-cool-models-city-cool-roof-programs), NRDC, 2018; section Hyderabad Cool Roofs Initiative. [How this statement is recorded](https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-impl-hyd-roofs/).
+
+Who would keep the roofs white, and who would pay? [See who keeps protections running, and where no one is named](https://beattheheat.asia/heat-economy/who-keeps-it-running/)
+
 ## Where to go next
 
 Terms used for this record in the Heat Taxonomy: [Urban setting](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000224/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.

@@ -312,5 +312,17 @@ A teaching case
 
 Solar-powered agricultural cold storage: How will the cold room be paid for? [Practise financing this intervention in the Heat Finance Lab](https://beattheheat.asia/fund/heat-finance-lab/cases/storage/)
 
+## What the evidence connects
+
+About [Heat-tolerant crop variety](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000232/)
+
+### Heat-tolerant maize was studied in a survey of 404 farm households in Nepal's Terai, comparing growers with non-growers.
+
+**What it does not show.** Growers chose the seed, so other differences may remain; it measured the crop and income, not the heat people met in the field. This says where the measure was studied; it is not a statement that the measure works.
+
+One survey, as the study reports. Source: [Impact of adoption of heat-stress tolerant maize hybrid on yield and profitability: evidence from Terai region of Nepal](https://doi.org/10.3389/fsufs.2023.1101717), Frontiers in Sustainable Food Systems, 2023; abstract and methods. [How this statement is recorded](https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-maize-nepal/).
+
+What else is recorded about heat in Nepal? [Nepal country page](https://beattheheat.asia/countries/nepal/)
+
 ---
 Human edition: https://beattheheat.asia/understand/food-and-agriculture/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

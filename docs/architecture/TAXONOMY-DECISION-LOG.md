@@ -67,5 +67,9 @@ The decisions are recorded in `research/2026-12/heat-taxonomy/decision-log.csv` 
 | D-0060 | Adopted: 64 classification cohorts from packet fb109187a6cc9f3f, with conflicting members held. |
 | D-0061 | Recorded: qualifiers for the shade trial outcome and the Dhaka protocol; the first form of b02 stays held. |
 | D-0062 | Adopted: ev4a-b02 through the focused `activates` relationship; one activation, never a standing service, a delivery or an outcome. |
+| D-0063 | Adopted: 29 evidence statements from packet e6390d06c6c3a016; three stay held. Accepting one records its link and limit, not that a measure works. |
+| D-0064 | Adopted: the Kolkata indoor heat statement with Dwelling as its subject, limited to the homes studied. |
+| D-0065 | Adopted: three missing terms open for term review; none approved. |
+| D-0066 | Adopted: the search word list prepared for the owner's review; none applied. |
 
 Add a decision by appending a row with the next id, then a line here. A decision that replaces another names it in `supersedes`.

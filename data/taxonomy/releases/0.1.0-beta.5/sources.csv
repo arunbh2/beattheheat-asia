@@ -1,0 +1,93 @@
+id,title,publisher,year,url,checked
+c2c-adb-economic,Guidelines for the Economic Analysis of Projects,Asian Development Bank,2017,https://www.adb.org/sites/default/files/institutional-document/32256/economic-analysis-projects.pdf,passed
+ccs-iied-indoor,Heat inside informal settlement dwellings (pilot study),IIED,2026,https://www.iied.org/sites/default/files/pdfs/2026-02/22697iied.pdf,passed
+ccs-wiego-pb34,Policy Brief 34: street vendors and extreme heat in Delhi,WIEGO,2026,https://www.wiego.org/wp-content/uploads/2026/02/WIEGO-Policy-Brief-34.pdf,passed
+ch-bom-wbgt,Thermal comfort observations: about the approximation to the WBGT,Australian Bureau of Meteorology,2010,http://www.bom.gov.au/info/thermal_stress/,passed
+ch-imd-heat,Heat wave warnings,India Meteorological Department,2026,https://mausam.imd.gov.in/,passed
+ch-mh-plan,Maharashtra State Heat Action Plan 2024 (Marathi),Government of Maharashtra,2024,https://cdnbbsr.s3waas.gov.in/s36143cc48107351648de16d8367dc5db4/uploads/2025/03/20250313742462885.pdf,passed
+csd9-ilo-2019,Increase in heat stress predicted to bring productivity loss equivalent to 80 million jobs,International Labour Organization,2019,https://www.ilo.org/resource/news/increase-heat-stress-predicted-bring-productivity-loss-equivalent-80,passed
+csd9-ilo-informal,More than 60 per cent of the world's employed population are in the informal economy,International Labour Organization,2018,https://www.ilo.org/resource/news/more-60-cent-worlds-employed-population-are-informal-economy,passed
+dh-pwd-sysreview,Adverse health effects of climate change and air pollution in people with disabilities: a systematic review,Epidemiology and Health,2024,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11832245/fullTextXML,passed
+fin-2015-ph-ic-cl53-microagri,Circular Letter No. 2015-53: Parametric MicroAgri Insurance Rules,Insurance Commission (Republic of the Philippines),2015,https://www.insurance.gov.ph/wp-content/uploads/2022/11/CL2015_53.pdf,passed
+fin-2025-adb-ventures-fund-2,"ADB Ventures Investment Fund 2 (VIF2, $47M first close)",Asian Development Bank (ADB Ventures),2025,https://www.adb.org/what-we-do/funds/adb-ventures-investment-fund-2,passed
+fin-2026-ilo-sewa-resilience,SEWA's Journey Towards Climate Resilience (2025-26 Multi-Peril Parametric Review),International Labour Organization (ILO) & SEWA,2026,https://www.ilo.org/sites/default/files/2026-06/SEWAs%20journey%20towards%20climate%20resilience%20final_1.pdf,passed
+gc-r136,An introduction to the Universal Thermal Climate Index (UTCI),cited in C5,2013,https://api.crossref.org/works/10.7163/gpol.2013.1,passed
+ir-imm,The Climate Impact Investing IMM Playbook,"Prime Coalition, commissioned by Climate SMILE",2026,https://rfcatalytic.org/wp-content/uploads/2026/05/Climate-Impact-Investing-IMM-Playbook_Update-May-2026.pdf,passed
+site:act/workplace-heat-law/index.html,Common Shade page: /act/workplace-heat-law/,Common Shade,,https://beattheheat.asia/act/workplace-heat-law/,site file
+site:construction-heat/index.html,Common Shade page: /construction-heat/,Common Shade,,https://beattheheat.asia/construction-heat/,site file
+site:cotton-and-heat/index.html,Common Shade page: /cotton-and-heat/,Common Shade,,https://beattheheat.asia/cotton-and-heat/,site file
+site:data/core/ACTION_HORIZONS.json,Common Shade data file: ACTION_HORIZONS.json,Common Shade,,https://github.com/arunbh2/beattheheat-asia/blob/main/data/core/ACTION_HORIZONS.json,site file
+site:data/core/ACTION_SETTINGS.json,Common Shade data file: ACTION_SETTINGS.json,Common Shade,,https://github.com/arunbh2/beattheheat-asia/blob/main/data/core/ACTION_SETTINGS.json,site file
+site:data/core/AT_RISK.json,Common Shade data file: AT_RISK.json,Common Shade,,https://github.com/arunbh2/beattheheat-asia/blob/main/data/core/AT_RISK.json,site file
+site:data/core/AT_RISK_BARRIERS.json,Common Shade data file: AT_RISK_BARRIERS.json,Common Shade,,https://github.com/arunbh2/beattheheat-asia/blob/main/data/core/AT_RISK_BARRIERS.json,site file
+site:data/core/CONSEQUENCES.json,Common Shade data file: CONSEQUENCES.json,Common Shade,,https://github.com/arunbh2/beattheheat-asia/blob/main/data/core/CONSEQUENCES.json,site file
+site:data/core/GLOSSARY.json,Common Shade data file: GLOSSARY.json,Common Shade,,https://github.com/arunbh2/beattheheat-asia/blob/main/data/core/GLOSSARY.json,site file
+site:data/core/LEVERS.json,Common Shade data file: LEVERS.json,Common Shade,,https://github.com/arunbh2/beattheheat-asia/blob/main/data/core/LEVERS.json,site file
+site:data/core/LIVE_LEVELS.json,Common Shade data file: LIVE_LEVELS.json,Common Shade,,https://github.com/arunbh2/beattheheat-asia/blob/main/data/core/LIVE_LEVELS.json,site file
+site:data/core/LOOPS.json,Common Shade data file: LOOPS.json,Common Shade,,https://github.com/arunbh2/beattheheat-asia/blob/main/data/core/LOOPS.json,site file
+site:data/core/ORGANISATIONS.json,Common Shade data file: ORGANISATIONS.json,Common Shade,,https://github.com/arunbh2/beattheheat-asia/blob/main/data/core/ORGANISATIONS.json,site file
+site:data/core/ORG_ROLES.json,Common Shade data file: ORG_ROLES.json,Common Shade,,https://github.com/arunbh2/beattheheat-asia/blob/main/data/core/ORG_ROLES.json,site file
+site:data/core/PLAN_CONTINUITY.json,Common Shade data file: PLAN_CONTINUITY.json,Common Shade,,https://github.com/arunbh2/beattheheat-asia/blob/main/data/core/PLAN_CONTINUITY.json,site file
+site:data/core/PLAN_MECHANISMS.json,Common Shade data file: PLAN_MECHANISMS.json,Common Shade,,https://github.com/arunbh2/beattheheat-asia/blob/main/data/core/PLAN_MECHANISMS.json,site file
+site:data/core/PLAN_PHASES.json,Common Shade data file: PLAN_PHASES.json,Common Shade,,https://github.com/arunbh2/beattheheat-asia/blob/main/data/core/PLAN_PHASES.json,site file
+site:data/core/SYSTEMS.json,Common Shade data file: SYSTEMS.json,Common Shade,,https://github.com/arunbh2/beattheheat-asia/blob/main/data/core/SYSTEMS.json,site file
+site:data/evidence/README.md,Common Shade data file: README.md,Common Shade,,https://github.com/arunbh2/beattheheat-asia/blob/main/data/evidence/README.md,site file
+site:data/funding/README.md,Common Shade data file: README.md,Common Shade,,https://github.com/arunbh2/beattheheat-asia/blob/main/data/funding/README.md,site file
+site:data/heat-economy/protections.json,Common Shade data file: protections.json,Common Shade,,https://github.com/arunbh2/beattheheat-asia/blob/main/data/heat-economy/protections.json,site file
+site:data/living-knowledge/practices.json,Common Shade data file: practices.json,Common Shade,,https://github.com/arunbh2/beattheheat-asia/blob/main/data/living-knowledge/practices.json,site file
+site:data/national/money.json,Common Shade data file: money.json,Common Shade,,https://github.com/arunbh2/beattheheat-asia/blob/main/data/national/money.json,site file
+site:data/site/equity-taxonomy.json,Common Shade data file: equity-taxonomy.json,Common Shade,,https://github.com/arunbh2/beattheheat-asia/blob/main/data/site/equity-taxonomy.json,site file
+site:data/site/heat-futures.json,Common Shade data file: heat-futures.json,Common Shade,,https://github.com/arunbh2/beattheheat-asia/blob/main/data/site/heat-futures.json,site file
+site:data/site/heat-indices-cities.json,Common Shade data file: heat-indices-cities.json,Common Shade,,https://github.com/arunbh2/beattheheat-asia/blob/main/data/site/heat-indices-cities.json,site file
+site:data/site/signals.json,Common Shade data file: signals.json,Common Shade,,https://github.com/arunbh2/beattheheat-asia/blob/main/data/site/signals.json,site file
+site:factory-heat/index.html,Common Shade page: /factory-heat/,Common Shade,,https://beattheheat.asia/factory-heat/,site file
+site:fund/heat-finance-lab/index.html,Common Shade page: /fund/heat-finance-lab/,Common Shade,,https://beattheheat.asia/fund/heat-finance-lab/,site file
+site:fund/private-capital/index.html,Common Shade page: /fund/private-capital/,Common Shade,,https://beattheheat.asia/fund/private-capital/,site file
+site:fund/public-finance/index.html,Common Shade page: /fund/public-finance/,Common Shade,,https://beattheheat.asia/fund/public-finance/,site file
+site:home-is-also-the-workplace/index.html,Common Shade page: /home-is-also-the-workplace/,Common Shade,,https://beattheheat.asia/home-is-also-the-workplace/,site file
+site:kiln-heat/index.html,Common Shade page: /kiln-heat/,Common Shade,,https://beattheheat.asia/kiln-heat/,site file
+site:living-knowledge/index.html,Common Shade page: /living-knowledge/,Common Shade,,https://beattheheat.asia/living-knowledge/,site file
+site:living-knowledge/lk-core.js,Common Shade data file: lk-core.js,Common Shade,,https://github.com/arunbh2/beattheheat-asia/blob/main/living-knowledge/lk-core.js,site file
+site:market-heat/index.html,Common Shade page: /market-heat/,Common Shade,,https://beattheheat.asia/market-heat/,site file
+site:paying-when-heat-strikes/insurance/index.html,Common Shade page: /paying-when-heat-strikes/insurance/,Common Shade,,https://beattheheat.asia/paying-when-heat-strikes/insurance/,site file
+site:plan/investment/index.html,Common Shade page: /plan/investment/,Common Shade,,https://beattheheat.asia/plan/investment/,site file
+site:research/2026-10/active_solutions.json,Common Shade data file: active_solutions.json,Common Shade,,https://github.com/arunbh2/beattheheat-asia/blob/main/research/2026-10/active_solutions.json,site file
+site:research/2026-10/passive_solutions.json,Common Shade data file: passive_solutions.json,Common Shade,,https://github.com/arunbh2/beattheheat-asia/blob/main/research/2026-10/passive_solutions.json,site file
+site:research/2026-12/kiln-heat/claims.json,Common Shade data file: claims.json,Common Shade,,https://github.com/arunbh2/beattheheat-asia/blob/main/research/2026-12/kiln-heat/claims.json,site file
+site:research/2026-12/urban-heat-risk/README.md,Common Shade data file: README.md,Common Shade,,https://github.com/arunbh2/beattheheat-asia/blob/main/research/2026-12/urban-heat-risk/README.md,site file
+site:social-protection/index.html,Common Shade page: /social-protection/,Common Shade,,https://beattheheat.asia/social-protection/,site file
+site:solutions/library-core.js,Common Shade data file: library-core.js,Common Shade,,https://github.com/arunbh2/beattheheat-asia/blob/main/solutions/library-core.js,site file
+site:tools/gap-words.js,Common Shade data file: gap-words.js,Common Shade,,https://github.com/arunbh2/beattheheat-asia/blob/main/tools/gap-words.js,site file
+site:tools/heat-economy.js,Common Shade data file: heat-economy.js,Common Shade,,https://github.com/arunbh2/beattheheat-asia/blob/main/tools/heat-economy.js,site file
+site:understand/csr/index.html,Common Shade page: /understand/csr/,Common Shade,,https://beattheheat.asia/understand/csr/,site file
+site:urban-heat-risk/uhr-core.js,Common Shade data file: uhr-core.js,Common Shade,,https://github.com/arunbh2/beattheheat-asia/blob/main/urban-heat-risk/uhr-core.js,site file
+site:wet-bulb-wall/wetbulb-core.js,Common Shade data file: wetbulb-core.js,Common Shade,,https://github.com/arunbh2/beattheheat-asia/blob/main/wet-bulb-wall/wetbulb-core.js,site file
+src-ct-bc-women,"Co-creating sustainable futures with women cotton farmers in Pakistan: insights on time use, support structures and farm-level programming",Better Cotton Initiative (study by Ardis Research & Consultancy),2025,https://bettercotton.org/wp-content/uploads/2026/01/Co-Creating-Sustainable-Futures-With-Women-Farmers-in-Pakistan.pdf,passed
+src-ct-ilo-mp,Cotton farming communities trained on safe work practices amid extreme heat in India,International Labour Organization,2026,https://www.ilo.org/resource/news/cotton-farming-communities-trained-safe-work-practices-amid-extreme-heat,passed
+src-enc-hess,Building Resilience to Climate Change: Pilot Evaluation of the Impact of India's First Heat Action Plan on All-Cause Mortality,Journal of Environmental and Public Health (Hess et al.),2018,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6236972/fullTextXML,passed
+src-enc-ncdc26,Advisory for State Health Departments for Summer 2026,"National Centre for Disease Control, Ministry of Health and Family Welfare",2026,https://ncdc.mohfw.gov.in/uploads/pdf/4.%20Heat%20wave%20advisory%20for%20State%20Health%20department_2026.pdf,passed
+src-enc-ndma-cc,Guidelines for Cooling Centers,"National Disaster Management Authority, India (in the GHHIN library)",2025,https://heathealth.info/wp-content/uploads/NDMA-Cooling-centre-guidelines.pdf,passed
+src-fh-c183,"C183: Maternity Protection Convention, 2000 (No. 183)",International Labour Organization (NORMLEX),2000,https://normlex.ilo.org/dyn/nrmlx_en/f?p=NORMLEXPUB:12100:0::NO::P12100_ILO_CODE:C183,passed
+src-fh-niosh-crit,Criteria for a recommended standard: occupational exposure to heat and hot environments,US National Institute for Occupational Safety and Health (NIOSH),2016,https://stacks.cdc.gov/view/cdc/37911,passed
+src-fo-af-lla,LLA Single Country Grants,Adaptation Fund,2026,https://www.adaptation-fund.org/apply-funding/locally-led-adaptation/lla-single-country-grants/,passed
+src-fo-ifrc-dref,Disaster Response Emergency Fund (DREF),IFRC,2026,https://www.ifrc.org/happening-now/emergency-appeals/disaster-response-emergency-fund-dref,passed
+src-gl-l1-s1,"Heatwaves as Invisible Disasters: Disability, Climate Justice, and Urban and Peri-Urban Risk Reduction in Bangladesh",Kibria et al.,2026,https://link.springer.com/article/10.1007/s13753-026-00778-y,passed
+src-hv-s8,Heatwaves and Health: Guidance on Warning-System Development,WMO and WHO,2015,https://cdn.who.int/media/docs/default-source/climate-change/heat-waves-and-health---guidance-on-warning-system-development.pdf?download=true&sfvrsn=e4813084_2,passed
+src-lk-wb-unlivable,Unlivable: What the Urban Heat Island Effect Means for East Asia's Cities,World Bank,2026,https://www.worldbank.org/en/region/eap/publication/unlivable-what-the-urban-heat-island-effect-means-for-east-asia-s-cities,passed
+src-mh-jareemit,A comparative study of cooling performance and thermal comfort under street market shades and tree canopies in tropical savanna climate,Sustainability (MDPI),2022,https://www.mdpi.com/2071-1050/14/8/4653,passed
+src-mh-wiego-bkk,"Climate change and heat stress: impacts on informal workers in Bangkok, Thailand (Policy Brief 33)",WIEGO and HomeNet Thailand,2025,https://www.wiego.org/wp-content/uploads/2025/10/WIEGO-Policy-Brief-33-Climate-Change-and-Heat-Stress.pdf,passed
+tx-ah-what-is-aa,What Is Anticipatory Action?,Anticipation Hub,2026,https://www.anticipation-hub.org/about/what-is-anticipatory-action,passed
+tx-ghhin-hap-assess,"An Assessment of Heat Action Plans: Global standards, good practices and partnerships",ClimaHealth (on the GHHIN library),2025,https://heathealth.info/wp-content/uploads/Assessment-of-Heat-Action-Plans-3.pdf,passed
+tx-ipcc-ar6-wg2-gloss,"Annex II: Glossary, Climate Change 2022: Impacts, Adaptation and Vulnerability",IPCC Working Group II,2022,https://www.ipcc.ch/report/ar6/wg2/downloads/report/IPCC_AR6_WGII_Annex-II.pdf,passed
+tx-mdb-adapt-method,Joint Methodology for Tracking Climate Change Adaptation Finance (extract of the 2021 Joint Report on MDBs' Climate Finance),Multilateral development banks (ADB copy),2023,https://www.adb.org/sites/default/files/institutional-document/913431/mdbs-joint-tracking-climate-change-adaptation-finance.pdf,passed
+tx62b-bd032-eap,"Bangladesh: Heatwave Early Action Protocol (EAP2023BD05, MDRBD032), trigger conditions",IFRC and Bangladesh Red Crescent Society,2023,https://go-api.ifrc.org/api/DownloadFile/85142/EAP2023BD05_MDRBD032,passed
+tx62b-bd032-fr,"Bangladesh: Heatwave Early Action Protocol activation, final report (MDRBD032), delivery figures",IFRC and Bangladesh Red Crescent Society,2025,https://go-api.ifrc.org/api/DownloadFile/87646/MDRBD032eapafr,passed
+tx62b-jareemit-mrt,A Comparative Study of Cooling Performance and Thermal Comfort under Street Market Shades and Tree Canopies in Tropical Savanna Climate,MDPI Sustainability,2022,https://www.mdpi.com/2071-1050/14/8/4653,passed
+tx62c-bd032-act,"Bangladesh: Heatwave Early Action Protocol activation (EAP2023BD05, MDRBD032), 21 April 2024",IFRC and Bangladesh Red Crescent Society,2024,https://go-api.ifrc.org/api/DownloadFile/87645/MDRBD032eapa,passed
+uhr-cse-delhi,Making Delhi Heat-Resilient: A roadmap with the focus on vulnerable groups,Centre for Science and Environment,2026,https://www.cseindia.org/content/downloadreports/13109,passed
+uhr-cse-toolkit,Reclaiming Heat-Resilient Public Spaces: A Simulation Toolkit for Urban Heat Mitigation,Centre for Science and Environment,2026,https://www.cseindia.org/content/downloadreports/13135,passed
+uhr-go-bd032-act,"Bangladesh: Heatwave Early Action Protocol activation (MDRBD032), 21 April 2024",IFRC and Bangladesh Red Crescent Society,2024,https://go-api.ifrc.org/api/DownloadFile/87645/MDRBD032eapa,passed
+uhr-go-bd032-eap,"Bangladesh: Heatwave Early Action Protocol (EAP2023BD05, MDRBD032)",IFRC and Bangladesh Red Crescent Society,2023,https://go-api.ifrc.org/api/DownloadFile/85142/EAP2023BD05_MDRBD032,passed
+uhr-go-bd032-fr,"Bangladesh: Heatwave Early Action Protocol activation, final report (MDRBD032)",IFRC and Bangladesh Red Crescent Society,2025,https://go-api.ifrc.org/api/DownloadFile/87646/MDRBD032eapafr,passed
+uhr-ij-ambest,"Munich Re, Lloyd's Top List of 50 Largest Global Reinsurers: AM Best",Insurance Journal,2026,https://www.insurancejournal.com/magazines/mag-features/2026/09/07/883948.htm,passed
+w3a-pagasa,DOST-PAGASA Launches iHeatMap: An Online Heat Index Monitoring Platform,"PAGASA (Department of Science and Technology), Philippines",2025,https://pagasa.dost.gov.ph/press-release/174,passed

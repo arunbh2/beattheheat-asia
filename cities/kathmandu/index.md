@@ -264,6 +264,18 @@ Developments in Nepal tracked on Signals, newest first, with the furthest step e
 
 [On Signals, with the evidence](https://beattheheat.asia/signals/?place=nepal) · [24 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
 
+## What the evidence connects
+
+About [Nature-based measure](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000109/)
+
+### Green spaces and water bodies were studied for their cooling effect in Kathmandu Valley.
+
+**What it does not show.** A satellite reads the surface of the ground and roofs, not the air people stand in; no health outcome or access was measured. This says where the measure was studied; it is not a statement that the measure works.
+
+Satellite data from 2003 to 2020. Source: [Urban Cooling: Green Spaces and Water Bodies' Effectiveness in Nepal](https://cdri.world/fellowship/urban-cooling-green-spaces-and-water-bodies-effectiveness-in-nepal/), Coalition for Disaster Resilient Infrastructure (CDRI) (Fellowship Programme), 2025; summary. [How this statement is recorded](https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-nature-nepal/).
+
+Is there shade where people walk and wait? [Check it on the ground](https://beattheheat.asia/plan/field-check/)
+
 ## Where to go next
 
 Terms used for this record in the Heat Taxonomy: [Urban setting](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000224/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
@@ -311,6 +323,7 @@ Show every source and credit
 - [How Extreme Heat is Impacting India: Assessing District-level Heat Risk](https://www.ceew.in/sites/default/files/ceew-madrehow-extreme-heat-is-impacting-india-final-web-file.pdf) ceew.in
 - [Nepal Laws, 2020](https://nepallaws.com/Laws/industrial-enterprises-act-2076/chapter-9-miscellaneous/section-54-provisions-relating-to-corporate-social-responsibility/) nepallaws.com
 - [Government of Nepal (copy held by the Ministry of Foreign Affairs, Thailand), 2020](https://image.mfa.go.th/mfa/0/5bdN9SBnCZ/File_PDF/Industrial_Enterprises_Act__2020.pdf) image.mfa.go.th
+- [Urban Cooling: Green Spaces and Water Bodies' Effectiveness in Nepal](https://cdri.world/fellowship/urban-cooling-green-spaces-and-water-bodies-effectiveness-in-nepal/) cdri.world
 
 Text and data © Common Shade contributors, CC BY 4.0; linked sources and data remain their owners'. [Every source Common Shade cites](https://beattheheat.asia/sources/) · [How to cite this page](https://beattheheat.asia/cite/)
 

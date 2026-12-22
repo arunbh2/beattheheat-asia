@@ -197,7 +197,12 @@ t("legacy records unchanged by a taxonomy build", !mig.changed.length, mig.chang
   const rel = Object.values(x1.files).join("\n"), drafts = T.candidates.map(c => c.id);
   const relG = x1.Gr, kinds = new Set(relG.edges.map(e => e.kind));
   t("release: only approved concepts", [...relG.nodes.values()].every(n => n.type === "concept" && n.status === "approved") && relG.nodes.size === T.approved.filter(c => c.status === "approved").length, "an unapproved node is in the release graph");
-  t("release: no tag, candidate, site or draft statement edge", [...kinds].every(k => k === "hierarchy" || k === "related"), [...kinds].join(", "));
+  // a statement edge is allowed only for a statement the published edition holds, still matching its bound approval
+  const R6s = require("./release-06.js"), pubS = new Set(R6s.publicSnapshot(T, R6s.config()).snap.assertions.map(a => a.id)), bound = id => { const a = T.assertions.find(x => x.id === id), r = (T.approvals.records || {})[id]; return !!a && a.status === "approved" && !!r && r.hash === L.statementHash(a) && pubS.has(id); };
+  const stE = relG.edges.filter(e => e.kind === "statement"), stBad = stE.filter(e => !bound(e.statement.id));
+  t("release: no tag, candidate or site edge", [...kinds].every(k => k === "hierarchy" || k === "related" || k === "statement"), [...kinds].join(", "));
+  t("release: every statement edge is published and matches its approval", !stBad.length, stBad.map(e => e.statement.id).join(", "));
+  t("release: a draft, or an approved statement with changed words, is not taken as published", !bound("assertion:slice-03") && (() => { const e = stE[0]; if (!e) return true; const a = T.assertions.find(x => x.id === e.statement.id), was = a.claim; a.claim += " Changed."; const r = bound(e.statement.id); a.claim = was; return !r; })(), "an unbound statement passed");
   t("release: no draft concept id in any release file", drafts.every(id => !rel.includes(id)), drafts.filter(id => rel.includes(id)).join(", "));
   t("release: no record id in any release file", !/"(solutions|lk_practices|organisations|cities|signals|levers|loops):/.test(rel), "a record id leaked into the release files");
   { const open = require("./release-06.js").config().open;
