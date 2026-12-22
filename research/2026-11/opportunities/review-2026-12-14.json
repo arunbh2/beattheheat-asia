@@ -1,0 +1,158 @@
+{
+ "about": "The reading of the sweep's leads for cycle 2026-12-14 (data/funding/candidates/sweep-2026-12-14.json), joined from the seven daily runs of 14 to 20 December 2026 (389 organisations, each read once). 'found' means a listing from this organisation is already on Heat Opportunities; 'none' means the leads were read and none was a current opportunity with heat-specific or related duties. Prepared for the owner's review; applied to data/funding/coverage.json by review.js.",
+ "cycle": "2026-12-14",
+ "orgs": {
+  "acre": [
+   "none",
+   "Posts in Africa with no heat-specific duties, as in the last cycle."
+  ],
+  "adb": [
+   "none",
+   "General posts (evaluation, human resources, regional cooperation, planning, risk, gender). Most closed on 17 or 18 December 2026. The adviser post (5 January 2027) and the gender and risk specialist posts (4 January 2027) state no heat duties."
+  ],
+  "aidmi": [
+   "none",
+   "A general internship page and its form, with no dated round."
+  ],
+  "allianceforanenergyeffic": [
+   "none",
+   "A certification course for performance measurement and verification, not a post, a grant or a tender."
+  ],
+  "aon": [
+   "none",
+   "Articles about employee benefits; the matching words came from the site's menus."
+  ],
+  "apn": [
+   "found",
+   "The 2026 call page now says closed. The site's record already follows it and its status comes from the published dates; the 2025 call is an earlier round."
+  ],
+  "bengalurucentralcitycorp": [
+   "none",
+   "A forum page about a research fellowship on climate adaptation in Bengaluru, with no date for applications; it cannot be shown as open."
+  ],
+  "bureauofenergyefficiency": [
+   "none",
+   "A notice about compliance filing whose date has passed."
+  ],
+  "chfc": [
+   "none",
+   "Guidance for applicants and general articles; no dated call."
+  ],
+  "clasp": [
+   "found",
+   "The India programme associate role is already listed (no heat-specific duties)."
+  ],
+  "cpi": [
+   "none",
+   "Senior economist post in Jakarta, closing 25 December 2026: climate finance, with no heat duties stated."
+  ],
+  "cse": [
+   "none",
+   "A general internship page with no dated round and no heat duties."
+  ],
+  "descartes": [
+   "none",
+   "A corporate post outside the region with no heat duties."
+  ],
+  "escap": [
+   "none",
+   "General internship and procurement pages with no heat-specific listing."
+  ],
+  "gbpn": [
+   "none",
+   "A decarbonisation post in Kerala and a finance post whose deadline has passed; neither states heat duties."
+  ],
+  "gfcf": [
+   "none",
+   "A news story, not a listing."
+  ],
+  "ghhin": [
+   "found",
+   "The PLOS Climate call is already listed. The senior heat policy fellowship is in the United States and undated, as in earlier cycles."
+  ],
+  "ghhinsea": [
+   "found",
+   "The PLOS Climate call and the call to share traditional heat management practices are already listed. The senior heat policy fellowship is the same United States page."
+  ],
+  "homenet": [
+   "none",
+   "A call for comments on draft guidelines for Africa; not an opportunity in the region."
+  ],
+  "idrc": [
+   "none",
+   "Three calls whose deadlines have passed; none heat-specific."
+  ],
+  "ilo": [
+   "none",
+   "A general internship page for persons with disabilities; no heat duties and no date."
+  ],
+  "indianinstituteofpublich": [
+   "none",
+   "A staff page and a fellowship whose last date was 15 February 2023."
+  ],
+  "indianinstituteoftropica": [
+   "none",
+   "Staff pages, not listings."
+  ],
+  "janpahal": [
+   "none",
+   "The same call for comments on draft guidelines for Africa."
+  ],
+  "munichre": [
+   "none",
+   "An engineering post in Belfast."
+  ],
+  "nrdc-india": [
+   "found",
+   "The two consultancies on heat resilience and sustainable cooling are already listed and closed on 11 December 2026. The other posts state no heat duties and their dates have passed."
+  ],
+  "paa": [
+   "none",
+   "An article about philanthropy, not a call."
+  ],
+  "seadrifinsurancecompany": [
+   "none",
+   "An executive assistant and a digital lead; no heat duties."
+  ],
+  "selco": [
+   "found",
+   "The disaster and climate resilience manager and healthcare buildings architect roles are already listed. Tenders 12 to 15 are for power supply and their dates have passed. The champion programme (closing 28 February 2027) is about energy access, with no heat focus."
+  ],
+  "slycantrust": [
+   "none",
+   "A general roster of experts with a past date."
+  ],
+  "startnetwork": [
+   "none",
+   "General humanitarian posts and requests for proposals, including a feasibility study (7 January 2027) and an analysis platform (extended to 8 January 2027); none is about heat."
+  ],
+  "swissre": [
+   "none",
+   "Corporate posts with no heat duties."
+  ],
+  "ukmetoffice": [
+   "none",
+   "Service, product and event pages, not listings."
+  ],
+  "wellcome": [
+   "none",
+   "Guidance for applicants and general articles; no dated call."
+  ],
+  "wiego": [
+   "none",
+   "The same call for comments on draft guidelines for Africa."
+  ],
+  "workplacesafetyandhealth": [
+   "none",
+   "A staff story, not a listing."
+  ],
+  "wrms": [
+   "none",
+   "A business development post with no heat duties."
+  ],
+  "yayasanpetronas": [
+   "none",
+   "A purchasing exercise whose date, 13 April 2026, has passed."
+  ]
+ }
+}

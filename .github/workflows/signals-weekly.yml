@@ -48,11 +48,18 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           BR="signals/$DAY"
-          git checkout -B "$BR"
+          # a second run on the same day adds to the open review, and keeps what a reviewer wrote
+          OPEN=$(gh api "repos/$GITHUB_REPOSITORY/pulls?state=open&per_page=100" --jq ".[].head.ref | select(. == \"$BR\")")
+          if [ -n "$OPEN" ]; then
+            cp "data/signals-candidates/$DAY.json" "$RUNNER_TEMP/leads.json"; git checkout -q -- data/signals-candidates; git clean -fdq data/signals-candidates
+            git fetch -q origin "+refs/heads/$BR:refs/remotes/origin/$BR"; cp tools/review-queue.js "$RUNNER_TEMP/"
+            git checkout -q -B "$BR" "origin/$BR"; node "$RUNNER_TEMP/review-queue.js" leads "data/signals-candidates/$DAY.json" "$RUNNER_TEMP/leads.json"
+          else git checkout -q -B "$BR"; fi
           git add data/signals-candidates
           if git diff --cached --quiet; then echo "Nothing new this week."; exit 0; fi
           git commit -m "Signals candidates for $DAY ($QUEUED leads)"
-          git push -f origin "$BR"
+          if [ -n "$OPEN" ]; then git push origin "$BR"; echo "Added to the open review pull request."; exit 0; fi
+          git push -f origin "$BR"   # no open pull request uses this name: a branch left by an earlier run
           BODY=$(printf '%s\n' \
             "**$QUEUED leads** for Signals this week, in \`data/signals-candidates/$DAY.json\`. The file also records which places were searched, for the coverage grid on /signals/." "" \
             "For each lead: open the link, then set \`decision\` to \`propose\` (worth a record), \`context\` (context on the heat season, for the monthly briefing's editor) or \`skip\`. A proposed lead becomes a record only through a research batch: stage its sources, run verify-sources.yml, gate the claims, and set its step from the evidence, never from the feed." "" \
