@@ -837,6 +837,7 @@ require("./build-print")().then(list => {
   fs.appendFileSync(path.join(ROOT, "llms.txt"), `\n## Printable one-pagers\n\n- [All one-pagers](${SITE}/print/): single A4 briefs for officials, planners and journalists\n${list.map(x => `- [${x.title}](${SITE}/print/${x.slug}/)`).join("\n")}\n`);
   console.log("Wrote", list.length, "printable one-pagers");
   // last of all, once every page exists: one navigation on every page
+  require("./build-story-essay.js").build();   // the drawings and illustrated blocks around the map on /story/ (tools/story-essay/); refuses to touch the map
   require("./build-ticker.js");
   require("./growth-dates.js"); require("./news-status.js"); require("./build-pages.js"); require("./build-field-check.js").context(); require("./build-heat-taxonomy.js").context(); require("./build-heat-finance-lab.js").context(); require("./build-urban-heat-risk.js").build(); require("./build-heat-checks.js").build(); require("./new-reads.js").fill(esc); require("./build-everything.js")({ llms: true }); require("./build-home.js")(); require("./build-nav.js")(); require("./shorts/embed.js"); require("./explainers/embed.js"); require("./city-dossier.js")();   // the city dossier: rail, gaps last, sources (after every block is in)
   require("./places/index.js").run();   // one drawing in the opening of each setting guide and of the pages words.js names
