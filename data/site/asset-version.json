@@ -1,6 +1,6 @@
 {
  "note": "Written by tools/asset-version.js after every build: the site's cache version (?v=N) and a fingerprint of each stylesheet and script pages load with it, the number blanked out. N rises by one only when one of these files changes. Never edit by hand.",
- "version": 333,
+ "version": 334,
  "files": {
   "/a-city-under-strain/cy.js": "d3e5fe37f78e1b91",
   "/a-livable-future/wb-heat.css": "20779dc77f4796cd",
@@ -147,7 +147,7 @@
   "/solutions/library.css": "270c570759a22399",
   "/solutions/library.js": "41077f3be7bd6be3",
   "/sources/open-data/warnings.js": "2a9219ad7c9f27f4",
-  "/story/essay.css": "dce9944094fc2d1a",
+  "/story/essay.css": "0b48dac609c844a3",
   "/story/essay.js": "aa7268548f2d2c1b",
   "/styles.css": "ed3aa7ee837c0afb",
   "/ticker.js": "83e34af183d53879",
