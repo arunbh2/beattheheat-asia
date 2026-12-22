@@ -11,6 +11,8 @@ Disability and heat
 
 What has to be true for a person with a disability to get through a heat wave, and who has to make it true.
 
+[Image: A cool room reached by a ramp. A wheelchair user moves up it, two people wait in the sun, one with a cane, and a sign shows a sounding alarm.]A cool room helps the people who can hear about it, reach it and get in. Illustrative drawing.
+
 ## Why this matters
 
 Heat does not reach everyone in the same way. For many persons with disabilities, the danger comes less from the impairment itself than from what surrounds it: a warning given only as a siren or only in an app, a cooling centre up a flight of stairs, a power cut that stops an oxygen concentrator, home support that stops when services close, or work that cannot be paused without losing a day's pay.

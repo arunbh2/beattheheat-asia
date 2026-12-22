@@ -30,9 +30,9 @@ Find practical actions
 # What works, who does it,
 and what keeps it working.
 
-**Watch: A heat-resilient market** · 0:25 · narrated, captions in the picture
-
 Pick a setting, or start from a question. Each card answers eight things: what to do, who it protects, where it suits, who acts, what it takes to run, the evidence, what could stop it, and what it only works with.
+
+**Watch: A heat-resilient market** · 0:25 · narrated, captions in the picture
 
 Prefer to start with a place?
 

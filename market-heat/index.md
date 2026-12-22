@@ -11,6 +11,8 @@ Workplaces
 
 Where heat comes from in an open market, who it reaches between dawn and dusk, and what helps vendors and porters drink, rest and keep earning, with the evidence for each measure and its limits.
 
+[Image: A street market with one stall in full sun and others under a shared shade, where people stand to buy and sell.]The same market at the same hour, with and without shade. Illustrative drawing.
+
 ## Why the same market hits six people differently between dawn and dusk
 
 An open market holds many working days at once. A wholesale buyer, a porter, a woman selling vegetables alone, a fish seller, a vendor with a child at the stall and a shopper waiting for a bus all share the same street, and meet its heat at different hours, in different places, with different room to stop.

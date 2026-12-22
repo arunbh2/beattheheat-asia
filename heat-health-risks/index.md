@@ -19,6 +19,8 @@ How does heat harm the body, and who carries more risk? The Lancet's 2021 review
 
 [Open in WhatsApp](https://wa.me/?text=How%20does%20heat%20harm%20the%20body%2C%20and%20who%20carries%20more%20risk%3F%20The%20Lancet's%202021%20review%20in%20plain%20language%3A%20work%2C%20sport%2C%20cities%20and%20the%20future%2C%20with%20a%20reading%20for%20South%20and%20Southeast%20Asia%2C%20every%20reference%20checked%2C%20and%20three%20questions%20to%20bring%20to%20a%20meeting%20for%20your%20role.%0A%0Ahttps%3A%2F%2Fbeattheheat.asia%2Fheat-health-risks%2F)[Print a two-page sheet](https://beattheheat.asia/print/heat-health-risks/)
 
+[Image: People wait outside a clinic. Most sit in the shade, one in a wheelchair, where a board shows the next number. One person stands in the sun by the door.]A number on a board lets people wait in the shade without losing their turn. Illustrative drawing.
+
 ## Use this report in a meeting
 
 Choose who you are. You get findings from The Lancet's review of heat and health (2021) in its own frame, questions to bring, and where Common Shade covers each, on one printable sheet.

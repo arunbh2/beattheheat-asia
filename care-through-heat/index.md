@@ -11,6 +11,8 @@ Heat, health and the ability to act
 
 Who takes on the work when someone becomes ill or a service closes?
 
+[Image: One person fans an older relative who is lying down, holds a child's hand and has a pot on the stove, under a hot roof.]Care does not pause for a hot afternoon. Illustrative drawing.
+
 Heat adds care: a child home from a closed school, an older relative who needs checking, a clinic visit that takes half a day. Who absorbs it depends on the household and on the services around it. Where services close or cannot be reached, the work does not disappear; it moves, often onto women and girls, but not always and not only.
 
 ### What the evidence says

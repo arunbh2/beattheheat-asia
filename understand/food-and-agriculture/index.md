@@ -11,6 +11,8 @@ Licence: CC BY 4.0
 
 Heat reaches a city's plate long before the city's own heatwave: in a wheat field in March, a dairy shed at night, a fish pond short of oxygen, a packhouse that was never built. Read in their own checked words, agricultural research, central bank studies, market records and field evaluations show how heat moves from seed to farm to market to a household's budget, and where that chain has been broken.
 
+[Image: Two people work a field under the sun. A third rests in the shade of a tree with water.]Heat reaches the crop and the people who grow it on the same afternoon. Illustrative drawing.
+
 **The cycle this page follows:** The storage gap, where Farmers fall into debt → Harvests sold in distress, and round again. [See it on the systems map](https://beattheheat.asia/story/#loop-coldgap) · [Every cycle and route this page touches](#on-the-map)
 
 **What the documents state:** [The food system](#parts). **Common Shade's reading, kept apart:** [What these documents do not yet see](#reading).

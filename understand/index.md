@@ -1,17 +1,32 @@
 Title: Understand heat
 Address: https://beattheheat.asia/understand/
-Updated: 2026-12-13
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Understand heat on Common Shade: What extreme heat does, where, to whom, and how one harm leads to the next.
-
-Section
 
 # Understand heat
 
 How does one hot day change a life?
 
 What extreme heat does, where, to whom, and how one harm leads to the next.
+
+[Explore the systems map](https://beattheheat.asia/story/#explore)
+
+## 92 consequences, in 10 systems
+
+Choose a system to open it on the map. The number is how many consequences are drawn there so far, not how serious they are.
+
+- [Nature and ecosystems9](https://beattheheat.asia/story/#nature)
+- [Food and agriculture10](https://beattheheat.asia/story/#food)
+- [Water8](https://beattheheat.asia/story/#water)
+- [Energy9](https://beattheheat.asia/story/#energy)
+- [Cities and infrastructure9](https://beattheheat.asia/story/#cities)
+- [Health13](https://beattheheat.asia/story/#health)
+- [Work and economy10](https://beattheheat.asia/story/#work)
+- [Education4](https://beattheheat.asia/story/#education)
+- [Society and security11](https://beattheheat.asia/story/#society)
+- [Governance and finance9](https://beattheheat.asia/story/#gov)
 
 [Start withSystems and consequencesEvery consequence of heat, how each leads to the next, and where the cycles can break.Open](https://beattheheat.asia/story/#explore)
 

@@ -11,6 +11,8 @@ Workplaces
 
 Where heat comes from on a building site, from the open slab to the labour camp at night, who it reaches, and what helps workers drink, rest and keep their pay, with the evidence for each measure and its limits.
 
+[Image: A building site: people carry and fix steel in the sun, while others work under a stretched shade or rest beneath the slab with water.]The rest spot sits where the work is, so a break does not begin with a long walk. Illustrative drawing.
+
 ## Why the same site hits six people differently between dawn and the next night
 
 A building site holds many trades at once. A steel fixer on an open slab, a woman carrying cement on her head, a welder in a fixed booth, a new arrival from another state, a supervisor in a site office and a family in a tin-roofed camp all meet the same heat, at different hours, with different room to stop.

@@ -1,17 +1,17 @@
 Title: Act
 Address: https://beattheheat.asia/act/
-Updated: 2026-12-15
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Act on Common Shade: What can be done, in which setting, by whom, and what keeps it working.
-
-Section
 
 # Act
 
 What would make protection possible here?
 
 What can be done, in which setting, by whom, and what keeps it working.
+
+[Image: A street in the heat. A parent and child stand under a tree, a delivery rider passes through the sun, and two people, one in a wheelchair, wait under a bus shelter.]One street at two in the afternoon. A tree, a shelter and a rider with neither. Illustrative drawing.
 
 [Start withPractical actionsWhat to do this season in workplaces, homes, schools, clinics and markets.Open](https://beattheheat.asia/practical/)
 

@@ -10,9 +10,9 @@ How to use this site
 # Find your
 way in.
 
-**Watch: How to use Common Shade** · 0:37 · narrated, captions in the picture
-
 Common Shade maps how extreme heat harms health, income and homes across Asia, and what can be done about it. It is large on purpose. You do not need all of it: answer two questions and follow a short path.
+
+**Watch: How to use Common Shade** · 0:37 · narrated, captions in the picture
 
 ## The site in four parts
 

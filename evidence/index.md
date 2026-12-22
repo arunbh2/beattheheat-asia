@@ -1,11 +1,9 @@
 Title: News and evidence
 Address: https://beattheheat.asia/evidence/
-Updated: 2026-12-20
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > News and evidence on Common Shade: What the evidence says, how sure we are, and where every claim comes from.
-
-Section
 
 # News and evidence
 
@@ -14,6 +12,39 @@ What do we know, how sure are we, and what is missing?
 What the evidence says, how sure we are, and where every claim comes from.
 
 [Start withEvidence mapHow sure we are, and the questions nobody has answered yetOpen](https://beattheheat.asia/evidence-map/)
+
+## Every study behind each cycle
+
+One square is one study, coloured by its kind. 13 of the 22 cycles rest on evidence that is still emerging.
+
+- **Peer-reviewed
+- **Modelled or projected
+- **Official and agency
+- **Other studies and reports
+- **News reports
+
+- [The global cooling loop3](https://beattheheat.asia/evidence-map/#ev-global)
+- [The dry-soil loop2](https://beattheheat.asia/evidence-map/#ev-soil)
+- [The melting-ice loop2](https://beattheheat.asia/evidence-map/#ev-ice)
+- [The wildfire loop3](https://beattheheat.asia/evidence-map/#ev-fire)
+- [The cooling trap19](https://beattheheat.asia/evidence-map/#ev-cooling)
+- [The energy–water loop9](https://beattheheat.asia/evidence-map/#ev-energywater)
+- [The groundwater loop2](https://beattheheat.asia/evidence-map/#ev-pumping)
+- [The dying-green loop5](https://beattheheat.asia/evidence-map/#ev-deadgreen)
+- [The overwhelmed-clinic loop35](https://beattheheat.asia/evidence-map/#ev-clinic)
+- [The poverty–heat trap33](https://beattheheat.asia/evidence-map/#ev-poverty)
+- [The medical-debt trap3](https://beattheheat.asia/evidence-map/#ev-debt)
+- [The energy-poverty trap6](https://beattheheat.asia/evidence-map/#ev-energypoverty)
+- [The displacement loop6](https://beattheheat.asia/evidence-map/#ev-displacement)
+- [The lost-schooling loop7](https://beattheheat.asia/evidence-map/#ev-school)
+- [The sleepless-nights loop17](https://beattheheat.asia/evidence-map/#ev-sleep)
+- [The green-displacement loop7](https://beattheheat.asia/evidence-map/#ev-greendisplace)
+- [The heat credit squeeze7](https://beattheheat.asia/evidence-map/#ev-squeeze)
+- [The farm-debt loop9](https://beattheheat.asia/evidence-map/#ev-farmdebt)
+- [The storage gap1](https://beattheheat.asia/evidence-map/#ev-coldgap)
+- [The invisible-deaths loop26](https://beattheheat.asia/evidence-map/#ev-invisible)
+- [The reactive-spending loop20](https://beattheheat.asia/evidence-map/#ev-reactive)
+- [The protection-gap loop3](https://beattheheat.asia/evidence-map/#ev-protection)
 
 ## The core pages
 

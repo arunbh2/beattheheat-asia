@@ -45,3 +45,7 @@ main { max-width: 1400px; box-sizing: border-box; }
 main > p, main > .lede, main > h1 { max-width: 70ch; }
 /* the database template's functional title (Hanken 800, sentence case), as styles.css sets it on other database pages */
 main[data-cs-template] h1 { font-family: "Hanken Grotesk", "Hanken fallback", "Segoe UI", Roboto, Arial, sans-serif; font-weight: 800; font-size: clamp(1.75rem, 1.5rem + 1.25vw, 2.5rem); line-height: 1.15; letter-spacing: -.01em; text-transform: none; text-wrap: balance; }
+/* the Save button that /save.js adds to each record: this page does not load styles.css */
+.my-save-row .fo-btn { min-height: 36px; padding: 6px 14px; border: 1px solid #C9C2B6; border-radius: 999px; background: #fff; color: #16202B; font: 700 .875rem/1.4 "Hanken Grotesk", sans-serif; cursor: pointer; }
+.my-save-row .fo-btn[aria-pressed="true"] { background: #16202B; color: #fff; border-color: #16202B; }
+.my-save-row .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }

@@ -106,3 +106,12 @@ ul.lk-chips { list-style: none; padding: 0; }
 /* tap areas: card titles get an invisible layer so neighbouring links stay easy to hit (styles.css "Tap areas") */
 .lk-card__h a { position: relative; }
 .lk-card__h a::after { content: ""; position: absolute; inset: -4px -2px; }
+
+/* sections as one underlined row, and subjects as ruled lines rather than tiles */
+.lk-nav { gap: 0 26px; border-bottom: 1px solid var(--line-strong); }
+.lk-nav a, .lk-nav a[aria-current] { min-height: 44px; padding: 0; border: 0; border-bottom: 2px solid transparent; border-radius: 0; margin-bottom: -1px; background: none; color: var(--grey-700); }
+.lk-nav a[aria-current] { color: var(--ink); border-color: var(--ink); }
+.lk-ways { gap: 0 32px; } .lk-ways li { display: flex; }
+.lk-ways a { flex: 1; padding: 14px 0; background: none; border: 0; border-top: 1px solid var(--line-strong); border-radius: 0; }
+.lk-ways + h3, .lk-ways + h2, .lk-ways + p { margin-top: 28px; }
+@media (hover: hover) and (pointer: fine) { .lk-ways a:hover { transform: none; border-color: var(--ink); } }

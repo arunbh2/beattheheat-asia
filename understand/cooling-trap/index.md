@@ -11,6 +11,8 @@ Licence: CC BY 4.0
 
 An air conditioner cools one room and pushes its heat into the street outside, while most households in the region have none. Read in their own checked words, efficiency standards, utility orders, market audits and field trials show how cooling markets, refrigerants, power grids and building materials work together, and why passive and low-energy cooling reach the many people an air conditioner does not.
 
+[Image: One room is cooled by an air conditioner that pushes its heat into the lane. A passer-by stands in that heat, and an older person fans themselves in the house beside it.]One room cools. Its heat goes into the lane. Illustrative drawing.
+
 **The cycle this page follows:** The cooling trap, where Cooling demand peaks → Cheap, inefficient air conditioners → Urban heat islands, and round again. [See it on the systems map](https://beattheheat.asia/story/#loop-cooling) · [Every cycle and route this page touches](#on-the-map)
 
 **What the documents state:** [Three tiers of cooling](#tiers). **Common Shade's reading, kept apart:** [What these documents do not yet see](#reading).

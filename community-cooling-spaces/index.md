@@ -11,6 +11,8 @@ Act · A masterclass in cool hours
 
 Cooling centres can stand empty while people nearby suffer through the heat. This guide starts from what goes wrong, sets out seven design principles and 21 ideas to test, and lets you sketch an experiment of your own for parks, streets, markets and public buildings.
 
+[Image: A community hall at night with fans turning. Two people sleep on mats, one drinks water, and someone stands at the door with the key.]After dark, a cool room depends on someone holding the key. Illustrative drawing.
+
 Lesson 1
 
 ## The question underneath
