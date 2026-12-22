@@ -61,7 +61,7 @@ Common Shade (2026). Common Shade heat taxonomy, working edition 0.1.0-beta.5 (2
 
 CC BY 4.0 for Common Shade's original words (definitions, notes, examples and structure). Source titles, publishers and any words quoted from a source keep their owners' rights; they are cited here, not relicensed.
 
-[How records connect to terms](https://beattheheat.asia/evidence/heat-taxonomy/connections/): Which Common Shade records the heat taxonomy classifies, the four kinds of connection kept apart, the eighteen typed predicates and the open files behind them.
+[How records connect to terms](https://beattheheat.asia/evidence/heat-taxonomy/connections/): Which Common Shade records the heat taxonomy classifies, the four kinds of connection kept apart, the typed predicates and the open files behind them.
 
 [Evidence statements](https://beattheheat.asia/evidence/heat-taxonomy/assertion/): Every evidence statement this edition publishes, each on its own permanent page with its sources, where and when it applies, its limitation and any notes on what was measured.
 

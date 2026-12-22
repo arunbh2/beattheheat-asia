@@ -194,3 +194,15 @@ Under the owner's instruction of 19 December 2026 (decision D-0057). Still a wor
 | Checks | `tools/check-doorways.js` | switch, lifecycle, pilot journey, eleven tampered assignments held |
 
 **Rollback:** set `on` to false in `data/site/doorways.json` and rebuild (blocks removed); to withdraw the classifications, set the two assignments to draft (they are held at the next build) or revert the merge.
+
+## Phase 6.4: evidence statements at scale (22 December 2026)
+
+Engineering is complete and public; no new statement is approved. The edition stays 0.1.0-beta.5.
+
+| Part | File | State |
+| --- | --- | --- |
+| Private pipeline | `tools/taxonomy/phase64.js`, `phase64-core.js` | every Phase 6.3 line and every Evidence map study has an answer: a proposal, or a reason for leaving it out. Counts are in the private packet |
+| Decisions | the packet and response template, kept outside the checkout | waiting for the owner; the template is never a decision |
+| For readers | `tools/build-evidence-connects.js`, `data/site/evidence-connects.json` | "What the evidence connects" on the pages the two published statements concern |
+| Lookup | `/evidence/heat-taxonomy/connections/statement-lookup.json` | by record, source, study, relationship and statement |
+| Tests | `tools/check-phase64.js`, `tools/taxonomy/reference-questions-64.json` | development tests, not an independent assessment |

@@ -942,6 +942,20 @@ A teaching case
 
 Heat-resilient municipal markets: Who will pay to keep it working next summer? [Practise financing this intervention in the Heat Finance Lab](https://beattheheat.asia/fund/heat-finance-lab/cases/market/)
 
+## What the evidence connects
+
+About [Public shade structures, sails and market/queue canopies](https://beattheheat.asia/solutions/passive_public_shade_structures/)
+
+### The record's evidence rests on one field trial in Pathum Thani, Thailand, comparing trial shade structures built to imitate street market shelters with tree canopies.
+
+Compared with the unshaded condition, the reduction in mean radiant temperature under the galvanized steel and HDPE tarpaulin sheets was 4.6 to 8.5 °C, larger than under the polycarbonate sheet. Of the two trees, the sparse canopy (Tree02) gave the smallest reduction.
+
+**What it does not show.** One place, two seasons, 2 m by 2 m trial canopies on a parking lot (the record's own limitation), not a working market; not a general result.
+
+Two seasons of the field trial, as the study reports. Source: [A comparative study of cooling performance and thermal comfort under street market shades and tree canopies in tropical savanna climate](https://www.mdpi.com/2071-1050/14/8/4653), Sustainability (MDPI), 2022; abstract. [How this statement is recorded](https://beattheheat.asia/evidence/heat-taxonomy/assertion/ev4a-m01/).
+
+How long do people wait in direct sun here, and can they step into shade? [Time the wait on the ground](https://beattheheat.asia/plan/field-check/#waiting-in-the-sun)
+
 ## Where to go next
 
 - Can vendors stay at their stalls?[Compare ways to shade a stall](https://beattheheat.asia/solutions/passive_public_shade_structures/)

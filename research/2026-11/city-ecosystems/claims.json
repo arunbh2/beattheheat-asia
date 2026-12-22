@@ -2588,7 +2588,7 @@
   {
    "id": "c-sg-mom",
    "where": "Singapore",
-   "text": "The Ministry of Manpower requires employers to apply heat stress measures by WBGT band, including acclimatisation over at least 7 days, a buddy system, and hourly rest breaks of at least 15 minutes for heavy work at 33°C WBGT; enhanced measures took effect on 1 December 2026.",
+   "text": "The Ministry of Manpower requires employers to apply heat stress measures by WBGT band. Its page marks acclimatisation over at least 7 days as a requirement, and lists a buddy system and hourly rest breaks of at least 15 minutes for heavy work at 33°C WBGT without that mark; enhanced measures took effect on 1 December 2026.",
    "rests_on": [
     [
      "sg-mom",

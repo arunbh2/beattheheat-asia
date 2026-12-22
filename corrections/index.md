@@ -43,6 +43,14 @@ If you hold the rights to something shown on the site and have a concern about h
 
 We are sorry. A city that borrows this number to make its case deserves to see how wide it is.
 
+- 22 December 2026 · Singapore: who is doing what about heat
+
+**What was wrong.** A card listed a buddy system and hourly rest breaks of at least 15 minutes, for heavy work at 33 °C WBGT, beside required measures as if all carried the same weight. The ministry's page marks acclimatisation as a requirement and lists those two without that mark.
+
+**What changed.** The card now says which measure is marked as a requirement and which are listed without that mark.
+
+We are sorry. We corrected the same reading on another page the day before and missed this one.
+
 - 21 December 2026 · Practical actions: Singapore's heat stress framework
 
 **What was wrong.** A line said Singapore's framework for outdoor work requires hourly rest breaks of at least 15 minutes for heavy work in the highest heat stress. The ministry's page lists 10 minutes an hour from 32 °C WBGT as the requirement and 15 minutes from 33 °C as a recommendation. The line also spoke of measures taking effect on 1 December 2026 as still ahead.
