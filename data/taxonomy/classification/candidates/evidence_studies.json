@@ -4130,6 +4130,330 @@
    "collection": "evidence_studies"
   },
   {
+   "id": "assignment:evidence_studies:rq-ap-wasting/CS-C-000002",
+   "record": "evidence_studies:rq-ap-wasting",
+   "concept": "CS-C-000002",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'heatwave'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-W52.json",
+     "locator": "candidates[id=rq-ap-wasting] title=\"heatwave\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:rq-ap-wasting/CS-C-000187",
+   "record": "evidence_studies:rq-ap-wasting",
+   "concept": "CS-C-000187",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-W52.json",
+     "locator": "candidates[id=rq-ap-wasting] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:rq-ap-wasting/CS-C-000189",
+   "record": "evidence_studies:rq-ap-wasting",
+   "concept": "CS-C-000189",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-W52.json",
+     "locator": "candidates[id=rq-ap-wasting] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:rq-ap-wasting/CS-C-000192",
+   "record": "evidence_studies:rq-ap-wasting",
+   "concept": "CS-C-000192",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-W52.json",
+     "locator": "candidates[id=rq-ap-wasting] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:rq-five-cities-onset/CS-C-000072",
+   "record": "evidence_studies:rq-five-cities-onset",
+   "concept": "CS-C-000072",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'mortality'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-W47.json",
+     "locator": "candidates[id=rq-five-cities-onset] title=\"mortality\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:rq-karachi-ed/CS-C-000072",
+   "record": "evidence_studies:rq-karachi-ed",
+   "concept": "CS-C-000072",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'mortality'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-W47.json",
+     "locator": "candidates[id=rq-karachi-ed] title=\"mortality\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:rq-karachi-ed/CS-C-000187",
+   "record": "evidence_studies:rq-karachi-ed",
+   "concept": "CS-C-000187",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-W47.json",
+     "locator": "candidates[id=rq-karachi-ed] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:rq-karachi-ed/CS-C-000189",
+   "record": "evidence_studies:rq-karachi-ed",
+   "concept": "CS-C-000189",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-W47.json",
+     "locator": "candidates[id=rq-karachi-ed] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:rq-karachi-ed/CS-C-000192",
+   "record": "evidence_studies:rq-karachi-ed",
+   "concept": "CS-C-000192",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-W47.json",
+     "locator": "candidates[id=rq-karachi-ed] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:rq-kolkata-roads/CS-C-000187",
+   "record": "evidence_studies:rq-kolkata-roads",
+   "concept": "CS-C-000187",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-W52.json",
+     "locator": "candidates[id=rq-kolkata-roads] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:rq-kolkata-roads/CS-C-000189",
+   "record": "evidence_studies:rq-kolkata-roads",
+   "concept": "CS-C-000189",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-W52.json",
+     "locator": "candidates[id=rq-kolkata-roads] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:rq-kolkata-roads/CS-C-000192",
+   "record": "evidence_studies:rq-kolkata-roads",
+   "concept": "CS-C-000192",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-W52.json",
+     "locator": "candidates[id=rq-kolkata-roads] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:rq-punjab-hours/CS-C-000187",
+   "record": "evidence_studies:rq-punjab-hours",
+   "concept": "CS-C-000187",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-W48.json",
+     "locator": "candidates[id=rq-punjab-hours] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:rq-punjab-hours/CS-C-000189",
+   "record": "evidence_studies:rq-punjab-hours",
+   "concept": "CS-C-000189",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-W48.json",
+     "locator": "candidates[id=rq-punjab-hours] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:rq-punjab-hours/CS-C-000192",
+   "record": "evidence_studies:rq-punjab-hours",
+   "concept": "CS-C-000192",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-W48.json",
+     "locator": "candidates[id=rq-punjab-hours] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:rq-wb-molders/CS-C-000187",
+   "record": "evidence_studies:rq-wb-molders",
+   "concept": "CS-C-000187",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-W52.json",
+     "locator": "candidates[id=rq-wb-molders] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:rq-wb-molders/CS-C-000189",
+   "record": "evidence_studies:rq-wb-molders",
+   "concept": "CS-C-000189",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-W52.json",
+     "locator": "candidates[id=rq-wb-molders] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:rq-wb-molders/CS-C-000192",
+   "record": "evidence_studies:rq-wb-molders",
+   "concept": "CS-C-000192",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-W52.json",
+     "locator": "candidates[id=rq-wb-molders] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
    "id": "assignment:evidence_studies:se-cp-measure/CS-C-000072",
    "record": "evidence_studies:se-cp-measure",
    "concept": "CS-C-000072",

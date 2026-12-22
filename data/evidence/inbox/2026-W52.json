@@ -105,11 +105,11 @@
   },
   {
    "key": "doi:10.1007/s00484-026-03404-0",
-   "title": "Prenatal heatwave exposure and child wasting in rural Andhra Pradesh, India: evidence from NFHS-4 and ERA5-land data.",
+   "title": "Prenatal heatwave exposure and child wasting in rural Andhra Pradesh, India: evidence from NFHS-4 and ERA5-land data",
    "url": "https://doi.org/10.1007/s00484-026-03404-0",
    "doi": "10.1007/s00484-026-03404-0",
    "date": "2026-12-16",
-   "venue": "International journal of biometeorology",
+   "venue": "International Journal of Biometeorology",
    "kind": "article",
    "first_author": "Nisha",
    "found_in": [
@@ -137,30 +137,28 @@
      "school"
     ]
    },
-   "decision": "pending",
+   "decision": "accept",
    "review": {
-    "cycle": "",
-    "finding": "",
-    "grade": "",
-    "where": "",
-    "sample_size": "",
-    "effect_size": "",
-    "unit_cost": "",
-    "agro_climatic_zone": "",
-    "failure_modes": "",
-    "limit": "",
-    "note": ""
+    "cycle": "clinic",
+    "grade": "peer",
+    "where": "Rural Andhra Pradesh, India",
+    "sample_size": "rural children in India's fourth National Family Health Survey",
+    "finding": "Children whose mothers were pregnant during the heatwave of 22 May to 1 June 2015 had higher odds of wasting, more so at higher temperatures; better maternal nutrition went with lower odds.",
+    "limit": "Read from the abstract. One heatwave and a survey taken later; heat was estimated for the area, and other things that happened in the same weeks may play a part.",
+    "outcome": "child nutrition",
+    "result_kind": "observational association",
+    "transfer": "local"
    },
    "by_queue": true,
-   "note": "Read, and waiting for its source check."
+   "id": "rq-ap-wasting"
   },
   {
    "key": "doi:10.1080/15459624.2026.2763468",
-   "title": "Physiological strain and hydration responses to occupational heat exposure among male brick molders in eastern India.",
+   "title": "Physiological strain and hydration responses to occupational heat exposure among male brick molders in eastern India",
    "url": "https://doi.org/10.1080/15459624.2026.2763468",
    "doi": "10.1080/15459624.2026.2763468",
    "date": "2026-12-15",
-   "venue": "Journal of occupational and environmental hygiene",
+   "venue": "Journal of Occupational and Environmental Hygiene",
    "kind": "article",
    "first_author": "Nath A",
    "found_in": [
@@ -187,30 +185,29 @@
     ],
     "cycles": []
    },
-   "decision": "pending",
+   "decision": "accept",
    "review": {
-    "cycle": "",
-    "finding": "",
-    "grade": "",
-    "where": "",
-    "sample_size": "",
-    "effect_size": "",
-    "unit_cost": "",
-    "agro_climatic_zone": "",
-    "failure_modes": "",
-    "limit": "",
-    "note": ""
+    "cycle": "poverty",
+    "grade": "peer",
+    "where": "Nadia, Murshidabad and Hooghly, West Bengal, India",
+    "sample_size": "200 male brick molders, April to June 2025",
+    "effect_size": "dehydration in 20.5% before the shift and 41.5% after it",
+    "finding": "Heat measured at the worksite rose through the shift, and with it workers' heart rate and body temperature; about twice as many were dehydrated after work as before it.",
+    "limit": "Read from the abstract. Men only, five hours of one season, no comparison group; it did not test whether water, shade or rest changed the result.",
+    "outcome": "physical strain and hydration",
+    "result_kind": "observational association",
+    "transfer": "local"
    },
    "by_queue": true,
-   "note": "Read, and waiting for its source check."
+   "id": "rq-wb-molders"
   },
   {
    "key": "t:road traffic deaths in relation to ambient temperature and urban heat an exploratory longitudinal ecological study in kolkata india",
-   "title": "Road traffic deaths in relation to ambient temperature and urban heat: an exploratory longitudinal ecological study in Kolkata, India.",
+   "title": "Road traffic deaths in relation to ambient temperature and urban heat: an exploratory longitudinal ecological study in Kolkata, India",
    "url": "https://europepmc.org/article/MED/43182658",
    "doi": "",
    "date": "2026-12-14",
-   "venue": "Journal of injury & violence research",
+   "venue": "Journal of Injury and Violence Research",
    "kind": "article",
    "first_author": "Roy S.",
    "found_in": [
@@ -243,22 +240,21 @@
     ],
     "cycles": []
    },
-   "decision": "pending",
+   "decision": "accept",
    "review": {
-    "cycle": "",
-    "finding": "",
-    "grade": "",
-    "where": "",
-    "sample_size": "",
-    "effect_size": "",
-    "unit_cost": "",
-    "agro_climatic_zone": "",
-    "failure_modes": "",
-    "limit": "",
-    "note": ""
+    "cycle": "invisible",
+    "grade": "peer",
+    "where": "Kolkata, India",
+    "sample_size": "1,033 road deaths over 60 months, 2019 to 2023",
+    "effect_size": "rate ratio 0.994 for each 1°C (95% CI 0.966 to 1.023)",
+    "finding": "Monthly road deaths did not rise with temperature once the season was taken into account, and the study supports no threshold.",
+    "limit": "Read from the abstract. Monthly counts for one city can hide short hot spells; finding no link is not proof that there is none.",
+    "outcome": "road deaths",
+    "result_kind": "observational association",
+    "transfer": "local"
    },
    "by_queue": true,
-   "note": "Read, and waiting for its source check."
+   "id": "rq-kolkata-roads"
   },
   {
    "key": "doi:10.21203/rs.3.rs-11611210/v1",

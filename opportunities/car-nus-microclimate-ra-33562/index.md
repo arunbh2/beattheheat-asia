@@ -1,6 +1,6 @@
 Title: Research Assistant (Urban Microclimate Modeling and Graph Neural Networks) (National University of Singapore)
 Address: https://beattheheat.asia/opportunities/car-nus-microclimate-ra-33562/
-Updated: 2026-12-14
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Research position at National University of Singapore. Kent Ridge Campus, Singapore; field work in HDB precincts and test-bed sites.. Deadline: No deadline published (not the same as rolling). Supports the UrbanHeatMap project: outdoor microclimate measurement and high-resolution temperature mapping
@@ -21,7 +21,7 @@ Research positionFor individualsDirect heat relevanceOpenVerified
 
 **Why this is relevant to heat**: Supports the UrbanHeatMap project: outdoor microclimate measurement and high-resolution temperature mapping for urban heat research in Singapore.
 
-**Source checked**: 13 December 2026
+**Source checked**: 22 December 2026
 
 **Experience**: Early career
 
@@ -36,7 +36,7 @@ Research positionFor individualsDirect heat relevanceOpenVerified
 
 Read the official listing before applying: the employer or funder's own words decide eligibility, deadlines and how to apply.
 
-**Source checked:** 13 December 2026 · [National University of Singapore: Research Assistant (Urban Microclimate Modeling and Graph Neural Networks)](https://careers.nus.edu.sg/job/Research-Assistant-%28Urban-Microclimate-Modeling-and-Graph-Neural-Networks%29/33562-en_GB/)
+**Source checked:** 22 December 2026 · [National University of Singapore: Research Assistant (Urban Microclimate Modeling and Graph Neural Networks)](https://careers.nus.edu.sg/job/Research-Assistant-%28Urban-Microclimate-Modeling-and-Graph-Neural-Networks%29/33562-en_GB/)
 
 [All heat opportunities](https://beattheheat.asia/opportunities/) · Being listed does not mean an organisation endorses Common Shade, or that Common Shade recommends or ranks it. Something wrong or missing? Tell us through the corrections page. [Corrections](https://beattheheat.asia/corrections/)
 

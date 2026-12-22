@@ -1,6 +1,6 @@
 Title: Project Officer, Policy & ASEAN Engagement (1-year contract) (National University of Singapore)
 Address: https://beattheheat.asia/opportunities/car-nus-ghhinsea-po-35104/
-Updated: 2026-10-01
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Job at National University of Singapore. Singapore.. Deadline: No deadline published (not the same as rolling). Turns heat-health research into practical policy recommendations with ASEAN partners.
@@ -21,7 +21,7 @@ JobFor individualsDirect heat relevanceOpenVerified
 
 **Why this is relevant to heat**: Turns heat-health research into practical policy recommendations with ASEAN partners.
 
-**Source checked**: 9 December 2026
+**Source checked**: 22 December 2026
 
 **Experience**: Mid-level
 
@@ -36,7 +36,7 @@ JobFor individualsDirect heat relevanceOpenVerified
 
 Read the official listing before applying: the employer or funder's own words decide eligibility, deadlines and how to apply.
 
-**Source checked:** 9 December 2026 · [National University of Singapore: Project Officer, Policy & ASEAN Engagement (1-year contract)](https://careers.nus.edu.sg/NUS/job/YONG-LOO-LIN-SCH-OF-MEDICINE-Project-Officer%2C-Policy-&-ASEAN-Engagement-%281-year-contract%29-Kent/61938444/)
+**Source checked:** 22 December 2026 · [National University of Singapore: Project Officer, Policy & ASEAN Engagement (1-year contract)](https://careers.nus.edu.sg/NUS/job/YONG-LOO-LIN-SCH-OF-MEDICINE-Project-Officer%2C-Policy-&-ASEAN-Engagement-%281-year-contract%29-Kent/61938444/)
 
 [All heat opportunities](https://beattheheat.asia/opportunities/) · Being listed does not mean an organisation endorses Common Shade, or that Common Shade recommends or ranks it. Something wrong or missing? Tell us through the corrections page. [Corrections](https://beattheheat.asia/corrections/)
 

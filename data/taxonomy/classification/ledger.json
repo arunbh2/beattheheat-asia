@@ -929,16 +929,23 @@
     {
      "n": 5,
      "first": "pf2-ph-diarrhoea",
-     "last": "st-maternal-198",
+     "last": "src-lk-wb-brickfields",
      "count": 25,
-     "hash": "a38a9d9fb5ee8e43"
+     "hash": "b191706d472c9df0"
     },
     {
      "n": 6,
-     "first": "st-sindh-vaccines",
+     "first": "st-ahmedabad-deaths",
+     "last": "w3a-pmi-medan",
+     "count": 25,
+     "hash": "02e99bef93cd1b02"
+    },
+    {
+     "n": 7,
+     "first": "w3a-slycan",
      "last": "w3f-hera-eval",
-     "count": 23,
-     "hash": "4ff26ace8ef8ed98"
+     "count": 4,
+     "hash": "3d2e76cd8d2058ea"
     }
    ],
    "records": {
@@ -1049,6 +1056,12 @@
     "pf2-refugee-settlements": "a302988780537b5b",
     "pf2-rome-isolation": "f1cafd7344b9efd6",
     "pf2-tokyo-outage": "6279f57596eb408d",
+    "rq-ap-wasting": "3773388b51defda9",
+    "rq-five-cities-onset": "3f3471f0814f14e6",
+    "rq-karachi-ed": "b45038ce2a1cccd1",
+    "rq-kolkata-roads": "6f6692e399a92146",
+    "rq-punjab-hours": "c06d70c75be51d83",
+    "rq-wb-molders": "97fb4115416847e8",
     "se-cp-hva": "7d10f1c7393cb0a5",
     "se-cp-kills": "835100ee99319c04",
     "se-cp-lowenergy": "4140318b167a88de",
@@ -2955,16 +2968,16 @@
     {
      "n": 3,
      "first": "sig-narayanganj-hap",
-     "last": "sig-vn-cooling-plan-2025",
+     "last": "sig-viet-nam-outdoor-workers-2026",
      "count": 25,
-     "hash": "55fda6aa793de590"
+     "hash": "edaed470d3d3ac4a"
     },
     {
      "n": 4,
-     "first": "sig-wheat-distress-sales-2025",
+     "first": "sig-vn-cooling-plan-2025",
      "last": "sig-world-bank-livable-future-2026",
-     "count": 4,
-     "hash": "9606fcd898dcee20"
+     "count": 5,
+     "hash": "8e791fdc0401bddf"
     }
    ],
    "records": {
@@ -3019,6 +3032,7 @@
     "sig-mumbai-climate-budget-2026": "5b51b7dbe1ded50c",
     "sig-my-heat-stress-employer-liability-2026": "6ff24d89bca1ccd7",
     "sig-narayanganj-hap": "a3479c8baaed4f08",
+    "sig-nepal-heat-drought-plan-2026": "c21c1ff24e17e049",
     "sig-niua-heat-resilient-cities-2026": "eec165f6acfa4459",
     "sig-np-csr-centralise-2026": "c6a3542d11b85ec3",
     "sig-odisha-midday-outdoor-work-2026": "980103995736d1b8",

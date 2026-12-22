@@ -38,7 +38,7 @@
     "country_snapshots": 7,
     "heatwaves": 10,
     "sources": 2653,
-    "studies_graded": 226,
+    "studies_graded": 232,
     "learning_questions": 65,
     "solutions": 151,
     "heat_action_plans_verified": 147,
@@ -47,8 +47,8 @@
     "businesses": 192,
     "funders": 78,
     "organisations": 389,
-    "signals": 79,
-    "commitments_tracked": 44
+    "signals": 80,
+    "commitments_tracked": 45
   },
   "evidence_labels": {
     "known": "Measured in a study, or set out in an official record.",

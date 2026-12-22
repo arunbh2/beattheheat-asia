@@ -1503,6 +1503,43 @@
     }
    }
   ],
+  "https://www.ceew.in/sites/default/files/ceew-nepal-warming-world-heat-health-action.pdf": [
+   {
+    "kind": "content",
+    "batch": "2026-12-heat-orgs-3a",
+    "checked": "2026-12-22",
+    "status": "OK",
+    "terms": {
+     "Living with Heat in Nepal": true,
+     "Heat has no established localised warning thresholds": true,
+     "Building Information Platform Against Disaster (BIPAD)": true,
+     "only 14.3 per cent sought care at a health facility": true,
+     "capture cases that may not reach health facilities": true,
+     "dedicated financing line within the Disaster Management Fund": true,
+     "committing 5 per cent of sectoral budgets to adaptation and disaster risk reduction": true,
+     "Nepalgunj Heat Action Plan, the country’s first city-level heat action plan": true,
+     "community-level cooling centres, restoration of green spaces": true,
+     "National Action Plan for Preparedness, Pre-Emptive Action and Rapid Response to Extreme Heat or Heat Wave (Loo) and Drought, 2026": true,
+     "sector-specific actions across health, education, infrastructure, agriculture, and drought management": true,
+     "offers limited guidance on dedicated financing": true,
+     "first federal heat plan in 2024": true,
+     "nine forecastable hazards, including extreme heat and heatwaves": true
+    },
+    "passages": {
+     "Living with Heat in Nepal": "The sector is also projected to experience significant heat-related productivity losses: ILO projects productivity losses equivalent to 391,000 fulltime jobs by 2030, up from 106,000 in 1995 (ILO Living with Heat in Nepal: Heat-health Risks, Vulnerability, and Emerging Responses 2019).",
+     "only 14.3 per cent sought care at a health facility": "However, only 14.3 per cent sought care at a health facility (Bhatta and Pahari 2021).",
+     "capture cases that may not reach health facilities": "Strengthening heat-health surveillance is therefore important to capture cases that may not reach health facilities, identify populations and locations experiencing disproportionate impacts, and generate timely evidence to inform heat-health act…",
+     "committing 5 per cent of sectoral budgets to adaptation and disaster risk reduction": "…imate Resilience Alliance (ZCRA), through Practical Action and Mercy Corps, supported Madhesh Province and five municipalities in committing 5 per cent of sectoral budgets to adaptation and disaster risk reduction, informed by resilience assessments conducted in 57 communities in 13 municipalities.",
+     "first federal heat plan in 2024": "…titutional responses to extreme heat: the National Disaster Risk Reduction and Management Authority (NDRRMA) issued the country’s first federal heat plan in 2024 and a broader, more anticipatory national plan covering extreme heat and drought in 2026 (NDRRMA 2024, 2026a)."
+    }
+   },
+   {
+    "kind": "link",
+    "batch": "research/2026-11/go-live",
+    "checked": "2026-11-07",
+    "status": "OK"
+   }
+  ],
   "https://www.clasp.ngo/about/insights/india-raises-ac-efficiency-amid-growing-demand/": [
    {
     "kind": "content",

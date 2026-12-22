@@ -292,7 +292,7 @@ Sources: [Scientific Reports, 2025: widespread heat stress will become the norm 
 
 [See it on the map](https://beattheheat.asia/story/#break-hap) · [Who works on this](https://beattheheat.asia/heat-network/?action=hap)
 
-Moving now [59 Belém Adaptation Indicators to measure progress on adaptation](https://beattheheat.asia/signals/#sig-belem-adaptation-indicators-2025) (Adopted, original checked, 22 November 2026); [COP31 lets the Adaptation Fund receive a share of carbon-market proceeds](https://beattheheat.asia/signals/#sig-cop31-adaptation-fund-2026) (Adopted, reported, 22 November 2026) · [All 26 on Signals](https://beattheheat.asia/signals/?lever=hap)
+Moving now [59 Belém Adaptation Indicators to measure progress on adaptation](https://beattheheat.asia/signals/#sig-belem-adaptation-indicators-2025) (Adopted, original checked, 22 November 2026); [COP31 lets the Adaptation Fund receive a share of carbon-market proceeds](https://beattheheat.asia/signals/#sig-cop31-adaptation-fund-2026) (Adopted, reported, 22 November 2026) · [All 27 on Signals](https://beattheheat.asia/signals/?lever=hap)
 
 ## Heat-ready health services
 

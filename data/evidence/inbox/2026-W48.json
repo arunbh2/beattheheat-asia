@@ -47,10 +47,10 @@
   {
    "key": "doi:10.21203/rs.3.rs-10514260/v1",
    "title": "Too Hot to Slow Down: Extreme Heat, Working Hours, and Constrained Adaptation in Punjab, Pakistan",
-   "url": "https://doi.org/10.21203/rs.3.rs-10514260/v1",
+   "url": "https://doi.org/10.1007/s41885-026-00220-z",
    "doi": "10.21203/rs.3.rs-10514260/v1",
-   "date": "2026-11-18",
-   "venue": "Research Square",
+   "date": "2026-12-08",
+   "venue": "Economics of Disasters and Climate Change",
    "kind": "preprint",
    "first_author": "Haroon MH",
    "found_in": [
@@ -86,22 +86,21 @@
      "poverty"
     ]
    },
-   "decision": "pending",
+   "decision": "accept",
    "review": {
-    "cycle": "",
-    "finding": "",
-    "grade": "",
-    "where": "",
-    "sample_size": "",
-    "effect_size": "",
-    "unit_cost": "",
-    "agro_climatic_zone": "",
-    "failure_modes": "",
-    "limit": "",
-    "note": ""
+    "cycle": "poverty",
+    "grade": "peer",
+    "where": "30 districts of Punjab, Pakistan",
+    "sample_size": "2,269 district-quarters, 2001 to 2021, and about 30 interviews",
+    "effect_size": "0.33 fewer hours a week for each 1°C of peak heat above the seasonal norm; 1.21 fewer in summer",
+    "finding": "In hotter spells people worked fewer hours rather than leaving work; daily-wage and piece-rate workers interviewed said they could not afford to stop, and more women took up work.",
+    "limit": "Figures read from the preprint's abstract; the journal version was not opened in full. District averages, not one person's hours or pay.",
+    "outcome": "working hours",
+    "result_kind": "observational association",
+    "transfer": "local"
    },
    "by_queue": true,
-   "note": "Read, and waiting for its source check."
+   "id": "rq-punjab-hours"
   },
   {
    "key": "doi:10.1007/s44475-026-00083-8",
