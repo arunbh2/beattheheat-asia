@@ -88,6 +88,16 @@ When Phase 5.3 ships, update these, in this order, once each capability is live 
 6. **Checks**: extend `tools/check-heat-investment.js` and its UI check for the new parts. `tools/check-home.js` and `tools/check-home-opening-ui.js` read the registries, so they need no change unless the opening's shape changes.
 7. **Weight**: the homepage limit is 225,280 bytes (about 200 bytes to spare in December 2026), so new homepage words cost bytes. Prefer linking a capability through the existing task list to adding sentences.
 
+## December 2026: the story around the map
+
+The owner's request, 22 December 2026. It replaces the five-colour opening described in the next section for `/story/`; the header rules there still stand. The interactive map (`#explore`, `#map-stage` and everything inside) is protected: nothing added for the story styles, moves or scripts it, and `styles.css`, `script.js` and the map's data were not changed for it.
+
+- **The thread.** One illustrated street. At three in the afternoon a bus stop roof shades an empty patch of pavement while the queue stands in the sun; a reader can move the sun between nine, noon and three. The epilogue returns to the same corner with one proposal to test. The shadows are worked out from the sun's angle and the scene is labelled illustrative; no shade is called a measured safe place.
+- **Files.** Drawings `tools/story-essay/art.js`, words `tools/story-essay/words.js`, builder `tools/build-story-essay.js` (fills `<!--cse:name-->` markers in `story/index.html`, writes `story/art/*.svg`, and refuses to save if the map section would change by a byte). Facts are read from `data/core`, the field-check question bank, the growth record and the Heat Finance Lab's market case by id, so a missing record stops the build.
+- **Style.** `story/essay.css` loads on `/story/` only. Every rule starts from a section that opted in (`data-cs-essay="..."`) or a `.cs-essay__` class. Orange is action, `--ember` harm, `--break` a proposed fix. The hour control is plain radio buttons and `:has()`, with no script.
+- **Coming back.** `#field-question` holds one question tied to a check that exists (`/plan/field-check/`); "What changed here" shows one dated correction from the growth record; each act's exit holds a plain link to that act, which `story/essay.js` turns into a copy button in place (it stores nothing).
+- **Checks.** `tools/check-story.js` (in check-all). To confirm the map after a change, compare it with an unmodified copy at the same position on the page: moving the map by a fraction of a pixel alters its antialiasing.
+
 ## November 2026: the opening (now the story's opening)
 
 The owner's request, November 2026. Moved here from CLAUDE.md word for word; CLAUDE.md keeps a short pointer. The styles are the last two blocks of `styles.css`, and the header fitting is in `tools/site-nav.js`.

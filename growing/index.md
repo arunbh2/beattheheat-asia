@@ -3,7 +3,7 @@ Address: https://beattheheat.asia/growing/
 Updated: 2026-12-22
 Licence: CC BY 4.0
 
-> See what we are learning, what is changing, and how it connects to protection from extreme heat. 202 changes recorded since 23 October 2026, with what it took to add each one.
+> See what we are learning, what is changing, and how it connects to protection from extreme heat. 203 changes recorded since 23 October 2026, with what it took to add each one.
 
 News and evidence
 
@@ -11,7 +11,7 @@ News and evidence
 
 See what we are learning, what is changing, and how it connects to protection from extreme heat.
 
-202 changes recorded since 23 October 2026: 12 corrections or revised interpretations, 16 connections documented and 28 questions opened. Beneath them, 1,171 works the commons draws on carry a publication date, and 808 are still being dated.
+203 changes recorded since 23 October 2026: 13 corrections or revised interpretations, 16 connections documented and 28 questions opened. Beneath them, 1,171 works the commons draws on carry a publication date, and 808 are still being dated.
 
 This is a record of how the knowledge on Common Shade changes. Growth here means more is known and connected; it never means people protected, partnerships formed or impact delivered.
 
@@ -264,6 +264,23 @@ ReviewTested on questions written before the change, with no earlier match lost.
 [Evidence map](https://beattheheat.asia/evidence-map/)
 
 Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Search%20in%20the%20heat%20taxonomy%20says%20what%20it%20left%20out&ref=g-search-left-out#way-share)
+
+Interpretation revised · Practical measures
+
+### The story now follows a patch of shade
+
+Added 22 December 2026 · Underlying work: dates vary; each source shows its own
+
+Why it matters our readingA bus stop roof shades the queue in the morning and an empty pavement at three. The five acts ask who can get out of the sun, who holds the next decision, and what a team could go and check.
+
+- South and Southeast Asia
+
+ReviewThe street is an illustrative drawing with its shadows worked out from the sun's angle. Facts beside it come from records already on the site. No reader has tested it yet..
+
+[Move the sun over the bus stop](https://beattheheat.asia/story/)
+[What to check on the ground](https://beattheheat.asia/plan/field-check/)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=The%20story%20now%20follows%20a%20patch%20of%20shade&ref=g-story-shade-moves#way-share)
 
 Evidence added · Evidence
 
@@ -5803,6 +5820,7 @@ Corrections and changed readings are part of how the commons learns. Each one sa
 
 - [A famous number, with its range](#g-ahmedabad-range) Correction published · 22 December 2026
 - [Required and listed measures, told apart in Singapore](#g-singapore-breaks) Correction published · 22 December 2026
+- [The story now follows a patch of shade](#g-story-shade-moves) Interpretation revised · 22 December 2026
 - [How defence and intelligence documents read extreme heat, and what they do not yet see](#g-heat-security-1) Interpretation revised · 6 December 2026
 - [Three lenses on money: how treasuries, supervisors and investors read extreme heat](#g-fund-lenses-1) Interpretation revised · 6 December 2026
 - [Two system lenses: the cooling trap, and heat from seed to plate](#g-system-lenses-1) Interpretation revised · 6 December 2026
