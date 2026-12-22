@@ -317,17 +317,36 @@ function actHtml(s) {
 <h3>${esc(A.chainH)}</h3><ol class="tx-chain">${A.chain.map(k => `<li><strong>${esc(k)}</strong>: ${esc(A.chainHere[k] || A.chainNone)}</li>`).join("")}</ol><p class="tx-sec">${esc(A.chainSay)}</p></section>`;
 }
 const SITE_URL = "https://beattheheat.asia";
+// the four questions a reader brings to a statement, answered only from its own fields and its published notes
+function four(s) {
+  const Q = H.CONNECT.ask, note = s.qualifiers.find(q => q.kind === "finding"), pick = r => note && (note.items.find(i => i.role === r) || {}).text;
+  const did = ["implements", "finances", "maintains", "activates", "operatesIn"].includes(s.predicate);
+  const not = s.qualifiers.flatMap(q => q.items).filter(i => i.role === "not").map(i => i.text);
+  return [[Q[0], did ? H.CONNECT.notStudy + " " + s.scope : `${s.scope} ${s.period}.`], [Q[1], did ? `${s.subjectLabel}. ${s.period}.` : H.CONNECT.noRole],
+    [Q[2], [pick("outcome"), pick("finding")].filter(Boolean).join(" ") || H.CONNECT.noMeasure], [Q[3], [s.limitation, ...not].join(" ")]];
+}
+// published statements by each end, source, study and relationship; the way back always names the same statement
+function lookup(ix, rel) {
+  const add = (o, k, id) => { if (k) (o[k] = o[k] || []).includes(id) || o[k].push(id); }, out = { edition: rel.version, meaning: H.CONNECT.noMatch, byEntity: {}, bySource: {}, byStudy: {}, byPredicate: {}, byStatement: {} };
+  for (const s of ix.assertions) {
+    add(out.byEntity, s.subject, s.id); add(out.byEntity, s.object, s.id); add(out.byPredicate, s.predicate, s.id); if (s.study) add(out.byStudy, s.object, s.id);
+    for (const x of s.sources) add(out.bySource, x.id, s.id); if (s.activation) add(out.byEntity, s.activation.timing, s.id);
+    out.byStatement[s.id] = { page: s.page, subject: s.subject, predicate: s.predicate, object: s.object };
+  }
+  for (const k of ["byEntity", "bySource", "byStudy", "byPredicate"]) out[k] = Object.fromEntries(Object.keys(out[k]).sort().map(x => [x, out[k][x].sort()]));
+  return out;
+}
 const statementHtml = s => `<li><p><strong>${s.subjectPage ? `<a href="${esc(s.subjectPage)}">${esc(s.subjectLabel)}</a>` : esc(s.subjectLabel)}</strong> ${esc(s.reads)} ${s.study ? `<a href="${esc(s.study.url)}" rel="noopener">${esc(s.study.title)}</a> (${esc(s.study.publisher)}, ${esc(s.study.year)})` : s.objectLabel ? esc(s.objectLabel) : `<code>${esc(s.object)}</code>`}${s.activation ? ` (${esc(s.activation.activatedOn)}, ${esc(s.activation.geography)})` : ""}.</p>
-<p><a href="${esc(s.page)}">${esc(s.claim)}</a></p><dl class="tx-dl"><dt>Where and what</dt><dd>${esc(s.scope)}</dd><dt>When</dt><dd>${esc(s.period)}</dd><dt>Certainty</dt><dd>${esc(s.certainty)}</dd><dt>Limitation</dt><dd>${esc(s.limitation)}</dd>${s.decision ? `<dt>Recorded decision</dt><dd>${esc(s.decision)}</dd>` : ""}</dl></li>`;
+<p><a href="${esc(s.page)}">${esc(s.claim)}</a></p><dl class="tx-dl">${four(s).map(([q, a]) => `<dt>${esc(q)}</dt><dd>${esc(a)}</dd>`).join("")}<dt>Certainty</dt><dd>${esc(s.certainty)}</dd>${s.decision ? `<dt>Recorded decision</dt><dd>${esc(s.decision)}</dd>` : ""}</dl></li>`;
 function connections(snap, rel, n) {
   const sc = GS.schema(), ix = recordIndex(snap, rel);
-  const files = { "application-schema.json": JSON.stringify(Object.assign({ edition: rel.version }, sc), null, 1) + "\n", "data-dictionary.csv": GS.dictionaryCsv(sc), "record-index.json": JSON.stringify(ix, null, 1) + "\n" };
+  const files = { "application-schema.json": JSON.stringify(Object.assign({ edition: rel.version }, sc), null, 1) + "\n", "data-dictionary.csv": GS.dictionaryCsv(sc), "record-index.json": JSON.stringify(ix, null, 1) + "\n", "statement-lookup.json": JSON.stringify(lookup(ix, rel), null, 1) + "\n" };
   const C = H.CONNECT, ex = ix.records[0];
   const notYet = ix.collections.filter(c => c.state !== "classified");
   const body = wrap(rel, [top, [null, C.title]], `<h1>${esc(C.title)}</h1><p class="tx-lede">${esc(C.lede)}</p>
 <section aria-labelledby="k-h"><h2 id="k-h">${esc(C.kindsH)}</h2><div class="tx-lanes">${C.kinds.map(([k, h, say]) => `<div class="tx-lane"><p class="tx-kind">${esc(h)}</p><p><strong>${k === "navigation" ? esc(C.navCount) : k === "assignment" ? esc(C.count(ix.counts.classifications, ix.counts.records)) : k === "assertion" ? esc(C.none(ix.counts.assertions, "evidence statements")) : esc(C.none(ix.counts.mappings, "external mappings"))}</strong></p><p class="tx-sec">${esc(say)}</p></div>`).join("")}</div></section>
 <section aria-labelledby="rt-h"><h2 id="rt-h">${esc(C.roundH)}</h2>${ex ? `<ol><li>${esc(C.round[0])} <a href="${esc(ex.page || "#")}">${esc(ex.label)}</a> (<code>${esc(ex.record)}</code>).</li><li>${esc(C.round[1])} ${ex.concepts.map(c => `<a href="${conceptUrl(c.id)}">${esc(c.label)}</a> (${esc(c.field)}: "${esc(c.quote)}")`).join("; ")}.</li><li>${esc(C.round[2])}</li></ol><p class="tx-sec">${esc(ex.concepts[0].meaning)}</p>` : `<p>${esc(C.noRound)}</p>`}</section>
-${ix.assertions.length ? `<section aria-labelledby="st-h"><h2 id="st-h">${esc(C.stH)}</h2><p class="tx-sec">${esc(C.stSay)}</p><ul class="tx-st">${ix.assertions.map(statementHtml).join("")}</ul></section>` : ""}
+${ix.assertions.length ? `<section aria-labelledby="st-h"><h2 id="st-h">${esc(C.stH)}</h2><p class="tx-sec">${esc(C.stSay)}</p><ul class="tx-st">${ix.assertions.map(statementHtml).join("")}</ul><h3>${esc(C.noMatchH)}</h3><p>${esc(C.noMatch)}</p></section>` : ""}
 <section aria-labelledby="col-h"><h2 id="col-h">${esc(C.colH)}</h2><p class="tx-sec">${esc(C.colSay(notYet.length, ix.collections.length))}</p>
 <div class="w" role="region" aria-label="${esc(C.colH)}" tabindex="0"><table><thead><tr><th scope="col">Collection</th><th scope="col">Records read</th><th scope="col">Classified in this edition</th><th scope="col">State</th></tr></thead><tbody>${ix.collections.map(c => `<tr><td>${esc(c.name)}</td><td>${c.recordsRead}</td><td>${c.classified}</td><td>${esc(c.state)}</td></tr>`).join("")}</tbody></table></div></section>
 <section aria-labelledby="p-h"><h2 id="p-h">${esc(C.predH)}</h2><p class="tx-sec">${esc(C.predSay)}</p>

@@ -1,0 +1,142 @@
+{
+ "version": 1,
+ "about": "Development tests for the published evidence statements. Expected answers were written from each source document, not from the lookup. They are not an independent assessment or a practitioner test.",
+ "questions": [
+  {
+   "id": "rq-01",
+   "kind": "positive",
+   "ask": "What was studied about market-style shade?",
+   "by": [
+    "byEntity",
+    "solutions:passive_public_shade_structures"
+   ],
+   "expect": [
+    "assertion:ev4a-m01"
+   ],
+   "words": [
+    "Pathum Thani",
+    "parking lot",
+    "not a working market"
+   ],
+   "never": [
+    "lowers illness",
+    "protects income",
+    "in Nanded"
+   ],
+   "locator": "Sustainability (MDPI) 2022, abstract and methods"
+  },
+  {
+   "id": "rq-02",
+   "kind": "positive",
+   "ask": "Which study does that statement rest on?",
+   "by": [
+    "byStudy",
+    "study:src-mh-jareemit"
+   ],
+   "expect": [
+    "assertion:ev4a-m01"
+   ],
+   "words": [
+    "4.6 to 8.5 °C",
+    "mean radiant temperature"
+   ],
+   "never": [
+    "air temperature was 4.6"
+   ],
+   "locator": "Sustainability (MDPI) 2022, abstract"
+  },
+  {
+   "id": "rq-03",
+   "kind": "positive",
+   "ask": "Who put a heatwave protocol into effect in Dhaka?",
+   "by": [
+    "byEntity",
+    "organisations:bdrcs"
+   ],
+   "expect": [
+    "assertion:ev4a-b02"
+   ],
+   "words": [
+    "21 April 2024",
+    "EAP2023BD05",
+    "MDRBD032"
+   ],
+   "never": [
+    "lives saved",
+    "runs the heat warning service"
+   ],
+   "locator": "IFRC activation notice MDRBD032, header table"
+  },
+  {
+   "id": "rq-04",
+   "kind": "positive",
+   "ask": "Which statements concern acting before the heat arrives?",
+   "by": [
+    "byEntity",
+    "CS-C-000136"
+   ],
+   "expect": [
+    "assertion:ev4a-b02"
+   ],
+   "words": [
+    "does not establish what was delivered"
+   ],
+   "never": [
+    "cash reached"
+   ],
+   "locator": "IFRC activation notice MDRBD032, overview"
+  },
+  {
+   "id": "rq-05",
+   "kind": "negative",
+   "ask": "Has a statement been approved that the shade structures were maintained?",
+   "by": [
+    "byPredicate",
+    "maintains"
+   ],
+   "expect": [],
+   "words": [],
+   "never": [],
+   "locator": "No approved statement; the trial does not report maintenance"
+  },
+  {
+   "id": "rq-06",
+   "kind": "negative",
+   "ask": "Who financed the Dhaka activation?",
+   "by": [
+    "byPredicate",
+    "finances"
+   ],
+   "expect": [],
+   "words": [],
+   "never": [],
+   "locator": "The statement's limitation says the original financing institution is not established"
+  },
+  {
+   "id": "rq-07",
+   "kind": "ambiguous",
+   "ask": "Did the Red Crescent implement a heat early warning service?",
+   "by": [
+    "byPredicate",
+    "implements"
+   ],
+   "expect": [],
+   "words": [],
+   "never": [],
+   "locator": "Decision D-0062: an activation is not a standing service"
+  },
+  {
+   "id": "rq-08",
+   "kind": "no data",
+   "ask": "What is recorded for Nanded?",
+   "by": [
+    "byEntity",
+    "cities:nanded"
+   ],
+   "expect": [],
+   "words": [],
+   "never": [],
+   "locator": "No approved statement concerns Nanded"
+  }
+ ]
+}

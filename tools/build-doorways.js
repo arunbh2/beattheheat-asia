@@ -11,6 +11,7 @@ const fs = require("fs"), path = require("path");
 const ROOT = path.join(__dirname, "..");
 const DW = require("./doorways.js");
 const esc = s => String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+const EC = /\n?<!--ec-->[\s\S]*?<!--\/ec-->\n?/g;   // "What the evidence connects" is placed after this block, so its links never decide what a doorway may repeat
 const BLOCK = /\n?<!--dw-->[\s\S]*?<!--\/dw-->\n?/g;
 const fileOf = u => path.join(ROOT, u.replace(/^\/|\/$/g, ""), "index.html");
 const SKIP = /^(\.|node_modules$|tools$|research$|data$|media$|images$|feeds$|docs$|workers$)/;
@@ -39,7 +40,7 @@ function exists(u) {
   return !/<meta name="robots" content="[^"]*noindex/.test(s) && !/http-equiv="refresh"/.test(s);
 }
 const mainOf = s => { const a = s.indexOf("<main"), b = s.lastIndexOf("</main>"); return a < 0 || b < a ? "" : s.slice(a, b); };
-const ownLinks = s => new Set([...mainOf(s.replace(BLOCK, "")).matchAll(/href="(\/[^"#?]*)/g)].map(m => m[1].endsWith("/") ? m[1] : m[1] + "/"));
+const ownLinks = s => new Set([...mainOf(s.replace(BLOCK, "").replace(EC, "")).matchAll(/href="(\/[^"#?]*)/g)].map(m => m[1].endsWith("/") ? m[1] : m[1] + "/"));
 
 // the terms a recorded decision uses for each record page, when the vocabulary is public
 function termsByPage() {
@@ -54,10 +55,6 @@ function termsByPage() {
     const role = /places|settings/.test(r.field) ? "a setting the record names as possible" : "what the record describes";
     (by[r.page] = by[r.page] || []).push({ url: `${base}concept/${concept}/`, label: label.get(concept), role });
   }));
-  // evidence statements whose subject is a record with a page of its own: shown there with their limitation
-  const pageOf = new Map(); Object.values(AS.targets(st.snap.assignments)).flat().forEach(r => { if (r.page && !r.page.includes("#")) pageOf.set(r.record, r.page); });
-  (st.snap.assertions || []).forEach(a => { const pg = pageOf.get(a.subject); if (!pg) return;
-    (by[pg] = by[pg] || []).push({ statement: true, claim: a.claim, limitation: a.limitation, url: `${base}connections/#st-h` }); });
   return by;
 }
 
@@ -65,9 +62,7 @@ const STYLE = `<style>.cs-dw{max-width:72rem;margin:2rem auto 1rem;padding:0 16p
 
 function block(entries, terms, limit) {
   const items = entries.map(e => `<li><span class="cs-dw__q">${esc(e.ask)}</span><a href="${esc(e.to)}">${esc(e.say || e.to)}</a></li>`).join("");
-  const sts = (terms || []).filter(x => x.statement); terms = (terms || []).filter(x => !x.statement);
-  const st = sts.map(x => `<p class="cs-dw__terms">Evidence statement in the Heat Taxonomy: ${esc(x.claim)} Limitation: ${esc(x.limitation)} <a href="${esc(x.url)}">How this statement is recorded</a>.</p>`).join("");
-  const t = (terms && terms.length ? `<p class="cs-dw__terms">Terms used for this record in the Heat Taxonomy: ${terms.map(x => `<a href="${esc(x.url)}">${esc(x.label)}</a> (${esc(x.role)})`).join("; ")}. A term says what a record describes; it does not report delivery, use or results.</p>` : "") + st;
+  const t = (terms && terms.length ? `<p class="cs-dw__terms">Terms used for this record in the Heat Taxonomy: ${terms.map(x => `<a href="${esc(x.url)}">${esc(x.label)}</a> (${esc(x.role)})`).join("; ")}. A term says what a record describes; it does not report delivery, use or results.</p>` : "");
   const l = limit ? `<p class="cs-dw__limit">${esc(limit)}</p>` : "";
   return `\n<!--dw--><aside class="cs-dw" aria-labelledby="dw-h">${STYLE}<div class="cs-dw__in"><h2 id="dw-h">Where to go next</h2>${items ? `<ul>${items}</ul>` : ""}${t}${l}</div></aside><!--/dw-->`;
 }

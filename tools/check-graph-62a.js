@@ -2,7 +2,7 @@
 "use strict";
 // Phase 6.2A: the record classification layer and the public relationship schema.
 //   1. the cohorts and the owner's approval packet are fresh (a stale packet hash would let an approval name the wrong set)
-//   2. every one of the eighteen predicates passes its valid, reversed, unsupported and wrong-type fixtures
+//   2. every predicate passes its valid, reversed, unsupported and wrong-type fixtures
 //   3. a scratch decision on a sample of cohorts plans, binds and validates in memory (record -> assignment -> term -> record),
 //      and a tampered copy is held: a quote changed after binding, and an assignment whose decision is missing
 //   4. the published record index matches the public snapshot, links back from every term, and holds no held id

@@ -3,7 +3,7 @@ Address: https://beattheheat.asia/evidence/heat-taxonomy/connections/
 Updated: 2026-12-22
 Licence: CC BY 4.0
 
-> Which Common Shade records the heat taxonomy classifies, the four kinds of connection kept apart, the eighteen typed predicates and the open files behind them.
+> Which Common Shade records the heat taxonomy classifies, the four kinds of connection kept apart, the typed predicates and the open files behind them.
 
 [Working edition 0.1.0-beta.5, 2026-12-20](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
@@ -53,13 +53,15 @@ Each statement rests on a checked source and a recorded owner decision. It says 
 
 [The Bangladesh Red Crescent Society activated its Heatwave Early Action Protocol EAP2023BD05 for Dhaka city on 21 April 2024 (IFRC operation MDRBD032).](https://beattheheat.asia/evidence/heat-taxonomy/assertion/ev4a-b02/)
 
-**Where and what**: Dhaka city, Bangladesh: one activation of the Heatwave Early Action Protocol EAP2023BD05, under the IFRC operation MDRBD032.
+**What was studied?**: Nothing was studied: this records one dated event. Dhaka city, Bangladesh: one activation of the Heatwave Early Action Protocol EAP2023BD05, under the IFRC operation MDRBD032.
 
-**When**: 21 April 2024 (the trigger date in the activation notice)
+**Who was responsible?**: Bangladesh Red Crescent Society. 21 April 2024 (the trigger date in the activation notice).
+
+**What was measured?**: The statement records no measurement.
+
+**What do we still need to verify?**: A record of one activation of a pre-established protocol. It does not establish what was delivered, that people received it, any protective action taken, a measured outcome, the original financing institution, or that the Society runs a standing heat forecasting or warning service. Reported delivery is not independently confirmed receipt, not a protective action people took, and not a measured outcome such as better health, protected income or losses avoided.
 
 **Certainty**: documented
-
-**Limitation**: A record of one activation of a pre-established protocol. It does not establish what was delivered, that people received it, any protective action taken, a measured outcome, the original financing institution, or that the Society runs a standing heat forecasting or warning service.
 
 **Recorded decision**: D-0062
 
@@ -67,15 +69,21 @@ Each statement rests on a checked source and a recorded owner decision. It says 
 
 [The record's evidence rests on one field trial in Pathum Thani, Thailand, comparing trial shade structures built to imitate street market shelters with tree canopies.](https://beattheheat.asia/evidence/heat-taxonomy/assertion/ev4a-m01/)
 
-**Where and what**: One field experiment cited by the Solutions Library record: trial shade structures on a parking area in Pathum Thani, Thailand, built to imitate street market shelters and compared with tree canopies. An experimental trial, not an operating street market.
+**What was studied?**: One field experiment cited by the Solutions Library record: trial shade structures on a parking area in Pathum Thani, Thailand, built to imitate street market shelters and compared with tree canopies. An experimental trial, not an operating street market. Two seasons of the field trial, as the study reports.
 
-**When**: Two seasons of the field trial, as the study reports
+**Who was responsible?**: The statement names no one who built, paid for or looks after it.
+
+**What was measured?**: The outcome is mean radiant temperature at 1.1 m above the ground, calculated from air temperature, air velocity and globe temperature (ISO 7726). Compared with the unshaded condition, the reduction in mean radiant temperature under the galvanized steel and HDPE tarpaulin sheets was 4.6 to 8.5 °C, larger than under the polycarbonate sheet. Of the two trees, the sparse canopy (Tree02) gave the smallest reduction.
+
+**What do we still need to verify?**: One place, two seasons, 2 m by 2 m trial canopies on a parking lot (the record's own limitation), not a working market; not a general result. This is not the roof surface temperature (a sensor fixed to the roof sheet), the air temperature, the modelled physiological equivalent temperature (PET) or hours of thermal comfort; the study reports each of those separately.
 
 **Certainty**: documented
 
-**Limitation**: One place, two seasons, 2 m by 2 m trial canopies on a parking lot (the record's own limitation), not a working market; not a general result.
-
 **Recorded decision**: D-0059
+
+### When a place, action or organisation is missing
+
+Only what a checked source shows, and a person has approved, appears here. A missing place, action or organisation means Common Shade has no approved statement about it yet. It does not mean that nothing was studied or done there, and a result from one place is never shown as if it came from another.
 
 ## Every collection read
 
@@ -117,7 +125,7 @@ Where plans stall | 7 | 0 | not yet classified |
 Who keeps protection running | 11 | 0 | not yet classified |
 Worked examples | 5 | 0 | not yet classified |
 
-## Eighteen typed predicates
+## Typed predicates
 
 An evidence statement uses exactly one of these. None is transitive, a reversed statement is a separate statement with its own evidence, and nothing is inferred from a reading link.
 
@@ -147,6 +155,7 @@ activates | put into effect, on a stated date for a stated place, | actor | inst
 - [application-schema.json](https://beattheheat.asia/evidence/heat-taxonomy/connections/application-schema.json): the application schema: the four kinds, the classes at each end, every predicate with its meaning, inverse, domain, range, evidence, time and provenance fields
 - [data-dictionary.csv](https://beattheheat.asia/evidence/heat-taxonomy/connections/data-dictionary.csv): every field of every table and every predicate, one row each
 - [record-index.json](https://beattheheat.asia/evidence/heat-taxonomy/connections/record-index.json): every record classified in this edition with its terms, the way back from each term, every collection read with its state, and the evidence statements with their sources, scope and limitations
+- [statement-lookup.json](https://beattheheat.asia/evidence/heat-taxonomy/connections/statement-lookup.json): the same evidence statements found by record or term, by source, by study and by relationship, in both directions, each under its one statement ID
 
 The schema is published apart from the vocabulary's SKOS files, which stay as they are. It has no OWL and draws no inference.
 

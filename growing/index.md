@@ -3,7 +3,7 @@ Address: https://beattheheat.asia/growing/
 Updated: 2026-12-22
 Licence: CC BY 4.0
 
-> See what we are learning, what is changing, and how it connects to protection from extreme heat. 197 changes recorded since 23 October 2026, with what it took to add each one.
+> See what we are learning, what is changing, and how it connects to protection from extreme heat. 199 changes recorded since 23 October 2026, with what it took to add each one.
 
 News and evidence
 
@@ -11,7 +11,7 @@ News and evidence
 
 See what we are learning, what is changing, and how it connects to protection from extreme heat.
 
-197 changes recorded since 23 October 2026: 11 corrections or revised interpretations, 16 connections documented and 28 questions opened. Beneath them, 1,171 works the commons draws on carry a publication date, and 808 are still being dated.
+199 changes recorded since 23 October 2026: 12 corrections or revised interpretations, 16 connections documented and 28 questions opened. Beneath them, 1,171 works the commons draws on carry a publication date, and 808 are still being dated.
 
 This is a record of how the knowledge on Common Shade changes. Growth here means more is known and connected; it never means people protected, partnerships formed or impact delivered.
 
@@ -170,6 +170,42 @@ The question sits on this cycle.
 [Evidence map](https://beattheheat.asia/evidence-map/#ev-sleep)
 
 Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=The%20night%20before%20the%20clinic&ref=g-q-night-recovery-2026-12-22#way-share)
+
+Practical experience contributed · Evidence
+
+### What the evidence connects
+
+Added 22 December 2026 · Underlying work: dates vary; each source shows its own
+
+Why it matters our readingOn the pages about market shade and early action in Dhaka, a reader now sees what one checked source established, what it does not show, and one useful next step.
+
+- Thailand
+- Bangladesh
+
+ReviewOnly statements a person has approved are shown. Reader testing has not taken place yet..
+
+[See the connections](https://beattheheat.asia/evidence/heat-taxonomy/connections/)
+[Heat in markets: what the evidence connects](https://beattheheat.asia/market-heat/#ec-h)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=What%20the%20evidence%20connects&ref=g-evidence-connects#way-share)
+
+Correction published · Evidence
+
+### Required and listed measures, told apart in Singapore
+
+Added 22 December 2026 · Underlying work: dates vary; each source shows its own
+
+Why it matters our readingThe Singapore card on heat at work now says which measure the ministry marks as a requirement and which it lists without that mark.
+
+- Singapore
+- Workers in heat-exposed jobs
+
+ReviewRead again on the ministry's own page, as the content check kept it..
+
+[Read the correction](https://beattheheat.asia/corrections/)
+[Singapore: who is doing what about heat](https://beattheheat.asia/cities/singapore/who-is-doing-what/)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Required%20and%20listed%20measures%2C%20told%20apart%20in%20Singapore&ref=g-singapore-breaks#way-share)
 
 Evidence added · Evidence
 
@@ -5708,6 +5744,7 @@ Not yet dated: 808 works whose records carry no date, and 25 known only to have 
 Corrections and changed readings are part of how the commons learns. Each one says what changed and why.
 
 - [A famous number, with its range](#g-ahmedabad-range) Correction published · 22 December 2026
+- [Required and listed measures, told apart in Singapore](#g-singapore-breaks) Correction published · 22 December 2026
 - [How defence and intelligence documents read extreme heat, and what they do not yet see](#g-heat-security-1) Interpretation revised · 6 December 2026
 - [Three lenses on money: how treasuries, supervisors and investors read extreme heat](#g-fund-lenses-1) Interpretation revised · 6 December 2026
 - [Two system lenses: the cooling trap, and heat from seed to plate](#g-system-lenses-1) Interpretation revised · 6 December 2026

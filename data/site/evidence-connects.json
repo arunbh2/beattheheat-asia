@@ -1,0 +1,31 @@
+{
+ "_meta": {
+  "what": "Which public pages show an evidence statement of the heat taxonomy, and the one next step offered beside it. The words of a statement come from the published edition, never from here. Built by tools/build-evidence-connects.js.",
+  "rules": "A page is listed only when the statement is about that page's own subject. At most three statements on a page, one next step each. A page with no published statement has no block. Set on to false and rebuild to remove every block."
+ },
+ "on": true,
+ "pages": {
+  "solutions/passive_public_shade_structures": [
+   { "statement": "assertion:ev4a-m01", "next": { "ask": "Who would keep the shade clean, repaired and paid for?", "say": "See who keeps protections running, and where no one is named", "to": "/heat-economy/who-keeps-it-running/" } }
+  ],
+  "market-heat": [
+   { "statement": "assertion:ev4a-m01", "next": { "ask": "How long do people wait in direct sun here, and can they step into shade?", "say": "Time the wait on the ground", "to": "/plan/field-check/#waiting-in-the-sun" } }
+  ],
+  "plan/field-check": [
+   { "statement": "assertion:ev4a-m01", "next": { "ask": "Which kinds of shade have been tried, and with what limits?", "say": "Public shade structures in the solutions library", "to": "/solutions/passive_public_shade_structures/" } }
+  ],
+  "countries/bangladesh": [
+   { "statement": "assertion:ev4a-b02", "next": { "ask": "After a warning, who does what, and by when?", "say": "Follow a warning from alert to action", "to": "/plan/investment/warnings/#who-does-what-by-when" } }
+  ],
+  "cities/dhaka": [
+   { "statement": "assertion:ev4a-b02", "next": { "ask": "After a warning, who does what, and by when?", "say": "Follow a warning from alert to action", "to": "/plan/investment/warnings/#who-does-what-by-when" } }
+  ],
+  "plan/investment/warnings": [
+   { "statement": "assertion:ev4a-b02", "next": { "ask": "What else is recorded about heat in Bangladesh?", "say": "Bangladesh country page", "to": "/countries/bangladesh/" } }
+  ],
+  "evidence-map": [
+   { "statement": "assertion:ev4a-m01", "next": { "ask": "What would this mean in a working market?", "say": "Heat in markets and street vending", "to": "/market-heat/" } },
+   { "statement": "assertion:ev4a-b02", "next": { "ask": "After a warning, who does what, and by when?", "say": "Follow a warning from alert to action", "to": "/plan/investment/warnings/#who-does-what-by-when" } }
+  ]
+ }
+}

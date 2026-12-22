@@ -1,0 +1,56 @@
+{
+ "edition": "0.1.0-beta.5",
+ "meaning": "Only what a checked source shows, and a person has approved, appears here. A missing place, action or organisation means Common Shade has no approved statement about it yet. It does not mean that nothing was studied or done there, and a result from one place is never shown as if it came from another.",
+ "byEntity": {
+  "CS-C-000136": [
+   "assertion:ev4a-b02"
+  ],
+  "instruments:eap2023bd05": [
+   "assertion:ev4a-b02"
+  ],
+  "organisations:bdrcs": [
+   "assertion:ev4a-b02"
+  ],
+  "solutions:passive_public_shade_structures": [
+   "assertion:ev4a-m01"
+  ],
+  "study:src-mh-jareemit": [
+   "assertion:ev4a-m01"
+  ]
+ },
+ "bySource": {
+  "src-mh-jareemit": [
+   "assertion:ev4a-m01"
+  ],
+  "tx62c-bd032-act": [
+   "assertion:ev4a-b02"
+  ]
+ },
+ "byStudy": {
+  "study:src-mh-jareemit": [
+   "assertion:ev4a-m01"
+  ]
+ },
+ "byPredicate": {
+  "activates": [
+   "assertion:ev4a-b02"
+  ],
+  "studiedIn": [
+   "assertion:ev4a-m01"
+  ]
+ },
+ "byStatement": {
+  "assertion:ev4a-b02": {
+   "page": "/evidence/heat-taxonomy/assertion/ev4a-b02/",
+   "subject": "organisations:bdrcs",
+   "predicate": "activates",
+   "object": "instruments:eap2023bd05"
+  },
+  "assertion:ev4a-m01": {
+   "page": "/evidence/heat-taxonomy/assertion/ev4a-m01/",
+   "subject": "solutions:passive_public_shade_structures",
+   "predicate": "studiedIn",
+   "object": "study:src-mh-jareemit"
+  }
+ }
+}

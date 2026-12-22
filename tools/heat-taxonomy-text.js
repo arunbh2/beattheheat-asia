@@ -68,7 +68,7 @@ function md(SITE, rel, n) {
 // how records connect to terms (/evidence/heat-taxonomy/connections/)
 const CONNECT = {
   title: "How records connect to terms",
-  desc: "Which Common Shade records the heat taxonomy classifies, the four kinds of connection kept apart, the eighteen typed predicates and the open files behind them.",
+  desc: "Which Common Shade records the heat taxonomy classifies, the four kinds of connection kept apart, the typed predicates and the open files behind them.",
   lede: "A term is useful when it leads to the records it describes and back. This page shows how far that goes in this edition, and keeps four kinds of connection apart so a reading link is never mistaken for evidence.",
   kindsH: "Four kinds of connection",
   kinds: [
@@ -80,18 +80,25 @@ const CONNECT = {
   count: (t, r) => `${t} classification${t === 1 ? "" : "s"} on ${r} record${r === 1 ? "" : "s"}`,
   none: (k, what) => k ? `${k} ${k === 1 ? what.replace(/s$/, "") : what}` : `None yet: no ${what} have been reviewed`,
   stH: "Evidence statements in this edition",
+  ask: ["What was studied?", "Who was responsible?", "What was measured?", "What do we still need to verify?"],
+  notStudy: "Nothing was studied: this records one dated event.",
+  noRole: "The statement names no one who built, paid for or looks after it.",
+  noMeasure: "The statement records no measurement.",
+  noMatchH: "When a place, action or organisation is missing",
+  noMatch: "Only what a checked source shows, and a person has approved, appears here. A missing place, action or organisation means Common Shade has no approved statement about it yet. It does not mean that nothing was studied or done there, and a result from one place is never shown as if it came from another.",
   stSay: "Each statement rests on a checked source and a recorded owner decision. It says what that source shows, where and when, and keeps its limitation beside it; it is not a general result, and it does not report delivery elsewhere, health benefits or income protection.",
   roundH: "From a record to its terms and back",
   round: ["Start from a record:", "It carries these terms, each resting on a field of the record:", "Each term's page lists the records that carry it, so the way back leads to the same record."],
   noRound: "No record is classified in this edition yet.",
   colH: "Every collection read",
   colSay: (k, t) => `${k} of the ${t} collections read have no classification in this edition yet. Not yet classified means not yet reviewed, not that nothing matches.`,
-  predH: "Eighteen typed predicates",
+  predH: "Typed predicates",
   predSay: "An evidence statement uses exactly one of these. None is transitive, a reversed statement is a separate statement with its own evidence, and nothing is inferred from a reading link.",
   filesH: "Open files",
   files: [["application-schema.json", "the application schema: the four kinds, the classes at each end, every predicate with its meaning, inverse, domain, range, evidence, time and provenance fields"],
     ["data-dictionary.csv", "every field of every table and every predicate, one row each"],
-    ["record-index.json", "every record classified in this edition with its terms, the way back from each term, every collection read with its state, and the evidence statements with their sources, scope and limitations"]],
+    ["record-index.json", "every record classified in this edition with its terms, the way back from each term, every collection read with its state, and the evidence statements with their sources, scope and limitations"],
+    ["statement-lookup.json", "the same evidence statements found by record or term, by source, by study and by relationship, in both directions, each under its one statement ID"]],
   filesSay: "The schema is published apart from the vocabulary's SKOS files, which stay as they are. It has no OWL and draws no inference."
 };
 // one page per published evidence statement (/evidence/heat-taxonomy/assertion/<id>/)
