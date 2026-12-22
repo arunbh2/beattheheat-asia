@@ -2146,6 +2146,120 @@
    "notes": []
   },
   {
+   "record": "evidence_studies:rq-ap-wasting",
+   "sourceHash": "3773388b51defda9",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:clinic"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:rq-five-cities-onset",
+   "sourceHash": "3f3471f0814f14e6",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:invisible"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:rq-karachi-ed",
+   "sourceHash": "b45038ce2a1cccd1",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:clinic"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:rq-kolkata-roads",
+   "sourceHash": "6f6692e399a92146",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:invisible"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:rq-punjab-hours",
+   "sourceHash": "c06d70c75be51d83",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:poverty"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:rq-wb-molders",
+   "sourceHash": "97fb4115416847e8",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:poverty"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
    "record": "evidence_studies:se-cp-hva",
    "sourceHash": "7d10f1c7393cb0a5",
    "state": "unresolved",
@@ -3256,6 +3370,24 @@
     {
      "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers-2.json",
      "locator": "candidates[id=pf2-metro-hhr] review.result_kind=\"modelled result\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:rq-five-cities-onset/CS-C-000188",
+   "record": "evidence_studies:rq-five-cities-onset",
+   "concept": "CS-C-000188",
+   "field": "review.result_kind",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-W47.json",
+     "locator": "candidates[id=rq-five-cities-onset] review.result_kind=\"modelled result\""
     }
    ],
    "version": "0.1.0",

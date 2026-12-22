@@ -64,6 +64,13 @@ const dayOnly = fx({ deadline: { date: "2026-12-11", time: null, tz: null, confi
 ok(!H.isOpen(dayOnly, NOW) && H.isArchived(dayOnly, NOW), "a date-only deadline reads open after its day");
 ok(!H.verifiedOpen(dayOnly, NOW), "a passed deadline counts as verified open");
 ok(H.sourceAction(dayOnly, NOW).apply === false && !/apply/i.test(H.sourceAction(dayOnly, NOW).label), "a closed round offers Apply");
+// the moment of closing: a date with no time lasts until that day has ended everywhere (12:00 UTC on the next day); a time
+// with its zone closes at that minute; a new date reopens the round; a rolling one stays open
+const at = (o, t) => H.isArchived(fx(o), Date.parse(t)), noTime = { deadline: { date: "2026-12-15", time: null, tz: null, confirmed: true } };
+ok(!at(noTime, "2026-12-16T11:59:59Z") && at(noTime, "2026-12-16T12:00:00Z"), "a date-only deadline does not close at 12:00 UTC on the next day");
+const timed = { deadline: { date: "2026-12-15", time: "17:00", tz: "IST", confirmed: true } };
+ok(!at(timed, "2026-12-15T11:29:00Z") && at(timed, "2026-12-15T11:31:00Z"), "a deadline of 17:00 in India does not close at 11:30 UTC");
+ok(!at({ deadline: { date: "2027-06-30", time: null, tz: null, confirmed: true } }, "2026-12-16T12:00:00Z"), "a round with a later deadline stays archived");
 const live = fx({ deadline: { date: "2027-02-01", time: null, tz: null, confirmed: true } });
 ok(H.verifiedOpen(live, NOW), "an open, freshly checked listing is not verified open");
 const stale = fx({ deadline: { date: "2027-02-01" }, check: { checked: "2026-10-01", ok: true, confirmed: true } });

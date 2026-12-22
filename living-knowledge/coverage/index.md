@@ -1,6 +1,6 @@
 Title: Coverage and research gaps: Living Knowledge
 Address: https://beattheheat.asia/living-knowledge/coverage/
-Updated: 2026-11-29
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Which countries and domains were searched, what was found, where the evidence is thin, and which questions an evaluation could answer.
@@ -11,7 +11,7 @@ Licence: CC BY 4.0
 
 What was searched, what was found, and where the record is thin. A blank is a gap in the evidence found, not in the practices that exist.
 
-66 logged searches across 2 runs (Europe PMC and Crossref, 28 November 2026), plus official pages and the seed sources. Every country in South and Southeast Asia was named in the searches; local-language searches were not run systematically.
+138 logged searches across 3 runs (Europe PMC and Crossref, 28 November 2026), plus official pages and the seed sources. Every country in South and Southeast Asia was named in the searches; local-language searches were not run systematically.
 
 - Documented Two or more checked records
 - Preliminary One checked record

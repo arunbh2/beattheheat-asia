@@ -14,6 +14,7 @@ const CHECKS = [
   { name: "data", cmd: "node tools/check-data.js", guards: "knowledge-base records keep their schema and sources" },
   { name: "build-data", cmd: "node tools/build-data.js --check", guards: "data.js matches data/core; no typed counts in the menu; homepage story rules" },
   { name: "hap", cmd: "node tools/check-hap-archive.js", guards: "the India heat action plan archive and its catalogue" },
+  { name: "review-queue", cmd: "node tools/check-review-queue.js", guards: "joining open review queues: no unique record lost, no outage hiding a good read, no reviewer's decision replaced, one pull request for one cycle" },
   { name: "living-evidence", cmd: "node tools/living-evidence/check.js", guards: "the weekly evidence review's screen and records" },
   { name: "agent-files", cmd: "node tools/check-agent-files.js", guards: "the machine-readable files, Markdown twins and packs" },
   { name: "heat-tools", cmd: "node tools/check-heat-tools.js", guards: "the Heat Tool Finder's records, filters and pages" },

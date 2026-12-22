@@ -1,0 +1,115 @@
+{
+ "about": "Candidates for Signals from the weekly harvest (tools/signals-harvest.js). Not published and not evidence: each is a lead for a person to review. Set decision to 'propose' to take one into a research batch (its sources are then staged and checked like any other), 'context' to keep it as context on the heat season for the monthly briefing's editor (never a Signals record), or 'skip'. The kind and use hints come from words in the feed, not from a step on the ladder.",
+ "run": {
+  "date": "2026-12-14",
+  "since": "2026-12-06",
+  "days": 8
+ },
+ "searched_places": [
+  "bangladesh",
+  "cambodia",
+  "india",
+  "indonesia",
+  "lao",
+  "malaysia",
+  "myanmar",
+  "nepal",
+  "pakistan",
+  "philippines",
+  "singapore",
+  "sri-lanka",
+  "thailand",
+  "viet-nam",
+  "region"
+ ],
+ "feeds": [
+  {
+   "name": "ReliefWeb: reports on heat (API)",
+   "url": "https://api.reliefweb.int/v2/reports",
+   "status": "waiting for an approved app name (RELIEFWEB_APPNAME secret not set)",
+   "items": 0
+  },
+  {
+   "name": "PreventionWeb: news",
+   "url": "https://www.preventionweb.net/rss.xml",
+   "status": "OK",
+   "items": 40,
+   "kept": 3
+  },
+  {
+   "name": "UN News: climate change",
+   "url": "https://news.un.org/feed/subscribe/en/news/topic/climate-change/feed/rss.xml",
+   "status": "OK",
+   "items": 30,
+   "kept": 0
+  },
+  {
+   "name": "UN News: Asia Pacific",
+   "url": "https://news.un.org/feed/subscribe/en/news/region/asia-pacific/feed/rss.xml",
+   "status": "OK",
+   "items": 30,
+   "kept": 0
+  },
+  {
+   "name": "WHO: news",
+   "url": "https://www.who.int/rss-feeds/news-english.xml",
+   "status": "OK",
+   "items": 83,
+   "kept": 0
+  }
+ ],
+ "candidates": [
+  {
+   "title": "Living with heat in Nepal: Heat-health risks, vulnerability, and emerging responses",
+   "url": "https://www.preventionweb.net/publication/documents-and-publications/living-heat-nepal-heat-health-risks-vulnerability-and",
+   "feed": "PreventionWeb: news",
+   "published": "2026-12-11",
+   "places": [
+    "nepal"
+   ],
+   "kind_hint": "finding",
+   "use_hint": "signal lead",
+   "heat_terms": [
+    "heat-health"
+   ],
+   "summary": "This report examines heat-health risks, vulnerability and responses in Nepal, finding rising temperatures and gaps in illness surveillance, forecasting and local capacity. It recommends stronger coordination and locally tailored action.",
+   "decision": "propose",
+   "note": "Read from the report itself, already a checked source here (w3a-ghhin-np). It names Nepal's 2026 national action plan on extreme heat and drought, which becomes a record."
+  },
+  {
+   "title": "Living with heat in Bangladesh: Heat-health risks, vulnerability, and emerging responses",
+   "url": "https://www.preventionweb.net/publication/documents-and-publications/living-heat-bangladesh-heat-health-risks-vulnerability-and",
+   "feed": "PreventionWeb: news",
+   "published": "2026-12-11",
+   "places": [
+    "bangladesh"
+   ],
+   "kind_hint": "commitment",
+   "use_hint": "signal lead",
+   "heat_terms": [
+    "heat-health",
+    "heat action plan"
+   ],
+   "summary": "This report examines rising heat-health risks and unequal vulnerability in Bangladesh, assesses preparedness and local responses, and recommends a national heat action plan, surveillance and stronger occupational protections.",
+   "decision": "skip",
+   "note": "The report is already a checked source here (w3a-ghhin-bd) and its lines are on the site."
+  },
+  {
+   "title": "Living with heat in India: Heat-health risks, vulnerability, and emerging responses",
+   "url": "https://www.preventionweb.net/publication/documents-and-publications/living-heat-india-heat-health-risks-vulnerability-and",
+   "feed": "PreventionWeb: news",
+   "published": "2026-12-11",
+   "places": [
+    "india"
+   ],
+   "kind_hint": "finding",
+   "use_hint": "signal lead",
+   "heat_terms": [
+    "heat-health"
+   ],
+   "summary": "This report synthesises evidence on intensifying heat in India, its uneven health &amp; livelihood impacts, vulnerabilities and responses. It finds heat action is expanding, but evidence of health benefits remains limited, and calls for integrated adaptation",
+   "decision": "skip",
+   "note": "The report is already a checked source here (fo-ceew-lwh) and its lines are on the site."
+  }
+ ]
+}

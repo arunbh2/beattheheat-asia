@@ -3,7 +3,7 @@ Address: https://beattheheat.asia/growing/
 Updated: 2026-12-22
 Licence: CC BY 4.0
 
-> See what we are learning, what is changing, and how it connects to protection from extreme heat. 199 changes recorded since 23 October 2026, with what it took to add each one.
+> See what we are learning, what is changing, and how it connects to protection from extreme heat. 201 changes recorded since 23 October 2026, with what it took to add each one.
 
 News and evidence
 
@@ -11,7 +11,7 @@ News and evidence
 
 See what we are learning, what is changing, and how it connects to protection from extreme heat.
 
-199 changes recorded since 23 October 2026: 12 corrections or revised interpretations, 16 connections documented and 28 questions opened. Beneath them, 1,171 works the commons draws on carry a publication date, and 808 are still being dated.
+201 changes recorded since 23 October 2026: 12 corrections or revised interpretations, 16 connections documented and 28 questions opened. Beneath them, 1,171 works the commons draws on carry a publication date, and 808 are still being dated.
 
 This is a record of how the knowledge on Common Shade changes. Growth here means more is known and connected; it never means people protected, partnerships formed or impact delivered.
 
@@ -206,6 +206,47 @@ ReviewRead again on the ministry's own page, as the content check kept it..
 [Singapore: who is doing what about heat](https://beattheheat.asia/cities/singapore/who-is-doing-what/)
 
 Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Required%20and%20listed%20measures%2C%20told%20apart%20in%20Singapore&ref=g-singapore-breaks#way-share)
+
+Evidence added · Evidence
+
+### Six studies from South Asia's hot seasons
+
+Added 22 December 2026 · Underlying work: dates vary; each source shows its own
+
+Why it matters our readingBrick molders in West Bengal, daily earners in Punjab, a hospital in Karachi. In Punjab people worked fewer hours in the heat and said they could not afford to stop; in Kolkata a study looked for more road deaths and found none.
+
+- India
+- South and Southeast Asia
+- Workers in heat-exposed jobs
+
+ReviewEach study's words were found in its abstract or full text. Most are read from their abstracts, one is a preprint, and none tests a protection..
+
+How it connects
+
+- [The poverty–heat trap](https://beattheheat.asia/loops/#poverty) Vicious cycle · from the site's records
+Two of the studies sit on this cycle.
+
+[See the studies, cycle by cycle](https://beattheheat.asia/evidence-map/)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Six%20studies%20from%20South%20Asia's%20hot%20seasons&ref=g-review-queue-studies#way-share)
+
+Evidence added · Evidence
+
+### Nepal's 2026 plan for heat and drought
+
+Added 22 December 2026 · Underlying work: dates vary; each source shows its own
+
+Why it matters our readingThe plan now reaches beyond health to schools, farms and infrastructure. The report that describes it finds little guidance on who pays.
+
+- Nepal
+- Heat action plans
+
+ReviewRead from the South Asia Hub's report; the authority's own page did not open to the check, and no exact date was found..
+
+[Follow the plan on Signals](https://beattheheat.asia/signals/#sig-nepal-heat-drought-plan-2026)
+[Nepal](https://beattheheat.asia/countries/nepal/)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Nepal's%202026%20plan%20for%20heat%20and%20drought&ref=g-nepal-heat-plan-2026#way-share)
 
 Evidence added · Evidence
 
@@ -2742,7 +2783,7 @@ What it took to add this
 - **The search.** 28 sources were gathered for checking.
 
 - **The checking.** Each source was opened and read for the terms and numbers it was cited for: 30 confirmed, and 3 could not be (1 blocked automated reading, 1 did not respond, 1 did not show the expected text).
-- **What we set aside.** 51 items that rested on what could not be confirmed were set aside, regraded or reworded, each with its reason.
+- **What we set aside.** 55 items that rested on what could not be confirmed were set aside, regraded or reworded, each with its reason.
 
 - **What is still open.** Local-language searches; traditional houses in Malaysia, Indonesia and the Philippines in journals not read in full; measured effects of any local practice on people's heat strain; findings on women's adaptation in pregnancy; community and expert review.
 

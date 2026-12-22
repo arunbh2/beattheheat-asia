@@ -1,6 +1,6 @@
 Title: Signals: which way heat policy is moving
 Address: https://beattheheat.asia/signals/
-Updated: 2026-12-13
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Which way heat policy, finance, research and practice are moving in South and Southeast Asia: what was announced, found or agreed, what the evidence confirms for each promise, and what would show the next step.
@@ -618,7 +618,7 @@ Read by script from this record's own summary and its derived stage. Progress is
 
 Explore on Common Shade[Heat action plans](https://beattheheat.asia/actions/#hap)[Count every heat death](https://beattheheat.asia/actions/#countdeaths)[Paying for protection](https://beattheheat.asia/paying-for-protection/)
 
-Showing the 8 newest of 79 records. [See all 79 records on one page](https://beattheheat.asia/signals/all/)
+Showing the 8 newest of 80 records. [See all 80 records on one page](https://beattheheat.asia/signals/all/)
 
 Older records, newest first. Each opens here with its evidence; without JavaScript, on the page of every record.
 
@@ -671,6 +671,7 @@ Older records, newest first. Each opens here with its evidence; without JavaScri
 - [Air conditioners and India's coming peak](https://beattheheat.asia/signals/all/#sig-iecc-india-ac-peak-2026) Finding · latest development 2026
 - [Maharashtra sets up a Centre of Excellence for heat resilience and sustainable cooling](https://beattheheat.asia/signals/all/#sig-maharashtra-heat-coe) Commitment · latest development 2026
 - [Mumbai's climate budget names urban heat among five key risks](https://beattheheat.asia/signals/all/#sig-mumbai-climate-budget-2026) Finding · latest development 2026
+- [Nepal adopts a national action plan on extreme heat and drought](https://beattheheat.asia/signals/all/#sig-nepal-heat-drought-plan-2026) Commitment · latest development 2026
 - [India's Heat Resilient Cities Framework](https://beattheheat.asia/signals/all/#sig-niua-heat-resilient-cities-2026) Guidance · latest development 2026
 - [Indonesia's bank climate risk assessment](https://beattheheat.asia/signals/all/#sig-ojk-climate-risk-banking-2026) Guidance · latest development 2026
 - [Singapore's buildings and the energy efficiency target](https://beattheheat.asia/signals/all/#sig-singapore-bca-efficiency-2026) Finding · latest development 2026
@@ -700,12 +701,12 @@ Where the commitments stand
 
 ## From promise to proof, deliverable by deliverable
 
-Of 57 deliverables in 44 commitments tracked here, among 79 records in all (44 commitments, 2 gatherings, 24 findings, 9 guidances). This is a selection of developments the site has checked, not a census of the region.
+Of 59 deliverables in 45 commitments tracked here, among 80 records in all (45 commitments, 2 gatherings, 24 findings, 9 guidances). This is a selection of developments the site has checked, not a census of the region.
 
 - 15
 **Announced** Said in public. A weak signal on its own: announcements happen whether or not anything follows. 2 of these rest on secondary reports only.
-- 27
-**Adopted** Made formal: a plan approved, a rule changed, an office set up. 7 of these rest on secondary reports only. 1 not verified by a content check.
+- 29
+**Adopted** Made formal: a plan approved, a rule changed, an office set up. 9 of these rest on secondary reports only. 1 not verified by a content check.
 - 8
 **Funded** Money committed to it, whether or not the amount is public. 4 of these rest on secondary reports only.
 - 7
@@ -723,22 +724,22 @@ Commitment Something an institution has promised or started; it climbs the ladde
 
 Records tracked here for each place, in alphabetical order, and when the weekly search of public feeds last looked for new developments. A low number describes the records kept here, not what a place is doing.
 
-- [6 Bangladesh](https://beattheheat.asia/signals/?place=bangladesh)Searched 21 November 2026
-- [2 Cambodia](https://beattheheat.asia/signals/?place=cambodia)Searched 21 November 2026
-- [25 India](https://beattheheat.asia/signals/?place=india)Searched 21 November 2026
-- [4 Indonesia](https://beattheheat.asia/signals/?place=indonesia)Searched 21 November 2026
-- [0 Lao PDR](https://beattheheat.asia/signals/?place=lao)Searched 21 November 2026
-- [1 Malaysia](https://beattheheat.asia/signals/?place=malaysia)Searched 21 November 2026
-- [0 Myanmar](https://beattheheat.asia/signals/?place=myanmar)Searched 21 November 2026
-- [1 Nepal](https://beattheheat.asia/signals/?place=nepal)Searched 21 November 2026
-- [0 Pakistan](https://beattheheat.asia/signals/?place=pakistan)Searched 21 November 2026
-- [3 Philippines](https://beattheheat.asia/signals/?place=philippines)Searched 21 November 2026
-- [5 Singapore](https://beattheheat.asia/signals/?place=singapore)Searched 21 November 2026
-- [1 Sri Lanka](https://beattheheat.asia/signals/?place=sri-lanka)Searched 21 November 2026
-- [6 Thailand](https://beattheheat.asia/signals/?place=thailand)Searched 21 November 2026
-- [1 Viet Nam](https://beattheheat.asia/signals/?place=viet-nam)Searched 21 November 2026
+- [6 Bangladesh](https://beattheheat.asia/signals/?place=bangladesh)Searched 21 December 2026
+- [2 Cambodia](https://beattheheat.asia/signals/?place=cambodia)Searched 21 December 2026
+- [25 India](https://beattheheat.asia/signals/?place=india)Searched 21 December 2026
+- [4 Indonesia](https://beattheheat.asia/signals/?place=indonesia)Searched 21 December 2026
+- [0 Lao PDR](https://beattheheat.asia/signals/?place=lao)Searched 21 December 2026
+- [1 Malaysia](https://beattheheat.asia/signals/?place=malaysia)Searched 21 December 2026
+- [0 Myanmar](https://beattheheat.asia/signals/?place=myanmar)Searched 21 December 2026
+- [2 Nepal](https://beattheheat.asia/signals/?place=nepal)Searched 21 December 2026
+- [0 Pakistan](https://beattheheat.asia/signals/?place=pakistan)Searched 21 December 2026
+- [3 Philippines](https://beattheheat.asia/signals/?place=philippines)Searched 21 December 2026
+- [5 Singapore](https://beattheheat.asia/signals/?place=singapore)Searched 21 December 2026
+- [1 Sri Lanka](https://beattheheat.asia/signals/?place=sri-lanka)Searched 21 December 2026
+- [6 Thailand](https://beattheheat.asia/signals/?place=thailand)Searched 21 December 2026
+- [1 Viet Nam](https://beattheheat.asia/signals/?place=viet-nam)Searched 21 December 2026
 
-- [24 Region-wide](https://beattheheat.asia/signals/?place=region)Searched 21 November 2026
+- [24 Region-wide](https://beattheheat.asia/signals/?place=region)Searched 21 December 2026
 
 Questions to bring to a commitmentAn announcement is a start, not protection. These questions help read one; the record shows only what its evidence shows.
 
