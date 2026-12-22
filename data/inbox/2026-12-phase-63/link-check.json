@@ -244,6 +244,12 @@
   "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11367509/fullTextXML": {
    "3.1%": true,
    "5.3%": true
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13711694/fullTextXML": {
+   "2.1% increase in all-cause ED visits": true,
+   "12.7% increase among those aged 65 years and older": true,
+   "precludes causal interpretation": true,
+   "obtained exclusively from UC San Diego Health facilities": true
   }
  },
  "https://www.c40knowledgehub.org/s/article/Scaling-urban-heat-resilience-Policy-driven-and-community-led-heat-action-in-Amravati-and-Chandrapur?language=en_US": "OK",
@@ -291,5 +297,6 @@
  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8804631/fullTextXML": "OK",
  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12167609/fullTextXML": "OK",
  "https://pubmed.ncbi.nlm.nih.gov/22786530/": "OK",
- "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11367509/fullTextXML": "OK"
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11367509/fullTextXML": "OK",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13711694/fullTextXML": "OK"
 }
