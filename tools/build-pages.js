@@ -811,7 +811,7 @@ function searchIndex() {
     const f = path.join(ROOT, slug, "index.html"), s = fs.existsSync(f) ? fs.readFileSync(f, "utf8") : "";
     if (s) add(`/${slug}/`, (s.match(/<title>([\s\S]*?)<\/title>/) || [, ""])[1].replace(/\s*[·|]\s*Common Shade\s*$/, "").replace(/&amp;/g, "&").trim(),
       (s.match(/name="description" content="([^"]*)"/) || [, ""])[1].replace(/&amp;/g, "&").replace(/&quot;/g, '"'), "Pages", 3, kw); });
-  // the seven heat checks and the eight studies of warnings, found by the words practitioners use (tools/heat-checks-text.js)
+  // the seven heat checks and the studies of warnings, found by the words practitioners use (tools/heat-checks-text.js)
   { const HC = require("./heat-checks-text.js"), KW = { outage: "power cut outage backup power clinic fridge vaccine continuity", warning: "heat warning alert who does what early warning action chain", break: "paid break rest heat worker pay",
       sun: "clinic queue waiting area outpatient line bus stop shade waiting outdoors lose your turn token", season: "season decision seeds farm", payment: "follow the payment payout insurance", budget: "budget trail heat action plan money" };
     const plain = t => String(t || "").replace(/<[^>]+>/g, "");
