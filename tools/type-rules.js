@@ -1,6 +1,6 @@
 // Common Shade: the type scale, shared by tools/normalise-type.js (which snaps existing styles to it) and
 // tools/check-type.js (which fails on drift). Seven roles from the site's own tokens in styles.css (:root):
-//   display   Anton capitals, fluid (--fs-display or a clamp)      page titles, homepage story heads
+//   display   Anton in sentence case, fluid (--fs-display or a clamp)      page titles, homepage story heads
 //   h2        Hanken bold 22px (--fs-22)                          section headings
 //   h3        Hanken bold 18px (--fs-18)                          subheadings
 //   body      Hanken 16px (--fs-16), line-height 1.55             running text
@@ -10,7 +10,7 @@
 // Nothing is smaller than 12px. Big numbers and display type above 28px (1.75rem) keep their own size.
 // Page titles have two roles since the Phase 2 page templates (December 2026), set by the template on <main>
 // (tools/page-templates.js, docs/design-system.md):
-//   title-ed  Anton capitals, --fs-title-ed (clamp 2.25-4rem), line-height 1.05   editorial pages (.cs-title--ed)
+//   title-ed  Anton, sentence case, --fs-title-ed (clamp 2.25-4rem), line-height 1.05   editorial pages (.cs-title--ed)
 //   title-fn  Hanken 800, sentence case, --fs-title-fn (clamp 1.75-2.5rem), 1.15   database, tool, directory, dashboard
 // This replaces "page titles (h1) keep Anton" below for those four templates: their h1 is functional.
 "use strict";

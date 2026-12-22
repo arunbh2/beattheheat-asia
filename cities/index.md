@@ -29,7 +29,13 @@ What extreme heat is doing in 25 Asian cities: whether each has a heat plan, the
 
 [Browse all solutions](https://beattheheat.asia/solutions/) · [Start a plan for another place](https://beattheheat.asia/plan/#plan-step-1)
 
-**Watch: The first twelve cities** · 0:33 · narrated, captions in the picture
+[Image: Map of South and Southeast Asia with 25 cities: 5, heat plan in force; 11, parts in place, no full plan found; 9, no published city heat plan found. The list below names each one.]
+
+- Heat plan in force **5**
+- Parts in place, no full plan found **11**
+- No published city heat plan found **9**
+
+What the public record shows, not how well a city is protected. Choose a city on the map or in the list.
 
 [Open the interactive city view](https://beattheheat.asia/story/#city)
 
@@ -288,6 +294,8 @@ City deep dive
 Who is working on heat in Singapore, what exactly they are doing, which tools anyone can use, what money has been announced and what is still only planned: 7 activities and 4 organisations, each line checked against its source.
 
 [Open the Singapore profile](https://beattheheat.asia/cities/singapore/who-is-doing-what/)
+
+**Watch: The first twelve cities** · 0:33 · narrated, captions in the picture
 
 ## Funding and opportunities
 

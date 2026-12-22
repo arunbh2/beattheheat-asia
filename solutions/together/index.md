@@ -11,6 +11,8 @@ Licence: CC BY 4.0
 
 Some measures do more alongside others: a cooler roof makes a fan more useful, and a school plan decides when either is switched on. These pathways group solutions already in the library by what each one does in a setting. They are Common Shade's editorial reading, not new solutions, and they are not counted in the library.
 
+[Image: Children sit at desks under a pale roof and a fan. Outside, two people stand in the shade of a tree by a water tap.]Roof, fan, tree and tap: four measures in one school yard. Illustrative drawing.
+
 What this is not
 
 Unless a measure's own page says otherwise, the studies behind each measure looked at it on its own. Combining measures has not been tested as a package in the sources read, and the effects of several measures are not added together here.

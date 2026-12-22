@@ -11,6 +11,8 @@ Heat, health and the ability to act
 
 Where do you recover when the place you earn, cook, care and sleep remains hot?
 
+[Image: Two rooms side by side. In one, a person sews under a dark roof that heats the room. In the other, a pale roof and an open window keep an older person and a child cooler.]The same room is a home and a workplace, so its roof matters twice. Illustrative drawing.
+
 For many home-based workers, the room is also the workshop, the kitchen and the bedroom. Heat from the roof, the walls, a stove and machines builds through the day and is still there at night, when the body would normally recover. Weather forecasts describe the air outside; the heat that matters here is indoors.
 
 ### What the evidence says

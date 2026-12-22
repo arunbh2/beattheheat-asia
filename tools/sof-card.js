@@ -21,10 +21,10 @@ ${font("Anton", "Anton-Regular.ttf", 400)}${font("Hanken", "HankenGrotesk-Bold.t
 body{background:#16202B;color:#FAF7F2;font-family:Hanken,sans-serif;padding:64px 72px;display:flex;flex-direction:column}
 .top{display:flex;align-items:center;gap:18px}.rule{width:56px;height:6px;background:#F26430}
 .k{font:700 22px/1 Hanken;letter-spacing:.14em;text-transform:uppercase;color:#F7B79C}
-h1{font:400 76px/1 Anton;letter-spacing:.01em;text-transform:uppercase;margin-top:26px}
+h1{font:400 76px/1 Anton;letter-spacing:.01em;margin-top:26px}
 p.h{font:700 ${size}px/1.16 Hanken;margin-top:30px;max-width:1040px;text-wrap:balance}
 .foot{margin-top:auto;display:flex;justify-content:space-between;align-items:flex-end;font:500 22px/1.3 Hanken;color:#C9C3BA}
-.foot b{font:400 30px/1 Anton;letter-spacing:.03em;color:#FAF7F2;text-transform:uppercase}
+.foot b{font:400 30px/1 Anton;letter-spacing:.03em;color:#FAF7F2;}
 </style><div class="top"><span class="rule"></span><span class="k">${esc(M.label(e))} edition</span></div>
 <h1>State of the field</h1><p class="h">${esc(h)}</p>
 <div class="foot"><span>A monthly briefing on heat resilience<br>in South and Southeast Asia, with its sources</span><span style="text-align:right"><b>Common Shade</b><br>beattheheat.asia${esc(M.url(e))}</span></div>`;

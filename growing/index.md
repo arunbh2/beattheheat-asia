@@ -3,7 +3,7 @@ Address: https://beattheheat.asia/growing/
 Updated: 2026-12-22
 Licence: CC BY 4.0
 
-> See what we are learning, what is changing, and how it connects to protection from extreme heat. 195 changes recorded since 23 October 2026, with what it took to add each one.
+> See what we are learning, what is changing, and how it connects to protection from extreme heat. 196 changes recorded since 23 October 2026, with what it took to add each one.
 
 News and evidence
 
@@ -11,11 +11,28 @@ News and evidence
 
 See what we are learning, what is changing, and how it connects to protection from extreme heat.
 
-195 changes recorded since 23 October 2026: 11 corrections or revised interpretations, 16 connections documented and 28 questions opened. Beneath them, 1,171 works the commons draws on carry a publication date, and 808 are still being dated.
+196 changes recorded since 23 October 2026: 11 corrections or revised interpretations, 16 connections documented and 28 questions opened. Beneath them, 1,171 works the commons draws on carry a publication date, and 808 are still being dated.
 
 This is a record of how the knowledge on Common Shade changes. Growth here means more is known and connected; it never means people protected, partnerships formed or impact delivered.
 
 ## Updates, newest first
+
+Practical experience contributed · Evidence
+
+### Every section, drawn in the map's language
+
+Added 22 December 2026 · Underlying work: dates vary; each source shows its own
+
+Why it matters our readingSeventeen places heat reaches now have a drawing of their own. Each cycle shows where it runs on the map, the cities have a map, and long lists read as lines rather than boxes.
+
+- South and Southeast Asia
+
+ReviewLooked at on phones and desktops across the site's page families; reader testing has not taken place yet..
+
+[Find a city on the map](https://beattheheat.asia/cities/)
+[Vicious cycles](https://beattheheat.asia/loops/)[Understand](https://beattheheat.asia/understand/)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Every%20section%2C%20drawn%20in%20the%20map's%20language&ref=g-visual-families-2026-12#way-share)
 
 Practical experience contributed · Evidence
 

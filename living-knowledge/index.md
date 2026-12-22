@@ -11,6 +11,8 @@ Living Knowledge
 
 How people have learned to live with heat, and what enables those practices to protect people today.
 
+[Image: A courtyard between two thick-walled houses, with a carved screen, shaded edges and clay water pots.]Thick walls, a screen, shade and clay pots: ways of living with heat that long predate the air conditioner. Illustrative drawing.
+
 A searchable repository of documented local, traditional and vernacular practices for living with heat in South and Southeast Asia. Each record says what people do, where it is documented, what kind of evidence exists, where it stops working, and what it takes to keep it usable: authority, money, labour, water, materials and maintenance.
 
 Read this firstThis collection is not exhaustive. A practice missing here is not a practice that does not exist. Local coping does not replace safe housing, worker protection, cooling and health care in dangerous heat.

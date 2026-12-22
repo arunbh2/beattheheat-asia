@@ -11,6 +11,8 @@ Heat insurance
 
 Insurance is one possible instrument. These pages explain when heat insurance helps, when it fails, and when another instrument, or a combination, fits better: with the products documented so far, what each contract says, and what is still not known.
 
+[Image: A chart of rising temperature crosses a dashed line. A message travels to a person holding a phone beside a fruit stall.]A trigger is a line on a chart. What counts is what reaches the stall. Illustrative drawing.
+
 ## What heat insurance is
 
 Parametric (index) insurance pays an agreed amount when a measured index, such as a daily maximum temperature, crosses a threshold written into the contract, instead of assessing each person's loss. Payment still depends on being enrolled, on the data being checked, and on a working way to receive the money. A person can lose income on a hot day and receive nothing if the index does not cross its threshold where and when the contract measures it: that gap is called basis risk, and no design removes it entirely.

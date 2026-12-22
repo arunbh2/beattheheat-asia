@@ -10993,7 +10993,7 @@ Public schemes that could cushion a household through a hot season, in 6 countri
 
 https://beattheheat.asia/growing/
 
-See what we are learning, what is changing, and how it connects to protection from extreme heat. This is a record of how the knowledge commons has changed, not a measure of protection achieved. 195 changes are recorded since 23 October 2026, 11 of them corrections or revised interpretations and 28 questions opened. "Why it matters" is Common Shade's reading; "What the source says" is quoted from the source.
+See what we are learning, what is changing, and how it connects to protection from extreme heat. This is a record of how the knowledge commons has changed, not a measure of protection achieved. 196 changes are recorded since 23 October 2026, 11 of them corrections or revised interpretations and 28 questions opened. "Why it matters" is Common Shade's reading; "What the source says" is quoted from the source.
 
 ### How the work behind the commons grew
 
@@ -11008,6 +11008,8 @@ Dated by the publication date of the work Common Shade draws on (1171 of 2004 wo
 - 2026 so far: 262 works published (153 with a known month), 1171 in all by the end of the period. Financing: 230; Institutions and plans: 136; Practical measures: 260; Experience: 111; Evidence: 434.
 
 ### Changes, newest first
+
+- Practical experience contributed: Every section, drawn in the map's language. Added 22 December 2026 · Underlying work: dates vary; each source shows its own. Why it matters (our reading): Seventeen places heat reaches now have a drawing of their own. Each cycle shows where it runs on the map, the cities have a map, and long lists read as lines rather than boxes. Places: South and Southeast Asia. Review: Looked at on phones and desktops across the site's page families; reader testing has not taken place yet.. Next: Find a city on the map https://beattheheat.asia/cities/.
 
 - Practical experience contributed: The homepage, drawn around the map. Added 22 December 2026 · Underlying work: dates vary; each source shows its own. Why it matters (our reading): The systems map now carries its own names, one path at a time, and the sector figures were drawn again. A reader on a small phone sees how one hot day reaches wages, clinics and homes. Places: South and Southeast Asia. Review: Looked at on phones and desktops at several widths; reader testing has not taken place yet.. Next: Open the map https://beattheheat.asia/.
 

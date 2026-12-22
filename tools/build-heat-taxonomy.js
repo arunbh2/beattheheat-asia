@@ -355,8 +355,8 @@ const CSS = `/* The heat taxonomy's working edition (tools/build-heat-taxonomy.j
 .tx-ed a{display:inline-flex;flex-wrap:wrap;gap:6px;align-items:center;min-height:32px;padding:2px 10px;border:1px solid var(--line-strong,#999);border-radius:999px;background:var(--sand-50,#fff);text-decoration:none}
 .tx-edition{margin:1.5rem 0}
 .tx-edition h2{margin-top:0}
-.tx-doors{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));gap:12px;padding:0;margin:1rem 0;list-style:none}
-.tx-doors a{display:block;height:100%;text-decoration:none;background:#fff;border:1px solid var(--line);border-radius:var(--r-md,8px);padding:var(--pad-std,16px)}
+.tx-lede+.tx-lede,.tx section>p+p{margin-top:12px}.tx-doors{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));gap:0 32px;padding:0;margin:1rem 0;list-style:none}
+.tx-doors a{display:block;height:100%;text-decoration:none;border-top:1px solid var(--ink);padding:14px 0 18px}
 .tx-doors a:focus-visible{border-color:var(--ink)}
 .tx-doors strong{display:block;font-size:var(--fs-18,1.125rem);margin-bottom:.25rem;text-decoration:underline;text-decoration-color:var(--orange);text-underline-offset:.2em}
 .tx-doors span{font-size:var(--fs-14,.875rem);line-height:1.5;color:var(--grey-700)}
@@ -382,7 +382,7 @@ const CSS = `/* The heat taxonomy's working edition (tools/build-heat-taxonomy.j
 .tx table{border-collapse:collapse;font-size:var(--fs-14,.875rem);min-width:100%}
 .tx th,.tx td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top;overflow-wrap:break-word}
 .tx th{background:var(--sand-50,#fff)}
-.tx button,.tx .btnx{font:inherit;font-size:var(--fs-14,.875rem);min-height:40px;padding:6px 14px;border:1px solid var(--ink);border-radius:var(--r-sm,4px);background:#fff;color:var(--ink);cursor:pointer;touch-action:manipulation}
+.tx button:not(.cs-sh),.tx .btnx{font:inherit;font-size:var(--fs-14,.875rem);min-height:40px;padding:6px 14px;border:1px solid var(--ink);border-radius:var(--r-sm,4px);background:#fff;color:var(--ink);cursor:pointer;touch-action:manipulation}
 .tx button.pri{background:var(--orange);border-color:var(--orange)}
 .tx input,.tx select,.tx textarea{font:inherit;font-size:16px;max-width:100%;min-height:40px;padding:6px 8px;border:1px solid var(--line-strong,#999);border-radius:var(--r-sm,4px);background:#fff;color:var(--ink)}
 .tx textarea{width:100%;min-height:6rem}

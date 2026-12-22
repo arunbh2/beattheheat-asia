@@ -1,11 +1,9 @@
 Title: Fund and build
 Address: https://beattheheat.asia/fund/
-Updated: 2026-12-20
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Fund and build on Common Shade: Where money for protection comes from, where it reaches, and what to ask before funding.
-
-Section
 
 # Fund and build
 
@@ -14,6 +12,25 @@ Who pays for protection, and who pays when it fails?
 Where money for protection comes from, where it reaches, and what to ask before funding.
 
 [Start withPaying when heat strikesInsurance, pools, credit and forecast funds: did they pay, and when?Open](https://beattheheat.asia/paying-when-heat-strikes/)
+
+## Who is named as paying, before and after the opening day
+
+11 kinds of protection. The running costs have a named payer throughout in 3 of them.
+
+Protection | Pays to build | Pays to keep it running | Looks after it |
+Cooling centres and cool community spaces | **Named | **In part | **Named |
+Heat action plans | **Not named | **Not named | **Named |
+Rest breaks at work | **Does not apply | **In part | **Named |
+Drinking water and toilets at work | **Named | **In part | **Named |
+Cooling inside factories | **Named | **Named | **Named |
+Shade over markets and streets | **Named | **Not named | **Not named |
+Heat warnings that reach workers | **Not named | **Not named | **Not named |
+Cooler classrooms | **Named | **Not named | **Not named |
+Cooling in childcare centres | **Named | **Named | **Named |
+Cooler homes: roofs, fans and coatings | **Named | **Named | **Named |
+Heat-ready health systems | **Named | **In part | **Named |
+
+Named or not named in the sources read, across the examples behind each kind. It describes those sources, not any place. [See each protection and its sources](https://beattheheat.asia/heat-economy/who-keeps-it-running/)
 
 ## The core pages
 

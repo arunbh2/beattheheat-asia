@@ -18,9 +18,9 @@ Make it work together
 # Who has to
 say yes?
 
-**Watch: Make it work together** · 0:28 · narrated, captions in the picture
-
 A rest point needs a site, clean water, someone to open it and money to keep it going, and each belongs to a different body. Protection reaches a worker only when every one of them holds.
+
+**Watch: Make it work together** · 0:28 · narrated, captions in the picture
 
 [Start with a place ](#tg)
 Meet the people, find who decides what, build what needs to happen together, then run a hot week. Every place and person is hypothetical; what you type stays in this browser.

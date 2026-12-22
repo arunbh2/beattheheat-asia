@@ -17,9 +17,9 @@ Country snapshots
 
 # Heat, country by country.
 
-**Watch: Seven countries, one hot season** · 0:18 · narrated, with captions
-
 Plans and law, warnings, rules at work, cooling, money, cities, programmes and who is working on it. Researched in October 2026.
+
+**Watch: Seven countries, one hot season** · 0:18 · narrated, with captions
 
 - [BangladeshDhaka, Narayanganj, Rajshahi, Khulna, Jashore, Chuadanga, Ishurdi, Chattogram](https://beattheheat.asia/countries/bangladesh/)
 - [IndiaAhmedabad, Delhi, Nagpur, Hyderabad, Chennai, Mumbai, Kolkata, Bhubaneswar](https://beattheheat.asia/countries/india/)

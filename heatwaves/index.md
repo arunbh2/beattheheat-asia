@@ -7,9 +7,9 @@ Licence: CC BY 4.0
 
 # Heatwaves that shaped South and Southeast Asia, 1998 to 2026
 
-**Watch: What makes heat deadly** · 0:20 · narrated, with captions
-
 10 major heatwaves across South and Southeast Asia, from Odisha in 1998 to 2026: what happened, what it cost and what changed afterwards. Recorded deaths are a floor, not a total: many heat deaths are never counted as heat deaths. Where no solid count exists, the timeline says so.
+
+**Watch: What makes heat deadly** · 0:20 · narrated, with captions
 
 [Open the Atlas of Asia’s heat](https://beattheheat.asia/atlas/)
 

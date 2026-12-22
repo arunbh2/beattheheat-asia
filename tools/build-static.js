@@ -127,7 +127,7 @@ function page(p, intro, body, extraLd) {
     header{padding-top:22px;display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;font-size:.9rem}
     header .home{font-weight:800;letter-spacing:.04em;text-decoration:none}
     nav a{margin-right:12px}
-    h1{font-family:Anton,Impact,"Arial Narrow",sans-serif;font-weight:400;text-transform:uppercase;font-size:clamp(2rem,1.5rem + 3vw,3.2rem);line-height:1.02;margin:28px 0 10px}
+    h1{font-family:Anton,Impact,"Arial Narrow",sans-serif;font-weight:400;font-size:clamp(2rem,1.5rem + 3vw,3.2rem);line-height:1.02;margin:28px 0 10px}
     h2{font-size:1.375rem;margin:34px 0 6px;border-top:2px solid #16202B;padding-top:14px}
     h3{font-size:1.125rem;margin:22px 0 4px}
     h3>a{display:inline-block;min-height:24px}
@@ -141,7 +141,13 @@ function page(p, intro, body, extraLd) {
     .en-promo .btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:10px 24px;border-radius:999px;background:#F26430;color:#16202B;font-weight:800;text-decoration:none}
     footer{margin-top:48px;padding-bottom:40px;font-size:.85rem;color:#5E6570;border-top:1px solid #E6DFD4}
     ul{padding-left:20px} li{margin:4px 0}
-  </style>${p.css ? `\n  <link rel="preload" href="/fonts/anton-latin.woff2" as="font" type="font/woff2" crossorigin>\n  <link rel="stylesheet" href="/fonts/fonts.css?v=1">\n  <link rel="stylesheet" href="${p.css}">` : ""}${p.js ? `\n  <script src="${p.js}" defer></script>` : ""}
+    .mm{position:relative;width:min(100%,260px);margin:10px 0 14px}.mm img,.mm svg{display:block;width:100%;height:auto;aspect-ratio:1}.mm svg{position:absolute;inset:0}
+    @media (min-width:720px){.mm{float:right;clear:right;width:250px;margin:0 0 18px 32px}h2,h3{clear:both}}
+    @media print{.mm{width:150px}}
+  </style>
+  <link rel="stylesheet" href="/fonts/fonts.css?v=1">${p.css ? `
+  <link rel="preload" href="/fonts/anton-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="${p.css}">` : ""}${p.js ? `\n  <script src="${p.js}" defer></script>` : ""}
 ${ld.map(x => `  <script type="application/ld+json">${JSON.stringify(x)}</script>`).join("\n")}
 </head>
 <body>
@@ -204,7 +210,7 @@ const checkFor = (key, label) => `<aside class="cs-check" data-check="${key}" da
     h += `<h2>${esc(g.name)}</h2>`; m.push(`### ${g.name}`);
     D.LOOPS.filter(l => l.group === g.id).forEach(l => {
       const lv = loopLevers(l), ev = (D.EVIDENCE[l.id] || []);
-      h += `<h3 id="${l.id}">${esc(l.name)}</h3><p>${esc(l.summary)}</p>${personOf(l.id)}
+      h += `<h3 id="${l.id}">${esc(l.name)}</h3>${require("./places/index.js").pathOn(l.path)}<p>${esc(l.summary)}</p>${personOf(l.id)}
         <p class="meta">The cycle: ${esc(l.path.map(name).join(" → "))} → back to the start. Evidence: ${l.evidence === "established" ? "well established" : "emerging (each link is evidenced; the full cycle less so)"}.</p>
         ${(x => x ? `<p><strong>${esc(D.STAKES_LABEL[x.kind])} (${esc(x.where)}):</strong> ${esc(x.n)}. ${esc(x.text)} ${ext(x.url, x.by)}</p>${x.sea ? `<p><strong>In Southeast Asia (${esc(x.sea.where)}):</strong> ${esc(x.sea.n)}. ${esc(x.sea.text)} ${ext(x.sea.url, x.sea.by)}</p>` : ""}` : `<p class="meta">${esc(D.STAKES_LABEL.none)}.</p>`)(D.LOOP_STAKES[l.id])}
         ${D.LOOP_PLACES[l.id] ? `<p><strong>Where it plays out:</strong> ${esc(D.LOOP_PLACES[l.id])}</p>` : ""}
@@ -525,6 +531,21 @@ const SNAP_SLUG = { Bangladesh: "bangladesh", India: "india", Indonesia: "indone
   const CN = require("./city-names.js"), fold = t => String(t).normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
   const finder = `<div class="ct-find" id="find" role="search" aria-label="Find a city" hidden><label for="ct-q">Find a city</label><div class="ct-find__row"><input id="ct-q" type="search" autocomplete="off" spellcheck="false" placeholder="City, older name, state or country" aria-describedby="ct-count"><button type="button" id="ct-clear" hidden>Clear<span class="visually-hidden"> the city search</span></button></div><p class="ct-count" id="ct-count" role="status" aria-live="polite"></p><div class="ct-none" id="ct-none" hidden><p><b>No covered city matches that.</b> Common Shade has a dossier for ${D.CITY_PROFILES.length} cities so far and never makes one up.</p><p><a href="/solutions/">Browse all solutions</a> · <a href="/plan/#plan-step-1">Start a plan for another place</a></p></div></div>
     <style>.ct-find{margin:8px 0 24px;padding:14px 16px;border:1px solid #E6DFD4;border-radius:14px;background:#fff}.ct-find label{display:block;font-weight:700;margin:0 0 6px}.ct-find__row{display:flex;gap:8px;flex-wrap:wrap}.ct-find input{flex:1 1 200px;min-width:0;min-height:44px;box-sizing:border-box;font:inherit;font-size:16px;padding:8px 12px;border:1px solid #8A8F96;border-radius:10px;background:#fff;color:#16202B}.ct-find button{min-height:44px;padding:8px 16px;border-radius:999px;border:1px solid #16202B;background:#fff;color:#16202B;font:inherit;font-weight:700;cursor:pointer}.ct-count{margin:8px 0 0;font-size:.875rem;color:#39424D}.ct-none p{margin:8px 0 0}.ct-none a{display:inline-block;min-height:24px;font-weight:700}</style>`;
+  // where the dossiers are, and what plan is on record for each: drawn from LIVE_CITIES and CITY_HAP on the site's own land outline
+  const cityMap = (() => { const W = 1000, H = 721, xy = c => [(c.lon - 64) / 65 * W, (34 - c.lat) / 46 * H], kind = Object.fromEntries(D.CITY_PROFILES.map(x => [x.id, x.hap.status]));
+    const P = D.LIVE_CITIES.filter(c => kind[c.id]).map(c => ({ c, p: xy(c), w: c.name.length * 10.6 + 6 })), taken = P.map(q => [q.p[0] - 9, q.p[1] - 9, q.p[0] + 9, q.p[1] + 9]), hit = (a, b) => a[0] < b[2] && a[2] > b[0] && a[1] < b[3] && a[3] > b[1];
+    const n = k => P.filter(q => kind[q.c.id] === k).length, K = [["plan", "Heat plan in force"], ["building", "Parts in place, no full plan found"], ["none", "No published city heat plan found"]];
+    const body = P.map(q => { const [x, y] = q.p; let best = null;
+      [[14, 6, 0], [-14, 6, 1], [10, -12, 0], [10, 24, 0], [-10, -12, 1], [-10, 24, 1], [0, -16, 2], [0, 30, 2], [22, -26, 0], [22, 38, 0], [-22, -26, 1], [-22, 38, 1]].forEach(([dx, dy, a], i) => { const l = a === 1 ? x + dx - q.w : a === 2 ? x - q.w / 2 : x + dx, b = [l, y + dy - 15, l + q.w, y + dy + 5];
+        const s = i + taken.filter((t, j) => P[j] !== q && hit(b, t)).length * 100 + (b[0] < 4 || b[2] > W - 4 ? 400 : 0); if (!best || s < best.s) best = { s, x: x + dx, y: y + dy, a, b }; });
+      taken.push(best.b); const [cx, cy] = q.p.map(v => Math.round(v * 10) / 10);
+      return `<a href="/cities/${q.c.id}/" tabindex="-1"><circle class="cm-hit" cx="${cx}" cy="${cy}" r="17"/><circle class="cm-${kind[q.c.id]}" cx="${cx}" cy="${cy}" r="7"/>${kind[q.c.id] === "building" ? `<path class="cm-half" d="M${cx} ${cy - 7}A7 7 0 0 0 ${cx} ${cy + 7}Z"/>` : ""}<text x="${Math.round(best.x)}" y="${Math.round(best.y)}"${best.a ? ` text-anchor="${["", "end", "middle"][best.a]}"` : ""}>${esc(q.c.name)}</text></a>`; }).join("");
+    // the shared outline (images/asia-map.svg) reaches far beyond this frame: the page loads a copy with only the land inside it, in the paper tone of the page
+    { const land = fs.readFileSync(path.join(ROOT, "images", "asia-map.svg"), "utf8");
+      const cut = land.replace(/ d="([^"]+)"/g, (m0, d) => { const keep = d.split(/(?=M)/).filter(sub => { const v = (sub.match(/-?[\d.]+/g) || []).map(Number), x = v.filter((_, i) => !(i % 2)), y = v.filter((_, i) => i % 2); return Math.max(...x) >= 0 && Math.min(...x) <= W && Math.max(...y) >= 0 && Math.min(...y) <= H; }); return ` d="${keep.join("")}"`; });
+      fs.writeFileSync(path.join(ROOT, "images", "asia-map-cities.svg"), cut.replace(/fill="#[0-9A-Fa-f]{3,6}"/g, 'fill="#E4D9C6"')); }
+    return `<figure class="cmap"><div class="cmap__in"><img src="/images/asia-map-cities.svg" width="1000" height="721" alt="Map of South and Southeast Asia with ${P.length} cities: ${K.map(([k, t]) => `${n(k)}, ${t.toLowerCase()}`).join("; ")}. The list below names each one."><svg viewBox="0 0 ${W} ${H}" aria-hidden="true" focusable="false">${body}</svg></div><figcaption><ul class="cmap__key">${K.map(([k, t]) => `<li><svg viewBox="0 0 18 18" width="18" height="18" aria-hidden="true"><circle class="cm-${k}" cx="9" cy="9" r="7"/>${k === "building" ? '<path class="cm-half" d="M9 2A7 7 0 0 0 9 16Z"/>' : ""}</svg>${esc(t)} <b>${n(k)}</b></li>`).join("")}</ul><p class="meta">What the public record shows, not how well a city is protected. Choose a city on the map or in the list.</p></figcaption></figure>
+    <style>.cmap{margin:20px 0 28px}.cmap__in{position:relative}.cmap__in img,.cmap__in>svg{display:block;width:100%;height:auto}.cmap__in>svg{position:absolute;inset:0;overflow:visible}.cmap text{font:700 18px "Hanken Grotesk","Segoe UI",Arial,sans-serif;fill:#16202B;paint-order:stroke;stroke:#FAF7F2;stroke-width:5px;stroke-linejoin:round}.cmap a:hover text{text-decoration:underline}.cm-hit{fill:transparent}.cm-plan,.cm-half{fill:#1D6E64}.cm-building,.cm-none{fill:#FAF7F2}.cm-plan,.cm-building{stroke:#1D6E64;stroke-width:2.5}.cm-none{stroke:#5E6570;stroke-width:2.5;stroke-dasharray:3 2.5}.cmap__key{list-style:none;display:flex;flex-wrap:wrap;gap:6px 22px;margin:12px 0 6px;padding:0;font-size:.95rem}.cmap__key li{display:flex;align-items:center;gap:7px;margin:0}@media (max-width:600px){.cmap text{display:none}.cmap a circle:not(.cm-hit),.cmap a .cm-half{transform-box:fill-box;transform-origin:center;transform:scale(1.7)}.cmap a .cm-half{transform-origin:right}}</style>`; })();
   let h = `
     <div class="ct-list" id="ct-list">`, m = [`## ${p.title}`, intro, ...ECO.map(x => `City deep dive: ${x.title} (${SITE}${x.url}).`)];
   const deepDives = ECO.map(x => `<section class="cs-panel" aria-labelledby="eco-${x.id}-h"><p class="eyebrow">City deep dive</p><h3 id="eco-${x.id}-h"><a href="${x.url}">${esc(x.title)}</a></h3><p>Who is working on heat in ${esc(x.name)}, what exactly they are doing, which tools anyone can use, what money has been announced and what is still only planned: ${x.n} activities and ${x.orgs} organisations, each line checked against its source.</p><p><a href="${x.url}">Open the ${esc(x.name)} profile <span aria-hidden="true">→</span></a></p></section>`).join("");
@@ -561,7 +582,7 @@ const SNAP_SLUG = { Bangladesh: "bangladesh", India: "india", Indonesia: "indone
       <h1>${esc(c.name)}</h1>
       <p class="dz-plan" data-cs-plan="${cover}"><a class="dz-pill dz-pill--${cp.hap.status === "plan" ? "ok" : "warn"}" href="#plan"><span aria-hidden="true">●</span> ${esc(status)}</a>${cover === "state" ? ` <span class="dz-plan__note">${stDocs.length} state-level ${stDocs.length === 1 ? "plan" : "plans"} for ${esc(c.state)} on file</span>` : ""}</p>
       <p class="dz-sum">${esc(cp.tagline)} ${esc(sum2)}</p>
-      <p class="dz-btns">${CSM.cities[cp.id] && CSM.cities[cp.id].options.length ? `<a class="dz-btn dz-btn--go" href="${CSOL.libraryUrl(cp.id)}" data-cs-explore>Explore options for ${esc(c.name)}</a>` : `<a class="dz-btn dz-btn--go" href="#options" data-cs-explore>Explore options for ${esc(c.name)}</a>`}<a class="dz-btn" href="/story/#city-${cp.id}">Open on interactive map</a><a class="dz-btn" href="/atlas/#city-${cp.id}">${PIN}Atlas view</a>${deep ? `<a class="dz-btn" href="${deep.url}">City deep dive</a>` : ""}</p>
+      <p class="dz-btns">${CSM.cities[cp.id] && CSM.cities[cp.id].options.length ? `<a class="dz-btn dz-btn--go" href="${CSOL.libraryUrl(cp.id)}" data-cs-explore>Explore options for ${esc(c.name)}</a>` : `<a class="dz-btn dz-btn--go" href="#options" data-cs-explore>Explore options for ${esc(c.name)}</a>`}<a class="dz-link" href="/story/#city-${cp.id}">Open on interactive map</a><a class="dz-link" href="/atlas/#city-${cp.id}">${PIN}Atlas view</a>${deep ? `<a class="dz-link" href="${deep.url}">City deep dive</a>` : ""}</p>
       ${cp.heat ? `<p class="dz-fact"><strong>Heat type:</strong> ${esc(cp.heat)} <a href="/glossary/#dryhumid">Dry heat and humid heat, explained</a>.</p>` : ""}
       <!--dz-media--></div>
       <div class="dz-hero__r">${cityHeat(c)}<p class="meta">The week’s forecast is on <a href="/story/#city-${cp.id}">the interactive map</a>. ${D.LIVE_FINGERPRINT ? `How much climate change shaped today’s heat: ${ext(D.LIVE_FINGERPRINT.map.url, D.LIVE_FINGERPRINT.map.label)}.` : ""}</p></div></div>
@@ -591,7 +612,8 @@ function run(){var ws=fold(q.value).split(/[^0-9a-z\u00c0-\uffff]+/).filter(Bool
 x.hidden=!q.value;no.hidden=!ws.length||shown>0;clearTimeout(timer);timer=setTimeout(function(){n.textContent=!ws.length?"":shown?(shown===rows.length?"All "+rows.length+" cities":"Showing "+shown+" of "+rows.length+" cities"):"No city found";},250);}
 q.addEventListener("input",run);x.addEventListener("click",function(){q.value="";run();q.focus();});if(q.value)run();})();</script>`;
   // the finder sits on the first screen, before the opening link and the film (the explainer takes the slot after it)
-  out[p.slug] = page(p, intro, h).replace(`<a class="cta" href="${INTERACTIVE[p.slug]}">`, m0 => `${finder}\n<!--explainer-slot-->\n    ${m0}`); md.push(m.join("\n\n"));
+  h = h.replace(/(<div class="ct-list" id="ct-list">)/, "$1").replace(/$/, "\n<!--explainer-slot-->");   // the film closes the page's own list, never above the map
+  out[p.slug] = page(p, intro, h).replace(`<a class="cta" href="${INTERACTIVE[p.slug]}">`, m0 => `${finder}\n${cityMap}\n    ${m0}`); md.push(m.join("\n\n"));
   // the homepage city view loads this only when a reader nears it (script.js, loadProfiles)
   fs.writeFileSync(path.join(ROOT, "cities", "profiles.json"), JSON.stringify(D.CITY_PROFILES));
 }
@@ -817,6 +839,7 @@ require("./build-print")().then(list => {
   // last of all, once every page exists: one navigation on every page
   require("./build-ticker.js");
   require("./growth-dates.js"); require("./news-status.js"); require("./build-pages.js"); require("./build-field-check.js").context(); require("./build-heat-taxonomy.js").context(); require("./build-heat-finance-lab.js").context(); require("./build-urban-heat-risk.js").build(); require("./build-heat-checks.js").build(); require("./new-reads.js").fill(esc); require("./build-everything.js")({ llms: true }); require("./build-home.js")(); require("./build-nav.js")(); require("./shorts/embed.js"); require("./explainers/embed.js"); require("./city-dossier.js")();   // the city dossier: rail, gaps last, sources (after every block is in)
+  require("./places/index.js").run();   // one drawing in the opening of each setting guide and of the pages words.js names
   require("./build-doorways.js").run();   // "Where to go next" (data/site/doorways.json), after every block and before the sitemap and Markdown twins
   require("./city-dossier.js")();   // again, so a doorway block added to a city page keeps the gaps card and sources last (idempotent)
   // the sitemap lists every page that exists, so new sections never go missing from search engines

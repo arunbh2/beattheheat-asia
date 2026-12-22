@@ -11,6 +11,8 @@ Workplaces
 
 Understand the sources. Protect the people. Improve the conditions.
 
+[Image: Three people sew under a warm factory roof. Vents let hot air out at the top, a fan turns above them and a water cooler stands by the wall.]Heat comes through the roof and off the machines. Vents, moving air and water each deal with a different part of it. Illustrative drawing.
+
 ## Why can two people in the same factory experience very different heat?
 
 Because heat is not one number. It depends on where a person stands, what the work asks of their body, what is near them, what they wear, how long they stay and whether they can step away to recover. A thermometer on the wall, or the weather forecast for the city, describes none of that on its own.

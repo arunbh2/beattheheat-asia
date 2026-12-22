@@ -10,9 +10,9 @@ Heat in the news, and new research
 # What is being reported,
 and studied, now.
 
-**Watch: Reading a heat headline** · 0:33 · narrated, captions in the picture
-
 Headlines about extreme heat in South and Southeast Asia from the last two weeks, and new research with an Asian setting. Both refresh automatically from open sources.
+
+**Watch: Reading a heat headline** · 0:33 · narrated, captions in the picture
 
 [The big report this month: the Lancet Countdown 2026 on health and climate change, read for heat in Asia, with what each reader can do](https://beattheheat.asia/lancet-countdown-2026/)
 

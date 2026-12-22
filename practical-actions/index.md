@@ -27,9 +27,9 @@ Water, shade, rest and cooler hours, with what each depends on.
 
 # Practical actions against extreme heat, by setting
 
-**Watch: What you can do this season** · 0:19 · narrated, with captions
-
 35 practical actions against extreme heat in workplaces, homes, schools, health facilities, markets and neighbourhoods, and what municipalities can do before summer. Each answers eight questions: what to do, who it protects, where it suits, who acts, what it takes to run, the evidence, what could stop it, and what it only works with.
+
+**Watch: What you can do this season** · 0:19 · narrated, with captions
 
 [Open the interactive practical actions](https://beattheheat.asia/practical/)
 Before summer 2027
