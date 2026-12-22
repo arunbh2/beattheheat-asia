@@ -1,6 +1,6 @@
 Title: Heat in the news, and new research | Common Shade
 Address: https://beattheheat.asia/news/
-Updated: 2026-12-21
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Recent headlines about extreme heat in South and Southeast Asia, and new research papers and preprints, refreshed automatically from open sources.
@@ -28,7 +28,7 @@ How the region’s media covers heat, and what it leaves less visible: [How heat
 
 ## Behind the newest pages: reports, laws, policies and briefings
 
-The documents dated 2025 or later that Common Shade's newest pages read directly, from the pages first published in the week to 15 December 2026. Each one opened when checked, and the words its lines rest on were found there. Grouped by section, newest first, each with the pages that read it. Commitments among them are followed step by step on Signals. 62 documents in all.
+The documents dated 2025 or later that Common Shade's newest pages read directly, from the pages first published in the week to 15 December 2026. Each one opened when checked, and the words its lines rest on were found there. Grouped by section, newest first, each with the pages that read it. Commitments among them are followed step by step on Signals. 64 documents in all.
 
 **Understand** 27 documents
 
@@ -62,7 +62,7 @@ Read on: [India's heat, district by district](https://beattheheat.asia/atlas/ind
 - [Year-end corporate income tax review: deductions and incentives](https://www.forvismazars.com/th/en/insights/doing-business-in-thailand/tax/year-end-tax-review-key-deductions-and-incentives) Report or briefing · Forvis Mazars Thailand · 2025
 - [Yearly Gridded Minimum Temperature (1.0 x 1.0) data](https://imdpune.gov.in/cmpg/Griddata/Min_1_Bin.html) Report or briefing · India Meteorological Department, Pune · 2025
 
-**Act** 35 documents
+**Act** 37 documents
 
 Read on: [Community cooling spaces: a masterclass in cool hours](https://beattheheat.asia/community-cooling-spaces/) · [What to check on the ground](https://beattheheat.asia/plan/field-check/) · [Assess a heat investment](https://beattheheat.asia/plan/investment/) · [National heat plan workbook](https://beattheheat.asia/plan/national/)
 
@@ -81,6 +81,7 @@ Read on: [Community cooling spaces: a masterclass in cool hours](https://beatthe
 - [Explanatory Memorandum as to the action taken on the recommendations of the Sixteenth Finance Commission](https://fincomindia.nic.in/asset/doc/commission-reports/16th-FC/16fc-EM.pdf) Report or briefing · Government of India · 2026
 - [Gangseo District to operate 161 senior heat shelters](https://view.asiae.co.kr/en/article/2026072807531043764) News or commentary · Asia Economy · 2026
 - [Heat inside informal settlement dwellings (pilot study)](https://www.iied.org/sites/default/files/pdfs/2026-02/22697iied.pdf) Report or briefing · IIED · 2026
+- [Heat-health action plans: guidance, second edition](https://repisalud.isciii.es/bitstreams/ff5bb55b-e654-44e9-b00c-3c2317d4ee79/download) Policy, plan or guidance · WHO Regional Office for Europe · 2026
 - [Heatwave cuts working hours for 90 per cent of Delhi street vendors, survey finds](https://www.downtoearth.org.in/governance/heatwave-cuts-working-hours-for-90-per-cent-of-delhi-street-vendors-survey-finds) News or commentary · Down To Earth · 2026
 - [Investment Prospectus Guide for Heat and Cooling Action Plans](https://www.seforall.org/system/files/2026-11/SEforALL-Investment%20Prospectus%20Guide%20for%20Heat%20and%20Cooling%20Action%20Plans.pdf) Report or briefing · Sustainable Energy for All (SEforALL) · 2026
 - [Living with Heat in Nepal: Heat-health Risks, Vulnerability, and Emerging Responses](https://www.ceew.in/sites/default/files/ceew-nepal-warming-world-heat-health-action.pdf) Report or briefing · Global Heat Health Information Network (GHHIN) South Asia Hub · 2026
@@ -95,6 +96,7 @@ Read on: [Community cooling spaces: a masterclass in cool hours](https://beatthe
 - [Beyond the thermometer: 5 heat metrics that drive better decision-making](https://www.wri.org/insights/beyond-thermometer-measuring-heat) Report or briefing · World Resources Institute · 2025
 - [Community of Practice for Extreme Heat Management in Public Transport Systems: Policymakers' Summary](https://cdri.world/community-of-practice-for-extreme-heat-management-in-public-transport-systems-policymakers-summary/) Report or briefing · Coalition for Disaster Resilient Infrastructure (CDRI) (Community of Practice) · 2025
 - [Evaluating indoor thermal resilience of passive and low-power cooling shelters for outdoor workers in India](https://eta-publications.lbl.gov/publications/evaluating-indoor-thermal-resilience) Study · Building Simulation · 2025
+- [Fan-first heat-health protection](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12167609/fullTextXML) Study · Medical Journal of Australia · 2025
 - [Fans not enough for elderly in heat waves](https://www.sciencedaily.com/releases/2025/01/250131110453.htm) Report or briefing · Griffith University (on a 2024 JAMA trial) · 2025
 - [Good measures, poor implementation, no legal teeth: Can Delhi's heat action plan face the heat?](https://www.newslaundry.com/2025/04/25/good-measures-poor-implementation-no-legal-teeth-can-delhis-heat-action-plan-face-the-heat) Policy, plan or guidance · Newslaundry · 2025
 - [How an innovative portable shelter could help India's outdoor workers beat the heat](https://www.ksat.com/health/2025/06/07/how-an-innovative-portable-shelter-could-help-indias-outdoor-workers-beat-the-heat/) News or commentary · Associated Press · 2025

@@ -1,6 +1,6 @@
 Title: Corrections
 Address: https://beattheheat.asia/corrections/
-Updated: 2026-12-21
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Common Shade is built together. When something here is wrong, unfair or unclear, we say sorry, correct it in the open and record what changed.
@@ -34,6 +34,14 @@ The page changes, the change is listed below, and older figures are kept as supe
 If you hold the rights to something shown on the site and have a concern about how it is used, the same form reaches us: name the page and the material. We will look at it promptly and, where the concern holds, remove the material or correct its credit.
 
 ## What we have corrected
+
+- 22 December 2026 · Ahmedabad: the city page, who is doing what, worked plans and milestones, Evidence and practical action cards, glossary and city lines that name Ahmedabad's plan, Three films: the Ahmedabad short, 'Warning the hospitals first' and the Ahmedabad story
+
+**What was wrong.** Several lines said that Ahmedabad's heat action plan avoids an estimated 1,190 deaths a year. The study is a before-and-after comparison. Its estimate runs from 162 to 2,218, and its authors write that they could not rule out other reasons.
+
+**What changed.** The lines now say that a before-and-after study estimated 1,190 fewer deaths a year, with the range. The three films were narrated and drawn again. The warnings page now sets this study beside seven others, some of which found no fall in deaths.
+
+We are sorry. A city that borrows this number to make its case deserves to see how wide it is.
 
 - 21 December 2026 · Practical actions: Singapore's heat stress framework
 

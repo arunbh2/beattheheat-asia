@@ -728,7 +728,7 @@
         "who": ["health","met","city"],
         "running": "Planning time before the season, and overtime or reserve staff during alerts.",
         "evidence": {
-          "text": "After Ahmedabad’s heat action plan prepared hospitals and warned the public, an estimated 1,190 deaths a year were avoided.",
+          "text": "After Ahmedabad’s heat action plan prepared hospitals and warned the public, a before-and-after study estimated 1,190 fewer deaths a year (95% range 162 to 2,218). It does not rule out other causes.",
           "source": {
             "label": "Hess et al., Journal of Environmental and Public Health, 2018",
             "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6236972/"

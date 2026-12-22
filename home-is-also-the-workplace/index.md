@@ -1,6 +1,6 @@
 Title: When home is also the workplace
 Address: https://beattheheat.asia/home-is-also-the-workplace/
-Updated: 2026-12-21
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Where do you recover when the place you earn, cook, care and sleep stays hot? Home-based work, housing, tenure, electricity and night-time recovery, with what could change and who decides.
@@ -39,6 +39,7 @@ For many home-based workers, the room is also the workshop, the kitchen and the 
 - Systematic review A systematic review found that hotter days and nights, indoors or out, generally go with shorter and poorer sleep, most of all in the warmest regions, with little sign that people adapt quickly. (A review's reading of other studies) [Sleep Medicine Reviews](https://doi.org/10.1016/j.smrv.2024.101915), 2024
 - Study In low-income settlements in Chandrapur, India, roofs came out as the place where a change does most: cool tiles, reflective coatings and lime plaster lowered indoor temperature by 2 to 6°C. That rests on audits and simulation, so a season of readings in homes people live in is the next step. The same homes face high bills and unreliable power. (Modelled result) [C40 Cities](https://www.c40knowledgehub.org/s/article/Scaling-urban-heat-resilience-Policy-driven-and-community-led-heat-action-in-Amravati-and-Chandrapur?language=en_US), 2026
 - Study Sensors placed for 72 hours in low-income homes in Indonesia found the largest gap between outdoor and indoor heat under foil roof insulation, 2.35°C, against 0.86°C in an untreated home. The gain is the difference between the two, about 1.5°C, in a short test. (Measured result) [World Bank](https://documents1.worldbank.org/curated/en/099101325100012491/pdf/P179408-8be195bb-5c2f-4f8e-9373-8eac56af3ab9.pdf), 2025
+- Study In Hong Kong, the hottest nights are linked with 3.1% more hospital stays over the days that follow, and 5.3% more among older people. How much heat a night holds told more than whether it passed 28°C. (Observational association, not proof of cause) [The Lancet Regional Health Western Pacific](https://pmc.ncbi.nlm.nih.gov/articles/PMC11367509/), 2024
 
 Each line says what kind of evidence it is. Guidance recommends; a study observes; a report describes what an organisation did. None of them alone shows that a measure improved health.
 

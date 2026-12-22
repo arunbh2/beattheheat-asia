@@ -1,6 +1,6 @@
 Title: Urban setting · Heat Taxonomy
 Address: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000224/
-Updated: 2026-12-20
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Urban setting: A city or town.

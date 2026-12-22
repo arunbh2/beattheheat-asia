@@ -1,6 +1,6 @@
 Title: Rising heat across Asia and the Pacific, read for action
 Address: https://beattheheat.asia/rising-heat-rising-risk/
-Updated: 2026-12-11
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > ESCAP's Asia-Pacific Disaster Report 2025, Rising Heat, Rising Risk, read for action: cities, health, work, power and warnings, a regional heat-resilience framework and how to pay for it, with each figure in its own frame and every bibliography entry checked.
@@ -55,7 +55,7 @@ With JavaScript on, this section makes a one-page meeting sheet for who you are.
 
 - Only 54% of meteorological services worldwide issue warnings for extreme temperatures, and fewer give alerts for heatwaves or thermal stress.
 - The report cites an estimate that expanding heat-health warning systems in 57 countries could save about 100,000 lives a year.
-- It names Ahmedabad's heat action plan, introduced in 2013, as averting an estimated 1,190 heat-related deaths a year in the city.
+- It names Ahmedabad's heat action plan, introduced in 2013, as averting an estimated 1,190 heat-related deaths a year in the city. The study behind that figure counted deaths from all causes, before and after, with a 95% range of 162 to 2,218.
 - In Viet Nam in 2018, a six-day advance forecast using a heat index released humanitarian and government funds before the heat, opening cooling centres and buses in hotspots identified in advance.
 - Many life-saving measures are simple and low-cost when prepared in advance, the report says: hydration campaigns, targeted public messages and opening cooling centres. It puts low-regret actions first, such as alerts in local languages, mapped cooling centres, worker protection and school timetables, before advanced analytics.
 

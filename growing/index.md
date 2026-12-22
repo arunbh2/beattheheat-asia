@@ -1,9 +1,9 @@
 Title: Watch Common Shade grow
 Address: https://beattheheat.asia/growing/
-Updated: 2026-12-21
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
-> See what we are learning, what is changing, and how it connects to protection from extreme heat. 189 changes recorded since 23 October 2026, with what it took to add each one.
+> See what we are learning, what is changing, and how it connects to protection from extreme heat. 195 changes recorded since 23 October 2026, with what it took to add each one.
 
 News and evidence
 
@@ -11,11 +11,129 @@ News and evidence
 
 See what we are learning, what is changing, and how it connects to protection from extreme heat.
 
-189 changes recorded since 23 October 2026: 10 corrections or revised interpretations, 16 connections documented and 26 questions opened. Beneath them, 1,171 works the commons draws on carry a publication date, and 808 are still being dated.
+195 changes recorded since 23 October 2026: 11 corrections or revised interpretations, 16 connections documented and 28 questions opened. Beneath them, 1,171 works the commons draws on carry a publication date, and 808 are still being dated.
 
 This is a record of how the knowledge on Common Shade changes. Growth here means more is known and connected; it never means people protected, partnerships formed or impact delivered.
 
 ## Updates, newest first
+
+Practical experience contributed · Evidence
+
+### The homepage, drawn around the map
+
+Added 22 December 2026 · Underlying work: dates vary; each source shows its own
+
+Why it matters our readingThe systems map now carries its own names, one path at a time, and the sector figures were drawn again. A reader on a small phone sees how one hot day reaches wages, clinics and homes.
+
+- South and Southeast Asia
+
+ReviewLooked at on phones and desktops at several widths; reader testing has not taken place yet..
+
+[Open the map](https://beattheheat.asia/)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=The%20homepage%2C%20drawn%20around%20the%20map&ref=g-homepage-map-2026-12#way-share)
+
+Evidence added · Evidence
+
+### Do heat warnings and plans save lives?
+
+Added 22 December 2026 · Underlying work: dates vary; each source shows its own
+
+Why it matters our readingEight studies stand side by side: some found fewer deaths, some found none avoided. The warning check now also asks who can say go, how many hours are left, and who gets the message and cannot act on it.
+
+- India
+- South and Southeast Asia
+- Older people
+- Heat action plans
+
+ReviewEach line shows only once its words were found in the study. No clinician has reviewed the wording yet..
+
+[See what eight studies found](https://beattheheat.asia/plan/investment/warnings/#do-warnings-save-lives)
+[Evidence map](https://beattheheat.asia/evidence-map/#ev-reactive)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Do%20heat%20warnings%20and%20plans%20save%20lives%3F&ref=g-heat-health-evaluations#way-share)
+
+Tool improved · Practical measures
+
+### Can they wait in the shade and keep their turn?
+
+Added 22 December 2026 · Underlying work: dates vary; each source shows its own
+
+Why it matters our readingShade beside a clinic helps only if moving into it does not cost someone their place. The queue check now starts there, and has room for a look before and after a change.
+
+- South and Southeast Asia
+- Older people
+
+ReviewThe example is invented and says so. The check asks for no names, photos or health details. It has not been tried at a clinic yet..
+
+[Watch one queue](https://beattheheat.asia/plan/field-check/#waiting-in-the-sun)
+[The sheet to print](https://beattheheat.asia/print/heat-check-waiting-in-the-sun/)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Can%20they%20wait%20in%20the%20shade%20and%20keep%20their%20turn%3F&ref=g-clinic-queue#way-share)
+
+Correction published · Evidence
+
+### A famous number, with its range
+
+Added 22 December 2026 · Underlying work: dates vary; each source shows its own
+
+Why it matters our readingAhmedabad's plan is often said to avoid 1,190 deaths a year; the estimate runs from 162 to 2,218, and other reasons were not ruled out. Pages and three films now say so.
+
+- India
+- Heat action plans
+
+ReviewChecked against the study's own text..
+
+[Read the correction](https://beattheheat.asia/corrections/)
+[Ahmedabad](https://beattheheat.asia/cities/ahmedabad/)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=A%20famous%20number%2C%20with%20its%20range&ref=g-ahmedabad-range#way-share)
+
+Question advanced · Evidence
+
+### Beyond Ahmedabad, do plans save lives?
+
+Added 22 December 2026 · Question moved 22 December 2026
+
+Why it matters our readingEvaluations outside South Asia disagree with one another. None was found for a second Indian city.
+
+- India
+- Heat action plans
+
+ReviewMoved by studies found in their sources by the content check; the question stays open..
+
+How it connects
+
+- [The reactive-spending loop](https://beattheheat.asia/loops/#reactive) Vicious cycle · from the site's records
+The question sits on this cycle.
+
+[Open questions](https://beattheheat.asia/evidence-map/)
+[Evidence map](https://beattheheat.asia/evidence-map/#ev-reactive)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Beyond%20Ahmedabad%2C%20do%20plans%20save%20lives%3F&ref=g-q-hap-outcomes-2026-12-22#way-share)
+
+Question advanced · Evidence
+
+### The night before the clinic
+
+Added 22 December 2026 · Question moved 22 December 2026
+
+Why it matters our readingIn Hong Kong the hottest nights are linked with more hospital stays in the days after. Nobody measured the bedrooms.
+
+- South and Southeast Asia
+- Older people
+
+ReviewMoved by a study found in its source by the content check; the question stays open..
+
+How it connects
+
+- [The sleepless-nights loop](https://beattheheat.asia/loops/#sleep) Vicious cycle · from the site's records
+The question sits on this cycle.
+
+[Open questions](https://beattheheat.asia/evidence-map/)
+[Evidence map](https://beattheheat.asia/evidence-map/#ev-sleep)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=The%20night%20before%20the%20clinic&ref=g-q-night-recovery-2026-12-22#way-share)
 
 Evidence added · Evidence
 
@@ -5553,6 +5671,7 @@ Not yet dated: 808 works whose records carry no date, and 25 known only to have 
 
 Corrections and changed readings are part of how the commons learns. Each one says what changed and why.
 
+- [A famous number, with its range](#g-ahmedabad-range) Correction published · 22 December 2026
 - [How defence and intelligence documents read extreme heat, and what they do not yet see](#g-heat-security-1) Interpretation revised · 6 December 2026
 - [Three lenses on money: how treasuries, supervisors and investors read extreme heat](#g-fund-lenses-1) Interpretation revised · 6 December 2026
 - [Two system lenses: the cooling trap, and heat from seed to plate](#g-system-lenses-1) Interpretation revised · 6 December 2026

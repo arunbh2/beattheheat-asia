@@ -27,8 +27,8 @@ Follow one consequence
 
 - [25Cities](https://beattheheat.asia/story/#lost)
 - [151Solutions](https://beattheheat.asia/solutions/)
-- [218Studies](https://beattheheat.asia/evidence-map/)
-- [2,651Sources](https://beattheheat.asia/sources/)
+- [225Studies](https://beattheheat.asia/evidence-map/)
+- [2,653Sources](https://beattheheat.asia/sources/)
 
 All 10 systems and how to read the map
 
@@ -166,8 +166,8 @@ One open evidence base, built source by source. Every figure opens its collectio
 
 ### The evidence
 
-- [2,651sourcescited, every one listed](https://beattheheat.asia/sources/)
-- [218studies gradedcycle by cycle, on the evidence map](https://beattheheat.asia/evidence-map/)
+- [2,653sourcescited, every one listed](https://beattheheat.asia/sources/)
+- [225studies gradedcycle by cycle, on the evidence map](https://beattheheat.asia/evidence-map/)
 - [65learning questionsnobody has answered yet](https://beattheheat.asia/evidence-map/#questions)
 - [397report referencesthe Lancet Countdown 2026, in plain language](https://beattheheat.asia/lancet-countdown-2026/)
 - [276news headlinesand 71 articles studied for how heat is reported](https://beattheheat.asia/news/)
@@ -190,11 +190,11 @@ What we know and what we don't
 
 Every claim names its source. Where the evidence is thin, the pages say so, and missing public evidence is never read as missing action.
 
-### 116 of the 218 studies on the evidence map are peer-reviewed
+### 123 of the 225 studies on the evidence map are peer-reviewed
 
 Studies on the evidence map, by kind, from each study's own description. It grades the knowledge, never a place.
 
-- Peer-reviewed**116****
+- Peer-reviewed**123****
 - Modelled or projected**20****
 - Official and agency**11****
 - Other studies and reports**60****
@@ -202,16 +202,16 @@ Studies on the evidence map, by kind, from each study's own description. It grad
 
 Source: Common Shade evidence map. [Download the studies (CSV)](https://beattheheat.asia/evidence-map/studies.csv) · [Open the evidence map](https://beattheheat.asia/evidence-map/)
 
-### 2,252 of 3,439 records put through the word-for-word check passed it
+### 2,263 of 3,450 records put through the word-for-word check passed it
 
 A record is one page or document read for the exact words a claim would rest on, whether or not the site came to use it. A page that only opened is not evidence.
 
-- Every word was found**2,252****
+- Every word was found**2,263****
 - Not every word found, or the page could not be opened**1,187****
 
 Lines resting on words not found stay off the pages until their source passes.
 
-Counted separately: 2,651 sources are cited across the site. Some of them predate this check, and some records in it were never cited.
+Counted separately: 2,653 sources are cited across the site. Some of them predate this check, and some records in it were never cited.
 
 [How Common Shade checks a claim](https://beattheheat.asia/approach/)
 

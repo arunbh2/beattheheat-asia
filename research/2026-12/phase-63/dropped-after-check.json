@@ -18,5 +18,16 @@
    "117 Hours",
    "61 Hours"
   ]
+ },
+ {
+  "id": "p6cWaitIn",
+  "page": "check-sun",
+  "src": "src-enc-ncdc26",
+  "text": "India's summer 2026 advisory to state health departments asks for cooling in the waiting area as well as where patients are treated. It is a request to facilities, not a record of what they have.",
+  "missing": [
+   "waiting",
+   "cooling appliances",
+   "waiting and patient treatment area"
+  ]
  }
 ]

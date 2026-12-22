@@ -165,6 +165,145 @@
     "result_kind": "participant-reported experience",
     "transfer": "local"
    }
+  },
+  {
+   "id": "p63-ev-europe",
+   "decision": "accept",
+   "title": "The effectiveness of heat prevention plans in reducing heat-related mortality across Europe",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12724396/",
+   "first_author": "Environmental Research Letters",
+   "venue": "",
+   "date": "2025",
+   "review": {
+    "cycle": "reactive",
+    "grade": "peer",
+    "where": "102 places in 14 European countries",
+    "effect_size": "25.2% fewer excess deaths from extreme heat (95% range 19.8 to 31.9)",
+    "finding": "Places with a heat prevention plan are linked with fewer deaths in extreme heat than a modelled world without one.",
+    "limit": "The comparison is modelled; it does not show which part of a plan mattered.",
+    "outcome": "clinical health outcome",
+    "result_kind": "modelled result",
+    "transfer": "global"
+   }
+  },
+  {
+   "id": "p63-ev-us",
+   "decision": "accept",
+   "title": "Effectiveness of heat alerts in 2,817 counties of the United States",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11549953/",
+   "first_author": "Environment International",
+   "venue": "",
+   "date": "2021",
+   "review": {
+    "cycle": "reactive",
+    "grade": "peer",
+    "where": "2,817 counties, United States",
+    "effect_size": "deaths on alert days 1.005 times those on similar days (95% range 0.997 to 1.013)",
+    "finding": "Heat alerts were not linked with fewer deaths among older people; hospital stays for heat stroke were higher on alert days.",
+    "limit": "More people may have sought care because of the alert; what each county did is not recorded.",
+    "outcome": "clinical health outcome",
+    "result_kind": "observational association",
+    "transfer": "global"
+   }
+  },
+  {
+   "id": "p63-ev-germany",
+   "decision": "accept",
+   "title": "Effectiveness of heat alerts in preventing mortality in 15 German cities",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40882423/",
+   "first_author": "Environment International",
+   "venue": "",
+   "date": "2025",
+   "review": {
+    "cycle": "reactive",
+    "grade": "peer",
+    "where": "15 cities, Germany",
+    "effect_size": "no overall effect (1.00, 95% range 0.98 to 1.01); 0.85 once differences between cities were allowed for",
+    "finding": "Alerts showed no overall effect on deaths, with wide variation from city to city.",
+    "limit": "Read as an abstract. The two results rest on different models.",
+    "outcome": "clinical health outcome",
+    "result_kind": "observational association",
+    "transfer": "global"
+   }
+  },
+  {
+   "id": "p63-ev-montreal",
+   "decision": "accept",
+   "title": "Evaluating Montreal's heat action plan with a difference-in-differences design",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5089885/",
+   "first_author": "Environmental Health Perspectives",
+   "venue": "",
+   "date": "2016",
+   "review": {
+    "cycle": "reactive",
+    "grade": "peer",
+    "where": "Montreal, Canada",
+    "effect_size": "2.52 fewer deaths on a hot day (95% range from 0.34 more to 5.38 fewer)",
+    "finding": "The overall estimate includes no change; the gap between older and younger people narrowed after the plan began.",
+    "limit": "One city; other changes over the same years may matter.",
+    "outcome": "clinical health outcome",
+    "result_kind": "observational association",
+    "transfer": "global"
+   }
+  },
+  {
+   "id": "p63-ev-korea",
+   "decision": "accept",
+   "title": "The use of a quasi-experimental study on the mortality effect of a heat wave warning system in Korea",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6617315/",
+   "first_author": "International Journal of Environmental Research and Public Health",
+   "venue": "",
+   "date": "2019",
+   "review": {
+    "cycle": "reactive",
+    "grade": "peer",
+    "where": "Seven cities, South Korea",
+    "finding": "No evidence of fewer deaths overall after heat warnings, with lower risks in some groups.",
+    "limit": "The study does not show how a warning reached those groups.",
+    "outcome": "clinical health outcome",
+    "result_kind": "observational association",
+    "transfer": "comparable"
+   }
+  },
+  {
+   "id": "p63-ev-adelaide",
+   "decision": "accept",
+   "title": "Evaluation of a heat warning system in Adelaide, South Australia, using case-series analysis",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4964181/",
+   "first_author": "BMJ Open",
+   "venue": "",
+   "date": "2016",
+   "review": {
+    "cycle": "clinic",
+    "grade": "peer",
+    "where": "Adelaide, Australia",
+    "sample_size": "two heatwaves",
+    "finding": "Ambulance call-outs and emergency visits for heat, heart and kidney problems were lower in the heatwave after the warning system began; deaths were not reduced.",
+    "limit": "Two events, and the heat differed between them.",
+    "outcome": "clinical health outcome",
+    "result_kind": "observational association",
+    "transfer": "global"
+   }
+  },
+  {
+   "id": "p63-night-hk",
+   "decision": "accept",
+   "title": "The risk of hospitalization associated with hot nights and excess nighttime heat in a subtropical metropolis",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11367509/",
+   "first_author": "The Lancet Regional Health Western Pacific",
+   "venue": "",
+   "date": "2024",
+   "review": {
+    "cycle": "sleep",
+    "grade": "peer",
+    "where": "Hong Kong",
+    "effect_size": "3.1% more hospital stays after the hottest nights (95% range 1.5 to 4.8); 5.3% more among older people",
+    "finding": "How much heat a night holds told more about hospital stays than whether it passed 28°C.",
+    "limit": "Outdoor temperature; the heat in people's bedrooms was not measured.",
+    "outcome": "clinical health outcome",
+    "result_kind": "observational association",
+    "transfer": "comparable"
+   }
   }
  ]
 }

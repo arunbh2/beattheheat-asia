@@ -1,37 +1,37 @@
 {
- "total": 23.01,
+ "total": 24.28,
  "scenes": [
   {
    "start": 0.0,
-   "dur": 6.81,
+   "dur": 7.2,
    "beats": [
     0.35
    ],
-   "text": "Ahmedabad. Where South Asia\u2019s first heat action plan began, and where its results were measured."
+   "text": "Ahmedabad. Where South Asia\u2019s first heat action plan began, and where a first study counted what changed."
   },
   {
-   "start": 6.81,
-   "dur": 5.51,
+   "start": 7.2,
+   "dur": 5.62,
    "beats": [
     0.35
    ],
    "text": "In 2010, a heatwave caused about thirteen hundred excess deaths."
   },
   {
-   "start": 12.32,
-   "dur": 6.19,
+   "start": 12.82,
+   "dur": 6.96,
    "beats": [
     0.35
    ],
-   "text": "The plan that followed warned people early. Nearly twelve hundred deaths a year were avoided."
+   "text": "The plan that followed warned people early. A study then estimated fewer deaths, with a wide range."
   },
   {
-   "start": 18.51,
+   "start": 19.78,
    "dur": 4.5,
    "beats": [
     0.35
    ],
-   "text": "Planning ahead saves lives."
+   "text": "Plan ahead, then count what changed."
   }
  ]
 }

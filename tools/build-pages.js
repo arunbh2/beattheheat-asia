@@ -11,7 +11,7 @@ const PATHS = NAV.PATHS;
 const esc = s => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const V = (fs.readFileSync(path.join(ROOT, "index.html"), "utf8").match(/styles\.css\?v=(\d+)/) || [, "1"])[1];
 const ctx = {}; vm.createContext(ctx);
-vm.runInContext(fs.readFileSync(path.join(ROOT, "data.js"), "utf8") + ";this.D={FINANCE,GLOSSARY,LOOPS,LIVE_CITIES,HEATWAVES,ORGANISATIONS,ORG_ROLES,SYSTEMS,EVIDENCE,LEVERS,PACKAGES,INSTITUTIONS,ACTION_SETTINGS,ACTION_HORIZONS,EVIDENCE_STATUS,LOOP_GROUPS,CITY_HAP,LIVE_NOTE,AT_RISK,CONSEQUENCES,LOOP_STAKES}", ctx);
+vm.runInContext(fs.readFileSync(path.join(ROOT, "data.js"), "utf8") + ";this.D={FINANCE,GLOSSARY,LOOPS,LIVE_CITIES,HEATWAVES,HEATWAVE_LIMITS,ORGANISATIONS,ORG_ROLES,SYSTEMS,EVIDENCE,LEVERS,PACKAGES,INSTITUTIONS,ACTION_SETTINGS,ACTION_HORIZONS,EVIDENCE_STATUS,LOOP_GROUPS,CITY_HAP,LIVE_NOTE,AT_RISK,CONSEQUENCES,LOOP_STAKES}", ctx);
 const D = Object.assign(ctx.D, require("./data-blocks.js")());   // plus build-only blocks (not in data.js)
 // published knowledge-base records (data/kb), so each month's verified research reaches the pages that draw it
 const KB_DIR = path.join(ROOT, "data", "kb");
@@ -361,7 +361,7 @@ const PEOPLE = JSON.parse(fs.readFileSync(path.join(ROOT, "data", "site", "peopl
     .concat(KB.filter(r => r.type === "milestone" && r.lat != null && r.lon != null && KINDMAP[r.kind]).map(r => ({ id: r.id, year: +String(r.date).slice(0, 4), kind: KINDMAP[r.kind],
       when: `${fmtDay(r.date)}${r.reported ? ` (reported ${fmtDay(r.reported)})` : ""}`,
       place: (r.places || []).map(PLACE).join(", "), lat: r.lat, lon: r.lon, title: r.title, text: r.summary, source: srcOf(r), link: r.signals ? [`/signals/#${r.signals}`, "Follow it on Signals"] : ["/whats-new/", "State of the field"] })));
-  const HW = D.HEATWAVES.filter(h => HWPOS[h.id]).map(h => ({ id: h.id, y: h.year, when: h.when, place: h.place, t: h.title, toll: h.toll, what: h.what, changed: h.changed,
+  const HW = D.HEATWAVES.filter(h => HWPOS[h.id]).map(h => ({ id: h.id, y: h.year, when: h.when, place: h.place, t: h.title, toll: h.toll, what: h.what, changed: h.changed + (D.HEATWAVE_LIMITS[h.id] ? " " + D.HEATWAVE_LIMITS[h.id] : ""),
     src: h.sources && h.sources[0] ? [h.sources[0].label, h.sources[0].url] : null, lat: HWPOS[h.id][0], lon: HWPOS[h.id][1], r: HWPOS[h.id][2] }));
   const missing = D.HEATWAVES.filter(h => !HWPOS[h.id]).map(h => h.id);
   if (missing.length) throw new Error("atlas: no map position for heatwave " + missing.join(", "));
@@ -795,6 +795,12 @@ function searchIndex() {
     const f = path.join(ROOT, slug, "index.html"), s = fs.existsSync(f) ? fs.readFileSync(f, "utf8") : "";
     if (s) add(`/${slug}/`, (s.match(/<title>([\s\S]*?)<\/title>/) || [, ""])[1].replace(/\s*[·|]\s*Common Shade\s*$/, "").replace(/&amp;/g, "&").trim(),
       (s.match(/name="description" content="([^"]*)"/) || [, ""])[1].replace(/&amp;/g, "&").replace(/&quot;/g, '"'), "Pages", 3, kw); });
+  // the seven heat checks and the eight studies of warnings, found by the words practitioners use (tools/heat-checks-text.js)
+  { const HC = require("./heat-checks-text.js"), KW = { outage: "power cut outage backup power clinic fridge vaccine continuity", warning: "heat warning alert who does what early warning action chain", break: "paid break rest heat worker pay",
+      sun: "clinic queue waiting area outpatient line bus stop shade waiting outdoors lose your turn token", season: "season decision seeds farm", payment: "follow the payment payout insurance", budget: "budget trail heat action plan money" };
+    const plain = t => String(t || "").replace(/<[^>]+>/g, "");
+    HC.CHECKS.forEach(c => add(`/${c.page}/#${c.sec}`, plain(c.h || c.title), plain(c.lede), "Heat checks", 3, KW[c.id] || ""));
+    add(`/plan/investment/warnings/#${HC.EVALS.id}`, HC.EVALS.h, HC.EVALS.lede, "Heat checks", 3.25, "heat warning heat action plan evaluation evaluations excess deaths mortality avoided effectiveness early warning system"); }
   // "When heat reaches lenders" on /finance/, found by the words of its own citation (FINANCE.lenders.source, outlet and date; no personal names)
   if (D.FINANCE && D.FINANCE.lenders) { const L = D.FINANCE.lenders;
     add("/finance/#fin-lenders", L.title, L.intro, "Pages", 3, `lenders banks microfinance loan repayments collections heat risk ${L.source.label.replace(/,\s*/g, " ")}`); }

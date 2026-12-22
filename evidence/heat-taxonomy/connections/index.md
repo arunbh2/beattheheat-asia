@@ -1,6 +1,6 @@
 Title: How records connect to terms · Heat Taxonomy
 Address: https://beattheheat.asia/evidence/heat-taxonomy/connections/
-Updated: 2026-12-21
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Which Common Shade records the heat taxonomy classifies, the four kinds of connection kept apart, the eighteen typed predicates and the open files behind them.

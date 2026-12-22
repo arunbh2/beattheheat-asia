@@ -3077,7 +3077,7 @@
   // so they add nothing to the first view of the homepage
   let CITIES = [], cityById = {}, profilesPromise = null, cityDrawn = false, cityWanted = null;
   function loadProfiles() {
-    if (!profilesPromise) profilesPromise = fetch("/cities/profiles.json?v=314").then(r => { if (!r.ok) throw new Error("profiles " + r.status); return r.json(); })
+    if (!profilesPromise) profilesPromise = fetch("/cities/profiles.json?v=319").then(r => { if (!r.ok) throw new Error("profiles " + r.status); return r.json(); })
       .then(list => { CITIES = Array.isArray(list) ? list.filter(p => LIVE.some(c => c.id === p.id)) : []; cityById = Object.fromEntries(CITIES.map(p => [p.id, p])); if (!CITIES.length) throw new Error("no profiles"); return CITIES; })
       .catch(e => { profilesPromise = null; throw e; });
     return profilesPromise;
@@ -3311,7 +3311,7 @@
       <h3 class="hw-card__t">${esc(h.title)}</h3>
       <dl class="hw-card__facts"><div><dt>Peak</dt><dd>${esc(h.peak)}</dd></div><div><dt>Toll</dt><dd>${esc(h.toll)}</dd></div></dl>
       <p>${gloss(h.what)}</p>
-      <p class="hw-card__changed"><b>What changed</b> ${esc(h.changed)}</p>
+      <p class="hw-card__changed"><b>What changed</b> ${esc(h.changed)}${HEATWAVE_LIMITS[h.id] ? " " + esc(HEATWAVE_LIMITS[h.id]) : ""}</p>
       <p class="hw-card__nodes">On the map: ${h.nodes.map(n => byId[n] ? `<button class="link" data-go="${n}">${esc(plain(byId[n]))}</button>` : "").join(" · ")}</p>
       <p class="hw-card__src">Sources: ${h.sources.map(s => extLink(s.url, s.label)).join(" · ")}</p></li>`).join("");
     chart.addEventListener("click", ev => { const a = ev.target.closest("a.hw-dot"); if (!a) return;

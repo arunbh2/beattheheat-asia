@@ -1,6 +1,6 @@
 Title: Plain-language glossary of extreme heat | Common Shade
 Address: https://beattheheat.asia/glossary/
-Updated: 2026-12-17
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > 96 terms that come up again and again in extreme heat, explained in a sentence or two.
@@ -109,7 +109,7 @@ Licence: CC BY 4.0
 
 ****Clinics in a heatwave****: Heatwaves bring surges of patients just as staff, power and supplies are under strain. In 2024, Indian hospitals prepared heatstroke rooms, ice baths and cooled beds before the peak. [Watch the explainer (0:33)](https://beattheheat.asia/media/glossary/clinicheat.mp4) Source: [Context (Thomson Reuters Foundation), 2024](https://www.context.news/climate-risks/ice-baths-and-ventilators-indias-hospitals-adapt-to-killer-heat)
 
-****Warning the hospitals first****: A heat warning that reaches clinics a day or two early, so they can add staff, stock fluids and clear beds. After Ahmedabad’s plan prepared hospitals and warned the public, an evaluation estimated about 1,190 deaths a year were avoided. [Watch the explainer (0:32)](https://beattheheat.asia/media/glossary/healthalert.mp4) Source: [Hess et al., Journal of Environmental and Public Health, 2018](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6236972/)
+****Warning the hospitals first****: A heat warning that reaches clinics a day or two early, so they can add staff, stock fluids and clear beds. After Ahmedabad’s plan prepared hospitals and warned the public, a before-and-after study estimated 1,190 fewer deaths a year (95% range 162 to 2,218); it does not show which part of the plan made the difference. [Watch the explainer (0:32)](https://beattheheat.asia/media/glossary/healthalert.mp4) Source: [Hess et al., Journal of Environmental and Public Health, 2018](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6236972/)
 
 ****Cool classrooms****: A hot classroom is hard to learn in, and when it becomes unsafe, schools close. In 2024, heatwaves disrupted the schooling of 171 million students; South Asia was the most affected region. [Watch the explainer (0:38)](https://beattheheat.asia/media/glossary/coolschools.mp4) Source: [UNICEF, Learning interrupted, 2025](https://www.unicef.org/reports/learning-interrupted-global-snapshot-2024)
 

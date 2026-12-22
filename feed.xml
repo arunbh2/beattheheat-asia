@@ -5,8 +5,50 @@
   <link href="https://beattheheat.asia/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://beattheheat.asia/growing/" rel="alternate" type="text/html"/>
   <id>https://beattheheat.asia/</id>
-  <updated>2026-12-21T00:00:00Z</updated>
+  <updated>2026-12-22T00:00:00Z</updated>
   <rights>CC BY 4.0</rights>
+  <entry>
+    <title>The homepage, drawn around the map</title>
+    <link href="https://beattheheat.asia/growing/#g-homepage-map-2026-12" rel="alternate" type="text/html"/>
+    <id>https://beattheheat.asia/growing/#g-homepage-map-2026-12</id>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <summary>The systems map now carries its own names, one path at a time, and the sector figures were drawn again. A reader on a small phone sees how one hot day reaches wages, clinics and homes.</summary>
+  </entry>
+  <entry>
+    <title>Do heat warnings and plans save lives?</title>
+    <link href="https://beattheheat.asia/growing/#g-heat-health-evaluations" rel="alternate" type="text/html"/>
+    <id>https://beattheheat.asia/growing/#g-heat-health-evaluations</id>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <summary>Eight studies stand side by side: some found fewer deaths, some found none avoided. The warning check now also asks who can say go, how many hours are left, and who gets the message and cannot act on it.</summary>
+  </entry>
+  <entry>
+    <title>Can they wait in the shade and keep their turn?</title>
+    <link href="https://beattheheat.asia/growing/#g-clinic-queue" rel="alternate" type="text/html"/>
+    <id>https://beattheheat.asia/growing/#g-clinic-queue</id>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <summary>Shade beside a clinic helps only if moving into it does not cost someone their place. The queue check now starts there, and has room for a look before and after a change.</summary>
+  </entry>
+  <entry>
+    <title>A famous number, with its range</title>
+    <link href="https://beattheheat.asia/growing/#g-ahmedabad-range" rel="alternate" type="text/html"/>
+    <id>https://beattheheat.asia/growing/#g-ahmedabad-range</id>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <summary>Ahmedabad's plan is often said to avoid 1,190 deaths a year; the estimate runs from 162 to 2,218, and other reasons were not ruled out. Pages and three films now say so.</summary>
+  </entry>
+  <entry>
+    <title>Beyond Ahmedabad, do plans save lives?</title>
+    <link href="https://beattheheat.asia/growing/#g-q-hap-outcomes-2026-12-22" rel="alternate" type="text/html"/>
+    <id>https://beattheheat.asia/growing/#g-q-hap-outcomes-2026-12-22</id>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <summary>Evaluations outside South Asia disagree with one another. None was found for a second Indian city.</summary>
+  </entry>
+  <entry>
+    <title>The night before the clinic</title>
+    <link href="https://beattheheat.asia/growing/#g-q-night-recovery-2026-12-22" rel="alternate" type="text/html"/>
+    <id>https://beattheheat.asia/growing/#g-q-night-recovery-2026-12-22</id>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <summary>In Hong Kong the hottest nights are linked with more hospital stays in the days after. Nobody measured the bedrooms.</summary>
+  </entry>
   <entry>
     <title>What studies since 2021 add on heat and health</title>
     <link href="https://beattheheat.asia/growing/#g-study-updates" rel="alternate" type="text/html"/>
@@ -174,47 +216,5 @@
     <id>https://beattheheat.asia/growing/#g-five-orgs-heat</id>
     <updated>2026-12-10T00:00:00Z</updated>
     <summary>Five organisations working on heat in the region have published district heat risk assessments, heat index mapping, a city cooling platform, shelter and housing work and studies of delivery riders. Their findings now sit beside the evidence already on six pages: counting and mapping heat risk where records are thin, public money for heat, air conditioners and building codes, shared cooling spaces, homes that are also workplaces, and rest without losing income.</summary>
-  </entry>
-  <entry>
-    <title>Heat work by Climate Group, CDRI, CLASP, Cornell, PCI and Climate Impact Lab, read into existing pages</title>
-    <link href="https://beattheheat.asia/growing/#g-heat-orgs-2" rel="alternate" type="text/html"/>
-    <id>https://beattheheat.asia/growing/#g-heat-orgs-2</id>
-    <updated>2026-12-10T00:00:00Z</updated>
-    <summary>A second set of organisations has documented a state cool roof policy, how heat strains India's power system, fans and air conditioners within reach of households, heat inside garment factories and workers' homes, and transit for older people in heat. Their findings now sit beside the evidence on nine pages, from building standards and public money to care, rest and future heat.</summary>
-  </entry>
-  <entry>
-    <title>Heat work in Bangladesh, Indonesia, Nepal, the Philippines, Sri Lanka and Thailand, read into existing pages</title>
-    <link href="https://beattheheat.asia/growing/#g-heat-orgs-3a" rel="alternate" type="text/html"/>
-    <id>https://beattheheat.asia/growing/#g-heat-orgs-3a</id>
-    <updated>2026-12-10T00:00:00Z</updated>
-    <summary>Organisations working in six covered countries have documented heat warnings people do not act on, the lack of heat budget lines and plans, income lost by rickshaw pullers, weavers and cane cutters, and clinics far from rural homes. Their findings now sit beside the evidence on six pages, with two new Signals records and four organisations added to the heat network.</summary>
-  </entry>
-  <entry>
-    <title>Cooling standards in Bangladesh, India, Indonesia, Sri Lanka and Thailand, followed step by step</title>
-    <link href="https://beattheheat.asia/growing/#g-heat-orgs-3c" rel="alternate" type="text/html"/>
-    <id>https://beattheheat.asia/growing/#g-heat-orgs-3c</id>
-    <updated>2026-12-10T00:00:00Z</updated>
-    <summary>The institutions that set efficiency rules for air conditioners and fans decide which cooling reaches shops. Their steps now sit on the cooling trap's standards list, three of them followed as Signals records from adoption to delivery, with a Bangladesh survey on the price gap for efficient fans.</summary>
-  </entry>
-  <entry>
-    <title>A cooling challenge, a clinic cooling award and India's 2022 farm losses, read into existing pages</title>
-    <link href="https://beattheheat.asia/growing/#g-heat-orgs-3d" rel="alternate" type="text/html"/>
-    <id>https://beattheheat.asia/growing/#g-heat-orgs-3d</id>
-    <updated>2026-12-10T00:00:00Z</updated>
-    <summary>In India, research institutes, incubators and a health organisation have put challenges behind cooling for people with little access to it. The Keep Cool Innovation Challenge now sits on the cooling trap, PATH's award for a low-power cooling system on Care through heat, and India Water Portal's reporting on heat at work and on farms beside the evidence on rest and on food.</summary>
-  </entry>
-  <entry>
-    <title>A free heat risk tool piloted in India, with labelled learning from Africa and the United States</title>
-    <link href="https://beattheheat.asia/growing/#g-heat-orgs-3e" rel="alternate" type="text/html"/>
-    <id>https://beattheheat.asia/growing/#g-heat-orgs-3e</id>
-    <updated>2026-12-10T00:00:00Z</updated>
-    <summary>IBM's heat work joins the lists pages already have: the Heat Insights Tool, which IBM built with C40 Cities, the Global Covenant of Mayors and the Group on Earth Observations and piloted in India, beside other ways to count heat risk when records are thin; and, labelled as learning from elsewhere, an early-warning system in development with the HE2AT Center in Africa and Heat Alert for patients in Massachusetts.</summary>
-  </entry>
-  <entry>
-    <title>Who is doing what about heat: Singapore, Bangkok and Jakarta, and deeper Delhi and Mumbai</title>
-    <link href="https://beattheheat.asia/growing/#g-city-ecosystems-five" rel="alternate" type="text/html"/>
-    <id>https://beattheheat.asia/growing/#g-city-ecosystems-five</id>
-    <updated>2026-12-09T00:00:00Z</updated>
-    <summary>Three new city profiles follow heat work activity by activity in Singapore, Bangkok and Jakarta, and the Delhi and Mumbai profiles now carry their 2026 plans, health preparations, cool roof pilots, the climate budget and an independent ground study. Plans stay apart from delivery, announced money from money spent, and modelled figures from recorded ones; where sources disagree, both are shown.</summary>
   </entry>
 </feed>

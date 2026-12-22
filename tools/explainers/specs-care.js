@@ -105,8 +105,8 @@ module.exports = [
     { type: "hook", q: "Who needs a heat warning *before the public?*", say: ["Who needs a heat warning before the public?"] },
     { type: "term", title: "Warning the hospitals first", sub: "A warning that reaches clinics a day or two early", say: ["The hospitals.", "A warning that reaches clinics early lets them add staff,", "stock fluids and clear beds before the heat arrives."],
       d: { kind: "flow", steps: [{ k: "Forecast", text: "Heat is coming", at: 0 }, { k: "Clinics", text: "Staff, fluids, beds", at: 1, good: true }, { k: "Public", text: "Warnings and water", at: 2 }] } },
-    { type: "show", k: "Ahmedabad, India", title: "*1,190* deaths a year", sub: "estimated to have been avoided after the city’s heat plan prepared hospitals and warned the public", say: ["After Ahmedabad’s heat plan prepared hospitals and warned the public,", "an evaluation estimated about one thousand one hundred and ninety deaths a year were avoided."],
-      src: "Hess et al., Journal of Environmental and Public Health, 2018", d: { kind: "stats", items: [{ count: 1190, label: "deaths a year, estimated avoided", color: "var(--green)", at: 1 }] } },
+    { type: "show", k: "Ahmedabad, India", title: "*Fewer deaths,* in one estimate", sub: "for the first two summers after the city’s heat plan prepared hospitals and warned the public", say: ["After Ahmedabad’s heat plan prepared hospitals and warned the public,", "a study estimated fewer deaths, with a wide range. Other causes are not ruled out."],
+      src: "Hess et al., Journal of Environmental and Public Health, 2018", d: { kind: "stats", items: [{ count: 1190, label: "fewer deaths a year, range 162 to 2,218", color: "var(--green)", at: 1 }] } },
     END("Warn the clinics, then the streets.") ] },
 
   { id: "coldchainheat", term: "Cold chains in the heat", group: "cooling", scenes: [

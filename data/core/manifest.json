@@ -632,6 +632,13 @@
   "inside": []
  },
  {
+  "name": "CITY_LIMITS",
+  "file": "CITY_LIMITS.json",
+  "notes": "// What a figure in a city's heat plan text rests on, by city id. tools/data-blocks.js adds it to the end of that text for every\n// builder. Kept apart from CITY_PROFILES, whose records are bound to approved taxonomy tags. Build-only.",
+  "inside": [],
+  "browser": false
+ },
+ {
   "name": "CITY_PROFILES",
   "file": "CITY_PROFILES.json",
   "notes": "// City profiles. Build-only (\"browser\": false): builders read it from data/core; the homepage city view loads /cities/profiles.json\n// (written by tools/build-static.js) only when a reader nears it, so the profiles add no weight to the first view.",
@@ -646,6 +653,12 @@
   "name": "HEATWAVES",
   "file": "HEATWAVES.json",
   "notes": "/* ---------- 26. HEATWAVES THAT SHAPED ASIA ---------- */\n// Major South and Southeast Asian heatwaves, oldest first. deaths: the recorded toll used for the chart (recorded tolls\n// undercount heat deaths, so treat them as a floor); null where no solid count exists; atLeast: the sources say \"more than\" or \"at least\". nodes: map consequences to visit.",
+  "inside": []
+ },
+ {
+  "name": "HEATWAVE_LIMITS",
+  "file": "HEATWAVE_LIMITS.json",
+  "notes": "// What a figure in a heatwave's \"what changed\" line rests on, by heatwave id, shown right after it. Kept apart from\n// HEATWAVES, whose records are bound to approved taxonomy tags: a change there holds the tag.",
   "inside": []
  },
  {

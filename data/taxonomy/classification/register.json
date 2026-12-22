@@ -857,6 +857,11 @@
    "reason": "site words, map layout, planner wording or narrative blocks: page text and configuration, not records; their vocabularies are cited by the codebook"
   },
   {
+   "file": "data/core/CITY_LIMITS.json",
+   "disposition": "excluded",
+   "reason": "other map and page blocks (site words or configuration)"
+  },
+  {
    "file": "data/core/CITY_PROFILES.json",
    "disposition": "collection",
    "reason": null
@@ -970,6 +975,11 @@
    "file": "data/core/HEATWAVE_DAY.json",
    "disposition": "excluded",
    "reason": "site words, map layout, planner wording or narrative blocks: page text and configuration, not records; their vocabularies are cited by the codebook"
+  },
+  {
+   "file": "data/core/HEATWAVE_LIMITS.json",
+   "disposition": "excluded",
+   "reason": "other map and page blocks (site words or configuration)"
   },
   {
    "file": "data/core/HEAT_VISIBILITY.json",
