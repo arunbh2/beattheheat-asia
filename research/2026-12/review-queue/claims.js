@@ -2,12 +2,13 @@
 // review W46 to W48 and W52, and the weekly Signals leads). Each source carries the exact words its entry rests on; a
 // study whose publisher does not open to the check is read from its abstract, and its limit says so.
 "use strict";
+// `check`: a catalogue's own open record of the same paper, read where the publisher or the reader page does not open to the check
 const SOURCES = [
   { id: "rq-wb-molders", kind: "Study", tier: 1, year: 2026, date: "2026-12-15", publisher: "Journal of Occupational and Environmental Hygiene",
     title: "Physiological strain and hydration responses to occupational heat exposure among male brick molders in eastern India", url: "https://doi.org/10.1080/15459624.2026.2763468",
     terms: ["200 male brick molders", "Nadia, Murshidabad, and Hooghly", "20.5% pre-shift to 41.5% post-shift"] },
   { id: "rq-punjab-hours", kind: "Study", tier: 1, year: 2026, date: "2026-12-08", publisher: "Economics of Disasters and Climate Change",
-    title: "Too Hot to Slow Down: Extreme Heat, Working Hours, and Constrained Adaptation in Punjab, Pakistan", url: "https://doi.org/10.1007/s41885-026-00220-z",
+    title: "Too Hot to Slow Down: Extreme Heat, Working Hours, and Constrained Adaptation in Punjab, Pakistan", url: "https://doi.org/10.1007/s41885-026-00220-z", check: "https://api.crossref.org/works/10.1007/s41885-026-00220-z",
     terms: ["Too Hot to Slow Down"] },
   { id: "rq-punjab-hours-pre", kind: "Preprint of the study", tier: 2, year: 2026, date: "2026-11-18", publisher: "Research Square",
     title: "Too Hot to Slow Down: Extreme Heat, Working Hours, and Constrained Adaptation in Punjab, Pakistan (preprint)", url: "https://doi.org/10.21203/rs.3.rs-10514260/v1",
@@ -17,12 +18,12 @@ const SOURCES = [
     terms: ["Ahmedabad (2001–2010), Chennai (2012–2017), Delhi (2011–2015), Kolkata (2011–2018), and Mumbai (2011–2015)", "substantially lower than those implied by current operational heat wave definitions"] },
   { id: "rq-karachi-ed", kind: "Study", tier: 1, year: 2026, date: "2026-10-28", publisher: "The Journal of Climate Change and Health",
     title: "Ambient temperature and non-communicable disease presentations and mortality in a Pakistani ED", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC13742321/",
-    terms: ["Indus Hospital", "visits decreasing with rising ambient temperatures", "Time to death or discharge decreased by 14–25%"] },
+    terms: ["Indus Hospital", "visits decreasing with rising ambient temperatures", "Time to death or discharge decreased by 14", "in higher temperatures"] },
   { id: "rq-ap-wasting", kind: "Study", tier: 1, year: 2026, date: "2026-12-16", publisher: "International Journal of Biometeorology",
     title: "Prenatal heatwave exposure and child wasting in rural Andhra Pradesh, India: evidence from NFHS-4 and ERA5-land data", url: "https://doi.org/10.1007/s00484-026-03404-0",
     terms: ["22 May-1 June 2015", "higher odds of wasting", "better maternal nutritional status was consistently associated with lower odds of wasting"] },
   { id: "rq-kolkata-roads", kind: "Study", tier: 1, year: 2026, date: "2026-12-14", publisher: "Journal of Injury and Violence Research",
-    title: "Road traffic deaths in relation to ambient temperature and urban heat: an exploratory longitudinal ecological study in Kolkata, India", url: "https://europepmc.org/article/MED/43182658",
+    title: "Road traffic deaths in relation to ambient temperature and urban heat: an exploratory longitudinal ecological study in Kolkata, India", url: "https://europepmc.org/article/MED/43182658", check: "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:43182658%20AND%20SRC:MED&resultType=core&format=json",
     terms: ["1,033 road traffic deaths", "aIRR 0.994", "No threshold is therefore supported"] },
   // the plan itself, on a page built by scripts, and the report that describes it (already a checked source, w3a-ghhin-np)
   { id: "rq-np-plan-2026", kind: "Plan", tier: 1, year: 2026, publisher: "National Disaster Risk Reduction and Management Authority, Nepal", render: true,

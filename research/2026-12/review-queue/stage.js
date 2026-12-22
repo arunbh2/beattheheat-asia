@@ -8,7 +8,7 @@ const BATCH = "2026-12-review-queue", OUT = path.join(ROOT, "data", "inbox", BAT
 const NOTE = "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox.";
 fs.mkdirSync(OUT, { recursive: true });
 const F = path.join(OUT, "sources.json"), prev = new Map((fs.existsSync(F) ? JSON.parse(fs.readFileSync(F, "utf8")) : []).map(s => [s.id, s]));
-const out = SOURCES.filter(s => !s.known).map(s => { const p = prev.get(s.id) || {}; return Object.fromEntries(Object.entries({ type: "source", id: s.id, title: s.title, publisher: s.publisher, year: s.year, date: s.date, kind: s.kind, tier: s.tier, url: s.url, render: s.render, expect: s.terms, note: NOTE, resolved: p.resolved, archive: p.archive }).filter(([, v]) => v !== undefined)); });
+const out = SOURCES.filter(s => !s.known).map(s => { const p = prev.get(s.id) || {}; return Object.fromEntries(Object.entries({ type: "source", id: s.id, title: s.title, publisher: s.publisher, year: s.year, date: s.date, kind: s.kind, tier: s.tier, url: s.check || s.url, render: s.render, expect: s.terms, note: NOTE, resolved: p.resolved, archive: p.archive }).filter(([, v]) => v !== undefined)); });
 fs.writeFileSync(F, JSON.stringify(out, null, 1) + "\n");
 fs.writeFileSync(path.join(OUT, "README.md"), `# ${BATCH}\n\nStudies and one plan taken from the review queues open on 22 December 2026, staged by \`research/2026-12/review-queue/stage.js\` and checked by \`verify-sources.yml\` (\`month: ${BATCH}\`). Not published from here.\n`);
 const KF = path.join(ROOT, "data", "inbox", "2026-12-heat-orgs-3a", "sources.json"), K = JSON.parse(fs.readFileSync(KF, "utf8"));

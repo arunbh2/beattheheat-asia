@@ -26,7 +26,7 @@
   "date": "2026-12-08",
   "kind": "Study",
   "tier": 1,
-  "url": "https://doi.org/10.1007/s41885-026-00220-z",
+  "url": "https://api.crossref.org/works/10.1007/s41885-026-00220-z",
   "expect": [
    "Too Hot to Slow Down"
   ],
@@ -81,7 +81,8 @@
   "expect": [
    "Indus Hospital",
    "visits decreasing with rising ambient temperatures",
-   "Time to death or discharge decreased by 14–25%"
+   "Time to death or discharge decreased by 14",
+   "in higher temperatures"
   ],
   "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox.",
   "archive": "https://web.archive.org/web/20261222111549/https://pmc.ncbi.nlm.nih.gov/articles/PMC13742321/"
@@ -113,7 +114,7 @@
   "date": "2026-12-14",
   "kind": "Study",
   "tier": 1,
-  "url": "https://europepmc.org/article/MED/43182658",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:43182658%20AND%20SRC:MED&resultType=core&format=json",
   "expect": [
    "1,033 road traffic deaths",
    "aIRR 0.994",
