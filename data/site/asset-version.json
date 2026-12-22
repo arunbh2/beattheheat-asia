@@ -1,6 +1,6 @@
 {
  "note": "Written by tools/asset-version.js after every build: the site's cache version (?v=N) and a fingerprint of each stylesheet and script pages load with it, the number blanked out. N rises by one only when one of these files changes. Never edit by hand.",
- "version": 327,
+ "version": 328,
  "files": {
   "/a-city-under-strain/cy.js": "d3e5fe37f78e1b91",
   "/a-livable-future/wb-heat.css": "20779dc77f4796cd",
@@ -16,12 +16,12 @@
   "/brand/brand.js": "bddc8306fae52e6c",
   "/build/bp.js": "879fe12437494e26",
   "/cities/city-news.js": "c7a8c569c3678b74",
-  "/cities/dossier.css": "6b23630033c595bd",
+  "/cities/dossier.css": "697ae1fab1f3c1cc",
   "/cities/dossier.js": "e2c07a60fe6abe52",
   "/cities/ecosystem.css": "c17ea94e5e10eb00",
   "/cities/ecosystem.js": "6b74f64e2d549f5f",
   "/cities/profiles.json": "080faab8e3074b1e",
-  "/city-heat/city-heat.js": "26f1bba86f9f96fa",
+  "/city-heat/city-heat.js": "e6fd8a2a42a99a03",
   "/city-heat/districts.js": "f38356749e52cfb1",
   "/city-heat/heat-core.js": "5c3939a12601266b",
   "/community-cooling-spaces/cool-core.js": "caf540b02d1e401f",
