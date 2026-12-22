@@ -21,7 +21,8 @@
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC13742321/": {
    "Indus Hospital": true,
    "visits decreasing with rising ambient temperatures": true,
-   "Time to death or discharge decreased by 14–25%": false
+   "Time to death or discharge decreased by 14": true,
+   "in higher temperatures": true
   },
   "https://doi.org/10.1007/s00484-026-03404-0": {
    "22 May-1 June 2015": true,
@@ -35,6 +36,14 @@
   },
   "https://ndrrma.gov.np/en/all-publications/244": {
    "Extreme Heat": false
+  },
+  "https://api.crossref.org/works/10.1007/s41885-026-00220-z": {
+   "Too Hot to Slow Down": true
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:43182658%20AND%20SRC:MED&resultType=core&format=json": {
+   "1,033 road traffic deaths": true,
+   "aIRR 0.994": true,
+   "No threshold is therefore supported": true
   }
  },
  "https://doi.org/10.1080/15459624.2026.2763468": "BLOCKED",
@@ -44,5 +53,7 @@
  "https://pmc.ncbi.nlm.nih.gov/articles/PMC13742321/": "OK",
  "https://doi.org/10.1007/s00484-026-03404-0": "REDIRECT",
  "https://europepmc.org/article/MED/43182658": "BLOCKED",
- "https://ndrrma.gov.np/en/all-publications/244": "OK"
+ "https://ndrrma.gov.np/en/all-publications/244": "OK",
+ "https://api.crossref.org/works/10.1007/s41885-026-00220-z": "OK",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:43182658%20AND%20SRC:MED&resultType=core&format=json": "OK"
 }

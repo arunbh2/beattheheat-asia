@@ -120,7 +120,8 @@
    "aIRR 0.994",
    "No threshold is therefore supported"
   ],
-  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261222111948/https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:43182658%20AND%20SRC:MED&resultType=core&format=json"
  },
  {
   "type": "source",
