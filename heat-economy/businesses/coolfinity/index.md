@@ -1,6 +1,6 @@
 Title: Coolfinity Medical: heat-ready health care
 Address: https://beattheheat.asia/heat-economy/businesses/coolfinity/
-Updated: 2026-12-12
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Medical refrigerators using thermal holdover intended to maintain product temperatures during interrupted power.

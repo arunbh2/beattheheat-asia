@@ -1,6 +1,6 @@
 Title: Ventilated double-skin roof
 Address: https://beattheheat.asia/solutions/passive_ventilated_double_roof/
-Updated: 2026-12-15
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > An outer roof intercepts sunlight while an open cavity allows wind/buoyancy to remove some heat before it reaches the inner roof.

@@ -1,6 +1,6 @@
 Title: Rumen bolus sensors to detect heat stress in individual dairy cows
 Address: https://beattheheat.asia/solutions/sx_dairy_rumen_bolus_monitoring/
-Updated: 2026-12-15
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Give cows a rumen bolus sensor that records internal temperature continuously, calibrate alerts to each cow's own baseline and use them to target cooling.

@@ -1,6 +1,6 @@
 Title: The malqaf, Egypt's windcatcher, in old Cairene houses: Living Knowledge
 Address: https://beattheheat.asia/living-knowledge/egypt-malqaf/
-Updated: 2026-11-30
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > The malqaf is a shaft rising above the roof with one opening facing the prevailing wind, bringing air down into the room below. In old Cairene houses it most often stood about six metres high, sometimes with a courtyard as a reservoir of cool air, and in some houses it drew air o

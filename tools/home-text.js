@@ -46,9 +46,25 @@ const MAP = {
   caption: (n) => `Extreme heat at the centre, ${n.systems} systems around it, ${n.consequences} consequences, ${n.loops} vicious cycles and ${n.levers} places where a cycle can be broken. Every link is sourced; where the evidence is thin, the map says so.`,
   go: "Open the interactive map",
   // three consequences named in the question, each a dot on the map ([label, consequence id]); the build stops if an id
-  // is no longer on the map, and the dot beside each takes its system's colour
+  // is no longer on the map. The first is the path the map shows until a reader points at another
   egK: "Follow one consequence",
   eg: [["Lost wages", "lost"], ["Power cuts", "power"], ["Crowded clinics", "hsys"]],
+  // the path each one takes on the map: links by their own ids (from>to), solid on the way out and dotted where a link
+  // leads back into the cycle; the build stops when one is not on the map. stops name the dots on it (phone: the shorter
+  // list small screens show), chain is the same path in words, and the sentences beside the map are those links' own
+  // sentences in data/core/LINKS.json (say), never written here
+  paths: {
+    lost: { edges: ["heat>health", "health>heatstroke", "heatstroke>lost"], back: ["lost>informal", "informal>heatstroke"], say: ["heatstroke>lost"],
+      stops: [["health", "Health"], ["heatstroke", "Heat illness"], ["lost", "Lost wages"], ["informal", "Work can’t stop"]], phone: [["heatstroke", "Heat illness"], ["lost", "Lost wages"], ["informal", "Work can’t|stop"]], chain: ["Extreme heat", "heat illness", "lost wages"] },
+    power: { edges: ["heat>energy", "energy>demand", "demand>power"], back: [], say: ["demand>power"],
+      stops: [["energy", "Energy"], ["demand", "Cooling|demand"], ["power", "Power cuts"]], phone: [["demand", "Cooling|demand"], ["power", "Power cuts"]], chain: ["Extreme heat", "more cooling", "power cuts"] },
+    hsys: { edges: ["heat>health", "health>heatstroke", "heatstroke>hsys"], back: ["hsys>heatstroke"], say: ["heatstroke>hsys"],
+      stops: [["health", "Health"], ["heatstroke", "Heat illness"], ["hsys", "Crowded|clinics"]], phone: [["heatstroke", "Heat illness"], ["hsys", "Crowded|clinics"]], chain: ["Extreme heat", "heat illness", "crowded clinics"] },
+  },
+  // a few more consequences named quietly on wide screens, so the map reads as more than its one path
+  quiet: [["harvests", "Failing harvests"], ["scarcity", "Water shortages"], ["uhi", "Urban heat islands"], ["schoolclose", "Schools close"], ["migration", "Forced migration"], ["budgets", "Strained budgets"], ["spoilage", "Food spoils"], ["isolation", "Isolated at home"]],
+  exK: "One path as an example",
+  exNote: "Orange is the path; dotted lines lead back into the cycle; green diamonds are places it can be broken. Other paths reach the same consequence.",
   key: (n) => `All ${n} systems and how to read the map`,
   sysK: "Start from a system",
   text: ["/the-web/", "The same map as text, one consequence at a time"],
@@ -82,6 +98,9 @@ const DO = {
   // one learning feature after the decisions: a fictional teaching case, never a real place. The number of cases is read
   // from the course's own list and its status line is the course's own (tools/heat-finance-lab-text.js PAGE.pilot)
   c2c: { id: "heat-finance-lab", was: "climate-to-capital", k: "The Heat Finance Lab", q: "A city can pay for shade in a market. Who pays to keep it working next summer?",
+    // the drawing beside it (tools/home-draw/market.js): what it shows, in words; no amounts
+    art: { alt: "Illustration: late in the afternoon at a small market, a green canopy on two posts throws its shadow to one side. The customer stands in the shade; the vendor, under the canopy, stands in the sun. A ladder reaches a patched corner of the canopy.",
+      k: "Illustrative", build: ["Built once", "Posts and canopy"], keep: ["Paid for again next summer", "Cleaning, patching, replacing"], cap: "Late in the day the shadow has moved. The customer is in it; the vendor is not." },
     p: (n) => `A good idea is only the beginning. Explore what it costs, who benefits, who pays, what could go wrong and whether the investment can sustain itself. Work through ${n} illustrative projects or bring one of your own.`,
     go: ["/fund/heat-finance-lab/", "Explore the Heat Finance Lab"], market: ["/fund/heat-finance-lab/workspace/?case=market", "Try the market case"] },
   routes: (n) => [
@@ -121,14 +140,21 @@ const EVIDENCE = {
     go: ["/evidence-map/", "Open the evidence map"],
   },
   checks: {
-    title: (ok, total) => `${ok} of the ${total} sources put through an automated word-for-word check passed it`,
-    sub: (all) => `The automated check covers the sources staged for it, a part of all ${all} sources cited. Each is read for the exact words a claim rests on; a page that only opened is not evidence.`,
-    parts: ["Every word a claim rests on was found", "Not every word found, or the page could not be opened automatically"],
+    title: (ok, total) => `${ok} of ${total} records put through the word-for-word check passed it`,
+    // two populations, kept apart (tools/check-home.js tests that neither holds the other): the check's records include
+    // candidates that were read and never used, and addresses read more than once; many cited sources predate it
+    sub: "A record is one page or document read for the exact words a claim would rest on, whether or not the site came to use it. A page that only opened is not evidence.",
+    other: (all) => `Counted separately: ${all} sources are cited across the site. Some of them predate this check, and some records in it were never cited.`,
+    parts: ["Every word was found", "Not every word found, or the page could not be opened"],
     note: "Lines resting on words not found stay off the pages until their source passes.",
     go: ["/approach/", "How Common Shade checks a claim"],
   },
   // shown only while the Heat Taxonomy's working edition is published (data/taxonomy/release.json)
   lang: Object.assign({ href: "/evidence/heat-taxonomy/" }, require("./heat-taxonomy-text.js").HOME),
+  // one real record and the two terms a recorded decision gives it, read from the published edition
+  // (tools/build-home.js); the build leaves the example out, and keeps the link, when either is no longer published
+  tax: { record: "solutions:passive_public_shade_structures", href: "/solutions/passive_public_shade_structures/", terms: ["CS-C-000112", "CS-C-000040"], k: "One record, two terms", roles: ["What it is", "A possible setting"],
+    note: "A working edition. The terms name what the record describes; they do not report that shade was built, used or worked.", classify: ["/evidence/heat-taxonomy/classify/", "Describe your own project"] },
   open: (q) => [["/evidence-map/#questions", `${q} questions nobody has answered yet`], ["/corrections/", "Corrections, made in the open"], ["/sources/", "Every source, listed"]],
 };
 
@@ -138,6 +164,7 @@ const DAY = {
   lede: "One hot day across the region, hour by hour. The people here are illustrative composites, not real individuals; the cycles they are caught in are on the map.",
   watch: "Watch",
   go: ["/story/#day", "Spend the day"],
+  end: [["/cite/", "Cite Common Shade"], ["/corrections/", "Corrections, made in the open"], ["/whats-new/", "This month’s briefing"]],
   story: ["/story/", "Read the whole story, in five acts"],
   storyNote: "About fifteen minutes",
 };
@@ -186,16 +213,17 @@ const CLOCK = {
 // here; tools/home-lively/build.js reads each from the data or from the terms the source check found.
 const LIVELY = {
   on: true,
+  // each sector's figure: what it counts, where, when and what it is not. Words only; the numbers arrive from the data
   cap: {
-    cooling: (a, b, y1, y2) => `Projected peak demand from air conditioners in India: ${a} GW by ${y1}, ${b} GW by ${y2}, without policy intervention`,
-    food: (n, y) => `Packhouses near farms: India recorded ${n} in ${y}`,
-    security: "Illustrative: how one failure in a heatwave can travel from the grid to water, clinics and supplies",
-    finance: (k, n, y) => `Of ${n} Indian heat action plans reviewed in ${y}, ${k} discussed funding`,
-    banks: (parts, ok) => `Documents read for this lens: ${parts}. ${ok} checked word for word`,
-    capital: (k, n) => `Heat risk-finance schemes on record: a payout traced for ${k} of ${n}`,
+    cooling: { k: "Projection, not an observation", t: "Peak electricity demand from air conditioners in India, without new policy. Gigawatts (GW)." },
+    food: { k: "Counted", t: (y) => `Packhouses near farms, recorded across India in ${y}: the first cool stop after the field.` },
+    security: { k: "Illustrative", t: "How one failure on a hot day can spread from the power grid. Not a record of an event." },
+    finance: { k: "Reviewed", t: (n, y) => `One mark for each of ${n} Indian heat action plans reviewed in ${y}. Discussing funding is not receiving it.`, on: "discuss funding", off: "do not" },
+    banks: { k: "Documents read", t: (ok, all) => `One dot for each document this lens reads, by who wrote it. ${ok} of ${all} passed the word-for-word check.` },
+    capital: { k: "On record", t: (n) => `One tick for each of ${n} schemes that pay out for heat risk. Not traced means not found in the sources read, not that nobody was paid.`, on: "payout traced", off: "not traced" },
   },
   chain: ["Field", "Packhouse", "Cold store", "Market"],
-  flow: ["Grid", "Water", "Clinics", "Supplies"],
+  flow: ["Power grid", "Water", "Clinics", "Supplies"],
   sample: { k: "A record from this part", another: "Show another", close: "Close", loading: "Loading a record…", fail: "The records could not be loaded just now.", empty: "No record to show here.", open: "Open the source", of: (i, n) => `${i} of ${n} shown here` },
   why: {
     kind: k => `Its kind, ${k}, comes from the study's own description.`,

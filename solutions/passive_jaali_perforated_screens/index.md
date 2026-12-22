@@ -1,6 +1,6 @@
 Title: External jaali/perforated screens
 Address: https://beattheheat.asia/solutions/passive_jaali_perforated_screens/
-Updated: 2026-12-15
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > A perforated second skin intercepts solar radiation while its openings mediate daylight, view and air passage.

@@ -1,6 +1,6 @@
 Title: Sources and references | Common Shade
 Address: https://beattheheat.asia/sources/
-Updated: 2026-12-21
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Every paper, report, dataset and organisation cited on Common Shade, in one list you can search: 2651 sources, each with where it is used on the site.

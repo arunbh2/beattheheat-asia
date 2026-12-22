@@ -1,6 +1,6 @@
 Title: Tradewater: safe servicing of cooling gases
 Address: https://beattheheat.asia/heat-economy/businesses/tradewater/
-Updated: 2026-12-12
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Collection and destruction of old refrigerants and halons, financed through carbon credits.

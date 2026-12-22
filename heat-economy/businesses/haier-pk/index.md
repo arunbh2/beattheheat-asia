@@ -1,6 +1,6 @@
 Title: Haier Pakistan - air conditioning: efficient air conditioning
 Address: https://beattheheat.asia/heat-economy/businesses/haier-pk/
-Updated: 2026-12-12
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Inverter air conditioners for the Pakistan market, including a model the company presents as built for Pakistan's summers and unstable grid.

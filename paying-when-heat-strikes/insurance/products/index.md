@@ -1,6 +1,6 @@
 Title: Heat insurance products documented so far: Heat insurance
 Address: https://beattheheat.asia/paying-when-heat-strikes/insurance/products/
-Updated: 2026-12-05
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Each product version is one record: who is involved, what the contract says, which data settle it, how money reaches people, who pays, what happened, and what is still not known. A field reads "not found" when the sources read do not show it; a missing value is never shown as zero.

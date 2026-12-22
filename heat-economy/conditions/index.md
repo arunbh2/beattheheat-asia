@@ -1,6 +1,6 @@
 Title: Questions to ask before you buy, fund or start
 Address: https://beattheheat.asia/heat-economy/conditions/
-Updated: 2026-12-13
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > 24 questions to ask about heat protection, with rules that help, ways to pay, common obstacles and what each organisation could do.

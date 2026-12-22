@@ -1,6 +1,6 @@
 Title: Locally calibrated impact-based heat-warning triggers
 Address: https://beattheheat.asia/solutions/nonphysical_impact_based_warning/
-Updated: 2026-12-15
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Use forecast conditions and population vulnerability to trigger specific protective actions.

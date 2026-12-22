@@ -1,6 +1,6 @@
 Title: Raised-floor buildings and open breezeways
 Address: https://beattheheat.asia/solutions/passive_elevated_breezeway/
-Updated: 2026-12-15
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Elevation and a narrow/open layout can reduce wind obstruction and create routes for air to move around and through occupied areas.

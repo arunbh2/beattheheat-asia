@@ -1,6 +1,6 @@
 Title: Multilingual heat information and routes for migrant workers
 Address: https://beattheheat.asia/solutions/nonphysical_multilingual_migrant_access/
-Updated: 2026-12-15
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Deliver actionable information in usable languages with access to services and complaints independent of smartphone literacy.

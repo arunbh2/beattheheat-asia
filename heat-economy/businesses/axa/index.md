@@ -1,6 +1,6 @@
 Title: AXA Climate - parametric heat-risk solutions: heat insurance
 Address: https://beattheheat.asia/heat-economy/businesses/axa/
-Updated: 2026-12-12
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Parametric risk-transfer solutions whose publication explicitly discusses heat-stress triggers.

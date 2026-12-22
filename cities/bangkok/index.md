@@ -1,6 +1,6 @@
 Title: Extreme heat in Bangkok: plans, cycles and who is at work | Common Shade
 Address: https://beattheheat.asia/cities/bangkok/
-Updated: 2026-12-21
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > A tropical megacity where heat costs lives, livelihoods and a share of the city’s economy. Heat plan: heat plan in force.

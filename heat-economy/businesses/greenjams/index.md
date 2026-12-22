@@ -1,6 +1,6 @@
 Title: GreenJams: cooler building design
 Address: https://beattheheat.asia/heat-economy/businesses/greenjams/
-Updated: 2026-12-12
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Agrocrete building blocks made with agricultural residues, marketed for thermal insulation and lower embodied carbon.

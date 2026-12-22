@@ -1,6 +1,6 @@
 Title: Extreme heat in Delhi: plans, cycles and who is at work | Common Shade
 Address: https://beattheheat.asia/cities/delhi/
-Updated: 2026-12-21
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > A capital of extreme pre-monsoon heat, street trade and falling groundwater. Heat plan: heat plan in force.

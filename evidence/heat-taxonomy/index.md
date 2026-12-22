@@ -1,6 +1,6 @@
 Title: Heat Taxonomy - A shared language for heat
 Address: https://beattheheat.asia/evidence/heat-taxonomy/
-Updated: 2026-12-20
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Heat Taxonomy, a shared language for heat: Common Shade's working vocabulary of terms for heat, people, places, protection, money and results, with definitions, connections, four tools and open downloads.

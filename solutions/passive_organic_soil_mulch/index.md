@@ -1,6 +1,6 @@
 Title: Organic residue mulch for cooler crop root zones
 Address: https://beattheheat.asia/solutions/passive_organic_soil_mulch/
-Updated: 2026-12-15
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > A cover of organic residues shades and buffers the soil surface, altering soil temperature and moisture exchange.

@@ -1,6 +1,6 @@
 Title: Home remedies (documented, not recommended): Living Knowledge
 Address: https://beattheheat.asia/living-knowledge/family/home-remedies/
-Updated: 2026-11-29
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Remedies people describe for heat symptoms, kept on record with respect and kept out of advice. Heat illness needs official guidance and care.

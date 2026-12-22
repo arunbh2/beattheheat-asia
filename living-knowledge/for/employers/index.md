@@ -1,6 +1,6 @@
 Title: Employers and worker organisations: Living Knowledge
 Address: https://beattheheat.asia/living-knowledge/for/employers/
-Updated: 2026-11-30
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > What employers and worker organisations could do with each documented local heat practice, with the evidence, limits and enabling conditions.

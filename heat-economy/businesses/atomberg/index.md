@@ -1,6 +1,6 @@
 Title: Atomberg Technologies - fans: efficient fans
 Address: https://beattheheat.asia/heat-economy/businesses/atomberg/
-Updated: 2026-12-12
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Ceiling and other fans, including BLDC product ranges and current direct retail offers.

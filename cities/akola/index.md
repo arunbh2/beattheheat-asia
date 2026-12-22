@@ -1,6 +1,6 @@
 Title: Extreme heat in Akola: plans, cycles and who is at work | Common Shade
 Address: https://beattheheat.asia/cities/akola/
-Updated: 2026-12-21
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > A town in Vidarbha's dry interior, where summer heat above 45 °C brings orange alerts and heat stroke cases. Heat plan: no published city heat plan found.

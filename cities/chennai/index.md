@@ -1,6 +1,6 @@
 Title: Extreme heat in Chennai: plans, cycles and who is at work | Common Shade
 Address: https://beattheheat.asia/cities/chennai/
-Updated: 2026-12-21
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > One of India’s hottest and most humid big cities, where homes stay hot long after sunset. Heat plan: parts in place, no full plan found.

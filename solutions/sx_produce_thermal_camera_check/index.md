@@ -1,6 +1,6 @@
 Title: Low-cost thermal camera checks of produce cooling and cold storage
 Address: https://beattheheat.asia/solutions/sx_produce_thermal_camera_check/
-Updated: 2026-12-15
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Use a smartphone thermal camera to check that produce has cooled after hydrocooling and stays cold in storage, and act on warm spots.

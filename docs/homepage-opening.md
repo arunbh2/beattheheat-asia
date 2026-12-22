@@ -8,17 +8,21 @@ The homepage (`/`) is built by `tools/build-home.js` from `tools/home-text.js`, 
 
 ### Phase 5A (December 2026): the opening as a working surface
 
-The opening (`OPEN` and `MAP` in `tools/home-text.js`) holds, in reading order:
+The opening (`OPEN` and `MAP` in `tools/home-text.js`) holds, in reading order (the visual brief, 22 December 2026: the map leads):
 - the regional label "South & Southeast Asia", with a link to `/my/` beside it
 - one h1, "Extreme heat in Asia", and the question "How can one hot day lead to lost wages, power cuts or crowded clinics?"
+- the map, the largest object on the screen, with one example path drawn on it from the heat to a consequence, the path in words under it, and "Open the interactive map", the opening's one filled action
+- three named consequences (Lost wages, Power cuts, Crowded clinics); pointing at or focusing one draws its path and shows its sentence, with CSS alone. Lost wages is drawn at rest, so a phone and a page without a script always show one whole path
 - the search box, which hands what is typed to the header's search dialog and takes focus back when that dialog closes
-- the map captured at rest, the largest object on the screen, with "Open the interactive map" under it
 - four linked counts: cities, solutions, studies, sources. Each is read from `CITY_PROFILES` and `counts.json`; each label stays visible and its accessible name says what is counted.
-- six tasks in two columns
-- three named consequences (Lost wages, Power cuts, Crowded clinics); hovering or focusing one rings its dot on the map
+- six tasks
 - "All N systems and how to read the map", a disclosure holding the caption, the systems and the text version of the map (`/the-web/`)
 
-The map button and the map's centre both go to `/story/#map-stage`; `#explore` stays the chapter's own address. On a desktop the grid is `minmax(0, 5fr) minmax(0, 7fr)`, with the map `min(100%, clamp(450px, calc(100svh - 306px), 720px))` wide. On a phone the map is `min(100%, clamp(224px, 37.5svh, 350px))`, and at 390 x 844 everything from the label to the counts fits in the first screen. The title shrinks with the width below 390px, so it stays on one line.
+**How the map is drawn.** `tools/home-map/render.js` reads the interactive map's positions into `geometry.json`; `tools/home-map/draw.js` draws them for this page at build time: ten quiet sectors, small dots, thin links, and the paths in `MAP.paths` (every stop a dot in the data; a dotted link leads back into the cycle). Labels come in tiers by the map's own width (container queries): short system names on a phone, full names from 480px, eight quiet landmark consequences from 600px. No label is drawn under 12px. The story and this map keep the same positions, so a reader who opens it finds the dots where they were.
+
+The map button and the map's centre both go to `/story/#map-stage`; `#explore` stays the chapter's own address. On a desktop the grid is `minmax(0, 5fr) minmax(0, 7fr)`, with the map `min(100%, clamp(440px, calc((100svh - 298px) * 1.095), 700px))` wide, so the question, the map, its action, the consequences and the search fit a 1280 x 800 screen. On a phone everything from the label to the consequences fits 390 x 844, and the consequences sit on one line. The title shrinks with the width below 390px, so it stays on one line. The header's "Start here" is outlined on this page only (`body.home .csn__start`), so the page has one filled action.
+
+**The drawings.** Every figure on the page is drawn by code from checked data (`tools/home-lively/build.js`) or is an original local drawing with no outside asset: the market stall (`tools/home-draw/market.js`, where the canopy's shadow is calculated and `check-home.js` tests that the customer is in it and the vendor is not) and three small tool sketches (`tools/home-draw/tools.js`). A projection is dashed and labelled; an illustration says so; the two evidence charts count two different things and say so.
 
 **The workspace link.** It reads "My Common Shade", or "Continue my work" when this browser holds saved work. Both labels sit in one grid cell, so the change moves nothing. `tools/home-my.js` decides, using the rules of the stores themselves:
 - refs in `cs-my-v1`
@@ -36,7 +40,7 @@ The link always goes to `/my/`, carries the same counted name either way, shows 
 5. "How far does the evidence go?" (`#evidence`)
 6. the day in the heat (`#day`), reached from the Heat Clock strip under the opening
 
-**Weight.** The page stays at or under 225,280 bytes and makes no new requests: no library index, capabilities file, `data.js` or `script.js`. To keep it there, the map snapshot writes empty shapes as self-closing, its dots carry only a `<title>`, the comments in the inline scripts live in the builder, the task arrows are drawn with CSS, and the map's arrowheads move from each link into its class's one style rule (`hoistMarkers()` in `tools/build-home.js`, which stops when a class carries two sets of arrowheads; Phase 5A.1).
+**Weight.** The page stays at or under 225,280 bytes and makes no new requests: no library index, capabilities file, `data.js` or `script.js`. To keep it there, the map is drawn from positions rather than copied (`tools/home-map/draw.js`), its links are merged into one path per kind, its dots carry only a `<title>`, the comments in the inline scripts live in the builder, and the task arrows are drawn with CSS.
 
 **Checks.** `tools/check-home.js` holds the contract and its negative fixtures. `tools/check-home-opening-ui.js` (browser, `--base`) covers:
 - the first screens at twelve sizes
@@ -49,7 +53,7 @@ The link always goes to `/my/`, carries the same counted name either way, shows 
 
 The bands as first published (12 December 2026):
 
-1. **Extreme heat in Asia**: the title (retitled from "wicked"; the story keeps that word one tap away), search, and the map itself, captured at rest from the interactive map by `tools/home-map/render.js` into `tools/home-map/map.svg` and inlined, every dot a link into `/story/`. The page loads no `data.js` or `script.js`.
+1. **Extreme heat in Asia**: the title (retitled from "wicked"; the story keeps that word one tap away), search, and the map itself, captured from the interactive map by `tools/home-map/render.js` (since 22 December 2026 as positions, `geometry.json`, drawn by `draw.js`) and inlined, every dot a link into `/story/`. The page loads no `data.js` or `script.js`.
 2. **The scale of Common Shade**: the collections and their counts, the same list as the exit card (`tools/collections.js`).
 3. **Explore heat by sector**: the six lenses (`LENSES`), each with the wedge of the map it sits closest to (an editorial reading, drawn, not stated).
 4. **What can you do with it?**: Plan, Fund, Brief.

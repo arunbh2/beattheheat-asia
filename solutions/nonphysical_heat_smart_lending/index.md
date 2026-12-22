@@ -1,6 +1,6 @@
 Title: Heat-relevant housing and cooling credit with technical appraisal
 Address: https://beattheheat.asia/solutions/nonphysical_heat_smart_lending/
-Updated: 2026-12-15
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Link an affordable repayment route to locally suitable heat-reducing upgrades, without assuming that health benefits produce cash flow.

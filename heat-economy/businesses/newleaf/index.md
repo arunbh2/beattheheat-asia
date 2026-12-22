@@ -1,6 +1,6 @@
 Title: New Leaf Dynamic Technologies: cold storage for food and medicine
 Address: https://beattheheat.asia/heat-economy/businesses/newleaf/
-Updated: 2026-12-12
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > GreenCHILL biomass-powered refrigeration for farm and food-storage applications.

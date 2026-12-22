@@ -1,6 +1,6 @@
 Title: Blue Frontier: efficient air conditioning
 Address: https://beattheheat.asia/heat-economy/businesses/bluefrontier/
-Updated: 2026-12-12
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Commercial cooling combining desiccant dehumidification, indirect evaporative cooling and stored regeneration capacity.

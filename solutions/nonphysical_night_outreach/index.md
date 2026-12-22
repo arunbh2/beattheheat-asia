@@ -1,6 +1,6 @@
 Title: Night-time and round-the-clock outreach with heat escalation
 Address: https://beattheheat.asia/solutions/nonphysical_night_outreach/
-Updated: 2026-12-15
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Extend outreach beyond daytime openings and connect people to an accessible overnight protection route.

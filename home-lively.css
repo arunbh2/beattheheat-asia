@@ -1,37 +1,39 @@
 /* Common Shade: the homepage made tactile (tools/home-lively/build.js, switched by LIVELY.on in tools/home-text.js).
    Sector drawings, sample records behind the evidence bars, and the city snapshot from the live ticker. */
 
-/* the sector cards: a drawing of the lens's own figure above its words, every card the same shape */
-.hp-lens--lv a { display: flex; flex-direction: column; gap: var(--s-3); }
-.lv-vis { display: block; padding-bottom: var(--s-3); border-bottom: 1px solid var(--line); }
-.hp-lens--lv svg.lv-svg { display: block; width: 100%; max-width: 320px; height: auto; aspect-ratio: 240 / 64; overflow: visible; }
-.lv-cap { display: block; margin-top: var(--s-2); font-size: var(--fs-12); line-height: 1.4; color: var(--grey-700); font-variant-numeric: tabular-nums; }
-.lv-svg text { font-family: var(--font-sans, inherit); font-size: 12px; fill: var(--grey-700); font-variant-numeric: tabular-nums; }
-.lv-svg .lv-num { font-weight: 700; fill: var(--ink); }
-.lv-svg .lv-soft { font-weight: 400; fill: var(--grey-700); }
-.lv-svg .lv-strong { font-weight: 700; fill: var(--ember); }
-.lv-base, .lv-link { stroke: var(--line-strong, var(--line)); stroke-width: 1.5; }
-.lv-proj { stroke: var(--ember); stroke-width: 2.5; stroke-dasharray: 6 4; stroke-linecap: round; }
-.lv-hot { fill: var(--ember); }
-.lv-node { fill: var(--white); stroke: var(--ink); stroke-width: 1.5; }
-.lv-on { fill: var(--ink); }
-.lv-off { fill: var(--line); }
-.lv-pulse { fill: var(--ember); opacity: 0; }
-@media (hover: hover) and (pointer: fine) {
-  .hp-lens--lv a { transition: border-color 160ms ease-out; }
-  .hp-lens--lv a:hover .lv-proj, .hp-lens--lv a:hover .lv-hot { filter: saturate(1.25); }
-}
-@keyframes lv-travel { 0% { opacity: 0; transform: translateX(0); } 10% { opacity: 1; } 85% { opacity: 1; } 100% { opacity: 0; transform: translateX(192px); } }
-.lv-svg--flow.is-seen .lv-pulse, .hp-lens--lv a:hover .lv-pulse, .hp-lens--lv a:focus-visible .lv-pulse { animation: lv-travel 1600ms cubic-bezier(.4, 0, .2, 1) 1; }
+/* the six sector figures: one frame, six forms. Text is 13 to 22 units in a 320-unit drawing, so it reads at 320px */
+.hp-lens--lv a { display: flex; flex-direction: column; height: 100%; }
+.lv-vis { display: block; margin-top: auto; padding-top: var(--s-5); }
+.lv-svg { display: block; width: 100%; max-width: 420px; height: auto; aspect-ratio: 320 / 150; overflow: visible; }
+.lv-cap { display: block; min-height: 4.2em; margin-top: var(--s-3); font-size: var(--fs-14); line-height: 1.4; color: var(--grey-700); font-variant-numeric: tabular-nums; }
+.lv-cap b { color: var(--ink); }
+.lv-svg text { font-family: var(--font-body); font-size: 13px; fill: var(--grey-700); font-variant-numeric: tabular-nums; }
+.lv-svg .lv-lab { font-size: 14px; font-weight: 700; fill: var(--ink); }
+.lv-svg .lv-big { font-size: 18px; font-weight: 700; fill: var(--ink); }
+.lv-svg .lv-huge { font-size: 30px; font-weight: 700; fill: var(--ember); }
+.lv-axis { fill: none; stroke: var(--ink); stroke-width: 1.5; }
+.lv-line { fill: none; stroke: var(--ink); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.lv-arr { stroke: var(--grey-500); }
+.lv-svg marker path { fill: var(--grey-500); }
+.lv-proj { fill: color-mix(in srgb, var(--orange) 26%, var(--canvas)); stroke: var(--ember); stroke-width: 1.8; stroke-dasharray: 5 4; }
+.lv-hotbox { fill: color-mix(in srgb, var(--orange) 30%, var(--canvas)); stroke: var(--ink); stroke-width: 1.8; stroke-linejoin: round; }
+.lv-on { fill: var(--ink); stroke: var(--ink); stroke-width: 1.5; }
+path.lv-on { fill: var(--ember); stroke: var(--ember); }
+.lv-off { fill: none; stroke: var(--grey-500); stroke-width: 1.5; }
+.lv-tick { fill: none; stroke: var(--ember); stroke-width: 4; }
+.lv-tick--no { stroke: var(--grey-500); stroke-width: 1.5; }
+.lv-dep { fill: none; stroke: var(--ember); stroke-width: 2.5; }
+.lv-tip { fill: var(--ember); }
+@keyframes lv-draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+.lv-svg--flow.is-seen .lv-dep { stroke-dasharray: 1; animation: lv-draw 900ms cubic-bezier(.4, 0, .2, 1) 1; }
 
-/* the evidence bars: every part opens a record */
-.lv-key { display: grid; grid-template-columns: 12px minmax(0, 1fr) auto; gap: var(--s-2); align-items: baseline; width: 100%; min-height: 32px; margin: 0; padding: var(--s-1) var(--s-2); border: 1px solid transparent; border-radius: var(--r-sm); background: none; color: inherit; font: inherit; text-align: left; cursor: pointer; }
+/* the evidence bars: every row opens a record */
 .hp-keys li[data-lv] { display: block; }
-.lv-key:hover { border-color: var(--line); background: var(--white); }
-.lv-key[aria-pressed="true"] { border-color: var(--ink); background: var(--white); }
+.lv-key { width: 100%; margin: 0; padding: var(--s-2) 0; border: 0; background: none; color: inherit; font: inherit; text-align: left; cursor: pointer; }
+.lv-key span { text-decoration: underline; text-decoration-color: var(--line-strong); text-underline-offset: 3px; }
+.lv-key:hover span, .lv-key[aria-pressed="true"] span { text-decoration-color: var(--orange); text-decoration-thickness: 2px; }
+.hp-keys:has([aria-pressed="true"]) .lv-key[aria-pressed="false"] i { opacity: .4; }
 .lv-key:focus-visible { outline: 2px solid var(--orange); outline-offset: 2px; }
-.hp-bar li[data-lv] { cursor: pointer; transition: opacity 160ms ease-out; }
-.hp-bar:has(li.is-on) li:not(.is-on) { opacity: .45; }
 .lv-rcpt { margin-top: var(--s-3); min-height: 148px; }
 .lv-rcpt[hidden] { display: none; }
 .lv-rcpt__in { padding: var(--pad-std); border: 1px solid var(--line); border-radius: var(--r-md); background: var(--white); }
@@ -75,6 +77,5 @@
 .lv-city__go a { display: inline-flex; align-items: center; min-height: 40px; padding: 0 var(--s-4); border-radius: var(--r-sm); background: var(--orange); color: var(--ink); font-weight: 700; text-decoration: none; }
 
 @media (prefers-reduced-motion: reduce) {
-  .lv-pulse, .lv-svg--flow.is-seen .lv-pulse, .hp-lens--lv a:hover .lv-pulse, .hp-lens--lv a:focus-visible .lv-pulse { animation: none !important; }
-  .hp-bar li[data-lv], .hp-lens--lv a { transition: none; }
+  .lv-svg--flow.is-seen .lv-dep { animation: none; }
 }

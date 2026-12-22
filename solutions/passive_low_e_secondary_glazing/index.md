@@ -1,6 +1,6 @@
 Title: Solar-control low-e glazing and secondary-glazing retrofits
 Address: https://beattheheat.asia/solutions/passive_low_e_secondary_glazing/
-Updated: 2026-12-15
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Glazing selection changes solar transmission and long-wave heat exchange; a secondary pane adds a thermal barrier.

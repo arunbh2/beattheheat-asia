@@ -1,6 +1,6 @@
 Title: Extreme heat in Colombo: plans, cycles and who is at work | Common Shade
 Address: https://beattheheat.asia/cities/colombo/
-Updated: 2026-12-21
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > A coastal capital where humid heat meets crowded markets, harbours and fish landing sites. Heat plan: parts in place, no full plan found.

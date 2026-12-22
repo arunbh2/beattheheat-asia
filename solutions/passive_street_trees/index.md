@@ -1,6 +1,6 @@
 Title: Street trees and retained mature canopy
 Address: https://beattheheat.asia/solutions/passive_street_trees/
-Updated: 2026-12-15
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Canopy intercepts solar radiation before it reaches people and surfaces; transpiration can additionally shift heat into water vapour.

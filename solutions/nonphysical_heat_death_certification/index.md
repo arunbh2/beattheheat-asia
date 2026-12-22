@@ -1,6 +1,6 @@
 Title: Heat-death investigation and consistent certification
 Address: https://beattheheat.asia/solutions/nonphysical_heat_death_certification/
-Updated: 2026-12-15
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Improve recognition of heat as a cause or contributor while keeping certification separate from statistical attribution.

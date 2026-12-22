@@ -1,6 +1,6 @@
 Title: UMEP / SOLWEIG: Heat Tool Finder
 Address: https://beattheheat.asia/heat-tools/solweig/
-Updated: 2026-12-10
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > UMEP / SOLWEIG (UMEP project) helps you design cooler places. Important limit: Technical inputs and local validation are required; output is not measured air temperature or proven illness reduction.

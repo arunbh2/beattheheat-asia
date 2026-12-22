@@ -1,6 +1,6 @@
 Title: Smart Joules: shared cooling networks
 Address: https://beattheheat.asia/heat-economy/businesses/smartjoules/
-Updated: 2026-12-12
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > JouleCOOL central cooling services and JoulePAYS/automation efficiency services for hospitals and other large buildings.

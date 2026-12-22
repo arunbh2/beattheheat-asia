@@ -1,6 +1,6 @@
 Title: Earth, lime and thatch in homes: Living Knowledge
 Address: https://beattheheat.asia/living-knowledge/family/earth-lime-thatch/
-Updated: 2026-11-29
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Walls, roofs and surfaces of earth, lime or thatch that change how quickly heat reaches the rooms. Each needs upkeep, skills and protection from rain and fire.

@@ -1,6 +1,6 @@
 Title: Heat in markets and street vending
 Address: https://beattheheat.asia/market-heat/
-Updated: 2026-12-19
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Heat in South and Southeast Asia's open markets and street vending: an illustrative market plan by time of day, the seven things that set a vendor's or porter's heat load, health and gender equity, an intervention library with comparison and shortlist, worked examples, evidence gaps and a printable walk-through worksheet.

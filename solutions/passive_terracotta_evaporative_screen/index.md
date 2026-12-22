@@ -1,6 +1,6 @@
 Title: Wetted terracotta screen or water-wall module
 Address: https://beattheheat.asia/solutions/passive_terracotta_evaporative_screen/
-Updated: 2026-12-15
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Air passing a wetted porous ceramic surface can lose sensible heat as water evaporates; the screen may also shade the opening.

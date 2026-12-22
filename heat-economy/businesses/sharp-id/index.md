@@ -1,6 +1,6 @@
 Title: Sharp Indonesia - air conditioning: efficient air conditioning
 Address: https://beattheheat.asia/heat-economy/businesses/sharp-id/
-Updated: 2026-12-12
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Split, cassette and portable air conditioners for the Indonesian market.

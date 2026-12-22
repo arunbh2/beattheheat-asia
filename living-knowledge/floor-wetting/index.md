@@ -1,6 +1,6 @@
 Title: Wetting floors with water or mud in a Delhi resettlement colony: Living Knowledge
 Address: https://beattheheat.asia/living-knowledge/floor-wetting/
-Updated: 2026-11-30
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Households in a Delhi resettlement colony described applying water or mud to the floor to keep cool, along with bathing often, staying on the ground floor and using fans and coolers. It is what residents describe; its effect was not measured.

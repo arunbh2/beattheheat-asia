@@ -1,6 +1,6 @@
 Title: Gree Indonesia: efficient air conditioning
 Address: https://beattheheat.asia/heat-economy/businesses/gree-id/
-Updated: 2026-12-12
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Air conditioners, tower air coolers and mist fans sold in Indonesia, promoted against hot, stuffy rooms.

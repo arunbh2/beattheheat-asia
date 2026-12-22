@@ -1,6 +1,6 @@
 Title: Steep roofs and deep eaves from traditional Khmer houses: Living Knowledge
 Address: https://beattheheat.asia/living-knowledge/khmer-eaves-roofs/
-Updated: 2026-11-30
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > A survey of twelve houses in Phnom Penh and Siem Reap found climate-responsive features throughout. Steeply sloped roofs and large eaves, adapted from traditional Khmer housing, shed heavy rain and shade the walls; deep eaves and slab overhangs cut direct sun.

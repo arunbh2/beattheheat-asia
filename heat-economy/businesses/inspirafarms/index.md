@@ -1,6 +1,6 @@
 Title: InspiraFarms Cooling: cold storage for food and medicine
 Address: https://beattheheat.asia/heat-economy/businesses/inspirafarms/
-Updated: 2026-12-12
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Cold rooms, pre-cooling, packhouses and related post-harvest cooling services for agricultural businesses.

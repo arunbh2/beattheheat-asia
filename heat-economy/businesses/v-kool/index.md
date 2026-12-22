@@ -1,6 +1,6 @@
 Title: V-KOOL window films: cooler building design
 Address: https://beattheheat.asia/heat-economy/businesses/v-kool/
-Updated: 2026-12-12
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Architectural window films that the company says reduce infra-red heat build-up in homes and buildings.

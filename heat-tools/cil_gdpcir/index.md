@@ -1,6 +1,6 @@
 Title: Global Downscaled Projections for Climate Impacts Research (GDPCIR): Heat Tool Finder
 Address: https://beattheheat.asia/heat-tools/cil_gdpcir/
-Updated: 2026-10-01
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Global Downscaled Projections for Climate Impacts Research (GDPCIR) (Climate Impact Lab) helps you understand future heat. Important limit: Needs programming skills and computing to use; there is no ready-made view for a city.

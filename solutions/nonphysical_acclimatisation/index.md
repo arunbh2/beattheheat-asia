@@ -1,6 +1,6 @@
 Title: Gradual heat acclimatisation with protected work organisation
 Address: https://beattheheat.asia/solutions/nonphysical_acclimatisation/
-Updated: 2026-12-15
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Use a supervised gradual introduction to heat while maintaining other exposure controls.

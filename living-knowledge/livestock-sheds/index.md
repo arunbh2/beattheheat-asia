@@ -1,6 +1,6 @@
 Title: Thatched sheds and water spraying for livestock: Living Knowledge
 Address: https://beattheheat.asia/living-knowledge/livestock-sheds/
-Updated: 2026-11-30
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Villagers in Jodhpur district build straw sheds (chappra) and spray water on cattle in summer. In a dairy study, cows in an open-ridge ventilated, double-slope thatched shed had a better microclimate and less heat-related drop in milk yield than cows under an asbestos roof.

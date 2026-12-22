@@ -1,6 +1,6 @@
 Title: Warning delivery without a smartphone
 Address: https://beattheheat.asia/solutions/nonphysical_offline_warning/
-Updated: 2026-12-15
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Use trusted people, local radio, loudspeakers or printed communication alongside digital alerts.

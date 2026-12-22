@@ -1,6 +1,6 @@
 Title: Kooltech Engineering: cold storage for food and medicine
 Address: https://beattheheat.asia/heat-economy/businesses/kooltech/
-Updated: 2026-12-12
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Cold-room and refrigeration design, manufacture, installation and after-sales support.

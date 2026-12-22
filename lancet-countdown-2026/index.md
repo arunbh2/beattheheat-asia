@@ -1,6 +1,6 @@
 Title: The Lancet Countdown 2026, for extreme heat in Asia
 Address: https://beattheheat.asia/lancet-countdown-2026/
-Updated: 2026-12-13
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > The 2026 Lancet Countdown on health and climate change, read for extreme heat in South and Southeast Asia: the key numbers, what they mean for cities, health workers, employers, communities, funders and governments, the gaps in the evidence, and all 397 references.

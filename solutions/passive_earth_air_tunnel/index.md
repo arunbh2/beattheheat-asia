@@ -1,6 +1,6 @@
 Title: Earth–air tunnels / buried-air heat exchangers
 Address: https://beattheheat.asia/solutions/passive_earth_air_tunnel/
-Updated: 2026-12-15
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Incoming air exchanges heat with cooler ground through buried ducts before entering a building.

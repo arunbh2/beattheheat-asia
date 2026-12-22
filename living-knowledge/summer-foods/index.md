@@ -1,6 +1,6 @@
 Title: Summer foods and drinks: buttermilk, curd, millet and desert beans: Living Knowledge
 Address: https://beattheheat.asia/living-knowledge/summer-foods/
-Updated: 2026-11-30
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > In Jodhpur district people describe eating more curd, buttermilk and millet, less fried food, and seasonal dishes such as ker sangri in summer; fruit is preferred but many say it is unaffordable. The Churu plan says such foods regulate body temperature; that is the plan's claim, 

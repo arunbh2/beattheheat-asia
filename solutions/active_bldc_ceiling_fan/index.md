@@ -1,6 +1,6 @@
 Title: Efficient BLDC ceiling fans
 Address: https://beattheheat.asia/solutions/active_bldc_ceiling_fan/
-Updated: 2026-12-15
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > An efficient motor provides air movement with lower electrical losses than a less efficient design; the fan cools people through heat exchange rather than…

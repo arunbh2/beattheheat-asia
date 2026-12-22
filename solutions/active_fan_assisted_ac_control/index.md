@@ -1,6 +1,6 @@
 Title: Coordinated fans and higher-setpoint air conditioning
 Address: https://beattheheat.asia/solutions/active_fan_assisted_ac_control/
-Updated: 2026-12-15
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Fans provide local air movement while AC removes heat and moisture; coordinated operation can reduce compressor demand when users remain adequately…

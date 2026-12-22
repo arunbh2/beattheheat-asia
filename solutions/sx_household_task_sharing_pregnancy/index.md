@@ -1,6 +1,6 @@
 Title: Sharing heavy household work in hot weather during pregnancy and after birth
 Address: https://beattheheat.asia/solutions/sx_household_task_sharing_pregnancy/
-Updated: 2026-12-15
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Community health volunteers meet pregnant and postpartum women together with their husbands and mothers-in-law, and agree who takes over water carrying,…

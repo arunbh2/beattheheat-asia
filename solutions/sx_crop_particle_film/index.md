@@ -1,6 +1,6 @@
 Title: Reflective mineral particle films (such as kaolin) on fruit crops
 Address: https://beattheheat.asia/solutions/sx_crop_particle_film/
-Updated: 2026-12-15
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Spray a fine white mineral film, such as kaolin clay, on leaves and fruit before and during the hottest weeks.

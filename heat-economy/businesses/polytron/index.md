@@ -1,6 +1,6 @@
 Title: Polytron - air conditioning and fans: efficient air conditioning
 Address: https://beattheheat.asia/heat-economy/businesses/polytron/
-Updated: 2026-12-12
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Split and multi-split air conditioners, air coolers and fans for the Indonesian market.

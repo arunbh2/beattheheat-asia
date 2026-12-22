@@ -1,6 +1,6 @@
 Title: Keeping hydrated through hot days: Living Knowledge
 Address: https://beattheheat.asia/living-knowledge/family/keeping-hydrated/
-Updated: 2026-11-29
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Carrying, storing and drinking water through a hot day. Whether people can keep drinking depends on safe water nearby and on toilets with privacy, especially for women.

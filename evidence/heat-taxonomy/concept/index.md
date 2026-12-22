@@ -1,6 +1,6 @@
 Title: Every term, A to Z · Heat Taxonomy
 Address: https://beattheheat.asia/evidence/heat-taxonomy/concept/
-Updated: 2026-12-20
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Every term in the Heat Taxonomy, from A to Z.

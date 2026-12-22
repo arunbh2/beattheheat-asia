@@ -1,6 +1,6 @@
 Title: Extreme heat in Nanded: plans, cycles and who is at work | Common Shade
 Address: https://beattheheat.asia/cities/nanded/
-Updated: 2026-12-21
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > A Marathwada city where summer heat arrives as lakes and dams run low. Heat plan: no published city heat plan found.

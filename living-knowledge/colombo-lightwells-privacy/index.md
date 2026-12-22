@@ -1,6 +1,6 @@
 Title: Light wells and open windows in Colombo's low-income high-rises, closed for privacy: Living Knowledge
 Address: https://beattheheat.asia/living-knowledge/colombo-lightwells-privacy/
-Updated: 2026-11-30
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > In a 14-storey block built to rehouse Colombo's low-income settlements, windows, ventilation grills and light wells let residents regulate airflow. But windows opening onto corridors are kept closed for privacy and security, and residents use fans and lights through the day inste

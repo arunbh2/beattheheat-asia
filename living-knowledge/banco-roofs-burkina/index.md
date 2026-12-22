@@ -1,6 +1,6 @@
 Title: Banco earth roofs in rural Burkina Faso, and the move to metal sheets: Living Knowledge
 Address: https://beattheheat.asia/living-knowledge/banco-roofs-burkina/
-Updated: 2026-11-30
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > In villages around Nouna, people described banco earth roofs as better at keeping homes cool than the corrugated metal sheets that have replaced most of them. Metal keeps out rain and needs less upkeep, and it carries status: a banco house can mark a family as poor. Skilled banco

@@ -1,6 +1,6 @@
 Title: Kirloskar Pneumatic - refrigeration and air conditioning: cold storage for food and medicine
 Address: https://beattheheat.asia/heat-economy/businesses/kirloskar-pneumatic/
-Updated: 2026-12-12
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Air-conditioning and refrigeration compressors and packages for cold storage, process cooling and buildings.

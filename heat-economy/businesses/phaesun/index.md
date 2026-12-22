@@ -1,6 +1,6 @@
 Title: Phaesun - SelfChill/off-grid cooling: cold storage for food and medicine
 Address: https://beattheheat.asia/heat-economy/businesses/phaesun/
-Updated: 2026-12-12
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Off-grid cooling and SelfChill-related cold-chain solutions described alongside solar power equipment.

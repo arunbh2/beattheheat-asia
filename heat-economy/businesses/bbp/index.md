@@ -1,6 +1,6 @@
 Title: Barghest Building Performance (bbp): power for cooling
 Address: https://beattheheat.asia/heat-economy/businesses/bbp/
-Updated: 2026-12-12
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Heating, ventilation and air conditioning optimisation and selected equipment upgrades supported through Energy-Savings-as-a-Service.

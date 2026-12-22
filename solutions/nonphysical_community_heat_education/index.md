@@ -1,6 +1,6 @@
 Title: Community-health-worker heat education and referral
 Address: https://beattheheat.asia/solutions/nonphysical_community_heat_education/
-Updated: 2026-12-15
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Use trusted local workers to support practical heat knowledge, recognition and referral, with actual services behind the advice.

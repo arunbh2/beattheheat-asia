@@ -463,6 +463,7 @@ nav.tools .cs-sh{background:#fff;color:#16202B;border:2px solid #16202B}
 .csn-new{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;max-width:1400px;margin:8px auto 0;padding:0 clamp(16px,3.5vw,40px);font-family:"Hanken Grotesk","Hanken fallback","Segoe UI",Roboto,Arial,sans-serif;font-size:.86rem}
 .csn-new span{display:inline-flex;align-items:center;gap:6px;background:#E8F3EC;color:#174d34;border-radius:999px;padding:4px 12px;font-weight:600}
 .csn-new span::before{content:"";width:7px;height:7px;border-radius:50%;background:#1f6f4a}
+@media (max-width:479px){.csn-new{flex-wrap:nowrap;gap:0 10px}.csn-new a{flex:none}.csn-new button{flex:none}.csn-new span{padding:4px 0;background:none;font-size:.8rem}.csn-new button{width:32px;min-height:32px;margin-left:auto;padding:0;font-size:0!important;text-decoration:none!important}.csn-new button::before{content:"\\00d7";font-size:1.3rem;line-height:1}}
 .csn-new a{color:#16202B;text-underline-offset:3px;text-decoration-color:#F26430}
 .csn-new button{font:inherit;font-size:.8rem;background:none;border:0;color:#7A6F63;cursor:pointer;text-decoration:underline}
 .csn__canopy{transform-box:fill-box;transform-origin:center;transition:transform 1.2s cubic-bezier(.2,.8,.2,1)}
