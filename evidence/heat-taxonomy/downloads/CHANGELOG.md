@@ -1,8 +1,12 @@
 # Changelog
 
+## 0.1.0-beta.6 (2026-12-22)
+
+Adds 30 evidence statements under the owner decisions D-0063 (29) and D-0064 (one), 32 in all: where a measure was studied, who carried something out, who pays, whom a measure is for, and indoor heat in the Kolkata slum homes one study followed. Each names its source, its place and period, and what it does not show; studies that found no fewer deaths stand beside those that found fewer. An accepted statement means its link and its limit are worded as the source supports, not that a measure works, and a record of work done is not a record of upkeep, use or benefit. Classifications, terms, facets, links and notes are unchanged (1229 assignments, 232 terms, 211 broader links, 118 related pairs, 3 notes). External mappings stay an empty table with its schema.
+
 ## 0.1.0-beta.5 (2026-12-20)
 
-Adds one evidence statement under the owner decision D-0062: the Bangladesh Red Crescent Society activated its Heatwave Early Action Protocol EAP2023BD05 for Dhaka city on 21 April 2024 (IFRC operation MDRBD032), checked against the IFRC activation notice. It uses a new relationship, activates, which links an institution to a protocol or plan written in advance and requires the protocol's identifier, the date and the place; Anticipatory action is kept as the timing classification of the event, not the thing activated. The relationship implements is unchanged. Two notes sit beside the statement: the protocol's written trigger conditions, with the pre-activation and activation stages apart, and what the final report says was delivered, with the figures that differ between its sections side by side (3 notes in all, 2 statements). An activation is not delivery, receipt, protective action or a measured outcome, and one activation does not show a standing forecasting or warning service. A new table, activations.csv, and a column, about, in qualifiers.csv carry the new fields. Classifications, terms, facets and links are unchanged (1229 assignments, 232 terms, 211 broader links, 118 related pairs). External mappings stay an empty table with its schema.
+Added one evidence statement under D-0062, the Bangladesh Red Crescent Society's activation of its heatwave protocol for Dhaka city on 21 April 2024, with a new relationship, activates, and two notes on the protocol's conditions and what was reported delivered. Its files stay downloadable, unchanged, at downloads/0.1.0-beta.5/.
 
 ## 0.1.0-beta.4 (2026-12-19)
 

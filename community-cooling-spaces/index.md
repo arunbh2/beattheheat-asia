@@ -700,5 +700,35 @@ A source is linked once it opened and the words its lines rest on were found the
 - [Fan-first heat-health protection](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12167609/fullTextXML) Medical Journal of Australia · 2025 · Peer-reviewed perspective (modelling and laboratory studies) · Opened and checked
 - [Electric fans for reducing adverse health impacts in heatwaves](https://pubmed.ncbi.nlm.nih.gov/22786530/) Cochrane Database of Systematic Reviews · 2012 · Systematic review · Opened and checked
 
+## What the evidence connects
+
+About [Cooling place](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000124/)
+
+### Two hours in a cooled room were studied in a laboratory with forty older adults during a simulated nine-hour heat exposure.
+
+**What it does not show.** A laboratory room, not a working cooling centre; the difference narrowed after people returned to the heat. It did not measure illness or whether people can reach a centre. This says where the measure was studied; it is not a statement that the measure works.
+
+One 9-h session each. Source: [Efficacy of Cooling Centers for Mitigating Physiological Strain in Older Adults during Daylong Heat Exposure: A Laboratory-Based Heat Wave Simulation](https://europepmc.org/article/PMC/PMC10234508), Environmental Health Perspectives, 2023; abstract. [How this statement is recorded](https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-cool-lab/).
+
+What would a public cooling centre need? [Public cooling centres in the solutions library](https://beattheheat.asia/solutions/active_public_cooling_centre/)
+
+About [Cooling place](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000124/)
+
+### Access to 377 cooling centers in New York State was studied by measuring how far people live from them. A third of the population was within walking distance.
+
+**What it does not show.** Distance is not use: the study did not count visits or measure health. This says where the measure was studied; it is not a statement that the measure works.
+
+As mapped by the 2019 study. Source: [Accessibility of cooling centers to heat-vulnerable populations in New York State](https://europepmc.org/article/PMC/PMC11157955), Journal of Transport & Health, 2019; abstract. [How this statement is recorded](https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-cool-reach/).
+
+Who lives close enough, and can still not go? [Heat and disability: the barriers on the way](https://beattheheat.asia/heat-and-disability/)
+
+### Jan Sahas, through the Migrants Resilience Collaborative, operated three cooling centres for outdoor workers in Bengaluru from April to July 2026.
+
+**What it does not show.** A news report. The centres closed in July, so this is not a standing service; the report gives no count of people cooled or of illness.
+
+10 April to the first week of July 2026. Source: [Air coolers, ORS and medical aid: Outdoor workers in India find rare relief from heat](https://themigrationstory.com/?p=19496), The Migration Story, 2026; paragraphs on Bengaluru. [How this statement is recorded](https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-impl-blr-centres/).
+
+Who else is working on heat in Bengaluru? [Bengaluru: who is doing what about heat](https://beattheheat.asia/cities/bengaluru/who-is-doing-what/)
+
 ---
 Human edition: https://beattheheat.asia/community-cooling-spaces/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

@@ -7,10 +7,11 @@
   "nodeTypes": {
    "concept": 232
   },
-  "edges": 329,
+  "edges": 330,
   "edgeKinds": {
    "hierarchy": 211,
-   "related": 118
+   "related": 118,
+   "statement": 1
   },
   "rejectedStatements": 0
  },
@@ -24,10 +25,11 @@
     "nodeTypes": {
      "concept": 232
     },
-    "edges": 329,
+    "edges": 330,
     "edgeKinds": {
      "hierarchy": 211,
-     "related": 118
+     "related": 118,
+     "statement": 1
     },
     "rejectedStatements": 0
    },
@@ -37,10 +39,11 @@
      "concept": 232,
      "record": 1
     },
-    "edges": 330,
+    "edges": 331,
     "edgeKinds": {
      "hierarchy": 211,
      "related": 118,
+     "statement": 1,
      "tag": 1
     },
     "rejectedStatements": 0
@@ -63,10 +66,11 @@
     "nodeTypes": {
      "concept": 232
     },
-    "edges": 329,
+    "edges": 330,
     "edgeKinds": {
      "hierarchy": 211,
-     "related": 118
+     "related": 118,
+     "statement": 1
     },
     "rejectedStatements": 0
    },
@@ -76,10 +80,11 @@
      "concept": 232,
      "record": 1
     },
-    "edges": 330,
+    "edges": 331,
     "edgeKinds": {
      "hierarchy": 211,
      "related": 118,
+     "statement": 1,
      "tag": 1
     },
     "rejectedStatements": 0
@@ -102,10 +107,11 @@
     "nodeTypes": {
      "concept": 232
     },
-    "edges": 329,
+    "edges": 330,
     "edgeKinds": {
      "hierarchy": 211,
-     "related": 118
+     "related": 118,
+     "statement": 1
     },
     "rejectedStatements": 0
    },
@@ -115,10 +121,11 @@
      "concept": 232,
      "record": 1
     },
-    "edges": 330,
+    "edges": 331,
     "edgeKinds": {
      "hierarchy": 211,
      "related": 118,
+     "statement": 1,
      "tag": 1
     },
     "rejectedStatements": 0
@@ -141,10 +148,11 @@
     "nodeTypes": {
      "concept": 232
     },
-    "edges": 329,
+    "edges": 330,
     "edgeKinds": {
      "hierarchy": 211,
-     "related": 118
+     "related": 118,
+     "statement": 1
     },
     "rejectedStatements": 0
    },
@@ -154,10 +162,11 @@
      "concept": 232,
      "record": 1
     },
-    "edges": 330,
+    "edges": 331,
     "edgeKinds": {
      "hierarchy": 211,
      "related": 118,
+     "statement": 1,
      "tag": 1
     },
     "rejectedStatements": 0
@@ -180,10 +189,11 @@
     "nodeTypes": {
      "concept": 232
     },
-    "edges": 329,
+    "edges": 330,
     "edgeKinds": {
      "hierarchy": 211,
-     "related": 118
+     "related": 118,
+     "statement": 1
     },
     "rejectedStatements": 0
    },
@@ -193,10 +203,11 @@
      "concept": 232,
      "record": 1
     },
-    "edges": 330,
+    "edges": 331,
     "edgeKinds": {
      "hierarchy": 211,
      "related": 118,
+     "statement": 1,
      "tag": 1
     },
     "rejectedStatements": 0
@@ -219,10 +230,11 @@
     "nodeTypes": {
      "concept": 232
     },
-    "edges": 329,
+    "edges": 330,
     "edgeKinds": {
      "hierarchy": 211,
-     "related": 118
+     "related": 118,
+     "statement": 1
     },
     "rejectedStatements": 0
    },
@@ -232,10 +244,11 @@
      "concept": 232,
      "record": 1
     },
-    "edges": 330,
+    "edges": 331,
     "edgeKinds": {
      "hierarchy": 211,
      "related": 118,
+     "statement": 1,
      "tag": 1
     },
     "rejectedStatements": 0
@@ -258,10 +271,11 @@
     "nodeTypes": {
      "concept": 232
     },
-    "edges": 329,
+    "edges": 330,
     "edgeKinds": {
      "hierarchy": 211,
-     "related": 118
+     "related": 118,
+     "statement": 1
     },
     "rejectedStatements": 0
    },
@@ -271,10 +285,11 @@
      "concept": 232,
      "record": 1
     },
-    "edges": 330,
+    "edges": 331,
     "edgeKinds": {
      "hierarchy": 211,
      "related": 118,
+     "statement": 1,
      "tag": 1
     },
     "rejectedStatements": 0
@@ -297,10 +312,11 @@
     "nodeTypes": {
      "concept": 232
     },
-    "edges": 329,
+    "edges": 330,
     "edgeKinds": {
      "hierarchy": 211,
-     "related": 118
+     "related": 118,
+     "statement": 1
     },
     "rejectedStatements": 0
    },
@@ -310,10 +326,11 @@
      "concept": 232,
      "record": 1
     },
-    "edges": 330,
+    "edges": 331,
     "edgeKinds": {
      "hierarchy": 211,
      "related": 118,
+     "statement": 1,
      "tag": 1
     },
     "rejectedStatements": 0
@@ -336,10 +353,11 @@
     "nodeTypes": {
      "concept": 232
     },
-    "edges": 329,
+    "edges": 330,
     "edgeKinds": {
      "hierarchy": 211,
-     "related": 118
+     "related": 118,
+     "statement": 1
     },
     "rejectedStatements": 0
    },
@@ -349,11 +367,12 @@
      "concept": 232,
      "record": 1
     },
-    "edges": 330,
+    "edges": 331,
     "edgeKinds": {
      "tag": 1,
      "hierarchy": 211,
-     "related": 118
+     "related": 118,
+     "statement": 1
     },
     "rejectedStatements": 0
    },
@@ -375,10 +394,11 @@
     "nodeTypes": {
      "concept": 232
     },
-    "edges": 329,
+    "edges": 330,
     "edgeKinds": {
      "hierarchy": 211,
-     "related": 118
+     "related": 118,
+     "statement": 1
     },
     "rejectedStatements": 0
    },
@@ -388,11 +408,12 @@
      "concept": 232,
      "record": 1
     },
-    "edges": 330,
+    "edges": 331,
     "edgeKinds": {
      "tag": 1,
      "hierarchy": 211,
-     "related": 118
+     "related": 118,
+     "statement": 1
     },
     "rejectedStatements": 0
    },
@@ -414,10 +435,11 @@
     "nodeTypes": {
      "concept": 232
     },
-    "edges": 329,
+    "edges": 330,
     "edgeKinds": {
      "hierarchy": 211,
-     "related": 118
+     "related": 118,
+     "statement": 1
     },
     "rejectedStatements": 0
    },
@@ -427,10 +449,11 @@
      "concept": 232,
      "record": 1
     },
-    "edges": 330,
+    "edges": 331,
     "edgeKinds": {
      "hierarchy": 211,
      "related": 118,
+     "statement": 1,
      "tag": 1
     },
     "rejectedStatements": 0
@@ -453,10 +476,11 @@
     "nodeTypes": {
      "concept": 232
     },
-    "edges": 329,
+    "edges": 330,
     "edgeKinds": {
      "hierarchy": 211,
-     "related": 118
+     "related": 118,
+     "statement": 1
     },
     "rejectedStatements": 0
    },
@@ -466,10 +490,11 @@
      "concept": 232,
      "record": 1
     },
-    "edges": 330,
+    "edges": 331,
     "edgeKinds": {
      "hierarchy": 211,
      "related": 118,
+     "statement": 1,
      "tag": 1
     },
     "rejectedStatements": 0
@@ -492,10 +517,11 @@
     "nodeTypes": {
      "concept": 232
     },
-    "edges": 329,
+    "edges": 330,
     "edgeKinds": {
      "hierarchy": 211,
-     "related": 118
+     "related": 118,
+     "statement": 1
     },
     "rejectedStatements": 0
    },
@@ -505,10 +531,11 @@
      "concept": 232,
      "record": 1
     },
-    "edges": 330,
+    "edges": 331,
     "edgeKinds": {
      "hierarchy": 211,
      "related": 118,
+     "statement": 1,
      "tag": 1
     },
     "rejectedStatements": 0
@@ -531,10 +558,11 @@
     "nodeTypes": {
      "concept": 232
     },
-    "edges": 329,
+    "edges": 330,
     "edgeKinds": {
      "hierarchy": 211,
-     "related": 118
+     "related": 118,
+     "statement": 1
     },
     "rejectedStatements": 0
    },
@@ -544,11 +572,12 @@
      "concept": 232,
      "record": 1
     },
-    "edges": 330,
+    "edges": 331,
     "edgeKinds": {
      "tag": 1,
      "hierarchy": 211,
-     "related": 118
+     "related": 118,
+     "statement": 1
     },
     "rejectedStatements": 0
    },
@@ -570,10 +599,11 @@
     "nodeTypes": {
      "concept": 232
     },
-    "edges": 329,
+    "edges": 330,
     "edgeKinds": {
      "hierarchy": 211,
-     "related": 118
+     "related": 118,
+     "statement": 1
     },
     "rejectedStatements": 0
    },
@@ -583,10 +613,11 @@
      "concept": 232,
      "record": 1
     },
-    "edges": 330,
+    "edges": 331,
     "edgeKinds": {
      "hierarchy": 211,
      "related": 118,
+     "statement": 1,
      "tag": 1
     },
     "rejectedStatements": 0
@@ -609,10 +640,11 @@
     "nodeTypes": {
      "concept": 232
     },
-    "edges": 329,
+    "edges": 330,
     "edgeKinds": {
      "hierarchy": 211,
-     "related": 118
+     "related": 118,
+     "statement": 1
     },
     "rejectedStatements": 0
    },
@@ -622,10 +654,11 @@
      "concept": 232,
      "record": 1
     },
-    "edges": 330,
+    "edges": 331,
     "edgeKinds": {
      "hierarchy": 211,
      "related": 118,
+     "statement": 1,
      "tag": 1
     },
     "rejectedStatements": 0
@@ -648,10 +681,11 @@
     "nodeTypes": {
      "concept": 232
     },
-    "edges": 329,
+    "edges": 330,
     "edgeKinds": {
      "hierarchy": 211,
-     "related": 118
+     "related": 118,
+     "statement": 1
     },
     "rejectedStatements": 0
    },
@@ -661,10 +695,11 @@
      "concept": 232,
      "record": 1
     },
-    "edges": 330,
+    "edges": 331,
     "edgeKinds": {
      "hierarchy": 211,
      "related": 118,
+     "statement": 1,
      "tag": 1
     },
     "rejectedStatements": 0
@@ -687,10 +722,11 @@
     "nodeTypes": {
      "concept": 232
     },
-    "edges": 329,
+    "edges": 330,
     "edgeKinds": {
      "hierarchy": 211,
-     "related": 118
+     "related": 118,
+     "statement": 1
     },
     "rejectedStatements": 0
    },
@@ -700,10 +736,11 @@
      "concept": 232,
      "record": 1
     },
-    "edges": 330,
+    "edges": 331,
     "edgeKinds": {
      "hierarchy": 211,
      "related": 118,
+     "statement": 1,
      "tag": 1
     },
     "rejectedStatements": 0
@@ -726,10 +763,11 @@
     "nodeTypes": {
      "concept": 232
     },
-    "edges": 329,
+    "edges": 330,
     "edgeKinds": {
      "hierarchy": 211,
-     "related": 118
+     "related": 118,
+     "statement": 1
     },
     "rejectedStatements": 0
    },
@@ -739,10 +777,11 @@
      "concept": 232,
      "record": 1
     },
-    "edges": 330,
+    "edges": 331,
     "edgeKinds": {
      "hierarchy": 211,
      "related": 118,
+     "statement": 1,
      "tag": 1
     },
     "rejectedStatements": 0
@@ -765,10 +804,11 @@
     "nodeTypes": {
      "concept": 232
     },
-    "edges": 329,
+    "edges": 330,
     "edgeKinds": {
      "hierarchy": 211,
-     "related": 118
+     "related": 118,
+     "statement": 1
     },
     "rejectedStatements": 0
    },
@@ -778,10 +818,11 @@
      "concept": 232,
      "record": 1
     },
-    "edges": 330,
+    "edges": 331,
     "edgeKinds": {
      "hierarchy": 211,
      "related": 118,
+     "statement": 1,
      "tag": 1
     },
     "rejectedStatements": 0
@@ -804,10 +845,11 @@
     "nodeTypes": {
      "concept": 232
     },
-    "edges": 329,
+    "edges": 330,
     "edgeKinds": {
      "hierarchy": 211,
-     "related": 118
+     "related": 118,
+     "statement": 1
     },
     "rejectedStatements": 0
    },
@@ -817,10 +859,11 @@
      "concept": 232,
      "record": 1
     },
-    "edges": 330,
+    "edges": 331,
     "edgeKinds": {
      "hierarchy": 211,
      "related": 118,
+     "statement": 1,
      "tag": 1
     },
     "rejectedStatements": 0
@@ -843,10 +886,11 @@
     "nodeTypes": {
      "concept": 232
     },
-    "edges": 329,
+    "edges": 330,
     "edgeKinds": {
      "hierarchy": 211,
-     "related": 118
+     "related": 118,
+     "statement": 1
     },
     "rejectedStatements": 0
    },
@@ -856,10 +900,11 @@
      "concept": 232,
      "record": 1
     },
-    "edges": 330,
+    "edges": 331,
     "edgeKinds": {
      "hierarchy": 211,
      "related": 118,
+     "statement": 1,
      "tag": 1
     },
     "rejectedStatements": 0
@@ -882,10 +927,11 @@
     "nodeTypes": {
      "concept": 232
     },
-    "edges": 329,
+    "edges": 330,
     "edgeKinds": {
      "hierarchy": 211,
-     "related": 118
+     "related": 118,
+     "statement": 1
     },
     "rejectedStatements": 0
    },
@@ -895,10 +941,11 @@
      "concept": 232,
      "record": 1
     },
-    "edges": 330,
+    "edges": 331,
     "edgeKinds": {
      "hierarchy": 211,
      "related": 118,
+     "statement": 1,
      "tag": 1
     },
     "rejectedStatements": 0
@@ -921,10 +968,11 @@
     "nodeTypes": {
      "concept": 232
     },
-    "edges": 329,
+    "edges": 330,
     "edgeKinds": {
      "hierarchy": 211,
-     "related": 118
+     "related": 118,
+     "statement": 1
     },
     "rejectedStatements": 0
    },
@@ -934,11 +982,12 @@
      "concept": 232,
      "record": 1
     },
-    "edges": 330,
+    "edges": 331,
     "edgeKinds": {
      "tag": 1,
      "hierarchy": 211,
-     "related": 118
+     "related": 118,
+     "statement": 1
     },
     "rejectedStatements": 0
    },
@@ -960,10 +1009,11 @@
     "nodeTypes": {
      "concept": 232
     },
-    "edges": 329,
+    "edges": 330,
     "edgeKinds": {
      "hierarchy": 211,
-     "related": 118
+     "related": 118,
+     "statement": 1
     },
     "rejectedStatements": 0
    },
@@ -973,11 +1023,12 @@
      "concept": 232,
      "record": 1
     },
-    "edges": 330,
+    "edges": 331,
     "edgeKinds": {
      "tag": 1,
      "hierarchy": 211,
-     "related": 118
+     "related": 118,
+     "statement": 1
     },
     "rejectedStatements": 0
    },

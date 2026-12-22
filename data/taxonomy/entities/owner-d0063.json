@@ -1,0 +1,675 @@
+{
+ "_meta": {
+  "what": "Records the D-0063 statements name."
+ },
+ "entities": [
+  {
+   "id": "study:p63-ev-us",
+   "collection": "study",
+   "type": "study",
+   "label": "Effectiveness of heat alerts in 2,817 counties of the United States",
+   "originalId": "p63-ev-us",
+   "source": {
+    "file": "data/inbox/2026-12-phase-63/sources.json",
+    "locator": "id=p63-ev-us"
+   }
+  },
+  {
+   "id": "study:pf2-cooling-centre-lab",
+   "collection": "study",
+   "type": "study",
+   "label": "Efficacy of Cooling Centers for Mitigating Physiological Strain in Older Adults during Daylong Heat Exposure: A Laboratory-Based Heat Wave Simulation",
+   "originalId": "pf2-cooling-centre-lab",
+   "source": {
+    "file": "data/inbox/2026-12-pmc-frontiers-2/sources.json",
+    "locator": "id=pf2-cooling-centre-lab"
+   }
+  },
+  {
+   "id": "study:pf-hap-eight-cities",
+   "collection": "study",
+   "type": "study",
+   "label": "Heat action plans in eight Indian cities: Knowledge gaps & opportunities for intersectoral heat governance",
+   "originalId": "pf-hap-eight-cities",
+   "source": {
+    "file": "data/inbox/2026-12-pmc-frontiers/sources.json",
+    "locator": "id=pf-hap-eight-cities"
+   }
+  },
+  {
+   "id": "study:src-enc-hess",
+   "collection": "study",
+   "type": "study",
+   "label": "Building Resilience to Climate Change: Pilot Evaluation of the Impact of India's First Heat Action Plan on All-Cause Mortality",
+   "originalId": "src-enc-hess",
+   "source": {
+    "file": "data/inbox/2026-11-el-nino-cities/sources.json",
+    "locator": "id=src-enc-hess"
+   }
+  },
+  {
+   "id": "study:src-lk-karachi-heat-education",
+   "collection": "study",
+   "type": "study",
+   "label": "Impact of community education on heat-related health outcomes and heat literacy among low-income communities in Karachi, Pakistan: a randomised controlled trial",
+   "originalId": "src-lk-karachi-heat-education",
+   "source": {
+    "file": "data/inbox/2026-11-lk-wave2-south-asia/sources.json",
+    "locator": "id=src-lk-karachi-heat-education"
+   }
+  },
+  {
+   "id": "study:pf-rmg-crossover",
+   "collection": "study",
+   "type": "study",
+   "label": "Sustainable cooling strategies for workers in the ready-made garment factory industry in Bangladesh under simulated extreme heat: a randomised crossover trial",
+   "originalId": "pf-rmg-crossover",
+   "source": {
+    "file": "data/inbox/2026-12-pmc-frontiers/sources.json",
+    "locator": "id=pf-rmg-crossover"
+   }
+  },
+  {
+   "id": "organisations:ifrc",
+   "collection": "organisations",
+   "type": "actor",
+   "label": "International Federation of Red Cross and Red Crescent Societies (IFRC)",
+   "originalId": "ifrc",
+   "source": {
+    "file": "data/core/ORGANISATIONS.json",
+    "locator": "[id=ifrc]"
+   }
+  },
+  {
+   "id": "city_ecosystem_activities:dhaka/dha-eap",
+   "collection": "city_ecosystem_activities",
+   "type": "project",
+   "label": "Red Crescent early action for heatwaves",
+   "originalId": "dhaka/dha-eap",
+   "source": {
+    "file": "data/city-ecosystems/dhaka.json",
+    "locator": "activities[id=dha-eap]"
+   }
+  },
+  {
+   "id": "organisations:mht",
+   "collection": "organisations",
+   "type": "actor",
+   "label": "Mahila Housing Trust",
+   "originalId": "mht",
+   "source": {
+    "file": "data/core/ORGANISATIONS.json",
+    "locator": "[id=mht]"
+   }
+  },
+  {
+   "id": "city_ecosystem_activities:ahmedabad/ahm-bus-stop",
+   "collection": "city_ecosystem_activities",
+   "type": "project",
+   "label": "Misted cool bus stop at Lal Darwaza",
+   "originalId": "ahmedabad/ahm-bus-stop",
+   "source": {
+    "file": "data/city-ecosystems/ahmedabad.json",
+    "locator": "activities[id=ahm-bus-stop]"
+   }
+  },
+  {
+   "id": "organisations:ahmedabadmunicipalcorpor",
+   "collection": "organisations",
+   "type": "actor",
+   "label": "Ahmedabad Municipal Corporation",
+   "originalId": "ahmedabadmunicipalcorpor",
+   "source": {
+    "file": "data/core/ORGANISATIONS.json",
+    "locator": "[id=ahmedabadmunicipalcorpor]"
+   }
+  },
+  {
+   "id": "city_ecosystem_activities:ahmedabad/ahm-roof-pilot",
+   "collection": "city_ecosystem_activities",
+   "type": "project",
+   "label": "Cool roof pilot on 3,000 low-income homes (2017)",
+   "originalId": "ahmedabad/ahm-roof-pilot",
+   "source": {
+    "file": "data/city-ecosystems/ahmedabad.json",
+    "locator": "activities[id=ahm-roof-pilot]"
+   }
+  },
+  {
+   "id": "organisations:jansahas",
+   "collection": "organisations",
+   "type": "actor",
+   "label": "Jan Sahas",
+   "originalId": "jansahas",
+   "source": {
+    "file": "data/core/ORGANISATIONS.json",
+    "locator": "[id=jansahas]"
+   }
+  },
+  {
+   "id": "city_ecosystem_activities:bengaluru/blr-cooling-centres",
+   "collection": "city_ecosystem_activities",
+   "type": "project",
+   "label": "Cooling centres for outdoor workers",
+   "originalId": "bengaluru/blr-cooling-centres",
+   "source": {
+    "file": "data/city-ecosystems/bengaluru.json",
+    "locator": "activities[id=blr-cooling-centres]"
+   }
+  },
+  {
+   "id": "organisations:ghmc",
+   "collection": "organisations",
+   "type": "actor",
+   "label": "Greater Hyderabad Municipal Corporation (GHMC)",
+   "originalId": "ghmc",
+   "source": {
+    "file": "data/core/ORGANISATIONS.json",
+    "locator": "[id=ghmc]"
+   }
+  },
+  {
+   "id": "city_ecosystem_activities:hyderabad/hyd-pilot",
+   "collection": "city_ecosystem_activities",
+   "type": "project",
+   "label": "Cool roof pilot on 25 homes (2017)",
+   "originalId": "hyderabad/hyd-pilot",
+   "source": {
+    "file": "data/city-ecosystems/hyderabad.json",
+    "locator": "activities[id=hyd-pilot]"
+   }
+  },
+  {
+   "id": "study:p63-cg-nepal-maize",
+   "collection": "study",
+   "type": "study",
+   "label": "Impact of adoption of heat-stress tolerant maize hybrid on yield and profitability: evidence from Terai region of Nepal",
+   "originalId": "p63-cg-nepal-maize",
+   "source": {
+    "file": "data/inbox/2026-12-phase-63/sources.json",
+    "locator": "id=p63-cg-nepal-maize"
+   }
+  },
+  {
+   "id": "study:p63-wb-indonesia-homes",
+   "collection": "study",
+   "type": "study",
+   "label": "Thermal resilience by design: combatting extreme heat with passive design solutions for low-income housing",
+   "originalId": "p63-wb-indonesia-homes",
+   "source": {
+    "file": "data/inbox/2026-12-phase-63/sources.json",
+    "locator": "id=p63-wb-indonesia-homes"
+   }
+  },
+  {
+   "id": "study:pf2-cooling-centre-reach",
+   "collection": "study",
+   "type": "study",
+   "label": "Accessibility of cooling centers to heat-vulnerable populations in New York State",
+   "originalId": "pf2-cooling-centre-reach",
+   "source": {
+    "file": "data/inbox/2026-12-pmc-frontiers-2/sources.json",
+    "locator": "id=pf2-cooling-centre-reach"
+   }
+  },
+  {
+   "id": "study:p63-ev-europe",
+   "collection": "study",
+   "type": "study",
+   "label": "The effectiveness of heat prevention plans in reducing heat-related mortality across Europe",
+   "originalId": "p63-ev-europe",
+   "source": {
+    "file": "data/inbox/2026-12-phase-63/sources.json",
+    "locator": "id=p63-ev-europe"
+   }
+  },
+  {
+   "id": "study:p63-ev-adelaide",
+   "collection": "study",
+   "type": "study",
+   "label": "Evaluation of a heat warning system in Adelaide, South Australia, using case-series analysis",
+   "originalId": "p63-ev-adelaide",
+   "source": {
+    "file": "data/inbox/2026-12-phase-63/sources.json",
+    "locator": "id=p63-ev-adelaide"
+   }
+  },
+  {
+   "id": "study:p63-ev-sandiego",
+   "collection": "study",
+   "type": "study",
+   "label": "Heat alerts and emergency department utilization: evidence from San Diego County, California",
+   "originalId": "p63-ev-sandiego",
+   "source": {
+    "file": "data/inbox/2026-12-phase-63/sources.json",
+    "locator": "id=p63-ev-sandiego"
+   }
+  },
+  {
+   "id": "study:p63-ev-germany",
+   "collection": "study",
+   "type": "study",
+   "label": "Effectiveness of heat alerts in preventing mortality in 15 German cities",
+   "originalId": "p63-ev-germany",
+   "source": {
+    "file": "data/inbox/2026-12-phase-63/sources.json",
+    "locator": "id=p63-ev-germany"
+   }
+  },
+  {
+   "id": "study:p63-ev-montreal",
+   "collection": "study",
+   "type": "study",
+   "label": "Evaluating Montreal's heat action plan with a difference-in-differences design",
+   "originalId": "p63-ev-montreal",
+   "source": {
+    "file": "data/inbox/2026-12-phase-63/sources.json",
+    "locator": "id=p63-ev-montreal"
+   }
+  },
+  {
+   "id": "study:p63-ev-korea",
+   "collection": "study",
+   "type": "study",
+   "label": "The use of a quasi-experimental study on the mortality effect of a heat wave warning system in Korea",
+   "originalId": "p63-ev-korea",
+   "source": {
+    "file": "data/inbox/2026-12-phase-63/sources.json",
+    "locator": "id=p63-ev-korea"
+   }
+  },
+  {
+   "id": "organisations:bangkokmetropolitanadmin",
+   "collection": "organisations",
+   "type": "actor",
+   "label": "Bangkok Metropolitan Administration",
+   "originalId": "bangkokmetropolitanadmin",
+   "source": {
+    "file": "data/core/ORGANISATIONS.json",
+    "locator": "[id=bangkokmetropolitanadmin]"
+   }
+  },
+  {
+   "id": "city_ecosystem_activities:bangkok/bk-centres",
+   "collection": "city_ecosystem_activities",
+   "type": "project",
+   "label": "Cooling centres, relief points and water stations",
+   "originalId": "bangkok/bk-centres",
+   "source": {
+    "file": "data/city-ecosystems/bangkok.json",
+    "locator": "activities[id=bk-centres]"
+   }
+  },
+  {
+   "id": "study:hr-esc-118",
+   "collection": "study",
+   "type": "study",
+   "label": "How are Indian cities adapting to extreme heat? Insights on heat risk governance and incremental adaptation from ten urban Heat Action Plans",
+   "originalId": "hr-esc-118",
+   "source": {
+    "file": "data/inbox/2026-12-escap-heat/sources.json",
+    "locator": "id=hr-esc-118"
+   }
+  },
+  {
+   "id": "study:pf-cccp-ap",
+   "collection": "study",
+   "type": "study",
+   "label": "Building heat resilience through district-wide training of frontline health workers in India: a pre-post evaluation of the climate care champions programme in Ananthapuramu district",
+   "originalId": "pf-cccp-ap",
+   "source": {
+    "file": "data/inbox/2026-12-pmc-frontiers/sources.json",
+    "locator": "id=pf-cccp-ap"
+   }
+  },
+  {
+   "id": "organisations:igsss",
+   "collection": "organisations",
+   "type": "actor",
+   "label": "Indo-Global Social Service Society (IGSSS)",
+   "originalId": "igsss",
+   "source": {
+    "file": "data/core/ORGANISATIONS.json",
+    "locator": "[id=igsss]"
+   }
+  },
+  {
+   "id": "city_ecosystem_activities:delhi/del-igsss-panels",
+   "collection": "city_ecosystem_activities",
+   "type": "project",
+   "label": "Wall panel pilot in thirty homes",
+   "originalId": "delhi/del-igsss-panels",
+   "source": {
+    "file": "data/city-ecosystems/delhi.json",
+    "locator": "activities[id=del-igsss-panels]"
+   }
+  },
+  {
+   "id": "study:h2-cdri-nepal",
+   "collection": "study",
+   "type": "study",
+   "label": "Urban Cooling: Green Spaces and Water Bodies' Effectiveness in Nepal",
+   "originalId": "h2-cdri-nepal",
+   "source": {
+    "file": "data/inbox/2026-12-heat-orgs-2/sources.json",
+    "locator": "id=h2-cdri-nepal"
+   }
+  },
+  {
+   "id": "study:pf-heat-ed-karachi",
+   "collection": "study",
+   "type": "study",
+   "label": "Improvement in the diagnosis and practices of emergency healthcare providers for heat emergencies after HEAT (heat emergency awareness & treatment) an educational intervention: a multicenter quasi-experimental study",
+   "originalId": "pf-heat-ed-karachi",
+   "source": {
+    "file": "data/inbox/2026-12-pmc-frontiers/sources.json",
+    "locator": "id=pf-heat-ed-karachi"
+   }
+  },
+  {
+   "id": "study:pf2-ca-ac-svi",
+   "collection": "study",
+   "type": "study",
+   "label": "The effects of residential air conditioning and social vulnerability on heat-related hospitalizations in California",
+   "originalId": "pf2-ca-ac-svi",
+   "source": {
+    "file": "data/inbox/2026-12-pmc-frontiers-2/sources.json",
+    "locator": "id=pf2-ca-ac-svi"
+   }
+  },
+  {
+   "id": "organisations:iucn",
+   "collection": "organisations",
+   "type": "actor",
+   "label": "International Union for Conservation of Nature (IUCN)",
+   "originalId": "iucn",
+   "source": {
+    "file": "data/core/ORGANISATIONS.json",
+    "locator": "[id=iucn]"
+   }
+  },
+  {
+   "id": "city_ecosystem_activities:bengaluru/blr-deft",
+   "collection": "city_ecosystem_activities",
+   "type": "project",
+   "label": "An ecosystem-based adaptation tool for Bengaluru",
+   "originalId": "bengaluru/blr-deft",
+   "source": {
+    "file": "data/city-ecosystems/bengaluru.json",
+    "locator": "activities[id=blr-deft]"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "p63-ev-us",
+   "kind": "staged",
+   "title": "Effectiveness of heat alerts in 2,817 counties of the United States",
+   "publisher": "Environment International",
+   "year": 2021,
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11549953/fullTextXML",
+   "batch": "2026-12-phase-63",
+   "checked": "passed"
+  },
+  {
+   "id": "pf2-cooling-centre-lab",
+   "kind": "staged",
+   "title": "Efficacy of Cooling Centers for Mitigating Physiological Strain in Older Adults during Daylong Heat Exposure: A Laboratory-Based Heat Wave Simulation",
+   "publisher": "Environmental Health Perspectives",
+   "year": 2023,
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10234508/fullTextXML",
+   "batch": "2026-12-pmc-frontiers-2",
+   "checked": "passed"
+  },
+  {
+   "id": "pf-hap-eight-cities",
+   "kind": "staged",
+   "title": "Heat action plans in eight Indian cities: Knowledge gaps & opportunities for intersectoral heat governance",
+   "publisher": "Indian Journal of Medical Research",
+   "year": 2025,
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12744582/fullTextXML",
+   "batch": "2026-12-pmc-frontiers",
+   "checked": "passed"
+  },
+  {
+   "id": "src-lk-karachi-heat-education",
+   "kind": "staged",
+   "title": "Impact of community education on heat-related health outcomes and heat literacy among low-income communities in Karachi, Pakistan: a randomised controlled trial",
+   "publisher": "BMJ Global Health",
+   "year": 2026,
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8804631/fullTextXML",
+   "batch": "2026-11-lk-wave2-south-asia",
+   "checked": "passed"
+  },
+  {
+   "id": "pf-rmg-crossover",
+   "kind": "staged",
+   "title": "Sustainable cooling strategies for workers in the ready-made garment factory industry in Bangladesh under simulated extreme heat: a randomised crossover trial",
+   "publisher": "The Lancet Planetary Health",
+   "year": 2025,
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7618560/fullTextXML",
+   "batch": "2026-12-pmc-frontiers",
+   "checked": "passed"
+  },
+  {
+   "id": "src-ce-dha-ah",
+   "kind": "staged",
+   "title": "The Bangladesh Red Crescent Society activates its Early Action Protocol for Heatwaves in Dhaka",
+   "publisher": "Anticipation Hub",
+   "year": 2024,
+   "url": "https://anticipation-hub.org/news/the-bangladesh-red-crescent-society-activates-its-early-action-protocol-for-heatwaves-in-dhaka",
+   "batch": "2026-11-city-ecosystems",
+   "checked": "passed"
+  },
+  {
+   "id": "src-ce-ahm-dte",
+   "kind": "staged",
+   "title": "Beyond the thermometer: Ahmedabad uses cool roofs, misting bus stops and heat insurance for climate resilience",
+   "publisher": "Down To Earth",
+   "year": 2025,
+   "url": "https://www.downtoearth.org.in/climate-change/beyond-the-thermometer-ahmedabad-uses-cool-roofs-misting-bus-stops-heat-insurance-for-climate-resilience",
+   "batch": "2026-11-city-ecosystems",
+   "checked": "passed"
+  },
+  {
+   "id": "src-ce-ahm-nrdc",
+   "kind": "staged",
+   "title": "New Cool Roof Programs in India: Ahmedabad (Part 2)",
+   "publisher": "NRDC",
+   "year": 2019,
+   "url": "https://www.nrdc.org/bio/anjali-jaiswal/new-cool-roof-programs-india-ahmedabad-part-2",
+   "batch": "2026-11-city-ecosystems",
+   "checked": "passed"
+  },
+  {
+   "id": "src-blr-migration-story",
+   "kind": "staged",
+   "title": "Air coolers, ORS and medical aid: Outdoor workers in India find rare relief from heat",
+   "publisher": "The Migration Story",
+   "year": 2026,
+   "url": "https://themigrationstory.com/?p=19496",
+   "batch": "2026-11-bengaluru-ecosystem",
+   "checked": "passed"
+  },
+  {
+   "id": "src-ce-hyd-nrdc18",
+   "kind": "staged",
+   "title": "Keeping It Cool: Models for City Cool Roof Programs",
+   "publisher": "NRDC",
+   "year": 2018,
+   "url": "https://www.nrdc.org/bio/anjali-jaiswal/keeping-it-cool-models-city-cool-roof-programs",
+   "batch": "2026-11-city-ecosystems",
+   "checked": "passed"
+  },
+  {
+   "id": "p63-cg-nepal-maize",
+   "kind": "staged",
+   "title": "Impact of adoption of heat-stress tolerant maize hybrid on yield and profitability: evidence from Terai region of Nepal",
+   "publisher": "Frontiers in Sustainable Food Systems",
+   "year": 2023,
+   "url": "https://doi.org/10.3389/fsufs.2023.1101717",
+   "batch": "2026-12-phase-63",
+   "checked": "passed"
+  },
+  {
+   "id": "p63-wb-indonesia-homes",
+   "kind": "staged",
+   "title": "Thermal resilience by design: combatting extreme heat with passive design solutions for low-income housing",
+   "publisher": "World Bank",
+   "year": 2025,
+   "url": "https://documents1.worldbank.org/curated/en/099101325100012491/pdf/P179408-8be195bb-5c2f-4f8e-9373-8eac56af3ab9.pdf",
+   "batch": "2026-12-phase-63",
+   "checked": "passed"
+  },
+  {
+   "id": "pf2-cooling-centre-reach",
+   "kind": "staged",
+   "title": "Accessibility of cooling centers to heat-vulnerable populations in New York State",
+   "publisher": "Journal of Transport & Health",
+   "year": 2019,
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11157955/fullTextXML",
+   "batch": "2026-12-pmc-frontiers-2",
+   "checked": "passed"
+  },
+  {
+   "id": "p63-ev-europe",
+   "kind": "staged",
+   "title": "The effectiveness of heat prevention plans in reducing heat-related mortality across Europe",
+   "publisher": "Environmental Research Letters",
+   "year": 2025,
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12724396/fullTextXML",
+   "batch": "2026-12-phase-63",
+   "checked": "passed"
+  },
+  {
+   "id": "p63-ev-adelaide",
+   "kind": "staged",
+   "title": "Evaluation of a heat warning system in Adelaide, South Australia, using case-series analysis",
+   "publisher": "BMJ Open",
+   "year": 2016,
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4964181/fullTextXML",
+   "batch": "2026-12-phase-63",
+   "checked": "passed"
+  },
+  {
+   "id": "p63-ev-sandiego",
+   "kind": "staged",
+   "title": "Heat alerts and emergency department utilization: evidence from San Diego County, California",
+   "publisher": "Environmental Health",
+   "year": 2026,
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13711694/fullTextXML",
+   "batch": "2026-12-phase-63",
+   "checked": "passed"
+  },
+  {
+   "id": "p63-ev-germany",
+   "kind": "staged",
+   "title": "Effectiveness of heat alerts in preventing mortality in 15 German cities",
+   "publisher": "Environment International",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40882423/",
+   "batch": "2026-12-phase-63",
+   "checked": "passed"
+  },
+  {
+   "id": "p63-ev-montreal",
+   "kind": "staged",
+   "title": "Evaluating Montreal's heat action plan with a difference-in-differences design",
+   "publisher": "Environmental Health Perspectives",
+   "year": 2016,
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5089885/fullTextXML",
+   "batch": "2026-12-phase-63",
+   "checked": "passed"
+  },
+  {
+   "id": "p63-ev-korea",
+   "kind": "staged",
+   "title": "The use of a quasi-experimental study on the mortality effect of a heat wave warning system in Korea",
+   "publisher": "International Journal of Environmental Research and Public Health",
+   "year": 2019,
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6617315/fullTextXML",
+   "batch": "2026-12-phase-63",
+   "checked": "passed"
+  },
+  {
+   "id": "src-ce-bk-255",
+   "kind": "staged",
+   "title": "Bangkok opens over 250 cooling centres as extreme heat grips Thai capital",
+   "publisher": "Eco-Business",
+   "year": 2024,
+   "url": "https://www.eco-business.com/news/bangkok-opens-over-250-cooling-centres-as-extreme-heat-grips-thai-capital/",
+   "batch": "2026-11-city-ecosystems",
+   "checked": "passed"
+  },
+  {
+   "id": "hr-esc-118",
+   "kind": "staged",
+   "title": "How are Indian cities adapting to extreme heat? Insights on heat risk governance and incremental adaptation from ten urban Heat Action Plans",
+   "publisher": "Singh, C., and others; ESCAP, Asia-Pacific Disaster Report 2025, bibliography",
+   "year": 2024,
+   "url": "https://doi.org/10.1371/journal.pclm.0000484",
+   "batch": "2026-12-escap-heat",
+   "checked": "passed"
+  },
+  {
+   "id": "pf-cccp-ap",
+   "kind": "staged",
+   "title": "Building heat resilience through district-wide training of frontline health workers in India: a pre-post evaluation of the climate care champions programme in Ananthapuramu district",
+   "publisher": "BMJ Public Health",
+   "year": 2026,
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13331097/fullTextXML",
+   "batch": "2026-12-pmc-frontiers",
+   "checked": "passed"
+  },
+  {
+   "id": "src-ce-del-mongabay",
+   "kind": "staged",
+   "title": "When heat rises, incomes fall for the informal workforce",
+   "publisher": "Mongabay India",
+   "year": 2025,
+   "url": "https://india.mongabay.com/2025/01/when-heat-rises-incomes-fall-for-the-informal-workforce/",
+   "batch": "2026-11-city-ecosystems",
+   "checked": "passed"
+  },
+  {
+   "id": "h2-cdri-nepal",
+   "kind": "staged",
+   "title": "Urban Cooling: Green Spaces and Water Bodies' Effectiveness in Nepal",
+   "publisher": "Coalition for Disaster Resilient Infrastructure (CDRI) (Fellowship Programme)",
+   "year": 2025,
+   "url": "https://cdri.world/fellowship/urban-cooling-green-spaces-and-water-bodies-effectiveness-in-nepal/",
+   "batch": "2026-12-heat-orgs-2",
+   "checked": "passed"
+  },
+  {
+   "id": "pf-heat-ed-karachi",
+   "kind": "staged",
+   "title": "Improvement in the diagnosis and practices of emergency healthcare providers for heat emergencies after HEAT (heat emergency awareness & treatment) an educational intervention: a multicenter quasi-experimental study",
+   "publisher": "BMC Emergency Medicine",
+   "year": 2023,
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9890699/fullTextXML",
+   "batch": "2026-12-pmc-frontiers",
+   "checked": "passed"
+  },
+  {
+   "id": "pf2-ca-ac-svi",
+   "kind": "staged",
+   "title": "The effects of residential air conditioning and social vulnerability on heat-related hospitalizations in California",
+   "publisher": "Environment International",
+   "year": 2025,
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12519414/fullTextXML",
+   "batch": "2026-12-pmc-frontiers-2",
+   "checked": "passed"
+  },
+  {
+   "id": "src-blr-cstep-deft",
+   "kind": "staged",
+   "title": "Developing an Ecosystem-based Adaptation Feasibility Tool (DEFT)",
+   "publisher": "CSTEP",
+   "year": 2025,
+   "url": "https://cstep.in/projects/developing-an-ecosystem-based-adaptation-feasibility-tool-deft/",
+   "batch": "2026-11-bengaluru-ecosystem",
+   "checked": "passed"
+  }
+ ]
+}

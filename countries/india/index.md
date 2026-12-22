@@ -876,5 +876,27 @@ Developments in India tracked on Signals, newest first, with the furthest step e
 
 [All 25 for India on Signals](https://beattheheat.asia/signals/?place=india) · [24 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
 
+## What the evidence connects
+
+About [Heat action plan](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000131/)
+
+### Eight city heat action plans in India were studied by reading them against the elements WHO recommends.
+
+**What it does not show.** It read what plans say, not what was carried out or whether anyone was protected. This says where the measure was studied; it is not a statement that the measure works.
+
+Plans as published when the 2025 study read them. Source: [Heat action plans in eight Indian cities: Knowledge gaps & opportunities for intersectoral heat governance](https://europepmc.org/article/PMC/PMC12744582), Indian Journal of Medical Research, 2025; methods and results. [How this statement is recorded](https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-plan-eight-cities/).
+
+What does your city's own plan say, and who pays for it? [India's heat action plans on file](https://beattheheat.asia/resources/heat-action-plans/india/)
+
+About [Heat action plan](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000131/)
+
+### Ten urban heat action plans in India were studied for how heat risk is governed.
+
+**What it does not show.** It read plans, not delivery or outcomes. This says where the measure was studied; it is not a statement that the measure works.
+
+Plans read for the 2024 study. Source: [How are Indian cities adapting to extreme heat? Insights on heat risk governance and incremental adaptation from ten urban Heat Action Plans](https://doi.org/10.1371/journal.pclm.0000484), Singh, C., and others; ESCAP, Asia-Pacific Disaster Report 2025, bibliography, 2024; title. [How this statement is recorded](https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-plan-ten-cities/).
+
+Who decides, who pays and who carries it out? [Assess a heat investment](https://beattheheat.asia/plan/investment/)
+
 ---
 Human edition: https://beattheheat.asia/countries/india/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

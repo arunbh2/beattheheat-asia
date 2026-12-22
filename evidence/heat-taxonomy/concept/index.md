@@ -5,7 +5,7 @@ Licence: CC BY 4.0
 
 > Every term in the Heat Taxonomy, from A to Z.
 
-[Working edition 0.1.0-beta.5, 2026-12-20](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.6, 2026-12-22](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 # Every term, A to Z
 

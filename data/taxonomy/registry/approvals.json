@@ -235,6 +235,16 @@
     }
    ],
    "checks": "activation notice tx62c-bd032-act (batch 2026-12-taxonomy-d0062): every expected term found by verify-sources.yml through tools/source-gate.js found(); predicate signature and activation rules (tools/taxonomy/graph-schema-62a.js activationRules); statement fingerprint (tools/taxonomy/lib.js statementHash); the owner did not perform source verification or second coding"
+  },
+  "D-0063": {
+   "date": "2026-12-22",
+   "scope": "29 evidence statements from packet e6390d06c6c3a016",
+   "by": "the site owner (non-personal record)"
+  },
+  "D-0064": {
+   "date": "2026-12-22",
+   "scope": "One evidence statement: indoor heat in the Kolkata slum homes studied, with Dwelling as subject",
+   "by": "the site owner (non-personal record)"
   }
  },
  "concepts": {
@@ -9795,6 +9805,156 @@
    "decision": "D-0062",
    "kind": "qualifier",
    "hash": "b6d76300896749dec41483c5fe09a54b474c21527eea3fc2cf22a5679077bd79"
+  },
+  "assertion:h63c-01": {
+   "kind": "statement",
+   "hash": "a9fa7cfe549b725247b00cb5559af940e14671cd27376fab75158c2676ac970a",
+   "decision": "D-0063"
+  },
+  "assertion:c64-cool-lab": {
+   "kind": "statement",
+   "hash": "62685b995ec3f9d624978da8034604e8211a247759cc39c50233199b050fe64f",
+   "decision": "D-0063"
+  },
+  "assertion:c64-plan-eight-cities": {
+   "kind": "statement",
+   "hash": "4a010ca57d684b523f0f3ca6600cb0e41ffdc7d8b57b2038f9ce441a30e8d852",
+   "decision": "D-0063"
+  },
+  "assertion:h63c-03": {
+   "kind": "statement",
+   "hash": "defa46a5635a1ebe55d71284008bd9d0285bd5aa9e94965b2e08966eea88caf0",
+   "decision": "D-0063"
+  },
+  "assertion:c64-educ-karachi": {
+   "kind": "statement",
+   "hash": "00e605cc28d7d3362ce9248dc67d19992c61122a62c53ea981ca24e763316017",
+   "decision": "D-0063"
+  },
+  "assertion:c64-fan-rmg": {
+   "kind": "statement",
+   "hash": "46490dd4a1e9b10221454b72440a5a7c65820527985ede49cd773a1ce75ddae9",
+   "decision": "D-0063"
+  },
+  "assertion:c64-fin-dha-eap": {
+   "kind": "statement",
+   "hash": "72b35f1dcacc86cb7b31d4bc36030ff82337bfa7d1d1df20bc02901453535fde",
+   "decision": "D-0063"
+  },
+  "assertion:c64-impl-ahm-busstop": {
+   "kind": "statement",
+   "hash": "ae89dc3dfed88b00e3787e9661369d64301643c606758c548cc1363b964855e1",
+   "decision": "D-0063"
+  },
+  "assertion:c64-impl-ahm-roofs": {
+   "kind": "statement",
+   "hash": "aa65c116cbac36dddb172c7c6a685acf6160b79c5e77ba0eb17c9449742c4e12",
+   "decision": "D-0063"
+  },
+  "assertion:c64-impl-blr-centres": {
+   "kind": "statement",
+   "hash": "27163682511c545cb0de26969a1fa5670ba688914bf50e1e042e47b72d540694",
+   "decision": "D-0063"
+  },
+  "assertion:c64-impl-hyd-roofs": {
+   "kind": "statement",
+   "hash": "d4e69e1f3d3bf78d947dd611630dd58edf368300332c2764aff8517483dfc464",
+   "decision": "D-0063"
+  },
+  "assertion:c64-maize-nepal": {
+   "kind": "statement",
+   "hash": "dbfaf27141f966b23875d63038ba147665d871a781da7c7011816b1c545ab56f",
+   "decision": "D-0063"
+  },
+  "assertion:c64-roof-indonesia": {
+   "kind": "statement",
+   "hash": "f517c18945f56941318a2db759a95e2efbfffc830631eca0a17643010bb91b09",
+   "decision": "D-0063"
+  },
+  "assertion:c64-cool-reach": {
+   "kind": "statement",
+   "hash": "f63690ae757636f9e8b3f64a20ffbbde9951431af590975c0cfbc5867bd27bd0",
+   "decision": "D-0063"
+  },
+  "assertion:c64-plan-europe": {
+   "kind": "statement",
+   "hash": "0db9f047bad72c22d9fe26a5877f1f1b4c8d42079659d336d7432337ffecb133",
+   "decision": "D-0063"
+  },
+  "assertion:c64-warn-adelaide": {
+   "kind": "statement",
+   "hash": "f9631aa6baf7cd35424335c74c34e9ca781c46fcb7d3cea79822aeeee3512f7b",
+   "decision": "D-0063"
+  },
+  "assertion:c64-warn-sandiego": {
+   "kind": "statement",
+   "hash": "2d1ad7c61c7ce3ad16b0fc6b68fe8aff8368aecc6c21e1829601955614ccb447",
+   "decision": "D-0063"
+  },
+  "assertion:h63c-02": {
+   "kind": "statement",
+   "hash": "c44b8642a1da246d5fadf9ab4914db0e2b718407a0d61acada2711cbab13d11e",
+   "decision": "D-0063"
+  },
+  "assertion:h63c-04": {
+   "kind": "statement",
+   "hash": "5970ffa9438a183e0873201f7fd033615b7a15dc3282edaaecf3d6fe77b76340",
+   "decision": "D-0063"
+  },
+  "assertion:h63c-05": {
+   "kind": "statement",
+   "hash": "4bb7e029cb35eed27de9c8d7e872159080cdf0a3cef791e4365019301b1a4575",
+   "decision": "D-0063"
+  },
+  "assertion:c64-impl-bkk-centres": {
+   "kind": "statement",
+   "hash": "d6ae9d32902b1a890c4bbc5e4c22487f420a03397edcffb5c302ef2ce1248d44",
+   "decision": "D-0063"
+  },
+  "assertion:c64-plan-ten-cities": {
+   "kind": "statement",
+   "hash": "f1af860540c2e167de8a5cdb8a22ae1b0b674fba3f3d5db133ae477cbe072191",
+   "decision": "D-0063"
+  },
+  "assertion:c64-train-cccp": {
+   "kind": "statement",
+   "hash": "ba7a8654e7ad40ab8a0e32190bb15116fa254500a35f1e1be043814fbdda8090",
+   "decision": "D-0063"
+  },
+  "assertion:c64-for-blr-centres": {
+   "kind": "statement",
+   "hash": "66b2a898aecc2d1fa526fb214f12970bb8f378b2b711d746546fa8c1ccbe442b",
+   "decision": "D-0063"
+  },
+  "assertion:c64-impl-del-panels": {
+   "kind": "statement",
+   "hash": "61df684d83a8b134542262e807c700c3595af61c19853f0f18ac7799276ff5dc",
+   "decision": "D-0063"
+  },
+  "assertion:c64-nature-nepal": {
+   "kind": "statement",
+   "hash": "39825d8361d7c5aed2fcd1b28887eee6d456795b4107d4aaa9d48100ed244ebc",
+   "decision": "D-0063"
+  },
+  "assertion:c64-train-ed-karachi": {
+   "kind": "statement",
+   "hash": "f17ff1d64c5f29fb6bb87e6a0327e3468b1dd72f906d2d13821808454695e3f9",
+   "decision": "D-0063"
+  },
+  "assertion:c64-ac-california": {
+   "kind": "statement",
+   "hash": "bb9ef25f31c4b8f30cd570c63d563c9ab0c551973ec06efda00dd6e396a2a766",
+   "decision": "D-0063"
+  },
+  "assertion:c64-fin-blr-deft": {
+   "kind": "statement",
+   "hash": "53c3a1c728d6d48716a3c474f6041c256a48406be5f11b8134b3c58e11856a6f",
+   "decision": "D-0063"
+  },
+  "assertion:c64-kolkata-homes": {
+   "kind": "statement",
+   "hash": "65abaf9d476a7aa1b13e3fc6a329d37c0c70147f17859875d93f69b6ec56e9fa",
+   "decision": "D-0064"
   }
  }
 }

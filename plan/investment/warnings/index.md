@@ -305,5 +305,25 @@ The protocol is built from the steps above and marked as a draft for local appro
 
 What else is recorded about heat in Bangladesh? [Bangladesh country page](https://beattheheat.asia/countries/bangladesh/)
 
+About [Heat early warning service](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000122/)
+
+### South Korea's heat warning system was studied against deaths in seven cities.
+
+**What it does not show.** No evidence of fewer deaths overall; results differ by group. The statement says where the service was studied; it is not a statement that it lowers deaths, exposure or illness.
+
+2009 to 2014. Source: [The use of a quasi-experimental study on the mortality effect of a heat wave warning system in Korea](https://europepmc.org/article/PMC/PMC6617315), International Journal of Environmental Research and Public Health, 2019; abstract. [How this statement is recorded](https://beattheheat.asia/evidence/heat-taxonomy/assertion/h63c-05/).
+
+Some studies found fewer deaths and others found none avoided. How do they compare? [The studies, side by side](https://beattheheat.asia/plan/investment/warnings/#do-warnings-save-lives)
+
+About [Heat early warning service](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000122/)
+
+### Heat alerts in 2,817 United States counties were studied against deaths and hospital stays among older people.
+
+**What it does not show.** An association in one country among older insured people; hospital stays may rise because more people seek care. The statement says where the service was studied; it is not a statement that it lowers deaths, exposure or illness.
+
+2006 to 2016. Source: [Effectiveness of heat alerts in 2,817 counties of the United States](https://europepmc.org/article/PMC/PMC11549953), Environment International, 2021; abstract. [How this statement is recorded](https://beattheheat.asia/evidence/heat-taxonomy/assertion/h63c-01/).
+
+Who gets the message, and cannot act on it? [Follow a warning from alert to action](https://beattheheat.asia/plan/investment/warnings/#who-does-what-by-when)
+
 ---
 Human edition: https://beattheheat.asia/plan/investment/warnings/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

@@ -1,0 +1,308 @@
+id,sourceId,locator
+CS-C-000001,site:data/core/GLOSSARY.json,id=heatwave
+CS-C-000002,src-hv-s8,"term: ""WMO-No. 1142"""
+CS-C-000002,ch-mh-plan,a term in the source's own language
+CS-C-000002,site:data/core/GLOSSARY.json,id=heatwave
+CS-C-000003,ccs-iied-indoor,"term: ""do not cool down, even during the night"""
+CS-C-000003,site:data/core/GLOSSARY.json,id=hotnights
+CS-C-000004,site:data/core/GLOSSARY.json,id=dryhumid
+CS-C-000004,site:data/core/GLOSSARY.json,id=wetbulb
+CS-C-000005,site:data/core/GLOSSARY.json,id=dryhumid
+CS-C-000006,site:data/core/LOOPS.json,id=soil
+CS-C-000007,site:data/core/GLOSSARY.json,id=uhi
+CS-C-000007,site:data/core/GLOSSARY.json,id=homeheat
+CS-C-000008,src-lk-wb-unlivable,"term: ""cool city spaces through wind, shade, and urban design"""
+CS-C-000008,site:data/core/GLOSSARY.json,id=uhi
+CS-C-000009,ccs-iied-indoor,"term: ""could be 9oC higher than external temperatures"""
+CS-C-000009,site:data/core/GLOSSARY.json,id=homeheat
+CS-C-000010,uhr-cse-toolkit,"term: ""mean radiant temperature (MRT)"""
+CS-C-000010,site:data/core/GLOSSARY.json,id=mrt
+CS-C-000011,site:data/core/GLOSSARY.json,id=gridheat
+CS-C-000011,site:data/core/LOOPS.json,id=energywater
+CS-C-000012,src-fh-niosh-crit,"term: ""Hot Environments"""
+CS-C-000012,site:research/2026-12/kiln-heat/claims.json,brick kiln guide claims
+CS-C-000013,site:data/core/GLOSSARY.json,id=airtemp
+CS-C-000014,site:data/core/GLOSSARY.json,id=airtemp
+CS-C-000014,uhr-cse-toolkit,"term: ""air temperature remains unchanged"""
+CS-C-000015,site:data/core/LIVE_LEVELS.json,levels
+CS-C-000015,ch-mh-plan,a term in the source's own language
+CS-C-000016,site:data/site/heat-futures.json,hot nights (Tmin > 26 °C)
+CS-C-000017,ch-mh-plan,a term in the source's own language
+CS-C-000017,site:data/core/GLOSSARY.json,id=heatwave
+CS-C-000018,uhr-cse-delhi,"term: ""Landsat"""
+CS-C-000018,site:data/core/GLOSSARY.json,id=lst
+CS-C-000019,uhr-cse-toolkit,"term: ""mean radiant temperature (MRT)"""
+CS-C-000019,site:data/core/GLOSSARY.json,id=mrt
+CS-C-000020,fin-2015-ph-ic-cl53-microagri,"term: ""Relative humidity (percentage)"""
+CS-C-000021,site:data/core/GLOSSARY.json,id=heatstress
+CS-C-000022,site:data/core/GLOSSARY.json,id=wetbulb
+CS-C-000022,site:wet-bulb-wall/wetbulb-core.js,ASHRAE psychrometric equations
+CS-C-000023,ch-bom-wbgt,"term: ""0.567"""
+CS-C-000023,site:data/core/GLOSSARY.json,id=wbgt
+CS-C-000024,gc-r136,"term: ""An introduction to the Universal Thermal"""
+CS-C-000024,site:data/site/heat-indices-cities.json,UTCI by approximation
+CS-C-000025,w3a-pagasa,"term: ""High-resolution, gridded heat index information"""
+CS-C-000025,site:data/core/GLOSSARY.json,id=heatindex
+CS-C-000026,ccs-iied-indoor,"term: ""could be 9oC higher than external temperatures"""
+CS-C-000028,site:urban-heat-risk/uhr-core.js,shade person-time
+CS-C-000029,site:data/core/ACTION_SETTINGS.json,six settings
+CS-C-000030,site:data/core/ACTION_SETTINGS.json,id=homes
+CS-C-000031,site:data/core/GLOSSARY.json,id=kitchenheat
+CS-C-000032,site:data/core/ACTION_SETTINGS.json,id=work
+CS-C-000033,site:home-is-also-the-workplace/index.html,page
+CS-C-000033,site:data/site/equity-taxonomy.json,id=p-homebased
+CS-C-000034,ccs-wiego-pb34,"term: ""heat protection (shade, water, rest spaces) absent from vending zone planning"""
+CS-C-000034,site:market-heat/index.html,guide
+CS-C-000035,uhr-cse-toolkit,"term: ""Simulation Toolkit"""
+CS-C-000035,site:data/core/ACTION_SETTINGS.json,id=neighbourhoods
+CS-C-000036,site:construction-heat/index.html,guide
+CS-C-000037,site:cotton-and-heat/index.html,value chain by stage
+CS-C-000038,site:factory-heat/index.html,guide
+CS-C-000039,site:kiln-heat/index.html,guide
+CS-C-000040,site:data/core/ACTION_SETTINGS.json,id=schools
+CS-C-000041,site:data/core/ACTION_SETTINGS.json,id=clinics
+CS-C-000042,site:data/core/ACTION_SETTINGS.json,id=neighbourhoods
+CS-C-000043,site:data/site/equity-taxonomy.json,people
+CS-C-000044,site:data/site/equity-taxonomy.json,id=p-children
+CS-C-000045,site:data/site/equity-taxonomy.json,id=p-older
+CS-C-000045,site:data/core/AT_RISK.json,id=older
+CS-C-000046,site:data/site/equity-taxonomy.json,id=p-pregnancy
+CS-C-000046,src-fh-c183,"term: ""breastfeed"""
+CS-C-000047,site:data/site/equity-taxonomy.json,id=p-disability
+CS-C-000047,dh-pwd-sysreview,"term: ""higher rates of injury, heat-related illness, functional impairment, heart disease, mental disorders, and mortality"""
+CS-C-000048,site:data/core/AT_RISK.json,id=workers
+CS-C-000049,w3a-pagasa,"term: ""outdoor workers, such as traffic enforcers and street sweepers, are provided heat breaks"""
+CS-C-000050,csd9-ilo-informal,"term: ""61 per cent"""
+CS-C-000050,site:data/site/equity-taxonomy.json,id=p-informal
+CS-C-000051,ccs-wiego-pb34,"term: ""heat protection (shade, water, rest spaces) absent from vending zone planning"""
+CS-C-000051,src-mh-wiego-bkk,"term: ""Bangkok"""
+CS-C-000052,site:data/site/equity-taxonomy.json,id=p-homebased
+CS-C-000053,site:data/site/equity-taxonomy.json,id=p-migrant
+CS-C-000054,site:data/core/AT_RISK.json,id=farmers
+CS-C-000055,site:data/site/equity-taxonomy.json,id=p-carers
+CS-C-000055,src-ct-bc-women,"term: ""unpaid domestic/care work"""
+CS-C-000056,site:data/site/equity-taxonomy.json,id=p-gender
+CS-C-000056,src-ct-bc-women,"term: ""300 BCI women cotton farmers"""
+CS-C-000057,site:data/site/equity-taxonomy.json,id=p-tenants
+CS-C-000057,site:data/core/AT_RISK.json,id=settlements
+CS-C-000058,tx-ipcc-ar6-wg2-gloss,"term: ""The propensity or predisposition to be adversely affected"""
+CS-C-000058,site:data/core/AT_RISK_BARRIERS.json,barriers
+CS-C-000059,site:data/core/LOOPS.json,id=energypoverty
+CS-C-000060,site:data/site/equity-taxonomy.json,id=v-sanitation
+CS-C-000061,site:data/site/equity-taxonomy.json,id=v-tenure
+CS-C-000061,site:living-knowledge/lk-core.js,CONDITION tenure
+CS-C-000062,src-ct-bc-women,"term: ""unpaid domestic/care work"""
+CS-C-000062,site:living-knowledge/lk-core.js,CONDITION household
+CS-C-000063,site:living-knowledge/lk-core.js,CONDITION income
+CS-C-000063,site:data/site/equity-taxonomy.json,id=v-earnings
+CS-C-000064,site:data/site/equity-taxonomy.json,id=v-access
+CS-C-000064,src-gl-l1-s1,"term: ""caregiver-supported communication"""
+CS-C-000065,site:data/site/equity-taxonomy.json,id=v-participation
+CS-C-000066,ccs-iied-indoor,"term: ""could be 9oC higher than external temperatures"""
+CS-C-000067,site:living-knowledge/lk-core.js,CONDITION information
+CS-C-000067,src-gl-l1-s1,"term: ""caregiver-supported communication"""
+CS-C-000068,site:data/site/equity-taxonomy.json,id=v-workrest
+CS-C-000069,dh-pwd-sysreview,"term: ""higher rates of injury, heat-related illness, functional impairment, heart disease, mental disorders, and mortality"""
+CS-C-000069,site:data/core/GLOSSARY.json,id=kidneyheat
+CS-C-000070,site:data/core/CONSEQUENCES.json,92 consequences
+CS-C-000071,site:data/core/GLOSSARY.json,id=heatexhaustion
+CS-C-000071,site:data/core/GLOSSARY.json,id=heatstroke
+CS-C-000072,site:data/core/GLOSSARY.json,id=excessdeaths
+CS-C-000072,site:data/core/LOOPS.json,id=invisible
+CS-C-000073,site:data/core/GLOSSARY.json,id=mindheat
+CS-C-000074,site:data/core/LOOPS.json,id=sleep
+CS-C-000074,site:data/core/GLOSSARY.json,id=sleepheat
+CS-C-000075,site:data/core/GLOSSARY.json,id=labourloss
+CS-C-000075,csd9-ilo-2019,ILO 2019 release (staged in 2026-11-csd9-heat)
+CS-C-000076,fin-2026-ilo-sewa-resilience,"term: ""The product covered 225,000 informal women workers across 34 districts"""
+CS-C-000076,site:data/core/GLOSSARY.json,id=labourloss
+CS-C-000077,site:data/core/LOOPS.json,id=school
+CS-C-000077,site:data/core/GLOSSARY.json,id=learningloss
+CS-C-000078,site:data/core/GLOSSARY.json,id=checkins
+CS-C-000078,src-ct-bc-women,"term: ""unpaid domestic/care work"""
+CS-C-000079,site:data/core/LOOPS.json,id=farmdebt
+CS-C-000080,site:data/core/LEVERS.json,id=animalcool
+CS-C-000081,site:data/core/GLOSSARY.json,id=telecomheat
+CS-C-000081,site:data/core/GLOSSARY.json,id=gridheat
+CS-C-000082,site:data/core/LOOPS.json,id=debt
+CS-C-000082,site:data/core/LOOPS.json,id=farmdebt
+CS-C-000083,site:data/core/GLOSSARY.json,id=checkins
+CS-C-000084,site:data/core/SYSTEMS.json,10 systems
+CS-C-000085,site:data/core/SYSTEMS.json,id=energy
+CS-C-000085,site:data/core/GLOSSARY.json,id=peakdemand
+CS-C-000086,site:data/core/SYSTEMS.json,id=water
+CS-C-000087,site:data/core/SYSTEMS.json,id=health
+CS-C-000087,site:data/core/LOOPS.json,id=clinic
+CS-C-000088,site:data/core/SYSTEMS.json,id=education
+CS-C-000089,site:data/core/SYSTEMS.json,id=food
+CS-C-000089,site:data/core/LOOPS.json,id=coldgap
+CS-C-000090,site:data/core/SYSTEMS.json,id=work
+CS-C-000091,site:data/core/SYSTEMS.json,id=gov
+CS-C-000091,site:data/core/LOOPS.json,id=reactive
+CS-C-000092,site:data/core/GLOSSARY.json,id=viciouscycle
+CS-C-000092,site:data/core/LOOPS.json,22 loops
+CS-C-000093,site:data/core/LOOPS.json,id=cooling
+CS-C-000094,site:data/core/LOOPS.json,id=debt
+CS-C-000094,site:data/core/LOOPS.json,id=farmdebt
+CS-C-000096,site:data/core/PLAN_MECHANISMS.json,mechanisms
+CS-C-000097,uhr-cse-toolkit,"term: ""mean radiant temperature (MRT)"""
+CS-C-000098,site:data/core/GLOSSARY.json,id=passivecooling
+CS-C-000099,site:data/core/GLOSSARY.json,id=passivecooling
+CS-C-000100,site:data/core/GLOSSARY.json,id=kitchenheat
+CS-C-000101,site:research/2026-10/active_solutions.json,active cooling families
+CS-C-000102,site:data/core/GLOSSARY.json,id=workrest
+CS-C-000103,site:urban-heat-risk/uhr-core.js,shade person-time
+CS-C-000104,tx-ah-what-is-aa,"term: ""acting ahead of a predicted hazardous event"""
+CS-C-000104,site:data/core/GLOSSARY.json,id=ews
+CS-C-000105,site:data/core/PLAN_CONTINUITY.json,continuity
+CS-C-000106,site:data/site/equity-taxonomy.json,id=v-earnings
+CS-C-000107,tx-ipcc-ar6-wg2-gloss,"term: ""Residual risk"""
+CS-C-000107,site:data/core/GLOSSARY.json,id=riskcarrier
+CS-C-000108,site:solutions/library-core.js,solution families
+CS-C-000109,site:data/core/GLOSSARY.json,id=nbs
+CS-C-000110,site:data/core/GLOSSARY.json,id=urbantrees
+CS-C-000110,src-lk-wb-unlivable,"term: ""promote urban greening through strategic planning"""
+CS-C-000111,site:research/2026-10/passive_solutions.json,passive families
+CS-C-000112,site:data/core/GLOSSARY.json,id=shadegap
+CS-C-000113,site:data/core/GLOSSARY.json,id=coolroof
+CS-C-000114,site:data/core/GLOSSARY.json,id=passivecooling
+CS-C-000115,site:research/2026-10/active_solutions.json,active families
+CS-C-000116,site:research/2026-10/active_solutions.json,fans
+CS-C-000117,site:data/core/LEVERS.json,id=efficientac
+CS-C-000118,site:data/core/GLOSSARY.json,id=workrest
+CS-C-000119,src-fh-c183,"term: ""counted as working time"""
+CS-C-000119,site:data/core/GLOSSARY.json,id=workrest
+CS-C-000120,site:data/core/LEVERS.json,id=heatrules
+CS-C-000121,site:data/core/GLOSSARY.json,id=ews
+CS-C-000122,src-hv-s8,"term: ""WMO-No. 1142"""
+CS-C-000122,ch-imd-heat,IMD heat wave warnings page (staged in 2026-11-city-heat)
+CS-C-000122,tx-ipcc-ar6-wg2-gloss,"term: ""Early warning system"""
+CS-C-000123,site:data/core/GLOSSARY.json,id=firstaid
+CS-C-000123,src-ct-ilo-mp,ILO cotton training (staged in 2026-11-cotton-heat)
+CS-C-000124,src-enc-ndma-cc,NDMA Guidelines for Cooling Centers (staged in 2026-11-el-nino-cities)
+CS-C-000124,site:data/core/GLOSSARY.json,id=coolingcentre
+CS-C-000125,src-enc-ncdc26,"term: ""public cooling and drinking water facilities"""
+CS-C-000126,site:data/core/GLOSSARY.json,id=socialprotection
+CS-C-000127,site:data/core/GLOSSARY.json,id=shockresponsive
+CS-C-000127,site:social-protection/index.html,page
+CS-C-000128,site:act/workplace-heat-law/index.html,four kinds of rule
+CS-C-000129,site:data/core/LEVERS.json,id=coolhousing
+CS-C-000130,site:data/core/LEVERS.json,id=heatrules
+CS-C-000131,site:data/core/GLOSSARY.json,id=hap
+CS-C-000131,tx-ghhin-hap-assess,"term: ""vulnerability assessments"""
+CS-C-000132,site:data/core/ACTION_HORIZONS.json,horizons
+CS-C-000133,site:data/core/ACTION_HORIZONS.json,id=years
+CS-C-000134,site:data/core/ACTION_SETTINGS.json,id=summer
+CS-C-000135,tx-ah-what-is-aa,"term: ""core components are pre-agreed by stakeholders"""
+CS-C-000135,uhr-go-bd032-eap,"term: ""EAP2023BD05"""
+CS-C-000136,tx-ah-what-is-aa,"term: ""is based on forecasts or predictive analyses"""
+CS-C-000136,uhr-go-bd032-act,"term: ""MDRBD032"""
+CS-C-000136,site:data/core/GLOSSARY.json,id=anticipatory
+CS-C-000137,site:data/core/PLAN_PHASES.json,phases
+CS-C-000138,site:data/core/LEVERS.json,id=coolnights
+CS-C-000139,uhr-go-bd032-fr,"term: ""94 per cent of households"""
+CS-C-000140,site:data/heat-economy/protections.json,roles: maintains
+CS-C-000141,site:data/heat-economy/protections.json,role ledger
+CS-C-000142,site:data/heat-economy/protections.json,roles: benefits
+CS-C-000143,site:data/heat-economy/protections.json,roles: decides
+CS-C-000144,site:data/heat-economy/protections.json,"roles: pays to build, pays to keep it running"
+CS-C-000145,site:data/funding/README.md,a funder is not a call
+CS-C-000146,site:act/workplace-heat-law/index.html,page
+CS-C-000147,site:data/heat-economy/protections.json,roles: acts
+CS-C-000148,site:data/heat-economy/protections.json,roles
+CS-C-000149,site:data/heat-economy/protections.json,roles: maintains
+CS-C-000150,site:data/core/ORG_ROLES.json,roles
+CS-C-000151,site:data/core/GLOSSARY.json,id=chiefheatofficer
+CS-C-000152,site:data/core/GLOSSARY.json,id=riskcarrier
+CS-C-000153,site:data/core/ORG_ROLES.json,roles
+CS-C-000154,site:data/funding/README.md,"procurement, equity and debt are not grants"
+CS-C-000155,src-fo-af-lla,"term: ""Locally Led Adaptation"""
+CS-C-000156,tx-mdb-adapt-method,"term: ""proportional approach"""
+CS-C-000157,site:fund/private-capital/index.html,page
+CS-C-000158,fin-2025-adb-ventures-fund-2,ADB Ventures fund (staged in 2026-12-fund-lenses)
+CS-C-000159,site:data/core/GLOSSARY.json,id=parametric
+CS-C-000160,fin-2015-ph-ic-cl53-microagri,"term: ""fallback mechanism to determine the trigger"""
+CS-C-000160,site:data/core/GLOSSARY.json,id=parametric
+CS-C-000161,uhr-ij-ambest,"Insurance Journal report of AM Best's 2026 reinsurer list (staged in 2026-12-urban-heat-risk; a universe list, never a ranking)"
+CS-C-000161,site:data/core/GLOSSARY.json,id=riskcarrier
+CS-C-000162,tx-ah-what-is-aa,"term: ""threshold levels that are used to release the funds"""
+CS-C-000162,src-fo-ifrc-dref,"term: ""anticipatory"""
+CS-C-000163,site:fund/public-finance/index.html,page
+CS-C-000164,site:data/national/money.json,funds and budget lines
+CS-C-000165,tx-mdb-adapt-method,"term: ""context of vulnerability to climate change"""
+CS-C-000166,site:understand/csr/index.html,page
+CS-C-000167,c2c-adb-economic,"term: ""transfer payments"""
+CS-C-000168,site:fund/heat-finance-lab/index.html,capital and running cost
+CS-C-000169,site:data/heat-economy/protections.json,roles: pays to keep it running
+CS-C-000170,site:data/core/GLOSSARY.json,id=trigger
+CS-C-000171,fin-2015-ph-ic-cl53-microagri,"term: ""Temperature (degrees Celcius)"""
+CS-C-000171,site:data/core/GLOSSARY.json,id=trigger
+CS-C-000172,uhr-go-bd032-eap,"term: ""2 consecutive days"""
+CS-C-000172,tx-ah-what-is-aa,"term: ""is based on forecasts or predictive analyses"""
+CS-C-000173,site:research/2026-12/urban-heat-risk/README.md,"no limits, premiums, allocations or payouts are added up"
+CS-C-000174,site:data/site/signals.json,funding-committed milestone
+CS-C-000175,site:data/site/signals.json,funding-disbursed milestone
+CS-C-000176,fin-2026-ilo-sewa-resilience,"term: ""The premium was ₹633 (US$ 7.44) per member"""
+CS-C-000177,site:paying-when-heat-strikes/insurance/index.html,money keeps its own kind
+CS-C-000178,fin-2026-ilo-sewa-resilience,"term: ""corresponding to a loss ratio of about 71 per cent"""
+CS-C-000179,uhr-go-bd032-fr,"term: ""BDT 5,000"""
+CS-C-000180,tx-mdb-adapt-method,"term: ""clear and direct link"""
+CS-C-000180,ir-imm,"term: ""Enabling or Adapted"""
+CS-C-000181,tx-mdb-adapt-method,"term: ""explicit statement of intent"""
+CS-C-000182,ir-imm,"term: ""Enabling or Adapted"""
+CS-C-000183,site:data/core/GLOSSARY.json,id=cobenefits
+CS-C-000184,site:tools/gap-words.js,Not documented in the sources read.
+CS-C-000185,site:tools/heat-economy.js,METHOD
+CS-C-000186,uhr-cse-delhi,"term: ""Landsat"""
+CS-C-000187,ccs-iied-indoor,"term: ""with heat and humidity highest at night"""
+CS-C-000188,uhr-cse-toolkit,"term: ""three-dimensional modelling tool"""
+CS-C-000189,site:tools/heat-economy.js,METHOD administrative
+CS-C-000190,site:living-knowledge/index.html,repository
+CS-C-000191,src-gl-l1-s1,"term: ""eight semistructured interviews"""
+CS-C-000192,src-ct-bc-women,"term: ""300 BCI women cotton farmers"""
+CS-C-000193,site:data/evidence/README.md,result_kind
+CS-C-000194,src-enc-hess,Hess et al. pilot evaluation (staged in 2026-11-el-nino-cities)
+CS-C-000195,dh-pwd-sysreview,"term: ""higher rates of injury, heat-related illness, functional impairment, heart disease, mental disorders, and mortality"""
+CS-C-000196,c2c-adb-economic,"term: ""economic analysis"""
+CS-C-000197,site:plan/investment/index.html,what to measure
+CS-C-000198,site:urban-heat-risk/uhr-core.js,shade person-time
+CS-C-000199,site:data/core/GLOSSARY.json,id=thermalcomfort
+CS-C-000200,site:data/core/GLOSSARY.json,id=excessdeaths
+CS-C-000201,site:data/site/equity-taxonomy.json,id=v-earnings
+CS-C-000202,site:data/core/PLAN_CONTINUITY.json,continuity
+CS-C-000203,site:data/core/LOOPS.json,id=school
+CS-C-000204,site:data/site/equity-taxonomy.json,id=v-care
+CS-C-000205,site:data/core/LEVERS.json,id=affordablecool
+CS-C-000205,site:data/core/GLOSSARY.json,id=coolinggap
+CS-C-000206,site:data/site/equity-taxonomy.json,id=v-participation
+CS-C-000207,site:data/site/equity-taxonomy.json,id=v-access
+CS-C-000208,site:data/site/signals.json,ladder
+CS-C-000209,site:data/site/equity-taxonomy.json,status
+CS-C-000210,site:data/site/signals.json,id=announced
+CS-C-000211,site:data/site/equity-taxonomy.json,status
+CS-C-000212,site:data/site/signals.json,id=adopted
+CS-C-000213,site:data/site/equity-taxonomy.json,id=s-reported
+CS-C-000214,site:data/site/signals.json,id=delivered
+CS-C-000215,site:data/site/signals.json,ladder
+CS-C-000216,site:data/site/equity-taxonomy.json,id=v-funding
+CS-C-000217,site:data/site/signals.json,world events
+CS-C-000218,site:data/site/signals.json,"superseded, cancelled"
+CS-C-000219,site:tools/gap-words.js,Not documented in the sources read.
+CS-C-000219,site:data/site/equity-taxonomy.json,id=s-notfound
+CS-C-000220,site:living-knowledge/lk-core.js,fit filters
+CS-C-000221,site:data/living-knowledge/practices.json,climates
+CS-C-000222,site:data/living-knowledge/practices.json,climates
+CS-C-000223,site:data/core/AT_RISK.json,id=coastal
+CS-C-000224,site:data/core/SYSTEMS.json,id=cities
+CS-C-000225,site:data/living-knowledge/practices.json,settings
+CS-C-000226,site:data/core/AT_RISK.json,id=remote
+CS-C-000227,site:data/core/GLOSSARY.json,id=uhi
+CS-C-000228,ccs-iied-indoor,"term: ""could be 9oC higher than external temperatures"""
+CS-C-000229,site:data/core/LOOPS.json,id=energywater
+CS-C-000230,site:data/core/GLOSSARY.json,id=gridheat
+CS-C-000231,site:data/core/LEVERS.json,id=heatseed
+CS-C-000231,site:data/core/LEVERS.json,id=farmgatecold
+CS-C-000232,site:data/core/LEVERS.json,id=heatseed
+CS-C-000233,site:data/core/LEVERS.json,id=farmgatecold
+CS-C-000233,site:data/core/LOOPS.json,id=coldgap
+CS-C-000234,site:data/core/LEVERS.json,id=animalcool

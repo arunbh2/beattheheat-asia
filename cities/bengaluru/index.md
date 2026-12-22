@@ -412,6 +412,32 @@ Developments in India tracked on Signals, newest first, with the furthest step e
 
 [All 25 for India on Signals](https://beattheheat.asia/signals/?place=india) · [24 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
 
+## What the evidence connects
+
+### Jan Sahas, through the Migrants Resilience Collaborative, operated three cooling centres for outdoor workers in Bengaluru from April to July 2026.
+
+**What it does not show.** A news report. The centres closed in July, so this is not a standing service; the report gives no count of people cooled or of illness.
+
+10 April to the first week of July 2026. Source: [Air coolers, ORS and medical aid: Outdoor workers in India find rare relief from heat](https://themigrationstory.com/?p=19496), The Migration Story, 2026; paragraphs on Bengaluru. [How this statement is recorded](https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-impl-blr-centres/).
+
+Can people reach a cool place without losing a day's pay? [Cooling spaces people can reach, day and night](https://beattheheat.asia/community-cooling-spaces/)
+
+### The cooling centres in Bengaluru were set up for outdoor workers.
+
+**What it does not show.** It says who the centres are meant for, not who came or who could not leave work to come.
+
+Summer 2026. Source: [Air coolers, ORS and medical aid: Outdoor workers in India find rare relief from heat](https://themigrationstory.com/?p=19496), The Migration Story, 2026; headline and text. [How this statement is recorded](https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-for-blr-centres/).
+
+What does an hour away from work cost the person who comes? [Rest without losing income](https://beattheheat.asia/rest-without-losing-income/)
+
+### The International Union for Conservation of Nature supports a mapping tool for nature-based responses to heat and flood in Bengaluru.
+
+**What it does not show.** The page gives no amount. The tool is in development; no use of it in a decision is reported.
+
+As described in 2025. Source: [Developing an Ecosystem-based Adaptation Feasibility Tool (DEFT)](https://cstep.in/projects/developing-an-ecosystem-based-adaptation-feasibility-tool-deft/), CSTEP, 2025; overview. [How this statement is recorded](https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-fin-blr-deft/).
+
+Who else is working on heat in Bengaluru? [Bengaluru: who is doing what about heat](https://beattheheat.asia/cities/bengaluru/who-is-doing-what/)
+
 ## Where to go next
 
 Terms used for this record in the Heat Taxonomy: [Urban setting](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000224/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
@@ -467,6 +493,8 @@ Show every source and credit
 - [CHAITRA - City Heat Action Intelligence and Risk Atlas: scaling data-driven heat action planning](https://iecc.gspp.berkeley.edu/wp-content/uploads/2026/09/IECC-CHAITRA-Report-SEP-26-web-FINAL.pdf) iecc.gspp.berkeley.edu
 - [ca2013.com, 2024](https://ca2013.com/?p=1551) ca2013.com
 - [Ministry of Corporate Affairs, India, 2021](https://ca2013.com/wp-content/uploads/2021/01/CSRAmendmentRules_22012021.pdf) ca2013.com
+- [Air coolers, ORS and medical aid: Outdoor workers in India find rare relief from heat](https://themigrationstory.com/?p=19496) themigrationstory.com
+- [Developing an Ecosystem-based Adaptation Feasibility Tool (DEFT)](https://cstep.in/projects/developing-an-ecosystem-based-adaptation-feasibility-tool-deft/) cstep.in
 
 Text and data © Common Shade contributors, CC BY 4.0; linked sources and data remain their owners'. [Every source Common Shade cites](https://beattheheat.asia/sources/) · [How to cite this page](https://beattheheat.asia/cite/)
 

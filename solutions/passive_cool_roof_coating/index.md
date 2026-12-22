@@ -118,6 +118,24 @@ Related practical actions: [Homes](https://beattheheat.asia/practical/#practical
 
 [Back to the solutions library](https://beattheheat.asia/solutions/) · [Every solution, page by page](https://beattheheat.asia/solutions/all/) · [Your shortlist](https://beattheheat.asia/solutions/#compare)
 
+## What the evidence connects
+
+### Ahmedabad Municipal Corporation introduced a cool roof pilot for over 3,000 low-income homes in 2017.
+
+**What it does not show.** An account by one of the partners. It does not say how many roofs are still coated, who recoats them or what changed indoors.
+
+2017. Source: [New Cool Roof Programs in India: Ahmedabad (Part 2)](https://www.nrdc.org/bio/anjali-jaiswal/new-cool-roof-programs-india-ahmedabad-part-2), NRDC, 2019; paragraph on the 2017 pilot. [How this statement is recorded](https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-impl-ahm-roofs/).
+
+Who would recoat the roofs, and who would pay? [See who keeps protections running, and where no one is named](https://beattheheat.asia/heat-economy/who-keeps-it-running/)
+
+### Greater Hyderabad Municipal Corporation, with partners, carried out a cool roof pilot on 25 roofs in one low-income neighbourhood.
+
+**What it does not show.** An account by one of the partners. It shows the pilot was done, not that the roofs are kept white today; no one is named for upkeep.
+
+2017 pilot, as described in 2018. Source: [Keeping It Cool: Models for City Cool Roof Programs](https://www.nrdc.org/bio/anjali-jaiswal/keeping-it-cool-models-city-cool-roof-programs), NRDC, 2018; section Hyderabad Cool Roofs Initiative. [How this statement is recorded](https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-impl-hyd-roofs/).
+
+Who would keep the roofs white, and who would pay? [See who keeps protections running, and where no one is named](https://beattheheat.asia/heat-economy/who-keeps-it-running/)
+
 ## Where to go next
 
 Terms used for this record in the Heat Taxonomy: [Dwelling](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000030/) (a setting the record names as possible); [School and childcare](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000040/) (a setting the record names as possible); [Health facility](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000041/) (a setting the record names as possible); [Built-environment measure](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000111/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.

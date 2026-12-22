@@ -578,6 +578,16 @@ Developments in India tracked on Signals, newest first, with the furthest step e
 
 [All 25 for India on Signals](https://beattheheat.asia/signals/?place=india) · [24 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
 
+## What the evidence connects
+
+### Indo-Global Social Service Society tested straw wall panels in thirty houses in Delhi.
+
+**What it does not show.** Preliminary findings, reported by a news outlet; not a published evaluation.
+
+April 2022 to March 2023. Source: [When heat rises, incomes fall for the informal workforce](https://india.mongabay.com/2025/01/when-heat-rises-incomes-fall-for-the-informal-workforce/), Mongabay India, 2025; section on innovative techniques. [How this statement is recorded](https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-impl-del-panels/).
+
+Which materials for walls and roofs have been tried, and with what limits? [Search the solutions library](https://beattheheat.asia/solutions/)
+
 ## Where to go next
 
 Terms used for this record in the Heat Taxonomy: [Urban setting](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000224/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.

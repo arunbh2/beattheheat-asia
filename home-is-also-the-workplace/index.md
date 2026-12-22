@@ -150,5 +150,27 @@ Not the same thing: a cooler room and better health; a service being open and pe
 
 Related: [Heat inside factories](https://beattheheat.asia/factory-heat/) · [Care that continues through heat](https://beattheheat.asia/care-through-heat/) · [The sleepless-nights loop](https://beattheheat.asia/loops/#sleep)
 
+## What the evidence connects
+
+About [Dwelling](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000030/)
+
+### In the Kolkata slum homes studied, it was hotter indoors than outdoors throughout the day, and particularly at night.
+
+**What it does not show.** One city. The authors name building materials and the city's own heat acting together, and the study does not separate them. Small devices recorded the heat around people, not illness.
+
+Hot months, with 24-hour monitoring; study published in 2022. Source: [Individually experienced heat stress among elderly residents of an urban slum and rural village in India](https://doi.org/10.1007/s00484-022-02264-8), International Journal of Biometeorology, 2022; abstract. [How this statement is recorded](https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-kolkata-homes/).
+
+What else is recorded about heat in Kolkata? [Kolkata city page](https://beattheheat.asia/cities/kolkata/)
+
+About [Roof insulation](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000114/)
+
+### Foil roof insulation was studied with sensors placed for 72 hours in low-income homes in Indonesia.
+
+**What it does not show.** Three days in a few homes; homes differ in more than their roofs, and no health outcome was measured. This says where the measure was studied; it is not a statement that the measure works.
+
+One 72-hour period per home. Source: [Thermal resilience by design: combatting extreme heat with passive design solutions for low-income housing](https://documents1.worldbank.org/curated/en/099101325100012491/pdf/P179408-8be195bb-5c2f-4f8e-9373-8eac56af3ab9.pdf), World Bank, 2025; results table. [How this statement is recorded](https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-roof-indonesia/).
+
+What else is recorded about heat in Indonesia? [Indonesia country page](https://beattheheat.asia/countries/indonesia/)
+
 ---
 Human edition: https://beattheheat.asia/home-is-also-the-workplace/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

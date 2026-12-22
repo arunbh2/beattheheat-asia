@@ -1,11 +1,11 @@
 Title: Indoor temperature · Heat Taxonomy
 Address: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000026/
-Updated: 2026-12-20
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Indoor temperature: Temperature measured inside a room, as a basis for judging indoor overheating.
 
-[Working edition 0.1.0-beta.5, 2026-12-20](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.6, 2026-12-22](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 How heat is measured
 
@@ -80,7 +80,7 @@ Working on one of these for a project? [Name what you still need to know](https:
 
 **Also called**: indoor operative temperature (a stricter form)
 
-**Version**: Term version 0.1.0, in working edition 0.1.0-beta.5.
+**Version**: Term version 0.1.0, in working edition 0.1.0-beta.6.
 
 **Permanent address**: [https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000026/](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000026/), identifier CS-C-000026
 

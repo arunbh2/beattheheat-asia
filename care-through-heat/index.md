@@ -171,5 +171,37 @@ Not the same thing: a cooler room and better health; a service being open and pe
 
 Related: [Who heat hits hardest](https://beattheheat.asia/who-is-at-risk/) · [Intersections](https://beattheheat.asia/intersections/) · [Who could help a household through a hot season](https://beattheheat.asia/social-protection/)
 
+## What the evidence connects
+
+About [Heat awareness and training](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000123/)
+
+### Home visits on heat by community health workers were studied in a randomised trial in Karachi. There was no significant difference in all-cause mortality.
+
+**What it does not show.** One city; fewer hospital visits were found and deaths did not differ significantly. This says where the measure was studied; it is not a statement that the measure works.
+
+One trial, as the study reports. Source: [Impact of community education on heat-related health outcomes and heat literacy among low-income communities in Karachi, Pakistan: a randomised controlled trial](https://europepmc.org/article/PMC/PMC8804631), BMJ Global Health, 2026; abstract. [How this statement is recorded](https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-educ-karachi/).
+
+What has been tried in community heat education? [Community heat education in the solutions library](https://beattheheat.asia/solutions/nonphysical_community_heat_education/)
+
+About [Heat awareness and training](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000123/)
+
+### Heat training for 2266 frontline health workers was studied by testing what they knew before and after it.
+
+**What it does not show.** It measured what workers knew, not illness prevented or care given; no comparison group. This says where the measure was studied; it is not a statement that the measure works.
+
+Training between 17 and 28 February 2025. Source: [Building heat resilience through district-wide training of frontline health workers in India: a pre-post evaluation of the climate care champions programme in Ananthapuramu district](https://europepmc.org/article/PMC/PMC13331097), BMJ Public Health, 2026; results. [How this statement is recorded](https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-train-cccp/).
+
+Once staff know what to do, do they have the time, water and beds to do it? [Follow a warning from alert to action](https://beattheheat.asia/plan/investment/warnings/#who-does-what-by-when)
+
+About [Heat awareness and training](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000123/)
+
+### Training for emergency staff in four hospitals in Karachi was studied by comparing how heat patients were diagnosed and managed before and after it.
+
+**What it does not show.** The authors say causation is difficult to prove; it measured practice in four hospitals. This says where the measure was studied; it is not a statement that the measure works.
+
+May to July 2017 compared with May to July 2018. Source: [Improvement in the diagnosis and practices of emergency healthcare providers for heat emergencies after HEAT (heat emergency awareness & treatment) an educational intervention: a multicenter quasi-experimental study](https://europepmc.org/article/PMC/PMC9890699), BMC Emergency Medicine, 2023; abstract and limitations. [How this statement is recorded](https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-train-ed-karachi/).
+
+How does heat harm health, and what helps? [How heat harms health, read for action](https://beattheheat.asia/heat-health-risks/)
+
 ---
 Human edition: https://beattheheat.asia/care-through-heat/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

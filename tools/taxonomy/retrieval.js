@@ -89,7 +89,7 @@ function run() {
   return { "retrieval-05.json": comparison, "adversarial-run.json": adv, "proposals-run.json": proposals };
 }
 
-module.exports = { run, ADV, ADV_SHA, TARGET, RET04A_SHA, RUN04A_SHA };
+module.exports = { run, withProposals, adversarial, ADV, ADV_SHA, TARGET, RET04A_SHA, RUN04A_SHA };
 
 if (require.main === module) {
   const out = run(), check = process.argv.includes("--check");

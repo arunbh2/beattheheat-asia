@@ -73,7 +73,7 @@ function model() {
     const f = path.join(ROOT, p.url.replace(/^\//, ""), "index.html"); if (!fs.existsSync(f)) continue;
     const sec = sectionOf(p.url); if (!groups.has(sec.h)) groups.set(sec.h, { id: sec.hub.replace(/\//g, "") || "elsewhere", h: sec.h, pages: [], items: [] });
     const grp = groups.get(sec.h); grp.pages.push(p.url);
-    const H = fs.readFileSync(f, "utf8"), main = H.slice(H.indexOf("<main") >= 0 ? H.indexOf("<main") : 0);
+    const H = fs.readFileSync(f, "utf8"), main = H.slice(H.indexOf("<main") >= 0 ? H.indexOf("<main") : 0).replace(/<!--ec-->[\s\S]*?<!--\/ec-->/g, "");   // evidence statements are placed after this list is written and cite their own sources
     for (const m of main.matchAll(/href="(https?:[^"]+)"/g)) {
       const url = unesc(m[1]), s = idx.get(url); if (!s) continue;
       if (byUrl.has(url)) { const it = byUrl.get(url); if (!it.pages.includes(p.url)) it.pages.push(p.url); continue; }

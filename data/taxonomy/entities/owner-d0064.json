@@ -1,0 +1,18 @@
+{
+ "_meta": {
+  "what": "Sources the D-0064 statement names."
+ },
+ "entities": [],
+ "sources": [
+  {
+   "id": "st-kolkata-older",
+   "kind": "staged",
+   "title": "Individually experienced heat stress among elderly residents of an urban slum and rural village in India",
+   "publisher": "International Journal of Biometeorology",
+   "year": 2022,
+   "url": "https://doi.org/10.1007/s00484-022-02264-8",
+   "batch": "2026-12-study-updates",
+   "checked": "passed"
+  }
+ ]
+}

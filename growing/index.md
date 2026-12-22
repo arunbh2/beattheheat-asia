@@ -3,7 +3,7 @@ Address: https://beattheheat.asia/growing/
 Updated: 2026-12-22
 Licence: CC BY 4.0
 
-> See what we are learning, what is changing, and how it connects to protection from extreme heat. 203 changes recorded since 23 October 2026, with what it took to add each one.
+> See what we are learning, what is changing, and how it connects to protection from extreme heat. 204 changes recorded since 23 October 2026, with what it took to add each one.
 
 News and evidence
 
@@ -11,7 +11,7 @@ News and evidence
 
 See what we are learning, what is changing, and how it connects to protection from extreme heat.
 
-203 changes recorded since 23 October 2026: 13 corrections or revised interpretations, 16 connections documented and 28 questions opened. Beneath them, 1,171 works the commons draws on carry a publication date, and 808 are still being dated.
+204 changes recorded since 23 October 2026: 13 corrections or revised interpretations, 16 connections documented and 28 questions opened. Beneath them, 1,171 works the commons draws on carry a publication date, and 808 are still being dated.
 
 This is a record of how the knowledge on Common Shade changes. Growth here means more is known and connected; it never means people protected, partnerships formed or impact delivered.
 
@@ -281,6 +281,28 @@ ReviewThe street is an illustrative drawing with its shadows worked out from the
 [What to check on the ground](https://beattheheat.asia/plan/field-check/)
 
 Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=The%20story%20now%20follows%20a%20patch%20of%20shade&ref=g-story-shade-moves#way-share)
+
+Evidence added · Evidence
+
+### Thirty more things the evidence connects
+
+Added 22 December 2026 · Underlying work: dates vary; each source shows its own
+
+Why it matters our readingCity, country and solution pages now show what one checked source established and what it leaves open: roofs coated in Ahmedabad and Hyderabad, homes hotter indoors than out in a Kolkata slum, and home visits about heat in Karachi, after which deaths did not differ significantly.
+
+- India
+- Bangladesh
+- Indonesia
+- Nepal
+- Thailand
+- South and Southeast Asia
+
+ReviewOnly statements a person has approved are shown; approval covers the wording of each link and its limit, not whether a measure works. Reader testing has not taken place yet..
+
+[See the connections](https://beattheheat.asia/evidence/heat-taxonomy/connections/)
+[Ahmedabad](https://beattheheat.asia/cities/ahmedabad/#ec-h)[Care through heat](https://beattheheat.asia/care-through-heat/#ec-h)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Thirty%20more%20things%20the%20evidence%20connects&ref=g-evidence-statements-30#way-share)
 
 Evidence added · Evidence
 

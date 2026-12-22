@@ -83,7 +83,9 @@ const CONNECT = {
   ask: ["What was studied?", "Who was responsible?", "What was measured?", "What do we still need to verify?"],
   notStudy: "Nothing was studied: this records one dated event.",
   noRole: "The statement names no one who built, paid for or looks after it.",
+  within: "In the homes, places or people studied, and only there:",
   noMeasure: "The statement records no measurement.",
+  inStudy: "The statement links the measure to the study and does not repeat its results. Open the study to read what it measured.",
   noMatchH: "When a place, action or organisation is missing",
   noMatch: "Only what a checked source shows, and a person has approved, appears here. A missing place, action or organisation means Common Shade has no approved statement about it yet. It does not mean that nothing was studied or done there, and a result from one place is never shown as if it came from another.",
   stSay: "Each statement rests on a checked source and a recorded owner decision. It says what that source shows, where and when, and keeps its limitation beside it; it is not a general result, and it does not report delivery elsewhere, health benefits or income protection.",
@@ -107,7 +109,11 @@ const ASSERT = {
   indexTitle: "Evidence statements",
   indexSay: "Every evidence statement this edition publishes, each on its own permanent page with its sources, where and when it applies, its limitation and any notes on what was measured.",
   none: "This edition publishes no evidence statement yet.",
-  pageTitle: id => `Evidence statement ${id}`,
+  // the index grouped by the question a statement answers; a relationship with no group of its own goes last
+  groups: [["studiedIn", "Where was it studied?"], ["implements", "Who carried it out?"], ["activates", "Who put a protocol into effect?"], ["finances", "Who pays?"], ["intendedFor", "Whom is it meant for?"], ["increasesExposureTo", "What raises the heat people meet?"]],
+  groupOther: "Other connections",
+  // a reader meets the claim in a tab or a search result, never a code
+  pageTitle: claim => { const c = String(claim).replace(/\.\s*$/, ""); return c.length <= 72 ? c : c.slice(0, 72).replace(/[\s,;:]+\S*$/, "") + "…"; },
   labels: { subject: "Subject", relation: "Relationship", entity: "Linked to", where: "Where and what", when: "When", certainty: "Certainty", limitation: "Limitation", decision: "Recorded decision", page: "This page",
     instrument: "Protocol or plan activated", operation: "Operation", activatedOn: "Date of activation", geography: "Place covered", timing: "When the action happens (classification)" },
   certainty: { documented: "Documented: the source reports it directly", reported: "Reported: the source reports what others say", modelled: "Modelled: an estimate from a model", inferred: "Inferred: read from the source by Common Shade" },

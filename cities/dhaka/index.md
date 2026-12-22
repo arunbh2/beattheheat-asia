@@ -339,6 +339,14 @@ Developments in Bangladesh tracked on Signals, newest first, with the furthest s
 
 After a warning, who does what, and by when? [Follow a warning from alert to action](https://beattheheat.asia/plan/investment/warnings/#who-does-what-by-when)
 
+### The International Federation of Red Cross and Red Crescent Societies set a budget of 499,930 Swiss francs, from its emergency fund, for early action on heat in Dhaka.
+
+**What it does not show.** The budget at activation. It does not show what was spent, who received cash, or what changed for them.
+
+April 2024. Source: [The Bangladesh Red Crescent Society activates its Early Action Protocol for Heatwaves in Dhaka](https://anticipation-hub.org/news/the-bangladesh-red-crescent-society-activates-its-early-action-protocol-for-heatwaves-in-dhaka), Anticipation Hub, 2024; second and third sentences. [How this statement is recorded](https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-fin-dha-eap/).
+
+Did the money arrive in time to be used? [Follow the payment](https://beattheheat.asia/paying-when-heat-strikes/#follow-the-payment)
+
 ## Where to go next
 
 Terms used for this record in the Heat Taxonomy: [Urban setting](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000224/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
@@ -390,6 +398,7 @@ Show every source and credit
 - [The Daily Star, 2022](https://www.thedailystar.net/node/2936676) thedailystar.net
 - [United News of Bangladesh, 2025](https://unb.com.bd/category/Business/bangladesh-bank-mandates-annual-csr-budget-submission-for-banks-and-financial-institutions/167821) unb.com.bd
 - [Bangladesh: Heatwave Early Action Protocol activation (EAP2023BD05, MDRBD032), 21 April 2024](https://go-api.ifrc.org/api/DownloadFile/87645/MDRBD032eapa) go-api.ifrc.org
+- [The Bangladesh Red Crescent Society activates its Early Action Protocol for Heatwaves in Dhaka](https://anticipation-hub.org/news/the-bangladesh-red-crescent-society-activates-its-early-action-protocol-for-heatwaves-in-dhaka) anticipation-hub.org
 
 Text and data © Common Shade contributors, CC BY 4.0; linked sources and data remain their owners'. [Every source Common Shade cites](https://beattheheat.asia/sources/) · [How to cite this page](https://beattheheat.asia/cite/)
 

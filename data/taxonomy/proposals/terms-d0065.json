@@ -1,0 +1,42 @@
+{
+ "_meta": {
+  "what": "Three missing terms opened for term review under D-0065 (owner message of 2026-12-22).",
+  "state": "In term review. None is an approved term, none is public in the taxonomy and none classifies a record. A later decision approves, changes or declines each one.",
+  "from": "data/taxonomy/proposals/health-63c.json"
+ },
+ "decision": "D-0065",
+ "terms": [
+  {
+   "id": "mt-01",
+   "near": [
+    "CS-C-000042",
+    "CS-C-000041"
+   ],
+   "label": "Clinic or service queue",
+   "definition": "A place where people wait for their turn at a health centre or public counter, often outdoors.",
+   "why": "Transit stop and waiting area covers public transport only, and Health facility covers care, not the line outside it.",
+   "state": "in term review"
+  },
+  {
+   "id": "mt-02",
+   "near": [
+    "CS-C-000072"
+   ],
+   "label": "Excess deaths",
+   "definition": "Deaths above the number expected for the period, whatever the recorded cause. A measure, apart from deaths attributed to heat.",
+   "why": "Heat-related death is a consequence, not the measure most evaluations use.",
+   "state": "in term review"
+  },
+  {
+   "id": "mt-03",
+   "near": [
+    "CS-C-000122",
+    "CS-C-000171"
+   ],
+   "label": "Health warning threshold",
+   "definition": "The level at which a health or weather service issues a warning. A public decision, not a contract term.",
+   "why": "Index trigger is a contract term and says it is not a medical limit; no term holds the public one.",
+   "state": "in term review"
+  }
+ ]
+}

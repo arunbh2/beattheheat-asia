@@ -1,11 +1,11 @@
 Title: Kinds of heat · Heat Taxonomy
 Address: https://beattheheat.asia/evidence/heat-taxonomy/facet/T01/
-Updated: 2026-12-20
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > What kind of heat is it? 12 terms in the Heat Taxonomy.
 
-[Working edition 0.1.0-beta.5, 2026-12-20](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.6, 2026-12-22](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 Facet T01
 

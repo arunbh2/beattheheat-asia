@@ -489,6 +489,37 @@
   "symmetric": true
  },
  {
+  "id": "ee7aea65d368b",
+  "from": "CS-C-000030",
+  "to": "CS-C-000009",
+  "kind": "statement",
+  "predicate": "increasesExposureTo",
+  "label": "increasesExposureTo",
+  "status": "approved",
+  "statement": {
+   "id": "assertion:c64-kolkata-homes",
+   "subject": "CS-C-000030",
+   "predicate": "increasesExposureTo",
+   "object": "CS-C-000009",
+   "claim": "In the Kolkata slum homes studied, it was hotter indoors than outdoors throughout the day, and particularly at night.",
+   "sources": [
+    {
+     "sourceId": "st-kolkata-older",
+     "locator": "abstract"
+    }
+   ],
+   "jurisdiction": null,
+   "period": "Hot months, with 24-hour monitoring; study published in 2022",
+   "scope": "Homes of older residents of one Kolkata slum, compared with village homes about 75 km south. It is not about dwellings in general.",
+   "uncertainty": {
+    "certainty": "documented",
+    "limitation": "One city. The authors name building materials and the city's own heat acting together, and the study does not separate them. Small devices recorded the heat around people, not illness."
+   },
+   "direction": "subject to object: increasesExposureTo is read from CS-C-000030 to CS-C-000009 only",
+   "transitive": false
+  }
+ },
+ {
   "id": "e0e947395ea87",
   "from": "CS-C-000031",
   "to": "CS-C-000029",
