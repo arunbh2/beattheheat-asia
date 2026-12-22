@@ -27,6 +27,7 @@
 .tx-tree ul{padding-left:1.25rem}
 .tx-tree li{margin:.35rem 0}
 .tx-tree a{display:inline-block;min-height:24px;padding:2px 0}
+.tx-st strong a{display:inline-block;padding:2px 0}
 .tx-rel dt,.tx-dl dt{font-weight:700;margin-top:.5rem}
 .tx-rel dd,.tx-dl dd{margin:0 0 .25rem}
 .tx-cite code{display:block;white-space:normal;overflow-wrap:anywhere;padding:var(--pad-compact,12px);background:var(--sand-50,#fbf8f2);border:1px solid var(--line);border-radius:var(--r-sm,4px);font-size:var(--fs-14,.875rem);line-height:1.5}
