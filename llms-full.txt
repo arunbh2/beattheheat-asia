@@ -10993,7 +10993,7 @@ Public schemes that could cushion a household through a hot season, in 6 countri
 
 https://beattheheat.asia/growing/
 
-See what we are learning, what is changing, and how it connects to protection from extreme heat. This is a record of how the knowledge commons has changed, not a measure of protection achieved. 196 changes are recorded since 23 October 2026, 11 of them corrections or revised interpretations and 28 questions opened. "Why it matters" is Common Shade's reading; "What the source says" is quoted from the source.
+See what we are learning, what is changing, and how it connects to protection from extreme heat. This is a record of how the knowledge commons has changed, not a measure of protection achieved. 197 changes are recorded since 23 October 2026, 11 of them corrections or revised interpretations and 28 questions opened. "Why it matters" is Common Shade's reading; "What the source says" is quoted from the source.
 
 ### How the work behind the commons grew
 
@@ -11008,6 +11008,8 @@ Dated by the publication date of the work Common Shade draws on (1171 of 2004 wo
 - 2026 so far: 262 works published (153 with a known month), 1171 in all by the end of the period. Financing: 230; Institutions and plans: 136; Practical measures: 260; Experience: 111; Evidence: 434.
 
 ### Changes, newest first
+
+- Evidence added: What busier clinics say about a heat alert. Added 22 December 2026 · Underlying work: dates vary; each source shows its own. Why it matters (our reading): A 2026 study in San Diego County found slightly more emergency visits on days with a heat alert. It cannot say whether the heat did it or people acted on the message, and it now stands beside eight others. Places: South and Southeast Asia. People: Older people. Topics: Heat action plans. Review: Four passages found in the open full text; one hospital group, and an association only.. Next: Check a warning, link by link https://beattheheat.asia/plan/investment/warnings/#who-does-what-by-when.
 
 - Practical experience contributed: Every section, drawn in the map's language. Added 22 December 2026 · Underlying work: dates vary; each source shows its own. Why it matters (our reading): Seventeen places heat reaches now have a drawing of their own. Each cycle shows where it runs on the map, the cities have a map, and long lists read as lines rather than boxes. Places: South and Southeast Asia. Review: Looked at on phones and desktops across the site's page families; reader testing has not taken place yet.. Next: Find a city on the map https://beattheheat.asia/cities/.
 
@@ -14501,7 +14503,7 @@ What each one leans on, and what to measure before trusting it. The evidence col
 - A fan with its own battery. Protects: One or two people close to it. Evidence: Described as running more than ten hours on a charge (https://www.uncclearn.org/wp-content/uploads/library/Global_Cooling_Watch_2025.pdf). Depends on: A charged battery, and a new one when it wears out Cost: The user. Measure: Hours it ran in the last three outages.
 - A community cooling space. Protects: People who can reach it and stay. Evidence: A manual that plans for a generator and lamps; no measured result (https://www.drk.de/fileadmin/user_upload/02_Hilfe_weltweit/023_Was_wir_tun/Gesundheit/Community_Cooling_Centre_Manual.pdf). Depends on: Staff, water, opening hours and backup power Cost: The host, long after the opening day. Measure: Who came, who did not, and why.
 
-### Do heat warnings and plans save lives? Eight studies, side by side
+### Do heat warnings and plans save lives? Nine studies, side by side
 
 Some found fewer deaths, some found none avoided, and some found change only in illness. They measured different things in different places, so they are neither added up nor averaged.
 
@@ -14511,10 +14513,11 @@ Some found fewer deaths, some found none avoided, and some found change only in 
 - Germany, 15 cities. Compared: Alert days against similar days. Found: No overall effect on deaths; a small one once city differences were allowed for. Open: Why cities differ so much. (https://pubmed.ncbi.nlm.nih.gov/40882423/)
 - Karachi, Pakistan. Compared: Randomised: neighbourhoods with and without visits by community health workers. Found: 38% lower odds of a hospital visit; no significant difference in deaths. Open: One summer; a study this size may miss a change in deaths. (https://pmc.ncbi.nlm.nih.gov/articles/PMC8804631/)
 - Montreal, Canada. Compared: Days above and below the trigger, before and after the plan. Found: An estimated 2.52 fewer deaths on a hot day, with a range that includes no change. Open: Whether the overall effect is real. (https://pmc.ncbi.nlm.nih.gov/articles/PMC5089885/)
+- San Diego County, United States. Compared: Days with an alert against days without, allowing for the temperature. Found: Slightly more emergency visits by adults on advisory days; more among people of 65 and over on warning days. Deaths not studied. Open: Whether the alert brought people in, or the heat the model could not fully allow for. (https://pmc.ncbi.nlm.nih.gov/articles/PMC13711694/)
 - South Korea, seven cities. Compared: Alert days against similar days. Found: No evidence of fewer deaths overall; lower risk in some groups. Open: How an alert reached those groups. (https://pmc.ncbi.nlm.nih.gov/articles/PMC6617315/)
 - United States, 2,817 counties. Compared: Alert days against similar days. Found: No link with fewer deaths; more hospital stays for heat stroke. Open: Whether more people were ill, or more sought care. (https://pmc.ncbi.nlm.nih.gov/articles/PMC11549953/)
 
-Six of the eight come from high-income countries. A warning is only the start of the chain above, and none of these studies says whether the shade was up or the clinic was open.
+Seven of the nine come from high-income countries. A warning is only the start of the chain above, and none of these studies says whether the shade was up or the clinic was open.
 
 A 2022 review found 11 evaluations worldwide and asked for more in low- and middle-income countries, and for studies that count illness as well as deaths. (https://pmc.ncbi.nlm.nih.gov/articles/PMC9283094/)
 

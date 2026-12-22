@@ -1096,6 +1096,25 @@
    "notes": []
   },
   {
+   "record": "evidence_studies:p63-ev-sandiego",
+   "sourceHash": "fecc4c30cd9e3072",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:reactive"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
    "record": "evidence_studies:p63-ev-us",
    "sourceHash": "bb6cf2df293d98a8",
    "state": "partial",

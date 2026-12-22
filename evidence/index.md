@@ -43,7 +43,7 @@ One square is one study, coloured by its kind. 13 of the 22 cycles rest on evide
 - [The farm-debt loop9](https://beattheheat.asia/evidence-map/#ev-farmdebt)
 - [The storage gap1](https://beattheheat.asia/evidence-map/#ev-coldgap)
 - [The invisible-deaths loop26](https://beattheheat.asia/evidence-map/#ev-invisible)
-- [The reactive-spending loop20](https://beattheheat.asia/evidence-map/#ev-reactive)
+- [The reactive-spending loop21](https://beattheheat.asia/evidence-map/#ev-reactive)
 - [The protection-gap loop3](https://beattheheat.asia/evidence-map/#ev-protection)
 
 ## The core pages

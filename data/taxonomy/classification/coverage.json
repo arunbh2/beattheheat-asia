@@ -2,17 +2,17 @@
  "version": "0.1.0",
  "note": "Records and tags are counted apart. Assessment is not classification: an unresolved record was read and holds no tag. direct_share is the proportion of tags that rest directly on an exact controlled value.",
  "totals": {
-  "raw": 2373,
+  "raw": 2374,
   "duplicate_aliases": 29,
-  "unique_entities": 2344,
+  "unique_entities": 2345,
   "excluded": 26,
-  "eligible": 2318,
+  "eligible": 2319,
   "supported": 1302,
-  "partial": 431,
+  "partial": 432,
   "unresolved": 585,
   "unassessed": 0,
   "direct_tags": 2544,
-  "inferred_tags": 1569
+  "inferred_tags": 1572
  },
  "collections": [
   {
@@ -326,29 +326,29 @@
   },
   {
    "collection": "evidence_studies",
-   "raw": 157,
+   "raw": 158,
    "duplicate_aliases": 0,
-   "unique_entities": 157,
+   "unique_entities": 158,
    "excluded": 10,
-   "eligible": 147,
+   "eligible": 148,
    "supported": 17,
-   "partial": 107,
+   "partial": 108,
    "unresolved": 23,
    "unassessed": 0,
    "direct_tags": 17,
-   "inferred_tags": 289,
-   "source_hash": "b8330797aca6f2b3",
-   "direct_share": 0.056,
+   "inferred_tags": 292,
+   "source_hash": "66e55a31494757e4",
+   "direct_share": 0.055,
    "records_with_direct_tag": 17,
    "questions": {
     "group": "research",
     "answered": {
-     "studied": 147,
+     "studied": 148,
      "unit": 96,
-     "method": 141,
+     "method": 142,
      "population": 0,
-     "place": 147,
-     "endpoint": 147
+     "place": 148,
+     "endpoint": 148
     },
     "not_in_any_record": [
      "population"

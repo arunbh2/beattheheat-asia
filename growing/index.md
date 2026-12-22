@@ -3,7 +3,7 @@ Address: https://beattheheat.asia/growing/
 Updated: 2026-12-22
 Licence: CC BY 4.0
 
-> See what we are learning, what is changing, and how it connects to protection from extreme heat. 196 changes recorded since 23 October 2026, with what it took to add each one.
+> See what we are learning, what is changing, and how it connects to protection from extreme heat. 197 changes recorded since 23 October 2026, with what it took to add each one.
 
 News and evidence
 
@@ -11,11 +11,30 @@ News and evidence
 
 See what we are learning, what is changing, and how it connects to protection from extreme heat.
 
-196 changes recorded since 23 October 2026: 11 corrections or revised interpretations, 16 connections documented and 28 questions opened. Beneath them, 1,171 works the commons draws on carry a publication date, and 808 are still being dated.
+197 changes recorded since 23 October 2026: 11 corrections or revised interpretations, 16 connections documented and 28 questions opened. Beneath them, 1,171 works the commons draws on carry a publication date, and 808 are still being dated.
 
 This is a record of how the knowledge on Common Shade changes. Growth here means more is known and connected; it never means people protected, partnerships formed or impact delivered.
 
 ## Updates, newest first
+
+Evidence added · Evidence
+
+### What busier clinics say about a heat alert
+
+Added 22 December 2026 · Underlying work: dates vary; each source shows its own
+
+Why it matters our readingA 2026 study in San Diego County found slightly more emergency visits on days with a heat alert. It cannot say whether the heat did it or people acted on the message, and it now stands beside eight others.
+
+- South and Southeast Asia
+- Older people
+- Heat action plans
+
+ReviewFour passages found in the open full text; one hospital group, and an association only..
+
+[Check a warning, link by link](https://beattheheat.asia/plan/investment/warnings/#who-does-what-by-when)
+[The studies, side by side](https://beattheheat.asia/plan/investment/warnings/#do-warnings-save-lives)[Evidence map](https://beattheheat.asia/evidence-map/)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=What%20busier%20clinics%20say%20about%20a%20heat%20alert&ref=g-heat-alerts-san-diego#way-share)
 
 Practical experience contributed · Evidence
 

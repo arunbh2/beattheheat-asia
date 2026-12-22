@@ -264,6 +264,12 @@
   "text": "Montreal, comparing days above and below its trigger, before and after the plan: an estimated 2.52 fewer deaths on a hot day, with a range that includes no change. The gap between older and younger people narrowed."
  },
  {
+  "id": "p6cSanDiego",
+  "page": "check-warning",
+  "src": "p63-ev-sandiego",
+  "text": "San Diego County, one hospital group, 2012 to 2023: emergency visits by adults were slightly higher on days with an advisory, and on warning days higher among people of 65 and over. The authors say the design cannot show cause, and that people may have acted on the alert."
+ },
+ {
   "id": "p6cUs",
   "page": "check-warning",
   "src": "p63-ev-us",

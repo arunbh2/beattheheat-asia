@@ -252,7 +252,7 @@ Source: [Anticipation Hub, The Hellenic Red Cross acts ahead of extreme heat in 
 
 Source: [Red Crescent Society of Kyrgyzstan and IFRC, Early Action Protocol activation, heatwave, Kyrgyzstan (MDRKG016) (2025)](https://www.anticipation-hub.org/Documents/EAPs/EAP_activation_Kyrgyzstan_heatwave2025.pdf)
 
-### Do heat warnings and plans save lives? Eight studies, side by side
+### Do heat warnings and plans save lives? Nine studies, side by side
 
 Some found fewer deaths, some found none avoided, and some found change only in illness. They measured different things in different places, so they are neither added up nor averaged.
 
@@ -263,10 +263,11 @@ Europe, 102 places in 14 countries | Years with a plan, against a modelled world
 Germany, 15 cities | Alert days against similar days | No overall effect on deaths; a small one once city differences were allowed for. [Environment International (2025)](https://pubmed.ncbi.nlm.nih.gov/40882423/) | Why cities differ so much |
 Karachi, Pakistan | Randomised: neighbourhoods with and without visits by community health workers | 38% lower odds of a hospital visit; no significant difference in deaths. [BMJ Global Health (2022)](https://pmc.ncbi.nlm.nih.gov/articles/PMC8804631/) | One summer; a study this size may miss a change in deaths |
 Montreal, Canada | Days above and below the trigger, before and after the plan | An estimated 2.52 fewer deaths on a hot day, with a range that includes no change. [Environmental Health Perspectives (2016)](https://pmc.ncbi.nlm.nih.gov/articles/PMC5089885/) | Whether the overall effect is real |
+San Diego County, United States | Days with an alert against days without, allowing for the temperature | Slightly more emergency visits by adults on advisory days; more among people of 65 and over on warning days. Deaths not studied. [Environmental Health (2026)](https://pmc.ncbi.nlm.nih.gov/articles/PMC13711694/) | Whether the alert brought people in, or the heat the model could not fully allow for |
 South Korea, seven cities | Alert days against similar days | No evidence of fewer deaths overall; lower risk in some groups. [International Journal of Environmental Research and Public Health (2019)](https://pmc.ncbi.nlm.nih.gov/articles/PMC6617315/) | How an alert reached those groups |
 United States, 2,817 counties | Alert days against similar days | No link with fewer deaths; more hospital stays for heat stroke. [Environment International (2021)](https://pmc.ncbi.nlm.nih.gov/articles/PMC11549953/) | Whether more people were ill, or more sought care |
 
-Six of the eight come from high-income countries. A warning is only the start of the chain above, and none of these studies says whether the shade was up or the clinic was open.
+Seven of the nine come from high-income countries. A warning is only the start of the chain above, and none of these studies says whether the shade was up or the clinic was open.
 
 A 2022 review found 11 evaluations worldwide and asked for more in low- and middle-income countries, and for studies that count illness as well as deaths. [International Journal of Biometeorology (2022)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9283094/)
 

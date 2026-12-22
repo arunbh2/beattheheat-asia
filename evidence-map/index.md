@@ -3,7 +3,7 @@ Address: https://beattheheat.asia/evidence-map/
 Updated: 2026-12-22
 Licence: CC BY 4.0
 
-> How sure we are, cycle by cycle: 225 studies graded by kind, where evidence looks stronger than the funding we traced, and 65 questions nobody has answered yet.
+> How sure we are, cycle by cycle: 226 studies graded by kind, where evidence looks stronger than the funding we traced, and 65 questions nobody has answered yet.
 
 What is still unknown?
 
@@ -33,7 +33,7 @@ A map of what the evidence shows firmly, what it suggests, and what nobody has m
 
 ## Cycle by cycle
 
-22 vicious cycles, 225 studies. 13 cycles rest on evidence that is still emerging; they come first. Each square is one study, coloured by its kind; select a cycle to see every study and the limits it states.
+22 vicious cycles, 226 studies. 13 cycles rest on evidence that is still emerging; they come first. Each square is one study, coloured by its kind; select a cycle to see every study and the limits it states.
 
 - **Peer-reviewed
 - **Modelled or projected
@@ -319,8 +319,8 @@ Open question: [When heat cuts a harvest, how often does debt follow, and what h
 [See this cycle on the map](https://beattheheat.asia/story/#loop-farmdebt)
 
 The reactive-spending loopEvidence emerging
-*A******A**A**A**A**A**A**A************A**A*******
-20 studies · 10 peer-reviewed · 10 from the region
+*A******A**A**A**A**A**A**A**************A**A*******
+21 studies · 11 peer-reviewed · 10 from the region
 
 Stretched budgets skimp on prevention. Emergencies multiply, and costly emergency response stretches budgets further.
 
@@ -359,6 +359,9 @@ Its limit: The comparison is modelled; it does not show which part of a plan mat
 - Peer-reviewed **[Effectiveness of heat alerts in 2,817 counties of the United States](https://pmc.ncbi.nlm.nih.gov/articles/PMC11549953/)** Environment International, 2021 · 2,817 counties, United States ·
 Heat alerts were not linked with fewer deaths among older people; hospital stays for heat stroke were higher on alert days. **Effect:** deaths on alert days 1.005 times those on similar days (95% range 0.997 to 1.013) **What was measured:** clinical health outcome **Kind of result:** observational association **How far it travels:** Needs local assessment before use
 Its limit: More people may have sought care because of the alert; what each county did is not recorded.
+- Peer-reviewed **[Heat alerts and emergency department utilization: evidence from San Diego County, California](https://pmc.ncbi.nlm.nih.gov/articles/PMC13711694/)** Environmental Health, 2026 · San Diego County, United States ·
+Emergency visits were slightly higher on days with a heat alert, mostly for heat illness and among women and older people. **Effect:** emergency visits by adults 2.1% higher on advisory days (95% range 0.4 to 3.9); 12.7% higher among people of 65 and over on warning days (6.8 to 18.8) **What was measured:** health service use **Kind of result:** observational association **How far it travels:** Needs local assessment before use
+Its limit: One hospital group on the coast. The authors say the design cannot show cause: higher visits may reflect the heat, or people acting on the alert.
 - Peer-reviewed **[Effectiveness of heat alerts in preventing mortality in 15 German cities](https://pubmed.ncbi.nlm.nih.gov/40882423/)** Environment International, 2025 · 15 cities, Germany ·
 Alerts showed no overall effect on deaths, with wide variation from city to city. **Effect:** no overall effect (1.00, 95% range 0.98 to 1.01); 0.85 once differences between cities were allowed for **What was measured:** clinical health outcome **Kind of result:** observational association **How far it travels:** Needs local assessment before use
 Its limit: Read as an abstract. The two results rest on different models.
@@ -1819,7 +1822,7 @@ Know of a study that answers one of these, or a better question? [Tell us](https
 
 This map keeps growing. Each week, a harvest asks open research services for new studies on heat and health, passive cooling and heat finance in South and Southeast Asia: Europe PMC (which includes PubMed and preprints), Crossref (including SSRN, World Bank and ADB papers), arXiv, OpenAlex (including university repositories), the World Bank’s document library and WHO’s repository. Studies set in the region that report new data are queued, with their sample size, place, climate zone, effect size, unit cost and shortcomings copied from the abstract where the abstract states them.
 
-Nothing reaches this map until a reviewer has read the study, written its finding in their own words, graded it and chosen the cycle it speaks to. So far, 147 studies have been added this way; each is marked in its cycle above. Studies that were queued but not added are not judged here: many are simply outside what this map covers.
+Nothing reaches this map until a reviewer has read the study, written its finding in their own words, graded it and chosen the cycle it speaks to. So far, 148 studies have been added this way; each is marked in its cycle above. Studies that were queued but not added are not judged here: many are simply outside what this map covers.
 
 - **[Economic evaluation of adaptation interventions to reduce the adverse health effects of temperature extremes: a systematic review](https://doi.org/10.1186/s13561-026-00840-x)** Peer-reviewed study · Many countries (17 evaluations) · [The reactive-spending loop](#ev-reactive) · 2026-12-study-updates
 - **[A systematic review of ambient heat and sleep in a warming climate](https://doi.org/10.1016/j.smrv.2024.101915)** Peer-reviewed study · Worldwide · [The sleepless-nights loop](#ev-sleep) · 2026-12-study-updates

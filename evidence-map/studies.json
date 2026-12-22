@@ -941,6 +941,20 @@
   {
    "cycle": "reactive",
    "cycle_name": "The reactive-spending loop",
+   "title": "Heat alerts and emergency department utilization: evidence from San Diego County, California",
+   "by": "Environmental Health",
+   "year": "2026",
+   "kind": "Peer-reviewed",
+   "grade": "peer",
+   "from_region": "no",
+   "where": "San Diego County, United States",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13711694/",
+   "limit": "One hospital group on the coast. The authors say the design cannot show cause: higher visits may reflect the heat, or people acting on the alert.",
+   "bib": "@misc{environmental2026,\n  title = {Heat alerts and emergency department utilization: evidence from San Diego County, California},\n  author = {{Environmental Health}},\n  year = {2026},\n  howpublished = {\\url{https://pmc.ncbi.nlm.nih.gov/articles/PMC13711694/}},\n  note = {Peer-reviewed. Listed on Common Shade's evidence map: The reactive-spending loop}\n}"
+  },
+  {
+   "cycle": "reactive",
+   "cycle_name": "The reactive-spending loop",
    "title": "Effectiveness of heat alerts in preventing mortality in 15 German cities",
    "by": "Environment International",
    "year": "2025",

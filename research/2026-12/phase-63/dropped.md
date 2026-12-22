@@ -27,13 +27,13 @@
 - Fan cut-offs by age, amounts of water to drink and changes to medicines: they depend on a person and a place, and belong with a local clinician.
 - "What Works Against Heat": its ratings are provisional until 2027, so none is repeated.
 - The NCDC advisory's direction on waiting areas is worded as a request to facilities. No record shows which facilities did it.
-- A 2026 San Diego study of alerts and emergency visits: read, not yet staged. It is first in the queue.
+- A 2026 San Diego study of alerts and emergency visits: staged, passed and shown from 22 December 2026. Its higher visit counts are never read as harm from an alert.
 - Tools and assessments that rank cities or plans.
 
 **Could not be read**
 - GHHIN asks automated readers to stay away from its site. Only the titles in its public site map were read, and no page was opened.
 - Full texts of the German study, the trial of fans in older adults and a 178-place study of hot nights: abstracts only. The German line says so on the Evidence map.
-- NCDC's PDF refuses this machine; GitHub's runner reads it.
+- NCDC's PDFs refuse this machine. GitHub's runner read the 2026 advisory once and was refused twice on 22 December 2026, so the line on waiting areas is held. Three more NCDC documents (the extreme heat advisory, the 2023 guidance on health facilities and the 2024 activity report) were not reached. Next route: the same recheck on another day (`verify-sources.yml`, month 2026-12-phase-63, recheck `src-enc-ncdc26`), or a copy from the publisher.
 - The Lancet's 2025 erratum to a review the site reads is behind a subscription.
 
 **Not done**
