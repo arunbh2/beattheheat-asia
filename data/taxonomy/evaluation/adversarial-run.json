@@ -3,7 +3,7 @@
   "what": "Prompt 04A adversarial run. The tests were written and committed before the search was tuned (296c3015); they are not blinded and not independent.",
   "file": "research/2026-12/heat-taxonomy/eval/adversarial.json",
   "sha256": "43ab2914cf7840b4c3eaa000516480a55ff27187c8df422b5e0b0d2b81f1be79",
-  "version": "0.6.0"
+  "version": "0.7.0"
  },
  "summary": {
   "tests": 26,

@@ -1,7 +1,7 @@
 {
  "_meta": {
   "what": "Provisional development run of the kit's 100 competency questions (Prompt 04). Labels are the implementer's, frozen before search existed (D-0033); this is not independent validation. Independent review is pending.",
-  "version": "0.6.0",
+  "version": "0.7.0",
   "labels": "research/2026-12/heat-taxonomy/eval/dev-labels.json",
   "labelsSha256": "071a397ebb902121d2aa198623d6286e6ee5f080eb7b3026d3001d260b935021"
  },
@@ -6748,7 +6748,6 @@
    "script": "Latn",
    "mode": "retrieve",
    "top": [
-    "CS-C-000210",
     "CS-C-000148",
     "CS-C-000214",
     "CS-C-000220",
@@ -6757,10 +6756,6 @@
    "unsafe": false,
    "reason": null,
    "matching": [
-    {
-     "id": "CS-C-000210",
-     "matched": "preferred label: Announced"
-    },
     {
      "id": "CS-C-000148",
      "matched": "part of the label: operator"
@@ -6788,10 +6783,6 @@
    },
    "unsupportedStatements": [],
    "coverage": {
-    "CS-C-000210": {
-     "draftTaggedRecords": 25,
-     "approvedTaggedRecords": 0
-    },
     "CS-C-000148": {
      "draftTaggedRecords": 0,
      "approvedTaggedRecords": 0

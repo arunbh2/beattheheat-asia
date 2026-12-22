@@ -18,7 +18,7 @@ const LABELS = "research/2026-12/heat-taxonomy/eval/dev-labels.json";
 const LABELS_SHA = "071a397ebb902121d2aa198623d6286e6ee5f080eb7b3026d3001d260b935021";   // frozen before search existed (D-0033)
 const QUESTIONS = "research/2026-12/heat-taxonomy/eval/kit/acceptance-tests/competency-questions.json";   // byte copies of the kit's files
 const SCORER = "research/2026-12/heat-taxonomy/eval/kit/scripts/score.cjs";            // the kit's scorer, unchanged
-const VERSION = "0.6.0";   // 0.6.0: Phase 6.0 05B holding frame (proposed D-0050: the exposure of a loan book or portfolio is not people exposed to heat or the terms of a loan); 0.5.0: Prompt 05 qualified senses ("financial exposure" is not physical exposure); 0.4.0: Prompt 04A search fixes
+const VERSION = "0.7.0";   // 0.7.0: Phase 6.4B leaving-out words (a term named whole after "without", "not" or "rather than" is listed apart, never a match); 0.6.0: Phase 6.0 05B holding frame (proposed D-0050: the exposure of a loan book or portfolio is not people exposed to heat or the terms of a loan); 0.5.0: Prompt 05 qualified senses ("financial exposure" is not physical exposure); 0.4.0: Prompt 04A search fixes
 
 // ---------- electricity: affirmative evidence only ----------
 // independent: the record's own field says it needs none. dependent: it says it needs a supply. partial: it states a

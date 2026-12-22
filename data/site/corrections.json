@@ -1,6 +1,7 @@
 {
  "about": "The public corrections log. Newest first. Each entry says what was wrong, what changed and where, in plain words, with an apology where one is owed. Entries are never removed. The monthly update adds an entry for any knowledge-base record that carries a 'correction' note.",
  "entries": [
+  {"date": "2026-12-22", "where": ["The homepage's study count and its evidence chart", "The evidence map, its descriptions and its downloads", "The figures for AI systems"], "what": "The number given as \"studies\" on the evidence map counted a study again for each cycle it speaks to. A study listed under two cycles was counted twice.", "change": "Every headline now counts each study once. The evidence map says how many rows its list has and why that number is higher. No study was added, removed or graded differently by this change.", "sorry": "We are sorry. A count of evidence is easy to repeat, so it needs to be right."},
   {
    "date": "2026-12-22",
    "where": [

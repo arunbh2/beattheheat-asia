@@ -43,5 +43,9 @@ One exampleThis is one example from a hot, dry city, not a template for humid As
 
 Source: Churu Heat Action Plan (Municipal Council Churu with NRDC India and Mahila Housing Trust; posted by the Global Heat Health Information Network on 27 May 2025). [Open the plan](https://heathealth.info/wp-content/uploads/MHT-Churu-Heat-Action-Plan-compressed.pdf)
 
+## Where to go next
+
+- How is heat changing around Churu?[Open Rajasthan, district by district](https://beattheheat.asia/atlas/india/rajasthan/)
+
 ---
 Human edition: https://beattheheat.asia/living-knowledge/churu/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

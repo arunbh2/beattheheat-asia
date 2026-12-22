@@ -3,7 +3,7 @@ Address: https://beattheheat.asia/evidence-map/
 Updated: 2026-12-22
 Licence: CC BY 4.0
 
-> How sure we are, cycle by cycle: 232 studies graded by kind, where evidence looks stronger than the funding we traced, and 65 questions nobody has answered yet.
+> How sure we are, cycle by cycle: 217 studies graded by kind, where evidence looks stronger than the funding we traced, and 65 questions nobody has answered yet.
 
 What is still unknown?
 
@@ -33,7 +33,7 @@ A map of what the evidence shows firmly, what it suggests, and what nobody has m
 
 ## Cycle by cycle
 
-22 vicious cycles, 232 studies. 13 cycles rest on evidence that is still emerging; they come first. Each square is one study, coloured by its kind; select a cycle to see every study and the limits it states.
+22 vicious cycles, 217 studies. A study that speaks to two cycles is listed under both, so the rows below add up to 232. 13 cycles rest on evidence that is still emerging; they come first. Each square is one study in that cycle, coloured by its kind; select a cycle to see every study and the limits it states.
 
 - **Peer-reviewed
 - **Modelled or projected

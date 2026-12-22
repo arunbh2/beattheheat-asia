@@ -15,7 +15,7 @@ What the evidence says, how sure we are, and where every claim comes from.
 
 ## Every study behind each cycle
 
-One square is one study, coloured by its kind. 13 of the 22 cycles rest on evidence that is still emerging.
+One square is one study in one cycle, coloured by its kind; a study that speaks to two cycles shows in both. 13 of the 22 cycles rest on evidence that is still emerging.
 
 - **Peer-reviewed
 - **Modelled or projected

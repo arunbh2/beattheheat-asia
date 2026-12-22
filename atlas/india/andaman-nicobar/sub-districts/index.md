@@ -147,5 +147,11 @@ Port Blair | South Andaman | **+1.0 °C**
 
 [Back to Andaman & Nicobar, district by district](https://beattheheat.asia/atlas/india/andaman-nicobar/) · [Method](https://beattheheat.asia/atlas/india/andaman-nicobar/#method) · [Limits](https://beattheheat.asia/atlas/india/andaman-nicobar/#limits)
 
+## Where to go next
+
+- Using a sub-district figure in a decision?[Prepare a short field visit](https://beattheheat.asia/plan/field-check/)
+
+These figures are model projections for an area. They do not describe one village, building or street.
+
 ---
 Human edition: https://beattheheat.asia/atlas/india/andaman-nicobar/sub-districts/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
