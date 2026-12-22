@@ -1503,8 +1503,32 @@
                   ]
                 },
                 "example": {
-                  "updated": "2026-12-21T15:50:01.352Z",
-                  "keepDays": 14
+                  "updated": "2026-12-22T00:50:21.068Z",
+                  "keepDays": 14,
+                  "sources": [
+                    {
+                      "name": "regional news outlets",
+                      "ok": true,
+                      "found": 522
+                    },
+                    {
+                      "name": "GDELT Project",
+                      "ok": false,
+                      "found": 0,
+                      "error": "fetch failed: UND_ERR_CONNECT_TIMEOUT"
+                    }
+                  ],
+                  "query": "(heatwave OR \"heat wave\" OR \"extreme heat\" OR \"heat stress\" OR heatstroke OR \"heat index\") (India OR Bangladesh OR Nepal OR \"Sri Lanka\" OR Pakistan OR Bhutan OR Maldives OR Cambodia OR Indonesia OR Philippines OR Singapore OR Thailand OR Vietnam OR Malaysia OR Myanmar OR Laos) sourcelang:english",
+                  "items": [
+                    {
+                      "title": "Hot weather persists in Ho Chi Minh City as Xmas around the corner",
+                      "url": "https://e.vnexpress.net/news/news/environment/hot-weather-persists-in-ho-chi-minh-city-as-xmas-around-the-corner-5156063.html",
+                      "domain": "e.vnexpress.net",
+                      "date": "2026-12-14T23:15:10Z",
+                      "place": "Vietnam",
+                      "via": "VnExpress International"
+                    }
+                  ]
                 }
               }
             }
