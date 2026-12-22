@@ -207,6 +207,26 @@
    }
   },
   {
+   "id": "p63-ev-sandiego",
+   "decision": "accept",
+   "title": "Heat alerts and emergency department utilization: evidence from San Diego County, California",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13711694/",
+   "first_author": "Environmental Health",
+   "venue": "",
+   "date": "2026",
+   "review": {
+    "cycle": "reactive",
+    "grade": "peer",
+    "where": "San Diego County, United States",
+    "effect_size": "emergency visits by adults 2.1% higher on advisory days (95% range 0.4 to 3.9); 12.7% higher among people of 65 and over on warning days (6.8 to 18.8)",
+    "finding": "Emergency visits were slightly higher on days with a heat alert, mostly for heat illness and among women and older people.",
+    "limit": "One hospital group on the coast. The authors say the design cannot show cause: higher visits may reflect the heat, or people acting on the alert.",
+    "outcome": "health service use",
+    "result_kind": "observational association",
+    "transfer": "global"
+   }
+  },
+  {
    "id": "p63-ev-germany",
    "decision": "accept",
    "title": "Effectiveness of heat alerts in preventing mortality in 15 German cities",

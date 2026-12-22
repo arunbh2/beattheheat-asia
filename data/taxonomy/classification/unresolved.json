@@ -2066,6 +2066,14 @@
    "next": "a person accepts or rejects the candidates"
   },
   {
+   "record": "evidence_studies:p63-ev-sandiego",
+   "facet": "*",
+   "field": "",
+   "value": "",
+   "reason": "candidate tags only",
+   "next": "a person accepts or rejects the candidates"
+  },
+  {
    "record": "evidence_studies:p63-ev-us",
    "facet": "*",
    "field": "",

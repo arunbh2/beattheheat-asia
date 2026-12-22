@@ -1790,6 +1790,60 @@
    "collection": "evidence_studies"
   },
   {
+   "id": "assignment:evidence_studies:p63-ev-sandiego/CS-C-000187",
+   "record": "evidence_studies:p63-ev-sandiego",
+   "concept": "CS-C-000187",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-phase-63.json",
+     "locator": "candidates[id=p63-ev-sandiego] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:p63-ev-sandiego/CS-C-000189",
+   "record": "evidence_studies:p63-ev-sandiego",
+   "concept": "CS-C-000189",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-phase-63.json",
+     "locator": "candidates[id=p63-ev-sandiego] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:p63-ev-sandiego/CS-C-000192",
+   "record": "evidence_studies:p63-ev-sandiego",
+   "concept": "CS-C-000192",
+   "field": "review.result_kind",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: an association may come from a survey, records or measurement",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-phase-63.json",
+     "locator": "candidates[id=p63-ev-sandiego] review.result_kind=\"observational association\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
    "id": "assignment:evidence_studies:p63-ev-us/CS-C-000187",
    "record": "evidence_studies:p63-ev-us",
    "concept": "CS-C-000187",

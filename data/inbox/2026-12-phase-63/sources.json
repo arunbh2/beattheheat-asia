@@ -553,6 +553,23 @@
  },
  {
   "type": "source",
+  "id": "p63-ev-sandiego",
+  "title": "Heat alerts and emergency department utilization: evidence from San Diego County, California",
+  "publisher": "Environmental Health",
+  "year": 2026,
+  "kind": "Peer-reviewed study (observational)",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13711694/fullTextXML",
+  "expect": [
+   "2.1% increase in all-cause ED visits",
+   "12.7% increase among those aged 65 years and older",
+   "precludes causal interpretation",
+   "obtained exclusively from UC San Diego Health facilities"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261222043404/https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13711694/fullTextXML"
+ },
+ {
+  "type": "source",
   "id": "p63-ev-germany",
   "title": "Effectiveness of heat alerts in preventing mortality in 15 German cities",
   "publisher": "Environment International",
@@ -636,7 +653,8 @@
    "2,218",
    "not able to completely rule out other possible reasons"
   ],
-  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261205090700/https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6236972/fullTextXML"
  },
  {
   "type": "source",

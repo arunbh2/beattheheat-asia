@@ -168,7 +168,7 @@ const TRAIL = { id: "where-the-trail-ends", h: "Four projects, and where each pu
 
 // what studies of warnings and heat plans found, in alphabetical order of place: results that differ stand side by side
 const EVALS = {
-  id: "do-warnings-save-lives", h: "Do heat warnings and plans save lives? Eight studies, side by side",
+  id: "do-warnings-save-lives", h: "Do heat warnings and plans save lives? Nine studies, side by side",
   lede: "Some found fewer deaths, some found none avoided, and some found change only in illness. They measured different things in different places, so they are neither added up nor averaged.",
   cols: ["Where", "What was compared", "What it found", "What stays open"],
   rows: [
@@ -178,9 +178,10 @@ const EVALS = {
     { ev: "p6cGermany", where: "Germany, 15 cities", how: "Alert days against similar days", found: "No overall effect on deaths; a small one once city differences were allowed for", open: "Why cities differ so much" },
     { ev: "p6cKarachi", where: "Karachi, Pakistan", how: "Randomised: neighbourhoods with and without visits by community health workers", found: "38% lower odds of a hospital visit; no significant difference in deaths", open: "One summer; a study this size may miss a change in deaths" },
     { ev: "p6cMontreal", where: "Montreal, Canada", how: "Days above and below the trigger, before and after the plan", found: "An estimated 2.52 fewer deaths on a hot day, with a range that includes no change", open: "Whether the overall effect is real" },
+    { ev: "p6cSanDiego", where: "San Diego County, United States", how: "Days with an alert against days without, allowing for the temperature", found: "Slightly more emergency visits by adults on advisory days; more among people of 65 and over on warning days. Deaths not studied.", open: "Whether the alert brought people in, or the heat the model could not fully allow for" },
     { ev: "p6cKorea", where: "South Korea, seven cities", how: "Alert days against similar days", found: "No evidence of fewer deaths overall; lower risk in some groups", open: "How an alert reached those groups" },
     { ev: "p6cUs", where: "United States, 2,817 counties", how: "Alert days against similar days", found: "No link with fewer deaths; more hospital stays for heat stroke", open: "Whether more people were ill, or more sought care" }],
-  note: "Six of the eight come from high-income countries. A warning is only the start of the chain above, and none of these studies says whether the shade was up or the clinic was open.",
+  note: "Seven of the nine come from high-income countries. A warning is only the start of the chain above, and none of these studies says whether the shade was up or the clinic was open.",
   after: ["p6cReview"] };
 
 const LABELS = { example: "An invented example", evidence: "What the documents say", done: "Work it out", clear: "Clear and use my own", reset: "Back to the example", print: "Print", add: "Add a row", sheet: "Open a blank sheet to print", go: "More on this:" };
