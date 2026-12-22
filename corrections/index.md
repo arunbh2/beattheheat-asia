@@ -35,6 +35,14 @@ If you hold the rights to something shown on the site and have a concern about h
 
 ## What we have corrected
 
+- 22 December 2026 · The homepage's study count and its evidence chart, The evidence map, its descriptions and its downloads, The figures for AI systems
+
+**What was wrong.** The number given as "studies" on the evidence map counted a study again for each cycle it speaks to. A study listed under two cycles was counted twice.
+
+**What changed.** Every headline now counts each study once. The evidence map says how many rows its list has and why that number is higher. No study was added, removed or graded differently by this change.
+
+We are sorry. A count of evidence is easy to repeat, so it needs to be right.
+
 - 22 December 2026 · Ahmedabad: the city page, who is doing what, worked plans and milestones, Evidence and practical action cards, glossary and city lines that name Ahmedabad's plan, Three films: the Ahmedabad short, 'Warning the hospitals first' and the Ahmedabad story
 
 **What was wrong.** Several lines said that Ahmedabad's heat action plan avoids an estimated 1,190 deaths a year. The study is a before-and-after comparison. Its estimate runs from 162 to 2,218, and its authors write that they could not rule out other reasons.

@@ -32,5 +32,11 @@ for (const [slug, noun, key] of RULES) {
   const nums = [...(text + " " + fromIndex).matchAll(new RegExp(`\\b(\\d[\\d,]*) ${noun}\\b`, "g"))].map(m => +m[1].replace(/,/g, ""));
   ok(nums.every(n => n === C[key]), `/${slug}/: "${noun}" ${nums.length ? `reads ${[...new Set(nums)].join(", ")}` : "carries no count"}${C[key] != null ? `, counts.json has ${C[key]}` : ""}`);
 }
+// ---- one study is counted once, however many cycles it speaks to ----
+const DS = require("./distinct-studies.js"), rows = JSON.parse(read("evidence-map/studies.json")).studies, pick = (title, url) => ({ title, url });
+ok(DS.distinct(rows).length === C.studies && rows.length === C.studyListings, `studies: ${DS.distinct(rows).length} distinct in ${rows.length} rows of evidence-map/studies.json, counts.json has ${C.studies} and ${C.studyListings}`);
+ok(DS.distinct([pick("Shade at work", "https://x.org/1"), pick("Shade at work", "https://y.org/2"), pick("Shade at work: a trial", "https://x.org/1/")]).length === 1, "one study under two addresses, or a longer title at the same address, counts once");
+ok(DS.distinct([pick("One name", "https://pmc.ncbi.nlm.nih.gov/articles/PMC12/"), pick("Another", "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12/")]).length === 1, "one PubMed Central article under two titles counts once");
+ok(DS.distinct([pick("Chapter on trees", "https://doi.org/10.1/book"), pick("Chapter on water", "https://doi.org/10.1/book")]).length === 2, "two chapters of one book stay two studies");
 console.log(fails ? `\n${fails} check(s) failed` : `\ncounts: all checks passed (${items.length} search entries)`);
 process.exit(fails ? 1 : 0);

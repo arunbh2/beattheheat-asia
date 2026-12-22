@@ -1839,5 +1839,11 @@ Pakhanjur | Uttar Bastar Kanker | **+1.2 °C**
 
 [Back to Chhattisgarh, district by district](https://beattheheat.asia/atlas/india/chhattisgarh/) · [Method](https://beattheheat.asia/atlas/india/chhattisgarh/#method) · [Limits](https://beattheheat.asia/atlas/india/chhattisgarh/#limits)
 
+## Where to go next
+
+- Using a sub-district figure in a decision?[Prepare a short field visit](https://beattheheat.asia/plan/field-check/)
+
+These figures are model projections for an area. They do not describe one village, building or street.
+
 ---
 Human edition: https://beattheheat.asia/atlas/india/chhattisgarh/sub-districts/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

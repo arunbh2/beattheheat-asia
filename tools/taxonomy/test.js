@@ -275,6 +275,16 @@ t("legacy records unchanged by a taxonomy build", !mig.changed.length, mig.chang
   t("04A: a short word is never a prefix of a different word", !SC.same("court", "courtyard") && !SC.same("heat", "heater"), "court reached courtyard");
   t("04A: a question about what is not covered abstains and points to coverage", (() => { const r = SC.search(IX, "Is there evidence for a place the database has not covered?"); return r.mode === "abstain" && /coverage is reported separately/.test(r.reason) && !r.concepts.length; })(), "absence retrieved concepts");
   t("04A: exclusions stay exclusions: a guarantee still abstains", SC.search(IX, "which shade guarantees no heat deaths").mode === "abstain", "a guarantee query retrieved");
+  // 6.4B: internal development regression examples, written after the defect was seen. They are not blind tests and never count in a benchmark.
+  const q64 = q => { const r = SC.search(IX, q); return { mode: r.mode, top: r.concepts.map(c => c.label), out: r.leftOut.map(c => c.label) }; };
+  [["without cool roofs", null, "Cool roof"], ["not cool roofs, shade instead", "Shade structure", "Cool roof"], ["shade rather than cool roofs", "Shade structure", "Cool roof"], ["workers without paid rest", "Workplace", "Paid rest break"]].forEach(([q, first, out]) => {
+    const r = q64(q);
+    t(`6.4B: "${q}" lists ${out} as left out, never as a match`, r.out.includes(out) && !r.top.includes(out) && (first ? r.top[0] === first : r.mode === "abstain"), JSON.stringify(r));
+  });
+  [["cool roofs", "Cool roof"], ["paid rest", "Paid rest break"], ["insurance", "Insurance"]].forEach(([q, first]) => { const r = q64(q); t(`6.4B: "${q}" still leads with ${first}`, r.top[0] === first && !r.out.length, JSON.stringify(r)); });
+  t("6.4B: a loose word after \"without\" stays a match (only a whole term is left out)", q64("schools without electricity").top.includes("Electricity supply") && !q64("schools without electricity").out.length, JSON.stringify(q64("schools without electricity")));
+  t("6.4B: nonsense words match nothing", ["qwertyuiop", "blorf snizzle"].every(q => q64(q).mode === "abstain" && !q64(q).top.length), "a nonsense word matched");
+
   const fresh = RV.run(), stale = Object.entries(fresh).filter(([f, v]) => fs.readFileSync(path.join(X.EVAL, f), "utf8") !== v).map(([f]) => f);
   t("04A: committed retrieval, adversarial and proposals runs match a fresh run", !stale.length, `run node tools/taxonomy/retrieval.js (${stale.join(", ")})`);
   t("04A: the adversarial tests are unchanged since committed before tuning", L.sha(fs.readFileSync(path.join(L.ROOT, RV.ADV), "utf8")) === RV.ADV_SHA, "restore the adversarial file; never retune it");

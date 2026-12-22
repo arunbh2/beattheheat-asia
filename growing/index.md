@@ -3,7 +3,7 @@ Address: https://beattheheat.asia/growing/
 Updated: 2026-12-22
 Licence: CC BY 4.0
 
-> See what we are learning, what is changing, and how it connects to protection from extreme heat. 201 changes recorded since 23 October 2026, with what it took to add each one.
+> See what we are learning, what is changing, and how it connects to protection from extreme heat. 202 changes recorded since 23 October 2026, with what it took to add each one.
 
 News and evidence
 
@@ -11,7 +11,7 @@ News and evidence
 
 See what we are learning, what is changing, and how it connects to protection from extreme heat.
 
-201 changes recorded since 23 October 2026: 12 corrections or revised interpretations, 16 connections documented and 28 questions opened. Beneath them, 1,171 works the commons draws on carry a publication date, and 808 are still being dated.
+202 changes recorded since 23 October 2026: 12 corrections or revised interpretations, 16 connections documented and 28 questions opened. Beneath them, 1,171 works the commons draws on carry a publication date, and 808 are still being dated.
 
 This is a record of how the knowledge on Common Shade changes. Growth here means more is known and connected; it never means people protected, partnerships formed or impact delivered.
 
@@ -247,6 +247,23 @@ ReviewRead from the South Asia Hub's report; the authority's own page did not op
 [Nepal](https://beattheheat.asia/countries/nepal/)
 
 Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Nepal's%202026%20plan%20for%20heat%20and%20drought&ref=g-nepal-heat-plan-2026#way-share)
+
+Tool improved · Evidence
+
+### Search in the heat taxonomy says what it left out
+
+Added 22 December 2026 · Underlying work: dates vary; each source shows its own
+
+Why it matters our readingA question such as "shade rather than cool roofs" now leaves cool roofs out of the matches and says so, and the evidence map counts each study once even where it sits on two cycles.
+
+- South and Southeast Asia
+
+ReviewTested on questions written before the change, with no earlier match lost..
+
+[Ask the taxonomy a question](https://beattheheat.asia/evidence/heat-taxonomy/explore/)
+[Evidence map](https://beattheheat.asia/evidence-map/)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Search%20in%20the%20heat%20taxonomy%20says%20what%20it%20left%20out&ref=g-search-left-out#way-share)
 
 Evidence added · Evidence
 

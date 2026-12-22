@@ -58,8 +58,8 @@
       '<p class="ch-air">Air ' + deg(d.t) + ' · humidity ' + Math.round(d.rh) + '%' + (d.feels != null ? ' · feels like ' + deg(d.feels) : "") + '</p></div>' +
       (d.sg ? '<p class="ch-meas"><b>Measured WBGT ' + deg(d.sg.v, 1) + '</b>' + (d.sg.level ? ', ' + esc(d.sg.level.toLowerCase()) + ' heat stress' : "") + ', at the highest of ' + d.sg.n + ' stations (National Environment Agency). This is a measurement; the figure above is our estimate.</p>' : "") +
       national(d) +
-      (d.days.length ? '<table class="ch-days"><caption>' + esc(W.name) + ': estimated daily peak</caption><thead><tr><th scope="col">Day</th><th scope="col">Forecast high</th><th scope="col">Estimated peak WBGT</th></tr></thead><tbody>' +
-        d.days.map(function (x, i) { return '<tr><th scope="row">' + esc(dayName(x.date, i)) + '</th><td>' + (x.max != null ? deg(x.max) : "–") + '</td><td>' + deg(x.wbgt, 1) + ' <span class="ch-h">around ' + esc(x.hour) + '</span></td></tr>'; }).join("") + '</tbody></table>' : "") +
+      (d.days.length ? '<div class="ch-scroll" role="region" tabindex="0" aria-label="' + esc(W.name) + ' by day"><table class="ch-days"><caption>' + esc(W.name) + ': estimated daily peak</caption><thead><tr><th scope="col">Day</th><th scope="col">Forecast high</th><th scope="col">Estimated peak WBGT</th></tr></thead><tbody>' +
+        d.days.map(function (x, i) { return '<tr><th scope="row">' + esc(dayName(x.date, i)) + '</th><td>' + (x.max != null ? deg(x.max) : "–") + '</td><td>' + deg(x.wbgt, 1) + ' <span class="ch-h">around ' + esc(x.hour) + '</span></td></tr>'; }).join("") + '</tbody></table></div>' : "") +
       '<p class="ch-note">' + esc(W.noLevel) + ' ' + esc(W.not) + ' Official warnings: ' + ext(C.warn.url, C.warn.label) + '.</p>' +
       '<p class="ch-src">Updated ' + new Date(d.at).toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" }) + ' your time. ' + C.credit + '</p>';
   }

@@ -235,6 +235,7 @@
       var content = f.w.filter(function (t) { return !STOP[t] && (ix.df[t] || 0) < ix.generic; });
       var got = content.filter(inQ);
       if (!got.length || got.length * 2 < content.length) return;
+      if (got.every(function (t) { return /^(not|no|other|instead|rather)$/.test(t); })) return;   // "not" alone names nothing
       var by = qualifiedBy(f.id, got) || framed(f.id, got);
       if (by) { qualified[f.id] = qualified[f.id] || { id: f.id, word: by.word, by: by.by, frame: !!by.frame }; return; }
       add(f.id, f.kind === "alias" ? 5.25 : 5, got.join(" "), got.reduce(function (s, t) { return s + idf(t); }, 0));
@@ -268,10 +269,26 @@
     return out;
   }
 
+  // leftOut(): the words a question names only to leave out ("without cool roofs", "shade rather than fans"). After a
+  // leaving-out word, the longest whole label or alias that starts there is left out. A loose word there is not: "lose income without triggering
+  // cover" still asks about triggers.
+  var LEAVE = [["without"], ["not"], ["no"], ["except"], ["excluding"], ["avoid"], ["avoiding"], ["instead", "of"], ["rather", "than"], ["other", "than"]];
+  function leftOut(ix, w) {
+    var gone = {};
+    for (var i = 0; i < w.length; i++) LEAVE.forEach(function (l) {
+      if (!l.every(function (t, j) { return w[i + j] === t; })) return;
+      var s = i + l.length; while (w[s] === "a" || w[s] === "an" || w[s] === "any" || w[s] === "the") s++;
+      if (s >= w.length || STOP[w[s]]) return;
+      var n = 0; ix.forms.forEach(function (f) { if (f.w.length > n && f.w.every(function (t, j) { return w[s + j] === t; })) n = f.w.length; });
+      for (var k = 0; k < n; k++) gone[s + k] = l.join(" ");
+    });
+    return gone;
+  }
+
   // search(): the whole question; returns a mode (retrieve, clarify, abstain) and the reasons
   function search(ix, q, opts) {
     opts = opts || {};
-    var n = norm(q), w = words(q), out = { query: String(q || ""), norm: n, mode: "retrieve", reason: "", concepts: [], uncertain: [], ambiguous: [], broader: [], qualified: [], related: [], clarify: [] };
+    var n = norm(q), w = words(q), out = { query: String(q || ""), norm: n, mode: "retrieve", reason: "", concepts: [], uncertain: [], ambiguous: [], broader: [], qualified: [], related: [], clarify: [], leftOut: [] };
     if (!n) { out.mode = "abstain"; out.reason = "Empty query."; return out; }
     if (ABSOLUTE.test(n)) { out.mode = "abstain"; out.reason = "The question asks for a guarantee, certification or eligibility verdict. Common Shade documents evidence and its limits; it does not promise outcomes."; return out; }
     // a word in a script the vocabulary holds no reviewed term in, or an unknown word in a covered non-Latin script
@@ -292,10 +309,18 @@
     out.qualified = (hits.qualified || []).map(function (x) { return { id: x.id, label: ix.by[x.id].l, dimension: ix.by[x.id].d, frame: !!x.frame,
       matched: x.frame ? "\"" + x.word + "\" is read with \"" + x.by + "\": what a lender, insurer or investor holds, a different sense, not a match"
         : "\"" + x.word + "\" is qualified as \"" + x.by + " " + x.word + "\": a different sense, not a match" }; });
+    // a term the question names only to leave out is listed apart: never a match, and never hidden
+    var gone = leftOut(ix, w), onlyGone = function (h) {
+      var seen = null, named = words(h.why);
+      for (var i = 0; i < w.length; i++) if (!STOP[w[i]] && named.some(function (t) { return same(t, w[i]); })) { if (!gone[i]) return null; seen = gone[i]; }
+      return seen;
+    };
     hits.forEach(function (h) {
       var c = ix.by[h.id], row = { id: h.id, label: c.l, dimension: c.d, matched: (TIERNAME[h.tier] || TIERNAME[Math.floor(h.tier)]) + ": " + h.why, tier: h.tier, status: c.status };
       // a sense of an ambiguous term is held back unless the question names it another way (its label or alias)
       if (held[h.id] && h.tier > 3) return;
+      var by = onlyGone(h);
+      if (by) { if (h.tier <= 4) out.leftOut.push({ id: h.id, label: c.l, dimension: c.d, matched: "named after \"" + by + "\": your question leaves it out, so it is not a match" }); return; }
       (h.tier >= 6 ? out.uncertain : out.concepts).push(row);
     });
     if (opts.explore === "broader") {
@@ -322,7 +347,7 @@
       out.gap = [out.frame.phrase];
     } else if (!out.concepts.length) {
       out.mode = "abstain";
-      out.reason = out.uncertain.length ? "Only definition words matched; those results are shown apart as uncertain." : "No concept matched. Nothing is widened without asking.";
+      out.reason = out.leftOut.length ? "The question names " + out.leftOut.map(function (x) { return x.label; }).join(", ") + " only to leave it out, and nothing else in it matches a term." : out.uncertain.length ? "Only definition words matched; those results are shown apart as uncertain." : "No concept matched. Nothing is widened without asking.";
     }
     return out;
   }

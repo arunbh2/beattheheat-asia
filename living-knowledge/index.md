@@ -726,5 +726,11 @@ In dangerous heat or if someone shows signs of heat illness, follow official hea
 
 [Compare side by side](https://beattheheat.asia/living-knowledge/compare/)
 
+## Where to go next
+
+- Turning practice into a local plan?[Plan a response](https://beattheheat.asia/plan/)
+
+A documented local practice is described as its sources report it; it is not evidence that the practice works elsewhere.
+
 ---
 Human edition: https://beattheheat.asia/living-knowledge/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

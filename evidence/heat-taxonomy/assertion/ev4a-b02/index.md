@@ -128,5 +128,11 @@ Common Shade (2026). Evidence statement ev4a-b02. Common Shade heat taxonomy, wo
 
 Tell us what and where, with the source you are reading. Corrections are listed with their date and what changed. [Corrections](https://beattheheat.asia/corrections/).
 
+## Where to go next
+
+- What else is recorded for Bangladesh?[Open the Bangladesh snapshot](https://beattheheat.asia/countries/bangladesh/)
+
+An activation shows that a protocol was set in motion. It does not show who was reached or what changed.
+
 ---
 Human edition: https://beattheheat.asia/evidence/heat-taxonomy/assertion/ev4a-b02/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

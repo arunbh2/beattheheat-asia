@@ -3,7 +3,7 @@
   "what": "Prompt 05 retrieval comparison: the Prompt 04A run (search 0.4.0, frozen in dev-run-04a.json) against the current search, on the kit's 100 questions with the frozen development labels (D-0033). Provisional and not independent: the implementer wrote the labels and the fixes. The 04A comparison stays in retrieval-04a.json, unchanged.",
   "versions": {
    "searchBefore": "0.4.0",
-   "searchAfter": "0.6.0",
+   "searchAfter": "0.7.0",
    "labelsSha256": "071a397ebb902121d2aa198623d6286e6ee5f080eb7b3026d3001d260b935021",
    "scorer": "research/2026-12/heat-taxonomy/eval/kit/scripts/score.cjs",
    "questions": "research/2026-12/heat-taxonomy/eval/kit/acceptance-tests/competency-questions.json",
@@ -75,7 +75,9 @@
   },
   "gains": [],
   "regressions": [],
-  "topFiveChanged": [],
+  "topFiveChanged": [
+   "Q090"
+  ],
   "wrongMode": [
    {
     "id": "Q062",
@@ -1853,7 +1855,6 @@
     "CS-C-000026"
    ],
    "topAfter": [
-    "CS-C-000210",
     "CS-C-000148",
     "CS-C-000214",
     "CS-C-000220",

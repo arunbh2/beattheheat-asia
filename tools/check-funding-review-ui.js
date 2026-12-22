@@ -206,6 +206,37 @@ const quiet = ctx => ctx.addInitScript(() => { try { sessionStorage.setItem("bth
     // a finance-only plan: save, print and copy stay available, and the plan text carries the route
     ok(!(await p.$eval('[data-pl-act="save"]', e => e.disabled)) && !(await p.$eval('[data-pl-act="print"]', e => e.disabled)), "finance-only plan: save or print is disabled");
     ok(/FUNDING ROUTES UNDER REVIEW/.test(await p.evaluate(() => window.CS_PLAN.text())), "finance-only plan: the plan text leaves out the routes");
+    // the editable file brings the same route back into an empty browser
+    const [dl] = await Promise.all([p.waitForEvent("download"), p.locator('[data-pl-act="save"]').first().click()]);
+    const file = await dl.path(), kept = JSON.stringify(st.fundingReviews);
+    const { ctx: c2, p: q } = await page(); await go(q, "/plan/"); await q.waitForTimeout(400);
+    const [ch] = await Promise.all([q.waitForEvent("filechooser"), q.locator('[data-pl-act="open"]').first().click()]);
+    await ch.setFiles({ name: "plan.json", mimeType: "application/json", buffer: require("fs").readFileSync(file) }); await q.waitForTimeout(600);
+    const back = await plan(q);
+    ok(back && back.cityId === st.cityId && JSON.stringify(back.fundingReviews) === kept, "the editable plan file did not bring the same funding route back");
+    await c2.close(); await ctx.close();
+  }
+
+  /* 5b. a browser that blocks storage: the review still opens, and says plainly that nothing was saved */
+  for (const w of [390, 1440]) {
+    const { ctx, p } = await page({ viewport: { width: w, height: 900 } });
+    await ctx.addInitScript(() => ["localStorage", "sessionStorage"].forEach(s => Object.defineProperty(window, s, { get() { throw new DOMException("blocked", "SecurityError"); } })));
+    await go(p, "/plan/#review-funding?ids=opp-iki-small-2026"); await p.waitForSelector("[data-fr-apply]"); await p.click("[data-fr-apply]"); await p.waitForSelector("[data-fr-undo]");
+    ok(/Added, not saved/.test(await p.textContent("#review-funding")) && /could not save the plan/.test(await p.textContent("#review-funding")), `blocked storage at ${w}: adding a route does not say it was not saved`);
+    await go(p, "/opportunities/?view=funding"); await p.waitForTimeout(400);
+    ok(await p.locator(".op-card").count() > 0, `blocked storage at ${w}: /opportunities/ shows no listings`);
+    await ctx.close();
+  }
+
+  /* 5c. a listing saved before its last day: once the day has ended it stays, marked as passed, and never as open */
+  {
+    const { ctx, p } = await page(), id = APCRDA.split("/")[2];
+    await ctx.addInitScript(x => { try { localStorage.setItem("cs-opp-saved", JSON.stringify([x])); } catch (e) {} }, id);
+    for (const [when, passed] of [["2026-12-10T06:00:00Z", false], ["2026-12-16T12:00:00Z", true]]) {
+      await p.clock.setFixedTime(new Date(when)); await go(p, "/opportunities/?view=funding"); await p.waitForTimeout(500);
+      const line = (await p.textContent(".op-savedl").catch(() => "")).replace(/\s+/g, " ");
+      ok(line.includes("APCRDA") && /Deadline passed/.test(line) === passed, `saved listing, clock ${when}: it reads "${line.slice(0, 220)}"`);
+    }
     await ctx.close();
   }
 
@@ -214,5 +245,5 @@ const quiet = ctx => ctx.addInitScript(() => { try { sessionStorage.setItem("bth
   errs.forEach(e => fails.push("page error: " + e));
   await b.close();
   if (fails.length) { console.error("funding review ui: " + fails.length + " problem(s)\n - " + fails.join("\n - ")); process.exit(1); }
-  console.log("funding review ui: ok (/fund/, /opportunities/ count, verified open, regional scope, clear one filter, Compare terms, listing screening, money deep link at 390 and 1440; plan cases A to E, no change before Add, consumed link, no duplicate, Undo and a second tab, closed round, conflict, decision note on A4, detach, finance-only plan; no question in any request)");
+  console.log("funding review ui: ok (/fund/, /opportunities/ count, verified open, regional scope, clear one filter, Compare terms, listing screening, money deep link at 390 and 1440; plan cases A to E, no change before Add, consumed link, no duplicate, Undo and a second tab, closed round, conflict, decision note on A4, the file round trip, blocked storage, a saved listing before and after its last day, detach, finance-only plan; no question in any request)");
 })();

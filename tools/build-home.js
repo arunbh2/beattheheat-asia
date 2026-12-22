@@ -99,7 +99,7 @@ module.exports = function buildHome() {
   };
   // the homepage made tactile (LIVELY in tools/home-text.js): switched off, every band below is exactly as it was
   const LON = !!(T.LIVELY && T.LIVELY.on);
-  const LS = LON ? JSON.parse(fs.readFileSync(path.join(ROOT, "evidence-map", "studies.json"), "utf8")).studies : null;
+  const LS = LON ? require("./distinct-studies.js").distinct(JSON.parse(fs.readFileSync(path.join(ROOT, "evidence-map", "studies.json"), "utf8")).studies) : null;
   const LIV = LON ? require("./home-lively/build.js")({ D, C, L: T.LIVELY, esc, ROOT, V, S: LS, G: require("./source-gate.js").all().filter(r => r && r.opened !== undefined), ORDER: ["peer", "model", "official", "other", "news"] }) : null;
   const vis = u => LIV && LIV.visuals[u] ? `<span class="lv-vis">${LIV.visuals[u].svg}<span class="lv-cap"><b>${esc(LIV.visuals[u].cap[0])}</b> ${esc(LIV.visuals[u].cap[1])}</span></span>` : null;
   const sectors = `<section class="hp-band" id="sectors" aria-labelledby="sectors-h"><div class="hp-in">${head("sectors", T.SECTORS)}
@@ -142,8 +142,8 @@ ${c2c}
 </div></section>`;
 
   // 5. how far the evidence goes: the evidence map's studies by kind, and the word-for-word source check
-  const S = JSON.parse(fs.readFileSync(path.join(ROOT, "evidence-map", "studies.json"), "utf8")).studies;
-  if (S.length !== C.studies) throw new Error(`build-home: evidence-map/studies.json has ${S.length} rows, counts.json says ${C.studies} studies`);
+  const S = require("./distinct-studies.js").distinct(JSON.parse(fs.readFileSync(path.join(ROOT, "evidence-map", "studies.json"), "utf8")).studies);
+  if (S.length !== C.studies) throw new Error(`build-home: evidence-map/studies.json holds ${S.length} distinct studies, counts.json says ${C.studies} studies`);
   const ORDER = ["peer", "model", "official", "other", "news"];
   const kinds = ORDER.map(g => ({ g, label: (S.find(s => s.grade === g) || {}).kind, count: S.filter(s => s.grade === g).length })).filter(k => k.count);
   const unknown = S.filter(s => !ORDER.includes(s.grade)); if (unknown.length) throw new Error(`build-home: studies with an unknown grade: ${[...new Set(unknown.map(s => s.grade))].join(", ")}`);

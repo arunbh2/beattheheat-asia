@@ -1,8 +1,8 @@
 {
  "/": {
-  "hash": "590cf427ff37473a",
+  "hash": "20a5b1262711a914",
   "changed": "2026-12-22",
-  "t": "a7a766d159f0fce1"
+  "t": "30ac6635d7dd9a07"
  },
  "/.agents/skills/stick-scene/site/": {
   "hash": "8f7caeca0429bc3f",
@@ -17010,7 +17010,7 @@
   "t": "0848eb5445ecff51"
  },
  "/actions/": {
-  "hash": "9df5242fb5d8a715",
+  "hash": "2d7ae73af85345f1",
   "changed": "2026-12-22",
   "t": "8c64430424a960fc"
  },
@@ -17265,7 +17265,7 @@
   "t": "e77354fd63b2cb1f"
  },
  "/cities/ahmedabad/": {
-  "hash": "a44256ead4597b4a",
+  "hash": "84b5c5edf3313bb9",
   "changed": "2026-12-22",
   "t": "8c7705db96a5dcc3"
  },
@@ -17275,12 +17275,12 @@
   "t": "b00044d8d08bb169"
  },
  "/cities/akola/": {
-  "hash": "710139fe08200eea",
+  "hash": "c4ec28e0c2b19cf5",
   "changed": "2026-12-22",
   "t": "90251add87f5b810"
  },
  "/cities/bangkok/": {
-  "hash": "3d732d0bc47abdc4",
+  "hash": "caabb6a8f5e8bf59",
   "changed": "2026-12-22",
   "t": "192c24e87c2e7f5c"
  },
@@ -17290,7 +17290,7 @@
   "t": "642b849028cd0bd6"
  },
  "/cities/bengaluru/": {
-  "hash": "c3a0253efae85dd7",
+  "hash": "ef0146d09f6d9d0a",
   "changed": "2026-12-22",
   "t": "8973b2bafa1b2d4f"
  },
@@ -17300,7 +17300,7 @@
   "t": "e77034ec2caa6b87"
  },
  "/cities/bhubaneswar/": {
-  "hash": "8db4cb640e4261e7",
+  "hash": "d005a370ba11ef7c",
   "changed": "2026-12-22",
   "t": "8cb0b24389e9b074"
  },
@@ -17310,12 +17310,12 @@
   "t": "93a22601be0a2d1d"
  },
  "/cities/chattogram/": {
-  "hash": "648b9cc86abe7649",
+  "hash": "eacecb00be9d5c6f",
   "changed": "2026-12-22",
   "t": "6a53a3b9dadabde3"
  },
  "/cities/chennai/": {
-  "hash": "58265647e31b82b4",
+  "hash": "fe9040e24ae2d060",
   "changed": "2026-12-22",
   "t": "c50b4bb53510bde2"
  },
@@ -17325,17 +17325,17 @@
   "t": "4700ee7006954750"
  },
  "/cities/chiangmai/": {
-  "hash": "afd6b4f43de57761",
+  "hash": "724f4a78d91fb523",
   "changed": "2026-12-22",
   "t": "558051440ec37fa9"
  },
  "/cities/colombo/": {
-  "hash": "67e622f5068737a4",
+  "hash": "88e8ace243bab523",
   "changed": "2026-12-22",
   "t": "6f36d4a1704d410d"
  },
  "/cities/delhi/": {
-  "hash": "00144b0b1733f028",
+  "hash": "4e0126b6b92b4cf5",
   "changed": "2026-12-22",
   "t": "929c4ed51fde4bc4"
  },
@@ -17345,7 +17345,7 @@
   "t": "5320a7292d24d861"
  },
  "/cities/dhaka/": {
-  "hash": "a3c7bd20d258ee42",
+  "hash": "e809447346a0724e",
   "changed": "2026-12-22",
   "t": "9c579b8c8a9c79bf"
  },
@@ -17355,17 +17355,17 @@
   "t": "875d3b06d71ec2f7"
  },
  "/cities/hanoi/": {
-  "hash": "a0191c6971d3d9a4",
+  "hash": "5bd4b3c902ff7846",
   "changed": "2026-12-22",
   "t": "c369e92119e0e1da"
  },
  "/cities/hochiminh/": {
-  "hash": "67991037f41fa40d",
+  "hash": "2e531148c198e24d",
   "changed": "2026-12-22",
   "t": "b2c3e02d43a2eda3"
  },
  "/cities/hyderabad/": {
-  "hash": "deeec7c300330f7f",
+  "hash": "916a2f10a02644c8",
   "changed": "2026-12-22",
   "t": "a24e0fe135d3a642"
  },
@@ -17375,7 +17375,7 @@
   "t": "c6918584da488b46"
  },
  "/cities/jakarta/": {
-  "hash": "cc9582607d56d80d",
+  "hash": "8974e4a55b087027",
   "changed": "2026-12-22",
   "t": "d2997743157ede74"
  },
@@ -17385,12 +17385,12 @@
   "t": "d209f4f2423140d3"
  },
  "/cities/jalgaon/": {
-  "hash": "02261c301a13cea5",
+  "hash": "8eedabbcc56f6ba2",
   "changed": "2026-12-22",
   "t": "5e4c1ea275938bc8"
  },
  "/cities/kathmandu/": {
-  "hash": "6ed3b335f04f1ed2",
+  "hash": "71bbda297579dda0",
   "changed": "2026-12-22",
   "t": "2c60e47eb3904a89"
  },
@@ -17400,7 +17400,7 @@
   "t": "6a9c1788aeaa6f16"
  },
  "/cities/kolkata/": {
-  "hash": "1a8f6bee87a0bdff",
+  "hash": "b48b36517e049a08",
   "changed": "2026-12-22",
   "t": "79b4db7ef2ccc865"
  },
@@ -17410,12 +17410,12 @@
   "t": "d900d319cb2a3b72"
  },
  "/cities/manila/": {
-  "hash": "77818e9e45381609",
+  "hash": "4c48c1ee5a6319e9",
   "changed": "2026-12-22",
   "t": "e92befe47e89401e"
  },
  "/cities/mumbai/": {
-  "hash": "c13b608bca9a49ee",
+  "hash": "5dbfb8de2507a5cb",
   "changed": "2026-12-22",
   "t": "0c013df7292a50d3"
  },
@@ -17425,22 +17425,22 @@
   "t": "50d7de6e6b50b1fb"
  },
  "/cities/nanded/": {
-  "hash": "e65801afd1bb05b6",
+  "hash": "67618c816519a637",
   "changed": "2026-12-22",
   "t": "0ea78d99ff259752"
  },
  "/cities/phnompenh/": {
-  "hash": "9aef22fc524a0a2d",
+  "hash": "4d088cb45733a950",
   "changed": "2026-12-22",
   "t": "2419f723583e7fa7"
  },
  "/cities/quezoncity/": {
-  "hash": "8f606389f2ec76ee",
+  "hash": "5703d2293a250e23",
   "changed": "2026-12-22",
   "t": "fdced85cf6d99409"
  },
  "/cities/singapore/": {
-  "hash": "b67fb3e43218b822",
+  "hash": "d8716e01ea019ddb",
   "changed": "2026-12-22",
   "t": "a2cbb67138546028"
  },
@@ -17450,7 +17450,7 @@
   "t": "afef9dca2bdfb1ff"
  },
  "/cities/surabaya/": {
-  "hash": "23da8160b2a18fc9",
+  "hash": "574c83e79d95f85e",
   "changed": "2026-12-22",
   "t": "da04041033ac1bcf"
  },
@@ -17480,9 +17480,9 @@
   "t": "13d65053d3472644"
  },
  "/corrections/": {
-  "hash": "3a9e9273b9986d60",
+  "hash": "02184c9629a0dd41",
   "changed": "2026-12-22",
-  "t": "00f27519ad7329db"
+  "t": "bd34739ca7b5b350"
  },
  "/cotton-and-heat/": {
   "hash": "b365ae719b168c7b",
@@ -17540,14 +17540,14 @@
   "t": "ed3da2453d016be6"
  },
  "/evidence-map/": {
-  "hash": "e3bd0e679f678e4f",
+  "hash": "960a4f8be816c915",
   "changed": "2026-12-22",
-  "t": "f599d7aca0ea8982"
+  "t": "28b3c136e502cbdf"
  },
  "/evidence/": {
-  "hash": "f310ec8f0d759d00",
+  "hash": "aa836a5a203f2a44",
   "changed": "2026-12-22",
-  "t": "a1452f7410b53019"
+  "t": "e4ab90c3e22f0bb2"
  },
  "/evidence/heat-taxonomy/": {
   "hash": "03af42f43e58e414",
@@ -19010,7 +19010,7 @@
   "t": "b5b500cee61b66b2"
  },
  "/fund/public-finance/": {
-  "hash": "bd59d05bdced4b2b",
+  "hash": "be78b7155e1bd757",
   "changed": "2026-12-22",
   "t": "82f8680873ad568b"
  },
@@ -19020,9 +19020,9 @@
   "t": "098c759f5ab56a8b"
  },
  "/growing/": {
-  "hash": "de21d7d97b64dc3a",
+  "hash": "7bcee58121907edb",
   "changed": "2026-12-22",
-  "t": "271dc88b181de9cf"
+  "t": "33759ac56e011a2f"
  },
  "/guide/": {
   "hash": "e1b2048b039fe5e4",
@@ -19045,7 +19045,7 @@
   "t": "c00b7972f68c75a3"
  },
  "/heat-assembly/": {
-  "hash": "2fd8802ba2ce27a2",
+  "hash": "cd1b416c3a36fc80",
   "changed": "2026-12-13",
   "t": "bce5c774ef498f47"
  },
@@ -20083,7 +20083,7 @@
   "t": "66cdef292fc828a6"
  },
  "/heat-network/": {
-  "hash": "d8c660ae4906bd7b",
+  "hash": "5c7b49e1080ac82d",
   "changed": "2026-12-22",
   "t": "b2dd3a3ca060f7b2"
  },
@@ -20343,7 +20343,7 @@
   "t": "e23ab9ced124e33d"
  },
  "/live-through-a-heatwave/": {
-  "hash": "3b92e777e640a390",
+  "hash": "a98adb3642bc9e4e",
   "changed": "2026-12-13",
   "t": "3c93f17a0283637b"
  },
@@ -21247,12 +21247,12 @@
   "t": "e9b4d420400a026f"
  },
  "/paying-when-heat-strikes/": {
-  "hash": "4614077df041ff98",
+  "hash": "170677f65a197c6a",
   "changed": "2026-12-21",
   "t": "055b6cb94379662f"
  },
  "/paying-when-heat-strikes/insurance/": {
-  "hash": "39a1c68ff0a636ea",
+  "hash": "27db05466737c6be",
   "changed": "2026-12-21",
   "t": "7001200449c72e97"
  },
@@ -21282,7 +21282,7 @@
   "t": "985246fb0a66bfda"
  },
  "/paying-when-heat-strikes/insurance/tools/": {
-  "hash": "ccb721ca13037ffb",
+  "hash": "eed06380a3347c75",
   "changed": "2026-12-17",
   "t": "a1962d8ae03034aa"
  },
@@ -21292,7 +21292,7 @@
   "t": "5b24db4c672a5cee"
  },
  "/plan/field-check/": {
-  "hash": "c1d4814e4e0ff61d",
+  "hash": "ff1835d81d5854fa",
   "changed": "2026-12-22",
   "t": "66b7e8cc0e9ef4ad"
  },
@@ -21302,7 +21302,7 @@
   "t": "c193cfdc729f7aad"
  },
  "/plan/investment/compare/": {
-  "hash": "cf054e918557806b",
+  "hash": "5800a6b2eaf38e95",
   "changed": "2026-12-22",
   "t": "ba16cd9419602f30"
  },
@@ -21367,7 +21367,7 @@
   "t": "762f0836798d125d"
  },
  "/plan/investment/warnings/": {
-  "hash": "beebc0fb67e25b10",
+  "hash": "39c2ec4f56a7d5be",
   "changed": "2026-12-22",
   "t": "d686396ee67a7f68"
  },
@@ -22027,7 +22027,7 @@
   "t": "022c2b4609128d69"
  },
  "/rest-without-losing-income/": {
-  "hash": "48e24ab3834c84ea",
+  "hash": "abc2c23da18082db",
   "changed": "2026-12-21",
   "t": "0a756c03b58089cb"
  },
@@ -22042,7 +22042,7 @@
   "t": "ab4ed29cddc4a4ab"
  },
  "/signals/": {
-  "hash": "9877d9d8a53c4ad3",
+  "hash": "68dfe698f60cbf7f",
   "changed": "2026-12-22",
   "t": "e91c4133e1c9b283"
  },
@@ -22897,7 +22897,7 @@
   "t": "59888237f9e3379d"
  },
  "/understand/food-and-agriculture/": {
-  "hash": "c55197a9fae3b98c",
+  "hash": "6e3521fd8d19d51a",
   "changed": "2026-12-21",
   "t": "aff75c5fde9e7b87"
  },

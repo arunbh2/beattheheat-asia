@@ -22,7 +22,7 @@ main.dz-main { max-width: 1400px; box-sizing: border-box; padding: 0 var(--gutte
 body:has(.dz-main) .csn__crumbs { display: none; }
 
 /* hero */
-.dz-hero { display: grid; gap: var(--sp-5); padding: var(--sp-5) 0 var(--sp-6); border-bottom: 1px solid var(--line); }
+.dz-hero { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--sp-5); padding: var(--sp-5) 0 var(--sp-6); border-bottom: 1px solid var(--line); }
 .dz-crumb ol { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 4px 0; font-size: var(--fs-14); line-height: 1.4; color: var(--grey-700); }
 .dz-crumb li + li::before { content: "›"; margin: 0 8px; color: var(--grey-500); }
 .dz-crumb a { color: var(--grey-700); }

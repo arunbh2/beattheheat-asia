@@ -40,5 +40,11 @@ Read the official listing before applying: the employer or funder's own words de
 
 [All heat opportunities](https://beattheheat.asia/opportunities/) · Being listed does not mean an organisation endorses Common Shade, or that Common Shade recommends or ranks it. Something wrong or missing? Tell us through the corrections page. [Corrections](https://beattheheat.asia/corrections/)
 
+## Where to go next
+
+- Who else works on heat in Singapore?[See who is doing what in Singapore](https://beattheheat.asia/cities/singapore/who-is-doing-what/)
+
+The page describes published work in the city. It says nothing about this post or its employer's hiring.
+
 ---
 Human edition: https://beattheheat.asia/opportunities/car-nus-ylls-assistant-professor/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
