@@ -28,7 +28,7 @@ When | Where | Peak | Recorded toll |
 
 ## Four lessons
 
-**Plans save lives.** After 2,042 recorded heatstroke deaths in 1998, Odisha wrote a heat plan, and recorded deaths fell to 91 the next year. Ahmedabad’s plan was later estimated to avoid 1,190 deaths a year.
+**Fewer deaths were recorded after plans began.** Odisha recorded 2,042 heatstroke deaths in 1998, wrote a heat plan, and recorded 91 the next year. In Ahmedabad a study estimated 1,190 fewer deaths a year (95% range 162 to 2,218). Summers differ, so neither count shows how much the plan did.
 
 **Counts are a floor.** In 2024 India recorded 110 heat deaths against more than 40,000 suspected heatstroke cases by mid-June. Ahmedabad’s 2010 toll was only found by counting excess deaths.
 

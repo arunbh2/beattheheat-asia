@@ -15,7 +15,7 @@ Where South Asia’s first heat action plan began, and where its results were me
 
 **Heat type.** Dry heat before the monsoon, then humid heat during it.
 
-**Heat action plan** Heat plan in forceAhmedabad launched South Asia’s first heat action plan in 2013, after a 2010 heatwave caused an estimated 1,344 excess deaths. An estimated 1,190 deaths a year were later avoided.
+**Heat action plan** Heat plan in forceAhmedabad launched South Asia’s first heat action plan in 2013, after a 2010 heatwave caused an estimated 1,344 excess deaths. An estimated 1,190 deaths a year were later avoided. That figure is a 2018 study's estimate for the first two full summers: its range runs from 162 to 2,218, and other causes were not ruled out.
 
 ## Vicious cycles the evidence ties to Ahmedabad
 

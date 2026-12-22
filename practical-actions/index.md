@@ -420,7 +420,7 @@ Evidence: Independently evaluated · During the heat
 - **Where it suits:** District and city health systems with a heat warning.
 - **Who acts:** Health authorities, Weather and climate services, City and local governments
 - **Running and upkeep:** Planning time before the season, and overtime or reserve staff during alerts.
-- **Evidence:** After Ahmedabad’s heat action plan prepared hospitals and warned the public, an estimated 1,190 deaths a year were avoided. [Hess et al., Journal of Environmental and Public Health, 2018](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6236972/)
+- **Evidence:** After Ahmedabad’s heat action plan prepared hospitals and warned the public, a before-and-after study estimated 1,190 fewer deaths a year (95% range 162 to 2,218). It does not rule out other causes. [Hess et al., Journal of Environmental and Public Health, 2018](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6236972/)
 - **What could stop it:** Warnings that reach the public but not the hospital.
 - **Works only if:** Hospitals receive the alert directly; Each level names what the hospital does.
 

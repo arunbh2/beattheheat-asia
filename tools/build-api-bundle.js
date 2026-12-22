@@ -14,7 +14,7 @@ const txt = x => x == null ? null : (typeof x === "string" ? x : (x.text || null
 const { NO_WATCH } = require("./gap-words.js");
 
 // ---- cities: live list + profiles + basis-risk records ----
-const LIVE = read("data/core/LIVE_CITIES.json"), PROF = list(read("data/core/CITY_PROFILES.json"));
+const LIVE = read("data/core/LIVE_CITIES.json"), PROF = require("./data-blocks.js")().CITY_PROFILES;
 const profById = Object.fromEntries(PROF.map(p => [p.id, p]));
 const CR = read("paying-when-heat-strikes/insurance/city-records.json");
 const crById = Object.fromEntries(CR.data.map(r => [r.id, r]));

@@ -1174,7 +1174,7 @@ Heat illness floods clinics. Overwhelmed clinics treat people later, and more ca
 
 The cycle: Heatstroke and heat exhaustion → Health systems overwhelmed → back to the start.
 
-What breaking it saves (Ahmedabad, India): 1,190. deaths a year were estimated to be avoided after Ahmedabad’s heat action plan prepared hospitals and warned the public. (Hess et al., Journal of Environmental and Public Health, 2018, https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6236972/)
+What breaking it saves (Ahmedabad, India): 1,190. fewer deaths a year were estimated in the first two full summers of Ahmedabad’s heat action plan, which prepared hospitals and warned the public (95% range 162 to 2,218). A before-and-after study, so other causes are not ruled out. (Hess et al., Journal of Environmental and Public Health, 2018, https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6236972/)
 
 Where it plays out: District and city hospitals during South Asia’s pre-monsoon heatwaves.
 
@@ -1184,7 +1184,7 @@ Solutions to try (a suggested match, not a measured effect): Heat-ready clinic p
 
 - Heat-related deaths among people over 65 reached a record 167% above the 1990s level in 2023. (Lancet Countdown, The Lancet, 2024, https://doi.org/10.1016/S0140-6736(24)01822-1) Type: Peer-reviewed global assessment. Where: Global. Scale: Global indicators. Limit: A global figure; it does not give Asia’s share.
 
-- After Ahmedabad’s heat action plan prepared hospitals and warned the public, an estimated 1,190 deaths a year were avoided. (Hess et al., Journal of Environmental and Public Health, 2018, https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6236972/) Type: Peer-reviewed evaluation. Where: Ahmedabad, India. Scale: One city, before and after the plan. Limit: A pilot evaluation; other changes over the same years could explain part of the drop.
+- After Ahmedabad’s heat action plan prepared hospitals and warned the public, a before-and-after study estimated 1,190 fewer deaths a year (95% range 162 to 2,218). (Hess et al., Journal of Environmental and Public Health, 2018, https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6236972/) Type: Peer-reviewed evaluation. Where: Ahmedabad, India. Scale: One city, before and after the plan. Limit: A pilot evaluation; other changes over the same years could explain part of the drop.
 
 ### Loops that trap people
 
@@ -2606,7 +2606,7 @@ What happened: In May 2010 a heatwave peaking at 46.8 °C caused an estimated 1
 
 What they decided: In 2013 the Ahmedabad Municipal Corporation, with the Indian Institute of Public Health Gandhinagar and NRDC, launched South Asia’s first heat action plan: forecasts from the India Meteorological Department feed colour-coded alerts, departments act together, the public is warned, and health staff are trained. From 2017 the plan added cool roofs.
 
-What changed: An evaluation estimated about 1,190 deaths a year were avoided after the plan began, compared with before it. The model has since spread to many other Indian cities and states.
+What changed: A 2018 study compared the plan’s first two full summers with the years before and estimated 1,190 fewer deaths a year, with a 95% range of 162 to 2,218. Its authors say other reasons for the drop cannot be ruled out. The model has since spread to many other Indian cities and states.
 
 - Heat action plans: led by City and local governments; paid by Not documented; Colour-coded alerts issued from IMD forecasts, with inter-agency response
 
@@ -2888,7 +2888,7 @@ From interviews with city officials in October and November 2024 and published m
 
 - **Clinics in a heatwave**: Heatwaves bring surges of patients just as staff, power and supplies are under strain. In 2024, Indian hospitals prepared heatstroke rooms, ice baths and cooled beds before the peak.
 
-- **Warning the hospitals first**: A heat warning that reaches clinics a day or two early, so they can add staff, stock fluids and clear beds. After Ahmedabad’s plan prepared hospitals and warned the public, an evaluation estimated about 1,190 deaths a year were avoided.
+- **Warning the hospitals first**: A heat warning that reaches clinics a day or two early, so they can add staff, stock fluids and clear beds. After Ahmedabad’s plan prepared hospitals and warned the public, a before-and-after study estimated 1,190 fewer deaths a year (95% range 162 to 2,218); it does not show which part of the plan made the difference.
 
 - **Cool classrooms**: A hot classroom is hard to learn in, and when it becomes unsafe, schools close. In 2024, heatwaves disrupted the schooling of 171 million students; South Asia was the most affected region.
 
@@ -4616,7 +4616,7 @@ Page: https://beattheheat.asia/cities/mumbai/
 
 Where South Asia’s first heat action plan began, and where its results were measured.
 
-Heat action plan (Heat plan in force): Ahmedabad launched South Asia’s first heat action plan in 2013, after a 2010 heatwave caused an estimated 1,344 excess deaths. An estimated 1,190 deaths a year were later avoided. Sources: Hess et al., Journal of Environmental and Public Health, 2018 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6236972/
+Heat action plan (Heat plan in force): Ahmedabad launched South Asia’s first heat action plan in 2013, after a 2010 heatwave caused an estimated 1,344 excess deaths. An estimated 1,190 deaths a year were later avoided. That figure is a 2018 study's estimate for the first two full summers: its range runs from 162 to 2,218, and other causes were not ruled out. Sources: Hess et al., Journal of Environmental and Public Health, 2018 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6236972/
 
 Heat over time, 1991 to 2025: No checked station record found yet for this city. The model reconstruction alone leaves out the built-up city, so no trend is shown.
 
@@ -6054,7 +6054,7 @@ Peak: 46.8 °C. Toll: An estimated 1,344 excess deaths, 43% more than in the sam
 
 The toll was measured as excess deaths: the deaths above normal for those weeks, found by comparing death records with other years.
 
-What changed: In 2013 Ahmedabad launched South Asia’s first heat action plan: early warnings, prepared hospitals and outreach. An estimated 1,190 deaths a year were later avoided.
+What changed: In 2013 Ahmedabad launched South Asia’s first heat action plan: early warnings, prepared hospitals and outreach. An estimated 1,190 deaths a year were later avoided. That figure comes from one before-and-after study: its range runs from 162 to 2,218, and other causes were not ruled out.
 
 Source: Hess et al., Journal of Environmental and Public Health, 2018 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6236972/
 
@@ -6696,7 +6696,7 @@ Evidence: Independently evaluated · During the heat
 
 - Running and upkeep: Planning time before the season, and overtime or reserve staff during alerts.
 
-- Evidence: After Ahmedabad’s heat action plan prepared hospitals and warned the public, an estimated 1,190 deaths a year were avoided. (Hess et al., Journal of Environmental and Public Health, 2018, https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6236972/)
+- Evidence: After Ahmedabad’s heat action plan prepared hospitals and warned the public, a before-and-after study estimated 1,190 fewer deaths a year (95% range 162 to 2,218). It does not rule out other causes. (Hess et al., Journal of Environmental and Public Health, 2018, https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6236972/)
 
 - What could stop it: Warnings that reach the public but not the hospital.
 
@@ -8932,7 +8932,7 @@ Who is working on heat in the city, what exactly they are doing, what anyone can
 
 Organisations and activities identified in public sources, read on 28 November 2026. It is not a complete list of everyone working on heat in Ahmedabad, and no organisation was contacted.
 
-Ahmedabad wrote South Asia's first city heat action plan in 2013, after the 2010 heat wave, and an evaluation cited by the WHO Foundation credits it with lives saved. Since then the work has spread from warnings to homes, streets and income: cool roofs, a misted bus stop and a heat insurance for women in informal work, much of it carried by one women's housing organisation working with the city.
+Ahmedabad wrote South Asia's first city heat action plan in 2013, after the 2010 heat wave, and a 2018 evaluation found fewer deaths on hot days in the two summers after it was fully in place. Since then the work has spread from warnings to homes, streets and income: cool roofs, a misted bus stop and a heat insurance for women in informal work, much of it carried by one women's housing organisation working with the city.
 
 ### Who is doing what
 
@@ -8940,7 +8940,7 @@ Each card is one piece of work. The lead is named only where a source names one;
 
 Distinctions kept on every card: based in the city is not working in it; developing a tool that could serve the city is not using it there; announced money is not money spent; planned is not delivered.
 
-- [ahm-hap] Heat Action Plan with early warnings (Underway). The city's plan, first launched in 2013: an early warning system, awareness campaigns, and since 2017 cool roofs. Scroll reported that parks stay open for shade, signboards explain heatstroke and all departments meet weekly on the plan. Lead: Ahmedabad Municipal Corporation. Where: Ahmedabad (City-wide). People: Residents. Evaluation: An evaluation by researchers credits the plan with 1,190 lives saved a year in its first five years; the evaluation itself was not read for this profile. Evidence: Independent reporting. Sources: https://www.who.foundation/post/in-india-a-plan-to-beat-the-heat-is-saving-lives https://scroll.in/article/1080066/hit-by-heatwave-mumbai-is-ignoring-a-quick-fix-to-cool-off-keeping-parks-open-in-the-afternoon
+- [ahm-hap] Heat Action Plan with early warnings (Underway). The city's plan, first launched in 2013: an early warning system, awareness campaigns, and since 2017 cool roofs. Scroll reported that parks stay open for shade, signboards explain heatstroke and all departments meet weekly on the plan. Lead: Ahmedabad Municipal Corporation. Where: Ahmedabad (City-wide). People: Residents. Evaluation: A 2018 evaluation compared the plan's first two full summers (2014 and 2015) with 2007 to 2010 and estimated 1,190 fewer deaths a year from all causes, with a 95% range of 162 to 2,218. It is a before-and-after comparison, and its authors say other reasons for the drop cannot be ruled out. Evidence: Independent reporting. Sources: https://www.who.foundation/post/in-india-a-plan-to-beat-the-heat-is-saving-lives https://scroll.in/article/1080066/hit-by-heatwave-mumbai-is-ignoring-a-quick-fix-to-cool-off-keeping-parks-open-in-the-afternoon
 
 - [ahm-roof-pilot] Cool roof pilot on 3,000 low-income homes (2017) (Completed). Roofs of over 3,000 low-income homes painted with white lime paint under the Heat Action Plan, by city staff, student volunteers and civil society groups. In 2018 real estate developers were asked to apply cool roofs to private buildings voluntarily. Lead: Ahmedabad Municipal Corporation. With: Natural Resources Defense Council (NRDC), India programme (partner); Indian Institute of Public Health Gandhinagar (partner); Mahila Housing Trust (partner). Where: Low-income neighbourhoods (not named) (Neighbourhoods). People: Low-income households. Evaluation: Not evaluated in the sources read. Evidence: The organisation's own account. Sources: https://www.nrdc.org/bio/anjali-jaiswal/new-cool-roof-programs-india-ahmedabad-part-2
 
@@ -10993,7 +10993,7 @@ Public schemes that could cushion a household through a hot season, in 6 countri
 
 https://beattheheat.asia/growing/
 
-See what we are learning, what is changing, and how it connects to protection from extreme heat. This is a record of how the knowledge commons has changed, not a measure of protection achieved. 189 changes are recorded since 23 October 2026, 10 of them corrections or revised interpretations and 26 questions opened. "Why it matters" is Common Shade's reading; "What the source says" is quoted from the source.
+See what we are learning, what is changing, and how it connects to protection from extreme heat. This is a record of how the knowledge commons has changed, not a measure of protection achieved. 195 changes are recorded since 23 October 2026, 11 of them corrections or revised interpretations and 28 questions opened. "Why it matters" is Common Shade's reading; "What the source says" is quoted from the source.
 
 ### How the work behind the commons grew
 
@@ -11008,6 +11008,18 @@ Dated by the publication date of the work Common Shade draws on (1171 of 2004 wo
 - 2026 so far: 262 works published (153 with a known month), 1171 in all by the end of the period. Financing: 230; Institutions and plans: 136; Practical measures: 260; Experience: 111; Evidence: 434.
 
 ### Changes, newest first
+
+- Practical experience contributed: The homepage, drawn around the map. Added 22 December 2026 · Underlying work: dates vary; each source shows its own. Why it matters (our reading): The systems map now carries its own names, one path at a time, and the sector figures were drawn again. A reader on a small phone sees how one hot day reaches wages, clinics and homes. Places: South and Southeast Asia. Review: Looked at on phones and desktops at several widths; reader testing has not taken place yet.. Next: Open the map https://beattheheat.asia/.
+
+- Evidence added: Do heat warnings and plans save lives?. Added 22 December 2026 · Underlying work: dates vary; each source shows its own. Why it matters (our reading): Eight studies stand side by side: some found fewer deaths, some found none avoided. The warning check now also asks who can say go, how many hours are left, and who gets the message and cannot act on it. Places: India, South and Southeast Asia. People: Older people. Topics: Heat action plans. Review: Each line shows only once its words were found in the study. No clinician has reviewed the wording yet.. Next: See what eight studies found https://beattheheat.asia/plan/investment/warnings/#do-warnings-save-lives.
+
+- Tool improved: Can they wait in the shade and keep their turn?. Added 22 December 2026 · Underlying work: dates vary; each source shows its own. Why it matters (our reading): Shade beside a clinic helps only if moving into it does not cost someone their place. The queue check now starts there, and has room for a look before and after a change. Places: South and Southeast Asia. People: Older people. Review: The example is invented and says so. The check asks for no names, photos or health details. It has not been tried at a clinic yet.. Next: Watch one queue https://beattheheat.asia/plan/field-check/#waiting-in-the-sun.
+
+- Correction published: A famous number, with its range. Added 22 December 2026 · Underlying work: dates vary; each source shows its own. Why it matters (our reading): Ahmedabad's plan is often said to avoid 1,190 deaths a year; the estimate runs from 162 to 2,218, and other reasons were not ruled out. Pages and three films now say so. Places: India. Topics: Heat action plans. Review: Checked against the study's own text.. Next: Read the correction https://beattheheat.asia/corrections/.
+
+- Question advanced: Beyond Ahmedabad, do plans save lives?. Added 22 December 2026 · Question moved 22 December 2026. Why it matters (our reading): Evaluations outside South Asia disagree with one another. None was found for a second Indian city. Places: India. Topics: Heat action plans. Review: Moved by studies found in their sources by the content check; the question stays open.. Next: Open questions https://beattheheat.asia/evidence-map/. Connections: The reactive-spending loop (from the site's records): The question sits on this cycle.
+
+- Question advanced: The night before the clinic. Added 22 December 2026 · Question moved 22 December 2026. Why it matters (our reading): In Hong Kong the hottest nights are linked with more hospital stays in the days after. Nobody measured the bedrooms. Places: South and Southeast Asia. People: Older people. Review: Moved by a study found in its source by the content check; the question stays open.. Next: Open questions https://beattheheat.asia/evidence-map/. Connections: The sleepless-nights loop (from the site's records): The question sits on this cycle.
 
 - Evidence added: What studies since 2021 add on heat and health. Added 21 December 2026 · Underlying work: dates vary; each source shows its own. Why it matters (our reading): Two review papers were followed to their sources and to the works that cite them, so the page on how heat harms health now shows what later studies add or narrow. Lines on hot nights in a Kolkata slum, vaccination on hot days in Sindh and water and toilets for workers in Dhaka join the pages on home, care and rest. Places: South and Southeast Asia, India, Bangladesh. Review: Each line rests on the study's own words, found on its page or record; a paper that argues a case is named as an argument, with the measured evidence that tests it beside it.. Next: Read what is new https://beattheheat.asia/heat-health-risks/#since-2021.
 
@@ -13137,7 +13149,7 @@ Power:
 Warnings and plans that work:
 - Only 54% of meteorological services worldwide issue warnings for extreme temperatures, and fewer give alerts for heatwaves or thermal stress.
 - The report cites an estimate that expanding heat-health warning systems in 57 countries could save about 100,000 lives a year.
-- It names Ahmedabad's heat action plan, introduced in 2013, as averting an estimated 1,190 heat-related deaths a year in the city.
+- It names Ahmedabad's heat action plan, introduced in 2013, as averting an estimated 1,190 heat-related deaths a year in the city. The study behind that figure counted deaths from all causes, before and after, with a 95% range of 162 to 2,218.
 - In Viet Nam in 2018, a six-day advance forecast using a heat index released humanitarian and government funds before the heat, opening cooling centres and buses in hotspots identified in advance.
 - Many life-saving measures are simple and low-cost when prepared in advance, the report says: hydration campaigns, targeted public messages and opening cooling centres. It puts low-regret actions first, such as alerts in local languages, mapped cooling centres, worker protection and school timetables, before advanced analytics.
 The framework it proposes, and how to pay for it:
@@ -13238,6 +13250,9 @@ Hot nights add deaths of their own, and informal homes hold their heat after dar
 - A water-soaked t-shirt, without a fan, eased heat strain in older people in hot and moderately humid conditions.
 - SEforALL's Chilling Prospects special sets out indicative night-time zones: below a minimum of 25 °C the body can recover thermally, from 25 to 28 °C sleep quality is impaired, and above 28 °C thermal recovery is significantly impaired.
 - The same review finds fans still reduce perceived heat stress during sleep below about 38 °C, which makes them a tool for nights that are too warm for full recovery.
+- Fans, first answer: WHO's 2026 guidance for its European Region says that at 35°C and above a fan alone may protect little, least of all for people at higher risk.
+- Fans, second answer: a 2025 paper in the Medical Journal of Australia, from modelling and laboratory studies, argues for higher cut-offs that fall with age and some medicines. The two do not agree, so the choice for a cooling space belongs with a local health adviser.
+- Why they can differ: a 2012 Cochrane review looked for trials of fans in real heatwaves and found none that qualified.
 The daytime livelihood problem:
 A fixed centre asks workers for what they cannot give. Shade and rest brought to the work, and money for the pause, have stronger support.
 - After the 2025 heatwave, 90 per cent of street vendors surveyed in Delhi cut their working hours. None of the 17 markets surveyed had a municipal water point, and borrowing among vendors doubled.
@@ -13599,9 +13614,9 @@ Never on this sheet: Residential population counts miss the people who are at wo
 ### Clinic
 
 First check: Find out which waiting areas and essential services are exposed during a power cut, and what the fallback is.
-1. Which waiting areas and essential services are exposed during outages? (Why: Common Shade's editorial rule: a service that people need through heat is checked for what happens when the power or water stops.)
-2. What is the fallback, and who is responsible for it? (Why: Common Shade's editorial rule: a service that people need through heat is checked for what happens when the power or water stops.)
-3. Where do records miss people, for example care given privately or outside registries? (Why: Common Shade's editorial rule: a question to take to the place. The document it draws on is shown once the source check confirms it.)
+1. Can someone move into the shade and still hear or see when it is their turn? (Why: Common Shade's editorial rule: the people affected can turn down or change an option, and the sheet records how.)
+2. Which waiting areas and essential services are exposed during outages? (Why: Common Shade's editorial rule: a service that people need through heat is checked for what happens when the power or water stops.)
+3. What is the fallback, and who is responsible for it? (Why: Common Shade's editorial rule: a service that people need through heat is checked for what happens when the power or water stops.)
 Gender and inclusion: Who waits longest, and who cannot come back another day: older persons, persons with disabilities, people with young children, people who lose a day's pay? How can patients and staff turn down or change the option?
 Never on this sheet: A facility upgrade is never read as a change in anyone's health. No diagnoses or contact details are recorded.
 
@@ -14105,6 +14120,7 @@ Read on: [Community cooling spaces: a masterclass in cool hours](https://beatthe
 - [Explanatory Memorandum as to the action taken on the recommendations of the Sixteenth Finance Commission](https://fincomindia.nic.in/asset/doc/commission-reports/16th-FC/16fc-EM.pdf): Report or briefing, Government of India, 2026
 - [Gangseo District to operate 161 senior heat shelters](https://view.asiae.co.kr/en/article/2026072807531043764): News or commentary, Asia Economy, 2026
 - [Heat inside informal settlement dwellings (pilot study)](https://www.iied.org/sites/default/files/pdfs/2026-02/22697iied.pdf): Report or briefing, IIED, 2026
+- [Heat-health action plans: guidance, second edition](https://repisalud.isciii.es/bitstreams/ff5bb55b-e654-44e9-b00c-3c2317d4ee79/download): Policy, plan or guidance, WHO Regional Office for Europe, 2026
 - [Heatwave cuts working hours for 90 per cent of Delhi street vendors, survey finds](https://www.downtoearth.org.in/governance/heatwave-cuts-working-hours-for-90-per-cent-of-delhi-street-vendors-survey-finds): News or commentary, Down To Earth, 2026
 - [Investment Prospectus Guide for Heat and Cooling Action Plans](https://www.seforall.org/system/files/2026-11/SEforALL-Investment%20Prospectus%20Guide%20for%20Heat%20and%20Cooling%20Action%20Plans.pdf): Report or briefing, Sustainable Energy for All (SEforALL), 2026
 - [Living with Heat in Nepal: Heat-health Risks, Vulnerability, and Emerging Responses](https://www.ceew.in/sites/default/files/ceew-nepal-warming-world-heat-health-action.pdf): Report or briefing, Global Heat Health Information Network (GHHIN) South Asia Hub, 2026
@@ -14119,6 +14135,7 @@ Read on: [Community cooling spaces: a masterclass in cool hours](https://beatthe
 - [Beyond the thermometer: 5 heat metrics that drive better decision-making](https://www.wri.org/insights/beyond-thermometer-measuring-heat): Report or briefing, World Resources Institute, 2025
 - [Community of Practice for Extreme Heat Management in Public Transport Systems: Policymakers' Summary](https://cdri.world/community-of-practice-for-extreme-heat-management-in-public-transport-systems-policymakers-summary/): Report or briefing, Coalition for Disaster Resilient Infrastructure (CDRI) (Community of Practice), 2025
 - [Evaluating indoor thermal resilience of passive and low-power cooling shelters for outdoor workers in India](https://eta-publications.lbl.gov/publications/evaluating-indoor-thermal-resilience): Study, Building Simulation, 2025
+- [Fan-first heat-health protection](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12167609/fullTextXML): Study, Medical Journal of Australia, 2025
 - [Fans not enough for elderly in heat waves](https://www.sciencedaily.com/releases/2025/01/250131110453.htm): Report or briefing, Griffith University (on a 2024 JAMA trial), 2025
 - [Good measures, poor implementation, no legal teeth: Can Delhi's heat action plan face the heat?](https://www.newslaundry.com/2025/04/25/good-measures-poor-implementation-no-legal-teeth-can-delhis-heat-action-plan-face-the-heat): Policy, plan or guidance, Newslaundry, 2025
 - [How an innovative portable shelter could help India's outdoor workers beat the heat](https://www.ksat.com/health/2025/06/07/how-an-innovative-portable-shelter-could-help-indias-outdoor-workers-beat-the-heat/): News or commentary, Associated Press, 2025
@@ -14374,6 +14391,7 @@ Page: https://beattheheat.asia/plan/investment/compare/#when-power-fails · Shee
 - This check stands beside the comparison above. It changes no weight and no result there; copy anything useful into your evidence notes.
 
 What the documents say:
+- WHO's 2026 guidance for its European Region lists backup power for cooling and critical services among what health facilities need in an outage. (WHO Regional Office for Europe: https://www.who.int/europe/publications/i/item/9789289062930)
 - UNEP's 2025 report puts the effect of passive cooling in buildings at up to 8°C lower indoors. That is the upper end, and it does not depend on the grid. (UN Environment Programme: https://www.uncclearn.org/wp-content/uploads/library/Global_Cooling_Watch_2025.pdf)
 - The same report describes a rechargeable fan with its own battery that runs for more than ten hours. (UN Environment Programme: https://www.uncclearn.org/wp-content/uploads/library/Global_Cooling_Watch_2025.pdf)
 - The Red Cross manual for community cooling centres lists a generator, spare parts, a fuel can and solar lamps among the equipment. (German Red Cross and Viet Nam Red Cross: https://www.drk.de/fileadmin/user_upload/02_Hilfe_weltweit/023_Was_wir_tun/Gesundheit/Community_Cooling_Centre_Manual.pdf)
@@ -14390,6 +14408,7 @@ Page: https://beattheheat.asia/plan/investment/warnings/#who-does-what-by-when �
 - This check sets no alert level. The official warning in your area decides that.
 
 What the documents say:
+- WHO's 2026 guidance for its European Region ties each warning level to actions and people named beforehand, and asks afterwards whether they were set in motion in time. A level with no action attached has nothing to check. (WHO Regional Office for Europe: https://www.who.int/europe/publications/i/item/9789289062930)
 - In a 2021 trial of early action in Dhaka, just over 62% of the people asked said the heat information had reached them. A warning sent is not yet a warning received. (Anticipation Hub: https://www.anticipation-hub.org/news/the-story-of-heatwave-anticipatory-action-in-dhaka-bangladesh)
 - Learning from elsewhere: a month before its June 2024 activation, the Hellenic Red Cross rehearsed for three hours, including how the money would move once the trigger was reached. (Anticipation Hub: https://www.anticipation-hub.org/news/the-hellenic-red-cross-acts-ahead-of-extreme-heat-in-greece)
 - Learning from elsewhere: Kyrgyzstan's Red Crescent sets the trigger by place, at the 85th percentile of local temperature, so 35°C counts in one town and 40°C in another. (Red Crescent Society of Kyrgyzstan and IFRC: https://www.anticipation-hub.org/Documents/EAPs/EAP_activation_Kyrgyzstan_heatwave2025.pdf)
@@ -14409,14 +14428,16 @@ What the documents say:
 
 ### How long do people wait in the sun?
 
-A bus stop can have a roof and still leave its queue in full sun at three in the afternoon. Stand at the site for an hour, count where people wait, and compare two or three sites on one sheet before choosing where the shade goes.
+A woman waits outside a clinic with her father. There is shade ten steps away, but names are called at the door, and moving could cost them their turn. Watch one queue for an hour: who stands in the sun, who could step into the shade, and what keeps them where they are.
 
 Page: https://beattheheat.asia/plan/field-check/#waiting-in-the-sun · Sheet: https://beattheheat.asia/print/heat-check-waiting-in-the-sun/
 
 - Share in the sun = person-minutes in direct sun, divided by person-minutes where someone could see. People who were out of view stay out of the share.
 - Count groups, not people. Keep the site to a street or a building type if naming it could point to homes where people are at risk.
+- Watch only the queue: no names, no photos, and nothing about why anyone is there.
 
 What the documents say:
+- WHO's 2026 guidance for its European Region suggests checking wards and waiting areas for overheating while the heat is on, not only before the season. (WHO Regional Office for Europe: https://www.who.int/europe/publications/i/item/9789289062930)
 - Learning from elsewhere: a World Bank review reports that bus shelters in Austin did not clearly offset the fall in passengers on hot days, while tree canopy was linked with a smaller fall, and that people in Houston felt hotter inside a shelter. A roof over a stop is not yet a cool stop. (World Bank: https://documents1.worldbank.org/curated/en/099091325152519620/pdf/P177201-49413aff-c813-459d-b0c0-c35bbb61e01d.pdf)
 - WRI explains that a satellite map of surface temperature helps compare parts of a city, and says little about what a person feels: someone on cool grass still feels hot in the sun. (World Resources Institute: https://www.wri.org/insights/beyond-thermometer-measuring-heat)
 
@@ -14477,6 +14498,23 @@ What each one leans on, and what to measure before trusting it. The evidence col
 - Shade, airflow and building design. Protects: Everyone in the building. Evidence: Up to 8°C lower indoors, the upper end of a global report (https://www.uncclearn.org/wp-content/uploads/library/Global_Cooling_Watch_2025.pdf). Depends on: Choices made before building, or space to add them later. No power. Cost: The builder first; whoever sweeps, waters and mends after that. Measure: Hours above the temperature people say they can work or sleep in.
 - A fan with its own battery. Protects: One or two people close to it. Evidence: Described as running more than ten hours on a charge (https://www.uncclearn.org/wp-content/uploads/library/Global_Cooling_Watch_2025.pdf). Depends on: A charged battery, and a new one when it wears out Cost: The user. Measure: Hours it ran in the last three outages.
 - A community cooling space. Protects: People who can reach it and stay. Evidence: A manual that plans for a generator and lamps; no measured result (https://www.drk.de/fileadmin/user_upload/02_Hilfe_weltweit/023_Was_wir_tun/Gesundheit/Community_Cooling_Centre_Manual.pdf). Depends on: Staff, water, opening hours and backup power Cost: The host, long after the opening day. Measure: Who came, who did not, and why.
+
+### Do heat warnings and plans save lives? Eight studies, side by side
+
+Some found fewer deaths, some found none avoided, and some found change only in illness. They measured different things in different places, so they are neither added up nor averaged.
+
+- Adelaide, Australia. Compared: One heatwave before the warning system, one after. Found: Fewer ambulance call-outs and emergency visits for heat, heart and kidney problems. Deaths not reduced. Open: Two events; the heat itself differed. (https://pmc.ncbi.nlm.nih.gov/articles/PMC4964181/)
+- Ahmedabad, India. Compared: The first full summers with a plan, against summers before. Found: An estimated 1,190 fewer deaths a year, with a range of 162 to 2,218. Open: Other reasons could not be ruled out. (https://pmc.ncbi.nlm.nih.gov/articles/PMC6236972/)
+- Europe, 102 places in 14 countries. Compared: Years with a plan, against a modelled world without. Found: 25.2% fewer excess deaths from extreme heat. Open: Which part of a plan did it. (https://pmc.ncbi.nlm.nih.gov/articles/PMC12724396/)
+- Germany, 15 cities. Compared: Alert days against similar days. Found: No overall effect on deaths; a small one once city differences were allowed for. Open: Why cities differ so much. (https://pubmed.ncbi.nlm.nih.gov/40882423/)
+- Karachi, Pakistan. Compared: Randomised: neighbourhoods with and without visits by community health workers. Found: 38% lower odds of a hospital visit; no significant difference in deaths. Open: One summer; a study this size may miss a change in deaths. (https://pmc.ncbi.nlm.nih.gov/articles/PMC8804631/)
+- Montreal, Canada. Compared: Days above and below the trigger, before and after the plan. Found: An estimated 2.52 fewer deaths on a hot day, with a range that includes no change. Open: Whether the overall effect is real. (https://pmc.ncbi.nlm.nih.gov/articles/PMC5089885/)
+- South Korea, seven cities. Compared: Alert days against similar days. Found: No evidence of fewer deaths overall; lower risk in some groups. Open: How an alert reached those groups. (https://pmc.ncbi.nlm.nih.gov/articles/PMC6617315/)
+- United States, 2,817 counties. Compared: Alert days against similar days. Found: No link with fewer deaths; more hospital stays for heat stroke. Open: Whether more people were ill, or more sought care. (https://pmc.ncbi.nlm.nih.gov/articles/PMC11549953/)
+
+Six of the eight come from high-income countries. A warning is only the start of the chain above, and none of these studies says whether the shade was up or the clinic was open.
+
+A 2022 review found 11 evaluations worldwide and asked for more in low- and middle-income countries, and for studies that count illness as well as deaths. (https://pmc.ncbi.nlm.nih.gov/articles/PMC9283094/)
 
 ### Four projects, and where each public trail ends
 
@@ -16063,7 +16101,7 @@ What we have restates the limits the cited studies give themselves; what could a
 
 - When does borrowing for treatment and lost income in a heatwave leave debt outstanding after the season? [open; open 2026-11-07] What we have: Worker accounts from Dhaka describe borrowing; repayment over time is rarely tracked. What could answer it: Keep monthly household accounts alongside illness records and local heat, with cooler months for comparison. Scale: Illustrative: a few hundred households over two years
 
-- Does a cooler night help people recover for the next day's work without adding costs they cannot afford? [advanced; open 2026-11-07; advanced 2026-12-01: Sensors in 12 informal settlements in Makassar showed chronic heat stress inside homes that weather stations underestimated; sleep and next-day work were not measured; advanced 2026-12-21: Monitors worn by older residents of a Kolkata slum recorded the hottest indoor air at night, and a global review links heat to poorer sleep; neither followed people into the next day's work] What we have: Studies link heat with poorer sleep, and small roof comparisons measured daytime heat; the two have not been tested together in the region. What could answer it: Try night cooling in a crossover design, measuring bedroom heat, sleep, next-day function and spending. Scale: Illustrative: a few hundred workers over six weeks
+- Does a cooler night help people recover for the next day's work without adding costs they cannot afford? [advanced; open 2026-11-07; advanced 2026-12-01: Sensors in 12 informal settlements in Makassar showed chronic heat stress inside homes that weather stations underestimated; sleep and next-day work were not measured; advanced 2026-12-21: Monitors worn by older residents of a Kolkata slum recorded the hottest indoor air at night, and a global review links heat to poorer sleep; neither followed people into the next day's work; advanced 2026-12-22: In Hong Kong the hottest nights are linked with more hospital stays in the days after; bedroom heat and next-day work were not measured] What we have: Studies link heat with poorer sleep, and small roof comparisons measured daytime heat; the two have not been tested together in the region. What could answer it: Try night cooling in a crossover design, measuring bedroom heat, sleep, next-day function and spending. Scale: Illustrative: a few hundred workers over six weeks
 
 - How does heat shift unpaid care, housework and paid work done at home? [open; open 2026-11-07] What we have: Surveys show heat getting in the way of housework and care competing with paid work, but little time accounting. What could answer it: Collect time diaries from several household members in hot and cooler weeks, with indoor heat. Scale: Illustrative: two hundred households
 
@@ -16105,7 +16143,7 @@ What we have restates the limits the cited studies give themselves; what could a
 
 - Do heat illness and death records in the region record disability, and what changes when they use the Washington Group questions? [open; open 2026-11-30] What we have: South Korean records show higher heat-illness risk for registered persons with disabilities; rapid surveys during the pandemic rarely used standard disability questions; no record in the region was found that counts disability in heat. What could answer it: Add the Washington Group short questions to one district's heat-illness surveillance and compare who is counted before and after. Scale: Illustrative: one or two districts, one season
 
-- Have heat action plans beyond Ahmedabad changed how many people fall ill or die in hot weather? [open; open 2026-12-05] What we have: An evaluation of Ahmedabad's first heat action plan found fewer all-cause deaths on hot days after it began. A 2025 study of eight Indian cities' plans found heat framed mainly as a short disaster event, a framing its authors see as a barrier to plans that answer local conditions; no comparable health evaluation was found for those cities. What could answer it: Compare deaths and hospital visits on hot days before and after a plan in several cities, with similar cities that have no plan yet. Scale: Illustrative: three to five cities, five summers of records
+- Have heat action plans beyond Ahmedabad changed how many people fall ill or die in hot weather? [advanced; open 2026-12-05; advanced 2026-12-22: Evaluations outside South Asia disagree: a modelled comparison across Europe links plans with fewer deaths, while studies in Germany, South Korea and the United States found no overall change; none was made in another Indian city] What we have: An evaluation of Ahmedabad's first heat action plan found fewer all-cause deaths on hot days after it began. A 2025 study of eight Indian cities' plans found heat framed mainly as a short disaster event, a framing its authors see as a barrier to plans that answer local conditions; no comparable health evaluation was found for those cities. What could answer it: Compare deaths and hospital visits on hot days before and after a plan in several cities, with similar cities that have no plan yet. Scale: Illustrative: three to five cities, five summers of records
 
 - Which measures in heat action plans were designed for heat, and do they reach the people most exposed more than measures folded in from other programmes? [open; open 2026-12-05] What we have: A 2026 analysis by NRDC India argues that most plans lean on heat-incidental measures, such as tree planting, water kiosks and shade built for other reasons, rather than measures designed around who bears the heat. No study comparing who each kind reaches was found. What could answer it: Sort each measure in a few cities' plans by whether it was designed for heat, then compare who it reached in one hot season. Scale: Illustrative: three cities, one hot season
 

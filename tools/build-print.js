@@ -286,7 +286,7 @@ async function build() {
         ${D.HEATWAVES.map(h => `<tr><td><b>${esc(h.when)}</b></td><td>${esc(h.place)}</td><td>${esc(h.peak)}</td><td>${esc(h.toll)}</td></tr>`).join("")}</table>
       <h2>Four lessons</h2>
       <div class="cols">
-        <div class="box good"><b>Plans save lives.</b> After 2,042 recorded heatstroke deaths in 1998, Odisha wrote a heat plan, and recorded deaths fell to 91 the next year. Ahmedabad’s plan was later estimated to avoid 1,190 deaths a year.</div>
+        <div class="box good"><b>Fewer deaths were recorded after plans began.</b> Odisha recorded 2,042 heatstroke deaths in 1998, wrote a heat plan, and recorded 91 the next year. In Ahmedabad a study estimated 1,190 fewer deaths a year (95% range 162 to 2,218). Summers differ, so neither count shows how much the plan did.</div>
         <div class="box hot"><b>Counts are a floor.</b> In 2024 India recorded 110 heat deaths against more than 40,000 suspected heatstroke cases by mid-June. Ahmedabad’s 2010 toll was only found by counting excess deaths.</div>
         <div class="box"><b>Heat arrives earlier, and wetter.</b> In 2022 it came in March, before the wheat was ready. Humid heat that once came less than once a century in Bangladesh and India can now be expected about every five years.</div>
         <div class="box"><b>Climate change raises the odds.</b> Scientists found the 2022 heatwave about 30 times more likely because of climate change, a 30-day South Asian heatwave like April 2024’s about 45 times more likely, and April 2026’s heat about three times more likely.</div></div>

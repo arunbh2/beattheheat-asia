@@ -1,6 +1,6 @@
 Title: Ahmedabad: who is doing what about heat?
 Address: https://beattheheat.asia/cities/ahmedabad/who-is-doing-what/
-Updated: 2026-12-09
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Who is working on heat in Ahmedabad, what they are doing, what can be used and what is still only planned: 5 activities, announced money and open questions, each checked against its source.
@@ -11,7 +11,7 @@ Cities
 
 Who is working on heat in the city, what exactly they are doing, what anyone can use, and what is still only planned. Built from public sources, each line checked against its source.
 
-Ahmedabad wrote South Asia's first city heat action plan in 2013, after the 2010 heat wave, and an evaluation cited by the WHO Foundation credits it with lives saved. Since then the work has spread from warnings to homes, streets and income: cool roofs, a misted bus stop and a heat insurance for women in informal work, much of it carried by one women's housing organisation working with the city.
+Ahmedabad wrote South Asia's first city heat action plan in 2013, after the 2010 heat wave, and a 2018 evaluation found fewer deaths on hot days in the two summers after it was fully in place. Since then the work has spread from warnings to homes, streets and income: cool roofs, a misted bus stop and a heat insurance for women in informal work, much of it carried by one women's housing organisation working with the city.
 
 **5** activities**3** organisations**1** public bodies
 
@@ -49,7 +49,7 @@ The city's plan, first launched in 2013: an early warning system, awareness camp
 
 **Outputs**: An early warning system; Parks open from 6 am to 11 pm for shade (as reported in March 2025); 120 heatstroke signboards (as reported)
 
-**Evaluation**: An evaluation by researchers credits the plan with 1,190 lives saved a year in its first five years; the evaluation itself was not read for this profile.
+**Evaluation**: A 2018 evaluation compared the plan's first two full summers (2014 and 2015) with 2007 to 2010 and estimated 1,190 fewer deaths a year from all causes, with a 95% range of 162 to 2,218. It is a before-and-after comparison, and its authors say other reasons for the drop cannot be ruled out.
 
 **Evidence**: Independent reporting; latest dated evidence March 2025
 

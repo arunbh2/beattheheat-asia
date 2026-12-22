@@ -34,7 +34,7 @@ How places in Asia have turned heat risk into a plan: what happened, what they d
 [Open the interactive planner](https://beattheheat.asia/story/#plan)
 Looking for the documents themselves? The [India heat action plan archive](https://beattheheat.asia/resources/heat-action-plans/india/) lists 147 verified plans and guidance documents from across India, with a link to each PDF.
 
-**Watch: How Ahmedabad planned for heat** · 0:49 · narrated, captions in the picture
+**Watch: How Ahmedabad planned for heat** · 0:52 · narrated, captions in the picture
 
 ## Ahmedabad’s heat action plan
 
@@ -44,7 +44,7 @@ Ahmedabad, India · 2013 onwards
 
 **What they decided:** In 2013 the Ahmedabad Municipal Corporation, with the Indian Institute of Public Health Gandhinagar and NRDC, launched South Asia’s first heat action plan: forecasts from the India Meteorological Department feed colour-coded alerts, departments act together, the public is warned, and health staff are trained. From 2017 the plan added cool roofs.
 
-**What changed:** An evaluation estimated about 1,190 deaths a year were avoided after the plan began, compared with before it. The model has since spread to many other Indian cities and states.
+**What changed:** A 2018 study compared the plan’s first two full summers with the years before and estimated 1,190 fewer deaths a year, with a 95% range of 162 to 2,218. Its authors say other reasons for the drop cannot be ruled out. The model has since spread to many other Indian cities and states.
 
 - [Heat action plans](https://beattheheat.asia/actions/#hap): led by City and local governments; paid by Not documented; Colour-coded alerts issued from IMD forecasts, with inter-agency response
 - [Heat-ready health services](https://beattheheat.asia/actions/#readyclinics): led by Health authorities; paid by Not documented; Health staff trained to recognise and treat heat illness

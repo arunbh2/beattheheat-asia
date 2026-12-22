@@ -88,7 +88,7 @@ function body(D) {
   const agra = T.AGRA.lines.map(line).filter(Boolean);
   const docs = SRC.DOCS.map(d => { const n = CL.CLAIMS.filter(c => c.parent === d.id), s = n.filter(c => ok(c.id)).length;
     return `<li><a href="${esc(d.read || d.url)}">${esc(d.title)}</a>, ${esc(d.publisher)} (${esc(d.date || d.year)}). ${esc(d.kind)}; licence: ${esc(d.licence)}. ${s ? "" : `<span class="fc-src">(${esc(T.DOCS_NOTE.held)})</span>`}</li>`; }).join("");
-  return `<article class="fc" id="fc">
+  return `<article class="container br fc" id="fc">
   <header class="cs-opening fc-open"><p class="cs-eyebrow"><a href="/act/">Act</a> · <a href="/plan/">Plan a response</a></p><h1>${esc(T.PAGE.title)}</h1>
     <p class="cs-lede">${esc(T.PAGE.lede)}</p><p class="fc-hint">${esc(T.PAGE.privacy)}</p></header>
   <noscript><p class="cs-note cs-note--example"><span class="cs-note__label">Without JavaScript</span> ${esc(T.PAGE.noscript)}</p></noscript>

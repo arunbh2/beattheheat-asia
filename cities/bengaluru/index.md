@@ -287,7 +287,7 @@ Plans and law, warnings, rules for heat at work, cooling, money and other cities
 
 - Where can people get safe drinking water in the hottest hours, and who pays for it? (Common Shade's question, asked because this page describes the overwhelmed-clinic loop)
 - Where do people wait or work through the hottest hours, at bus stops, clinic queues and market stalls, and is there shade and somewhere to sit? (Common Shade's question, asked because this page describes the overwhelmed-clinic loop)
-- Can older persons and persons with disabilities reach a cool place, get in and stay as long as they need? (Common Shade's question, asked because this page describes the overwhelmed-clinic loop)
+- At the clinics people use here, can someone wait in the shade and still keep their turn? (Common Shade's question, asked because this page describes the overwhelmed-clinic loop)
 
 ### Sources
 

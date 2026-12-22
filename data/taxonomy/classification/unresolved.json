@@ -2034,6 +2034,54 @@
    "next": "a person accepts or rejects the candidates"
   },
   {
+   "record": "evidence_studies:p63-ev-adelaide",
+   "facet": "*",
+   "field": "",
+   "value": "",
+   "reason": "candidate tags only",
+   "next": "a person accepts or rejects the candidates"
+  },
+  {
+   "record": "evidence_studies:p63-ev-germany",
+   "facet": "*",
+   "field": "",
+   "value": "",
+   "reason": "candidate tags only",
+   "next": "a person accepts or rejects the candidates"
+  },
+  {
+   "record": "evidence_studies:p63-ev-korea",
+   "facet": "*",
+   "field": "",
+   "value": "",
+   "reason": "candidate tags only",
+   "next": "a person accepts or rejects the candidates"
+  },
+  {
+   "record": "evidence_studies:p63-ev-montreal",
+   "facet": "*",
+   "field": "",
+   "value": "",
+   "reason": "candidate tags only",
+   "next": "a person accepts or rejects the candidates"
+  },
+  {
+   "record": "evidence_studies:p63-ev-us",
+   "facet": "*",
+   "field": "",
+   "value": "",
+   "reason": "candidate tags only",
+   "next": "a person accepts or rejects the candidates"
+  },
+  {
+   "record": "evidence_studies:p63-night-hk",
+   "facet": "*",
+   "field": "",
+   "value": "",
+   "reason": "candidate tags only",
+   "next": "a person accepts or rejects the candidates"
+  },
+  {
    "record": "evidence_studies:p63-wb-bd-health",
    "facet": "*",
    "field": "",

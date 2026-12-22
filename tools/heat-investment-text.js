@@ -140,7 +140,7 @@ const SECTOR_LIST = [
     "Who maintains stops, shade and water, and how is it checked?",
     ["ind-exposure-protected-time", "ind-adoption-usable", "ind-distribution-coverage"]),
   S("health", "Health", "Which essential clinic functions can continue under heat and service interruption?", "A facility function, a shift and its catchment",
-    ["Which functions are critical, as designated by authorised local staff?", "How do patients flow, where do they wait, and how are they referred?", "What is the staff workload in a heat surge?", "Which services does the facility depend on: water, power, equipment, storage, communications?", "Who holds responsibility for surge capacity?", "When was the fallback last tested, and was it a drill or a real event?"],
+    ["Which functions are critical, as designated by authorised local staff?", "How do patients flow, where do they wait, and how are they referred?", "Can someone wait in the shade and still keep their turn?", "What is the staff workload in a heat surge?", "Which services does the facility depend on: water, power, equipment, storage, communications?", "Who holds responsibility for surge capacity?", "When was the fallback last tested, was it a drill or a real event, and which role starts it?"],
     [["Extreme heat", "a surge in demand"], ["An outage", "interrupted water or critical cooling"]],
     "Aggregate service logs, facility plans, official guidance and maintenance records. No patient data.",
     [["Operational", "Staffing, queue management and continuity procedures"], ["Capital", "Passive improvements, resilient utilities and backup"]],

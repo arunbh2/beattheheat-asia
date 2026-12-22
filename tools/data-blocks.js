@@ -11,5 +11,7 @@ module.exports = function buildOnly() {
   // so a new country is a new file and flows to the page, /sources/, llms-full.txt and the checks with no code change
   const SP = path.join(__dirname, "..", "data", "social-protection");
   if (fs.existsSync(SP)) blocks.SOCIAL_PROTECTION = fs.readdirSync(SP).filter(f => f.endsWith(".json")).sort().map(f => JSON.parse(fs.readFileSync(path.join(SP, f), "utf8")));
+  // a figure's limit is read right after the figure on every page (CITY_LIMITS), while the approved record keeps its own words
+  blocks.CITY_PROFILES.forEach(p => { const l = blocks.CITY_LIMITS[p.id]; if (l && p.hap) p.hap.text += " " + l; });
   return blocks;
 };

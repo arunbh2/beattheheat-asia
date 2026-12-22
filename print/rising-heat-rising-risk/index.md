@@ -1,6 +1,6 @@
 Title: Rising heat across Asia and the Pacific, read for action: the two-page sheet | Common Shade two-page sheet
 Address: https://beattheheat.asia/print/rising-heat-rising-risk/
-Updated: 2026-12-11
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > ESCAP's Asia-Pacific Disaster Report 2025, Rising Heat, Rising Risk, read for action: cities, health, work, power and warnings, a regional heat-resilience framework and how to pay for it, each figure in its own frame, every bibliography entry checked, and a meeting sheet for your role.
@@ -33,7 +33,7 @@ The first lines of the page, each with its source number. The page holds the res
 - In 2024 parts of northern India had brownouts as peak demand overwhelmed the grid during heat alerts; during the 2023 Pacific heat event some island communities reported hospital cooling failures and disrupted vaccine storage. **[1]**
 - Only 54% of meteorological services worldwide issue warnings for extreme temperatures, and fewer give alerts for heatwaves or thermal stress. **[1]**
 - The report cites an estimate that expanding heat-health warning systems in 57 countries could save about 100,000 lives a year. **[1]**
-- It names Ahmedabad's heat action plan, introduced in 2013, as averting an estimated 1,190 heat-related deaths a year in the city. **[1]**
+- It names Ahmedabad's heat action plan, introduced in 2013, as averting an estimated 1,190 heat-related deaths a year in the city. The study behind that figure counted deaths from all causes, before and after, with a 95% range of 162 to 2,218. **[1]**
 - In Viet Nam in 2018, a six-day advance forecast using a heat index released humanitarian and government funds before the heat, opening cooling centres and buses in hotspots identified in advance. **[1]**
 
 ## Questions to bring

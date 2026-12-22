@@ -100,11 +100,12 @@ const PATHWAYS = {
   clinic: { label: "Clinic", setting: "clinic",
     first: { any: { text: "Find out which waiting areas and essential services are exposed during a power cut, and what the fallback is.", why: { rule: "continuity" } } },
     questions: [
+      { id: "cln-turn", text: "Can someone move into the shade and still hear or see when it is their turn?", why: { rule: "reject" } },
       { id: "cln-exposed", text: "Which waiting areas and essential services are exposed during outages?", why: { rule: "continuity" } },
       { id: "cln-fallback", text: "What is the fallback, and who is responsible for it?", why: { rule: "continuity" } },
-      { id: "cln-records", text: "Where do records miss people, for example care given privately or outside registries?", why: { claims: ["fc-e-private"] } },
     ],
     more: [
+      { id: "cln-records", text: "Where do records miss people, for example care given privately or outside registries?", why: { claims: ["fc-e-private"] } },
       { id: "cln-record", text: "Track interruption hours and service availability in aggregate. No patient data is recorded." },
       { id: "cln-thresh", text: "Ask which heat warnings the clinic acts on, and what those warnings are based on.", why: { claims: ["fc-e-thresh"] } },
     ],
@@ -218,6 +219,7 @@ const MAP = {
     { id: "recover", text: "After a hot shift, where can workers cool down, and what work still awaits them at home?", loops: ["sleep", "squeeze"], risk: ["workers", "women"] },
     { id: "indoor", text: "Which indoor spaces stay hot while people use them: rooms at home, classrooms, workshops?", loops: ["cooling", "school", "energypoverty", "global"], risk: ["settlements", "women"] },
     { id: "wait", text: "Where do people wait or work through the hottest hours, at bus stops, clinic queues and market stalls, and is there shade and somewhere to sit?", loops: ["clinic", "school", "poverty"], risk: ["workers"] },
+    { id: "turn", text: "At the clinics people use here, can someone wait in the shade and still keep their turn?", loops: ["clinic"], risk: [] },
     { id: "water", text: "Where can people get safe drinking water in the hottest hours, and who pays for it?", loops: ["pumping", "energywater", "clinic"], risk: ["workers", "settlements"] },
     { id: "access", text: "Can older persons and persons with disabilities reach a cool place, get in and stay as long as they need?", loops: ["clinic", "debt"], risk: ["older", "disability"] },
     { id: "upkeep", text: "Who looks after shade, trees and water points once they are in place, and who pays for that?", loops: ["deadgreen", "greendisplace", "ice", "reactive"] },

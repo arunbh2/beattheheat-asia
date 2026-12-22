@@ -19,20 +19,21 @@ const CHECKS = [
     top: [F("occFrom", "People are there from", "time"), F("occTo", "until", "time"), F("outFrom", "Power usually fails from", "time"), F("outTo", "until", "time"),
       F("bought", "Has the cooling been bought?", "select", { opts: YN }), F("grid", "Does it stop when the grid stops?", "select", { opts: YN }),
       F("backup", "Is there a backup?", "select", { opts: [["", "Not answered yet"], ["tested", "Yes, tried in an outage"], ["untested", "Yes, not tried yet"], ["none", "None"], ["unknown", "Not known"]] }),
-      F("payer", "Who pays for the electricity or fuel?"), F("water", "Does it depend on water too? From where?"), F("upkeep", "Who is responsible for upkeep?"), F("measure", "One thing to measure", "text", { wide: true })],
-    example: { occFrom: "08:00", occTo: "15:00", outFrom: "12:30", outTo: "15:30", bought: "yes", grid: "yes", backup: "none", payer: "", water: "No", upkeep: "The school's caretaker", measure: "Classroom temperature every half hour from noon to three, on five hot school days" },
+      F("runner", "Who starts the backup (a role)?"), F("payer", "Who pays for the electricity or fuel?"), F("water", "Does it depend on water too? From where?"), F("upkeep", "Who is responsible for upkeep?"), F("shown", "What would show it worked?"), F("measure", "One thing to measure", "text", { wide: true })],
+    example: { occFrom: "08:00", occTo: "15:00", outFrom: "12:30", outTo: "15:30", bought: "yes", grid: "yes", backup: "none", runner: "", payer: "", water: "No", upkeep: "The school's caretaker", measure: "Classroom temperature every half hour from noon to three, on five hot school days" },
     exampleNote: "An invented school. Six efficient units arrived on time, and the afternoon class still sits through the power cut.",
     notes: ["This check stands beside the comparison above. It changes no weight and no result there; copy anything useful into your evidence notes."],
-    lines: ["p6Free8", "p6Fan", "p6Asean", "p6Centre", "p6Jharkhand"]
+    lines: ["p6cPower", "p6Free8", "p6Fan", "p6Asean", "p6Centre", "p6Jharkhand"]
   },
   {
     id: "warning", sec: "who-does-what-by-when", slug: "heat-check-warning-action", page: "plan/investment/warnings", anchor: '<section class="br-s" aria-labelledby="hia-w-4"', cls: "br-s",
     h: "Who does what, by when, once the warning comes?",
     lede: "A street vendor can read the warning and still go to work, because a day without sales is a day without dinner. Walk one warning through its six links. The first link without evidence is the one to work on.",
     who: "City teams, Red Cross and Red Crescent branches, unions and community groups",
+    top: [F("deputy", "Who can say go when the usual person is away (a role)?"), F("lead", "Hours from the message to the hottest part of the day"), F("needs", "Money, people or keys it takes"), F("cannot", "Who gets the message and cannot act on it?", "text", { wide: true })],
     steps: [["risk", "Knowing who is at risk"], ["monitor", "Forecasting the heat"], ["communicate", "Getting the message to people"], ["able", "Being able to act on it"], ["protect", "The protection being there"], ["verify", "Checking what happened"]].map(([id, name]) => ({ id, name })),
     stepFields: [F("who", "Who is responsible (a role)"), F("by", "Decide by"), F("state", "Did it happen?", "select", { opts: STATE }), F("evidence", "What shows it"), F("barrier", "What got in the way"), F("fallback", "If it does not happen")],
-    example: { steps: {
+    example: { deputy: "", lead: "About eighteen", needs: "Shade cloth is in the store; the key is with one person", cannot: "Vendors whose best sales are at noon", steps: {
       risk: { who: "Ward office", by: "Before March", state: "confirmed", evidence: "A walk with the vendors' group in February" },
       monitor: { who: "Weather service", by: "Two days before", state: "confirmed", evidence: "The dated bulletin" },
       communicate: { who: "Vendors' group", by: "The evening before", state: "confirmed", evidence: "Replies in the group chat; not everyone has a phone" },
@@ -41,7 +42,7 @@ const CHECKS = [
       verify: { who: "", by: "Within a week", state: "", fallback: "" } } },
     exampleNote: "An invented market. The message arrived. Nobody has asked yet whether a vendor could afford to act on it.",
     notes: ["Four answers stay apart on purpose: not known, no record available, does not apply, and did not happen. A missing record does not show that something failed.", "There is no readiness score. Six links with evidence describe one warning, and the next one starts again.", "This check sets no alert level. The official warning in your area decides that."],
-    lines: ["p6DhakaInfo", "p6Greece", "p6Kyrgyz"],
+    lines: ["p6cAct", "p6DhakaInfo", "p6Greece", "p6Kyrgyz"],
     link: ["An early action plan in Bangladesh, from protocol to activation", "/paying-when-heat-strikes/#early-action-heat"]
   },
   {
@@ -63,13 +64,15 @@ const CHECKS = [
   {
     id: "sun", sec: "waiting-in-the-sun", slug: "heat-check-waiting-in-the-sun", page: "plan/field-check", anchor: '<section class="fc-sec" id="after"', cls: "fc-sec",
     h: "How long do people wait in the sun?",
-    lede: "A bus stop can have a roof and still leave its queue in full sun at three in the afternoon. Stand at the site for an hour, count where people wait, and compare two or three sites on one sheet before choosing where the shade goes.",
+    lede: "A woman waits outside a clinic with her father. There is shade ten steps away, but names are called at the door, and moving could cost them their turn. Watch one queue for an hour: who stands in the sun, who could step into the shade, and what keeps them where they are.",
     who: "Ward teams, clinics, schools and market committees",
     rows: { cols: [F("people", "People", "number"), F("minutes", "Minutes watched", "number"), F("where", "Where they were", "select", { opts: [["", "Could not see"], ["sun", "In direct sun"], ["shade", "In shade"]] })] },
-    example: { rows: [{ people: 12, minutes: 20, where: "sun" }, { people: 6, minutes: 20, where: "shade" }, { people: 5, minutes: 20, where: "" }] },
-    exampleNote: "An invented clinic queue, watched for 20 minutes. Five people stood behind a wall, so they are counted as not seen.",
-    notes: ["Share in the sun = person-minutes in direct sun, divided by person-minutes where someone could see. People who were out of view stay out of the share.", "Count groups, not people. Keep the site to a street or a building type if naming it could point to homes where people are at risk."],
-    lines: ["p6BusStop", "p6Lst"],
+    top: [F("move", "Can someone step into the shade and still hear or see their turn?", "select", { opts: YN }), F("reach", "Can someone who cannot walk far or stand long reach that shade?", "select", { opts: YN }), F("caller", "Who can change how people are called (a role)?", "text", { wide: true })],
+    looks: { h: "Look again, before and after a change", lede: "Optional. At the same hour on a similar day, count the people waiting outdoors, and how many of them stand in direct sun.", cols: [F("at", "Day and time"), F("out", "Waiting outdoors", "number"), F("insun", "Of those, in direct sun", "number"), F("sky", "Weather then")] },
+    example: { move: "no", reach: "", caller: "The clinic's front desk", looks: [{ at: "Monday, 11:30", out: 14, insun: 9, sky: "clear, no wind" }, { at: "Thursday, 11:30, with a number to call", out: 13, insun: 2, sky: "clear, no wind" }], rows: [{ people: 12, minutes: 20, where: "sun" }, { people: 6, minutes: 20, where: "shade" }, { people: 5, minutes: 20, where: "" }] },
+    exampleNote: "An invented clinic queue, watched for 20 minutes. Five people stood behind a wall, so they are counted as not seen. On Thursday the desk tried calling numbers out loud under the shade.",
+    notes: ["Share in the sun = person-minutes in direct sun, divided by person-minutes where someone could see. People who were out of view stay out of the share.", "Count groups, not people. Keep the site to a street or a building type if naming it could point to homes where people are at risk.", "Watch only the queue: no names, no photos, and nothing about why anyone is there."],
+    lines: ["p6cWait", "p6cWaitIn", "p6BusStop", "p6Lst"],
     sites: { h: "Compare sites on one sheet", lede: "Three kinds of place, as questions to carry. None of these are findings.", cols: ["Market", "Clinic", "School"], rows: [
       ["Site", "Which row of stalls?", "Which queue: tickets, medicine or tests?", "The gate, the yard or the classroom?"],
       ["Observation window", "Which hours sell most?", "When is the line longest?", "Arrival, lunch or the end of the day?"],
@@ -163,5 +166,22 @@ const TRAIL = { id: "where-the-trail-ends", h: "Four projects, and where each pu
     { id: "ifc-44700", rests: [["p63-ifc-44700", ["Approved : Aug 6, 2021", "Invested : May 26, 2022", "90,000 refrigeration tons", "proposed to be set up in Singapore"]]], src: "p63-ifc-44700", name: "IFC investment 44700, district cooling (registered in Singapore, first market India)", says: "Rising urban heat is one reason given for the demand", amount: "US$25 million of equity in a cooling company; not a sum for heat protection", record: "Approved August 2021, signed December 2021, invested May 2022. About 90,000 refrigeration tons is the plan", gap: "Capacity built so far, and who gets the cooling" }],
   note: "Sector totals, such as the size of a cooling market, are left out: an estimate of what could be invested is not a budget anyone can trace." };
 
+// what studies of warnings and heat plans found, in alphabetical order of place: results that differ stand side by side
+const EVALS = {
+  id: "do-warnings-save-lives", h: "Do heat warnings and plans save lives? Eight studies, side by side",
+  lede: "Some found fewer deaths, some found none avoided, and some found change only in illness. They measured different things in different places, so they are neither added up nor averaged.",
+  cols: ["Where", "What was compared", "What it found", "What stays open"],
+  rows: [
+    { ev: "p6cAdelaide", where: "Adelaide, Australia", how: "One heatwave before the warning system, one after", found: "Fewer ambulance call-outs and emergency visits for heat, heart and kidney problems. Deaths not reduced.", open: "Two events; the heat itself differed" },
+    { ev: "p6cAhd", where: "Ahmedabad, India", how: "The first full summers with a plan, against summers before", found: "An estimated 1,190 fewer deaths a year, with a range of 162 to 2,218", open: "Other reasons could not be ruled out" },
+    { ev: "p6cEurope", where: "Europe, 102 places in 14 countries", how: "Years with a plan, against a modelled world without", found: "25.2% fewer excess deaths from extreme heat", open: "Which part of a plan did it" },
+    { ev: "p6cGermany", where: "Germany, 15 cities", how: "Alert days against similar days", found: "No overall effect on deaths; a small one once city differences were allowed for", open: "Why cities differ so much" },
+    { ev: "p6cKarachi", where: "Karachi, Pakistan", how: "Randomised: neighbourhoods with and without visits by community health workers", found: "38% lower odds of a hospital visit; no significant difference in deaths", open: "One summer; a study this size may miss a change in deaths" },
+    { ev: "p6cMontreal", where: "Montreal, Canada", how: "Days above and below the trigger, before and after the plan", found: "An estimated 2.52 fewer deaths on a hot day, with a range that includes no change", open: "Whether the overall effect is real" },
+    { ev: "p6cKorea", where: "South Korea, seven cities", how: "Alert days against similar days", found: "No evidence of fewer deaths overall; lower risk in some groups", open: "How an alert reached those groups" },
+    { ev: "p6cUs", where: "United States, 2,817 counties", how: "Alert days against similar days", found: "No link with fewer deaths; more hospital stays for heat stroke", open: "Whether more people were ill, or more sought care" }],
+  note: "Six of the eight come from high-income countries. A warning is only the start of the chain above, and none of these studies says whether the shade was up or the clinic was open.",
+  after: ["p6cReview"] };
+
 const LABELS = { example: "An invented example", evidence: "What the documents say", done: "Work it out", clear: "Clear and use my own", reset: "Back to the example", print: "Print", add: "Add a row", sheet: "Open a blank sheet to print", go: "More on this:" };
-module.exports = { CHECKS, MEASURES, TRAIL, LABELS, PRIVACY };
+module.exports = { CHECKS, MEASURES, TRAIL, EVALS, LABELS, PRIVACY };

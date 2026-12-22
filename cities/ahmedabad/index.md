@@ -17,7 +17,7 @@ Where South Asia’s first heat action plan began, and where its results were me
 
 **Heat type:** Dry heat before the monsoon, then humid heat during it. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
 
-**Watch: Heat in Ahmedabad, in 25 seconds** · 0:23 · narrated, with captions
+**Watch: Heat in Ahmedabad, in 25 seconds** · 0:24 · narrated, with captions
 
 ## Heat today and the next three days
 
@@ -41,7 +41,7 @@ On this page
 
 ## The heat action plan
 
-Ahmedabad launched South Asia’s first heat action plan in 2013, after a 2010 heatwave caused an estimated 1,344 excess deaths. An estimated 1,190 deaths a year were later avoided.
+Ahmedabad launched South Asia’s first heat action plan in 2013, after a 2010 heatwave caused an estimated 1,344 excess deaths. An estimated 1,190 deaths a year were later avoided. That figure is a 2018 study's estimate for the first two full summers: its range runs from 162 to 2,218, and other causes were not ruled out.
 
 Sources: [Hess et al., Journal of Environmental and Public Health, 2018](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6236972/)
 
@@ -354,7 +354,7 @@ The lines on Common Shade's newest pages that name this place, each in its docum
 - It recalls that India's first heat action plan followed a 2010 heatwave in Ahmedabad that brought a 43% increase in mortality. Source: [reports.weforum.org](https://reports.weforum.org/docs/WEF_Insuring_Against_Extreme_Heat_Navigating_Risks_in_a_Warming_World_2025.pdf)
 
 - [Rising heat across Asia and the Pacific, read for action](https://beattheheat.asia/rising-heat-rising-risk/)
-- It names Ahmedabad's heat action plan, introduced in 2013, as averting an estimated 1,190 heat-related deaths a year in the city. Source: [repository.unescap.org](https://repository.unescap.org/bitstreams/e55f8a9e-2e7a-414e-8e2e-4eb004248335/download)
+- It names Ahmedabad's heat action plan, introduced in 2013, as averting an estimated 1,190 heat-related deaths a year in the city. The study behind that figure counted deaths from all causes, before and after, with a 95% range of 162 to 2,218. Source: [repository.unescap.org](https://repository.unescap.org/bitstreams/e55f8a9e-2e7a-414e-8e2e-4eb004248335/download)
 
 ## Company giving rules in India
 

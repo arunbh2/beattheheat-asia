@@ -39,7 +39,7 @@
       else r.hours = Math.max(0, Math.min(o2, p2) - Math.max(o1, p1));
     } else if (given) r.problem = "a time is missing or is not written like 13:30";
     r.service = r.hours === null ? "unknown" : r.hours === 0 ? "no-overlap" : r.grid === "no" ? "passive" : r.backup === "tested" ? "backup" : r.backup === "untested" ? "untested" : r.backup === "none" && r.grid === "yes" ? "gap" : "unknown";
-    r.open = [["who pays for the electricity or fuel", a.payer], ["whether it also depends on water", a.water], ["who is responsible for upkeep", a.upkeep], ["one thing to measure", a.measure]].filter(function (x) { return blank(x[1]); }).map(function (x) { return x[0]; });
+    r.open = [["who pays for the electricity or fuel", a.payer], ["whether it also depends on water", a.water], ["who starts the backup", a.runner], ["who is responsible for upkeep", a.upkeep], ["what would show it worked", a.shown], ["one thing to measure", a.measure]].filter(function (x) { return blank(x[1]); }).map(function (x) { return x[0]; });
     r.measure = txt(a.measure);
     return r;
   };
@@ -55,12 +55,19 @@
   };
 
   // ---- 2. a warning, link by link ----
-  RUN.warning = function (a) { return first(a.steps || []); };
+  RUN.warning = function (a) {
+    var r = first(a.steps || []);
+    r.open = [["who can say go when the usual person is away", a.deputy], ["the hours between the message and the hottest part of the day", a.lead], ["the money, people or keys it takes", a.needs], ["who gets the message and cannot act on it", a.cannot]].filter(function (x) { return blank(x[1]); }).map(function (x) { return x[0]; });
+    r.cannot = txt(a.cannot);
+    return r;
+  };
   SAY.warning = function (r) {
     var S = [];
     if (!r.first) S.push(["Every link that applies has evidence", "that covers this one warning. The next one starts again."]);
     else S.push(["First link without evidence", r.first.name + ". " + { unknown: "Nobody has confirmed it either way.", norecord: "Someone looked and no record was available, which does not show that it failed.", failed: "It did not happen." }[r.first.state] + (r.first.fallback ? " The fallback written down: " + r.first.fallback + (/[.!?]$/.test(r.first.fallback) ? "" : ".") : " No fallback is written down.")]);
     [["Seen, with evidence", "confirmed"], ["Not known", "unknown"], ["No record available", "norecord"], ["Did not happen", "failed"], ["Does not apply", "na"]].forEach(function (x) { if (r.groups[x[1]].length) S.push([x[0], list(r.groups[x[1]]) + "."]); });
+    if (r.cannot) S.push(["Gets the message and cannot act on it", r.cannot]);
+    if (r.open.length) S.push(["Not written down yet", list(r.open) + "."]);
     if (r.noEvidence.length) S.push(["Marked as seen with nothing written about what was seen", list(r.noEvidence) + ". Counted as not known."]);
     if (r.noName.length) S.push(["No responsible person or role yet", list(r.noName) + "."]);
     return S;
@@ -95,11 +102,27 @@
       if (x.where === "sun") sun += p * m; else if (x.where === "shade") shade += p * m; else none += p * m;
     });
     var known = sun + shade;
-    return { sun: sun, known: known, unknown: none, share: !bad.length && known > 0 ? sun / known : null, bad: bad };
+    // separate looks at the same place: how many people wait outdoors, and how many of those stand in direct sun
+    var looks = [], badLooks = [];
+    (a.looks || []).forEach(function (x, i) {
+      if (blank(x.at) && blank(x.out) && blank(x.insun)) return;
+      var o = num(x.out), s = num(x.insun);
+      if (o === null || o !== o || s !== s || (s !== null && s > o)) { badLooks.push(i + 1); return; }
+      looks.push({ at: txt(x.at), out: o, insun: s, sky: txt(x.sky) });
+    });
+    return { sun: sun, known: known, unknown: none, share: !bad.length && known > 0 ? sun / known : null, bad: bad, looks: looks, badLooks: badLooks, move: a.move || "", reach: a.reach || "", caller: txt(a.caller), any: !blank(a.move) || !blank(a.reach) || !blank(a.caller) };
   };
   SAY.sun = function (r) {
     if (r.bad.length) return [["Not worked out", "row " + list(r.bad.map(String)) + " is missing a number of people or minutes. A blank is not a zero."]];
-    var S = [["Share of waiting time in direct sun", r.share === null ? "not available: no waiting time with a known place." : pct(r.share) + " (" + money(r.sun) + " of " + money(r.known) + " person-minutes)."]];
+    var S = [["Moving into the shade", r.move === "yes" ? "someone can step into the shade and still hear or see their turn." : r.move === "no" ? "it costs people their turn. Changing how people are called comes before building anything" + (r.caller ? ", and that is up to: " + r.caller + "." : ". Nobody is named yet who can change it.") : "not known yet: would someone who steps into the shade still hear or see their turn?"]];
+    if (r.reach === "no") S.push(["Getting to the shade", "someone who cannot walk far or stand long cannot reach it."]);
+    else if (r.reach !== "yes") S.push(["Getting to the shade", "not known yet for someone who cannot walk far or stand long."]);
+    r.looks.forEach(function (x) {
+      S.push([x.at || "One look", (x.out === 0 ? "No one observed waiting outdoors." : money(x.out) + " waiting outdoors, " + (x.insun === null ? "with the number in direct sun not recorded." : money(x.insun) + " of them in direct sun.")) + (x.sky ? " Weather then: " + x.sky + "." : " Weather not recorded.")]);
+    });
+    if (r.badLooks.length) S.push(["Left out", "look " + list(r.badLooks.map(String)) + ": the number outdoors is missing, or more people are in the sun than outdoors."]);
+    if (r.looks.length) S.push(["What those looks are", "a snapshot of people. They are not minutes in sunlight, unique daily patients or a health outcome, so they are not added together."]);
+    S.push(["Share of waiting time in direct sun", r.share === null ? "not available: no waiting time with a known place." : pct(r.share) + " (" + money(r.sun) + " of " + money(r.known) + " person-minutes)."]);
     if (r.unknown) S.push(["Not seen", money(r.unknown) + " person-minutes, kept out of the share and not counted as shade."]);
     S.push(["What this is", "a count of where people stood. It is not a heat dose and says nothing about what is safe."]);
     return S;

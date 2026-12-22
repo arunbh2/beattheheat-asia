@@ -913,6 +913,76 @@
   {
    "cycle": "reactive",
    "cycle_name": "The reactive-spending loop",
+   "title": "The effectiveness of heat prevention plans in reducing heat-related mortality across Europe",
+   "by": "Environmental Research Letters",
+   "year": "2025",
+   "kind": "Peer-reviewed",
+   "grade": "peer",
+   "from_region": "no",
+   "where": "102 places in 14 European countries",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12724396/",
+   "limit": "The comparison is modelled; it does not show which part of a plan mattered.",
+   "bib": "@misc{environmental2025,\n  title = {The effectiveness of heat prevention plans in reducing heat-related mortality across Europe},\n  author = {{Environmental Research Letters}},\n  year = {2025},\n  howpublished = {\\url{https://pmc.ncbi.nlm.nih.gov/articles/PMC12724396/}},\n  note = {Peer-reviewed. Listed on Common Shade's evidence map: The reactive-spending loop}\n}"
+  },
+  {
+   "cycle": "reactive",
+   "cycle_name": "The reactive-spending loop",
+   "title": "Effectiveness of heat alerts in 2,817 counties of the United States",
+   "by": "Environment International",
+   "year": "2021",
+   "kind": "Peer-reviewed",
+   "grade": "peer",
+   "from_region": "no",
+   "where": "2,817 counties, United States",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11549953/",
+   "limit": "More people may have sought care because of the alert; what each county did is not recorded.",
+   "bib": "@misc{environment2021,\n  title = {Effectiveness of heat alerts in 2,817 counties of the United States},\n  author = {{Environment International}},\n  year = {2021},\n  howpublished = {\\url{https://pmc.ncbi.nlm.nih.gov/articles/PMC11549953/}},\n  note = {Peer-reviewed. Listed on Common Shade's evidence map: The reactive-spending loop}\n}"
+  },
+  {
+   "cycle": "reactive",
+   "cycle_name": "The reactive-spending loop",
+   "title": "Effectiveness of heat alerts in preventing mortality in 15 German cities",
+   "by": "Environment International",
+   "year": "2025",
+   "kind": "Peer-reviewed",
+   "grade": "peer",
+   "from_region": "no",
+   "where": "15 cities, Germany",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40882423/",
+   "limit": "Read as an abstract. The two results rest on different models.",
+   "bib": "@misc{environment2025,\n  title = {Effectiveness of heat alerts in preventing mortality in 15 German cities},\n  author = {{Environment International}},\n  year = {2025},\n  howpublished = {\\url{https://pubmed.ncbi.nlm.nih.gov/40882423/}},\n  note = {Peer-reviewed. Listed on Common Shade's evidence map: The reactive-spending loop}\n}"
+  },
+  {
+   "cycle": "reactive",
+   "cycle_name": "The reactive-spending loop",
+   "title": "Evaluating Montreal's heat action plan with a difference-in-differences design",
+   "by": "Environmental Health Perspectives",
+   "year": "2016",
+   "kind": "Peer-reviewed",
+   "grade": "peer",
+   "from_region": "no",
+   "where": "Montreal, Canada",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5089885/",
+   "limit": "One city; other changes over the same years may matter.",
+   "bib": "@misc{environmental2016,\n  title = {Evaluating Montreal's heat action plan with a difference-in-differences design},\n  author = {{Environmental Health Perspectives}},\n  year = {2016},\n  howpublished = {\\url{https://pmc.ncbi.nlm.nih.gov/articles/PMC5089885/}},\n  note = {Peer-reviewed. Listed on Common Shade's evidence map: The reactive-spending loop}\n}"
+  },
+  {
+   "cycle": "reactive",
+   "cycle_name": "The reactive-spending loop",
+   "title": "The use of a quasi-experimental study on the mortality effect of a heat wave warning system in Korea",
+   "by": "International Journal of Environmental Research and Public Health",
+   "year": "2019",
+   "kind": "Peer-reviewed",
+   "grade": "peer",
+   "from_region": "no",
+   "where": "Seven cities, South Korea",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6617315/",
+   "limit": "The study does not show how a warning reached those groups.",
+   "bib": "@misc{international2019,\n  title = {The use of a quasi-experimental study on the mortality effect of a heat wave warning system in Korea},\n  author = {{International Journal of Environmental Research and Public Health}},\n  year = {2019},\n  howpublished = {\\url{https://pmc.ncbi.nlm.nih.gov/articles/PMC6617315/}},\n  note = {Peer-reviewed. Listed on Common Shade's evidence map: The reactive-spending loop}\n}"
+  },
+  {
+   "cycle": "reactive",
+   "cycle_name": "The reactive-spending loop",
    "title": "Building Resilience to Climate Change: Pilot Evaluation of the Impact of India's First Heat Action Plan on All-Cause Mortality",
    "by": "Hess et al., Journal of Environmental and Public Health",
    "year": "2018",
@@ -1669,6 +1739,20 @@
   {
    "cycle": "clinic",
    "cycle_name": "The overwhelmed-clinic loop",
+   "title": "Evaluation of a heat warning system in Adelaide, South Australia, using case-series analysis",
+   "by": "BMJ Open",
+   "year": "2016",
+   "kind": "Peer-reviewed",
+   "grade": "peer",
+   "from_region": "no",
+   "where": "Adelaide, Australia",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4964181/",
+   "limit": "Two events, and the heat differed between them.",
+   "bib": "@misc{bmj2016,\n  title = {Evaluation of a heat warning system in Adelaide, South Australia, using case-series analysis},\n  author = {{BMJ Open}},\n  year = {2016},\n  howpublished = {\\url{https://pmc.ncbi.nlm.nih.gov/articles/PMC4964181/}},\n  note = {Peer-reviewed. Listed on Common Shade's evidence map: The overwhelmed-clinic loop}\n}"
+  },
+  {
+   "cycle": "clinic",
+   "cycle_name": "The overwhelmed-clinic loop",
    "title": "PM2.5-Associated Premature Mortality Attributable to Hot-And-Polluted Episodes and the Inequality Between the Global North and South",
    "by": "Huang et al., GeoHealth",
    "year": "2025",
@@ -1832,7 +1916,7 @@
    "where": "Southeast Asia",
    "url": "https://www.iea.org/reports/the-future-of-cooling-in-southeast-asia",
    "limit": "A projection to 2040 under stated policies, not a forecast; it changes with efficiency rules.",
-   "bib": "@misc{international2019,\n  title = {The Future of Cooling in Southeast Asia},\n  author = {{International Energy Agency}},\n  year = {2019},\n  howpublished = {\\url{https://www.iea.org/reports/the-future-of-cooling-in-southeast-asia}},\n  note = {Modelled or projected. Listed on Common Shade's evidence map: The global cooling loop}\n}"
+   "bib": "@misc{international2019b,\n  title = {The Future of Cooling in Southeast Asia},\n  author = {{International Energy Agency}},\n  year = {2019},\n  howpublished = {\\url{https://www.iea.org/reports/the-future-of-cooling-in-southeast-asia}},\n  note = {Modelled or projected. Listed on Common Shade's evidence map: The global cooling loop}\n}"
   },
   {
    "cycle": "global",
@@ -2481,6 +2565,20 @@
   {
    "cycle": "sleep",
    "cycle_name": "The sleepless-nights loop",
+   "title": "The risk of hospitalization associated with hot nights and excess nighttime heat in a subtropical metropolis",
+   "by": "The Lancet Regional Health Western Pacific",
+   "year": "2024",
+   "kind": "Peer-reviewed",
+   "grade": "peer",
+   "from_region": "no",
+   "where": "Hong Kong",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11367509/",
+   "limit": "Outdoor temperature; the heat in people's bedrooms was not measured.",
+   "bib": "@misc{the2024,\n  title = {The risk of hospitalization associated with hot nights and excess nighttime heat in a subtropical metropolis},\n  author = {{The Lancet Regional Health Western Pacific}},\n  year = {2024},\n  howpublished = {\\url{https://pmc.ncbi.nlm.nih.gov/articles/PMC11367509/}},\n  note = {Peer-reviewed. Listed on Common Shade's evidence map: The sleepless-nights loop}\n}"
+  },
+  {
+   "cycle": "sleep",
+   "cycle_name": "The sleepless-nights loop",
    "title": "Chronic heat stress in tropical urban informal settlements",
    "by": "Ramsay et al., iScience",
    "year": "2021",
@@ -2658,7 +2756,7 @@
    "where": "Global, with regional figures",
    "url": "https://www.ilo.org/resource/news/increase-heat-stress-predicted-bring-productivity-loss-equivalent-80",
    "limit": "A projection to 2030 at about 1.5 °C of warming.",
-   "bib": "@misc{international2019b,\n  title = {Working on a warmer planet},\n  author = {{International Labour Organization}},\n  year = {2019},\n  howpublished = {\\url{https://www.ilo.org/resource/news/increase-heat-stress-predicted-bring-productivity-loss-equivalent-80}},\n  note = {Modelled or projected. Listed on Common Shade's evidence map: The poverty–heat trap}\n}"
+   "bib": "@misc{international2019c,\n  title = {Working on a warmer planet},\n  author = {{International Labour Organization}},\n  year = {2019},\n  howpublished = {\\url{https://www.ilo.org/resource/news/increase-heat-stress-predicted-bring-productivity-loss-equivalent-80}},\n  note = {Modelled or projected. Listed on Common Shade's evidence map: The poverty–heat trap}\n}"
   },
   {
    "cycle": "poverty",

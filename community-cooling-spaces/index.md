@@ -1,6 +1,6 @@
 Title: Community cooling spaces: a masterclass in cool hours
 Address: https://beattheheat.asia/community-cooling-spaces/
-Updated: 2026-12-21
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > A practical masterclass on community cooling spaces for extreme heat in South and Southeast Asia: why cool rooms stand empty, the night and daytime problems in checked evidence, seven design principles, 21 ideas to test in public space, risks, two pilots to propose and a tool to design your own experiment.
@@ -70,6 +70,9 @@ Hot nights add deaths of their own, and informal homes hold their heat after dar
 - A water-soaked t-shirt, without a fan, eased heat strain in older people in hot and moderately humid conditions. [Journal of Applied Physiology, 2020](https://doi.org/10.1152/japplphysiol.00786.2019)
 - SEforALL's Chilling Prospects special sets out indicative night-time zones: below a minimum of 25 °C the body can recover thermally, from 25 to 28 °C sleep quality is impaired, and above 28 °C thermal recovery is significantly impaired. [Sustainable Energy for All (SEforALL), 2026](https://www.seforall.org/chilling-prospects-special-edition-data-story/how-heat-kills-who-is-at-risk)
 - The same review finds fans still reduce perceived heat stress during sleep below about 38 °C, which makes them a tool for nights that are too warm for full recovery. [Sustainable Energy for All (SEforALL), 2026](https://www.seforall.org/chilling-prospects-special-edition-data-story/how-heat-kills-who-is-at-risk)
+- Fans, first answer: WHO's 2026 guidance for its European Region says that at 35°C and above a fan alone may protect little, least of all for people at higher risk. [WHO Regional Office for Europe, 2026](https://repisalud.isciii.es/bitstreams/ff5bb55b-e654-44e9-b00c-3c2317d4ee79/download)
+- Fans, second answer: a 2025 paper in the Medical Journal of Australia, from modelling and laboratory studies, argues for higher cut-offs that fall with age and some medicines. The two do not agree, so the choice for a cooling space belongs with a local health adviser. [Medical Journal of Australia, 2025](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12167609/fullTextXML)
+- Why they can differ: a 2012 Cochrane review looked for trials of fans in real heatwaves and found none that qualified. [Cochrane Database of Systematic Reviews, 2012](https://pubmed.ncbi.nlm.nih.gov/22786530/)
 
 Lesson 4
 
@@ -644,7 +647,7 @@ Read beside this: [Cooling options by place](https://beattheheat.asia/cooling-op
 
 ## Sources, checked one by one
 
-A source is linked once it opened and the words its lines rest on were found there. 42 of 45 are checked so far.
+A source is linked once it opened and the words its lines rest on were found there. 45 of 48 are checked so far.
 
 - [Cooling Centers and Heat Waves: Can Current Data Inform Guidance?](https://pmc.ncbi.nlm.nih.gov/articles/PMC10234499/) Environmental Health Perspectives · 2023 · Peer-reviewed commentary on a laboratory trial · Opened and checked
 - No Reprieve: Extreme Heat at Night Contributes to Heat Wave Mortality Environmental Health Perspectives · 2023 · Research summary of a national study in Japan · Not yet confirmed
@@ -691,6 +694,9 @@ A source is linked once it opened and the words its lines rest on were found the
 - [Sierra Leone: cooling Freetown's markets](https://heranow.org/case-studies/sierra-leone/) HERA (Heat Resilience Action) · 2026 · Programme page · Opened and checked
 - Heat wave adaptation strategies among informal workers in an urban setting: A study in dhaka city, Bangladesh Natural Hazards Research · 2025 · Peer-reviewed article · Not yet confirmed
 - [Installation and management of community cooling centres](https://www.drk.de/fileadmin/user_upload/02_Hilfe_weltweit/023_Was_wir_tun/Gesundheit/Community_Cooling_Centre_Manual.pdf) German Red Cross and Viet Nam Red Cross · 2021 · Manual · Opened and checked
+- [Heat-health action plans: guidance, second edition](https://repisalud.isciii.es/bitstreams/ff5bb55b-e654-44e9-b00c-3c2317d4ee79/download) WHO Regional Office for Europe · 2026 · International guidance, written for the WHO European Region · Opened and checked
+- [Fan-first heat-health protection](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12167609/fullTextXML) Medical Journal of Australia · 2025 · Peer-reviewed perspective (modelling and laboratory studies) · Opened and checked
+- [Electric fans for reducing adverse health impacts in heatwaves](https://pubmed.ncbi.nlm.nih.gov/22786530/) Cochrane Database of Systematic Reviews · 2012 · Systematic review · Opened and checked
 
 ---
 Human edition: https://beattheheat.asia/community-cooling-spaces/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

@@ -1,6 +1,6 @@
 Title: A city under strain
 Address: https://beattheheat.asia/a-city-under-strain/
-Updated: 2026-10-31
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Stress-test a city’s power, water, clinics and trees through a five-day heatwave. Choose what is in place, then watch where the strain spreads, and what holds.
@@ -39,7 +39,7 @@ Before the heatwave
 - Overheating equipment and power cuts take down phone masts, networks and data centres.Source: [Asia News Network, 2026: Bangladesh’s mobile signals weaken as blackouts spread](https://asianews.network/?p=269961)
 - When the grid fails, homes, shops and hospitals that can afford it switch to diesel.Source: [IFC, 2019: The Dirty Footprint of the Broken Grid (20–30 million back-up generator sites)](https://www.ifc.org/en/pressroom/2019/new-ifc-study-details-environmental-economic-health-costs-of-fossil-fuel-generators)
 - Heat, drought and missing upkeep kill street trees and parks just when their shade is needed. Across 164 cities, 56% of urban tree and shrub species already face temperatures beyond those in their natural range, and in hot cities such as New Delhi and Singapore every species studied is at risk.Source: [Esperon-Rodriguez et al., Nature Climate Change, 2022: climate change increases global risk to urban forests](https://www.vibrantcitieslab.com/wordpress/wp-content/uploads/2023/08/climate-change-increases-global-risk-to-urban-forests.pdf)
-- After Ahmedabad’s heat plan prepared hospitals and warned the public, an evaluation estimated about 1,190 deaths a year were avoided.Source: [Hess et al., Journal of Environmental and Public Health, 2018](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6236972/)
+- After Ahmedabad’s heat plan prepared hospitals and warned the public, a before-and-after study estimated 1,190 fewer deaths a year (95% range 162 to 2,218); other causes are not ruled out.Source: [Hess et al., Journal of Environmental and Public Health, 2018](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6236972/)
 
 ## Watch: city systems in the heat
 

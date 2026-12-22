@@ -1,0 +1,160 @@
+{
+ "_meta": {
+  "what": "Candidate statements and missing terms from the reading on heat and health (Phase 6.3C, 22 December 2026). Nothing here is approved, published or read by the build. Each waits for the Phase 6.4 intake and a named decision.",
+  "check": "node tools/taxonomy/candidates-63c.js",
+  "ingest": "After a decision names candidate ids: copy those statements into the 6.4 decision packet, then follow data/taxonomy/assertions/owner-d0062.json as the pattern (approval record bound to statementHash). Until then nothing reads this file.",
+  "left_out": [
+   "Heat early warning service reducesExposureTo or prevents deaths: refused. An alert reaching a household is not a lower exposure or an avoided death.",
+   "CS-C-000200 Avoided heat illness and death as an observed outcome of any one plan: refused while the studies disagree.",
+   "A health warning threshold joined to CS-C-000171 Index trigger: refused. A health threshold and an insurance trigger serve different purposes."
+  ]
+ },
+ "statements": [
+  {
+   "id": "h63c-01",
+   "state": "candidate",
+   "decision": null,
+   "subject": {
+    "id": "CS-C-000122",
+    "class": "intervention"
+   },
+   "predicate": "studiedIn",
+   "object": {
+    "id": "study:p63-ev-us",
+    "class": "study"
+   },
+   "evidence": "p6cUs",
+   "claim": "Heat alerts in 2,817 United States counties were studied against deaths and hospital stays among older people.",
+   "scope": "United States, 2,817 counties; adults aged 65 or older insured by Medicare",
+   "time": "2006 to 2016",
+   "evidenceKind": "association",
+   "certainty": "documented",
+   "limitation": "An association in one country among older insured people; hospital stays may rise because more people seek care. The statement says where the service was studied; it is not a statement that it lowers deaths, exposure or illness.",
+   "locator": "abstract",
+   "fingerprint": "02d1c41581dd5b5b"
+  },
+  {
+   "id": "h63c-02",
+   "state": "candidate",
+   "decision": null,
+   "subject": {
+    "id": "CS-C-000122",
+    "class": "intervention"
+   },
+   "predicate": "studiedIn",
+   "object": {
+    "id": "study:p63-ev-germany",
+    "class": "study"
+   },
+   "evidence": "p6cGermany",
+   "claim": "Heat alerts in 15 German cities were studied against daily deaths.",
+   "scope": "Germany, 15 cities, May to September",
+   "time": "1993 to 2020",
+   "evidenceKind": "association",
+   "certainty": "documented",
+   "limitation": "Results varied widely between cities, and the main result and the adjusted one differ. The statement says where the service was studied; it is not a statement that it lowers deaths, exposure or illness.",
+   "locator": "abstract",
+   "fingerprint": "7e18919c27110710"
+  },
+  {
+   "id": "h63c-03",
+   "state": "candidate",
+   "decision": null,
+   "subject": {
+    "id": "CS-C-000131",
+    "class": "intervention"
+   },
+   "predicate": "studiedIn",
+   "object": {
+    "id": "study:src-enc-hess",
+    "class": "study"
+   },
+   "evidence": "p6cAhd",
+   "claim": "Ahmedabad's 2013 heat action plan was studied by comparing deaths before and after it.",
+   "scope": "Ahmedabad, India",
+   "time": "2007 to 2010 compared with 2014 to 2015",
+   "evidenceKind": "association",
+   "certainty": "documented",
+   "limitation": "A before-and-after comparison; the authors could not rule out other reasons. The statement says where the service was studied; it is not a statement that it lowers deaths, exposure or illness.",
+   "locator": "abstract",
+   "fingerprint": "7dfe5c1208d87219"
+  },
+  {
+   "id": "h63c-04",
+   "state": "candidate",
+   "decision": null,
+   "subject": {
+    "id": "CS-C-000131",
+    "class": "intervention"
+   },
+   "predicate": "studiedIn",
+   "object": {
+    "id": "study:p63-ev-montreal",
+    "class": "study"
+   },
+   "evidence": "p6cMontreal",
+   "claim": "Montreal's heat action plan was studied by comparing days above and below its trigger, before and after the plan.",
+   "scope": "Montreal, Canada",
+   "time": "Summers before and after the plan, as the study sets out",
+   "evidenceKind": "association",
+   "certainty": "documented",
+   "limitation": "The range includes no change; one city outside Asia. The statement says where the service was studied; it is not a statement that it lowers deaths, exposure or illness.",
+   "locator": "abstract",
+   "fingerprint": "8ee4ef299188f403"
+  },
+  {
+   "id": "h63c-05",
+   "state": "candidate",
+   "decision": null,
+   "subject": {
+    "id": "CS-C-000122",
+    "class": "intervention"
+   },
+   "predicate": "studiedIn",
+   "object": {
+    "id": "study:p63-ev-korea",
+    "class": "study"
+   },
+   "evidence": "p6cKorea",
+   "claim": "South Korea's heat warning system was studied against deaths in seven cities.",
+   "scope": "South Korea, seven major cities",
+   "time": "2009 to 2014",
+   "evidenceKind": "association",
+   "certainty": "documented",
+   "limitation": "No evidence of fewer deaths overall; results differ by group. The statement says where the service was studied; it is not a statement that it lowers deaths, exposure or illness.",
+   "locator": "abstract",
+   "fingerprint": "353dc1fc6c063be9"
+  }
+ ],
+ "missing_terms": [
+  {
+   "id": "mt-01",
+   "near": [
+    "CS-C-000042",
+    "CS-C-000041"
+   ],
+   "label": "Clinic or service queue",
+   "definition": "A place where people wait for their turn at a health centre or public counter, often outdoors.",
+   "why": "Transit stop and waiting area covers public transport only, and Health facility covers care, not the line outside it."
+  },
+  {
+   "id": "mt-02",
+   "near": [
+    "CS-C-000072"
+   ],
+   "label": "Excess deaths",
+   "definition": "Deaths above the number expected for the period, whatever the recorded cause. A measure, apart from deaths attributed to heat.",
+   "why": "Heat-related death is a consequence, not the measure most evaluations use."
+  },
+  {
+   "id": "mt-03",
+   "near": [
+    "CS-C-000122",
+    "CS-C-000171"
+   ],
+   "label": "Health warning threshold",
+   "definition": "The level at which a health or weather service issues a warning. A public decision, not a contract term.",
+   "why": "Index trigger is a contract term and says it is not a medical limit; no term holds the public one."
+  }
+ ]
+}

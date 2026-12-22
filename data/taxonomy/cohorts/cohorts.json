@@ -4,9 +4,9 @@
   "packet": {
    "version": "6.2A-2",
    "cohorts": 216,
-   "members": 1303,
-   "records": 889,
-   "hash": "ba96f4324fde2196"
+   "members": 1304,
+   "records": 890,
+   "hash": "52947541f52c4a3e"
   }
  },
  "cohorts": [
@@ -5988,6 +5988,11 @@
      "sourceHash": "795257fe4bfef6bc"
     },
     {
+     "record": "evidence_studies:p63-ev-europe",
+     "label": "The effectiveness of heat prevention plans in reducing heat-related mortality across Europe",
+     "sourceHash": "d16b04ad4a9b9b52"
+    },
+    {
      "record": "evidence_studies:p63-wb-three-cities",
      "label": "Prioritizing heat mitigation actions in Indian cities: a cost-benefit analysis under climate change scenarios",
      "sourceHash": "6a8c68e21cd3dddc"
@@ -6040,7 +6045,7 @@
    ],
    "controls": [],
    "id": "K-064",
-   "count": 16,
+   "count": 17,
    "examples": [
     "How Extreme Heat is Impacting India: Assessing District-level Heat Risk",
     "New Global Platform Maps Urban Heat Risks Block by Block, and Shows Cities How to Cool Them",
@@ -6048,8 +6053,8 @@
    ],
    "nearMisses": [],
    "meaning": "The record's own review.result_kind field reads \"modelled result\", which the lookup maps to Simulation modelling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
-   "hash": "d5af949e7eebd6d9",
-   "open": 16
+   "hash": "0fed45d5b0c5b81d",
+   "open": 17
   },
   {
    "collection": "funding_organisations",

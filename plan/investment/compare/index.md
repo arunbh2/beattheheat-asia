@@ -1,6 +1,6 @@
 Title: Compare investment options
 Address: https://beattheheat.asia/plan/investment/compare/
-Updated: 2026-12-21
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Compare two or three heat investment options with current practice: conditions first, fixed anchors, swing weights, and the tests that could change the order.
@@ -53,7 +53,7 @@ An invented school. Six efficient units arrived on time, and the afternoon class
 
 **Protection in those hours:** none recorded. The equipment stops with the grid and no backup is named, so this stays open even though the purchase went through.
 
-**Still open:** who pays for the electricity or fuel.
+**Still open:** who pays for the electricity or fuel, who starts the backup and what would show it worked.
 
 **To measure:** Classroom temperature every half hour from noon to three, on five hot school days
 
@@ -64,6 +64,10 @@ Answers stay in this browser tab. Nothing is saved or sent. Leave out names and 
 - This check stands beside the comparison above. It changes no weight and no result there; copy anything useful into your evidence notes.
 
 ### What the documents say
+
+- WHO's 2026 guidance for its European Region lists backup power for cooling and critical services among what health facilities need in an outage.
+
+Source: [WHO Regional Office for Europe, Heat-health action plans: guidance, second edition (2026)](https://www.who.int/europe/publications/i/item/9789289062930)
 
 - UNEP's 2025 report puts the effect of passive cooling in buildings at up to 8°C lower indoors. That is the upper end, and it does not depend on the grid.
 

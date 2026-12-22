@@ -104,7 +104,7 @@ module.exports = function live({ page, write, hero, esc, V, D, ROOT }) {
     facts: [ev(D.LOOP_STAKES.energywater && D.LOOP_STAKES.energywater.sea && D.LOOP_STAKES.energywater.sea.n + " was the World Bank’s early estimate of what northern Viet Nam’s power cuts cost in May and June 2023, after heatwaves pushed up demand and dried hydropower reservoirs.", S("", "power")),
       ev("In 2016, India lost 14 TWh of electricity because thermal power plants ran short of water.", S("", "thermal")),
       ev(C("telecom").desc, S("", "telecom")), ev(C("generators").desc, S("", "generators")), ev(C("treeloss").desc, S("", "treeloss")),
-      ev("After Ahmedabad’s heat plan prepared hospitals and warned the public, an evaluation estimated about 1,190 deaths a year were avoided.", D.LOOP_STAKES.clinic ? { label: D.LOOP_STAKES.clinic.by, url: D.LOOP_STAKES.clinic.url } : null)].filter(x => x.text),
+      ev("After Ahmedabad’s heat plan prepared hospitals and warned the public, a before-and-after study estimated 1,190 fewer deaths a year (95% range 162 to 2,218); other causes are not ruled out.", D.LOOP_STAKES.clinic ? { label: D.LOOP_STAKES.clinic.by, url: D.LOOP_STAKES.clinic.url } : null)].filter(x => x.text),
     note: "A teaching model. Its strain levels are illustrative, not measurements, and it is not a forecast for any real city." };
   write("a-city-under-strain", page("a-city-under-strain", "A city under strain", "Stress-test a city’s power, water, clinics and trees through a five-day heatwave. Choose what is in place, then watch where the strain spreads, and what holds.",
     `<header class="lv-hero lv-hero--city"><div class="container"><p class="eyebrow">City systems</p><h1 class="pg-h1">A city under strain</h1>

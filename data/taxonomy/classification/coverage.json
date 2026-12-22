@@ -2,17 +2,17 @@
  "version": "0.1.0",
  "note": "Records and tags are counted apart. Assessment is not classification: an unresolved record was read and holds no tag. direct_share is the proportion of tags that rest directly on an exact controlled value.",
  "totals": {
-  "raw": 2366,
+  "raw": 2373,
   "duplicate_aliases": 29,
-  "unique_entities": 2337,
+  "unique_entities": 2344,
   "excluded": 26,
-  "eligible": 2311,
-  "supported": 1301,
-  "partial": 425,
+  "eligible": 2318,
+  "supported": 1302,
+  "partial": 431,
   "unresolved": 585,
   "unassessed": 0,
-  "direct_tags": 2543,
-  "inferred_tags": 1545
+  "direct_tags": 2544,
+  "inferred_tags": 1569
  },
  "collections": [
   {
@@ -326,29 +326,29 @@
   },
   {
    "collection": "evidence_studies",
-   "raw": 150,
+   "raw": 157,
    "duplicate_aliases": 0,
-   "unique_entities": 150,
+   "unique_entities": 157,
    "excluded": 10,
-   "eligible": 140,
-   "supported": 16,
-   "partial": 101,
+   "eligible": 147,
+   "supported": 17,
+   "partial": 107,
    "unresolved": 23,
    "unassessed": 0,
-   "direct_tags": 16,
-   "inferred_tags": 265,
-   "source_hash": "27baf674e28b13c4",
-   "direct_share": 0.057,
-   "records_with_direct_tag": 16,
+   "direct_tags": 17,
+   "inferred_tags": 289,
+   "source_hash": "b8330797aca6f2b3",
+   "direct_share": 0.056,
+   "records_with_direct_tag": 17,
    "questions": {
     "group": "research",
     "answered": {
-     "studied": 140,
-     "unit": 95,
-     "method": 134,
+     "studied": 147,
+     "unit": 96,
+     "method": 141,
      "population": 0,
-     "place": 140,
-     "endpoint": 140
+     "place": 147,
+     "endpoint": 147
     },
     "not_in_any_record": [
      "population"
@@ -607,7 +607,7 @@
    "unassessed": 0,
    "direct_tags": 0,
    "inferred_tags": 2,
-   "source_hash": "5143f5c333d23797",
+   "source_hash": "c3097631c3b1dd12",
    "direct_share": 0,
    "records_with_direct_tag": 0,
    "questions": {
@@ -897,7 +897,7 @@
    "unassessed": 0,
    "direct_tags": 19,
    "inferred_tags": 118,
-   "source_hash": "1331f0cf28b51130",
+   "source_hash": "43a57508a9db6d5d",
    "direct_share": 0.139,
    "records_with_direct_tag": 19,
    "questions": {
@@ -1030,7 +1030,7 @@
    "unassessed": 0,
    "direct_tags": 0,
    "inferred_tags": 0,
-   "source_hash": "a65cc5760762f66b",
+   "source_hash": "b3e1c9fc2e1b6a70",
    "direct_share": null,
    "records_with_direct_tag": 0,
    "questions": {
@@ -1114,7 +1114,7 @@
    "unassessed": 0,
    "direct_tags": 53,
    "inferred_tags": 20,
-   "source_hash": "cc263cf5af2a8d3d",
+   "source_hash": "1650e9f9888d73c2",
    "direct_share": 0.726,
    "records_with_direct_tag": 42,
    "questions": {
