@@ -1,8 +1,12 @@
 # Changelog
 
+## 0.1.0-beta.7 (2026-12-23)
+
+Adds three terms under the owner decision D-0068: Service waiting area, Excess death estimate and Heat-health warning threshold, 235 terms in all. None of them classifies a record yet. Under D-0067 the search words "satellite", "airflow" and "heat alert" lead to Remote sensing, Increase air movement and Heat early warning service, and "exposure" on its own asks which meaning is wanted. Under D-0069 "excess deaths" leads to Excess death estimate and no longer to Heat-related death. No definition changed, and classifications, evidence statements and notes are unchanged (1229 assignments, 32 statements, 214 broader links, 122 related pairs, 3 notes). External mappings stay an empty table with its schema.
+
 ## 0.1.0-beta.6 (2026-12-22)
 
-Adds 30 evidence statements under the owner decisions D-0063 (29) and D-0064 (one), 32 in all: where a measure was studied, who carried something out, who pays, whom a measure is for, and indoor heat in the Kolkata slum homes one study followed. Each names its source, its place and period, and what it does not show; studies that found no fewer deaths stand beside those that found fewer. An accepted statement means its link and its limit are worded as the source supports, not that a measure works, and a record of work done is not a record of upkeep, use or benefit. Classifications, terms, facets, links and notes are unchanged (1229 assignments, 232 terms, 211 broader links, 118 related pairs, 3 notes). External mappings stay an empty table with its schema.
+Added 30 evidence statements under the owner decisions D-0063 (29) and D-0064 (one). Its files stay downloadable, unchanged, at downloads/0.1.0-beta.6/.
 
 ## 0.1.0-beta.5 (2026-12-20)
 

@@ -1,11 +1,11 @@
 Title: How far along it is · Heat Taxonomy
 Address: https://beattheheat.asia/evidence/heat-taxonomy/facet/T15/
-Updated: 2026-12-22
+Updated: 2026-12-23
 Licence: CC BY 4.0
 
 > How mature is it? 12 terms in the Heat Taxonomy.
 
-[Working edition 0.1.0-beta.6, 2026-12-22](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.7, 2026-12-23](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 Facet T15
 

@@ -12,6 +12,9 @@
  "sensing": [
   "CS-C-000186"
  ],
+ "satellite": [
+  "CS-C-000186"
+ ],
  "field": [
   "CS-C-000187"
  ],
@@ -91,5 +94,17 @@
  ],
  "economic": [
   "CS-C-000196"
+ ],
+ "excess": [
+  "CS-C-000241"
+ ],
+ "death": [
+  "CS-C-000241"
+ ],
+ "estimate": [
+  "CS-C-000241"
+ ],
+ "mortality": [
+  "CS-C-000241"
  ]
 }

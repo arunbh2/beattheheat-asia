@@ -1,11 +1,11 @@
 Title: Who decides, pays and acts · Heat Taxonomy
 Address: https://beattheheat.asia/evidence/heat-taxonomy/facet/T11/
-Updated: 2026-12-22
+Updated: 2026-12-23
 Licence: CC BY 4.0
 
 > Who makes it possible? 13 terms in the Heat Taxonomy.
 
-[Working edition 0.1.0-beta.6, 2026-12-22](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.7, 2026-12-23](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 Facet T11
 

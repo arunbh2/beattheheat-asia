@@ -1,11 +1,11 @@
 Title: In the Kolkata slum homes studied, it was hotter indoors than outdoors… · Heat Taxonomy
 Address: https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-kolkata-homes/
-Updated: 2026-12-22
+Updated: 2026-12-23
 Licence: CC BY 4.0
 
 > In the Kolkata slum homes studied, it was hotter indoors than outdoors throughout the day, and particularly at night.
 
-[Working edition 0.1.0-beta.6, 2026-12-22](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.7, 2026-12-23](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 Evidence statement
 
@@ -47,7 +47,7 @@ The ID and URI stay the same in every edition. A change to the statement's words
 
 ## How to cite this statement
 
-Common Shade (2026). Evidence statement c64-kolkata-homes. Common Shade heat taxonomy, working edition 0.1.0-beta.6 (2026-12-22). https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-kolkata-homes/
+Common Shade (2026). Evidence statement c64-kolkata-homes. Common Shade heat taxonomy, working edition 0.1.0-beta.7 (2026-12-23). https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-kolkata-homes/
 
 ## If something here is wrong
 

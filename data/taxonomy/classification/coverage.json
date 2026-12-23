@@ -8,11 +8,11 @@
   "excluded": 34,
   "eligible": 2326,
   "supported": 1304,
-  "partial": 437,
-  "unresolved": 585,
+  "partial": 438,
+  "unresolved": 584,
   "unassessed": 0,
   "direct_tags": 2546,
-  "inferred_tags": 1590
+  "inferred_tags": 1593
  },
  "collections": [
   {
@@ -152,9 +152,9 @@
    "unresolved": 0,
    "unassessed": 0,
    "direct_tags": 737,
-   "inferred_tags": 220,
+   "inferred_tags": 221,
    "source_hash": "245fb1e42c1c849b",
-   "direct_share": 0.77,
+   "direct_share": 0.769,
    "records_with_direct_tag": 131,
    "questions": {
     "group": "intervention",
@@ -220,9 +220,9 @@
    "unresolved": 0,
    "unassessed": 0,
    "direct_tags": 256,
-   "inferred_tags": 53,
+   "inferred_tags": 54,
    "source_hash": "ddfda49a72b2140a",
-   "direct_share": 0.828,
+   "direct_share": 0.826,
    "records_with_direct_tag": 80,
    "questions": {
     "group": "intervention",
@@ -1149,13 +1149,13 @@
    "excluded": 0,
    "eligible": 96,
    "supported": 42,
-   "partial": 10,
-   "unresolved": 44,
+   "partial": 11,
+   "unresolved": 43,
    "unassessed": 0,
    "direct_tags": 53,
-   "inferred_tags": 20,
+   "inferred_tags": 21,
    "source_hash": "1650e9f9888d73c2",
-   "direct_share": 0.726,
+   "direct_share": 0.716,
    "records_with_direct_tag": 42,
    "questions": {
     "group": "other",

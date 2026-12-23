@@ -1,11 +1,11 @@
 Title: Increase air movement · Heat Taxonomy
 Address: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000099/
-Updated: 2026-12-22
+Updated: 2026-12-23
 Licence: CC BY 4.0
 
 > Increase air movement: Moving air over people or through spaces to help cooling.
 
-[Working edition 0.1.0-beta.6, 2026-12-22](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.7, 2026-12-23](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 Ways to reduce harm
 
@@ -76,9 +76,9 @@ Working on one of these for a project? [Name what you still need to know](https:
 
 ## Cite this term
 
-**Also called**: ventilation
+**Also called**: ventilation; airflow
 
-**Version**: Term version 0.1.0, in working edition 0.1.0-beta.6.
+**Version**: Term version 0.1.0, in working edition 0.1.0-beta.7.
 
 **Permanent address**: [https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000099/](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000099/), identifier CS-C-000099
 

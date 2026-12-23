@@ -1,15 +1,15 @@
 Title: Every term, A to Z · Heat Taxonomy
 Address: https://beattheheat.asia/evidence/heat-taxonomy/concept/
-Updated: 2026-12-22
+Updated: 2026-12-23
 Licence: CC BY 4.0
 
 > Every term in the Heat Taxonomy, from A to Z.
 
-[Working edition 0.1.0-beta.6, 2026-12-22](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.7, 2026-12-23](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 # Every term, A to Z
 
-232 terms. Each has its own page with a definition and its connections.
+235 terms. Each has its own page with a definition and its connections.
 
 ### A
 
@@ -89,6 +89,7 @@ Licence: CC BY 4.0
 - [Evidence method](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000185/)
 - [Evidence provider](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000150/)
 - [Evidence synthesis](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000195/)
+- [Excess death estimate](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000241/)
 - [Exposure duration](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000028/)
 - [Exposure setting](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000029/)
 
@@ -129,6 +130,7 @@ Licence: CC BY 4.0
 - [Heat stress index](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000021/)
 - [Heat-amplifying condition](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000007/)
 - [Heat-exposed workers](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000048/)
+- [Heat-health warning threshold](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000240/)
 - [Heat-related death](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000072/)
 - [Heat-related debt](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000082/)
 - [Heat-related illness](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000071/)
@@ -258,6 +260,7 @@ Licence: CC BY 4.0
 - [Service continuity](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000202/)
 - [Service interruption](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000081/)
 - [Service operator](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000148/)
+- [Service waiting area](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000239/)
 - [Shade structure](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000112/) (1 record)
 - [Shifted working hours](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000120/)
 - [Shorten exposure](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000103/)

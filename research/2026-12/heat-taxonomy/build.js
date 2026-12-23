@@ -24,7 +24,11 @@ for (const c of C) { if (seenKey.has(c.key)) fail.push("duplicate key " + c.key)
 // ---------- reference resolution ----------
 const fileCache = {};
 const readSite = p => (fileCache[p] ??= fs.existsSync(path.join(ROOT, p)) ? fs.readFileSync(path.join(ROOT, p), "utf8") : null);
+// References a later source check opened after the concepts citing them were approved. Taking one in would change approved
+// content, so each waits in the review queue until an owner decision approves the concept with the added reference.
+const LATE = { "tx-cbi-resilience-2024": "found by a later source check, after the concept was approved (D-0013); adding the reference needs a new approval" };
 function resolve([src, loc]) {
+  if (LATE[src]) return { ok: false, why: LATE[src] };
   if (src.startsWith("site:")) {
     const p = src.slice(5), txt = readSite(p);
     if (txt == null) return { ok: false, why: "site file not found: " + p };

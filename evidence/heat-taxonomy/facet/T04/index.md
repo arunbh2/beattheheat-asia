@@ -1,11 +1,11 @@
 Title: People and circumstances · Heat Taxonomy
 Address: https://beattheheat.asia/evidence/heat-taxonomy/facet/T04/
-Updated: 2026-12-22
+Updated: 2026-12-23
 Licence: CC BY 4.0
 
 > Who is exposed? 15 terms in the Heat Taxonomy.
 
-[Working edition 0.1.0-beta.6, 2026-12-22](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.7, 2026-12-23](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 Facet T04
 

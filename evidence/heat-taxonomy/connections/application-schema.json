@@ -1,5 +1,5 @@
 {
- "edition": "0.1.0-beta.6",
+ "edition": "0.1.0-beta.7",
  "@context": {
   "skos": "http://www.w3.org/2004/02/skos/core#",
   "cs": "https://beattheheat.asia/evidence/heat-taxonomy/schema/#"

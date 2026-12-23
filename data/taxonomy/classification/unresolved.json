@@ -10222,8 +10222,8 @@
    "facet": "*",
    "field": "",
    "value": "",
-   "reason": "no controlled field and no label in a title",
-   "next": "read the record and choose concepts, or record that none applies"
+   "reason": "candidate tags only",
+   "next": "a person accepts or rejects the candidates"
   },
   {
    "record": "glossary:heatcredit",

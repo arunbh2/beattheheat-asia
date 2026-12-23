@@ -3,7 +3,7 @@
   "what": "Append-only register of Common Shade concept ids. An id is allocated once and never reused or renumbered; a retired id stays as a tombstone naming its successors. Dimension is stored here as well as on the concept, and the two must agree.",
   "uriPattern": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-{id}/"
  },
- "next": 239,
+ "next": 242,
  "ids": [
   {
    "id": "CS-C-000001",
@@ -632,6 +632,21 @@
      "date": "2026-12-17",
      "kind": "created",
      "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000239",
+   "key": "t03-waiting",
+   "dimension": "T03",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000239/",
+   "events": [
+    {
+     "date": "2026-12-23",
+     "kind": "created",
+     "decision": "D-0068"
     }
    ]
   },
@@ -1836,6 +1851,21 @@
    ]
   },
   {
+   "id": "CS-C-000240",
+   "key": "t09-threshold",
+   "dimension": "T09",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000240/",
+   "events": [
+    {
+     "date": "2026-12-23",
+     "kind": "created",
+     "decision": "D-0068"
+    }
+   ]
+  },
+  {
    "id": "CS-C-000123",
    "key": "t09-training",
    "dimension": "T09",
@@ -2867,6 +2897,21 @@
      "date": "2026-12-17",
      "kind": "created",
      "decision": "D-0002"
+    }
+   ]
+  },
+  {
+   "id": "CS-C-000241",
+   "key": "t13-excess",
+   "dimension": "T13",
+   "state": "active",
+   "successors": [],
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000241/",
+   "events": [
+    {
+     "date": "2026-12-23",
+     "kind": "created",
+     "decision": "D-0068"
     }
    ]
   },

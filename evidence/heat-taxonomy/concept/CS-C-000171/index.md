@@ -1,11 +1,11 @@
 Title: Index trigger · Heat Taxonomy
 Address: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000171/
-Updated: 2026-12-22
+Updated: 2026-12-23
 Licence: CC BY 4.0
 
 > Index trigger: A trigger based on a measured index, such as temperature over days. A contract term, not a medical limit.
 
-[Working edition 0.1.0-beta.6, 2026-12-22](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.7, 2026-12-23](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 Money and how it moves
 
@@ -79,7 +79,7 @@ Working on one of these for a project? [Name what you still need to know](https:
 
 **Also called**: parametric trigger
 
-**Version**: Term version 0.1.0, in working edition 0.1.0-beta.6.
+**Version**: Term version 0.1.0, in working edition 0.1.0-beta.7.
 
 **Permanent address**: [https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000171/](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000171/), identifier CS-C-000171
 

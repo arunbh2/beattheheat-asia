@@ -1,11 +1,11 @@
 Title: Home visits on heat by community health workers were studied in a… · Heat Taxonomy
 Address: https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-educ-karachi/
-Updated: 2026-12-22
+Updated: 2026-12-23
 Licence: CC BY 4.0
 
 > Home visits on heat by community health workers were studied in a randomised trial in Karachi. There was no significant difference in all-cause mortality.
 
-[Working edition 0.1.0-beta.6, 2026-12-22](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.7, 2026-12-23](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 Evidence statement
 
@@ -47,7 +47,7 @@ The ID and URI stay the same in every edition. A change to the statement's words
 
 ## How to cite this statement
 
-Common Shade (2026). Evidence statement c64-educ-karachi. Common Shade heat taxonomy, working edition 0.1.0-beta.6 (2026-12-22). https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-educ-karachi/
+Common Shade (2026). Evidence statement c64-educ-karachi. Common Shade heat taxonomy, working edition 0.1.0-beta.7 (2026-12-23). https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-educ-karachi/
 
 ## If something here is wrong
 

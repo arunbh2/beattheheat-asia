@@ -706,6 +706,15 @@
   "symmetric": true
  },
  {
+  "id": "e6055316ff649",
+  "from": "CS-C-000041",
+  "to": "CS-C-000239",
+  "kind": "related",
+  "label": "related to",
+  "status": "approved",
+  "symmetric": true
+ },
+ {
   "id": "ecf0a5f3386d3",
   "from": "CS-C-000042",
   "to": "CS-C-000029",
@@ -1134,6 +1143,15 @@
   "kind": "hierarchy",
   "label": "narrower than",
   "status": "approved"
+ },
+ {
+  "id": "e9512b825c5f5",
+  "from": "CS-C-000072",
+  "to": "CS-C-000241",
+  "kind": "related",
+  "label": "related to",
+  "status": "approved",
+  "symmetric": true
  },
  {
   "id": "ef88a7d68c439",
@@ -1730,6 +1748,15 @@
   "status": "approved"
  },
  {
+  "id": "ef86fc79ec9ec",
+  "from": "CS-C-000112",
+  "to": "CS-C-000239",
+  "kind": "related",
+  "label": "related to",
+  "status": "approved",
+  "symmetric": true
+ },
+ {
   "id": "ea6baa940b1ea",
   "from": "CS-C-000113",
   "to": "CS-C-000111",
@@ -1826,6 +1853,15 @@
   "kind": "hierarchy",
   "label": "narrower than",
   "status": "approved"
+ },
+ {
+  "id": "e5ceeedc4027c",
+  "from": "CS-C-000122",
+  "to": "CS-C-000240",
+  "kind": "related",
+  "label": "related to",
+  "status": "approved",
+  "symmetric": true
  },
  {
   "id": "eeb0d5686c88e",
@@ -2776,6 +2812,30 @@
   "id": "e7902aa1ff3b2",
   "from": "CS-C-000234",
   "to": "CS-C-000231",
+  "kind": "hierarchy",
+  "label": "narrower than",
+  "status": "approved"
+ },
+ {
+  "id": "e83ecc7720342",
+  "from": "CS-C-000239",
+  "to": "CS-C-000029",
+  "kind": "hierarchy",
+  "label": "narrower than",
+  "status": "approved"
+ },
+ {
+  "id": "e4d6d8ab29524",
+  "from": "CS-C-000240",
+  "to": "CS-C-000121",
+  "kind": "hierarchy",
+  "label": "narrower than",
+  "status": "approved"
+ },
+ {
+  "id": "ebb079868c52a",
+  "from": "CS-C-000241",
+  "to": "CS-C-000185",
   "kind": "hierarchy",
   "label": "narrower than",
   "status": "approved"

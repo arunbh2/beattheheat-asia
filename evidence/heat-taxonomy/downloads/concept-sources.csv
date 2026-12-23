@@ -306,3 +306,7 @@ CS-C-000232,site:data/core/LEVERS.json,id=heatseed
 CS-C-000233,site:data/core/LEVERS.json,id=farmgatecold
 CS-C-000233,site:data/core/LOOPS.json,id=coldgap
 CS-C-000234,site:data/core/LEVERS.json,id=animalcool
+CS-C-000239,tx67-iphs-phc,"term: ""Waiting area for OPD"""
+CS-C-000240,tx67-wmo-1142,"term: ""HOW WARNING THRESHOLDS ARE DETERMINED"""
+CS-C-000241,tx67-ahm-2010,"term: ""to calculate excess mortality"""
+CS-C-000241,tx67-who-excess,"term: ""Excess mortality is defined as"""

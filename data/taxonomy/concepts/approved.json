@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "what": "Approved concepts only (decision D-0013, hash-bound). The only concept input a public artefact may ever read."
+  "what": "Approved concepts only (D-0013, D-0067 to D-0069, each bound to its content). The only concept input a public artefact may ever read."
  },
  "version": "0.1.0",
  "concepts": [
@@ -1307,6 +1307,41 @@
    "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000042/"
   },
   {
+   "id": "CS-C-000239",
+   "dimension": "T03",
+   "label": "Service waiting area",
+   "definition": "The physical place where people wait their turn at a clinic, public counter or service point, indoors or outdoors.",
+   "include": "An outpatient registration line; a bench outside a ration shop or bank; the shaded strip outside a health centre.",
+   "exclude": "A bus stop or station; an online or phone queue; an appointment; the whole hospital; the practice of calling numbers.",
+   "example": "A row of benches under a roof outside a primary health centre.",
+   "nearMiss": "A token display that calls people in turn (a way of managing the wait, not the place).",
+   "aliases": [
+    "queue",
+    "clinic queue",
+    "waiting area",
+    "waiting for my turn",
+    "registration queue"
+   ],
+   "broader": [
+    "CS-C-000029"
+   ],
+   "related": [
+    "CS-C-000041",
+    "CS-C-000112"
+   ],
+   "replacedBy": [],
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "tx67-iphs-phc",
+     "locator": "term: \"Waiting area for OPD\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0068",
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000239/"
+  },
+  {
    "id": "CS-C-000043",
    "dimension": "T04",
    "label": "Population group",
@@ -2226,8 +2261,7 @@
    "example": "Excess deaths during a heatwave.",
    "nearMiss": "Deaths during summer from other causes.",
    "aliases": [
-    "mortality",
-    "excess deaths"
+    "mortality"
    ],
    "broader": [
     "CS-C-000070"
@@ -2246,7 +2280,7 @@
     }
    ],
    "version": "0.1.0",
-   "reviewRef": "D-0013",
+   "reviewRef": "D-0069",
    "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000072/"
   },
   {
@@ -3032,7 +3066,8 @@
    "example": "Cross-ventilation in a classroom.",
    "nearMiss": "Air conditioning.",
    "aliases": [
-    "ventilation"
+    "ventilation",
+    "airflow"
    ],
    "broader": [
     "CS-C-000096"
@@ -3049,7 +3084,7 @@
     }
    ],
    "version": "0.1.0",
-   "reviewRef": "D-0013",
+   "reviewRef": "D-0067",
    "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000099/"
   },
   {
@@ -3708,7 +3743,8 @@
    "nearMiss": "A warning issued on 21 April (event).",
    "aliases": [
     "heat warning",
-    "heat-health warning system"
+    "heat-health warning system",
+    "heat alert"
    ],
    "broader": [
     "CS-C-000121"
@@ -3733,8 +3769,40 @@
     }
    ],
    "version": "0.1.0",
-   "reviewRef": "D-0013",
+   "reviewRef": "D-0067",
    "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000122/"
+  },
+  {
+   "id": "CS-C-000240",
+   "dimension": "T09",
+   "label": "Heat-health warning threshold",
+   "definition": "The forecast or measured level at which a named public service considers or issues a heat-health warning, for a stated place and season.",
+   "include": "A city's published temperature for an orange alert, with the service that set it and the date it applied.",
+   "exclude": "A contract trigger for a payout; a workplace exposure limit; a safe temperature for one person; proof that a warning was sent or received.",
+   "example": "The forecast maximum at which a city health department issues its orange alert.",
+   "nearMiss": "An activation level in an early action protocol (it releases agreed actions or money).",
+   "aliases": [
+    "warning threshold",
+    "heat threshold",
+    "warning criteria"
+   ],
+   "broader": [
+    "CS-C-000121"
+   ],
+   "related": [
+    "CS-C-000122"
+   ],
+   "replacedBy": [],
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "tx67-wmo-1142",
+     "locator": "term: \"HOW WARNING THRESHOLDS ARE DETERMINED\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0068",
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000240/"
   },
   {
    "id": "CS-C-000123",
@@ -5652,7 +5720,9 @@
    "exclude": "Ground sensors.",
    "example": "Landsat land surface temperature.",
    "nearMiss": "A weather station.",
-   "aliases": [],
+   "aliases": [
+    "satellite"
+   ],
    "broader": [
     "CS-C-000185"
    ],
@@ -5668,8 +5738,43 @@
     }
    ],
    "version": "0.1.0",
-   "reviewRef": "D-0013",
+   "reviewRef": "D-0067",
    "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000186/"
+  },
+  {
+   "id": "CS-C-000241",
+   "dimension": "T13",
+   "label": "Excess death estimate",
+   "definition": "An estimate of how many more, or fewer, people died in a population and period than expected from a stated baseline.",
+   "include": "All-cause deaths in a hot month set against the same month in other years. The population, period, baseline and range are named, and a negative result is kept.",
+   "exclude": "Deaths certified as heat stroke; a count of heat-coded records; one person's cause of death.",
+   "example": "One May's deaths in a city compared with the average of the same weeks in two other years.",
+   "nearMiss": "Deaths attributed to heat by a temperature model (a modelled share, with its own method).",
+   "aliases": [
+    "excess deaths",
+    "excess mortality"
+   ],
+   "broader": [
+    "CS-C-000185"
+   ],
+   "related": [
+    "CS-C-000072"
+   ],
+   "replacedBy": [],
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "tx67-ahm-2010",
+     "locator": "term: \"to calculate excess mortality\""
+    },
+    {
+     "sourceId": "tx67-who-excess",
+     "locator": "term: \"Excess mortality is defined as\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0068",
+   "uri": "https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000241/"
   },
   {
    "id": "CS-C-000187",

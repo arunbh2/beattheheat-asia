@@ -45,6 +45,23 @@
      "sense": "Enabling activities, including R&D, in India's Climate Finance Taxonomy (a framework category, not a concept)"
     }
    ]
+  },
+  {
+   "term": "exposure",
+   "senses": [
+    {
+     "concept": "CS-C-000028",
+     "sense": "Heat exposure: time a person spends in heat"
+    },
+    {
+     "concept": "CS-C-000029",
+     "sense": "Exposure setting: the kind of place where people meet heat"
+    },
+    {
+     "framework": "none",
+     "sense": "Financial exposure: money at risk in a portfolio or contract (no term here)"
+    }
+   ]
   }
  ]
 }

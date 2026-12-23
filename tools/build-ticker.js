@@ -73,10 +73,10 @@ const js = `/* Common Shade: live temperature ticker for every page. Generated b
     rail.innerHTML = set(false) + set(true); if (wait) wait.remove(); if (pause) pause.hidden = false; bar.hidden = false;
     rail.style.setProperty("--ticker-dur", Math.max(30, Math.round(rail.scrollWidth / 2 / (reduce ? 22 : 45))) + "s");
   }
-  // show the saved reading at once, then a fresh one; if the weather service does not answer, try again in a minute
-  // "unavailable" only after a fetch has failed, or after 15 seconds with no answer
+  // show the saved reading at once, then a fresh one; a request that fails is tried again after 1.5 and 5 seconds, then once a minute, three times
+  // "unavailable" only after those quick tries have failed, or after 15 seconds with no answer
   function draw(tries) { var slow = setTimeout(down, 15000);
-    get().then(function (d) { clearTimeout(slow); paint(d); }, function () { clearTimeout(slow); down(); if ((tries || 0) < 3) setTimeout(function () { draw((tries || 0) + 1); }, 60000); }); }
+    get().then(function (d) { clearTimeout(slow); paint(d); }, function () { clearTimeout(slow); var n = tries || 0, wait = [1500, 5000, 60000, 60000, 60000][n]; if (n > 1) down(); if (wait) setTimeout(function () { draw(n + 1); }, wait); }); }
   var last = saved(); if (last) paint(last, true);
   draw();
   setInterval(function () { if (!document.hidden) draw(); }, TTL + 60000);

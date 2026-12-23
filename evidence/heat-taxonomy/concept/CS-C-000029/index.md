@@ -1,11 +1,11 @@
 Title: Exposure setting · Heat Taxonomy
 Address: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000029/
-Updated: 2026-12-22
+Updated: 2026-12-23
 Licence: CC BY 4.0
 
 > Exposure setting: The kind of place where people meet heat. A setting is a type of place, never a named location.
 
-[Working edition 0.1.0-beta.6, 2026-12-22](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.7, 2026-12-23](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 Places where people meet heat
 
@@ -47,6 +47,7 @@ A more specific idea inside this term. Use it to move down.
 - [Health facility](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000041/)
 - [Kitchen and cooking space](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000031/)
 - [School and childcare](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000040/)
+- [Service waiting area](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000239/)
 - [Street and open public space](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000035/)
 - [Transit stop and waiting area](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000042/)
 - [Workplace](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000032/)
@@ -84,7 +85,7 @@ Working on one of these for a project? [Name what you still need to know](https:
 
 **Also called**: No other names recorded.
 
-**Version**: Term version 0.1.0, in working edition 0.1.0-beta.6.
+**Version**: Term version 0.1.0, in working edition 0.1.0-beta.7.
 
 **Permanent address**: [https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000029/](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000029/), identifier CS-C-000029
 

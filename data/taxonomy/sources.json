@@ -697,6 +697,46 @@
    "checked": "passed"
   },
   {
+   "id": "tx67-ahm-2010",
+   "kind": "staged",
+   "title": "Heat-Related Mortality in India: Excess All-Cause Mortality Associated with the 2010 Ahmedabad Heat Wave",
+   "publisher": "PLOS ONE",
+   "year": 2014,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3954798/",
+   "batch": "2026-12-taxonomy-d0067",
+   "checked": "passed"
+  },
+  {
+   "id": "tx67-iphs-phc",
+   "kind": "staged",
+   "title": "Indian Public Health Standards 2022: Health and Wellness Centre, Primary Health Centre",
+   "publisher": "National Health Mission, Ministry of Health and Family Welfare, India",
+   "year": 2022,
+   "url": "https://nhsrcindia.org/sites/default/files/PHC%20IPHS_2022_Guideline_pdf.pdf",
+   "batch": "2026-12-taxonomy-d0067",
+   "checked": "passed"
+  },
+  {
+   "id": "tx67-who-excess",
+   "kind": "staged",
+   "title": "The WHO estimates of excess mortality associated with the COVID-19 pandemic",
+   "publisher": "Nature",
+   "year": 2023,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9812776/",
+   "batch": "2026-12-taxonomy-d0067",
+   "checked": "passed"
+  },
+  {
+   "id": "tx67-wmo-1142",
+   "kind": "staged",
+   "title": "Heatwaves and Health: Guidance on Warning-System Development",
+   "publisher": "WMO and WHO",
+   "year": 2015,
+   "url": "https://www.uncclearn.org/wp-content/uploads/library/who16102015.pdf",
+   "batch": "2026-12-taxonomy-d0067",
+   "checked": "passed"
+  },
+  {
    "id": "uhr-cse-delhi",
    "kind": "staged",
    "title": "Making Delhi Heat-Resilient: A roadmap with the focus on vulnerable groups",

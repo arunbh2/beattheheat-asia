@@ -1,9 +1,9 @@
 Title: Watch Common Shade grow
 Address: https://beattheheat.asia/growing/
-Updated: 2026-12-22
+Updated: 2026-12-23
 Licence: CC BY 4.0
 
-> See what we are learning, what is changing, and how it connects to protection from extreme heat. 204 changes recorded since 23 October 2026, with what it took to add each one.
+> See what we are learning, what is changing, and how it connects to protection from extreme heat. 205 changes recorded since 23 October 2026, with what it took to add each one.
 
 News and evidence
 
@@ -11,11 +11,27 @@ News and evidence
 
 See what we are learning, what is changing, and how it connects to protection from extreme heat.
 
-204 changes recorded since 23 October 2026: 13 corrections or revised interpretations, 16 connections documented and 28 questions opened. Beneath them, 1,171 works the commons draws on carry a publication date, and 808 are still being dated.
+205 changes recorded since 23 October 2026: 13 corrections or revised interpretations, 16 connections documented and 28 questions opened. Beneath them, 1,171 works the commons draws on carry a publication date, and 808 are still being dated.
 
 This is a record of how the knowledge on Common Shade changes. Growth here means more is known and connected; it never means people protected, partnerships formed or impact delivered.
 
 ## Updates, newest first
+
+Evidence added · Evidence
+
+### A name for the place where people queue
+
+Added 23 December 2026 · Underlying work: dates vary; each source shows its own
+
+Why it matters our readingThe heat taxonomy can now name a clinic queue, an estimate of excess deaths and the level at which a public warning is issued. Searching "satellite", "airflow" or "heat alert" leads somewhere, and "exposure" asks which meaning you want.
+
+- South and Southeast Asia
+
+ReviewEach term rests on a source whose words were found. No record is classified with the new terms yet..
+
+[Ask the taxonomy a question](https://beattheheat.asia/evidence/heat-taxonomy/explore/)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=A%20name%20for%20the%20place%20where%20people%20queue&ref=g-taxonomy-waiting-place#way-share)
 
 Evidence added · Evidence
 

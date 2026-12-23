@@ -1,11 +1,11 @@
 Title: Heat Taxonomy - A shared language for heat
 Address: https://beattheheat.asia/evidence/heat-taxonomy/
-Updated: 2026-12-22
+Updated: 2026-12-23
 Licence: CC BY 4.0
 
 > Heat Taxonomy, a shared language for heat: Common Shade's working vocabulary of terms for heat, people, places, protection, money and results, with definitions, connections, four tools and open downloads.
 
-[Working edition 0.1.0-beta.6, 2026-12-22](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.7, 2026-12-23](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 # Heat Taxonomy
 
@@ -32,8 +32,8 @@ The Heat Taxonomy provides a common reference point while recognising that local
 
 ## What it helps you do
 
-- **Understand the terms** See what a term includes, what it excludes and where its boundaries lie. In this edition: 232 terms, each with a definition, an example and a near miss.
-- **Connect different perspectives** Explore how heat risks, people, places, interventions, institutions and financing relate to one another. In this edition the links between terms are ways to move around the vocabulary (211 broader links and 118 related pairs), not evidence of cause.
+- **Understand the terms** See what a term includes, what it excludes and where its boundaries lie. In this edition: 235 terms, each with a definition, an example and a near miss.
+- **Connect different perspectives** Explore how heat risks, people, places, interventions, institutions and financing relate to one another. In this edition the links between terms are ways to move around the vocabulary (214 broader links and 122 related pairs), not evidence of cause.
 - **Compare approaches** Describe projects using consistent terminology across different sectors and geographies. Classify a project suggests terms from your own words; it does not score, rank or certify anything.
 - **Examine the evidence** Distinguish intended protection, implementation and demonstrated outcomes. In this edition: 32 evidence statements and 1229 record classifications, each resting on a recorded decision; most terms have no evidence statement yet.
 - **Identify what is missing** Recognise unanswered questions and opportunities for further investigation. The worksheet records what a project still needs to know; an unknown is never counted as none.
@@ -43,7 +43,7 @@ This is a working edition. It has not been independently validated, it does not 
 
 ## Working edition What this edition is
 
-**Working edition 0.1.0-beta.6, published 2026-12-22.** 232 terms in 16 facets, with 211 broader links and 118 related pairs. Each term has a definition, what it includes and leaves out, an example and a near miss.
+**Working edition 0.1.0-beta.7, published 2026-12-23.** 235 terms in 16 facets, with 214 broader links and 122 related pairs. Each term has a definition, what it includes and leaves out, an example and a near miss.
 
 In this edition: 1229 record classifications and 32 evidence statements, each resting on a recorded owner decision. A classification says what a record describes; it is not evidence of delivery or effectiveness. Not in this edition yet: readings of external frameworks such as India's Climate Finance Taxonomy, and matches to other vocabularies; those tables are published empty, with their schemas, so tools can rely on their shape. Where a page shows no classified record, finding or reading of a framework for a term, the answer is unknown, not none: it has not been reviewed yet.
 
@@ -51,13 +51,13 @@ How the terms were written
 
 Each term is written from pages and sources Common Shade had already checked, and its sources are listed on its page. A term appears here only once it carries a recorded approval that matches its current words; a term whose words change waits until it is approved again. Names in other scripts wait until a speaker confirms them. Labels are in English in this edition.
 
-Content version 0.2.0+daabe8ee5a46. The version number changes when a term is added, removed or reworded; the content version changes with any change to the published data.
+Content version 0.2.0+03dd42b15834. The version number changes when a term is added, removed or reworded; the content version changes with any change to the published data.
 
 ### How to cite
 
 Cite the edition you read, with its version; earlier editions keep their own files and addresses.
 
-Common Shade (2026). Common Shade heat taxonomy, working edition 0.1.0-beta.6 (2026-12-22). https://beattheheat.asia/evidence/heat-taxonomy/
+Common Shade (2026). Common Shade heat taxonomy, working edition 0.1.0-beta.7 (2026-12-23). https://beattheheat.asia/evidence/heat-taxonomy/
 
 CC BY 4.0 for Common Shade's original words (definitions, notes, examples and structure). Source titles, publishers and any words quoted from a source keep their owners' rights; they are cited here, not relicensed.
 
@@ -79,7 +79,7 @@ No match means the vocabulary has no term for those words yet. It is different f
 
 ## Sixteen ways of looking
 
-Each facet asks one question of a situation. Together they hold 232 terms.
+Each facet asks one question of a situation. Together they hold 235 terms.
 
 - [Kinds of heat](https://beattheheat.asia/evidence/heat-taxonomy/facet/T01/)
 - [How heat is measured](https://beattheheat.asia/evidence/heat-taxonomy/facet/T02/)

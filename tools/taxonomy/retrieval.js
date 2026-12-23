@@ -44,8 +44,9 @@ function adversarial(ix) {
 
 function withProposals(base, P) {
   const ix = JSON.parse(JSON.stringify(base));
-  for (const a of P.aliases) { const c = ix.concepts.find(x => x.id === a.concept); if (!c) throw new Error("proposal " + a.id + " names a concept not in the index: " + a.concept); c.a = c.a.concat(a.alias); }
-  for (const h of P.homonyms) ix.homonyms.push({ term: h.term, senses: h.senses.map(s => s.concept ? { concept: s.concept, sense: s.sense } : { framework: "none", sense: s.sense }) });
+  // an entry already applied by a decision is in the index itself; only the others are added here
+  for (const a of P.aliases.filter(x => x.state !== "applied")) { const c = ix.concepts.find(x => x.id === a.concept); if (!c) throw new Error("proposal " + a.id + " names a concept not in the index: " + a.concept); c.a = c.a.concat(a.alias); }
+  for (const h of P.homonyms.filter(x => x.state !== "applied")) ix.homonyms.push({ term: h.term, senses: h.senses.map(s => s.concept ? { concept: s.concept, sense: s.sense } : { framework: "none", sense: s.sense }) });
   return ix;
 }
 
