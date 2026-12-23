@@ -70,12 +70,6 @@
    "Establishment of fodder bank at village level": true,
    "Watershed management": true
   },
-  "https://gsda.maharashtra.gov.in/wp-content/uploads/2025/11/Maharashtra-GWRE-2024.pdf": {
-   "apportioned to taluka level": true,
-   "MH190200": true,
-   "MH020100": true,
-   "semi_critical": true
-  },
   "https://gr.maharashtra.gov.in/Site/Upload/Government%20Resolutions/Marathi/202609261117494941.pdf": {
    "265": true,
    "202609261117494941": true,
@@ -118,7 +112,6 @@
  "https://tribal.maharashtra.gov.in/Site/Upload/GR/Administrative%20Report%2020-21%20Final%2017092024.pdf": "OK",
  "https://cdnbbsr.s3waas.gov.in/s3c8758b517083196f05ac29810b924aca/uploads/2019/11/2019112141.pdf": "OK",
  "https://www.icar-crida.res.in/CP-2012/statewiseplans/Maharastra(Pdf)/MPKVV,%20Rahuri/MH6-NANDURBAR%2031.03.2011.pdf": "OK",
- "https://gsda.maharashtra.gov.in/wp-content/uploads/2025/11/Maharashtra-GWRE-2024.pdf": "OK",
  "https://gr.maharashtra.gov.in/Site/Upload/Government%20Resolutions/Marathi/202609261117494941.pdf": "OK",
  "https://gr.maharashtra.gov.in/Site/Upload/Government%20Resolutions/Marathi/202610141255534341.pdf": "OK",
  "https://gr.maharashtra.gov.in/Site/Upload/Government%20Resolutions/Marathi/202610141941482941.pdf": "OK",

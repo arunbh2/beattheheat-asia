@@ -40,10 +40,10 @@ function problems(X) {
 // the places: an order whose source line isn't confirmed (or was withdrawn) names nobody, and the page says so
 function places(gate = ok, file = REG) {
   const R = JSON.parse(fs.readFileSync(file, "utf8")), oid = new Set(R.orders.map(o => o.id)), bad = [], seen = new Set();
-  R.rows.forEach(r => { if (seen.has(r.id)) bad.push(`two rows are called ${r.id}`); seen.add(r.id); if (r.order && !oid.has(r.order)) bad.push(`${r.id} names an order that isn't listed (${r.order})`); if (!["whole", "part", "none"].includes(r.area)) bad.push(`${r.id}: area "${r.area}"`); if (r.gw !== null && !(r.gw >= 0)) bad.push(`${r.id}: groundwater isn't a number or null`); if (!R.districts.some(d => d.name === r.district)) bad.push(`${r.id}: no district ${r.district}`); });
+  R.rows.forEach(r => { if (seen.has(r.id)) bad.push(`two rows are called ${r.id}`); seen.add(r.id); if (r.order && !oid.has(r.order)) bad.push(`${r.id} names an order that isn't listed (${r.order})`); if (!["whole", "part", "none"].includes(r.area)) bad.push(`${r.id}: area "${r.area}"`); if ("gw" in r) bad.push(`${r.id}: carries a groundwater figure, and that report is held`); if (!R.districts.some(d => d.name === r.district)) bad.push(`${r.id}: no district ${r.district}`); });
   if (bad.length) throw new Error("rains fail: " + bad.join("; ") + ". Fix research/2026-12/rains-fail/register.js and run it again");
   const orders = R.orders.map(o => Object.assign({}, o, gate(o.line) ? {} : { withdrawn: true }));
-  return Object.assign({}, R, { orders, rows: R.rows.map(r => Object.assign({}, r, gate("gw") ? {} : { gw: null, gwCat: "held" }, gate("sched") ? {} : { area: null })) });
+  return Object.assign({}, R, { orders, rows: R.rows.map(r => Object.assign({}, r, gate("sched") ? {} : { area: null })) });
 }
 function load() { const p = problems(T); if (p.length) throw new Error("rains fail: " + p.join("; ") + ". Fix tools/rains-fail-text.js"); return { mh: places() }; }
 
@@ -124,13 +124,12 @@ function living(v) {
 
 // ---- 3. Maharashtra ----
 const stText = (row, D, asOf) => { const M = T.MH, s = C.standing(row, D.orders, asOf, D.months), o = s.order && D.orders.find(x => x.id === s.order); return { s: s.state, t: fill(M.st[s.state], { date: o ? longDate(o.date) : "" }) }; };
-const gwText = r => r.gwCat === "salinity" ? T.MH.salt : r.gw === null ? "Not available" : `${r.gwCat.charAt(0).toUpperCase() + r.gwCat.slice(1)}, ${r.gw}% drawn`;
 const areaText = r => r.area ? T.MH.area[r.area] : "Not available";
 function maha(v, D) {
   const M = T.MH, asOf = D.read, live = D.orders.filter(o => !o.withdrawn);
-  const tr = r => { const s = stText(r, D, asOf); return `<tr id="${r.id}" data-o="${r.order || ""}" data-a="${r.area || ""}"${r.also.length ? ` data-q="${esc(r.also.join(" "))}"` : ""}><th scope="row">${esc(r.name)}</th><td data-s="${s.s}">${esc(s.t)}</td><td>${esc(gwText(r))}</td><td>${esc(areaText(r))}</td></tr>`; };
+  const tr = r => { const s = stText(r, D, asOf); return `<tr id="${r.id}" data-o="${r.order || ""}" data-a="${r.area || ""}"${r.also.length ? ` data-q="${esc(r.also.join(" "))}"` : ""}><th scope="row">${esc(r.name)}</th><td data-s="${s.s}">${esc(s.t)}</td><td>${esc(areaText(r))}</td></tr>`; };
   const three = (t) => `<dl class="wtr-three"><div><dt>${esc(M.says[0])}</dt><dd>${esc(t.says)}</dd></div><div><dt>${esc(M.says[1])}</dt><dd>${esc(t.unk)}</dd></div><div><dt>${esc(M.says[2])}</dt><dd>${esc(t.who)}</dd></div></dl>`;
-  const trace = M.trace.filter(t => t.keys.every(ok)), used = [...live.map(o => o.line), "validity", "gwUnit", "gw", "sched", ...trace.flatMap(t => t.keys), ...M.second.keys, "pvtg", "fraNot"];
+  const trace = M.trace.filter(t => t.keys.every(ok)), used = [...live.map(o => o.line), "validity", "gwState", "sched", ...trace.flatMap(t => t.keys), ...M.second.keys, "pvtg", "fraNot"];
   return `<article class="container br wtr" id="wtr">
   ${open(M, `<a href="${T.URL}">${esc(M.eyebrow)}</a>`)}
   <p>${esc(M.open)}</p><p><b>${esc(M.not)}</b></p>
@@ -138,7 +137,8 @@ function maha(v, D) {
     <p class="wtr-status" id="wtr-n" role="status">As on ${longDate(asOf)}.</p>
     <div id="wtr-tab">${D.districts.map(d => `<details class="wtr-fold" data-d="${esc(d.name)}"><summary>${esc(d.name)} <span class="wtr-src" data-n>${D.rows.filter(r => r.district === d.name).length} talukas</span></summary><div class="wtr-scroll" role="region" aria-label="${esc(d.name)} talukas" tabindex="0"><table><thead><tr>${M.cols.map(c => `<th scope="col">${esc(c)}</th>`).join("")}</tr></thead><tbody>${D.rows.filter(r => r.district === d.name).map(tr).join("")}</tbody></table></div></details>`).join("")}</div>
     <p id="wtr-empty" hidden>${esc(M.empty)}</p>
-    <dl class="wtr-three"><div><dt>${esc(M.says[0])}</dt><dd>Which talukas an order names, how much groundwater was drawn in one assessment year, and where a legal area applies.</dd></div><div><dt>${esc(M.says[1])}</dt><dd>How any one village or family is doing, whether help arrived, and what orders we haven’t found would add.</dd></div><div><dt>${esc(M.says[2])}</dt><dd>The taluka office, the village assembly, and the people who fetch water and keep animals there.</dd></div></dl>`, M.tabLede)}
+    <dl class="wtr-three"><div><dt>${esc(M.says[0])}</dt><dd>Which talukas an order names, and where a legal area applies.</dd></div><div><dt>${esc(M.says[1])}</dt><dd>How any one village or family is doing, whether help arrived, and what orders we haven’t found would add.</dd></div><div><dt>${esc(M.says[2])}</dt><dd>The taluka office, the village assembly, and the people who fetch water and keep animals there.</dd></div></dl>`, M.tabLede)}
+  ${ok("gwState") ? sec("groundwater", M.gwH, `<p>${esc(M.gwP)}</p>${cite(["gwState"])}<p>${M.gwLink}</p>`) : ""}
   ${sec("orders", M.ordH, `<ol class="wtr-orders">${D.orders.map(o => o.withdrawn ? `<li><b>${longDate(o.date)}.</b> We’re checking this order again, so nothing in the table rests on it.</li>` : `<li><b>${longDate(o.date)}.</b> ${esc(K.line(o.line).text)} <a href="#ev-${o.line}">Source and limit</a></li>`).join("")}</ol><p>${esc(fill(M.ordMiss, { list: D.notRead.length > 1 ? D.notRead.slice(0, -1).join(", ") + " and " + D.notRead.slice(-1) : D.notRead.join("") }))}</p><p>${esc(M.ordNote)}</p>${cite(["validity"])}`, M.ordLede)}
   ${sec("names", M.same.h, `<ul>${M.same.items.map(i => `<li>${esc(i)}</li>`).join("")}</ul>`)}
   ${sec("five-maps", M.relH, table(M.relH, M.relCols, M.rel), M.relLede)}

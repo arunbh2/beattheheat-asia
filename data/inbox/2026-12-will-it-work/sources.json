@@ -1,0 +1,419 @@
+[
+ {
+  "type": "source",
+  "id": "ww-cag",
+  "title": "Report No. 3 of 2020, Chapter 2: audit of the Jalyukt Shivar Abhiyan",
+  "publisher": "Comptroller and Auditor General of India",
+  "year": 2020,
+  "kind": "State audit, 120 villages",
+  "url": "https://cag.gov.in/uploads/download_audit_report/2020/Chapter_2_Audit_of_Transactions_of_Report_No_3_of_2020_General_and_Social_Sector_and_PSUs_Government_of_Maharashtra-05f91810d31c7b8.67756093.pdf",
+  "expect": [
+   "In 83 out of 120 selected villages, the storage created was not sufficient",
+   "in none of the 120 selected villages, Gram Sabha collected cess",
+   "in 208 works (47 per cent)"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "ww-tanks-ap",
+  "title": "Tank performance and its impact on rural livelihoods of tank commands in Andhra Pradesh, India: a spatial analysis approach",
+  "publisher": "Current Science",
+  "year": 2024,
+  "kind": "Field study of two kinds of tank",
+  "url": "https://doi.org/10.18520/cs/v126/i1/45-53",
+  "expect": [
+   "43.18",
+   "encroachment",
+   "cannot afford to use groundwater"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "ww-rrr",
+  "title": "Guidelines for the scheme on Repair, Renovation and Restoration of Water Bodies under PMKSY (2022)",
+  "publisher": "Department of Water Resources, Government of India",
+  "year": 2022,
+  "kind": "Scheme guidelines",
+  "url": "https://wrd.nagaland.gov.in/wp-content/uploads/2023/04/RRR_PMKSY_Guidelines_2022.pdf",
+  "expect": [
+   "public owned or community owned water bodies",
+   "less discharge of water, storage not filled up fully, siltation"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "ww-ahar",
+  "title": "Revisiting community-based traditional irrigation systems in India",
+  "publisher": "Heliyon",
+  "year": 2025,
+  "kind": "Qualitative study",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11760314/fullTextXML",
+  "read": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11760314/",
+  "expect": [
+   "do traditional irrigation systems always represent just, sustainable, and resilient alternatives"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "ww-ponds",
+  "title": "From Rainwater Harvesting to Groundwater Exploitation: Understanding the Changing Role of Farm Ponds and their Socio-economic Consequences in Maharashtra's Semi-Arid Region, India",
+  "publisher": "Research Square",
+  "year": 2024,
+  "kind": "Preprint, not yet peer reviewed",
+  "url": "https://www.researchsquare.com/article/rs-3933040/latest.pdf",
+  "expect": [
+   "overexploitation of groundwater by a few affluent farmers"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "ww-points",
+  "title": "Rural Water Point Functionality Estimates and Associations: Evidence From Nine Countries in Sub-Saharan Africa and South Asia",
+  "publisher": "Water Resources Research (abstract, Crossref)",
+  "year": 2024,
+  "kind": "Study, read as its abstract",
+  "url": "https://api.crossref.org/works/10.1029/2023wr034679",
+  "read": "https://doi.org/10.1029/2023wr034679",
+  "expect": [
+   "those with operational water management committees",
+   "were associated with higher functionality"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "ww-bundel",
+  "title": "Inclusive Participation in Integrated Watershed Development Programmes: Insights from Bundelkhand, Central India",
+  "publisher": "International Journal of Water Governance (abstract, Crossref)",
+  "year": 2024,
+  "kind": "Study, read as its abstract",
+  "url": "https://api.crossref.org/works/10.59490/ijwg.11.2024.6693",
+  "read": "https://doi.org/10.59490/ijwg.11.2024.6693",
+  "expect": [
+   "Local level hierarchies based on caste and gender inhibit equal participation"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "ww-shekta",
+  "title": "Impact of Watershed Development in the Low Rainfall Region of Maharashtra: A Case Study of Shekta Watershed",
+  "publisher": "ICRISAT",
+  "year": 2008,
+  "kind": "Evaluation of one watershed",
+  "url": "http://oar.icrisat.org/2357/1/442_2008_GTAE49_imp_of_ws_dev_maha.pdf",
+  "expect": [
+   "migration"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "ww-kangra",
+  "title": "Establishing community fodder banks through public-private partnership: An action-oriented approach",
+  "publisher": "Indian Journal of Animal Sciences (abstract)",
+  "year": 2022,
+  "kind": "Action research, read as its abstract",
+  "url": "https://epubs.icar.org.in/index.php/IJAnS/article/view/124197",
+  "expect": [
+   "669.53",
+   "women dairy farmers were mobilized",
+   "very few initiatives have been undertaken in this regard"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "ww-georai",
+  "title": "Studies on feeding and management practices adopted in livestock fodder camps during drought in Georai Tahsil of Beed district",
+  "publisher": "International Journal of Chemical Studies",
+  "year": 2019,
+  "kind": "Survey of camp users",
+  "url": "https://www.chemijournal.com/archives/2019/vol7issue5/PartAL/7-5-361-954.pdf",
+  "expect": [
+   "42.00 per cent of the respondents were medium farmers",
+   "00.00 per cent of the respondents"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "ww-mongolia",
+  "title": "Do fodder import and credit loans lead to climate resiliency in the pastoral social-ecological system of Inner Mongolia?",
+  "publisher": "Ecology and Society",
+  "year": 2021,
+  "kind": "Model study",
+  "url": "https://www.ecologyandsociety.org/vol26/iss1/art27/ES-2020-12245.pdf",
+  "expect": [
+   "frequent importing of fodder in climatically normal years would increase the vulnerability"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "ww-hay",
+  "title": "Dynamics in nutritional qualities of natural pasture hay, by harvesting stage, storage method and storage duration",
+  "publisher": "African Journal of Agricultural Research",
+  "year": 2014,
+  "kind": "Storage trial, Ethiopia",
+  "url": "https://academicjournals.org/journal/AJAR/article-full-text-pdf/C1E750B48170.pdf",
+  "expect": [
+   "when the hay was stored in open-air than under shade"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "ww-dte",
+  "title": "Drought of fodder",
+  "publisher": "Down To Earth",
+  "year": 2016,
+  "kind": "News report",
+  "url": "https://www.downtoearth.org.in/amp/story/agriculture/drought-of-fodder-52671",
+  "expect": [
+   "ban on inter-state and inter-district trade of fodder"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "ww-vdvk",
+  "title": "Van Dhan Vikas Kendras (VDVKs) on Tribal Women Entrepreneurship and Empowerment in Alluri Sita Rama Raju District of Andhra Pradesh",
+  "publisher": "International Journal of Bio-resource and Stress Management",
+  "year": 2026,
+  "kind": "Survey of 80 members and 80 others",
+  "url": "https://ojs.pphouse.org/index.php/IJBSM/article/download/6826/3845",
+  "expect": [
+   "59912.55"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "ww-bodo",
+  "title": "Does Participation in Van Dhan Self-Help Groups Empower Tribal Women? An Empirical Study in the Bodoland Territorial Region",
+  "publisher": "Journal of Commerce and Public Policy (abstract, Crossref)",
+  "year": 2026,
+  "kind": "Mainly qualitative study, read as its abstract",
+  "url": "https://api.crossref.org/works/10.35782/jcpp.2026.3.02",
+  "read": "https://doi.org/10.35782/jcpp.2026.3.02",
+  "expect": [
+   "misaligned machinery, weak post-training follow-up"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "ww-fpc",
+  "title": "Farmer Producer Companies in India: Demystifying the Numbers",
+  "publisher": "Review of Agrarian Studies",
+  "year": 2019,
+  "kind": "Study of company records",
+  "url": "https://ageconsearch.umn.edu/record/308310/files/Farmer-Producer_Companies.pdf",
+  "expect": [
+   "more than 46 per cent have been struck off"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "ww-pcwb",
+  "title": "(Farmer) Producer Companies in India as new generation cooperatives: Case studies of performance and impact from West Bengal, India",
+  "publisher": "Annals of Public and Cooperative Economics (abstract, Crossref)",
+  "year": 2023,
+  "kind": "Study, read as its abstract",
+  "url": "https://api.crossref.org/works/10.1111/apce.12436",
+  "read": "https://doi.org/10.1111/apce.12436",
+  "expect": [
+   "the output linkage was poor",
+   "working capital and market interface constraints"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "ww-dryer",
+  "title": "Empowering Women through CIFT Solar-Electric Backup Fish Dryers",
+  "publisher": "Fishery Technology",
+  "year": 2025,
+  "kind": "Survey of 50 trained women",
+  "url": "https://epubs.icar.org.in/index.php/FT/article/download/145308/61637",
+  "expect": [
+   "21,093"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "ww-kusum",
+  "title": "PM-KUSUM: solar pumps and groundwater (release 1843536)",
+  "publisher": "Press Information Bureau, Government of India",
+  "year": 2022,
+  "kind": "Government release",
+  "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1843536",
+  "expect": [
+   "installation of new solar pumps is not allowed under the Scheme in the dark zones"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "ww-nepal",
+  "title": "Solar-powered irrigation in Nepal: implications for fossil fuel use and groundwater extraction",
+  "publisher": "Environmental Research Letters (abstract, OpenAlex)",
+  "year": 2024,
+  "kind": "Survey of 656 farm households, read as its abstract",
+  "url": "https://api.openalex.org/works/doi:10.1088/1748-9326/ad5f46",
+  "read": "https://doi.org/10.1088/1748-9326/ad5f46",
+  "expect": [
+   "fossil-fuel",
+   "richer"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "ww-gujarat",
+  "title": "Do grid-connected solar irrigation pumps help promote groundwater sustainability? Evidence from India",
+  "publisher": "Energy Nexus (abstract, OpenAlex)",
+  "year": 2026,
+  "kind": "Study, read as its abstract",
+  "url": "https://api.openalex.org/works/doi:10.1016/j.nexus.2026.100746",
+  "read": "https://doi.org/10.1016/j.nexus.2026.100746",
+  "expect": [
+   "Anand,",
+   "Botad,",
+   "context-specific."
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "ww-nepal-access",
+  "title": "Technology for whom? Solar irrigation pumps, women, and smallholders in Nepal",
+  "publisher": "Frontiers in Sustainable Food Systems",
+  "year": 2023,
+  "kind": "Interview study",
+  "url": "https://www.frontiersin.org/articles/10.3389/fsufs.2023.1143546/full",
+  "expect": [
+   "wait for the owners to operate the SIP"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "ww-haryana",
+  "title": "Comparative Analysis of Constraints Faced by Solar Water Pump Adopters and Non Adopters in Haryana and Rajasthan, India",
+  "publisher": "Asian Journal of Agricultural Extension, Economics and Sociology",
+  "year": 2025,
+  "kind": "Survey of 240 farmers",
+  "url": "https://journalajaees.com/index.php/AJAEES/article/download/2793/5824",
+  "expect": [
+   "insufficient post-installation support"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "ww-gw-india",
+  "title": "Dynamic Ground Water Resources Assessment of India, 2025 (release 2206073)",
+  "publisher": "Press Information Bureau, Government of India",
+  "year": 2025,
+  "kind": "Government release",
+  "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2206073",
+  "expect": [
+   "51.79",
+   "over-exploited"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "ww-apf",
+  "title": "Andhra Pradesh Farmer Managed Groundwater Systems: field studies after the project",
+  "publisher": "IWMI-Tata Water Policy Program, Highlight 37",
+  "year": 2012,
+  "kind": "Field visit note, not peer reviewed",
+  "url": "https://cgspace.cgiar.org/server/api/core/bitstreams/03e61765-2cdd-4157-b5f6-687cea600308/content",
+  "expect": [
+   "in disarray"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "ww-mulch",
+  "title": "Soil mulching significantly enhances yields and water and nitrogen use efficiencies of maize and wheat: a meta-analysis",
+  "publisher": "Scientific Reports",
+  "year": 2015,
+  "kind": "Meta-analysis",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4653642/fullTextXML",
+  "read": "https://doi.org/10.1038/srep16210",
+  "expect": [
+   "contradictory"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "ww-rtcm",
+  "title": "Real-time contingency measures for coping with agricultural drought in semi-arid vertisols of southern Tamil Nadu, India",
+  "publisher": "Plant Science Today",
+  "year": 2026,
+  "kind": "Field trial, five years",
+  "url": "https://horizonepublishing.com/journals/index.php/PST/article/download/11049/12808",
+  "expect": [
+   "45.6"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "ww-seed",
+  "title": "Community seed banks as seed producers: cases from India, Nepal, Uganda and Zimbabwe",
+  "publisher": "Bioversity International and CGIAR",
+  "year": 2020,
+  "kind": "Case studies, four countries",
+  "url": "https://cgspace.cgiar.org/server/api/core/bitstreams/42db11a2-f4fd-4c93-99fd-de372a2acefe/content",
+  "expect": [
+   "becoming successful is not easy"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "ww-nrega",
+  "title": "Effect of the Mahatma Gandhi National Rural Employment Guarantee Act (MGNREGA) on Malnutrition of Infants in Rajasthan, India: A Mixed Methods Study",
+  "publisher": "PLOS ONE",
+  "year": 2013,
+  "kind": "Cross-sectional survey and group discussions",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3783470/fullTextXML",
+  "read": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3783470/",
+  "expect": [
+   "delayed payments",
+   "Stunting did not differ significantly between groups"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "ww-insure",
+  "title": "When implementation goes wrong: Lessons from crop insurance in India",
+  "publisher": "International Food Policy Research Institute (abstract, OpenAlex)",
+  "year": 2021,
+  "kind": "Research paper, read as its abstract",
+  "url": "https://api.openalex.org/works/doi:10.2499/p15738coll2.134336",
+  "read": "https://doi.org/10.2499/p15738coll2.134336",
+  "expect": [
+   "Marathwada,",
+   "settlement",
+   "delayed"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ }
+]

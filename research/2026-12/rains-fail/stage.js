@@ -11,12 +11,13 @@ const ROOT = path.join(__dirname, "..", "..", "..");
 const BATCH = "2026-12-rains-fail", OUT = path.join(ROOT, "data", "inbox", BATCH);
 const T = require("./claims.js");
 const NOTE = "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox.";
-const need = T.termsBySource();
+const need = T.termsBySource(), STAGED = T.SOURCES.filter(s => !s.checked); // a source checked in another batch keeps its id there
+T.SOURCES.filter(s => s.checked).forEach(s => { if (!need[s.id]) throw new Error("no line rests on " + s.id); delete need[s.id]; });
 const missing = Object.keys(need).filter(id => !T.source(id));
 if (missing.length) throw new Error("lines cite sources not listed in claims.js: " + missing.join(", "));
-const unused = T.SOURCES.filter(s => !need[s.id]).map(s => s.id);
+const unused = STAGED.filter(s => !need[s.id]).map(s => s.id);
 if (unused.length) throw new Error("staged sources no line rests on: " + unused.join(", "));
-const out = T.SOURCES.map(s => ({ type: "source", id: s.id, title: s.title, publisher: s.publisher, year: s.year, date: s.date, kind: s.kind, tier: s.tier, url: s.url, read: s.read, render: s.render, expect: need[s.id], note: NOTE }));
+const out = STAGED.map(s => ({ type: "source", id: s.id, title: s.title, publisher: s.publisher, year: s.year, date: s.date, kind: s.kind, tier: s.tier, url: s.url, read: s.read, render: s.render, expect: need[s.id], note: NOTE }));
 fs.mkdirSync(OUT, { recursive: true });
 const prevF = path.join(OUT, "sources.json"), prev = fs.existsSync(prevF) ? JSON.parse(fs.readFileSync(prevF, "utf8")) : [];
 const P = new Map(prev.map(s => [s.id, s]));
