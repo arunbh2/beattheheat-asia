@@ -3,7 +3,7 @@ Address: https://beattheheat.asia/growing/
 Updated: 2026-12-23
 Licence: CC BY 4.0
 
-> See what we are learning, what is changing, and how it connects to protection from extreme heat. 208 changes recorded since 23 October 2026, with what it took to add each one.
+> See what we are learning, what is changing, and how it connects to protection from extreme heat. 209 changes recorded since 23 October 2026, with what it took to add each one.
 
 News and evidence
 
@@ -11,7 +11,7 @@ News and evidence
 
 See what we are learning, what is changing, and how it connects to protection from extreme heat.
 
-208 changes recorded since 23 October 2026: 13 corrections or revised interpretations, 16 connections documented and 28 questions opened. Beneath them, 1,171 works the commons draws on carry a publication date, and 808 are still being dated.
+209 changes recorded since 23 October 2026: 13 corrections or revised interpretations, 16 connections documented and 28 questions opened. Beneath them, 1,171 works the commons draws on carry a publication date, and 808 are still being dated.
 
 This is a record of how the knowledge on Common Shade changes. Growth here means more is known and connected; it never means people protected, partnerships formed or impact delivered.
 
@@ -84,6 +84,23 @@ ReviewThe words behind each study line and order were found in their sources. No
 [How a household makes a living](https://beattheheat.asia/when-the-rains-fail/making-a-living/)[Maharashtra: what can we establish about a place?](https://beattheheat.asia/when-the-rains-fail/maharashtra/)
 
 Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=When%20the%20rains%20fail&ref=g-when-the-rains-fail#way-share)
+
+Tool improved · Practical measures
+
+### Will it work here?
+
+Added 23 December 2026 · Underlying work: dates vary; each source shows its own
+
+Why it matters our readingA repaired tank, a fodder bank, a women’s food business and a solar pump have each helped somewhere and stood unused somewhere else. This finds the question that could change the plan, keeps disagreement in view and sets a cheaper step beside each one.
+
+- India
+
+ReviewThe words behind each study line were found in their sources. Nobody has used it in a real village meeting yet..
+
+[Ask the first question](https://beattheheat.asia/plan/will-it-work-here/)
+[Who is missing? A community review](https://beattheheat.asia/print/community-inclusion-review/)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Will%20it%20work%20here%3F&ref=g-will-it-work-here#way-share)
 
 Evidence added · Evidence
 

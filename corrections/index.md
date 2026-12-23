@@ -1,6 +1,6 @@
 Title: Corrections
 Address: https://beattheheat.asia/corrections/
-Updated: 2026-12-22
+Updated: 2026-12-23
 Licence: CC BY 4.0
 
 > Common Shade is built together. When something here is wrong, unfair or unclear, we say sorry, correct it in the open and record what changed.
@@ -34,6 +34,14 @@ The page changes, the change is listed below, and older figures are kept as supe
 If you hold the rights to something shown on the site and have a concern about how it is used, the same form reaches us: name the page and the material. We will look at it promptly and, where the concern holds, remove the material or correct its credit.
 
 ## What we have corrected
+
+- 23 December 2026 · When the rains fail: Maharashtra
+
+**What was wrong.** The page gave groundwater figures for talukas from a 2024 report whose cover is marked for official use only. We could open it, but opening a report is not permission to copy from it.
+
+**What changed.** Those figures are gone from the page, its text copy and the data behind it. In their place is the statewide figure from the open government release on the 2025 assessment, with a link to the official page. It says nothing about one taluka or one well.
+
+We are sorry. We read the figures more carefully than the cover.
 
 - 22 December 2026 · The homepage's study count and its evidence chart, The evidence map, its descriptions and its downloads, The figures for AI systems
 

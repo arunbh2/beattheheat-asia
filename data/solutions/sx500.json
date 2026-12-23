@@ -53,6 +53,13 @@
     "sx_public_drinking_water_points"
    ],
    "decisions": 64
+  },
+  {
+   "batch": "b04",
+   "date": "2026-12-23",
+   "note": "Drought-response options screened against the library: findings set beside five records, no new heat solution.",
+   "records": [],
+   "decisions": 14
   }
  ],
  "sources": [
@@ -2778,6 +2785,123 @@
    "reason": "Same as 01-A-C006@de3e458a.",
    "sources": [],
    "batch": "b03"
+  },
+  {
+   "run": "7A.5-01",
+   "cand": "Repairing an existing village tank",
+   "decision": "rejected",
+   "reason": "A water-storage measure with no checked heat outcome. It is a full path on Will it work here?, with an audit that points the other way.",
+   "sources": [],
+   "batch": "b04"
+  },
+  {
+   "run": "7A.5-02",
+   "cand": "Community fodder bank",
+   "decision": "rejected",
+   "reason": "A drought and livelihood measure. No source read tests it against heat. A full path on Will it work here?",
+   "sources": [],
+   "batch": "b04"
+  },
+  {
+   "run": "7A.5-03",
+   "cand": "Women-led food processing",
+   "decision": "rejected",
+   "reason": "An income measure. No source read ties it to protection from heat. A full path on Will it work here?",
+   "sources": [],
+   "batch": "b04"
+  },
+  {
+   "run": "7A.5-04",
+   "cand": "Solar pump for irrigation",
+   "decision": "enriched",
+   "reason": "Same mechanism as solar pumping with storage. Findings from Nepal, Gujarat, Haryana and Rajasthan now stand beside the record.",
+   "sources": [],
+   "into": "system_water_power_resilience",
+   "batch": "b04"
+  },
+  {
+   "run": "7A.5-05",
+   "cand": "Upkeep by users, with fees and a named repairer",
+   "decision": "enriched",
+   "reason": "Same mechanism. A study of water points, an official audit and a follow-up of groundwater groups now stand beside the record.",
+   "sources": [],
+   "into": "nonphysical_community_maintenance",
+   "batch": "b04"
+  },
+  {
+   "run": "7A.5-06",
+   "cand": "Straw or leaves over the soil",
+   "decision": "enriched",
+   "reason": "Already in the library. The review of trials, and the trade-off with animal feed, now stand beside the record.",
+   "sources": [],
+   "into": "passive_organic_soil_mulch",
+   "batch": "b04"
+  },
+  {
+   "run": "7A.5-07",
+   "cand": "Crop and weather insurance claims in Marathwada",
+   "decision": "enriched",
+   "reason": "The claim process bears on any insurance record. Interview findings now stand beside it.",
+   "sources": [],
+   "into": "nonphysical_parametric_heat_insurance",
+   "batch": "b04"
+  },
+  {
+   "run": "7A.5-08",
+   "cand": "Shared cold storage run by producer groups",
+   "decision": "enriched",
+   "reason": "The store is in the library. Findings on support after training and on selling through a group now stand beside it.",
+   "sources": [],
+   "into": "active_solar_community_cold_room",
+   "batch": "b04"
+  },
+  {
+   "run": "7A.5-09",
+   "cand": "Changing the crop or sowing again when rain is late",
+   "decision": "rejected",
+   "reason": "Drought contingency with no heat outcome in the sources read. Kept as a question on Will it work here?",
+   "sources": [],
+   "batch": "b04"
+  },
+  {
+   "run": "7A.5-10",
+   "cand": "Community seed bank",
+   "decision": "rejected",
+   "reason": "The case studies read concern seed access, not heat.",
+   "sources": [],
+   "batch": "b04"
+  },
+  {
+   "run": "7A.5-11",
+   "cand": "Public works in a drought year",
+   "decision": "rejected",
+   "reason": "The study read measures children's weight, not heat, and work outdoors can add exposure.",
+   "sources": [],
+   "batch": "b04"
+  },
+  {
+   "run": "7A.5-12",
+   "cand": "Forest produce sales and rights",
+   "decision": "rejected",
+   "reason": "A livelihood and rights question. The sources read do not speak of heat.",
+   "sources": [],
+   "batch": "b04"
+  },
+  {
+   "run": "7A.5-13",
+   "cand": "Schooling, rations and care for families who move for work",
+   "decision": "pending",
+   "reason": "Evidence is thin and not about heat. It would need a study of services followed across a season.",
+   "sources": [],
+   "batch": "b04"
+  },
+  {
+   "run": "7A.5-14",
+   "cand": "Animal health visits in the hottest month",
+   "decision": "pending",
+   "reason": "A heat link is plausible, but no source read measures one. The library already holds shade for animals.",
+   "sources": [],
+   "batch": "b04"
   }
  ]
 }

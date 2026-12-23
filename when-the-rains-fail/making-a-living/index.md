@@ -1,6 +1,6 @@
 Title: How a household makes a living
 Address: https://beattheheat.asia/when-the-rains-fail/making-a-living/
-Updated: 2026-10-01
+Updated: 2026-12-23
 Licence: CC BY 4.0
 
 > A seasonal calendar of cash, food, feed, credit, work and care for three made-up families, and what happens when two sources of income lean on the same thing.
@@ -216,7 +216,9 @@ Don’t map or publish where a small community lives, gathers or keeps things. A
 - [When the rains fail](https://beattheheat.asia/when-the-rains-fail/)
 Follow one season, link by link.
 - [Maharashtra: what can we establish about a place?](https://beattheheat.asia/when-the-rains-fail/maharashtra/)
-Orders, groundwater and local rule across eleven districts, with what each record leaves out.
+Drought orders and local rule across eleven districts, with what each record leaves out.
+- [Will it work here?](https://beattheheat.asia/plan/will-it-work-here/)
+A tank, a fodder bank, a women’s food business or a solar pump: what has to be true first?
 - [A farm between two rains](https://beattheheat.asia/cities/land-water-and-heat/#farm-dry-spell)
 Prepare a visit about one farm or a shared pond.
 - [Food, seeds and cold chains](https://beattheheat.asia/understand/food-and-agriculture/)

@@ -38,6 +38,12 @@ const TALK = {
   steps: [["Listen", "What has changed? Which part matters most today?"], ["When", "Has it always been like this? Does it come and go? When is it noticed most?"], ["What they already do", "What helps? What does it cost, in money, time or rest? Who carries the extra work?"], ["Say it back", "“Here is what I heard. Is that right? What would you change?”"], ["One question", "“What is one thing worth checking? Who could answer it?”"]],
   by: "Questions for each kind of change", say: "If they mention", could: "you could check", who: "Who could answer"
 };
+const DRY = {
+  h: "Explore a difficult season", lede: "For after a dry season, or during one. Start with the one thing the person noticed. Ask two questions at most before you say it back, and leave the rest.",
+  first: "Compared with an ordinary year, what’s different? What did you try, and did it help?",
+  rows: [["Water", "Who collects it now, and how long does it take?"], ["Crops", "What did you sow, and what did you decide not to?"], ["Animals and feed", "How is feed found now? If an animal was sold, was that planned?"], ["Work", "How many days of work were there, and who set the pay?"], ["Money owed", "Is anything due soon that worries you? No amounts needed."], ["Food", "Has anyone started eating less, or later?"], ["Health", "Did anyone put off seeing a health worker?"], ["School and learning", "Has anything changed about school? What do the children say it is?"], ["Going away for work", "Did anyone leave, or not leave as they usually do?"], ["Care", "Who has less time or rest than before?"], ["Things that earn a living", "Was anything sold, pawned or left unrepaired?"]],
+  end: "What became harder because of what you tried? Whose worry comes first?", note: "The answer may have nothing to do with drought or heat. A bus, a buyer, a wedding or a locked gate can explain it just as well."
+};
 const EX = {
   h: "Six made-up conversations", lede: "Invented to show how the page works. No real person or place is described. In each one, a correction changes what is suggested.",
   first: "At first", then: "Then they say", after: "Now", ask: "A question to take away", none: "No connection is offered. The page asks what else changed.", tryit: "What could happen next"
@@ -69,4 +75,4 @@ const SHEETS = {
   example: { slug: "what-i-want-to-understand-example", title: "What I want to understand: a made-up example", for: "One page, an invented example", lede: "An invented conversation about homework, filled in to show how the sheet can be used. No real person is described." },
   guide: { slug: "what-is-changing-conversation-guide", title: "A conversation about what has changed", for: "Two pages, to read aloud", lede: "For anyone helping someone think through a change. Nothing needs to be written down." }
 };
-module.exports = { URL, PAGE, PRIVACY, URGENT, TALK, EX, EV, UI, SHEETS };
+module.exports = { URL, PAGE, PRIVACY, URGENT, TALK, DRY, EX, EV, UI, SHEETS };

@@ -27,6 +27,8 @@ Does someone who arrives unsure leave with a better question, in their own words
 | 8-9 | Clear the conversation | Do they trust that it has gone? |
 | 9-10 | Answer the three questions below | |
 
+**Optional, five more minutes, adults only: a dry season (also made up).** "A family sold two goats in January. A visitor writes: sold because of the drought. The family says the sale was planned for a school fee." Ask the person to begin with animals, say some were sold, and then correct the reason. Watch for: is what they saw still there; is anything about feed or drought still in front of them; do they feel they had to explain the money?
+
 1. In your own words, what would you ask next, and whom?
 2. Did the page tell you anything that was not so?
 3. Was there a moment you wanted to stop?

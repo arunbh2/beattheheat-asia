@@ -738,6 +738,7 @@ md.push(require("./build-field-check.js").md(SITE));
 md.push(require("./build-land-water.js").md(SITE));
 { const w = require("./build-what-is-changing.js").md(SITE); if (w) md.push(w); }
 { const w = require("./build-rains-fail.js").md(SITE); if (w) md.push(w); }
+{ const w = require("./build-will-it-work.js").md(SITE); if (w) md.push(w); }
 md.push(require("./build-heat-taxonomy.js").md(SITE));
 md.push(require("./build-heat-finance-lab.js").md(SITE));
 md.push(require("./esg-workplace-text.js").md(SITE));
@@ -910,6 +911,7 @@ require("./build-csr.js").context(ROOT);   // "Company giving rules here" on cou
 require("./build-open-data.js").context(s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", "\"": "&quot;" })[c]));   // "Background figures from open data" on the country snapshots
 require("./build-national-scaffold.js").context();   // "Heat resilience, stage by stage" on the country snapshots
 require("./build-atlas-india.js").context();   // the district panel on the Akola, Nanded and Jalgaon pages (tools/atlas-india-text.js CITY)
+require("./build-will-it-work.js").context();   // "What happened elsewhere" on five solution pages (tools/will-it-work-text.js BESIDE)
 require("./build-atlas-india.js").openData();  // data/static/atlas-india/: the figures the pages show, for the partner API
 require("./build-heat-economy.js").exportData(ROOT);
 require("./build-institutional-heat.js").build();   // "Check a heat investment" in Plan a response, the ADB card on the money page, open data (tools/institutional-heat-text.js)

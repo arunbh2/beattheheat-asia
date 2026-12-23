@@ -30,6 +30,8 @@ Single A4 pages from the map, for meetings, briefings and noticeboards. Each one
 - [A year of making a living: a filled-in example](https://beattheheat.asia/print/livelihood-calendar-example/)Facilitators, to see the calendar in use
 - [What else can the family rely on? A 20-minute discussion](https://beattheheat.asia/print/livelihood-discussion/)Whoever leads the conversation
 - [What can we establish about this place?](https://beattheheat.asia/print/place-enquiry/)A team before and during a field visit
+- [Will it work here? A blank sheet](https://beattheheat.asia/print/will-it-work-here/)A group weighing a tank, a fodder bank, a food business or a solar pump
+- [Who is missing? A community review](https://beattheheat.asia/print/community-inclusion-review/)Whoever leads a village meeting, a committee or a survey
 
 ## The newest pages, read for action (two pages each)
 

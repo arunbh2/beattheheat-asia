@@ -1,6 +1,6 @@
 Title: India, district by district: how the hot season has changed
 Address: https://beattheheat.asia/atlas/india/
-Updated: 2026-12-12
+Updated: 2026-12-23
 Licence: CC BY 4.0
 
 > Days over 40 °C, nights above 26 °C and 30 °C and the hottest day, in every Indian district where the record can tell districts apart: observed since 1979, projected to 2060, each figure with its period, its source and the check it passed.
@@ -159,6 +159,63 @@ Days above 40 °C agree within the tolerance this atlas uses. Warm nights differ
 - A study of heat stress exposure across India's districts from 1981 to 2023 (Nature Communications, 2025). [Read the study](https://doi.org/10.1038/s41467-025-64840-x)
 - A study of human influence on the risk of heat waves over India (Scientific Reports, 2022), which reports a large increase in heat waves. [Read the study](https://doi.org/10.1038/s41598-022-07373-3)
 - A study of how Indian heat waves form (Scientific Reports, 2016), which reports a rising trend in the number of intense heat waves. [Read the study](https://doi.org/10.1038/srep24395)
+
+Download the files behind this atlas
+
+These are the working figures the pages are drawn from. All of them cover India only. They are averages for districts and states, never readings for a village, a street or a home.
+
+- [Districts, then and now](https://beattheheat.asia/data/atlas-india/spine.json) (JSON, 792 KB). Which 2011 census district each present-day district came from, and how its people were shared out. Boundaries change, so a shared-out figure is an estimate.
+- [Who lives there](https://beattheheat.asia/data/atlas-india/conditions.json) (JSON, 85 KB). Households with water on the premises and other measures from the 2011 census. They are old, and describe no household today.
+- [Sub-districts](https://beattheheat.asia/data/atlas-india/subdistricts.json) (JSON, 65 KB). Only where the projections are fine enough to say something.
+- [How the half-degree weather grid meets each district](https://beattheheat.asia/data/atlas-india/weights/cpc050.json) (JSON, 156 KB). The share of each square counted for each district. It covers the observed figures.
+- [How the quarter-degree model grid meets each district](https://beattheheat.asia/data/atlas-india/weights/nex025.json) (JSON, 371 KB). The same, for the projections.
+- [How the model grid meets each sub-district](https://beattheheat.asia/data/atlas-india/weights/nex025-sub.json) (JSON, 108 KB). The same, for sub-districts.
+- [How the one-degree grid meets each district](https://beattheheat.asia/data/atlas-india/weights/imd100.json) (JSON, 82 KB). Used only to compare the figures with India Meteorological Department records. It holds shares, not the department’s temperatures.
+
+### State by state
+
+- **Observed.** Temperature measures from the NOAA global grid. Each file names its first and last year, and which measures passed the comparison with other records. A measure that did not pass is still marked in the file and stays off the pages.
+- **Projected.** Changes from a set of climate models, each against its own 1995 to 2014 average, with the spread between models. A projection is not a forecast for a year.
+- **Outlines.** Simplified district outlines for drawing the map. They are not fit for deciding where a boundary runs.
+
+- Andaman & Nicobar: [observed](https://beattheheat.asia/data/atlas-india/observed/andaman-nicobar.json) · [projected](https://beattheheat.asia/data/atlas-india/projections/andaman-nicobar.json) · [outlines](https://beattheheat.asia/data/atlas-india/geometry/andaman-nicobar.json)
+- Andhra Pradesh: [observed](https://beattheheat.asia/data/atlas-india/observed/andhra-pradesh.json) · [projected](https://beattheheat.asia/data/atlas-india/projections/andhra-pradesh.json) · [outlines](https://beattheheat.asia/data/atlas-india/geometry/andhra-pradesh.json)
+- Arunachal Pradesh: [observed](https://beattheheat.asia/data/atlas-india/observed/arunachal-pradesh.json) · [projected](https://beattheheat.asia/data/atlas-india/projections/arunachal-pradesh.json) · [outlines](https://beattheheat.asia/data/atlas-india/geometry/arunachal-pradesh.json)
+- Assam: [observed](https://beattheheat.asia/data/atlas-india/observed/assam.json) · [projected](https://beattheheat.asia/data/atlas-india/projections/assam.json) · [outlines](https://beattheheat.asia/data/atlas-india/geometry/assam.json)
+- Bihar: [observed](https://beattheheat.asia/data/atlas-india/observed/bihar.json) · [projected](https://beattheheat.asia/data/atlas-india/projections/bihar.json) · [outlines](https://beattheheat.asia/data/atlas-india/geometry/bihar.json)
+- Chandigarh: [observed](https://beattheheat.asia/data/atlas-india/observed/chandigarh.json) · [projected](https://beattheheat.asia/data/atlas-india/projections/chandigarh.json) · [outlines](https://beattheheat.asia/data/atlas-india/geometry/chandigarh.json)
+- Chhattisgarh: [observed](https://beattheheat.asia/data/atlas-india/observed/chhattisgarh.json) · [projected](https://beattheheat.asia/data/atlas-india/projections/chhattisgarh.json) · [outlines](https://beattheheat.asia/data/atlas-india/geometry/chhattisgarh.json)
+- Dadra and Nagar Haveli and Daman and Diu: [observed](https://beattheheat.asia/data/atlas-india/observed/dadra-and-nagar-haveli-and-daman-and-diu.json) · [projected](https://beattheheat.asia/data/atlas-india/projections/dadra-and-nagar-haveli-and-daman-and-diu.json) · [outlines](https://beattheheat.asia/data/atlas-india/geometry/dadra-and-nagar-haveli-and-daman-and-diu.json)
+- Delhi: [observed](https://beattheheat.asia/data/atlas-india/observed/delhi.json) · [projected](https://beattheheat.asia/data/atlas-india/projections/delhi.json) · [outlines](https://beattheheat.asia/data/atlas-india/geometry/delhi.json)
+- Goa: [observed](https://beattheheat.asia/data/atlas-india/observed/goa.json) · [projected](https://beattheheat.asia/data/atlas-india/projections/goa.json) · [outlines](https://beattheheat.asia/data/atlas-india/geometry/goa.json)
+- Gujarat: [observed](https://beattheheat.asia/data/atlas-india/observed/gujarat.json) · [projected](https://beattheheat.asia/data/atlas-india/projections/gujarat.json) · [outlines](https://beattheheat.asia/data/atlas-india/geometry/gujarat.json)
+- Haryana: [observed](https://beattheheat.asia/data/atlas-india/observed/haryana.json) · [projected](https://beattheheat.asia/data/atlas-india/projections/haryana.json) · [outlines](https://beattheheat.asia/data/atlas-india/geometry/haryana.json)
+- Himachal Pradesh: [observed](https://beattheheat.asia/data/atlas-india/observed/himachal-pradesh.json) · [projected](https://beattheheat.asia/data/atlas-india/projections/himachal-pradesh.json) · [outlines](https://beattheheat.asia/data/atlas-india/geometry/himachal-pradesh.json)
+- Jammu & Kashmir: [observed](https://beattheheat.asia/data/atlas-india/observed/jammu-kashmir.json) · [projected](https://beattheheat.asia/data/atlas-india/projections/jammu-kashmir.json) · [outlines](https://beattheheat.asia/data/atlas-india/geometry/jammu-kashmir.json)
+- Jharkhand: [observed](https://beattheheat.asia/data/atlas-india/observed/jharkhand.json) · [projected](https://beattheheat.asia/data/atlas-india/projections/jharkhand.json) · [outlines](https://beattheheat.asia/data/atlas-india/geometry/jharkhand.json)
+- Karnataka: [observed](https://beattheheat.asia/data/atlas-india/observed/karnataka.json) · [projected](https://beattheheat.asia/data/atlas-india/projections/karnataka.json) · [outlines](https://beattheheat.asia/data/atlas-india/geometry/karnataka.json)
+- Kerala: [observed](https://beattheheat.asia/data/atlas-india/observed/kerala.json) · [projected](https://beattheheat.asia/data/atlas-india/projections/kerala.json) · [outlines](https://beattheheat.asia/data/atlas-india/geometry/kerala.json)
+- Ladakh: [observed](https://beattheheat.asia/data/atlas-india/observed/ladakh.json) · [projected](https://beattheheat.asia/data/atlas-india/projections/ladakh.json) · [outlines](https://beattheheat.asia/data/atlas-india/geometry/ladakh.json)
+- Lakshadweep: [observed](https://beattheheat.asia/data/atlas-india/observed/lakshadweep.json) · [projected](https://beattheheat.asia/data/atlas-india/projections/lakshadweep.json) · [outlines](https://beattheheat.asia/data/atlas-india/geometry/lakshadweep.json)
+- Madhya Pradesh: [observed](https://beattheheat.asia/data/atlas-india/observed/madhya-pradesh.json) · [projected](https://beattheheat.asia/data/atlas-india/projections/madhya-pradesh.json) · [outlines](https://beattheheat.asia/data/atlas-india/geometry/madhya-pradesh.json)
+- Maharashtra: [observed](https://beattheheat.asia/data/atlas-india/observed/maharashtra.json) · [projected](https://beattheheat.asia/data/atlas-india/projections/maharashtra.json) · [outlines](https://beattheheat.asia/data/atlas-india/geometry/maharashtra.json)
+- Manipur: [observed](https://beattheheat.asia/data/atlas-india/observed/manipur.json) · [projected](https://beattheheat.asia/data/atlas-india/projections/manipur.json) · [outlines](https://beattheheat.asia/data/atlas-india/geometry/manipur.json)
+- Meghalaya: [observed](https://beattheheat.asia/data/atlas-india/observed/meghalaya.json) · [projected](https://beattheheat.asia/data/atlas-india/projections/meghalaya.json) · [outlines](https://beattheheat.asia/data/atlas-india/geometry/meghalaya.json)
+- Mizoram: [observed](https://beattheheat.asia/data/atlas-india/observed/mizoram.json) · [projected](https://beattheheat.asia/data/atlas-india/projections/mizoram.json) · [outlines](https://beattheheat.asia/data/atlas-india/geometry/mizoram.json)
+- Nagaland: [observed](https://beattheheat.asia/data/atlas-india/observed/nagaland.json) · [projected](https://beattheheat.asia/data/atlas-india/projections/nagaland.json) · [outlines](https://beattheheat.asia/data/atlas-india/geometry/nagaland.json)
+- Odisha: [observed](https://beattheheat.asia/data/atlas-india/observed/odisha.json) · [projected](https://beattheheat.asia/data/atlas-india/projections/odisha.json) · [outlines](https://beattheheat.asia/data/atlas-india/geometry/odisha.json)
+- Puducherry: [observed](https://beattheheat.asia/data/atlas-india/observed/puducherry.json) · [projected](https://beattheheat.asia/data/atlas-india/projections/puducherry.json) · [outlines](https://beattheheat.asia/data/atlas-india/geometry/puducherry.json)
+- Punjab: [observed](https://beattheheat.asia/data/atlas-india/observed/punjab.json) · [projected](https://beattheheat.asia/data/atlas-india/projections/punjab.json) · [outlines](https://beattheheat.asia/data/atlas-india/geometry/punjab.json)
+- Rajasthan: [observed](https://beattheheat.asia/data/atlas-india/observed/rajasthan.json) · [projected](https://beattheheat.asia/data/atlas-india/projections/rajasthan.json) · [outlines](https://beattheheat.asia/data/atlas-india/geometry/rajasthan.json)
+- Sikkim: [observed](https://beattheheat.asia/data/atlas-india/observed/sikkim.json) · [projected](https://beattheheat.asia/data/atlas-india/projections/sikkim.json) · [outlines](https://beattheheat.asia/data/atlas-india/geometry/sikkim.json)
+- Tamil Nadu: [observed](https://beattheheat.asia/data/atlas-india/observed/tamil-nadu.json) · [projected](https://beattheheat.asia/data/atlas-india/projections/tamil-nadu.json) · [outlines](https://beattheheat.asia/data/atlas-india/geometry/tamil-nadu.json)
+- Telangana: [observed](https://beattheheat.asia/data/atlas-india/observed/telangana.json) · [projected](https://beattheheat.asia/data/atlas-india/projections/telangana.json) · [outlines](https://beattheheat.asia/data/atlas-india/geometry/telangana.json)
+- Tripura: [observed](https://beattheheat.asia/data/atlas-india/observed/tripura.json) · [projected](https://beattheheat.asia/data/atlas-india/projections/tripura.json) · [outlines](https://beattheheat.asia/data/atlas-india/geometry/tripura.json)
+- Uttar Pradesh: [observed](https://beattheheat.asia/data/atlas-india/observed/uttar-pradesh.json) · [projected](https://beattheheat.asia/data/atlas-india/projections/uttar-pradesh.json) · [outlines](https://beattheheat.asia/data/atlas-india/geometry/uttar-pradesh.json)
+- Uttarakhand: [observed](https://beattheheat.asia/data/atlas-india/observed/uttarakhand.json) · [projected](https://beattheheat.asia/data/atlas-india/projections/uttarakhand.json) · [outlines](https://beattheheat.asia/data/atlas-india/geometry/uttarakhand.json)
+- West Bengal: [observed](https://beattheheat.asia/data/atlas-india/observed/west-bengal.json) · [projected](https://beattheheat.asia/data/atlas-india/projections/west-bengal.json) · [outlines](https://beattheheat.asia/data/atlas-india/geometry/west-bengal.json)
+
+The sources are named with their own terms under Sources. Please credit them as well as Common Shade. The daily weather files they come from are not copied here; their publishers hold them.
 
 ## Limits
 

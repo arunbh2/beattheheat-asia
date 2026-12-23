@@ -1,6 +1,6 @@
 Title: A conversation about what has changed | Common Shade two-page sheet
 Address: https://beattheheat.asia/print/what-is-changing-conversation-guide/
-Updated: 2026-10-01
+Updated: 2026-12-23
 Licence: CC BY 4.0
 
 > For anyone helping someone think through a change. Nothing needs to be written down.
@@ -41,7 +41,7 @@ For anyone helping someone think through a change. Nothing needs to be written d
 
 **Study and school**What is hardest at the moment? What else changed around the same time? On two school days, when is water collected and when does homework start? What time did your child get home before, and what time now?
 
-**Collecting water**What is different about collecting water? Which water are you thinking about? On two school days, when is water collected and when does homework start?
+**Collecting water**What is different about collecting water? Which water are you thinking about? On two school days, when is water collected and when does homework start? Who can use the nearest source, at what hours, and what stops the others?
 
 **A well or groundwater**What have you seen? What else has changed nearby? In which week did it run low this year and last year, and who else draws from it? Which wells nearby were dug or deepened in the last few years, and when did yours change?
 
@@ -62,6 +62,8 @@ For anyone helping someone think through a change. Nothing needs to be written d
 **Something else**What would be different on a day when this went well?
 
 **I’m not sure**Think of one ordinary day. Which part is harder than it was? Which one cost has changed most? For that one cost, what did you pay before, what do you pay now, and did you buy the same amount?
+
+**Explore a difficult season**Compared with an ordinary year, what’s different? What did you try, and did it help? Who collects it now, and how long does it take? What did you sow, and what did you decide not to? How is feed found now? If an animal was sold, was that planned? How many days of work were there, and who set the pay? Is anything due soon that worries you? No amounts needed. Has anyone started eating less, or later? Did anyone put off seeing a health worker? Has anything changed about school? What do the children say it is? Did anyone leave, or not leave as they usually do? Who has less time or rest than before? Was anything sold, pawned or left unrepaired? What became harder because of what you tried? Whose worry comes first?
 
 **If someone needs help now.** If someone is confused, faints, can’t be woken or is getting worse quickly, call your local emergency service or go to the nearest hospital now. You don’t need to answer anything here first. This page can’t tell whether someone is ill or in danger. If you’re worried, ask a health worker.
 

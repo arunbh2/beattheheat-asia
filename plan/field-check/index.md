@@ -398,6 +398,7 @@ Which kinds of shade have been tried, and with what limits? [Public shade struct
 
 ## Where to go next
 
+- Is the plan a tank, a fodder bank, a food business or a pump?[Ask whether it would work here](https://beattheheat.asia/plan/will-it-work-here/)
 - Did someone on the visit describe a change?[Talk through what has changed](https://beattheheat.asia/what-is-changing/)
 
 ---
