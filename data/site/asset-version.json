@@ -1,6 +1,6 @@
 {
  "note": "Written by tools/asset-version.js after every build: the site's cache version (?v=N) and a fingerprint of each stylesheet and script pages load with it, the number blanked out. N rises by one only when one of these files changes. Never edit by hand.",
- "version": 362,
+ "version": 366,
  "files": {
   "/a-city-under-strain/cy.js": "d3e5fe37f78e1b91",
   "/a-livable-future/wb-heat.css": "20779dc77f4796cd",
@@ -43,7 +43,7 @@
   "/el-nino/el-nino.css": "5d25732761efa576",
   "/el-nino/el-nino.js": "fde014226b25c070",
   "/el-nino/watch.css": "9345985b17f8e534",
-  "/everything.js": "5e1a0bb8ecb0d536",
+  "/everything.js": "e4a1980dc4e06b5f",
   "/evidence-map/evidence-map.js": "86dcbb4b8f30c451",
   "/evidence/heat-taxonomy/assets/classify-core.js": "e72275cf7b13d0f6",
   "/evidence/heat-taxonomy/assets/finance-core.js": "30dcd35d40d700bd",
@@ -113,7 +113,7 @@
   "/living-knowledge/lk.js": "d669b5fb38d88895",
   "/market-heat/market.css": "3731522543176b1a",
   "/market.js": "b1538b97f5642edb",
-  "/menu.js": "ed836b4274140cec",
+  "/menu.js": "a65a7f7d0a78bdd2",
   "/my/core.js": "ae1de9d05a8fe1bf",
   "/my/my.css": "e041114caf563d21",
   "/my/my.js": "aab8e6e0e593b8a0",
@@ -139,9 +139,9 @@
   "/plan/national/national-core.js": "720ccf3c40ddc916",
   "/plan/national/national.css": "8d2704548d22c32b",
   "/plan/national/national.js": "2774b6d02bc529a4",
-  "/plan/will-it-work-here/core.js": "3fe6fe66e051bd4e",
+  "/plan/will-it-work-here/core.js": "e074a420221d889d",
   "/plan/will-it-work-here/tool.css": "34ccdaa8b5f3d640",
-  "/plan/will-it-work-here/tool.js": "e2de797cc28962a8",
+  "/plan/will-it-work-here/tool.js": "110511e49f0cabe8",
   "/resources/heat-action-plans/india/hap.js": "0a70da679797e3dc",
   "/script.js": "42f9dce0015daab3",
   "/share.js": "0424e1f02f7d7a43",
@@ -179,6 +179,11 @@
   "/when-the-rains-fail/core.js": "96cb962f5ba3a058",
   "/when-the-rains-fail/guide.css": "1a97f23674e45d3e",
   "/when-the-rains-fail/guide.js": "4ff18f1792444973",
+  "/when-the-rains-fail/money-in-time/core.js": "50fa963938a0a7d0",
+  "/when-the-rains-fail/money-in-time/tool.css": "1550683b16c78412",
+  "/when-the-rains-fail/money-in-time/tool.js": "a2e15fcb7c64a36f",
+  "/when-the-rains-fail/money-in-time/view.js": "d5d3b0c8966709ba",
+  "/when-the-rains-fail/who-can-act/tool.js": "1268d9eaa64223ce",
   "/who-holds-it/holds.js": "eafbaab7f74734bb"
  }
 }

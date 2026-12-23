@@ -44,8 +44,8 @@
     else if (gAsk.length) { state = "ask"; next = gAsk[0]; }
     else if (cAsk.length) { state = "ask"; next = cAsk[0]; }
     else { state = "look"; next = rest.filter(function (x) { return x.s !== "documented" && x.s !== "na"; })[0] || null; }
-  // a problem the plan can't do without moves the choice; a gate alone never does
-    var turn = cBad.filter(function (x) { return x.c.to; })[0], lean = turn ? turn.c.to : gBad.length || cBad.length ? "wait" : state === "look" ? opt.id : null;
+  // a problem the plan can't do without moves the choice; a gate alone never does. "none": the problem says nothing for another choice
+    var none = function (x) { return x.c.to === "none"; }, turn = cBad.filter(function (x) { return x.c.to && !none(x); })[0], lean = turn ? turn.c.to : cBad.some(none) ? null : gBad.length || cBad.length ? "wait" : state === "look" ? opt.id : null;
     return {
       opt: opt.id, state: state, next: next, lean: lean, because: turn || gBad[0] || cBad[0] || null, items: L,
       settle: gBad.concat(by(both(gate, is("disputed"))), started ? gAsk : []), against: cBad, split: split,
@@ -94,7 +94,7 @@
   function plain(opt, v, W, D) {
     var line = function (x) { return "- " + x.c.q + " " + W.st[x.why === "gone" ? "gone" : x.s] + (x.note ? " (" + x.note + ")" : "") + (x.on ? ", " + x.on : ""); };
     var part = function (h, l) { return l.length ? ["", h].concat(l) : []; }, out = [W.note, opt.name + (D && D.today ? ", " + D.today : ""), W.not, "", W.states[v.state].h, W.states[v.state].p];
-    if (v.lean) out.push(W.lean.replace("{x}", opt.alts[v.lean] || opt.name));
+    if (v.lean) out.push(W.lean.replace("{x}", opt.alts[v.lean] || opt.name) + (v.lean === "less" ? " " + W.proof : "")); else if (v.state === "other") out.push(W.none);
     if (v.next) out = out.concat(["", W.nextH + ": " + v.next.c.q, W.needH + ": " + v.next.c.need, W.whoH + ": " + v.next.c.who]);
     out = out.concat(part(W.splitH, v.split.map(line)), part(W.badH, v.items.filter(function (x) { return x.s === "constraint"; }).map(line)), part(W.knownH, v.known.map(line)), part(W.openH, v.open.map(line)), part(W.naH, v.skipped.map(line)));
     return out.concat(["", W.wait]).join("\n");

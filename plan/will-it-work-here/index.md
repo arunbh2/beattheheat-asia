@@ -1085,6 +1085,7 @@ The same study notes research that sees seasonal work as a way to build savings,
 
 - Ready to go and look?[Prepare a short field visit](https://beattheheat.asia/plan/field-check/)
 - Working out who pays, and what comes back?[Follow a project through the Heat Finance Lab](https://beattheheat.asia/fund/heat-finance-lab/)
+- Know what is missing, but not whom to ask?[Find out who can act](https://beattheheat.asia/when-the-rains-fail/who-can-act/)
 
 ---
 Human edition: https://beattheheat.asia/plan/will-it-work-here/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

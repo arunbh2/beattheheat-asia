@@ -11037,7 +11037,7 @@ Public schemes that could cushion a household through a hot season, in 6 countri
 
 https://beattheheat.asia/growing/
 
-See what we are learning, what is changing, and how it connects to protection from extreme heat. This is a record of how the knowledge commons has changed, not a measure of protection achieved. 209 changes are recorded since 23 October 2026, 13 of them corrections or revised interpretations and 28 questions opened. "Why it matters" is Common Shade's reading; "What the source says" is quoted from the source.
+See what we are learning, what is changing, and how it connects to protection from extreme heat. This is a record of how the knowledge commons has changed, not a measure of protection achieved. 210 changes are recorded since 23 October 2026, 13 of them corrections or revised interpretations and 28 questions opened. "Why it matters" is Common Shade's reading; "What the source says" is quoted from the source.
 
 ### How the work behind the commons grew
 
@@ -11062,6 +11062,8 @@ Dated by the publication date of the work Common Shade draws on (1171 of 2004 wo
 - Tool improved: When the rains fail. Added 23 December 2026 · Underlying work: dates vary; each source shows its own. Why it matters (our reading): This follows a dry season from the sky to the soil, the feed store and a loan, and lets a reader rule drought out. Beside it are a year in the life of three made-up families and what public records can and can’t establish about places in eleven districts of Maharashtra. Places: India. Review: The words behind each study line and order were found in their sources. No farmer, village assembly or field worker has tried it yet.. Next: Follow one season https://beattheheat.asia/when-the-rains-fail/.
 
 - Tool improved: Will it work here?. Added 23 December 2026 · Underlying work: dates vary; each source shows its own. Why it matters (our reading): A repaired tank, a fodder bank, a women’s food business and a solar pump have each helped somewhere and stood unused somewhere else. This finds the question that could change the plan, keeps disagreement in view and sets a cheaper step beside each one. Places: India. Review: The words behind each study line were found in their sources. Nobody has used it in a real village meeting yet.. Next: Ask the first question https://beattheheat.asia/plan/will-it-work-here/.
+
+- Tool improved: Can the money reach the right people in time?. Added 23 December 2026 · Underlying work: dates vary; each source shows its own. Why it matters (our reading): Help that comes after the bill falls due can leave a family short even when the year adds up. One page follows a made-up family through two dry seasons, and the other asks, for four village plans, which part is missing and which office to ask. Places: India. Review: The words behind each rule were found in their sources. No family, committee or office has tried either page yet.. Next: Follow one late payment https://beattheheat.asia/when-the-rains-fail/money-in-time/.
 
 - Evidence added: What busier clinics say about a heat alert. Added 22 December 2026 · Underlying work: dates vary; each source shows its own. Why it matters (our reading): A 2026 study in San Diego County found slightly more emergency visits on days with a heat alert. It cannot say whether the heat did it or people acted on the message, and it now stands beside eight others. Places: South and Southeast Asia. People: Older people. Topics: Heat action plans. Review: Four passages found in the open full text; one hospital group, and an association only.. Next: Check a warning, link by link https://beattheheat.asia/plan/investment/warnings/#who-does-what-by-when.
 
@@ -14109,6 +14111,163 @@ It doesn’t decide who receives anything. That stays with the village assembly,
 - It gives no engineering design, feeding advice or view on a loan. Those belong with an engineer, a veterinary officer and an adviser the group trusts.
 
 
+## Can the money reach the right people in time?
+
+Enough money in the year can still be too little on the day the bill falls due. The family has ₹5,000. A bill of ₹12,000 is due on 10 April. ₹8,000 of milk and wage money comes on 5 May. The same money and the same bill leave ₹1,000 in both. Only the dates differ, and one of them leaves the family ₹7,000 short on the day. The family and every amount here are made up. Nothing on this page is advice to borrow, sell or wait, and it can’t tell anyone what they’re owed.
+
+Page: https://beattheheat.asia/when-the-rains-fail/money-in-time/
+Sheet: https://beattheheat.asia/print/money-by-the-month/
+
+It isn’t a measured loss, a return or a claim. It doesn’t say that heat or drought caused the difference: a price, an illness or a planned sale could be part of it.
+
+What the words mean:
+
+- Earned: Money for milk, crops or work, on the day it arrives. (in)
+- Help received: A payment that has reached the family. A smaller cost isn’t a payment. (in)
+- Promised: Said or approved, not yet received. Shown, never counted. (not counted)
+- An animal sold: Cash once. The milk stops, so it isn’t an improvement. (in, kept apart from earnings)
+- Borrowed: Money to give back. It fills a gap and isn’t income. (in, kept apart from earnings)
+- Loan paid back: The part that lowers what is owed. (out, not a cost)
+- Interest and charges: The price of borrowing, counted apart from the loan itself. (out, a cost)
+- Taken from or put into savings: The family’s own money, moved. (in or out, neither earned nor spent)
+- Living costs: What an ordinary month costs. (out)
+- Extra costs: Feed, water and seed beyond that. (out)
+- Money not earned: Less than an ordinary month. Already inside a smaller “Earned”. (not counted again)
+- Grown and eaten: Food from the family’s own field. (not cash)
+- Feed or goods received: A cost the family didn’t have. (not cash)
+- Hours: Time, in hours a month. Never turned into rupees. (not money)
+
+- Money at the end of a month: money at the start + everything in − everything out
+- Couldn’t be paid: how far the end of the month is below zero
+- Missing on the day: the bill − money in hand − money that came on or before that day; never below zero
+- Pressure on cash: less came in + more went out − anything counted twice
+- Not covered: pressure on cash − help that arrived in those months; never below zero
+
+- It’s built from one invented family. It doesn’t say what families in any place earn, owe or lose.
+- It doesn’t say what caused a shortfall. Drought, heat, a price or an illness can all be in the same figure.
+- It isn’t a debt check, a loan offer or a test for any scheme.
+- No family, bank or field worker has tried it yet.
+
+## Who can act?
+
+Which part is missing, who could provide it, and what would show that it arrived? The village and its amounts are made up. The rules come from public documents, mostly for Maharashtra, read on 23 December 2026. This page can’t say that anyone will be given money.
+
+Page: https://beattheheat.asia/when-the-rains-fail/who-can-act/
+Sheets: https://beattheheat.asia/print/who-can-act-meeting/ · https://beattheheat.asia/print/funding-register/ · https://beattheheat.asia/print/funding-note/
+
+### The tank fills, but the upper hamlet gets no water
+
+Nobody has agreed to look after the tank. That still doesn’t say why the upper hamlet goes dry: it could be the pipe, the path, whose turn it is, or something else. A pipe, a safer path or fair turns could each cost a different amount, or almost nothing. Pricing one now would be choosing it before looking.
+
+- Level: Gram Panchayat first. The tank’s owner may be another department.
+- Ask: The Gram Panchayat Secretary: who owns the tank, and who is named to look after it?
+- A task that office can do: Put the walk and the yearly upkeep in the village plan.
+- Who can start it: Any resident can ask for it to be taken up at the Gram Sabha. In a Scheduled Area the Gram Sabha approves the plan before work starts.
+- Paper to ask for: The six-monthly report of development spending, and the plan’s list of what the village already has.
+- The money can pay for: Digging out and carrying silt, at the order’s rates.
+- It doesn’t name: Pipes, paths or a caretaker. We found no line in the silt order for yearly upkeep.
+- Permission still missing: The Gram Panchayat resolution and the district committee’s approval.
+- If nobody answers: The Zilla Parishad looks at complaints about a Gram Panchayat’s work.
+
+What would change the plan: If water reaches the upper tap in full and people still go without, look at turns and access, not pipes. If nobody will pay for upkeep, leave the big repair until someone does. If the next year is dry too: The upkeep is due again, whether or not the tank fills. Ask who pays in a year with no crop.
+
+### The feed is paid for, but it arrives after the store is empty
+
+The poorest animal keepers may not get a share, and there are days with nothing in the store. The order is fully funded, and that doesn’t feed one animal before 25 May. Only feed counted in the store is counted. Feed on the road and feed on order wait for the day they arrive, and the money for them isn’t added as if it were more feed.
+
+- Level: The district. A committee under the Collector decides on fodder camps for groups of villages.
+- Ask: The tehsildar: is a camp planned near here, from what date, and may small keepers bring one or two animals?
+- A task that office can do: Pass on a request with the number of animals and the date the feed runs out.
+- Who can start it: The Gram Panchayat, a dairy or keepers’ group can put the request in writing. We found no form for a single family.
+- Paper to ask for: The committee’s decision, and the camp’s register of ear tags.
+- The money can pay for: A camp of 500 to 3,000 animals.
+- It doesn’t cover: A village’s own small store. The camp order isn’t a budget for one.
+- Permission still missing: A decision that names this group of villages.
+- When it’s paid: After the bills are checked, from tehsildar to Collector. We found no number of days.
+- If nobody answers: Drought work goes to the Collector on the state’s complaint portal.
+
+What would change the plan: If half the order can come by 10 May, there are no empty days. If the poorest keepers still get no share, more feed doesn’t settle it. If the next year is dry too: The store starts the next summer empty unless someone has paid to fill it. Buying feed twice isn’t a store that lasts.
+
+### The order makes a profit, and there’s no cash to fill it
+
+The women don’t agree about the hours. The minutes record both views, and a good margin doesn’t settle that. An order isn’t a delivery, a delivery isn’t a bill, and a bill isn’t a payment. The payment comes two months after the goods leave.
+
+- Level: The village organisation of women’s groups, then the block office of UMED, the state livelihoods mission.
+- Ask: UMED’s block staff: has our group had its revolving fund, and what are the terms of repayment?
+- A task that office can do: Go with the group to the bank, through the Bank Sakhi.
+- Who can start it: The group, at a meeting where nobody is pressed to agree. A woman can say no and stay a member.
+- Paper to ask for: The group’s minutes with both views, the buyer’s order with a payment date, and who can draw from the account.
+- The money can pay for: Lending inside the group. The larger sum is paid back.
+- It isn’t: Pay for the women’s hours, or money for one member to keep.
+- Permission still missing: Food business registration, whatever the size.
+- A route to treat with care: The national small food business subsidy was reported to end on 30 September 2026. We couldn’t confirm what replaced it, so it isn’t offered here.
+- If nobody answers: The state portal gives a token number, and 21 days.
+
+What would change the plan: If the buyer pays half on delivery, most of the wait goes. If the women who’d do the work still say the hours are too many, the order is too big at any price. If the next year is dry too: Vegetables cost more and water is short. Ask what the group could make in a dry year, and whether anyone would buy it.
+
+### The pump is free, and the well is still low
+
+The well already falls each summer. A subsidy pays for a pump. It doesn’t put water in the well or settle who may draw it. With the pump fully paid for, the family or group still has to find the running cost and the repair money. And the answer about water hasn’t moved.
+
+- Level: The state electricity company runs the pump scheme. Groundwater is a separate office.
+- Ask: The groundwater survey office: what is the official class of this area, and what has this well done in summer?
+- A task that office can do: Give the certificate that is needed where groundwater is already overdrawn.
+- Who can start it: The person on the land record. Everyone who shares the land agrees in writing.
+- Paper to ask for: The scheme’s letter with the owner’s share, and the repair guarantee in writing.
+- The money can pay for: The pump, less one-tenth or one-twentieth of its cost.
+- It doesn’t allow: Drawing from the reservoirs of water conservation works.
+- It doesn’t say: Who pays for repairs after year five.
+- A route to treat with care: The national programme was reported to have stopped taking applications in March 2026. Ask for any new offer in writing.
+- We couldn’t open: The page with the state’s groundwater law. Ask the survey office for the rule in force.
+- If nobody answers: The state portal gives a token number, and 21 days.
+
+What would change the plan: If the well holds through two summers of measuring and the neighbours agree a limit, ask again. A bigger subsidy changes nothing about water. If the next year is dry too: A well that has had two dry years gives the least water just when the pump is wanted most. Decide now who stops first.
+
+### When two funds can’t simply be added
+
+So the machine digging and the hand work can’t go into one bill and be split later. Before work starts, write down which fund pays for which part, and ask the Programme Officer and the district committee to confirm it in writing. We found no document that settles it for one tank.
+
+### The documents behind this
+
+- The state’s silt-removal order pays a set rate per cubic metre for the machine and its fuel, and helps farmers who qualify with the cost of carrying the silt to their fields. About: Maharashtra. Limit: It pays for digging and carrying silt. It isn’t a budget for pipes, paths or a caretaker. (Soil and Water Conservation Department, Government of Maharashtra, 2026: https://gr.maharashtra.gov.in/Site/Upload/Government%20Resolutions/Marathi/202612071701439926.pdf)
+- The same order lets its money be combined with other funds, and names company giving and the rural jobs programme among them. About: Maharashtra. Limit: Being allowed to combine isn’t money received. The order asks the district committee to approve such work. (Soil and Water Conservation Department, Government of Maharashtra, 2026: https://gr.maharashtra.gov.in/Site/Upload/Government%20Resolutions/Marathi/202612071701439926.pdf)
+- Before digging, the order asks for a Gram Panchayat resolution and the district committee’s approval. The work, its measurements and photographs then go onto a state app. About: Maharashtra. Limit: These records show that silt was removed. They don’t show who can reach the water afterwards. (Soil and Water Conservation Department, Government of Maharashtra, 2026: https://gr.maharashtra.gov.in/Site/Upload/Government%20Resolutions/Marathi/202612071701439926.pdf)
+- For work it pays for, the rural jobs law bars contractors and asks for hand labour as far as practicable. Where another scheme pays for a part of the same work, that part can follow the other scheme’s rules. About: India. Limit: The bill as introduced in 2025, not the Act as passed. Ask the Programme Officer for the rule in force. (Parliament of India, copy held by PRS Legislative Research, 2025: https://prsindia.org/files/bills_acts/bills_parliament/2025/Viksit_Bharat%E2%80%93Guarantee_for_Rozgar_and_Ajeevika_Mission_(Gramin)_VB%E2%80%93G_RAM_G_Bill,2025.pdf)
+- Every rural household whose adults volunteer for unskilled work can ask for up to 125 days of paid work a year. If none comes within 15 days, an unemployment allowance is due. About: India. Limit: A right in law. It doesn’t show that work opened in one village, or that wages came on time. (Ministry of Rural Development, Government of India (through the Press Information Bureau), 2026: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/may/doc2026511867701.pdf)
+- Every work under that law starts from the Gram Panchayat’s plan, approved by the Gram Sabha. About: India. Limit: A place in the plan isn’t a sanction, and a sanction isn’t a payment. (Ministry of Rural Development, Government of India (through the Press Information Bureau), 2026: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/may/doc2026511867701.pdf)
+- The plan begins with a list of what the village already has, so the same thing isn’t paid for twice. About: India. Limit: How complete that list is in one village has to be checked there. (Press Information Bureau, Government of India, 2026: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/oct/doc_10251_20261024_11590101.pdf)
+- The Gram Panchayat places a report of its development spending before the Gram Sabha every six months, and shows it on the notice board. About: Maharashtra. Limit: What the law asks for. Whether it happens is a question for the village. (Government of Maharashtra, 2025: https://cdnbbsr.s3waas.gov.in/s3b427426b8acd2c2e53827970f2c2f526/uploads/2025/08/20250820872671990.pdf)
+- Digging, cleaning and looking after ponds for animals’ water is on the list of subjects a Gram Panchayat can take up. About: Maharashtra. Limit: A power, not a budget. A tank may belong to another department. (Government of Maharashtra, 2025: https://cdnbbsr.s3waas.gov.in/s3b427426b8acd2c2e53827970f2c2f526/uploads/2025/08/20250820872671990.pdf)
+- In a Scheduled Area, the Gram Sabha approves the panchayat’s plans before work starts, and certifies how the money was used. About: Scheduled Areas of Maharashtra only. Limit: It applies only in Scheduled Areas. Attendance at a meeting isn’t consent. (Government of Maharashtra, 2025: https://cdnbbsr.s3waas.gov.in/s3b427426b8acd2c2e53827970f2c2f526/uploads/2025/08/20250820872671990.pdf)
+- The Secretary and the Sarpanch are jointly responsible for keeping the village fund safe. About: Maharashtra. Limit: It says who answers for the fund, not how much is in it. (Government of Maharashtra, 2025: https://cdnbbsr.s3waas.gov.in/s3b427426b8acd2c2e53827970f2c2f526/uploads/2025/08/20250820872671990.pdf)
+- A fodder camp is decided for a group of villages by a district committee under the Collector, which looks at the animals, the fodder there and how long it will last. A camp holds 500 to 3,000 animals, each with an ear tag on the national register. About: Maharashtra, 2026-27 drought. Limit: The order allows camps. It doesn’t show that one is open nearby. It asks for a review before 30 June 2027. (Relief and Rehabilitation, Government of Maharashtra, 2026: https://gr.maharashtra.gov.in/Site/Upload/Government%20Resolutions/Marathi/202612012029232641.pdf)
+- Camp bills go from the tehsildar to the sub-divisional officer to the Collector, and are checked against what visiting officers recorded. About: Maharashtra, 2026-27 drought. Limit: The person running a camp spends first and is paid afterwards. The order gives no number of days for payment that we could find. (Relief and Rehabilitation, Government of Maharashtra, 2026: https://gr.maharashtra.gov.in/Site/Upload/Government%20Resolutions/Marathi/202612012029232641.pdf)
+- For its own drought purchases the state set top prices of ₹12 a kilo for dry fodder and ₹8 a kilo for silage, before transport, with limits on moisture and mould poison. About: Maharashtra, 2026-27 drought. Limit: What the government will pay. It isn’t the price in the market, or a promise to sell at that price. (Agriculture and Animal Husbandry Department, Government of Maharashtra, 2026: https://gr.maharashtra.gov.in/Site/Upload/Government%20Resolutions/Marathi/202610301028379145.pdf)
+- Fodder can be grown through the rural jobs programme, on a family’s field or on shared land, a news report says. The same land can’t be approved for it twice under that programme. About: Maharashtra. Limit: A news report of a state decision. Ask for the order itself. (Free Press Journal, 2026: https://www.freepressjournal.in/mumbai/maharashtra-turns-to-mgnregs-to-tackle-fodder-shortage-seven-more-crops-added-under-vb-g-ram-g)
+- One state programme pays back ₹3 a kilo of silage in 19 districts, a trade report says, after the buyer shows proof of purchase. About: 19 districts in Marathwada and Vidarbha. Limit: A trade report. The buyer needs the full price first, and most of it isn’t returned. (DairyNews.today, 2026: https://dairynews.today/global/news/maharashtra_launches_silage_subsidy_scheme_for_drought_hit_dairy_farmers_3707693.html)
+- The state livelihoods mission describes a revolving fund of ₹30,000 after a women’s group has met for three months, and ₹60,000 after six months against a small plan. About: Maharashtra. Limit: It goes to a group to lend among its members, and the larger sum is repaid. It isn’t income for one woman. (Maharashtra State Rural Livelihoods Mission (UMED), 2026: https://www.umed.in/financial_inclusion_en.php)
+- At the bank branch, a woman worker known as a Bank Sakhi helps groups that ask for a loan. About: Maharashtra. Limit: A loan is money to pay back. We don’t say whether to borrow. (Maharashtra State Rural Livelihoods Mission (UMED), 2026: https://www.umed.in/financial_inclusion_en.php)
+- Even a very small food business has to register with the food safety authority. About: India. Limit: The copy read is from 2017. Ask the district food safety office what applies now, and what it costs. (Food Safety and Standards Authority of India, 2017: https://www.fssai.gov.in/upload/uploadfiles/files/Compendium_Licensing_Regulations.pdf)
+- A state scheme gives a solar pump for one-tenth of its cost, or one-twentieth for farmers from Scheduled Castes and Scheduled Tribes, with a five-year repair guarantee. About: Maharashtra. Limit: It doesn’t say who pays for repairs after year five. (Maharashtra State Electricity Distribution Company, 2026: https://portal.mahadiscom.in/solar_MTSKPY/scheme_info.php)
+- These pumps can’t draw from the reservoirs of water conservation works, and the farmer needs a sure source of water. About: Maharashtra. Limit: It says what the scheme allows. It doesn’t measure the water in one well. (Maharashtra State Electricity Distribution Company, 2026: https://portal.mahadiscom.in/solar_MTSKPY/scheme_info.php)
+- The scheme page names farmers who haven’t already had a pump under three earlier state schemes. About: Maharashtra. Limit: A rule of one scheme. Having had a different kind of help before isn’t a reason to be refused by others. (Maharashtra State Electricity Distribution Company, 2026: https://portal.mahadiscom.in/solar_MTSKPY/scheme_info.php)
+- Anyone who shares the land has to agree in writing. Where groundwater is already overdrawn, a certificate from the groundwater survey department is needed too. About: Maharashtra. Limit: A tenant or a woman whose name isn’t on the land record may not be able to apply. (Maharashtra State Electricity Distribution Company, 2026: https://www.mahadiscom.in/solar_MTSKPY/faq.php)
+- The national solar pump programme stopped taking new applications in March 2026, a farm information site says, and its next phase hadn’t been approved by early November. About: India. Limit: Not an official notice. Treat an offer of a new national subsidy as unconfirmed until the state agency says so in writing. (KrishiCenter, 2026: https://krishicenter.com/2026/11/07/pm-kusum-after-march-2026-phase/)
+- Banks have been told to reschedule crop loans in drought areas where the farmer agrees. By 21 December 2026, 54 accounts had been changed since June, a report of a reply in Parliament says. About: Maharashtra. Limit: Rescheduling moves the date. The debt is still owed, and interest can add to it. (ChiniMandi, 2026: https://www.chinimandi.com/banks-told-to-restructure-crop-loans-extend-fresh-credit-in-316-drought-hit-maharashtra-talukas-sitharaman-in-lok-sabha/)
+- A Krishi Vigyan Kendra tests farm methods in local fields, trains people and can supply seed and planting material. About: India. Limit: It advises and shows. It doesn’t approve a village’s money. (Press Information Bureau, Government of India, 2016: https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=146917)
+- A complaint on the state’s portal gets a token number. If it isn’t settled in 21 days, the person can go to the nodal officer. About: Maharashtra. Limit: For complaints about public offices. It isn’t a safe place to report abuse or a threat. (Government of Maharashtra, 2026: https://grievances.maharashtra.gov.in/en)
+- On that portal, drought work and job-scheme wages go to the Collector. The work of a Gram Panchayat goes to the Zilla Parishad. About: Maharashtra. Limit: A sorting guide written some years ago. Offices may have changed. (Government of Maharashtra, 2016: https://grievances.maharashtra.gov.in/uploads/files/Precaution_English.pdf)
+
+### What this page can’t do
+
+- It doesn’t know your village, your taluka or your case, and names no local officer.
+- It can’t say who will be given help. Fitting a rule isn’t being chosen.
+- Two of the rules come from news reports and one from a bill before it became law. Ask for the document itself.
+- Three Maharashtra drought orders, of 22 and 29 September and 4 October 2026, haven’t been found. We don’t guess what they say.
+- A state rule doesn’t show what happens in one taluka.
+- No committee or office has tried this page yet.
+
+
 
 ## Heat Taxonomy - A shared language for heat (working edition)
 
@@ -14565,28 +14724,43 @@ Read on: [Where will the water and shade come from?](https://beattheheat.asia/ci
 
 ### Act
 
-Read on: [Will it work here?](https://beattheheat.asia/plan/will-it-work-here/), [What is changing for you?](https://beattheheat.asia/what-is-changing/)
+Read on: [Will it work here?](https://beattheheat.asia/plan/will-it-work-here/), [What is changing for you?](https://beattheheat.asia/what-is-changing/), [Can the money reach the right people in time?](https://beattheheat.asia/when-the-rains-fail/money-in-time/), [Who can act?](https://beattheheat.asia/when-the-rains-fail/who-can-act/)
 
 - [1990 Suwa Seriya](https://www.1990.lk/): Report or briefing, 1990 Suwa Seriya Foundation, Sri Lanka, 2026
+- [Aaple Sarkar grievance redressal portal](https://grievances.maharashtra.gov.in/en): Report or briefing, Government of Maharashtra, 2026
+- [Banks told to restructure crop loans, extend fresh credit in 316 drought-hit Maharashtra talukas](https://www.chinimandi.com/banks-told-to-restructure-crop-loans-extend-fresh-credit-in-316-drought-hit-maharashtra-talukas-sitharaman-in-lok-sabha/): Policy, plan or guidance, ChiniMandi, 2026
+- [Base prices and quality of dry fodder and silage in the 2026-27 drought (order of 30 October 2026, in Marathi)](https://gr.maharashtra.gov.in/Site/Upload/Government%20Resolutions/Marathi/202610301028379145.pdf): Report or briefing, Agriculture and Animal Husbandry Department, Government of Maharashtra, 2026
 - [Climate change, heat and health (fact sheet)](https://www.who.int/news-room/fact-sheets/detail/climate-change-heat-and-health): Policy, plan or guidance, World Health Organization, 2026
 - [Effect of climate change on milk production and yield of buffalo, indigenous cattle and crossbred cattle in Haryana, India](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13578687/fullTextXML): Study, Scientific Reports, 2026
 - [Emergency medical services](https://www.scdf.gov.sg/home/about-scdf/emergency-medical-services): Report or briefing, Singapore Civil Defence Force, 2026
 - [Extreme heat impacts on urban informal settlements and the rural handloom sector in Sri Lanka](https://knowledge.slycantrust.org/post/extreme-heat-impacts-on-urban-informal-settlements-and-the-rural-handloom-sector-in-sri-lanka): Report or briefing, SLYCAN Trust, 2026
+- [Financial inclusion](https://www.umed.in/financial_inclusion_en.php): Policy, plan or guidance, Maharashtra State Rural Livelihoods Mission (UMED), 2026
 - [Getting help in Bangladesh](https://www.gov.uk/foreign-travel-advice/bangladesh/getting-help): Report or briefing, GOV.UK travel advice, 2026
 - [Getting help in India](https://www.gov.uk/foreign-travel-advice/india/getting-help): Report or briefing, GOV.UK travel advice, 2026
 - [Getting help in Nepal](https://www.gov.uk/foreign-travel-advice/nepal/getting-help): Report or briefing, GOV.UK travel advice, 2026
 - [Getting help in Thailand](https://www.gov.uk/foreign-travel-advice/thailand/getting-help): Report or briefing, GOV.UK travel advice, 2026
 - [Getting help in the Philippines](https://www.gov.uk/foreign-travel-advice/philippines/getting-help): Report or briefing, GOV.UK travel advice, 2026
 - [Losing Sleep, Gaining Weight? Young Bangladeshi Adults' Perceptions of Sleep, Eating and Body Weight: A Qualitative Study](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13674411/fullTextXML): Report or briefing, Health Expectations, 2026
+- [Magel Tyala Saur Krushi Pump Yojana: frequently asked questions](https://www.mahadiscom.in/solar_MTSKPY/faq.php): Report or briefing, Maharashtra State Electricity Distribution Company, 2026
+- [Magel Tyala Saur Krushi Pump Yojana: scheme information](https://portal.mahadiscom.in/solar_MTSKPY/scheme_info.php): Report or briefing, Maharashtra State Electricity Distribution Company, 2026
+- [Maharashtra launches silage subsidy scheme for drought-hit dairy farmers](https://dairynews.today/global/news/maharashtra_launches_silage_subsidy_scheme_for_drought_hit_dairy_farmers_3707693.html): News or commentary, DairyNews.today, 2026
+- [Maharashtra turns to MGNREGS to tackle fodder shortage; seven more crops added under VB-G RAM G](https://www.freepressjournal.in/mumbai/maharashtra-turns-to-mgnregs-to-tackle-fodder-shortage-seven-more-crops-added-under-vb-g-ram-g): Study, Free Press Journal, 2026
 - [New study sheds light on indoor night-time heat retention in Indian homes](https://www.downtoearth.org.in/climate-change/new-study-sheds-light-on-indoor-nighttime-heat-retention-in-indian-homes): News or commentary, Down To Earth, 2026
 - [No escaping the heat: Health and economic impacts of heat stress on informal workers in urban Bangladesh](https://www.iied.org/sites/default/files/pdfs/2026-08/22755iied.pdf): Report or briefing, IIED, 2026
+- [PM-KUSUM after March 2026: what phase 1 delivered, and what farmers should do](https://krishicenter.com/2026/11/07/pm-kusum-after-march-2026-phase/): Report or briefing, KrishiCenter, 2026
+- [Procedure for fodder camps in the 2026-27 drought (order of 1 December 2026, in Marathi)](https://gr.maharashtra.gov.in/Site/Upload/Government%20Resolutions/Marathi/202612012029232641.pdf): Report or briefing, Relief and Rehabilitation, Government of Maharashtra, 2026
 - [Real-time contingency measures for coping with agricultural drought in semi-arid vertisols of southern Tamil Nadu, India](https://horizonepublishing.com/journals/index.php/PST/article/download/11049/12808): Report or briefing, Plant Science Today, 2026
+- [Silt-free dam, silt-rich farm, and stream deepening: changes to rates and procedure (order of 7 December 2026, in Marathi)](https://gr.maharashtra.gov.in/Site/Upload/Government%20Resolutions/Marathi/202612071701439926.pdf): Report or briefing, Soil and Water Conservation Department, Government of Maharashtra, 2026
 - [Sociocultural and indigenous practices of rural India in adapting to heat stress: an exploratory descriptive qualitative study](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13329950/fullTextXML): Report or briefing, International Health (Oxford University Press), 2026
 - [Van Dhan Vikas Kendras (VDVKs) on Tribal Women Entrepreneurship and Empowerment in Alluri Sita Rama Raju District of Andhra Pradesh](https://ojs.pphouse.org/index.php/IJBSM/article/download/6826/3845): Study, International Journal of Bio-resource and Stress Management, 2026
+- [Viksit Bharat - G RAM G Act: frequently asked questions (11 May 2026)](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/may/doc2026511867701.pdf): Law, regulation or standard, Ministry of Rural Development, Government of India (through the Press Information Bureau), 2026
+- [Viksit Gram Panchayat Plans (backgrounder, 24 October 2026)](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/oct/doc_10251_20261024_11590101.pdf): Report or briefing, Press Information Bureau, Government of India, 2026
 - [Comparative Analysis of Constraints Faced by Solar Water Pump Adopters and Non Adopters in Haryana and Rajasthan, India](https://journalajaees.com/index.php/AJAEES/article/download/2793/5824): Study, Asian Journal of Agricultural Extension, Economics and Sociology, 2025
 - [Empowering Women through CIFT Solar-Electric Backup Fish Dryers](https://epubs.icar.org.in/index.php/FT/article/download/145308/61637): Report or briefing, Fishery Technology, 2025
 - [Is cold storage a viable climate adaptation strategy for produce vendors in India?](https://aae.wisc.edu/2025/11/21/is-cold-storage-a-viable-climate-adaptation-strategy-for-produce-vendors-in-india/): Policy, plan or guidance, University of Wisconsin-Madison, 2025
+- [The Maharashtra Village Panchayats Act (III of 1959), text as modified up to 4 April 2025](https://cdnbbsr.s3waas.gov.in/s3b427426b8acd2c2e53827970f2c2f526/uploads/2025/08/20250820872671990.pdf): Law, regulation or standard, Government of Maharashtra, 2025
 - [Threshold effects of extreme heat on schooling and child labor in rural Bangladesh](https://cgspace.cgiar.org/server/api/core/items/6a2cb051-0fca-4a3c-ad1f-105612d893ec): Report or briefing, CGIAR, 2025
+- [Viksit Bharat - Guarantee for Rozgar and Ajeevika Mission (Gramin) Bill, 2025, as introduced (Bill No. 197 of 2025)](https://prsindia.org/files/bills_acts/bills_parliament/2025/Viksit_Bharat%E2%80%93Guarantee_for_Rozgar_and_Ajeevika_Mission_(Gramin)_VB%E2%80%93G_RAM_G_Bill,2025.pdf): Law, regulation or standard, Parliament of India, copy held by PRS Legislative Research, 2025
 
 
 ## Three ADB documents on extreme heat, and five institutions' heat work

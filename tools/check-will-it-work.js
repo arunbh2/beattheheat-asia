@@ -15,7 +15,7 @@ T.OPTIONS.forEach(o => {
   // each gate: a problem, a disagreement or silence keeps it from a closer look, whatever else is good
   gates.forEach(c => { ok(v(but(o, c.id, no)).state === "hold" && v(but(o, c.id, no)).next.id === c.id, `${N}/${c.id}: a problem with ${c.gate} is outweighed by good answers`); ok(v(but(o, c.id, split)).state === "split", `${N}/${c.id}: a disagreement about ${c.gate} doesn't show`); const a = good(o); delete a[c.id]; ok(v(a).state === "ask" && v(a).next.id === c.id, `${N}/${c.id}: not knowing is read as yes or no`); });
   // what it can't work without: a problem moves the choice; put right, the choice comes back
-  cores.forEach(c => { const x = v(but(o, c.id, no)); ok(x.state === "other" && x.next.id === c.id && x.lean === (c.to || "wait") && x.lean !== N, `${N}/${c.id}: a documented problem doesn't move the choice`); ok(v(but(o, c.id, yes)).lean === N, `${N}/${c.id}: once put right, the choice doesn't come back`); const a = good(o); delete a[c.id]; ok(v(a).state === "ask" && v(a).lean === null, `${N}/${c.id}: not knowing counts as a no`); });
+  cores.forEach(c => { const x = v(but(o, c.id, no)); ok(x.state === "other" && x.next.id === c.id && x.lean === (c.to === "none" ? null : c.to || "wait") && x.lean !== N, `${N}/${c.id}: a documented problem doesn't move the choice`); ok(v(but(o, c.id, yes)).lean === N, `${N}/${c.id}: once put right, the choice doesn't come back`); const a = good(o); delete a[c.id]; ok(v(a).state === "ask" && v(a).lean === null, `${N}/${c.id}: not knowing counts as a no`); });
   ok(v(Object.assign(but(o, cores[0].id, no), { [gates[0].id]: no })).state === "hold", `${N}: a gate doesn't come before the rest`);
   soft.forEach(c => { ok(v(but(o, c.id, no)).state === "look" && v(but(o, c.id, no)).risks.some(r => r.id === c.id), `${N}/${c.id}: a risk blocks everything, or disappears`); ok(v(but(o, c.id, split)).split.length === 1, `${N}/${c.id}: a disagreement about a smaller point is dropped`); });
   // two people see it differently: a favourable count never settles it
@@ -34,6 +34,13 @@ T.OPTIONS.forEach(o => {
   ok(["other", "hold", "split", "ask"].includes(v(o.ex).state), `${N}: the made-up example ends in a yes`);
 });
 ok(T.OPTIONS.some(o => C.view(o, o.ex, ctx).state === "split") && T.OPTIONS.some(o => Object.values(o.ex).some(a => a.s === "disputed")), "no example shows people disagreeing");
+
+// a problem with one plan is never proof of another: a tank nobody looks after says nothing about a broken pipe, so none of the three is put forward until someone finds what keeps people from the water
+{ const o = T.OPTIONS[0], v = (a, x) => C.view(o, a, Object.assign({}, ctx, x)), said = a => C.plain(o, v(a), T.NOTE, ctx), pipe = o.alts.less, e = v(o.ex);
+  ok(e.state === "other" && e.next.id === "care" && e.lean === null, "tank: nobody pays for upkeep, and the made-up village is sent to mend a pipe nobody has looked at"); ok(!said(o.ex).includes(pipe) && said(o.ex).includes(T.NOTE.none), "tank: the note names an unproven repair, or doesn't say that nothing has enough behind it");
+  ["care", "again"].forEach(id => ok(v(but(o, id, no), { second: true }).lean === null, `tank/${id}: a problem with upkeep or a second dry year is read as a broken pipe`)); ok(v(good(o), { away: true }).lean === null, "tank: nobody left to look after it is read as a broken pipe");
+  ok(v(Object.assign(but(o, "care", no), { limit: no })).lean === "less" && said(Object.assign({}, o.ex, { limit: no })).includes(pipe), "tank: when people have seen that the pipe, path or turns are what stops them, that isn't put forward"); }
+T.OPTIONS.forEach(o => { const a = but(o, o.checks[0].id, no), t = C.plain(o, C.view(o, a, ctx), T.NOTE, ctx); ok(t.includes(T.NOTE.proof), `${o.id}: another choice is named without saying it hasn't been shown to work`); });
 
 // ---- dates, reasons, odd input ----
 { const c = { id: "x", fresh: 6 }, r = (a, t = DAY) => C.read(c, a, t); ok(r({ s: "documented", on: "2026-05-01" }).why === "gone" && r({ s: "documented", on: "2026-07-01" }).s === "documented", "something seen long ago still counts, or something recent doesn't"); ok(r({ s: "documented", on: "2027-01-05" }).why === "date" && r({ s: "documented", on: "2026-02-30" }).why === "date", "a date that can't be right counts"); ok(r({ s: "constraint", on: "2020-01-01" }).s === "constraint", "an old problem is dropped without anyone looking again");

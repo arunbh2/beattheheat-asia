@@ -40,6 +40,7 @@ function crumbs(pathname, title) {
   let acc = "/";
   parts.forEach((p, i) => { acc += p + "/"; const last = i === parts.length - 1;
     if (g && acc === g.hub) return;
+    if (!last && !require("./nav-data.js").shows(acc)) return;   // a parent page that is switched off is not linked
     out.push([acc, last ? (NAMES[acc] || title) : (NAMES[acc] || p.replace(/-/g, " ").replace(/^./, c => c.toUpperCase()))]); });
   return out;
 }
@@ -766,4 +767,4 @@ $$("[data-csn-copy]").forEach(function(b){b.addEventListener("click",function(){
 // the header script's comments stay in this file for maintainers and are left out of every page (about 3 KB each);
 // each one sits on lines of its own, so removing whole comment lines cannot touch the code around them
 const stripComments = t => t.replace(/^[ \t]*\/\*[\s\S]*?\*\/[ \t]*\n?/gm, "");
-module.exports = { PIN_JS, SHARE_BUTTON, GROUPS, PATHS, NAMES, TEXT, MENU, header, footer, ending, pathCards, CSS, JS: stripComments(js()), esc, groupOf, openSnapshot, spotValid, browse, allN, countOf };
+module.exports = { PIN_JS, SHARE_BUTTON, GROUPS, PATHS, NAMES, TEXT, MENU, header, crumbs, footer, ending, pathCards, CSS, JS: stripComments(js()), esc, groupOf, openSnapshot, spotValid, browse, allN, countOf };

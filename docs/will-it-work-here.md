@@ -24,6 +24,7 @@
 - Each finding is shown in full once: under its plan, or on the drought guide's own page (`GUIDE` in the builder). Page weight depends on this.
 - Safety, permission, exclusion and harm come first. While one is open, nothing reads as ready.
 - A documented contradiction outweighs favourable answers on lesser points. Not known is never read as no.
+- A problem with one plan is never proof of another. `to: "none"` marks a problem that says nothing for the other choices (nobody to look after the tank isn't a broken pipe); the page then says none of the three has enough behind it. When it names the cheaper step, that is followed by "Nobody has shown that it would work."
 - No score, percentage, rank or certificate. "Doesn't apply" counts only with a reason.
 - A turned-down reading takes away everything that rested on it alone. What people saw stays.
 - An official condition shows as official only while its source passes `found()`. If not, the check stays as a planning question.
@@ -35,6 +36,8 @@
 Set `data/site/will-it-work-here.json` to `{ "on": false }` and rebuild. The page, its two sheets, the menu row, the links to it, the lines on the five solution pages and the dry-season questions go; What is changing? returns to rules 1.0.0. When the rains fail stays as it was, including the held groundwater figures, because that is a rights question and not part of this feature. To rehearse without editing the file, set `CS_WORK_OFF=1`.
 
 ## Checks
+
+The four made-up examples are also used by Who can act? (`docs/money-in-time.md`), whose build stops if their limiting answers change.
 
 `tools/check-will-it-work.js` (fast), `tools/check-will-it-work-ui.js` (browser; `ENGINE=firefox` or `webkit` where installed), and the dry-season cases in `tools/check-what-is-changing.js`.
 

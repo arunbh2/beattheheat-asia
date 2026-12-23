@@ -3,7 +3,7 @@ Address: https://beattheheat.asia/growing/
 Updated: 2026-12-23
 Licence: CC BY 4.0
 
-> See what we are learning, what is changing, and how it connects to protection from extreme heat. 209 changes recorded since 23 October 2026, with what it took to add each one.
+> See what we are learning, what is changing, and how it connects to protection from extreme heat. 210 changes recorded since 23 October 2026, with what it took to add each one.
 
 News and evidence
 
@@ -11,7 +11,7 @@ News and evidence
 
 See what we are learning, what is changing, and how it connects to protection from extreme heat.
 
-209 changes recorded since 23 October 2026: 13 corrections or revised interpretations, 16 connections documented and 28 questions opened. Beneath them, 1,171 works the commons draws on carry a publication date, and 808 are still being dated.
+210 changes recorded since 23 October 2026: 13 corrections or revised interpretations, 16 connections documented and 28 questions opened. Beneath them, 1,171 works the commons draws on carry a publication date, and 808 are still being dated.
 
 This is a record of how the knowledge on Common Shade changes. Growth here means more is known and connected; it never means people protected, partnerships formed or impact delivered.
 
@@ -101,6 +101,23 @@ ReviewThe words behind each study line were found in their sources. Nobody has u
 [Who is missing? A community review](https://beattheheat.asia/print/community-inclusion-review/)
 
 Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Will%20it%20work%20here%3F&ref=g-will-it-work-here#way-share)
+
+Tool improved · Practical measures
+
+### Can the money reach the right people in time?
+
+Added 23 December 2026 · Underlying work: dates vary; each source shows its own
+
+Why it matters our readingHelp that comes after the bill falls due can leave a family short even when the year adds up. One page follows a made-up family through two dry seasons, and the other asks, for four village plans, which part is missing and which office to ask.
+
+- India
+
+ReviewThe words behind each rule were found in their sources. No family, committee or office has tried either page yet..
+
+[Follow one late payment](https://beattheheat.asia/when-the-rains-fail/money-in-time/)
+[Who can act?](https://beattheheat.asia/when-the-rains-fail/who-can-act/)[Register: who pays for which part](https://beattheheat.asia/print/funding-register/)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Can%20the%20money%20reach%20the%20right%20people%20in%20time%3F&ref=g-money-in-time#way-share)
 
 Evidence added · Evidence
 
