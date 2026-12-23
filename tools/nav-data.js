@@ -5,6 +5,7 @@
 //   shows(url)       false only for an address that belongs to a page that is off
 //   entries(list)    data/site/growth.json entries without the ones that announce a page that is off
 //   building(url)    true for a page this build writes later (switched on again, it isn't on disk yet)
+//   sweep()          takes the pages of a switched-off page away before anything counts or lists them (first step of the build)
 "use strict";
 const fs = require("fs"), path = require("path"), ROOT = path.join(__dirname, "..");
 // env lets a check read the switched-off site without touching the file
@@ -20,4 +21,6 @@ function nav() {
   N.groups.forEach(g => { g.items = g.items.filter(r => shows(r[0])); });
   return N;
 }
-module.exports = Object.assign(nav, { on, shows, SWITCHES, URLS: get("what-is-changing").urls, urls: id => get(id).urls, entries: l => l.filter(e => !(e.action && !shows(e.action[1]))), building: u => !!owner(u) && shows(u) });
+const sweep = () => SWITCHES.filter(s => !on(s.id)).forEach(s => s.urls.slice().reverse().forEach(u => { const d = path.join(ROOT, u);
+  ["index.html", "index.md"].forEach(f => fs.rmSync(path.join(d, f), { force: true })); if (fs.existsSync(d) && !fs.readdirSync(d).length) fs.rmdirSync(d); }));
+module.exports = Object.assign(nav, { on, shows, sweep, SWITCHES, URLS: get("what-is-changing").urls, urls: id => get(id).urls, entries: l => l.filter(e => !(e.action && !shows(e.action[1]))), building: u => !!owner(u) && shows(u) });
