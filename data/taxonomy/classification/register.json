@@ -3472,6 +3472,26 @@
    "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
   },
   {
+   "file": "data/inbox/2026-12-rains-fail/README.md",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-rains-fail/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-rains-fail/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-rains-fail/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
    "file": "data/inbox/2026-12-research-ecosystem-2/_excerpts.json",
    "disposition": "excluded",
    "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
@@ -3942,6 +3962,11 @@
    "reason": "national money map and documentation: read on the country pages; a later collection"
   },
   {
+   "file": "data/rains-fail/maharashtra.json",
+   "disposition": "excluded",
+   "reason": "a register of places and the orders that name them: read on /when-the-rains-fail/maharashtra/; administrative records, not heat measures"
+  },
+  {
    "file": "data/reports/2026-10.md",
    "disposition": "excluded",
    "reason": "corpus index, monthly report, scenario or empty partner slots: not heat records (the AIDMI index is read on its own page)"
@@ -4243,6 +4268,11 @@
   },
   {
    "file": "data/site/what-is-changing.json",
+   "disposition": "excluded",
+   "reason": "site configuration, menus, counts, share words, growth log or page records"
+  },
+  {
+   "file": "data/site/when-the-rains-fail.json",
    "disposition": "excluded",
    "reason": "site configuration, menus, counts, share words, growth log or page records"
   },

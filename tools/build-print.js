@@ -466,6 +466,11 @@ async function build() {
     add(d.slug, { kind: "Conversation sheet", title: d.title, for: d.for, group: "checks" },
       await sheet({ slug: d.slug, kind: "What is changing for you?", title: d.title, lede: d.lede, body: d.body, live: d.live, sources: [], undated: true, pages: d.pages || 1 }));
   }
+  // when the rains fail: the season sheet, the livelihood calendar and its example, the discussion and the place enquiry (tools/build-rains-fail.js; none while it is switched off)
+  for (const d of require("./build-rains-fail.js").sheets()) {
+    add(d.slug, { kind: "Conversation sheet", title: d.title, for: d.for, group: "checks" },
+      await sheet({ slug: d.slug, kind: d.kind, title: d.title, lede: d.lede, body: d.body, live: d.live, sources: [], undated: true, pages: d.pages || 1 }));
+  }
 
   // heat resilience, stage by stage: two pages for each country read lever by lever (tools/build-national-scaffold.js)
   for (const d of require("./build-national-scaffold.js").sheets()) {
@@ -501,7 +506,7 @@ async function build() {
 <meta property="og:type" content="website"><meta property="og:site_name" content="Common Shade"><meta property="og:url" content="${SITE}/print/"><meta property="og:title" content="Printable one-pagers"><meta property="og:description" content="Printable, one-page briefs from Common Shade for officials, planners, partners and journalists. Free to share under CC BY 4.0."><meta property="og:image" content="${SITE}/images/social-share-cs.jpg"><meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="/fonts/fonts.css?v=1">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2316202B'/%3E%3Cpath d='M5 14 Q16 4 27 14' fill='none' stroke='%23F26430' stroke-width='4.5' stroke-linecap='round'/%3E%3Cpath d='M9 13 V27 M23 13 V27' stroke='%23F6E7D7' stroke-width='2.6' stroke-linecap='round'/%3E%3C/svg%3E">
-<style>body{margin:0;font-family:"Hanken Grotesk",Arial,sans-serif;color:#16202B;background:#FAF7F2;line-height:1.5}main{max-width:900px;margin:0 auto;padding:24px 20px 48px}
+<style>@media print{.csn-sub{display:none}}body{margin:0;font-family:"Hanken Grotesk",Arial,sans-serif;color:#16202B;background:#FAF7F2;line-height:1.5}main{max-width:900px;margin:0 auto;padding:24px 20px 48px}
 .brand{display:flex;align-items:center;gap:8px;font-family:Anton,Impact,sans-serif;font-size:1.3rem;text-decoration:none;color:#16202B}.brand i{width:16px;height:16px;border-radius:50%;background:#F26430;border:3px solid #16202B}
 h1{font-family:Anton,Impact,sans-serif;font-weight:400;font-size:clamp(2rem,1.5rem + 3vw,3rem);line-height:1.02;margin:22px 0 8px}h2{font-size:1.1rem;margin:28px 0 6px;border-top:2px solid #16202B;padding-top:12px}
 .pl{list-style:none;padding:0;display:grid;gap:8px;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr))}.pl li{background:#fff;border:1px solid #E6DFD4;border-radius:10px;padding:12px 14px;display:flex;flex-direction:column;gap:2px}.pl a{color:#16202B;text-decoration-color:#F26430;text-decoration-thickness:2px;text-underline-offset:3px}.pl span{font-size:.85rem;color:#5E6570}

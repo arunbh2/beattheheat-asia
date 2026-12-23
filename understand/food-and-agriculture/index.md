@@ -324,5 +324,9 @@ One survey, as the study reports. Source: [Impact of adoption of heat-stress tol
 
 What else is recorded about heat in Nepal? [Nepal country page](https://beattheheat.asia/countries/nepal/)
 
+## Where to go next
+
+- The rain came back. Why are families still short?[Follow one season, link by link](https://beattheheat.asia/when-the-rains-fail/)
+
 ---
 Human edition: https://beattheheat.asia/understand/food-and-agriculture/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

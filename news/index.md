@@ -28,17 +28,21 @@ How the region’s media covers heat, and what it leaves less visible: [How heat
 
 ## Behind the newest pages: reports, laws, policies and briefings
 
-The documents dated 2025 or later that Common Shade's newest pages read directly, from the pages first published in the week to 23 December 2026. Each one opened when checked, and the words its lines rest on were found there. Grouped by section, newest first, each with the pages that read it. Commitments among them are followed step by step on Signals. 34 documents in all.
+The documents dated 2025 or later that Common Shade's newest pages read directly, from the pages first published in the week to 23 December 2026. Each one opened when checked, and the words its lines rest on were found there. Grouped by section, newest first, each with the pages that read it. Commitments among them are followed step by step on Signals. 43 documents in all.
 
-**Understand** 18 documents
+**Understand** 27 documents
 
-Read on: [Where will the water and shade come from?](https://beattheheat.asia/cities/land-water-and-heat/)
+Read on: [Where will the water and shade come from?](https://beattheheat.asia/cities/land-water-and-heat/) · [When the rains fail](https://beattheheat.asia/when-the-rains-fail/) · [Maharashtra: what can we establish about a place?](https://beattheheat.asia/when-the-rains-fail/maharashtra/) · [How a household makes a living](https://beattheheat.asia/when-the-rains-fail/making-a-living/)
 
 - [Akola: water once in 10 days as Katepurna dam storage falls (title in Hindi)](https://navbharatlive.com/maharashtra/akola/akola-water-supply-gap-10-days-katepurna-dam-low-water-storage-mgb06) News or commentary · Navbharat Live · 2026
 - [CoRE Stack datasets directory (Earth Engine app)](https://ee-corestackdev.projects.earthengine.app/view/core-stack-gee-app) Report or briefing · CoRE Stack · 2026
 - [CoRE Stack documentation: licence](https://docs.core-stack.org/reference/license/) Report or briefing · CoRE Stack · 2026
 - [CoRE Stack Technical Manual Version 3: from geospatial data to better-informed landscape planning](https://core-stack.org/core-stack-technical-manual-version-3-from-geospatial-data-to-better-informed-landscape-planning/) Report or briefing · CoRE Stack · 2026
+- [Correction to the 305-taluka order (order of 14 October 2026, no. Samiti-2026/82/Madat-2, in Marathi)](https://gr.maharashtra.gov.in/Site/Upload/Government%20Resolutions/Marathi/202610141941482941.pdf) Report or briefing · Relief and Rehabilitation Department, Government of Maharashtra · 2026
+- [Drought declared in 265 talukas, kharif 2026 (order of 25 September 2026, no. Samiti-2026/82/Madat-2, in Marathi)](https://gr.maharashtra.gov.in/Site/Upload/Government%20Resolutions/Marathi/202609261117494941.pdf) Report or briefing · Relief and Rehabilitation Department, Government of Maharashtra · 2026
+- [Drought declared in 305 talukas, kharif 2026 (order of 14 October 2026, no. Samiti-2026/82/Madat-2, in Marathi)](https://gr.maharashtra.gov.in/Site/Upload/Government%20Resolutions/Marathi/202610141255534341.pdf) Report or briefing · Relief and Rehabilitation Department, Government of Maharashtra · 2026
 - [Drought-hit Nanded to get water once every three days](https://www.nationalheraldindia.com/national/drought-hit-nanded-to-get-water-once-every-three-days) News or commentary · National Herald · 2026
+- [Forest Rights Act: recognising rights, securing livelihoods](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2336824) Law, regulation or standard · Press Information Bureau, Government of India · 2026
 - [Fortnightly water detection: when India's ponds fill and dry](https://core-stack.org/water-fortnight-by-fortnight-when-indias-ponds-fill-and-dry/) Report or briefing · CoRE Stack · 2026
 - [From 500 m to 30 m: bringing evapotranspiration insights to individual farms](https://core-stack.org/from-500-m-to-30-m-bringing-evapotranspiration-insights-to-individual-farms/) Report or briefing · CoRE Stack · 2026
 - [Jalgaon Climate Action Plan](https://www.mahilahousingtrust.org/wp-content/uploads/2026/08/Jalgaon_CAP_14082026pdf.pdf) Policy, plan or guidance · Jalgaon City Municipal Corporation and Mahila Housing Trust · 2026
@@ -47,11 +51,16 @@ Read on: [Where will the water and shade come from?](https://beattheheat.asia/ci
 - [Landscape Explorer](https://www.explorer.core-stack.org/) Report or briefing · CoRE Stack · 2026
 - [Mapping every drop: introducing Hydro Stack](https://core-stack.org/mapping-every-drop-introducing-hydro-stack/) Report or briefing · CoRE Stack · 2026
 - [Mission Antyodaya 2020 data now on KYL](https://core-stack.org/mission-antyodaya-2020-data-now-on-kyl/) Report or briefing · CoRE Stack · 2026
+- [Rainfall information](https://mausam.imd.gov.in/responsive/rainfallinformation.php) Report or briefing · India Meteorological Department · 2026
+- [Six more talukas added to the 304 (order of 19 November 2026, no. Samiti-2026/82/Madat-2, in Marathi)](https://gr.maharashtra.gov.in/Site/Upload/Government%20Resolutions/Marathi/202611191555481141.pdf) Report or briefing · Relief and Rehabilitation Department, Government of Maharashtra · 2026
+- [Six more talukas added to the 310 (order of 7 December 2026, no. Samiti-2026/82/Madat-2, in Marathi)](https://gr.maharashtra.gov.in/Site/Upload/Government%20Resolutions/Marathi/202612071101208041.pdf) Report or briefing · Relief and Rehabilitation Department, Government of Maharashtra · 2026
 - [Towards effective and equitable natural resource management: field stories on Commons Connect](https://core-stack.org/towards-effective-and-equitable-natural-resource-management-field-stories-on-commons-connect/) News or commentary · CoRE Stack · 2026
 - [Use APIs](https://core-stack.org/use-apis/) Report or briefing · CoRE Stack · 2026
 - [Validating impact: field observations from waterbody rejuvenation in Madhya Pradesh](https://core-stack.org/validating-impact-field-observations-from-waterbody-rejuvenation-in-madhya-pradesh/) Report or briefing · CoRE Stack · 2026
 - [A micro-watershed registry for India](https://core-stack.org/a-micro-watershed-registry-for-india/) Report or briefing · CoRE Stack · 2025
+- [Report on Dynamic Ground Water Resources of Maharashtra, 2024](https://gsda.maharashtra.gov.in/wp-content/uploads/2025/11/Maharashtra-GWRE-2024.pdf) Report or briefing · Groundwater Surveys and Development Agency and Central Ground Water Board · 2025
 - [Scalable monitoring of tree canopy density and height in India at high spatial resolutions](https://core-stack.org/scalable-monitoring-of-tree-canopy-density-and-height-in-india-at-high-spatial-resolutions/) Report or briefing · CoRE Stack · 2025
+- [The Moneylender as Middleman](https://www.vaishnavisurendra.com/pdf/Surendra_ML.pdf) Study · Working paper · 2025
 
 **Act** 16 documents
 

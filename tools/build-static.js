@@ -10,6 +10,8 @@
    and cited. They are generated: edit data/core, not the pages or data.js.
    ========================================================== */
 const fs = require("fs"), path = require("path"), vm = require("vm");
+const COUNTS = () => fs.readFileSync(path.join(__dirname, "../data/site/counts.json"), "utf8"), countsWere = COUNTS();
+require("./nav-data.js").sweep();   // a page that is switched off goes first, so no total or list below still counts it
 // data.js is generated from the knowledge base in data/ (tools/build-data.js); rebuild it first
 require("child_process").execFileSync(process.execPath, [path.join(__dirname, "build-data.js")], { stdio: "inherit" });
 const ROOT = path.join(__dirname, ".."), SITE = "https://beattheheat.asia";
@@ -735,6 +737,7 @@ md.push(require("./build-heat-investment.js").md(SITE));
 md.push(require("./build-field-check.js").md(SITE));
 md.push(require("./build-land-water.js").md(SITE));
 { const w = require("./build-what-is-changing.js").md(SITE); if (w) md.push(w); }
+{ const w = require("./build-rains-fail.js").md(SITE); if (w) md.push(w); }
 md.push(require("./build-heat-taxonomy.js").md(SITE));
 md.push(require("./build-heat-finance-lab.js").md(SITE));
 md.push(require("./esg-workplace-text.js").md(SITE));
@@ -865,10 +868,13 @@ require("./build-print")().then(list => {
   // last of all: when a stylesheet, script or data file pages load with ?v=N has changed, N rises by one in every served
   // file (tools/asset-version.js), and the site is built once more so every generated page takes it from index.html
   const av = require("./asset-version.js").run();
-  if (av.bumped) {
-    if (process.env.CS_ASSET_REBUILD) throw new Error("asset-version: the version rose again during the rebuild, so a loaded file changes on every build; run node tools/asset-version.js --status to see which");
-    console.log("asset-version: building again so every generated page carries ?v=" + av.to);
-    require("child_process").execFileSync(process.execPath, [__filename], { stdio: "inherit", env: { ...process.env, CS_ASSET_REBUILD: "1" } });
+  // a total is recorded part-way through a build, after some pages have used it, so a changed total needs one more build too
+  const moved = COUNTS() !== countsWere;
+  if (av.bumped || moved) {
+    const pass = +process.env.CS_ASSET_REBUILD || 0;   // a page that comes or goes takes one build to write and one for the totals to count it; a file that changes again after that changes on every build
+    if (pass > 1) throw new Error(av.bumped ? "asset-version: the version rose again during the second rebuild, so a loaded file changes on every build; run node tools/asset-version.js --status to see which" : "build-static: data/site/counts.json changed again during the second rebuild, so a total changes on every build; compare it between two builds to see which");
+    console.log(av.bumped ? "asset-version: building again so every generated page carries ?v=" + av.to : "build-static: a total changed, building again so every page carries it");
+    require("child_process").execFileSync(process.execPath, [__filename], { stdio: "inherit", env: { ...process.env, CS_ASSET_REBUILD: String(pass + 1) } });
   }
 });
 console.log("Wrote", PAGES.length + CITY_PAGES.length, "pages, llms.txt, llms-full.txt, sitemap.xml and robots.txt");

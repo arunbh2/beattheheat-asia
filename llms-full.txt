@@ -11037,7 +11037,7 @@ Public schemes that could cushion a household through a hot season, in 6 countri
 
 https://beattheheat.asia/growing/
 
-See what we are learning, what is changing, and how it connects to protection from extreme heat. This is a record of how the knowledge commons has changed, not a measure of protection achieved. 207 changes are recorded since 23 October 2026, 13 of them corrections or revised interpretations and 28 questions opened. "Why it matters" is Common Shade's reading; "What the source says" is quoted from the source.
+See what we are learning, what is changing, and how it connects to protection from extreme heat. This is a record of how the knowledge commons has changed, not a measure of protection achieved. 208 changes are recorded since 23 October 2026, 13 of them corrections or revised interpretations and 28 questions opened. "Why it matters" is Common Shade's reading; "What the source says" is quoted from the source.
 
 ### How the work behind the commons grew
 
@@ -11058,6 +11058,8 @@ Dated by the publication date of the work Common Shade draws on (1171 of 2004 wo
 - Tool improved: Where will the water and shade come from?. Added 23 December 2026 · Underlying work: dates vary; each source shows its own. Why it matters (our reading): Five short paths, for a market, a clinic, a pond, a farm and shared land, each end with a one-page field brief. In parts of India a public map can show the wider area; everywhere, the next step is to ask who supplies the site and walk it together. Places: India, South and Southeast Asia. Review: The words behind each line about the maps and the cities’ water were found in their sources. The questions have not been tested with field teams yet.. Next: Plan a visit https://beattheheat.asia/cities/land-water-and-heat/.
 
 - Tool improved: What is changing for you?. Added 23 December 2026 · Underlying work: dates vary; each source shows its own. Why it matters (our reading): For someone who has noticed a change and isn’t sure why: water, work, sleep, study, food or a bill. It offers at most two possible connections at a time, takes back what doesn’t fit and ends with one question to ask, aloud or on paper. Places: South and Southeast Asia. Review: The words behind each study line were found in their sources. No family, community worker or translator has tried it yet.. Next: Start with what you’ve noticed https://beattheheat.asia/what-is-changing/.
+
+- Tool improved: When the rains fail. Added 23 December 2026 · Underlying work: dates vary; each source shows its own. Why it matters (our reading): This follows a dry season from the sky to the soil, the feed store and a loan, and lets a reader rule drought out. Beside it are a year in the life of three made-up families and what public records can and can’t establish about places in eleven districts of Maharashtra. Places: India. Review: The words behind each study line and order were found in their sources. No farmer, village assembly or field worker has tried it yet.. Next: Follow one season https://beattheheat.asia/when-the-rains-fail/.
 
 - Evidence added: What busier clinics say about a heat alert. Added 22 December 2026 · Underlying work: dates vary; each source shows its own. Why it matters (our reading): A 2026 study in San Diego County found slightly more emergency visits on days with a heat alert. It cannot say whether the heat did it or people acted on the message, and it now stands beside eight others. Places: South and Southeast Asia. People: Older people. Topics: Heat action plans. Review: Four passages found in the open full text; one hospital group, and an association only.. Next: Check a warning, link by link https://beattheheat.asia/plan/investment/warnings/#who-does-what-by-when.
 
@@ -13869,6 +13871,102 @@ A reader starts with something they have noticed and leaves with one question to
 - When a low-cost collection service was offered, use rose from 5% to 49%, mostly in two of four communities. Studied in: Islamabad, Pakistan, six low-income communities. Keep in mind: Use also rose where no service was added, so other things changed too. (Intervention study, 2022; Tropical Medicine & International Health: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9544902/fullTextXML)
 - Not found in the sources read: electricity charges when several homes share a meter, rooms used for study, and how heat affects household debt. The questions on these are plain possibilities to check.
 
+## When the rains fail
+
+The rain has returned. Why is the family still selling animals? Rain can come back in a week. A crop takes a season, a herd takes years, and a loan has its own dates. So it helps to keep three questions apart, and to leave room for the answer to be something other than drought.
+
+Pages: https://beattheheat.asia/when-the-rains-fail/ · https://beattheheat.asia/when-the-rains-fail/making-a-living/ · https://beattheheat.asia/when-the-rains-fail/maharashtra/
+Sheets: https://beattheheat.asia/print/season-sheet/ · https://beattheheat.asia/print/livelihood-calendar/ · https://beattheheat.asia/print/livelihood-calendar-example/ · https://beattheheat.asia/print/livelihood-discussion/ · https://beattheheat.asia/print/place-enquiry/
+
+The seasons, families and village in the examples are made up.
+
+### Three things that can change at different times
+
+- The weather: How much rain fell, when it fell, and how hot and dry the air was. Look at: A rain gauge record by week, not only the season’s total.
+- Water and crops: What stayed in the soil, the tank and the well, and what the crop and the grass did with it. Look at: The field, the well level and the feed store, on a date you can name.
+- What the family could afford to do: Whether they had savings, feed, paid work or a fair loan while they waited. Look at: What was sold, spent or borrowed, told by the people who decided.
+
+The first can be over while the third is still going on. That is one possible answer to the question at the top. A planned sale, a wedding, an illness or a better price is another. One reading never settles it. A low season total, on its own, can’t say which villages are in difficulty or who qualifies for help.
+
+### Eight things people may mean by “drought”
+
+- A dry spell: Weekly rain against that week’s normal, three or four weeks in a row. It can’t tell you: whether the crop was at a stage where it mattered.
+- Less rain than normal: Total rain against the normal for the same dates, from at least 30 years of records. It can’t tell you: when the rain fell. Two seasons with the same total can be very different.
+- Dry soil at the wrong time: Soil moisture and the look of the crop, week by week. It can’t tell you: what the family earned, or whether they had irrigation.
+- Low rivers, tanks and reservoirs: Water levels and flow, over months. It can’t tell you: who is allowed to draw the water that is left.
+- Low groundwater: Well depth on the same dates each year, over years. It can’t tell you: whether one family’s well works, or who can pay to pump.
+- Stress on grazing land, forest or wetland: Plants, animals and water across a landscape, over seasons. It can’t tell you: which uses people have already given up.
+- People going without: Feed prices, wages, drinking water, meals, movement for work. It can’t tell you: that the weather caused it. Prices and wages move for other reasons too.
+- An official declaration: A government order for named areas, with a date. It can’t tell you: how one village is doing, whether help arrived, or that places left out are fine.
+
+Heat belongs in this picture. Hot, dry air takes more water from soil, ponds, plants and animals, so a normal amount of rain can stretch less far. How much of a loss in one place came from heat, and how much from late rain, takes measurements made there. This page doesn’t guess.
+
+### From dry weather to next season, one link at a time
+
+- Less rain, or badly timed to dry soil: Soil holds only so much. After some weeks without rain, roots can’t reach what is left. Hot, dry air empties it faster. Another reason: Fast run-off from bare ground, or a field that drains quickly. Ask: Which weeks were dry, and what was in the field then?
+- Dry soil to a smaller crop: Many crops can lose most if they go dry while flowering or filling grain. Another reason: Pests, poor seed, hail, or not enough hands at the right time. Ask: When was it sown, and at what stage did it go dry?
+- A smaller crop to less feed: Straw and stalks are winter feed. A thin crop leaves less, and grazing land may be bare too. Another reason: Residue sold, burnt or ploughed in, or grazing land closed or built on. Ask: How many months of feed were stored, and what does it cost to buy now?
+- Less feed to animals sold: Selling one animal can pay for feeding the others, or for food. When many sell at once, prices may drop. Another reason: A planned sale, an old or sick animal, a festival price, or nobody at home to do the herding. Ask: Was this sale planned? What did the money pay for?
+- Animals sold to less to live on later: The sale brings cash once. Milk, dung, ploughing and calves may stop. Another reason: Income may have dropped because wages or crop prices did. Ask: What did the animal bring in, in money or in kind?
+- Less to live on later to borrowing: Food, school costs, seed and treatment often can’t wait. Some homes borrow, some cut back, some go away to work. Another reason: Borrowing also rises in good years, to plant more. A loan isn’t proof of trouble. Ask: What was the loan for, and did it start before the dry weeks?
+- Borrowing to a harder next season: Repayments may fall due at sowing, when seed is needed. Good rain doesn’t change the date. Another reason: The next season may be hard for its own reasons: prices, illness, or new dry weeks. Ask: What falls due before the next harvest?
+
+### How a household makes a living
+
+Most families put a living together from several things, and not all of them are money. Two sources that look separate may lean on the same well, the same buyer or the same person’s time. This page helps a group see that, without asking anyone to show what they earn. It isn’t a survey or a test for a scheme. Nothing you choose is kept, sent or added up, and it goes when you leave the page.
+
+### Maharashtra: what can we establish about a place?
+
+A taluka on a list isn’t a village in trouble, and a taluka that isn’t on it may still be in trouble. Records say which office wrote what, about which area, on which date. The rest is asked on the ground. This isn’t a list of places that qualify for anything. It is in alphabetical order and nothing is scored. They mention others, dated 22 September 2026, 29 September 2026, 4 October 2026, that we didn’t find. So a blank in the table means “Status not verified for this period.” It never means there was no drought. Table: https://beattheheat.asia/when-the-rains-fail/maharashtra/places.csv
+
+### What this rests on
+
+- The national manual says it is hard to tell when a drought begins and ends, because it arrives slowly and leaves gradually. About: India. Limit: A description of droughts in general, not of one place. (Ministry of Agriculture and Farmers Welfare, Government of India, 2020: https://vedas.sac.gov.in/static/pdf/Drought%20Manual-2020.pdf)
+- It calls it a dry spell when three or four weeks in a row, after the monsoon is due, each bring less than half the normal rain. About: India. Limit: States with high rainfall may set this differently. (Ministry of Agriculture and Farmers Welfare, Government of India, 2020: https://vedas.sac.gov.in/static/pdf/Drought%20Manual-2020.pdf)
+- Rainfall departure compares the rain in a period with the long-term average for the same period, taken over at least 30 years. About: India. Limit: It says nothing about when, within the period, the rain fell. (Ministry of Agriculture and Farmers Welfare, Government of India, 2020: https://vedas.sac.gov.in/static/pdf/Drought%20Manual-2020.pdf)
+- Water scarcity is expected when streams, reservoirs and groundwater are low, and it deepens when such years follow each other. About: India. Limit: General guidance, not a reading of one well. (Ministry of Agriculture and Farmers Welfare, Government of India, 2020: https://vedas.sac.gov.in/static/pdf/Drought%20Manual-2020.pdf)
+- A drought notification lasts six months at most, unless it is withdrawn sooner. About: India. Limit: The national manual’s rule. An order can carry its own terms. (Ministry of Agriculture and Farmers Welfare, Government of India, 2020: https://vedas.sac.gov.in/static/pdf/Drought%20Manual-2020.pdf)
+- Among drought’s indirect effects it lists lower farm incomes, dearer food and fodder, unpaid farm loans and forced sales of land and animals. About: India. Limit: A list of effects that can happen, not a count of who met them. (Ministry of Agriculture and Farmers Welfare, Government of India, 2020: https://vedas.sac.gov.in/static/pdf/Drought%20Manual-2020.pdf)
+- Poor winter-season rain also cuts fodder through the winter and into the following summer. About: India. Limit: It describes the winter crop season. Local feed sources differ. (Ministry of Agriculture and Farmers Welfare, Government of India, 2020: https://vedas.sac.gov.in/static/pdf/Drought%20Manual-2020.pdf)
+- It suggests that states also watch fodder prices, wages, drinking water and unusual movement for work. About: India. Limit: These help to fine-tune an assessment. They don’t trigger a declaration by themselves. (Ministry of Agriculture and Farmers Welfare, Government of India, 2020: https://vedas.sac.gov.in/static/pdf/Drought%20Manual-2020.pdf)
+- The WMO and GWP handbook groups drought measures by rain, soil, water, satellite and mixed signs, and says the simplest isn’t always the best. About: Worldwide. Limit: It covers physical measures, not household costs. (World Meteorological Organization and Global Water Partnership, 2016: https://www.droughtmanagement.info/indices/)
+- The India Meteorological Department publishes rainfall by district and week beside its normals. About: India. Limit: A district figure is an average. It isn’t the rain on one village or field. (India Meteorological Department, 2026: https://mausam.imd.gov.in/responsive/rainfallinformation.php)
+- How long a rain shortage takes to reach groundwater differs by region, and so does the time groundwater takes to recover. About: India. Limit: A conference abstract from satellite and modelled data. It gives no waiting time for one well. (EGU General Assembly (abstract, Crossref), 2026: https://api.crossref.org/works/10.5194/egusphere-egu26-16340)
+- In one basin, dry soils and low rivers outlasted the rain shortage that came before them. About: Krishna River Basin, India. Limit: A conference abstract at sub-basin scale. The months it reports are not carried over to other places. (EGU General Assembly (abstract, Crossref), 2024: https://api.crossref.org/works/10.5194/egusphere-egu24-2685)
+- After the 2015-16 drought, herds and milk output were smaller. Better-off households sold some animals to buy feed for the rest, and poorer households sold too. About: India, national data around the 2015-16 drought. Limit: A national average, read as an abstract. It can’t say why one animal was sold. (European Review of Agricultural Economics (abstract, Crossref), 2025: https://api.crossref.org/works/10.1093/erae/jbaf014)
+- In the year after a rain shortage, households did less farm work. Those with land moved the other way and put more of their labour into farming. About: Rural India. Limit: Read as an abstract. It uses rainfall as its measure of drought. (Environment and Development Economics (abstract, Crossref), 2025: https://api.crossref.org/works/10.1017/s1355770x25100314)
+- Households with few assets lean more on informal lenders and pay higher interest. About: Rural India. Limit: A national picture of debt. It doesn’t say that drought caused the debt. (Rural Sociology (abstract, Crossref), 2021: https://api.crossref.org/works/10.1111/ruso.12425)
+- One working paper finds that borrowing from moneylenders also rises after good rain, when families have reason to invest. About: Rural India. Limit: Not yet peer reviewed. It is a reminder that a loan isn’t proof of a bad year. (Working paper, 2025: https://www.vaishnavisurendra.com/pdf/Surendra_ML.pdf)
+- Homes in drought-hit areas were more likely to have someone away for one to six months. About: Rural India, 2007-08 survey. Limit: An association in one survey round, not proof of cause. (PLOS ONE, 2022: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9683024/fullTextXML)
+- The same study notes research that sees seasonal work as a way to build savings, not only a way to survive. About: Rural India. Limit: It reports other studies’ argument. (PLOS ONE, 2022: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9683024/fullTextXML)
+- Labour contractors paid cash advances in the lean months, and workers repaid them with interest from the season’s earnings. About: The Dangs, Gujarat, sugarcane harvesters. Limit: One district and one kind of work. (Journal of Social and Economic Development, 2021: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7874564/fullTextXML)
+- New farm work in dry areas tended to add to women’s working time, on top of housework and care. About: Eight villages in semi-arid India. Limit: Eight villages. Tasks differ between homes and seasons. (Global Food Security, 2019: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6853020/fullTextXML)
+- Among 264 households that gather forest produce in nine villages, it brought in just over half of the year’s cash income (55.71%). About: Akkalkuwa and Akrani, Nandurbar. Limit: Only households already gathering were surveyed, and only cash was counted. It isn’t a figure for the two talukas. (Indian Journal of Agricultural Marketing (abstract, AGRIS), 2021: https://agris.fao.org/search/en/providers/122535/records/65dfde5b4c5aef494fe60ec2)
+- Tendu leaves open in late April and early May, so this income comes at the hottest, driest time of the year. About: Gadchiroli. Limit: Leaf timing in one district’s forests. Dates move from year to year. (Economic Botany, 2023: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10088608/fullTextXML)
+- In Korchi, forest-dwelling communities record each day’s tendu bundles on a yearly card and are paid at the end of the season. About: Korchi, Gadchiroli. Limit: An account by one organisation. Other places run the season differently. (WRI India, 2023: https://wri-india.org/blog/korchis-forest-communities-and-mahagramsabha)
+- Forest rights can be held by a person or by a community. For a community title, the village assembly holds the paper. About: India. Limit: It describes the law. It doesn’t show who holds a title in one village. (Press Information Bureau, Government of India, 2026: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2336824)
+- A forest title passes to heirs and can’t be sold. About: India. Limit: Whether a lender or an office accepts it for one purpose is a question to ask locally. (Press Information Bureau, Government of India, 2026: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2336824)
+- The state’s report names three communities listed by the national government for particular support: Katkari, Kolam and Madia Gond. About: Maharashtra. Limit: A government category under an older name in the source. It says nothing about one household’s needs or wishes. (Tribal Development Department, Government of Maharashtra, 2021: https://tribal.maharashtra.gov.in/Site/Upload/GR/Administrative%20Report%2020-21%20Final%2017092024.pdf)
+- The national list names Scheduled Areas in 13 districts of Maharashtra, some covering a whole taluka and some part of one. About: Maharashtra. Limit: A legal area, not a measure of poverty, drought or eligibility. The state’s own page gives slightly different village counts. (Ministry of Panchayati Raj, Government of India, 2019: https://cdnbbsr.s3waas.gov.in/s3c8758b517083196f05ac29810b924aca/uploads/2019/11/2019112141.pdf)
+- Nandurbar’s farm contingency plan sets out steps for feed and drinking water before, during and after a drought. About: Nandurbar. Limit: The plan dates from 2011. It describes steps, not what is in place today. (ICAR-CRIDA, with the state agricultural university, 2011: https://www.icar-crida.res.in/CP-2012/statewiseplans/Maharastra(Pdf)/MPKVV,%20Rahuri/MH6-NANDURBAR%2031.03.2011.pdf)
+- Groundwater is assessed watershed by watershed, then shared out to talukas on paper. About: Maharashtra. Limit: A taluka’s figure can hide wells in very different watersheds. (Groundwater Surveys and Development Agency and Central Ground Water Board, 2025: https://gsda.maharashtra.gov.in/wp-content/uploads/2025/11/Maharashtra-GWRE-2024.pdf)
+- The 2024 assessment compares the groundwater drawn in a year with what can be drawn, for every taluka. About: Maharashtra, 2024 assessment. Limit: A yearly balance. “Safe” doesn’t mean a well has water in May. (Groundwater Surveys and Development Agency and Central Ground Water Board, 2025: https://gsda.maharashtra.gov.in/wp-content/uploads/2025/11/Maharashtra-GWRE-2024.pdf)
+- The order of 25 September 2026 declared drought in 265 talukas on the first set of signs. About: Maharashtra. Limit: A declaration opens listed measures. It isn’t a record that help arrived. (Relief and Rehabilitation Department, Government of Maharashtra, 2026: https://gr.maharashtra.gov.in/Site/Upload/Government%20Resolutions/Marathi/202609261117494941.pdf)
+- The order of 14 October 2026 widened the list to 305 talukas. About: Maharashtra. Limit: Corrected the same day. (Relief and Rehabilitation Department, Government of Maharashtra, 2026: https://gr.maharashtra.gov.in/Site/Upload/Government%20Resolutions/Marathi/202610141255534341.pdf)
+- A correction the same day counted Khanapur (Vita) in Sangli once instead of twice, so the list stood at 304. About: Maharashtra. Limit: It changes the count, not the area covered. (Relief and Rehabilitation Department, Government of Maharashtra, 2026: https://gr.maharashtra.gov.in/Site/Upload/Government%20Resolutions/Marathi/202610141941482941.pdf)
+- The order of 19 November 2026 added six talukas to the 304. About: Maharashtra. Limit: It gives a survey of five main crops as its basis. (Relief and Rehabilitation Department, Government of Maharashtra, 2026: https://gr.maharashtra.gov.in/Site/Upload/Government%20Resolutions/Marathi/202611191555481141.pdf)
+- The order of 7 December 2026 added six more to the 310. About: Maharashtra. Limit: The total of 316 is our addition. The order doesn’t state it. (Relief and Rehabilitation Department, Government of Maharashtra, 2026: https://gr.maharashtra.gov.in/Site/Upload/Government%20Resolutions/Marathi/202612071101208041.pdf)
+
+What we didn’t find:
+- Studies that follow Indian families for several years after a drought to see when herds, savings and schooling recover.
+- A checked figure for how much of a household’s loss came from heat and how much from missing rain.
+- Accounts from landless families and people with disabilities about droughts in the areas on these pages.
+- Three studies here use national surveys, one of them from 2007-08. They can’t describe one village today.
+- Unpaid care in drought years: one study of eight villages.
+- People with disabilities and older people: nothing in these sources.
+- Families without land who neither gather nor migrate: nothing in these sources.
+
+
 
 ## Heat Taxonomy - A shared language for heat (working edition)
 
@@ -14293,13 +14391,17 @@ The documents dated 2025 or later that Common Shade's newest pages read directly
 
 ### Understand
 
-Read on: [Where will the water and shade come from?](https://beattheheat.asia/cities/land-water-and-heat/)
+Read on: [Where will the water and shade come from?](https://beattheheat.asia/cities/land-water-and-heat/), [When the rains fail](https://beattheheat.asia/when-the-rains-fail/), [Maharashtra: what can we establish about a place?](https://beattheheat.asia/when-the-rains-fail/maharashtra/), [How a household makes a living](https://beattheheat.asia/when-the-rains-fail/making-a-living/)
 
 - [Akola: water once in 10 days as Katepurna dam storage falls (title in Hindi)](https://navbharatlive.com/maharashtra/akola/akola-water-supply-gap-10-days-katepurna-dam-low-water-storage-mgb06): News or commentary, Navbharat Live, 2026
 - [CoRE Stack datasets directory (Earth Engine app)](https://ee-corestackdev.projects.earthengine.app/view/core-stack-gee-app): Report or briefing, CoRE Stack, 2026
 - [CoRE Stack documentation: licence](https://docs.core-stack.org/reference/license/): Report or briefing, CoRE Stack, 2026
 - [CoRE Stack Technical Manual Version 3: from geospatial data to better-informed landscape planning](https://core-stack.org/core-stack-technical-manual-version-3-from-geospatial-data-to-better-informed-landscape-planning/): Report or briefing, CoRE Stack, 2026
+- [Correction to the 305-taluka order (order of 14 October 2026, no. Samiti-2026/82/Madat-2, in Marathi)](https://gr.maharashtra.gov.in/Site/Upload/Government%20Resolutions/Marathi/202610141941482941.pdf): Report or briefing, Relief and Rehabilitation Department, Government of Maharashtra, 2026
+- [Drought declared in 265 talukas, kharif 2026 (order of 25 September 2026, no. Samiti-2026/82/Madat-2, in Marathi)](https://gr.maharashtra.gov.in/Site/Upload/Government%20Resolutions/Marathi/202609261117494941.pdf): Report or briefing, Relief and Rehabilitation Department, Government of Maharashtra, 2026
+- [Drought declared in 305 talukas, kharif 2026 (order of 14 October 2026, no. Samiti-2026/82/Madat-2, in Marathi)](https://gr.maharashtra.gov.in/Site/Upload/Government%20Resolutions/Marathi/202610141255534341.pdf): Report or briefing, Relief and Rehabilitation Department, Government of Maharashtra, 2026
 - [Drought-hit Nanded to get water once every three days](https://www.nationalheraldindia.com/national/drought-hit-nanded-to-get-water-once-every-three-days): News or commentary, National Herald, 2026
+- [Forest Rights Act: recognising rights, securing livelihoods](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2336824): Law, regulation or standard, Press Information Bureau, Government of India, 2026
 - [Fortnightly water detection: when India's ponds fill and dry](https://core-stack.org/water-fortnight-by-fortnight-when-indias-ponds-fill-and-dry/): Report or briefing, CoRE Stack, 2026
 - [From 500 m to 30 m: bringing evapotranspiration insights to individual farms](https://core-stack.org/from-500-m-to-30-m-bringing-evapotranspiration-insights-to-individual-farms/): Report or briefing, CoRE Stack, 2026
 - [Jalgaon Climate Action Plan](https://www.mahilahousingtrust.org/wp-content/uploads/2026/08/Jalgaon_CAP_14082026pdf.pdf): Policy, plan or guidance, Jalgaon City Municipal Corporation and Mahila Housing Trust, 2026
@@ -14308,11 +14410,16 @@ Read on: [Where will the water and shade come from?](https://beattheheat.asia/ci
 - [Landscape Explorer](https://www.explorer.core-stack.org/): Report or briefing, CoRE Stack, 2026
 - [Mapping every drop: introducing Hydro Stack](https://core-stack.org/mapping-every-drop-introducing-hydro-stack/): Report or briefing, CoRE Stack, 2026
 - [Mission Antyodaya 2020 data now on KYL](https://core-stack.org/mission-antyodaya-2020-data-now-on-kyl/): Report or briefing, CoRE Stack, 2026
+- [Rainfall information](https://mausam.imd.gov.in/responsive/rainfallinformation.php): Report or briefing, India Meteorological Department, 2026
+- [Six more talukas added to the 304 (order of 19 November 2026, no. Samiti-2026/82/Madat-2, in Marathi)](https://gr.maharashtra.gov.in/Site/Upload/Government%20Resolutions/Marathi/202611191555481141.pdf): Report or briefing, Relief and Rehabilitation Department, Government of Maharashtra, 2026
+- [Six more talukas added to the 310 (order of 7 December 2026, no. Samiti-2026/82/Madat-2, in Marathi)](https://gr.maharashtra.gov.in/Site/Upload/Government%20Resolutions/Marathi/202612071101208041.pdf): Report or briefing, Relief and Rehabilitation Department, Government of Maharashtra, 2026
 - [Towards effective and equitable natural resource management: field stories on Commons Connect](https://core-stack.org/towards-effective-and-equitable-natural-resource-management-field-stories-on-commons-connect/): News or commentary, CoRE Stack, 2026
 - [Use APIs](https://core-stack.org/use-apis/): Report or briefing, CoRE Stack, 2026
 - [Validating impact: field observations from waterbody rejuvenation in Madhya Pradesh](https://core-stack.org/validating-impact-field-observations-from-waterbody-rejuvenation-in-madhya-pradesh/): Report or briefing, CoRE Stack, 2026
 - [A micro-watershed registry for India](https://core-stack.org/a-micro-watershed-registry-for-india/): Report or briefing, CoRE Stack, 2025
+- [Report on Dynamic Ground Water Resources of Maharashtra, 2024](https://gsda.maharashtra.gov.in/wp-content/uploads/2025/11/Maharashtra-GWRE-2024.pdf): Report or briefing, Groundwater Surveys and Development Agency and Central Ground Water Board, 2025
 - [Scalable monitoring of tree canopy density and height in India at high spatial resolutions](https://core-stack.org/scalable-monitoring-of-tree-canopy-density-and-height-in-india-at-high-spatial-resolutions/): Report or briefing, CoRE Stack, 2025
+- [The Moneylender as Middleman](https://www.vaishnavisurendra.com/pdf/Surendra_ML.pdf): Study, Working paper, 2025
 
 ### Act
 
