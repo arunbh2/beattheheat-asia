@@ -1,6 +1,6 @@
 {
  "note": "Written by tools/asset-version.js after every build: the site's cache version (?v=N) and a fingerprint of each stylesheet and script pages load with it, the number blanked out. N rises by one only when one of these files changes. Never edit by hand.",
- "version": 343,
+ "version": 344,
  "files": {
   "/a-city-under-strain/cy.js": "d3e5fe37f78e1b91",
   "/a-livable-future/wb-heat.css": "20779dc77f4796cd",
@@ -21,7 +21,7 @@
   "/cities/ecosystem.css": "c17ea94e5e10eb00",
   "/cities/ecosystem.js": "6b74f64e2d549f5f",
   "/cities/land-water-and-heat/core.js": "74437ff33e35544c",
-  "/cities/land-water-and-heat/guide.css": "4f75ad6352cf2db9",
+  "/cities/land-water-and-heat/guide.css": "94fda94d6f45af67",
   "/cities/land-water-and-heat/guide.js": "a3e76cd9b5f1a900",
   "/cities/profiles.json": "080faab8e3074b1e",
   "/city-heat/city-heat.js": "4f2cae7867ef8dd3",

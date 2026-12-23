@@ -2,6 +2,10 @@
 .lw { padding-bottom: var(--s-8); }
 .lw > section > h2 { font-size: var(--fs-22); line-height: 1.15; }
 .lw p, .lw li, .lw dd { max-width: 68ch; }
+.lw p { margin: 0 0 var(--s-3); }
+.lw h1 { line-height: 1.15; }
+.lw > section > h2 { margin: var(--s-6) 0 var(--s-2); }
+.lw-place { margin: 0 0 var(--s-5); }
 .lw-sec { margin: var(--s-7) 0 0; }
 .lw-meta, .lw-src { font-size: var(--fs-14); line-height: 1.5; color: var(--grey-700); }
 .lw-place label, .lw-f label { display: block; font-weight: 700; margin: 0 0 var(--s-1); }
