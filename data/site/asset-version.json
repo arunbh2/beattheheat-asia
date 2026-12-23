@@ -1,6 +1,6 @@
 {
  "note": "Written by tools/asset-version.js after every build: the site's cache version (?v=N) and a fingerprint of each stylesheet and script pages load with it, the number blanked out. N rises by one only when one of these files changes. Never edit by hand.",
- "version": 336,
+ "version": 337,
  "files": {
   "/a-city-under-strain/cy.js": "d3e5fe37f78e1b91",
   "/a-livable-future/wb-heat.css": "20779dc77f4796cd",
@@ -40,12 +40,12 @@
   "/el-nino/el-nino.css": "5d25732761efa576",
   "/el-nino/el-nino.js": "fde014226b25c070",
   "/el-nino/watch.css": "9345985b17f8e534",
-  "/everything.js": "9c87a7351d1e64e1",
+  "/everything.js": "df7cbffadadc42ee",
   "/evidence-map/evidence-map.js": "86dcbb4b8f30c451",
   "/evidence/heat-taxonomy/assets/classify-core.js": "e72275cf7b13d0f6",
   "/evidence/heat-taxonomy/assets/finance-core.js": "30dcd35d40d700bd",
   "/evidence/heat-taxonomy/assets/gaps-core.js": "d6ae1b2b90ebbd3b",
-  "/evidence/heat-taxonomy/assets/search-core.js": "1d96548d2e490d2c",
+  "/evidence/heat-taxonomy/assets/search-core.js": "90de5343b4f02c74",
   "/evidence/heat-taxonomy/assets/taxonomy.css": "73aff61c9373c940",
   "/evidence/heat-taxonomy/assets/txp.js": "ea7c9fbbc6ffc14a",
   "/evidence/heat-taxonomy/assets/ui.js": "ee79b1b8004893c7",

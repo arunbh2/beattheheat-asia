@@ -6,7 +6,7 @@ Common Shade is in beta, currently at beattheheat.asia. A group of organisations
 
 Text, data, films and illustrations © Common Shade contributors, shared under Creative Commons Attribution 4.0 (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/): you may copy, adapt and translate them, with credit and a link to beattheheat.asia. Code is under the MIT licence. Linked sources, quotations, and organisations’ names and logos remain their owners’ and are not covered.
 
-Interactive map: https://beattheheat.asia/ · Generated 2026-12-22
+Interactive map: https://beattheheat.asia/ · Generated 2026-12-23
 
 ## The web of extreme heat: every consequence, system by system
 
@@ -12607,7 +12607,7 @@ Source: OpenStreetMap contributors, read through the Overpass API (https://www.o
 
 #### Official heat warnings in the WMO register
 
-Source: World Meteorological Organization, Severe Weather Information Centre (CAP warnings from national services) (https://severeweather.wmo.int/). Licence: WMO Unified Data Policy (Resolution 1, Cg-Ext 2021); each warning stays its issuing service's. Read every six hours; content last changed 21 December 2026. What it misses: Only services that send their warnings to the WMO register appear; many national services in the region publish warnings on their own sites and apps instead. A missing warning here never means no warning was issued. Data: https://beattheheat.asia/data/live/wmo-warnings.json
+Source: World Meteorological Organization, Severe Weather Information Centre (CAP warnings from national services) (https://severeweather.wmo.int/). Licence: WMO Unified Data Policy (Resolution 1, Cg-Ext 2021); each warning stays its issuing service's. Read every six hours; content last changed 22 December 2026. What it misses: Only services that send their warnings to the WMO register appear; many national services in the region publish warnings on their own sites and apps instead. A missing warning here never means no warning was issued. Data: https://beattheheat.asia/data/live/wmo-warnings.json
 
 No heat warning from a service in the region was in force in the register at the last check.
 
@@ -14534,7 +14534,7 @@ What each one leans on, and what to measure before trusting it. The evidence col
 Some found fewer deaths, some found none avoided, and some found change only in illness. They measured different things in different places, so they are neither added up nor averaged.
 
 - Adelaide, Australia. Compared: One heatwave before the warning system, one after. Found: Fewer ambulance call-outs and emergency visits for heat, heart and kidney problems. Deaths not reduced. Open: Two events; the heat itself differed. (https://pmc.ncbi.nlm.nih.gov/articles/PMC4964181/)
-- Ahmedabad, India. Compared: The first full summers with a plan, against summers before. Found: An estimated 1,190 fewer deaths a year, with a range of 162 to 2,218. Open: Other reasons could not be ruled out. (https://pmc.ncbi.nlm.nih.gov/articles/PMC6236972/)
+- Ahmedabad, India. Compared: The summers of 2014 and 2015 with a plan, against 2007 to 2010 before it. Found: An estimated 1,190 fewer deaths a year, with a range of 162 to 2,218. Open: Other reasons could not be ruled out. (https://pmc.ncbi.nlm.nih.gov/articles/PMC6236972/)
 - Europe, 102 places in 14 countries. Compared: Years with a plan, against a modelled world without. Found: 25.2% fewer excess deaths from extreme heat. Open: Which part of a plan did it. (https://pmc.ncbi.nlm.nih.gov/articles/PMC12724396/)
 - Germany, 15 cities. Compared: Alert days against similar days. Found: No overall effect on deaths; a small one once city differences were allowed for. Open: Why cities differ so much. (https://pubmed.ncbi.nlm.nih.gov/40882423/)
 - Karachi, Pakistan. Compared: Randomised: neighbourhoods with and without visits by community health workers. Found: 38% lower odds of a hospital visit; no significant difference in deaths. Open: One summer; a study this size may miss a change in deaths. (https://pmc.ncbi.nlm.nih.gov/articles/PMC8804631/)

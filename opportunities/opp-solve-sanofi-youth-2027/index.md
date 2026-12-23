@@ -1,9 +1,9 @@
 Title: Sanofi Foundation: Climate-Health Resilience for Youth Challenge (MIT Solve with the Sanofi Foundation)
 Address: https://beattheheat.asia/opportunities/opp-solve-sanofi-youth-2027/
-Updated: 2026-12-22
+Updated: 2026-12-23
 Licence: CC BY 4.0
 
-> Innovation challenge or prize at MIT Solve with the Sanofi Foundation. Solutions based in and led from India and/or Brazil; solutions based elsewhere qualify only if already operating there or designed with and for local communities.. Deadline: 20 January 2027, 12:00 ET · 29 days left. The call name
+> Innovation challenge or prize at MIT Solve with the Sanofi Foundation. Solutions based in and led from India and/or Brazil; solutions based elsewhere qualify only if already operating there or designed with and for local communities.. Deadline: 20 January 2027, 12:00 ET · 28 days left. The call name
 
 [Heat Opportunities](https://beattheheat.asia/opportunities/) · Prizes and challenges
 
@@ -27,7 +27,7 @@ Prizes and challenges Open Verified Verified open
 
 **Required route**: Periodic competitive calls
 
-**First deadline for a new applicant**: 20 January 2027, 12:00 ET · 29 days leftAs published: “January 20, 2027 12:00pm EST”
+**First deadline for a new applicant**: 20 January 2027, 12:00 ET · 28 days leftAs published: “January 20, 2027 12:00pm EST”
 
 **Status and check**: Open: Opened, and the deadline has not passed.Verification: Verified. Source checked 20 December 2026. Added to Common Shade 20 December 2026.
 
@@ -41,7 +41,7 @@ Prizes and challenges Open Verified Verified open
 
 [Add to funding review](https://beattheheat.asia/plan/#review-funding?ids=opp-solve-sanofi-youth-2027)
 
-[Share on WhatsApp](https://wa.me/?text=Sanofi%20Foundation%3A%20Climate-Health%20Resilience%20for%20Youth%20Challenge%2C%20MIT%20Solve%20with%20the%20Sanofi%20Foundation%0ALocation%3A%20Solutions%20based%20in%20and%20led%20from%20India%20and%2For%20Brazil%3B%20solutions%20based%20elsewhere%20qualify%20only%20if%20already%20operating%20there%20or%20designed%20with%20and%20for%20local%20communities.%0ADeadline%3A%2020%20January%202027%2C%2012%3A00%20ET%20%C2%B7%2029%20days%20left%0ADetails%3A%20https%3A%2F%2Fbeattheheat.asia%2Fopportunities%2Fopp-solve-sanofi-youth-2027%2F)
+[Share on WhatsApp](https://wa.me/?text=Sanofi%20Foundation%3A%20Climate-Health%20Resilience%20for%20Youth%20Challenge%2C%20MIT%20Solve%20with%20the%20Sanofi%20Foundation%0ALocation%3A%20Solutions%20based%20in%20and%20led%20from%20India%20and%2For%20Brazil%3B%20solutions%20based%20elsewhere%20qualify%20only%20if%20already%20operating%20there%20or%20designed%20with%20and%20for%20local%20communities.%0ADeadline%3A%2020%20January%202027%2C%2012%3A00%20ET%20%C2%B7%2028%20days%20left%0ADetails%3A%20https%3A%2F%2Fbeattheheat.asia%2Fopportunities%2Fopp-solve-sanofi-youth-2027%2F)
 
 Adds this listing to the funding questions in your plan, as something to review. It does not apply, contact the provider or claim any money. Nothing changes until you confirm on the plan page. Read the official listing before applying: the employer or funder's own words decide eligibility, deadlines and how to apply.
 

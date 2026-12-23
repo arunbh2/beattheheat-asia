@@ -1,6 +1,6 @@
 Title: Can people act on a warning?
 Address: https://beattheheat.asia/plan/investment/warnings/
-Updated: 2026-12-22
+Updated: 2026-12-23
 Licence: CC BY 4.0
 
 > Follow one heat warning to one protective action in six steps, find the earliest step not yet arranged, and draft an action protocol for local approval.
@@ -258,7 +258,7 @@ Some found fewer deaths, some found none avoided, and some found change only in 
 
 Where | What was compared | What it found | What stays open |
 Adelaide, Australia | One heatwave before the warning system, one after | Fewer ambulance call-outs and emergency visits for heat, heart and kidney problems. Deaths not reduced. [BMJ Open (2016)](https://pmc.ncbi.nlm.nih.gov/articles/PMC4964181/) | Two events; the heat itself differed |
-Ahmedabad, India | The first full summers with a plan, against summers before | An estimated 1,190 fewer deaths a year, with a range of 162 to 2,218. [Journal of Environmental and Public Health (2018)](https://pmc.ncbi.nlm.nih.gov/articles/PMC6236972/) | Other reasons could not be ruled out |
+Ahmedabad, India | The summers of 2014 and 2015 with a plan, against 2007 to 2010 before it | An estimated 1,190 fewer deaths a year, with a range of 162 to 2,218. [Journal of Environmental and Public Health (2018)](https://pmc.ncbi.nlm.nih.gov/articles/PMC6236972/) | Other reasons could not be ruled out |
 Europe, 102 places in 14 countries | Years with a plan, against a modelled world without | 25.2% fewer excess deaths from extreme heat. [Environmental Research Letters (2025)](https://pmc.ncbi.nlm.nih.gov/articles/PMC12724396/) | Which part of a plan did it |
 Germany, 15 cities | Alert days against similar days | No overall effect on deaths; a small one once city differences were allowed for. [Environment International (2025)](https://pubmed.ncbi.nlm.nih.gov/40882423/) | Why cities differ so much |
 Karachi, Pakistan | Randomised: neighbourhoods with and without visits by community health workers | 38% lower odds of a hospital visit; no significant difference in deaths. [BMJ Global Health (2022)](https://pmc.ncbi.nlm.nih.gov/articles/PMC8804631/) | One summer; a study this size may miss a change in deaths |
