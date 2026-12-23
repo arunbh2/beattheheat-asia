@@ -378,6 +378,10 @@ When one source of income goes, what else can the family rely on?
 Drought orders and local rule across eleven districts, with what each record leaves out.
 - [Will it work here?](https://beattheheat.asia/plan/will-it-work-here/)
 A tank, a fodder bank, a women’s food business or a solar pump: what has to be true first?
+- [Can the money reach the right people in time?](https://beattheheat.asia/when-the-rains-fail/money-in-time/)
+Follow a made-up family through two dry seasons, and see what one late payment does.
+- [Who can act?](https://beattheheat.asia/when-the-rains-fail/who-can-act/)
+Which part is missing, which office to ask, and what paper shows that help arrived.
 - [A farm between two rains](https://beattheheat.asia/cities/land-water-and-heat/#farm-dry-spell)
 Prepare a visit about one farm or a shared pond.
 - [Food, seeds and cold chains](https://beattheheat.asia/understand/food-and-agriculture/)

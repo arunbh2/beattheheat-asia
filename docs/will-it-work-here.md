@@ -37,6 +37,8 @@ Set `data/site/will-it-work-here.json` to `{ "on": false }` and rebuild. The pag
 
 ## Checks
 
+The four made-up examples are also used by Who can act? (`docs/money-in-time.md`), whose build stops if their limiting answers change.
+
 `tools/check-will-it-work.js` (fast), `tools/check-will-it-work-ui.js` (browser; `ENGINE=firefox` or `webkit` where installed), and the dry-season cases in `tools/check-what-is-changing.js`.
 
 No practitioner has tried it in a village meeting yet. That is separate from the checks above and is not claimed anywhere.

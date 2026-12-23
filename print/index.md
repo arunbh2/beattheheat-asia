@@ -32,6 +32,10 @@ Single A4 pages from the map, for meetings, briefings and noticeboards. Each one
 - [What can we establish about this place?](https://beattheheat.asia/print/place-enquiry/)A team before and during a field visit
 - [Will it work here? A blank sheet](https://beattheheat.asia/print/will-it-work-here/)A group weighing a tank, a fodder bank, a food business or a solar pump
 - [Who is missing? A community review](https://beattheheat.asia/print/community-inclusion-review/)Whoever leads a village meeting, a committee or a survey
+- [Money by the month](https://beattheheat.asia/print/money-by-the-month/)A blank page for a family’s own use, or a training exercise with made-up figures
+- [One plan, one hour, one next step](https://beattheheat.asia/print/who-can-act-meeting/)Agenda for a village meeting with an office
+- [Register: who pays for which part](https://beattheheat.asia/print/funding-register/)Blank register for a village project
+- [What is paid for, and what isn’t](https://beattheheat.asia/print/funding-note/)Funding note and list of open questions
 
 ## The newest pages, read for action (two pages each)
 

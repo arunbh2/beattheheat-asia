@@ -1,26 +1,25 @@
 {
  "note": "The release the next one is compared with. Written by node tools/check-capacity.js --record; never edit the figures by hand. reserved_mb holds the room set aside for planned releases, edited by hand as each lands.",
  "release": {
-  "label": "Release B",
+  "label": "Release C",
   "date": "2026-12-23",
-  "after_commit": "bf90be8a36671d753501f4f4238d1457b96853a3",
-  "published_bytes": 665240105,
-  "tracked_bytes": 755672909,
-  "files": 5459,
+  "after_commit": "01549027e65f775292d67edebf4e24e8f95d84de",
+  "published_bytes": 666069178,
+  "tracked_bytes": 756723530,
+  "files": 5484,
   "families": {
    "Past heat vocabulary editions": 25632881,
-   "Research and source checks": 27004082,
+   "Research and source checks": 27045202,
    "Film and sound": 388243859,
    "Images": 16525915,
-   "Web pages": 131912328,
-   "Scripts and styles": 4004337,
+   "Web pages": 132544582,
+   "Scripts and styles": 4036222,
    "Office files, PDFs and packs": 12434327,
-   "Text copies for AI and readers": 20067661,
-   "Data files": 35446385
+   "Text copies for AI and readers": 20171106,
+   "Data files": 35454283
   }
  },
  "reserved_mb": {
-  "Release C": 4,
   "Release D": 12
  }
 }
