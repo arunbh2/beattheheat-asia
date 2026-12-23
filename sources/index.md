@@ -3324,7 +3324,7 @@ Papers, reports, guidance, news and datasets cited as evidence anywhere on the s
 
 - [Jakarta repeal of 2022 green-building regulation](https://peraturan.bpk.go.id/Details/274214/pergub-prov-dki-jakarta-no-44-tahun-2023)peraturan.bpk.go.idUsed on: Indonesia snapshot
 
-- [Jalgaon City Municipal Corporation and Mahila Housing Trust, 2026: Jalgaon Climate Action Plan](https://www.mahilahousingtrust.org/wp-content/uploads/2026/08/Jalgaon_CAP_14082026pdf.pdf)mahilahousingtrust.orgUsed on: Your city
+- [Jalgaon City Municipal Corporation and Mahila Housing Trust, 2026: Jalgaon Climate Action Plan](https://www.mahilahousingtrust.org/wp-content/uploads/2026/08/Jalgaon_CAP_14082026pdf.pdf)mahilahousingtrust.orgUsed on: Heat in the news · Your city
 
 - [Jay et al., 2021: electric fan use for cooling during hot weather, a biophysical modelling study (The Lancet Planetary Health)](https://europepmc.org/article/MED/34119011)europepmc.orgUsed on: Actions
 
