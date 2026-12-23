@@ -1,6 +1,6 @@
 Title: Extreme heat in 25 Asian cities | Common Shade
 Address: https://beattheheat.asia/cities/
-Updated: 2026-12-22
+Updated: 2026-12-23
 Licence: CC BY 4.0
 
 > What extreme heat is doing in 25 Asian cities: whether each has a heat plan, the vicious cycles the evidence ties to it, who is hit hardest and who is already at work.
@@ -188,6 +188,12 @@ Heat plan: No published city heat plan found. Cycles tied to it: The groundwater
 A Khandesh city whose new climate action plan proposes passing a heat action plan.
 
 Heat plan: Parts in place, no full plan found. Cycles tied to it: The overwhelmed-clinic loop, The farm-debt loop.
+
+Land, water and heat
+
+### [Where will the water and shade come from?](https://beattheheat.asia/cities/land-water-and-heat/)
+
+Five short steps for a market, clinic, pond or farm: whom to ask, what to look at and a one-page brief.
 
 ## City deep dives
 

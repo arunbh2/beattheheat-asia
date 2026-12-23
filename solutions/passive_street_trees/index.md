@@ -114,6 +114,8 @@ Related practical actions: [Outdoor and hot workplaces](https://beattheheat.asia
 
 ## Where to go next
 
+- Will people have shade before the trees grow?[Plan a school or clinic visit](https://beattheheat.asia/cities/land-water-and-heat/#waiting-shade)
+
 Terms used for this record in the Heat Taxonomy: [School and childcare](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000040/) (a setting the record names as possible). A term says what a record describes; it does not report delivery, use or results.
 
 ---

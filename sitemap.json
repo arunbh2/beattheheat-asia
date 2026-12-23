@@ -292,12 +292,12 @@
     {
       "url": "https://beattheheat.asia/cities/",
       "markdown": "https://beattheheat.asia/cities/index.md",
-      "updated": "2026-12-22"
+      "updated": "2026-12-23"
     },
     {
       "url": "https://beattheheat.asia/cities/ahmedabad/",
       "markdown": "https://beattheheat.asia/cities/ahmedabad/index.md",
-      "updated": "2026-12-22"
+      "updated": "2026-12-23"
     },
     {
       "url": "https://beattheheat.asia/cities/ahmedabad/who-is-doing-what/",
@@ -307,7 +307,7 @@
     {
       "url": "https://beattheheat.asia/cities/akola/",
       "markdown": "https://beattheheat.asia/cities/akola/index.md",
-      "updated": "2026-12-22"
+      "updated": "2026-12-23"
     },
     {
       "url": "https://beattheheat.asia/cities/bangkok/",
@@ -322,7 +322,7 @@
     {
       "url": "https://beattheheat.asia/cities/bengaluru/",
       "markdown": "https://beattheheat.asia/cities/bengaluru/index.md",
-      "updated": "2026-12-22"
+      "updated": "2026-12-23"
     },
     {
       "url": "https://beattheheat.asia/cities/bengaluru/who-is-doing-what/",
@@ -332,7 +332,7 @@
     {
       "url": "https://beattheheat.asia/cities/bhubaneswar/",
       "markdown": "https://beattheheat.asia/cities/bhubaneswar/index.md",
-      "updated": "2026-12-22"
+      "updated": "2026-12-23"
     },
     {
       "url": "https://beattheheat.asia/cities/bhubaneswar/who-is-doing-what/",
@@ -347,7 +347,7 @@
     {
       "url": "https://beattheheat.asia/cities/chennai/",
       "markdown": "https://beattheheat.asia/cities/chennai/index.md",
-      "updated": "2026-12-22"
+      "updated": "2026-12-23"
     },
     {
       "url": "https://beattheheat.asia/cities/chennai/who-is-doing-what/",
@@ -367,7 +367,7 @@
     {
       "url": "https://beattheheat.asia/cities/delhi/",
       "markdown": "https://beattheheat.asia/cities/delhi/index.md",
-      "updated": "2026-12-22"
+      "updated": "2026-12-23"
     },
     {
       "url": "https://beattheheat.asia/cities/delhi/who-is-doing-what/",
@@ -397,7 +397,7 @@
     {
       "url": "https://beattheheat.asia/cities/hyderabad/",
       "markdown": "https://beattheheat.asia/cities/hyderabad/index.md",
-      "updated": "2026-12-22"
+      "updated": "2026-12-23"
     },
     {
       "url": "https://beattheheat.asia/cities/hyderabad/who-is-doing-what/",
@@ -417,7 +417,7 @@
     {
       "url": "https://beattheheat.asia/cities/jalgaon/",
       "markdown": "https://beattheheat.asia/cities/jalgaon/index.md",
-      "updated": "2026-12-22"
+      "updated": "2026-12-23"
     },
     {
       "url": "https://beattheheat.asia/cities/kathmandu/",
@@ -432,12 +432,17 @@
     {
       "url": "https://beattheheat.asia/cities/kolkata/",
       "markdown": "https://beattheheat.asia/cities/kolkata/index.md",
-      "updated": "2026-12-22"
+      "updated": "2026-12-23"
     },
     {
       "url": "https://beattheheat.asia/cities/kolkata/who-is-doing-what/",
       "markdown": "https://beattheheat.asia/cities/kolkata/who-is-doing-what/index.md",
       "updated": "2026-12-09"
+    },
+    {
+      "url": "https://beattheheat.asia/cities/land-water-and-heat/",
+      "markdown": "https://beattheheat.asia/cities/land-water-and-heat/index.md",
+      "updated": "2026-12-23"
     },
     {
       "url": "https://beattheheat.asia/cities/manila/",
@@ -447,7 +452,7 @@
     {
       "url": "https://beattheheat.asia/cities/mumbai/",
       "markdown": "https://beattheheat.asia/cities/mumbai/index.md",
-      "updated": "2026-12-22"
+      "updated": "2026-12-23"
     },
     {
       "url": "https://beattheheat.asia/cities/mumbai/who-is-doing-what/",
@@ -457,7 +462,7 @@
     {
       "url": "https://beattheheat.asia/cities/nanded/",
       "markdown": "https://beattheheat.asia/cities/nanded/index.md",
-      "updated": "2026-12-22"
+      "updated": "2026-12-23"
     },
     {
       "url": "https://beattheheat.asia/cities/phnompenh/",
@@ -3282,7 +3287,7 @@
     {
       "url": "https://beattheheat.asia/heat-tools/",
       "markdown": "https://beattheheat.asia/heat-tools/index.md",
-      "updated": "2026-12-20"
+      "updated": "2026-12-23"
     },
     {
       "url": "https://beattheheat.asia/heat-tools/artpark_heat_forecast/",
@@ -3345,6 +3350,16 @@
       "updated": "2026-12-10"
     },
     {
+      "url": "https://beattheheat.asia/heat-tools/core_stack_datasets_directory/",
+      "markdown": "https://beattheheat.asia/heat-tools/core_stack_datasets_directory/index.md",
+      "updated": "2026-10-01"
+    },
+    {
+      "url": "https://beattheheat.asia/heat-tools/core_stack_know_your_landscape/",
+      "markdown": "https://beattheheat.asia/heat-tools/core_stack_know_your_landscape/index.md",
+      "updated": "2026-10-01"
+    },
+    {
       "url": "https://beattheheat.asia/heat-tools/cs_build/",
       "markdown": "https://beattheheat.asia/heat-tools/cs_build/index.md",
       "updated": "2026-12-10"
@@ -3363,6 +3378,11 @@
       "url": "https://beattheheat.asia/heat-tools/cs_intersections/",
       "markdown": "https://beattheheat.asia/heat-tools/cs_intersections/index.md",
       "updated": "2026-12-10"
+    },
+    {
+      "url": "https://beattheheat.asia/heat-tools/cs_land_water_guide/",
+      "markdown": "https://beattheheat.asia/heat-tools/cs_land_water_guide/index.md",
+      "updated": "2026-10-01"
     },
     {
       "url": "https://beattheheat.asia/heat-tools/cs_plan/",
@@ -4122,7 +4142,7 @@
     {
       "url": "https://beattheheat.asia/news/",
       "markdown": "https://beattheheat.asia/news/index.md",
-      "updated": "2026-12-22"
+      "updated": "2026-12-23"
     },
     {
       "url": "https://beattheheat.asia/opportunities/",
@@ -5145,6 +5165,16 @@
       "updated": "2026-12-23"
     },
     {
+      "url": "https://beattheheat.asia/print/land-water-field-brief-example/",
+      "markdown": "https://beattheheat.asia/print/land-water-field-brief-example/index.md",
+      "updated": "2026-10-01"
+    },
+    {
+      "url": "https://beattheheat.asia/print/land-water-field-brief/",
+      "markdown": "https://beattheheat.asia/print/land-water-field-brief/index.md",
+      "updated": "2026-10-01"
+    },
+    {
       "url": "https://beattheheat.asia/print/paying-for-protection/",
       "markdown": "https://beattheheat.asia/print/paying-for-protection/index.md",
       "updated": "2026-12-23"
@@ -5192,7 +5222,7 @@
     {
       "url": "https://beattheheat.asia/privacy/",
       "markdown": "https://beattheheat.asia/privacy/index.md",
-      "updated": "2026-12-14"
+      "updated": "2026-12-23"
     },
     {
       "url": "https://beattheheat.asia/resources/",
@@ -6067,7 +6097,7 @@
     {
       "url": "https://beattheheat.asia/understand/",
       "markdown": "https://beattheheat.asia/understand/index.md",
-      "updated": "2026-12-22"
+      "updated": "2026-12-23"
     },
     {
       "url": "https://beattheheat.asia/understand/cooling-trap/",

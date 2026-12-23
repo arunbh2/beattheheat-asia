@@ -1,0 +1,172 @@
+[
+ {
+  "id": "kyl-what",
+  "src": "lw-kyl-guide",
+  "text": "Know Your Landscape is CoRE Stack's public dashboard for looking at villages, micro-watersheds and tehsils: land use, water, vegetation, soil and farming."
+ },
+ {
+  "id": "kyl-count",
+  "src": "lw-kyl-guide",
+  "text": "Its guide lists 79 indicators: 41 by micro-watershed, 34 by village and 4 by waterbody."
+ },
+ {
+  "id": "kyl-ground",
+  "src": "lw-kyl-guide",
+  "text": "The guide says it helps a team decide what to verify on the ground."
+ },
+ {
+  "id": "kyl-notreplace",
+  "src": "lw-kyl-update",
+  "text": "The provider says the dashboard does not replace field assessment, community knowledge or technical design."
+ },
+ {
+  "id": "kyl-report",
+  "src": "lw-kyl-guide",
+  "text": "A Tehsil Report gives an overview of stress patterns in a landscape."
+ },
+ {
+  "id": "kyl-wbreport",
+  "src": "lw-kyl-update",
+  "text": "The dashboard also opens a report for a mapped waterbody."
+ },
+ {
+  "id": "kyl-connect",
+  "src": "lw-kyl-update",
+  "text": "Know Your Landscape is being joined to Commons Connect, CoRE Stack's app for planning with communities."
+ },
+ {
+  "id": "man-field",
+  "src": "lw-manual3",
+  "text": "The technical manual says field knowledge, community priorities and local institutions remain essential to deciding what to do and how."
+ },
+ {
+  "id": "wat-year",
+  "src": "lw-water",
+  "text": "A yearly land cover map marks a pond as water if it held water at some point in the year, so a pond that dries in October and one that still holds water in February can look the same."
+ },
+ {
+  "id": "wat-small",
+  "src": "lw-water",
+  "text": "A newer research model reads water every fortnight. Its authors say ponds under about 500 m² and wet spells shorter than a fortnight are below what it can resolve, and that standing water on monsoon fields is often counted as water."
+ },
+ {
+  "id": "wat-old",
+  "src": "lw-water",
+  "text": "In the same test, the earlier IndiaSAT v3 map was careful but found about a third of the water."
+ },
+ {
+  "id": "lulc-season",
+  "src": "lw-lulc",
+  "text": "The land cover layers separate water seen only in the monsoon season (kharif), in the monsoon and winter (kharif and rabi), and through summer as well (zaid)."
+ },
+ {
+  "id": "can-res",
+  "src": "lw-canopy",
+  "text": "Tree canopy density and height are estimated at 25 metres from satellite data, with accuracy reported at around 70% in most zones."
+ },
+ {
+  "id": "can-limit",
+  "src": "lw-canopy",
+  "text": "The authors say the underlying tree map tends to under-estimate tree cover and that some zones have missing satellite data."
+ },
+ {
+  "id": "exp-lists",
+  "src": "lw-explorer",
+  "text": "The Landscape Explorer asks for a state, a district and a tehsil before it opens Know Your Landscape."
+ },
+ {
+  "id": "gee-dir",
+  "src": "lw-gee",
+  "text": "The datasets directory lists CoRE Stack's map layers, reservoirs among them, to load one at a time."
+ },
+ {
+  "id": "reg-size",
+  "src": "lw-registry",
+  "text": "India is divided by algorithm into micro-watersheds of about 1,000 hectares each. The boundaries follow surface flow and do not model groundwater."
+ },
+ {
+  "id": "et-model",
+  "src": "lw-et",
+  "text": "Water use by crops (evapotranspiration) is estimated at 30 metres from 2017 onwards. The provider says these are not direct measurements at every farm."
+ },
+ {
+  "id": "hyd-valid",
+  "src": "lw-hydro",
+  "text": "Hydro Stack is a developer workflow for drawing drainage and watersheds. Its authors say the outputs have not been validated against a reference."
+ },
+ {
+  "id": "pond-exist",
+  "src": "lw-ponds",
+  "text": "A study of public-works farm ponds found some that were in the records but not on the ground, and others that did not lead to more cropping."
+ },
+ {
+  "id": "mp-late",
+  "src": "lw-mp-field",
+  "text": "On a field visit in Chhatarpur district, Madhya Pradesh, waterbodies that used to dry by late November were reported to hold water through February after desilting."
+ },
+ {
+  "id": "mp-equity",
+  "src": "lw-mp-field",
+  "text": "The same visit found that farmers with their own tractor paid only for fuel to collect silt, while others rented at ₹200 to 400 a round."
+ },
+ {
+  "id": "mp-miss",
+  "src": "lw-mp-field",
+  "text": "The team said satellite data alone can miss effects that matter, and that the number of households depending on a waterbody has to be asked on the ground."
+ },
+ {
+  "id": "cc-equity",
+  "src": "lw-cc-stories",
+  "text": "Field teams using Commons Connect record who has access to water, land and livestock before a plan is agreed."
+ },
+ {
+  "id": "ant-not",
+  "src": "lw-antyodaya",
+  "text": "The village classes come from a 2020 survey. The authors say they are relative groupings, not service standards or rankings."
+ },
+ {
+  "id": "api-key",
+  "src": "lw-apis",
+  "text": "The data services for developers need an account and a key."
+ },
+ {
+  "id": "lic-agpl",
+  "src": "lw-licence",
+  "text": "The software is open under AGPLv3 and comes without warranty."
+ },
+ {
+  "id": "jal-source",
+  "src": "ch-jlg-cap",
+  "text": "The city's climate action plan says Jalgaon's water supply depends mainly on Waghur Dam and is treated at Umale."
+ },
+ {
+  "id": "jal-cover",
+  "src": "ch-jlg-cap",
+  "text": "The same plan says the piped network covers about 84% of the city."
+ },
+ {
+  "id": "jal-nrw",
+  "src": "lw-jal-nrw",
+  "text": "The municipal corporation's own document also names Waghur dam as the main source, 23 kilometres from the city."
+ },
+ {
+  "id": "nan-source",
+  "src": "lw-nan-esr",
+  "text": "The 2014-15 environmental status report says Nanded city receives its daily water supply from Vishnupuri dam."
+ },
+ {
+  "id": "nan-back",
+  "src": "lw-nan-sfd",
+  "text": "A 2021 sanitation report says the same, and adds that the Isapur Dam and Asna Weir serve in an emergency."
+ },
+ {
+  "id": "nan-news",
+  "src": "lw-nan-news",
+  "text": "In December 2026 National Herald reported that water would reach the city once every three days, to make reserves last until August 2027."
+ },
+ {
+  "id": "ako-news-hi",
+  "src": "lw-ako-news-hi",
+  "text": "In October 2026 Navbharat Live reported a gap of 10 days between supplies as storage in Katepurna dam fell to 16.07%."
+ }
+]

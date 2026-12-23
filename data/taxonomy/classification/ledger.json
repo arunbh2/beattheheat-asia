@@ -2803,16 +2803,16 @@
     {
      "n": 1,
      "first": "artpark_heat_forecast",
-     "last": "imd",
+     "last": "ghhin",
      "count": 25,
-     "hash": "d826971e804651b0"
+     "hash": "008fa552574dbeeb"
     },
     {
      "n": 2,
-     "first": "imd_enso",
+     "first": "heatwatch_apartment_charter",
      "last": "wri_cool_cities_lab",
-     "count": 15,
-     "hash": "86613383e239ca5d"
+     "count": 18,
+     "hash": "153d4364048a0ef8"
     }
    ],
    "records": {
@@ -2828,10 +2828,13 @@
     "cil_gdpcir": "73c04d4db52a8e99",
     "climate_shift_index": "c30262bb28415b67",
     "cooling_singapore_duct": "78c6d258b76bb91f",
+    "core_stack_datasets_directory": "480aa5c8f7b117bc",
+    "core_stack_know_your_landscape": "70ed07b470da88fc",
     "cs_build": "74d2844370a74d97",
     "cs_enso_worksheet": "5d239da001cdae2c",
     "cs_finance": "f6f20f6a5ed25110",
     "cs_intersections": "6231572f7ac9ee62",
+    "cs_land_water_guide": "18d31af7e4f2b689",
     "cs_plan": "606dae850c31c1d5",
     "cstep_deft": "0a040edc3cd0162a",
     "dhm": "2bb0aac8e0d3dc37",

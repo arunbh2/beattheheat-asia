@@ -2,17 +2,17 @@
  "version": "0.1.0",
  "note": "Records and tags are counted apart. Assessment is not classification: an unresolved record was read and holds no tag. direct_share is the proportion of tags that rest directly on an exact controlled value.",
  "totals": {
-  "raw": 2391,
+  "raw": 2394,
   "duplicate_aliases": 31,
-  "unique_entities": 2360,
+  "unique_entities": 2363,
   "excluded": 34,
-  "eligible": 2326,
+  "eligible": 2329,
   "supported": 1304,
-  "partial": 438,
-  "unresolved": 584,
+  "partial": 439,
+  "unresolved": 586,
   "unassessed": 0,
   "direct_tags": 2546,
-  "inferred_tags": 1593
+  "inferred_tags": 1594
  },
  "collections": [
   {
@@ -1032,25 +1032,25 @@
   },
   {
    "collection": "heat_tools",
-   "raw": 40,
+   "raw": 43,
    "duplicate_aliases": 0,
-   "unique_entities": 40,
+   "unique_entities": 43,
    "excluded": 0,
-   "eligible": 40,
+   "eligible": 43,
    "supported": 16,
-   "partial": 6,
-   "unresolved": 18,
+   "partial": 7,
+   "unresolved": 20,
    "unassessed": 0,
    "direct_tags": 19,
-   "inferred_tags": 8,
-   "source_hash": "d5592faedcd4836d",
-   "direct_share": 0.704,
+   "inferred_tags": 9,
+   "source_hash": "f7192e74e5b07a24",
+   "direct_share": 0.679,
    "records_with_direct_tag": 16,
    "questions": {
     "group": "learning",
     "answered": {
-     "intent": 40,
-     "scope": 40
+     "intent": 43,
+     "scope": 43
     },
     "not_in_any_record": []
    },

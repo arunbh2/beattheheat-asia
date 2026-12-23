@@ -94,6 +94,24 @@
    "collection": "heat_tools"
   },
   {
+   "id": "assignment:heat_tools:cs_land_water_guide/CS-C-000112",
+   "record": "heat_tools:cs_land_water_guide",
+   "concept": "CS-C-000112",
+   "field": "name",
+   "method": "inferred",
+   "reason": "label match in name: 'shade'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/heat-tools/catalogue.json",
+     "locator": "records[id=cs_land_water_guide] name=\"shade\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "heat_tools"
+  },
+  {
    "id": "assignment:heat_tools:cs_plan/CS-C-000112",
    "record": "heat_tools:cs_plan",
    "concept": "CS-C-000112",

@@ -1,6 +1,6 @@
 Title: Extreme heat in Bhubaneswar: plans, cycles and who is at work | Common Shade
 Address: https://beattheheat.asia/cities/bhubaneswar/
-Updated: 2026-12-22
+Updated: 2026-12-23
 Licence: CC BY 4.0
 
 > An eastern state capital that has paired its heat plan with a plan for cooling demand. Heat plan: heat plan in force.
@@ -226,6 +226,12 @@ Anyone can add a drinking water point, a public toilet, a shelter or a clinic to
 - [How to tag a drinking water point](https://wiki.openstreetmap.org/wiki/Tag:amenity%3Ddrinking_water)
 
 [© OpenStreetMap contributors, under the Open Database Licence.](https://www.openstreetmap.org/copyright) [Every open data source Common Shade reads](https://beattheheat.asia/sources/open-data/#osm-places).
+
+## Can the water point keep working through summer?
+
+Before choosing a water point, find out who will refill it and whether vendors can reach it during the busiest hour.
+
+[Plan a market visit](https://beattheheat.asia/cities/land-water-and-heat/?city=bhubaneswar#market-water)
 
 ## Vicious cycles the evidence ties to Bhubaneswar
 

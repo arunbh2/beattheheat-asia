@@ -87,6 +87,7 @@
   <url><loc>https://beattheheat.asia/cities/kathmandu/who-is-doing-what/</loc><lastmod>2026-12-23</lastmod><priority>0.7</priority></url>
   <url><loc>https://beattheheat.asia/cities/kolkata/</loc><lastmod>2026-12-23</lastmod><priority>0.7</priority></url>
   <url><loc>https://beattheheat.asia/cities/kolkata/who-is-doing-what/</loc><lastmod>2026-12-23</lastmod><priority>0.7</priority></url>
+  <url><loc>https://beattheheat.asia/cities/land-water-and-heat/</loc><lastmod>2026-12-23</lastmod><priority>0.7</priority></url>
   <url><loc>https://beattheheat.asia/cities/manila/</loc><lastmod>2026-12-23</lastmod><priority>0.7</priority></url>
   <url><loc>https://beattheheat.asia/cities/mumbai/</loc><lastmod>2026-12-23</lastmod><priority>0.7</priority></url>
   <url><loc>https://beattheheat.asia/cities/mumbai/who-is-doing-what/</loc><lastmod>2026-12-23</lastmod><priority>0.7</priority></url>
@@ -668,10 +669,13 @@
   <url><loc>https://beattheheat.asia/heat-tools/cil_gdpcir/</loc><lastmod>2026-12-23</lastmod><priority>0.7</priority></url>
   <url><loc>https://beattheheat.asia/heat-tools/climate_shift_index/</loc><lastmod>2026-12-23</lastmod><priority>0.7</priority></url>
   <url><loc>https://beattheheat.asia/heat-tools/cooling_singapore_duct/</loc><lastmod>2026-12-23</lastmod><priority>0.7</priority></url>
+  <url><loc>https://beattheheat.asia/heat-tools/core_stack_datasets_directory/</loc><lastmod>2026-12-23</lastmod><priority>0.7</priority></url>
+  <url><loc>https://beattheheat.asia/heat-tools/core_stack_know_your_landscape/</loc><lastmod>2026-12-23</lastmod><priority>0.7</priority></url>
   <url><loc>https://beattheheat.asia/heat-tools/cs_build/</loc><lastmod>2026-12-23</lastmod><priority>0.7</priority></url>
   <url><loc>https://beattheheat.asia/heat-tools/cs_enso_worksheet/</loc><lastmod>2026-12-23</lastmod><priority>0.7</priority></url>
   <url><loc>https://beattheheat.asia/heat-tools/cs_finance/</loc><lastmod>2026-12-23</lastmod><priority>0.7</priority></url>
   <url><loc>https://beattheheat.asia/heat-tools/cs_intersections/</loc><lastmod>2026-12-23</lastmod><priority>0.7</priority></url>
+  <url><loc>https://beattheheat.asia/heat-tools/cs_land_water_guide/</loc><lastmod>2026-12-23</lastmod><priority>0.7</priority></url>
   <url><loc>https://beattheheat.asia/heat-tools/cs_plan/</loc><lastmod>2026-12-23</lastmod><priority>0.7</priority></url>
   <url><loc>https://beattheheat.asia/heat-tools/cstep_deft/</loc><lastmod>2026-12-23</lastmod><priority>0.7</priority></url>
   <url><loc>https://beattheheat.asia/heat-tools/dhm/</loc><lastmod>2026-12-23</lastmod><priority>0.7</priority></url>
@@ -1028,6 +1032,8 @@
   <url><loc>https://beattheheat.asia/print/heat-money-thailand/</loc><lastmod>2026-12-23</lastmod><priority>0.5</priority></url>
   <url><loc>https://beattheheat.asia/print/heat-risk-assessment/</loc><lastmod>2026-12-23</lastmod><priority>0.5</priority></url>
   <url><loc>https://beattheheat.asia/print/heatwaves/</loc><lastmod>2026-12-23</lastmod><priority>0.5</priority></url>
+  <url><loc>https://beattheheat.asia/print/land-water-field-brief-example/</loc><lastmod>2026-12-23</lastmod><priority>0.5</priority></url>
+  <url><loc>https://beattheheat.asia/print/land-water-field-brief/</loc><lastmod>2026-12-23</lastmod><priority>0.5</priority></url>
   <url><loc>https://beattheheat.asia/print/paying-for-protection/</loc><lastmod>2026-12-23</lastmod><priority>0.5</priority></url>
   <url><loc>https://beattheheat.asia/print/private-capital/</loc><lastmod>2026-12-23</lastmod><priority>0.5</priority></url>
   <url><loc>https://beattheheat.asia/print/public-finance/</loc><lastmod>2026-12-23</lastmod><priority>0.5</priority></url>

@@ -13,6 +13,36 @@
     }
    ]
   },
+  "solutions/sx_public_drinking_water_points": {
+   "entries": [
+    {
+     "ask": "Who will refill it in the hottest week?",
+     "say": "Plan a visit to a water point",
+     "to": "/cities/land-water-and-heat/#market-water",
+     "why": "The questions to settle on site before a water point is chosen, with a one-page brief."
+    }
+   ]
+  },
+  "solutions/passive_street_trees": {
+   "entries": [
+    {
+     "ask": "Will people have shade before the trees grow?",
+     "say": "Plan a school or clinic visit",
+     "to": "/cities/land-water-and-heat/#waiting-shade",
+     "why": "How to compare a canopy now with trees later, starting with who is waiting in the sun."
+    }
+   ]
+  },
+  "solutions/passive_urban_waterbodies": {
+   "entries": [
+    {
+     "ask": "Is the lake connected to anyone’s tap?",
+     "say": "Plan a visit about water supply",
+     "to": "/cities/land-water-and-heat/#water-service",
+     "why": "How to ask which source serves a street before a waterbody is repaired for that purpose."
+    }
+   ]
+  },
   "market-heat": {
    "entries": [
     {
@@ -20,6 +50,12 @@
      "say": "Compare ways to shade a stall",
      "to": "/solutions/passive_public_shade_structures/",
      "why": "The library record for canopies over stalls and queues, with its measured trial results and their limits."
+    },
+    {
+     "ask": "Can the water point keep working through summer?",
+     "say": "Plan a visit to a market water point",
+     "to": "/cities/land-water-and-heat/#market-water",
+     "why": "Five short steps from the question to a one-page field brief, starting with who refills the tap."
     }
    ]
   },

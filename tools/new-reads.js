@@ -104,8 +104,8 @@ const holderOf = d => { const h = HOLDERS.find(([, , re]) => re.test(`${d.publis
 const OUTCOMES = () => { const m = new Map(); const d = path.join(ROOT, "research"); const walk = p => { for (const f of fs.readdirSync(p, { withFileTypes: true })) { const q = path.join(p, f.name); if (f.isDirectory()) walk(q); else if (f.name === "outcome.json") try { for (const l of JSON.parse(fs.readFileSync(q, "utf8")).leads || []) m.set(l.id, Object.assign({ file: path.relative(ROOT, q) }, l)); } catch {} } }; walk(d); return m; }; // research/**/outcome.json: leads already examined
 function leads() { const O = OUTCOMES(); return model().flatMap(s => s.items).filter(d => !d.signal && (d.kind === "law" || d.kind === "policy")).map(d => Object.assign({}, d, holderOf(d), O.has(d.id) ? { examined: O.get(d.id) } : {})); }
 function leadsByHolder() { const L = leads(); return HOLDERS.map(([id, h]) => ({ id, h, items: L.filter(d => d.holder === id) })).filter(g => g.items.length); }
-function html(esc) {
-  const M = model(), n = M.reduce((a, s) => a + s.items.length, 0);
+function html(esc, M = model()) { // M is passed only by the check, to test how a list is drawn
+  const n = M.reduce((a, s) => a + s.items.length, 0);
   const ext = (u, t) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}<span class="visually-hidden"> (opens in a new tab)</span></a>`;
   // classes of the dark news page's own feeds (styles.css), so the list keeps AA contrast on var(--ink)
   return `<section class="feeds news-reads" id="new-reads" aria-labelledby="new-reads-h">

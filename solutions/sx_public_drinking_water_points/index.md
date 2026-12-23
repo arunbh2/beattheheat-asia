@@ -101,6 +101,8 @@ Each line above rests on words the source check found in the source. Area of wor
 
 ## Where to go next
 
+- Who will refill it in the hottest week?[Plan a visit to a water point](https://beattheheat.asia/cities/land-water-and-heat/#market-water)
+
 Terms used for this record in the Heat Taxonomy: [Humid climate](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000221/) (what the record describes); [Dry climate](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000222/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
 
 ---

@@ -268,6 +268,54 @@
    "notes": []
   },
   {
+   "record": "heat_tools:core_stack_datasets_directory",
+   "sourceHash": "480aa5c8f7b117bc",
+   "state": "unresolved",
+   "answers": {
+    "intent": true,
+    "scope": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "resource_type",
+     "value": "data_portal",
+     "why": "a kind of tool"
+    },
+    {
+     "field": "heat_metrics",
+     "value": "not_applicable",
+     "why": "no heat measure"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "heat_tools:core_stack_know_your_landscape",
+   "sourceHash": "70ed07b470da88fc",
+   "state": "unresolved",
+   "answers": {
+    "intent": true,
+    "scope": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "resource_type",
+     "value": "data_portal",
+     "why": "a kind of tool"
+    },
+    {
+     "field": "heat_metrics",
+     "value": "not_applicable",
+     "why": "no heat measure"
+    }
+   ],
+   "notes": []
+  },
+  {
    "record": "heat_tools:cs_build",
    "sourceHash": "74d2844370a74d97",
    "state": "partial",
@@ -354,6 +402,30 @@
      "field": "resource_type",
      "value": "learning_exercise",
      "why": "a learning resource, kept apart from observations"
+    },
+    {
+     "field": "heat_metrics",
+     "value": "not_applicable",
+     "why": "no heat measure"
+    }
+   ],
+   "notes": []
+  },
+  {
+   "record": "heat_tools:cs_land_water_guide",
+   "sourceHash": "18d31af7e4f2b689",
+   "state": "partial",
+   "answers": {
+    "intent": true,
+    "scope": true
+   },
+   "links": [],
+   "flags": [],
+   "none": [
+    {
+     "field": "resource_type",
+     "value": "planning_tool",
+     "why": "a kind of tool"
     },
     {
      "field": "heat_metrics",
