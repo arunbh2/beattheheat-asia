@@ -242,6 +242,30 @@
  ],
  "research": [
   {
+   "title": "When Water Is Medicine: Time-to-Harm and Preparedness for Rehabilitation Patients in Conflict and Extreme Heat.",
+   "url": "https://doi.org/10.1017/dmp.2026.10526",
+   "journal": "Disaster medicine and public health preparedness",
+   "date": "2026-12-22",
+   "firstAuthor": "Abdulsalam AJ",
+   "preprint": false
+  },
+  {
+   "title": "Nondirected Para-Selective C─H Olefination of Phenol Derivatives Promoted by N-Ac-Gly-OH Ligand at Ambient Temperature.",
+   "url": "https://doi.org/10.1002/chem.72008",
+   "journal": "Chemistry (Weinheim an der Bergstrasse, Germany)",
+   "date": "2026-12-21",
+   "firstAuthor": "Patil V",
+   "preprint": false
+  },
+  {
+   "title": "Social vulnerability, energy poverty, and household coping strategies during urban heatwaves in Pakistan",
+   "url": "https://doi.org/10.21203/rs.3.rs-11905158/v1",
+   "journal": "Preprint",
+   "date": "2026-12-21",
+   "firstAuthor": "Itikhar H",
+   "preprint": true
+  },
+  {
    "title": "Microclimates and indoor heat exposure: applying local climate zones to inform adaptation strategies in Ghana and South Africa.",
    "url": "https://doi.org/10.1088/2752-5309/aec46d",
    "journal": "Environmental research, health : ERH",
@@ -831,6 +855,14 @@
    "journal": "International journal of mental health nursing",
    "date": "2026-12-01",
    "firstAuthor": "Villarino RT",
+   "preprint": false
+  },
+  {
+   "title": "Coral Holobionts During Long-Term Heat Stress and Recovery: Temporal Dynamics of Holobiont Physiology, Symbiotic Algae and Associated Bacteria.",
+   "url": "https://doi.org/10.1111/1462-2920.70530",
+   "journal": "Environmental microbiology",
+   "date": "2026-12-01",
+   "firstAuthor": "Li Y",
    "preprint": false
   },
   {
@@ -2179,5 +2211,5 @@
    "preprint": false
   }
  ],
- "updated": "2026-12-21T15:50:14.920Z"
+ "updated": "2026-12-22T23:21:38.415Z"
 }
