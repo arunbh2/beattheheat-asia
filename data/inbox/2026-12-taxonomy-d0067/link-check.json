@@ -1,0 +1,28 @@
+{
+ "_terms": {
+  "https://nhsrcindia.org/sites/default/files/PHC%20IPHS_2022_Guideline_pdf.pdf": {
+   "Patient amenities in waiting areas should include": true,
+   "Waiting area for OPD": true,
+   "patient registration, waiting areas": true
+  },
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC3954798/": {
+   "to calculate excess mortality": true,
+   "an excess of 1,344 all-cause deaths": true,
+   "temporally matched periods in May 2009 and 2011": true
+  },
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC9812776/": {
+   "Excess mortality is defined as": true,
+   "Excess mortality is a well established concept": true,
+   "to establish the expected number of deaths": true
+  },
+  "https://www.uncclearn.org/wp-content/uploads/library/who16102015.pdf": {
+   "HOW WARNING THRESHOLDS ARE DETERMINED": true,
+   "HHWS thresholds are response-specific": true,
+   "WMO-No. 1142": true
+  }
+ },
+ "https://nhsrcindia.org/sites/default/files/PHC%20IPHS_2022_Guideline_pdf.pdf": "OK",
+ "https://pmc.ncbi.nlm.nih.gov/articles/PMC3954798/": "OK",
+ "https://pmc.ncbi.nlm.nih.gov/articles/PMC9812776/": "OK",
+ "https://www.uncclearn.org/wp-content/uploads/library/who16102015.pdf": "OK"
+}

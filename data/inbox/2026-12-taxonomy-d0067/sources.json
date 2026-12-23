@@ -13,7 +13,8 @@
    "Waiting area for OPD",
    "patient registration, waiting areas"
   ],
-  "note": "Term review mt-01, Service waiting area: the standard describes the waiting area as a place with its own amenities."
+  "note": "Term review mt-01, Service waiting area: the standard describes the waiting area as a place with its own amenities.",
+  "archive": "https://web.archive.org/web/20261101104326/https://nhsrcindia.org/sites/default/files/PHC%20IPHS_2022_Guideline_pdf.pdf"
  },
  {
   "type": "source",
@@ -29,7 +30,8 @@
    "an excess of 1,344 all-cause deaths",
    "temporally matched periods in May 2009 and 2011"
   ],
-  "note": "Term review mt-02, Excess death estimate: an observed count set against a stated baseline."
+  "note": "Term review mt-02, Excess death estimate: an observed count set against a stated baseline.",
+  "archive": "https://web.archive.org/web/20260811133618/https://pmc.ncbi.nlm.nih.gov/articles/PMC3954798/"
  },
  {
   "type": "source",
@@ -45,7 +47,8 @@
    "Excess mortality is a well established concept",
    "to establish the expected number of deaths"
   ],
-  "note": "Term review mt-02: the World Health Organization's definition of excess mortality."
+  "note": "Term review mt-02: the World Health Organization's definition of excess mortality.",
+  "archive": "https://web.archive.org/web/20261211095115/https://pmc.ncbi.nlm.nih.gov/articles/PMC9812776/"
  },
  {
   "type": "source",
@@ -61,6 +64,7 @@
    "HHWS thresholds are response-specific",
    "WMO-No. 1142"
   ],
-  "note": "Term review mt-03, Heat-health warning threshold: how a warning service sets the level at which it acts. The same report as src-hv-s8, staged again for these words."
+  "note": "Term review mt-03, Heat-health warning threshold: how a warning service sets the level at which it acts. The same report as src-hv-s8, staged again for these words.",
+  "archive": "https://web.archive.org/web/20250209060405/https://www.uncclearn.org/wp-content/uploads/library/who16102015.pdf"
  }
 ]
