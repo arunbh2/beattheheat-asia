@@ -18,7 +18,7 @@
    "low rainfall and poor maintenance": true
   },
   "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8535216/fullTextXML": {
-   "they were often faced with low livestock productivity due to fodder shortages, herd size reductions, or livestock losses": false
+   "they were often faced with low livestock productivity due to fodder shortages, herd size reductions, or livestock losses": true
   },
   "https://api.crossref.org/works/10.1177/09730052251415064": {
    "the dominant reason being low produce prices": true
@@ -65,7 +65,7 @@
  "https://www.nber.org/papers/w19305": "OK",
  "https://idronline.org/can-indian-farmers-adapt-to-water-loss/": "OK",
  "https://www.indiawaterportal.org/groundwater/rainwater-harvesting/decommissioning-open-wells-all-well-villages": "OK",
- "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8535216/fullTextXML": "FAIL",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8535216/fullTextXML": "OK",
  "https://api.crossref.org/works/10.1177/09730052251415064": "OK",
  "https://aae.wisc.edu/2025/11/21/is-cold-storage-a-viable-climate-adaptation-strategy-for-produce-vendors-in-india/": "OK",
  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10956786/fullTextXML": "FAIL",
