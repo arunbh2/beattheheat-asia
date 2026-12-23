@@ -25,6 +25,11 @@ Single A4 pages from the map, for meetings, briefings and noticeboards. Each one
 - [What I want to understand](https://beattheheat.asia/print/what-i-want-to-understand/)One page, to fill in by hand
 - [What I want to understand: a made-up example](https://beattheheat.asia/print/what-i-want-to-understand-example/)One page, an invented example
 - [A conversation about what has changed](https://beattheheat.asia/print/what-is-changing-conversation-guide/)Two pages, to read aloud
+- [One season, step by step](https://beattheheat.asia/print/season-sheet/)A farmer group, field worker or teacher following one season
+- [A year of making a living](https://beattheheat.asia/print/livelihood-calendar/)A group talking about a made-up family’s year
+- [A year of making a living: a filled-in example](https://beattheheat.asia/print/livelihood-calendar-example/)Facilitators, to see the calendar in use
+- [What else can the family rely on? A 20-minute discussion](https://beattheheat.asia/print/livelihood-discussion/)Whoever leads the conversation
+- [What can we establish about this place?](https://beattheheat.asia/print/place-enquiry/)A team before and during a field visit
 
 ## The newest pages, read for action (two pages each)
 

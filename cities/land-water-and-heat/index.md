@@ -869,6 +869,7 @@ Common Shade reads none of these services. The pages we read name a licence for 
 ## Where to go next
 
 - Is this about a change at home or on one farm?[Talk through what has changed](https://beattheheat.asia/what-is-changing/)
+- Was it the rain, or something else?[Follow one season, link by link](https://beattheheat.asia/when-the-rains-fail/)
 
 ---
 Human edition: https://beattheheat.asia/cities/land-water-and-heat/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

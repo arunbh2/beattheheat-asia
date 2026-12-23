@@ -720,6 +720,8 @@ require("./build-field-check.js").page({ page, write });
 require("./build-land-water.js").page({ page, write });
 // ---- What is changing for you? A conversation that ends in one question (tools/build-what-is-changing.js; its switch is data/site/what-is-changing.json) ----
 require("./build-what-is-changing.js").page({ page, write });
+// ---- When the rains fail, and its two child pages (tools/build-rains-fail.js; its switch is data/site/when-the-rains-fail.json) ----
+require("./build-rains-fail.js").page({ page, write });
 // ---- A shared language for heat: the heat taxonomy's working edition, fed by one public snapshot (tools/build-heat-taxonomy.js; closed when data/taxonomy/release.json is) ----
 require("./build-heat-taxonomy.js").page({ page, write });
 // ---- The Heat Finance Lab: a learning course on financing climate projects (tools/build-heat-finance-lab.js) ----
@@ -813,6 +815,9 @@ function searchIndex() {
   // title and description are each page's own
   [["plan/field-check", "field visit field sheet site visit ground check what to check on the ground printable sheet questions to check locally"],
    ["what-is-changing", "what is changing for you not sure help me make sense something changed water takes longer less time to study homework cannot sleep bills went up well ran dry less milk earning less food goes off waste collection everything costs more household family conversation guide"],
+   ["when-the-rains-fail", "when the rains fail drought dry spell monsoon break late rain delayed onset rainfall deficit crop failure fodder feed shortage selling cattle animals livestock sale debt loan after drought soil moisture groundwater low"],
+   ["when-the-rains-fail/making-a-living", "livelihood livelihoods seasonal calendar household income sources lean season landless wage work forest produce tendu mahua seasonal migration distress sale coping who decides unpaid care"],
+   ["when-the-rains-fail/maharashtra", "maharashtra drought declaration 2026 taluka talukas drought affected list gr government resolution scheduled area pesa groundwater nandurbar akkalkuwa akrani dhadgaon korchi gadchiroli palghar yavatmal"],
    ["cities/land-water-and-heat", "land water heat drinking water point tap refill shade trees near a school clinic market pond lake reservoir watershed micro-watershed catchment commons grazing dry spell field brief core stack corestack know your landscape commons connect"],
    ["fund/heat-finance-lab", "heat finance lab heat finance financing heat resilience climate finance adaptation finance project finance climate investment financial modelling investment readiness blended finance catalytic capital project economics financial appraisal investment memorandum cash flow npv irr dscr climate finance course learning training municipal market case climate to capital"]].forEach(([slug, kw]) => {
     const f = path.join(ROOT, slug, "index.html"), s = fs.existsSync(f) ? fs.readFileSync(f, "utf8") : "";

@@ -3,7 +3,7 @@ Address: https://beattheheat.asia/growing/
 Updated: 2026-12-23
 Licence: CC BY 4.0
 
-> See what we are learning, what is changing, and how it connects to protection from extreme heat. 207 changes recorded since 23 October 2026, with what it took to add each one.
+> See what we are learning, what is changing, and how it connects to protection from extreme heat. 208 changes recorded since 23 October 2026, with what it took to add each one.
 
 News and evidence
 
@@ -11,7 +11,7 @@ News and evidence
 
 See what we are learning, what is changing, and how it connects to protection from extreme heat.
 
-207 changes recorded since 23 October 2026: 13 corrections or revised interpretations, 16 connections documented and 28 questions opened. Beneath them, 1,171 works the commons draws on carry a publication date, and 808 are still being dated.
+208 changes recorded since 23 October 2026: 13 corrections or revised interpretations, 16 connections documented and 28 questions opened. Beneath them, 1,171 works the commons draws on carry a publication date, and 808 are still being dated.
 
 This is a record of how the knowledge on Common Shade changes. Growth here means more is known and connected; it never means people protected, partnerships formed or impact delivered.
 
@@ -67,6 +67,23 @@ ReviewThe words behind each study line were found in their sources. No family, c
 [Conversation guide to read aloud](https://beattheheat.asia/print/what-is-changing-conversation-guide/)[Blank sheet](https://beattheheat.asia/print/what-i-want-to-understand/)
 
 Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=What%20is%20changing%20for%20you%3F&ref=g-what-is-changing#way-share)
+
+Tool improved · Practical measures
+
+### When the rains fail
+
+Added 23 December 2026 · Underlying work: dates vary; each source shows its own
+
+Why it matters our readingThis follows a dry season from the sky to the soil, the feed store and a loan, and lets a reader rule drought out. Beside it are a year in the life of three made-up families and what public records can and can’t establish about places in eleven districts of Maharashtra.
+
+- India
+
+ReviewThe words behind each study line and order were found in their sources. No farmer, village assembly or field worker has tried it yet..
+
+[Follow one season](https://beattheheat.asia/when-the-rains-fail/)
+[How a household makes a living](https://beattheheat.asia/when-the-rains-fail/making-a-living/)[Maharashtra: what can we establish about a place?](https://beattheheat.asia/when-the-rains-fail/maharashtra/)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=When%20the%20rains%20fail&ref=g-when-the-rains-fail#way-share)
 
 Evidence added · Evidence
 

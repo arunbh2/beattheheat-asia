@@ -466,6 +466,11 @@ async function build() {
     add(d.slug, { kind: "Conversation sheet", title: d.title, for: d.for, group: "checks" },
       await sheet({ slug: d.slug, kind: "What is changing for you?", title: d.title, lede: d.lede, body: d.body, live: d.live, sources: [], undated: true, pages: d.pages || 1 }));
   }
+  // when the rains fail: the season sheet, the livelihood calendar and its example, the discussion and the place enquiry (tools/build-rains-fail.js; none while it is switched off)
+  for (const d of require("./build-rains-fail.js").sheets()) {
+    add(d.slug, { kind: "Conversation sheet", title: d.title, for: d.for, group: "checks" },
+      await sheet({ slug: d.slug, kind: d.kind, title: d.title, lede: d.lede, body: d.body, live: d.live, sources: [], undated: true, pages: d.pages || 1 }));
+  }
 
   // heat resilience, stage by stage: two pages for each country read lever by lever (tools/build-national-scaffold.js)
   for (const d of require("./build-national-scaffold.js").sheets()) {

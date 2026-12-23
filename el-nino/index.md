@@ -497,5 +497,9 @@ Each source below was opened by the GitHub source check, and a claim reaches thi
 
 The claim ledger is [claims.json](https://beattheheat.asia/research/2026-11/enso-asia/claims.json); what passed is in [confirmed.json](https://beattheheat.asia/research/2026-11/enso-asia/confirmed.json). See something to correct? [Tell us](https://beattheheat.asia/join/#join-form); corrections are listed on [Corrections](https://beattheheat.asia/corrections/).
 
+## Where to go next
+
+- Helping people talk through a dry season?[Read When the rains fail](https://beattheheat.asia/when-the-rains-fail/)
+
 ---
 Human edition: https://beattheheat.asia/el-nino/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

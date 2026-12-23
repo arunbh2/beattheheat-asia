@@ -40,7 +40,7 @@ const S = T.S;
 const VOICE = /\bshould\b|\bmust\b|—/i;
 for (const [p, e] of Object.entries(S.pages)) {
   const f = p === "/" ? "index.html" : p.slice(1) + "index.html";
-  if (ND.URLS.includes(p) && !ND.on()) continue;   // a page switched off keeps its message for the day it returns
+  if (!ND.shows(p)) continue;   // a page switched off keeps its message for the day it returns
   if (!fs.existsSync(path.join(ROOT, f))) { ok(false, `data/site/share.json names ${p}, which is not a built page (remove the entry or fix the path)`); continue; }
 }
 ok(Object.values(S.pages).every(e => e.text && !VOICE.test(e.text + (e.title || "") + (e.description || ""))), "the written messages keep the site's voice (no 'should', 'must' or em dash)");
