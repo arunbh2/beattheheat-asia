@@ -3972,6 +3972,11 @@
    "reason": "corpus index, monthly report, scenario or empty partner slots: not heat records (the AIDMI index is read on its own page)"
   },
   {
+   "file": "data/schema/capacity.json",
+   "disposition": "excluded",
+   "reason": "schemas and tone configuration"
+  },
+  {
    "file": "data/schema/records.json",
    "disposition": "excluded",
    "reason": "schemas and tone configuration"

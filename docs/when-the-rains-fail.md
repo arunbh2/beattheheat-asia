@@ -41,20 +41,18 @@ Nothing chosen or typed is stored, sent or put in an address, and it is gone on 
 
 ## Bytes: what this added, and room for what follows
 
-Measured on 23 December 2026 as `tools/check-weight.js` counts them (tracked files, 1 MB = 1,000,000 bytes, limit 900 MB).
+Measured on 23 December 2026 as tracked files, which is more than the site serves (1 MB = 1,000,000 bytes). The published size, the room left and what fills it are in `docs/platform-capacity.md`.
 
 | | MB |
 |---|---|
 | Before | 801.7 |
 | After | 803.4 |
 | Added | 1.7 |
-| Room left | 96.6 |
 
 - **Largest new files:** the staged words from the source check (0.18), the three pages (0.15 to 0.17 each) and the five sheets (0.12 to 0.13 each). Most of each page is the shared header. No PDF, photograph, map layer or film was added.
 - **Loading:** each page takes 143 to 144 KB before scrolling, of 160 KB for a new page.
-- **Budget for the next three releases:** 4 MB, 4 MB and 12 MB, the last including its downloads. That is 20 MB in all and leaves about 76 MB. A page costs about 0.17 MB with its text copy and a sheet about 0.13, so 4 MB holds about a dozen pages and a dozen sheets with 1 to spare for shared files that grow.
+- **Budget for the next three releases:** 4 MB, 4 MB and 12 MB, the last including its downloads. A page costs about 0.13 MB with its text copy and a sheet about 0.09, so 4 MB holds about twenty pages and a dozen sheets with a little to spare.
 - **A release that would pass its share** drops or shrinks something of its own first. The limit stays where it is.
-- **What fills the site:** it held 554.8 MB on 1 December. At that pace the room lasts about nine days, so the pace matters more than any one page. The heat vocabulary's past editions are a large part of it: about 27.6 MB are the same files kept in two folders. Any change there is a separate decision, since past editions stay as published.
 
 ## What is not known
 

@@ -7,7 +7,7 @@
     "known": {
       "media/social/commonshade-reel-20s.mp4": 20.2
     },
-    "note": "Published-file budget: a tracked media file over maxFileMB fails unless listed in known (which may not grow); the total of tracked files warns at warnTotalMB and fails at failTotalMB (GitHub Pages allows 1 GB)."
+    "note": "A tracked media file over maxFileMB fails unless listed in known (which may not grow). Two totals keep to failTotalMB, in MB of 1,000,000 bytes: all tracked files (tools/check-weight.js, which also warns at warnTotalMB) and the published site (tools/check-capacity.js). GitHub Pages allows 1 GB."
   },
   "pages": {
     "a-city-under-strain/index.html": 1025,
