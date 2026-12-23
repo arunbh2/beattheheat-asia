@@ -6,8 +6,8 @@ How much the site weighs, what fills it, and what to do before it runs short. Me
 
 | Measure | Before | After | What it is |
 |---|---|---|---|
-| Published site | 735.7 MB | 664.6 MB | What GitHub Pages serves, unpacked. "Before" is the real upload for commit `f0e51ee4`; "after" is worked out by `tools/capacity.js`, which gave that upload's size to within 0.01% |
-| Pages upload | 741.7 MB tar, 476.3 MB zip | see the pull request | The same files with archive padding, then compressed |
+| Published site | 735.7 MB | 664.9 MB | What GitHub Pages serves, unpacked, read from the real uploads for commits `f0e51ee4` and `03046577`. `tools/capacity.js` works it out from the repository to within 0.1% |
+| Pages upload | 741.7 MB tar, 476.3 MB zip | 670.2 MB tar, 445.3 MB zip | The same files with archive padding, then compressed |
 | Tracked files | 803.4 MB | 754.8 MB | Every file Git tracks, including those the site leaves out |
 | Git history on GitHub | about 1,316 MB | not reduced | Every past version. It never shrinks without rewriting history, which is not done here |
 | One page | up to its own budget | a page with a cached menu is 12 KB lighter | Compressed KB before scrolling (KB of 1,024 bytes there), `tools/check-weight.js` |
@@ -67,7 +67,7 @@ Within the published editions, 1.9 MB or so repeats between editions. Those addr
 
 ## How long the room lasts
 
-Room under the 900 MB limit: 235.4 MB. These are three cases with stated assumptions, not forecasts.
+Room under the 900 MB limit: about 235 MB. These are three cases with stated assumptions, not forecasts.
 
 | Added after | 30 days | 90 days | 180 days | 365 days |
 |---|---|---|---|---|
