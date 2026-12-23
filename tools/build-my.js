@@ -46,7 +46,7 @@ function projection() {
   (Array.isArray(refs.programmes) ? refs.programmes : Object.values(refs.programmes)).forEach(p => {
     programmes[p.id] = { n: p.name, o: p.org_name || "", f: { access: M.hash([p.access, p.access_note]), recipients: M.hash(p.recipients), instruments: M.hash(p.instruments), remit: M.hash(p.remit), rounds: M.hash((p.rounds || []).slice().sort()) } };
   });
-  const entries = J("data/site/growth.json").entries.map(e => ({ id: e.id, t: M.entryTargets(e), title: e.title, added: e.added }))
+  const entries = require("./nav-data.js").entries(J("data/site/growth.json").entries).map(e => ({ id: e.id, t: M.entryTargets(e), title: e.title, added: e.added }))
     .filter(e => e.t.length).map(e => ({ id: e.id, title: e.title, added: e.added, t: e.t }));
   const paths = require("./site-nav.js").PATHS.paths.map(p => ({ id: p.id, label: p.label, stops: p.stops.map(s => s.url) }));
   return { format: "common-shade-my-projection", version: 1, about: "Public fields My Common Shade compares saved items on, read from the records at build time. Nothing about any reader is in this file.", cities, solutions, orgs, cycles, programmes, entries, paths };

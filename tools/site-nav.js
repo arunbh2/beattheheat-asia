@@ -4,7 +4,7 @@
 "use strict";
 const fs = require("fs"), path = require("path");
 const SITE_DIR = path.join(__dirname, "..", "data", "site");
-const NAV = JSON.parse(fs.readFileSync(path.join(SITE_DIR, "nav.json"), "utf8"));
+const NAV = require("./nav-data.js")();
 const PATHS = JSON.parse(fs.readFileSync(path.join(SITE_DIR, "paths.json"), "utf8"));
 const GROUPS = NAV.groups;
 

@@ -3,6 +3,11 @@
  "on": true,
  "terms": true,
  "pages": {
+  "practical": {"entries": [{"ask": "Noticed something, but not sure what helps?", "say": "Talk through what has changed", "to": "/what-is-changing/", "why": "Start with one change, turn down what doesn’t fit and leave with a question to ask."}]},
+  "act": {"entries": [{"ask": "Helping a family rather than a city?", "say": "Talk through what has changed", "to": "/what-is-changing/", "why": "A short conversation about what has changed, with a guide to read aloud."}]},
+  "plan/field-check": {"entries": [{"ask": "Did someone on the visit describe a change?", "say": "Talk through what has changed", "to": "/what-is-changing/", "why": "A conversation to have with one person, kept apart from the field sheet. Nothing moves between the two."}]},
+  "cities/land-water-and-heat": {"entries": [{"ask": "Is this about a change at home or on one farm?", "say": "Talk through what has changed", "to": "/what-is-changing/", "why": "It starts from what a person noticed, and doesn’t need a map or a place."}]},
+  "what-is-changing": {"entries": [{"ask": "Planning for a group or a place?", "say": "Prepare a short field visit", "to": "/plan/field-check/", "why": "Questions for a school, market, clinic, housing or farm visit. Nothing from this page goes with you."}, {"ask": "What do people already do in the heat?", "say": "Read local practices, with their limits", "to": "/living-knowledge/", "why": "What people report doing, where, and when it does not suit."}]},
   "sources": {
    "entries": [
     {

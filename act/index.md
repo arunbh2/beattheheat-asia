@@ -1,6 +1,6 @@
 Title: Act
 Address: https://beattheheat.asia/act/
-Updated: 2026-12-22
+Updated: 2026-12-23
 Licence: CC BY 4.0
 
 > Act on Common Shade: What can be done, in which setting, by whom, and what keeps it working.
@@ -43,6 +43,7 @@ One place each, in depth: a plan of the place, a library of measures with what t
 - [Community cooling spaces New since the November 2026 editionA masterclass in cool hours: why cool rooms stand empty, design principles, ideas to test and a tool to design your own experiment](https://beattheheat.asia/community-cooling-spaces/)
 - [National heat plan workbook New since the November 2026 editionTurn a heat plan into budget lines: intervention type, readiness, costs, who does what, and each country's checked records stage by stage](https://beattheheat.asia/plan/national/)
 - [Assess a heat investment New since the November 2026 editionCheck who can benefit, compare options and decide what still needs evidence: five tasks, six sector workbooks and a draft note](https://beattheheat.asia/plan/investment/)
+- [What is changing for you? New since the November 2026 editionStart with something you’ve noticed, even if you’re unsure why, and leave with one question to ask](https://beattheheat.asia/what-is-changing/)
 - [What to check on the ground New since the November 2026 editionPrepare a field visit before money is committed: a first check, three questions, a printable sheet and a record of what changed](https://beattheheat.asia/plan/field-check/)
 - [Assessing a city's heat risk New since the November 2026 editionThree levels of assessment, the questions to ask about heat, health, work and infrastructure, and the methods that answer them](https://beattheheat.asia/heat-risk-assessment/)
 - [Worked plansHow places in Asia turned heat risk into a planOn the path for: City teams, National](https://beattheheat.asia/worked-plans/)

@@ -734,6 +734,7 @@ md.push(require("./national-text.js").md(SITE));
 md.push(require("./build-heat-investment.js").md(SITE));
 md.push(require("./build-field-check.js").md(SITE));
 md.push(require("./build-land-water.js").md(SITE));
+{ const w = require("./build-what-is-changing.js").md(SITE); if (w) md.push(w); }
 md.push(require("./build-heat-taxonomy.js").md(SITE));
 md.push(require("./build-heat-finance-lab.js").md(SITE));
 md.push(require("./esg-workplace-text.js").md(SITE));

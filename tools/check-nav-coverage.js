@@ -8,7 +8,7 @@
 const fs = require("fs"), path = require("path");
 process.env.CS_NO_WRITE = "1";   // read the recorded first dates; never write them from a check
 const ROOT = path.join(__dirname, "..");
-const nav = JSON.parse(fs.readFileSync(path.join(ROOT, "data", "site", "nav.json"), "utf8"));
+const nav = require("./nav-data.js")();
 const FAMILY = [
   [/^\/cities\/[^/]+\/$/, "a city page, reached from /cities/"], [/^\/countries\/[^/]+\/$/, "a country snapshot, reached from /countries/"],
   [/^\/heat-tools\/[^/]+\/$/, "a tool profile, reached from /heat-tools/"], [/^\/paths\/[^/]+\/$/, "a path, reached from Start here and /paths/"],

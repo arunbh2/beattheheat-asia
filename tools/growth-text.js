@@ -131,7 +131,7 @@ function frames() {
 }
 
 function load() {
-  const G = J("data/site/growth.json"), V = vocab();
+  const G = J("data/site/growth.json"), V = vocab(); G.entries = require("./nav-data.js").entries(G.entries);
   const entries = G.entries.slice().sort((a, b) => a.added < b.added ? 1 : a.added > b.added ? -1 : 0);
   return { entries, V, first: G.entries.map(e => e.added).sort()[0] };
 }
