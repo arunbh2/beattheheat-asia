@@ -461,6 +461,12 @@ async function build() {
       await sheet({ slug: d.slug, kind: "Land, water and heat", title: d.title, lede: d.lede, body: d.body, live: d.live, sources: [], undated: true }));
   }
 
+  // what is changing for you: the blank sheet, an invented example and the conversation guide (tools/build-what-is-changing.js; none while it is switched off)
+  for (const d of require("./build-what-is-changing.js").sheets()) {
+    add(d.slug, { kind: "Conversation sheet", title: d.title, for: d.for, group: "checks" },
+      await sheet({ slug: d.slug, kind: "What is changing for you?", title: d.title, lede: d.lede, body: d.body, live: d.live, sources: [], undated: true, pages: d.pages || 1 }));
+  }
+
   // heat resilience, stage by stage: two pages for each country read lever by lever (tools/build-national-scaffold.js)
   for (const d of require("./build-national-scaffold.js").sheets()) {
     add(d.slug, { kind: "Stage by stage", title: d.title, for: "Two pages, for national and city teams", group: "national" },

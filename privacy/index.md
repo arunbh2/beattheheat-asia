@@ -21,6 +21,8 @@ Assess a heat investment ([/plan/investment/](https://beattheheat.asia/plan/inve
 
 The field brief in Where will the water and shade come from? ([/cities/land-water-and-heat/](https://beattheheat.asia/cities/land-water-and-heat/)) keeps what you write only when you press Save, in this browser's local storage. Delete removes it. Nothing you write goes into the address or to us. The outside maps on that page open only when you press their links.
 
+What is changing for you? ([/what-is-changing/](https://beattheheat.asia/what-is-changing/)) keeps nothing. What you choose and write stays in the open page and goes when you clear it, close it or leave. It isn't saved in this browser, put in an address, sent to us or added to My Common Shade, and links to other pages open without it. Copies and printouts are yours to look after.
+
 My Common Shade ([/my/](https://beattheheat.asia/my/)) shows what you saved in this browser: the places, solutions, organisations, evidence, funding programmes, listings, Signals records and searches you pressed Save on, and your plan. It keeps them, with the date you last marked each one reviewed, in this browser's local storage. To see what changed, it reads the site's own public files, the same ones the pages use, and compares them in your browser; it never sends what you saved anywhere. The weekly note is prepared only when you ask for it, and leaves your plan's words out unless you tick the option for that visit. "Download saved references" gives you a file of references only, with no plan, notes or change history. Anyone using the same browser profile may be able to see what is saved; Manage what is saved removes each kind separately.
 
 ## What the site asks other services for

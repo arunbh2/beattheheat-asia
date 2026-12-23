@@ -396,5 +396,9 @@ Two seasons of the field trial, as the study reports. Source: [A comparative stu
 
 Which kinds of shade have been tried, and with what limits? [Public shade structures in the solutions library](https://beattheheat.asia/solutions/passive_public_shade_structures/)
 
+## Where to go next
+
+- Did someone on the visit describe a change?[Talk through what has changed](https://beattheheat.asia/what-is-changing/)
+
 ---
 Human edition: https://beattheheat.asia/plan/field-check/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

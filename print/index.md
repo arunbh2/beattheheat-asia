@@ -22,6 +22,9 @@ Single A4 pages from the map, for meetings, briefings and noticeboards. Each one
 - [What part of this budget protects people from heat, and who pays in year two?](https://beattheheat.asia/print/heat-check-budget/)Finance teams, councillors, journalists and civil society groups
 - [Field brief: water and shade](https://beattheheat.asia/print/land-water-field-brief/)City teams, market committees, schools, clinics and community groups
 - [Field brief: a filled-in example](https://beattheheat.asia/print/land-water-field-brief-example/)Anyone using the field brief for the first time
+- [What I want to understand](https://beattheheat.asia/print/what-i-want-to-understand/)One page, to fill in by hand
+- [What I want to understand: a made-up example](https://beattheheat.asia/print/what-i-want-to-understand-example/)One page, an invented example
+- [A conversation about what has changed](https://beattheheat.asia/print/what-is-changing-conversation-guide/)Two pages, to read aloud
 
 ## The newest pages, read for action (two pages each)
 

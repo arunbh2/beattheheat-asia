@@ -29,7 +29,7 @@ function recent() { // anchored to the newest page that reads a checked document
   return { newest, from, since: +newest.slice(0, 4) - 1, pages };
 }
 function sectionOf(u) {
-  const nav = read("data/site/nav.json");
+  const nav = require("./nav-data.js")();
   for (const g of nav.groups) if (u.startsWith(g.hub) || g.items.some(i => i[0].split("#")[0] === u)) return { hub: g.hub, h: g.label || g.name };
   return { hub: "", h: "Elsewhere on Common Shade" };
 }
@@ -84,7 +84,7 @@ function model() {
       byUrl.set(url, it); grp.items.push(it);
     }
   }
-  const order = read("data/site/nav.json").groups.map(g => g.label || g.name);
+  const order = require("./nav-data.js")().groups.map(g => g.label || g.name);
   return [...groups.values()].filter(g => g.items.length)
     .map(g => { g.items.sort((a, b) => b.year - a.year || a.title.localeCompare(b.title)); g.pageTitles = g.pages.sort().map(u => [u, pageTitle(u)]); return g; })
     .sort((a, b) => (order.indexOf(a.h) + 1 || 99) - (order.indexOf(b.h) + 1 || 99));

@@ -6,7 +6,7 @@ const fs = require("fs"), path = require("path"), vm = require("vm");
 const ROOT = path.join(__dirname, ".."), SITE = "https://beattheheat.asia";
 const NAV = require("./site-nav.js");
 const fillCounts = require("./nav-counts.js");   // {key} in nav.json becomes the count the page itself records
-const NAVJ = JSON.parse(fs.readFileSync(path.join(ROOT, "data", "site", "nav.json"), "utf8"));
+const NAVJ = require("./nav-data.js")();
 const PATHS = NAV.PATHS;
 const esc = s => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const V = (fs.readFileSync(path.join(ROOT, "index.html"), "utf8").match(/styles\.css\?v=(\d+)/) || [, "1"])[1];
@@ -718,6 +718,8 @@ require("./build-heat-investment.js").page({ page, write });
 require("./build-field-check.js").page({ page, write });
 // ---- Where will the water and shade come from? The land, water and heat guide (tools/build-land-water.js) ----
 require("./build-land-water.js").page({ page, write });
+// ---- What is changing for you? A conversation that ends in one question (tools/build-what-is-changing.js; its switch is data/site/what-is-changing.json) ----
+require("./build-what-is-changing.js").page({ page, write });
 // ---- A shared language for heat: the heat taxonomy's working edition, fed by one public snapshot (tools/build-heat-taxonomy.js; closed when data/taxonomy/release.json is) ----
 require("./build-heat-taxonomy.js").page({ page, write });
 // ---- The Heat Finance Lab: a learning course on financing climate projects (tools/build-heat-finance-lab.js) ----
@@ -810,6 +812,7 @@ function searchIndex() {
   // the field check and the Heat Finance Lab, found by the words the homepage and readers use for them (Phase 5A.1);
   // title and description are each page's own
   [["plan/field-check", "field visit field sheet site visit ground check what to check on the ground printable sheet questions to check locally"],
+   ["what-is-changing", "what is changing for you not sure help me make sense something changed water takes longer less time to study homework cannot sleep bills went up well ran dry less milk earning less food goes off waste collection everything costs more household family conversation guide"],
    ["cities/land-water-and-heat", "land water heat drinking water point tap refill shade trees near a school clinic market pond lake reservoir watershed micro-watershed catchment commons grazing dry spell field brief core stack corestack know your landscape commons connect"],
    ["fund/heat-finance-lab", "heat finance lab heat finance financing heat resilience climate finance adaptation finance project finance climate investment financial modelling investment readiness blended finance catalytic capital project economics financial appraisal investment memorandum cash flow npv irr dscr climate finance course learning training municipal market case climate to capital"]].forEach(([slug, kw]) => {
     const f = path.join(ROOT, slug, "index.html"), s = fs.existsSync(f) ? fs.readFileSync(f, "utf8") : "";

@@ -16,7 +16,7 @@ const fs = require("fs"), path = require("path");
 const ROOT = path.join(__dirname, "..");
 const T = require("./page-templates.js");
 const MENU = require("../data/site/menu.json");
-const NAV = require("../data/site/nav.json");
+const NAV = require("./nav-data.js")();
 
 let fails = 0, passes = 0;
 const ok = (c, m) => { if (c) passes++; else { fails++; console.log("  FAIL " + m); } };

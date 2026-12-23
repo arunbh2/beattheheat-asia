@@ -82,6 +82,7 @@ const FAMILIES = [
   { name: "heat taxonomy", re: /^\/evidence\/heat-taxonomy\/(?:[a-z]+\/(?:[A-Za-z0-9-]+\/)?)?$/, template: "database", variant: "vocabulary", status: "planned", builder: "tools/build-heat-taxonomy.js", first: "main h1" },
   { name: "The Heat Finance Lab", re: /^\/fund\/heat-finance-lab\/(?:[a-z0-9-]+\/){0,2}$/, template: "tool", variant: "course", status: "migrated", builder: "tools/build-heat-finance-lab.js", first: "main h1" },
   { name: "land, water and heat guide", re: /^\/cities\/land-water-and-heat\/$/, template: "tool", variant: "assessment", status: "planned", builder: "tools/build-land-water.js", first: "main h1" },
+  { name: "what is changing for you", re: /^\/what-is-changing\/$/, template: "tool", variant: "assessment", status: "planned", builder: "tools/build-what-is-changing.js", first: "main h1" },
   { name: "field check", re: /^\/plan\/field-check\/$/, template: "tool", variant: "assessment", status: "planned", builder: "tools/build-field-check.js", first: "main h1" },
   { name: "heat investment assessment", re: /^\/plan\/investment\/(?:[a-z-]+\/){0,2}$/, template: "tool", variant: "assessment", status: "planned", builder: "tools/build-heat-investment.js", first: "main h1" },
   { name: "city dossier", re: /^\/cities\/[a-z]+\/$/, template: "dashboard", variant: "city", status: "migrated", builder: "tools/build-static.js page() + tools/city-dossier.js", first: ".dz-pill" },

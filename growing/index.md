@@ -3,7 +3,7 @@ Address: https://beattheheat.asia/growing/
 Updated: 2026-12-23
 Licence: CC BY 4.0
 
-> See what we are learning, what is changing, and how it connects to protection from extreme heat. 206 changes recorded since 23 October 2026, with what it took to add each one.
+> See what we are learning, what is changing, and how it connects to protection from extreme heat. 207 changes recorded since 23 October 2026, with what it took to add each one.
 
 News and evidence
 
@@ -11,7 +11,7 @@ News and evidence
 
 See what we are learning, what is changing, and how it connects to protection from extreme heat.
 
-206 changes recorded since 23 October 2026: 13 corrections or revised interpretations, 16 connections documented and 28 questions opened. Beneath them, 1,171 works the commons draws on carry a publication date, and 808 are still being dated.
+207 changes recorded since 23 October 2026: 13 corrections or revised interpretations, 16 connections documented and 28 questions opened. Beneath them, 1,171 works the commons draws on carry a publication date, and 808 are still being dated.
 
 This is a record of how the knowledge on Common Shade changes. Growth here means more is known and connected; it never means people protected, partnerships formed or impact delivered.
 
@@ -50,6 +50,23 @@ ReviewThe words behind each line about the maps and the cities’ water were fou
 [Cities](https://beattheheat.asia/cities/)[Tools for land, water and shade](https://beattheheat.asia/heat-tools/?decision=check_land_water)
 
 Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Where%20will%20the%20water%20and%20shade%20come%20from%3F&ref=g-land-water-heat#way-share)
+
+Tool improved · Practical measures
+
+### What is changing for you?
+
+Added 23 December 2026 · Underlying work: dates vary; each source shows its own
+
+Why it matters our readingFor someone who has noticed a change and isn’t sure why: water, work, sleep, study, food or a bill. It offers at most two possible connections at a time, takes back what doesn’t fit and ends with one question to ask, aloud or on paper.
+
+- South and Southeast Asia
+
+ReviewThe words behind each study line were found in their sources. No family, community worker or translator has tried it yet..
+
+[Start with what you’ve noticed](https://beattheheat.asia/what-is-changing/)
+[Conversation guide to read aloud](https://beattheheat.asia/print/what-is-changing-conversation-guide/)[Blank sheet](https://beattheheat.asia/print/what-i-want-to-understand/)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=What%20is%20changing%20for%20you%3F&ref=g-what-is-changing#way-share)
 
 Evidence added · Evidence
 

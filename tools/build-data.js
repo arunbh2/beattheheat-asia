@@ -302,7 +302,8 @@ function checkGrowth(V) {
   const arr = x => Array.isArray(x) ? x : Object.values(x || {});
   const people = new Set(arr(V.AT_RISK).map(r => r.id)), levers = new Set(arr(V.LEVERS).map(r => r.id)), loops = new Set(arr(V.LOOPS).map(r => r.id));
   const kinds = new Set(T.KINDS.map(k => k[0])), places = new Set(T.PLACES.map(p => p[0])), roots = new Set(["evidence", "experience", "practical", "institutions", "financing"]);
-  const pageExists = h => { const u = h.split(/[?#]/)[0]; if (!u || u === "/") return true; const f = path.join(ROOT, u.replace(/^\//, "")); return fs.existsSync(u.endsWith("/") ? path.join(f, "index.html") : f); };
+  const ND = require("./nav-data.js"); G.entries = ND.entries(G.entries || []);
+  const pageExists = h => { const u = h.split(/[?#]/)[0]; if (!u || u === "/" || ND.building(u)) return true; const f = path.join(ROOT, u.replace(/^\//, "")); return fs.existsSync(u.endsWith("/") ? path.join(f, "index.html") : f); };
   const norm = t => String(t).replace(/[’‘]/g, "'").replace(/[“”]/g, '"').replace(/\s+/g, " ");
   const corpus = norm([fs.readFileSync(path.join(ROOT, "llms-full.txt"), "utf8"), ...["data/core", "data/site", "data/kb", "data/social-protection"].flatMap(d => fs.readdirSync(path.join(ROOT, d)).filter(f => f.endsWith(".json") && f !== "growth.json").map(f => fs.readFileSync(path.join(ROOT, d, f), "utf8")))].join("\n"));
   const ids = new Set(), today = new Date().toISOString().slice(0, 10), seenPr = {};

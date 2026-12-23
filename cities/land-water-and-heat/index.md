@@ -866,5 +866,9 @@ Common Shade reads none of these services. The pages we read name a licence for 
 - The data services for developers need an account and a key. Described by the provider. Source: [CoRE Stack, Use APIs](https://core-stack.org/use-apis/)
 - The software is open under AGPLv3 and comes without warranty. Described by the provider. Source: [CoRE Stack, CoRE Stack documentation: licence](https://docs.core-stack.org/reference/license/)
 
+## Where to go next
+
+- Is this about a change at home or on one farm?[Talk through what has changed](https://beattheheat.asia/what-is-changing/)
+
 ---
 Human edition: https://beattheheat.asia/cities/land-water-and-heat/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

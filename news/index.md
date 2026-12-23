@@ -28,7 +28,7 @@ How the region’s media covers heat, and what it leaves less visible: [How heat
 
 ## Behind the newest pages: reports, laws, policies and briefings
 
-The documents dated 2025 or later that Common Shade's newest pages read directly, from the pages first published in the week to 23 December 2026. Each one opened when checked, and the words its lines rest on were found there. Grouped by section, newest first, each with the pages that read it. Commitments among them are followed step by step on Signals. 18 documents in all.
+The documents dated 2025 or later that Common Shade's newest pages read directly, from the pages first published in the week to 23 December 2026. Each one opened when checked, and the words its lines rest on were found there. Grouped by section, newest first, each with the pages that read it. Commitments among them are followed step by step on Signals. 34 documents in all.
 
 **Understand** 18 documents
 
@@ -52,6 +52,27 @@ Read on: [Where will the water and shade come from?](https://beattheheat.asia/ci
 - [Validating impact: field observations from waterbody rejuvenation in Madhya Pradesh](https://core-stack.org/validating-impact-field-observations-from-waterbody-rejuvenation-in-madhya-pradesh/) Report or briefing · CoRE Stack · 2026
 - [A micro-watershed registry for India](https://core-stack.org/a-micro-watershed-registry-for-india/) Report or briefing · CoRE Stack · 2025
 - [Scalable monitoring of tree canopy density and height in India at high spatial resolutions](https://core-stack.org/scalable-monitoring-of-tree-canopy-density-and-height-in-india-at-high-spatial-resolutions/) Report or briefing · CoRE Stack · 2025
+
+**Act** 16 documents
+
+Read on: [What is changing for you?](https://beattheheat.asia/what-is-changing/)
+
+- [1990 Suwa Seriya](https://www.1990.lk/) Report or briefing · 1990 Suwa Seriya Foundation, Sri Lanka · 2026
+- [Climate change, heat and health (fact sheet)](https://www.who.int/news-room/fact-sheets/detail/climate-change-heat-and-health) Policy, plan or guidance · World Health Organization · 2026
+- [Effect of climate change on milk production and yield of buffalo, indigenous cattle and crossbred cattle in Haryana, India](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13578687/fullTextXML) Study · Scientific Reports · 2026
+- [Emergency medical services](https://www.scdf.gov.sg/home/about-scdf/emergency-medical-services) Report or briefing · Singapore Civil Defence Force · 2026
+- [Extreme heat impacts on urban informal settlements and the rural handloom sector in Sri Lanka](https://knowledge.slycantrust.org/post/extreme-heat-impacts-on-urban-informal-settlements-and-the-rural-handloom-sector-in-sri-lanka) Report or briefing · SLYCAN Trust · 2026
+- [Getting help in Bangladesh](https://www.gov.uk/foreign-travel-advice/bangladesh/getting-help) Report or briefing · GOV.UK travel advice · 2026
+- [Getting help in India](https://www.gov.uk/foreign-travel-advice/india/getting-help) Report or briefing · GOV.UK travel advice · 2026
+- [Getting help in Nepal](https://www.gov.uk/foreign-travel-advice/nepal/getting-help) Report or briefing · GOV.UK travel advice · 2026
+- [Getting help in Thailand](https://www.gov.uk/foreign-travel-advice/thailand/getting-help) Report or briefing · GOV.UK travel advice · 2026
+- [Getting help in the Philippines](https://www.gov.uk/foreign-travel-advice/philippines/getting-help) Report or briefing · GOV.UK travel advice · 2026
+- [Losing Sleep, Gaining Weight? Young Bangladeshi Adults' Perceptions of Sleep, Eating and Body Weight: A Qualitative Study](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13674411/fullTextXML) Report or briefing · Health Expectations · 2026
+- [New study sheds light on indoor night-time heat retention in Indian homes](https://www.downtoearth.org.in/climate-change/new-study-sheds-light-on-indoor-nighttime-heat-retention-in-indian-homes) News or commentary · Down To Earth · 2026
+- [No escaping the heat: Health and economic impacts of heat stress on informal workers in urban Bangladesh](https://www.iied.org/sites/default/files/pdfs/2026-08/22755iied.pdf) Report or briefing · IIED · 2026
+- [Sociocultural and indigenous practices of rural India in adapting to heat stress: an exploratory descriptive qualitative study](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13329950/fullTextXML) Report or briefing · International Health (Oxford University Press) · 2026
+- [Is cold storage a viable climate adaptation strategy for produce vendors in India?](https://aae.wisc.edu/2025/11/21/is-cold-storage-a-viable-climate-adaptation-strategy-for-produce-vendors-in-india/) Policy, plan or guidance · University of Wisconsin-Madison · 2025
+- [Threshold effects of extreme heat on schooling and child labor in rural Bangladesh](https://cgspace.cgiar.org/server/api/core/items/6a2cb051-0fca-4a3c-ad1f-105612d893ec) Report or briefing · CGIAR · 2025
 
 A document listed here was read for a page; being listed is not an endorsement, and not every claim in it was checked. [Signals](https://beattheheat.asia/signals/) · [Every source](https://beattheheat.asia/sources/)
 
