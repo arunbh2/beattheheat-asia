@@ -421,7 +421,7 @@ const ovSheet = S => { const w = ovWords(S); return w ? `<h2>${esc(T.OVERLAP.h)}
 function sheets() {
   const L = load(); if (!L) return [];
   return L.states.map(S => {
-    const dom = L.domains["hot40|normal"], svg = stateSVG(S, "hot40", "normal", dom, false).replace(/<a [^>]*>/g, "").replace(/<\/a>/g, "");
+    const dom = L.domains["hot40|normal"], svg = stateSVG(S, "hot40", "normal", dom, false).replace(/<a [^>]*>/g, "").replace(/<\/a>/g, "").replace(/^<svg /, '<svg style="max-height:115mm" ');   // a tall state (Mizoram, the Andaman and Nicobar Islands) keeps to its two pages
     const rows = (ind) => { const obsD = S.O && S.O.unit.unit === "district"; const list = obsD ? S.st.districts.slice().sort((a, b) => a.name.localeCompare(b.name)) : [{ id: null, name: S.st.name }];
       return list.map(d => { const o = obsOf(S, d.id, ind), p = prjOf(S, d.id, ind), e = p && p.area["ssp245|2041-2060"]; return `<tr><td>${esc(d.name)}</td><td>${o ? fmt(o.normal, ind) : esc(why(S, d.id, ind))}</td><td>${o && o.change != null ? fmt(o.change, ind, true) : ""}</td>${S.P ? `<td>${e ? `${fmt(e.median, ind, true)} (${range(e, ind)})` : ""}</td>` : ""}</tr>`; }).join(""); };
     const pth = (t) => S.P ? `<th>${t}</th>` : "";

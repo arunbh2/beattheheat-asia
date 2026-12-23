@@ -138,7 +138,7 @@ function header(pathname, title) {
   <dialog class="csn-d" id="csn-search-d" aria-label="Search the site"><form method="dialog" class="csn-d__bar"><label class="csn-vh" for="csn-q">Search the site</label>${LENS}<input id="csn-q" type="search" role="combobox" aria-controls="csn-res" aria-expanded="false" aria-autocomplete="list" placeholder="Search: a city, a term, a solution, a funder…" autocomplete="off"><button class="csn-d__x" aria-label="Close search">Esc</button></form><p class="csn-d__hint" id="csn-hint">Guides, places, cycles, the glossary, tools, local practices and businesses. Use ↑ ↓ and Enter.</p><div class="csn-d__chips" id="csn-chips"><span>Try</span><button type="button">Ahmedabad</button><button type="button">Insurance</button><button type="button">Cool roofs</button><button type="button">Disability</button><button type="button">Signals</button></div><ul class="csn-d__res" id="csn-res" role="listbox" aria-label="Results"></ul></dialog>
   <dialog class="csn-d csn-d--paths" id="csn-paths-d" aria-labelledby="csn-paths-h"><form method="dialog"><button class="csn-d__x csn-d__x--top" aria-label="Close">Close</button></form><div id="csn-paths-body"></div></dialog>
 </header>
-<div class="csn-sub">${c.length > 1 ? `<nav class="csn__crumbs" aria-label="You are here"><ol>${c.map(([u, t], i) => i === c.length - 1 ? `<li aria-current="page">${esc(t)}</li>` : `<li><a href="${u}">${esc(t)}</a></li>`).join("")}</ol></nav>` : ""}<script>${NOTE_JS}</script><div class="csn__pathbar" data-csn-pathbar hidden></div></div>`;
+<div class="csn-sub">${c.length > 1 ? `<nav class="csn__crumbs" aria-label="You are here"><ol>${c.map(([u, t], i) => i === c.length - 1 ? `<li aria-current="page">${esc(t)}</li>` : `<li><a href="${u}">${esc(t)}</a></li>`).join("")}</ol></nav>` : ""}${/^\/print\//.test(pathname) ? "" : `<script>${NOTE_JS}</script>`}<div class="csn__pathbar" data-csn-pathbar hidden></div></div>`;
 }
 
 // what the menu's spotlights may say at a given moment, worked out at build time (tools/build-nav.js writes it to
@@ -190,7 +190,8 @@ const BRIEF = fs.existsSync(BRIEFS_DIR) ? (fs.readdirSync(BRIEFS_DIR).filter(f =
 const BRIEF_LABEL = BRIEF ? new Date(BRIEF + "-01T00:00:00Z").toLocaleDateString("en-GB", { month: "long", year: "numeric", timeZone: "UTC" }) : "";
 // the "updated since your last visit" and State of the field notes, decided while the page is still being read in (just
 // after the crumbs, or after the header where a page has none), so the notice is in place before anything below it is
-// drawn and the page never jumps down when it appears. The menu script at the end of the page wires its buttons.
+// drawn and the page never jumps down when it appears. A printable sheet (/print/) carries neither: they invite a reader
+// elsewhere just above a page meant for paper. The menu script at the end of the page wires its buttons.
 const NOTE_JS = `(function(){try{var h=location.pathname,v=JSON.parse(localStorage.getItem("cs-visits")||"{}")||{},l=v[h],c=document.body.getAttribute("data-changed")||"",n=[],b=${JSON.stringify(BRIEF)},r;
 if(l&&c&&c>l)n.push('<span>Updated since your last visit</span><a href="/whats-new/">See what changed this month</a>');
 try{r=sessionStorage.getItem("cs-brief-rest")}catch(e){}
@@ -517,7 +518,7 @@ nav.tools .cs-sh{background:#fff;color:#16202B;border:2px solid #16202B}
 @media (prefers-reduced-motion:reduce){.csn__panel:not([hidden]),.csn__sheet:not([hidden]),.csn-d[open],.csn__more[open]>ul{animation:none}.csn__panel.is-out,.csn__sheet.is-out{animation:none}.csn__chev,.csn__gb,.csn__burger,.csn__start,.csn__search,.csn__signals,.csn__map,.csn__btn,.csn__chb,.csn__dx,.csn-d__x,.csn-d__card,.csf__social a,.csf__copy{transition:none}.csn__burger:active,.csn__start:active,.csn__btn:active,.csn__dx:active,.csn-d__x:active,.csn-d__card:active,.csf__social a:active,.csf__copy:active{transform:none}}
 /* "New" on the hub pages (tools/build-pages.js); the menu itself carries no badges */
 .csn__new{display:inline-block;margin-left:6px;padding:1px 7px;border-radius:999px;border:1px solid var(--line);background:var(--sand-50,#FBF7F1);color:var(--ink);font-size:.75rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;line-height:1.4;vertical-align:2px}
-@media print{.csn,.csf,.csn-skip,.ticker,.csp,.csn-d,.cse,.csn-new,.cs-check,.cs-sh,.cs-sh-top,.cs-sh-home{display:none!important}}`;
+@media print{.csn,.csf,.csn-skip,.ticker,.csp,.csn-d,.cse,.csx,.invite,.csn-new,.cs-check,.cs-sh,.cs-sh-top,.cs-sh-home{display:none!important}}`;
 
 // The behaviour: menu panels, phone menu, search, paths and the citation copy. Plain ES5, no libraries.
 // what the spotlights carry into the browser: the Heat Clock's moments (the same choice of moment as the homepage strip,
