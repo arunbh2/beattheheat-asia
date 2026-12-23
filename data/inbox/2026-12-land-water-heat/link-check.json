@@ -105,6 +105,10 @@
   },
   "https://navbharatlive.com/maharashtra/akola/akola-water-supply-gap-10-days-katepurna-dam-low-water-storage-mgb06": {
    "16.07%": true
+  },
+  "https://ee-corestackdev.projects.earthengine.app/view/core-stack-gee-app": {
+   "CoRE Stack datasets directory": true,
+   "Reservoir": true
   }
  },
  "https://docs.core-stack.org/community/know-your-landscape/": "OK",
@@ -128,6 +132,7 @@
  "https://www.teriin.org/sites/default/files/2018-02/2013MC10%20Nanded_ESR_2014-15_2.pdf": "OK",
  "https://www.susana.org/_resources/documents/default/3-4414-7-1632730817.pdf": "OK",
  "https://www.nationalheraldindia.com/national/drought-hit-nanded-to-get-water-once-every-three-days": "OK",
- "https://urbanacres.in/akola-water-crisis-deepens-as-city-plans-%E2%82%B987-67-crore-pipeline/": "BLOCKED",
- "https://navbharatlive.com/maharashtra/akola/akola-water-supply-gap-10-days-katepurna-dam-low-water-storage-mgb06": "OK"
+ "https://urbanacres.in/akola-water-crisis-deepens-as-city-plans-%E2%82%B987-67-crore-pipeline/": "FAIL",
+ "https://navbharatlive.com/maharashtra/akola/akola-water-supply-gap-10-days-katepurna-dam-low-water-storage-mgb06": "OK",
+ "https://ee-corestackdev.projects.earthengine.app/view/core-stack-gee-app": "OK"
 }
