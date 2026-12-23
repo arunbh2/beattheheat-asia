@@ -1,0 +1,66 @@
+[
+ {
+  "type": "source",
+  "id": "tx67-iphs-phc",
+  "title": "Indian Public Health Standards 2022: Health and Wellness Centre, Primary Health Centre",
+  "publisher": "National Health Mission, Ministry of Health and Family Welfare, India",
+  "year": 2022,
+  "kind": "guidance",
+  "family": "guideline",
+  "url": "https://nhsrcindia.org/sites/default/files/PHC%20IPHS_2022_Guideline_pdf.pdf",
+  "expect": [
+   "Patient amenities in waiting areas should include",
+   "Waiting area for OPD",
+   "patient registration, waiting areas"
+  ],
+  "note": "Term review mt-01, Service waiting area: the standard describes the waiting area as a place with its own amenities."
+ },
+ {
+  "type": "source",
+  "id": "tx67-ahm-2010",
+  "title": "Heat-Related Mortality in India: Excess All-Cause Mortality Associated with the 2010 Ahmedabad Heat Wave",
+  "publisher": "PLOS ONE",
+  "year": 2014,
+  "kind": "study",
+  "family": "study",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3954798/",
+  "expect": [
+   "to calculate excess mortality",
+   "an excess of 1,344 all-cause deaths",
+   "temporally matched periods in May 2009 and 2011"
+  ],
+  "note": "Term review mt-02, Excess death estimate: an observed count set against a stated baseline."
+ },
+ {
+  "type": "source",
+  "id": "tx67-who-excess",
+  "title": "The WHO estimates of excess mortality associated with the COVID-19 pandemic",
+  "publisher": "Nature",
+  "year": 2023,
+  "kind": "study",
+  "family": "study",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9812776/",
+  "expect": [
+   "Excess mortality is defined as",
+   "Excess mortality is a well established concept",
+   "to establish the expected number of deaths"
+  ],
+  "note": "Term review mt-02: the World Health Organization's definition of excess mortality."
+ },
+ {
+  "type": "source",
+  "id": "tx67-wmo-1142",
+  "title": "Heatwaves and Health: Guidance on Warning-System Development",
+  "publisher": "WMO and WHO",
+  "year": 2015,
+  "kind": "report",
+  "family": "report",
+  "url": "https://www.uncclearn.org/wp-content/uploads/library/who16102015.pdf",
+  "expect": [
+   "HOW WARNING THRESHOLDS ARE DETERMINED",
+   "HHWS thresholds are response-specific",
+   "WMO-No. 1142"
+  ],
+  "note": "Term review mt-03, Heat-health warning threshold: how a warning service sets the level at which it acts. The same report as src-hv-s8, staged again for these words."
+ }
+]
