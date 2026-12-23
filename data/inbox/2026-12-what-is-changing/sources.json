@@ -1,0 +1,252 @@
+[
+ {
+  "type": "source",
+  "id": "wic-ihds-water",
+  "title": "Can safe drinking water improve children's educational outcomes?",
+  "publisher": "Ideas for India",
+  "year": 2022,
+  "kind": "Research summary by its authors",
+  "url": "https://www.ideasforindia.in/topics/human-development/can-safe-drinking-water-improve-children-s-educational-outcomes.html",
+  "expect": [
+   "50% decline in the average time women spend fetching water"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "wic-nepal-water",
+  "title": "Household access to water and education for girls: The case of villages in hilly and mountainous areas of Nepal",
+  "publisher": "Oxford Development Studies (abstract, RePEc)",
+  "year": 2022,
+  "kind": "Study, read as its abstract",
+  "url": "https://ideas.repec.org/a/taf/oxdevs/v50y2022i2p142-157.html",
+  "expect": [
+   "a one-hour increase in the time spent on a water-fetching trip will decrease the probability of girls completing primary school"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "wic-bihar-cycle",
+  "title": "Cycling to School: Increasing Secondary School Enrollment for Girls in India",
+  "publisher": "National Bureau of Economic Research",
+  "year": 2013,
+  "kind": "Study, read as its abstract",
+  "url": "https://www.nber.org/papers/w19305",
+  "expect": [
+   "the increases in enrollment mostly took place in villages where the nearest secondary school was further away"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "wic-idr-wells",
+  "title": "Can Indian farmers adapt to water loss?",
+  "publisher": "India Development Review",
+  "year": 2019,
+  "kind": "Summary of a study",
+  "url": "https://idronline.org/can-indian-farmers-adapt-to-water-loss/",
+  "expect": [
+   "over 60 percent of farmers in the sample have had their wells dry up",
+   "find farms with a dried-up well right next to farms still irrigated by active wells"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "wic-iwp-openwells",
+  "title": "Decommissioning Open Wells: A Village Guide",
+  "publisher": "India Water Portal",
+  "year": 2024,
+  "kind": "Field interviews, reported",
+  "url": "https://www.indiawaterportal.org/groundwater/rainwater-harvesting/decommissioning-open-wells-all-well-villages",
+  "expect": [
+   "the increase in the number and depth of borewells in the area could also cause nearby open wells to dry up",
+   "low rainfall and poor maintenance"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "wic-punjab-herders",
+  "title": "Perceptions, Vulnerability and Adaptation Strategies for Mitigating Climate Change Effects among Small Livestock Herders in Punjab, Pakistan",
+  "publisher": "International Journal of Environmental Research and Public Health",
+  "year": 2021,
+  "kind": "Household survey",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8535216/fullTextXML",
+  "expect": [
+   "they were often faced with low livestock productivity due to fodder shortages, herd size reductions, or livestock losses"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "wic-sale-prices",
+  "title": "Farmers’ (Non-)satisfaction with the Sales of Farm Produce in India: Extent, Reasons and the Correlates",
+  "publisher": "International Journal of Rural Management (abstract, Crossref)",
+  "year": 2026,
+  "kind": "Study, read as its abstract",
+  "url": "https://api.crossref.org/works/10.1177/09730052251415064",
+  "read": "https://doi.org/10.1177/09730052251415064",
+  "expect": [
+   "the dominant reason being low produce prices"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "wic-rourkela-cold",
+  "title": "Is cold storage a viable climate adaptation strategy for produce vendors in India?",
+  "publisher": "University of Wisconsin-Madison",
+  "year": 2025,
+  "kind": "Research summary by the university",
+  "url": "https://aae.wisc.edu/2025/11/21/is-cold-storage-a-viable-climate-adaptation-strategy-for-produce-vendors-in-india/",
+  "expect": [
+   "free access to coldrooms caused a 20-30% increase in the sales volume and revenue"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "wic-besisahar",
+  "title": "Solid waste management practices and challenges in Besisahar municipality, Nepal",
+  "publisher": "PLOS ONE",
+  "year": 2024,
+  "kind": "Household survey and interviews",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10956786/fullTextXML",
+  "expect": [
+   "42.14% of solid waste was collected through door-to-door collection services"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "wic-islamabad-waste",
+  "title": "The effect of improving solid waste collection on waste disposal behaviour and exposure to environmental risk factors in urban low-income communities in Pakistan",
+  "publisher": "Tropical Medicine & International Health",
+  "year": 2022,
+  "kind": "Intervention study",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9544902/fullTextXML",
+  "expect": [
+   "Use of any waste collection service increased from 5% to 49%"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "wic-rural-india",
+  "title": "Sociocultural and indigenous practices of rural India in adapting to heat stress: an exploratory descriptive qualitative study",
+  "publisher": "International Health",
+  "year": 2026,
+  "kind": "Interviews and group discussions",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13329950/fullTextXML",
+  "expect": [
+   "intermittent power cuts, which lasted for longer hours, and more often occurred during the nighttime"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "wic-em-lk",
+  "title": "1990 Suwa Seriya",
+  "publisher": "1990 Suwa Seriya Foundation, Sri Lanka",
+  "year": 2026,
+  "kind": "Service page",
+  "url": "https://www.1990.lk/",
+  "expect": [
+   "free pre-hospital emergency care to all Sri Lankans"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "wic-em-sg",
+  "title": "Emergency medical services",
+  "publisher": "Singapore Civil Defence Force",
+  "year": 2026,
+  "kind": "Service page",
+  "url": "https://www.scdf.gov.sg/home/about-scdf/emergency-medical-services",
+  "expect": [
+   "Call 995 only for Emergency"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "wic-em-in",
+  "title": "Getting help in India",
+  "publisher": "GOV.UK travel advice",
+  "year": 2026,
+  "kind": "Government travel advice",
+  "url": "https://www.gov.uk/foreign-travel-advice/india/getting-help",
+  "expect": [
+   "Telephone: 112 (ambulance, fire, police)"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "wic-em-bd",
+  "title": "Getting help in Bangladesh",
+  "publisher": "GOV.UK travel advice",
+  "year": 2026,
+  "kind": "Government travel advice",
+  "url": "https://www.gov.uk/foreign-travel-advice/bangladesh/getting-help",
+  "expect": [
+   "Telephone: 999 (ambulance, fire, police)"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "wic-em-np",
+  "title": "Getting help in Nepal",
+  "publisher": "GOV.UK travel advice",
+  "year": 2026,
+  "kind": "Government travel advice",
+  "url": "https://www.gov.uk/foreign-travel-advice/nepal/getting-help",
+  "expect": [
+   "Ambulance: 102"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "wic-em-th",
+  "title": "Getting help in Thailand",
+  "publisher": "GOV.UK travel advice",
+  "year": 2026,
+  "kind": "Government travel advice",
+  "url": "https://www.gov.uk/foreign-travel-advice/thailand/getting-help",
+  "expect": [
+   "Ambulance: 1669"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "wic-em-ph",
+  "title": "Getting help in the Philippines",
+  "publisher": "GOV.UK travel advice",
+  "year": 2026,
+  "kind": "Government travel advice",
+  "url": "https://www.gov.uk/foreign-travel-advice/philippines/getting-help",
+  "expect": [
+   "Telephone: 911 (ambulance, fire, police)"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "wic-who-stroke",
+  "title": "Climate change, heat and health",
+  "publisher": "World Health Organization",
+  "year": 2024,
+  "kind": "Fact sheet",
+  "url": "https://www.who.int/news-room/fact-sheets/detail/climate-change-heat-and-health",
+  "expect": [
+   "Heatstroke is a medical emergency"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ }
+]
