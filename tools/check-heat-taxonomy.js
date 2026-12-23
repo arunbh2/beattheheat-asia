@@ -89,6 +89,15 @@ for (const f of man.files) {
   ok(h === f.sha256, `downloads: ${f.name} SHA-256 ${h.slice(0, 12)} differs from the manifest ${f.sha256.slice(0, 12)}`);
   ok(built[f.name] && Buffer.compare(built[f.name], fs.readFileSync(p)) === 0, `downloads: ${f.name} is not what the snapshot builds now: rebuild`);
 }
+// past editions: every file against the manifest published with it, and against the frozen copy the build restores it from
+let pastFiles = 0; const PAST = (JSON.parse(fs.readFileSync(path.join(L.DATA, "release.json"), "utf8")).previous || []).map(p => p.version);
+for (const v of PAST) {
+  const d = path.join(dl, v), z = path.join(L.DATA, "releases", v), sha = p => crypto.createHash("sha256").update(fs.readFileSync(p)).digest("hex");
+  if (!fs.existsSync(path.join(d, "manifest.json"))) { fail(`edition ${v}: its downloads folder or manifest is missing. node tools/build-static.js restores it from data/taxonomy/releases/${v}/`); continue; }
+  for (const f of JSON.parse(fs.readFileSync(path.join(d, "manifest.json"), "utf8")).files) { pastFiles++; const p = path.join(d, f.name);
+    ok(fs.existsSync(p) && sha(p) === f.sha256, `edition ${v}: ${f.name} is missing or differs from the manifest it was published with. A past edition never changes: restore it from Git.`); }
+  for (const n of fs.readdirSync(z)) ok(fs.existsSync(path.join(d, n)) && sha(path.join(d, n)) === sha(path.join(z, n)), `edition ${v}: ${n} differs from the frozen copy in data/taxonomy/releases/${v}/`);
+}
 ok(!man.excluded && !JSON.stringify(man).includes("withheld"), "the public manifest lists exclusions: they belong in the private audit");
 ["concepts.csv", "scheme.jsonld", "scheme.ttl", "heat-taxonomy.xlsx", "README.txt", "CITATION.cff", "CHANGELOG.md", "snapshot.json", "assignments.csv", "assertions.csv", "mappings.csv", "tables.schema.json"].forEach(f => ok(fs.existsSync(path.join(dl, f)), `downloads: ${f} is missing`));
 const sc = S.checks(snap, built, { rebuild: () => R.publicSnapshot(L.load(), R.config()).snap });
@@ -158,7 +167,7 @@ ok(read("sitemap.xml").includes("/evidence/heat-taxonomy/"), "sitemap.xml does n
 ok(read("llms-full.txt").includes(H.TITLE) && read("llms-full.txt").includes(snap.release.cite), "llms-full.txt has no section for the edition");
 ok(read("data/site/nav.json").includes('"/evidence/heat-taxonomy/"'), "the edition is not in the Evidence section of the menu");
 
-finish(`working edition ${cfg.version} (${cfg.releaseDate}): ${snap.concepts.length} terms, ${snap.facets.length} facets, ${snap.hierarchy.length} broader links, ${snap.related.length} related pairs; ${snap.assignments.length} assignments, ${snap.assertions.length} assertions, ${snap.mappings.length} mappings; leak scan clean over ${scan.scanned} paths (${scan.forbidden.ids} ids, ${scan.forbidden.words} markers), canary caught; ${man.files.length + 1} downloads hash-matched; ${sc.filter(c => c.pass).length} serializer checks${notes.length ? "; " + notes.join("; ") : ""}`);
+finish(`working edition ${cfg.version} (${cfg.releaseDate}): ${snap.concepts.length} terms, ${snap.facets.length} facets, ${snap.hierarchy.length} broader links, ${snap.related.length} related pairs; ${snap.assignments.length} assignments, ${snap.assertions.length} assertions, ${snap.mappings.length} mappings; leak scan clean over ${scan.scanned} paths (${scan.forbidden.ids} ids, ${scan.forbidden.words} markers), canary caught; ${man.files.length + 1} downloads hash-matched, and ${pastFiles} files of ${PAST.length} past editions; ${sc.filter(c => c.pass).length} serializer checks${notes.length ? "; " + notes.join("; ") : ""}`);
 
 function finish(msg) {
   fs.rmSync(tmp, { recursive: true, force: true });

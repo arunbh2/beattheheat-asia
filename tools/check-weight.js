@@ -8,10 +8,11 @@
 //   node tools/check-weight.js            check every page
 //   node tools/check-weight.js --list     print each page's weight and budget, heaviest first
 //   node tools/check-weight.js --update   record today's weights as the budgets (after a deliberate change)
-// Media budget (GitHub Pages publishes every tracked file, up to 1 GB, and git keeps every version of a file for good,
-// so a heavy film costs twice: in the published site and in the history no one can trim without a force-push):
+// Repository budget (git keeps every version of a file for good, so a heavy film also stays in the history no one can trim
+// without a force-push). This counts tracked files, which is more than GitHub Pages serves: the published size and its own
+// limit are in tools/check-capacity.js:
 // any tracked file in media/ over MEDIA.maxFileMB fails unless it is listed in MEDIA.known (and then it may not grow);
-// any tracked file over 50 MB fails (GitHub warns there and refuses 100 MB); the published total warns at
+// any tracked file over 50 MB fails (GitHub warns there and refuses 100 MB); the tracked total warns at
 // MEDIA.warnTotalMB and fails at MEDIA.failTotalMB. The limits live in data/schema/weight-budget.json under "media".
 "use strict";
 const fs = require("fs"), path = require("path"), zlib = require("zlib");
@@ -69,7 +70,7 @@ for (const page of pages) {
   if (kb > budget) problems.push(`${rel}: ${kb} KB before scrolling, over its ${budget} KB budget.`);
 }
 
-// ---- media budget: the files GitHub Pages publishes (tracked files only; untracked renders never count)
+// ---- repository budget: tracked files only; untracked renders never count
 const notes = [];
 let tracked = [];
 try { tracked = require("child_process").execFileSync("git", ["ls-files", "-z"], { cwd: ROOT, maxBuffer: 64 * 1024 * 1024 }).toString("utf8").split("\0").filter(Boolean); } catch (e) { notes.push("media budget skipped: git ls-files did not run"); }
@@ -87,11 +88,11 @@ for (const rel of tracked) {
   }
 }
 totalMB = Math.round(totalMB);
-if (tracked.length && totalMB > MEDIA.failTotalMB) problems.push(`published site: ${totalMB} MB of tracked files, over the ${MEDIA.failTotalMB} MB limit set below GitHub Pages' 1 GB. Re-encode or remove the heaviest media (node tools/check-weight.js --list shows them).`);
-else if (tracked.length && totalMB > MEDIA.warnTotalMB) notes.push(`published site: ${totalMB} MB of tracked files, past the ${MEDIA.warnTotalMB} MB warning (GitHub Pages allows 1 GB). Plan the next films lighter.`);
+if (tracked.length && totalMB > MEDIA.failTotalMB) problems.push(`repository: ${totalMB} MB of tracked files, over the ${MEDIA.failTotalMB} MB limit. Re-encode or remove the heaviest media (node tools/check-weight.js --list shows them).`);
+else if (tracked.length && totalMB > MEDIA.warnTotalMB) notes.push(`repository: ${totalMB} MB of tracked files, past the ${MEDIA.warnTotalMB} MB warning. Plan the next films lighter (the published size is in tools/check-capacity.js).`);
 if (process.argv.includes("--list") && tracked.length) {
   const heavy = tracked.filter(r => r.startsWith("media/")).map(r => { try { return [r, fs.statSync(path.join(ROOT, r)).size]; } catch (e) { return [r, 0]; } }).sort((a, b) => b[1] - a[1]).slice(0, 10);
-  console.log(`\nPublished site: ${totalMB} MB of tracked files (warn ${MEDIA.warnTotalMB}, fail ${MEDIA.failTotalMB}). Heaviest media:`);
+  console.log(`\nRepository: ${totalMB} MB of tracked files (warn ${MEDIA.warnTotalMB}, fail ${MEDIA.failTotalMB}). Heaviest media:`);
   heavy.forEach(([r, n]) => console.log(`${MB(n).toFixed(1).padStart(6)} MB  ${r}`));
 }
 
@@ -105,4 +106,4 @@ if (process.argv.includes("--list")) rows.sort((a, b) => b[1] - a[1]).forEach(([
 if (problems.length) { console.error(problems.join("\n")); console.error(`check-weight: ${problems.length} problem(s).`); process.exit(1); }
 const home = rows.find(r => r[0] === "index.html");
 notes.forEach(n => console.log(`check-weight: ${n}`));
-console.log(`check-weight: ${rows.length} pages within budget${home ? `; homepage ${home[1]} KB of ${home[2]} KB` : ""}; published site ${totalMB} MB of ${MEDIA.failTotalMB} MB.`);
+console.log(`check-weight: ${rows.length} pages within budget${home ? `; homepage ${home[1]} KB of ${home[2]} KB` : ""}; ${totalMB} MB of tracked files, of ${MEDIA.failTotalMB} MB.`);

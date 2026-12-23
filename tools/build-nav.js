@@ -80,6 +80,16 @@ function titleOf(html) {
   return t.length > 70 ? t.slice(0, 67).replace(/\s+\S*$/, "") + "…" : t;
 }
 
+// The menu's script (NAV.JS) is one shared file, /menu.js, so a page carries one line instead of a 39 KB copy and a reader
+// downloads it once (December 2026: 49 MB less on the published site; docs/platform-capacity.md). It stands where the copy
+// stood and is neither deferred nor async, so it runs at the same moment and in the same order. The homepage and /story/ keep
+// their own copy: the front door has nothing to wait for, and the systems map's page is left as it is.
+// SHARE_MENU false and a rebuild put the copy back in every page and remove the file.
+// If the file does not arrive, the header shows the plain links that readers without scripts get (NOSCRIPT above).
+const MENU_FAIL = "for(var n=document.head.querySelectorAll('noscript'),i=0;i<n.length;i++)if(/csn__nj/.test(n[i].textContent))document.head.insertAdjacentHTML('beforeend',n[i].textContent)";
+const SHARE_MENU = true, MENU_FILE = path.join(ROOT, "menu.js");
+const menuScript = pathname => SHARE_MENU && pathname !== "/" ? `<script src="/menu.js?v=${V}" onerror="${MENU_FAIL}"></script>` : `<script>${NAV.JS}</script>`;
+
 function apply(file, pn) {
   let html = fs.readFileSync(file, "utf8");
   const pathname = pn || "/" + path.relative(ROOT, path.dirname(file)).split(path.sep).join("/") + "/";
@@ -137,7 +147,7 @@ function apply(file, pn) {
   // every page: the invitation (join.js, unless the page loads it itself; not on a printable sheet, which has no styles for
   // it) and the exit card (everything.js)
   const pops = later([...(/^\/print\//.test(pathname) || /<script[^>]+src="\/join\.js/.test(html) ? [] : [`/join.js?v=${V}`]), `/everything.js?v=${V}`]);
-  const foot = `<!--csn-->${end}${NAV.footer(pathname, title, UNDATED.has(pathname) ? "" : UPDATED)}<script>${NAV.JS}</script>${/class="(?:sol-bar|refs__bar)[ "]/.test(html) ? `<script>${NAV.PIN_JS}</script>` : ""}<script src="/ticker.js?v=${V}" defer></script>${pops}<!--/csn-->\n`;
+  const foot = `<!--csn-->${end}${NAV.footer(pathname, title, UNDATED.has(pathname) ? "" : UPDATED)}${menuScript(pathname)}${/class="(?:sol-bar|refs__bar)[ "]/.test(html) ? `<script>${NAV.PIN_JS}</script>` : ""}<script src="/ticker.js?v=${V}" defer></script>${pops}<!--/csn-->\n`;
   // a printable sheet carries its own footer inside the A4 sheet; the site footer goes after the sheet, never inside it
   const fAt = /^\/print\//.test(pathname) ? -1 : html.lastIndexOf("<footer");
   // (inserted with a function, never a replacement string: "$$" in the menu script would otherwise collapse to "$")
@@ -172,6 +182,8 @@ function applyHome() {
 
 module.exports = function buildNav() {
   const list = pages(ROOT);
+  if (SHARE_MENU) fs.writeFileSync(MENU_FILE, "// Common Shade: the menu, search and path script every page shares. Written by tools/build-nav.js from tools/site-nav.js; never edit it here.\n" + NAV.JS + "\n");
+  else fs.rmSync(MENU_FILE, { force: true });
   list.forEach(f => apply(f));
   if (fs.existsSync(path.join(ROOT, "404.html"))) apply(path.join(ROOT, "404.html"), "/404/");
   apply(path.join(ROOT, "index.html"), "/");

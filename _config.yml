@@ -34,3 +34,16 @@ exclude:
   - PHASE-6-PROMPT-04A-COMPLETION-REPORT.md
   - PHASE-6-PROMPT-05-COMPLETION-REPORT.md
   - PHASE-6-PROMPT-05B-COMPLETION-REPORT.md
+# Files for people who maintain the site, never used by a page: build scripts and film sources, test screenshots, the
+# written instructions for past work and the repository's own notes. They stay public on GitHub (docs/platform-capacity.md).
+# docs/ stays: a page names docs/mcp/heat-insurance-tools.md. tools/check-capacity.js fails when a page links to one of these.
+  - tools
+  - scripts
+  - kg
+  - shots-ct
+  - shots-fh
+  - briefs/*-prompt.md
+  - briefs/heat-insurance-brief.md
+  - CLAUDE.md
+  - AGENTS.md
+  - README.md
