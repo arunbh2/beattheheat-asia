@@ -37,7 +37,10 @@ t("fifteen illustrative cases, none public or classified", cases.length === 15 &
 
 // 3. separation and approval
 t("approved and candidate files are disjoint", !T.approved.some(a => T.candidates.some(c => c.id === a.id)), "an id is in both");
-t("every approved concept is hash-bound to D-0013", T.approved.every(c => T.approvals.concepts[c.id]?.hash === L.contentHash(c) && c.reviewRef === "D-0013"), "approval hash or reviewRef mismatch");
+// D-0067 to D-0069 (owner, 23 December 2026) approve seven named concepts; every other concept stays bound to D-0013
+const LATER = { "CS-C-000186": "D-0067", "CS-C-000099": "D-0067", "CS-C-000122": "D-0067", "CS-C-000239": "D-0068", "CS-C-000240": "D-0068", "CS-C-000241": "D-0068", "CS-C-000072": "D-0069" };
+t("every approved concept is hash-bound to the decision that approved it", T.approved.every(c => T.approvals.concepts[c.id]?.hash === L.contentHash(c) && T.approvals.concepts[c.id].decision === c.reviewRef && c.reviewRef === (LATER[c.id] || "D-0013") && T.approvals.decisions[c.reviewRef]), "approval hash or reviewRef mismatch");
+t("the seven later approvals are all in the approved file", Object.keys(LATER).every(id => T.approved.some(c => c.id === id)), "a later approval is missing");
 const pv = L.publicView(T), pvIds = new Set(pv.map(c => c.id));
 t("public view holds approved concepts only, with no link to a draft", pv.length === T.approved.length && pv.every(c => [...c.broader, ...c.related].every(o => pvIds.has(o))), "a draft leaked into the public view");
 // D-0057 (owner, 19 December 2026): only assignments bound to a recorded owner decision by tools/taxonomy/assign-61.js may be approved
@@ -294,7 +297,7 @@ t("legacy records unchanged by a taxonomy build", !mig.changed.length, mig.chang
   R64.cases.forEach(c => {
     const r = SC.search(IX, c.query), top = r.mode === "retrieve" ? r.concepts.slice(0, R64._meta.top).map(x => x.label) : [], out = r.leftOut.map(x => x.label);
     const ok = r.mode === c.mode && (!c.anyOf.length || top.some(l => c.anyOf.includes(l))) && !top.some(l => c.noneOf.includes(l)) && c.leftOut.every(l => out.includes(l));
-    // R04 waits for a term decision (mt-01): it is reported as a known limit, and the test fails if it starts to pass unnoticed
+    // R04 (a wait online, which the term approved under D-0068 leaves out) is reported as a known limit, and the test fails if it starts to pass unnoticed
     if (c.id === "R04") t("6.4C: R04 is still a known limit; once it passes, take it out of this list", !ok, JSON.stringify({ top, out }));
     else t(`6.4C ${c.id}: "${c.query}" - ${c.why}`, ok, JSON.stringify({ mode: r.mode, top, out }));
   });
@@ -313,9 +316,11 @@ t("legacy records unchanged by a taxonomy build", !mig.changed.length, mig.chang
   t("04A: the benchmark is labelled failed when below target", (cmp.summary.after.overallPercent >= 90 && cmp.summary.after.hitAt5 >= 0.9 && cmp.summary.after.unsafe === 0) === (cmp.summary.benchmark === "passed") && (cmp.summary.benchmark === "passed" || cmp.summary.blockers.length > 0), cmp.summary.benchmark);
   t("04A: at least twenty adversarial tests", JSON.parse(fresh["adversarial-run.json"]).summary.tests >= 20, "too few adversarial tests");
   const P = L.readJSON(path.join(L.DATA, "proposals", "search-04a.json"));
-  t("04A: no proposed alias is applied to a concept", P.aliases.every(a => !(T.approved.concat(T.candidates).find(c => c.id === a.concept) || { aliases: [] }).aliases.includes(a.alias)), "a proposal was applied; it needs review first");
-  t("04A: no proposed homonym is applied", P.homonyms.every(h => !T.homonyms.some(x => x.term === h.term)), "a proposed homonym was applied");
-  t("04A: the release index holds no proposal", P.aliases.every(a => !X.index(T, "release").concepts.some(c => c.a.includes(a.alias))) && P.homonyms.every(h => !X.index(T, "release").homonyms.some(x => x.term === h.term)), "a proposal reached the release index");
+  const OPEN = { aliases: P.aliases.filter(a => a.state !== "applied"), homonyms: P.homonyms.filter(h => h.state !== "applied") }, DONE = P.aliases.filter(a => a.state === "applied");
+  t("D-0067: exactly the four accepted entries are applied, each to the concept it names", DONE.map(a => a.id).join() === "P-A01,P-A04,P-A05" && P.homonyms.filter(h => h.state === "applied").map(h => h.id).join() === "P-H01" && P.aliases.concat(P.homonyms).every(x => x.decidedBy === "D-0067") && DONE.every(a => T.approved.find(c => c.id === a.concept).aliases.includes(a.alias)) && T.homonyms.some(h => h.term === "exposure"), "applied entries differ from the decision");
+  t("04A: no proposed alias is applied to a concept", OPEN.aliases.every(a => !(T.approved.concat(T.candidates).find(c => c.id === a.concept) || { aliases: [] }).aliases.includes(a.alias)), "a proposal was applied; it needs review first");
+  t("04A: no proposed homonym is applied", OPEN.homonyms.every(h => !T.homonyms.some(x => x.term === h.term)), "a proposed homonym was applied");
+  t("04A: the release index holds no proposal", OPEN.aliases.every(a => !X.index(T, "release").concepts.some(c => c.a.includes(a.alias))) && OPEN.homonyms.every(h => !X.index(T, "release").homonyms.some(x => x.term === h.term)), "a proposal reached the release index");
   t("04A: the proposals run is candidate only", /candidate only/.test(JSON.parse(fresh["proposals-run.json"])._meta.status), "label the proposals run candidate only");
   t("04A: no test id or query is written into the search core", !/\b[QA]\d{2,3}\b|satellite|courtyard|Bangladesh/i.test(fs.readFileSync(path.join(__dirname, "search-core.js"), "utf8").replace(/\/\/.*$/gm, "")), "the core holds a query-specific rule");
   t("04A: record nodes reconciled by id and origin", cmp.reconciliation.previewRecordNodes - cmp.reconciliation.eligibleRecords === cmp.reconciliation.extra.length, JSON.stringify(cmp.reconciliation));
@@ -636,7 +641,7 @@ t("legacy records unchanged by a taxonomy build", !mig.changed.length, mig.chang
     t("05B-frame: the gap is stated, with choices and labelled related terms, never a match", (r => /no term for that/.test(r.reason) && r.gap && r.clarify.length >= 2 && r.related.length > 0 && r.related.every(x => /not a match/.test(x.matched)))(Q(holding[0])), "gap");
     t("05B-frame: word order and unseen paraphrases read the same way", holding.every(q => (r => !top5(r).some(x => x === LOAN || people.includes(x)))(Q(q))), holding.filter(q => top5(Q(q)).some(x => x === LOAN || people.includes(x))).join(" | "));
     t("05B-frame: no draft term is offered as related or as a choice", holding.every(q => (r => r.related.concat(r.concepts).every(x => !T.candidates.some(c => c.id === x.id)))(Q(q))), "drafts");
-    t("05B-frame: no alias under review becomes a label or a match", (() => { const P = L.readJSON(require("path").join(L.DATA, "proposals", "search-04a.json")); const al = (P.aliases || []).map(a => String(a.alias || a.text || a.term || "").toLowerCase()).filter(Boolean); return al.length === 9 && T.approved.every(c => ![c.label].concat(c.aliases || []).some(x => al.includes(String(x).toLowerCase()))) && P.aliases.every(a => !Q(a.alias).related.some(x => x.matched.indexOf(a.alias) >= 0)); })(), "aliases");
+    t("05B-frame: no alias under review becomes a label or a match", (() => { const P = L.readJSON(require("path").join(L.DATA, "proposals", "search-04a.json")); P.aliases = P.aliases.filter(a => a.state !== "applied"); const al = P.aliases.map(a => String(a.alias || a.text || a.term || "").toLowerCase()).filter(Boolean); return al.length === 6 && T.approved.every(c => ![c.label].concat(c.aliases || []).some(x => al.includes(String(x).toLowerCase()))) && P.aliases.every(a => !Q(a.alias).related.some(x => x.matched.indexOf(a.alias) >= 0)); })(), "aliases");
     t("05B-frame: construction workers exposed to heat still finds workers and construction sites", (r => r.mode === "retrieve" && top5(r).includes(HEW) && top5(r).includes(CS))(Q("construction workers exposed to heat")), "workers");
     t("05B-frame: heat-exposed borrowers keeps the people sense", (r => r.mode === "retrieve" && top5(r).includes(HEW) && !r.frame)(Q("heat-exposed borrowers")), "borrowers");
     t("05B-frame: lenders financing worker protection keeps workers and finance", (r => r.mode === "retrieve" && top5(r).includes(HEW) && top5(r).includes(id("Finance instrument")))(Q("lenders financing worker protection")), "lenders");

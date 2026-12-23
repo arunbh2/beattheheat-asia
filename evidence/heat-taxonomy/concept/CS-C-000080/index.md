@@ -1,11 +1,11 @@
 Title: Livestock and fishery loss · Heat Taxonomy
 Address: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000080/
-Updated: 2026-12-22
+Updated: 2026-12-23
 Licence: CC BY 4.0
 
 > Livestock and fishery loss: Animals and fish harmed by heat: lower milk, deaths, lower catch.
 
-[Working edition 0.1.0-beta.6, 2026-12-22](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.7, 2026-12-23](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 What heat costs people
 
@@ -79,7 +79,7 @@ Working on one of these for a project? [Name what you still need to know](https:
 
 **Also called**: No other names recorded.
 
-**Version**: Term version 0.1.0, in working edition 0.1.0-beta.6.
+**Version**: Term version 0.1.0, in working edition 0.1.0-beta.7.
 
 **Permanent address**: [https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000080/](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000080/), identifier CS-C-000080
 

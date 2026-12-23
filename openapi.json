@@ -725,35 +725,35 @@
                   "byFacet": {
                     "T01": 12,
                     "T02": 15,
-                    "T03": 14,
+                    "T03": 15,
                     "T04": 15,
                     "T05": 12,
                     "T06": 14,
                     "T07": 11,
                     "T08": 12,
-                    "T09": 28,
+                    "T09": 29,
                     "T10": 9,
                     "T11": 13,
                     "T12": 31,
-                    "T13": 12,
+                    "T13": 13,
                     "T14": 11,
                     "T15": 12,
                     "T16": 11
                   },
                   "counts": {
-                    "altLabels": 157,
+                    "altLabels": 169,
                     "assertions": 32,
                     "assignments": 1229,
-                    "concepts": 232,
+                    "concepts": 235,
                     "facets": 16,
-                    "hierarchy": 211,
+                    "hierarchy": 214,
                     "mappings": 0,
                     "qualifiers": 3,
-                    "related": 118,
-                    "sources": 120,
-                    "triples": 10836
+                    "related": 122,
+                    "sources": 124,
+                    "triples": 10885
                   },
-                  "idsHash": "ea3758c1585017fcea43a4ce7223ee90e7886fc7b7de7c3f597abf1b565a42b1",
+                  "idsHash": "34029e5ec6226a9eab9349711b365ff3c312865476f9d7848db2c69220a3c835",
                   "licence": "CC BY 4.0 for Common Shade's original words (definitions, notes, examples and structure)"
                 }
               }
@@ -783,7 +783,7 @@
                 },
                 "example": {
                   "mappings": [],
-                  "snapshotHash": "daabe8ee5a468e2d922a875775f59b70715c825a8544bb9e9887fb6feb35b2da"
+                  "snapshotHash": "03dd42b15834dbb184559ce3f6effe6bc41c097cc291ec1e7ee51d966b58ba98"
                 }
               }
             }
@@ -833,7 +833,7 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "# Common Shade heat taxonomy. working edition 0.1.0-beta.6, published 2026-12-22. Snapshot daabe8ee5a468e2d922a875775f59b70715c825a8544bb9e9887fb6feb35b2da.\n@prefix skos: <http://www.w3.org/2004/02/skos/core#> .\n@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .\n@prefix dct: <http://purl.org/dc/terms/> .\n@prefix prov: <http://www.w3.org/ns/prov#> .\n"
+                "example": "# Common Shade heat taxonomy. working edition 0.1.0-beta.7, published 2026-12-23. Snapshot 03dd42b15834dbb184559ce3f6effe6bc41c097cc291ec1e7ee51d966b58ba98.\n@prefix skos: <http://www.w3.org/2004/02/skos/core#> .\n@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .\n@prefix dct: <http://purl.org/dc/terms/> .\n@prefix prov: <http://www.w3.org/ns/prov#> .\n"
               }
             }
           }
@@ -883,7 +883,7 @@
                   ]
                 },
                 "example": {
-                  "edition": "0.1.0-beta.6",
+                  "edition": "0.1.0-beta.7",
                   "@context": {
                     "skos": "http://www.w3.org/2004/02/skos/core#",
                     "cs": "https://beattheheat.asia/evidence/heat-taxonomy/schema/#"
@@ -921,8 +921,8 @@
                     "cs": "https://beattheheat.asia/evidence/heat-taxonomy/schema/#"
                   },
                   "title": "Heat Taxonomy: record index",
-                  "edition": "0.1.0-beta.6",
-                  "releaseDate": "2026-12-22"
+                  "edition": "0.1.0-beta.7",
+                  "releaseDate": "2026-12-23"
                 }
               }
             }

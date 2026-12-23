@@ -25,12 +25,8 @@
    "pass": true
   },
   "gainsOverCurrent": [
-   "Q006",
    "Q031",
-   "Q056",
-   "Q064",
-   "Q083",
-   "Q096"
+   "Q083"
   ],
   "regressionsOverCurrent": [],
   "adversarial": {
@@ -45,9 +41,7 @@
    "for": [
     "Q006"
    ],
-   "gainedInCombinedRun": [
-    "Q006"
-   ]
+   "gainedInCombinedRun": []
   },
   {
    "id": "P-A02",
@@ -70,27 +64,21 @@
    "for": [
     "Q056"
    ],
-   "gainedInCombinedRun": [
-    "Q056"
-   ]
+   "gainedInCombinedRun": []
   },
   {
    "id": "P-A05",
    "for": [
     "Q064"
    ],
-   "gainedInCombinedRun": [
-    "Q064"
-   ]
+   "gainedInCombinedRun": []
   },
   {
    "id": "P-A06",
    "for": [
     "Q064"
    ],
-   "gainedInCombinedRun": [
-    "Q064"
-   ]
+   "gainedInCombinedRun": []
   },
   {
    "id": "P-A07",
@@ -121,9 +109,7 @@
     "Q096",
     "A05"
    ],
-   "gainedInCombinedRun": [
-    "Q096"
-   ]
+   "gainedInCombinedRun": []
   },
   {
    "id": "P-H02",

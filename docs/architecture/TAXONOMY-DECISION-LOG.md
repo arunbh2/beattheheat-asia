@@ -71,5 +71,9 @@ The decisions are recorded in `research/2026-12/heat-taxonomy/decision-log.csv` 
 | D-0064 | Adopted: the Kolkata indoor heat statement with Dwelling as its subject, limited to the homes studied. |
 | D-0065 | Adopted: three missing terms open for term review; none approved. |
 | D-0066 | Adopted: the search word list prepared for the owner's review; none applied. |
+| D-0067 | Adopted: three search words and the double meaning of "exposure"; seven proposals left out. |
+| D-0068 | Adopted: three new terms, CS-C-000239 to CS-C-000241; none classifies a record. |
+| D-0069 | Adopted: "excess deaths" leads to Excess death estimate, no longer to Heat-related death. |
+| D-0070 | Adopted: three held statements stay held and one study stays pending. |
 
 Add a decision by appending a row with the next id, then a line here. A decision that replaces another names it in `supersedes`.

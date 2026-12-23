@@ -1,11 +1,11 @@
 Title: Work and household economy · Heat Taxonomy
 Address: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000090/
-Updated: 2026-12-22
+Updated: 2026-12-23
 Licence: CC BY 4.0
 
 > Work and household economy: Jobs, earnings and household budgets as a system that heat strains.
 
-[Working edition 0.1.0-beta.6, 2026-12-22](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.7, 2026-12-23](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 Systems heat runs through
 
@@ -78,7 +78,7 @@ Working on one of these for a project? [Name what you still need to know](https:
 
 **Also called**: household economy
 
-**Version**: Term version 0.1.0, in working edition 0.1.0-beta.6.
+**Version**: Term version 0.1.0, in working edition 0.1.0-beta.7.
 
 **Permanent address**: [https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000090/](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000090/), identifier CS-C-000090
 

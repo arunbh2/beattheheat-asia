@@ -2,14 +2,19 @@
  "_what": "The switch for the public working edition of the heat taxonomy (Prompt 06, D-0052 to D-0056). Read by tools/taxonomy/release-06.js. Closed unless every field below is valid: a missing, unreadable or invalid file builds nothing and removes /evidence/heat-taxonomy/ and the links to it. To withdraw the edition, set publish to false and rebuild.",
  "publish": true,
  "label": "Working edition",
- "version": "0.1.0-beta.6",
- "releaseDate": "2026-12-22",
- "decision": "D-0063",
+ "version": "0.1.0-beta.7",
+ "releaseDate": "2026-12-23",
+ "decision": "D-0068",
  "licence": "CC BY 4.0 for Common Shade's original words (definitions, notes, examples and structure)",
  "rights": "Source titles, publishers and any words quoted from a source keep their owners' rights; they are cited here, not relicensed.",
  "corrections": "https://beattheheat.asia/corrections/",
- "changes": "Adds 30 evidence statements under the owner decisions D-0063 (29) and D-0064 (one), {assertions} in all: where a measure was studied, who carried something out, who pays, whom a measure is for, and indoor heat in the Kolkata slum homes one study followed. Each names its source, its place and period, and what it does not show; studies that found no fewer deaths stand beside those that found fewer. An accepted statement means its link and its limit are worded as the source supports, not that a measure works, and a record of work done is not a record of upkeep, use or benefit. Classifications, terms, facets, links and notes are unchanged ({assignments} assignments, {concepts} terms, {hierarchy} broader links, {related} related pairs, {qualifiers} notes). External mappings stay an empty table with its schema.",
+ "changes": "Adds three terms under the owner decision D-0068: Service waiting area, Excess death estimate and Heat-health warning threshold, {concepts} terms in all. None of them classifies a record yet. Under D-0067 the search words \"satellite\", \"airflow\" and \"heat alert\" lead to Remote sensing, Increase air movement and Heat early warning service, and \"exposure\" on its own asks which meaning is wanted. Under D-0069 \"excess deaths\" leads to Excess death estimate and no longer to Heat-related death. No definition changed, and classifications, evidence statements and notes are unchanged ({assignments} assignments, {assertions} statements, {hierarchy} broader links, {related} related pairs, {qualifiers} notes). External mappings stay an empty table with its schema.",
  "previous": [
+  {
+   "version": "0.1.0-beta.6",
+   "releaseDate": "2026-12-22",
+   "changes": "Added 30 evidence statements under the owner decisions D-0063 (29) and D-0064 (one). Its files stay downloadable, unchanged, at downloads/0.1.0-beta.6/."
+  },
   {
    "version": "0.1.0-beta.5",
    "releaseDate": "2026-12-20",

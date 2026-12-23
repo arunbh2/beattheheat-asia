@@ -21,24 +21,24 @@
    "query": "clinic queue",
    "mode": "retrieve",
    "anyOf": [
-    "Health facility"
+    "Service waiting area"
    ],
    "noneOf": [
     "Transit stop and waiting area"
    ],
    "leftOut": [],
-   "why": "The nearest approved term is the building. A queue is not a transit stop.",
-   "limit": "No approved term for the line itself (mt-01, in term review)."
+   "why": "The term approved under D-0068 names it; the case asks for it now."
   },
   {
    "id": "R03",
    "query": "waiting for medicine in the sun",
    "mode": "retrieve",
-   "anyOf": [],
+   "anyOf": [
+    "Service waiting area"
+   ],
    "noneOf": [],
    "leftOut": [],
-   "why": "No approved term names this wait.",
-   "limit": "Transit stop is offered from its include note (mt-01)."
+   "why": "The term approved under D-0068 names it; the case asks for it now."
   },
   {
    "id": "R04",
@@ -46,23 +46,23 @@
    "mode": "abstain",
    "anyOf": [],
    "noneOf": [
-    "Transit stop and waiting area"
+    "Transit stop and waiting area",
+    "Service waiting area"
    ],
    "leftOut": [],
    "why": "A remote wait is not a place where people stand in the heat.",
-   "limit": "Transit stop is offered from its include note (mt-01)."
+   "limit": "Service waiting area is offered from its search words, although its own note leaves out an online queue; the search does not read a note as a refusal yet."
   },
   {
    "id": "R05",
    "query": "excess deaths",
    "mode": "retrieve",
    "anyOf": [
-    "Heat-related death"
+    "Excess death estimate"
    ],
    "noneOf": [],
    "leftOut": [],
-   "why": "The nearest approved term today, through its alias.",
-   "limit": "The alias reads a population measure as a consequence (mt-02)."
+   "why": "The term approved under D-0068 names it; the case asks for it now."
   },
   {
    "id": "R06",
@@ -80,12 +80,11 @@
    "query": "avoidable deaths estimate",
    "mode": "retrieve",
    "anyOf": [
-    "Heat-related death"
+    "Excess death estimate"
    ],
    "noneOf": [],
    "leftOut": [],
-   "why": "Nearest approved term.",
-   "limit": "An estimate is a measure; no approved term holds it (mt-02)."
+   "why": "The term approved under D-0068 names it; the case asks for it now."
   },
   {
    "id": "R08",

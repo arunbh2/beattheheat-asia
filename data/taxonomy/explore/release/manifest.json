@@ -1,19 +1,19 @@
 {
  "_meta": {
   "what": "Release-safe heat taxonomy graph and search snapshot (Prompt 04). Approved concepts, their declared hierarchy and any approved statement between two terms. No draft concept, draft tag, candidate or unapproved statement is in this folder.",
-  "version": "0.8.0",
+  "version": "0.9.0",
   "publicRoute": null,
   "why": "config.json integration: false (D-0025); data/taxonomy is kept off GitHub Pages; the Explorer route is Prompt 05. Empty public links are suppressed (D-0032)."
  },
  "counts": {
-  "nodes": 232,
+  "nodes": 235,
   "nodeTypes": {
-   "concept": 232
+   "concept": 235
   },
-  "edges": 330,
+  "edges": 337,
   "edgeKinds": {
-   "hierarchy": 211,
-   "related": 118,
+   "hierarchy": 214,
+   "related": 122,
    "statement": 1
   },
   "rejectedStatements": 0
@@ -21,7 +21,7 @@
  "excluded": {
   "draftConcepts": 6,
   "draftTags": 2546,
-  "candidateTags": 1590,
+  "candidateTags": 1593,
   "draftStatements": 3
  }
 }

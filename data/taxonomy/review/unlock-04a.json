@@ -3,14 +3,14 @@
   "what": "Local preview of what approving each batch item alone would add to the release graph (graph.js, mode release). Computed on a copy; nothing is approved."
  },
  "releaseNow": {
-  "nodes": 232,
+  "nodes": 235,
   "nodeTypes": {
-   "concept": 232
+   "concept": 235
   },
-  "edges": 330,
+  "edges": 337,
   "edgeKinds": {
-   "hierarchy": 211,
-   "related": 118,
+   "hierarchy": 214,
+   "related": 122,
    "statement": 1
   },
   "rejectedStatements": 0
@@ -21,28 +21,28 @@
    "record": "loops:school",
    "concept": "CS-C-000077",
    "before": {
-    "nodes": 232,
+    "nodes": 235,
     "nodeTypes": {
-     "concept": 232
+     "concept": 235
     },
-    "edges": 330,
+    "edges": 337,
     "edgeKinds": {
-     "hierarchy": 211,
-     "related": 118,
+     "hierarchy": 214,
+     "related": 122,
      "statement": 1
     },
     "rejectedStatements": 0
    },
    "after": {
-    "nodes": 233,
+    "nodes": 236,
     "nodeTypes": {
-     "concept": 232,
+     "concept": 235,
      "record": 1
     },
-    "edges": 331,
+    "edges": 338,
     "edgeKinds": {
-     "hierarchy": 211,
-     "related": 118,
+     "hierarchy": 214,
+     "related": 122,
      "statement": 1,
      "tag": 1
     },
@@ -62,28 +62,28 @@
    "record": "loops:school",
    "concept": "CS-C-000092",
    "before": {
-    "nodes": 232,
+    "nodes": 235,
     "nodeTypes": {
-     "concept": 232
+     "concept": 235
     },
-    "edges": 330,
+    "edges": 337,
     "edgeKinds": {
-     "hierarchy": 211,
-     "related": 118,
+     "hierarchy": 214,
+     "related": 122,
      "statement": 1
     },
     "rejectedStatements": 0
    },
    "after": {
-    "nodes": 233,
+    "nodes": 236,
     "nodeTypes": {
-     "concept": 232,
+     "concept": 235,
      "record": 1
     },
-    "edges": 331,
+    "edges": 338,
     "edgeKinds": {
-     "hierarchy": 211,
-     "related": 118,
+     "hierarchy": 214,
+     "related": 122,
      "statement": 1,
      "tag": 1
     },
@@ -103,28 +103,28 @@
    "record": "loops:school",
    "concept": "CS-C-000203",
    "before": {
-    "nodes": 232,
+    "nodes": 235,
     "nodeTypes": {
-     "concept": 232
+     "concept": 235
     },
-    "edges": 330,
+    "edges": 337,
     "edgeKinds": {
-     "hierarchy": 211,
-     "related": 118,
+     "hierarchy": 214,
+     "related": 122,
      "statement": 1
     },
     "rejectedStatements": 0
    },
    "after": {
-    "nodes": 233,
+    "nodes": 236,
     "nodeTypes": {
-     "concept": 232,
+     "concept": 235,
      "record": 1
     },
-    "edges": 331,
+    "edges": 338,
     "edgeKinds": {
-     "hierarchy": 211,
-     "related": 118,
+     "hierarchy": 214,
+     "related": 122,
      "statement": 1,
      "tag": 1
     },
@@ -144,28 +144,28 @@
    "record": "solutions:passive_public_shade_structures",
    "concept": "CS-C-000040",
    "before": {
-    "nodes": 232,
+    "nodes": 235,
     "nodeTypes": {
-     "concept": 232
+     "concept": 235
     },
-    "edges": 330,
+    "edges": 337,
     "edgeKinds": {
-     "hierarchy": 211,
-     "related": 118,
+     "hierarchy": 214,
+     "related": 122,
      "statement": 1
     },
     "rejectedStatements": 0
    },
    "after": {
-    "nodes": 233,
+    "nodes": 236,
     "nodeTypes": {
-     "concept": 232,
+     "concept": 235,
      "record": 1
     },
-    "edges": 331,
+    "edges": 338,
     "edgeKinds": {
-     "hierarchy": 211,
-     "related": 118,
+     "hierarchy": 214,
+     "related": 122,
      "statement": 1,
      "tag": 1
     },
@@ -185,28 +185,28 @@
    "record": "insurance_products:prod-vimosewa-heat-v2",
    "concept": "CS-C-000159",
    "before": {
-    "nodes": 232,
+    "nodes": 235,
     "nodeTypes": {
-     "concept": 232
+     "concept": 235
     },
-    "edges": 330,
+    "edges": 337,
     "edgeKinds": {
-     "hierarchy": 211,
-     "related": 118,
+     "hierarchy": 214,
+     "related": 122,
      "statement": 1
     },
     "rejectedStatements": 0
    },
    "after": {
-    "nodes": 233,
+    "nodes": 236,
     "nodeTypes": {
-     "concept": 232,
+     "concept": 235,
      "record": 1
     },
-    "edges": 331,
+    "edges": 338,
     "edgeKinds": {
-     "hierarchy": 211,
-     "related": 118,
+     "hierarchy": 214,
+     "related": 122,
      "statement": 1,
      "tag": 1
     },
@@ -226,28 +226,28 @@
    "record": "insurance_products:prod-vimosewa_heat_2024",
    "concept": "CS-C-000159",
    "before": {
-    "nodes": 232,
+    "nodes": 235,
     "nodeTypes": {
-     "concept": 232
+     "concept": 235
     },
-    "edges": 330,
+    "edges": 337,
     "edgeKinds": {
-     "hierarchy": 211,
-     "related": 118,
+     "hierarchy": 214,
+     "related": 122,
      "statement": 1
     },
     "rejectedStatements": 0
    },
    "after": {
-    "nodes": 233,
+    "nodes": 236,
     "nodeTypes": {
-     "concept": 232,
+     "concept": 235,
      "record": 1
     },
-    "edges": 331,
+    "edges": 338,
     "edgeKinds": {
-     "hierarchy": 211,
-     "related": 118,
+     "hierarchy": 214,
+     "related": 122,
      "statement": 1,
      "tag": 1
     },
@@ -267,28 +267,28 @@
    "record": "insurance_products:prod-vimosewa_heat_2024",
    "concept": "CS-C-000217",
    "before": {
-    "nodes": 232,
+    "nodes": 235,
     "nodeTypes": {
-     "concept": 232
+     "concept": 235
     },
-    "edges": 330,
+    "edges": 337,
     "edgeKinds": {
-     "hierarchy": 211,
-     "related": 118,
+     "hierarchy": 214,
+     "related": 122,
      "statement": 1
     },
     "rejectedStatements": 0
    },
    "after": {
-    "nodes": 233,
+    "nodes": 236,
     "nodeTypes": {
-     "concept": 232,
+     "concept": 235,
      "record": 1
     },
-    "edges": 331,
+    "edges": 338,
     "edgeKinds": {
-     "hierarchy": 211,
-     "related": 118,
+     "hierarchy": 214,
+     "related": 122,
      "statement": 1,
      "tag": 1
     },
@@ -308,28 +308,28 @@
    "record": "glossary:anticipatory",
    "concept": "CS-C-000136",
    "before": {
-    "nodes": 232,
+    "nodes": 235,
     "nodeTypes": {
-     "concept": 232
+     "concept": 235
     },
-    "edges": 330,
+    "edges": 337,
     "edgeKinds": {
-     "hierarchy": 211,
-     "related": 118,
+     "hierarchy": 214,
+     "related": 122,
      "statement": 1
     },
     "rejectedStatements": 0
    },
    "after": {
-    "nodes": 233,
+    "nodes": 236,
     "nodeTypes": {
-     "concept": 232,
+     "concept": 235,
      "record": 1
     },
-    "edges": 331,
+    "edges": 338,
     "edgeKinds": {
-     "hierarchy": 211,
-     "related": 118,
+     "hierarchy": 214,
+     "related": 122,
      "statement": 1,
      "tag": 1
     },
@@ -349,29 +349,29 @@
    "record": "consequences:schoolclose",
    "concept": "CS-C-000040",
    "before": {
-    "nodes": 232,
+    "nodes": 235,
     "nodeTypes": {
-     "concept": 232
+     "concept": 235
     },
-    "edges": 330,
+    "edges": 337,
     "edgeKinds": {
-     "hierarchy": 211,
-     "related": 118,
+     "hierarchy": 214,
+     "related": 122,
      "statement": 1
     },
     "rejectedStatements": 0
    },
    "after": {
-    "nodes": 233,
+    "nodes": 236,
     "nodeTypes": {
-     "concept": 232,
+     "concept": 235,
      "record": 1
     },
-    "edges": 331,
+    "edges": 338,
     "edgeKinds": {
      "tag": 1,
-     "hierarchy": 211,
-     "related": 118,
+     "hierarchy": 214,
+     "related": 122,
      "statement": 1
     },
     "rejectedStatements": 0
@@ -390,29 +390,29 @@
    "record": "consequences:schoolclose",
    "concept": "CS-C-000002",
    "before": {
-    "nodes": 232,
+    "nodes": 235,
     "nodeTypes": {
-     "concept": 232
+     "concept": 235
     },
-    "edges": 330,
+    "edges": 337,
     "edgeKinds": {
-     "hierarchy": 211,
-     "related": 118,
+     "hierarchy": 214,
+     "related": 122,
      "statement": 1
     },
     "rejectedStatements": 0
    },
    "after": {
-    "nodes": 233,
+    "nodes": 236,
     "nodeTypes": {
-     "concept": 232,
+     "concept": 235,
      "record": 1
     },
-    "edges": 331,
+    "edges": 338,
     "edgeKinds": {
      "tag": 1,
-     "hierarchy": 211,
-     "related": 118,
+     "hierarchy": 214,
+     "related": 122,
      "statement": 1
     },
     "rejectedStatements": 0
@@ -431,28 +431,28 @@
    "record": "levers:keepinschool",
    "concept": "CS-C-000040",
    "before": {
-    "nodes": 232,
+    "nodes": 235,
     "nodeTypes": {
-     "concept": 232
+     "concept": 235
     },
-    "edges": 330,
+    "edges": 337,
     "edgeKinds": {
-     "hierarchy": 211,
-     "related": 118,
+     "hierarchy": 214,
+     "related": 122,
      "statement": 1
     },
     "rejectedStatements": 0
    },
    "after": {
-    "nodes": 233,
+    "nodes": 236,
     "nodeTypes": {
-     "concept": 232,
+     "concept": 235,
      "record": 1
     },
-    "edges": 331,
+    "edges": 338,
     "edgeKinds": {
-     "hierarchy": 211,
-     "related": 118,
+     "hierarchy": 214,
+     "related": 122,
      "statement": 1,
      "tag": 1
     },
@@ -472,28 +472,28 @@
    "record": "levers:keepinschool",
    "concept": "CS-C-000044",
    "before": {
-    "nodes": 232,
+    "nodes": 235,
     "nodeTypes": {
-     "concept": 232
+     "concept": 235
     },
-    "edges": 330,
+    "edges": 337,
     "edgeKinds": {
-     "hierarchy": 211,
-     "related": 118,
+     "hierarchy": 214,
+     "related": 122,
      "statement": 1
     },
     "rejectedStatements": 0
    },
    "after": {
-    "nodes": 233,
+    "nodes": 236,
     "nodeTypes": {
-     "concept": 232,
+     "concept": 235,
      "record": 1
     },
-    "edges": 331,
+    "edges": 338,
     "edgeKinds": {
-     "hierarchy": 211,
-     "related": 118,
+     "hierarchy": 214,
+     "related": 122,
      "statement": 1,
      "tag": 1
     },
@@ -513,28 +513,28 @@
    "record": "levers:keepinschool",
    "concept": "CS-C-000203",
    "before": {
-    "nodes": 232,
+    "nodes": 235,
     "nodeTypes": {
-     "concept": 232
+     "concept": 235
     },
-    "edges": 330,
+    "edges": 337,
     "edgeKinds": {
-     "hierarchy": 211,
-     "related": 118,
+     "hierarchy": 214,
+     "related": 122,
      "statement": 1
     },
     "rejectedStatements": 0
    },
    "after": {
-    "nodes": 233,
+    "nodes": 236,
     "nodeTypes": {
-     "concept": 232,
+     "concept": 235,
      "record": 1
     },
-    "edges": 331,
+    "edges": 338,
     "edgeKinds": {
-     "hierarchy": 211,
-     "related": 118,
+     "hierarchy": 214,
+     "related": 122,
      "statement": 1,
      "tag": 1
     },
@@ -554,29 +554,29 @@
    "record": "city_ecosystem_activities:chennai/che-school-roofs",
    "concept": "CS-C-000040",
    "before": {
-    "nodes": 232,
+    "nodes": 235,
     "nodeTypes": {
-     "concept": 232
+     "concept": 235
     },
-    "edges": 330,
+    "edges": 337,
     "edgeKinds": {
-     "hierarchy": 211,
-     "related": 118,
+     "hierarchy": 214,
+     "related": 122,
      "statement": 1
     },
     "rejectedStatements": 0
    },
    "after": {
-    "nodes": 233,
+    "nodes": 236,
     "nodeTypes": {
-     "concept": 232,
+     "concept": 235,
      "record": 1
     },
-    "edges": 331,
+    "edges": 338,
     "edgeKinds": {
      "tag": 1,
-     "hierarchy": 211,
-     "related": 118,
+     "hierarchy": 214,
+     "related": 122,
      "statement": 1
     },
     "rejectedStatements": 0
@@ -595,28 +595,28 @@
    "record": "insurance_products:prod-vimosewa_heat_2024",
    "concept": "CS-C-000050",
    "before": {
-    "nodes": 232,
+    "nodes": 235,
     "nodeTypes": {
-     "concept": 232
+     "concept": 235
     },
-    "edges": 330,
+    "edges": 337,
     "edgeKinds": {
-     "hierarchy": 211,
-     "related": 118,
+     "hierarchy": 214,
+     "related": 122,
      "statement": 1
     },
     "rejectedStatements": 0
    },
    "after": {
-    "nodes": 233,
+    "nodes": 236,
     "nodeTypes": {
-     "concept": 232,
+     "concept": 235,
      "record": 1
     },
-    "edges": 331,
+    "edges": 338,
     "edgeKinds": {
-     "hierarchy": 211,
-     "related": 118,
+     "hierarchy": 214,
+     "related": 122,
      "statement": 1,
      "tag": 1
     },
@@ -636,28 +636,28 @@
    "record": "insurance_products:prod-vimosewa_heat_2024",
    "concept": "CS-C-000056",
    "before": {
-    "nodes": 232,
+    "nodes": 235,
     "nodeTypes": {
-     "concept": 232
+     "concept": 235
     },
-    "edges": 330,
+    "edges": 337,
     "edgeKinds": {
-     "hierarchy": 211,
-     "related": 118,
+     "hierarchy": 214,
+     "related": 122,
      "statement": 1
     },
     "rejectedStatements": 0
    },
    "after": {
-    "nodes": 233,
+    "nodes": 236,
     "nodeTypes": {
-     "concept": 232,
+     "concept": 235,
      "record": 1
     },
-    "edges": 331,
+    "edges": 338,
     "edgeKinds": {
-     "hierarchy": 211,
-     "related": 118,
+     "hierarchy": 214,
+     "related": 122,
      "statement": 1,
      "tag": 1
     },
@@ -677,28 +677,28 @@
    "record": "insurance_products:prod-vimosewa-heat-v2",
    "concept": "CS-C-000056",
    "before": {
-    "nodes": 232,
+    "nodes": 235,
     "nodeTypes": {
-     "concept": 232
+     "concept": 235
     },
-    "edges": 330,
+    "edges": 337,
     "edgeKinds": {
-     "hierarchy": 211,
-     "related": 118,
+     "hierarchy": 214,
+     "related": 122,
      "statement": 1
     },
     "rejectedStatements": 0
    },
    "after": {
-    "nodes": 233,
+    "nodes": 236,
     "nodeTypes": {
-     "concept": 232,
+     "concept": 235,
      "record": 1
     },
-    "edges": 331,
+    "edges": 338,
     "edgeKinds": {
-     "hierarchy": 211,
-     "related": 118,
+     "hierarchy": 214,
+     "related": 122,
      "statement": 1,
      "tag": 1
     },
@@ -718,28 +718,28 @@
    "record": "insurance_products:prod-vimosewa-heat-v2",
    "concept": "CS-C-000152",
    "before": {
-    "nodes": 232,
+    "nodes": 235,
     "nodeTypes": {
-     "concept": 232
+     "concept": 235
     },
-    "edges": 330,
+    "edges": 337,
     "edgeKinds": {
-     "hierarchy": 211,
-     "related": 118,
+     "hierarchy": 214,
+     "related": 122,
      "statement": 1
     },
     "rejectedStatements": 0
    },
    "after": {
-    "nodes": 233,
+    "nodes": 236,
     "nodeTypes": {
-     "concept": 232,
+     "concept": 235,
      "record": 1
     },
-    "edges": 331,
+    "edges": 338,
     "edgeKinds": {
-     "hierarchy": 211,
-     "related": 118,
+     "hierarchy": 214,
+     "related": 122,
      "statement": 1,
      "tag": 1
     },
@@ -759,28 +759,28 @@
    "record": "solutions:passive_public_shade_structures",
    "concept": "CS-C-000110",
    "before": {
-    "nodes": 232,
+    "nodes": 235,
     "nodeTypes": {
-     "concept": 232
+     "concept": 235
     },
-    "edges": 330,
+    "edges": 337,
     "edgeKinds": {
-     "hierarchy": 211,
-     "related": 118,
+     "hierarchy": 214,
+     "related": 122,
      "statement": 1
     },
     "rejectedStatements": 0
    },
    "after": {
-    "nodes": 233,
+    "nodes": 236,
     "nodeTypes": {
-     "concept": 232,
+     "concept": 235,
      "record": 1
     },
-    "edges": 331,
+    "edges": 338,
     "edgeKinds": {
-     "hierarchy": 211,
-     "related": 118,
+     "hierarchy": 214,
+     "related": 122,
      "statement": 1,
      "tag": 1
     },
@@ -800,28 +800,28 @@
    "record": "solutions:passive_public_shade_structures",
    "concept": "CS-C-000111",
    "before": {
-    "nodes": 232,
+    "nodes": 235,
     "nodeTypes": {
-     "concept": 232
+     "concept": 235
     },
-    "edges": 330,
+    "edges": 337,
     "edgeKinds": {
-     "hierarchy": 211,
-     "related": 118,
+     "hierarchy": 214,
+     "related": 122,
      "statement": 1
     },
     "rejectedStatements": 0
    },
    "after": {
-    "nodes": 233,
+    "nodes": 236,
     "nodeTypes": {
-     "concept": 232,
+     "concept": 235,
      "record": 1
     },
-    "edges": 331,
+    "edges": 338,
     "edgeKinds": {
-     "hierarchy": 211,
-     "related": 118,
+     "hierarchy": 214,
+     "related": 122,
      "statement": 1,
      "tag": 1
     },
@@ -841,28 +841,28 @@
    "record": "solutions:passive_public_shade_structures",
    "concept": "CS-C-000112",
    "before": {
-    "nodes": 232,
+    "nodes": 235,
     "nodeTypes": {
-     "concept": 232
+     "concept": 235
     },
-    "edges": 330,
+    "edges": 337,
     "edgeKinds": {
-     "hierarchy": 211,
-     "related": 118,
+     "hierarchy": 214,
+     "related": 122,
      "statement": 1
     },
     "rejectedStatements": 0
    },
    "after": {
-    "nodes": 233,
+    "nodes": 236,
     "nodeTypes": {
-     "concept": 232,
+     "concept": 235,
      "record": 1
     },
-    "edges": 331,
+    "edges": 338,
     "edgeKinds": {
-     "hierarchy": 211,
-     "related": 118,
+     "hierarchy": 214,
+     "related": 122,
      "statement": 1,
      "tag": 1
     },
@@ -882,28 +882,28 @@
    "record": "levers:keepinschool",
    "concept": "CS-C-000134",
    "before": {
-    "nodes": 232,
+    "nodes": 235,
     "nodeTypes": {
-     "concept": 232
+     "concept": 235
     },
-    "edges": 330,
+    "edges": 337,
     "edgeKinds": {
-     "hierarchy": 211,
-     "related": 118,
+     "hierarchy": 214,
+     "related": 122,
      "statement": 1
     },
     "rejectedStatements": 0
    },
    "after": {
-    "nodes": 233,
+    "nodes": 236,
     "nodeTypes": {
-     "concept": 232,
+     "concept": 235,
      "record": 1
     },
-    "edges": 331,
+    "edges": 338,
     "edgeKinds": {
-     "hierarchy": 211,
-     "related": 118,
+     "hierarchy": 214,
+     "related": 122,
      "statement": 1,
      "tag": 1
     },
@@ -923,28 +923,28 @@
    "record": "levers:keepinschool",
    "concept": "CS-C-000137",
    "before": {
-    "nodes": 232,
+    "nodes": 235,
     "nodeTypes": {
-     "concept": 232
+     "concept": 235
     },
-    "edges": 330,
+    "edges": 337,
     "edgeKinds": {
-     "hierarchy": 211,
-     "related": 118,
+     "hierarchy": 214,
+     "related": 122,
      "statement": 1
     },
     "rejectedStatements": 0
    },
    "after": {
-    "nodes": 233,
+    "nodes": 236,
     "nodeTypes": {
-     "concept": 232,
+     "concept": 235,
      "record": 1
     },
-    "edges": 331,
+    "edges": 338,
     "edgeKinds": {
-     "hierarchy": 211,
-     "related": 118,
+     "hierarchy": 214,
+     "related": 122,
      "statement": 1,
      "tag": 1
     },
@@ -964,29 +964,29 @@
    "record": "city_ecosystem_activities:chennai/che-school-roofs",
    "concept": "CS-C-000213",
    "before": {
-    "nodes": 232,
+    "nodes": 235,
     "nodeTypes": {
-     "concept": 232
+     "concept": 235
     },
-    "edges": 330,
+    "edges": 337,
     "edgeKinds": {
-     "hierarchy": 211,
-     "related": 118,
+     "hierarchy": 214,
+     "related": 122,
      "statement": 1
     },
     "rejectedStatements": 0
    },
    "after": {
-    "nodes": 233,
+    "nodes": 236,
     "nodeTypes": {
-     "concept": 232,
+     "concept": 235,
      "record": 1
     },
-    "edges": 331,
+    "edges": 338,
     "edgeKinds": {
      "tag": 1,
-     "hierarchy": 211,
-     "related": 118,
+     "hierarchy": 214,
+     "related": 122,
      "statement": 1
     },
     "rejectedStatements": 0
@@ -1005,29 +1005,29 @@
    "record": "city_ecosystem_activities:chennai/che-school-roofs",
    "concept": "CS-C-000214",
    "before": {
-    "nodes": 232,
+    "nodes": 235,
     "nodeTypes": {
-     "concept": 232
+     "concept": 235
     },
-    "edges": 330,
+    "edges": 337,
     "edgeKinds": {
-     "hierarchy": 211,
-     "related": 118,
+     "hierarchy": 214,
+     "related": 122,
      "statement": 1
     },
     "rejectedStatements": 0
    },
    "after": {
-    "nodes": 233,
+    "nodes": 236,
     "nodeTypes": {
-     "concept": 232,
+     "concept": 235,
      "record": 1
     },
-    "edges": 331,
+    "edges": 338,
     "edgeKinds": {
      "tag": 1,
-     "hierarchy": 211,
-     "related": 118,
+     "hierarchy": 214,
+     "related": 122,
      "statement": 1
     },
     "rejectedStatements": 0

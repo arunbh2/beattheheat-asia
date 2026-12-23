@@ -3,9 +3,9 @@
   "cs": "https://beattheheat.asia/evidence/heat-taxonomy/schema/#"
  },
  "title": "Heat Taxonomy: record index",
- "edition": "0.1.0-beta.6",
- "releaseDate": "2026-12-22",
- "contentVersion": "0.2.0+daabe8ee5a46",
+ "edition": "0.1.0-beta.7",
+ "releaseDate": "2026-12-23",
+ "contentVersion": "0.2.0+03dd42b15834",
  "schema": "application-schema.json",
  "meaning": "Which records the public edition classifies with which terms, and the way back from a term to its records. A classification says what a record describes; it is not evidence that anything was delivered or worked. A collection marked not yet classified has not been reviewed; that is not the same as no match.",
  "counts": {

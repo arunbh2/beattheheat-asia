@@ -245,6 +245,21 @@
    "date": "2026-12-22",
    "scope": "One evidence statement: indoor heat in the Kolkata slum homes studied, with Dwelling as subject",
    "by": "the site owner (non-personal record)"
+  },
+  "D-0067": {
+   "date": "2026-12-23",
+   "scope": "three concepts approved again, each with one added search word; nothing else in them changed",
+   "by": "the site owner (non-personal record)"
+  },
+  "D-0068": {
+   "date": "2026-12-23",
+   "scope": "three new concepts, as set out in the decision sheet",
+   "by": "the site owner (non-personal record)"
+  },
+  "D-0069": {
+   "date": "2026-12-23",
+   "scope": "one concept approved again without the word \"excess deaths\"; nothing else in it changed",
+   "by": "the site owner (non-personal record)"
   }
  },
  "concepts": {
@@ -529,8 +544,8 @@
    "hash": "ffde7f45309b6b60627e79658487e1fc36df72119de12811082fde647f5ea6f2"
   },
   "CS-C-000072": {
-   "decision": "D-0013",
-   "hash": "f5afa00c5eabb274c9e9702daaa1305c724e76659dff58d8d193d077bec4bd11"
+   "decision": "D-0069",
+   "hash": "a95fd7fd410ed733bd08d598216d485ab74c3cfdb08ac78b3ec33f8ed5a6325c"
   },
   "CS-C-000073": {
    "decision": "D-0013",
@@ -633,8 +648,8 @@
    "hash": "cb97768c6683351a71cd0c40c095d57d399aadcaff22f50f6ff22c5096a2edf2"
   },
   "CS-C-000099": {
-   "decision": "D-0013",
-   "hash": "d4175f4750f27ed7133d68a6c6392d2b310167698c04699d02a698484f94ade2"
+   "decision": "D-0067",
+   "hash": "927e2417e033c80a3a67513da37844948d4301a8bfe602959dbf2e00b42937d1"
   },
   "CS-C-000100": {
    "decision": "D-0013",
@@ -725,8 +740,8 @@
    "hash": "0f78750bb9f130b040fc8cbf0a7cd0c026bea60f8e5eb4d97ddf92400af2d0c4"
   },
   "CS-C-000122": {
-   "decision": "D-0013",
-   "hash": "8297ff2861fa3ad007327fd6eeaa97cc1e6f168d119c24e97d1e3e52f405ecdb"
+   "decision": "D-0067",
+   "hash": "d1b289f5c55d0017204b45d5553c2f6020eaa2cb86d83f920cf86e51ed38d744"
   },
   "CS-C-000123": {
    "decision": "D-0013",
@@ -997,8 +1012,8 @@
    "hash": "f9b191a93f1f470c7ad8a69611030e3a88fc30b3dc2281d8537ef0658a9e9b29"
   },
   "CS-C-000186": {
-   "decision": "D-0013",
-   "hash": "088b826da827d97bd395269014f9a219204339c44aaa75762df842efc42fc7f0"
+   "decision": "D-0067",
+   "hash": "69bb949142462b8beae654e766dd949a21dbee36f1947897065a7f1de4a9bfaf"
   },
   "CS-C-000187": {
    "decision": "D-0013",
@@ -1175,6 +1190,18 @@
   "CS-C-000230": {
    "decision": "D-0013",
    "hash": "4a8b4a8a9fcaad25dfa695f43fc68fab86508afe0ab6a06cb4b6c513e6340dbe"
+  },
+  "CS-C-000239": {
+   "decision": "D-0068",
+   "hash": "0a10a7db76e949341a793c833b42dfc22c0829c3b33b6fea7388cfd47b3ba8b6"
+  },
+  "CS-C-000240": {
+   "decision": "D-0068",
+   "hash": "9b998afce08c1255696ea23706705199ec08bf8f89e9609285f074e38ad4c2fc"
+  },
+  "CS-C-000241": {
+   "decision": "D-0068",
+   "hash": "d736efbf362552c5d35bba8831223e36f6756e47ce6a370b94d34080e3b37f8a"
   }
  },
  "records": {
@@ -9088,51 +9115,51 @@
   },
   "assignment:d-0060-k-140-001": {
    "decision": "D-0060",
-   "hash": "6dbec134715fecfbede9dd876f1aeb748ae02c1efe8c3fb93d2a399d20a344a9",
+   "hash": "95c055ac8da067ea336c40b2328fcc636cd6ec179606fed6275c5a9543c3390f",
    "source": "4de5672122371424",
-   "concept": "8297ff2861fa3ad007327fd6eeaa97cc1e6f168d119c24e97d1e3e52f405ecdb",
+   "concept": "d1b289f5c55d0017204b45d5553c2f6020eaa2cb86d83f920cf86e51ed38d744",
    "sourceFile": "data/heat-tools/catalogue.json"
   },
   "assignment:d-0060-k-140-002": {
    "decision": "D-0060",
-   "hash": "0a3460af59c6649992d0b917830db7bbb19ef70338c29ca698f084a7203276bf",
+   "hash": "19fbf0632f60e046e2d9614f96a00126e362c5f034c7c506c033b93acbe5db27",
    "source": "2bb0aac8e0d3dc37",
-   "concept": "8297ff2861fa3ad007327fd6eeaa97cc1e6f168d119c24e97d1e3e52f405ecdb",
+   "concept": "d1b289f5c55d0017204b45d5553c2f6020eaa2cb86d83f920cf86e51ed38d744",
    "sourceFile": "data/heat-tools/catalogue.json"
   },
   "assignment:d-0060-k-140-003": {
    "decision": "D-0060",
-   "hash": "f8874142f29309c3514d62b660fe892f9e94dc1ffbe2239350c277e89735cce8",
+   "hash": "8b2512cd44b79bb0332d17338c14483eb963c78dce387767c5ba3991503217b9",
    "source": "acaa7f76726889a7",
-   "concept": "8297ff2861fa3ad007327fd6eeaa97cc1e6f168d119c24e97d1e3e52f405ecdb",
+   "concept": "d1b289f5c55d0017204b45d5553c2f6020eaa2cb86d83f920cf86e51ed38d744",
    "sourceFile": "data/heat-tools/catalogue.json"
   },
   "assignment:d-0060-k-140-004": {
    "decision": "D-0060",
-   "hash": "ce9825aa951b722bbb3849905d16773a243e43bcf0b45120e4da17b513c40d58",
+   "hash": "b558ee86542c408ff2e93e2160e95c581a003bbc2792835c6fd82b8445c3dc7b",
    "source": "3b4433e63422fac5",
-   "concept": "8297ff2861fa3ad007327fd6eeaa97cc1e6f168d119c24e97d1e3e52f405ecdb",
+   "concept": "d1b289f5c55d0017204b45d5553c2f6020eaa2cb86d83f920cf86e51ed38d744",
    "sourceFile": "data/heat-tools/catalogue.json"
   },
   "assignment:d-0060-k-140-005": {
    "decision": "D-0060",
-   "hash": "da83662c6cc614f1f62d136e012f506e1c80d16d2cfe5a440d1d714d31d7c603",
+   "hash": "0fe1915af5a92def459f88fd0cd633e4fb95cd5e1eef5cd7d7ab6624a167bf44",
    "source": "3c83924b601bc86e",
-   "concept": "8297ff2861fa3ad007327fd6eeaa97cc1e6f168d119c24e97d1e3e52f405ecdb",
+   "concept": "d1b289f5c55d0017204b45d5553c2f6020eaa2cb86d83f920cf86e51ed38d744",
    "sourceFile": "data/heat-tools/catalogue.json"
   },
   "assignment:d-0060-k-140-006": {
    "decision": "D-0060",
-   "hash": "5cd5afc96600a84be4e73e0362d0cbcbf8dffdcfd15b3535c07efef486703347",
+   "hash": "e12a552ff8c670dc2de6f3656b81cfe576593369b91b1bad008c166b91dc440d",
    "source": "4d69d8caf992bc12",
-   "concept": "8297ff2861fa3ad007327fd6eeaa97cc1e6f168d119c24e97d1e3e52f405ecdb",
+   "concept": "d1b289f5c55d0017204b45d5553c2f6020eaa2cb86d83f920cf86e51ed38d744",
    "sourceFile": "data/heat-tools/catalogue.json"
   },
   "assignment:d-0060-k-140-007": {
    "decision": "D-0060",
-   "hash": "ddbcc042db86e6ec7384c7a64151d7097b8d62421cc492b6d3a91001fd1a3865",
+   "hash": "aac0dc68f1ffa044e32f44df07864f467afc91a7f35ead373af560d510a7b875",
    "source": "78788434d279c44e",
-   "concept": "8297ff2861fa3ad007327fd6eeaa97cc1e6f168d119c24e97d1e3e52f405ecdb",
+   "concept": "d1b289f5c55d0017204b45d5553c2f6020eaa2cb86d83f920cf86e51ed38d744",
    "sourceFile": "data/heat-tools/catalogue.json"
   },
   "assignment:d-0060-k-141-001": {

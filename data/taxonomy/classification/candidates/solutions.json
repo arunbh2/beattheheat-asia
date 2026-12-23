@@ -2402,6 +2402,24 @@
    "collection": "solutions"
   },
   {
+   "id": "assignment:solutions:passive_public_shade_structures/CS-C-000239",
+   "record": "solutions:passive_public_shade_structures",
+   "concept": "CS-C-000239",
+   "field": "name",
+   "method": "inferred",
+   "reason": "label match in name: 'queue'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:research/2026-10/passive_solutions.json",
+     "locator": "passive_solutions[id=passive_public_shade_structures] name=\"queue\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "solutions"
+  },
+  {
    "id": "assignment:solutions:passive_radiant_barrier/CS-C-000035",
    "record": "solutions:passive_radiant_barrier",
    "concept": "CS-C-000035",

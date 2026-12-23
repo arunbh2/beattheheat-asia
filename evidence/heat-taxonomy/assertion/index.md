@@ -1,11 +1,11 @@
 Title: Evidence statements · Heat Taxonomy
 Address: https://beattheheat.asia/evidence/heat-taxonomy/assertion/
-Updated: 2026-12-22
+Updated: 2026-12-23
 Licence: CC BY 4.0
 
 > Every evidence statement this edition publishes, each on its own permanent page with its sources, where and when it applies, its limitation and any notes on what was measured.
 
-[Working edition 0.1.0-beta.6, 2026-12-22](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.7, 2026-12-23](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 # Evidence statements
 

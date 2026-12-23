@@ -1,11 +1,11 @@
 Title: Enabling capability · Heat Taxonomy
 Address: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000182/
-Updated: 2026-12-22
+Updated: 2026-12-23
 Licence: CC BY 4.0
 
 > Enabling capability: Spending that makes other protection possible, such as data, training or systems.
 
-[Working edition 0.1.0-beta.6, 2026-12-22](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.7, 2026-12-23](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 Money and how it moves
 
@@ -80,7 +80,7 @@ Working on one of these for a project? [Name what you still need to know](https:
 
 **Also called**: enabling measure
 
-**Version**: Term version 0.1.0, in working edition 0.1.0-beta.6.
+**Version**: Term version 0.1.0, in working edition 0.1.0-beta.7.
 
 **Permanent address**: [https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000182/](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000182/), identifier CS-C-000182
 

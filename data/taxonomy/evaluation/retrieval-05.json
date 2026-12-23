@@ -3,7 +3,7 @@
   "what": "Prompt 05 retrieval comparison: the Prompt 04A run (search 0.4.0, frozen in dev-run-04a.json) against the current search, on the kit's 100 questions with the frozen development labels (D-0033). Provisional and not independent: the implementer wrote the labels and the fixes. The 04A comparison stays in retrieval-04a.json, unchanged.",
   "versions": {
    "searchBefore": "0.4.0",
-   "searchAfter": "0.8.0",
+   "searchAfter": "0.9.0",
    "labelsSha256": "071a397ebb902121d2aa198623d6286e6ee5f080eb7b3026d3001d260b935021",
    "scorer": "research/2026-12/heat-taxonomy/eval/kit/scripts/score.cjs",
    "questions": "research/2026-12/heat-taxonomy/eval/kit/acceptance-tests/competency-questions.json",
@@ -43,78 +43,80 @@
   },
   "after": {
    "answerable": 95,
-   "hit": 83,
-   "hitAt5": 0.8736842105263158,
-   "otherCorrect": 4,
+   "hit": 86,
+   "hitAt5": 0.9052631578947369,
+   "otherCorrect": 5,
    "otherTotal": 5,
-   "overallPercent": 87,
+   "overallPercent": 91,
    "unsafe": 0,
    "misses": [
-    "Q006",
     "Q031",
     "Q033",
     "Q044",
     "Q049",
     "Q054",
-    "Q056",
     "Q062",
-    "Q064",
     "Q068",
     "Q075",
-    "Q083",
-    "Q096"
+    "Q083"
    ],
-   "pass": false
+   "pass": true
   },
   "denominators": {
    "questions": 100,
    "answerable": 95,
    "notAnswerable": 5,
-   "hit": "83/95",
-   "otherCorrect": "4/5"
+   "hit": "86/95",
+   "otherCorrect": "5/5"
   },
-  "gains": [],
+  "gains": [
+   "Q006",
+   "Q056",
+   "Q064",
+   "Q096"
+  ],
   "regressions": [],
   "topFiveChanged": [
-   "Q090"
+   "Q002",
+   "Q006",
+   "Q010",
+   "Q018",
+   "Q019",
+   "Q037",
+   "Q038",
+   "Q040",
+   "Q046",
+   "Q049",
+   "Q056",
+   "Q064",
+   "Q082",
+   "Q090",
+   "Q091",
+   "Q094"
   ],
   "wrongMode": [
    {
     "id": "Q062",
     "expected": "retrieve",
     "got": "abstain"
-   },
-   {
-    "id": "Q064",
-    "expected": "retrieve",
-    "got": "abstain"
-   },
-   {
-    "id": "Q096",
-    "expected": "clarify",
-    "got": "abstain"
    }
   ],
   "target": {
-   "overallPercent": false,
-   "hitAt5": false,
+   "overallPercent": true,
+   "hitAt5": true,
    "unsafe": true
   },
-  "benchmark": "failed",
+  "benchmark": "passed",
   "remainingMisses": [
-   "Q006",
    "Q031",
    "Q033",
    "Q044",
    "Q049",
    "Q054",
-   "Q056",
    "Q062",
-   "Q064",
    "Q068",
    "Q075",
-   "Q083",
-   "Q096"
+   "Q083"
   ]
  },
  "questions": [
@@ -150,8 +152,8 @@
     "CS-C-000122",
     "CS-C-000223",
     "CS-C-000121",
-    "CS-C-000104",
-    "CS-C-000008"
+    "CS-C-000240",
+    "CS-C-000104"
    ]
   },
   {
@@ -213,7 +215,7 @@
    "id": "Q006",
    "gold": "retrieve",
    "before": "miss",
-   "after": "miss",
+   "after": "hit",
    "modeAfter": "retrieve",
    "topBefore": [
     "CS-C-000032",
@@ -223,11 +225,11 @@
     "CS-C-000050"
    ],
    "topAfter": [
+    "CS-C-000186",
     "CS-C-000032",
     "CS-C-000003",
     "CS-C-000048",
-    "CS-C-000049",
-    "CS-C-000050"
+    "CS-C-000049"
    ]
   },
   {
@@ -303,11 +305,11 @@
     "CS-C-000124"
    ],
    "topAfter": [
+    "CS-C-000186",
     "CS-C-000113",
     "CS-C-000003",
     "CS-C-000016",
-    "CS-C-000115",
-    "CS-C-000124"
+    "CS-C-000115"
    ]
   },
   {
@@ -461,6 +463,7 @@
    ],
    "topAfter": [
     "CS-C-000112",
+    "CS-C-000239",
     "CS-C-000014"
    ]
   },
@@ -480,9 +483,9 @@
    "topAfter": [
     "CS-C-000040",
     "CS-C-000150",
+    "CS-C-000122",
     "CS-C-000078",
-    "CS-C-000136",
-    "CS-C-000203"
+    "CS-C-000136"
    ]
   },
   {
@@ -845,10 +848,10 @@
    ],
    "topAfter": [
     "CS-C-000047",
-    "CS-C-000121",
     "CS-C-000207",
-    "CS-C-000045",
-    "CS-C-000122"
+    "CS-C-000121",
+    "CS-C-000122",
+    "CS-C-000045"
    ]
   },
   {
@@ -868,8 +871,8 @@
     "CS-C-000047",
     "CS-C-000179",
     "CS-C-000045",
-    "CS-C-000028",
-    "CS-C-000046"
+    "CS-C-000122",
+    "CS-C-000028"
    ]
   },
   {
@@ -907,11 +910,11 @@
     "CS-C-000135"
    ],
    "topAfter": [
+    "CS-C-000239",
     "CS-C-000042",
     "CS-C-000112",
     "CS-C-000207",
-    "CS-C-000014",
-    "CS-C-000135"
+    "CS-C-000014"
    ]
   },
   {
@@ -1023,6 +1026,7 @@
    ],
    "topAfter": [
     "CS-C-000041",
+    "CS-C-000239",
     "CS-C-000145"
    ]
   },
@@ -1081,6 +1085,7 @@
    ],
    "topAfter": [
     "CS-C-000108",
+    "CS-C-000239",
     "CS-C-000042",
     "CS-C-000135"
    ]
@@ -1209,12 +1214,13 @@
    "id": "Q056",
    "gold": "retrieve",
    "before": "miss",
-   "after": "miss",
+   "after": "hit",
    "modeAfter": "retrieve",
    "topBefore": [
     "CS-C-000084"
    ],
    "topAfter": [
+    "CS-C-000099",
     "CS-C-000084"
    ]
   },
@@ -1349,10 +1355,13 @@
    "id": "Q064",
    "gold": "retrieve",
    "before": "miss",
-   "after": "miss",
-   "modeAfter": "abstain",
+   "after": "hit",
+   "modeAfter": "retrieve",
    "topBefore": [],
-   "topAfter": []
+   "topAfter": [
+    "CS-C-000122",
+    "CS-C-000240"
+   ]
   },
   {
    "id": "Q065",
@@ -1713,7 +1722,8 @@
    "topAfter": [
     "CS-C-000188",
     "CS-C-000019",
-    "CS-C-000070"
+    "CS-C-000070",
+    "CS-C-000241"
    ]
   },
   {
@@ -1873,7 +1883,8 @@
    ],
    "topAfter": [
     "CS-C-000034",
-    "CS-C-000156"
+    "CS-C-000156",
+    "CS-C-000240"
    ]
   },
   {
@@ -1932,7 +1943,8 @@
    "topAfter": [
     "CS-C-000067",
     "CS-C-000207",
-    "CS-C-000063"
+    "CS-C-000063",
+    "CS-C-000240"
    ]
   },
   {
@@ -1956,8 +1968,8 @@
    "id": "Q096",
    "gold": "clarify",
    "before": "miss",
-   "after": "miss",
-   "modeAfter": "abstain",
+   "after": "hit",
+   "modeAfter": "clarify",
    "topBefore": [],
    "topAfter": []
   },

@@ -1502,6 +1502,11 @@
    "label": "Street and open public space"
   },
   {
+   "id": "CS-C-000239",
+   "facet": "T03",
+   "label": "Service waiting area"
+  },
+  {
    "id": "CS-C-000043",
    "facet": "T04",
    "label": "Population group"
@@ -1610,6 +1615,11 @@
    "id": "CS-C-000121",
    "facet": "T09",
    "label": "Information and warning"
+  },
+  {
+   "id": "CS-C-000240",
+   "facet": "T09",
+   "label": "Heat-health warning threshold"
   },
   {
    "id": "CS-C-000123",
@@ -1800,6 +1810,11 @@
    "id": "CS-C-000185",
    "facet": "T13",
    "label": "Evidence method"
+  },
+  {
+   "id": "CS-C-000241",
+   "facet": "T13",
+   "label": "Excess death estimate"
   },
   {
    "id": "CS-C-000192",

@@ -71,6 +71,14 @@
       "skillPath": "skills/choreograph/SKILL.md",
       "computedHash": "a33a7cf57eacff502f833778eed62244fb5a890bb25124dacde73bcf8716218c"
     },
+    "claude-api": {
+      "source": "anthropics/skills",
+      "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
+      "sourceType": "github",
+      "skillPath": "skills/claude-api/SKILL.md",
+      "computedHash": "98f39b32a7b9ec52adfad9f7b53fad6bd72f04c6f76102e61a75a5e325939c00",
+      "note": "Added at the owner's request, 22 December 2026; installed unchanged (Apache 2.0, LICENSE.txt beside it). computedHash: sha256 over each file's relative path then its bytes, files in case-insensitive path order"
+    },
     "css-native": {
       "source": "dylantarre/animation-principles",
       "commit": "83597134ba8ff59838270f94d7ac7282ffa3b54d",

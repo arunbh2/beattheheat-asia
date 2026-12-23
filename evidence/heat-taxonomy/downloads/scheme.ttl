@@ -1,4 +1,4 @@
-# Common Shade heat taxonomy. working edition 0.1.0-beta.6, published 2026-12-22. Snapshot daabe8ee5a468e2d922a875775f59b70715c825a8544bb9e9887fb6feb35b2da.
+# Common Shade heat taxonomy. working edition 0.1.0-beta.7, published 2026-12-23. Snapshot 03dd42b15834dbb184559ce3f6effe6bc41c097cc291ec1e7ee51d966b58ba98.
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix dct: <http://purl.org/dc/terms/> .
@@ -11170,6 +11170,7 @@
     skos:notation "CS-C-000041" ;
     skos:prefLabel "Health facility"@en ;
     skos:related <https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000087/> ;
+    skos:related <https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000239/> ;
     skos:scopeNote "Excludes: A pharmacy shop (market)."@en ;
     skos:scopeNote "Includes: Facilities giving care."@en ;
     skos:scopeNote "Near miss: A first aid kit at a worksite."@en .
@@ -11583,7 +11584,6 @@
 
 <https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000072/>
     rdf:type skos:Concept ;
-    skos:altLabel "excess deaths"@en ;
     skos:altLabel "mortality"@en ;
     skos:broader <https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000070/> ;
     skos:definition "Deaths caused or brought forward by heat, including those not recorded as heat deaths."@en ;
@@ -11591,6 +11591,7 @@
     skos:inScheme <https://beattheheat.asia/evidence/heat-taxonomy/> ;
     skos:notation "CS-C-000072" ;
     skos:prefLabel "Heat-related death"@en ;
+    skos:related <https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000241/> ;
     skos:scopeNote "Excludes: Illness without death."@en ;
     skos:scopeNote "Includes: Mortality linked to heat."@en ;
     skos:scopeNote "Near miss: Deaths during summer from other causes."@en .
@@ -11934,6 +11935,7 @@
 
 <https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000099/>
     rdf:type skos:Concept ;
+    skos:altLabel "airflow"@en ;
     skos:altLabel "ventilation"@en ;
     skos:broader <https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000096/> ;
     skos:definition "Moving air over people or through spaces to help cooling."@en ;
@@ -12117,6 +12119,7 @@
     skos:inScheme <https://beattheheat.asia/evidence/heat-taxonomy/> ;
     skos:notation "CS-C-000112" ;
     skos:prefLabel "Shade structure"@en ;
+    skos:related <https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000239/> ;
     skos:scopeNote "Excludes: Trees (nature)."@en ;
     skos:scopeNote "Includes: Canopies, awnings, shade nets, shelters."@en ;
     skos:scopeNote "Near miss: An umbrella carried by one person (personal equipment)."@en .
@@ -12237,6 +12240,7 @@
 
 <https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000122/>
     rdf:type skos:Concept ;
+    skos:altLabel "heat alert"@en ;
     skos:altLabel "heat warning"@en ;
     skos:altLabel "heat-health warning system"@en ;
     skos:broader <https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000121/> ;
@@ -12245,6 +12249,7 @@
     skos:inScheme <https://beattheheat.asia/evidence/heat-taxonomy/> ;
     skos:notation "CS-C-000122" ;
     skos:prefLabel "Heat early warning service"@en ;
+    skos:related <https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000240/> ;
     skos:scopeNote "Excludes: One warning on one date (an event record)."@en ;
     skos:scopeNote "Includes: The service and its arrangements."@en ;
     skos:scopeNote "Near miss: A warning issued on 21 April (event)."@en .
@@ -13053,6 +13058,7 @@
 
 <https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000186/>
     rdf:type skos:Concept ;
+    skos:altLabel "satellite"@en ;
     skos:broader <https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000185/> ;
     skos:definition "Measurement from satellites or aircraft."@en ;
     skos:example "Landsat land surface temperature."@en ;
@@ -13666,6 +13672,52 @@
     skos:scopeNote "Includes: Measures for animals."@en ;
     skos:scopeNote "Near miss: Veterinary care unrelated to heat."@en .
 
+<https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000239/>
+    rdf:type skos:Concept ;
+    skos:altLabel "clinic queue"@en ;
+    skos:altLabel "queue"@en ;
+    skos:altLabel "registration queue"@en ;
+    skos:altLabel "waiting area"@en ;
+    skos:altLabel "waiting for my turn"@en ;
+    skos:broader <https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000029/> ;
+    skos:definition "The physical place where people wait their turn at a clinic, public counter or service point, indoors or outdoors."@en ;
+    skos:example "A row of benches under a roof outside a primary health centre."@en ;
+    skos:inScheme <https://beattheheat.asia/evidence/heat-taxonomy/> ;
+    skos:notation "CS-C-000239" ;
+    skos:prefLabel "Service waiting area"@en ;
+    skos:scopeNote "Excludes: A bus stop or station; an online or phone queue; an appointment; the whole hospital; the practice of calling numbers."@en ;
+    skos:scopeNote "Includes: An outpatient registration line; a bench outside a ration shop or bank; the shaded strip outside a health centre."@en ;
+    skos:scopeNote "Near miss: A token display that calls people in turn (a way of managing the wait, not the place)."@en .
+
+<https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000240/>
+    rdf:type skos:Concept ;
+    skos:altLabel "heat threshold"@en ;
+    skos:altLabel "warning criteria"@en ;
+    skos:altLabel "warning threshold"@en ;
+    skos:broader <https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000121/> ;
+    skos:definition "The forecast or measured level at which a named public service considers or issues a heat-health warning, for a stated place and season."@en ;
+    skos:example "The forecast maximum at which a city health department issues its orange alert."@en ;
+    skos:inScheme <https://beattheheat.asia/evidence/heat-taxonomy/> ;
+    skos:notation "CS-C-000240" ;
+    skos:prefLabel "Heat-health warning threshold"@en ;
+    skos:scopeNote "Excludes: A contract trigger for a payout; a workplace exposure limit; a safe temperature for one person; proof that a warning was sent or received."@en ;
+    skos:scopeNote "Includes: A city's published temperature for an orange alert, with the service that set it and the date it applied."@en ;
+    skos:scopeNote "Near miss: An activation level in an early action protocol (it releases agreed actions or money)."@en .
+
+<https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000241/>
+    rdf:type skos:Concept ;
+    skos:altLabel "excess deaths"@en ;
+    skos:altLabel "excess mortality"@en ;
+    skos:broader <https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000185/> ;
+    skos:definition "An estimate of how many more, or fewer, people died in a population and period than expected from a stated baseline."@en ;
+    skos:example "One May's deaths in a city compared with the average of the same weeks in two other years."@en ;
+    skos:inScheme <https://beattheheat.asia/evidence/heat-taxonomy/> ;
+    skos:notation "CS-C-000241" ;
+    skos:prefLabel "Excess death estimate"@en ;
+    skos:scopeNote "Excludes: Deaths certified as heat stroke; a count of heat-coded records; one person's cause of death."@en ;
+    skos:scopeNote "Includes: All-cause deaths in a hot month set against the same month in other years. The population, period, baseline and range are named, and a negative result is kept."@en ;
+    skos:scopeNote "Near miss: Deaths attributed to heat by a temperature model (a modelled share, with its own method)."@en .
+
 <https://beattheheat.asia/evidence/heat-taxonomy/facet/T01>
     rdf:type skos:Collection ;
     skos:member <https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000001/> ;
@@ -13719,6 +13771,7 @@
     skos:member <https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000040/> ;
     skos:member <https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000041/> ;
     skos:member <https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000042/> ;
+    skos:member <https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000239/> ;
     skos:notation "T03" ;
     skos:prefLabel "Places where people meet heat"@en .
 
@@ -13841,6 +13894,7 @@
     skos:member <https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000232/> ;
     skos:member <https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000233/> ;
     skos:member <https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000234/> ;
+    skos:member <https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000240/> ;
     skos:notation "T09" ;
     skos:prefLabel "Kinds of action"@en .
 
@@ -13926,6 +13980,7 @@
     skos:member <https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000194/> ;
     skos:member <https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000195/> ;
     skos:member <https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000196/> ;
+    skos:member <https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000241/> ;
     skos:notation "T13" ;
     skos:prefLabel "How we know"@en .
 

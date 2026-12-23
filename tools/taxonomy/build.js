@@ -20,10 +20,11 @@ const fail = m => { console.error("build: " + m); process.exit(1); };
 const C = R(HT + "concepts.json").concepts.map(c => ({ ...c, uri: L.conceptUri(c.id) }));
 const ids = R(HT + "ids.json"), keyOf = Object.fromEntries(Object.entries(ids.keys).map(([k, v]) => [v, k]));
 // D-0002 allocated the first edition's ids on 17 December 2026; D-0015 added four drafts under the 6.0A.1 amendment.
-const AMEND = new Set(["CS-C-000235", "CS-C-000236", "CS-C-000237", "CS-C-000238"]);
+// D-0068 added three approved terms on 23 December 2026.
+const AMEND = new Set(["CS-C-000235", "CS-C-000236", "CS-C-000237", "CS-C-000238"]), D68 = new Set(["CS-C-000239", "CS-C-000240", "CS-C-000241"]);
 const registry = { _meta: { what: "Append-only register of Common Shade concept ids. An id is allocated once and never reused or renumbered; a retired id stays as a tombstone naming its successors. Dimension is stored here as well as on the concept, and the two must agree.", uriPattern: L.conceptUri("CS-C-000000").replace("000000", "{id}") },
   next: ids.next, ids: C.map(c => ({ id: c.id, key: keyOf[c.id] || fail("no working key for " + c.id), dimension: c.dimension, state: c.status === "retired" ? "retired" : "active", successors: c.replacedBy,
-    uri: L.conceptUri(c.id), events: [AMEND.has(c.id) ? { date: "2026-12-18", kind: "created", decision: "D-0015" } : { date: "2026-12-17", kind: "created", decision: "D-0002" }] })) };
+    uri: L.conceptUri(c.id), events: [D68.has(c.id) ? { date: "2026-12-23", kind: "created", decision: "D-0068" } : AMEND.has(c.id) ? { date: "2026-12-18", kind: "created", decision: "D-0015" } : { date: "2026-12-17", kind: "created", decision: "D-0002" }] })) };
 const approvals = R(HT + "approvals.json");
 const approved = C.filter(c => c.status === "approved"), candidates = C.filter(c => c.status !== "approved");
 
@@ -140,11 +141,13 @@ const criteria = [
     : { id: "criteria:" + g.id, label: g.label, origin: "common-shade", status: "Common Shade safeguard", note: g.note })
 ];
 
-// ---------- homonyms (the inventory's two, plus the framework's own use of "enabling") ----------
+// ---------- homonyms (the inventory's two, the framework's own use of "enabling", and "exposure" (D-0067)) ----------
 const homonyms = { _meta: { what: "Terms with more than one sense. A lookup returns every sense and never picks one." }, terms: [
   { term: "trigger", senses: [{ concept: "CS-C-000170", sense: "Payment trigger: what releases money under a contract or plan" }, { concept: "CS-C-000171", sense: "Index trigger: a measured index crossing a contract threshold" }, { concept: "CS-C-000136", sense: "Anticipatory action: a forecast threshold that starts action before the hazard" }] },
   { term: "protection", senses: [{ concept: "CS-C-000126", sense: "Social and financial protection measure" }, { concept: "CS-C-000096", sense: "Protection mechanism: how a measure keeps heat from harming a person" }] },
-  { term: "enabling", senses: [{ concept: "CS-C-000182", sense: "Enabling capability (Common Shade)" }, { framework: "icft-2026-12", sense: "Enabling activities, including R&D, in India's Climate Finance Taxonomy (a framework category, not a concept)" }] }
+  { term: "enabling", senses: [{ concept: "CS-C-000182", sense: "Enabling capability (Common Shade)" }, { framework: "icft-2026-12", sense: "Enabling activities, including R&D, in India's Climate Finance Taxonomy (a framework category, not a concept)" }] },
+  // D-0067: the money sense has no term, so it is named and never matched
+  { term: "exposure", senses: [{ concept: "CS-C-000028", sense: "Heat exposure: time a person spends in heat" }, { concept: "CS-C-000029", sense: "Exposure setting: the kind of place where people meet heat" }, { framework: "none", sense: "Financial exposure: money at risk in a portfolio or contract (no term here)" }] }
 ] };
 
 // ---------- sources referenced anywhere ----------
@@ -158,7 +161,7 @@ const by = k => (a, b) => a[k] < b[k] ? -1 : a[k] > b[k] ? 1 : 0;
 write("config.json", { integration: false, version: VERSION, note: "The reversible switch. With integration: false no site builder reads data/taxonomy/ and every page is exactly as before. Turning it on is a Prompt 03 decision with its own review; nothing here publishes a concept." });
 write("registry/ids.json", registry);
 write("registry/approvals.json", approvals);
-write("concepts/approved.json", { _meta: { what: "Approved concepts only (decision D-0013, hash-bound). The only concept input a public artefact may ever read." }, version: "0.1.0", concepts: approved });
+write("concepts/approved.json", { _meta: { what: "Approved concepts only (D-0013, D-0067 to D-0069, each bound to its content). The only concept input a public artefact may ever read." }, version: "0.1.0", concepts: approved });
 write("candidates/concepts.json", { _meta: { what: "Draft, review and quarantined concepts. Kept physically apart from approved ones; never read by a public artefact." }, concepts: candidates });
 write("sources.json", { _meta: { what: "Every source a taxonomy record cites: staged batches (with their content check) and named site files." }, sources });
 write("entities.json", { _meta: { what: "Records outside the vocabulary that tags and relationships attach to. Ids are <collection>:<original id>; the original records are untouched." }, entities: entities.sort(by("id")) });

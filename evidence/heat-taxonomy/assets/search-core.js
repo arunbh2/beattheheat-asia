@@ -340,10 +340,12 @@
     };
     // a term reached only through a synonym of a left-out word is left out with it ("not fans" also leaves out moving air)
     var viaGone = function (h) { return h.tier === 4 && h.pos && h.pos.every(function (p) { for (var i = p[0]; i < p[0] + p[1]; i++) if (!gone[i]) return false; return true; }) ? gone[h.pos[0][0]] : null; };
+    var namesAll = function (label) { var l = words(label).filter(function (t) { return !STOP[t]; }); return l.length > 1 && l.every(function (t) { return w.some(function (x) { return same(t, x); }); }); };
     hits.forEach(function (h) {
       var c = ix.by[h.id], row = { id: h.id, label: c.l, dimension: c.d, matched: (TIERNAME[h.tier] || TIERNAME[Math.floor(h.tier)]) + ": " + h.why, tier: h.tier, status: c.status };
       // a sense of an ambiguous term is held back unless the question names it another way (its label or alias)
-      if (held[h.id] && h.tier > 3) return;
+      // or names every word of its label in another order ("duration of heat exposure" names Exposure duration)
+      if (held[h.id] && h.tier > 3 && !namesAll(c.l)) return;
       var by = viaGone(h) || onlyGone(h) || (h.tier >= 5 && gone.named[h.id]);
       if (by) { if (h.tier <= 4 || gone.named[h.id]) out.leftOut.push({ id: h.id, label: c.l, dimension: c.d, matched: "named after \"" + by + "\": your question leaves it out, so it is not a match" }); return; }
       (h.tier >= 6 ? out.uncertain : out.concepts).push(row);

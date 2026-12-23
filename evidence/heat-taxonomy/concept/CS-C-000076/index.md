@@ -1,11 +1,11 @@
 Title: Lost earnings · Heat Taxonomy
 Address: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000076/
-Updated: 2026-12-22
+Updated: 2026-12-23
 Licence: CC BY 4.0
 
 > Lost earnings: Income that people lose because of heat: fewer hours, lower output, spoiled goods or days off sick.
 
-[Working edition 0.1.0-beta.6, 2026-12-22](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.7, 2026-12-23](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 What heat costs people
 
@@ -82,7 +82,7 @@ Working on one of these for a project? [Name what you still need to know](https:
 
 **Also called**: lost wages; income loss
 
-**Version**: Term version 0.1.0, in working edition 0.1.0-beta.6.
+**Version**: Term version 0.1.0, in working edition 0.1.0-beta.7.
 
 **Permanent address**: [https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000076/](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000076/), identifier CS-C-000076
 

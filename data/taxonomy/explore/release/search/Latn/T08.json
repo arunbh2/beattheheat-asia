@@ -40,6 +40,9 @@
  "ventilation": [
   "CS-C-000099"
  ],
+ "airflow": [
+  "CS-C-000099"
+ ],
  "internal": [
   "CS-C-000100"
  ],
