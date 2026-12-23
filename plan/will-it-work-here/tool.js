@@ -29,7 +29,7 @@
   function panel(v) {
     var box = $(cur.id).querySelector("[data-now]"), had = box.contains(document.activeElement); box.textContent = ""; box.setAttribute("data-s", v.state);
     box.appendChild(el("p", W.states[v.state].h, "wiw-h")); box.appendChild(el("p", W.states[v.state].p));
-    if (v.lean) box.appendChild(el("p", W.lean.replace("{x}", cur.alts[v.lean] ? low(cur.alts[v.lean]) : low(cur.name)), "wiw-lean"));
+    if (v.lean) box.appendChild(el("p", W.lean.replace("{x}", cur.alts[v.lean] ? low(cur.alts[v.lean]) : low(cur.name)) + (v.lean === "less" ? " " + W.proof : ""), "wiw-lean")); else if (v.state === "other") box.appendChild(el("p", W.none, "wiw-lean"));
     if ((v.state === "hold" || v.state === "other") && v.next) { box.appendChild(el("p", v.next.c.q)).className = "wiw-q"; box.appendChild(el("p", v.next.why === "away" ? U.why.away : v.next.c.no)); }
     if (v.state === "split" && v.next) { box.appendChild(el("p", v.next.c.q)).className = "wiw-q"; if (v.next.note) box.appendChild(el("p", v.next.note)); }
     var rank = function (x) { return x === v.next ? 0 : x.c.gate ? 1 : x.c.core ? 2 : 3; }, open = v.open.slice().sort(function (a, b) { return rank(a) - rank(b); }), left = open.filter(function (x) { return !skip[cur.id + x.id]; }), q = left[0];

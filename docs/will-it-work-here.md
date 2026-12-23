@@ -24,6 +24,7 @@
 - Each finding is shown in full once: under its plan, or on the drought guide's own page (`GUIDE` in the builder). Page weight depends on this.
 - Safety, permission, exclusion and harm come first. While one is open, nothing reads as ready.
 - A documented contradiction outweighs favourable answers on lesser points. Not known is never read as no.
+- A problem with one plan is never proof of another. `to: "none"` marks a problem that says nothing for the other choices (nobody to look after the tank isn't a broken pipe); the page then says none of the three has enough behind it. When it names the cheaper step, that is followed by "Nobody has shown that it would work."
 - No score, percentage, rank or certificate. "Doesn't apply" counts only with a reason.
 - A turned-down reading takes away everything that rested on it alone. What people saw stays.
 - An official condition shows as official only while its source passes `found()`. If not, the check stays as a planning question.
