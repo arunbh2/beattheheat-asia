@@ -289,6 +289,16 @@ t("legacy records unchanged by a taxonomy build", !mig.changed.length, mig.chang
   [["cool roofs", "Cool roof"], ["paid rest", "Paid rest break"], ["insurance", "Insurance"]].forEach(([q, first]) => { const r = q64(q); t(`6.4B: "${q}" still leads with ${first}`, r.top[0] === first && !r.out.length, JSON.stringify(r)); });
   t("6.4B: a loose word after \"without\" stays a match (only a whole term is left out)", q64("schools without electricity").top.includes("Electricity supply") && !q64("schools without electricity").out.length, JSON.stringify(q64("schools without electricity")));
   t("6.4B: nonsense words match nothing", ["qwertyuiop", "blorf snizzle"].every(q => q64(q).mode === "abstain" && !q64(q).top.length), "a nonsense word matched");
+  // 6.4C: regression questions written before the search changed (regression-64c.json). A development set, never a benchmark.
+  const R64 = L.readJSON(path.join(__dirname, "regression-64c.json"));
+  R64.cases.forEach(c => {
+    const r = SC.search(IX, c.query), top = r.mode === "retrieve" ? r.concepts.slice(0, R64._meta.top).map(x => x.label) : [], out = r.leftOut.map(x => x.label);
+    const ok = r.mode === c.mode && (!c.anyOf.length || top.some(l => c.anyOf.includes(l))) && !top.some(l => c.noneOf.includes(l)) && c.leftOut.every(l => out.includes(l));
+    // R04 waits for a term decision (mt-01): it is reported as a known limit, and the test fails if it starts to pass unnoticed
+    if (c.id === "R04") t("6.4C: R04 is still a known limit; once it passes, take it out of this list", !ok, JSON.stringify({ top, out }));
+    else t(`6.4C ${c.id}: "${c.query}" - ${c.why}`, ok, JSON.stringify({ mode: r.mode, top, out }));
+  });
+  t("6.4C: a joined form never replaces a word the vocabulary already holds", Object.keys(IX.joined).every(j => !IX.df[j]), "a joined form hides a real word");
 
   const fresh = RV.run(), stale = Object.entries(fresh).filter(([f, v]) => fs.readFileSync(path.join(X.EVAL, f), "utf8") !== v).map(([f]) => f);
   t("04A: committed retrieval, adversarial and proposals runs match a fresh run", !stale.length, `run node tools/taxonomy/retrieval.js (${stale.join(", ")})`);

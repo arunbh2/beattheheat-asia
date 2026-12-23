@@ -93,7 +93,22 @@
     // wfac: each Latin label or alias word, the facets whose concepts use it and which concepts (Prompt 05, qualified senses)
     var wfac = {};
     forms.forEach(function (f) { var d = by[f.id].d; f.w.forEach(function (t) { if (STOP[t] || script(t) !== "Latn") return; var e = (wfac[t] = wfac[t] || {}); (e[d] = e[d] || {})[f.id] = 1; }); });
-    return { concepts: concepts, by: by, forms: forms, df: df, scripts: scripts, children: children, defw: defw, incw: incw, incdf: incdf, hom: hom, wfac: wfac, syn: opts.syn || {}, generic: opts.generic || 8, scope: opts.scope || 3 };
+    // parts: each side of a label joined by "and" ("Air conditioning and mechanical cooling"), when it is two words or more, so a
+    // question can leave it out by the half a reader says (Phase 6.4C). Used for leaving out only, never as a match.
+    var parts = [];
+    forms.forEach(function (f) {
+      if (f.kind !== "label" || f.w.indexOf("and") < 0) return;
+      f.w.join(" ").split(" and ").forEach(function (p) { p = p.split(" "); if (p.length > 1) parts.push({ id: f.id, w: p }); });
+    });
+    // joined: a label or alias of two words or more, written as one ("coolroof", "airconditioning"; Phase 6.4C): spacing only, whole
+    // forms only, seven letters or more, and never a word the vocabulary already holds
+    var joined = {};
+    forms.forEach(function (f) {
+      (f.w.indexOf("and") > 0 ? f.w.join(" ").split(" and ").map(function (p) { return p.split(" "); }) : [f.w]).forEach(function (p) {
+        var j = p.join(""); if (p.length > 1 && j.length >= 7 && /^[a-z]+$/.test(j) && !df[j] && !joined[j]) joined[j] = p;
+      });
+    });
+    return { joined: joined, concepts: concepts, by: by, parts: parts, forms: forms, df: df, scripts: scripts, children: children, defw: defw, incw: incw, incdf: incdf, hom: hom, wfac: wfac, syn: opts.syn || {}, generic: opts.generic || 8, scope: opts.scope || 3 };
   }
 
   // postings: token -> concept ids, by script ("language") and facet (dimension). Deterministic.
@@ -109,6 +124,9 @@
     Object.keys(out).forEach(function (s) { Object.keys(out[s]).forEach(function (d) { Object.keys(out[s][d]).forEach(function (t) { out[s][d][t].sort(); }); }); });
     return out;
   }
+
+  // spaced(): the question's words, with a joined form put back into its words
+  function spaced(ix, w) { return w.reduce(function (a, t) { return a.concat(Object.prototype.hasOwnProperty.call(ix.joined, t) ? ix.joined[t] : [t]); }, []); }
 
   // phrase f.w occurs contiguously in q (each position may be one of alternatives alts[i])
   function at(q, w, alts) {
@@ -143,7 +161,7 @@
   var HOLD_MOD = { loan: 1, credit: 1, lending: 1, mortgage: 1, insurance: 1, underwriting: 1, investment: 1, asset: 1, bond: 1, equity: 1 };
   var HOLDER = { bank: 1, lender: 1, insurer: 1, investor: 1, s: 1, balance: 1, sheet: 1 };
   var RISKW = { exposure: 1, exposed: 1, risk: 1, physical: 1, climate: 1, transition: 1 };
-  var JOIN = { of: 1, a: 1, an: 1, the: 1, to: 1, in: 1, on: 1, is: 1, are: 1, its: 1, their: 1, for: 1, how: 1 };
+  var JOIN = { of: 1, a: 1, an: 1, the: 1, to: 1, in: 1, on: 1, is: 1, are: 1, its: 1, their: 1, for: 1, how: 1, my: 1, our: 1, your: 1, his: 1, her: 1 };
   var FRAME_REACH = 8;
   function holdingFrame(w) {
     var anchors = [];
@@ -173,13 +191,13 @@
     };
     var raw = String(q || ""), m, re = new RegExp(ID.source, "gi");
     while ((m = re.exec(raw))) { var cid = m[0].toUpperCase(); if (ix.by[cid]) add(cid, 1, cid, 9); }
-    var w = words(raw);
+    var w = spaced(ix, words(raw));
     var alts = w.map(function (t) { return (ix.syn[t] || []).map(stem); });
     ix.forms.forEach(function (f) {
       var r = at(w, f.w, null);
       if (r) { add(f.id, TIER[f.kind], f.text, f.w.length); return; }
       r = at(w, f.w, alts);
-      if (r) add(f.id, 3.5 + 0.5, f.text, f.w.length);
+      if (r) { add(f.id, 3.5 + 0.5, f.text, f.w.length); if (hits[f.id].tier === 4) (hits[f.id].pos = hits[f.id].pos || []).push([r.pos, f.w.length]); }
     });
     // partial: at least half of a label's or an alias's distinctive words (words shared by many concepts, like "heat",
     // count for nothing either way), in any word form; ranked by how rare the matched words are. Label before alias
@@ -272,23 +290,28 @@
   // leftOut(): the words a question names only to leave out ("without cool roofs", "shade rather than fans"). After a
   // leaving-out word, the longest whole label or alias that starts there is left out. A loose word there is not: "lose income without triggering
   // cover" still asks about triggers.
-  var LEAVE = [["without"], ["not"], ["no"], ["except"], ["excluding"], ["avoid"], ["avoiding"], ["instead", "of"], ["rather", "than"], ["other", "than"]];
+  var LEAVE = [["without"], ["not"], ["no"], ["except"], ["excluding"], ["avoid"], ["avoiding"], ["instead", "of"], ["rather", "than"], ["other", "than"],
+    ["not", "want"], ["dont", "want"], ["don", "t", "want"]];
   function leftOut(ix, w) {
-    var gone = {};
+    var gone = {}, named = {};
     for (var i = 0; i < w.length; i++) LEAVE.forEach(function (l) {
       if (!l.every(function (t, j) { return w[i + j] === t; })) return;
       var s = i + l.length; while (w[s] === "a" || w[s] === "an" || w[s] === "any" || w[s] === "the") s++;
       if (s >= w.length || STOP[w[s]]) return;
-      var n = 0; ix.forms.forEach(function (f) { if (f.w.length > n && f.w.every(function (t, j) { return w[s + j] === t; })) n = f.w.length; });
+      var n = 0, whole = function (p) { return p.length > n && p.every(function (t, j) { return w[s + j] === t; }); };
+      ix.forms.forEach(function (f) { if (whole(f.w)) n = f.w.length; });
+      ix.parts.forEach(function (p) { if (whole(p.w)) n = p.w.length; });
       for (var k = 0; k < n; k++) gone[s + k] = l.join(" ");
+      if (n) { var said = w.slice(s, s + n).join(" "); ix.parts.forEach(function (p) { if (p.w.join(" ") === said) named[p.id] = l.join(" "); }); }
     });
+    gone.named = named;
     return gone;
   }
 
   // search(): the whole question; returns a mode (retrieve, clarify, abstain) and the reasons
   function search(ix, q, opts) {
     opts = opts || {};
-    var n = norm(q), w = words(q), out = { query: String(q || ""), norm: n, mode: "retrieve", reason: "", concepts: [], uncertain: [], ambiguous: [], broader: [], qualified: [], related: [], clarify: [], leftOut: [] };
+    var n = norm(q), w = spaced(ix, words(q)), out = { query: String(q || ""), norm: n, mode: "retrieve", reason: "", concepts: [], uncertain: [], ambiguous: [], broader: [], qualified: [], related: [], clarify: [], leftOut: [] };
     if (!n) { out.mode = "abstain"; out.reason = "Empty query."; return out; }
     if (ABSOLUTE.test(n)) { out.mode = "abstain"; out.reason = "The question asks for a guarantee, certification or eligibility verdict. Common Shade documents evidence and its limits; it does not promise outcomes."; return out; }
     // a word in a script the vocabulary holds no reviewed term in, or an unknown word in a covered non-Latin script
@@ -315,12 +338,14 @@
       for (var i = 0; i < w.length; i++) if (!STOP[w[i]] && named.some(function (t) { return same(t, w[i]); })) { if (!gone[i]) return null; seen = gone[i]; }
       return seen;
     };
+    // a term reached only through a synonym of a left-out word is left out with it ("not fans" also leaves out moving air)
+    var viaGone = function (h) { return h.tier === 4 && h.pos && h.pos.every(function (p) { for (var i = p[0]; i < p[0] + p[1]; i++) if (!gone[i]) return false; return true; }) ? gone[h.pos[0][0]] : null; };
     hits.forEach(function (h) {
       var c = ix.by[h.id], row = { id: h.id, label: c.l, dimension: c.d, matched: (TIERNAME[h.tier] || TIERNAME[Math.floor(h.tier)]) + ": " + h.why, tier: h.tier, status: c.status };
       // a sense of an ambiguous term is held back unless the question names it another way (its label or alias)
       if (held[h.id] && h.tier > 3) return;
-      var by = onlyGone(h);
-      if (by) { if (h.tier <= 4) out.leftOut.push({ id: h.id, label: c.l, dimension: c.d, matched: "named after \"" + by + "\": your question leaves it out, so it is not a match" }); return; }
+      var by = viaGone(h) || onlyGone(h) || (h.tier >= 5 && gone.named[h.id]);
+      if (by) { if (h.tier <= 4 || gone.named[h.id]) out.leftOut.push({ id: h.id, label: c.l, dimension: c.d, matched: "named after \"" + by + "\": your question leaves it out, so it is not a match" }); return; }
       (h.tier >= 6 ? out.uncertain : out.concepts).push(row);
     });
     if (opts.explore === "broader") {

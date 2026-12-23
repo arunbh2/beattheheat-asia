@@ -3,6 +3,16 @@
  "on": true,
  "terms": true,
  "pages": {
+  "sources": {
+   "entries": [
+    {
+     "ask": "Found a source that no longer matches its claim?",
+     "say": "See what has been corrected, and how to report it",
+     "to": "/corrections/",
+     "why": "Each correction keeps the earlier wording, its date and the reason."
+    }
+   ]
+  },
   "market-heat": {
    "entries": [
     {

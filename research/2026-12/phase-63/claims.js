@@ -146,8 +146,8 @@ const LINES = [
   // ---- phase c: from a heat warning to a cooler wait (WHO, WMO, GHHIN and the evaluation literature) ----
   L("p6cAct", "c", "check-warning", "", "p63-who-hhap2", ["Warning levels should be clearly linked to predefined actions, responsibilities and decision pathways", "Were response measures activated in a timely manner"],
     "WHO's 2026 guidance for its European Region ties each warning level to actions and people named beforehand, and asks afterwards whether they were set in motion in time. A level with no action attached has nothing to check.", { basis: "foreign-guidance", says: "recommendation" }),
-  L("p6cAhd", "c", "check-warning", "", "src-enc-hess", ["162", "2,218", "not able to completely rule out other possible reasons"],
-    "Ahmedabad, before and after its 2013 plan: an estimated 1,190 fewer deaths a year from all causes, with a range of 162 to 2,218. The authors could not rule out other reasons.", { kind: "study", result: "modelled", basis: "evaluation", says: "association" }),
+  L("p6cAhd", "c", "check-warning", "", "src-enc-hess", ["2014–2015 relative to a 2007–2010 baseline", "162", "2,218", "not able to completely rule out other possible reasons"],
+    "Ahmedabad, 2014 and 2015 with its heat plan against 2007 to 2010 before it: an estimated 1,190 fewer deaths a year from all causes, with a range of 162 to 2,218. The authors could not rule out other reasons.", { kind: "study", result: "modelled", basis: "evaluation", says: "association" }),
   L("p6cAdelaide", "c", "check-warning", "", "p63-ev-adelaide", ["Mortality was not reduced in 2014", "cardiac-related call-outs"],
     "Adelaide, a heatwave before its warning system against one after: fewer ambulance call-outs and emergency visits for heat, heart and kidney problems. Deaths were not reduced.", { kind: "study", result: "association", basis: "evaluation", says: "association" }),
   L("p6cEurope", "c", "check-warning", "", "p63-ev-europe", ["25.2%", "102 locations", "counterfactual"],
