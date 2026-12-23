@@ -1,7 +1,7 @@
 {
  "_meta": {
   "what": "Provisional development run of the kit's 100 competency questions (Prompt 04). Labels are the implementer's, frozen before search existed (D-0033); this is not independent validation. Independent review is pending.",
-  "version": "0.7.0",
+  "version": "0.8.0",
   "labels": "research/2026-12/heat-taxonomy/eval/dev-labels.json",
   "labelsSha256": "071a397ebb902121d2aa198623d6286e6ee5f080eb7b3026d3001d260b935021"
  },

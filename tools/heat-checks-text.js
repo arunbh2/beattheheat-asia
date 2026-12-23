@@ -173,7 +173,7 @@ const EVALS = {
   cols: ["Where", "What was compared", "What it found", "What stays open"],
   rows: [
     { ev: "p6cAdelaide", where: "Adelaide, Australia", how: "One heatwave before the warning system, one after", found: "Fewer ambulance call-outs and emergency visits for heat, heart and kidney problems. Deaths not reduced.", open: "Two events; the heat itself differed" },
-    { ev: "p6cAhd", where: "Ahmedabad, India", how: "The first full summers with a plan, against summers before", found: "An estimated 1,190 fewer deaths a year, with a range of 162 to 2,218", open: "Other reasons could not be ruled out" },
+    { ev: "p6cAhd", where: "Ahmedabad, India", how: "The summers of 2014 and 2015 with a plan, against 2007 to 2010 before it", found: "An estimated 1,190 fewer deaths a year, with a range of 162 to 2,218", open: "Other reasons could not be ruled out" },
     { ev: "p6cEurope", where: "Europe, 102 places in 14 countries", how: "Years with a plan, against a modelled world without", found: "25.2% fewer excess deaths from extreme heat", open: "Which part of a plan did it" },
     { ev: "p6cGermany", where: "Germany, 15 cities", how: "Alert days against similar days", found: "No overall effect on deaths; a small one once city differences were allowed for", open: "Why cities differ so much" },
     { ev: "p6cKarachi", where: "Karachi, Pakistan", how: "Randomised: neighbourhoods with and without visits by community health workers", found: "38% lower odds of a hospital visit; no significant difference in deaths", open: "One summer; a study this size may miss a change in deaths" },

@@ -3,6 +3,22 @@
  "on": true,
  "terms": true,
  "pages": {
+  "sources": {
+   "entries": [
+    {
+     "ask": "How strong is the evidence on one kind of harm?",
+     "say": "See the studies grouped by what they examine",
+     "to": "/evidence-map/",
+     "why": "This list says where a claim comes from. The map says how strong each study is and which place it is about."
+    },
+    {
+     "ask": "Found a source that no longer matches its claim?",
+     "say": "See what has been corrected, and how to report it",
+     "to": "/corrections/",
+     "why": "Each correction keeps the earlier wording, its date and the reason."
+    }
+   ]
+  },
   "market-heat": {
    "entries": [
     {
