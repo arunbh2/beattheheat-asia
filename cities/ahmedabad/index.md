@@ -1,6 +1,6 @@
 Title: Extreme heat in Ahmedabad: plans, cycles and who is at work | Common Shade
 Address: https://beattheheat.asia/cities/ahmedabad/
-Updated: 2026-12-22
+Updated: 2026-12-23
 Licence: CC BY 4.0
 
 > Where South Asia’s first heat action plan began, and where its results were measured. Heat plan: heat plan in force.
@@ -168,6 +168,12 @@ Anyone can add a drinking water point, a public toilet, a shelter or a clinic to
 - [How to tag a drinking water point](https://wiki.openstreetmap.org/wiki/Tag:amenity%3Ddrinking_water)
 
 [© OpenStreetMap contributors, under the Open Database Licence.](https://www.openstreetmap.org/copyright) [Every open data source Common Shade reads](https://beattheheat.asia/sources/open-data/#osm-places).
+
+## Can the water point keep working through summer?
+
+Public data can help you see when ponds around Ahmedabad held water. Ask the water team what supplies this market. Then walk the route with someone who works here.
+
+[Plan a market visit](https://beattheheat.asia/cities/land-water-and-heat/?city=ahmedabad#market-water)
 
 ## Vicious cycles the evidence ties to Ahmedabad
 

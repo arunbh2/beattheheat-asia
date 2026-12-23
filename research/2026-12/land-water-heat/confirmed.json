@@ -70,6 +70,16 @@
   "text": "The authors say the underlying tree map tends to under-estimate tree cover and that some zones have missing satellite data."
  },
  {
+  "id": "exp-lists",
+  "src": "lw-explorer",
+  "text": "The Landscape Explorer asks for a state, a district and a tehsil before it opens Know Your Landscape."
+ },
+ {
+  "id": "gee-dir",
+  "src": "lw-gee",
+  "text": "The datasets directory lists CoRE Stack's map layers, reservoirs among them, to load one at a time."
+ },
+ {
   "id": "reg-size",
   "src": "lw-registry",
   "text": "India is divided by algorithm into micro-watersheds of about 1,000 hectares each. The boundaries follow surface flow and do not model groundwater."

@@ -1,6 +1,6 @@
 Title: Extreme heat in Nanded: plans, cycles and who is at work | Common Shade
 Address: https://beattheheat.asia/cities/nanded/
-Updated: 2026-12-22
+Updated: 2026-12-23
 Licence: CC BY 4.0
 
 > A Marathwada city where summer heat arrives as lakes and dams run low. Heat plan: no published city heat plan found.
@@ -212,6 +212,12 @@ Anyone can add a drinking water point, a public toilet, a shelter or a clinic to
 - [How to tag a drinking water point](https://wiki.openstreetmap.org/wiki/Tag:amenity%3Ddrinking_water)
 
 [© OpenStreetMap contributors, under the Open Database Licence.](https://www.openstreetmap.org/copyright) [Every open data source Common Shade reads](https://beattheheat.asia/sources/open-data/#osm-places).
+
+## Will people have shade while they wait?
+
+At a school or clinic, count who is waiting in the sun at the busiest hour. Ask who controls the ground before choosing between a canopy and trees.
+
+[Plan a school or clinic visit](https://beattheheat.asia/cities/land-water-and-heat/?city=nanded#waiting-shade)
 
 ## Vicious cycles the evidence ties to Nanded
 

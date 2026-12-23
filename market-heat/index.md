@@ -959,6 +959,7 @@ How long do people wait in direct sun here, and can they step into shade? [Time 
 ## Where to go next
 
 - Can vendors stay at their stalls?[Compare ways to shade a stall](https://beattheheat.asia/solutions/passive_public_shade_structures/)
+- Can the water point keep working through summer?[Plan a visit to a market water point](https://beattheheat.asia/cities/land-water-and-heat/#market-water)
 
 ---
 Human edition: https://beattheheat.asia/market-heat/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

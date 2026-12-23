@@ -28,7 +28,7 @@ Follow one consequence
 - [25Cities](https://beattheheat.asia/story/#lost)
 - [151Solutions](https://beattheheat.asia/solutions/)
 - [217Studies](https://beattheheat.asia/evidence-map/)
-- [2,657Sources](https://beattheheat.asia/sources/)
+- [2,616Sources](https://beattheheat.asia/sources/)
 
 All 10 systems and how to read the map
 
@@ -101,7 +101,7 @@ Build a heat plan for a city, district or country. What you enter stays in your 
 
 - [National heat plan workbook](https://beattheheat.asia/plan/national/)
 - [151 solutions, each with its evidence and limits](https://beattheheat.asia/solutions/)
-- [35 tools in the Heat Tool Finder](https://beattheheat.asia/heat-tools/)
+- [37 tools in the Heat Tool Finder](https://beattheheat.asia/heat-tools/)
 
 ### Find funding
 
@@ -166,7 +166,7 @@ One open evidence base, built source by source. Every figure opens its collectio
 
 ### The evidence
 
-- [2,657sourcescited, every one listed](https://beattheheat.asia/sources/)
+- [2,616sourcescited, every one listed](https://beattheheat.asia/sources/)
 - [217studies gradedcycle by cycle, on the evidence map](https://beattheheat.asia/evidence-map/)
 - [65learning questionsnobody has answered yet](https://beattheheat.asia/evidence-map/#questions)
 - [397report referencesthe Lancet Countdown 2026, in plain language](https://beattheheat.asia/lancet-countdown-2026/)
@@ -202,16 +202,16 @@ Studies on the evidence map, by kind, from each study's own description. It grad
 
 Source: Common Shade evidence map. [Download the studies (CSV)](https://beattheheat.asia/evidence-map/studies.csv) · [Open the evidence map](https://beattheheat.asia/evidence-map/)
 
-### 2,275 of 3,463 records put through the word-for-word check passed it
+### 2,297 of 3,486 records put through the word-for-word check passed it
 
 A record is one page or document read for the exact words a claim would rest on, whether or not the site came to use it. A page that only opened is not evidence.
 
-- Every word was found**2,275****
-- Not every word found, or the page could not be opened**1,188****
+- Every word was found**2,297****
+- Not every word found, or the page could not be opened**1,189****
 
 Lines resting on words not found stay off the pages until their source passes.
 
-Counted separately: 2,657 sources are cited across the site. Some of them predate this check, and some records in it were never cited.
+Counted separately: 2,616 sources are cited across the site. Some of them predate this check, and some records in it were never cited.
 
 [How Common Shade checks a claim](https://beattheheat.asia/approach/)
 

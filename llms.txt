@@ -170,6 +170,8 @@ The interactive map is at https://beattheheat.asia/ and needs JavaScript. The li
 - [One decision, through one hot season](https://beattheheat.asia/print/heat-check-season/index.md)
 - [Follow the payment](https://beattheheat.asia/print/heat-check-follow-the-payment/index.md)
 - [What part of this budget protects people from heat, and who pays in year two?](https://beattheheat.asia/print/heat-check-budget/index.md)
+- [Field brief: water and shade](https://beattheheat.asia/print/land-water-field-brief/index.md)
+- [Field brief: a filled-in example](https://beattheheat.asia/print/land-water-field-brief-example/index.md)
 - [Bangladesh: heat resilience, stage by stage](https://beattheheat.asia/print/stage-by-stage-bangladesh/index.md)
 - [India: heat resilience, stage by stage](https://beattheheat.asia/print/stage-by-stage-india/index.md)
 - [Bangladesh: how public money can reach a heat action](https://beattheheat.asia/print/heat-money-bangladesh/index.md)
@@ -225,7 +227,7 @@ The interactive map is at https://beattheheat.asia/ and needs JavaScript. The li
 
 ## Heat Tool Finder
 
-- [Heat Tool Finder](https://beattheheat.asia/heat-tools/index.md): which heat tool fits a decision (warnings, where to focus, future heat, exposure, worker protection, cooler places, response plans, financial protection, inclusion): 35 outside resources and 5 Common Shade pages, each with what it needs, what it gives, its limits and how far it was reviewed; never ranked, and none run by Common Shade (also in llms-full.txt; data at https://beattheheat.asia/data/heat-tools/catalogue.json)
+- [Heat Tool Finder](https://beattheheat.asia/heat-tools/index.md): which heat tool fits a decision (warnings, where to focus, future heat, exposure, worker protection, cooler places, response plans, financial protection, inclusion): 37 outside resources and 6 Common Shade pages, each with what it needs, what it gives, its limits and how far it was reviewed; never ranked, and none run by Common Shade (also in llms-full.txt; data at https://beattheheat.asia/data/heat-tools/catalogue.json)
 
 ## For AI agents
 
@@ -239,7 +241,7 @@ The interactive map is at https://beattheheat.asia/ and needs JavaScript. The li
 
 ## Everything the site covers: the evidence
 
-- [2,657 sources](https://beattheheat.asia/sources/index.md): cited, every one listed
+- [2,616 sources](https://beattheheat.asia/sources/index.md): cited, every one listed
 - [217 studies graded](https://beattheheat.asia/evidence-map/index.md): cycle by cycle, on the evidence map
 - [65 learning questions](https://beattheheat.asia/evidence-map/index.md): nobody has answered yet
 - [397 report references](https://beattheheat.asia/lancet-countdown-2026/index.md): the Lancet Countdown 2026, in plain language
@@ -269,6 +271,7 @@ The interactive map is at https://beattheheat.asia/ and needs JavaScript. The li
 - [Care that continues through heat](https://beattheheat.asia/care-through-heat/index.md): Who takes on care when services close in a heat wave; first published 2026-11-27
 - [Disability and extreme heat](https://beattheheat.asia/heat-and-disability/index.md): Eight pathways where heat meets barriers, and who can change each; first published 2026-11-30
 - [Rest without losing income](https://beattheheat.asia/rest-without-losing-income/index.md): What makes advice to stop working possible to follow; first published 2026-11-27
+- [Where will the water and shade come from?](https://beattheheat.asia/cities/land-water-and-heat/index.md): Plan a visit about water or shade, and leave with a one-page field brief; first published 2026-12-23
 - [The wet-bulb wall](https://beattheheat.asia/wet-bulb-wall/index.md): How heat and humidity together limit the body’s ability to cool, with  cities’ latest weather; first published 2026-11-27
 - [Heat futures: 2035–2050](https://beattheheat.asia/heat-futures/index.md): Projected hot days and nights near  cities, beside who could be protected; first published 2026-11-27
 - [India's heat, district by district](https://beattheheat.asia/atlas/india/index.md): Hot days and nights since 1979, with who lives there; first published 2026-12-12

@@ -4344,6 +4344,10 @@ Add what is missing: Anyone can add a drinking water point, a public toilet, a s
 
 © OpenStreetMap contributors, under the Open Database Licence. (https://www.openstreetmap.org/copyright)
 
+#### Can the water point keep working through summer?
+
+Before choosing a water point, find out who will refill it and whether vendors can reach it during the busiest hour. Plan a market visit: https://beattheheat.asia/cities/land-water-and-heat/?city=delhi#market-water
+
 Inside the city: districts side by side: 11 districts, each with estimated residents, the share aged 65 and over, hospitals mapped in OpenStreetMap, built-up share and park area share, side by side and never ranked. Data: https://beattheheat.asia/data/city-districts/delhi.json. Limits: Residents are modelled estimates from WorldPop, not counts, and can differ widely from registration figures, partly because many people live in a city without being registered there. The model's spread of people within the city may overstate some districts and understate others, including the dense old centre. Please read each figure as a rough order of size. The age mix is modelled from wider-area statistics, so differences between districts may be smoother or sharper than in reality. Shares are rounded to whole numbers. Hospitals are those OpenStreetMap volunteers have mapped so far, not every hospital that exists. Clinics are left out: far more exist than are mapped, so a count would mostly measure mapping. Park area counts only land mapped as parks in OpenStreetMap, as a share of each district's area. It leaves out farmland, orchards, temple grounds, canal-side trees and private gardens, so it is not a measure of all green space. Built-up ground is the share of land mapped as built-up in ESA WorldCover (2021, 10 m), built from Copernicus Sentinel satellite data. Figures use the district outlines named below, a population grid of about 1 km and a land grid of about 50 m, so small districts carry more error. Today's heat-stress estimate above is for the city as a whole: the weather model's grid is wider than a district, so no district-level daily heat is shown.
 
 Heat today and the next three days: the page shows estimated heat stress (wbgt) now and an estimated daily peak for today and the next three days, calculated in the browser from Open-Meteo. Official warnings: India Meteorological Department https://mausam.imd.gov.in/
@@ -4596,6 +4600,10 @@ Add what is missing: Anyone can add a drinking water point, a public toilet, a s
 
 © OpenStreetMap contributors, under the Open Database Licence. (https://www.openstreetmap.org/copyright)
 
+#### Can the water point keep working through summer?
+
+Before choosing a water point, find out who will refill it and whether vendors can reach it during the busiest hour. Plan a market visit: https://beattheheat.asia/cities/land-water-and-heat/?city=mumbai#market-water
+
 Heat today and the next three days: the page shows estimated heat stress (wbgt) now and an estimated daily peak for today and the next three days, calculated in the browser from Open-Meteo. Official warnings: India Meteorological Department https://mausam.imd.gov.in/
 
 - The sleepless-nights loop: Mumbai gained 15 very warm nights a summer over the last decade.
@@ -4675,6 +4683,10 @@ What it misses: A count describes the map, not the city: tagging depends on who 
 Add what is missing: Anyone can add a drinking water point, a public toilet, a shelter or a clinic to OpenStreetMap with a free account. Mapping the wards that heat reaches first, before the hot season, makes the open map more useful to everyone who plans with it. Open the map editor at this city: https://www.openstreetmap.org/edit#map=15/23.02/72.57; A beginner's guide to mapping (LearnOSM): https://learnosm.org/en/beginner/; How to tag a drinking water point: https://wiki.openstreetmap.org/wiki/Tag:amenity%3Ddrinking_water.
 
 © OpenStreetMap contributors, under the Open Database Licence. (https://www.openstreetmap.org/copyright)
+
+#### Can the water point keep working through summer?
+
+Public data can help you see when ponds around Ahmedabad held water. Ask the water team what supplies this market. Then walk the route with someone who works here. Plan a market visit: https://beattheheat.asia/cities/land-water-and-heat/?city=ahmedabad#market-water
 
 Heat today and the next three days: the page shows estimated heat stress (wbgt) now and an estimated daily peak for today and the next three days, calculated in the browser from Open-Meteo. Official warnings: India Meteorological Department https://mausam.imd.gov.in/
 
@@ -4920,6 +4932,10 @@ Add what is missing: Anyone can add a drinking water point, a public toilet, a s
 
 © OpenStreetMap contributors, under the Open Database Licence. (https://www.openstreetmap.org/copyright)
 
+#### Can the water point keep working through summer?
+
+Before choosing a water point, find out who will refill it and whether vendors can reach it during the busiest hour. Plan a market visit: https://beattheheat.asia/cities/land-water-and-heat/?city=kolkata#market-water
+
 Heat today and the next three days: the page shows estimated heat stress (wbgt) now and an estimated daily peak for today and the next three days, calculated in the browser from Open-Meteo. Official warnings: India Meteorological Department https://mausam.imd.gov.in/
 
 - The invisible-deaths loop: Kolkata’s daily average heat index usually runs 6 to 12 °C above the air temperature, but India’s heatwave criteria leave out humidity, so the danger of humid heat goes unreported.
@@ -5005,6 +5021,10 @@ What it misses: A count describes the map, not the city: tagging depends on who 
 Add what is missing: Anyone can add a drinking water point, a public toilet, a shelter or a clinic to OpenStreetMap with a free account. Mapping the wards that heat reaches first, before the hot season, makes the open map more useful to everyone who plans with it. Open the map editor at this city: https://www.openstreetmap.org/edit#map=15/13.08/80.27; A beginner's guide to mapping (LearnOSM): https://learnosm.org/en/beginner/; How to tag a drinking water point: https://wiki.openstreetmap.org/wiki/Tag:amenity%3Ddrinking_water.
 
 © OpenStreetMap contributors, under the Open Database Licence. (https://www.openstreetmap.org/copyright)
+
+#### Can the water point keep working through summer?
+
+Before choosing a water point, find out who will refill it and whether vendors can reach it during the busiest hour. Plan a market visit: https://beattheheat.asia/cities/land-water-and-heat/?city=chennai#market-water
 
 Heat today and the next three days: the page shows estimated heat stress (wbgt) now and an estimated daily peak for today and the next three days, calculated in the browser from Open-Meteo. Official warnings: India Meteorological Department https://mausam.imd.gov.in/
 
@@ -5094,6 +5114,10 @@ Add what is missing: Anyone can add a drinking water point, a public toilet, a s
 
 © OpenStreetMap contributors, under the Open Database Licence. (https://www.openstreetmap.org/copyright)
 
+#### Can the water point keep working through summer?
+
+Public data can help you see when ponds around Hyderabad held water. Ask the water team what supplies this market. Then walk the route with someone who works here. Plan a market visit: https://beattheheat.asia/cities/land-water-and-heat/?city=hyderabad#market-water
+
 Heat today and the next three days: the page shows estimated heat stress (wbgt) now and an estimated daily peak for today and the next three days, calculated in the browser from Open-Meteo. Official warnings: India Meteorological Department https://mausam.imd.gov.in/
 
 - The poverty–heat trap: During heat alerts, Telangana’s plan moves outdoor work out of the hours from 12 noon to 3 pm.
@@ -5180,6 +5204,10 @@ Add what is missing: Anyone can add a drinking water point, a public toilet, a s
 
 © OpenStreetMap contributors, under the Open Database Licence. (https://www.openstreetmap.org/copyright)
 
+#### Can the water point keep working through summer?
+
+Public data can help you see when ponds around Bengaluru held water. Ask the water team what supplies this market. Then walk the route with someone who works here. Plan a market visit: https://beattheheat.asia/cities/land-water-and-heat/?city=bengaluru#market-water
+
 Heat today and the next three days: the page shows estimated heat stress (wbgt) now and an estimated daily peak for today and the next three days, calculated in the browser from Open-Meteo. Official warnings: India Meteorological Department https://mausam.imd.gov.in/
 
 - The dying-green loop: Bengaluru’s green cover fell from 68% in 1973 to about 6%, and more than 79% of its waterbodies have vanished or been encroached upon.
@@ -5265,6 +5293,10 @@ What it misses: A count describes the map, not the city: tagging depends on who 
 Add what is missing: Anyone can add a drinking water point, a public toilet, a shelter or a clinic to OpenStreetMap with a free account. Mapping the wards that heat reaches first, before the hot season, makes the open map more useful to everyone who plans with it. Open the map editor at this city: https://www.openstreetmap.org/edit#map=15/20.3/85.82; A beginner's guide to mapping (LearnOSM): https://learnosm.org/en/beginner/; How to tag a drinking water point: https://wiki.openstreetmap.org/wiki/Tag:amenity%3Ddrinking_water.
 
 © OpenStreetMap contributors, under the Open Database Licence. (https://www.openstreetmap.org/copyright)
+
+#### Can the water point keep working through summer?
+
+Before choosing a water point, find out who will refill it and whether vendors can reach it during the busiest hour. Plan a market visit: https://beattheheat.asia/cities/land-water-and-heat/?city=bhubaneswar#market-water
 
 Heat today and the next three days: the page shows estimated heat stress (wbgt) now and an estimated daily peak for today and the next three days, calculated in the browser from Open-Meteo. Official warnings: India Meteorological Department https://mausam.imd.gov.in/
 
@@ -5780,6 +5812,10 @@ Add what is missing: Anyone can add a drinking water point, a public toilet, a s
 
 © OpenStreetMap contributors, under the Open Database Licence. (https://www.openstreetmap.org/copyright)
 
+#### Can the water point keep working through summer?
+
+Before choosing a water point, find out who will refill it and whether vendors can reach it during the busiest hour. Plan a market visit: https://beattheheat.asia/cities/land-water-and-heat/?city=akola#market-water
+
 Heat today and the next three days: the page shows estimated heat stress (wbgt) now and an estimated daily peak for today and the next three days, calculated in the browser from Open-Meteo. Official warnings: India Meteorological Department https://mausam.imd.gov.in/
 
 - The overwhelmed-clinic loop: In May 2026 more than 350 cases of heatstroke and heat-related illness were reported across Akola and Amravati, with outdoor workers among the worst affected.
@@ -5893,6 +5929,10 @@ What it misses: A count describes the map, not the city: tagging depends on who 
 Add what is missing: Anyone can add a drinking water point, a public toilet, a shelter or a clinic to OpenStreetMap with a free account. Mapping the wards that heat reaches first, before the hot season, makes the open map more useful to everyone who plans with it. Open the map editor at this city: https://www.openstreetmap.org/edit#map=15/19.15/77.31; A beginner's guide to mapping (LearnOSM): https://learnosm.org/en/beginner/; How to tag a drinking water point: https://wiki.openstreetmap.org/wiki/Tag:amenity%3Ddrinking_water.
 
 © OpenStreetMap contributors, under the Open Database Licence. (https://www.openstreetmap.org/copyright)
+
+#### Will people have shade while they wait?
+
+At a school or clinic, count who is waiting in the sun at the busiest hour. Ask who controls the ground before choosing between a canopy and trees. Plan a school or clinic visit: https://beattheheat.asia/cities/land-water-and-heat/?city=nanded#waiting-shade
 
 Heat today and the next three days: the page shows estimated heat stress (wbgt) now and an estimated daily peak for today and the next three days, calculated in the browser from Open-Meteo. Official warnings: India Meteorological Department https://mausam.imd.gov.in/
 
@@ -6009,6 +6049,10 @@ What it misses: A count describes the map, not the city: tagging depends on who 
 Add what is missing: Anyone can add a drinking water point, a public toilet, a shelter or a clinic to OpenStreetMap with a free account. Mapping the wards that heat reaches first, before the hot season, makes the open map more useful to everyone who plans with it. Open the map editor at this city: https://www.openstreetmap.org/edit#map=15/21/75.56; A beginner's guide to mapping (LearnOSM): https://learnosm.org/en/beginner/; How to tag a drinking water point: https://wiki.openstreetmap.org/wiki/Tag:amenity%3Ddrinking_water.
 
 © OpenStreetMap contributors, under the Open Database Licence. (https://www.openstreetmap.org/copyright)
+
+#### Is that lake connected to your tap?
+
+Public data can help you see when ponds around Jalgaon held water. Only the water team can show you which source serves your street. Plan a water visit: https://beattheheat.asia/cities/land-water-and-heat/?city=jalgaon#water-service
 
 Heat today and the next three days: the page shows estimated heat stress (wbgt) now and an estimated daily peak for today and the next three days, calculated in the browser from Open-Meteo. Official warnings: India Meteorological Department https://mausam.imd.gov.in/
 
@@ -10993,7 +11037,7 @@ Public schemes that could cushion a household through a hot season, in 6 countri
 
 https://beattheheat.asia/growing/
 
-See what we are learning, what is changing, and how it connects to protection from extreme heat. This is a record of how the knowledge commons has changed, not a measure of protection achieved. 205 changes are recorded since 23 October 2026, 13 of them corrections or revised interpretations and 28 questions opened. "Why it matters" is Common Shade's reading; "What the source says" is quoted from the source.
+See what we are learning, what is changing, and how it connects to protection from extreme heat. This is a record of how the knowledge commons has changed, not a measure of protection achieved. 206 changes are recorded since 23 October 2026, 13 of them corrections or revised interpretations and 28 questions opened. "Why it matters" is Common Shade's reading; "What the source says" is quoted from the source.
 
 ### How the work behind the commons grew
 
@@ -11010,6 +11054,8 @@ Dated by the publication date of the work Common Shade draws on (1171 of 2004 wo
 ### Changes, newest first
 
 - Evidence added: A name for the place where people queue. Added 23 December 2026 · Underlying work: dates vary; each source shows its own. Why it matters (our reading): The heat taxonomy can now name a clinic queue, an estimate of excess deaths and the level at which a public warning is issued. Searching "satellite", "airflow" or "heat alert" leads somewhere, and "exposure" asks which meaning you want. Places: South and Southeast Asia. Review: Each term rests on a source whose words were found. No record is classified with the new terms yet.. Next: Ask the taxonomy a question https://beattheheat.asia/evidence/heat-taxonomy/explore/.
+
+- Tool improved: Where will the water and shade come from?. Added 23 December 2026 · Underlying work: dates vary; each source shows its own. Why it matters (our reading): Five short paths, for a market, a clinic, a pond, a farm and shared land, each end with a one-page field brief. In parts of India a public map can show the wider area; everywhere, the next step is to ask who supplies the site and walk it together. Places: India, South and Southeast Asia. Review: The words behind each line about the maps and the cities’ water were found in their sources. The questions have not been tested with field teams yet.. Next: Plan a visit https://beattheheat.asia/cities/land-water-and-heat/.
 
 - Evidence added: What busier clinics say about a heat alert. Added 22 December 2026 · Underlying work: dates vary; each source shows its own. Why it matters (our reading): A 2026 study in San Diego County found slightly more emergency visits on days with a heat alert. It cannot say whether the heat did it or people acted on the message, and it now stands beside eight others. Places: South and Southeast Asia. People: Older people. Topics: Heat action plans. Review: Four passages found in the open full text; one hospital group, and an association only.. Next: Check a warning, link by link https://beattheheat.asia/plan/investment/warnings/#who-does-what-by-when.
 
@@ -13679,6 +13725,101 @@ Seven measures of heat, side by side: Heat Index (takes in air temperature and r
 Limits: This tool prepares a visit; it does not assess a place, rate a plan, certify anything as safe or replace local knowledge, a clinician or the national weather service. Nothing here is a worked or sample field visit, and the questions are prompts, not a survey instrument. Findings recorded here are the team's own and are never published as evidence.
 
 
+## Where will the water and shade come from? (land, water and heat)
+
+A tap, a tree or a canopy only helps if it lasts through the hottest weeks and people can use it. Pick a question, check one map if it helps, then go and ask.
+
+Page: https://beattheheat.asia/cities/land-water-and-heat/ · Blank field brief: https://beattheheat.asia/print/land-water-field-brief/ · Filled-in, invented example: https://beattheheat.asia/print/land-water-field-brief-example/
+
+These maps cover India only. Anywhere else, go to step 3. A map describes an area. It does not say which source supplies a tap, whether water is safe to drink, or whether a place feels cooler.
+
+### Can this drinking-water point work through the hottest weeks?
+
+- Choose the place: Name the market gate or lane, not a person’s stall. Pick the hours when most people trade in the heat. Write the decision in one line: a new point, a repair, or longer hours.
+- Look at the wider area (Know Your Landscape, CoRE Stack, India only, https://www.explorer.core-stack.org/): When mapped ponds and tanks hold water. Shows: Whether water was seen on the surface in the monsoon, in winter and through summer. Does not show: Whether the water is safe to drink, who may use it, or whether it reaches a tap. A year with missing images is not a dry year.
+- Look at the wider area (CoRE Stack datasets directory, CoRE Stack, on Google Earth Engine, India only, https://ee-corestackdev.projects.earthengine.app/view/core-stack-gee-app): Where large reservoirs are. Shows: Which reservoirs lie in the wider area. Does not show: Which reservoir supplies a town, or how much water it holds today.
+- Check the missing link: Which source fills this tap or tank? Ask for: The refill log or supply schedule for the last hot season. If no one can say: "We have not established which source supplies this tap."
+- Walk the site together: Walk from the furthest stall to the water point and note the minutes. Note whether the point is open and working at the busiest hour. Look for a step, a high tap or a crowd that keeps someone away. Who does not use this point, and why? Does going for water mean leaving a stall unwatched or losing a sale? Is there a fee, a queue, or no cup? No visit possible? Ask the market office for the refill log and speak with two vendors at a time that suits them.
+- Decide what to do next: Investigate first: Ask for the refill log before choosing a second site. Consider a reversible trial: Run one refilled, shaded point for two weeks and keep a log. Reconsider the option: If no one can refill it in May, look at supply hours before new taps.
+- One thing to measure: Share of agreed trading hours with a working point people can reach. Count: Trading hours when the point was open, had water and had a clear way to it. Out of: All agreed trading hours in the same dates. This does not show the water is safe to drink. That needs a test result.
+
+### Where will people have shade while they wait or work?
+
+- Choose the place: Mark the places where people wait, not who they are. Pick the hour when the queue is longest. Write the decision in one line: a canopy, trees, or a different way to wait.
+- Look at the wider area (Know Your Landscape, CoRE Stack, India only, https://www.explorer.core-stack.org/): Tree cover in the wider area. Shows: Whether tree cover in the area has grown or shrunk. Does not show: Shade on a pavement, in a yard or over a queue. It is an estimate of trees, not a measure of cooling.
+- Check the missing link: Who controls this ground, and can anything be built or planted on it? Ask for: The site plan or land permission, and who waters any plants now. If no one can say: "We do not yet know who may approve a structure here."
+- Walk the site together: At the agreed hour, count the waiting places in use, then those in shade. Stand in the shade and listen: can you hear a turn being called? Look again an hour later. Shade moves. Who stays in the sun to keep a place in the queue? Can someone using a wheelchair reach the shade? Is there somewhere to sit? No visit possible? Ask staff to mark the waiting places on a sketch and note the hours. Record no names, and nothing that identifies a child or patient.
+- Decide what to do next: Investigate first: Ask staff to mark where people wait at two different hours. Consider a reversible trial: Put up a temporary canopy and a way to hear turns, then count again. Reconsider the option: If trees need years and water the site lacks, compare a canopy or shorter waits.
+- One thing to measure: Share of waiting places in use that were shaded at the agreed hour. Count: Waiting places in use and in shade. Out of: All waiting places in use at that hour. This is a count of shade. It does not show a lower temperature or better health.
+
+### Could a pond or catchment matter to this service?
+
+- Choose the place: Name the service: a tap, a clinic, a cooling space. Name the waterbody people have in mind. Write what each is used for today.
+- Look at the wider area (Know Your Landscape, CoRE Stack, India only, https://www.explorer.core-stack.org/): When mapped ponds and tanks hold water. Shows: Whether water was seen on the surface in the monsoon, in winter and through summer. Does not show: Whether the water is safe to drink, who may use it, or whether it reaches a tap. A year with missing images is not a dry year.
+- Look at the wider area (CoRE Stack datasets directory, CoRE Stack, on Google Earth Engine, India only, https://ee-corestackdev.projects.earthengine.app/view/core-stack-gee-app): Where large reservoirs are. Shows: Which reservoirs lie in the wider area. Does not show: Which reservoir supplies a town, or how much water it holds today.
+- Check the missing link: Is this waterbody connected to the service at all? Ask for: A water supply plan naming the intake, the treatment plant and the zones served. If no one can say: "Connection unknown. No record has shown that this waterbody feeds the service."
+- Walk the site together: Look for an intake, pump or channel, and note only what you see. Ask when the water was last this low. Compare the same month in different years, never May with August. Who uses this water now, and in which season? Who lives downstream, and what would change for them? Who has rights here, and who looks after it? No visit possible? Ask the utility for the network map and speak with a group that uses the waterbody.
+- Decide what to do next: Investigate first: Ask the utility which source serves this zone in summer. Consider a reversible trial: Log supply hours at the service for one month before any works. Reconsider the option: If the waterbody does not feed the service, judge its repair on its own uses.
+- One thing to measure: Share of agreed days when the service had water for its opening hours. Count: Days with water through the opening hours. Out of: All days the service opened in the same dates. A smaller pond on a map does not show a shortage at a tap, and a fuller one does not show that desilting worked.
+
+### Can farms around the city cope with a dry spell?
+
+- Choose the place: Choose one group of farms and one crop season. Name who does the work: owners, tenants, daily workers. Write the decision in one line.
+- Look at the wider area (Know Your Landscape, CoRE Stack, India only, https://www.explorer.core-stack.org/): Cropping and dry spells around the city. Shows: How many seasons fields were cropped, and how often dry spells came. Does not show: One farm’s water or income, the heat a worker feels, or what happens to food prices in the city.
+- Check the missing link: What water do these farms use in April and May? Ask for: Pump hours, canal turns or tanker bills from the last dry spell. If no one can say: "We do not yet know how the last dry spell changed water use here."
+- Walk the site together: Visit early in the day. No one works in the heat for this check. Note shade, drinking water and a place to rest near the field. Note the water source and who else draws on it. Which hours do people work in May, and are breaks paid? Who fetches water at home when wells run low, and how long does it take? Who would lose water if one farm used more? No visit possible? Hold a short talk in the evening with workers and owners, separately.
+- Decide what to do next: Investigate first: Ask for pump hours in the last dry spell. Consider a reversible trial: Try movable shade and paid breaks for one harvest. Reconsider the option: If the measure draws on a scarce well, compare one that uses no water.
+- One thing to measure: Share of field days with shade, water and a paid break. Count: Field days when all three were there. Out of: All field days in the same dates. This says nothing about yields, or about food reaching the city.
+
+### Who might lose access if this intervention goes ahead?
+
+- Choose the place: Draw the edge of the land the plan would change. List what happens there in a day and in each season. Write who proposed the plan and who decides.
+- Look at the wider area (Know Your Landscape, CoRE Stack, India only, https://www.explorer.core-stack.org/): What the land looked like in past years. Shows: Whether the area was mapped as crops, trees, shrubs, bare or built land. Does not show: Who owns, grazes, crosses or sells on the land. Land mapped as bare may be in daily use.
+- Check the missing link: Whose land, water, path or selling space would change? Ask for: The land record, any customary use, and the minutes of the meeting that agreed the plan. If no one can say: "We do not yet know who uses this ground in each season."
+- Walk the site together: Visit at two different times of day. Note paths, animals, stalls, water and washing places. Look for shade that is already there. What would you lose if this went ahead? Who is not here today who uses this place? Would another site do the same job? No visit possible? Ask a group that uses the land to mark a sketch, and pay for their time.
+- Decide what to do next: Investigate first: Meet the groups who use the land, at times they choose. Consider a reversible trial: Try movable shade on part of the site for one season. Reconsider the option: If people lose grazing or income, compare a different site or shade that exists.
+- One thing to measure: Share of known user groups who helped decide. Count: User groups who took part and whose answer is written down. Out of: All user groups found on the visits. Turning up at a meeting is not consent. Neither is a mark on a map.
+
+### How far to trust the maps
+
+- The Landscape Explorer asks for a state, a district and a tehsil before it opens Know Your Landscape. (Described by the provider; CoRE Stack: https://www.explorer.core-stack.org/)
+- Know Your Landscape is CoRE Stack's public dashboard for looking at villages, micro-watersheds and tehsils: land use, water, vegetation, soil and farming. (Described by the provider; CoRE Stack: https://docs.core-stack.org/community/know-your-landscape/)
+- The guide says it helps a team decide what to verify on the ground. (Described by the provider; CoRE Stack: https://docs.core-stack.org/community/know-your-landscape/)
+- The provider says the dashboard does not replace field assessment, community knowledge or technical design. (Described by the provider; CoRE Stack: https://core-stack.org/know-your-landscape-kyl-enhancements-strengthening-landscape-intelligence-for-better-planning/)
+- The datasets directory lists CoRE Stack's map layers, reservoirs among them, to load one at a time. (Described by the provider; CoRE Stack: https://ee-corestackdev.projects.earthengine.app/view/core-stack-gee-app)
+- The land cover layers separate water seen only in the monsoon season (kharif), in the monsoon and winter (kharif and rabi), and through summer as well (zaid). (Described by the provider; CoRE Stack: https://core-stack.org/lulc/)
+- A yearly land cover map marks a pond as water if it held water at some point in the year, so a pond that dries in October and one that still holds water in February can look the same. (Described by the provider; CoRE Stack: https://core-stack.org/water-fortnight-by-fortnight-when-indias-ponds-fill-and-dry/)
+- India is divided by algorithm into micro-watersheds of about 1,000 hectares each. The boundaries follow surface flow and do not model groundwater. (Described by the provider; CoRE Stack: https://core-stack.org/a-micro-watershed-registry-for-india/)
+- A newer research model reads water every fortnight. Its authors say ponds under about 500 m² and wet spells shorter than a fortnight are below what it can resolve, and that standing water on monsoon fields is often counted as water. (Modelled; CoRE Stack: https://core-stack.org/water-fortnight-by-fortnight-when-indias-ponds-fill-and-dry/)
+- In the same test, the earlier IndiaSAT v3 map was careful but found about a third of the water. (Modelled; CoRE Stack: https://core-stack.org/water-fortnight-by-fortnight-when-indias-ponds-fill-and-dry/)
+- Tree canopy density and height are estimated at 25 metres from satellite data, with accuracy reported at around 70% in most zones. (Modelled; CoRE Stack: https://core-stack.org/scalable-monitoring-of-tree-canopy-density-and-height-in-india-at-high-spatial-resolutions/)
+- The authors say the underlying tree map tends to under-estimate tree cover and that some zones have missing satellite data. (Described by the provider; CoRE Stack: https://core-stack.org/scalable-monitoring-of-tree-canopy-density-and-height-in-india-at-high-spatial-resolutions/)
+- Water use by crops (evapotranspiration) is estimated at 30 metres from 2017 onwards. The provider says these are not direct measurements at every farm. (Modelled; CoRE Stack: https://core-stack.org/from-500-m-to-30-m-bringing-evapotranspiration-insights-to-individual-farms/)
+- The team said satellite data alone can miss effects that matter, and that the number of households depending on a waterbody has to be asked on the ground. (Reported from a field visit; CoRE Stack: https://core-stack.org/validating-impact-field-observations-from-waterbody-rejuvenation-in-madhya-pradesh/)
+
+### What we found, city by city
+
+- Akola: Akola district is not in the Explorer’s list. Nearby districts are, but a neighbour’s figures do not describe Akola. We looked on 23 December 2026. Use the field steps, which need no map. In October 2026 Navbharat Live reported a gap of 10 days between supplies as storage in Katepurna dam fell to 16.07%. (News report, 14 October 2026; Navbharat Live: https://navbharatlive.com/maharashtra/akola/akola-water-supply-gap-10-days-katepurna-dam-low-water-storage-mgb06) None of this says which source fills a particular tap, market or clinic, or whether it was working on a given day. No utility or municipal document naming Akola’s source was found in the sources read. What is shown comes from news reports.
+- Nanded: Around Nanded: in the Landscape Explorer choose Maharashtra, then Nanded, then Nanded. Figures loaded there in our test on 23 December 2026 (53 micro-watersheds). They describe that area, not the city. The 2014-15 environmental status report says Nanded city receives its daily water supply from Vishnupuri dam. (Official or technical record, 2014-15; TERI: https://www.teriin.org/sites/default/files/2018-02/2013MC10%20Nanded_ESR_2014-15_2.pdf) A 2021 sanitation report says the same, and adds that the Isapur Dam and Asna Weir serve in an emergency. (Official or technical record, August 2021; Centre for Science and Environment: https://www.susana.org/_resources/documents/default/3-4414-7-1632730817.pdf) In December 2026 National Herald reported that water would reach the city once every three days, to make reserves last until August 2027. (News report, 2 December 2026; National Herald: https://www.nationalheraldindia.com/national/drought-hit-nanded-to-get-water-once-every-three-days) None of this says which source fills a particular tap, market or clinic, or whether it was working on a given day. The city’s municipal area and Nanded tehsil are different areas. A figure for the tehsil does not describe the city.
+- Jalgaon: Around Jalgaon: in the Landscape Explorer choose Maharashtra, then Jalgaon, then Jalgaon. Figures loaded there in our test on 23 December 2026 (109 micro-watersheds and 79 villages). They describe that area, not the city. The city's climate action plan says Jalgaon's water supply depends mainly on Waghur Dam and is treated at Umale. (Official or technical record, August 2026; Jalgaon City Municipal Corporation and Mahila Housing Trust: https://www.mahilahousingtrust.org/wp-content/uploads/2026/08/Jalgaon_CAP_14082026pdf.pdf) The same plan says the piped network covers about 84% of the city. (Official or technical record, August 2026; Jalgaon City Municipal Corporation and Mahila Housing Trust: https://www.mahilahousingtrust.org/wp-content/uploads/2026/08/Jalgaon_CAP_14082026pdf.pdf) The municipal corporation's own document also names Waghur dam as the main source, 23 kilometres from the city. (Official or technical record, undated municipal document; Jalgaon City Municipal Corporation: https://jcmc.gov.in/images/amrut/pdf10.pdf) None of this says which source fills a particular tap, market or clinic, or whether it was working on a given day. No record read says which ponds or tanks, if any, serve a given tap, market or clinic.
+- Ahmedabad: Around Ahmedabad: in the Landscape Explorer choose Gujarat, then Ahmadabad, then Ahmadabad. Figures loaded there in our test on 23 December 2026. They describe that area, not the city. No document on this was read for this guide. Ask the water utility for its supply plan.
+- Bengaluru: Around Bengaluru: in the Landscape Explorer choose Karnataka, then Bengaluru Urban, then one of Anekal, Bengaluru South, Bengaluru Urban. Figures loaded there in our test on 23 December 2026. They describe that area, not the city. Figures were loaded for Bengaluru South only. No document on this was read for this guide. Ask the water utility for its supply plan.
+- Bhubaneswar: Khordha district is not in the Explorer’s list. We looked on 23 December 2026. Use the field steps, which need no map. No document on this was read for this guide. Ask the water utility for its supply plan.
+- Chennai: Chennai is not in the Explorer’s list. We looked on 23 December 2026. Use the field steps, which need no map. No document on this was read for this guide. Ask the water utility for its supply plan.
+- Delhi: The list holds one part of the city, Mehrauli. It does not describe Delhi. Use the field steps for the rest of Delhi. No document on this was read for this guide. Ask the water utility for its supply plan.
+- Hyderabad: Around Hyderabad: in the Landscape Explorer choose Telangana, then Hyderabad, then Hyderabad. Figures loaded there in our test on 23 December 2026. They describe that area, not the city. No document on this was read for this guide. Ask the water utility for its supply plan.
+- Kolkata: Kolkata is not in the Explorer’s list. We looked on 23 December 2026. Use the field steps, which need no map. No document on this was read for this guide. Ask the water utility for its supply plan.
+- Mumbai: Mumbai is not in the Explorer’s list. We looked on 23 December 2026. Use the field steps, which need no map. No document on this was read for this guide. Ask the water utility for its supply plan.
+
+### For planning and technical teams
+
+CoRE Stack has other parts. None of them is needed for a field brief.
+
+- Planning with communities: Commons Connect is an app that organisations use with villages, for rural land and water work. The pages we read do not say which languages it offers or whether an outside team can sign in, so ask its team first. Know Your Landscape is being joined to Commons Connect, CoRE Stack's app for planning with communities. (Described by the provider; CoRE Stack: https://core-stack.org/know-your-landscape-kyl-enhancements-strengthening-landscape-intelligence-for-better-planning/) Field teams using Commons Connect record who has access to water, land and livestock before a plan is agreed. (Reported from a field visit; CoRE Stack: https://core-stack.org/towards-effective-and-equitable-natural-resource-management-field-stories-on-commons-connect/)
+- Who gains from the work: A finished structure does not show who can use it. These field accounts show why to ask. A study of public-works farm ponds found some that were in the records but not on the ground, and others that did not lead to more cropping. (Reported from a field visit; CoRE Stack: https://core-stack.org/complexities-in-assessing-farm-ponds/) On a field visit in Chhatarpur district, Madhya Pradesh, waterbodies that used to dry by late November were reported to hold water through February after desilting. (Reported from a field visit; CoRE Stack: https://core-stack.org/validating-impact-field-observations-from-waterbody-rejuvenation-in-madhya-pradesh/) The same visit found that farmers with their own tractor paid only for fuel to collect silt, while others rented at ₹200 to 400 a round. (Reported from a field visit; CoRE Stack: https://core-stack.org/validating-impact-field-observations-from-waterbody-rejuvenation-in-madhya-pradesh/)
+- Old or relative figures: Look for the year before you use a village figure, and never use it as a score for a ward today. The village classes come from a 2020 survey. The authors say they are relative groupings, not service standards or rankings. (Described by the provider; CoRE Stack: https://core-stack.org/mission-antyodaya-2020-data-now-on-kyl/) The technical manual says field knowledge, community priorities and local institutions remain essential to deciding what to do and how. (Described by the provider; CoRE Stack: https://core-stack.org/core-stack-technical-manual-version-3-from-geospatial-data-to-better-informed-landscape-planning/)
+- Building with the data: Common Shade reads none of these services. The pages we read name a licence for the software and none for the data, so ask before you copy a layer. Hydro Stack is a developer workflow for drawing drainage and watersheds. Its authors say the outputs have not been validated against a reference. (Described by the provider; CoRE Stack: https://core-stack.org/mapping-every-drop-introducing-hydro-stack/) The data services for developers need an account and a key. (Described by the provider; CoRE Stack: https://core-stack.org/use-apis/) The software is open under AGPLv3 and comes without warranty. (Described by the provider; CoRE Stack: https://docs.core-stack.org/reference/license/)
+
 
 ## Heat Taxonomy - A shared language for heat (working edition)
 
@@ -14099,81 +14240,29 @@ The Telangana Climate Atlas, by the Bharti Institute of Public Policy at the Ind
 
 ## Behind the newest pages: reports, laws, policies and briefings
 
-The documents dated 2025 or later that Common Shade's newest pages read directly, from the pages first published in the week to 15 December 2026. Each one opened when checked, and the words its lines rest on were found there. Grouped by section, newest first, each with the pages that read it. Commitments among them are followed step by step on Signals. A document listed here was read for a page; being listed is not an endorsement, and not every claim in it was checked. (https://beattheheat.asia/news/#new-reads)
+The documents dated 2025 or later that Common Shade's newest pages read directly, from the pages first published in the week to 23 December 2026. Each one opened when checked, and the words its lines rest on were found there. Grouped by section, newest first, each with the pages that read it. Commitments among them are followed step by step on Signals. A document listed here was read for a page; being listed is not an endorsement, and not every claim in it was checked. (https://beattheheat.asia/news/#new-reads)
 
 ### Understand
 
-Read on: [India's heat, district by district](https://beattheheat.asia/atlas/india/), [Company giving and heat: what CSR can fund](https://beattheheat.asia/understand/csr/)
+Read on: [Where will the water and shade come from?](https://beattheheat.asia/cities/land-water-and-heat/)
 
-- [CPC GLOBAL TEMP V1.0, dataset attributes (tmax 1979)](https://psl.noaa.gov/thredds/dodsC/Datasets/cpc_global_temp/tmax.1979.nc.das): Report or briefing, NOAA Physical Sciences Laboratory, 2026
-- [Critical Perspectives on Extreme Heat in India](https://clje.law.harvard.edu/app/uploads/2026/04/April-2026-Critical-Perspectives-on-Extreme-Heat-in-India_web.pdf): Law, regulation or standard, Harvard Law School Center on Labor and a Just Economy, 2026
-- [ESG in APAC 2026: Thailand](https://www.slaughterandmay.com/services/practices/environmental-social-and-governance/esg-in-apac-2026/thailand/): Report or briefing, Slaughter and May, 2026
-- [Global Surface Summary of the Day (GSOD)](https://www.ncei.noaa.gov/data/global-summary-of-the-day/doc/readme.txt): Report or briefing, NOAA National Centers for Environmental Information, 2026
-- [Private sector opposes government plan to centralise CSR funds](https://kathmandupost.com/money/2026/05/27/private-sector-opposes-government-plan-to-centralise-csr-funds): Policy, plan or guidance, The Kathmandu Post, 2026; Followed on Signals: https://beattheheat.asia/signals/#sig-np-csr-centralise-2026
-- [Rebuilding Sri Lanka Fund: donations qualify for tax deduction](https://www.taxadvisor.lk/article/rsf): Report or briefing, TaxAdvisor.lk, 2026
-- [SEC adopts revised sustainability reporting requirements; large non-listed entities now covered](https://syciplaw.com/sec-adopts-revised-sustainability-reporting-requirements-large-non-listed-entities-now-covered/): Report or briefing, SyCip Salazar Hernandez & Gatmaitan, 2026
-- [Telangana Climate Atlas: climate hazards, method and limits](https://telanganaclimateatlas.in/climate): Policy, plan or guidance, Bharti Institute of Public Policy, Indian School of Business, 2026
-- [Telangana Climate Atlas: key messages](https://telanganaclimateatlas.in/downloads/telangana-climate-atlas-key-messages.pdf): Policy, plan or guidance, Bharti Institute of Public Policy, Indian School of Business, 2026
-- [The Inland Revenue (Amendment) Act, June 2026](https://assets.kpmg.com/content/dam/kpmgsites/lk/pdf/kpmg-tax-news/2026/june/The_Inland_Revenue_Amending_Act_June_2026.pdf): Law, regulation or standard, KPMG Sri Lanka, 2026
-- [Time to move beyond ceremonial CSR](https://kathmandupost.com/columns/2026/10/08/time-to-move-beyond-ceremonial-csr-for-the-private-sector-s-greater-development-engagement): Report or briefing, The Kathmandu Post, 2026
-- [Bangladesh Bank mandates annual CSR budget submission for banks and financial institutions](https://unb.com.bd/category/Business/bangladesh-bank-mandates-annual-csr-budget-submission-for-banks-and-financial-institutions/167821): Policy, plan or guidance, United News of Bangladesh, 2025; Followed on Signals: https://beattheheat.asia/signals/#sig-bd-bank-csr-budget-2025
-- [CSR must benefit the poor, not private interests, says Supreme Court](https://kathmandupost.com/national/2025/07/09/csr-must-benefit-the-poor-not-private-interests-says-supreme-court): Report or briefing, The Kathmandu Post, 2025
-- [DENR aligns mining with UN sustainability goals](https://tribune.net.ph/2025/02/17/denr-aligns-mining-with-un-sustainability-goals): Report or briefing, Daily Tribune, 2025
-- [DENR to miners: include UN sustainability goals in development plans](https://newsinfo.inquirer.net/2035538/denr-to-miners-include-un-sustainability-goals-in-devt-plans): Report or briefing, Philippine Daily Inquirer, 2025
-- [Jurisdictional profile: Bangladesh](https://www.ifrs.org/content/dam/ifrs/publications/sustainability-jurisdictions/pdf-profiles/bangladesh-ifrs-profile.pdf): Report or briefing, IFRS Foundation, 2025
-- [Jurisdictional profile: Philippines](https://www.ifrs.org/content/dam/ifrs/publications/sustainability-jurisdictions/pdf-profiles/philippines-ifrs-profile.pdf): Report or briefing, IFRS Foundation, 2025
-- [Jurisdictional profile: Sri Lanka](https://www.ifrs.org/content/dam/ifrs/publications/sustainability-jurisdictions/pdf-profiles/sri-lanka-ifrs-profile.pdf): Report or briefing, IFRS Foundation, 2025
-- [Lenders asked to file annual CSR budget by Feb](https://www.thedailystar.net/business/news/lenders-asked-file-annual-csr-budget-feb-3981751): Policy, plan or guidance, The Daily Star, 2025; Followed on Signals: https://beattheheat.asia/signals/#sig-bd-bank-csr-budget-2025
-- [Nepal Rastra Bank issues new CSR guidelines](https://nepsetrading.com/news/nepal-rastra-bank-issues-new-csr-guidelines): Policy, plan or guidance, NEPSE Trading, 2025
-- [Nepal Rastra Bank tightens rules on CSR fund spending](https://newbusinessage.com/news/45266/nepal-rastra-bank-tightens-rules-on-csr-fund-spending): Law, regulation or standard, New Business Age, 2025
-- [Pemkab Cirebon terapkan perda CSR untuk percepat pembangunan daerah](https://www.hukumonline.com/berita/a/pemkab-cirebon-terapkan-perda-csr-untuk-percepat-pembangunan-daerah-lt68c134ac8d9ff): Report or briefing, Hukumonline, 2025
-- [SEC Memorandum Circular No. 16, Series of 2025: adoption of PFRS on sustainability disclosures](https://www.grantthornton.com.ph/contentassets/2960c737e3264797a043e6918bc117b2/2026mc_sec-mc-no-16-s-of-2025-adoption-of-philippine-financial-reporting-standards-pfrs-on-sustainability-disclosures.pdf): Law, regulation or standard, Securities and Exchange Commission, Philippines (Grant Thornton copy), 2025; Followed on Signals: https://beattheheat.asia/signals/#sig-ph-sec-sustainability-2025
-- [SEC tightens CSR reporting rules](https://tribune.net.ph/2025/12/27/sec-tightens-csr-reporting-rules): Law, regulation or standard, Daily Tribune, 2025; Followed on Signals: https://beattheheat.asia/signals/#sig-ph-sec-sustainability-2025
-- [Spatiotemporal changes in heat stress exposure in India, 1981-2023](https://doi.org/10.1038/s41467-025-64840-x): Report or briefing, Nature Communications, 2025
-- [Year-end corporate income tax review: deductions and incentives](https://www.forvismazars.com/th/en/insights/doing-business-in-thailand/tax/year-end-tax-review-key-deductions-and-incentives): Report or briefing, Forvis Mazars Thailand, 2025
-- [Yearly Gridded Minimum Temperature (1.0 x 1.0) data](https://imdpune.gov.in/cmpg/Griddata/Min_1_Bin.html): Report or briefing, India Meteorological Department, Pune, 2025
-
-### Act
-
-Read on: [Community cooling spaces: a masterclass in cool hours](https://beattheheat.asia/community-cooling-spaces/), [What to check on the ground](https://beattheheat.asia/plan/field-check/), [Assess a heat investment](https://beattheheat.asia/plan/investment/), [National heat plan workbook](https://beattheheat.asia/plan/national/)
-
-- [Auditing Delhi's heat action plan: a ground study, part II](https://theleaflet.in/amp/story/governance-and-policy/auditing-delhis-heat-action-plan-a-ground-study-part-ii): Policy, plan or guidance, The Leaflet, 2026
-- [Bangkok cooling centres draw 59,000 visits in two weeks, says BMA](https://www.nationthailand.com/thailand/bangkok/40064738): News or commentary, Nation Thailand, 2026
-- [Bangkok rolls out 2,800 hydration points and cooling centres](https://www.nationthailand.com/thailand/bangkok/40063410): News or commentary, The Nation (Thailand), 2026
-- [Bangkok to open 250+ cooling centers during peak heat season](https://thailand.prd.go.th/en/content/category/detail/id/2078/iid/483306): News or commentary, Thailand Public Relations Department, 2026
-- [Centering workers in heat resilience: from lived experience to systemic action](https://indiaclimatecollaborative.org/blog/centering-workers-in-heat-resilience-from-lived-experience-to-systemic-action): News or commentary, India Climate Collaborative (blog by Migrants Resilience Collaborative), 2026
-- [Chilling Prospects data story: Addressing the dangers of heat for outdoor workers](https://www.seforall.org/data-stories/chilling-prospects-data-story-addressing-the-dangers-of-heat-for-outdoor-workers): News or commentary, Sustainable Energy for All (SEforALL), 2026
-- [Chilling Prospects Special: How heat kills and who is at risk](https://www.seforall.org/chilling-prospects-special-edition-data-story/how-heat-kills-who-is-at-risk): Report or briefing, Sustainable Energy for All (SEforALL), 2026
-- [Chilling Prospects Special: Passive and nature-based cooling](https://www.seforall.org/chilling-prospects-special-edition-data-story/passive-and-nature-based-cooling): Report or briefing, Sustainable Energy for All (SEforALL), 2026
-- [Climate shelters network](https://www.barcelona.cat/barcelona-pel-clima/en/specific-actions/climate-shelters-network): Report or briefing, Barcelona City Council, 2026
-- [Cooling kits help Bengaluru workers combat heat stress](https://citizenmatters.in/cooling-kits-help-bengaluru-workers-combat-heat-stress/): News or commentary, Citizen Matters, 2026
-- [Correction slips to the List of Major and Minor Heads of Account of Union and States](https://cga.gov.in/Book/CorrectionSlip/Published/List-of-Major-and-Minor-Heads-of-Account-of-Union-and-States-LMMH.aspx): Report or briefing, Controller General of Accounts, Ministry of Finance, Government of India, 2026
-- [Eight in ten Seoul heat shelters closed on a Sunday](https://biz.heraldcorp.com/article/10833459): News or commentary, The Herald Business, 2026
-- [Explanatory Memorandum as to the action taken on the recommendations of the Sixteenth Finance Commission](https://fincomindia.nic.in/asset/doc/commission-reports/16th-FC/16fc-EM.pdf): Report or briefing, Government of India, 2026
-- [Gangseo District to operate 161 senior heat shelters](https://view.asiae.co.kr/en/article/2026072807531043764): News or commentary, Asia Economy, 2026
-- [Heat inside informal settlement dwellings (pilot study)](https://www.iied.org/sites/default/files/pdfs/2026-02/22697iied.pdf): Report or briefing, IIED, 2026
-- [Heat-health action plans: guidance, second edition](https://repisalud.isciii.es/bitstreams/ff5bb55b-e654-44e9-b00c-3c2317d4ee79/download): Policy, plan or guidance, WHO Regional Office for Europe, 2026
-- [Heatwave cuts working hours for 90 per cent of Delhi street vendors, survey finds](https://www.downtoearth.org.in/governance/heatwave-cuts-working-hours-for-90-per-cent-of-delhi-street-vendors-survey-finds): News or commentary, Down To Earth, 2026
-- [Investment Prospectus Guide for Heat and Cooling Action Plans](https://www.seforall.org/system/files/2026-11/SEforALL-Investment%20Prospectus%20Guide%20for%20Heat%20and%20Cooling%20Action%20Plans.pdf): Report or briefing, Sustainable Energy for All (SEforALL), 2026
-- [Living with Heat in Nepal: Heat-health Risks, Vulnerability, and Emerging Responses](https://www.ceew.in/sites/default/files/ceew-nepal-warming-world-heat-health-action.pdf): Report or briefing, Global Heat Health Information Network (GHHIN) South Asia Hub, 2026; Followed on Signals: https://beattheheat.asia/signals/#sig-nepal-heat-drought-plan-2026
-- [OCP Data Registry: Assam State Government Finance Department](https://data.open-contracting.org/en/publication/131): Report or briefing, Open Contracting Partnership (OCP Data Registry), 2026
-- [OCP Data Registry: CivicDataLab (Himachal Pradesh e-procurement)](https://data.open-contracting.org/en/publication/77): Report or briefing, Open Contracting Partnership (OCP Data Registry), 2026
-- [OCP Data Registry: Indonesia Corruption Watch (opentender.net)](https://data.open-contracting.org/en/publication/101): Report or briefing, Open Contracting Partnership (OCP Data Registry), 2026
-- [Policy Brief 34: street vendors and extreme heat in Delhi](https://www.wiego.org/wp-content/uploads/2026/02/WIEGO-Policy-Brief-34.pdf): Policy, plan or guidance, WIEGO, 2026
-- [SEWA's journey towards climate resilience (ILO case study)](https://social-justice-coalition.ilo.org/sites/default/files/2026-06/SEWAs%20journey%20towards%20climate%20resilience%20final%20-%20ILO%20Case%20Study%20.pdf): Report or briefing, International Labour Organization, 2026
-- [Sierra Leone: cooling Freetown's markets](https://heranow.org/case-studies/sierra-leone/): Policy, plan or guidance, HERA (Heat Resilience Action), 2026
-- [Temporary heat shelters open](https://www.info.gov.hk/gia/general/202607/12/P2026071200472.htm): Report or briefing, Hong Kong Home Affairs Department, 2026
-- [Temporary heat shelters open (with 2026 service enhancements)](https://www.info.gov.hk/gia/general/202607/01/P2026070100531.htm): Report or briefing, Hong Kong Home Affairs Department, 2026
-- [Beyond the thermometer: 5 heat metrics that drive better decision-making](https://www.wri.org/insights/beyond-thermometer-measuring-heat): Report or briefing, World Resources Institute, 2025
-- [Community of Practice for Extreme Heat Management in Public Transport Systems: Policymakers' Summary](https://cdri.world/community-of-practice-for-extreme-heat-management-in-public-transport-systems-policymakers-summary/): Report or briefing, Coalition for Disaster Resilient Infrastructure (CDRI) (Community of Practice), 2025
-- [Evaluating indoor thermal resilience of passive and low-power cooling shelters for outdoor workers in India](https://eta-publications.lbl.gov/publications/evaluating-indoor-thermal-resilience): Study, Building Simulation, 2025
-- [Fan-first heat-health protection](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12167609/fullTextXML): Study, Medical Journal of Australia, 2025
-- [Fans not enough for elderly in heat waves](https://www.sciencedaily.com/releases/2025/01/250131110453.htm): Report or briefing, Griffith University (on a 2024 JAMA trial), 2025
-- [Good measures, poor implementation, no legal teeth: Can Delhi's heat action plan face the heat?](https://www.newslaundry.com/2025/04/25/good-measures-poor-implementation-no-legal-teeth-can-delhis-heat-action-plan-face-the-heat): Policy, plan or guidance, Newslaundry, 2025
-- [How an innovative portable shelter could help India's outdoor workers beat the heat](https://www.ksat.com/health/2025/06/07/how-an-innovative-portable-shelter-could-help-indias-outdoor-workers-beat-the-heat/): News or commentary, Associated Press, 2025
-- [Preparing resilient transportation systems for heatwaves](https://documents1.worldbank.org/curated/en/099091325152519620/pdf/P177201-49413aff-c813-459d-b0c0-c35bbb61e01d.pdf): Report or briefing, World Bank, 2025
-- [Report of the Sixteenth Finance Commission, Volume I (award period 2026-27 to 2030-31)](https://fincomindia.nic.in/asset/doc/commission-reports/16th-FC/reports/Vol1-Main-Report.pdf): Report or briefing, Sixteenth Finance Commission, Government of India, 2025
-- [Staying cool: experiences and challenges using cooling centres in Metro Vancouver](https://heathealth.info/wp-content/uploads/Yoon_2025_Environ._Res.__Health_3_015011.pdf): Study, Environmental Research: Health, 2025
+- [Akola: water once in 10 days as Katepurna dam storage falls (title in Hindi)](https://navbharatlive.com/maharashtra/akola/akola-water-supply-gap-10-days-katepurna-dam-low-water-storage-mgb06): News or commentary, Navbharat Live, 2026
+- [CoRE Stack datasets directory (Earth Engine app)](https://ee-corestackdev.projects.earthengine.app/view/core-stack-gee-app): Report or briefing, CoRE Stack, 2026
+- [CoRE Stack documentation: licence](https://docs.core-stack.org/reference/license/): Report or briefing, CoRE Stack, 2026
+- [CoRE Stack Technical Manual Version 3: from geospatial data to better-informed landscape planning](https://core-stack.org/core-stack-technical-manual-version-3-from-geospatial-data-to-better-informed-landscape-planning/): Report or briefing, CoRE Stack, 2026
+- [Drought-hit Nanded to get water once every three days](https://www.nationalheraldindia.com/national/drought-hit-nanded-to-get-water-once-every-three-days): News or commentary, National Herald, 2026
+- [Fortnightly water detection: when India's ponds fill and dry](https://core-stack.org/water-fortnight-by-fortnight-when-indias-ponds-fill-and-dry/): Report or briefing, CoRE Stack, 2026
+- [From 500 m to 30 m: bringing evapotranspiration insights to individual farms](https://core-stack.org/from-500-m-to-30-m-bringing-evapotranspiration-insights-to-individual-farms/): Report or briefing, CoRE Stack, 2026
+- [Know Your Landscape (KYL) enhancements: strengthening landscape intelligence for better planning](https://core-stack.org/know-your-landscape-kyl-enhancements-strengthening-landscape-intelligence-for-better-planning/): Report or briefing, CoRE Stack, 2026
+- [Know Your Landscape: guide for planners and field teams](https://docs.core-stack.org/community/know-your-landscape/): Report or briefing, CoRE Stack, 2026
+- [Landscape Explorer](https://www.explorer.core-stack.org/): Report or briefing, CoRE Stack, 2026
+- [Mapping every drop: introducing Hydro Stack](https://core-stack.org/mapping-every-drop-introducing-hydro-stack/): Report or briefing, CoRE Stack, 2026
+- [Mission Antyodaya 2020 data now on KYL](https://core-stack.org/mission-antyodaya-2020-data-now-on-kyl/): Report or briefing, CoRE Stack, 2026
+- [Towards effective and equitable natural resource management: field stories on Commons Connect](https://core-stack.org/towards-effective-and-equitable-natural-resource-management-field-stories-on-commons-connect/): News or commentary, CoRE Stack, 2026
+- [Use APIs](https://core-stack.org/use-apis/): Report or briefing, CoRE Stack, 2026
+- [Validating impact: field observations from waterbody rejuvenation in Madhya Pradesh](https://core-stack.org/validating-impact-field-observations-from-waterbody-rejuvenation-in-madhya-pradesh/): Report or briefing, CoRE Stack, 2026
+- [A micro-watershed registry for India](https://core-stack.org/a-micro-watershed-registry-for-india/): Report or briefing, CoRE Stack, 2025
+- [Scalable monitoring of tree canopy density and height in India at high spatial resolutions](https://core-stack.org/scalable-monitoring-of-tree-canopy-density-and-height-in-india-at-high-spatial-resolutions/): Report or briefing, CoRE Stack, 2025
 
 
 ## Three ADB documents on extreme heat, and five institutions' heat work
@@ -16230,12 +16319,14 @@ Named coverage of one country. Coverage is not local validation.
 - BMD Heat Wave Warnings (Bangladesh Meteorological Department; Warning service; Public documentation reviewed): Find Bangladesh's official heat-wave warning service. Important limit: Directory existence does not establish that an active warning exists today. Check the bulletin date, scope and validity. Coverage: Country specific: Bangladesh. Access: Free to read; Reuse licence not verified. Public description reviewed, 2026-11-10. Source: https://www.bmd.gov.bd/web/en/warning Profile: https://beattheheat.asia/heat-tools/bmd/
 - CEEW District Heat Risk Assessment (CEEW; Assessment; Public documentation reviewed): District screening using hazard, exposure and vulnerability. Important limit: District ranking does not measure street-level or individual risk. Climate and social inputs have different reference years. Coverage: Country specific: India. Access: Free to read; Reuse licence not verified. Public description reviewed, 2026-11-10. Source: https://www.ceew.in/publications/mapping-climate-risks-and-impacts-of-extreme-heatwave-disaster-in-indian-districts Profile: https://beattheheat.asia/heat-tools/ceew/
 - Cooling Singapore Digital Urban Climate Twin (Cooling Singapore; Tool: modelling; Source description found; further checks needed): A digital twin of Singapore's urban climate, for testing how design choices change urban heat. Important limit: Built for Singapore; using it elsewhere would need new data and new models. Coverage: Country specific: Singapore. Access: Access terms not verified; Reuse licence not verified. Public description reviewed, 2026-12-05. Source: https://fass.nus.edu.sg/srn/2024/01/08/cooling-singapore-2-0-digital-urban-climate-twin/ Profile: https://beattheheat.asia/heat-tools/cooling_singapore_duct/
+- CoRE Stack datasets directory (CoRE Stack; Dataset: data portal; Source description found; further checks needed): Landscape context for India: a technical map that loads CoRE Stack's layers one at a time, reservoirs and tree canopy among them. Important limit: The reservoir layer shows where a reservoir is, not how full it is or whom it serves. Coverage: Country specific: India. Access: Free to read; Reuse licence not verified. Public description reviewed, 2026-12-23. Source: https://ee-corestackdev.projects.earthengine.app/view/core-stack-gee-app Profile: https://beattheheat.asia/heat-tools/core_stack_datasets_directory/
 - DEFT: Ecosystem-based Adaptation Feasibility Tool (Bengaluru) (CSTEP, supported by IUCN (Global EbA Fund); Tool: planning workbook; Source description found; further checks needed): A GIS-based decision-support tool in development to judge where ecosystem-based measures could reduce heatwave and flood risk in Bengaluru, extending to Bangalore Urban District. Important limit: In development: no live tool address was found. Coverage: Country specific: India. Access: Access terms not verified; Reuse licence not verified. Public description reviewed, 2026-11-28. Source: https://cstep.in/projects/developing-an-ecosystem-based-adaptation-feasibility-tool-deft/ Profile: https://beattheheat.asia/heat-tools/cstep_deft/
 - Heat Resilient Cities Framework (NIUA Climate Centre for Cities) (National Institute of Urban Affairs; Guidance; Source description found; further checks needed): A framework for Indian cities planning their response to heat. Important limit: Only the provider's page naming the framework was checked; the document was not read. Coverage: Country specific: India. Access: Access terms not verified; Reuse licence not verified. Public description reviewed, 2026-12-05. Source: https://niua.in/c-cube Profile: https://beattheheat.asia/heat-tools/niua_heat_resilient_cities_framework/
 - Heat Safety Charter for Apartment Workers (Bengaluru) (HeatWatch Foundation and the Bangalore Apartment Federation, with support from the Bangalore Sustainability Forum; Guidance; Source description found; further checks needed): Practical heat safety measures an apartment community can adopt in extreme heat for domestic and housekeeping staff, security guards, gardeners, delivery workers and drivers, in English, Kannada and Hindi. Important limit: No adoption figures were found. Coverage: Country specific: India. Access: Free to read; Reuse licence not verified. Public description reviewed, 2026-11-28. Source: https://www.heatwatch.in/blogs/heat-safety-charter-for-workers-in-apartments Profile: https://beattheheat.asia/heat-tools/heatwatch_apartment_charter/
 - IMD ENSO and IOD update bulletin (India Meteorological Department; Warning service; Source description found; further checks needed): India's national reading of ENSO and the Indian Ocean Dipole. Important limit: May differ from other agencies' readings of the Indian Ocean Dipole, which use their own indices and thresholds. Coverage: Country specific: India. Access: Free to read; Reuse licence not verified. Public description reviewed, 2026-11-26. Source: https://mausam.imd.gov.in/ClimateInformation/imdweb/CLIMATE_FCST/Bulletin/ENSO_IOD_Update_Bulletin.pdf Profile: https://beattheheat.asia/heat-tools/imd_enso/
 - IMD extended range forecast (India Meteorological Department; Warning service; Source description found; further checks needed): India's forecast for the coming weeks, between the seasonal outlook and the daily warning. Important limit: Weeks ahead are less certain than days ahead; local action follows the district warning. Coverage: Country specific: India. Access: Free to read; Reuse licence not verified. Public description reviewed, 2026-11-26. Source: https://internal.imd.gov.in/section/nhac/dynamic/extended.pdf Profile: https://beattheheat.asia/heat-tools/imd_erf/
 - IMD Heat Wave Guidance (India Meteorological Department; Warning service; Source description found; further checks needed): Find India's official heat bulletins and outlooks. Important limit: Check issue and validity times at source. Experimental heat index is not a WBGT measurement or workplace safety clearance. Coverage: Country specific: India. Access: Free to read; Reuse licence not verified. Official indexed description reviewed; direct verification incomplete, 2026-11-10. Source: https://mausam.imd.gov.in/responsive/heatwave_guidance.php Profile: https://beattheheat.asia/heat-tools/imd/
+- Know Your Landscape (CoRE Stack; Dataset: data portal; Source description found; further checks needed): Landscape context for parts of India: land use, seasonal ponds, water, tree cover and farming, by village, micro-watershed and tehsil. Important limit: Shows an area, not a site: it does not say which source fills a tap, whether water is safe, or whether a place feels cooler. Coverage: Country specific: India. Access: Free to read; Reuse licence not verified. Public description reviewed, 2026-12-23. Source: https://www.explorer.core-stack.org/ Profile: https://beattheheat.asia/heat-tools/core_stack_know_your_landscape/
 - Nepal DHM Weather and Heat-Wave Bulletins (DHM, Nepal; Warning service; Source description found; further checks needed): Find Nepal's meteorological warnings and heat-wave monitoring. Important limit: Retrieved direct page required JavaScript; heat-wave services confirmed in indexed official text. Verify the current bulletin before relying on it. Coverage: Country specific: Nepal. Access: Free to read; Reuse licence not verified. Official indexed description reviewed; direct verification incomplete, 2026-11-10. Source: https://dhm.gov.np/mfd/ Profile: https://beattheheat.asia/heat-tools/dhm/
 - Singapore Heat Stress Advisory (Meteorological Service Singapore; Warning service; Public documentation reviewed): Consult Singapore's outdoor heat-stress readings and public advisory. Important limit: General-population outdoor advisory; local workplace conditions and occupational requirements need separate assessment. Coverage: Country specific: Singapore. Access: Free to read; Reuse licence not verified. Public description reviewed, 2026-11-10. Source: https://www.weather.gov.sg/heat-stress Profile: https://beattheheat.asia/heat-tools/sg/
 - Urban heat vulnerability zoning method (IIT Delhi researchers; Assessment; Source description found; further checks needed): A published method for finding a city's most heat-vulnerable zones. Important limit: A method in a paper, not a ready tool; applying it needs local data and skills. Coverage: Country specific: India. Access: Free to read; Reuse licence not verified. Public description reviewed, 2026-12-05. Source: https://web.iitd.ac.in/~jay/publications/Energise23_UHIE.pdf Profile: https://beattheheat.asia/heat-tools/iitd_heat_vulnerability_zones/
@@ -16278,6 +16369,7 @@ Common Shade's own pages: useful next steps, not independent endorsements, and n
 - Common Shade: Intersections (Common Shade; Learning exercise; Public documentation reviewed): Explore who a protection package may miss. Important limit: Not a validated vulnerability score or a prediction of outcomes in a real street. Coverage: Illustrative, not a real place. Access: Free to use, as the provider describes it; Reuse licence not verified. Public description reviewed, 2026-11-10. Source: https://beattheheat.asia/intersections/ Profile: https://beattheheat.asia/heat-tools/cs_intersections/
 - Common Shade: Paying when heat strikes (Common Shade; Directory; Public documentation reviewed): Compare types of financial protection and inspect payout evidence. Important limit: Listing is not availability, eligibility, procurement advice or a payout guarantee. Coverage: Several regions. Access: Free to read; Reuse licence not verified. Public description reviewed, 2026-11-10. Source: https://beattheheat.asia/paying-when-heat-strikes/ Profile: https://beattheheat.asia/heat-tools/cs_finance/
 - Common Shade: Plan a response (Common Shade; Tool: planning workbook; Public documentation reviewed): Translate a protection idea into a practical team workbook. Important limit: Named roles are proposals until agreed; completion does not establish funding or readiness. Coverage: South and Southeast Asia. Access: Free to use, as the provider describes it; Reuse licence not verified. Public description reviewed, 2026-11-10. Source: https://beattheheat.asia/plan/ Profile: https://beattheheat.asia/heat-tools/cs_plan/
+- Common Shade: Where will the water and shade come from? (Common Shade; Tool: planning workbook; Public documentation reviewed): Five steps from a question about water or shade at a site to a one-page field brief. Works anywhere, with or without a map. Important limit: Says what to ask, not what the answer is. It holds no water supply figures for a site. Coverage: South and Southeast Asia. Access: Free to use, as the provider describes it; Reuse licence not verified. Public description reviewed, 2026-12-23. Source: https://beattheheat.asia/cities/land-water-and-heat/ Profile: https://beattheheat.asia/heat-tools/cs_land_water_guide/
 - El Niño preparedness worksheet (one A4 page) (Common Shade; Tool: planning workbook; Source description found; further checks needed): A one-page worksheet for a municipal team and a local organisation to agree what will be working before the hot season, and who keeps it working. Important limit: It does not forecast anything; local warnings set the timing. Coverage: Country specific: India. Access: Free to read; Reuse licence not verified. Public description reviewed, 2026-11-26. Source: https://beattheheat.asia/print/el-nino-worksheet/ Profile: https://beattheheat.asia/heat-tools/cs_enso_worksheet/
 
 ### I need to prepare for El Niño-related seasonal risk

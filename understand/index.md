@@ -1,6 +1,6 @@
 Title: Understand heat
 Address: https://beattheheat.asia/understand/
-Updated: 2026-12-22
+Updated: 2026-12-23
 Licence: CC BY 4.0
 
 > Understand heat on Common Shade: What extreme heat does, where, to whom, and how one harm leads to the next.
@@ -60,6 +60,7 @@ Defence ministries, treasuries, central banks and investors each read heat throu
 - [Disability and extreme heat New since the November 2026 editionEight pathways where heat meets barriers, and who can change each](https://beattheheat.asia/heat-and-disability/)
 - [Rest without losing income New since the November 2026 editionWhat makes advice to stop working possible to follow](https://beattheheat.asia/rest-without-losing-income/)
 - [CitiesHeat, plans and cycles in 25 citiesOn the path for: Funders, City teams](https://beattheheat.asia/cities/)
+- [Where will the water and shade come from? New since the November 2026 editionPlan a visit about water or shade, and leave with a one-page field brief](https://beattheheat.asia/cities/land-water-and-heat/)
 - [The wet-bulb wall New since the November 2026 editionHow heat and humidity together limit the body’s ability to cool, with 25 cities’ latest weather](https://beattheheat.asia/wet-bulb-wall/)
 - [Heat futures: 2035–2050 New since the November 2026 editionProjected hot days and nights near 25 cities, beside who could be protected](https://beattheheat.asia/heat-futures/)
 - [Countries7 national snapshots: plans, rules and moneyOn the path for: National](https://beattheheat.asia/countries/)

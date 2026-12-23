@@ -14,7 +14,7 @@ const text = h => String(h).replace(/<span class="visually-hidden">[\s\S]*?<\/sp
 const unesc = s => s.replace(/&amp;/g, "&").replace(/&quot;/g, '"').replace(/&#39;|&#x27;/g, "'").replace(/&lt;/g, "<").replace(/&gt;/g, ">");
 
 // short rail labels: the blocks with their own id, then the context blocks by their label
-const BY_ID = { "atlas-district": "District atlas", "el-nino": "El Niño", news: "In the news", "water-pulse": "Water", "open-map": "Open map", "field-check": "Field check" };
+const BY_ID = { "atlas-district": "District atlas", "el-nino": "El Niño", news: "In the news", "water-pulse": "Water", "open-map": "Open map", "land-water": "Water and shade", "field-check": "Field check" };
 const BY_LABEL = [[/^Where heat's costs land/, "Costs here"], [/^Businesses offering/, "Businesses"], [/^Where the food comes from/, "Food"],
   [/^Read on the newest pages/, "Newest pages"], [/^Company giving/, "Company giving"], [/^Find a heat tool/, "Heat tools"],
   [/^Organisations working/, "Organisations"], [/^What is moving|moving here/i, "Moving here"], [/opportunit/i, "Opportunities"],

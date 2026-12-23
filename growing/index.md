@@ -3,7 +3,7 @@ Address: https://beattheheat.asia/growing/
 Updated: 2026-12-23
 Licence: CC BY 4.0
 
-> See what we are learning, what is changing, and how it connects to protection from extreme heat. 205 changes recorded since 23 October 2026, with what it took to add each one.
+> See what we are learning, what is changing, and how it connects to protection from extreme heat. 206 changes recorded since 23 October 2026, with what it took to add each one.
 
 News and evidence
 
@@ -11,7 +11,7 @@ News and evidence
 
 See what we are learning, what is changing, and how it connects to protection from extreme heat.
 
-205 changes recorded since 23 October 2026: 13 corrections or revised interpretations, 16 connections documented and 28 questions opened. Beneath them, 1,171 works the commons draws on carry a publication date, and 808 are still being dated.
+206 changes recorded since 23 October 2026: 13 corrections or revised interpretations, 16 connections documented and 28 questions opened. Beneath them, 1,171 works the commons draws on carry a publication date, and 808 are still being dated.
 
 This is a record of how the knowledge on Common Shade changes. Growth here means more is known and connected; it never means people protected, partnerships formed or impact delivered.
 
@@ -32,6 +32,24 @@ ReviewEach term rests on a source whose words were found. No record is classifie
 [Ask the taxonomy a question](https://beattheheat.asia/evidence/heat-taxonomy/explore/)
 
 Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=A%20name%20for%20the%20place%20where%20people%20queue&ref=g-taxonomy-waiting-place#way-share)
+
+Tool improved · Practical measures
+
+### Where will the water and shade come from?
+
+Added 23 December 2026 · Underlying work: dates vary; each source shows its own
+
+Why it matters our readingFive short paths, for a market, a clinic, a pond, a farm and shared land, each end with a one-page field brief. In parts of India a public map can show the wider area; everywhere, the next step is to ask who supplies the site and walk it together.
+
+- India
+- South and Southeast Asia
+
+ReviewThe words behind each line about the maps and the cities’ water were found in their sources. The questions have not been tested with field teams yet..
+
+[Plan a visit](https://beattheheat.asia/cities/land-water-and-heat/)
+[Cities](https://beattheheat.asia/cities/)[Tools for land, water and shade](https://beattheheat.asia/heat-tools/?decision=check_land_water)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Where%20will%20the%20water%20and%20shade%20come%20from%3F&ref=g-land-water-heat#way-share)
 
 Evidence added · Evidence
 

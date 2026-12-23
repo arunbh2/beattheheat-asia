@@ -9002,6 +9002,22 @@
    "next": "read the record and choose concepts, or record that none applies"
   },
   {
+   "record": "heat_tools:core_stack_datasets_directory",
+   "facet": "*",
+   "field": "",
+   "value": "",
+   "reason": "every controlled value maps to no concept or is not documented",
+   "next": "read the record and choose concepts, or record that none applies"
+  },
+  {
+   "record": "heat_tools:core_stack_know_your_landscape",
+   "facet": "*",
+   "field": "",
+   "value": "",
+   "reason": "every controlled value maps to no concept or is not documented",
+   "next": "read the record and choose concepts, or record that none applies"
+  },
+  {
    "record": "heat_tools:cs_build",
    "facet": "*",
    "field": "",
@@ -9027,6 +9043,14 @@
   },
   {
    "record": "heat_tools:cs_intersections",
+   "facet": "*",
+   "field": "",
+   "value": "",
+   "reason": "candidate tags only",
+   "next": "a person accepts or rejects the candidates"
+  },
+  {
+   "record": "heat_tools:cs_land_water_guide",
    "facet": "*",
    "field": "",
    "value": "",

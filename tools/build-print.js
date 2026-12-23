@@ -64,7 +64,7 @@ footer p + p { margin-top: 2px; } footer b { color: #16202B; }
 /* on a phone screen: long source addresses wrap, and wide tables scroll inside the sheet instead of widening the page */
 .srcs a, .sheet a { overflow-wrap: anywhere; }
 @media screen and (max-width: 640px) { .sheet table { display: block; overflow-x: auto; max-width: 100%; } .sheet footer, .qr { min-width: 0; } .qr p, .sheet footer p { overflow-wrap: anywhere; } }
-@media print { body { background: none; } .sheet { margin: 0; box-shadow: none; width: auto; min-height: 0; height: 273mm; padding: 0; overflow: hidden; } .tools { display: none; } a { color: inherit; } .sheet.two { height: auto; overflow: visible; } }
+@media print { .csn-sub { display: none; } body { background: none; } .sheet { margin: 0; box-shadow: none; width: auto; min-height: 0; height: 273mm; padding: 0; overflow: hidden; } .tools { display: none; } a { color: inherit; } .sheet.two { height: auto; overflow: visible; } }
 @media screen { .sheet.two { min-height: 594mm; } .sheet.two .fit { min-height: 505mm; } }
 @media screen and (max-width: 820px) { .sheet { width: auto; margin: 8px; min-height: 0; } .fit { zoom: 1 !important; min-height: 0 !important; } .tools { width: auto; margin: 8px; flex-wrap: wrap; } .cols, .cols3 { grid-template-columns: 1fr; } }
 `;
@@ -455,6 +455,12 @@ async function build() {
       await sheet({ slug: d.slug, kind: "A heat check to fill in", title: d.title, lede: d.lede, body: d.body, live: d.live, sources: d.sources, undated: true, pages: 2 }));
   }
 
+  // the land, water and heat field brief: one page, blank and filled in with an invented example (tools/build-land-water.js)
+  for (const d of require("./build-land-water.js").sheets()) {
+    add(d.slug, { kind: "Field brief", title: d.title, for: d.for, group: "checks" },
+      await sheet({ slug: d.slug, kind: "Land, water and heat", title: d.title, lede: d.lede, body: d.body, live: d.live, sources: [], undated: true }));
+  }
+
   // heat resilience, stage by stage: two pages for each country read lever by lever (tools/build-national-scaffold.js)
   for (const d of require("./build-national-scaffold.js").sheets()) {
     add(d.slug, { kind: "Stage by stage", title: d.title, for: "Two pages, for national and city teams", group: "national" },
@@ -496,7 +502,7 @@ h1{font-family:Anton,Impact,sans-serif;font-weight:400;font-size:clamp(2rem,1.5r
 footer{margin-top:40px;font-size:.85rem;color:#5E6570;border-top:1px solid #E6DFD4;padding-top:12px}</style></head>
 <body><main><a class="brand" href="/"><i></i>COMMON SHADE</a>
 <h1>Printable one-pagers</h1><p>Single A4 pages from the map, for meetings, briefings and noticeboards. Each one is generated from the same sourced data as the site, lists its sources, and links back to the live page with a QR code. Open one and choose <b>Print or save as PDF</b>.</p>
-${group("checks", "Heat checks to fill in by hand (two pages each)")}${group("newest", "The newest pages, read for action (two pages each)")}${group("national", "Heat resilience, stage by stage, by country (two pages each)")}${group("money", "How public money can reach a heat action, by country (two pages each)")}${group("csr", "Company giving (CSR) and heat, by country (two pages each)")}${list.some(x => x.group === "atlas") ? group("atlas", "India's heat, district by district, by state (two pages each)") : ""}${group("actions", "Practical actions, by setting")}${group("", "Briefs")}${group("city", "City briefs")}${group("cooling", "Cooling options, by place")}
+${group("checks", "Heat checks and field briefs to fill in by hand (one or two pages each)")}${group("newest", "The newest pages, read for action (two pages each)")}${group("national", "Heat resilience, stage by stage, by country (two pages each)")}${group("money", "How public money can reach a heat action, by country (two pages each)")}${group("csr", "Company giving (CSR) and heat, by country (two pages each)")}${list.some(x => x.group === "atlas") ? group("atlas", "India's heat, district by district, by state (two pages each)") : ""}${group("actions", "Practical actions, by setting")}${group("", "Briefs")}${group("city", "City briefs")}${group("cooling", "Cooling options, by place")}
 <footer><p>Common Shade is in beta, currently at beattheheat.asia. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.</p>
 <p>© Common Shade contributors. Shared under <a rel="license" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>: copy, adapt, translate and share, with credit and a link to beattheheat.asia. Sources cited remain their owners’. Generated ${TODAY}.</p></footer></main></body></html>
 `);

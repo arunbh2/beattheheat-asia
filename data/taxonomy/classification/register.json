@@ -3307,6 +3307,26 @@
    "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
   },
   {
+   "file": "data/inbox/2026-12-land-water-heat/README.md",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-land-water-heat/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-land-water-heat/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-land-water-heat/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
    "file": "data/inbox/2026-12-maharashtra-partners/README.md",
    "disposition": "excluded",
    "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
@@ -3790,6 +3810,26 @@
    "file": "data/kg/aidmi_southasiadisasters_22_issues.json",
    "disposition": "excluded",
    "reason": "corpus index, monthly report, scenario or empty partner slots: not heat records (the AIDMI index is read on its own page)"
+  },
+  {
+   "file": "data/land-water-heat/journeys.json",
+   "disposition": "excluded",
+   "reason": "a guide's steps, map coverage and resources: read on /cities/land-water-and-heat/; its solutions and tools are classified in their own collections"
+  },
+  {
+   "file": "data/land-water-heat/layers.json",
+   "disposition": "excluded",
+   "reason": "a guide's steps, map coverage and resources: read on /cities/land-water-and-heat/; its solutions and tools are classified in their own collections"
+  },
+  {
+   "file": "data/land-water-heat/places.json",
+   "disposition": "excluded",
+   "reason": "a guide's steps, map coverage and resources: read on /cities/land-water-and-heat/; its solutions and tools are classified in their own collections"
+  },
+  {
+   "file": "data/land-water-heat/resources.json",
+   "disposition": "excluded",
+   "reason": "a guide's steps, map coverage and resources: read on /cities/land-water-and-heat/; its solutions and tools are classified in their own collections"
   },
   {
    "file": "data/live/heat-pulse.json",

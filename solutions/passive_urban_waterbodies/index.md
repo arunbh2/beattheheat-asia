@@ -107,5 +107,9 @@ Related practical actions: [Markets and neighbourhoods](https://beattheheat.asia
 
 [Back to the solutions library](https://beattheheat.asia/solutions/) · [Every solution, page by page](https://beattheheat.asia/solutions/all/) · [Your shortlist](https://beattheheat.asia/solutions/#compare)
 
+## Where to go next
+
+- Is the lake connected to anyone’s tap?[Plan a visit about water supply](https://beattheheat.asia/cities/land-water-and-heat/#water-service)
+
 ---
 Human edition: https://beattheheat.asia/solutions/passive_urban_waterbodies/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

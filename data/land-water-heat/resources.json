@@ -31,6 +31,7 @@
    ],
    "noLink": "The address does not remember your choice of place, so choose it again on each visit.",
    "claims": [
+    "exp-lists",
     "kyl-what",
     "kyl-ground",
     "kyl-notreplace"
@@ -62,7 +63,9 @@
     "Write down what is marked and the date you looked. The layer shows where a reservoir is, not how full it is."
    ],
    "noLink": "The address does not remember a place or a layer.",
-   "claims": [],
+   "claims": [
+    "gee-dir"
+   ],
    "finder": "core_stack_datasets_directory",
    "licence": "No licence for the data itself was found in the pages read.",
    "source": "lw-gee"

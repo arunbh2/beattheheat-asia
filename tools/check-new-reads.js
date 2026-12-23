@@ -25,7 +25,12 @@ ok(block === N.html(esc), "/news/ shows exactly the current list, in the page it
 ok(M.every(s => s.pages.every(u => block.includes(`href="${u}"`))), "each section links the pages that read it", BUILD);
 const S = JSON.parse(read("data/site/signals.json")).signals, ids = new Set(S.map(r => r.id));
 ok(all.filter(d => d.signal).every(d => ids.has(d.signal.id)), "every 'Followed on Signals' link names a record that exists");
-ok(all.some(d => d.signal), "at least one document links the Signals record that follows it");
+const cites = new Map(); JSON.parse(read("data/site/signals.json")).signals.forEach(r => (r.sources || []).forEach(s => { if (s.url && !cites.has(s.url)) cites.set(s.url, r.id); }));
+const wrongLink = all.filter(d => (d.signal ? d.signal.id : null) !== (cites.get(d.url) || null));
+ok(!wrongLink.length, `each document a Signals record cites links that record, and no other does (${all.filter(d => d.signal).length} now)${wrongLink.length ? `; not: ${wrongLink[0].id}` : ""}`, BUILD);
+{ const url = [...cites.keys()][0], id = cites.get(url), d = { id: "fixture", title: "A document", publisher: "P", year: 2026, url, kind: "law", kindLabel: "Law", pages: ["/news/"] };
+  const draw = signal => N.html(esc, [{ id: "x", h: "X", pageTitles: [["/news/", "News"]], items: [{ ...d, signal }] }]);
+  ok(draw({ id, title: "T" }).includes(`href="/signals/#${id}"`) && !draw(null).includes("/signals/#"), "on a test list, a followed document shows its Signals link and an unfollowed one shows none"); }
 const LB = N.leadsByHolder(), LL = N.leads();
 ok(LB.reduce((a, g) => a + g.items.length, 0) === LL.length && LL.every(d => N.HOLDERS.some(([k]) => k === d.holder)), "each lead for Signals sits under exactly one holder of the next decision");
 ok(LL.every(d => !d.signal) && LL.every(d => d.kind === "law" || d.kind === "policy"), "leads are laws and policies no Signals record follows yet");

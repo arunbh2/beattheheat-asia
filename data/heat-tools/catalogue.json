@@ -75,6 +75,10 @@
         "label": "Build a heat response"
       },
       {
+        "id": "check_land_water",
+        "label": "Check land, water and shade around a site"
+      },
+      {
         "id": "assess_finance",
         "label": "Explore financial protection"
       },
@@ -784,6 +788,33 @@
       "review_depth": "source_page_reviewed",
       "accessed_on": "2026-12-10",
       "scope": "The dataset's public description, checked by Common Shade's source check (batch 2026-12-heat-orgs-2); no data downloaded, no independent validation."
+    },
+    {
+      "id": "lw_kyl",
+      "title": "Know Your Landscape, in the Landscape Explorer",
+      "publisher": "CoRE Stack",
+      "url": "https://www.explorer.core-stack.org/",
+      "review_depth": "source_page_reviewed",
+      "accessed_on": "2026-12-23",
+      "scope": "Provider's public pages, read by Common Shade's source check (batch 2026-12-land-water-heat). The page was opened in a browser on 23 December 2026; its results were not validated."
+    },
+    {
+      "id": "lw_gee",
+      "title": "CoRE Stack datasets directory (Earth Engine app)",
+      "publisher": "CoRE Stack",
+      "url": "https://ee-corestackdev.projects.earthengine.app/view/core-stack-gee-app",
+      "review_depth": "source_page_reviewed",
+      "accessed_on": "2026-12-23",
+      "scope": "Provider's public pages, read by Common Shade's source check (batch 2026-12-land-water-heat). The page was opened in a browser on 23 December 2026; its results were not validated."
+    },
+    {
+      "id": "cs_land_water",
+      "title": "Where will the water and shade come from?",
+      "publisher": "Common Shade",
+      "url": "https://beattheheat.asia/cities/land-water-and-heat/",
+      "review_depth": "source_page_reviewed",
+      "accessed_on": "2026-12-23",
+      "scope": "Common Shade's own page."
     },
     {
       "id": "re2_duct_nus",
@@ -4214,6 +4245,345 @@
       "follow_up_checks": [
         "Check the licence of each model you use: the dataset is split into collections by data licence.",
         "Compare with the World Bank Climate Change Knowledge Portal figures on Heat futures before relying on one source."
+      ]
+    },
+    {
+      "origin": "external",
+      "id": "core_stack_know_your_landscape",
+      "name": "Know Your Landscape",
+      "provider": "CoRE Stack",
+      "resource_type": "data_portal",
+      "decision_tags": [
+        "check_land_water"
+      ],
+      "user_roles": [
+        "city",
+        "ngo",
+        "researcher"
+      ],
+      "summary": "Landscape context for parts of India: land use, seasonal ponds, water, tree cover and farming, by village, micro-watershed and tehsil.",
+      "inputs": [
+        "Choose a state, a district and a tehsil from its lists. Many districts, and several large cities, are not listed."
+      ],
+      "outputs": [
+        "Maps and figures for an area, such as when ponds held water, how tree cover changed and how often land is farmed."
+      ],
+      "geography": {
+        "country_codes": [
+          "IN"
+        ],
+        "scope": "country_specific",
+        "asia_applicability": "explicit_geographic_coverage",
+        "local_validation_countries": [],
+        "spatial_scale": "Village, micro-watershed (about 1,000 hectares) and tehsil"
+      },
+      "time_horizons": [
+        "historical"
+      ],
+      "heat_metrics": [
+        "not_applicable"
+      ],
+      "method_summary": "Mostly estimated from satellite images by the provider's models, with some census and scheme data.",
+      "limitations": [
+        "Shows an area, not a site: it does not say which source fills a tap, whether water is safe, or whether a place feels cooler.",
+        "Not a heat warning, forecast or air temperature tool.",
+        "The place lists and figures loaded in our test; the map layers did not load in our browser."
+      ],
+      "src": [
+        "lw_kyl"
+      ],
+      "url": "https://www.explorer.core-stack.org/",
+      "next": "/cities/land-water-and-heat/",
+      "unknown": [
+        "access.licence"
+      ],
+      "access": {
+        "mode": "public_read",
+        "registration_required": false,
+        "price_amount": null,
+        "currency": null,
+        "licence": null,
+        "licence_status": "not_verified",
+        "rehosting_allowed": null
+      },
+      "follow": [
+        "Check that the district is listed before planning around it, and never use a neighbour's figures.",
+        "Note the layer name, years and unit with anything you write down."
+      ],
+      "technical": {
+        "api_status": "not_checked",
+        "api_docs_url": null,
+        "integration_mode": "link_out",
+        "live_execution_tested": false
+      },
+      "evidence": {
+        "review_depth": "source_page_reviewed",
+        "reviewed_on": "2026-12-23",
+        "local_validation_status": "not_assessed",
+        "source_ids": [
+          "lw_kyl"
+        ],
+        "classification_basis": "Provider description plus editorial categorisation; not independent certification."
+      },
+      "publication": {
+        "status": "provisional_listing",
+        "featured": false,
+        "maintenance_status": "not_verified",
+        "next_review_due": "2027-03-23"
+      },
+      "links": {
+        "primary_url": "https://www.explorer.core-stack.org/",
+        "common_shade_next_step": "/cities/land-water-and-heat/"
+      },
+      "field_provenance": {
+        "provider_facts_source_ids": [
+          "lw_kyl"
+        ],
+        "editorial_fields": [
+          "decision_tags",
+          "user_roles",
+          "limitations",
+          "links.common_shade_next_step"
+        ],
+        "unknown_fields": [
+          "access.licence"
+        ]
+      },
+      "follow_up_checks": [
+        "Check that the district is listed before planning around it, and never use a neighbour's figures.",
+        "Note the layer name, years and unit with anything you write down."
+      ],
+      "search_terms": [
+        "landscape context",
+        "CoRE Stack",
+        "Core Stack",
+        "corestack",
+        "Landscape Explorer",
+        "watershed",
+        "micro-watershed",
+        "seasonal ponds",
+        "tree cover",
+        "irrigation stress",
+        "India"
+      ]
+    },
+    {
+      "origin": "external",
+      "id": "core_stack_datasets_directory",
+      "name": "CoRE Stack datasets directory",
+      "provider": "CoRE Stack",
+      "resource_type": "data_portal",
+      "decision_tags": [
+        "check_land_water"
+      ],
+      "user_roles": [
+        "researcher"
+      ],
+      "summary": "Landscape context for India: a technical map that loads CoRE Stack's layers one at a time, reservoirs and tree canopy among them.",
+      "inputs": [
+        "Search for a place, zoom in, then load one layer."
+      ],
+      "outputs": [
+        "The chosen layer drawn on a map of India."
+      ],
+      "geography": {
+        "country_codes": [
+          "IN"
+        ],
+        "scope": "country_specific",
+        "asia_applicability": "explicit_geographic_coverage",
+        "local_validation_countries": [],
+        "spatial_scale": "Differs by layer"
+      },
+      "time_horizons": [
+        "historical"
+      ],
+      "heat_metrics": [
+        "not_applicable"
+      ],
+      "method_summary": "Runs on Google Earth Engine; methods differ by layer.",
+      "limitations": [
+        "The reservoir layer shows where a reservoir is, not how full it is or whom it serves.",
+        "Built for people used to map software, on a computer."
+      ],
+      "src": [
+        "lw_gee"
+      ],
+      "url": "https://ee-corestackdev.projects.earthengine.app/view/core-stack-gee-app",
+      "next": "/cities/land-water-and-heat/",
+      "unknown": [
+        "access.licence"
+      ],
+      "access": {
+        "mode": "public_read",
+        "registration_required": false,
+        "price_amount": null,
+        "currency": null,
+        "licence": null,
+        "licence_status": "not_verified",
+        "rehosting_allowed": null
+      },
+      "follow": [
+        "Check the date and method of each layer before using it."
+      ],
+      "technical": {
+        "api_status": "not_checked",
+        "api_docs_url": null,
+        "integration_mode": "link_out",
+        "live_execution_tested": false
+      },
+      "evidence": {
+        "review_depth": "source_page_reviewed",
+        "reviewed_on": "2026-12-23",
+        "local_validation_status": "not_assessed",
+        "source_ids": [
+          "lw_gee"
+        ],
+        "classification_basis": "Provider description plus editorial categorisation; not independent certification."
+      },
+      "publication": {
+        "status": "provisional_listing",
+        "featured": false,
+        "maintenance_status": "not_verified",
+        "next_review_due": "2027-03-23"
+      },
+      "links": {
+        "primary_url": "https://ee-corestackdev.projects.earthengine.app/view/core-stack-gee-app",
+        "common_shade_next_step": "/cities/land-water-and-heat/"
+      },
+      "field_provenance": {
+        "provider_facts_source_ids": [
+          "lw_gee"
+        ],
+        "editorial_fields": [
+          "decision_tags",
+          "user_roles",
+          "limitations",
+          "links.common_shade_next_step"
+        ],
+        "unknown_fields": [
+          "access.licence"
+        ]
+      },
+      "follow_up_checks": [
+        "Check the date and method of each layer before using it."
+      ],
+      "search_terms": [
+        "landscape context",
+        "CoRE Stack",
+        "Core Stack",
+        "corestack",
+        "reservoir",
+        "canopy",
+        "tree cover",
+        "watershed",
+        "soil",
+        "India"
+      ]
+    },
+    {
+      "origin": "common_shade",
+      "id": "cs_land_water_guide",
+      "name": "Common Shade: Where will the water and shade come from?",
+      "provider": "Common Shade",
+      "resource_type": "planning_tool",
+      "decision_tags": [
+        "check_land_water"
+      ],
+      "user_roles": [
+        "city",
+        "ngo",
+        "health",
+        "funder"
+      ],
+      "summary": "Five steps from a question about water or shade at a site to a one-page field brief. Works anywhere, with or without a map.",
+      "inputs": [
+        "A place, the hours it is in use and the decision to be made."
+      ],
+      "outputs": [
+        "A field brief to copy or print."
+      ],
+      "geography": {
+        "country_codes": [],
+        "scope": "south_southeast_asia",
+        "asia_applicability": "editorial_relevance_not_local_validation",
+        "local_validation_countries": [],
+        "spatial_scale": "One site"
+      },
+      "time_horizons": [
+        "planning"
+      ],
+      "heat_metrics": [
+        "not_applicable"
+      ],
+      "method_summary": "Common Shade's own questions; the journeys are invented examples.",
+      "limitations": [
+        "Says what to ask, not what the answer is. It holds no water supply figures for a site.",
+        "Not reviewed by practitioners yet."
+      ],
+      "src": [
+        "cs_land_water"
+      ],
+      "url": "https://beattheheat.asia/cities/land-water-and-heat/",
+      "next": "/cities/land-water-and-heat/",
+      "unknown": [],
+      "access": {
+        "mode": "free_tool",
+        "registration_required": false,
+        "price_amount": null,
+        "currency": null,
+        "licence": null,
+        "licence_status": "not_verified",
+        "rehosting_allowed": null
+      },
+      "follow": [],
+      "technical": {
+        "api_status": "not_checked",
+        "api_docs_url": null,
+        "integration_mode": "link_out",
+        "live_execution_tested": false
+      },
+      "evidence": {
+        "review_depth": "source_page_reviewed",
+        "reviewed_on": "2026-12-23",
+        "local_validation_status": "not_assessed",
+        "source_ids": [
+          "cs_land_water"
+        ],
+        "classification_basis": "Editorial categorisation of a Common Shade page."
+      },
+      "publication": {
+        "status": "documented_listing",
+        "featured": false,
+        "maintenance_status": "not_verified",
+        "next_review_due": "2027-03-23"
+      },
+      "links": {
+        "primary_url": "https://beattheheat.asia/cities/land-water-and-heat/",
+        "common_shade_next_step": "/cities/land-water-and-heat/"
+      },
+      "field_provenance": {
+        "provider_facts_source_ids": [
+          "cs_land_water"
+        ],
+        "editorial_fields": [
+          "decision_tags",
+          "user_roles",
+          "limitations",
+          "links.common_shade_next_step"
+        ],
+        "unknown_fields": []
+      },
+      "follow_up_checks": [],
+      "search_terms": [
+        "water at a market",
+        "trees near a school",
+        "trees near a clinic",
+        "shade",
+        "water access",
+        "drinking water",
+        "field brief",
+        "irrigation"
       ]
     },
     {

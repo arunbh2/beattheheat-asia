@@ -716,6 +716,8 @@ require("./build-national-scaffold.js").page({ page, write });
 require("./build-heat-investment.js").page({ page, write });
 // ---- What to check on the ground. The field check tool (tools/build-field-check.js); its blocks on other pages run at the end of build-static.js ----
 require("./build-field-check.js").page({ page, write });
+// ---- Where will the water and shade come from? The land, water and heat guide (tools/build-land-water.js) ----
+require("./build-land-water.js").page({ page, write });
 // ---- A shared language for heat: the heat taxonomy's working edition, fed by one public snapshot (tools/build-heat-taxonomy.js; closed when data/taxonomy/release.json is) ----
 require("./build-heat-taxonomy.js").page({ page, write });
 // ---- The Heat Finance Lab: a learning course on financing climate projects (tools/build-heat-finance-lab.js) ----
@@ -808,6 +810,7 @@ function searchIndex() {
   // the field check and the Heat Finance Lab, found by the words the homepage and readers use for them (Phase 5A.1);
   // title and description are each page's own
   [["plan/field-check", "field visit field sheet site visit ground check what to check on the ground printable sheet questions to check locally"],
+   ["cities/land-water-and-heat", "land water heat drinking water point tap refill shade trees near a school clinic market pond lake reservoir watershed micro-watershed catchment commons grazing dry spell field brief core stack corestack know your landscape commons connect"],
    ["fund/heat-finance-lab", "heat finance lab heat finance financing heat resilience climate finance adaptation finance project finance climate investment financial modelling investment readiness blended finance catalytic capital project economics financial appraisal investment memorandum cash flow npv irr dscr climate finance course learning training municipal market case climate to capital"]].forEach(([slug, kw]) => {
     const f = path.join(ROOT, slug, "index.html"), s = fs.existsSync(f) ? fs.readFileSync(f, "utf8") : "";
     if (s) add(`/${slug}/`, (s.match(/<title>([\s\S]*?)<\/title>/) || [, ""])[1].replace(/\s*[·|]\s*Common Shade\s*$/, "").replace(/&amp;/g, "&").trim(),

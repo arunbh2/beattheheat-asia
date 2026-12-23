@@ -1,6 +1,6 @@
 Title: Extreme heat in Jalgaon: plans, cycles and who is at work | Common Shade
 Address: https://beattheheat.asia/cities/jalgaon/
-Updated: 2026-12-22
+Updated: 2026-12-23
 Licence: CC BY 4.0
 
 > A Khandesh city whose new climate action plan proposes passing a heat action plan. Heat plan: parts in place, no full plan found.
@@ -225,6 +225,12 @@ Anyone can add a drinking water point, a public toilet, a shelter or a clinic to
 - [How to tag a drinking water point](https://wiki.openstreetmap.org/wiki/Tag:amenity%3Ddrinking_water)
 
 [© OpenStreetMap contributors, under the Open Database Licence.](https://www.openstreetmap.org/copyright) [Every open data source Common Shade reads](https://beattheheat.asia/sources/open-data/#osm-places).
+
+## Is that lake connected to your tap?
+
+Public data can help you see when ponds around Jalgaon held water. Only the water team can show you which source serves your street.
+
+[Plan a water visit](https://beattheheat.asia/cities/land-water-and-heat/?city=jalgaon#water-service)
 
 ## Vicious cycles the evidence ties to Jalgaon
 
