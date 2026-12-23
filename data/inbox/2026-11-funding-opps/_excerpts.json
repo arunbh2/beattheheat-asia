@@ -321,7 +321,7 @@
   "url": "https://www.ctc-n.org/whats-happening/news/call-proposals-climate-adaptation-innovation-asia-pacific",
   "status": "BLOCKED",
   "http": 403,
-  "checked": "2026-12-22",
+  "checked": "2026-12-23",
   "archive": "https://web.archive.org/web/20260713190249/https://www.ctc-n.org/whats-happening/news/call-proposals-climate-adaptation-innovation-asia-pacific",
   "title": "",
   "found": {
@@ -535,7 +535,7 @@
   "url": "https://www.adb.org/work-with-us/consultants",
   "status": "FAIL",
   "http": 404,
-  "checked": "2026-12-22",
+  "checked": "2026-12-23",
   "archive": "https://web.archive.org/web/20261219083601/https://www.adb.org/work-with-us/consultants",
   "title": "",
   "found": {
@@ -583,8 +583,8 @@
  "src-fo-cerf-aa": {
   "url": "https://cerf.un.org/what-we-do/anticipatory-action",
   "status": "FAIL",
-  "http": 406,
-  "checked": "2026-12-22",
+  "http": 404,
+  "checked": "2026-12-23",
   "archive": "",
   "title": "",
   "found": {
@@ -599,8 +599,8 @@
   "url": "https://startnetwork.org/funds/start-fund",
   "status": "FAIL",
   "http": 404,
-  "checked": "2026-12-22",
-  "archive": "",
+  "checked": "2026-12-23",
+  "archive": "https://web.archive.org/web/20261205080207/https://startnetwork.org/funds/start-fund",
   "title": "",
   "found": {
    "Start Fund": false,
@@ -972,7 +972,7 @@
   "url": "https://careers.nus.edu.sg/job/Research-Fellow-%28Data-Science-HRPC%29/30161-en_GB",
   "status": "OK",
   "http": 200,
-  "checked": "2026-12-22",
+  "checked": "2026-12-23",
   "archive": "https://web.archive.org/web/20261201195955/https://careers.nus.edu.sg/job/Research-Fellow-(Data-Science-HRPC)/30161-en_GB",
   "title": "Job Details | National University of Singapore",
   "found": {
@@ -1004,7 +1004,7 @@
   "url": "https://www.ifrc.org/jobs",
   "status": "BLOCKED",
   "http": 403,
-  "checked": "2026-12-22",
+  "checked": "2026-12-23",
   "archive": "https://web.archive.org/web/20250608061818/https://www.ifrc.org/jobs",
   "title": "",
   "found": {
@@ -1255,7 +1255,7 @@
   "url": "https://www.gsma.com/solutions-and-impact/connectivity-for-good/mobile-for-development/gsma-innovation-fund/",
   "status": "BLOCKED",
   "http": 403,
-  "checked": "2026-12-22",
+  "checked": "2026-12-23",
   "archive": "https://web.archive.org/web/20261202003745/https://www.gsma.com/solutions-and-impact/connectivity-for-good/mobile-for-development/gsma-innovation-fund/",
   "title": "",
   "found": {
@@ -1391,7 +1391,7 @@
   "url": "https://coolcoalition.org/projects/nature-cooling-challenge",
   "status": "BLOCKED",
   "http": 403,
-  "checked": "2026-12-22",
+  "checked": "2026-12-23",
   "archive": "https://web.archive.org/web/20261121123436/https://coolcoalition.org/projects/nature-cooling-challenge",
   "title": "",
   "found": {
@@ -1471,7 +1471,7 @@
   "url": "https://coolcoalition.org/pilot-projects/beat-the-heat-in-cities",
   "status": "BLOCKED",
   "http": 403,
-  "checked": "2026-12-22",
+  "checked": "2026-12-23",
   "archive": "https://web.archive.org/web/20251215012715/https://coolcoalition.org/pilot-projects/beat-the-heat-in-cities/",
   "title": "",
   "found": {
@@ -1489,7 +1489,7 @@
   "url": "https://careers.un.org/jobSearchDescription/287135?language=en",
   "status": "OK",
   "http": 200,
-  "checked": "2026-12-22",
+  "checked": "2026-12-23",
   "archive": "https://web.archive.org/web/20261128125408/https://careers.un.org/jobSearchDescription/287135?language=en",
   "title": "UN Careers",
   "found": {
@@ -1560,7 +1560,7 @@
   "url": "https://unhabitat.org/join-us",
   "status": "OK",
   "http": 200,
-  "checked": "2026-12-22",
+  "checked": "2026-12-23",
   "archive": "https://web.archive.org/web/20261003045525/https://unhabitat.org/join-us",
   "title": "Junior professional officers | UN-Habitat",
   "found": {
@@ -1758,7 +1758,7 @@
   "url": "https://www.nrdcindia.org/jobdetail/Administrative-assistant",
   "status": "OK",
   "http": 200,
-  "checked": "2026-12-22",
+  "checked": "2026-12-23",
   "archive": "https://web.archive.org/web/20260814152516/https://www.nrdcindia.org/jobdetail/administrative-assistant",
   "title": "NRDC",
   "found": {
@@ -1964,7 +1964,7 @@
   "url": "https://www.ceew.in/careers/insurance-broker-parametric-heat-insurance-pilot",
   "status": "BLOCKED",
   "http": 403,
-  "checked": "2026-12-22",
+  "checked": "2026-12-23",
   "archive": "https://web.archive.org/web/20261209080304/https://www.ceew.in/careers/insurance-broker-parametric-heat-insurance-pilot",
   "title": "",
   "found": {
@@ -2302,7 +2302,7 @@
   "url": "https://centa.ac.uk/studentship/2027-l13-the-role-of-air-conditioning-in-both-causing-and-protecting-against-extreme-heat/",
   "status": "OK",
   "http": 200,
-  "checked": "2026-12-20",
+  "checked": "2026-12-23",
   "archive": "",
   "title": "2027-L13 The role of air conditioning in both causing, and protecting against, extreme heat &#8211; CENTA",
   "found": {
@@ -2323,7 +2323,7 @@
   "url": "https://centa.ac.uk/studentship/2027-b13-health-risks-from-individual-and-synergistic-heat-and-air-pollution-under-climate-change/",
   "status": "OK",
   "http": 200,
-  "checked": "2026-12-20",
+  "checked": "2026-12-23",
   "archive": "",
   "title": "2027-B13 Health risks from individual and synergistic heat and air pollution under climate change &#8211; CENTA",
   "found": {
@@ -2343,7 +2343,7 @@
   "url": "https://centa.ac.uk/apply/",
   "status": "OK",
   "http": 200,
-  "checked": "2026-12-20",
+  "checked": "2026-12-23",
   "archive": "https://web.archive.org/web/20260915093411/https://centa.ac.uk/apply/",
   "title": "Apply &#8211; CENTA",
   "found": {
@@ -2425,7 +2425,7 @@
   "url": "https://www.nature.com/collections/jfgahgfhdc",
   "status": "REDIRECT",
   "http": 200,
-  "checked": "2026-12-22",
+  "checked": "2026-12-23",
   "archive": "https://web.archive.org/web/20261222093835/https://www.nature.com/collections/jfgahgfhdc",
   "title": "Client Challenge",
   "found": {
