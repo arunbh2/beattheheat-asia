@@ -250,6 +250,22 @@
    "preprint": false
   },
   {
+   "title": "Urban Morphology Controls on Land Surface Temperature, Aerosol Radiative Warming, and Heat-Related Health Risk in Chennai, India",
+   "url": "https://doi.org/10.21203/rs.3.rs-10357273/v1",
+   "journal": "Preprint",
+   "date": "2026-12-22",
+   "firstAuthor": "K AL",
+   "preprint": true
+  },
+  {
+   "title": "Spatiotemporal Changes in Heatwave Dynamics across Pakistan and Their Association with Large-Scale Climate Variability",
+   "url": "https://doi.org/10.21203/rs.3.rs-12014555/v1",
+   "journal": "Preprint",
+   "date": "2026-12-22",
+   "firstAuthor": "Sohail R",
+   "preprint": true
+  },
+  {
    "title": "Nondirected Para-Selective C─H Olefination of Phenol Derivatives Promoted by N-Ac-Gly-OH Ligand at Ambient Temperature.",
    "url": "https://doi.org/10.1002/chem.72008",
    "journal": "Chemistry (Weinheim an der Bergstrasse, Germany)",
@@ -2211,5 +2227,5 @@
    "preprint": false
   }
  ],
- "updated": "2026-12-22T23:21:38.415Z"
+ "updated": "2026-12-23T06:18:34.376Z"
 }

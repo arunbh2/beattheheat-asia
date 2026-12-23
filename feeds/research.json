@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T23:21:38.317Z",
+ "updated": "2026-12-23T06:18:34.235Z",
  "days": 120,
  "source": "Europe PMC",
  "items": [
@@ -13,6 +13,26 @@
    "url": "https://doi.org/10.1016/j.lanplh.2026.101575",
    "firstAuthor": "Baumgart N",
    "issue": "2027-12-14"
+  },
+  {
+   "title": "Urban Morphology Controls on Land Surface Temperature, Aerosol Radiative Warming, and Heat-Related Health Risk in Chennai, India",
+   "journal": "Preprint",
+   "date": "2026-12-22",
+   "doi": "10.21203/rs.3.rs-10357273/v1",
+   "pmid": "",
+   "preprint": true,
+   "url": "https://doi.org/10.21203/rs.3.rs-10357273/v1",
+   "firstAuthor": "K AL"
+  },
+  {
+   "title": "Spatiotemporal Changes in Heatwave Dynamics across Pakistan and Their Association with Large-Scale Climate Variability",
+   "journal": "Preprint",
+   "date": "2026-12-22",
+   "doi": "10.21203/rs.3.rs-12014555/v1",
+   "pmid": "",
+   "preprint": true,
+   "url": "https://doi.org/10.21203/rs.3.rs-12014555/v1",
+   "firstAuthor": "Sohail R"
   },
   {
    "title": "When Water Is Medicine: Time-to-Harm and Preparedness for Rehabilitation Patients in Conflict and Extreme Heat.",
@@ -583,26 +603,6 @@
    "preprint": false,
    "url": "https://doi.org/10.3389/fphys.2026.1936332",
    "firstAuthor": "Gutiérrez-Arroyo J"
-  },
-  {
-   "title": "Intraspecific competition modulates heatwave effects on male reproduction in Drosophila prolongata.",
-   "journal": "Oecologia",
-   "date": "2026-10-27",
-   "doi": "10.1007/s00442-026-06006-0",
-   "pmid": "42944882",
-   "preprint": false,
-   "url": "https://doi.org/10.1007/s00442-026-06006-0",
-   "firstAuthor": "Gupta S"
-  },
-  {
-   "title": "Genome-Wide Identification and In Silico Characterization of the Salt Overly Sensitive 3/Calcineurin B-like (&lt;i&gt;GhSOS3&lt;/i&gt;) Gene Family in Upland Cotton (&lt;i&gt;Gossypium hirsutum&lt;/i&gt; L.) and Expression Profiling of Two Members Under Drought, Salt and Heat Stress.",
-   "journal": "International journal of molecular sciences",
-   "date": "2026-10-26",
-   "doi": "10.3390/ijms27219561",
-   "pmid": "43027812",
-   "preprint": false,
-   "url": "https://doi.org/10.3390/ijms27219561",
-   "firstAuthor": "Iqra L"
   }
  ]
 }
