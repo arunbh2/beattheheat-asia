@@ -1,0 +1,359 @@
+[
+ {
+  "type": "source",
+  "id": "rf-manual",
+  "title": "Manual for Drought Management (December 2016, updated to December 2020)",
+  "publisher": "Ministry of Agriculture and Farmers Welfare, Government of India",
+  "year": 2020,
+  "kind": "Official manual",
+  "url": "https://vedas.sac.gov.in/static/pdf/Drought%20Manual-2020.pdf",
+  "expect": [
+   "silent spread and gradual withdrawal",
+   "rainfall less than 50% of the normal in each of the weeks",
+   "(RFi",
+   "30 years",
+   "Successive years of hydrological drought will enhance the scarcity",
+   "will not be for more than 6 months unless de-notified earlier",
+   "default on agricultural loans, distress sale",
+   "in winter and following summer",
+   "Extent of fodder supply and its prevailing prices compared to normal prices"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "rf-wmo",
+  "title": "Handbook of Drought Indicators and Indices",
+  "publisher": "World Meteorological Organization and Global Water Partnership",
+  "year": 2016,
+  "kind": "Technical handbook, online edition",
+  "url": "https://www.droughtmanagement.info/indices/",
+  "expect": [
+   "the simplest index/indicator is not necessarily the best one to use"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "rf-imd",
+  "title": "Rainfall information",
+  "publisher": "India Meteorological Department",
+  "year": 2026,
+  "kind": "Service page",
+  "url": "https://mausam.imd.gov.in/responsive/rainfallinformation.php",
+  "expect": [
+   "District-wise Rainfall Distribution",
+   "Normal Rainfall Maps"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "rf-lag",
+  "title": "Propagation of meteorological drought to groundwater drought across India",
+  "publisher": "EGU General Assembly (abstract, Crossref)",
+  "year": 2026,
+  "kind": "Conference abstract",
+  "url": "https://api.crossref.org/works/10.5194/egusphere-egu26-16340",
+  "read": "https://doi.org/10.5194/egusphere-egu26-16340",
+  "expect": [
+   "propagation time from meteorological to groundwater drought"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "rf-krishna",
+  "title": "Sequential propagation of drought in the Krishna River Basin",
+  "publisher": "EGU General Assembly (abstract, Crossref)",
+  "year": 2024,
+  "kind": "Conference abstract",
+  "url": "https://api.crossref.org/works/10.5194/egusphere-egu24-2685",
+  "read": "https://doi.org/10.5194/egusphere-egu24-2685",
+  "expect": [
+   "terminates"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "rf-milk",
+  "title": "Drought, livestock holding and milk production: A difference-in-differences analysis",
+  "publisher": "European Review of Agricultural Economics (abstract, Crossref)",
+  "year": 2025,
+  "kind": "Study, read as its abstract",
+  "url": "https://api.crossref.org/works/10.1093/erae/jbaf014",
+  "read": "https://doi.org/10.1093/erae/jbaf014",
+  "expect": [
+   "asset-poor households also sold livestock"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "rf-jobs",
+  "title": "The effect of drought on household occupation choices in rural India",
+  "publisher": "Environment and Development Economics (abstract, Crossref)",
+  "year": 2025,
+  "kind": "Study, read as its abstract",
+  "url": "https://api.crossref.org/works/10.1017/s1355770x25100314",
+  "read": "https://doi.org/10.1017/s1355770x25100314",
+  "expect": [
+   "in the year following a drought"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "rf-debt",
+  "title": "Class and Vulnerability to Debt in Rural India: A Statistical Overview",
+  "publisher": "Rural Sociology (abstract, Crossref)",
+  "year": 2021,
+  "kind": "Study, read as its abstract",
+  "url": "https://api.crossref.org/works/10.1111/ruso.12425",
+  "read": "https://doi.org/10.1111/ruso.12425",
+  "expect": [
+   "are more dependent on informal credit sources and also pay higher rates of interest"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "rf-lenders",
+  "title": "The Moneylender as Middleman",
+  "publisher": "Working paper",
+  "year": 2025,
+  "kind": "Working paper, not yet peer reviewed",
+  "url": "https://www.vaishnavisurendra.com/pdf/Surendra_ML.pdf",
+  "expect": [
+   "in non-drought years increases household borrowing"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "rf-migration",
+  "title": "Drought and temporary migration in rural India: a comparative study across socio-economic groups",
+  "publisher": "PLOS ONE",
+  "year": 2022,
+  "kind": "Study of a national survey (2007-08)",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9683024/fullTextXML",
+  "read": "https://doi.org/10.1371/journal.pone.0275449",
+  "expect": [
+   "OR 1.64",
+   "not just a survival strategy of poor people"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "rf-dangs",
+  "title": "Seasonal sugarcane harvesters of Gujarat: trapped in a cycle of poverty",
+  "publisher": "Journal of Social and Economic Development",
+  "year": 2021,
+  "kind": "Household interviews",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7874564/fullTextXML",
+  "read": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7874564/",
+  "expect": [
+   "provide cash advances during the lean post-monsoon months"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "rf-timeuse",
+  "title": "Understanding nutritional outcomes through gendered analysis of time-use patterns in semi-arid India",
+  "publisher": "Global Food Security",
+  "year": 2019,
+  "kind": "Time-use study, eight villages",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6853020/fullTextXML",
+  "read": "https://doi.org/10.1016/j.gfs.2019.04.001",
+  "expect": [
+   "tend to increase the time burden on women"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "rf-ntfp",
+  "title": "Contribution of non-timber forest products to tribal cash income, Akkalkuwa and Akrani",
+  "publisher": "Indian Journal of Agricultural Marketing (abstract, AGRIS)",
+  "year": 2021,
+  "kind": "Household survey, read as its abstract",
+  "url": "https://agris.fao.org/search/en/providers/122535/records/65dfde5b4c5aef494fe60ec2",
+  "expect": [
+   "55.71 percent"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "rf-tendu",
+  "title": "Silvicultural Practices in the Management of Diospyros melanoxylon (Tendu) Leaf Production",
+  "publisher": "Economic Botany",
+  "year": 2023,
+  "kind": "Field study",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10088608/fullTextXML",
+  "read": "https://doi.org/10.1007/s12231-023-09572-z",
+  "expect": [
+   "leafless in early April; new leaves appear from late April to early May"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "rf-korchi",
+  "title": "Korchi’s Forest Communities and the Mahagramsabha",
+  "publisher": "WRI India",
+  "year": 2023,
+  "kind": "Field account by the organisation",
+  "url": "https://wri-india.org/blog/korchis-forest-communities-and-mahagramsabha",
+  "expect": [
+   "recorded in their ‘tendu job cards’"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "rf-fra",
+  "title": "Forest Rights Act: recognising rights, securing livelihoods",
+  "publisher": "Press Information Bureau, Government of India",
+  "year": 2026,
+  "kind": "Government release",
+  "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2336824",
+  "expect": [
+   "For a community title, the Gram Sabha",
+   "It cannot be sold or transferred"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "rf-tad",
+  "title": "Annual report on the administration of Scheduled Areas, Maharashtra, 2020-21",
+  "publisher": "Tribal Development Department, Government of Maharashtra",
+  "year": 2021,
+  "kind": "Official report",
+  "url": "https://tribal.maharashtra.gov.in/Site/Upload/GR/Administrative%20Report%2020-21%20Final%2017092024.pdf",
+  "expect": [
+   "Madia Gonds"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "rf-pesa",
+  "title": "List of blocks having Scheduled Area in Maharashtra",
+  "publisher": "Ministry of Panchayati Raj, Government of India",
+  "year": 2019,
+  "kind": "Official list",
+  "url": "https://cdnbbsr.s3waas.gov.in/s3c8758b517083196f05ac29810b924aca/uploads/2019/11/2019112141.pdf",
+  "expect": [
+   "LIST OF BLOCKS HAVING SCHEDULED AREA IN MAHARASHTRA",
+   "5873"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "rf-crida-nandurbar",
+  "title": "Agriculture Contingency Plan, District Nandurbar",
+  "publisher": "ICAR-CRIDA, with the state agricultural university",
+  "year": 2011,
+  "kind": "District contingency plan",
+  "url": "https://www.icar-crida.res.in/CP-2012/statewiseplans/Maharastra(Pdf)/MPKVV,%20Rahuri/MH6-NANDURBAR%2031.03.2011.pdf",
+  "expect": [
+   "Establishment of fodder bank at village level",
+   "Watershed management"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "rf-gwre",
+  "title": "Report on Dynamic Ground Water Resources of Maharashtra, 2024",
+  "publisher": "Groundwater Surveys and Development Agency and Central Ground Water Board",
+  "year": 2025,
+  "kind": "Official assessment",
+  "url": "https://gsda.maharashtra.gov.in/wp-content/uploads/2025/11/Maharashtra-GWRE-2024.pdf",
+  "expect": [
+   "apportioned to taluka level",
+   "MH190200",
+   "MH020100",
+   "semi_critical"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "rf-gr-sep25",
+  "title": "Drought declared in 265 talukas, kharif 2026 (order of 25 September 2026, no. Samiti-2026/82/Madat-2, in Marathi)",
+  "publisher": "Relief and Rehabilitation Department, Government of Maharashtra",
+  "year": 2026,
+  "kind": "Government resolution",
+  "url": "https://gr.maharashtra.gov.in/Site/Upload/Government%20Resolutions/Marathi/202609261117494941.pdf",
+  "expect": [
+   "202609261117494941",
+   "Trigger-1",
+   "265"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "rf-gr-oct14",
+  "title": "Drought declared in 305 talukas, kharif 2026 (order of 14 October 2026, no. Samiti-2026/82/Madat-2, in Marathi)",
+  "publisher": "Relief and Rehabilitation Department, Government of Maharashtra",
+  "year": 2026,
+  "kind": "Government resolution",
+  "url": "https://gr.maharashtra.gov.in/Site/Upload/Government%20Resolutions/Marathi/202610141255534341.pdf",
+  "expect": [
+   "202610141255534341",
+   "305",
+   "Trigger-2"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "rf-gr-oct14c",
+  "title": "Correction to the 305-taluka order (order of 14 October 2026, no. Samiti-2026/82/Madat-2, in Marathi)",
+  "publisher": "Relief and Rehabilitation Department, Government of Maharashtra",
+  "year": 2026,
+  "kind": "Government resolution",
+  "url": "https://gr.maharashtra.gov.in/Site/Upload/Government%20Resolutions/Marathi/202610141941482941.pdf",
+  "expect": [
+   "202610141941482941",
+   "305"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "rf-gr-nov19",
+  "title": "Six more talukas added to the 304 (order of 19 November 2026, no. Samiti-2026/82/Madat-2, in Marathi)",
+  "publisher": "Relief and Rehabilitation Department, Government of Maharashtra",
+  "year": 2026,
+  "kind": "Government resolution",
+  "url": "https://gr.maharashtra.gov.in/Site/Upload/Government%20Resolutions/Marathi/202611191555481141.pdf",
+  "expect": [
+   "202611191555481141",
+   "304"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "rf-gr-dec07",
+  "title": "Six more talukas added to the 310 (order of 7 December 2026, no. Samiti-2026/82/Madat-2, in Marathi)",
+  "publisher": "Relief and Rehabilitation Department, Government of Maharashtra",
+  "year": 2026,
+  "kind": "Government resolution",
+  "url": "https://gr.maharashtra.gov.in/Site/Upload/Government%20Resolutions/Marathi/202612071101208041.pdf",
+  "expect": [
+   "202612071101208041",
+   "310"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ }
+]
