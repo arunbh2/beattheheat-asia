@@ -11,7 +11,8 @@ const fs = require("fs"), path = require("path"), ROOT = path.join(__dirname, ".
 // env lets a check read the switched-off site without touching the file
 const SWITCHES = [
   { id: "what-is-changing", env: "CS_WIC_OFF", urls: ["/what-is-changing/", "/print/what-i-want-to-understand/", "/print/what-i-want-to-understand-example/", "/print/what-is-changing-conversation-guide/"] },
-  { id: "when-the-rains-fail", env: "CS_RAIN_OFF", urls: ["/when-the-rains-fail/", "/when-the-rains-fail/making-a-living/", "/when-the-rains-fail/maharashtra/", "/print/season-sheet/", "/print/livelihood-calendar/", "/print/livelihood-calendar-example/", "/print/livelihood-discussion/", "/print/place-enquiry/"] }
+  { id: "when-the-rains-fail", env: "CS_RAIN_OFF", urls: ["/when-the-rains-fail/", "/when-the-rains-fail/making-a-living/", "/when-the-rains-fail/maharashtra/", "/print/season-sheet/", "/print/livelihood-calendar/", "/print/livelihood-calendar-example/", "/print/livelihood-discussion/", "/print/place-enquiry/"] },
+  { id: "will-it-work-here", env: "CS_WORK_OFF", urls: ["/plan/will-it-work-here/", "/print/will-it-work-here/", "/print/community-inclusion-review/"] }
 ];
 const get = id => { const s = SWITCHES.find(x => x.id === id); if (!s) throw new Error(`nav-data: no switch called "${id}"`); return s; };
 const on = (id = "what-is-changing") => { const s = get(id); if (process.env[s.env]) return false; try { return JSON.parse(fs.readFileSync(path.join(ROOT, "data", "site", id + ".json"), "utf8")).on === true; } catch (e) { return false; } };

@@ -3817,6 +3817,26 @@
    "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
   },
   {
+   "file": "data/inbox/2026-12-will-it-work/README.md",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-will-it-work/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-will-it-work/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-will-it-work/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
    "file": "data/inbox/held/2026-10.json",
    "disposition": "excluded",
    "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
@@ -4278,6 +4298,11 @@
   },
   {
    "file": "data/site/when-the-rains-fail.json",
+   "disposition": "excluded",
+   "reason": "site configuration, menus, counts, share words, growth log or page records"
+  },
+  {
+   "file": "data/site/will-it-work-here.json",
    "disposition": "excluded",
    "reason": "site configuration, menus, counts, share words, growth log or page records"
   },

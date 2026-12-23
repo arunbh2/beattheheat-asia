@@ -10,6 +10,7 @@
 .wtr ul, .wtr ol { padding-left: 1.2em; margin: 0 0 var(--s-3); }
 .wtr li { margin: 0 0 var(--s-2); }
 .wtr [hidden] { display: none !important; }
+.wtr-pdf { display: inline-block; padding: 5px 0; }
 .wtr-src { font-size: var(--fs-14); line-height: 1.5; color: var(--grey-700); }
 .wtr-ev { font-size: var(--fs-14); line-height: 1.5; border-left: 1px solid var(--line-strong); padding-left: var(--s-3); }
 .wtr-evs .wtr-src { display: block; }
@@ -79,6 +80,6 @@
   .wtr-steps > li, .wtr-chain > li, .wtr tr { break-inside: avoid; }
 }
 /* one question at a time: the other columns step aside */
-#wtr-tab[data-ask="order"] tr > :nth-child(n+3), #wtr-tab[data-ask="water"] tr > :nth-child(2), #wtr-tab[data-ask="water"] tr > :nth-child(4), #wtr-tab[data-ask="area"] tr > :nth-child(2), #wtr-tab[data-ask="area"] tr > :nth-child(3) { display: none; }
+#wtr-tab[data-ask="order"] tr > :nth-child(3), #wtr-tab[data-ask="area"] tr > :nth-child(2) { display: none; }
 .wtr-two figure { display: flex; flex-direction: column; }
 .wtr-two figure svg { margin-top: auto; }

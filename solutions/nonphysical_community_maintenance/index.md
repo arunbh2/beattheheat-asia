@@ -1,6 +1,6 @@
 Title: Community maintenance arrangements backed by public/service support
 Address: https://beattheheat.asia/solutions/nonphysical_community_maintenance/
-Updated: 2026-12-15
+Updated: 2026-12-23
 Licence: CC BY 4.0
 
 > Assign daily operation, fees where appropriate, fault escalation and repair responsibility so protective services continue.
@@ -134,6 +134,16 @@ On the map, it can help break: [The dying-green loop](https://beattheheat.asia/s
 Related practical actions: [Markets and neighbourhoods](https://beattheheat.asia/practical/#practical-neighbourhoods) · [Before summer: for municipalities](https://beattheheat.asia/practical/#practical-summer)
 
 [What to check here](https://beattheheat.asia/plan/field-check/?solution=nonphysical_community_maintenance)
+
+## What happened elsewhere
+
+**Who pays for the third year’s repairs?**
+
+- Drinking-water points were more often working where a committee met often, collected fees, had savings and could name someone for repairs. About: Nine countries in Africa and South Asia. Taps and handpumps, not tanks. An association, not proof of cause. [Water Resources Research (abstract, Crossref), 2024](https://doi.org/10.1029/2023wr034679)
+- The same audit found no village collecting the planned fee for repairs. Silt and overgrowth stood in 208 of the 440 small dams looked at. About: Maharashtra, 120 villages. It records what was seen on inspection. It doesn’t say why the fee was not collected. [Comptroller and Auditor General of India, 2020](https://cag.gov.in/uploads/download_audit_report/2020/Chapter_2_Audit_of_Transactions_of_Report_No_3_of_2020_General_and_Social_Sector_and_PSUs_Government_of_Maharashtra-05f91810d31c7b8.67756093.pdf)
+- A few years after a well-known project in which farmers measured and shared groundwater, many of its groups were found in disarray. Those with continuing support did better. About: Andhra Pradesh. A short field note, not peer reviewed. [IWMI-Tata Water Policy Program, Highlight 37, 2012](https://cgspace.cgiar.org/server/api/core/bitstreams/03e61765-2cdd-4157-b5f6-687cea600308/content)
+
+These studies didn’t look at heat. They show what kept this kind of help going, or stopped it. [Will it work here?](https://beattheheat.asia/plan/will-it-work-here/)
 
 **How to read this.** A rapid evidence map, not a ranking. The label is the strongest kind of evidence found for this solution, not a score. Not medical, legal or engineering advice.
 

@@ -1,6 +1,6 @@
 Title: When the rains fail
 Address: https://beattheheat.asia/when-the-rains-fail/
-Updated: 2026-10-01
+Updated: 2026-12-23
 Licence: CC BY 4.0
 
 > What changed first: the rain, the water, the crops, or what a family could afford? A guide to following a dry season without assuming that drought explains it all.
@@ -368,14 +368,16 @@ Heat belongs in this picture. Hot, dry air takes more water from soil, ponds, pl
 - **What has come back since the rain, and what hasn’t?** It keeps the weather and the family’s position apart.
 - **Who would tell this differently?** The person who fetches the water may not be the person who answers the door.
 
-Talking with one person about their own home? [Use the short conversation guide](https://beattheheat.asia/what-is-changing/). Nothing from this page goes with you.
+Talking with one person about their own home? [Use the short conversation guide](https://beattheheat.asia/what-is-changing/). Nothing from this page goes with you. Or [read the dry-season questions aloud](https://beattheheat.asia/what-is-changing/#season), with nothing to fill in.
 
 ## Where to go from here
 
 - [How a household makes a living](https://beattheheat.asia/when-the-rains-fail/making-a-living/)
 When one source of income goes, what else can the family rely on?
 - [Maharashtra: what can we establish about a place?](https://beattheheat.asia/when-the-rains-fail/maharashtra/)
-Orders, groundwater and local rule across eleven districts, with what each record leaves out.
+Drought orders and local rule across eleven districts, with what each record leaves out.
+- [Will it work here?](https://beattheheat.asia/plan/will-it-work-here/)
+A tank, a fodder bank, a women’s food business or a solar pump: what has to be true first?
 - [A farm between two rains](https://beattheheat.asia/cities/land-water-and-heat/#farm-dry-spell)
 Prepare a visit about one farm or a shared pond.
 - [Food, seeds and cold chains](https://beattheheat.asia/understand/food-and-agriculture/)
@@ -393,7 +395,7 @@ Each line gives where it was studied and what it can’t show. The seasons, vill
 - It calls it a dry spell when three or four weeks in a row, after the monsoon is due, each bring less than half the normal rain. About: India. Keep in mind: States with high rainfall may set this differently. Official manual, 2020. [Ministry of Agriculture and Farmers Welfare, Government of India, Manual for Drought Management (December 2016, updated to December 2020)](https://vedas.sac.gov.in/static/pdf/Drought%20Manual-2020.pdf)
 - The India Meteorological Department publishes rainfall by district and week beside its normals. About: India. Keep in mind: A district figure is an average. It isn’t the rain on one village or field. Service page, 2026. [India Meteorological Department, Rainfall information](https://mausam.imd.gov.in/responsive/rainfallinformation.php)
 - How long a rain shortage takes to reach groundwater differs by region, and so does the time groundwater takes to recover. About: India. Keep in mind: A conference abstract from satellite and modelled data. It gives no waiting time for one well. Conference abstract, 2026. [EGU General Assembly (abstract, Crossref), Propagation of meteorological drought to groundwater drought across India](https://doi.org/10.5194/egusphere-egu26-16340)
-- The 2024 assessment compares the groundwater drawn in a year with what can be drawn, for every taluka. About: Maharashtra, 2024 assessment. Keep in mind: A yearly balance. “Safe” doesn’t mean a well has water in May. Official assessment, 2025. [Groundwater Surveys and Development Agency and Central Ground Water Board, Report on Dynamic Ground Water Resources of Maharashtra, 2024](https://gsda.maharashtra.gov.in/wp-content/uploads/2025/11/Maharashtra-GWRE-2024.pdf)
+- The 2025 national assessment puts Maharashtra’s yearly groundwater use at 51.79% of what can be drawn. About: Maharashtra, 2025 assessment. Keep in mind: A state average. It can’t say whether a well in one taluka or village has water in May. Government release, 2025. [Press Information Bureau, Government of India, Dynamic Ground Water Resources Assessment of India, 2025 (release 2206073)](https://pib.gov.in/PressReleasePage.aspx?PRID=2206073)
 - It suggests that states also watch fodder prices, wages, drinking water and unusual movement for work. About: India. Keep in mind: These help to fine-tune an assessment. They don’t trigger a declaration by themselves. Official manual, 2020. [Ministry of Agriculture and Farmers Welfare, Government of India, Manual for Drought Management (December 2016, updated to December 2020)](https://vedas.sac.gov.in/static/pdf/Drought%20Manual-2020.pdf)
 - Among drought’s indirect effects it lists lower farm incomes, dearer food and fodder, unpaid farm loans and forced sales of land and animals. About: India. Keep in mind: A list of effects that can happen, not a count of who met them. Official manual, 2020. [Ministry of Agriculture and Farmers Welfare, Government of India, Manual for Drought Management (December 2016, updated to December 2020)](https://vedas.sac.gov.in/static/pdf/Drought%20Manual-2020.pdf)
 - A drought notification lasts six months at most, unless it is withdrawn sooner. About: India. Keep in mind: The national manual’s rule. An order can carry its own terms. Official manual, 2020. [Ministry of Agriculture and Farmers Welfare, Government of India, Manual for Drought Management (December 2016, updated to December 2020)](https://vedas.sac.gov.in/static/pdf/Drought%20Manual-2020.pdf)

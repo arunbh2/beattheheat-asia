@@ -180,6 +180,8 @@ The interactive map is at https://beattheheat.asia/ and needs JavaScript. The li
 - [A year of making a living: a filled-in example](https://beattheheat.asia/print/livelihood-calendar-example/index.md)
 - [What else can the family rely on? A 20-minute discussion](https://beattheheat.asia/print/livelihood-discussion/index.md)
 - [What can we establish about this place?](https://beattheheat.asia/print/place-enquiry/index.md)
+- [Will it work here? A blank sheet](https://beattheheat.asia/print/will-it-work-here/index.md)
+- [Who is missing? A community review](https://beattheheat.asia/print/community-inclusion-review/index.md)
 - [Bangladesh: heat resilience, stage by stage](https://beattheheat.asia/print/stage-by-stage-bangladesh/index.md)
 - [India: heat resilience, stage by stage](https://beattheheat.asia/print/stage-by-stage-india/index.md)
 - [Bangladesh: how public money can reach a heat action](https://beattheheat.asia/print/heat-money-bangladesh/index.md)
@@ -249,7 +251,7 @@ The interactive map is at https://beattheheat.asia/ and needs JavaScript. The li
 
 ## Everything the site covers: the evidence
 
-- [2,639 sources](https://beattheheat.asia/sources/index.md): cited, every one listed
+- [2,643 sources](https://beattheheat.asia/sources/index.md): cited, every one listed
 - [217 studies graded](https://beattheheat.asia/evidence-map/index.md): cycle by cycle, on the evidence map
 - [65 learning questions](https://beattheheat.asia/evidence-map/index.md): nobody has answered yet
 - [397 report references](https://beattheheat.asia/lancet-countdown-2026/index.md): the Lancet Countdown 2026, in plain language
@@ -281,7 +283,7 @@ The interactive map is at https://beattheheat.asia/ and needs JavaScript. The li
 - [Rest without losing income](https://beattheheat.asia/rest-without-losing-income/index.md): What makes advice to stop working possible to follow; first published 2026-11-27
 - [When the rains fail](https://beattheheat.asia/when-the-rains-fail/index.md): What changed first: the rain, the water, the crops, or what a family could afford; first published 2026-12-23
 - [How a household makes a living](https://beattheheat.asia/when-the-rains-fail/making-a-living/index.md): When one source of income fails, what else can the family rely on? A seasonal calendar to talk through; first published 2026-12-23
-- [Maharashtra: what can we establish about a place?](https://beattheheat.asia/when-the-rains-fail/maharashtra/index.md): Drought orders, groundwater and local rule for each taluka we read about, with what each record leaves out; first published 2026-12-23
+- [Maharashtra: what can we establish about a place?](https://beattheheat.asia/when-the-rains-fail/maharashtra/index.md): Drought orders and local rule for each taluka we read about, with what each record leaves out; first published 2026-12-23
 - [Where will the water and shade come from?](https://beattheheat.asia/cities/land-water-and-heat/index.md): Plan a visit about water or shade, and leave with a one-page field brief; first published 2026-12-23
 - [The wet-bulb wall](https://beattheheat.asia/wet-bulb-wall/index.md): How heat and humidity together limit the body’s ability to cool, with  cities’ latest weather; first published 2026-11-27
 - [Heat futures: 2035–2050](https://beattheheat.asia/heat-futures/index.md): Projected hot days and nights near  cities, beside who could be protected; first published 2026-11-27
@@ -301,6 +303,7 @@ The interactive map is at https://beattheheat.asia/ and needs JavaScript. The li
 - [National heat plan workbook](https://beattheheat.asia/plan/national/index.md): Turn a heat plan into budget lines: intervention type, readiness, costs, who does what, and each country's checked records stage by stage; first published 2026-12-09
 - [Assess a heat investment](https://beattheheat.asia/plan/investment/index.md): Check who can benefit, compare options and decide what still needs evidence: five tasks, six sector workbooks and a draft note; first published 2026-12-14
 - [What is changing for you?](https://beattheheat.asia/what-is-changing/index.md): Start with something you’ve noticed, even if you’re unsure why, and leave with one question to ask; first published 2026-12-23
+- [Will it work here?](https://beattheheat.asia/plan/will-it-work-here/index.md): A tank, a fodder bank, a food business or a solar pump: the one question that could change the plan; first published 2026-12-23
 - [What to check on the ground](https://beattheheat.asia/plan/field-check/index.md): Prepare a field visit before money is committed: a first check, three questions, a printable sheet and a record of what changed; first published 2026-12-15
 - [Assessing a city's heat risk](https://beattheheat.asia/heat-risk-assessment/index.md): Three levels of assessment, the questions to ask about heat, health, work and infrastructure, and the methods that answer them; first published 2026-12-05
 - [El Niño and smaller cities](https://beattheheat.asia/el-nino-and-cities/index.md): What a smaller Indian city can prepare before its hot season, and how to check people got relief; first published 2026-11-18

@@ -27,7 +27,7 @@
 - For a family, "No" takes away one shared need and nothing else. "Not sure" is never read as no. Every family has a case that goes the other way.
 - A taluka's status comes only from an order read in full, on or after its date, for six months. After that it reads as history. No order found reads "Status not verified for this period."; it never reads as no drought. A withdrawn order, or one whose source check no longer passes, names nobody.
 - The register describes talukas. It isn't evidence about a village, a town of the same name, a watershed or a household, and nothing in it is carried to another country.
-- Groundwater figures come from a report marked for official use, so they are quoted with credit on the page and left out of the download.
+- Taluka groundwater figures are held (23 December 2026). The report they come from is marked "For Official Use Only", and publishing it online is not permission to copy it. The page gives the open state figure (`gwState`, a Press Information Bureau release) and links the publisher. `places()` refuses a row that carries `gw`. To bring them back, record written permission or an open licence first.
 
 ## Privacy
 

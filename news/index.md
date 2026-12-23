@@ -28,7 +28,7 @@ How the region’s media covers heat, and what it leaves less visible: [How heat
 
 ## Behind the newest pages: reports, laws, policies and briefings
 
-The documents dated 2025 or later that Common Shade's newest pages read directly, from the pages first published in the week to 23 December 2026. Each one opened when checked, and the words its lines rest on were found there. Grouped by section, newest first, each with the pages that read it. Commitments among them are followed step by step on Signals. 43 documents in all.
+The documents dated 2025 or later that Common Shade's newest pages read directly, from the pages first published in the week to 23 December 2026. Each one opened when checked, and the words its lines rest on were found there. Grouped by section, newest first, each with the pages that read it. Commitments among them are followed step by step on Signals. 47 documents in all.
 
 **Understand** 27 documents
 
@@ -58,13 +58,13 @@ Read on: [Where will the water and shade come from?](https://beattheheat.asia/ci
 - [Use APIs](https://core-stack.org/use-apis/) Report or briefing · CoRE Stack · 2026
 - [Validating impact: field observations from waterbody rejuvenation in Madhya Pradesh](https://core-stack.org/validating-impact-field-observations-from-waterbody-rejuvenation-in-madhya-pradesh/) Report or briefing · CoRE Stack · 2026
 - [A micro-watershed registry for India](https://core-stack.org/a-micro-watershed-registry-for-india/) Report or briefing · CoRE Stack · 2025
-- [Report on Dynamic Ground Water Resources of Maharashtra, 2024](https://gsda.maharashtra.gov.in/wp-content/uploads/2025/11/Maharashtra-GWRE-2024.pdf) Report or briefing · Groundwater Surveys and Development Agency and Central Ground Water Board · 2025
+- [Dynamic Ground Water Resources Assessment of India, 2025 (release 2206073)](https://pib.gov.in/PressReleasePage.aspx?PRID=2206073) Report or briefing · Press Information Bureau, Government of India · 2025
 - [Scalable monitoring of tree canopy density and height in India at high spatial resolutions](https://core-stack.org/scalable-monitoring-of-tree-canopy-density-and-height-in-india-at-high-spatial-resolutions/) Report or briefing · CoRE Stack · 2025
 - [The Moneylender as Middleman](https://www.vaishnavisurendra.com/pdf/Surendra_ML.pdf) Study · Working paper · 2025
 
-**Act** 16 documents
+**Act** 20 documents
 
-Read on: [What is changing for you?](https://beattheheat.asia/what-is-changing/)
+Read on: [Will it work here?](https://beattheheat.asia/plan/will-it-work-here/) · [What is changing for you?](https://beattheheat.asia/what-is-changing/)
 
 - [1990 Suwa Seriya](https://www.1990.lk/) Report or briefing · 1990 Suwa Seriya Foundation, Sri Lanka · 2026
 - [Climate change, heat and health (fact sheet)](https://www.who.int/news-room/fact-sheets/detail/climate-change-heat-and-health) Policy, plan or guidance · World Health Organization · 2026
@@ -79,7 +79,11 @@ Read on: [What is changing for you?](https://beattheheat.asia/what-is-changing/)
 - [Losing Sleep, Gaining Weight? Young Bangladeshi Adults' Perceptions of Sleep, Eating and Body Weight: A Qualitative Study](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13674411/fullTextXML) Report or briefing · Health Expectations · 2026
 - [New study sheds light on indoor night-time heat retention in Indian homes](https://www.downtoearth.org.in/climate-change/new-study-sheds-light-on-indoor-nighttime-heat-retention-in-indian-homes) News or commentary · Down To Earth · 2026
 - [No escaping the heat: Health and economic impacts of heat stress on informal workers in urban Bangladesh](https://www.iied.org/sites/default/files/pdfs/2026-08/22755iied.pdf) Report or briefing · IIED · 2026
+- [Real-time contingency measures for coping with agricultural drought in semi-arid vertisols of southern Tamil Nadu, India](https://horizonepublishing.com/journals/index.php/PST/article/download/11049/12808) Report or briefing · Plant Science Today · 2026
 - [Sociocultural and indigenous practices of rural India in adapting to heat stress: an exploratory descriptive qualitative study](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13329950/fullTextXML) Report or briefing · International Health (Oxford University Press) · 2026
+- [Van Dhan Vikas Kendras (VDVKs) on Tribal Women Entrepreneurship and Empowerment in Alluri Sita Rama Raju District of Andhra Pradesh](https://ojs.pphouse.org/index.php/IJBSM/article/download/6826/3845) Study · International Journal of Bio-resource and Stress Management · 2026
+- [Comparative Analysis of Constraints Faced by Solar Water Pump Adopters and Non Adopters in Haryana and Rajasthan, India](https://journalajaees.com/index.php/AJAEES/article/download/2793/5824) Study · Asian Journal of Agricultural Extension, Economics and Sociology · 2025
+- [Empowering Women through CIFT Solar-Electric Backup Fish Dryers](https://epubs.icar.org.in/index.php/FT/article/download/145308/61637) Report or briefing · Fishery Technology · 2025
 - [Is cold storage a viable climate adaptation strategy for produce vendors in India?](https://aae.wisc.edu/2025/11/21/is-cold-storage-a-viable-climate-adaptation-strategy-for-produce-vendors-in-india/) Policy, plan or guidance · University of Wisconsin-Madison · 2025
 - [Threshold effects of extreme heat on schooling and child labor in rural Bangladesh](https://cgspace.cgiar.org/server/api/core/items/6a2cb051-0fca-4a3c-ad1f-105612d893ec) Report or briefing · CGIAR · 2025
 

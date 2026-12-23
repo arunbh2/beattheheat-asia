@@ -11037,7 +11037,7 @@ Public schemes that could cushion a household through a hot season, in 6 countri
 
 https://beattheheat.asia/growing/
 
-See what we are learning, what is changing, and how it connects to protection from extreme heat. This is a record of how the knowledge commons has changed, not a measure of protection achieved. 208 changes are recorded since 23 October 2026, 13 of them corrections or revised interpretations and 28 questions opened. "Why it matters" is Common Shade's reading; "What the source says" is quoted from the source.
+See what we are learning, what is changing, and how it connects to protection from extreme heat. This is a record of how the knowledge commons has changed, not a measure of protection achieved. 209 changes are recorded since 23 October 2026, 13 of them corrections or revised interpretations and 28 questions opened. "Why it matters" is Common Shade's reading; "What the source says" is quoted from the source.
 
 ### How the work behind the commons grew
 
@@ -11060,6 +11060,8 @@ Dated by the publication date of the work Common Shade draws on (1171 of 2004 wo
 - Tool improved: What is changing for you?. Added 23 December 2026 · Underlying work: dates vary; each source shows its own. Why it matters (our reading): For someone who has noticed a change and isn’t sure why: water, work, sleep, study, food or a bill. It offers at most two possible connections at a time, takes back what doesn’t fit and ends with one question to ask, aloud or on paper. Places: South and Southeast Asia. Review: The words behind each study line were found in their sources. No family, community worker or translator has tried it yet.. Next: Start with what you’ve noticed https://beattheheat.asia/what-is-changing/.
 
 - Tool improved: When the rains fail. Added 23 December 2026 · Underlying work: dates vary; each source shows its own. Why it matters (our reading): This follows a dry season from the sky to the soil, the feed store and a loan, and lets a reader rule drought out. Beside it are a year in the life of three made-up families and what public records can and can’t establish about places in eleven districts of Maharashtra. Places: India. Review: The words behind each study line and order were found in their sources. No farmer, village assembly or field worker has tried it yet.. Next: Follow one season https://beattheheat.asia/when-the-rains-fail/.
+
+- Tool improved: Will it work here?. Added 23 December 2026 · Underlying work: dates vary; each source shows its own. Why it matters (our reading): A repaired tank, a fodder bank, a women’s food business and a solar pump have each helped somewhere and stood unused somewhere else. This finds the question that could change the plan, keeps disagreement in view and sets a cheaper step beside each one. Places: India. Review: The words behind each study line were found in their sources. Nobody has used it in a real village meeting yet.. Next: Ask the first question https://beattheheat.asia/plan/will-it-work-here/.
 
 - Evidence added: What busier clinics say about a heat alert. Added 22 December 2026 · Underlying work: dates vary; each source shows its own. Why it matters (our reading): A 2026 study in San Diego County found slightly more emergency visits on days with a heat alert. It cannot say whether the heat did it or people acted on the message, and it now stands beside eight others. Places: South and Southeast Asia. People: Older people. Topics: Heat action plans. Review: Four passages found in the open full text; one hospital group, and an association only.. Next: Check a warning, link by link https://beattheheat.asia/plan/investment/warnings/#who-does-what-by-when.
 
@@ -13836,7 +13838,7 @@ A reader starts with something they have noticed and leaves with one question to
 - Feeling unwell: Which hours were lost last week, and what was the reason each time?
 - Work and earnings: Which hours were lost last week, and what was the reason each time? Who offered fewer hours, and were they the same for everyone? What was paid for the same work or goods last year, what is paid now, and what do other buyers pay?
 - Study and school: On two school days, when is water collected and when does homework start? What time did your child get home before, and what time now? Which task came before homework yesterday, and could it move or be shared?
-- Collecting water: On two school days, when is water collected and when does homework start?
+- Collecting water: On two school days, when is water collected and when does homework start? Who can use the nearest source, at what hours, and what stops the others?
 - A well or groundwater: In which week did it run low this year and last year, and who else draws from it? Which wells nearby were dug or deepened in the last few years, and when did yours change? When was it last cleaned or checked, and does the water come back overnight?
 - Crops: What was paid for the same work or goods last year, what is paid now, and what do other buyers pay? When did the crop flower, and which days were the hottest? How many days passed between rain or watering, and which field dried first?
 - Animals: For one week, how much milk is there each day, and what were the feed, water and weather? What are the animals fed now, how much, and what was it before? Is it one animal or all of them, and when did it start?
@@ -13949,8 +13951,7 @@ A taluka on a list isn’t a village in trouble, and a taluka that isn’t on it
 - The state’s report names three communities listed by the national government for particular support: Katkari, Kolam and Madia Gond. About: Maharashtra. Limit: A government category under an older name in the source. It says nothing about one household’s needs or wishes. (Tribal Development Department, Government of Maharashtra, 2021: https://tribal.maharashtra.gov.in/Site/Upload/GR/Administrative%20Report%2020-21%20Final%2017092024.pdf)
 - The national list names Scheduled Areas in 13 districts of Maharashtra, some covering a whole taluka and some part of one. About: Maharashtra. Limit: A legal area, not a measure of poverty, drought or eligibility. The state’s own page gives slightly different village counts. (Ministry of Panchayati Raj, Government of India, 2019: https://cdnbbsr.s3waas.gov.in/s3c8758b517083196f05ac29810b924aca/uploads/2019/11/2019112141.pdf)
 - Nandurbar’s farm contingency plan sets out steps for feed and drinking water before, during and after a drought. About: Nandurbar. Limit: The plan dates from 2011. It describes steps, not what is in place today. (ICAR-CRIDA, with the state agricultural university, 2011: https://www.icar-crida.res.in/CP-2012/statewiseplans/Maharastra(Pdf)/MPKVV,%20Rahuri/MH6-NANDURBAR%2031.03.2011.pdf)
-- Groundwater is assessed watershed by watershed, then shared out to talukas on paper. About: Maharashtra. Limit: A taluka’s figure can hide wells in very different watersheds. (Groundwater Surveys and Development Agency and Central Ground Water Board, 2025: https://gsda.maharashtra.gov.in/wp-content/uploads/2025/11/Maharashtra-GWRE-2024.pdf)
-- The 2024 assessment compares the groundwater drawn in a year with what can be drawn, for every taluka. About: Maharashtra, 2024 assessment. Limit: A yearly balance. “Safe” doesn’t mean a well has water in May. (Groundwater Surveys and Development Agency and Central Ground Water Board, 2025: https://gsda.maharashtra.gov.in/wp-content/uploads/2025/11/Maharashtra-GWRE-2024.pdf)
+- The 2025 national assessment puts Maharashtra’s yearly groundwater use at 51.79% of what can be drawn. About: Maharashtra, 2025 assessment. Limit: A state average. It can’t say whether a well in one taluka or village has water in May. (Press Information Bureau, Government of India, 2025: https://pib.gov.in/PressReleasePage.aspx?PRID=2206073)
 - The order of 25 September 2026 declared drought in 265 talukas on the first set of signs. About: Maharashtra. Limit: A declaration opens listed measures. It isn’t a record that help arrived. (Relief and Rehabilitation Department, Government of Maharashtra, 2026: https://gr.maharashtra.gov.in/Site/Upload/Government%20Resolutions/Marathi/202609261117494941.pdf)
 - The order of 14 October 2026 widened the list to 305 talukas. About: Maharashtra. Limit: Corrected the same day. (Relief and Rehabilitation Department, Government of Maharashtra, 2026: https://gr.maharashtra.gov.in/Site/Upload/Government%20Resolutions/Marathi/202610141255534341.pdf)
 - A correction the same day counted Khanapur (Vita) in Sangli once instead of twice, so the list stood at 304. About: Maharashtra. Limit: It changes the count, not the area covered. (Relief and Rehabilitation Department, Government of Maharashtra, 2026: https://gr.maharashtra.gov.in/Site/Upload/Government%20Resolutions/Marathi/202610141941482941.pdf)
@@ -13965,6 +13966,147 @@ What we didn’t find:
 - Unpaid care in drought years: one study of eight villages.
 - People with disabilities and older people: nothing in these sources.
 - Families without land who neither gather nor migrate: nothing in these sources.
+
+
+## Will it work here?
+
+A tank, a fodder bank, a women’s food business, a solar pump. Each has helped somewhere and stood unused somewhere else. Start with the one question that could change the plan. This helps a group think. It isn’t permission, an engineer’s opinion or a promise of money.
+
+Page: https://beattheheat.asia/plan/will-it-work-here/
+Sheets: https://beattheheat.asia/print/will-it-work-here/ · https://beattheheat.asia/print/community-inclusion-review/
+
+The village and its answers are made up. The page scores nothing. Anything about safety, permission, who is left out or who is harmed is settled first, and not knowing is never read as no.
+
+### Repair an existing tank
+
+A village tank or small dam that has silted up, leaks or is no longer used. This isn’t about building a new one. Cheaper step: mend the pipe, the path or the turns. Or: wait, and look again after the rains.
+
+- Is the tank itself what stops people using the water? (It can’t work without this. Our planning question.) If there’s a problem: The water is there, but a pipe, a path, a lock or a rule keeps people from it. Digging the tank won’t change that.
+- Does enough water still reach it in a poor year? (It can’t work without this. Our planning question.) If there’s a problem: A repaired tank with nothing to hold stays empty. Find out what happened to the channels and the land above it.
+- Has a qualified engineer looked at the bank and the outlet? (Settle first: safety. Our planning question.) If there’s a problem: Nothing is dug or filled until the engineer has said what comes first.
+- Who owns the tank, and have they agreed in writing? (Settle first: permission. A condition of one official scheme.) If there’s a problem: Find the owner before anything else is planned. Money and work both depend on it.
+- Can every hamlet reach the water, and do people there say so? (Settle first: who’s left out. Our planning question.) If there’s a problem: Agree how the far hamlet gets its share before the work starts.
+- Who uses this water further down, and have they been asked? (Settle first: who’s harmed. Our planning question.) If there’s a problem: Holding more here may leave less there. Agree a share with them first.
+- Is the water fit for what people want it for? (It can’t work without this. Our planning question.) If there’s a problem: Change the use, or treat the water, before spending on storing more of it.
+- Who clears the silt and mends the gate each year, and who pays? (It can’t work without this. Our planning question.) If there’s a problem: Without someone to look after it, it may fill with silt again. Try a repair small enough to keep up.
+- When water is short, who decides who goes first? (Worth knowing. Our planning question.) If there’s a problem: Write the rule down before the dry months, with herders and people without land in the room.
+- After two poor years, what would still be in it by the end of summer? (Asked for a second dry year. Our planning question.) If there’s a problem: Plan for the tank being empty then. Decide now which use comes first and where drinking water comes from.
+
+### Start a fodder bank
+
+A store of dry feed, kept by a group and given or sold when grazing runs out. Cheaper step: save and cover the feed grown here. Or: wait, and count what’s stored at harvest.
+
+- When feed ran out here, could it still be had somewhere nearby? (It can’t work without this. Our planning question.) If there’s a problem: Everyone was short at once. A store has to be filled before the drought, from what grows here.
+- Could a family with two goats and no land get feed from it? (Settle first: who’s left out. Our planning question.) If there’s a problem: Change the rule on who can draw feed, and how much, before stock comes in.
+- Who checks that stored feed is safe to give? (Settle first: safety. Our planning question.) If there’s a problem: Mouldy or treated feed can hurt animals. Nothing is given out until someone qualified has looked.
+- Whose grass and land is it, and who uses it now? (Settle first: who’s harmed. Our planning question.) If there’s a problem: Fencing a common can take away someone’s only grazing. Agree with them first, or use other land.
+- Do you know how much feed is lost in store? (It can’t work without this. Our planning question.) If there’s a problem: Find a dry, covered place first. A bigger store that leaks loses more.
+- Who runs it in a year without a drought, and who pays them? (It can’t work without this. Our planning question.) If there’s a problem: Stores that wait for a bad year can be empty when it comes. Keep feed at home, or in a small group, instead.
+- How many weeks pass between asking and feed arriving? (Worth knowing. Our planning question.) If there’s a problem: Start the request earlier, at a sign everyone can see.
+- Who sets the price on the worst day, and where can someone complain? (Worth knowing. Our planning question.) If there’s a problem: Agree the price before the shortage. A fair price is hard to agree during one.
+- Who refills it if next year is dry too? (Asked for a second dry year. Our planning question.) If there’s a problem: Plan to give out less in the first year, or to help families keep fewer animals through the second, if that’s what they choose.
+
+### Set up a women’s food business
+
+A group dries, mills, pickles or packs what grows or is gathered nearby, and sells it. Cheaper step: make and sell one small batch first. Or: wait, and ask buyers what they’d order.
+
+- Has anyone outside the project bought it, and paid? (It can’t work without this. Our planning question.) If there’s a problem: Only the project or a scheme has bought so far. Sell a small batch, made with borrowed equipment, before buying a machine.
+- Do the women who do the work decide what happens to the money? (Settle first: who’s left out. Our planning question.) If there’s a problem: Agree who holds the account and who signs before the business grows.
+- Whose hours does it take, and who does the care work then? (Settle first: who’s harmed. Our planning question.) If there’s a problem: Change the hours, share the care or pay for it. More income with no rest isn’t a gain everyone would choose.
+- Has the food safety office said what this product needs? (Settle first: permission. Our planning question.) If there’s a problem: Ask before selling. The answer can change the room, the label and the cost.
+- Did a buyer order again? (It can’t work without this. Our planning question.) If there’s a problem: Ask the first buyer why. A first sale can be kindness or curiosity.
+- After wages, fuel, packing, transport and waste, is anything left? (It can’t work without this. Our planning question.) If there’s a problem: Change the product, the price or the size of the batch before making more.
+- How long do buyers take to pay, and who covers the gap? (It can’t work without this. Our planning question.) If there’s a problem: Take part payment with the order, or sell to someone who pays on the day.
+- Who mends the machine and keeps the accounts once the project leaves? (It can’t work without this. Our planning question.) If there’s a problem: Keep to work that needs no machine until this is settled.
+- Is there power when the work is done? (Worth knowing. Our planning question.) If there’s a problem: Move the hours, or choose a way that needs no power.
+- In a dry year, is there enough to work with after families have eaten? (Asked for a second dry year. Our planning question.) If there’s a problem: Plan a smaller season. Selling food a home needs isn’t a success.
+
+### Put in a solar pump
+
+A pump for irrigation that runs on sunlight, for one farm or a group. Cheaper step: use less water first. Or: wait, and measure the well through one summer.
+
+- Is there water to spare under this land, in a dry year as well? (It can’t work without this. Our planning question.) If there’s a problem: A pump that’s cheap to run can empty a well faster. Look at turns, leaks and thirsty crops first.
+- Is a new pump allowed on this well, in this area? (Settle first: permission. A condition of one official scheme.) If there’s a problem: Being allowed to apply isn’t being approved. Settle this before anything is ordered.
+- Whose wells are close by, and what would happen to them? (Settle first: who’s harmed. Our planning question.) If there’s a problem: Agree hours or a limit with neighbours first. The loss may land on the shallowest well.
+- Do tenants, and farmers without a pump, get water too? (Settle first: who’s left out. Our planning question.) If there’s a problem: Agree turns and a price before the pump arrives. Later, the owner decides.
+- Have the people who draw this water agreed a limit, and kept to it? (It can’t work without this. Our planning question.) If there’s a problem: Start with the agreement. It costs little, and it still works if the pump never comes.
+- Does the extra crop have a buyer, at a price that covers its costs? (It can’t work without this. Our planning question.) If there’s a problem: Without a buyer, more water means more work and more risk.
+- Who mends it, how far away are the parts, and who pays? (It can’t work without this. Our planning question.) If there’s a problem: A broken pump in April can cost a crop. Settle this before it’s ordered.
+- Will the diesel pump stop, or run as well? (Worth knowing. Our planning question.) If there’s a problem: Two pumps can draw more than one did. Count both.
+- After two poor monsoons, would this well still have water, and who goes without first? (Asked for a second dry year. Our planning question.) If there’s a problem: Agree now what is watered last, and which well is kept for drinking.
+
+### Before a list is made: who is missing?
+
+- Agree what counts, in the open: Ask people here what makes a hard season harder. Write the reasons down before any name is, and check them against the scheme’s own rules.
+- Go to the far hamlet: Ask there, at an hour people are home. Go back for those who were away for work, ill, or looking after someone.
+- Make it easy to take part: A place everyone can reach, the language people speak at home, a sign language interpreter if someone uses one, large print, and care for children.
+- Look for who isn’t in the room: Families without land, women who head a home, herders, people who gather in the forest, people with disabilities, older people living alone, people who came for work.
+- Accept other papers: Ask the competent office which documents can stand in for a missing land record or card, and get its answer in writing. Nobody loses a place for a missing paper before that’s known.
+- Say who has an interest: Anyone who decides and could also gain says so aloud, and steps back from that decision.
+- Write down each reason: One reason for each decision, in words the person can understand.
+- Leave time to disagree: Read it back before it’s final. Say who hears a complaint, how to make one in private, and by when it’s answered. That person isn’t on the committee.
+
+It doesn’t decide who receives anything. That stays with the village assembly, the office or the court that has the power to. Don’t put a list of names on a wall, a phone group or a website.
+
+### Other things people try
+
+- Protecting a livelihood right now: What will be sold or borrowed against this month if nothing changes? Start small: ask what the family would keep if it could, and what that would take.
+- Changing the crop when rain is late: Is the right seed within reach in the week it’s needed? Start small: agree a date to decide on sowing again, and keep some seed back.
+- Keeping moisture in the soil: Is the straw needed for animals? Start small: try it on a corner of one field.
+- Restoring a water source: Is it storage that’s missing, or a way to reach the water? Start small: mend the pipe, the path or the turns.
+- Sharing water that’s there: Who got water last in the last dry year? Start small: write down the turns and who may change them.
+- Care for animals: Can someone qualified reach the furthest hamlet in the hottest month? Start small: find a shaded place with water where animals already pass.
+- Storing and moving feed: When everyone is short at once, where would it come from? Start small: cover the straw that’s already here.
+- Food at home: Which foods go first, and who could say so in private? Start small: check whether rations and school meals still arrive in the dry months.
+- Income from the forest: Who holds the right to gather and sell, and when are they paid? Start small: write down each day’s bundles, with a copy for the gatherer.
+- Women’s enterprises: Has anyone outside the project paid for it? Start small: sell one batch.
+- Insurance, savings and loans: What has to happen before money is paid, and how long did it take last time? Start small: ask three people who claimed what they received and when.
+- Storing and selling produce: Does it spoil before it’s sold, or does the price fall when everyone sells? Start small: try one cool, shaded store near the field.
+- Looking after what was built: Who did last year’s repair, and were they paid? Start small: agree one name, one number and one yearly amount.
+- Going away for work, and coming back: If someone leaves for work, do food, schooling and care go with them? Start small: ask the school and the ration shop what a child or a card needs to be served elsewhere.
+
+### What studies and records say
+
+- An official audit of a state water-storage programme found that in 83 of 120 villages the storage created was less than the village plan said it needed. Seventeen of the 83 still used water tankers. About: Maharashtra, 120 villages. Limit: It covers many kinds of structure in one programme, not one tank. (Comptroller and Auditor General of India, 2020: https://cag.gov.in/uploads/download_audit_report/2020/Chapter_2_Audit_of_Transactions_of_Report_No_3_of_2020_General_and_Social_Sector_and_PSUs_Government_of_Maharashtra-05f91810d31c7b8.67756093.pdf)
+- The same audit found no village collecting the planned fee for repairs. Silt and overgrowth stood in 208 of the 440 small dams looked at. About: Maharashtra, 120 villages. Limit: It records what was seen on inspection. It doesn’t say why the fee was not collected. (Comptroller and Auditor General of India, 2020: https://cag.gov.in/uploads/download_audit_report/2020/Chapter_2_Audit_of_Transactions_of_Report_No_3_of_2020_General_and_Social_Sector_and_PSUs_Government_of_Maharashtra-05f91810d31c7b8.67756093.pdf)
+- Where tanks filled less, silted up and lost ground to encroachment, small farmers met the most difficulty, because pumping groundwater instead costs more than they can pay. About: Andhra Pradesh. Limit: One state. The study compares two kinds of tank, not repaired with unrepaired ones. (Current Science, 2024: https://doi.org/10.18520/cs/v126/i1/45-53)
+- A study of old channel-and-tank systems asks whether they are always fair. It listened to the communities who did the building and upkeep. About: South Bihar. Limit: Interviews and oral history in one region. (Heliyon, 2025: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11760314/fullTextXML)
+- In one watershed, ponds meant to catch rain came to be filled from wells instead, and water that many shared moved into a few hands. About: Semi-arid Maharashtra. Limit: A preprint about private farm ponds, not a shared tank. (Research Square, 2024: https://www.researchsquare.com/article/rs-3933040/latest.pdf)
+- Drinking-water points were more often working where a committee met often, collected fees, had savings and could name someone for repairs. About: Nine countries in Africa and South Asia. Limit: Taps and handpumps, not tanks. An association, not proof of cause. (Water Resources Research (abstract, Crossref), 2024: https://api.crossref.org/works/10.1029/2023wr034679)
+- In drought-affected villages, caste and gender shaped who took part in decisions and who received the benefits of watershed work. About: Bundelkhand, central India. Limit: Read as an abstract, from one region. (International Journal of Water Governance (abstract, Crossref), 2024: https://api.crossref.org/works/10.59490/ijwg.11.2024.6693)
+- In one Maharashtra village, an evaluation after watershed work reports better water supply and less seasonal migration. About: Shekta, Ahmednagar district, Maharashtra. Limit: One watershed, visited after the work. Other changes in those years may have played a part. (ICRISAT, 2008: http://oar.icrisat.org/2357/1/442_2008_GTAE49_imp_of_ws_dev_maha.pdf)
+- One national repair scheme pays only for water bodies that are publicly or community owned. About: India, one national scheme. Limit: A condition of that scheme in its 2022 guidelines. Other money has other rules. (Department of Water Resources, Government of India, 2022: https://wrd.nagaland.gov.in/wp-content/uploads/2023/04/RRR_PMKSY_Guidelines_2022.pdf)
+- Its guidelines ask what reduced the tank’s use in the first place: too little water arriving, a tank that no longer fills, or silt. About: India, one national scheme. Limit: A list for a project report, not a diagnosis. (Department of Water Resources, Government of India, 2022: https://wrd.nagaland.gov.in/wp-content/uploads/2023/04/RRR_PMKSY_Guidelines_2022.pdf)
+- Women dairy farmers set up four community fodder banks on common and waste land and produced about 670 quintals of fodder. About: Kangra, Himachal Pradesh. Limit: One year, in a hill district with better rain than most of Maharashtra. It doesn’t show whether the banks lasted, or how they fared in drought. (Indian Journal of Animal Sciences (abstract), 2022: https://epubs.icar.org.in/index.php/IJAnS/article/view/124197)
+- The same authors say fodder banks are often recommended in India and seldom set up. About: India. Limit: The authors’ reading, not a count. (Indian Journal of Animal Sciences (abstract), 2022: https://epubs.icar.org.in/index.php/IJAnS/article/view/124197)
+- In a survey of people using drought fodder camps, none were landless. The largest group farmed medium-sized holdings. About: Georai, Beed district, Maharashtra. Limit: One taluka, and people already in the camps. It can’t say why landless families were not there. (International Journal of Chemical Studies, 2019: https://www.chemijournal.com/archives/2019/vol7issue5/PartAL/7-5-361-954.pdf)
+- In a model of herding households, buying in fodder only in disaster years helped. Doing it in ordinary years too left households more exposed. About: Inner Mongolia, a computer model. Limit: A model of pastoral grassland. It raises a question for India and answers none. (Ecology and Society, 2021: https://www.ecologyandsociety.org/vol26/iss1/art27/ES-2020-12245.pdf)
+- Hay lost more of its feed value in store when it lay in the open than when it was kept under shade. About: Holetta, Ethiopia. Limit: One cool highland site. Local loss needs its own record. (African Journal of Agricultural Research, 2014: https://academicjournals.org/journal/AJAR/article-full-text-pdf/C1E750B48170.pdf)
+- In the 2015-16 drought the state stopped fodder moving between districts and out of the state, and prices rose. About: Maharashtra, 2016. Limit: A news report of one season. Whether such an order applies now is a question for the district office. (Down To Earth, 2016: https://www.downtoearth.org.in/amp/story/agriculture/drought-of-fodder-52671)
+- Eighty members of forest-produce enterprises reported yearly income rising from about ₹31,700 to ₹59,900 after joining. About: Alluri Sitarama Raju district, Andhra Pradesh. Limit: Members’ own before-and-after figures, with no allowance for rising prices or for who chose to join. (International Journal of Bio-resource and Stress Management, 2026: https://ojs.pphouse.org/index.php/IJBSM/article/download/6826/3845)
+- In twelve similar clusters, women gained confidence and some income, but the gains were uneven. Machines did not match the work and support faded after training. About: Bodoland, Assam. Limit: Mainly interviews, read as an abstract. (Journal of Commerce and Public Policy (abstract, Crossref), 2026: https://api.crossref.org/works/10.35782/jcpp.2026.3.02)
+- Among producer companies ten years old or more, over 46% had been struck off the company register. About: India, company records to 2019. Limit: Few companies are that old. Being struck off can mean closure or missed paperwork. (Review of Agrarian Studies, 2019: https://ageconsearch.umn.edu/record/308310/files/Farmer-Producer_Companies.pdf)
+- In case studies of producer companies, few members sold through the company, and small memberships left it short of working capital. A public supermarket link made a large difference to some. About: West Bengal. Limit: Case studies, read as an abstract. (Annals of Public and Cooperative Economics (abstract, Crossref), 2023: https://api.crossref.org/works/10.1111/apce.12436)
+- Fifty women trained on solar-electric fish dryers were estimated to earn about ₹21,100 a year per household from it. About: Coastal Tamil Nadu and Puducherry. Limit: An estimate for trained women with a farm centre’s sales counter nearby. (Fishery Technology, 2025: https://epubs.icar.org.in/index.php/FT/article/download/145308/61637)
+- One national scheme doesn’t pay for new solar pumps where groundwater is officially over-drawn. There it covers only the replacement of existing pumps, with water-saving irrigation. About: India, one national scheme. Limit: A condition of that scheme as described in 2022. State rules on wells are separate. (Press Information Bureau, Government of India, 2022: https://pib.gov.in/PressReleasePage.aspx?PRID=1843536)
+- Farmers with solar pumps in Nepal often kept their old pumps and ran them more hours in all, and richer households were likelier to own one. About: Nepal’s southern plains. Limit: A place where groundwater is less scarce than in much of Maharashtra. A survey at one time, read as an abstract. (Environmental Research Letters (abstract, OpenAlex), 2024: https://api.openalex.org/works/doi:10.1088/1748-9326/ad5f46)
+- Where farmers could sell power to the grid, water use fell in one Gujarat district and showed no clear change in another, where water was already the limit. About: Gujarat, two districts. Limit: About 220 to 240 farmers over two seasons. The authors call the effect highly dependent on place. (Energy Nexus (abstract, OpenAlex), 2026: https://api.openalex.org/works/doi:10.1016/j.nexus.2026.100746)
+- Some sharecroppers had better access to water. Others had to wait for the pump’s owner to run it, and none in the sample had joined training or a user group. About: Nepal. Limit: Interviews in a few places in Nepal. (Frontiers in Sustainable Food Systems, 2023: https://www.frontiersin.org/articles/10.3389/fsufs.2023.1143546/full)
+- In a survey of 240 farmers, those with solar pumps named weak support after installation as a problem. About: Haryana and Rajasthan. Limit: Farmers’ own accounts in two states. (Asian Journal of Agricultural Extension, Economics and Sociology, 2025: https://journalajaees.com/index.php/AJAEES/article/download/2793/5824)
+- The 2025 national assessment puts Maharashtra’s yearly groundwater use at 51.79% of what can be drawn. About: Maharashtra, 2025 assessment. Limit: A state average. It can’t say whether one well, village or taluka has water to spare. (Press Information Bureau, Government of India, 2025: https://pib.gov.in/PressReleasePage.aspx?PRID=2206073)
+- A few years after a well-known project in which farmers measured and shared groundwater, many of its groups were found in disarray. Those with continuing support did better. About: Andhra Pradesh. Limit: A short field note, not peer reviewed. (IWMI-Tata Water Policy Program, Highlight 37, 2012: https://cgspace.cgiar.org/server/api/core/bitstreams/03e61765-2cdd-4157-b5f6-687cea600308/content)
+- Across many trials, mulch raised maize and wheat yields on average. The authors note that single studies had reached contradictory results. About: Many countries, maize and wheat. Limit: Trials, mostly outside India. Straw used as mulch is straw not fed to animals. (Scientific Reports, 2015: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4653642/fullTextXML)
+- Over five years of trials, answering a dry spell as it came (resowing, thinning, tilling between rows) gave 45.6% more grain on average than doing nothing extra. About: Kovilpatti, Tamil Nadu. Limit: Research and farmers’ fields in one district, with technical support close by. (Plant Science Today, 2026: https://horizonepublishing.com/journals/index.php/PST/article/download/11049/12808)
+- Community seed banks can work, and their own case studies say success isn’t easy: it takes time, technical help and a sound business plan. About: India, Nepal, Uganda and Zimbabwe. Limit: Case studies chosen by the authors. (Bioversity International and CGIAR, 2020: https://cgspace.cgiar.org/server/api/core/bitstreams/42db11a2-f4fd-4c93-99fd-de372a2acefe/content)
+- In homes that took part in public works, fewer babies were underweight or wasted. Low wages and late payment held back the benefit, and stunting was no different. About: Dungarpur, Rajasthan. Limit: One survey at one time. Families who take part may differ in other ways. (PLOS ONE, 2013: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3783470/fullTextXML)
+- Farmers interviewed in drought-prone Marathwada were unhappy with how crop losses were assessed and with claims that came late. About: Marathwada, Maharashtra. Limit: A field study read as an abstract. Rules have changed since. (International Food Policy Research Institute (abstract, OpenAlex), 2021: https://api.openalex.org/works/doi:10.2499/p15738coll2.134336)
+
+### What this can’t tell you
+
+- It can’t see your village. It only puts what you know in an order that shows what’s missing.
+- Studies here come from other places. A result in Gujarat or Ethiopia is a question to ask here, not an answer.
+- Nobody has tried this page in a real village meeting yet.
+- It gives no engineering design, feeding advice or view on a loan. Those belong with an engineer, a veterinary officer and an adviser the group trusts.
 
 
 
@@ -14417,13 +14559,13 @@ Read on: [Where will the water and shade come from?](https://beattheheat.asia/ci
 - [Use APIs](https://core-stack.org/use-apis/): Report or briefing, CoRE Stack, 2026
 - [Validating impact: field observations from waterbody rejuvenation in Madhya Pradesh](https://core-stack.org/validating-impact-field-observations-from-waterbody-rejuvenation-in-madhya-pradesh/): Report or briefing, CoRE Stack, 2026
 - [A micro-watershed registry for India](https://core-stack.org/a-micro-watershed-registry-for-india/): Report or briefing, CoRE Stack, 2025
-- [Report on Dynamic Ground Water Resources of Maharashtra, 2024](https://gsda.maharashtra.gov.in/wp-content/uploads/2025/11/Maharashtra-GWRE-2024.pdf): Report or briefing, Groundwater Surveys and Development Agency and Central Ground Water Board, 2025
+- [Dynamic Ground Water Resources Assessment of India, 2025 (release 2206073)](https://pib.gov.in/PressReleasePage.aspx?PRID=2206073): Report or briefing, Press Information Bureau, Government of India, 2025
 - [Scalable monitoring of tree canopy density and height in India at high spatial resolutions](https://core-stack.org/scalable-monitoring-of-tree-canopy-density-and-height-in-india-at-high-spatial-resolutions/): Report or briefing, CoRE Stack, 2025
 - [The Moneylender as Middleman](https://www.vaishnavisurendra.com/pdf/Surendra_ML.pdf): Study, Working paper, 2025
 
 ### Act
 
-Read on: [What is changing for you?](https://beattheheat.asia/what-is-changing/)
+Read on: [Will it work here?](https://beattheheat.asia/plan/will-it-work-here/), [What is changing for you?](https://beattheheat.asia/what-is-changing/)
 
 - [1990 Suwa Seriya](https://www.1990.lk/): Report or briefing, 1990 Suwa Seriya Foundation, Sri Lanka, 2026
 - [Climate change, heat and health (fact sheet)](https://www.who.int/news-room/fact-sheets/detail/climate-change-heat-and-health): Policy, plan or guidance, World Health Organization, 2026
@@ -14438,7 +14580,11 @@ Read on: [What is changing for you?](https://beattheheat.asia/what-is-changing/)
 - [Losing Sleep, Gaining Weight? Young Bangladeshi Adults' Perceptions of Sleep, Eating and Body Weight: A Qualitative Study](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13674411/fullTextXML): Report or briefing, Health Expectations, 2026
 - [New study sheds light on indoor night-time heat retention in Indian homes](https://www.downtoearth.org.in/climate-change/new-study-sheds-light-on-indoor-nighttime-heat-retention-in-indian-homes): News or commentary, Down To Earth, 2026
 - [No escaping the heat: Health and economic impacts of heat stress on informal workers in urban Bangladesh](https://www.iied.org/sites/default/files/pdfs/2026-08/22755iied.pdf): Report or briefing, IIED, 2026
+- [Real-time contingency measures for coping with agricultural drought in semi-arid vertisols of southern Tamil Nadu, India](https://horizonepublishing.com/journals/index.php/PST/article/download/11049/12808): Report or briefing, Plant Science Today, 2026
 - [Sociocultural and indigenous practices of rural India in adapting to heat stress: an exploratory descriptive qualitative study](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13329950/fullTextXML): Report or briefing, International Health (Oxford University Press), 2026
+- [Van Dhan Vikas Kendras (VDVKs) on Tribal Women Entrepreneurship and Empowerment in Alluri Sita Rama Raju District of Andhra Pradesh](https://ojs.pphouse.org/index.php/IJBSM/article/download/6826/3845): Study, International Journal of Bio-resource and Stress Management, 2026
+- [Comparative Analysis of Constraints Faced by Solar Water Pump Adopters and Non Adopters in Haryana and Rajasthan, India](https://journalajaees.com/index.php/AJAEES/article/download/2793/5824): Study, Asian Journal of Agricultural Extension, Economics and Sociology, 2025
+- [Empowering Women through CIFT Solar-Electric Backup Fish Dryers](https://epubs.icar.org.in/index.php/FT/article/download/145308/61637): Report or briefing, Fishery Technology, 2025
 - [Is cold storage a viable climate adaptation strategy for produce vendors in India?](https://aae.wisc.edu/2025/11/21/is-cold-storage-a-viable-climate-adaptation-strategy-for-produce-vendors-in-india/): Policy, plan or guidance, University of Wisconsin-Madison, 2025
 - [Threshold effects of extreme heat on schooling and child labor in rural Bangladesh](https://cgspace.cgiar.org/server/api/core/items/6a2cb051-0fca-4a3c-ad1f-105612d893ec): Report or briefing, CGIAR, 2025
 

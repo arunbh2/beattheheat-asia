@@ -62,7 +62,7 @@ Defence ministries, treasuries, central banks and investors each read heat throu
 - [CitiesHeat, plans and cycles in 25 citiesOn the path for: Funders, City teams](https://beattheheat.asia/cities/)
 - [When the rains fail New since the November 2026 editionWhat changed first: the rain, the water, the crops, or what a family could afford](https://beattheheat.asia/when-the-rains-fail/)
 - [How a household makes a living New since the November 2026 editionWhen one source of income fails, what else can the family rely on? A seasonal calendar to talk through](https://beattheheat.asia/when-the-rains-fail/making-a-living/)
-- [Maharashtra: what can we establish about a place? New since the November 2026 editionDrought orders, groundwater and local rule for each taluka we read about, with what each record leaves out](https://beattheheat.asia/when-the-rains-fail/maharashtra/)
+- [Maharashtra: what can we establish about a place? New since the November 2026 editionDrought orders and local rule for each taluka we read about, with what each record leaves out](https://beattheheat.asia/when-the-rains-fail/maharashtra/)
 - [Where will the water and shade come from? New since the November 2026 editionPlan a visit about water or shade, and leave with a one-page field brief](https://beattheheat.asia/cities/land-water-and-heat/)
 - [The wet-bulb wall New since the November 2026 editionHow heat and humidity together limit the body’s ability to cool, with 25 cities’ latest weather](https://beattheheat.asia/wet-bulb-wall/)
 - [Heat futures: 2035–2050 New since the November 2026 editionProjected hot days and nights near 25 cities, beside who could be protected](https://beattheheat.asia/heat-futures/)

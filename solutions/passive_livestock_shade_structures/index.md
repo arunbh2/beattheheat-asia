@@ -110,6 +110,8 @@ Related practical actions: [Outdoor and hot workplaces](https://beattheheat.asia
 
 ## Where to go next
 
+- Is feed running out as well as shade?[Ask whether it would work here](https://beattheheat.asia/plan/will-it-work-here/)
+
 Terms used for this record in the Heat Taxonomy: [Workplace](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000032/) (a setting the record names as possible). A term says what a record describes; it does not report delivery, use or results.
 
 ---

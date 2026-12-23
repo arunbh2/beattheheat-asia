@@ -129,12 +129,14 @@ Study and school
 
 Collecting water
 
-**What is different about collecting water?** The trip is longer · The wait is longer · Water comes at different hours · There is less of it · It takes about the same time as before · I don’t know
+**What is different about collecting water?** The trip is longer · The wait is longer · Water comes at different hours · There is less of it · We can’t use the nearest source · It takes about the same time as before · I don’t know
 
 **Which water are you thinking about?** Water for the home · Water at a school or clinic · Water for a farm or animals · I don’t know
 
 - Collecting water and doing homework may now fall in the same hours. Keep in mind: it may also be something else. The journey, other work at home or the study place may matter more.
 **On two school days, when is water collected and when does homework start?** Who could answer: the people at home who collect water.
+- Water may be there, but something may stop people using it: a lock, a fee, a broken path, the hours or who is allowed. Keep in mind: it may also be something else. The source may be dry or broken.
+**Who can use the nearest source, at what hours, and what stops the others?** Who could answer: the people who collect water, and whoever looks after the source.
 
 **How long does one trip for water take, from leaving to coming back?**
 
@@ -176,7 +178,7 @@ Crops
 
 Animals
 
-**What have you seen?** Less milk · Eating less · An animal looks weak or ill · Feed is scarce or costs more · I don’t know
+**What have you seen?** Less milk · Eating less · An animal looks weak or ill · Feed is scarce or costs more · Some were sold · I don’t know
 
 **When is it worse?** In hot or humid weeks · After the feed changed · When there is less to drink · About the same all year · I don’t know
 
@@ -188,6 +190,8 @@ Animals
 **Is it one animal or all of them, and when did it start?** Who could answer: a vet or animal health worker.
 - Less water in the well may mean the animals drink less. Keep in mind: it may also be something else. The well and the animals may be two separate things.
 **On days when the well is low, do the animals drink less?** Who could answer: whoever waters the animals.
+- Feed, water or cash running short may be why animals were sold. Keep in mind: it may also be something else. The sale may have been planned, for a festival, a fee or a good price.
+**Was the sale planned before the season began, and what was the money for?** Who could answer: whoever decided to sell, and whoever looked after the animals.
 
 **Is it one animal or all of them?**
 
@@ -280,6 +284,28 @@ I’m not sure
 **For that one cost, what did you pay before, what do you pay now, and did you buy the same amount?** Who could answer: you, and whoever does the paying.
 
 **Tomorrow, which one moment is harder than it used to be?**
+
+Explore a difficult season
+
+For after a dry season, or during one. Start with the one thing the person noticed. Ask two questions at most before you say it back, and leave the rest.
+
+“Compared with an ordinary year, what’s different? What did you try, and did it help?”
+
+- **Water.** Who collects it now, and how long does it take?
+- **Crops.** What did you sow, and what did you decide not to?
+- **Animals and feed.** How is feed found now? If an animal was sold, was that planned?
+- **Work.** How many days of work were there, and who set the pay?
+- **Money owed.** Is anything due soon that worries you? No amounts needed.
+- **Food.** Has anyone started eating less, or later?
+- **Health.** Did anyone put off seeing a health worker?
+- **School and learning.** Has anything changed about school? What do the children say it is?
+- **Going away for work.** Did anyone leave, or not leave as they usually do?
+- **Care.** Who has less time or rest than before?
+- **Things that earn a living.** Was anything sold, pawned or left unrepaired?
+
+“What became harder because of what you tried? Whose worry comes first?”
+
+The answer may have nothing to do with drought or heat. A bus, a buyer, a wedding or a locked gate can explain it just as well.
 
 [Print the conversation guide](https://beattheheat.asia/print/what-is-changing-conversation-guide/)
 

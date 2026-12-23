@@ -15,7 +15,8 @@
 //   OPTIONS   things to try or raise. k: try | other | together; needs: what it takes; burden: who may carry more;
 //             links: explanations it rests on (it goes when they go); c: concerns, for people who know what they need
 "use strict";
-const VERSION = "1.0.0";
+// Two dry-season branches came later with "Will it work here?" and go with its switch; without them this is 1.0.0, word for word
+const DRY = require("./nav-data.js").on("will-it-work-here"), VERSION = DRY ? "1.1.0" : "1.0.0";
 const DK = ["dk", "I don’t know"];
 const Q = {
   "study-hard": { q: "What is hardest at the moment?", o: [["time", "Finding the time", "Finding time to study is hard."], ["room", "Having a place to study", "Having a place to study is hard."], ["getting", "Getting to school", "Getting to school is hard."], ["focus", "Concentrating", "Concentrating is hard."], DK] },
@@ -170,4 +171,16 @@ const OPTIONS = [
 // an answer that already says something is out of reach, so it isn't asked twice
 const IMPLIES = { "sleep-block=cuts": "power", "sleep-block=bill": "money", "sleep-block=owner": "building", "sleep-block=safe": "safe", "food-change=cuts": "power", "work-who=boss": "hours" };
 const NEEDS = { money: "spending money", time: "extra time", water: "water", power: "reliable electricity", building: "changing the building", hours: "changing your hours", reach: "travel, a phone or forms", safe: "opening the room at night to be safe" };
-module.exports = { VERSION, Q, CONCERNS, LINKS, APART, OPTIONS, IMPLIES, NEEDS };
+if (DRY) {
+  Q["animals-seen"].o.splice(-1, 0, ["sold", "Some were sold", "Some animals were sold."]);
+  Q["water-change"].o.splice(-2, 0, ["shut", "We can’t use the nearest source", "The nearest water source can’t be used."]);
+  LINKS.push(
+    { id: "feed-sale", when: { all: ["c:animals", "animals-seen=sold"] }, might: "Feed, water or cash running short may be why animals were sold.", alt: "The sale may have been planned, for a festival, a fee or a good price.", fit: "The family had meant to sell at that time anyway.", check: ["Was the sale planned before the season began, and what was the money for?", "Whoever decided to sell, and whoever looked after the animals"], ev: [], gap: true },
+    { id: "reach-water", when: { all: ["c:water", "water-change=shut"] }, might: "Water may be there, but something may stop people using it: a lock, a fee, a broken path, the hours or who is allowed.", alt: "The source may be dry or broken.", fit: "Everyone at home can use it at any hour.", check: ["Who can use the nearest source, at what hours, and what stops the others?", "The people who collect water, and whoever looks after the source"], ev: [], gap: true });
+  OPTIONS.push(
+    O("sale-why", "try", "Ask what the sale was for before calling it a loss.", "The people at home", { links: ["feed-sale"] }),
+    O("feed-left", "try", "Count how many weeks of feed are left, and who brings it.", "Whoever feeds the animals", { needs: ["time"], links: ["feed-sale"], c: ["animals"] }),
+    O("source-rules", "other", "Ask who may use the nearest source and when, and whether that can change.", "Whoever looks after the source, or the village council", { links: ["reach-water"] }),
+    O("source-together", "together", "Raise it with others who can’t use it either, so nobody has to ask alone.", "Neighbours", { burden: "Speaking up can carry a risk. Ask first whether people want to.", links: ["reach-water"] }));
+}
+module.exports = { DRY, VERSION, Q, CONCERNS, LINKS, APART, OPTIONS, IMPLIES, NEEDS };

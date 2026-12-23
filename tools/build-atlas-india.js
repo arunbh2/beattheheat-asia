@@ -284,12 +284,20 @@ function benchHTML() {
   const n = v => (+(+v).toFixed(1) || 0).toFixed(1), ours = s => `${n(s.median)} a year (${n(s.p10)} to ${n(s.p90)})`;
   return `<h3>${esc(T.BENCH.h)}</h3><div class="br-tablewrap" role="region" aria-label="${esc(T.BENCH.h)}" tabindex="0"><table class="br-table"><thead><tr>${T.BENCH.cols.map(c => `<th scope="col">${esc(c)}</th>`).join("")}</tr></thead><tbody>${rows.map(r => `<tr><th scope="row">${esc(r.label)}</th><td>${esc(r.theirs)}</td><td>${esc(ours(B[r.ind][r.win]))}</td></tr>`).join("")}</tbody></table></div><p>${esc(T.BENCH.why)} ${esc(T.BENCH.note)}</p>`;
 }
-function limitsHTML() {
+// the working files behind the atlas, as published with the site: what each holds, its place, years, limits and format
+function filesHTML(all) {
+  if (!all) return "";
+  const F = T.FILES, dir = "/data/atlas-india/", has = f => fs.existsSync(path.join(D, f)), mb = f => { const k = fs.statSync(path.join(D, f)).size / 1024; return k < 1000 ? Math.max(1, Math.round(k)) + " KB" : (k / 1024).toFixed(1) + " MB"; };
+  const names = fs.readdirSync(path.join(D, "geometry")).filter(f => f.endsWith(".json")).map(f => f.slice(0, -5)).sort(), st = k => { const p = path.join(D, "projections", k + ".json"); return fs.existsSync(p) ? JSON.parse(fs.readFileSync(p, "utf8")).name || k : null; };
+  return `<details class="iha-files" id="files"><summary>${esc(F.h)}</summary><p>${esc(F.lede)}</p><ul class="he-list">${F.one.filter(r => has(r[0])).map(([f, h, t]) => `<li><a href="${dir}${f}">${esc(h)}</a> (JSON, ${mb(f)}). ${esc(t)}</li>`).join("")}</ul><h3>${esc(F.stateH)}</h3><ul class="he-list">${F.kinds.map(([, h, t]) => `<li><b>${esc(h)}.</b> ${esc(t)}</li>`).join("")}</ul><ul class="he-list">${names.filter(st).map(k => `<li>${esc(st(k))}: ${F.kinds.filter(r => has(`${r[0]}/${k}.json`)).map(r => `<a href="${dir}${r[0]}/${k}.json" aria-label="${esc(st(k))}, ${esc(r[1].toLowerCase())}">${esc(r[1].toLowerCase())}</a>`).join(" · ")}</li>`).join("")}</ul><p>${esc(F.rights)}</p></details>`;
+}
+function limitsHTML(all) {
   const cr = T.gate([T.CREDIT]).shown, studies = T.gate(T.STUDIES).shown;
   return `<section class="br-s" id="method"><h2>How the figures were made</h2>
       <ol class="iha-method">${T.METHOD.map(([h, t]) => `<li><b>${esc(h)}.</b> ${esc(t)}</li>`).join("")}</ol>
       ${cr.length ? `<div class="cs-note cs-note--example"><p class="cs-note__label">Inspiration and benchmark</p><p>${esc(cr[0].text)} ${ext(T.src(cr[0].id).url, "Telangana Climate Atlas")}</p>${benchHTML()}</div>` : ""}
-      ${studies.length ? `<h3>Published studies the trends are read beside</h3><ul class="he-list">${studies.map(s => `<li>${esc(s.text)} ${ext(T.src(s.id).url, "Read the study")}</li>`).join("")}</ul>` : ""}</section>
+      ${studies.length ? `<h3>Published studies the trends are read beside</h3><ul class="he-list">${studies.map(s => `<li>${esc(s.text)} ${ext(T.src(s.id).url, "Read the study")}</li>`).join("")}</ul>` : ""}
+      ${filesHTML(all)}</section>
     <section class="br-s" id="limits"><h2>Limits</h2><ul>${T.LIMITS.map(t => `<li>${esc(t)}</li>`).join("")}</ul>
       <p class="sol-note">${esc(T.INDICATIVE)} ${esc(T.LINE_NOTE)}</p></section>`;
 }
@@ -346,7 +354,7 @@ function page({ page, write }) {
       <ul class="he-list">${OBS_IND.map(i => `<li><b>${esc(T.IND[i].label)}</b>: passed in ${passCount(i)} of ${L.states.length} states and union territories.</li>`).join("")}</ul>
       <p class="sol-note">The scores for each state are on its page, under "The check".</p></section>
     <section class="br-s" id="open-question"><h2>An open question</h2><p class="br-lede">${esc(Q.q)}</p><p class="sol-note">On the <a href="/evidence-map/#${esc(Q.id)}">learning agenda</a>: ${esc(Q.have)}</p></section>
-    ${limitsHTML()}
+    ${limitsHTML(true)}
     ${sourcesHTML(L)}
   </article>`;
   write(T.SLUG, page(T.SLUG, T.TITLE, T.DESC, nat, HEAD));

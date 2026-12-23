@@ -14,6 +14,8 @@
 | Evidence lines and emergency numbers | `research/2026-12/what-is-changing/claims.js`, batch `2026-12-what-is-changing`, shown only when `found()` confirms every word |
 | Switch | `data/site/what-is-changing.json`, read by `tools/nav-data.js` |
 
+**Version 1.1.0 (Release B).** Two dry-season branches (animals sold; the nearest water source out of reach) and the read-aloud questions at `#season` belong to the `will-it-work-here` switch. With that off, the rules are 1.0.0 again.
+
 ## Rules that hold it together
 
 - One state, one `view()`. The screen, the text read aloud, the sheet, the copied text and the links all come from the same call, so a correction reaches all of them at once.
