@@ -1,0 +1,267 @@
+{
+ "version": 1,
+ "_what": "The two checks for each Indian city: does the Explorer list the place (with the provider's exact labels), and what record joins a water source to the city. `census2011` is the district's code in the 2011 Census. A place missing here has not been assessed. Candidates have no Common Shade page and get no route.",
+ "places": [
+  {
+   "id": "akola",
+   "name": "Akola",
+   "country": "India",
+   "state": "Maharashtra",
+   "body": "Akola Municipal Corporation",
+   "district": "Akola",
+   "census2011": 501,
+   "explorer": {
+    "listed": false,
+    "tested": "2026-12-23",
+    "note": "Akola district is not in the Explorer’s list. Nearby districts are, but a neighbour’s figures do not describe Akola."
+   },
+   "supply": [
+    "ako-news",
+    "ako-news-hi"
+   ],
+   "unknown": "No utility or municipal document naming Akola’s source was found in the sources read. What is shown comes from news reports.",
+   "journey": "market-water"
+  },
+  {
+   "id": "nanded",
+   "name": "Nanded",
+   "country": "India",
+   "state": "Maharashtra",
+   "body": "Nanded-Waghala City Municipal Corporation",
+   "district": "Nanded",
+   "census2011": 511,
+   "explorer": {
+    "state": "Maharashtra",
+    "district": "Nanded",
+    "tehsils": [
+     "Nanded"
+    ],
+    "listed": true,
+    "data": true,
+    "tested": "2026-12-23",
+    "units": "53 micro-watersheds"
+   },
+   "supply": [
+    "nan-source",
+    "nan-back",
+    "nan-news"
+   ],
+   "unknown": "The city’s municipal area and Nanded tehsil are different areas. A figure for the tehsil does not describe the city.",
+   "journey": "waiting-shade"
+  },
+  {
+   "id": "jalgaon",
+   "name": "Jalgaon",
+   "country": "India",
+   "state": "Maharashtra",
+   "body": "Jalgaon City Municipal Corporation",
+   "district": "Jalgaon",
+   "census2011": 499,
+   "explorer": {
+    "state": "Maharashtra",
+    "district": "Jalgaon",
+    "tehsils": [
+     "Jalgaon"
+    ],
+    "listed": true,
+    "data": true,
+    "tested": "2026-12-23",
+    "units": "109 micro-watersheds and 79 villages"
+   },
+   "supply": [
+    "jal-source",
+    "jal-cover",
+    "jal-nrw"
+   ],
+   "unknown": "No record read says which ponds or tanks, if any, serve a given tap, market or clinic.",
+   "journey": "water-service"
+  },
+  {
+   "id": "ahmedabad",
+   "name": "Ahmedabad",
+   "country": "India",
+   "state": "Gujarat",
+   "body": "Ahmedabad Municipal Corporation",
+   "district": "Ahmedabad",
+   "explorer": {
+    "state": "Gujarat",
+    "district": "Ahmadabad",
+    "tehsils": [
+     "Ahmadabad"
+    ],
+    "listed": true,
+    "data": true,
+    "tested": "2026-12-23"
+   },
+   "supply": [],
+   "unknown": "",
+   "journey": "market-water"
+  },
+  {
+   "id": "bengaluru",
+   "name": "Bengaluru",
+   "country": "India",
+   "state": "Karnataka",
+   "body": "Greater Bengaluru Authority",
+   "district": "Bengaluru Urban",
+   "explorer": {
+    "state": "Karnataka",
+    "district": "Bengaluru Urban",
+    "tehsils": [
+     "Anekal",
+     "Bengaluru South",
+     "Bengaluru Urban"
+    ],
+    "listed": true,
+    "data": true,
+    "tested": "2026-12-23",
+    "note": "Figures were loaded for Bengaluru South only."
+   },
+   "supply": [],
+   "unknown": "",
+   "journey": "market-water"
+  },
+  {
+   "id": "bhubaneswar",
+   "name": "Bhubaneswar",
+   "country": "India",
+   "state": "Odisha",
+   "body": "Bhubaneswar Municipal Corporation",
+   "district": "Khordha",
+   "explorer": {
+    "listed": false,
+    "tested": "2026-12-23",
+    "note": "Khordha district is not in the Explorer’s list."
+   },
+   "supply": [],
+   "unknown": "",
+   "journey": "market-water"
+  },
+  {
+   "id": "chennai",
+   "name": "Chennai",
+   "country": "India",
+   "state": "Tamil Nadu",
+   "body": "Greater Chennai Corporation",
+   "district": "Chennai",
+   "explorer": {
+    "listed": false,
+    "tested": "2026-12-23",
+    "note": "Chennai is not in the Explorer’s list."
+   },
+   "supply": [],
+   "unknown": "",
+   "journey": "market-water"
+  },
+  {
+   "id": "delhi",
+   "name": "Delhi",
+   "country": "India",
+   "state": "Delhi",
+   "body": "Municipal Corporation of Delhi",
+   "district": "Several",
+   "explorer": {
+    "state": "Delhi",
+    "district": "South",
+    "tehsils": [
+     "Mehrauli"
+    ],
+    "listed": true,
+    "data": true,
+    "tested": "2026-12-23",
+    "partial": true,
+    "note": "The list holds one part of the city, Mehrauli. It does not describe Delhi."
+   },
+   "supply": [],
+   "unknown": "",
+   "journey": "market-water"
+  },
+  {
+   "id": "hyderabad",
+   "name": "Hyderabad",
+   "country": "India",
+   "state": "Telangana",
+   "body": "Greater Hyderabad Municipal Corporation",
+   "district": "Hyderabad",
+   "explorer": {
+    "state": "Telangana",
+    "district": "Hyderabad",
+    "tehsils": [
+     "Hyderabad"
+    ],
+    "listed": true,
+    "data": true,
+    "tested": "2026-12-23"
+   },
+   "supply": [],
+   "unknown": "",
+   "journey": "market-water"
+  },
+  {
+   "id": "kolkata",
+   "name": "Kolkata",
+   "country": "India",
+   "state": "West Bengal",
+   "body": "Kolkata Municipal Corporation",
+   "district": "Kolkata",
+   "explorer": {
+    "listed": false,
+    "tested": "2026-12-23",
+    "note": "Kolkata is not in the Explorer’s list."
+   },
+   "supply": [],
+   "unknown": "",
+   "journey": "market-water"
+  },
+  {
+   "id": "mumbai",
+   "name": "Mumbai",
+   "country": "India",
+   "state": "Maharashtra",
+   "body": "Brihanmumbai Municipal Corporation",
+   "district": "Mumbai and Mumbai Suburban",
+   "explorer": {
+    "listed": false,
+    "tested": "2026-12-23",
+    "note": "Mumbai is not in the Explorer’s list."
+   },
+   "supply": [],
+   "unknown": "",
+   "journey": "market-water"
+  }
+ ],
+ "candidates": [
+  {
+   "name": "Amravati",
+   "country": "India",
+   "state": "Maharashtra",
+   "explorer": {
+    "state": "Maharashtra",
+    "district": "Amaravati",
+    "tehsils": [
+     "Amaravati"
+    ],
+    "listed": true,
+    "data": true,
+    "tested": "2026-12-23"
+   },
+   "why": "No city page on Common Shade yet. News reports name Upper Wardha Dam as the city’s source; no official record was read."
+  },
+  {
+   "name": "Yavatmal",
+   "country": "India",
+   "state": "Maharashtra",
+   "explorer": {
+    "state": "Maharashtra",
+    "district": "Yavatmal",
+    "tehsils": [
+     "Yavatmal"
+    ],
+    "listed": true,
+    "data": true,
+    "tested": "2026-12-23"
+   },
+   "why": "No city page on Common Shade yet. Only news reports about the supply were found."
+  }
+ ]
+}

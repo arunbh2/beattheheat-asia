@@ -126,6 +126,22 @@
  },
  {
   "type": "source",
+  "id": "lw-gee",
+  "title": "CoRE Stack datasets directory (Earth Engine app)",
+  "publisher": "CoRE Stack",
+  "year": 2026,
+  "kind": "Public web application",
+  "tier": 2,
+  "url": "https://ee-corestackdev.projects.earthengine.app/view/core-stack-gee-app",
+  "render": true,
+  "expect": [
+   "CoRE Stack datasets directory",
+   "Reservoir"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
   "id": "lw-registry",
   "title": "A micro-watershed registry for India",
   "publisher": "CoRE Stack",

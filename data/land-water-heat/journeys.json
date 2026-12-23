@@ -1,0 +1,435 @@
+{
+ "version": 1,
+ "_what": "The five questions the guide answers, each with the same five steps. Every local scene is illustrative. A layer is offered only for a place in India; the field steps work anywhere.",
+ "journeys": [
+  {
+   "id": "market-water",
+   "question": "Can this drinking-water point work through the hottest weeks?",
+   "short": "A market water point",
+   "cta": "Plan a market visit",
+   "scene": "A vegetable market, from mid-morning to mid-afternoon in May. The market committee is choosing where a second water point goes.",
+   "start": [
+    "Name the market gate or lane, not a person’s stall.",
+    "Pick the hours when most people trade in the heat.",
+    "Write the decision in one line: a new point, a repair, or longer hours."
+   ],
+   "layers": [
+    "lwl-pond-season",
+    "lwl-reservoir"
+   ],
+   "link": {
+    "ask": "Which source fills this tap or tank?",
+    "who": "The water utility, or the market office that orders refills.",
+    "record": "The refill log or supply schedule for the last hot season.",
+    "list": [
+     "Is it piped, by tanker, or from a borewell?",
+     "On which days and hours does water arrive?",
+     "When did it stop last summer, and for how long?",
+     "When was the water last tested, and who holds the result?"
+    ],
+    "unknown": "We have not established which source supplies this tap."
+   },
+   "walk": {
+    "list": [
+     "Walk from the furthest stall to the water point and note the minutes.",
+     "Note whether the point is open and working at the busiest hour.",
+     "Look for a step, a high tap or a crowd that keeps someone away."
+    ],
+    "ask": [
+     "Who does not use this point, and why?",
+     "Does going for water mean leaving a stall unwatched or losing a sale?",
+     "Is there a fee, a queue, or no cup?"
+    ],
+    "instead": "No visit possible? Ask the market office for the refill log and speak with two vendors at a time that suits them."
+   },
+   "options": [
+    [
+     "Investigate first",
+     "Ask for the refill log before choosing a second site."
+    ],
+    [
+     "Consider a reversible trial",
+     "Run one refilled, shaded point for two weeks and keep a log."
+    ],
+    [
+     "Reconsider the option",
+     "If no one can refill it in May, look at supply hours before new taps."
+    ]
+   ],
+   "measure": {
+    "what": "Share of agreed trading hours with a working point people can reach",
+    "top": "Trading hours when the point was open, had water and had a clear way to it",
+    "bottom": "All agreed trading hours in the same dates",
+    "not": "This does not show the water is safe to drink. That needs a test result."
+   },
+   "cost": "The tank or tap, refills, water testing, repairs, cleaning and someone’s time each day.",
+   "solutions": [
+    {
+     "id": "sx_public_drinking_water_points"
+    },
+    {
+     "id": "passive_public_shade_structures"
+    }
+   ],
+   "next": [
+    [
+     "/market-heat/",
+     "Heat in markets and street vending"
+    ],
+    [
+     "/plan/investment/sectors/water/",
+     "The water workbook"
+    ],
+    [
+     "/fund/heat-finance-lab/cases/market/",
+     "An illustrative market case, with its own invented figures"
+    ]
+   ]
+  },
+  {
+   "id": "waiting-shade",
+   "question": "Where will people have shade while they wait or work?",
+   "short": "Shade at a school or clinic",
+   "cta": "Plan a school or clinic visit",
+   "scene": "A clinic where people queue outside before it opens. The team is comparing a canopy, trees and a change to the token system.",
+   "start": [
+    "Mark the places where people wait, not who they are.",
+    "Pick the hour when the queue is longest.",
+    "Write the decision in one line: a canopy, trees, or a different way to wait."
+   ],
+   "layers": [
+    "lwl-canopy"
+   ],
+   "link": {
+    "ask": "Who controls this ground, and can anything be built or planted on it?",
+    "who": "The school or clinic head, and whoever holds the land record.",
+    "record": "The site plan or land permission, and who waters any plants now.",
+    "list": [
+     "Is there room without blocking a ramp, a gate or an ambulance?",
+     "Is there water for young trees through May?",
+     "Who repairs a torn canopy?",
+     "Could tokens or timed visits shorten the wait instead?"
+    ],
+    "unknown": "We do not yet know who may approve a structure here."
+   },
+   "walk": {
+    "list": [
+     "At the agreed hour, count the waiting places in use, then those in shade.",
+     "Stand in the shade and listen: can you hear a turn being called?",
+     "Look again an hour later. Shade moves."
+    ],
+    "ask": [
+     "Who stays in the sun to keep a place in the queue?",
+     "Can someone using a wheelchair reach the shade?",
+     "Is there somewhere to sit?"
+    ],
+    "instead": "No visit possible? Ask staff to mark the waiting places on a sketch and note the hours. Record no names, and nothing that identifies a child or patient."
+   },
+   "options": [
+    [
+     "Investigate first",
+     "Ask staff to mark where people wait at two different hours."
+    ],
+    [
+     "Consider a reversible trial",
+     "Put up a temporary canopy and a way to hear turns, then count again."
+    ],
+    [
+     "Reconsider the option",
+     "If trees need years and water the site lacks, compare a canopy or shorter waits."
+    ]
+   ],
+   "measure": {
+    "what": "Share of waiting places in use that were shaded at the agreed hour",
+    "top": "Waiting places in use and in shade",
+    "bottom": "All waiting places in use at that hour",
+    "not": "This is a count of shade. It does not show a lower temperature or better health."
+   },
+   "cost": "The canopy or trees, watering, repairs, safety checks and staff time.",
+   "solutions": [
+    {
+     "id": "passive_public_shade_structures"
+    },
+    {
+     "id": "passive_street_trees"
+    }
+   ],
+   "next": [
+    [
+     "/plan/field-check/",
+     "A longer check, with school and clinic pathways"
+    ],
+    [
+     "/plan/investment/sectors/health/",
+     "The health workbook"
+    ],
+    [
+     "/heat-and-disability/",
+     "Disability and extreme heat"
+    ]
+   ]
+  },
+  {
+   "id": "water-service",
+   "question": "Could a pond or catchment matter to this service?",
+   "short": "A pond, tank or reservoir",
+   "cta": "Plan a water visit",
+   "scene": "A ward asks whether desilting a nearby lake would help the taps in summer. No one has yet shown that the lake feeds them.",
+   "start": [
+    "Name the service: a tap, a clinic, a cooling space.",
+    "Name the waterbody people have in mind.",
+    "Write what each is used for today."
+   ],
+   "layers": [
+    "lwl-pond-season",
+    "lwl-reservoir"
+   ],
+   "link": {
+    "ask": "Is this waterbody connected to the service at all?",
+    "who": "The water utility or the engineer who holds the network map.",
+    "record": "A water supply plan naming the intake, the treatment plant and the zones served.",
+    "list": [
+     "If yes: which zones does it serve, and since when?",
+     "If no: what else does it do, such as washing, fishing, grazing or cooling a park?",
+     "If no one can say: write “connection unknown” and stop here until the plan is read."
+    ],
+    "unknown": "Connection unknown. No record has shown that this waterbody feeds the service."
+   },
+   "walk": {
+    "list": [
+     "Look for an intake, pump or channel, and note only what you see.",
+     "Ask when the water was last this low.",
+     "Compare the same month in different years, never May with August."
+    ],
+    "ask": [
+     "Who uses this water now, and in which season?",
+     "Who lives downstream, and what would change for them?",
+     "Who has rights here, and who looks after it?"
+    ],
+    "instead": "No visit possible? Ask the utility for the network map and speak with a group that uses the waterbody."
+   },
+   "options": [
+    [
+     "Investigate first",
+     "Ask the utility which source serves this zone in summer."
+    ],
+    [
+     "Consider a reversible trial",
+     "Log supply hours at the service for one month before any works."
+    ],
+    [
+     "Reconsider the option",
+     "If the waterbody does not feed the service, judge its repair on its own uses."
+    ]
+   ],
+   "measure": {
+    "what": "Share of agreed days when the service had water for its opening hours",
+    "top": "Days with water through the opening hours",
+    "bottom": "All days the service opened in the same dates",
+    "not": "A smaller pond on a map does not show a shortage at a tap, and a fuller one does not show that desilting worked."
+   },
+   "cost": "Surveys, desilting, moving silt, upkeep, metering and lost access while work goes on.",
+   "solutions": [
+    {
+     "id": "system_water_power_resilience"
+    },
+    {
+     "id": "passive_urban_waterbodies"
+    }
+   ],
+   "next": [
+    [
+     "/plan/investment/sectors/water/",
+     "The water workbook"
+    ],
+    [
+     "/plan/investment/compare/",
+     "Compare options"
+    ],
+    [
+     "/understand/food-and-agriculture/",
+     "Water, farms and food"
+    ]
+   ]
+  },
+  {
+   "id": "farm-dry-spell",
+   "question": "Can farms around the city cope with a dry spell?",
+   "short": "Farms at the city’s edge",
+   "cta": "Plan a farm visit",
+   "scene": "Vegetable fields at the edge of a city. A farmers’ group is weighing a shade net and a new pump before summer.",
+   "start": [
+    "Choose one group of farms and one crop season.",
+    "Name who does the work: owners, tenants, daily workers.",
+    "Write the decision in one line."
+   ],
+   "layers": [
+    "lwl-crops"
+   ],
+   "link": {
+    "ask": "What water do these farms use in April and May?",
+    "who": "The farmers’ group, the irrigation office, and workers themselves.",
+    "record": "Pump hours, canal turns or tanker bills from the last dry spell.",
+    "list": [
+     "How many crops are grown in a year, and which need summer water?",
+     "Would cooling or misting draw on the same well?",
+     "Who pays if the pump runs longer?"
+    ],
+    "unknown": "We do not yet know how the last dry spell changed water use here."
+   },
+   "walk": {
+    "list": [
+     "Visit early in the day. No one works in the heat for this check.",
+     "Note shade, drinking water and a place to rest near the field.",
+     "Note the water source and who else draws on it."
+    ],
+    "ask": [
+     "Which hours do people work in May, and are breaks paid?",
+     "Who fetches water at home when wells run low, and how long does it take?",
+     "Who would lose water if one farm used more?"
+    ],
+    "instead": "No visit possible? Hold a short talk in the evening with workers and owners, separately."
+   },
+   "options": [
+    [
+     "Investigate first",
+     "Ask for pump hours in the last dry spell."
+    ],
+    [
+     "Consider a reversible trial",
+     "Try movable shade and paid breaks for one harvest."
+    ],
+    [
+     "Reconsider the option",
+     "If the measure draws on a scarce well, compare one that uses no water."
+    ]
+   ],
+   "measure": {
+    "what": "Share of field days with shade, water and a paid break",
+    "top": "Field days when all three were there",
+    "bottom": "All field days in the same dates",
+    "not": "This says nothing about yields, or about food reaching the city."
+   },
+   "apart": [
+    [
+     "Heat on people",
+     "hours, shade, water, rest and pay"
+    ],
+    [
+     "Conditions on the farm",
+     "water, soil and crop"
+    ],
+    [
+     "Food further on",
+     "storage, transport, price. This needs its own evidence"
+    ]
+   ],
+   "cost": "Nets or shelters, water, power, repairs and paid break time.",
+   "solutions": [
+    {
+     "id": "passive_mobile_farmworker_shade"
+    },
+    {
+     "id": "passive_livestock_shade_structures"
+    }
+   ],
+   "next": [
+    [
+     "/plan/investment/sectors/agriculture/",
+     "The agriculture workbook"
+    ],
+    [
+     "/understand/food-and-agriculture/",
+     "From seed to plate"
+    ],
+    [
+     "/rest-without-losing-income/",
+     "Rest without losing income"
+    ]
+   ]
+  },
+  {
+   "id": "who-loses",
+   "question": "Who might lose access if this intervention goes ahead?",
+   "short": "Shared land and who gets access",
+   "cta": "Check who could lose out",
+   "scene": "A plan to plant trees on open ground where people graze animals, sell food and cross to work.",
+   "start": [
+    "Draw the edge of the land the plan would change.",
+    "List what happens there in a day and in each season.",
+    "Write who proposed the plan and who decides."
+   ],
+   "layers": [
+    "lwl-land"
+   ],
+   "link": {
+    "ask": "Whose land, water, path or selling space would change?",
+    "who": "People who use it, the local council, and whoever holds the land record.",
+    "record": "The land record, any customary use, and the minutes of the meeting that agreed the plan.",
+    "list": [
+     "Were tenants, vendors and grazers told, and could they say no?",
+     "Did women help decide, or only attend?",
+     "Who is paid to look after it, and for how long?",
+     "Where does someone take a complaint?"
+    ],
+    "unknown": "We do not yet know who uses this ground in each season."
+   },
+   "walk": {
+    "list": [
+     "Visit at two different times of day.",
+     "Note paths, animals, stalls, water and washing places.",
+     "Look for shade that is already there."
+    ],
+    "ask": [
+     "What would you lose if this went ahead?",
+     "Who is not here today who uses this place?",
+     "Would another site do the same job?"
+    ],
+    "instead": "No visit possible? Ask a group that uses the land to mark a sketch, and pay for their time."
+   },
+   "options": [
+    [
+     "Investigate first",
+     "Meet the groups who use the land, at times they choose."
+    ],
+    [
+     "Consider a reversible trial",
+     "Try movable shade on part of the site for one season."
+    ],
+    [
+     "Reconsider the option",
+     "If people lose grazing or income, compare a different site or shade that exists."
+    ]
+   ],
+   "measure": {
+    "what": "Share of known user groups who helped decide",
+    "top": "User groups who took part and whose answer is written down",
+    "bottom": "All user groups found on the visits",
+    "not": "Turning up at a meeting is not consent. Neither is a mark on a map."
+   },
+   "cost": "Planting, water, paid upkeep, a replacement for lost space, and time for meetings.",
+   "solutions": [
+    {
+     "id": "passive_street_trees"
+    },
+    {
+     "id": "passive_public_shade_structures"
+    }
+   ],
+   "next": [
+    [
+     "/plan/investment/gender/",
+     "Who can use it"
+    ],
+    [
+     "/heat-health-and-equity/",
+     "Heat, health and the ability to act"
+    ],
+    [
+     "/living-knowledge/",
+     "Local practices for living with heat"
+    ]
+   ]
+  }
+ ]
+}

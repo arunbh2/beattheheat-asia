@@ -1,0 +1,87 @@
+{
+ "version": 1,
+ "_what": "What one layer inside a tool can and cannot show, for the card a reader sees. claims are keys in research/2026-12/land-water-heat/claims.js; a card shows only the lines the source check confirmed.",
+ "layers": [
+  {
+   "id": "lwl-pond-season",
+   "resource": "lwr-landscape-explorer",
+   "tab": "Waterbody, then “Waterbody health”; or Micro-watershed, then “Hydrology”",
+   "name": "When mapped ponds and tanks hold water",
+   "unit": "one mapped waterbody, or a micro-watershed of about 1,000 hectares",
+   "period": "Seasons of past years. The report names the years.",
+   "can": "Whether water was seen on the surface in the monsoon, in winter and through summer.",
+   "cannot": "Whether the water is safe to drink, who may use it, or whether it reaches a tap. A year with missing images is not a dry year.",
+   "bring": "The waterbody’s name or position, the season, the years and the unit.",
+   "claims": [
+    "lulc-season",
+    "wat-year",
+    "reg-size"
+   ],
+   "more": [
+    "wat-small",
+    "wat-old"
+   ]
+  },
+  {
+   "id": "lwl-reservoir",
+   "resource": "lwr-datasets-directory",
+   "tab": "Reservoir",
+   "name": "Where large reservoirs are",
+   "unit": "a reservoir outline",
+   "period": "Not stated on the layer",
+   "can": "Which reservoirs lie in the wider area.",
+   "cannot": "Which reservoir supplies a town, or how much water it holds today.",
+   "bring": "The names of the reservoirs to ask the water team about.",
+   "claims": [],
+   "more": []
+  },
+  {
+   "id": "lwl-canopy",
+   "resource": "lwr-landscape-explorer",
+   "tab": "Micro-watershed, then “Tree cover”",
+   "name": "Tree cover in the wider area",
+   "unit": "a micro-watershed, from 25 metre squares",
+   "period": "Past years. The report names the years.",
+   "can": "Whether tree cover in the area has grown or shrunk.",
+   "cannot": "Shade on a pavement, in a yard or over a queue. It is an estimate of trees, not a measure of cooling.",
+   "bring": "One line on the wider area. The shade count comes from the visit.",
+   "claims": [
+    "can-res",
+    "can-limit"
+   ],
+   "more": []
+  },
+  {
+   "id": "lwl-crops",
+   "resource": "lwr-landscape-explorer",
+   "tab": "Micro-watershed, then “Agriculture” and “Climate”",
+   "name": "Cropping and dry spells around the city",
+   "unit": "a micro-watershed of about 1,000 hectares",
+   "period": "Past years. The report names the years.",
+   "can": "How many seasons fields were cropped, and how often dry spells came.",
+   "cannot": "One farm’s water or income, the heat a worker feels, or what happens to food prices in the city.",
+   "bring": "The number of cropped seasons, the dry years and the unit.",
+   "claims": [
+    "reg-size",
+    "et-model"
+   ],
+   "more": []
+  },
+  {
+   "id": "lwl-land",
+   "resource": "lwr-landscape-explorer",
+   "tab": "Micro-watershed, then “Land-use”",
+   "name": "What the land looked like in past years",
+   "unit": "a micro-watershed of about 1,000 hectares",
+   "period": "Past years. The report names the years.",
+   "can": "Whether the area was mapped as crops, trees, shrubs, bare or built land.",
+   "cannot": "Who owns, grazes, crosses or sells on the land. Land mapped as bare may be in daily use.",
+   "bring": "The land class and years, and a list of users to ask about.",
+   "claims": [
+    "reg-size",
+    "mp-miss"
+   ],
+   "more": []
+  }
+ ]
+}
