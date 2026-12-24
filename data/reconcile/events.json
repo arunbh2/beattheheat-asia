@@ -28,7 +28,7 @@
    "fingerprint": "10.1038/s41598-018-23085-z|correction",
    "first_seen": "2026-12-21",
    "id": "chg-0cead67459",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-24",
    "pages": [],
    "priority": 3,
    "source": "ihr-bh-145"
@@ -87,7 +87,7 @@
    "fingerprint": "10.1016/s0140-6736(20)32681-7|erratum",
    "first_seen": "2026-12-21",
    "id": "chg-2c3184b5d7",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-24",
    "pages": [],
    "priority": 3,
    "source": "ihr-bh-194"
@@ -143,7 +143,7 @@
    "fingerprint": "10.1038/s41598-024-75132-7|correction",
    "first_seen": "2026-12-21",
    "id": "chg-479747cd5a",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-24",
    "pages": [],
    "priority": 3,
    "source": "pf2-klang-valley"
@@ -191,7 +191,7 @@
    "fingerprint": "10.1038/s41591-023-02649-1|correction",
    "first_seen": "2026-12-21",
    "id": "chg-54ff9a4d13",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-24",
    "pages": [],
    "priority": 3,
    "source": "ihr-wp-9"
@@ -207,7 +207,7 @@
    "fingerprint": "10.1038/s41558-018-0220-z|correction",
    "first_seen": "2026-12-21",
    "id": "chg-5866d00222",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-24",
    "pages": [],
    "priority": 3,
    "source": "ihr-wp-196"
@@ -239,7 +239,7 @@
    "fingerprint": "10.3389/fpubh.2026.1833094|correction",
    "first_seen": "2026-12-21",
    "id": "chg-5bdffa39f4",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-24",
    "pages": [],
    "priority": 3,
    "source": "src-lk-madhesh-household-heat"
@@ -309,6 +309,23 @@
    "priority": 1,
    "source": "sp-india-s1"
   },
+  "chg-7d7378fc76": {
+   "event": "moved",
+   "evidence": {
+    "from": "https://wedocs.unep.org/bitstreams/844c7e28-eb76-4262-b985-801907bf9f83/download",
+    "to": "https://wedocs.unep.org/server/api/core/bitstreams/844c7e28-eb76-4262-b985-801907bf9f83/content"
+   },
+   "fingerprint": "wedocs.unep.org/server/api/core/bitstreams/844c7e28-eb76-4262-b985-801907bf9f83/content",
+   "first_seen": "2026-12-24",
+   "id": "chg-7d7378fc76",
+   "last_seen": "2026-12-24",
+   "pages": [
+    "/how-heat-became-visible/",
+    "/sources/"
+   ],
+   "priority": 3,
+   "source": "src-hv-s1"
+  },
   "chg-7e15f06486": {
    "event": "correction",
    "evidence": {
@@ -320,7 +337,7 @@
    "fingerprint": "10.1038/s41467-024-53876-0|correction",
    "first_seen": "2026-12-21",
    "id": "chg-7e15f06486",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-24",
    "pages": [
     "/heat-economy/where-costs-land/"
    ],
@@ -372,7 +389,7 @@
    "fingerprint": "10.1126/sciadv.adl1082|correction",
    "first_seen": "2026-12-21",
    "id": "chg-96d780451d",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-24",
    "pages": [],
    "priority": 3,
    "source": "gc-r008"
@@ -388,7 +405,7 @@
    "fingerprint": "10.1038/s43247-023-00939-7|correction",
    "first_seen": "2026-12-21",
    "id": "chg-9c7b0352fa",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-24",
    "pages": [],
    "priority": 3,
    "source": "ihr-wp-79"
@@ -404,7 +421,7 @@
    "fingerprint": "10.1038/s41467-022-29692-9|correction",
    "first_seen": "2026-12-21",
    "id": "chg-9e651ba06d",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-24",
    "pages": [],
    "priority": 3,
    "source": "pf2-ac-deficit"
@@ -436,13 +453,31 @@
    "fingerprint": "10.1016/s0140-6736(20)31196-x|erratum",
    "first_seen": "2026-12-21",
    "id": "chg-ab40e5e637",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-24",
    "pages": [
     "/how-heat-became-visible/",
     "/sources/"
    ],
    "priority": 2,
    "source": "src-hv-s19"
+  },
+  "chg-b0ae335c8c": {
+   "event": "correction",
+   "evidence": {
+    "date": "2014-09-25",
+    "notice": "https://doi.org/10.1371/journal.pone.0109457",
+    "said_by": "the publisher, through Crossref",
+    "work": "https://doi.org/10.1371/journal.pone.0091831"
+   },
+   "fingerprint": "10.1371/journal.pone.0109457|correction",
+   "first_seen": "2026-12-24",
+   "id": "chg-b0ae335c8c",
+   "last_seen": "2026-12-24",
+   "pages": [
+    "/evidence/heat-taxonomy/concept/CS-C-000241/"
+   ],
+   "priority": 2,
+   "source": "tx67-ahm-2010"
   },
   "chg-bfef46f7fe": {
    "event": "erratum",
@@ -455,7 +490,7 @@
    "fingerprint": "10.1016/j.envint.2025.109613|erratum",
    "first_seen": "2026-12-21",
    "id": "chg-bfef46f7fe",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-24",
    "pages": [],
    "priority": 3,
    "source": "gc-r226"
@@ -471,7 +506,7 @@
    "fingerprint": "10.1016/s2542-5196(22)00167-x|erratum",
    "first_seen": "2026-12-21",
    "id": "chg-d59894913e",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-24",
    "pages": [],
    "priority": 3,
    "source": "gc-r257"
@@ -487,7 +522,7 @@
    "fingerprint": "10.1016/s0140-6736(25)02475-4|erratum",
    "first_seen": "2026-12-21",
    "id": "chg-e553391118",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-24",
    "pages": [
     "/a-livable-future/",
     "/lancet-countdown-2026/",

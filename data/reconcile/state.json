@@ -8,7 +8,7 @@
   },
   "discover": {
    "failures": 0,
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-24",
    "streams": {
     "A": {
      "changed": 0,
@@ -23,6 +23,14 @@
      "failures": 1,
      "next_retry": "2026-12-28"
     },
+    "C": {
+     "changed": null,
+     "failures": 0,
+     "last_ok": "2026-12-24",
+     "listed": 107,
+     "new": null,
+     "partial": false
+    },
     "F": {
      "changed": 0,
      "failures": 0,
@@ -34,10 +42,10 @@
    }
   },
   "notices": {
-   "answered": 1013,
-   "asked": 1026,
+   "answered": 1057,
+   "asked": 1070,
    "failures": 0,
-   "last_ok": "2026-12-21",
+   "last_ok": "2026-12-24",
    "unknown": [
     "10.1007/s43995-024-00078-w.pdf",
     "10.1038/s41467-026-76809-5.pdf",
@@ -56,8 +64,8 @@
   },
   "pages": {
    "failures": 0,
-   "last_ok": "2026-12-21",
-   "overdue": 7
+   "last_ok": "2026-12-24",
+   "overdue": 14
   }
  },
  "runs": [
@@ -207,6 +215,18 @@
    "id": "2026-12-21T22-50-39",
    "new_events": 0,
    "seconds": 94
+  },
+  {
+   "calls": {
+    "crossref": 27,
+    "discover": 1,
+    "europepmc": 1,
+    "pages": 14
+   },
+   "commit": "22a5c30a6",
+   "id": "2026-12-24T09-26-42",
+   "new_events": 2,
+   "seconds": 239
   }
  ],
  "schema": 1,
@@ -218,10 +238,10 @@
    "tried": "2026-12-21"
   },
   "agri-2024-ifpri-rice-export-ban": {
-   "fails": 1,
-   "result": "blocked",
-   "tried": "2026-12-21",
-   "why": "200"
+   "hash": "7feb437f9a65db2a",
+   "read": "2026-12-24",
+   "result": "unchanged",
+   "tried": "2026-12-24"
   },
   "agri-2024-wb-esmap-offgrid-cooling": {
    "hash": "4e9345f656e0e427",
@@ -304,9 +324,9 @@
    "tried": "2026-12-21"
   },
   "ew-pk-factories": {
-   "fails": 1,
+   "fails": 2,
    "result": "blocked",
-   "tried": "2026-12-21",
+   "tried": "2026-12-24",
    "why": "403"
   },
   "fin-2024-adb-ifcap": {
@@ -387,10 +407,10 @@
    "tried": "2026-12-21"
   },
   "hn-internationalfoodpolicyr": {
-   "fails": 1,
-   "result": "blocked",
-   "tried": "2026-12-21",
-   "why": "200"
+   "hash": "8ebef9d32d307793",
+   "read": "2026-12-24",
+   "result": "unchanged",
+   "tried": "2026-12-24"
   },
   "hn-keralastatedisastermanag": {
    "hash": "bd03493cd656b0e4",
@@ -406,16 +426,16 @@
    "tried": "2026-12-21"
   },
   "hn-unenvironmentprogramme": {
-   "fails": 1,
-   "result": "blocked",
-   "tried": "2026-12-21",
-   "why": "403"
+   "hash": "f319495671bf50e7",
+   "read": "2026-12-24",
+   "result": "unchanged",
+   "tried": "2026-12-24"
   },
   "hr-cool-31": {
-   "fails": 1,
-   "result": "broken-link",
-   "tried": "2026-12-21",
-   "why": "404"
+   "fails": 2,
+   "result": "blocked",
+   "tried": "2026-12-24",
+   "why": "403"
   },
   "hr-lan-102": {
    "hash": "4ae0f142cef1b2fd",
@@ -548,9 +568,9 @@
    "tried": "2026-12-21"
   },
   "src-blr-c40-rfp": {
-   "fails": 1,
+   "fails": 2,
    "result": "blocked",
-   "tried": "2026-12-21",
+   "tried": "2026-12-24",
    "why": "403"
   },
   "src-blr-grove-launch-raw": {
@@ -578,9 +598,9 @@
    "tried": "2026-12-21"
   },
   "src-blr-grove-updates": {
-   "fails": 1,
+   "fails": 2,
    "result": "blocked",
-   "tried": "2026-12-21",
+   "tried": "2026-12-24",
    "why": "200"
   },
   "src-blr-wri-launch": {
@@ -628,16 +648,16 @@
    "tried": "2026-12-21"
   },
   "src-cop31c-unep-pr": {
-   "fails": 1,
-   "result": "blocked",
-   "tried": "2026-12-21",
-   "why": "403"
+   "hash": "fc8745d28509fcbc",
+   "read": "2026-12-24",
+   "result": "unchanged",
+   "tried": "2026-12-24"
   },
   "src-cop31e-unep-pr": {
-   "fails": 1,
-   "result": "blocked",
-   "tried": "2026-12-21",
-   "why": "403"
+   "hash": "b2fc93ea4f92eb40",
+   "read": "2026-12-24",
+   "result": "unchanged",
+   "tried": "2026-12-24"
   },
   "src-enc-hess-pm": {
    "hash": "d95a4d7bcb9c32e1",
@@ -666,9 +686,9 @@
    "tried": "2026-12-21"
   },
   "src-fo-c40-mumbai-heat-health-rfp": {
-   "fails": 1,
+   "fails": 2,
    "result": "blocked",
-   "tried": "2026-12-21",
+   "tried": "2026-12-24",
    "why": "403"
   },
   "src-fo-plos-climate-heat-call": {
@@ -679,9 +699,9 @@
    "tried": "2026-12-21"
   },
   "src-gl-l1-s1": {
-   "fails": 1,
+   "fails": 2,
    "result": "blocked",
-   "tried": "2026-12-21",
+   "tried": "2026-12-24",
    "why": "200"
   },
   "src-gl-l1-s10": {
@@ -719,9 +739,9 @@
    "tried": "2026-12-21"
   },
   "src-gl-l6-s1": {
-   "fails": 1,
+   "fails": 2,
    "result": "blocked",
-   "tried": "2026-12-21",
+   "tried": "2026-12-24",
    "why": "200"
   },
   "src-gl-l6-s3": {
@@ -745,16 +765,25 @@
    "tried": "2026-12-21"
   },
   "src-hv-s1": {
-   "fails": 1,
-   "result": "blocked",
-   "tried": "2026-12-21",
-   "why": "403"
+   "etag": "\"8c794fc354a083963d8f79fc4ff261c0\"",
+   "hash": "37b98c8848a20b7f",
+   "modified": "Fri, 20 Nov 2020 18:38:42 GMT",
+   "read": "2026-12-24",
+   "result": "moved",
+   "tried": "2026-12-24"
   },
   "src-hv-s32": {
    "hash": "ab44cf2dae7312aa",
    "read": "2026-12-21",
    "result": "unchanged",
    "tried": "2026-12-21"
+  },
+  "src-hv-s37": {
+   "hash": "97bd73c2842f41c0",
+   "modified": "Thu, 24 Dec 2026 09:26:34 GMT",
+   "read": "2026-12-24",
+   "result": "unchanged",
+   "tried": "2026-12-24"
   },
   "src-hv-s48": {
    "hash": "c4d4525a8e062a29",

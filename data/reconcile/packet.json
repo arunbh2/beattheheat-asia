@@ -1,7 +1,17 @@
 {
  "items": [
   {
-   "binding": "8d0ee685c94194ed",
+   "binding": "c4f3cb8cf110ecac",
+   "decision": {
+    "by": "Site owner",
+    "closed": true,
+    "date": "2026-12-21",
+    "decision": "correct",
+    "errors": [
+     "stale: the evidence or its uses changed after this decision was given; read the item again"
+    ],
+    "valid": false
+   },
    "event": "passage-changed",
    "evidence": {
     "passages": [
@@ -52,8 +62,8 @@
     "claims": [
      {
       "id": "research/2026-11/city-ecosystems/claims.json#c-sg-mom",
-      "text": "The Ministry of Manpower requires employers to apply heat stress measures by WBGT band, including acclimatisation over at least 7 days, a buddy system, and hourly rest breaks of at least 15 minutes for heavy work at 33°C WBGT; enhanced measures took effect on 1 December 2026.",
-      "version": "1ea9d2a3e3"
+      "text": "The Ministry of Manpower requires employers to apply heat stress measures by WBGT band. Its page marks acclimatisation over at least 7 days as a requirement, and lists a buddy system and hourly rest breaks of at least 15 minutes for heavy work at 33°C WBGT without that mark; enhanced measures took effect on 1 December 2026.",
+      "version": "4f3f18808e"
      },
      {
       "id": "research/2026-11/singapore-brief/claims.json#c-rules-2024",
@@ -116,7 +126,7 @@
       "anchor": "sg-work",
       "how": "cited",
       "page": "/cities/singapore/who-is-doing-what/",
-      "text": "Underway Worker and livelihood protection Heat stress measures at work Employers apply measures by WBGT band, including acclimatisation over at least 7 days, a buddy system and hourly rest breaks of at least 15 minutes for heavy work at 33°C WBGT. Enhanced measures took effect on 1 December 2026. The council counted 29 high heat stress days in 2025, up from 21 in 2024. Lead Ministry of Manpower With Workplace Safety "
+      "text": "Underway Worker and livelihood protection Heat stress measures at work Employers apply measures by WBGT band. Acclimatisation over at least 7 days is marked as a requirement. A buddy system, and hourly rest breaks of at least 15 minutes for heavy work at 33°C WBGT, are listed without that mark. Enhanced measures took effect on 1 December 2026. The council counted 29 high heat stress days in 2025, up from 21 in 2024. "
      },
      {
       "anchor": "auth-hdb",
@@ -158,7 +168,7 @@
       "anchor": "heatweek-sg",
       "how": "cited",
       "page": "/practical-actions/",
-      "text": "Singapore’s heat stress framework for outdoor work requires rest under shade, regular drinking water and at least a week of acclimatisation, with hourly rest breaks of at least 15 minutes for heavy work in the highest heat stress. More measures become legal requirements from 1 December 2026. Ministry of Manpower: heat stress measures for outdoor work"
+      "text": "Singapore’s heat stress framework for outdoor work requires rest under shade, regular drinking water and at least a week of acclimatisation, with a rest break of at least 10 minutes every hour for heavy work from 32 °C WBGT. From 33 °C it recommends at least 15 minutes. Enhanced measures took effect on 1 December 2026. Ministry of Manpower: heat stress measures for outdoor work"
      },
      {
       "anchor": "sig-singapore-mandatory-heat-measures-2026--d-rule--m-effective",
@@ -268,6 +278,14 @@
   },
   {
    "binding": "91b406eb89322c15",
+   "decision": {
+    "by": "Site owner",
+    "closed": true,
+    "date": "2026-12-21",
+    "decision": "preserve",
+    "errors": [],
+    "valid": true
+   },
    "event": "support-missing",
    "evidence": {
     "passages": [
@@ -377,6 +395,14 @@
   },
   {
    "binding": "265c37cfe906f143",
+   "decision": {
+    "by": "Site owner",
+    "closed": true,
+    "date": "2026-12-21",
+    "decision": "preserve",
+    "errors": [],
+    "valid": true
+   },
    "event": "support-missing",
    "evidence": {
     "passages": [
@@ -473,7 +499,17 @@
    "what": "Words a line rests on are no longer on the source's page"
   },
   {
-   "binding": "4d8b5677f0355504",
+   "binding": "c746a95a585bab56",
+   "decision": {
+    "by": "Site owner",
+    "closed": false,
+    "date": "2026-12-21",
+    "decision": "defer",
+    "errors": [
+     "stale: the evidence or its uses changed after this decision was given; read the item again"
+    ],
+    "valid": false
+   },
    "event": "conflict",
    "evidence": {
     "a": "hi-a-sr-wcs-case",
@@ -656,7 +692,7 @@
       "anchor": "research-h",
       "how": "listed",
       "page": "/sources/",
-      "text": "Swiss Re - original source (opens in a new tab) swissre.com Used on: The heat economy: businesses"
+      "text": "Swiss Re, 2024 (opens in a new tab) swissre.com Used on: India snapshot · The heat economy: businesses"
      }
     ],
     "records": [
@@ -668,6 +704,14 @@
   },
   {
    "binding": "743f2d480a213337",
+   "decision": {
+    "by": "Site owner",
+    "closed": true,
+    "date": "2026-12-21",
+    "decision": "preserve",
+    "errors": [],
+    "valid": true
+   },
    "event": "correction",
    "evidence": {
     "date": "2024-10-31",
@@ -730,7 +774,17 @@
    "what": "The study was corrected"
   },
   {
-   "binding": "5f66cfe45d752a37",
+   "binding": "e3d0a59acd54be06",
+   "decision": {
+    "by": "Site owner",
+    "closed": false,
+    "date": "2026-12-21",
+    "decision": "defer",
+    "errors": [
+     "stale: the evidence or its uses changed after this decision was given; read the item again"
+    ],
+    "valid": false
+   },
    "event": "conflict",
    "evidence": {
     "a": "hi-a-sr-structure",
@@ -932,7 +986,7 @@
       "anchor": "research-h",
       "how": "listed",
       "page": "/sources/",
-      "text": "Swiss Re - original source (opens in a new tab) swissre.com Used on: The heat economy: businesses"
+      "text": "Swiss Re, 2024 (opens in a new tab) swissre.com Used on: India snapshot · The heat economy: businesses"
      }
     ],
     "records": [
@@ -945,6 +999,14 @@
   },
   {
    "binding": "615866e8fb9a59aa",
+   "decision": {
+    "by": "Site owner",
+    "closed": true,
+    "date": "2026-12-21",
+    "decision": "preserve",
+    "errors": [],
+    "valid": true
+   },
    "event": "erratum",
    "evidence": {
     "date": "2020-06-06",
@@ -1004,7 +1066,64 @@
    "what": "The study has an erratum"
   },
   {
+   "binding": "15ef3861582e0d72",
+   "event": "correction",
+   "evidence": {
+    "date": "2014-09-25",
+    "notice": "https://doi.org/10.1371/journal.pone.0109457",
+    "said_by": "the publisher, through Crossref",
+    "work": "https://doi.org/10.1371/journal.pone.0091831"
+   },
+   "first_seen": "2026-12-24",
+   "id": "chg-b0ae335c8c",
+   "note": null,
+   "priority": 2,
+   "question": "Does the notice touch the figure or words this line uses?",
+   "sources": [
+    {
+     "archive": "https://web.archive.org/web/20260811133618/https://pmc.ncbi.nlm.nih.gov/articles/PMC3954798/",
+     "id": "tx67-ahm-2010",
+     "publisher": "PLOS ONE",
+     "title": "Heat-Related Mortality in India: Excess All-Cause Mortality Associated with the 2010 Ahmedabad Heat Wave",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3954798/",
+     "year": 2014
+    }
+   ],
+   "uses": {
+    "claims": [],
+    "code": [],
+    "data": [
+     "data/taxonomy/concepts/approved.json#CS-C-000241",
+     "data/taxonomy/sources.json#tx67-ahm-2010"
+    ],
+    "files": [
+     "evidence/heat-taxonomy/concept/CS-C-000241/index.md",
+     "evidence/heat-taxonomy/downloads/snapshot.json"
+    ],
+    "pages": [
+     {
+      "anchor": "q-what",
+      "how": "listed",
+      "page": "/evidence/heat-taxonomy/concept/CS-C-000241/",
+      "text": "Heat-Related Mortality in India: Excess All-Cause Mortality Associated with the 2010 Ahmedabad Heat Wave , PLOS ONE (2014) at term: \"to calculate excess mortality\""
+     }
+    ],
+    "records": [
+     "tx67-ahm-2010"
+    ]
+   },
+   "what": "The study was corrected"
+  },
+  {
    "binding": "b75a16cb32713c0d",
+   "decision": {
+    "by": "Site owner",
+    "closed": false,
+    "date": "2026-12-21",
+    "decision": "investigate",
+    "errors": [],
+    "valid": true
+   },
    "event": "erratum",
    "evidence": {
     "date": "2025-12-13",
@@ -1619,7 +1738,61 @@
    "what": "A sentence a line rests on now reads differently"
   },
   {
-   "binding": "c0b6f0e41fc7899e",
+   "binding": "f32631bbbfc58d7b",
+   "event": "moved",
+   "evidence": {
+    "from": "https://wedocs.unep.org/bitstreams/844c7e28-eb76-4262-b985-801907bf9f83/download",
+    "to": "https://wedocs.unep.org/server/api/core/bitstreams/844c7e28-eb76-4262-b985-801907bf9f83/content"
+   },
+   "first_seen": "2026-12-24",
+   "id": "chg-7d7378fc76",
+   "note": null,
+   "priority": 3,
+   "question": "Is it the same document at the new address?",
+   "sources": [
+    {
+     "archive": "https://web.archive.org/web/20261106192708/https://wedocs.unep.org/server/api/core/bitstreams/844c7e28-eb76-4262-b985-801907bf9f83/content",
+     "id": "src-hv-s1",
+     "publisher": "IPCC",
+     "title": "IPCC Second Assessment: Climate Change 1995",
+     "url": "https://wedocs.unep.org/bitstreams/844c7e28-eb76-4262-b985-801907bf9f83/download",
+     "year": 1995
+    }
+   ],
+   "uses": {
+    "claims": [],
+    "code": [],
+    "data": [
+     "data/core/HEAT_VISIBILITY.json#S1",
+     "data/kb/source.json#src-s1-ipcc-1995",
+     "data/site/growth-dates.json#/sources/1320/url"
+    ],
+    "files": [
+     "how-heat-became-visible/index.md",
+     "llms-full.txt"
+    ],
+    "pages": [
+     {
+      "anchor": "era-1988-2001",
+      "how": "listed",
+      "page": "/how-heat-became-visible/",
+      "text": "IPCC Second Assessment: Climate Change 1995 (opens in a new tab) IPCC, 1995 archived copy of IPCC Second Assessment: Climate Change 1995 (opens in a new tab)"
+     },
+     {
+      "anchor": "research-h",
+      "how": "listed",
+      "page": "/sources/",
+      "text": "IPCC Second Assessment: Climate Change 1995 (opens in a new tab) wedocs.unep.org Used on: How heat became visible"
+     }
+    ],
+    "records": [
+     "src-hv-s1"
+    ]
+   },
+   "what": "The page has moved"
+  },
+  {
+   "binding": "df0885aa953fab9b",
    "event": "moved",
    "evidence": {
     "from": "https://documents.worldbank.org/curated/en/099072226125517919/pdf/P500527-52dcf4df-7abb-43bc-9997-15db1fca9153.pdf",
@@ -1879,10 +2052,16 @@
       "text": "World Bank, 2026: A livable future: protecting jobs and growth from extreme heat in South Asia's cities (opens in a new tab) Original checked 5 December 2026"
      },
      {
+      "anchor": "research-h",
+      "how": "listed",
+      "page": "/sources/",
+      "text": "World Bank, 2026 (opens in a new tab) documents.worldbank.org Used on: Bangladesh snapshot · India snapshot · Nepal snapshot · Sri Lanka snapshot"
+     },
+     {
       "anchor": "fund-lenses-h",
       "how": "listed",
       "page": "/sources/",
-      "text": "A Livable Future: Protecting Jobs and Growth from Extreme Heat in South Asia's Cities (opens in a new tab) World Bank · 2026 · Multilateral or industry · documents1.worldbank.org Used on: Public finance and procurement"
+      "text": "A Livable Future: Protecting Jobs and Growth from Extreme Heat in South Asia's Cities (opens in a new tab) World Bank · 2026 · Multilateral or industry · documents1.worldbank.org Used on: India snapshot · Public finance and procurement"
      },
      {
       "anchor": "organisations-h",
@@ -2140,6 +2319,6 @@
   }
  ],
  "leads": 84,
- "prepared": "2026-12-21",
+ "prepared": "2026-12-24",
  "schema": 1
 }
