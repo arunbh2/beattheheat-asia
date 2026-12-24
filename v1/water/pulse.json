@@ -5,8 +5,8 @@
   "canonical_url": "https://beattheheat.asia/v1/water/pulse.json",
   "licence": "CC BY 4.0 (Common Shade's compilation; upstream terms in attribution)",
   "schema_version": 1,
-  "generated_at": "2026-12-23T06:07:10Z",
-  "content_changed": "2026-12-23T06:07:10Z",
+  "generated_at": "2026-12-24T06:13:04Z",
+  "content_changed": "2026-12-24T06:13:04Z",
   "cadence": "daily at 00:15 UTC",
   "what_it_is_not": "Modelled figures for one grid point near the city centre, not measurements, and not a reading of water supply in any ward or home. They describe the weather and the land, not access to water, and they are not a stress level, a forecast of shortage or a ranking of cities.",
   "fields": [
@@ -77,20 +77,20 @@
    "canonical_url": "https://beattheheat.asia/cities/ahmedabad/#water-pulse",
    "live_pulse": {
     "precip_30d_mm": 0,
-    "et0_7d_mm": 26,
+    "et0_7d_mm": 25.4,
     "vpd_max_kpa": 3.13,
     "soil_moisture_0_100cm": 0.217,
     "glofas_discharge_m3s": 0,
     "weather": {
-     "as_of": "2026-12-22",
+     "as_of": "2026-12-23",
      "stale": false
     },
     "soil": {
-     "as_of": "2026-12-22",
+     "as_of": "2026-12-23",
      "stale": false
     },
     "river": {
-     "as_of": "2026-12-23",
+     "as_of": "2026-12-24",
      "stale": false
     }
    },
@@ -106,20 +106,20 @@
    "canonical_url": "https://beattheheat.asia/cities/akola/#water-pulse",
    "live_pulse": {
     "precip_30d_mm": 0,
-    "et0_7d_mm": 26.1,
-    "vpd_max_kpa": 3.13,
-    "soil_moisture_0_100cm": 0.407,
+    "et0_7d_mm": 26.3,
+    "vpd_max_kpa": 3.56,
+    "soil_moisture_0_100cm": 0.405,
     "glofas_discharge_m3s": 0,
     "weather": {
-     "as_of": "2026-12-22",
+     "as_of": "2026-12-23",
      "stale": false
     },
     "soil": {
-     "as_of": "2026-12-22",
+     "as_of": "2026-12-23",
      "stale": false
     },
     "river": {
-     "as_of": "2026-12-23",
+     "as_of": "2026-12-24",
      "stale": false
     }
    },
@@ -137,20 +137,20 @@
    "canonical_url": "https://beattheheat.asia/cities/bangkok/#water-pulse",
    "live_pulse": {
     "precip_30d_mm": 46,
-    "et0_7d_mm": 27.1,
-    "vpd_max_kpa": 2.72,
-    "soil_moisture_0_100cm": 0.325,
-    "glofas_discharge_m3s": 0.06,
+    "et0_7d_mm": 27.6,
+    "vpd_max_kpa": 3.22,
+    "soil_moisture_0_100cm": 0.323,
+    "glofas_discharge_m3s": 0.01,
     "weather": {
-     "as_of": "2026-12-22",
+     "as_of": "2026-12-23",
      "stale": false
     },
     "soil": {
-     "as_of": "2026-12-22",
+     "as_of": "2026-12-23",
      "stale": false
     },
     "river": {
-     "as_of": "2026-12-23",
+     "as_of": "2026-12-24",
      "stale": false
     }
    },
@@ -166,20 +166,20 @@
    "canonical_url": "https://beattheheat.asia/cities/bengaluru/#water-pulse",
    "live_pulse": {
     "precip_30d_mm": 22.9,
-    "et0_7d_mm": 31.4,
+    "et0_7d_mm": 31.3,
     "vpd_max_kpa": 3.04,
-    "soil_moisture_0_100cm": 0.289,
+    "soil_moisture_0_100cm": 0.29,
     "glofas_discharge_m3s": 0,
     "weather": {
-     "as_of": "2026-12-22",
+     "as_of": "2026-12-23",
      "stale": false
     },
     "soil": {
-     "as_of": "2026-12-22",
+     "as_of": "2026-12-23",
      "stale": false
     },
     "river": {
-     "as_of": "2026-12-23",
+     "as_of": "2026-12-24",
      "stale": false
     }
    },
@@ -194,21 +194,21 @@
    "lon": 85.82,
    "canonical_url": "https://beattheheat.asia/cities/bhubaneswar/#water-pulse",
    "live_pulse": {
-    "precip_30d_mm": 3,
-    "et0_7d_mm": 20.3,
+    "precip_30d_mm": 2.4,
+    "et0_7d_mm": 19.3,
     "vpd_max_kpa": 1.94,
-    "soil_moisture_0_100cm": 0.307,
-    "glofas_discharge_m3s": 0.87,
+    "soil_moisture_0_100cm": 0.314,
+    "glofas_discharge_m3s": 0.84,
     "weather": {
-     "as_of": "2026-12-22",
+     "as_of": "2026-12-23",
      "stale": false
     },
     "soil": {
-     "as_of": "2026-12-22",
+     "as_of": "2026-12-23",
      "stale": false
     },
     "river": {
-     "as_of": "2026-12-23",
+     "as_of": "2026-12-24",
      "stale": false
     }
    },
@@ -223,21 +223,21 @@
    "lon": 91.78,
    "canonical_url": "https://beattheheat.asia/cities/chattogram/#water-pulse",
    "live_pulse": {
-    "precip_30d_mm": 10.6,
-    "et0_7d_mm": 20.2,
+    "precip_30d_mm": 9.7,
+    "et0_7d_mm": 19.6,
     "vpd_max_kpa": 1.53,
-    "soil_moisture_0_100cm": 0.313,
+    "soil_moisture_0_100cm": 0.314,
     "glofas_discharge_m3s": 0.01,
     "weather": {
-     "as_of": "2026-12-22",
+     "as_of": "2026-12-23",
      "stale": false
     },
     "soil": {
-     "as_of": "2026-12-22",
+     "as_of": "2026-12-23",
      "stale": false
     },
     "river": {
-     "as_of": "2026-12-23",
+     "as_of": "2026-12-24",
      "stale": false
     }
    },
@@ -252,21 +252,21 @@
    "lon": 80.27,
    "canonical_url": "https://beattheheat.asia/cities/chennai/#water-pulse",
    "live_pulse": {
-    "precip_30d_mm": 66.7,
-    "et0_7d_mm": 28.1,
+    "precip_30d_mm": 45.9,
+    "et0_7d_mm": 28.8,
     "vpd_max_kpa": 1.95,
     "soil_moisture_0_100cm": 0.216,
     "glofas_discharge_m3s": null,
     "weather": {
-     "as_of": "2026-12-22",
+     "as_of": "2026-12-23",
      "stale": false
     },
     "soil": {
-     "as_of": "2026-12-22",
+     "as_of": "2026-12-23",
      "stale": false
     },
     "river": {
-     "as_of": "2026-12-23",
+     "as_of": "2026-12-24",
      "stale": false
     }
    },
@@ -282,20 +282,20 @@
    "canonical_url": "https://beattheheat.asia/cities/chiangmai/#water-pulse",
    "live_pulse": {
     "precip_30d_mm": 47.2,
-    "et0_7d_mm": 23,
+    "et0_7d_mm": 22.7,
     "vpd_max_kpa": 2.24,
-    "soil_moisture_0_100cm": 0.348,
-    "glofas_discharge_m3s": 0.3,
+    "soil_moisture_0_100cm": 0.347,
+    "glofas_discharge_m3s": 0.19,
     "weather": {
-     "as_of": "2026-12-22",
+     "as_of": "2026-12-23",
      "stale": false
     },
     "soil": {
-     "as_of": "2026-12-22",
+     "as_of": "2026-12-23",
      "stale": false
     },
     "river": {
-     "as_of": "2026-12-23",
+     "as_of": "2026-12-24",
      "stale": false
     }
    },
@@ -310,21 +310,21 @@
    "lon": 79.86,
    "canonical_url": "https://beattheheat.asia/cities/colombo/#water-pulse",
    "live_pulse": {
-    "precip_30d_mm": 190.6,
-    "et0_7d_mm": 26.7,
-    "vpd_max_kpa": 1.97,
+    "precip_30d_mm": 194.4,
+    "et0_7d_mm": 26.8,
+    "vpd_max_kpa": 2.31,
     "soil_moisture_0_100cm": 0.242,
-    "glofas_discharge_m3s": 161.55,
+    "glofas_discharge_m3s": 156.76,
     "weather": {
-     "as_of": "2026-12-22",
+     "as_of": "2026-12-23",
      "stale": false
     },
     "soil": {
-     "as_of": "2026-12-22",
+     "as_of": "2026-12-23",
      "stale": false
     },
     "river": {
-     "as_of": "2026-12-23",
+     "as_of": "2026-12-24",
      "stale": false
     }
    },
@@ -340,20 +340,20 @@
    "canonical_url": "https://beattheheat.asia/cities/delhi/#water-pulse",
    "live_pulse": {
     "precip_30d_mm": 4,
-    "et0_7d_mm": 14.2,
+    "et0_7d_mm": 13.9,
     "vpd_max_kpa": 1.28,
-    "soil_moisture_0_100cm": 0.318,
-    "glofas_discharge_m3s": 112.5,
+    "soil_moisture_0_100cm": 0.317,
+    "glofas_discharge_m3s": 111.2,
     "weather": {
-     "as_of": "2026-12-22",
+     "as_of": "2026-12-23",
      "stale": false
     },
     "soil": {
-     "as_of": "2026-12-22",
+     "as_of": "2026-12-23",
      "stale": false
     },
     "river": {
-     "as_of": "2026-12-23",
+     "as_of": "2026-12-24",
      "stale": false
     }
    },
@@ -368,21 +368,21 @@
    "lon": 90.41,
    "canonical_url": "https://beattheheat.asia/cities/dhaka/#water-pulse",
    "live_pulse": {
-    "precip_30d_mm": 21.7,
-    "et0_7d_mm": 17.9,
+    "precip_30d_mm": 20.6,
+    "et0_7d_mm": 17.5,
     "vpd_max_kpa": 1.5,
-    "soil_moisture_0_100cm": 0.349,
-    "glofas_discharge_m3s": 4.62,
+    "soil_moisture_0_100cm": 0.353,
+    "glofas_discharge_m3s": 3.93,
     "weather": {
-     "as_of": "2026-12-22",
+     "as_of": "2026-12-23",
      "stale": false
     },
     "soil": {
-     "as_of": "2026-12-22",
+     "as_of": "2026-12-23",
      "stale": false
     },
     "river": {
-     "as_of": "2026-12-23",
+     "as_of": "2026-12-24",
      "stale": false
     }
    },
@@ -397,21 +397,21 @@
    "lon": 105.85,
    "canonical_url": "https://beattheheat.asia/cities/hanoi/#water-pulse",
    "live_pulse": {
-    "precip_30d_mm": 40.1,
-    "et0_7d_mm": 13.1,
+    "precip_30d_mm": 28.4,
+    "et0_7d_mm": 13.3,
     "vpd_max_kpa": 1.02,
-    "soil_moisture_0_100cm": 0.357,
-    "glofas_discharge_m3s": 0.51,
+    "soil_moisture_0_100cm": 0.355,
+    "glofas_discharge_m3s": 0.44,
     "weather": {
-     "as_of": "2026-12-22",
+     "as_of": "2026-12-23",
      "stale": false
     },
     "soil": {
-     "as_of": "2026-12-22",
+     "as_of": "2026-12-23",
      "stale": false
     },
     "river": {
-     "as_of": "2026-12-23",
+     "as_of": "2026-12-24",
      "stale": false
     }
    },
@@ -426,21 +426,21 @@
    "lon": 106.63,
    "canonical_url": "https://beattheheat.asia/cities/hochiminh/#water-pulse",
    "live_pulse": {
-    "precip_30d_mm": 50.6,
-    "et0_7d_mm": 33.5,
+    "precip_30d_mm": 50.5,
+    "et0_7d_mm": 32.9,
     "vpd_max_kpa": 3.74,
-    "soil_moisture_0_100cm": 0.367,
-    "glofas_discharge_m3s": 0.06,
+    "soil_moisture_0_100cm": 0.365,
+    "glofas_discharge_m3s": 0.01,
     "weather": {
-     "as_of": "2026-12-22",
+     "as_of": "2026-12-23",
      "stale": false
     },
     "soil": {
-     "as_of": "2026-12-22",
+     "as_of": "2026-12-23",
      "stale": false
     },
     "river": {
-     "as_of": "2026-12-23",
+     "as_of": "2026-12-24",
      "stale": false
     }
    },
@@ -461,15 +461,15 @@
     "soil_moisture_0_100cm": 0.186,
     "glofas_discharge_m3s": 0.06,
     "weather": {
-     "as_of": "2026-12-22",
+     "as_of": "2026-12-23",
      "stale": false
     },
     "soil": {
-     "as_of": "2026-12-22",
+     "as_of": "2026-12-23",
      "stale": false
     },
     "river": {
-     "as_of": "2026-12-23",
+     "as_of": "2026-12-24",
      "stale": false
     }
    },
@@ -484,21 +484,21 @@
    "lon": 106.85,
    "canonical_url": "https://beattheheat.asia/cities/jakarta/#water-pulse",
    "live_pulse": {
-    "precip_30d_mm": 279.1,
-    "et0_7d_mm": 26.1,
+    "precip_30d_mm": 284.8,
+    "et0_7d_mm": 25.2,
     "vpd_max_kpa": 2.24,
-    "soil_moisture_0_100cm": 0.258,
-    "glofas_discharge_m3s": 5.56,
+    "soil_moisture_0_100cm": 0.261,
+    "glofas_discharge_m3s": 8.95,
     "weather": {
-     "as_of": "2026-12-22",
+     "as_of": "2026-12-23",
      "stale": false
     },
     "soil": {
-     "as_of": "2026-12-22",
+     "as_of": "2026-12-23",
      "stale": false
     },
     "river": {
-     "as_of": "2026-12-23",
+     "as_of": "2026-12-24",
      "stale": false
     }
    },
@@ -514,20 +514,20 @@
    "canonical_url": "https://beattheheat.asia/cities/jalgaon/#water-pulse",
    "live_pulse": {
     "precip_30d_mm": 0,
-    "et0_7d_mm": 27.8,
+    "et0_7d_mm": 28.4,
     "vpd_max_kpa": 2.96,
-    "soil_moisture_0_100cm": 0.413,
+    "soil_moisture_0_100cm": 0.411,
     "glofas_discharge_m3s": 0.07,
     "weather": {
-     "as_of": "2026-12-22",
+     "as_of": "2026-12-23",
      "stale": false
     },
     "soil": {
-     "as_of": "2026-12-22",
+     "as_of": "2026-12-23",
      "stale": false
     },
     "river": {
-     "as_of": "2026-12-23",
+     "as_of": "2026-12-24",
      "stale": false
     }
    },
@@ -545,20 +545,20 @@
    "canonical_url": "https://beattheheat.asia/cities/kathmandu/#water-pulse",
    "live_pulse": {
     "precip_30d_mm": 4,
-    "et0_7d_mm": 13.3,
+    "et0_7d_mm": 13.5,
     "vpd_max_kpa": 1.32,
-    "soil_moisture_0_100cm": 0.286,
-    "glofas_discharge_m3s": 0.25,
+    "soil_moisture_0_100cm": 0.29,
+    "glofas_discharge_m3s": 0.23,
     "weather": {
-     "as_of": "2026-12-22",
+     "as_of": "2026-12-23",
      "stale": false
     },
     "soil": {
-     "as_of": "2026-12-22",
+     "as_of": "2026-12-23",
      "stale": false
     },
     "river": {
-     "as_of": "2026-12-23",
+     "as_of": "2026-12-24",
      "stale": false
     }
    },
@@ -573,21 +573,21 @@
    "lon": 88.36,
    "canonical_url": "https://beattheheat.asia/cities/kolkata/#water-pulse",
    "live_pulse": {
-    "precip_30d_mm": 9.4,
-    "et0_7d_mm": 18.3,
+    "precip_30d_mm": 8.5,
+    "et0_7d_mm": 17.7,
     "vpd_max_kpa": 1.49,
-    "soil_moisture_0_100cm": 0.327,
-    "glofas_discharge_m3s": 0.07,
+    "soil_moisture_0_100cm": 0.331,
+    "glofas_discharge_m3s": 0.05,
     "weather": {
-     "as_of": "2026-12-22",
+     "as_of": "2026-12-23",
      "stale": false
     },
     "soil": {
-     "as_of": "2026-12-22",
+     "as_of": "2026-12-23",
      "stale": false
     },
     "river": {
-     "as_of": "2026-12-23",
+     "as_of": "2026-12-24",
      "stale": false
     }
    },
@@ -602,21 +602,21 @@
    "lon": 120.98,
    "canonical_url": "https://beattheheat.asia/cities/manila/#water-pulse",
    "live_pulse": {
-    "precip_30d_mm": 100.3,
-    "et0_7d_mm": 27.8,
+    "precip_30d_mm": 100.4,
+    "et0_7d_mm": 26.8,
     "vpd_max_kpa": 3.52,
-    "soil_moisture_0_100cm": 0.303,
-    "glofas_discharge_m3s": 35.22,
+    "soil_moisture_0_100cm": 0.304,
+    "glofas_discharge_m3s": 34.89,
     "weather": {
-     "as_of": "2026-12-22",
+     "as_of": "2026-12-23",
      "stale": false
     },
     "soil": {
-     "as_of": "2026-12-22",
+     "as_of": "2026-12-23",
      "stale": false
     },
     "river": {
-     "as_of": "2026-12-23",
+     "as_of": "2026-12-24",
      "stale": false
     }
    },
@@ -632,20 +632,20 @@
    "canonical_url": "https://beattheheat.asia/cities/mumbai/#water-pulse",
    "live_pulse": {
     "precip_30d_mm": 0,
-    "et0_7d_mm": 28.2,
+    "et0_7d_mm": 27.7,
     "vpd_max_kpa": 4.03,
     "soil_moisture_0_100cm": 0.232,
     "glofas_discharge_m3s": 0,
     "weather": {
-     "as_of": "2026-12-22",
+     "as_of": "2026-12-23",
      "stale": false
     },
     "soil": {
-     "as_of": "2026-12-22",
+     "as_of": "2026-12-23",
      "stale": false
     },
     "river": {
-     "as_of": "2026-12-23",
+     "as_of": "2026-12-24",
      "stale": false
     }
    },
@@ -660,21 +660,21 @@
    "lon": 77.31,
    "canonical_url": "https://beattheheat.asia/cities/nanded/#water-pulse",
    "live_pulse": {
-    "precip_30d_mm": 1.3,
-    "et0_7d_mm": 27.4,
+    "precip_30d_mm": 1.2,
+    "et0_7d_mm": 25.7,
     "vpd_max_kpa": 3.35,
-    "soil_moisture_0_100cm": 0.383,
-    "glofas_discharge_m3s": 1.79,
+    "soil_moisture_0_100cm": 0.39,
+    "glofas_discharge_m3s": 1.7,
     "weather": {
-     "as_of": "2026-12-22",
+     "as_of": "2026-12-23",
      "stale": false
     },
     "soil": {
-     "as_of": "2026-12-22",
+     "as_of": "2026-12-23",
      "stale": false
     },
     "river": {
-     "as_of": "2026-12-23",
+     "as_of": "2026-12-24",
      "stale": false
     }
    },
@@ -694,18 +694,18 @@
     "precip_30d_mm": 44.6,
     "et0_7d_mm": 31.8,
     "vpd_max_kpa": 2.65,
-    "soil_moisture_0_100cm": 0.314,
+    "soil_moisture_0_100cm": 0.317,
     "glofas_discharge_m3s": 0.01,
     "weather": {
-     "as_of": "2026-12-22",
+     "as_of": "2026-12-23",
      "stale": false
     },
     "soil": {
-     "as_of": "2026-12-22",
+     "as_of": "2026-12-23",
      "stale": false
     },
     "river": {
-     "as_of": "2026-12-23",
+     "as_of": "2026-12-24",
      "stale": false
     }
    },
@@ -720,21 +720,21 @@
    "lon": 121.04,
    "canonical_url": "https://beattheheat.asia/cities/quezoncity/#water-pulse",
    "live_pulse": {
-    "precip_30d_mm": 110,
-    "et0_7d_mm": 26.7,
+    "precip_30d_mm": 110.1,
+    "et0_7d_mm": 25.8,
     "vpd_max_kpa": 3.48,
-    "soil_moisture_0_100cm": 0.299,
-    "glofas_discharge_m3s": 0.24,
+    "soil_moisture_0_100cm": 0.301,
+    "glofas_discharge_m3s": 0.14,
     "weather": {
-     "as_of": "2026-12-22",
+     "as_of": "2026-12-23",
      "stale": false
     },
     "soil": {
-     "as_of": "2026-12-22",
+     "as_of": "2026-12-23",
      "stale": false
     },
     "river": {
-     "as_of": "2026-12-23",
+     "as_of": "2026-12-24",
      "stale": false
     }
    },
@@ -749,21 +749,21 @@
    "lon": 103.82,
    "canonical_url": "https://beattheheat.asia/cities/singapore/#water-pulse",
    "live_pulse": {
-    "precip_30d_mm": 285.5,
-    "et0_7d_mm": 20.8,
+    "precip_30d_mm": 322,
+    "et0_7d_mm": 21.1,
     "vpd_max_kpa": 2.03,
-    "soil_moisture_0_100cm": 0.484,
-    "glofas_discharge_m3s": 8.42,
+    "soil_moisture_0_100cm": 0.486,
+    "glofas_discharge_m3s": 10.12,
     "weather": {
-     "as_of": "2026-12-22",
+     "as_of": "2026-12-23",
      "stale": false
     },
     "soil": {
-     "as_of": "2026-12-22",
+     "as_of": "2026-12-23",
      "stale": false
     },
     "river": {
-     "as_of": "2026-12-23",
+     "as_of": "2026-12-24",
      "stale": false
     }
    },
@@ -778,21 +778,21 @@
    "lon": 112.75,
    "canonical_url": "https://beattheheat.asia/cities/surabaya/#water-pulse",
    "live_pulse": {
-    "precip_30d_mm": 420.1,
-    "et0_7d_mm": 24.6,
+    "precip_30d_mm": 441.2,
+    "et0_7d_mm": 25.4,
     "vpd_max_kpa": 2.38,
-    "soil_moisture_0_100cm": 0.141,
+    "soil_moisture_0_100cm": 0.147,
     "glofas_discharge_m3s": null,
     "weather": {
-     "as_of": "2026-12-22",
+     "as_of": "2026-12-23",
      "stale": false
     },
     "soil": {
-     "as_of": "2026-12-22",
+     "as_of": "2026-12-23",
      "stale": false
     },
     "river": {
-     "as_of": "2026-12-23",
+     "as_of": "2026-12-24",
      "stale": false
     }
    },
