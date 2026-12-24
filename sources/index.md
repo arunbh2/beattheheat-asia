@@ -3,7 +3,7 @@ Address: https://beattheheat.asia/sources/
 Updated: 2026-12-24
 Licence: CC BY 4.0
 
-> Every paper, report, dataset and organisation cited on Common Shade, in one list you can search: 2708 sources, each with where it is used on the site.
+> Every paper, report, dataset and organisation cited on Common Shade, in one list you can search: 2709 sources, each with where it is used on the site.
 
 Where does every claim come from?
 
@@ -22,7 +22,7 @@ Every claim on Common Shade links to its source. Each entry below shows who publ
 
 Search sources
 
-2,708 sources
+2,709 sources
 
 Browse by source type
 
@@ -30,7 +30,7 @@ Watch the introduction
 
 **Watch: Every claim, linked** · 0:26 · narrated, captions in the picture
 
-## Heat in the news 282
+## Heat in the news 283
 
 Every headline and new paper that has appeared on Heat in the news, newest first. The live page shows the latest two weeks of news and four months of research; this list keeps them all. Headlines are the outlets’ own; listing one is not an endorsement of its framing.
 
@@ -51,6 +51,8 @@ Every headline and new paper that has appeared on Heat in the news, newest first
 - [Urban Morphology Controls on Land Surface Temperature, Aerosol Radiative Warming, and Heat-Related Health Risk in Chennai, India](https://doi.org/10.21203/rs.3.rs-10357273/v1)K AL et al. · Preprint · preprint · 22 Dec 2026 · doi.orgUsed on: Heat in the news: new research
 
 - [Spatiotemporal Changes in Heatwave Dynamics across Pakistan and Their Association with Large-Scale Climate Variability](https://doi.org/10.21203/rs.3.rs-12014555/v1)Sohail R et al. · Preprint · preprint · 22 Dec 2026 · doi.orgUsed on: Heat in the news: new research
+
+- [Heat stress-induced male reproductive impairment: Protective role of resveratrol through NF-κB/Nrf2 regulation](https://doi.org/10.1016/j.jtherbio.2026.104663)Roy P et al. · Journal of thermal biology · 22 Dec 2026 · doi.orgUsed on: Heat in the news: new research
 
 - [Nondirected Para-Selective C─H Olefination of Phenol Derivatives Promoted by N-Ac-Gly-OH Ligand at Ambient Temperature](https://doi.org/10.1002/chem.72008)Patil V et al. · Chemistry (Weinheim an der Bergstrasse, Germany) · 21 Dec 2026 · doi.orgUsed on: Heat in the news: new research
 

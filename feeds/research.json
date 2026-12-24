@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T06:26:08.623Z",
+ "updated": "2026-12-24T18:59:18.417Z",
  "days": 120,
  "source": "Europe PMC",
  "items": [
@@ -13,6 +13,16 @@
    "url": "https://doi.org/10.1016/j.lanplh.2026.101575",
    "firstAuthor": "Baumgart N",
    "issue": "2027-12-14"
+  },
+  {
+   "title": "Heat stress-induced male reproductive impairment: Protective role of resveratrol through NF-κB/Nrf2 regulation.",
+   "journal": "Journal of thermal biology",
+   "date": "2026-12-22",
+   "doi": "10.1016/j.jtherbio.2026.104663",
+   "pmid": "43233757",
+   "preprint": false,
+   "url": "https://doi.org/10.1016/j.jtherbio.2026.104663",
+   "firstAuthor": "Roy P"
   },
   {
    "title": "Urban Morphology Controls on Land Surface Temperature, Aerosol Radiative Warming, and Heat-Related Health Risk in Chennai, India",
@@ -123,6 +133,16 @@
    "preprint": false,
    "url": "https://doi.org/10.1080/09603123.2026.2777924",
    "firstAuthor": "Wekalao J"
+  },
+  {
+   "title": "The March 2026 North American heat wave was magnified by an unusual early-season atmospheric resonance event.",
+   "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+   "date": "2026-12-14",
+   "doi": "10.1073/pnas.2629360123",
+   "pmid": "43186147",
+   "preprint": false,
+   "url": "https://doi.org/10.1073/pnas.2629360123",
+   "firstAuthor": "Li X"
   },
   {
    "title": "Road traffic deaths in relation to ambient temperature and urban heat: an exploratory longitudinal ecological study in Kolkata, India.",
@@ -583,26 +603,6 @@
    "preprint": false,
    "url": "https://doi.org/10.1038/s41467-026-78279-1",
    "firstAuthor": "Karwat A"
-  },
-  {
-   "title": "Integrating heat stress tolerance indices based on grain yield for the selection of resilient wheat genotypes.",
-   "journal": "Frontiers in plant science",
-   "date": "2026-10-27",
-   "doi": "10.3389/fpls.2026.1949670",
-   "pmid": "43011393",
-   "preprint": false,
-   "url": "https://doi.org/10.3389/fpls.2026.1949670",
-   "firstAuthor": "Dhar N"
-  },
-  {
-   "title": "Thermophysiological responses to occupational heat stress during simulated wildland firefighting in females and males: influence of fitness and body composition.",
-   "journal": "Frontiers in physiology",
-   "date": "2026-10-27",
-   "doi": "10.3389/fphys.2026.1936332",
-   "pmid": "43011004",
-   "preprint": false,
-   "url": "https://doi.org/10.3389/fphys.2026.1936332",
-   "firstAuthor": "Gutiérrez-Arroyo J"
   }
  ]
 }

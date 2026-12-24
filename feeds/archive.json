@@ -266,6 +266,14 @@
    "preprint": true
   },
   {
+   "title": "Heat stress-induced male reproductive impairment: Protective role of resveratrol through NF-κB/Nrf2 regulation.",
+   "url": "https://doi.org/10.1016/j.jtherbio.2026.104663",
+   "journal": "Journal of thermal biology",
+   "date": "2026-12-22",
+   "firstAuthor": "Roy P",
+   "preprint": false
+  },
+  {
    "title": "Nondirected Para-Selective C─H Olefination of Phenol Derivatives Promoted by N-Ac-Gly-OH Ligand at Ambient Temperature.",
    "url": "https://doi.org/10.1002/chem.72008",
    "journal": "Chemistry (Weinheim an der Bergstrasse, Germany)",
@@ -2227,5 +2235,5 @@
    "preprint": false
   }
  ],
- "updated": "2026-12-23T06:18:34.376Z"
+ "updated": "2026-12-24T18:59:18.515Z"
 }
