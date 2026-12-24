@@ -1,6 +1,6 @@
 Title: Homemade drinks named in state heat advice: lassi, torani, lemon water and buttermilk: Living Knowledge
 Address: https://beattheheat.asia/living-knowledge/plan-homemade-drinks/
-Updated: 2026-11-30
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Heat plans for Bhubaneswar, Telangana, Karnataka and West Bengal advise using oral rehydration solution and homemade drinks such as lassi, torani (rice water), lemon water and buttermilk. This is official advice in the plans; it does not measure how many people use these drinks o

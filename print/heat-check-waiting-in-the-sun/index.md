@@ -1,9 +1,9 @@
 Title: How long do people wait in the sun? | Common Shade two-page sheet
 Address: https://beattheheat.asia/print/heat-check-waiting-in-the-sun/
-Updated: 2026-10-01
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
-> A bus stop can have a roof and still leave its queue in full sun at three in the afternoon. Stand at the site for an hour, count where people wait, and compare two or three sites on one sheet before choosing where the shade goes.
+> A woman waits outside a clinic with her father. There is shade ten steps away, but names are called at the door, and moving could cost them their turn. Watch one queue for an hour: who stands in the sun, who could step into the shade, and what keeps them where they are.
 
 **COMMON SHADE
 
@@ -11,7 +11,7 @@ A heat check to fill in
 
 # How long do people wait in the sun?
 
-A bus stop can have a roof and still leave its queue in full sun at three in the afternoon. Stand at the site for an hour, count where people wait, and compare two or three sites on one sheet before choosing where the shade goes.
+A woman waits outside a clinic with her father. There is shade ten steps away, but names are called at the door, and moving could cost them their turn. Watch one queue for an hour: who stands in the sun, who could step into the shade, and what keeps them where they are.
 
 People | Minutes watched | Where they were |
 | | |
@@ -23,6 +23,24 @@ People | Minutes watched | Where they were |
 | | |
 
 Where they were: could not see, in direct sun, in shade.
+
+**Can someone step into the shade and still hear or see their turn?**
+☐ Yes ☐ No ☐ Not known
+
+**Can someone who cannot walk far or stand long reach that shade?**
+☐ Yes ☐ No ☐ Not known
+
+**Who can change how people are called (a role)?****
+
+## Look again, before and after a change
+
+Day and time | Waiting outdoors | Of those, in direct sun | Weather then |
+| | | |
+| | | |
+| | | |
+| | | |
+
+A snapshot of people, not minutes in sunlight, unique daily patients or a health outcome.
 
 ## Compare sites on one sheet
 
@@ -51,15 +69,18 @@ What to write down | Site A | Site B | Site C |
 
 - Share in the sun = person-minutes in direct sun, divided by person-minutes where someone could see. People who were out of view stay out of the share.
 - Count groups, not people. Keep the site to a street or a building type if naming it could point to homes where people are at risk.
+- Watch only the queue: no names, no photos, and nothing about why anyone is there.
 - Leave out names and anything that could point to one person or home.
 
 ## What the documents say
 
-- Learning from elsewhere: a World Bank review reports that bus shelters in Austin did not clearly offset the fall in passengers on hot days, while tree canopy was linked with a smaller fall, and that people in Houston felt hotter inside a shelter. A roof over a stop is not yet a cool stop. **[1]**
-- WRI explains that a satellite map of surface temperature helps compare parts of a city, and says little about what a person feels: someone on cool grass still feels hot in the sun. **[2]**
+- WHO's 2026 guidance for its European Region suggests checking wards and waiting areas for overheating while the heat is on, not only before the season. **[1]**
+- Learning from elsewhere: a World Bank review reports that bus shelters in Austin did not clearly offset the fall in passengers on hot days, while tree canopy was linked with a smaller fall, and that people in Houston felt hotter inside a shelter. A roof over a stop is not yet a cool stop. **[2]**
+- WRI explains that a satellite map of surface temperature helps compare parts of a city, and says little about what a person feels: someone on cool grass still feels hot in the sun. **[3]**
 
 ## Sources
 
+- WHO Regional Office for Europe, Heat-health action plans: guidance, second edition (2026). [who.int/europe/publications/i/item/9789289062930](https://www.who.int/europe/publications/i/item/9789289062930)
 - World Bank, Preparing resilient transportation systems for heatwaves (2025). [documents1.worldbank.org/curated/en/099091325152519620/pdf/P177201-49413aff-c813-459d-b0c0-c35bbb61e01d.pdf](https://documents1.worldbank.org/curated/en/099091325152519620/pdf/P177201-49413aff-c813-459d-b0c0-c35bbb61e01d.pdf)
 - World Resources Institute, Beyond the thermometer: 5 heat metrics that drive better decision-making (2025). [wri.org/insights/beyond-thermometer-measuring-heat](https://www.wri.org/insights/beyond-thermometer-measuring-heat)
 

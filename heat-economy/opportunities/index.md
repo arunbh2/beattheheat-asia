@@ -1,6 +1,6 @@
 Title: Ideas for businesses and services that protect people from heat
 Address: https://beattheheat.asia/heat-economy/opportunities/
-Updated: 2026-12-13
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > 32 ideas for businesses and services, one or more for each vicious cycle of extreme heat: who could pay, who it helps, what needs to be in place.
@@ -10,9 +10,9 @@ The heat economy · Ideas
 # Ideas for businesses and services,
 cycle by cycle.
 
-**Watch: Business ideas for heat** · 0:30 · narrated, captions in the picture
-
 32 ideas for new businesses and services, one or more for each of the 21 vicious cycles on the map. Each says who could pay, who it helps and what needs to be in place. They are ideas to explore and test, not proven models.
+
+**Watch: Business ideas for heat** · 0:30 · narrated, captions in the picture
 
 **About this section.** This draws on public websites and reports. Being listed does not mean we recommend, partner with or rank anyone, and none of it is financial advice. Companies describe their own products; we have not tested them, so please check details with them directly. If something is missing or out of date, [tell us](https://beattheheat.asia/join/).
 

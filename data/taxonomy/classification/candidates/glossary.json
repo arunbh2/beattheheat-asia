@@ -138,9 +138,9 @@
    "collection": "glossary"
   },
   {
-   "id": "assignment:glossary:excessdeaths/CS-C-000072",
+   "id": "assignment:glossary:excessdeaths/CS-C-000241",
    "record": "glossary:excessdeaths",
-   "concept": "CS-C-000072",
+   "concept": "CS-C-000241",
    "field": "term",
    "method": "inferred",
    "reason": "label match in term: 'excess deaths'",
@@ -221,6 +221,24 @@
     {
      "sourceId": "site:data/core/GLOSSARY.json",
      "locator": "[id=healthalert] term=\"hospitals\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "glossary"
+  },
+  {
+   "id": "assignment:glossary:heatalert/CS-C-000122",
+   "record": "glossary:heatalert",
+   "concept": "CS-C-000122",
+   "field": "term",
+   "method": "inferred",
+   "reason": "label match in term: 'heat alert'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/core/GLOSSARY.json",
+     "locator": "[id=heatalert] term=\"heat alert\""
     }
    ],
    "version": "0.1.0",

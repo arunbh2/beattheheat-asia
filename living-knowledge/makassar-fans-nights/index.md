@@ -1,6 +1,6 @@
 Title: Fans and hot nights indoors in Makassar's informal settlements: Living Knowledge
 Address: https://beattheheat.asia/living-knowledge/makassar-fans-nights/
-Updated: 2026-11-30
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Sensors inside and outside homes in 12 informal settlements in Makassar found that at night, when people are mostly indoors, heat stress in houses was higher than outdoors. Almost nine in ten households owned an electric fan, but the authors note that fans help little in humid he

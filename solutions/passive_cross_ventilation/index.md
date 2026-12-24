@@ -1,6 +1,6 @@
 Title: Cross ventilation through connected openings
 Address: https://beattheheat.asia/solutions/passive_cross_ventilation/
-Updated: 2026-12-15
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Wind pressure differences move air between openings on different sides; when incoming air is favourable it removes indoor heat and provides air movement.

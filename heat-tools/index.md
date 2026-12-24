@@ -1,6 +1,6 @@
 Title: Heat Tool Finder: which heat tool fits your decision
 Address: https://beattheheat.asia/heat-tools/
-Updated: 2026-12-20
+Updated: 2026-12-23
 Licence: CC BY 4.0
 
 > Find tools for heat warnings, risk assessment, cooling and protection planning in South and Southeast Asia. Compare what each needs, what it gives and where its limits matter.
@@ -11,7 +11,7 @@ Heat Tool Finder
 
 Find tools for warnings, risk assessment, cooling and protection planning. Compare what they need, what they produce, and where their limits matter.
 
-34 outside resources and 5 Common Shade pages, in groups by how they apply.
+36 outside resources and 6 Common Shade pages, in groups by how they apply.
 
 A navigation and comparison service. Inclusion is not endorsement or certification. Check local applicability, current source information and professional requirements before relying on a tool. It is not a weather feed, a risk score or a complete list, and Common Shade has not run any of these tools itself.
 
@@ -21,7 +21,7 @@ A navigation and comparison service. Inclusion is not endorsement or certificati
 
 Reading a seasonal El Niño signal? A probability for the Pacific is not a heatwave forecast for a city: [El Niño and India's smaller cities](https://beattheheat.asia/el-nino-and-cities/#outlook) explains what it can and cannot tell a municipality, with the latest dated outlooks and a route to your own district's warning. How El Niño reaches Asia, region by region: [El Niño and heat in Asia](https://beattheheat.asia/el-nino/).
 
-### Country services and assessments 15
+### Country services and assessments 17
 
 Named coverage of one country. Coverage is not local validation.
 
@@ -121,6 +121,22 @@ Public description reviewed · 2026-12-05
 
 [View profile](https://beattheheat.asia/heat-tools/cooling_singapore_duct/)
 
+Dataset: data portalSource description found; further checks needed
+
+#### [CoRE Stack datasets directory](https://beattheheat.asia/heat-tools/core_stack_datasets_directory/)
+
+CoRE Stack
+
+**Helps you:** check land, water and shade around a site. Landscape context for India: a technical map that loads CoRE Stack's layers one at a time, reservoirs and tree canopy among them.
+
+Country specific: India · Differs by layer · Free to read
+
+**Important limit:** The reservoir layer shows where a reservoir is, not how full it is or whom it serves.
+
+Public description reviewed · 2026-12-23
+
+[View profile](https://beattheheat.asia/heat-tools/core_stack_datasets_directory/)
+
 Tool: planning workbookSource description found; further checks needed
 
 #### [DEFT: Ecosystem-based Adaptation Feasibility Tool (Bengaluru)](https://beattheheat.asia/heat-tools/cstep_deft/)
@@ -216,6 +232,22 @@ Country specific: India · District / subdivision / station, product dependent �
 Official indexed description reviewed; direct verification incomplete · 2026-11-10
 
 [View profile](https://beattheheat.asia/heat-tools/imd/)
+
+Dataset: data portalSource description found; further checks needed
+
+#### [Know Your Landscape](https://beattheheat.asia/heat-tools/core_stack_know_your_landscape/)
+
+CoRE Stack
+
+**Helps you:** check land, water and shade around a site. Landscape context for parts of India: land use, seasonal ponds, water, tree cover and farming, by village, micro-watershed and tehsil.
+
+Country specific: India · Village, micro-watershed (about 1,000 hectares) and tehsil · Free to read
+
+**Important limit:** Shows an area, not a site: it does not say which source fills a tap, whether water is safe, or whether a place feels cooler.
+
+Public description reviewed · 2026-12-23
+
+[View profile](https://beattheheat.asia/heat-tools/core_stack_know_your_landscape/)
 
 Warning serviceSource description found; further checks needed
 
@@ -581,7 +613,7 @@ Public description reviewed · 2026-11-10
 
 [View profile](https://beattheheat.asia/heat-tools/who_hhap/)
 
-### Continue in Common Shade 5
+### Continue in Common Shade 6
 
 Common Shade's own pages: useful next steps, not independent endorsements, and not counted as external tools.
 
@@ -648,6 +680,22 @@ South and Southeast Asia · Team / place · Free to use, as the provider describ
 Public description reviewed · 2026-11-10
 
 [View profile](https://beattheheat.asia/heat-tools/cs_plan/)
+
+Tool: planning workbookPublic documentation reviewed
+
+#### [Common Shade: Where will the water and shade come from?](https://beattheheat.asia/heat-tools/cs_land_water_guide/)
+
+Common Shade
+
+**Helps you:** check land, water and shade around a site. Five steps from a question about water or shade at a site to a one-page field brief. Works anywhere, with or without a map.
+
+South and Southeast Asia · One site · Free to use, as the provider describes it
+
+**Important limit:** Says what to ask, not what the answer is. It holds no water supply figures for a site.
+
+Public description reviewed · 2026-12-23
+
+[View profile](https://beattheheat.asia/heat-tools/cs_land_water_guide/)
 
 Tool: planning workbookSource description found; further checks needed
 
@@ -924,7 +972,7 @@ Illustrative workflow, by decision horizon; not an official procedure
 
 ## How this catalogue works
 
-It lists 35 outside resources and 5 Common Shade pages, researched up to 2026-11-10. That number describes this starter catalogue only, not the size of the field or how well heat protection works.
+It lists 37 outside resources and 6 Common Shade pages, researched up to 2026-11-10. That number describes this starter catalogue only, not the size of the field or how well heat protection works.
 
 **Public description reviewed**: The provider's public description was read.
 

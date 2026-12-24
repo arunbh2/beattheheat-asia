@@ -1,6 +1,6 @@
 Title: Schoolyard greening, depaving and shade as a coordinated retrofit
 Address: https://beattheheat.asia/solutions/passive_schoolyard_greening/
-Updated: 2026-12-15
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Replace selected exposed hard surfaces with shaded planted/permeable spaces and usable outdoor refuge; thermal contributions of the combined package cannot…

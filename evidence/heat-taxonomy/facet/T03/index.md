@@ -1,11 +1,11 @@
 Title: Places where people meet heat · Heat Taxonomy
 Address: https://beattheheat.asia/evidence/heat-taxonomy/facet/T03/
-Updated: 2026-12-20
+Updated: 2026-12-23
 Licence: CC BY 4.0
 
-> Where are people exposed? 14 terms in the Heat Taxonomy.
+> Where are people exposed? 15 terms in the Heat Taxonomy.
 
-[Working edition 0.1.0-beta.5, 2026-12-20](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.7, 2026-12-23](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 Facet T03
 
@@ -13,7 +13,7 @@ Facet T03
 
 Where are people exposed?
 
-14 terms, alphabetical, with narrower terms under the broader one. Choose one to see what it means and what it connects to.
+15 terms, alphabetical, with narrower terms under the broader one. Choose one to see what it means and what it connects to.
 
 - [Exposure setting](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000029/)
 - [Dwelling](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000030/)
@@ -22,6 +22,7 @@ Where are people exposed?
 - [Health facility](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000041/)
 - [Kitchen and cooking space](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000031/)
 - [School and childcare](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000040/)
+- [Service waiting area](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000239/)
 - [Street and open public space](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000035/)
 - [Transit stop and waiting area](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000042/)
 - [Workplace](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000032/)

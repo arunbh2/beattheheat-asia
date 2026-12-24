@@ -486,5 +486,232 @@
   ],
   "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox.",
   "archive": "https://web.archive.org/web/20250724174527/https://www.artemis.bm/news/axa-launches-heatwave-parametric-insurance-in-hong-kong/"
+ },
+ {
+  "type": "source",
+  "id": "p63-who-hhap2",
+  "title": "Heat-health action plans: guidance, second edition",
+  "publisher": "WHO Regional Office for Europe",
+  "year": 2026,
+  "kind": "International guidance, written for the WHO European Region",
+  "url": "https://repisalud.isciii.es/bitstreams/ff5bb55b-e654-44e9-b00c-3c2317d4ee79/download",
+  "expect": [
+   "Warning levels should be clearly linked to predefined actions, responsibilities and decision pathways",
+   "Were response measures activated in a timely manner",
+   "Conducting real-time facility checks to identify overheating risks in wards, waiting areas and high-occupancy zones",
+   "Backup power systems are needed to ensure provision of cooling and critical services during outages",
+   "the protective effect of fans alone may be limited",
+   "should not be interpreted as generally suitable for all population groups"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261222021221/https://repisalud.isciii.es/rest/api/core/bitstreams/ff5bb55b-e654-44e9-b00c-3c2317d4ee79/content"
+ },
+ {
+  "type": "source",
+  "id": "src-enc-ncdc26",
+  "title": "Advisory for State Health Departments for Summer 2026",
+  "publisher": "National Centre for Disease Control, India",
+  "year": 2026,
+  "kind": "Government advisory",
+  "url": "https://ncdc.mohfw.gov.in/uploads/pdf/4.%20Heat%20wave%20advisory%20for%20State%20Health%20department_2026.pdf",
+  "expect": [
+   "waiting",
+   "cooling appliances",
+   "waiting and patient treatment area"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20260518150238/https://ncdc.mohfw.gov.in/uploads/pdf/4.%20Heat%20wave%20advisory%20for%20State%20Health%20department_2026.pdf"
+ },
+ {
+  "type": "source",
+  "id": "p63-ev-europe",
+  "title": "The effectiveness of heat prevention plans in reducing heat-related mortality across Europe",
+  "publisher": "Environmental Research Letters",
+  "year": 2025,
+  "kind": "Peer-reviewed study (modelled comparison, 102 locations)",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12724396/fullTextXML",
+  "expect": [
+   "25.2%",
+   "102 locations",
+   "counterfactual"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "p63-ev-us",
+  "title": "Effectiveness of heat alerts in 2,817 counties of the United States",
+  "publisher": "Environment International",
+  "year": 2021,
+  "kind": "Peer-reviewed study (observational)",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11549953/fullTextXML",
+  "expect": [
+   "heat alerts were not associated with lower risk of mortality",
+   "seek or access care"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "p63-ev-sandiego",
+  "title": "Heat alerts and emergency department utilization: evidence from San Diego County, California",
+  "publisher": "Environmental Health",
+  "year": 2026,
+  "kind": "Peer-reviewed study (observational)",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13711694/fullTextXML",
+  "expect": [
+   "2.1% increase in all-cause ED visits",
+   "12.7% increase among those aged 65 years and older",
+   "precludes causal interpretation",
+   "obtained exclusively from UC San Diego Health facilities"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261222043404/https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13711694/fullTextXML"
+ },
+ {
+  "type": "source",
+  "id": "p63-ev-germany",
+  "title": "Effectiveness of heat alerts in preventing mortality in 15 German cities",
+  "publisher": "Environment International",
+  "year": 2025,
+  "kind": "Peer-reviewed study (observational), read as an abstract",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/40882423/",
+  "expect": [
+   "no overall significant protective effect of heat alerts on mortality",
+   "0.85",
+   "varied considerably across the cities"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261222021351/https://pubmed.ncbi.nlm.nih.gov/40882423/"
+ },
+ {
+  "type": "source",
+  "id": "p63-ev-montreal",
+  "title": "Evaluating Montreal's heat action plan with a difference-in-differences design",
+  "publisher": "Environmental Health Perspectives",
+  "year": 2016,
+  "kind": "Peer-reviewed study (quasi-experiment)",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5089885/fullTextXML",
+  "expect": [
+   "2.52",
+   "0.34, 5.38"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "p63-ev-korea",
+  "title": "The use of a quasi-experimental study on the mortality effect of a heat wave warning system in Korea",
+  "publisher": "International Journal of Environmental Research and Public Health",
+  "year": 2019,
+  "kind": "Peer-reviewed study (quasi-experiment)",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6617315/fullTextXML",
+  "expect": [
+   "No evidence was found for decreased all-cause mortality in the population",
+   "7 major cities"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "p63-ev-adelaide",
+  "title": "Evaluation of a heat warning system in Adelaide, South Australia, using case-series analysis",
+  "publisher": "BMJ Open",
+  "year": 2016,
+  "kind": "Peer-reviewed study (two heatwaves compared)",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4964181/fullTextXML",
+  "expect": [
+   "Mortality was not reduced in 2014",
+   "cardiac-related call-outs"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "p63-ev-review",
+  "title": "Evaluations of heat action plans: a review of methods",
+  "publisher": "International Journal of Biometeorology",
+  "year": 2022,
+  "kind": "Peer-reviewed review",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9283094/fullTextXML",
+  "expect": [
+   "We found 11 evaluations",
+   "low- and middle-income countries"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "src-enc-hess",
+  "title": "Building resilience to climate change: pilot evaluation of the impact of India's first heat action plan on all-cause mortality",
+  "publisher": "Journal of Environmental and Public Health",
+  "year": 2018,
+  "kind": "Peer-reviewed study (before and after)",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6236972/fullTextXML",
+  "expect": [
+   "2014–2015 relative to a 2007–2010 baseline",
+   "162",
+   "2,218",
+   "not able to completely rule out other possible reasons"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261205090700/https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6236972/fullTextXML"
+ },
+ {
+  "type": "source",
+  "id": "src-lk-karachi-heat-education",
+  "title": "Impact of community education on heat-related health outcomes and heat literacy among low-income communities in Karachi, Pakistan: a randomised controlled trial",
+  "publisher": "BMJ Global Health",
+  "year": 2022,
+  "kind": "Peer-reviewed cluster-randomised trial",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8804631/fullTextXML",
+  "expect": [
+   "0.62",
+   "no significant difference in all-cause mortality"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261129033912/https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8804631/fullTextXML"
+ },
+ {
+  "type": "source",
+  "id": "p63-fan-mja",
+  "title": "Fan-first heat-health protection",
+  "publisher": "Medical Journal of Australia",
+  "year": 2025,
+  "kind": "Peer-reviewed perspective (modelling and laboratory studies)",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12167609/fullTextXML",
+  "expect": [
+   "39°C for young healthy adults",
+   "absence of any empirical evidence of harm from fans at 35°C"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "p63-fan-cochrane",
+  "title": "Electric fans for reducing adverse health impacts in heatwaves",
+  "publisher": "Cochrane Database of Systematic Reviews",
+  "year": 2012,
+  "kind": "Systematic review",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/22786530/",
+  "expect": [
+   "did not identify any eligible studies"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20260729131601/https://pubmed.ncbi.nlm.nih.gov/22786530/"
+ },
+ {
+  "type": "source",
+  "id": "p63-night-hk",
+  "title": "The risk of hospitalization associated with hot nights and excess nighttime heat in a subtropical metropolis",
+  "publisher": "The Lancet Regional Health Western Pacific",
+  "year": 2024,
+  "kind": "Peer-reviewed study (observational)",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11367509/fullTextXML",
+  "expect": [
+   "3.1%",
+   "5.3%"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
  }
 ]

@@ -6,12 +6,12 @@ const fs = require("fs"), path = require("path"), vm = require("vm");
 const ROOT = path.join(__dirname, ".."), SITE = "https://beattheheat.asia";
 const NAV = require("./site-nav.js");
 const fillCounts = require("./nav-counts.js");   // {key} in nav.json becomes the count the page itself records
-const NAVJ = JSON.parse(fs.readFileSync(path.join(ROOT, "data", "site", "nav.json"), "utf8"));
+const NAVJ = require("./nav-data.js")();
 const PATHS = NAV.PATHS;
 const esc = s => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const V = (fs.readFileSync(path.join(ROOT, "index.html"), "utf8").match(/styles\.css\?v=(\d+)/) || [, "1"])[1];
 const ctx = {}; vm.createContext(ctx);
-vm.runInContext(fs.readFileSync(path.join(ROOT, "data.js"), "utf8") + ";this.D={FINANCE,GLOSSARY,LOOPS,LIVE_CITIES,HEATWAVES,ORGANISATIONS,ORG_ROLES,SYSTEMS,EVIDENCE,LEVERS,PACKAGES,INSTITUTIONS,ACTION_SETTINGS,ACTION_HORIZONS,EVIDENCE_STATUS,LOOP_GROUPS,CITY_HAP,LIVE_NOTE,AT_RISK,CONSEQUENCES,LOOP_STAKES}", ctx);
+vm.runInContext(fs.readFileSync(path.join(ROOT, "data.js"), "utf8") + ";this.D={FINANCE,GLOSSARY,LOOPS,LIVE_CITIES,HEATWAVES,HEATWAVE_LIMITS,ORGANISATIONS,ORG_ROLES,SYSTEMS,EVIDENCE,LEVERS,PACKAGES,INSTITUTIONS,ACTION_SETTINGS,ACTION_HORIZONS,EVIDENCE_STATUS,LOOP_GROUPS,CITY_HAP,LIVE_NOTE,AT_RISK,CONSEQUENCES,LOOP_STAKES}", ctx);
 const D = Object.assign(ctx.D, require("./data-blocks.js")());   // plus build-only blocks (not in data.js)
 // published knowledge-base records (data/kb), so each month's verified research reaches the pages that draw it
 const KB_DIR = path.join(ROOT, "data", "kb");
@@ -55,6 +55,17 @@ const hero = (k, h, p) => `<header class="pg-hero"><div class="container"><p cla
 const pathsFor = url => PATHS.paths.filter(p => p.stops.some(s => s.url === url)).map(p => p.short);
 
 const SG = require("./setting-guides.js");
+const PL = require("./places/index.js"), PLW = require("./places/words.js"), HE = require("./heat-economy.js");
+// each hub opens on one picture drawn from what the section holds: the systems and how many consequences each carries, a
+// street of protections, who is named as paying, and the studies behind each cycle (filled further down, once graded)
+const HUB_VIEW = {
+  understand: () => { const n = id => D.CONSEQUENCES.filter(c => c.sys === id).length;
+    return `<figure class="hv hv--map"><a class="hv-map" href="/story/#explore"><img src="/images/places/systems-map.svg" width="560" height="560" alt="The systems map: heat at the centre, ${D.SYSTEMS.length} systems around it as coloured sectors, every consequence as a dot and the links between them as fine lines." decoding="async"><b>Explore the systems map <span aria-hidden="true">→</span></b></a><figcaption><h2 class="hub-h">${D.CONSEQUENCES.length} consequences, in ${D.SYSTEMS.length} systems</h2><p class="hub-p">Choose a system to open it on the map. The number is how many consequences are drawn there so far, not how serious they are.</p><ul class="hv-sys">${D.SYSTEMS.map(s => `<li><a href="/story/#${s.id}"><i style="background:${s.color}"></i><span>${esc(s.label.replace(/\s+/g, " "))}</span><b>${n(s.id)}</b></a></li>`).join("")}</ul></figcaption></figure>`; },
+  act: () => PL.figure("/images/places/street.svg", "A street in the heat. A parent and child stand under a tree, a delivery rider passes through the sun, and two people, one in a wheelchair, wait under a bus shelter.", "One street at two in the afternoon. A tree, a shelter and a rider with neither.", " hv hv--street"),
+  fund: () => { const P = HE.protections().public, R = [["pays_build", "Pays to build"], ["pays_running", "Pays to keep it running"], ["maintains", "Looks after it"]], has = (p, k) => (p.roles[k] || []).length > 0, all = P.filter(p => p.running_payer === "named").length;
+    return `<figure class="hv hv--pay"><figcaption><h2 class="hub-h">Who is named as paying, before and after the opening day</h2><p class="hub-p">${P.length} kinds of protection. The running costs have a named payer throughout in ${all} of them.</p></figcaption><div class="hv-scroll" role="region" aria-label="Who is named for each kind of protection" tabindex="0"><table><thead><tr><th scope="col">Protection</th>${R.map(r => `<th scope="col">${r[1]}</th>`).join("")}</tr></thead><tbody>${P.map(p => `<tr><th scope="row">${esc(p.label)}</th>${R.map(([k]) => { const part = k === "pays_running" && p.running_payer === "partly" && has(p, k), v = has(p, k) ? part ? "In part" : "Named" : (p.na || "").includes(k) ? "Does not apply" : "Not named"; return `<td data-l="${{ pays_build: "To build", pays_running: "To run", maintains: "Upkeep" }[k]}" class="hv-${v === "Named" ? "y" : v === "In part" ? "p" : v === "Not named" ? "n" : "x"}"><i></i>${v}</td>`; }).join("")}</tr>`).join("")}</tbody></table></div><p class="hv-note">Named or not named in the sources read, across the examples behind each kind. It describes those sources, not any place. <a href="/heat-economy/who-keeps-it-running/">See each protection and its sources</a></p></figure>`; },
+  evidence: () => "<!--hv-evidence-->",
+};
 const HUB_FIRSTS = require("./page-firsts.js");   // a page new since the latest State of the field edition is marked on its hub too
 // ---- the four group hubs ----
 for (const g of NAVJ.groups) {
@@ -65,13 +76,14 @@ for (const g of NAVJ.groups) {
   const guides = g.items.filter(i => SG.URLS.includes(i[0])), also = g.items.filter(i => i[3] === 2 && !SG.URLS.includes(i[0]));
   // the chapter question is the menu's own (data/site/menu.json), so the hub and its menu panel ask the same thing
   const q = (require("../data/site/menu.json").groups[g.id] || {}).q;
-  const body = `${hero("Section", esc(g.h), esc(g.intro)).replace('</h1>', `</h1>${q ? `<p class="cs-lead hub-q">${esc(q)}</p>` : ""}`)}
-    <section class="container hub">${g.id === "fund" ? "\n      " + (T => `<nav class="fund-tasks" aria-labelledby="fund-tasks-h"><p class="fund-tasks__line" id="fund-tasks-h">${esc(T.line)}</p><ol class="fund-tasks__list">${T.items.map(([u, t, d]) => `<li><a href="${esc(u)}"><b>${esc(t)}</b><span>${esc(d)}</span></a></li>`).join("")}</ol><p class="fund-tasks__also">${T.also.map(([u, t]) => `<a href="${esc(u)}">${esc(t)}</a>`).join(" · ")}</p></nav>`)(require("./funding-text.js").TASKS) : ""}
-      <a class="hub-lead" href="${g.lead[0]}"><span class="eyebrow">Start with</span><b>${esc(g.lead[1])}</b><span>${esc(fillCounts(g.lead[2]))}</span><span class="hub-go">Open <span aria-hidden="true">→</span></span></a>
+  const leadLink = `<a class="hub-lead" href="${g.lead[0]}"><span class="eyebrow">Start with</span><b>${esc(g.lead[1])}</b><span>${esc(fillCounts(g.lead[2]))}</span><span class="hub-go">Open <span aria-hidden="true">→</span></span></a>`;
+  const body = `${hero("", esc(g.h), esc(g.intro)).replace('<p class="eyebrow"></p>', "").replace('</h1>', `</h1>${q ? `<p class="cs-lead hub-q">${esc(q)}</p>` : ""}`)}
+    <section class="container hub">${/^(understand|act)$/.test(g.id) ? "\n      " + HUB_VIEW[g.id]() : ""}${g.id === "fund" ? "\n      " + (T => `<nav class="fund-tasks" aria-labelledby="fund-tasks-h"><p class="fund-tasks__line" id="fund-tasks-h">${esc(T.line)}</p><ol class="fund-tasks__list">${T.items.map(([u, t, d]) => `<li><a href="${esc(u)}"><b>${esc(t)}</b><span>${esc(d)}</span></a></li>`).join("")}</ol><p class="fund-tasks__also">${T.also.map(([u, t]) => `<a href="${esc(u)}">${esc(t)}</a>`).join(" · ")}</p></nav>`)(require("./funding-text.js").TASKS) : ""}
+      ${g.id === "evidence" || g.id === "fund" ? leadLink + "\n      " + HUB_VIEW[g.id]() : leadLink}
       <h2 class="hub-h">The core pages</h2>
       <ul class="hub-grid">${g.items.filter(i => i[3] === 1).map(card).join("")}</ul>
       ${g.hub === "/understand/" ? require("./build-fund-lenses.js").lensesHtml(esc) : ""}
-      ${guides.length ? `<h2 class="hub-h" id="by-setting">${esc(SG.H.plan)}</h2><p class="hub-p">One place each, in depth: a plan of the place, a library of measures with what the evidence shows for each, and what is not known.</p><ul class="hub-grid">${guides.map(card).join("")}</ul>` : ""}
+      ${guides.length ? `<h2 class="hub-h" id="by-setting">${esc(SG.H.plan)}</h2><p class="hub-p">One place each, in depth: a plan of the place, a library of measures with what the evidence shows for each, and what is not known.</p><ul class="hub-pics">${guides.map(i => { const w = PLW.find(x => x[1] === i[0].replace(/^\/|\/$/g, "")); return `<li><a class="hub-pic" href="${i[0]}">${w ? `<img src="${PL.src(w[0])}" width="640" height="400" alt="" loading="lazy" decoding="async">` : ""}<b>${esc(i[1])}${HUB_FIRSTS.isNew(i[0]) ? ` <span class="csn__new">New<span class="csn-vh"> since ${esc(HUB_FIRSTS.editionName)}</span></span>` : ""}</b><span>${esc(fillCounts(i[2]))}</span></a></li>`; }).join("")}</ul>` : ""}
       ${also.length ? `<h2 class="hub-h">Also in ${esc(g.h)}</h2><ul class="hub-grid hub-grid--quiet">${also.map(card).join("")}</ul>` : ""}
       ${onPaths.length ? `<h2 class="hub-h">Paths through this group</h2><p class="hub-p">Short, guided routes for each kind of reader. Choose one, and the site points you to your next stop.</p><ul class="hub-paths">${onPaths.map(p => `<li><a href="/paths/${p.id}/"><b>${esc(p.label)}</b><span>${esc(p.card)}</span></a></li>`).join("")}</ul>` : ""}
     </section>`;
@@ -201,8 +213,12 @@ const PEOPLE = JSON.parse(fs.readFileSync(path.join(ROOT, "data", "site", "peopl
   const cyc = D.LOOPS.map(l => { const st = (EVS[l.id] || []).map(s => ({ ...s, g: gradeOf(s.type), asia: ASIA.test(s.where || "") }));
     return { l, st, peer: st.filter(s => s.g === "peer").length, asia: st.filter(s => s.asia).length, q: LQ.filter(q => q.loop === l.id) }; })
     .sort((a, b) => (a.l.evidence === "emerging" ? 0 : 1) - (b.l.evidence === "emerging" ? 0 : 1) || a.peer + a.asia - (b.peer + b.asia));
-  const nStudies = cyc.reduce((s, c) => s + c.st.length, 0), nEmerging = cyc.filter(c => c.l.evidence === "emerging").length;
-  require("./site-counts.js")({ studies: nStudies, learningQuestions: LQ.length });
+  const nListings = cyc.reduce((s, c) => s + c.st.length, 0), nStudies = require("./distinct-studies.js").distinct(cyc.flatMap(c => c.st)).length, nEmerging = cyc.filter(c => c.l.evidence === "emerging").length;
+  { // the evidence hub's own picture: every study as one square, cycle by cycle, coloured by its kind
+    const f = path.join(ROOT, "evidence", "index.html"), rows = D.LOOPS.map(l => cyc.find(c => c.l.id === l.id));
+    fs.writeFileSync(f, fs.readFileSync(f, "utf8").replace("<!--hv-evidence-->", () => `<figure class="hv hv--ev"><figcaption><h2 class="hub-h">Every study behind each cycle</h2><p class="hub-p">One square is one study in one cycle, coloured by its kind; a study that speaks to two cycles shows in both. ${nEmerging} of the ${rows.length} cycles rest on evidence that is still emerging.</p><ul class="evm-key" aria-label="Kinds of evidence">${GRADES.map(([g, n]) => `<li><i class="evm-sq evm-sq--${g}"></i>${esc(n)}</li>`).join("")}</ul></figcaption><ul class="hv-ev">${rows.map(c => `<li><a href="/evidence-map/#ev-${c.l.id}"><span class="hv-ev__n">${esc(c.l.name)}</span><span class="hv-ev__s" aria-hidden="true">${GRADES.flatMap(([g]) => c.st.filter(s => s.g === g)).map(s => `<i class="evm-sq evm-sq--${s.g}"></i>`).join("")}</span><span class="hv-ev__c">${c.st.length} <span class="visually-hidden">studies, ${c.peer} peer-reviewed</span></span></a></li>`).join("")}</ul></figure>`));
+  }
+  require("./site-counts.js")({ studies: nStudies, studyListings: nListings, learningQuestions: LQ.length });
   // every study as data: one row per study and cycle (a study can speak to more than one), with a BibTeX entry each;
   // the page script filters these rows to download the studies a reader has on screen (evidence-map/evidence-map.js)
   {
@@ -214,8 +230,8 @@ const PEOPLE = JSON.parse(fs.readFileSync(path.join(ROOT, "data", "site", "peopl
         bib: `@misc{${key},\n  title = {${bibEsc(s.title)}},\n  author = {{${bibEsc(author)}}},${year ? `\n  year = {${year}},` : ""}${s.url ? `\n  howpublished = {\\url{${s.url}}},` : ""}\n  note = {${bibEsc(GRADES.find(g => g[0] === s.g)[1])}. Listed on Common Shade's evidence map: ${bibEsc(c.l.name)}}\n}` }; }));
     const F = ["cycle", "cycle_name", "title", "by", "year", "kind", "from_region", "where", "url", "limit"], cell = v => /[",\n]/.test(String(v)) ? `"${String(v).replace(/"/g, '""')}"` : String(v);
     fs.writeFileSync(path.join(ROOT, "evidence-map", "studies.csv"), [F.join(","), ...rows.map(r => F.map(k => cell(r[k])).join(","))].join("\n") + "\n");
-    const seenBib = new Set(); fs.writeFileSync(path.join(ROOT, "evidence-map", "studies.bib"), `% Common Shade evidence map: every study, ${nStudies} listings across ${D.LOOPS.length} cycles (a study in two cycles appears once here). CC BY 4.0.\n\n` + rows.filter(r => !seenBib.has(r.bib.split(",")[0]) && seenBib.add(r.bib.split(",")[0])).map(r => r.bib).join("\n\n") + "\n");
-    fs.writeFileSync(path.join(ROOT, "evidence-map", "studies.json"), JSON.stringify({ about: "Every study on Common Shade's evidence map, one row per study and cycle, graded by kind from each study's own description. It grades the knowledge, never a country, city or organisation.", licence: "CC BY 4.0", fields: F, studies: rows }, null, 1) + "\n");
+    const seenBib = new Set(); fs.writeFileSync(path.join(ROOT, "evidence-map", "studies.bib"), `% Common Shade evidence map: ${nStudies} studies, ${nListings} listings across ${D.LOOPS.length} cycles (a study in two cycles appears once here). CC BY 4.0.\n\n` + rows.filter(r => !seenBib.has(r.bib.split(",")[0]) && seenBib.add(r.bib.split(",")[0])).map(r => r.bib).join("\n\n") + "\n");
+    fs.writeFileSync(path.join(ROOT, "evidence-map", "studies.json"), JSON.stringify({ about: `Every study on Common Shade's evidence map: ${nStudies} studies in ${nListings} rows, one row per study and cycle, graded by kind from each study's own description. It grades the knowledge, never a country, city or organisation.`, licence: "CC BY 4.0", fields: F, studies: rows }, null, 1) + "\n");
   }
   // solutions and their best evidence, and traced funding, per lever
   const RANKS = ["evaluated", "measured", "guidance", "reported", "test", "concept"];
@@ -232,7 +248,7 @@ const PEOPLE = JSON.parse(fs.readFileSync(path.join(ROOT, "data", "site", "peopl
     `${hero("News and evidence", "How sure are we?", "A map of what the evidence shows firmly, what it suggests, and what nobody has measured yet. It ranks our knowledge, never any country, city or organisation.")}
     <section class="container hub">
       <h2 class="hub-h" id="cycles">Cycle by cycle</h2>
-      <p class="hub-p">${D.LOOPS.length} vicious cycles, ${nStudies} studies. ${nEmerging} cycles rest on evidence that is still emerging; they come first. Each square is one study, coloured by its kind; select a cycle to see every study and the limits it states.</p>
+      <p class="hub-p">${D.LOOPS.length} vicious cycles, ${nStudies} studies. A study that speaks to two cycles is listed under both, so the rows below add up to ${nListings}. ${nEmerging} cycles rest on evidence that is still emerging; they come first. Each square is one study in that cycle, coloured by its kind; select a cycle to see every study and the limits it states.</p>
       <ul class="evm-key" aria-label="Kinds of evidence">${GRADES.map(([g, n]) => `<li><i class="evm-sq evm-sq--${g}"></i>${esc(n)}</li>`).join("")}<li><i class="evm-asia">A</i>From South or Southeast Asia</li></ul>
       <form class="evm-filter" id="evm-filter" hidden onsubmit="return false" aria-label="Filter the studies">
         <label class="evm-f evm-f--c"><input type="checkbox" name="asia"> <span>South and Southeast Asia studies only</span></label>
@@ -361,7 +377,7 @@ const PEOPLE = JSON.parse(fs.readFileSync(path.join(ROOT, "data", "site", "peopl
     .concat(KB.filter(r => r.type === "milestone" && r.lat != null && r.lon != null && KINDMAP[r.kind]).map(r => ({ id: r.id, year: +String(r.date).slice(0, 4), kind: KINDMAP[r.kind],
       when: `${fmtDay(r.date)}${r.reported ? ` (reported ${fmtDay(r.reported)})` : ""}`,
       place: (r.places || []).map(PLACE).join(", "), lat: r.lat, lon: r.lon, title: r.title, text: r.summary, source: srcOf(r), link: r.signals ? [`/signals/#${r.signals}`, "Follow it on Signals"] : ["/whats-new/", "State of the field"] })));
-  const HW = D.HEATWAVES.filter(h => HWPOS[h.id]).map(h => ({ id: h.id, y: h.year, when: h.when, place: h.place, t: h.title, toll: h.toll, what: h.what, changed: h.changed,
+  const HW = D.HEATWAVES.filter(h => HWPOS[h.id]).map(h => ({ id: h.id, y: h.year, when: h.when, place: h.place, t: h.title, toll: h.toll, what: h.what, changed: h.changed + (D.HEATWAVE_LIMITS[h.id] ? " " + D.HEATWAVE_LIMITS[h.id] : ""),
     src: h.sources && h.sources[0] ? [h.sources[0].label, h.sources[0].url] : null, lat: HWPOS[h.id][0], lon: HWPOS[h.id][1], r: HWPOS[h.id][2] }));
   const missing = D.HEATWAVES.filter(h => !HWPOS[h.id]).map(h => h.id);
   if (missing.length) throw new Error("atlas: no map position for heatwave " + missing.join(", "));
@@ -700,6 +716,16 @@ require("./build-national-scaffold.js").page({ page, write });
 require("./build-heat-investment.js").page({ page, write });
 // ---- What to check on the ground. The field check tool (tools/build-field-check.js); its blocks on other pages run at the end of build-static.js ----
 require("./build-field-check.js").page({ page, write });
+// ---- Where will the water and shade come from? The land, water and heat guide (tools/build-land-water.js) ----
+require("./build-land-water.js").page({ page, write });
+// ---- What is changing for you? A conversation that ends in one question (tools/build-what-is-changing.js; its switch is data/site/what-is-changing.json) ----
+require("./build-what-is-changing.js").page({ page, write });
+// ---- When the rains fail, and its two child pages (tools/build-rains-fail.js; its switch is data/site/when-the-rains-fail.json) ----
+require("./build-rains-fail.js").page({ page, write });
+// ---- Will it work here? (tools/build-will-it-work.js; its switch is data/site/will-it-work-here.json) ----
+require("./build-will-it-work.js").page({ page, write });
+// ---- Can the money reach the right people in time? and Who can act? (tools/build-money-in-time.js; their switch is data/site/money-in-time.json) ----
+require("./build-money-in-time.js").pages({ page, write });
 // ---- A shared language for heat: the heat taxonomy's working edition, fed by one public snapshot (tools/build-heat-taxonomy.js; closed when data/taxonomy/release.json is) ----
 require("./build-heat-taxonomy.js").page({ page, write });
 // ---- The Heat Finance Lab: a learning course on financing climate projects (tools/build-heat-finance-lab.js) ----
@@ -757,6 +783,7 @@ function family(u) {
   if (m[0] === "heat-economy" && m[1] === "businesses" && m.length === 3) return ["Businesses", 1, "business company"];
   if (m[0] === "heat-tools" && m.length === 2) return ["Tools", 1.5, "tool"];
   if (m[0] === "evidence" && m[1] === "heat-taxonomy" && (m[2] === "concept" || m[2] === "facet") && m.length === 4) return ["Heat taxonomy terms", 1, "term definition taxonomy"];
+  if (m[0] === "evidence" && m[1] === "heat-taxonomy" && m[2] === "assertion" && m.length === 4) return ["Evidence statements", 1.5, "evidence statement study"];
   if (m[0] === "opportunities" && m.length === 2) return ["Opportunities", 1, "opportunity job call"];
   if (m[0] === "living-knowledge" && ((m.length === 2 && !LK_PAGES.has(m[1])) || (m[1] === "family" && m.length === 3))) return ["Local practices", 1.5, "practice local"];
   return null;
@@ -791,10 +818,24 @@ function searchIndex() {
   // the field check and the Heat Finance Lab, found by the words the homepage and readers use for them (Phase 5A.1);
   // title and description are each page's own
   [["plan/field-check", "field visit field sheet site visit ground check what to check on the ground printable sheet questions to check locally"],
+   ["what-is-changing", "what is changing for you not sure help me make sense something changed water takes longer less time to study homework cannot sleep bills went up well ran dry less milk earning less food goes off waste collection everything costs more household family conversation guide"],
+   ["when-the-rains-fail", "when the rains fail drought dry spell monsoon break late rain delayed onset rainfall deficit crop failure fodder feed shortage selling cattle animals livestock sale debt loan after drought soil moisture groundwater low"],
+   ["when-the-rains-fail/money-in-time", "late payment cash flow household money before bill due date dry season drought loan debt selling animal transfer wages delayed cost of recovery"],
+   ["when-the-rains-fail/who-can-act", "who can act which office to ask gram panchayat gram sabha tehsildar umed fodder camp approval sanction paid delivered funding register convergence complaint grievance who pays maintenance"],
+   ["plan/will-it-work-here", "will it work here before you build tank desilting restore pond check dam fodder bank store fodder camp women food business processing enterprise dryer solar pump irrigation maintenance second drought who is missing left out inclusion protect animals keep access fair"],
+   ["when-the-rains-fail/making-a-living", "livelihood livelihoods seasonal calendar household income sources lean season landless wage work forest produce tendu mahua seasonal migration distress sale coping who decides unpaid care"],
+   ["when-the-rains-fail/maharashtra", "maharashtra drought declaration 2026 taluka talukas drought affected list gr government resolution scheduled area pesa nandurbar akkalkuwa akrani dhadgaon korchi gadchiroli palghar yavatmal"],
+   ["cities/land-water-and-heat", "land water heat drinking water point tap refill shade trees near a school clinic market pond lake reservoir watershed micro-watershed catchment commons grazing dry spell field brief core stack corestack know your landscape commons connect"],
    ["fund/heat-finance-lab", "heat finance lab heat finance financing heat resilience climate finance adaptation finance project finance climate investment financial modelling investment readiness blended finance catalytic capital project economics financial appraisal investment memorandum cash flow npv irr dscr climate finance course learning training municipal market case climate to capital"]].forEach(([slug, kw]) => {
     const f = path.join(ROOT, slug, "index.html"), s = fs.existsSync(f) ? fs.readFileSync(f, "utf8") : "";
     if (s) add(`/${slug}/`, (s.match(/<title>([\s\S]*?)<\/title>/) || [, ""])[1].replace(/\s*[·|]\s*Common Shade\s*$/, "").replace(/&amp;/g, "&").trim(),
       (s.match(/name="description" content="([^"]*)"/) || [, ""])[1].replace(/&amp;/g, "&").replace(/&quot;/g, '"'), "Pages", 3, kw); });
+  // the seven heat checks and the studies of warnings, found by the words practitioners use (tools/heat-checks-text.js)
+  { const HC = require("./heat-checks-text.js"), KW = { outage: "power cut outage backup power clinic fridge vaccine continuity", warning: "heat warning alert who does what early warning action chain", break: "paid break rest heat worker pay",
+      sun: "clinic queue waiting area outpatient line bus stop shade waiting outdoors lose your turn token", season: "season decision seeds farm", payment: "follow the payment payout insurance", budget: "budget trail heat action plan money" };
+    const plain = t => String(t || "").replace(/<[^>]+>/g, "");
+    HC.CHECKS.forEach(c => add(`/${c.page}/#${c.sec}`, plain(c.h || c.title), plain(c.lede), "Heat checks", 3, KW[c.id] || ""));
+    add(`/plan/investment/warnings/#${HC.EVALS.id}`, HC.EVALS.h, HC.EVALS.lede, "Heat checks", 3.25, "heat warning heat action plan evaluation evaluations excess deaths mortality avoided effectiveness early warning system"); }
   // "When heat reaches lenders" on /finance/, found by the words of its own citation (FINANCE.lenders.source, outlet and date; no personal names)
   if (D.FINANCE && D.FINANCE.lenders) { const L = D.FINANCE.lenders;
     add("/finance/#fin-lenders", L.title, L.intro, "Pages", 3, `lenders banks microfinance loan repayments collections heat risk ${L.source.label.replace(/,\s*/g, " ")}`); }

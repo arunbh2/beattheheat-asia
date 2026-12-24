@@ -140,7 +140,6 @@ CS-C-000071,altLabel,heat illness,en
 CS-C-000071,altLabel,heat stress (health sense),en
 CS-C-000072,prefLabel,Heat-related death,en
 CS-C-000072,altLabel,mortality,en
-CS-C-000072,altLabel,excess deaths,en
 CS-C-000073,prefLabel,Mental health effects,en
 CS-C-000074,prefLabel,Sleep disruption,en
 CS-C-000075,prefLabel,Reduced work capacity,en
@@ -184,6 +183,7 @@ CS-C-000097,prefLabel,Reduce solar exposure,en
 CS-C-000098,prefLabel,Limit heat transfer,en
 CS-C-000099,prefLabel,Increase air movement,en
 CS-C-000099,altLabel,ventilation,en
+CS-C-000099,altLabel,airflow,en
 CS-C-000100,prefLabel,Reduce internal heat gains,en
 CS-C-000101,prefLabel,Lower air temperature,en
 CS-C-000101,altLabel,active cooling,en
@@ -220,6 +220,7 @@ CS-C-000121,prefLabel,Information and warning,en
 CS-C-000122,prefLabel,Heat early warning service,en
 CS-C-000122,altLabel,heat warning,en
 CS-C-000122,altLabel,heat-health warning system,en
+CS-C-000122,altLabel,heat alert,en
 CS-C-000123,prefLabel,Heat awareness and training,en
 CS-C-000124,prefLabel,Cooling place,en
 CS-C-000124,altLabel,cooling centre,en
@@ -313,6 +314,7 @@ CS-C-000183,altLabel,co-benefit,en
 CS-C-000184,prefLabel,Unclear contribution,en
 CS-C-000185,prefLabel,Evidence method,en
 CS-C-000186,prefLabel,Remote sensing,en
+CS-C-000186,altLabel,satellite,en
 CS-C-000187,prefLabel,Field measurement and observation,en
 CS-C-000187,altLabel,field observation,en
 CS-C-000188,prefLabel,Simulation modelling,en
@@ -388,3 +390,16 @@ CS-C-000233,prefLabel,Farm-gate cold storage,en
 CS-C-000233,altLabel,cold chain,en
 CS-C-000234,prefLabel,Livestock heat measure,en
 CS-C-000234,altLabel,animal cooling,en
+CS-C-000239,prefLabel,Service waiting area,en
+CS-C-000239,altLabel,queue,en
+CS-C-000239,altLabel,clinic queue,en
+CS-C-000239,altLabel,waiting area,en
+CS-C-000239,altLabel,waiting for my turn,en
+CS-C-000239,altLabel,registration queue,en
+CS-C-000240,prefLabel,Heat-health warning threshold,en
+CS-C-000240,altLabel,warning threshold,en
+CS-C-000240,altLabel,heat threshold,en
+CS-C-000240,altLabel,warning criteria,en
+CS-C-000241,prefLabel,Excess death estimate,en
+CS-C-000241,altLabel,excess deaths,en
+CS-C-000241,altLabel,excess mortality,en

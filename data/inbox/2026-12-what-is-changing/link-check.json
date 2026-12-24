@@ -1,0 +1,82 @@
+{
+ "_terms": {
+  "https://www.ideasforindia.in/topics/human-development/can-safe-drinking-water-improve-children-s-educational-outcomes.html": {
+   "50% decline in the average time women spend fetching water": true
+  },
+  "https://ideas.repec.org/a/taf/oxdevs/v50y2022i2p142-157.html": {
+   "a one-hour increase in the time spent on a water-fetching trip will decrease the probability of girls completing primary school": true
+  },
+  "https://www.nber.org/papers/w19305": {
+   "the increases in enrollment mostly took place in villages where the nearest secondary school was further away": true
+  },
+  "https://idronline.org/can-indian-farmers-adapt-to-water-loss/": {
+   "over 60 percent of farmers in the sample have had their wells dry up": true,
+   "find farms with a dried-up well right next to farms still irrigated by active wells": true
+  },
+  "https://www.indiawaterportal.org/groundwater/rainwater-harvesting/decommissioning-open-wells-all-well-villages": {
+   "the increase in the number and depth of borewells in the area could also cause nearby open wells to dry up": true,
+   "low rainfall and poor maintenance": true
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8535216/fullTextXML": {
+   "they were often faced with low livestock productivity due to fodder shortages, herd size reductions, or livestock losses": true
+  },
+  "https://api.crossref.org/works/10.1177/09730052251415064": {
+   "the dominant reason being low produce prices": true
+  },
+  "https://aae.wisc.edu/2025/11/21/is-cold-storage-a-viable-climate-adaptation-strategy-for-produce-vendors-in-india/": {
+   "free access to coldrooms caused a 20-30% increase in the sales volume and revenue": true
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10956786/fullTextXML": {
+   "42.14% of solid waste was collected through door-to-door collection services": true
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9544902/fullTextXML": {
+   "Use of any waste collection service increased from 5% to 49%": true
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13329950/fullTextXML": {
+   "intermittent power cuts, which lasted for longer hours, and more often occurred during the nighttime": true
+  },
+  "https://www.1990.lk/": {
+   "free pre-hospital emergency care to all Sri Lankans": true
+  },
+  "https://www.scdf.gov.sg/home/about-scdf/emergency-medical-services": {
+   "Call 995 only for Emergency": true
+  },
+  "https://www.gov.uk/foreign-travel-advice/india/getting-help": {
+   "Telephone: 112 (ambulance, fire, police)": true
+  },
+  "https://www.gov.uk/foreign-travel-advice/bangladesh/getting-help": {
+   "Telephone: 999 (ambulance, fire, police)": true
+  },
+  "https://www.gov.uk/foreign-travel-advice/nepal/getting-help": {
+   "Ambulance: 102": true
+  },
+  "https://www.gov.uk/foreign-travel-advice/thailand/getting-help": {
+   "Ambulance: 1669": true
+  },
+  "https://www.gov.uk/foreign-travel-advice/philippines/getting-help": {
+   "Telephone: 911 (ambulance, fire, police)": true
+  },
+  "https://www.who.int/news-room/fact-sheets/detail/climate-change-heat-and-health": {
+   "Heatstroke is a medical emergency": true
+  }
+ },
+ "https://www.ideasforindia.in/topics/human-development/can-safe-drinking-water-improve-children-s-educational-outcomes.html": "OK",
+ "https://ideas.repec.org/a/taf/oxdevs/v50y2022i2p142-157.html": "OK",
+ "https://www.nber.org/papers/w19305": "OK",
+ "https://idronline.org/can-indian-farmers-adapt-to-water-loss/": "OK",
+ "https://www.indiawaterportal.org/groundwater/rainwater-harvesting/decommissioning-open-wells-all-well-villages": "OK",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8535216/fullTextXML": "OK",
+ "https://api.crossref.org/works/10.1177/09730052251415064": "OK",
+ "https://aae.wisc.edu/2025/11/21/is-cold-storage-a-viable-climate-adaptation-strategy-for-produce-vendors-in-india/": "OK",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10956786/fullTextXML": "FAIL",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9544902/fullTextXML": "FAIL",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13329950/fullTextXML": "OK",
+ "https://www.1990.lk/": "OK",
+ "https://www.scdf.gov.sg/home/about-scdf/emergency-medical-services": "OK",
+ "https://www.gov.uk/foreign-travel-advice/india/getting-help": "OK",
+ "https://www.gov.uk/foreign-travel-advice/bangladesh/getting-help": "OK",
+ "https://www.gov.uk/foreign-travel-advice/nepal/getting-help": "OK",
+ "https://www.gov.uk/foreign-travel-advice/thailand/getting-help": "OK",
+ "https://www.gov.uk/foreign-travel-advice/philippines/getting-help": "OK",
+ "https://www.who.int/news-room/fact-sheets/detail/climate-change-heat-and-health": "OK"
+}

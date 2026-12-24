@@ -150,7 +150,7 @@
     (e.links || []).forEach(function (l) { var m = /^loop:([a-z0-9-]+)$/.exec(l && l.to || ""); if (m) out.push(ref("cycle", m[1])); });
     (e.pages || []).forEach(function (p) {
       var u = String(p && p[0] || ""), m;
-      if ((m = /^\/cities\/([a-z0-9-]+)\/(#[A-Za-z0-9_-]+)?$/.exec(u))) out.push(ref("city", m[1]));
+      if ((m = /^\/cities\/(?!land-water-and-heat\/)([a-z0-9-]+)\/(#[A-Za-z0-9_-]+)?$/.exec(u))) out.push(ref("city", m[1]));
       else if ((m = /^\/evidence-map\/#ev-([a-z0-9-]+)$/.exec(u))) out.push(ref("cycle", m[1]));
       else if ((m = /^\/solutions\/(?:#([a-z0-9][a-z0-9._-]*)|([a-z0-9][a-z0-9_]*)\/)$/.exec(u)) && !/^all$/.test(m[2] || "")) out.push(ref("solution", m[1] || m[2]));
       else if ((m = /^\/heat-network\/#org-([a-z0-9][a-z0-9._-]*)$/.exec(u))) out.push(ref("org", m[1]));

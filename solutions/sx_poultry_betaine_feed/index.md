@@ -1,6 +1,6 @@
 Title: Betaine in the feed of heat-stressed poultry
 Address: https://beattheheat.asia/solutions/sx_poultry_betaine_feed/
-Updated: 2026-12-15
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Add betaine to poultry feed during hot periods, at the levels tested in trials, as part of feeding under heat stress.

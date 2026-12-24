@@ -1,11 +1,11 @@
 Title: Radiant heat load · Heat Taxonomy
 Address: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000010/
-Updated: 2026-12-20
+Updated: 2026-12-23
 Licence: CC BY 4.0
 
 > Radiant heat load: Heat received from the sun and from hot surfaces such as roofs, walls and paving, on top of the air temperature.
 
-[Working edition 0.1.0-beta.5, 2026-12-20](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.7, 2026-12-23](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 Kinds of heat
 
@@ -80,7 +80,7 @@ Working on one of these for a project? [Name what you still need to know](https:
 
 **Also called**: radiant heat; solar load
 
-**Version**: Term version 0.1.0, in working edition 0.1.0-beta.5.
+**Version**: Term version 0.1.0, in working edition 0.1.0-beta.7.
 
 **Permanent address**: [https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000010/](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000010/), identifier CS-C-000010
 

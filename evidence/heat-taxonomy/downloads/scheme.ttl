@@ -1,4 +1,4 @@
-# Common Shade heat taxonomy. working edition 0.1.0-beta.5, published 2026-12-20. Snapshot 409d35169a71e12cfe0d6e9ed4dc5673773d36968ffca972b7b46082751934ae.
+# Common Shade heat taxonomy. working edition 0.1.0-beta.7, published 2026-12-23. Snapshot 03dd42b15834dbb184559ce3f6effe6bc41c097cc291ec1e7ee51d966b58ba98.
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix dct: <http://purl.org/dc/terms/> .
@@ -7,6 +7,456 @@
 <https://beattheheat.asia/evidence/heat-taxonomy/>
     dct:title "Common Shade heat taxonomy"@en ;
     rdf:type skos:ConceptScheme .
+
+<https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Ac64-ac-california>
+    rdf:type <https://beattheheat.asia/evidence/heat-taxonomy/vocab#Assertion> ;
+    prov:wasDerivedFrom "pf2-ca-ac-svi" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#certainty> "documented" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#claim> "Home air conditioning was studied against hospital stays on hot days in 1,582 postcode areas of California."@en ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#limitation> "Areas were compared, not people, and wealth and air conditioning travel together. This says where the measure was studied; it is not a statement that the measure works."@en ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#object> "study:pf2-ca-ac-svi" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#period> "As the 2025 study reports" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#predicate> "studiedIn" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#scope> "California, United States; 27 city areas"@en ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#sourceReference> <https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Ac64-ac-california#source-1> ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#subjectRecord> "CS-C-000117" .
+
+<https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Ac64-ac-california#source-1>
+    rdf:type <https://beattheheat.asia/evidence/heat-taxonomy/vocab#SourceReference> ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#locator> "methods and results" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#sourceId> "pf2-ca-ac-svi" .
+
+<https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Ac64-cool-lab>
+    rdf:type <https://beattheheat.asia/evidence/heat-taxonomy/vocab#Assertion> ;
+    prov:wasDerivedFrom "pf2-cooling-centre-lab" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#certainty> "documented" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#claim> "Two hours in a cooled room were studied in a laboratory with forty older adults during a simulated nine-hour heat exposure."@en ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#limitation> "A laboratory room, not a working cooling centre; the difference narrowed after people returned to the heat. It did not measure illness or whether people can reach a centre. This says where the measure was studied; it is not a statement that the measure works."@en ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#object> "study:pf2-cooling-centre-lab" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#period> "One 9-h session each" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#predicate> "studiedIn" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#scope> "Laboratory, Ottawa, Canada; adults 64–79 years of age"@en ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#sourceReference> <https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Ac64-cool-lab#source-1> ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#subjectRecord> "CS-C-000124" .
+
+<https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Ac64-cool-lab#source-1>
+    rdf:type <https://beattheheat.asia/evidence/heat-taxonomy/vocab#SourceReference> ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#locator> "abstract" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#sourceId> "pf2-cooling-centre-lab" .
+
+<https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Ac64-cool-reach>
+    rdf:type <https://beattheheat.asia/evidence/heat-taxonomy/vocab#Assertion> ;
+    prov:wasDerivedFrom "pf2-cooling-centre-reach" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#certainty> "documented" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#claim> "Access to 377 cooling centers in New York State was studied by measuring how far people live from them. A third of the population was within walking distance."@en ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#limitation> "Distance is not use: the study did not count visits or measure health. This says where the measure was studied; it is not a statement that the measure works."@en ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#object> "study:pf2-cooling-centre-reach" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#period> "As mapped by the 2019 study" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#predicate> "studiedIn" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#scope> "New York State, United States, without New York City"@en ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#sourceReference> <https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Ac64-cool-reach#source-1> ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#subjectRecord> "CS-C-000124" .
+
+<https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Ac64-cool-reach#source-1>
+    rdf:type <https://beattheheat.asia/evidence/heat-taxonomy/vocab#SourceReference> ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#locator> "abstract" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#sourceId> "pf2-cooling-centre-reach" .
+
+<https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Ac64-educ-karachi>
+    rdf:type <https://beattheheat.asia/evidence/heat-taxonomy/vocab#Assertion> ;
+    prov:wasDerivedFrom "src-lk-karachi-heat-education" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#certainty> "documented" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#claim> "Home visits on heat by community health workers were studied in a randomised trial in Karachi. There was no significant difference in all-cause mortality."@en ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#limitation> "One city; fewer hospital visits were found and deaths did not differ significantly. This says where the measure was studied; it is not a statement that the measure works."@en ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#object> "study:src-lk-karachi-heat-education" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#period> "One trial, as the study reports" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#predicate> "studiedIn" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#scope> "Low-income communities in Karachi, Pakistan (Korangi and Ibrahim Hyderi area)"@en ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#sourceReference> <https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Ac64-educ-karachi#source-1> ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#subjectRecord> "CS-C-000123" .
+
+<https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Ac64-educ-karachi#source-1>
+    rdf:type <https://beattheheat.asia/evidence/heat-taxonomy/vocab#SourceReference> ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#locator> "abstract" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#sourceId> "src-lk-karachi-heat-education" .
+
+<https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Ac64-fan-rmg>
+    rdf:type <https://beattheheat.asia/evidence/heat-taxonomy/vocab#Assertion> ;
+    prov:wasDerivedFrom "pf-rmg-crossover" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#certainty> "documented" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#claim> "Fans for garment workers were studied in a climate chamber that simulated a factory in Bangladesh, with 42 participants. In women, core temperature fell only with air conditioning."@en ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#limitation> "A chamber in Sydney with volunteers, not workers in a factory in Bangladesh; results differ between women and men. This says where the measure was studied; it is not a statement that the measure works."@en ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#object> "study:pf-rmg-crossover" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#period> "Data collection completed in December 2023" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#predicate> "studiedIn" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#scope> "Climate chamber, Sydney, Australia; conditions set to resemble a ready-made garment factory in Bangladesh"@en ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#sourceReference> <https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Ac64-fan-rmg#source-1> ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#subjectRecord> "CS-C-000116" .
+
+<https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Ac64-fan-rmg#source-1>
+    rdf:type <https://beattheheat.asia/evidence/heat-taxonomy/vocab#SourceReference> ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#locator> "results" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#sourceId> "pf-rmg-crossover" .
+
+<https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Ac64-fin-blr-deft>
+    rdf:type <https://beattheheat.asia/evidence/heat-taxonomy/vocab#Assertion> ;
+    prov:wasDerivedFrom "src-blr-cstep-deft" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#certainty> "documented" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#claim> "The International Union for Conservation of Nature supports a mapping tool for nature-based responses to heat and flood in Bengaluru."@en ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#limitation> "The page gives no amount. The tool is in development; no use of it in a decision is reported."@en ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#object> "city_ecosystem_activities:bengaluru/blr-deft" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#period> "As described in 2025" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#predicate> "finances" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#scope> "Bangalore Urban District, India"@en ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#sourceReference> <https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Ac64-fin-blr-deft#source-1> ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#subjectRecord> "organisations:iucn" .
+
+<https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Ac64-fin-blr-deft#source-1>
+    rdf:type <https://beattheheat.asia/evidence/heat-taxonomy/vocab#SourceReference> ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#locator> "overview" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#sourceId> "src-blr-cstep-deft" .
+
+<https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Ac64-fin-dha-eap>
+    rdf:type <https://beattheheat.asia/evidence/heat-taxonomy/vocab#Assertion> ;
+    prov:wasDerivedFrom "src-ce-dha-ah" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#certainty> "documented" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#claim> "The International Federation of Red Cross and Red Crescent Societies set a budget of 499,930 Swiss francs, from its emergency fund, for early action on heat in Dhaka."@en ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#limitation> "The budget at activation. It does not show what was spent, who received cash, or what changed for them."@en ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#object> "city_ecosystem_activities:dhaka/dha-eap" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#period> "April 2024" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#predicate> "finances" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#scope> "Dhaka, Bangladesh"@en ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#sourceReference> <https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Ac64-fin-dha-eap#source-1> ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#subjectRecord> "organisations:ifrc" .
+
+<https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Ac64-fin-dha-eap#source-1>
+    rdf:type <https://beattheheat.asia/evidence/heat-taxonomy/vocab#SourceReference> ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#locator> "second and third sentences" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#sourceId> "src-ce-dha-ah" .
+
+<https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Ac64-for-blr-centres>
+    rdf:type <https://beattheheat.asia/evidence/heat-taxonomy/vocab#Assertion> ;
+    prov:wasDerivedFrom "src-blr-migration-story" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#certainty> "documented" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#claim> "The cooling centres in Bengaluru were set up for outdoor workers."@en ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#limitation> "It says who the centres are meant for, not who came or who could not leave work to come."@en ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#object> <https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000049/> ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#period> "Summer 2026" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#predicate> "intendedFor" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#scope> "Three centres, Bengaluru, India"@en ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#sourceReference> <https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Ac64-for-blr-centres#source-1> ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#subjectRecord> "city_ecosystem_activities:bengaluru/blr-cooling-centres" .
+
+<https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Ac64-for-blr-centres#source-1>
+    rdf:type <https://beattheheat.asia/evidence/heat-taxonomy/vocab#SourceReference> ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#locator> "headline and text" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#sourceId> "src-blr-migration-story" .
+
+<https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Ac64-impl-ahm-busstop>
+    rdf:type <https://beattheheat.asia/evidence/heat-taxonomy/vocab#Assertion> ;
+    prov:wasDerivedFrom "src-ce-ahm-dte" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#certainty> "documented" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#claim> "Mahila Housing Trust, with the municipal corporation, installed a misting system at a bus stop at Lal Darwaza, Ahmedabad."@en ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#limitation> "The cooling figure in the report is a staff member's description, not a published measurement. The report does not say who maintains the pump or pays for water."@en ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#object> "city_ecosystem_activities:ahmedabad/ahm-bus-stop" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#period> "Reported in 2025" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#predicate> "implements" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#scope> "One bus stop, Ahmedabad, India"@en ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#sourceReference> <https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Ac64-impl-ahm-busstop#source-1> ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#subjectRecord> "organisations:mht" .
+
+<https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Ac64-impl-ahm-busstop#source-1>
+    rdf:type <https://beattheheat.asia/evidence/heat-taxonomy/vocab#SourceReference> ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#locator> "paragraph on the Cool Bus Stop" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#sourceId> "src-ce-ahm-dte" .
+
+<https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Ac64-impl-ahm-roofs>
+    rdf:type <https://beattheheat.asia/evidence/heat-taxonomy/vocab#Assertion> ;
+    prov:wasDerivedFrom "src-ce-ahm-nrdc" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#certainty> "documented" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#claim> "Ahmedabad Municipal Corporation introduced a cool roof pilot for over 3,000 low-income homes in 2017."@en ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#limitation> "An account by one of the partners. It does not say how many roofs are still coated, who recoats them or what changed indoors."@en ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#object> "city_ecosystem_activities:ahmedabad/ahm-roof-pilot" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#period> "2017" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#predicate> "implements" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#scope> "Ahmedabad, India"@en ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#sourceReference> <https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Ac64-impl-ahm-roofs#source-1> ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#subjectRecord> "organisations:ahmedabadmunicipalcorpor" .
+
+<https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Ac64-impl-ahm-roofs#source-1>
+    rdf:type <https://beattheheat.asia/evidence/heat-taxonomy/vocab#SourceReference> ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#locator> "paragraph on the 2017 pilot" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#sourceId> "src-ce-ahm-nrdc" .
+
+<https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Ac64-impl-bkk-centres>
+    rdf:type <https://beattheheat.asia/evidence/heat-taxonomy/vocab#Assertion> ;
+    prov:wasDerivedFrom "src-ce-bk-255" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#certainty> "documented" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#claim> "Bangkok Metropolitan Administration opened 255 cooling centres in 2024."@en ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#limitation> "A news report of what the city said. Open from 10 a.m. to 3 p.m.; it gives no count of visitors."@en ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#object> "city_ecosystem_activities:bangkok/bk-centres" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#period> "2024" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#predicate> "implements" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#scope> "Bangkok, Thailand"@en ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#sourceReference> <https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Ac64-impl-bkk-centres#source-1> ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#subjectRecord> "organisations:bangkokmetropolitanadmin" .
+
+<https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Ac64-impl-bkk-centres#source-1>
+    rdf:type <https://beattheheat.asia/evidence/heat-taxonomy/vocab#SourceReference> ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#locator> "opening paragraphs" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#sourceId> "src-ce-bk-255" .
+
+<https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Ac64-impl-blr-centres>
+    rdf:type <https://beattheheat.asia/evidence/heat-taxonomy/vocab#Assertion> ;
+    prov:wasDerivedFrom "src-blr-migration-story" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#certainty> "documented" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#claim> "Jan Sahas, through the Migrants Resilience Collaborative, operated three cooling centres for outdoor workers in Bengaluru from April to July 2026."@en ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#limitation> "A news report. The centres closed in July, so this is not a standing service; the report gives no count of people cooled or of illness."@en ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#object> "city_ecosystem_activities:bengaluru/blr-cooling-centres" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#period> "10 April to the first week of July 2026" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#predicate> "implements" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#scope> "Whitefield, Vidyaranyapura and Allalasandra, Bengaluru, India"@en ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#sourceReference> <https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Ac64-impl-blr-centres#source-1> ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#subjectRecord> "organisations:jansahas" .
+
+<https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Ac64-impl-blr-centres#source-1>
+    rdf:type <https://beattheheat.asia/evidence/heat-taxonomy/vocab#SourceReference> ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#locator> "paragraphs on Bengaluru" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#sourceId> "src-blr-migration-story" .
+
+<https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Ac64-impl-del-panels>
+    rdf:type <https://beattheheat.asia/evidence/heat-taxonomy/vocab#Assertion> ;
+    prov:wasDerivedFrom "src-ce-del-mongabay" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#certainty> "documented" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#claim> "Indo-Global Social Service Society tested straw wall panels in thirty houses in Delhi."@en ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#limitation> "Preliminary findings, reported by a news outlet; not a published evaluation."@en ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#object> "city_ecosystem_activities:delhi/del-igsss-panels" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#period> "April 2022 to March 2023" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#predicate> "implements" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#scope> "Thirty houses, Delhi, India"@en ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#sourceReference> <https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Ac64-impl-del-panels#source-1> ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#subjectRecord> "organisations:igsss" .
+
+<https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Ac64-impl-del-panels#source-1>
+    rdf:type <https://beattheheat.asia/evidence/heat-taxonomy/vocab#SourceReference> ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#locator> "section on innovative techniques" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#sourceId> "src-ce-del-mongabay" .
+
+<https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Ac64-impl-hyd-roofs>
+    rdf:type <https://beattheheat.asia/evidence/heat-taxonomy/vocab#Assertion> ;
+    prov:wasDerivedFrom "src-ce-hyd-nrdc18" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#certainty> "documented" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#claim> "Greater Hyderabad Municipal Corporation, with partners, carried out a cool roof pilot on 25 roofs in one low-income neighbourhood."@en ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#limitation> "An account by one of the partners. It shows the pilot was done, not that the roofs are kept white today; no one is named for upkeep."@en ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#object> "city_ecosystem_activities:hyderabad/hyd-pilot" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#period> "2017 pilot, as described in 2018" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#predicate> "implements" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#scope> "One neighbourhood, Hyderabad, India"@en ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#sourceReference> <https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Ac64-impl-hyd-roofs#source-1> ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#subjectRecord> "organisations:ghmc" .
+
+<https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Ac64-impl-hyd-roofs#source-1>
+    rdf:type <https://beattheheat.asia/evidence/heat-taxonomy/vocab#SourceReference> ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#locator> "section Hyderabad Cool Roofs Initiative" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#sourceId> "src-ce-hyd-nrdc18" .
+
+<https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Ac64-kolkata-homes>
+    rdf:type <https://beattheheat.asia/evidence/heat-taxonomy/vocab#Assertion> ;
+    prov:wasDerivedFrom "st-kolkata-older" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#certainty> "documented" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#claim> "In the Kolkata slum homes studied, it was hotter indoors than outdoors throughout the day, and particularly at night."@en ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#limitation> "One city. The authors name building materials and the city's own heat acting together, and the study does not separate them. Small devices recorded the heat around people, not illness."@en ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#object> <https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000009/> ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#period> "Hot months, with 24-hour monitoring; study published in 2022" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#predicate> "increasesExposureTo" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#scope> "Homes of older residents of one Kolkata slum, compared with village homes about 75 km south. It is not about dwellings in general."@en ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#sourceReference> <https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Ac64-kolkata-homes#source-1> ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#subjectRecord> "CS-C-000030" .
+
+<https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Ac64-kolkata-homes#source-1>
+    rdf:type <https://beattheheat.asia/evidence/heat-taxonomy/vocab#SourceReference> ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#locator> "abstract" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#sourceId> "st-kolkata-older" .
+
+<https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Ac64-maize-nepal>
+    rdf:type <https://beattheheat.asia/evidence/heat-taxonomy/vocab#Assertion> ;
+    prov:wasDerivedFrom "p63-cg-nepal-maize" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#certainty> "documented" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#claim> "Heat-tolerant maize was studied in a survey of 404 farm households in Nepal's Terai, comparing growers with non-growers."@en ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#limitation> "Growers chose the seed, so other differences may remain; it measured the crop and income, not the heat people met in the field. This says where the measure was studied; it is not a statement that the measure works."@en ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#object> "study:p63-cg-nepal-maize" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#period> "One survey, as the study reports" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#predicate> "studiedIn" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#scope> "Terai, Nepal"@en ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#sourceReference> <https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Ac64-maize-nepal#source-1> ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#subjectRecord> "CS-C-000232" .
+
+<https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Ac64-maize-nepal#source-1>
+    rdf:type <https://beattheheat.asia/evidence/heat-taxonomy/vocab#SourceReference> ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#locator> "abstract and methods" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#sourceId> "p63-cg-nepal-maize" .
+
+<https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Ac64-nature-nepal>
+    rdf:type <https://beattheheat.asia/evidence/heat-taxonomy/vocab#Assertion> ;
+    prov:wasDerivedFrom "h2-cdri-nepal" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#certainty> "documented" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#claim> "Green spaces and water bodies were studied for their cooling effect in Kathmandu Valley."@en ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#limitation> "A satellite reads the surface of the ground and roofs, not the air people stand in; no health outcome or access was measured. This says where the measure was studied; it is not a statement that the measure works."@en ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#object> "study:h2-cdri-nepal" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#period> "Satellite data from 2003 to 2020" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#predicate> "studiedIn" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#scope> "Kathmandu Valley, Nepal"@en ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#sourceReference> <https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Ac64-nature-nepal#source-1> ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#subjectRecord> "CS-C-000109" .
+
+<https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Ac64-nature-nepal#source-1>
+    rdf:type <https://beattheheat.asia/evidence/heat-taxonomy/vocab#SourceReference> ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#locator> "summary" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#sourceId> "h2-cdri-nepal" .
+
+<https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Ac64-plan-eight-cities>
+    rdf:type <https://beattheheat.asia/evidence/heat-taxonomy/vocab#Assertion> ;
+    prov:wasDerivedFrom "pf-hap-eight-cities" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#certainty> "documented" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#claim> "Eight city heat action plans in India were studied by reading them against the elements WHO recommends."@en ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#limitation> "It read what plans say, not what was carried out or whether anyone was protected. This says where the measure was studied; it is not a statement that the measure works."@en ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#object> "study:pf-hap-eight-cities" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#period> "Plans as published when the 2025 study read them" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#predicate> "studiedIn" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#scope> "Eight cities, India"@en ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#sourceReference> <https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Ac64-plan-eight-cities#source-1> ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#subjectRecord> "CS-C-000131" .
+
+<https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Ac64-plan-eight-cities#source-1>
+    rdf:type <https://beattheheat.asia/evidence/heat-taxonomy/vocab#SourceReference> ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#locator> "methods and results" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#sourceId> "pf-hap-eight-cities" .
+
+<https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Ac64-plan-europe>
+    rdf:type <https://beattheheat.asia/evidence/heat-taxonomy/vocab#Assertion> ;
+    prov:wasDerivedFrom "p63-ev-europe" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#certainty> "documented" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#claim> "Heat prevention plans at 102 locations in 14 European countries were studied by comparing estimated deaths with a modelled world without the plans."@en ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#limitation> "The comparison world is modelled, not observed, and plans differ between places. This says where the measure was studied; it is not a statement that the measure works."@en ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#object> "study:p63-ev-europe" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#period> "As the study reports; plans begin in different years" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#predicate> "studiedIn" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#scope> "Europe, 102 locations in 14 countries"@en ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#sourceReference> <https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Ac64-plan-europe#source-1> ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#subjectRecord> "CS-C-000131" .
+
+<https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Ac64-plan-europe#source-1>
+    rdf:type <https://beattheheat.asia/evidence/heat-taxonomy/vocab#SourceReference> ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#locator> "abstract and results" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#sourceId> "p63-ev-europe" .
+
+<https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Ac64-plan-ten-cities>
+    rdf:type <https://beattheheat.asia/evidence/heat-taxonomy/vocab#Assertion> ;
+    prov:wasDerivedFrom "hr-esc-118" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#certainty> "documented" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#claim> "Ten urban heat action plans in India were studied for how heat risk is governed."@en ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#limitation> "It read plans, not delivery or outcomes. This says where the measure was studied; it is not a statement that the measure works."@en ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#object> "study:hr-esc-118" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#period> "Plans read for the 2024 study" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#predicate> "studiedIn" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#scope> "Ten Indian cities"@en ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#sourceReference> <https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Ac64-plan-ten-cities#source-1> ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#subjectRecord> "CS-C-000131" .
+
+<https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Ac64-plan-ten-cities#source-1>
+    rdf:type <https://beattheheat.asia/evidence/heat-taxonomy/vocab#SourceReference> ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#locator> "title" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#sourceId> "hr-esc-118" .
+
+<https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Ac64-roof-indonesia>
+    rdf:type <https://beattheheat.asia/evidence/heat-taxonomy/vocab#Assertion> ;
+    prov:wasDerivedFrom "p63-wb-indonesia-homes" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#certainty> "documented" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#claim> "Foil roof insulation was studied with sensors placed for 72 hours in low-income homes in Indonesia."@en ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#limitation> "Three days in a few homes; homes differ in more than their roofs, and no health outcome was measured. This says where the measure was studied; it is not a statement that the measure works."@en ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#object> "study:p63-wb-indonesia-homes" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#period> "One 72-hour period per home" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#predicate> "studiedIn" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#scope> "Low-income homes, Indonesia"@en ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#sourceReference> <https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Ac64-roof-indonesia#source-1> ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#subjectRecord> "CS-C-000114" .
+
+<https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Ac64-roof-indonesia#source-1>
+    rdf:type <https://beattheheat.asia/evidence/heat-taxonomy/vocab#SourceReference> ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#locator> "results table" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#sourceId> "p63-wb-indonesia-homes" .
+
+<https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Ac64-train-cccp>
+    rdf:type <https://beattheheat.asia/evidence/heat-taxonomy/vocab#Assertion> ;
+    prov:wasDerivedFrom "pf-cccp-ap" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#certainty> "documented" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#claim> "Heat training for 2266 frontline health workers was studied by testing what they knew before and after it."@en ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#limitation> "It measured what workers knew, not illness prevented or care given; no comparison group. This says where the measure was studied; it is not a statement that the measure works."@en ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#object> "study:pf-cccp-ap" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#period> "Training between 17 and 28 February 2025" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#predicate> "studiedIn" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#scope> "One district, Ananthapuramu, Andhra Pradesh, India"@en ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#sourceReference> <https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Ac64-train-cccp#source-1> ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#subjectRecord> "CS-C-000123" .
+
+<https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Ac64-train-cccp#source-1>
+    rdf:type <https://beattheheat.asia/evidence/heat-taxonomy/vocab#SourceReference> ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#locator> "results" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#sourceId> "pf-cccp-ap" .
+
+<https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Ac64-train-ed-karachi>
+    rdf:type <https://beattheheat.asia/evidence/heat-taxonomy/vocab#Assertion> ;
+    prov:wasDerivedFrom "pf-heat-ed-karachi" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#certainty> "documented" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#claim> "Training for emergency staff in four hospitals in Karachi was studied by comparing how heat patients were diagnosed and managed before and after it."@en ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#limitation> "The authors say causation is difficult to prove; it measured practice in four hospitals. This says where the measure was studied; it is not a statement that the measure works."@en ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#object> "study:pf-heat-ed-karachi" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#period> "May to July 2017 compared with May to July 2018" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#predicate> "studiedIn" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#scope> "Emergency departments of four hospitals, Karachi, Pakistan"@en ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#sourceReference> <https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Ac64-train-ed-karachi#source-1> ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#subjectRecord> "CS-C-000123" .
+
+<https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Ac64-train-ed-karachi#source-1>
+    rdf:type <https://beattheheat.asia/evidence/heat-taxonomy/vocab#SourceReference> ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#locator> "abstract and limitations" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#sourceId> "pf-heat-ed-karachi" .
+
+<https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Ac64-warn-adelaide>
+    rdf:type <https://beattheheat.asia/evidence/heat-taxonomy/vocab#Assertion> ;
+    prov:wasDerivedFrom "p63-ev-adelaide" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#certainty> "documented" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#claim> "Adelaide's heat warning system was studied by comparing a heatwave before it, in 2009, with one after it, in 2014. Deaths were not reduced."@en ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#limitation> "Two events that were not identical; call-outs and emergency visits fell for some causes, deaths did not. This says where the measure was studied; it is not a statement that the measure works."@en ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#object> "study:p63-ev-adelaide" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#period> "2009 and 2014" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#predicate> "studiedIn" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#scope> "Adelaide, South Australia; two heatwaves"@en ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#sourceReference> <https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Ac64-warn-adelaide#source-1> ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#subjectRecord> "CS-C-000122" .
+
+<https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Ac64-warn-adelaide#source-1>
+    rdf:type <https://beattheheat.asia/evidence/heat-taxonomy/vocab#SourceReference> ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#locator> "abstract" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#sourceId> "p63-ev-adelaide" .
+
+<https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Ac64-warn-sandiego>
+    rdf:type <https://beattheheat.asia/evidence/heat-taxonomy/vocab#Assertion> ;
+    prov:wasDerivedFrom "p63-ev-sandiego" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#certainty> "documented" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#claim> "Heat alerts in San Diego County were studied against emergency visits at one hospital group."@en ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#limitation> "One hospital group; the authors say the design precludes causal interpretation, and more visits may mean more people sought care. This says where the measure was studied; it is not a statement that the measure works."@en ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#object> "study:p63-ev-sandiego" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#period> "2012 to 2023, as the study reports" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#predicate> "studiedIn" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#scope> "San Diego County, California; UC San Diego Health facilities only"@en ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#sourceReference> <https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Ac64-warn-sandiego#source-1> ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#subjectRecord> "CS-C-000122" .
+
+<https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Ac64-warn-sandiego#source-1>
+    rdf:type <https://beattheheat.asia/evidence/heat-taxonomy/vocab#SourceReference> ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#locator> "abstract and discussion" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#sourceId> "p63-ev-sandiego" .
 
 <https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Aev4a-b02>
     rdf:type <https://beattheheat.asia/evidence/heat-taxonomy/vocab#Assertion> ;
@@ -232,6 +682,96 @@
     rdf:type <https://beattheheat.asia/evidence/heat-taxonomy/vocab#SourceReference> ;
     <https://beattheheat.asia/evidence/heat-taxonomy/vocab#locator> "id=passive_public_shade_structures; field=effect[0].limitations" ;
     <https://beattheheat.asia/evidence/heat-taxonomy/vocab#sourceId> "site:research/2026-10/passive_solutions.json" .
+
+<https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Ah63c-01>
+    rdf:type <https://beattheheat.asia/evidence/heat-taxonomy/vocab#Assertion> ;
+    prov:wasDerivedFrom "p63-ev-us" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#certainty> "documented" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#claim> "Heat alerts in 2,817 United States counties were studied against deaths and hospital stays among older people."@en ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#limitation> "An association in one country among older insured people; hospital stays may rise because more people seek care. The statement says where the service was studied; it is not a statement that it lowers deaths, exposure or illness."@en ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#object> "study:p63-ev-us" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#period> "2006 to 2016" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#predicate> "studiedIn" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#scope> "United States, 2,817 counties; adults aged 65 or older insured by Medicare"@en ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#sourceReference> <https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Ah63c-01#source-1> ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#subjectRecord> "CS-C-000122" .
+
+<https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Ah63c-01#source-1>
+    rdf:type <https://beattheheat.asia/evidence/heat-taxonomy/vocab#SourceReference> ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#locator> "abstract" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#sourceId> "p63-ev-us" .
+
+<https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Ah63c-02>
+    rdf:type <https://beattheheat.asia/evidence/heat-taxonomy/vocab#Assertion> ;
+    prov:wasDerivedFrom "p63-ev-germany" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#certainty> "documented" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#claim> "Heat alerts in 15 German cities were studied against daily deaths."@en ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#limitation> "Results varied widely between cities, and the main result and the adjusted one differ. The statement says where the service was studied; it is not a statement that it lowers deaths, exposure or illness."@en ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#object> "study:p63-ev-germany" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#period> "1993 to 2020" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#predicate> "studiedIn" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#scope> "Germany, 15 cities, May to September"@en ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#sourceReference> <https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Ah63c-02#source-1> ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#subjectRecord> "CS-C-000122" .
+
+<https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Ah63c-02#source-1>
+    rdf:type <https://beattheheat.asia/evidence/heat-taxonomy/vocab#SourceReference> ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#locator> "abstract" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#sourceId> "p63-ev-germany" .
+
+<https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Ah63c-03>
+    rdf:type <https://beattheheat.asia/evidence/heat-taxonomy/vocab#Assertion> ;
+    prov:wasDerivedFrom "src-enc-hess" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#certainty> "documented" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#claim> "Ahmedabad's 2013 heat action plan was studied by comparing deaths before and after it."@en ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#limitation> "A before-and-after comparison; the authors could not rule out other reasons. The statement says where the service was studied; it is not a statement that it lowers deaths, exposure or illness."@en ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#object> "study:src-enc-hess" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#period> "2007 to 2010 compared with 2014 to 2015" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#predicate> "studiedIn" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#scope> "Ahmedabad, India"@en ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#sourceReference> <https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Ah63c-03#source-1> ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#subjectRecord> "CS-C-000131" .
+
+<https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Ah63c-03#source-1>
+    rdf:type <https://beattheheat.asia/evidence/heat-taxonomy/vocab#SourceReference> ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#locator> "abstract" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#sourceId> "src-enc-hess" .
+
+<https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Ah63c-04>
+    rdf:type <https://beattheheat.asia/evidence/heat-taxonomy/vocab#Assertion> ;
+    prov:wasDerivedFrom "p63-ev-montreal" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#certainty> "documented" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#claim> "Montreal's heat action plan was studied by comparing days above and below its trigger, before and after the plan."@en ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#limitation> "The range includes no change; one city outside Asia. The statement says where the service was studied; it is not a statement that it lowers deaths, exposure or illness."@en ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#object> "study:p63-ev-montreal" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#period> "Summers before and after the plan, as the study sets out" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#predicate> "studiedIn" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#scope> "Montreal, Canada"@en ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#sourceReference> <https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Ah63c-04#source-1> ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#subjectRecord> "CS-C-000131" .
+
+<https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Ah63c-04#source-1>
+    rdf:type <https://beattheheat.asia/evidence/heat-taxonomy/vocab#SourceReference> ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#locator> "abstract" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#sourceId> "p63-ev-montreal" .
+
+<https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Ah63c-05>
+    rdf:type <https://beattheheat.asia/evidence/heat-taxonomy/vocab#Assertion> ;
+    prov:wasDerivedFrom "p63-ev-korea" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#certainty> "documented" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#claim> "South Korea's heat warning system was studied against deaths in seven cities."@en ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#limitation> "No evidence of fewer deaths overall; results differ by group. The statement says where the service was studied; it is not a statement that it lowers deaths, exposure or illness."@en ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#object> "study:p63-ev-korea" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#period> "2009 to 2014" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#predicate> "studiedIn" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#scope> "South Korea, seven major cities"@en ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#sourceReference> <https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Ah63c-05#source-1> ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#subjectRecord> "CS-C-000122" .
+
+<https://beattheheat.asia/evidence/heat-taxonomy/assertion/assertion%3Ah63c-05#source-1>
+    rdf:type <https://beattheheat.asia/evidence/heat-taxonomy/vocab#SourceReference> ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#locator> "abstract" ;
+    <https://beattheheat.asia/evidence/heat-taxonomy/vocab#sourceId> "p63-ev-korea" .
 
 <https://beattheheat.asia/evidence/heat-taxonomy/assignment/assignment%3Ad-0058-k-019-001>
     rdf:type <https://beattheheat.asia/evidence/heat-taxonomy/vocab#Assignment> ;
@@ -10630,6 +11170,7 @@
     skos:notation "CS-C-000041" ;
     skos:prefLabel "Health facility"@en ;
     skos:related <https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000087/> ;
+    skos:related <https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000239/> ;
     skos:scopeNote "Excludes: A pharmacy shop (market)."@en ;
     skos:scopeNote "Includes: Facilities giving care."@en ;
     skos:scopeNote "Near miss: A first aid kit at a worksite."@en .
@@ -11043,7 +11584,6 @@
 
 <https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000072/>
     rdf:type skos:Concept ;
-    skos:altLabel "excess deaths"@en ;
     skos:altLabel "mortality"@en ;
     skos:broader <https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000070/> ;
     skos:definition "Deaths caused or brought forward by heat, including those not recorded as heat deaths."@en ;
@@ -11051,6 +11591,7 @@
     skos:inScheme <https://beattheheat.asia/evidence/heat-taxonomy/> ;
     skos:notation "CS-C-000072" ;
     skos:prefLabel "Heat-related death"@en ;
+    skos:related <https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000241/> ;
     skos:scopeNote "Excludes: Illness without death."@en ;
     skos:scopeNote "Includes: Mortality linked to heat."@en ;
     skos:scopeNote "Near miss: Deaths during summer from other causes."@en .
@@ -11394,6 +11935,7 @@
 
 <https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000099/>
     rdf:type skos:Concept ;
+    skos:altLabel "airflow"@en ;
     skos:altLabel "ventilation"@en ;
     skos:broader <https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000096/> ;
     skos:definition "Moving air over people or through spaces to help cooling."@en ;
@@ -11577,6 +12119,7 @@
     skos:inScheme <https://beattheheat.asia/evidence/heat-taxonomy/> ;
     skos:notation "CS-C-000112" ;
     skos:prefLabel "Shade structure"@en ;
+    skos:related <https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000239/> ;
     skos:scopeNote "Excludes: Trees (nature)."@en ;
     skos:scopeNote "Includes: Canopies, awnings, shade nets, shelters."@en ;
     skos:scopeNote "Near miss: An umbrella carried by one person (personal equipment)."@en .
@@ -11697,6 +12240,7 @@
 
 <https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000122/>
     rdf:type skos:Concept ;
+    skos:altLabel "heat alert"@en ;
     skos:altLabel "heat warning"@en ;
     skos:altLabel "heat-health warning system"@en ;
     skos:broader <https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000121/> ;
@@ -11705,6 +12249,7 @@
     skos:inScheme <https://beattheheat.asia/evidence/heat-taxonomy/> ;
     skos:notation "CS-C-000122" ;
     skos:prefLabel "Heat early warning service"@en ;
+    skos:related <https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000240/> ;
     skos:scopeNote "Excludes: One warning on one date (an event record)."@en ;
     skos:scopeNote "Includes: The service and its arrangements."@en ;
     skos:scopeNote "Near miss: A warning issued on 21 April (event)."@en .
@@ -12513,6 +13058,7 @@
 
 <https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000186/>
     rdf:type skos:Concept ;
+    skos:altLabel "satellite"@en ;
     skos:broader <https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000185/> ;
     skos:definition "Measurement from satellites or aircraft."@en ;
     skos:example "Landsat land surface temperature."@en ;
@@ -13126,6 +13672,52 @@
     skos:scopeNote "Includes: Measures for animals."@en ;
     skos:scopeNote "Near miss: Veterinary care unrelated to heat."@en .
 
+<https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000239/>
+    rdf:type skos:Concept ;
+    skos:altLabel "clinic queue"@en ;
+    skos:altLabel "queue"@en ;
+    skos:altLabel "registration queue"@en ;
+    skos:altLabel "waiting area"@en ;
+    skos:altLabel "waiting for my turn"@en ;
+    skos:broader <https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000029/> ;
+    skos:definition "The physical place where people wait their turn at a clinic, public counter or service point, indoors or outdoors."@en ;
+    skos:example "A row of benches under a roof outside a primary health centre."@en ;
+    skos:inScheme <https://beattheheat.asia/evidence/heat-taxonomy/> ;
+    skos:notation "CS-C-000239" ;
+    skos:prefLabel "Service waiting area"@en ;
+    skos:scopeNote "Excludes: A bus stop or station; an online or phone queue; an appointment; the whole hospital; the practice of calling numbers."@en ;
+    skos:scopeNote "Includes: An outpatient registration line; a bench outside a ration shop or bank; the shaded strip outside a health centre."@en ;
+    skos:scopeNote "Near miss: A token display that calls people in turn (a way of managing the wait, not the place)."@en .
+
+<https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000240/>
+    rdf:type skos:Concept ;
+    skos:altLabel "heat threshold"@en ;
+    skos:altLabel "warning criteria"@en ;
+    skos:altLabel "warning threshold"@en ;
+    skos:broader <https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000121/> ;
+    skos:definition "The forecast or measured level at which a named public service considers or issues a heat-health warning, for a stated place and season."@en ;
+    skos:example "The forecast maximum at which a city health department issues its orange alert."@en ;
+    skos:inScheme <https://beattheheat.asia/evidence/heat-taxonomy/> ;
+    skos:notation "CS-C-000240" ;
+    skos:prefLabel "Heat-health warning threshold"@en ;
+    skos:scopeNote "Excludes: A contract trigger for a payout; a workplace exposure limit; a safe temperature for one person; proof that a warning was sent or received."@en ;
+    skos:scopeNote "Includes: A city's published temperature for an orange alert, with the service that set it and the date it applied."@en ;
+    skos:scopeNote "Near miss: An activation level in an early action protocol (it releases agreed actions or money)."@en .
+
+<https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000241/>
+    rdf:type skos:Concept ;
+    skos:altLabel "excess deaths"@en ;
+    skos:altLabel "excess mortality"@en ;
+    skos:broader <https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000185/> ;
+    skos:definition "An estimate of how many more, or fewer, people died in a population and period than expected from a stated baseline."@en ;
+    skos:example "One May's deaths in a city compared with the average of the same weeks in two other years."@en ;
+    skos:inScheme <https://beattheheat.asia/evidence/heat-taxonomy/> ;
+    skos:notation "CS-C-000241" ;
+    skos:prefLabel "Excess death estimate"@en ;
+    skos:scopeNote "Excludes: Deaths certified as heat stroke; a count of heat-coded records; one person's cause of death."@en ;
+    skos:scopeNote "Includes: All-cause deaths in a hot month set against the same month in other years. The population, period, baseline and range are named, and a negative result is kept."@en ;
+    skos:scopeNote "Near miss: Deaths attributed to heat by a temperature model (a modelled share, with its own method)."@en .
+
 <https://beattheheat.asia/evidence/heat-taxonomy/facet/T01>
     rdf:type skos:Collection ;
     skos:member <https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000001/> ;
@@ -13179,6 +13771,7 @@
     skos:member <https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000040/> ;
     skos:member <https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000041/> ;
     skos:member <https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000042/> ;
+    skos:member <https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000239/> ;
     skos:notation "T03" ;
     skos:prefLabel "Places where people meet heat"@en .
 
@@ -13301,6 +13894,7 @@
     skos:member <https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000232/> ;
     skos:member <https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000233/> ;
     skos:member <https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000234/> ;
+    skos:member <https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000240/> ;
     skos:notation "T09" ;
     skos:prefLabel "Kinds of action"@en .
 
@@ -13386,6 +13980,7 @@
     skos:member <https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000194/> ;
     skos:member <https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000195/> ;
     skos:member <https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000196/> ;
+    skos:member <https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000241/> ;
     skos:notation "T13" ;
     skos:prefLabel "How we know"@en .
 

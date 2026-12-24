@@ -567,6 +567,24 @@
    "status": "approved"
   },
   {
+   "id": "CS-C-000239",
+   "d": "T03",
+   "l": "Service waiting area",
+   "a": [
+    "queue",
+    "clinic queue",
+    "waiting area",
+    "waiting for my turn",
+    "registration queue"
+   ],
+   "b": [
+    "CS-C-000029"
+   ],
+   "def": "The physical place where people wait their turn at a clinic, public counter or service point, indoors or outdoors.",
+   "inc": "An outpatient registration line; a bench outside a ration shop or bank; the shaded strip outside a health centre.",
+   "status": "approved"
+  },
+  {
    "id": "CS-C-000043",
    "d": "T04",
    "l": "Population group",
@@ -954,8 +972,7 @@
    "d": "T06",
    "l": "Heat-related death",
    "a": [
-    "mortality",
-    "excess deaths"
+    "mortality"
    ],
    "b": [
     "CS-C-000070"
@@ -1295,7 +1312,8 @@
    "d": "T08",
    "l": "Increase air movement",
    "a": [
-    "ventilation"
+    "ventilation",
+    "airflow"
    ],
    "b": [
     "CS-C-000096"
@@ -1592,13 +1610,30 @@
    "l": "Heat early warning service",
    "a": [
     "heat warning",
-    "heat-health warning system"
+    "heat-health warning system",
+    "heat alert"
    ],
    "b": [
     "CS-C-000121"
    ],
    "def": "A standing service that forecasts heat and issues warnings with advice. A single warning issued is an event, recorded separately.",
    "inc": "The service and its arrangements.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000240",
+   "d": "T09",
+   "l": "Heat-health warning threshold",
+   "a": [
+    "warning threshold",
+    "heat threshold",
+    "warning criteria"
+   ],
+   "b": [
+    "CS-C-000121"
+   ],
+   "def": "The forecast or measured level at which a named public service considers or issues a heat-health warning, for a stated place and season.",
+   "inc": "A city's published temperature for an orange alert, with the service that set it and the date it applied.",
    "status": "approved"
   },
   {
@@ -2448,12 +2483,29 @@
    "id": "CS-C-000186",
    "d": "T13",
    "l": "Remote sensing",
-   "a": [],
+   "a": [
+    "satellite"
+   ],
    "b": [
     "CS-C-000185"
    ],
    "def": "Measurement from satellites or aircraft.",
    "inc": "Satellite or aerial data.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000241",
+   "d": "T13",
+   "l": "Excess death estimate",
+   "a": [
+    "excess deaths",
+    "excess mortality"
+   ],
+   "b": [
+    "CS-C-000185"
+   ],
+   "def": "An estimate of how many more, or fewer, people died in a population and period than expected from a stated baseline.",
+   "inc": "All-cause deaths in a hot month set against the same month in other years. The population, period, baseline and range are named, and a negative result is kept.",
    "status": "approved"
   },
   {
@@ -3064,6 +3116,23 @@
     {
      "framework": "icft-2026-12",
      "sense": "Enabling activities, including R&D, in India's Climate Finance Taxonomy (a framework category, not a concept)"
+    }
+   ]
+  },
+  {
+   "term": "exposure",
+   "senses": [
+    {
+     "concept": "CS-C-000028",
+     "sense": "Heat exposure: time a person spends in heat"
+    },
+    {
+     "concept": "CS-C-000029",
+     "sense": "Exposure setting: the kind of place where people meet heat"
+    },
+    {
+     "framework": "none",
+     "sense": "Financial exposure: money at risk in a portfolio or contract (no term here)"
     }
    ]
   }

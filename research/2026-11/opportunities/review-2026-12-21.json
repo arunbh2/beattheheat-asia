@@ -1,0 +1,58 @@
+{
+ "about": "The reading of the sweep's leads for cycle 2026-12-21 (data/funding/candidates/sweep-2026-12-21.json), from the runs of 21 and 22 December 2026 (the first 112 of 389 organisations; the rest of the cycle is still to be read). 'found' means a listing from this organisation is already on Heat Opportunities; 'none' means the leads were read and none was a current opportunity with heat-specific or related duties. Prepared for the owner's review; applied to data/funding/coverage.json by review.js.",
+ "cycle": "2026-12-21",
+ "orgs": {
+  "homenet": [
+   "none",
+   "A call for comments on draft guidelines for Africa; not an opportunity in the region."
+  ],
+  "wiego": [
+   "none",
+   "The same call for comments on draft guidelines for Africa."
+  ],
+  "janpahal": [
+   "none",
+   "The same call for comments on draft guidelines for Africa."
+  ],
+  "ghhin": [
+   "found",
+   "The PLOS Climate call is already listed. The senior heat policy fellowship is in the United States and undated, as in earlier cycles."
+  ],
+  "aon": [
+   "none",
+   "Articles about employee benefits; the matching words came from the site's menus."
+  ],
+  "paa": [
+   "none",
+   "An article about philanthropy, not a call."
+  ],
+  "seadrifinsurancecompany": [
+   "none",
+   "An executive assistant and a digital lead; no heat duties."
+  ],
+  "workplacesafetyandhealth": [
+   "none",
+   "A staff story, not a listing."
+  ],
+  "allianceforanenergyeffic": [
+   "none",
+   "A certification course for performance measurement and verification, not a post, a grant or a tender."
+  ],
+  "ilo": [
+   "none",
+   "A general internship page for persons with disabilities; no heat duties and no date."
+  ],
+  "aidmi": [
+   "none",
+   "A general internship page and its form, with no dated round."
+  ],
+  "gfcf": [
+   "none",
+   "A news story, not a listing."
+  ],
+  "bengalurucentralcitycorp": [
+   "none",
+   "A forum page about a research fellowship on climate adaptation in Bengaluru, with no date for applications; it cannot be shown as open."
+  ]
+ }
+}

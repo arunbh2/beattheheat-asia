@@ -41,6 +41,16 @@ const said = (id, a) => C.SAY[id](C.RUN[id](a)).map(x => x.join(": ")).join("\n"
   ok(a.sun === 240 && a.known === 360 && a.unknown === 100 && Math.abs(a.share - 2 / 3) < 1e-12, "sun: 240 of 360 known person-minutes, with 100 unseen kept apart");
   ok(R([{ people: 5, minutes: 20, where: "" }]).share === null && R([]).share === null && R([{ people: 0, minutes: 20, where: "sun" }]).share === null, "sun: no known person-minutes means not available, never 0%");
   ok(R([{ people: 5, minutes: "", where: "sun" }]).bad.join() === "1" && R([{ people: -5, minutes: 5, where: "sun" }]).bad.length === 1, "sun: a half-filled or negative row is refused");
+  const K = (looks, o) => said("sun", Object.assign({ rows: [], looks }, o || {}));
+  ok(/No one observed waiting outdoors/.test(K([{ at: "Noon", out: 0, insun: 0 }])) && !/%|NaN/.test(K([{ at: "Noon", out: 0, insun: 0 }])), "looks: nobody outdoors is said in words, never as a percentage");
+  ok(/not recorded/.test(K([{ at: "Noon", out: 8, insun: "" }])) && !/0 of them/.test(K([{ at: "Noon", out: 8, insun: "" }])), "looks: a missing count in the sun stays missing, never zero");
+  ok(/Left out/.test(K([{ at: "Noon", out: 3, insun: 5 }])) && /Left out/.test(K([{ at: "Noon", out: "", insun: 5 }])), "looks: more in the sun than outdoors, or no count outdoors, is refused");
+  ok(/not minutes in sunlight, unique daily patients or a health outcome/.test(K([{ at: "a", out: 9, insun: 9 }, { at: "b", out: 9, insun: 0 }])) && !/18/.test(K([{ at: "a", out: 9, insun: 9 }, { at: "b", out: 9, insun: 0 }])), "looks: two looks are never added into people, minutes or patients");
+  ok(/comes before building/.test(K([], { move: "no" })) && /not known yet/.test(K([])), "queue: losing a turn is named before any building work, and a blank stays unknown");
+}
+{
+  const r = C.RUN.warning({ steps: [], deputy: "", cannot: "Vendors" });
+  ok(r.open.length === 3 && /cannot act on it: Vendors/.test(said("warning", { steps: [], cannot: "Vendors" })), "warning: who can approve, the time left and the means are asked for, and who cannot act is named");
 }
 {
   const s = said("season", { crop: "yes", workers: "no" });
@@ -74,7 +84,7 @@ const said = (id, a) => C.SAY[id](C.RUN[id](a)).map(x => x.join(": ")).join("\n"
 }
 
 // ---- 2. the gate ----
-const used = T.CHECKS.flatMap(c => c.lines).concat(T.MEASURES.rows.map(r => r.ev));
+const used = T.CHECKS.flatMap(c => c.lines).concat(T.MEASURES.rows.map(r => r.ev), T.EVALS.rows.map(r => r.ev), T.EVALS.after);
 ok(used.every(k => L.line(k)), "every evidence line named by a check exists");
 ok(L.LINES.filter(l => /^check-/.test(l.page)).every(l => used.includes(l.key) || T.TRAIL.rows.some(r => r.src === l.src)), "every line written for a check is used by one");
 ok(T.CHECKS.every(c => B.linesOf(c).every(l => G.found(l.src, l.terms))), "only lines whose words were found are shown");
@@ -91,7 +101,7 @@ for (const c of T.CHECKS) {
 }
 const js = read("heat-checks/checks.js") + read("heat-checks/checks-core.js");
 ok(!/localStorage|sessionStorage|fetch\(|XMLHttpRequest|sendBeacon|document\.cookie/.test(js), "nothing is stored or sent");
-const words = JSON.stringify([T.CHECKS, T.MEASURES, T.TRAIL]);
+const words = JSON.stringify([T.CHECKS, T.MEASURES, T.TRAIL, T.EVALS]);
 ok(!/\b(should|must|need to|needs to)\b|\u2014|\bfailed to\b/i.test(words), "the words keep the site's voice");
 ok(T.CHECKS.every(c => /invented/.test(c.exampleNote)), "every example says it is invented");
 ok(llms.includes("## Seven printable heat checks"), "llms-full.txt carries the checks");

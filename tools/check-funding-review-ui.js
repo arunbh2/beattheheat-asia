@@ -4,7 +4,8 @@
 //   2. /opportunities/?view=funding: the count line "{N} listings · {V} verified open", "Verified open only" in the
 //      address, a country filter that never puts a regional listing under "Country named in listing", "Clear this
 //      filter" beside a zero result, Compare terms for up to three with seven rows and "Add to funding review"
-//   3. a listing page: "View procurement notice" for the APCRDA tender, "Add to funding review" apart from it, and the
+//   3. a listing page: "View procurement notice" for the APCRDA tender until its last day has ended everywhere and the
+//      archived link after it (the clock is set, so the result never depends on the day), "Add to funding review" apart from it, and the
 //      three screening answers kept out of the address and out of storage
 //   4. the money landscape: #fund-prog-iki-small opens its programme below the sticky bar with "Review this
 //      programme"; a filter that hides it offers to show it
@@ -19,6 +20,7 @@
 "use strict";
 const { chromium } = require("playwright");
 const a = process.argv.slice(2), BASE = a.includes("--base") ? a[a.indexOf("--base") + 1] : "http://localhost:8765";
+const APCRDA = "/opportunities/opp-apcrda-district-cooling-seed-road-2026/";
 const KEY = "bth-plan-v1", SECRET = "QZXW synthetic funding question 5519";
 const fails = [], ok = (c, m) => { if (!c) fails.push(m); };
 const quiet = ctx => ctx.addInitScript(() => { try { sessionStorage.setItem("bth-invite-v1", "1"); localStorage.setItem("bth-invite-v1", "1"); } catch (e) {} });
@@ -81,8 +83,25 @@ const quiet = ctx => ctx.addInitScript(() => { try { sessionStorage.setItem("bth
     await sideways(p, w, "/opportunities/");
 
     /* 3. a listing page */
-    await go(p, "/opportunities/opp-apcrda-district-cooling-seed-road-2026/");
-    ok(/View procurement notice/.test(await p.textContent("[data-src-act]").catch(() => "")), `APCRDA listing at ${w}: the action is not "View procurement notice"`);
+    // the tender's own dates decide what its page offers, so the clock is set here rather than read from the day the check
+    // runs: its last day (15 December 2026, no time given) ends everywhere at 12:00 UTC on the 16th
+    for (const [when, label] of [["2026-12-10T06:00:00Z", /^View procurement notice/], ["2026-12-16T11:59:59Z", /^View procurement notice/], ["2026-12-16T12:00:00Z", /^View the official listing \(closed\)/], ["2027-03-01T00:00:00Z", /^View the official listing \(closed\)/]]) {
+      await p.clock.setFixedTime(new Date(when)); await go(p, APCRDA);
+      const said = (await p.textContent("[data-src-act]").catch(() => "no action")).trim();
+      ok(label.test(said), `APCRDA listing at ${w}, clock ${when}: the action reads "${said}", expected ${label}`);
+    }
+    // the same page with a later last day, served to this browser only: an extended tender offers its notice again
+    await ctx.route(BASE + APCRDA, async r => { const res = await r.fetch(); await r.fulfill({ response: res, body: (await res.text()).split("2026-12-15").join("2027-06-30") }); });
+    await go(p, APCRDA);
+    ok(/^View procurement notice/.test((await p.textContent("[data-src-act]").catch(() => "")).trim()), `open tender fixture at ${w}: the action is not "View procurement notice"`);
+    await ctx.unroute(BASE + APCRDA);
+    // today, on the page as published: closed or open, the listing agrees with its own dates and never offers "Apply"
+    await p.clock.setFixedTime(new Date()); await go(p, APCRDA);
+    ok((Date.now() < Date.parse("2026-12-16T12:00:00Z") ? /^View procurement notice/ : /^View the official listing \(closed\)/).test((await p.textContent("[data-src-act]").catch(() => "")).trim()), `APCRDA listing at ${w}, today: the action does not match its deadline`);
+    // the keyboard opens the funding review, and Back returns to the listing
+    await p.focus(`a[href="/plan/#review-funding?ids=${APCRDA.split("/")[2]}"]`); await p.keyboard.press("Enter"); await p.waitForSelector("#review-funding .cp-opt");
+    await p.goBack(); ok(p.url().endsWith(APCRDA), `APCRDA listing at ${w}: Back from the funding review goes to ${p.url().replace(BASE, "")}`);
+    await go(p, APCRDA);
     ok(await p.locator('a[href="/plan/#review-funding?ids=opp-apcrda-district-cooling-seed-road-2026"]').count() === 1, `APCRDA listing at ${w}: no separate "Add to funding review"`);
     await p.selectOption('[data-sc="work"]', "ID"); await p.selectOption('[data-sc="type"]', "consultancy");
     const out = await p.textContent("[data-sc-out]");
@@ -187,6 +206,37 @@ const quiet = ctx => ctx.addInitScript(() => { try { sessionStorage.setItem("bth
     // a finance-only plan: save, print and copy stay available, and the plan text carries the route
     ok(!(await p.$eval('[data-pl-act="save"]', e => e.disabled)) && !(await p.$eval('[data-pl-act="print"]', e => e.disabled)), "finance-only plan: save or print is disabled");
     ok(/FUNDING ROUTES UNDER REVIEW/.test(await p.evaluate(() => window.CS_PLAN.text())), "finance-only plan: the plan text leaves out the routes");
+    // the editable file brings the same route back into an empty browser
+    const [dl] = await Promise.all([p.waitForEvent("download"), p.locator('[data-pl-act="save"]').first().click()]);
+    const file = await dl.path(), kept = JSON.stringify(st.fundingReviews);
+    const { ctx: c2, p: q } = await page(); await go(q, "/plan/"); await q.waitForTimeout(400);
+    const [ch] = await Promise.all([q.waitForEvent("filechooser"), q.locator('[data-pl-act="open"]').first().click()]);
+    await ch.setFiles({ name: "plan.json", mimeType: "application/json", buffer: require("fs").readFileSync(file) }); await q.waitForTimeout(600);
+    const back = await plan(q);
+    ok(back && back.cityId === st.cityId && JSON.stringify(back.fundingReviews) === kept, "the editable plan file did not bring the same funding route back");
+    await c2.close(); await ctx.close();
+  }
+
+  /* 5b. a browser that blocks storage: the review still opens, and says plainly that nothing was saved */
+  for (const w of [390, 1440]) {
+    const { ctx, p } = await page({ viewport: { width: w, height: 900 } });
+    await ctx.addInitScript(() => ["localStorage", "sessionStorage"].forEach(s => Object.defineProperty(window, s, { get() { throw new DOMException("blocked", "SecurityError"); } })));
+    await go(p, "/plan/#review-funding?ids=opp-iki-small-2026"); await p.waitForSelector("[data-fr-apply]"); await p.click("[data-fr-apply]"); await p.waitForSelector("[data-fr-undo]");
+    ok(/Added, not saved/.test(await p.textContent("#review-funding")) && /could not save the plan/.test(await p.textContent("#review-funding")), `blocked storage at ${w}: adding a route does not say it was not saved`);
+    await go(p, "/opportunities/?view=funding"); await p.waitForTimeout(400);
+    ok(await p.locator(".op-card").count() > 0, `blocked storage at ${w}: /opportunities/ shows no listings`);
+    await ctx.close();
+  }
+
+  /* 5c. a listing saved before its last day: once the day has ended it stays, marked as passed, and never as open */
+  {
+    const { ctx, p } = await page(), id = APCRDA.split("/")[2];
+    await ctx.addInitScript(x => { try { localStorage.setItem("cs-opp-saved", JSON.stringify([x])); } catch (e) {} }, id);
+    for (const [when, passed] of [["2026-12-10T06:00:00Z", false], ["2026-12-16T12:00:00Z", true]]) {
+      await p.clock.setFixedTime(new Date(when)); await go(p, "/opportunities/?view=funding"); await p.waitForTimeout(500);
+      const line = (await p.textContent(".op-savedl").catch(() => "")).replace(/\s+/g, " ");
+      ok(line.includes("APCRDA") && /Deadline passed/.test(line) === passed, `saved listing, clock ${when}: it reads "${line.slice(0, 220)}"`);
+    }
     await ctx.close();
   }
 
@@ -195,5 +245,5 @@ const quiet = ctx => ctx.addInitScript(() => { try { sessionStorage.setItem("bth
   errs.forEach(e => fails.push("page error: " + e));
   await b.close();
   if (fails.length) { console.error("funding review ui: " + fails.length + " problem(s)\n - " + fails.join("\n - ")); process.exit(1); }
-  console.log("funding review ui: ok (/fund/, /opportunities/ count, verified open, regional scope, clear one filter, Compare terms, listing screening, money deep link at 390 and 1440; plan cases A to E, no change before Add, consumed link, no duplicate, Undo and a second tab, closed round, conflict, decision note on A4, detach, finance-only plan; no question in any request)");
+  console.log("funding review ui: ok (/fund/, /opportunities/ count, verified open, regional scope, clear one filter, Compare terms, listing screening, money deep link at 390 and 1440; plan cases A to E, no change before Add, consumed link, no duplicate, Undo and a second tab, closed round, conflict, decision note on A4, the file round trip, blocked storage, a saved listing before and after its last day, detach, finance-only plan; no question in any request)");
 })();

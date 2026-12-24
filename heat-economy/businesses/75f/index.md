@@ -1,6 +1,6 @@
 Title: 75F: power for cooling
 Address: https://beattheheat.asia/heat-economy/businesses/75f/
-Updated: 2026-12-12
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Sensors, controls and software that automate commercial-building Heating, ventilation and air conditioning and indoor conditions.

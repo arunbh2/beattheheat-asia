@@ -1,6 +1,6 @@
 Title: Brand & Media
 Address: https://beattheheat.asia/brand/
-Updated: 2026-12-12
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Common Shade’s logo files, colours and fonts, shareable images, every film on the site with its captions, and the official social channels, with notes on using them.
@@ -512,7 +512,7 @@ Ten heatwaves that changed what came next.
 
 [Watch video](https://beattheheat.asia/media/explainers/heatwaves-timeline.mp4) [Read the related page](https://beattheheat.asia/heatwaves/)
 
-- 0:49
+- 0:52
 
 Page explainers
 
@@ -520,7 +520,7 @@ Page explainers
 
 What did a city learn from one deadly week?
 
-0:49 · English · Captions in the picture
+0:52 · English · Captions in the picture
 
 [Watch video](https://beattheheat.asia/media/explainers/ahmedabad-story.mp4) [Read the related page](https://beattheheat.asia/worked-plans/)
 
@@ -656,15 +656,15 @@ A coastal megacity where the nights are heating faster than the days.
 
 [Watch video](https://beattheheat.asia/media/shorts/city-mumbai.mp4) [Read the related page](https://beattheheat.asia/cities/mumbai/) [Captions file](https://beattheheat.asia/media/shorts/city-mumbai.en.vtt)
 
-- 0:23
+- 0:24
 
 Page shorts
 
 ### Heat in Ahmedabad, in 25 seconds
 
-Where South Asia’s first heat action plan began, and where its results were measured.
+Where South Asia’s first heat action plan began, and where a first study counted what changed.
 
-0:23 · English · Captions file (English, WebVTT)
+0:24 · English · Captions file (English, WebVTT)
 
 [Watch video](https://beattheheat.asia/media/shorts/city-ahmedabad.mp4) [Read the related page](https://beattheheat.asia/cities/ahmedabad/) [Captions file](https://beattheheat.asia/media/shorts/city-ahmedabad.en.vtt)
 
@@ -1772,7 +1772,7 @@ Heatwaves bring surges of patients just as staff, power and supplies are under s
 
 [Watch video](https://beattheheat.asia/media/glossary/clinicheat.mp4) [Read the related page](https://beattheheat.asia/glossary/#clinicheat)
 
-- 0:32
+- 0:31
 
 Glossary explainers
 
@@ -1780,7 +1780,7 @@ Glossary explainers
 
 A heat warning that reaches clinics a day or two early, so they can add staff, stock fluids and clear beds.
 
-0:32 · English · Captions in the picture
+0:31 · English · Captions in the picture
 
 [Watch video](https://beattheheat.asia/media/glossary/healthalert.mp4) [Read the related page](https://beattheheat.asia/glossary/#healthalert)
 
@@ -2396,7 +2396,7 @@ All video links (183)
 - [Make it work together](https://beattheheat.asia/media/explainers/together.mp4) · 0:28 · https://beattheheat.asia/media/explainers/together.mp4
 - [Eight numbers on heat](https://beattheheat.asia/media/explainers/lancet-numbers.mp4) · 0:51 · https://beattheheat.asia/media/explainers/lancet-numbers.mp4
 - [Ten heatwaves, 1998 to 2026](https://beattheheat.asia/media/explainers/heatwaves-timeline.mp4) · 0:48 · https://beattheheat.asia/media/explainers/heatwaves-timeline.mp4
-- [How Ahmedabad planned for heat](https://beattheheat.asia/media/explainers/ahmedabad-story.mp4) · 0:49 · https://beattheheat.asia/media/explainers/ahmedabad-story.mp4
+- [How Ahmedabad planned for heat](https://beattheheat.asia/media/explainers/ahmedabad-story.mp4) · 0:52 · https://beattheheat.asia/media/explainers/ahmedabad-story.mp4
 - [Ten systems, 90 consequences](https://beattheheat.asia/media/explainers/web-systems.mp4) · 0:32 · https://beattheheat.asia/media/explainers/web-systems.mp4
 - [131 ways to protect people](https://beattheheat.asia/media/explainers/solutions-mix.mp4) · 0:35 · https://beattheheat.asia/media/explainers/solutions-mix.mp4
 - [Eight questions every action answers](https://beattheheat.asia/media/explainers/eight-questions.mp4) · 0:30 · https://beattheheat.asia/media/explainers/eight-questions.mp4
@@ -2411,7 +2411,7 @@ All video links (183)
 - [Heat in Jakarta, in 25 seconds](https://beattheheat.asia/media/shorts/city-jakarta.mp4) · 0:22 · https://beattheheat.asia/media/shorts/city-jakarta.mp4
 - [Heat in Hanoi, in 25 seconds](https://beattheheat.asia/media/shorts/city-hanoi.mp4) · 0:24 · https://beattheheat.asia/media/shorts/city-hanoi.mp4
 - [Heat in Mumbai, in 25 seconds](https://beattheheat.asia/media/shorts/city-mumbai.mp4) · 0:19 · https://beattheheat.asia/media/shorts/city-mumbai.mp4
-- [Heat in Ahmedabad, in 25 seconds](https://beattheheat.asia/media/shorts/city-ahmedabad.mp4) · 0:23 · https://beattheheat.asia/media/shorts/city-ahmedabad.mp4
+- [Heat in Ahmedabad, in 25 seconds](https://beattheheat.asia/media/shorts/city-ahmedabad.mp4) · 0:24 · https://beattheheat.asia/media/shorts/city-ahmedabad.mp4
 - [Heat in Kathmandu, in 25 seconds](https://beattheheat.asia/media/shorts/city-kathmandu.mp4) · 0:21 · https://beattheheat.asia/media/shorts/city-kathmandu.mp4
 - [Heat in Colombo, in 25 seconds](https://beattheheat.asia/media/shorts/city-colombo.mp4) · 0:21 · https://beattheheat.asia/media/shorts/city-colombo.mp4
 - [Heat in Phnom Penh, in 25 seconds](https://beattheheat.asia/media/shorts/city-phnompenh.mp4) · 0:21 · https://beattheheat.asia/media/shorts/city-phnompenh.mp4
@@ -2507,7 +2507,7 @@ All video links (183)
 - [Heat check-ins](https://beattheheat.asia/media/glossary/checkins.mp4) · 0:37 · https://beattheheat.asia/media/glossary/checkins.mp4
 - [Heat in closed places](https://beattheheat.asia/media/glossary/closedplaces.mp4) · 0:35 · https://beattheheat.asia/media/glossary/closedplaces.mp4
 - [Clinics in a heatwave](https://beattheheat.asia/media/glossary/clinicheat.mp4) · 0:33 · https://beattheheat.asia/media/glossary/clinicheat.mp4
-- [Warning the hospitals first](https://beattheheat.asia/media/glossary/healthalert.mp4) · 0:32 · https://beattheheat.asia/media/glossary/healthalert.mp4
+- [Warning the hospitals first](https://beattheheat.asia/media/glossary/healthalert.mp4) · 0:31 · https://beattheheat.asia/media/glossary/healthalert.mp4
 - [Cold chains in the heat](https://beattheheat.asia/media/glossary/coldchainheat.mp4) · 0:34 · https://beattheheat.asia/media/glossary/coldchainheat.mp4
 - [When phones go quiet](https://beattheheat.asia/media/glossary/telecomheat.mp4) · 0:34 · https://beattheheat.asia/media/glossary/telecomheat.mp4
 - [Power grids in a heatwave](https://beattheheat.asia/media/glossary/gridheat.mp4) · 0:41 · https://beattheheat.asia/media/glossary/gridheat.mp4

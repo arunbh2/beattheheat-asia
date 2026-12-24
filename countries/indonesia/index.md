@@ -1,6 +1,6 @@
 Title: Indonesia: heat country snapshot
 Address: https://beattheheat.asia/countries/indonesia/
-Updated: 2026-12-13
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Extreme heat in Indonesia: plans, warnings, rules at work, cooling, money for protection, cities, programmes and who is working on it.
@@ -9,9 +9,9 @@ Country snapshot
 
 # Indonesia
 
-**Watch: Indonesia and heat** · 0:49 · narrated, captions in the picture
-
 Heat, the plans and rules that shape protection, the organisations at work, and where a shared effort could help. Researched in October 2026.
+
+**Watch: Indonesia and heat** · 0:49 · narrated, captions in the picture
 
 **How to read this.** Facts link to their sources; anything marked proposed or inferred is the researchers’ suggestion, not a commitment by anyone named. Gaps are gaps in what we found, not faults.
 
@@ -702,6 +702,18 @@ Developments in Indonesia tracked on Signals, newest first, with the furthest st
 - [Indonesia raises its minimum efficiency standard for air conditioners](https://beattheheat.asia/signals/#sig-indonesia-ac-meps-2023) Adopted, original checked · latest development 23 October 2023
 
 [On Signals, with the evidence](https://beattheheat.asia/signals/?place=indonesia) · [24 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
+
+## What the evidence connects
+
+About [Roof insulation](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000114/)
+
+### Foil roof insulation was studied with sensors placed for 72 hours in low-income homes in Indonesia.
+
+**What it does not show.** Three days in a few homes; homes differ in more than their roofs, and no health outcome was measured. This says where the measure was studied; it is not a statement that the measure works.
+
+One 72-hour period per home. Source: [Thermal resilience by design: combatting extreme heat with passive design solutions for low-income housing](https://documents1.worldbank.org/curated/en/099101325100012491/pdf/P179408-8be195bb-5c2f-4f8e-9373-8eac56af3ab9.pdf), World Bank, 2025; results table. [How this statement is recorded](https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-roof-indonesia/).
+
+What would a roof change for people who work at home? [Home is also the workplace](https://beattheheat.asia/home-is-also-the-workplace/)
 
 ---
 Human edition: https://beattheheat.asia/countries/indonesia/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

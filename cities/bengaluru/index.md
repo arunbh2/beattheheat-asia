@@ -1,6 +1,6 @@
 Title: Extreme heat in Bengaluru: plans, cycles and who is at work | Common Shade
 Address: https://beattheheat.asia/cities/bengaluru/
-Updated: 2026-12-21
+Updated: 2026-12-23
 Licence: CC BY 4.0
 
 > A plateau city that has lost most of its tree cover and lakes as it has grown and warmed. Heat plan: no published city heat plan found.
@@ -167,12 +167,12 @@ Heat and dry spells often arrive together: rain stops, the air draws more water 
 ### Modelled figures
 
 - Rain in the last 30 days22.9 mmModelled for one point; showers vary from street to street.
-- Reference evapotranspiration, last 7 days31.3 mmHow much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
-- Highest vapour pressure deficit, last 7 days3.26 kPaHow dry the air was at its driest hour; higher means faster drying of soil and plants.
-- Soil moisture in the top metre0.29 m³/m³Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.
+- Reference evapotranspiration, last 7 days31.4 mmHow much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
+- Highest vapour pressure deficit, last 7 days3.04 kPaHow dry the air was at its driest hour; higher means faster drying of soil and plants.
+- Soil moisture in the top metre0.289 m³/m³Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.
 - River flow at the nearest model river cell0 m³/sThe nearest cell in a global river model, which may not be the river a city draws its water from.
 
-Weather to 20 December 2026; soil moisture for 20 December 2026 (it is published a few days behind); river flow for 21 December 2026.
+Weather to 22 December 2026; soil moisture for 22 December 2026 (it is published a few days behind); river flow for 23 December 2026.
 
 What these figures are not
 
@@ -223,6 +223,12 @@ Anyone can add a drinking water point, a public toilet, a shelter or a clinic to
 - [How to tag a drinking water point](https://wiki.openstreetmap.org/wiki/Tag:amenity%3Ddrinking_water)
 
 [© OpenStreetMap contributors, under the Open Database Licence.](https://www.openstreetmap.org/copyright) [Every open data source Common Shade reads](https://beattheheat.asia/sources/open-data/#osm-places).
+
+## Can the water point keep working through summer?
+
+Public data can help you see when ponds around Bengaluru held water. Ask the water team what supplies this market. Then walk the route with someone who works here.
+
+[Plan a market visit](https://beattheheat.asia/cities/land-water-and-heat/?city=bengaluru#market-water)
 
 ## Vicious cycles the evidence ties to Bengaluru
 
@@ -287,7 +293,7 @@ Plans and law, warnings, rules for heat at work, cooling, money and other cities
 
 - Where can people get safe drinking water in the hottest hours, and who pays for it? (Common Shade's question, asked because this page describes the overwhelmed-clinic loop)
 - Where do people wait or work through the hottest hours, at bus stops, clinic queues and market stalls, and is there shade and somewhere to sit? (Common Shade's question, asked because this page describes the overwhelmed-clinic loop)
-- Can older persons and persons with disabilities reach a cool place, get in and stay as long as they need? (Common Shade's question, asked because this page describes the overwhelmed-clinic loop)
+- At the clinics people use here, can someone wait in the shade and still keep their turn? (Common Shade's question, asked because this page describes the overwhelmed-clinic loop)
 
 ### Sources
 
@@ -412,6 +418,32 @@ Developments in India tracked on Signals, newest first, with the furthest step e
 
 [All 25 for India on Signals](https://beattheheat.asia/signals/?place=india) · [24 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
 
+## What the evidence connects
+
+### Jan Sahas, through the Migrants Resilience Collaborative, operated three cooling centres for outdoor workers in Bengaluru from April to July 2026.
+
+**What it does not show.** A news report. The centres closed in July, so this is not a standing service; the report gives no count of people cooled or of illness.
+
+10 April to the first week of July 2026. Source: [Air coolers, ORS and medical aid: Outdoor workers in India find rare relief from heat](https://themigrationstory.com/?p=19496), The Migration Story, 2026; paragraphs on Bengaluru. [How this statement is recorded](https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-impl-blr-centres/).
+
+Can people reach a cool place without losing a day's pay? [Cooling spaces people can reach, day and night](https://beattheheat.asia/community-cooling-spaces/)
+
+### The cooling centres in Bengaluru were set up for outdoor workers.
+
+**What it does not show.** It says who the centres are meant for, not who came or who could not leave work to come.
+
+Summer 2026. Source: [Air coolers, ORS and medical aid: Outdoor workers in India find rare relief from heat](https://themigrationstory.com/?p=19496), The Migration Story, 2026; headline and text. [How this statement is recorded](https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-for-blr-centres/).
+
+What does an hour away from work cost the person who comes? [Rest without losing income](https://beattheheat.asia/rest-without-losing-income/)
+
+### The International Union for Conservation of Nature supports a mapping tool for nature-based responses to heat and flood in Bengaluru.
+
+**What it does not show.** The page gives no amount. The tool is in development; no use of it in a decision is reported.
+
+As described in 2025. Source: [Developing an Ecosystem-based Adaptation Feasibility Tool (DEFT)](https://cstep.in/projects/developing-an-ecosystem-based-adaptation-feasibility-tool-deft/), CSTEP, 2025; overview. [How this statement is recorded](https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-fin-blr-deft/).
+
+Who else is working on heat in Bengaluru? [Bengaluru: who is doing what about heat](https://beattheheat.asia/cities/bengaluru/who-is-doing-what/)
+
 ## Where to go next
 
 Terms used for this record in the Heat Taxonomy: [Urban setting](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000224/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
@@ -467,6 +499,8 @@ Show every source and credit
 - [CHAITRA - City Heat Action Intelligence and Risk Atlas: scaling data-driven heat action planning](https://iecc.gspp.berkeley.edu/wp-content/uploads/2026/09/IECC-CHAITRA-Report-SEP-26-web-FINAL.pdf) iecc.gspp.berkeley.edu
 - [ca2013.com, 2024](https://ca2013.com/?p=1551) ca2013.com
 - [Ministry of Corporate Affairs, India, 2021](https://ca2013.com/wp-content/uploads/2021/01/CSRAmendmentRules_22012021.pdf) ca2013.com
+- [Air coolers, ORS and medical aid: Outdoor workers in India find rare relief from heat](https://themigrationstory.com/?p=19496) themigrationstory.com
+- [Developing an Ecosystem-based Adaptation Feasibility Tool (DEFT)](https://cstep.in/projects/developing-an-ecosystem-based-adaptation-feasibility-tool-deft/) cstep.in
 
 Text and data © Common Shade contributors, CC BY 4.0; linked sources and data remain their owners'. [Every source Common Shade cites](https://beattheheat.asia/sources/) · [How to cite this page](https://beattheheat.asia/cite/)
 

@@ -857,6 +857,11 @@
    "reason": "site words, map layout, planner wording or narrative blocks: page text and configuration, not records; their vocabularies are cited by the codebook"
   },
   {
+   "file": "data/core/CITY_LIMITS.json",
+   "disposition": "excluded",
+   "reason": "other map and page blocks (site words or configuration)"
+  },
+  {
    "file": "data/core/CITY_PROFILES.json",
    "disposition": "collection",
    "reason": null
@@ -970,6 +975,11 @@
    "file": "data/core/HEATWAVE_DAY.json",
    "disposition": "excluded",
    "reason": "site words, map layout, planner wording or narrative blocks: page text and configuration, not records; their vocabularies are cited by the codebook"
+  },
+  {
+   "file": "data/core/HEATWAVE_LIMITS.json",
+   "disposition": "excluded",
+   "reason": "other map and page blocks (site words or configuration)"
   },
   {
    "file": "data/core/HEAT_VISIBILITY.json",
@@ -1377,6 +1387,26 @@
    "reason": null
   },
   {
+   "file": "data/evidence/inbox/2026-W46.json",
+   "disposition": "collection",
+   "reason": null
+  },
+  {
+   "file": "data/evidence/inbox/2026-W47.json",
+   "disposition": "collection",
+   "reason": null
+  },
+  {
+   "file": "data/evidence/inbox/2026-W48.json",
+   "disposition": "collection",
+   "reason": null
+  },
+  {
+   "file": "data/evidence/inbox/2026-W52.json",
+   "disposition": "collection",
+   "reason": null
+  },
+  {
    "file": "data/evidence/seen.json",
    "disposition": "excluded",
    "reason": "evidence review configuration and documentation"
@@ -1385,6 +1415,26 @@
    "file": "data/funding/README.md",
    "disposition": "excluded",
    "reason": "funding harvest registry, coverage ledger and documentation"
+  },
+  {
+   "file": "data/funding/candidates/2026-11-21.json",
+   "disposition": "excluded",
+   "reason": "harvest leads awaiting review: never evidence"
+  },
+  {
+   "file": "data/funding/candidates/2026-12-03.json",
+   "disposition": "excluded",
+   "reason": "harvest leads awaiting review: never evidence"
+  },
+  {
+   "file": "data/funding/candidates/2026-12-09.json",
+   "disposition": "excluded",
+   "reason": "harvest leads awaiting review: never evidence"
+  },
+  {
+   "file": "data/funding/candidates/2026-12-16.json",
+   "disposition": "excluded",
+   "reason": "harvest leads awaiting review: never evidence"
   },
   {
    "file": "data/funding/candidates/sweep-2026-11-28.json",
@@ -1398,6 +1448,16 @@
   },
   {
    "file": "data/funding/candidates/sweep-2026-12-07.json",
+   "disposition": "excluded",
+   "reason": "harvest leads awaiting review: never evidence"
+  },
+  {
+   "file": "data/funding/candidates/sweep-2026-12-14.json",
+   "disposition": "excluded",
+   "reason": "harvest leads awaiting review: never evidence"
+  },
+  {
+   "file": "data/funding/candidates/sweep-2026-12-21.json",
    "disposition": "excluded",
    "reason": "harvest leads awaiting review: never evidence"
   },
@@ -3247,6 +3307,26 @@
    "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
   },
   {
+   "file": "data/inbox/2026-12-land-water-heat/README.md",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-land-water-heat/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-land-water-heat/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-land-water-heat/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
    "file": "data/inbox/2026-12-maharashtra-partners/README.md",
    "disposition": "excluded",
    "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
@@ -3283,6 +3363,26 @@
   },
   {
    "file": "data/inbox/2026-12-map-cooling-food/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-money-in-time/README.md",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-money-in-time/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-money-in-time/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-money-in-time/sources.json",
    "disposition": "excluded",
    "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
   },
@@ -3392,6 +3492,26 @@
    "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
   },
   {
+   "file": "data/inbox/2026-12-rains-fail/README.md",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-rains-fail/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-rains-fail/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-rains-fail/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
    "file": "data/inbox/2026-12-research-ecosystem-2/_excerpts.json",
    "disposition": "excluded",
    "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
@@ -3418,6 +3538,26 @@
   },
   {
    "file": "data/inbox/2026-12-research-ecosystem/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-review-queue/README.md",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-review-queue/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-review-queue/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-review-queue/sources.json",
    "disposition": "excluded",
    "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
   },
@@ -3597,6 +3737,26 @@
    "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
   },
   {
+   "file": "data/inbox/2026-12-taxonomy-d0067/README.md",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-taxonomy-d0067/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-taxonomy-d0067/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-taxonomy-d0067/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
    "file": "data/inbox/2026-12-urban-heat-risk/README.md",
    "disposition": "excluded",
    "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
@@ -3657,6 +3817,46 @@
    "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
   },
   {
+   "file": "data/inbox/2026-12-what-is-changing/README.md",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-what-is-changing/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-what-is-changing/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-what-is-changing/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-will-it-work/README.md",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-will-it-work/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-will-it-work/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-will-it-work/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
    "file": "data/inbox/held/2026-10.json",
    "disposition": "excluded",
    "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
@@ -3690,6 +3890,26 @@
    "file": "data/kg/aidmi_southasiadisasters_22_issues.json",
    "disposition": "excluded",
    "reason": "corpus index, monthly report, scenario or empty partner slots: not heat records (the AIDMI index is read on its own page)"
+  },
+  {
+   "file": "data/land-water-heat/journeys.json",
+   "disposition": "excluded",
+   "reason": "a guide's steps, map coverage and resources: read on /cities/land-water-and-heat/; its solutions and tools are classified in their own collections"
+  },
+  {
+   "file": "data/land-water-heat/layers.json",
+   "disposition": "excluded",
+   "reason": "a guide's steps, map coverage and resources: read on /cities/land-water-and-heat/; its solutions and tools are classified in their own collections"
+  },
+  {
+   "file": "data/land-water-heat/places.json",
+   "disposition": "excluded",
+   "reason": "a guide's steps, map coverage and resources: read on /cities/land-water-and-heat/; its solutions and tools are classified in their own collections"
+  },
+  {
+   "file": "data/land-water-heat/resources.json",
+   "disposition": "excluded",
+   "reason": "a guide's steps, map coverage and resources: read on /cities/land-water-and-heat/; its solutions and tools are classified in their own collections"
   },
   {
    "file": "data/live/heat-pulse.json",
@@ -3782,9 +4002,19 @@
    "reason": "national money map and documentation: read on the country pages; a later collection"
   },
   {
+   "file": "data/rains-fail/maharashtra.json",
+   "disposition": "excluded",
+   "reason": "a register of places and the orders that name them: read on /when-the-rains-fail/maharashtra/; administrative records, not heat measures"
+  },
+  {
    "file": "data/reports/2026-10.md",
    "disposition": "excluded",
    "reason": "corpus index, monthly report, scenario or empty partner slots: not heat records (the AIDMI index is read on its own page)"
+  },
+  {
+   "file": "data/schema/capacity.json",
+   "disposition": "excluded",
+   "reason": "schemas and tone configuration"
   },
   {
    "file": "data/schema/records.json",
@@ -3902,6 +4132,31 @@
    "reason": "weekly leads: never evidence; a lead becomes a record only through a research batch"
   },
   {
+   "file": "data/signals-candidates/2026-11-23.json",
+   "disposition": "excluded",
+   "reason": "weekly leads: never evidence; a lead becomes a record only through a research batch"
+  },
+  {
+   "file": "data/signals-candidates/2026-11-30.json",
+   "disposition": "excluded",
+   "reason": "weekly leads: never evidence; a lead becomes a record only through a research batch"
+  },
+  {
+   "file": "data/signals-candidates/2026-12-07.json",
+   "disposition": "excluded",
+   "reason": "weekly leads: never evidence; a lead becomes a record only through a research batch"
+  },
+  {
+   "file": "data/signals-candidates/2026-12-14.json",
+   "disposition": "excluded",
+   "reason": "weekly leads: never evidence; a lead becomes a record only through a research batch"
+  },
+  {
+   "file": "data/signals-candidates/2026-12-21.json",
+   "disposition": "excluded",
+   "reason": "weekly leads: never evidence; a lead becomes a record only through a research batch"
+  },
+  {
    "file": "data/signals-candidates/README.md",
    "disposition": "excluded",
    "reason": "weekly leads: never evidence; a lead becomes a record only through a research batch"
@@ -3967,6 +4222,11 @@
    "reason": null
   },
   {
+   "file": "data/site/evidence-connects.json",
+   "disposition": "excluded",
+   "reason": "site configuration, menus, counts, share words, growth log or page records"
+  },
+  {
    "file": "data/site/growth-dates.json",
    "disposition": "excluded",
    "reason": "site configuration, menus, counts, share words, growth log or page records"
@@ -4003,6 +4263,11 @@
   },
   {
    "file": "data/site/milestones.json",
+   "disposition": "excluded",
+   "reason": "site configuration, menus, counts, share words, growth log or page records"
+  },
+  {
+   "file": "data/site/money-in-time.json",
    "disposition": "excluded",
    "reason": "site configuration, menus, counts, share words, growth log or page records"
   },
@@ -4050,6 +4315,21 @@
    "file": "data/site/signals.json",
    "disposition": "collection",
    "reason": null
+  },
+  {
+   "file": "data/site/what-is-changing.json",
+   "disposition": "excluded",
+   "reason": "site configuration, menus, counts, share words, growth log or page records"
+  },
+  {
+   "file": "data/site/when-the-rains-fail.json",
+   "disposition": "excluded",
+   "reason": "site configuration, menus, counts, share words, growth log or page records"
+  },
+  {
+   "file": "data/site/will-it-work-here.json",
+   "disposition": "excluded",
+   "reason": "site configuration, menus, counts, share words, growth log or page records"
   },
   {
    "file": "data/social-protection/README.md",

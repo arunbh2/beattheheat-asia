@@ -1,6 +1,6 @@
 Title: Drinking water through the working day in Sri Lanka's dry-zone farming villages: Living Knowledge
 Address: https://beattheheat.asia/living-knowledge/lk-dryzone-water/
-Updated: 2026-11-30
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > In farming villages of Sri Lanka's North Central Province, women reported drinking less water each day than men and carried a greater heat stress and dehydration burden. A second study found that people's use of safer water, such as reverse osmosis filters, was held back by cost,

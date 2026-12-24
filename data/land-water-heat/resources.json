@@ -1,0 +1,92 @@
+{
+ "version": 1,
+ "_what": "Tools the guide at /cities/land-water-and-heat/ sends a reader to. One record per tool a reader opens; layers inside a tool are in layers.json and are never counted as tools. Rules: tools/land-water.js.",
+ "resources": [
+  {
+   "id": "lwr-landscape-explorer",
+   "name": "Know Your Landscape",
+   "provider": "CoRE Stack",
+   "aliases": [
+    "CoRE Stack",
+    "Core Stack",
+    "corestack",
+    "Landscape Explorer",
+    "KYL"
+   ],
+   "kind": "public web tool",
+   "countries": [
+    "IN"
+   ],
+   "url": "https://www.explorer.core-stack.org/",
+   "access": "Opens in a browser without an account. A computer is easier than a phone.",
+   "language": "English",
+   "checked": "2026-12-23",
+   "tested": "The state, district and tehsil lists and the figures behind them loaded. The map layers did not load in our test browser, so the map view is not confirmed.",
+   "steps": [
+    "Open the Landscape Explorer. It opens in a new tab, so this guide stays open.",
+    "Choose the state, then the district, then the tehsil (a sub-district area) from the three lists.",
+    "Choose “Know Your Landscape”.",
+    "Choose the tab named on the card below: “Micro-watershed”, “Village” or “Waterbody”.",
+    "Write down the name of the layer, the years it covers and the unit. If the map does not load, go on to the next step without it."
+   ],
+   "noLink": "The address does not remember your choice of place, so choose it again on each visit.",
+   "claims": [
+    "exp-lists",
+    "kyl-what",
+    "kyl-ground",
+    "kyl-notreplace"
+   ],
+   "finder": "core_stack_know_your_landscape",
+   "licence": "The software is under AGPLv3. No licence for the data itself was found in the pages read.",
+   "source": "lw-explorer"
+  },
+  {
+   "id": "lwr-datasets-directory",
+   "name": "CoRE Stack datasets directory",
+   "provider": "CoRE Stack, on Google Earth Engine",
+   "aliases": [
+    "CoRE Stack Earth Engine app"
+   ],
+   "kind": "public web tool",
+   "countries": [
+    "IN"
+   ],
+   "url": "https://ee-corestackdev.projects.earthengine.app/view/core-stack-gee-app",
+   "access": "Opens in a browser without an account. It is a technical map with many layers, for a computer.",
+   "language": "English",
+   "checked": "2026-12-23",
+   "tested": "The page opened and its reservoir layer loaded across India.",
+   "steps": [
+    "Open the directory. It opens in a new tab.",
+    "Type the name of the place in “Search places” and zoom in first.",
+    "Scroll the panel on the right to “Reservoir” and choose “Load”.",
+    "Write down what is marked and the date you looked. The layer shows where a reservoir is, not how full it is."
+   ],
+   "noLink": "The address does not remember a place or a layer.",
+   "claims": [
+    "gee-dir"
+   ],
+   "finder": "core_stack_datasets_directory",
+   "licence": "No licence for the data itself was found in the pages read.",
+   "source": "lw-gee"
+  },
+  {
+   "id": "lwr-field",
+   "name": "The field route",
+   "provider": "Common Shade",
+   "aliases": [],
+   "kind": "field method",
+   "countries": [],
+   "url": "/plan/field-check/",
+   "access": "Free, in a browser or on paper.",
+   "language": "English",
+   "checked": "2026-12-23",
+   "tested": "Part of this site.",
+   "steps": [],
+   "claims": [],
+   "finder": "cs_land_water_guide",
+   "licence": "CC BY 4.0",
+   "source": null
+  }
+ ]
+}

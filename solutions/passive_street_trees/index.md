@@ -1,6 +1,6 @@
 Title: Street trees and retained mature canopy
 Address: https://beattheheat.asia/solutions/passive_street_trees/
-Updated: 2026-12-15
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Canopy intercepts solar radiation before it reaches people and surfaces; transpiration can additionally shift heat into water vapour.
@@ -113,6 +113,8 @@ Related practical actions: [Outdoor and hot workplaces](https://beattheheat.asia
 [Back to the solutions library](https://beattheheat.asia/solutions/) · [Every solution, page by page](https://beattheheat.asia/solutions/all/) · [Your shortlist](https://beattheheat.asia/solutions/#compare)
 
 ## Where to go next
+
+- Will people have shade before the trees grow?[Plan a school or clinic visit](https://beattheheat.asia/cities/land-water-and-heat/#waiting-shade)
 
 Terms used for this record in the Heat Taxonomy: [School and childcare](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000040/) (a setting the record names as possible). A term says what a record describes; it does not report delivery, use or results.
 

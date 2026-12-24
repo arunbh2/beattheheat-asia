@@ -492,7 +492,7 @@
   },
   {
    "record": "glossary:healthalert",
-   "sourceHash": "3ba01b18905c5e10",
+   "sourceHash": "97cd894d566ab9dd",
    "state": "partial",
    "answers": {
     "definition": true
@@ -505,7 +505,7 @@
   {
    "record": "glossary:heatalert",
    "sourceHash": "c2e949635a3fd0c0",
-   "state": "unresolved",
+   "state": "partial",
    "answers": {
     "definition": true
    },

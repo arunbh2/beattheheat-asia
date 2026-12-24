@@ -1,6 +1,6 @@
 Title: Powered direct evaporative air cooler
 Address: https://beattheheat.asia/solutions/active_direct_evaporative_cooler/
-Updated: 2026-12-15
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > A fan draws air through wet media; evaporating water removes sensible heat from that air and adds moisture.

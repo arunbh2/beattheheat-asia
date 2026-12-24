@@ -1,6 +1,6 @@
 Title: Night flushing / night-purge ventilation
 Address: https://beattheheat.asia/solutions/passive_night_flushing/
-Updated: 2026-12-15
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > When outdoor air is cooler than the building, opening suitable flow paths can remove stored heat at night.

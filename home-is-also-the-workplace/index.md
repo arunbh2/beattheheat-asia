@@ -1,6 +1,6 @@
 Title: When home is also the workplace
 Address: https://beattheheat.asia/home-is-also-the-workplace/
-Updated: 2026-12-21
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Where do you recover when the place you earn, cook, care and sleep stays hot? Home-based work, housing, tenure, electricity and night-time recovery, with what could change and who decides.
@@ -10,6 +10,8 @@ Heat, health and the ability to act
 # When home is also the workplace
 
 Where do you recover when the place you earn, cook, care and sleep remains hot?
+
+[Image: Two rooms side by side. In one, a person sews under a dark roof that heats the room. In the other, a pale roof and an open window keep an older person and a child cooler.]The same room is a home and a workplace, so its roof matters twice. Illustrative drawing.
 
 For many home-based workers, the room is also the workshop, the kitchen and the bedroom. Heat from the roof, the walls, a stove and machines builds through the day and is still there at night, when the body would normally recover. Weather forecasts describe the air outside; the heat that matters here is indoors.
 
@@ -39,6 +41,7 @@ For many home-based workers, the room is also the workshop, the kitchen and the 
 - Systematic review A systematic review found that hotter days and nights, indoors or out, generally go with shorter and poorer sleep, most of all in the warmest regions, with little sign that people adapt quickly. (A review's reading of other studies) [Sleep Medicine Reviews](https://doi.org/10.1016/j.smrv.2024.101915), 2024
 - Study In low-income settlements in Chandrapur, India, roofs came out as the place where a change does most: cool tiles, reflective coatings and lime plaster lowered indoor temperature by 2 to 6°C. That rests on audits and simulation, so a season of readings in homes people live in is the next step. The same homes face high bills and unreliable power. (Modelled result) [C40 Cities](https://www.c40knowledgehub.org/s/article/Scaling-urban-heat-resilience-Policy-driven-and-community-led-heat-action-in-Amravati-and-Chandrapur?language=en_US), 2026
 - Study Sensors placed for 72 hours in low-income homes in Indonesia found the largest gap between outdoor and indoor heat under foil roof insulation, 2.35°C, against 0.86°C in an untreated home. The gain is the difference between the two, about 1.5°C, in a short test. (Measured result) [World Bank](https://documents1.worldbank.org/curated/en/099101325100012491/pdf/P179408-8be195bb-5c2f-4f8e-9373-8eac56af3ab9.pdf), 2025
+- Study In Hong Kong, the hottest nights are linked with 3.1% more hospital stays over the days that follow, and 5.3% more among older people. How much heat a night holds told more than whether it passed 28°C. (Observational association, not proof of cause) [The Lancet Regional Health Western Pacific](https://pmc.ncbi.nlm.nih.gov/articles/PMC11367509/), 2024
 
 Each line says what kind of evidence it is. Guidance recommends; a study observes; a report describes what an organisation did. None of them alone shows that a measure improved health.
 
@@ -146,6 +149,28 @@ Tenant–landlord agreements on improvements and rent, buyer and contractor arra
 Not the same thing: a cooler room and better health; a service being open and people being able to use it; a warning sent and protective action taken; a committee seat and a say in decisions; reported symptoms and a diagnosis; an association and a cause.
 
 Related: [Heat inside factories](https://beattheheat.asia/factory-heat/) · [Care that continues through heat](https://beattheheat.asia/care-through-heat/) · [The sleepless-nights loop](https://beattheheat.asia/loops/#sleep)
+
+## What the evidence connects
+
+About [Dwelling](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000030/)
+
+### In the Kolkata slum homes studied, it was hotter indoors than outdoors throughout the day, and particularly at night.
+
+**What it does not show.** One city. The authors name building materials and the city's own heat acting together, and the study does not separate them. Small devices recorded the heat around people, not illness.
+
+Hot months, with 24-hour monitoring; study published in 2022. Source: [Individually experienced heat stress among elderly residents of an urban slum and rural village in India](https://doi.org/10.1007/s00484-022-02264-8), International Journal of Biometeorology, 2022; abstract. [How this statement is recorded](https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-kolkata-homes/).
+
+What else is recorded about heat in Kolkata? [Kolkata city page](https://beattheheat.asia/cities/kolkata/)
+
+About [Roof insulation](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000114/)
+
+### Foil roof insulation was studied with sensors placed for 72 hours in low-income homes in Indonesia.
+
+**What it does not show.** Three days in a few homes; homes differ in more than their roofs, and no health outcome was measured. This says where the measure was studied; it is not a statement that the measure works.
+
+One 72-hour period per home. Source: [Thermal resilience by design: combatting extreme heat with passive design solutions for low-income housing](https://documents1.worldbank.org/curated/en/099101325100012491/pdf/P179408-8be195bb-5c2f-4f8e-9373-8eac56af3ab9.pdf), World Bank, 2025; results table. [How this statement is recorded](https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-roof-indonesia/).
+
+What else is recorded about heat in Indonesia? [Indonesia country page](https://beattheheat.asia/countries/indonesia/)
 
 ---
 Human edition: https://beattheheat.asia/home-is-also-the-workplace/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

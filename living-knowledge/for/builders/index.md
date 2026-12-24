@@ -1,6 +1,6 @@
 Title: Artisans, builders and designers: Living Knowledge
 Address: https://beattheheat.asia/living-knowledge/for/builders/
-Updated: 2026-11-30
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > What artisans, builders and designers could do with each documented local heat practice, with the evidence, limits and enabling conditions.

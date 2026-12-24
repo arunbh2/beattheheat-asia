@@ -1,6 +1,6 @@
 Title: Kansai Nerolac - Perma No Heat: cool roofs
 Address: https://beattheheat.asia/heat-economy/businesses/kansai-nerolac/
-Updated: 2026-12-12
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > A reflective waterproofing roof paint that the company says lowers surface temperature.

@@ -4,7 +4,7 @@
 "use strict";
 const fs = require("fs"), path = require("path");
 const SITE_DIR = path.join(__dirname, "..", "data", "site");
-const NAV = JSON.parse(fs.readFileSync(path.join(SITE_DIR, "nav.json"), "utf8"));
+const NAV = require("./nav-data.js")();
 const PATHS = JSON.parse(fs.readFileSync(path.join(SITE_DIR, "paths.json"), "utf8"));
 const GROUPS = NAV.groups;
 
@@ -40,6 +40,7 @@ function crumbs(pathname, title) {
   let acc = "/";
   parts.forEach((p, i) => { acc += p + "/"; const last = i === parts.length - 1;
     if (g && acc === g.hub) return;
+    if (!last && !require("./nav-data.js").shows(acc)) return;   // a parent page that is switched off is not linked
     out.push([acc, last ? (NAMES[acc] || title) : (NAMES[acc] || p.replace(/-/g, " ").replace(/^./, c => c.toUpperCase()))]); });
   return out;
 }
@@ -138,7 +139,7 @@ function header(pathname, title) {
   <dialog class="csn-d" id="csn-search-d" aria-label="Search the site"><form method="dialog" class="csn-d__bar"><label class="csn-vh" for="csn-q">Search the site</label>${LENS}<input id="csn-q" type="search" role="combobox" aria-controls="csn-res" aria-expanded="false" aria-autocomplete="list" placeholder="Search: a city, a term, a solution, a funder…" autocomplete="off"><button class="csn-d__x" aria-label="Close search">Esc</button></form><p class="csn-d__hint" id="csn-hint">Guides, places, cycles, the glossary, tools, local practices and businesses. Use ↑ ↓ and Enter.</p><div class="csn-d__chips" id="csn-chips"><span>Try</span><button type="button">Ahmedabad</button><button type="button">Insurance</button><button type="button">Cool roofs</button><button type="button">Disability</button><button type="button">Signals</button></div><ul class="csn-d__res" id="csn-res" role="listbox" aria-label="Results"></ul></dialog>
   <dialog class="csn-d csn-d--paths" id="csn-paths-d" aria-labelledby="csn-paths-h"><form method="dialog"><button class="csn-d__x csn-d__x--top" aria-label="Close">Close</button></form><div id="csn-paths-body"></div></dialog>
 </header>
-<div class="csn-sub">${c.length > 1 ? `<nav class="csn__crumbs" aria-label="You are here"><ol>${c.map(([u, t], i) => i === c.length - 1 ? `<li aria-current="page">${esc(t)}</li>` : `<li><a href="${u}">${esc(t)}</a></li>`).join("")}</ol></nav>` : ""}<script>${NOTE_JS}</script><div class="csn__pathbar" data-csn-pathbar hidden></div></div>`;
+<div class="csn-sub">${c.length > 1 ? `<nav class="csn__crumbs" aria-label="You are here"><ol>${c.map(([u, t], i) => i === c.length - 1 ? `<li aria-current="page">${esc(t)}</li>` : `<li><a href="${u}">${esc(t)}</a></li>`).join("")}</ol></nav>` : ""}${/^\/print\//.test(pathname) ? "" : `<script>${NOTE_JS}</script>`}<div class="csn__pathbar" data-csn-pathbar hidden></div></div>`;
 }
 
 // what the menu's spotlights may say at a given moment, worked out at build time (tools/build-nav.js writes it to
@@ -190,7 +191,8 @@ const BRIEF = fs.existsSync(BRIEFS_DIR) ? (fs.readdirSync(BRIEFS_DIR).filter(f =
 const BRIEF_LABEL = BRIEF ? new Date(BRIEF + "-01T00:00:00Z").toLocaleDateString("en-GB", { month: "long", year: "numeric", timeZone: "UTC" }) : "";
 // the "updated since your last visit" and State of the field notes, decided while the page is still being read in (just
 // after the crumbs, or after the header where a page has none), so the notice is in place before anything below it is
-// drawn and the page never jumps down when it appears. The menu script at the end of the page wires its buttons.
+// drawn and the page never jumps down when it appears. A printable sheet (/print/) carries neither: they invite a reader
+// elsewhere just above a page meant for paper. The menu script at the end of the page wires its buttons.
 const NOTE_JS = `(function(){try{var h=location.pathname,v=JSON.parse(localStorage.getItem("cs-visits")||"{}")||{},l=v[h],c=document.body.getAttribute("data-changed")||"",n=[],b=${JSON.stringify(BRIEF)},r;
 if(l&&c&&c>l)n.push('<span>Updated since your last visit</span><a href="/whats-new/">See what changed this month</a>');
 try{r=sessionStorage.getItem("cs-brief-rest")}catch(e){}
@@ -371,7 +373,7 @@ const CSS = `
 .csn-d--paths{width:min(880px,calc(100vw - 32px))}
 .csn-d--paths form{position:absolute;right:16px;top:16px;margin:0}
 #csn-paths-body{padding:28px clamp(18px,4vw,36px) 30px;overflow-y:auto}
-.csn-d__h{margin:0 0 6px;font-family:Anton,"Anton fallback",Impact,"Arial Narrow",sans-serif;font-weight:400;font-size:2rem;letter-spacing:.02em;text-transform:uppercase;line-height:1.05}
+.csn-d__h{margin:0 0 6px;font-family:Anton,"Anton fallback",Impact,"Arial Narrow",sans-serif;font-weight:400;font-size:2rem;letter-spacing:.02em;line-height:1.05}
 .csn-d__p{margin:0 0 20px;color:var(--ink2);max-width:60ch}
 .csn-d__my{margin:-8px 0 16px;font-size:.875rem;line-height:1.5;color:var(--ink2)}.csn-d__my a{display:inline-block;min-height:24px;font-weight:700;color:var(--ink);text-decoration-color:var(--orange,#C2410C);text-underline-offset:3px}
 .csn-d__cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
@@ -387,7 +389,7 @@ const CSS = `
 .csp{margin:12px auto 16px;max-width:1240px;padding:14px 20px;border-radius:18px;background:#fff;border:1px solid var(--line);border-left:5px solid var(--orange);box-shadow:0 18px 40px -30px rgba(22,32,43,.4)}
 .csp p{margin:0 0 8px!important}
 .csp__k{font-size:.72rem!important;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--ember)}
-.csp__q{font-family:Anton,"Anton fallback",Impact,"Arial Narrow",sans-serif;font-size:1.2rem!important;line-height:1.15;text-transform:uppercase;letter-spacing:.02em}
+.csp__q{font-family:Anton,"Anton fallback",Impact,"Arial Narrow",sans-serif;font-size:1.2rem!important;line-height:1.15;letter-spacing:.02em}
 .csp__why{color:var(--ink2);max-width:70ch}
 .csp__read a,.csp__do a{font-weight:700;text-decoration-line:underline;text-decoration-thickness:2px;text-decoration-color:var(--orange);text-underline-offset:3px}
 .csp__next{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;margin:8px 0 0!important;padding-top:10px;border-top:1px solid var(--line)}
@@ -448,13 +450,13 @@ html{-webkit-tap-highlight-color:transparent}button,[role=button],summary,label{
 .cse{padding:clamp(40px,7vw,80px) clamp(16px,4vw,32px);background:linear-gradient(180deg,rgba(250,247,242,0),#F3EEE7 40%);text-align:center;font-family:"Hanken Grotesk","Hanken fallback","Segoe UI",Roboto,Arial,sans-serif;color:#16202B}
 .cse__in{max-width:640px;margin:0 auto}.cse__mark{width:96px;height:32px;color:#16202B;margin:0 auto 10px;display:block}
 .cse__k{font-size:.75rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#3F4650;margin:14px 0 4px}
-.cse__t{font-family:Anton,"Anton fallback",Impact,"Arial Narrow",sans-serif;text-transform:uppercase;font-size:clamp(1.3rem,1rem + 1.4vw,1.9rem);line-height:1.1;margin:0 0 6px}
+.cse__t{font-family:Anton,"Anton fallback",Impact,"Arial Narrow",sans-serif;font-size:clamp(1.3rem,1rem + 1.4vw,1.9rem);line-height:1.1;margin:0 0 6px}
 .cse__q{margin:0 auto;font-family:Newsreader,Georgia,serif;font-size:clamp(1.05rem,.95rem + .5vw,1.3rem);line-height:1.5;color:#39424D;max-width:56ch}
 .cse__acts{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 18px;margin:22px 0 6px;align-items:center}
 .cs-sh{display:inline-flex;align-items:center;gap:7px;min-height:40px;padding:0 16px;font:inherit;font-weight:700;font-size:.875rem;line-height:1.2;cursor:pointer;border-radius:999px;border:1px solid currentColor;background:transparent;color:inherit;-webkit-tap-highlight-color:transparent;touch-action:manipulation}.cs-sh[hidden]{display:none}.cs-sh svg{width:18px;height:18px;flex:none}.cs-sh:focus-visible{outline:3px solid #F26430;outline-offset:2px}
 .cs-sh--end{font-size:1rem;background:#16202B;color:#FAF7F2;border-color:#16202B;min-height:44px}
-@media (hover:hover) and (pointer:fine){.cs-sh--top:hover{background:rgba(127,127,127,.12)}.cs-sh--end:hover{background:#2A3644}}
-.cs-sh-top{margin:12px 0 14px!important;padding:0!important;max-width:none!important;font-family:"Hanken Grotesk","Hanken fallback","Segoe UI",Roboto,Arial,sans-serif;font-size:1rem;line-height:1.4}.cs-sh-top:has(.cs-sh[hidden]){display:none}
+@media (hover:hover) and (pointer:fine){.cs-sh--top:hover{text-decoration-color:#F26430;text-decoration-thickness:2px}.cs-sh--end:hover{background:#2A3644}}
+.cs-sh--top{min-height:44px;padding:0;border:0;border-radius:4px;font-weight:600;text-decoration:underline;text-decoration-color:currentColor;text-decoration-thickness:1px;text-underline-offset:4px}.cs-sh-top{margin:4px 0 6px!important;padding:0!important;max-width:none!important;font-family:"Hanken Grotesk","Hanken fallback","Segoe UI",Roboto,Arial,sans-serif;font-size:1rem;line-height:1.4}.cs-sh-top:has(.cs-sh[hidden]){display:none}
 nav.tools .cs-sh{background:#fff;color:#16202B;border:2px solid #16202B}
 .cs-sh-off{display:block;flex:1 0 100%;margin-top:6px;font-size:.875rem}
 .cs-sh-home{display:flex;justify-content:center;padding:32px 16px;background:#FAF7F2;color:#16202B;font-family:"Hanken Grotesk","Hanken fallback","Segoe UI",Roboto,Arial,sans-serif}
@@ -463,6 +465,7 @@ nav.tools .cs-sh{background:#fff;color:#16202B;border:2px solid #16202B}
 .csn-new{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;max-width:1400px;margin:8px auto 0;padding:0 clamp(16px,3.5vw,40px);font-family:"Hanken Grotesk","Hanken fallback","Segoe UI",Roboto,Arial,sans-serif;font-size:.86rem}
 .csn-new span{display:inline-flex;align-items:center;gap:6px;background:#E8F3EC;color:#174d34;border-radius:999px;padding:4px 12px;font-weight:600}
 .csn-new span::before{content:"";width:7px;height:7px;border-radius:50%;background:#1f6f4a}
+@media (max-width:479px){.csn-new{flex-wrap:nowrap;gap:0 10px}.csn-new a{flex:none}.csn-new button{flex:none}.csn-new span{padding:4px 0;background:none;font-size:.8rem}.csn-new button{width:32px;min-height:32px;margin-left:auto;padding:0;font-size:0!important;text-decoration:none!important}.csn-new button::before{content:"\\00d7";font-size:1.3rem;line-height:1}}
 .csn-new a{color:#16202B;text-underline-offset:3px;text-decoration-color:#F26430}
 .csn-new button{font:inherit;font-size:.8rem;background:none;border:0;color:#7A6F63;cursor:pointer;text-decoration:underline}
 .csn__canopy{transform-box:fill-box;transform-origin:center;transition:transform 1.2s cubic-bezier(.2,.8,.2,1)}
@@ -516,7 +519,7 @@ nav.tools .cs-sh{background:#fff;color:#16202B;border:2px solid #16202B}
 @media (prefers-reduced-motion:reduce){.csn__panel:not([hidden]),.csn__sheet:not([hidden]),.csn-d[open],.csn__more[open]>ul{animation:none}.csn__panel.is-out,.csn__sheet.is-out{animation:none}.csn__chev,.csn__gb,.csn__burger,.csn__start,.csn__search,.csn__signals,.csn__map,.csn__btn,.csn__chb,.csn__dx,.csn-d__x,.csn-d__card,.csf__social a,.csf__copy{transition:none}.csn__burger:active,.csn__start:active,.csn__btn:active,.csn__dx:active,.csn-d__x:active,.csn-d__card:active,.csf__social a:active,.csf__copy:active{transform:none}}
 /* "New" on the hub pages (tools/build-pages.js); the menu itself carries no badges */
 .csn__new{display:inline-block;margin-left:6px;padding:1px 7px;border-radius:999px;border:1px solid var(--line);background:var(--sand-50,#FBF7F1);color:var(--ink);font-size:.75rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;line-height:1.4;vertical-align:2px}
-@media print{.csn,.csf,.csn-skip,.ticker,.csp,.csn-d,.cse,.csn-new,.cs-check,.cs-sh,.cs-sh-top,.cs-sh-home{display:none!important}}`;
+@media print{.csn,.csf,.csn-skip,.ticker,.csp,.csn-d,.cse,.csx,.invite,.csn-new,.cs-check,.cs-sh,.cs-sh-top,.cs-sh-home{display:none!important}}`;
 
 // The behaviour: menu panels, phone menu, search, paths and the citation copy. Plain ES5, no libraries.
 // what the spotlights carry into the browser: the Heat Clock's moments (the same choice of moment as the homepage strip,
@@ -764,4 +767,4 @@ $$("[data-csn-copy]").forEach(function(b){b.addEventListener("click",function(){
 // the header script's comments stay in this file for maintainers and are left out of every page (about 3 KB each);
 // each one sits on lines of its own, so removing whole comment lines cannot touch the code around them
 const stripComments = t => t.replace(/^[ \t]*\/\*[\s\S]*?\*\/[ \t]*\n?/gm, "");
-module.exports = { PIN_JS, SHARE_BUTTON, GROUPS, PATHS, NAMES, TEXT, MENU, header, footer, ending, pathCards, CSS, JS: stripComments(js()), esc, groupOf, openSnapshot, spotValid, browse, allN, countOf };
+module.exports = { PIN_JS, SHARE_BUTTON, GROUPS, PATHS, NAMES, TEXT, MENU, header, crumbs, footer, ending, pathCards, CSS, JS: stripComments(js()), esc, groupOf, openSnapshot, spotValid, browse, allN, countOf };

@@ -1,6 +1,6 @@
 Title: Seeley International: evaporative coolers
 Address: https://beattheheat.asia/heat-economy/businesses/seeley/
-Updated: 2026-12-12
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Evaporative and indirect evaporative cooling equipment sold under its cooling brands.

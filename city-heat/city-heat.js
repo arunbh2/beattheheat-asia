@@ -28,7 +28,10 @@
     try { var c = JSON.parse(localStorage.getItem(KEY) || "null"); if (c && Date.now() - c.at < TTL) return Promise.resolve(c); } catch (e) {}
     var q = "https://api.open-meteo.com/v1/forecast?latitude=" + C.lat + "&longitude=" + C.lon +
       "&current=temperature_2m,apparent_temperature,relative_humidity_2m&hourly=temperature_2m,relative_humidity_2m&daily=temperature_2m_max&timezone=auto&forecast_days=4";
-    var model = fetch(q).then(function (r) { if (!r.ok) throw new Error("model " + r.status); return r.json(); });
+    // a request that fails is tried again after 1.5 and 5 seconds before the page says it could not load
+    var ask = function (n) { return fetch(q).then(function (r) { if (!r.ok) throw new Error("model " + r.status); return r.json(); }).catch(function (e) {
+      if (n > 1 || navigator.onLine === false) throw e; return new Promise(function (go) { setTimeout(go, n ? 5000 : 1500); }).then(function () { return ask(n + 1); }); }); };
+    var model = ask(0);
     var sg = C.wbgt ? fetch("https://api-open.data.gov.sg/v2/real-time/api/weather?api=wbgt").then(function (r) { return r.ok ? r.json() : null; }).then(function (j) { return j && measured(j); }).catch(function () { return null; }) : Promise.resolve(null);
     return Promise.all([model, sg]).then(function (x) {
       var d = x[0]; if (!d || !d.current || !d.hourly) throw new Error("empty");
@@ -58,8 +61,8 @@
       '<p class="ch-air">Air ' + deg(d.t) + ' · humidity ' + Math.round(d.rh) + '%' + (d.feels != null ? ' · feels like ' + deg(d.feels) : "") + '</p></div>' +
       (d.sg ? '<p class="ch-meas"><b>Measured WBGT ' + deg(d.sg.v, 1) + '</b>' + (d.sg.level ? ', ' + esc(d.sg.level.toLowerCase()) + ' heat stress' : "") + ', at the highest of ' + d.sg.n + ' stations (National Environment Agency). This is a measurement; the figure above is our estimate.</p>' : "") +
       national(d) +
-      (d.days.length ? '<table class="ch-days"><caption>' + esc(W.name) + ': estimated daily peak</caption><thead><tr><th scope="col">Day</th><th scope="col">Forecast high</th><th scope="col">Estimated peak WBGT</th></tr></thead><tbody>' +
-        d.days.map(function (x, i) { return '<tr><th scope="row">' + esc(dayName(x.date, i)) + '</th><td>' + (x.max != null ? deg(x.max) : "–") + '</td><td>' + deg(x.wbgt, 1) + ' <span class="ch-h">around ' + esc(x.hour) + '</span></td></tr>'; }).join("") + '</tbody></table>' : "") +
+      (d.days.length ? '<div class="ch-scroll" role="region" tabindex="0" aria-label="' + esc(W.name) + ' by day"><table class="ch-days"><caption>' + esc(W.name) + ': estimated daily peak</caption><thead><tr><th scope="col">Day</th><th scope="col">Forecast high</th><th scope="col">Estimated peak WBGT</th></tr></thead><tbody>' +
+        d.days.map(function (x, i) { return '<tr><th scope="row">' + esc(dayName(x.date, i)) + '</th><td>' + (x.max != null ? deg(x.max) : "–") + '</td><td>' + deg(x.wbgt, 1) + ' <span class="ch-h">around ' + esc(x.hour) + '</span></td></tr>'; }).join("") + '</tbody></table></div>' : "") +
       '<p class="ch-note">' + esc(W.noLevel) + ' ' + esc(W.not) + ' Official warnings: ' + ext(C.warn.url, C.warn.label) + '.</p>' +
       '<p class="ch-src">Updated ' + new Date(d.at).toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" }) + ' your time. ' + C.credit + '</p>';
   }

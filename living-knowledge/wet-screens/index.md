@@ -1,6 +1,6 @@
 Title: Wet sacks or cloths over doors and windows: Living Knowledge
 Address: https://beattheheat.asia/living-knowledge/wet-screens/
-Updated: 2026-11-30
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Some villagers in Jodhpur district hang wet sacks or cloths over doors and windows to keep hot air out. It relies on evaporation, which works best in dry air and needs water.

@@ -1,6 +1,6 @@
 Title: Water bottles wrapped in wet jute: Living Knowledge
 Address: https://beattheheat.asia/living-knowledge/wet-jute-bottle/
-Updated: 2026-11-30
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > People in Jodhpur district carry water bottles covered in a wet jute sack when travelling or working, keeping the water cooler by evaporation. The researchers observed it as near-universal; its cooling was not measured.

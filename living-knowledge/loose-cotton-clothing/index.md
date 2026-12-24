@@ -1,6 +1,6 @@
 Title: Light, loose cotton clothing: Living Knowledge
 Address: https://beattheheat.asia/living-knowledge/loose-cotton-clothing/
-Updated: 2026-11-30
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Wearing light-coloured, loose, breathable cotton clothes in the hot season, described in Rajasthan's Churu plan and reported by construction workers in Bangladesh. WHO and UNICEF give the same general advice.

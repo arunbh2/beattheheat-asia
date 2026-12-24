@@ -1,6 +1,6 @@
 Title: Hearing heat warnings through neighbours in Ahmedabad's slums: Living Knowledge
 Address: https://beattheheat.asia/living-knowledge/neighbour-warnings/
-Updated: 2026-11-30
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > In a survey of 300 slum households in Ahmedabad in summer 2011, most households heard heat warnings, and more heard them from other people than from the media. Nearly all said they would call on neighbours in an emergency, and most had done so. Word of mouth carried the city's wa

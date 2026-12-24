@@ -1,6 +1,6 @@
 Title: Swiss Re - India extreme-heat cover: heat insurance
 Address: https://beattheheat.asia/heat-economy/businesses/swissre/
-Updated: 2026-12-12
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Reinsurance/risk-transfer involvement in a documented India extreme-heat insurance initiative.

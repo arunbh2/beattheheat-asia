@@ -364,6 +364,24 @@
    "collection": "lk_practices"
   },
   {
+   "id": "assignment:lk_practices:kilifi-mothers-shade/CS-C-000099",
+   "record": "lk_practices:kilifi-mothers-shade",
+   "concept": "CS-C-000099",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'airflow'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/living-knowledge/practices.json",
+     "locator": "records[id=kilifi-mothers-shade] title=\"airflow\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "lk_practices"
+  },
+  {
    "id": "assignment:lk_practices:kilifi-mothers-shade/CS-C-000112",
    "record": "lk_practices:kilifi-mothers-shade",
    "concept": "CS-C-000112",

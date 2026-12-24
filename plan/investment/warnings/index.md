@@ -1,6 +1,6 @@
 Title: Can people act on a warning?
 Address: https://beattheheat.asia/plan/investment/warnings/
-Updated: 2026-12-21
+Updated: 2026-12-23
 Licence: CC BY 4.0
 
 > Follow one heat warning to one protective action in six steps, find the earliest step not yet arranged, and draft an action protocol for local approval.
@@ -220,6 +220,10 @@ An invented market. The message arrived. Nobody has asked yet whether a vendor c
 
 **No record available:** The protection being there.
 
+**Gets the message and cannot act on it:** Vendors whose best sales are at noon
+
+**Not written down yet:** who can say go when the usual person is away.
+
 **No responsible person or role yet:** Checking what happened.
 
 Try it with your own answers
@@ -232,6 +236,10 @@ Answers stay in this browser tab. Nothing is saved or sent. Leave out names and 
 
 ### What the documents say
 
+- WHO's 2026 guidance for its European Region ties each warning level to actions and people named beforehand, and asks afterwards whether they were set in motion in time. A level with no action attached has nothing to check.
+
+Source: [WHO Regional Office for Europe, Heat-health action plans: guidance, second edition (2026)](https://www.who.int/europe/publications/i/item/9789289062930)
+
 - In a 2021 trial of early action in Dhaka, just over 62% of the people asked said the heat information had reached them. A warning sent is not yet a warning received.
 
 Source: [Anticipation Hub, The story of heatwave anticipatory action in Dhaka, Bangladesh (2021)](https://www.anticipation-hub.org/news/the-story-of-heatwave-anticipatory-action-in-dhaka-bangladesh)
@@ -243,6 +251,25 @@ Source: [Anticipation Hub, The Hellenic Red Cross acts ahead of extreme heat in 
 - Learning from elsewhere: Kyrgyzstan's Red Crescent sets the trigger by place, at the 85th percentile of local temperature, so 35°C counts in one town and 40°C in another.
 
 Source: [Red Crescent Society of Kyrgyzstan and IFRC, Early Action Protocol activation, heatwave, Kyrgyzstan (MDRKG016) (2025)](https://www.anticipation-hub.org/Documents/EAPs/EAP_activation_Kyrgyzstan_heatwave2025.pdf)
+
+### Do heat warnings and plans save lives? Nine studies, side by side
+
+Some found fewer deaths, some found none avoided, and some found change only in illness. They measured different things in different places, so they are neither added up nor averaged.
+
+Where | What was compared | What it found | What stays open |
+Adelaide, Australia | One heatwave before the warning system, one after | Fewer ambulance call-outs and emergency visits for heat, heart and kidney problems. Deaths not reduced. [BMJ Open (2016)](https://pmc.ncbi.nlm.nih.gov/articles/PMC4964181/) | Two events; the heat itself differed |
+Ahmedabad, India | The summers of 2014 and 2015 with a plan, against 2007 to 2010 before it | An estimated 1,190 fewer deaths a year, with a range of 162 to 2,218. [Journal of Environmental and Public Health (2018)](https://pmc.ncbi.nlm.nih.gov/articles/PMC6236972/) | Other reasons could not be ruled out |
+Europe, 102 places in 14 countries | Years with a plan, against a modelled world without | 25.2% fewer excess deaths from extreme heat. [Environmental Research Letters (2025)](https://pmc.ncbi.nlm.nih.gov/articles/PMC12724396/) | Which part of a plan did it |
+Germany, 15 cities | Alert days against similar days | No overall effect on deaths; a small one once city differences were allowed for. [Environment International (2025)](https://pubmed.ncbi.nlm.nih.gov/40882423/) | Why cities differ so much |
+Karachi, Pakistan | Randomised: neighbourhoods with and without visits by community health workers | 38% lower odds of a hospital visit; no significant difference in deaths. [BMJ Global Health (2022)](https://pmc.ncbi.nlm.nih.gov/articles/PMC8804631/) | One summer; a study this size may miss a change in deaths |
+Montreal, Canada | Days above and below the trigger, before and after the plan | An estimated 2.52 fewer deaths on a hot day, with a range that includes no change. [Environmental Health Perspectives (2016)](https://pmc.ncbi.nlm.nih.gov/articles/PMC5089885/) | Whether the overall effect is real |
+San Diego County, United States | Days with an alert against days without, allowing for the temperature | Slightly more emergency visits by adults on advisory days; more among people of 65 and over on warning days. Deaths not studied. [Environmental Health (2026)](https://pmc.ncbi.nlm.nih.gov/articles/PMC13711694/) | Whether the alert brought people in, or the heat the model could not fully allow for |
+South Korea, seven cities | Alert days against similar days | No evidence of fewer deaths overall; lower risk in some groups. [International Journal of Environmental Research and Public Health (2019)](https://pmc.ncbi.nlm.nih.gov/articles/PMC6617315/) | How an alert reached those groups |
+United States, 2,817 counties | Alert days against similar days | No link with fewer deaths; more hospital stays for heat stroke. [Environment International (2021)](https://pmc.ncbi.nlm.nih.gov/articles/PMC11549953/) | Whether more people were ill, or more sought care |
+
+Seven of the nine come from high-income countries. A warning is only the start of the chain above, and none of these studies says whether the shade was up or the clinic was open.
+
+A 2022 review found 11 evaluations worldwide and asked for more in low- and middle-income countries, and for studies that count illness as well as deaths. [International Journal of Biometeorology (2022)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9283094/)
 
 [Open a blank sheet to print](https://beattheheat.asia/print/heat-check-warning-action/) · [An early action plan in Bangladesh, from protocol to activation](https://beattheheat.asia/paying-when-heat-strikes/#early-action-heat)
 
@@ -267,6 +294,36 @@ Answer the six steps to see the earliest one not yet arranged.
 The protocol is built from the steps above and marked as a draft for local approval.
 
 [How this assessment works](https://beattheheat.asia/plan/investment/method/) · Method version 1.0, reviewed 2026-12-14.
+
+## What the evidence connects
+
+### The Bangladesh Red Crescent Society activated its Heatwave Early Action Protocol EAP2023BD05 for Dhaka city on 21 April 2024 (IFRC operation MDRBD032).
+
+**What it does not show.** A record of one activation of a pre-established protocol. It does not establish what was delivered, that people received it, any protective action taken, a measured outcome, the original financing institution, or that the Society runs a standing heat forecasting or warning service.
+
+21 April 2024 (the trigger date in the activation notice). Source: [Bangladesh: Heatwave Early Action Protocol activation (EAP2023BD05, MDRBD032), 21 April 2024](https://go-api.ifrc.org/api/DownloadFile/87645/MDRBD032eapa), IFRC and Bangladesh Red Crescent Society, 2024; activation notice: header table (EAP №, Operation №, Trigger date) and the activation overview. [How this statement is recorded](https://beattheheat.asia/evidence/heat-taxonomy/assertion/ev4a-b02/).
+
+What else is recorded about heat in Bangladesh? [Bangladesh country page](https://beattheheat.asia/countries/bangladesh/)
+
+About [Heat early warning service](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000122/)
+
+### South Korea's heat warning system was studied against deaths in seven cities.
+
+**What it does not show.** No evidence of fewer deaths overall; results differ by group. The statement says where the service was studied; it is not a statement that it lowers deaths, exposure or illness.
+
+2009 to 2014. Source: [The use of a quasi-experimental study on the mortality effect of a heat wave warning system in Korea](https://europepmc.org/article/PMC/PMC6617315), International Journal of Environmental Research and Public Health, 2019; abstract. [How this statement is recorded](https://beattheheat.asia/evidence/heat-taxonomy/assertion/h63c-05/).
+
+Some studies found fewer deaths and others found none avoided. How do they compare? [The studies, side by side](https://beattheheat.asia/plan/investment/warnings/#do-warnings-save-lives)
+
+About [Heat early warning service](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000122/)
+
+### Heat alerts in 2,817 United States counties were studied against deaths and hospital stays among older people.
+
+**What it does not show.** An association in one country among older insured people; hospital stays may rise because more people seek care. The statement says where the service was studied; it is not a statement that it lowers deaths, exposure or illness.
+
+2006 to 2016. Source: [Effectiveness of heat alerts in 2,817 counties of the United States](https://europepmc.org/article/PMC/PMC11549953), Environment International, 2021; abstract. [How this statement is recorded](https://beattheheat.asia/evidence/heat-taxonomy/assertion/h63c-01/).
+
+Who gets the message, and cannot act on it? [Follow a warning from alert to action](https://beattheheat.asia/plan/investment/warnings/#who-does-what-by-when)
 
 ---
 Human edition: https://beattheheat.asia/plan/investment/warnings/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

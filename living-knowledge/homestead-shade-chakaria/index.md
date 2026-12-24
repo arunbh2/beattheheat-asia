@@ -1,6 +1,6 @@
 Title: Trees shading tin-roofed homes in coastal Chakaria: Living Knowledge
 Address: https://beattheheat.asia/living-knowledge/homestead-shade-chakaria/
-Updated: 2026-11-30
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > In 490 tin-roofed homes in coastal Chakaria, indoor heat was measured lower in houses with shade from trees or plants, and lower again with three or more trees. Bamboo-walled homes ran hotter than cement ones, and a false ceiling showed no clear effect. About two-thirds of househ

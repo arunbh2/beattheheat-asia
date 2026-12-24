@@ -1,6 +1,6 @@
 Title: Heat in markets and street vending
 Address: https://beattheheat.asia/market-heat/
-Updated: 2026-12-19
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Heat in South and Southeast Asia's open markets and street vending: an illustrative market plan by time of day, the seven things that set a vendor's or porter's heat load, health and gender equity, an intervention library with comparison and shortlist, worked examples, evidence gaps and a printable walk-through worksheet.
@@ -10,6 +10,8 @@ Workplaces
 # Heat in markets and street vending
 
 Where heat comes from in an open market, who it reaches between dawn and dusk, and what helps vendors and porters drink, rest and keep earning, with the evidence for each measure and its limits.
+
+[Image: A street market with one stall in full sun and others under a shared shade, where people stand to buy and sell.]The same market at the same hour, with and without shade. Illustrative drawing.
 
 ## Why the same market hits six people differently between dawn and dusk
 
@@ -940,9 +942,24 @@ A teaching case
 
 Heat-resilient municipal markets: Who will pay to keep it working next summer? [Practise financing this intervention in the Heat Finance Lab](https://beattheheat.asia/fund/heat-finance-lab/cases/market/)
 
+## What the evidence connects
+
+About [Public shade structures, sails and market/queue canopies](https://beattheheat.asia/solutions/passive_public_shade_structures/)
+
+### The record's evidence rests on one field trial in Pathum Thani, Thailand, comparing trial shade structures built to imitate street market shelters with tree canopies.
+
+Compared with the unshaded condition, the reduction in mean radiant temperature under the galvanized steel and HDPE tarpaulin sheets was 4.6 to 8.5 °C, larger than under the polycarbonate sheet. Of the two trees, the sparse canopy (Tree02) gave the smallest reduction.
+
+**What it does not show.** One place, two seasons, 2 m by 2 m trial canopies on a parking lot (the record's own limitation), not a working market; not a general result.
+
+Two seasons of the field trial, as the study reports. Source: [A comparative study of cooling performance and thermal comfort under street market shades and tree canopies in tropical savanna climate](https://www.mdpi.com/2071-1050/14/8/4653), Sustainability (MDPI), 2022; abstract. [How this statement is recorded](https://beattheheat.asia/evidence/heat-taxonomy/assertion/ev4a-m01/).
+
+How long do people wait in direct sun here, and can they step into shade? [Time the wait on the ground](https://beattheheat.asia/plan/field-check/#waiting-in-the-sun)
+
 ## Where to go next
 
 - Can vendors stay at their stalls?[Compare ways to shade a stall](https://beattheheat.asia/solutions/passive_public_shade_structures/)
+- Can the water point keep working through summer?[Plan a visit to a market water point](https://beattheheat.asia/cities/land-water-and-heat/#market-water)
 
 ---
 Human edition: https://beattheheat.asia/market-heat/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

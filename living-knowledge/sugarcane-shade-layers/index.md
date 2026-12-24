@@ -1,6 +1,6 @@
 Title: Cane shade and layered clothing in Thai sugarcane fields: Living Knowledge
 Address: https://beattheheat.asia/living-knowledge/sugarcane-shade-layers/
-Updated: 2026-11-30
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Most sugarcane workers in Nakhon Sawan cooled off during breaks in the shade of the cane or nearby trees, and about a fifth rigged their own shade. Most wore two layers and few loosened them when hot; women wore layers more often. The workers had no official breaks.

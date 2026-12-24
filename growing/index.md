@@ -1,9 +1,9 @@
 Title: Watch Common Shade grow
 Address: https://beattheheat.asia/growing/
-Updated: 2026-12-21
+Updated: 2026-12-23
 Licence: CC BY 4.0
 
-> See what we are learning, what is changing, and how it connects to protection from extreme heat. 189 changes recorded since 23 October 2026, with what it took to add each one.
+> See what we are learning, what is changing, and how it connects to protection from extreme heat. 210 changes recorded since 23 October 2026, with what it took to add each one.
 
 News and evidence
 
@@ -11,11 +11,400 @@ News and evidence
 
 See what we are learning, what is changing, and how it connects to protection from extreme heat.
 
-189 changes recorded since 23 October 2026: 10 corrections or revised interpretations, 16 connections documented and 26 questions opened. Beneath them, 1,171 works the commons draws on carry a publication date, and 808 are still being dated.
+210 changes recorded since 23 October 2026: 13 corrections or revised interpretations, 16 connections documented and 28 questions opened. Beneath them, 1,171 works the commons draws on carry a publication date, and 808 are still being dated.
 
 This is a record of how the knowledge on Common Shade changes. Growth here means more is known and connected; it never means people protected, partnerships formed or impact delivered.
 
 ## Updates, newest first
+
+Evidence added · Evidence
+
+### A name for the place where people queue
+
+Added 23 December 2026 · Underlying work: dates vary; each source shows its own
+
+Why it matters our readingThe heat taxonomy can now name a clinic queue, an estimate of excess deaths and the level at which a public warning is issued. Searching "satellite", "airflow" or "heat alert" leads somewhere, and "exposure" asks which meaning you want.
+
+- South and Southeast Asia
+
+ReviewEach term rests on a source whose words were found. No record is classified with the new terms yet..
+
+[Ask the taxonomy a question](https://beattheheat.asia/evidence/heat-taxonomy/explore/)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=A%20name%20for%20the%20place%20where%20people%20queue&ref=g-taxonomy-waiting-place#way-share)
+
+Tool improved · Practical measures
+
+### Where will the water and shade come from?
+
+Added 23 December 2026 · Underlying work: dates vary; each source shows its own
+
+Why it matters our readingFive short paths, for a market, a clinic, a pond, a farm and shared land, each end with a one-page field brief. In parts of India a public map can show the wider area; everywhere, the next step is to ask who supplies the site and walk it together.
+
+- India
+- South and Southeast Asia
+
+ReviewThe words behind each line about the maps and the cities’ water were found in their sources. The questions have not been tested with field teams yet..
+
+[Plan a visit](https://beattheheat.asia/cities/land-water-and-heat/)
+[Cities](https://beattheheat.asia/cities/)[Tools for land, water and shade](https://beattheheat.asia/heat-tools/?decision=check_land_water)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Where%20will%20the%20water%20and%20shade%20come%20from%3F&ref=g-land-water-heat#way-share)
+
+Tool improved · Practical measures
+
+### What is changing for you?
+
+Added 23 December 2026 · Underlying work: dates vary; each source shows its own
+
+Why it matters our readingFor someone who has noticed a change and isn’t sure why: water, work, sleep, study, food or a bill. It offers at most two possible connections at a time, takes back what doesn’t fit and ends with one question to ask, aloud or on paper.
+
+- South and Southeast Asia
+
+ReviewThe words behind each study line were found in their sources. No family, community worker or translator has tried it yet..
+
+[Start with what you’ve noticed](https://beattheheat.asia/what-is-changing/)
+[Conversation guide to read aloud](https://beattheheat.asia/print/what-is-changing-conversation-guide/)[Blank sheet](https://beattheheat.asia/print/what-i-want-to-understand/)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=What%20is%20changing%20for%20you%3F&ref=g-what-is-changing#way-share)
+
+Tool improved · Practical measures
+
+### When the rains fail
+
+Added 23 December 2026 · Underlying work: dates vary; each source shows its own
+
+Why it matters our readingThis follows a dry season from the sky to the soil, the feed store and a loan, and lets a reader rule drought out. Beside it are a year in the life of three made-up families and what public records can and can’t establish about places in eleven districts of Maharashtra.
+
+- India
+
+ReviewThe words behind each study line and order were found in their sources. No farmer, village assembly or field worker has tried it yet..
+
+[Follow one season](https://beattheheat.asia/when-the-rains-fail/)
+[How a household makes a living](https://beattheheat.asia/when-the-rains-fail/making-a-living/)[Maharashtra: what can we establish about a place?](https://beattheheat.asia/when-the-rains-fail/maharashtra/)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=When%20the%20rains%20fail&ref=g-when-the-rains-fail#way-share)
+
+Tool improved · Practical measures
+
+### Will it work here?
+
+Added 23 December 2026 · Underlying work: dates vary; each source shows its own
+
+Why it matters our readingA repaired tank, a fodder bank, a women’s food business and a solar pump have each helped somewhere and stood unused somewhere else. This finds the question that could change the plan, keeps disagreement in view and sets a cheaper step beside each one.
+
+- India
+
+ReviewThe words behind each study line were found in their sources. Nobody has used it in a real village meeting yet..
+
+[Ask the first question](https://beattheheat.asia/plan/will-it-work-here/)
+[Who is missing? A community review](https://beattheheat.asia/print/community-inclusion-review/)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Will%20it%20work%20here%3F&ref=g-will-it-work-here#way-share)
+
+Tool improved · Practical measures
+
+### Can the money reach the right people in time?
+
+Added 23 December 2026 · Underlying work: dates vary; each source shows its own
+
+Why it matters our readingHelp that comes after the bill falls due can leave a family short even when the year adds up. One page follows a made-up family through two dry seasons, and the other asks, for four village plans, which part is missing and which office to ask.
+
+- India
+
+ReviewThe words behind each rule were found in their sources. No family, committee or office has tried either page yet..
+
+[Follow one late payment](https://beattheheat.asia/when-the-rains-fail/money-in-time/)
+[Who can act?](https://beattheheat.asia/when-the-rains-fail/who-can-act/)[Register: who pays for which part](https://beattheheat.asia/print/funding-register/)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Can%20the%20money%20reach%20the%20right%20people%20in%20time%3F&ref=g-money-in-time#way-share)
+
+Evidence added · Evidence
+
+### What busier clinics say about a heat alert
+
+Added 22 December 2026 · Underlying work: dates vary; each source shows its own
+
+Why it matters our readingA 2026 study in San Diego County found slightly more emergency visits on days with a heat alert. It cannot say whether the heat did it or people acted on the message, and it now stands beside eight others.
+
+- South and Southeast Asia
+- Older people
+- Heat action plans
+
+ReviewFour passages found in the open full text; one hospital group, and an association only..
+
+[Check a warning, link by link](https://beattheheat.asia/plan/investment/warnings/#who-does-what-by-when)
+[The studies, side by side](https://beattheheat.asia/plan/investment/warnings/#do-warnings-save-lives)[Evidence map](https://beattheheat.asia/evidence-map/)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=What%20busier%20clinics%20say%20about%20a%20heat%20alert&ref=g-heat-alerts-san-diego#way-share)
+
+Practical experience contributed · Evidence
+
+### Every section, drawn in the map's language
+
+Added 22 December 2026 · Underlying work: dates vary; each source shows its own
+
+Why it matters our readingSeventeen places heat reaches now have a drawing of their own. Each cycle shows where it runs on the map, the cities have a map, and long lists read as lines rather than boxes.
+
+- South and Southeast Asia
+
+ReviewLooked at on phones and desktops across the site's page families; reader testing has not taken place yet..
+
+[Find a city on the map](https://beattheheat.asia/cities/)
+[Vicious cycles](https://beattheheat.asia/loops/)[Understand](https://beattheheat.asia/understand/)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Every%20section%2C%20drawn%20in%20the%20map's%20language&ref=g-visual-families-2026-12#way-share)
+
+Practical experience contributed · Evidence
+
+### The homepage, drawn around the map
+
+Added 22 December 2026 · Underlying work: dates vary; each source shows its own
+
+Why it matters our readingThe systems map now carries its own names, one path at a time, and the sector figures were drawn again. A reader on a small phone sees how one hot day reaches wages, clinics and homes.
+
+- South and Southeast Asia
+
+ReviewLooked at on phones and desktops at several widths; reader testing has not taken place yet..
+
+[Open the map](https://beattheheat.asia/)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=The%20homepage%2C%20drawn%20around%20the%20map&ref=g-homepage-map-2026-12#way-share)
+
+Evidence added · Evidence
+
+### Do heat warnings and plans save lives?
+
+Added 22 December 2026 · Underlying work: dates vary; each source shows its own
+
+Why it matters our readingEight studies stand side by side: some found fewer deaths, some found none avoided. The warning check now also asks who can say go, how many hours are left, and who gets the message and cannot act on it.
+
+- India
+- South and Southeast Asia
+- Older people
+- Heat action plans
+
+ReviewEach line shows only once its words were found in the study. No clinician has reviewed the wording yet..
+
+[See what eight studies found](https://beattheheat.asia/plan/investment/warnings/#do-warnings-save-lives)
+[Evidence map](https://beattheheat.asia/evidence-map/#ev-reactive)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Do%20heat%20warnings%20and%20plans%20save%20lives%3F&ref=g-heat-health-evaluations#way-share)
+
+Tool improved · Practical measures
+
+### Can they wait in the shade and keep their turn?
+
+Added 22 December 2026 · Underlying work: dates vary; each source shows its own
+
+Why it matters our readingShade beside a clinic helps only if moving into it does not cost someone their place. The queue check now starts there, and has room for a look before and after a change.
+
+- South and Southeast Asia
+- Older people
+
+ReviewThe example is invented and says so. The check asks for no names, photos or health details. It has not been tried at a clinic yet..
+
+[Watch one queue](https://beattheheat.asia/plan/field-check/#waiting-in-the-sun)
+[The sheet to print](https://beattheheat.asia/print/heat-check-waiting-in-the-sun/)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Can%20they%20wait%20in%20the%20shade%20and%20keep%20their%20turn%3F&ref=g-clinic-queue#way-share)
+
+Correction published · Evidence
+
+### A famous number, with its range
+
+Added 22 December 2026 · Underlying work: dates vary; each source shows its own
+
+Why it matters our readingAhmedabad's plan is often said to avoid 1,190 deaths a year; the estimate runs from 162 to 2,218, and other reasons were not ruled out. Pages and three films now say so.
+
+- India
+- Heat action plans
+
+ReviewChecked against the study's own text..
+
+[Read the correction](https://beattheheat.asia/corrections/)
+[Ahmedabad](https://beattheheat.asia/cities/ahmedabad/)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=A%20famous%20number%2C%20with%20its%20range&ref=g-ahmedabad-range#way-share)
+
+Question advanced · Evidence
+
+### Beyond Ahmedabad, do plans save lives?
+
+Added 22 December 2026 · Question moved 22 December 2026
+
+Why it matters our readingEvaluations outside South Asia disagree with one another. None was found for a second Indian city.
+
+- India
+- Heat action plans
+
+ReviewMoved by studies found in their sources by the content check; the question stays open..
+
+How it connects
+
+- [The reactive-spending loop](https://beattheheat.asia/loops/#reactive) Vicious cycle · from the site's records
+The question sits on this cycle.
+
+[Open questions](https://beattheheat.asia/evidence-map/)
+[Evidence map](https://beattheheat.asia/evidence-map/#ev-reactive)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Beyond%20Ahmedabad%2C%20do%20plans%20save%20lives%3F&ref=g-q-hap-outcomes-2026-12-22#way-share)
+
+Question advanced · Evidence
+
+### The night before the clinic
+
+Added 22 December 2026 · Question moved 22 December 2026
+
+Why it matters our readingIn Hong Kong the hottest nights are linked with more hospital stays in the days after. Nobody measured the bedrooms.
+
+- South and Southeast Asia
+- Older people
+
+ReviewMoved by a study found in its source by the content check; the question stays open..
+
+How it connects
+
+- [The sleepless-nights loop](https://beattheheat.asia/loops/#sleep) Vicious cycle · from the site's records
+The question sits on this cycle.
+
+[Open questions](https://beattheheat.asia/evidence-map/)
+[Evidence map](https://beattheheat.asia/evidence-map/#ev-sleep)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=The%20night%20before%20the%20clinic&ref=g-q-night-recovery-2026-12-22#way-share)
+
+Practical experience contributed · Evidence
+
+### What the evidence connects
+
+Added 22 December 2026 · Underlying work: dates vary; each source shows its own
+
+Why it matters our readingOn the pages about market shade and early action in Dhaka, a reader now sees what one checked source established, what it does not show, and one useful next step.
+
+- Thailand
+- Bangladesh
+
+ReviewOnly statements a person has approved are shown. Reader testing has not taken place yet..
+
+[See the connections](https://beattheheat.asia/evidence/heat-taxonomy/connections/)
+[Heat in markets: what the evidence connects](https://beattheheat.asia/market-heat/#ec-h)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=What%20the%20evidence%20connects&ref=g-evidence-connects#way-share)
+
+Correction published · Evidence
+
+### Required and listed measures, told apart in Singapore
+
+Added 22 December 2026 · Underlying work: dates vary; each source shows its own
+
+Why it matters our readingThe Singapore card on heat at work now says which measure the ministry marks as a requirement and which it lists without that mark.
+
+- Singapore
+- Workers in heat-exposed jobs
+
+ReviewRead again on the ministry's own page, as the content check kept it..
+
+[Read the correction](https://beattheheat.asia/corrections/)
+[Singapore: who is doing what about heat](https://beattheheat.asia/cities/singapore/who-is-doing-what/)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Required%20and%20listed%20measures%2C%20told%20apart%20in%20Singapore&ref=g-singapore-breaks#way-share)
+
+Evidence added · Evidence
+
+### Six studies from South Asia's hot seasons
+
+Added 22 December 2026 · Underlying work: dates vary; each source shows its own
+
+Why it matters our readingBrick molders in West Bengal, daily earners in Punjab, a hospital in Karachi. In Punjab people worked fewer hours in the heat and said they could not afford to stop; in Kolkata a study looked for more road deaths and found none.
+
+- India
+- South and Southeast Asia
+- Workers in heat-exposed jobs
+
+ReviewEach study's words were found in its abstract or full text. Most are read from their abstracts, one is a preprint, and none tests a protection..
+
+How it connects
+
+- [The poverty–heat trap](https://beattheheat.asia/loops/#poverty) Vicious cycle · from the site's records
+Two of the studies sit on this cycle.
+
+[See the studies, cycle by cycle](https://beattheheat.asia/evidence-map/)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Six%20studies%20from%20South%20Asia's%20hot%20seasons&ref=g-review-queue-studies#way-share)
+
+Evidence added · Evidence
+
+### Nepal's 2026 plan for heat and drought
+
+Added 22 December 2026 · Underlying work: dates vary; each source shows its own
+
+Why it matters our readingThe plan now reaches beyond health to schools, farms and infrastructure. The report that describes it finds little guidance on who pays.
+
+- Nepal
+- Heat action plans
+
+ReviewRead from the South Asia Hub's report; the authority's own page did not open to the check, and no exact date was found..
+
+[Follow the plan on Signals](https://beattheheat.asia/signals/#sig-nepal-heat-drought-plan-2026)
+[Nepal](https://beattheheat.asia/countries/nepal/)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Nepal's%202026%20plan%20for%20heat%20and%20drought&ref=g-nepal-heat-plan-2026#way-share)
+
+Tool improved · Evidence
+
+### Search in the heat taxonomy says what it left out
+
+Added 22 December 2026 · Underlying work: dates vary; each source shows its own
+
+Why it matters our readingA question such as "shade rather than cool roofs" now leaves cool roofs out of the matches and says so, and the evidence map counts each study once even where it sits on two cycles.
+
+- South and Southeast Asia
+
+ReviewTested on questions written before the change, with no earlier match lost..
+
+[Ask the taxonomy a question](https://beattheheat.asia/evidence/heat-taxonomy/explore/)
+[Evidence map](https://beattheheat.asia/evidence-map/)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Search%20in%20the%20heat%20taxonomy%20says%20what%20it%20left%20out&ref=g-search-left-out#way-share)
+
+Interpretation revised · Practical measures
+
+### The story now follows a patch of shade
+
+Added 22 December 2026 · Underlying work: dates vary; each source shows its own
+
+Why it matters our readingA bus stop roof shades the queue in the morning and an empty pavement at three. The five acts ask who can get out of the sun, who holds the next decision, and what a team could go and check.
+
+- South and Southeast Asia
+
+ReviewThe street is an illustrative drawing with its shadows worked out from the sun's angle. Facts beside it come from records already on the site. No reader has tested it yet..
+
+[Move the sun over the bus stop](https://beattheheat.asia/story/)
+[What to check on the ground](https://beattheheat.asia/plan/field-check/)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=The%20story%20now%20follows%20a%20patch%20of%20shade&ref=g-story-shade-moves#way-share)
+
+Evidence added · Evidence
+
+### Thirty more things the evidence connects
+
+Added 22 December 2026 · Underlying work: dates vary; each source shows its own
+
+Why it matters our readingCity, country and solution pages now show what one checked source established and what it leaves open: roofs coated in Ahmedabad and Hyderabad, homes hotter indoors than out in a Kolkata slum, and home visits about heat in Karachi, after which deaths did not differ significantly.
+
+- India
+- Bangladesh
+- Indonesia
+- Nepal
+- Thailand
+- South and Southeast Asia
+
+ReviewOnly statements a person has approved are shown; approval covers the wording of each link and its limit, not whether a measure works. Reader testing has not taken place yet..
+
+[See the connections](https://beattheheat.asia/evidence/heat-taxonomy/connections/)
+[Ahmedabad](https://beattheheat.asia/cities/ahmedabad/#ec-h)[Care through heat](https://beattheheat.asia/care-through-heat/#ec-h)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Thirty%20more%20things%20the%20evidence%20connects&ref=g-evidence-statements-30#way-share)
 
 Evidence added · Evidence
 
@@ -2552,7 +2941,7 @@ What it took to add this
 - **The search.** 28 sources were gathered for checking.
 
 - **The checking.** Each source was opened and read for the terms and numbers it was cited for: 30 confirmed, and 3 could not be (1 blocked automated reading, 1 did not respond, 1 did not show the expected text).
-- **What we set aside.** 51 items that rested on what could not be confirmed were set aside, regraded or reworded, each with its reason.
+- **What we set aside.** 55 items that rested on what could not be confirmed were set aside, regraded or reworded, each with its reason.
 
 - **What is still open.** Local-language searches; traditional houses in Malaysia, Indonesia and the Philippines in journals not read in full; measured effects of any local practice on people's heat strain; findings on women's adaptation in pregnancy; community and expert review.
 
@@ -5553,6 +5942,9 @@ Not yet dated: 808 works whose records carry no date, and 25 known only to have 
 
 Corrections and changed readings are part of how the commons learns. Each one says what changed and why.
 
+- [A famous number, with its range](#g-ahmedabad-range) Correction published · 22 December 2026
+- [Required and listed measures, told apart in Singapore](#g-singapore-breaks) Correction published · 22 December 2026
+- [The story now follows a patch of shade](#g-story-shade-moves) Interpretation revised · 22 December 2026
 - [How defence and intelligence documents read extreme heat, and what they do not yet see](#g-heat-security-1) Interpretation revised · 6 December 2026
 - [Three lenses on money: how treasuries, supervisors and investors read extreme heat](#g-fund-lenses-1) Interpretation revised · 6 December 2026
 - [Two system lenses: the cooling trap, and heat from seed to plate](#g-system-lenses-1) Interpretation revised · 6 December 2026

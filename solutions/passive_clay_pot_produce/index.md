@@ -1,6 +1,6 @@
 Title: Clay pot-in-pot or pot-in-dish produce cooler
 Address: https://beattheheat.asia/solutions/passive_clay_pot_produce/
-Updated: 2026-12-15
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Water evaporating through a porous outer vessel removes heat; the damp sand and inner clay vessel provide a cooler, humid produce-storage microenvironment.

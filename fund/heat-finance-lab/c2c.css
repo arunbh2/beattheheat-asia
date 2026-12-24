@@ -115,3 +115,5 @@
 .c2c-brief { margin: var(--s-3) 0; }
 .c2c-brief dt { font-weight: 700; margin-top: var(--s-2); }
 .c2c-brief dd { margin: 0 0 var(--s-1); }
+.c2c-head p + p:not([class]), .c2c section > p + p:not([class]), .c2c section > p + ul { margin-top: 12px; }
+.c2c-tag { border-radius: var(--r-sm); } .c2c-pilot { margin-top: var(--s-4); padding-top: var(--s-3); border-top: 1px solid var(--line-strong); } .c2c-pilot .c2c-tag { display: block; width: fit-content; margin-bottom: var(--s-1); padding: 0; border: 0; background: none; }

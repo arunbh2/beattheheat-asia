@@ -1,11 +1,11 @@
 Title: Kinds of action · Heat Taxonomy
 Address: https://beattheheat.asia/evidence/heat-taxonomy/facet/T09/
-Updated: 2026-12-20
+Updated: 2026-12-23
 Licence: CC BY 4.0
 
-> What is done? 28 terms in the Heat Taxonomy.
+> What is done? 29 terms in the Heat Taxonomy.
 
-[Working edition 0.1.0-beta.5, 2026-12-20](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.7, 2026-12-23](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 Facet T09
 
@@ -13,7 +13,7 @@ Facet T09
 
 What is done?
 
-28 terms, alphabetical, with narrower terms under the broader one. Choose one to see what it means and what it connects to.
+29 terms, alphabetical, with narrower terms under the broader one. Choose one to see what it means and what it connects to.
 
 - [Heat intervention](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000108/)
 - [Agricultural heat measure](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000231/)
@@ -36,6 +36,7 @@ What is done?
 - [Information and warning](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000121/)
 - [Heat awareness and training](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000123/)
 - [Heat early warning service](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000122/)
+- [Heat-health warning threshold](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000240/)
 
 - [Nature-based measure](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000109/)
 - [Urban trees and green cover](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000110/)

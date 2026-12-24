@@ -1,6 +1,6 @@
 Title: ClimateCHIP WorkHeat: Heat Tool Finder
 Address: https://beattheheat.asia/heat-tools/workheat/
-Updated: 2026-12-10
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > ClimateCHIP WorkHeat (ClimateCHIP) helps you plan worker protection. Important limit: Modelled output losses are not measured wages. Grid estimates cannot clear an individual worker for work.

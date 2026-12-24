@@ -251,6 +251,12 @@ function recordIndex(snap, rel) {
     counts: { records: records.length, classifications: records.reduce((n, r) => n + r.concepts.length, 0), assertions: snap.assertions.length, mappings: snap.mappings.length },
     collections, records, concepts, assertions: statements(snap, { records }) };
 }
+// a study checked through Europe PMC's machine-readable copy opens for a reader on its own page there
+const readUrl = u => String(u || "").replace(/^https:\/\/www\.ebi\.ac\.uk\/europepmc\/webservices\/rest\/(PMC\d+)\/fullTextXML$/, "https://europepmc.org/article/PMC/$1");
+// a relationship that does not end in a joining word takes a colon before what it names
+const joined = reads => /(?:\b(?:in|for|out|by|with|to|of)|,)$/.test(reads) ? reads : reads + ":";
+// a term linked to another term, from one study, is never read as true of every place the term covers
+const within = s => /^CS-C-/.test(s.subject) && !s.study ? `${esc(H.CONNECT.within)} ` : "";
 // evidence statements the edition publishes, read for people: each end named, the study as cited, the decision behind it
 function statements(snap, ix) {
   const SG = require("./source-gate.js"), sc = GS.schema();
@@ -264,14 +270,14 @@ function statements(snap, ix) {
   const srcOf = (r, subj) => {
     if (/^site:/.test(r.sourceId)) return { id: null, title: subj ? `Common Shade record: ${subj.label}` : "Common Shade record", publisher: "Common Shade", year: null, url: subj && subj.page ? SITE_URL + subj.page : "", locator: r.locator || "", kind: kindOf(r.sourceId) };
     const x = snap.sources.find(y => y.id === r.sourceId) || {};
-    return { id: r.sourceId, title: x.title || r.sourceId, publisher: x.publisher || "", year: x.year || null, url: x.url || "", locator: r.locator || "", kind: kindOf(r.sourceId) };
+    return { id: r.sourceId, title: x.title || r.sourceId, publisher: x.publisher || "", year: x.year || null, url: readUrl(x.url), locator: r.locator || "", kind: kindOf(r.sourceId) };
   };
   return snap.assertions.map(a => {
     const subj = byRec.get(a.subject), p = sc.predicates.find(x => x.id === a.predicate);
     const sid = String(a.object).replace(/^study:/, ""), st = /^study:/.test(a.object) ? SG.get(sid) : null;
-    return Object.assign({ id: a.id, uri: a.uri, subject: a.subject, subjectLabel: subj ? subj.label : (entLabel(a.subject) || a.subject), subjectPage: subj ? subj.page : null,
+    return Object.assign({ id: a.id, uri: a.uri, subject: a.subject, subjectLabel: subj ? subj.label : (entLabel(a.subject) || conceptLabel(a.subject) || a.subject), subjectPage: subj ? subj.page : conceptLabel(a.subject) ? conceptUrl(a.subject) : null,
       predicate: a.predicate, reads: p ? p.meaning : a.predicate, object: a.object, objectLabel: entLabel(a.object) || conceptLabel(a.object),
-      study: st && st.ok ? { title: st.title, publisher: st.publisher, year: st.year, url: st.url } : null,
+      study: st && st.ok ? { title: st.title, publisher: st.publisher, year: st.year, url: readUrl(st.url) } : null,
       claim: a.claim, scope: a.scope, period: a.period, certainty: a.certainty, limitation: a.limitation, decision: (reg[a.id] || {}).decision || null,
       page: assertionPath(a.id), concepts: subj ? subj.concepts.map(c => ({ id: c.id, label: c.label })) : [],
       sources: (a.refs || []).map(r => srcOf(r, subj)),
@@ -285,6 +291,10 @@ function statements(snap, ix) {
 const assertionPath = id => `${H.BASE}assertion/${String(id).replace(/^assertion:/, "")}/`;
 const kindOf = id => { if (/^site:/.test(id)) return "Common Shade's own record"; const g = require("./source-gate.js").get(id); return (g && g.kind) || "Checked source"; };
 const srcHtml = x => `<li>${x.url ? `<a href="${esc(x.url)}" rel="noopener">${esc(x.title)}</a>` : esc(x.title)}${x.publisher ? `, ${esc(x.publisher)}` : ""}${x.year ? ` (${esc(x.year)})` : ""}. <span class="tx-sec">${esc(x.kind)}${x.locator ? `; where: ${esc(x.locator)}` : ""}.</span></li>`;
+function groupsOf(list) {
+  const known = new Set(H.ASSERT.groups.map(g => g[0])), out = H.ASSERT.groups.map(([p, h]) => [h, list.filter(s => s.predicate === p)]);
+  return out.concat([[H.ASSERT.groupOther, list.filter(s => !known.has(s.predicate))]]).filter(g => g[1].length);
+}
 function assertionPages(ix, rel) {
   const A = H.ASSERT, out = {};
   for (const s of ix.assertions) {
@@ -292,7 +302,7 @@ function assertionPages(ix, rel) {
     const qs = s.qualifiers.map(q => `<section class="cs-card" id="${esc(q.anchor)}" aria-labelledby="${esc(q.anchor)}-h"><h3 id="${esc(q.anchor)}-h">${esc(A.qkind[q.kind] || q.kind)}</h3><p class="tx-sec">${esc(q.note)}</p>
 <dl class="tx-dl">${q.items.map(i => `<dt>${esc(A.role[i.role] || i.role)}</dt><dd>${esc(i.text)}</dd>`).join("")}</dl><p class="tx-kind">Sources for this note</p><ul>${q.sources.map(srcHtml).join("")}</ul><p class="tx-sec">Permanent ID: <code>${esc(q.id)}</code></p></section>`).join("");
     const body = wrap(rel, [top, [H.BASE + "assertion/", A.indexTitle], [null, local]], `<p class="tx-kick">${esc(A.kick)}</p><h1>${esc(s.claim)}</h1>
-<p class="tx-lede">${s.subjectPage ? `<a href="${esc(s.subjectPage)}">${esc(s.subjectLabel)}</a>` : esc(s.subjectLabel)} ${esc(s.reads)} ${s.study ? `<a href="${esc(s.study.url)}" rel="noopener">${esc(s.study.title)}</a> (${esc(s.study.publisher)}, ${esc(s.study.year)})` : s.objectLabel ? esc(s.objectLabel) : `<code>${esc(s.object)}</code>`}.</p>
+<p class="tx-lede">${within(s)}${s.subjectPage ? `<a href="${esc(s.subjectPage)}">${esc(s.subjectLabel)}</a>` : esc(s.subjectLabel)} ${esc(joined(s.reads))} ${s.study ? `<a href="${esc(s.study.url)}" rel="noopener">${esc(s.study.title)}</a> (${esc(s.study.publisher)}, ${esc(s.study.year)})` : s.objectLabel ? esc(s.objectLabel) : `<code>${esc(s.object)}</code>`}.</p>
 ${s.activation ? actHtml(s) : ""}
 <dl class="tx-dl"><dt>${esc(A.labels.subject)}</dt><dd><code>${esc(s.subject)}</code></dd><dt>${esc(A.labels.relation)}</dt><dd><code>${esc(s.predicate)}</code>: ${esc(s.reads)}</dd><dt>${esc(A.labels.entity)}</dt><dd><code>${esc(s.object)}</code></dd>
 <dt>${esc(A.labels.where)}</dt><dd>${esc(s.scope)}</dd><dt>${esc(A.labels.when)}</dt><dd>${esc(s.period)}</dd><dt>${esc(A.labels.certainty)}</dt><dd>${esc(A.certainty[s.certainty] || s.certainty)}</dd><dt>${esc(A.labels.limitation)}</dt><dd>${esc(s.limitation)}</dd>${s.decision ? `<dt>${esc(A.labels.decision)}</dt><dd>${esc(s.decision)}</dd>` : ""}</dl>
@@ -302,10 +312,10 @@ ${s.concepts.length ? `<h2>${esc(A.relatedH)}</h2><p class="tx-sec">${esc(A.rela
 <h2>${esc(A.idH)}</h2><p>${esc(A.idSay)}</p><dl class="tx-dl"><dt>ID</dt><dd><code>${esc(s.id)}</code></dd><dt>URI</dt><dd><code>${esc(s.uri)}</code></dd><dt>${esc(A.labels.page)}</dt><dd><a href="${esc(s.page)}">${esc(SITE_URL + s.page)}</a></dd></dl>
 <h2>${esc(H.CITE.statementH)}</h2><p class="tx-cite"><code>${esc(H.CITE.statement(s.id.replace(/^assertion:/, ""), rel, SITE_URL + s.page))}</code></p>
 <h2>${esc(A.corrH)}</h2><p>${esc(A.corrSay)} <a href="/corrections/">${esc(A.corrLink)}</a>.</p>`);
-    out[`assertion/${local}`] = { title: A.pageTitle(local), desc: s.claim, page: "assertion", body };
+    out[`assertion/${local}`] = { title: A.pageTitle(s.claim), desc: s.claim, page: "assertion", body };
   }
   out.assertion = { title: A.indexTitle, desc: A.indexSay, page: "assertion",
-    body: wrap(rel, [top, [null, A.indexTitle]], `<h1>${esc(A.indexTitle)}</h1><p class="tx-lede">${esc(A.indexSay)}</p>${ix.assertions.length ? `<ul class="tx-st">${ix.assertions.map(s => `<li><p><a href="${esc(s.page)}"><strong>${esc(s.claim)}</strong></a></p><p class="tx-sec"><code>${esc(s.id)}</code>${s.qualifiers.length ? `; ${s.qualifiers.length} ${s.qualifiers.length === 1 ? "note" : "notes"} on what was measured` : ""}</p></li>`).join("")}</ul>` : `<p>${esc(A.none)}</p>`}`) };
+    body: wrap(rel, [top, [null, A.indexTitle]], `<h1>${esc(A.indexTitle)}</h1><p class="tx-lede">${esc(A.indexSay)}</p>${ix.assertions.length ? groupsOf(ix.assertions).map(([h, l], i) => `<section aria-labelledby="sg-${i}"><h2 id="sg-${i}">${esc(h)}</h2><ul class="tx-st">${l.map(s => `<li><p><a href="${esc(s.page)}"><strong>${esc(s.claim)}</strong></a></p><p class="tx-sec"><code>${esc(s.id)}</code>${s.qualifiers.length ? `; ${s.qualifiers.length} ${s.qualifiers.length === 1 ? "note" : "notes"} on what was measured` : ""}</p></li>`).join("")}</ul></section>`).join("") : `<p>${esc(A.none)}</p>`}`) };
   return out;
 }
 // D-0062: the activation's own fields, then the chain it sits in, each step named as recorded here or not
@@ -317,17 +327,36 @@ function actHtml(s) {
 <h3>${esc(A.chainH)}</h3><ol class="tx-chain">${A.chain.map(k => `<li><strong>${esc(k)}</strong>: ${esc(A.chainHere[k] || A.chainNone)}</li>`).join("")}</ol><p class="tx-sec">${esc(A.chainSay)}</p></section>`;
 }
 const SITE_URL = "https://beattheheat.asia";
-const statementHtml = s => `<li><p><strong>${s.subjectPage ? `<a href="${esc(s.subjectPage)}">${esc(s.subjectLabel)}</a>` : esc(s.subjectLabel)}</strong> ${esc(s.reads)} ${s.study ? `<a href="${esc(s.study.url)}" rel="noopener">${esc(s.study.title)}</a> (${esc(s.study.publisher)}, ${esc(s.study.year)})` : s.objectLabel ? esc(s.objectLabel) : `<code>${esc(s.object)}</code>`}${s.activation ? ` (${esc(s.activation.activatedOn)}, ${esc(s.activation.geography)})` : ""}.</p>
-<p><a href="${esc(s.page)}">${esc(s.claim)}</a></p><dl class="tx-dl"><dt>Where and what</dt><dd>${esc(s.scope)}</dd><dt>When</dt><dd>${esc(s.period)}</dd><dt>Certainty</dt><dd>${esc(s.certainty)}</dd><dt>Limitation</dt><dd>${esc(s.limitation)}</dd>${s.decision ? `<dt>Recorded decision</dt><dd>${esc(s.decision)}</dd>` : ""}</dl></li>`;
+// the four questions a reader brings to a statement, answered only from its own fields and its published notes
+function four(s) {
+  const Q = H.CONNECT.ask, note = s.qualifiers.find(q => q.kind === "finding"), pick = r => note && (note.items.find(i => i.role === r) || {}).text;
+  const did = ["implements", "finances", "maintains", "activates", "operatesIn"].includes(s.predicate);
+  const not = s.qualifiers.flatMap(q => q.items).filter(i => i.role === "not").map(i => i.text);
+  return [[Q[0], did ? H.CONNECT.notStudy + " " + s.scope : `${s.scope.replace(/\.$/, "")}. ${s.period.replace(/\.$/, "")}.`], [Q[1], did ? `${s.subjectLabel}. ${s.period}.` : H.CONNECT.noRole],
+    [Q[2], [pick("outcome"), pick("finding")].filter(Boolean).join(" ") || (s.study ? H.CONNECT.inStudy : H.CONNECT.noMeasure)], [Q[3], [s.limitation, ...not].join(" ")]];
+}
+// published statements by each end, source, study and relationship; the way back always names the same statement
+function lookup(ix, rel) {
+  const add = (o, k, id) => { if (k) (o[k] = o[k] || []).includes(id) || o[k].push(id); }, out = { edition: rel.version, meaning: H.CONNECT.noMatch, byEntity: {}, bySource: {}, byStudy: {}, byPredicate: {}, byStatement: {} };
+  for (const s of ix.assertions) {
+    add(out.byEntity, s.subject, s.id); add(out.byEntity, s.object, s.id); add(out.byPredicate, s.predicate, s.id); if (s.study) add(out.byStudy, s.object, s.id);
+    for (const x of s.sources) add(out.bySource, x.id, s.id); if (s.activation) add(out.byEntity, s.activation.timing, s.id);
+    out.byStatement[s.id] = { page: s.page, subject: s.subject, predicate: s.predicate, object: s.object };
+  }
+  for (const k of ["byEntity", "bySource", "byStudy", "byPredicate"]) out[k] = Object.fromEntries(Object.keys(out[k]).sort().map(x => [x, out[k][x].sort()]));
+  return out;
+}
+const statementHtml = s => `<li><p>${within(s)}<strong>${s.subjectPage ? `<a href="${esc(s.subjectPage)}">${esc(s.subjectLabel)}</a>` : esc(s.subjectLabel)}</strong> ${esc(joined(s.reads))} ${s.study ? `<a href="${esc(s.study.url)}" rel="noopener">${esc(s.study.title)}</a> (${esc(s.study.publisher)}, ${esc(s.study.year)})` : s.objectLabel ? esc(s.objectLabel) : `<code>${esc(s.object)}</code>`}${s.activation ? ` (${esc(s.activation.activatedOn)}, ${esc(s.activation.geography)})` : ""}.</p>
+<p><a href="${esc(s.page)}">${esc(s.claim)}</a></p><dl class="tx-dl">${four(s).map(([q, a]) => `<dt>${esc(q)}</dt><dd>${esc(a)}</dd>`).join("")}<dt>Certainty</dt><dd>${esc(s.certainty)}</dd></dl></li>`;   // the recorded decision is on the statement's own page
 function connections(snap, rel, n) {
   const sc = GS.schema(), ix = recordIndex(snap, rel);
-  const files = { "application-schema.json": JSON.stringify(Object.assign({ edition: rel.version }, sc), null, 1) + "\n", "data-dictionary.csv": GS.dictionaryCsv(sc), "record-index.json": JSON.stringify(ix, null, 1) + "\n" };
+  const files = { "application-schema.json": JSON.stringify(Object.assign({ edition: rel.version }, sc), null, 1) + "\n", "data-dictionary.csv": GS.dictionaryCsv(sc), "record-index.json": JSON.stringify(ix, null, 1) + "\n", "statement-lookup.json": JSON.stringify(lookup(ix, rel), null, 1) + "\n" };
   const C = H.CONNECT, ex = ix.records[0];
   const notYet = ix.collections.filter(c => c.state !== "classified");
   const body = wrap(rel, [top, [null, C.title]], `<h1>${esc(C.title)}</h1><p class="tx-lede">${esc(C.lede)}</p>
 <section aria-labelledby="k-h"><h2 id="k-h">${esc(C.kindsH)}</h2><div class="tx-lanes">${C.kinds.map(([k, h, say]) => `<div class="tx-lane"><p class="tx-kind">${esc(h)}</p><p><strong>${k === "navigation" ? esc(C.navCount) : k === "assignment" ? esc(C.count(ix.counts.classifications, ix.counts.records)) : k === "assertion" ? esc(C.none(ix.counts.assertions, "evidence statements")) : esc(C.none(ix.counts.mappings, "external mappings"))}</strong></p><p class="tx-sec">${esc(say)}</p></div>`).join("")}</div></section>
 <section aria-labelledby="rt-h"><h2 id="rt-h">${esc(C.roundH)}</h2>${ex ? `<ol><li>${esc(C.round[0])} <a href="${esc(ex.page || "#")}">${esc(ex.label)}</a> (<code>${esc(ex.record)}</code>).</li><li>${esc(C.round[1])} ${ex.concepts.map(c => `<a href="${conceptUrl(c.id)}">${esc(c.label)}</a> (${esc(c.field)}: "${esc(c.quote)}")`).join("; ")}.</li><li>${esc(C.round[2])}</li></ol><p class="tx-sec">${esc(ex.concepts[0].meaning)}</p>` : `<p>${esc(C.noRound)}</p>`}</section>
-${ix.assertions.length ? `<section aria-labelledby="st-h"><h2 id="st-h">${esc(C.stH)}</h2><p class="tx-sec">${esc(C.stSay)}</p><ul class="tx-st">${ix.assertions.map(statementHtml).join("")}</ul></section>` : ""}
+${ix.assertions.length ? `<section aria-labelledby="st-h"><h2 id="st-h">${esc(C.stH)}</h2><p class="tx-sec">${esc(C.stSay)}</p><ul class="tx-st">${ix.assertions.map(statementHtml).join("")}</ul><h3>${esc(C.noMatchH)}</h3><p>${esc(C.noMatch)}</p></section>` : ""}
 <section aria-labelledby="col-h"><h2 id="col-h">${esc(C.colH)}</h2><p class="tx-sec">${esc(C.colSay(notYet.length, ix.collections.length))}</p>
 <div class="w" role="region" aria-label="${esc(C.colH)}" tabindex="0"><table><thead><tr><th scope="col">Collection</th><th scope="col">Records read</th><th scope="col">Classified in this edition</th><th scope="col">State</th></tr></thead><tbody>${ix.collections.map(c => `<tr><td>${esc(c.name)}</td><td>${c.recordsRead}</td><td>${c.classified}</td><td>${esc(c.state)}</td></tr>`).join("")}</tbody></table></div></section>
 <section aria-labelledby="p-h"><h2 id="p-h">${esc(C.predH)}</h2><p class="tx-sec">${esc(C.predSay)}</p>
@@ -355,8 +384,8 @@ const CSS = `/* The heat taxonomy's working edition (tools/build-heat-taxonomy.j
 .tx-ed a{display:inline-flex;flex-wrap:wrap;gap:6px;align-items:center;min-height:32px;padding:2px 10px;border:1px solid var(--line-strong,#999);border-radius:999px;background:var(--sand-50,#fff);text-decoration:none}
 .tx-edition{margin:1.5rem 0}
 .tx-edition h2{margin-top:0}
-.tx-doors{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));gap:12px;padding:0;margin:1rem 0;list-style:none}
-.tx-doors a{display:block;height:100%;text-decoration:none;background:#fff;border:1px solid var(--line);border-radius:var(--r-md,8px);padding:var(--pad-std,16px)}
+.tx-lede+.tx-lede,.tx section>p+p{margin-top:12px}.tx-doors{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));gap:0 32px;padding:0;margin:1rem 0;list-style:none}
+.tx-doors a{display:block;height:100%;text-decoration:none;border-top:1px solid var(--ink);padding:14px 0 18px}
 .tx-doors a:focus-visible{border-color:var(--ink)}
 .tx-doors strong{display:block;font-size:var(--fs-18,1.125rem);margin-bottom:.25rem;text-decoration:underline;text-decoration-color:var(--orange);text-underline-offset:.2em}
 .tx-doors span{font-size:var(--fs-14,.875rem);line-height:1.5;color:var(--grey-700)}
@@ -365,6 +394,7 @@ const CSS = `/* The heat taxonomy's working edition (tools/build-heat-taxonomy.j
 .tx-tree ul{padding-left:1.25rem}
 .tx-tree li{margin:.35rem 0}
 .tx-tree a{display:inline-block;min-height:24px;padding:2px 0}
+.tx-st strong a{display:inline-block;padding:2px 0}
 .tx-rel dt,.tx-dl dt{font-weight:700;margin-top:.5rem}
 .tx-rel dd,.tx-dl dd{margin:0 0 .25rem}
 .tx-cite code{display:block;white-space:normal;overflow-wrap:anywhere;padding:var(--pad-compact,12px);background:var(--sand-50,#fbf8f2);border:1px solid var(--line);border-radius:var(--r-sm,4px);font-size:var(--fs-14,.875rem);line-height:1.5}
@@ -382,7 +412,7 @@ const CSS = `/* The heat taxonomy's working edition (tools/build-heat-taxonomy.j
 .tx table{border-collapse:collapse;font-size:var(--fs-14,.875rem);min-width:100%}
 .tx th,.tx td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top;overflow-wrap:break-word}
 .tx th{background:var(--sand-50,#fff)}
-.tx button,.tx .btnx{font:inherit;font-size:var(--fs-14,.875rem);min-height:40px;padding:6px 14px;border:1px solid var(--ink);border-radius:var(--r-sm,4px);background:#fff;color:var(--ink);cursor:pointer;touch-action:manipulation}
+.tx button:not(.cs-sh),.tx .btnx{font:inherit;font-size:var(--fs-14,.875rem);min-height:40px;padding:6px 14px;border:1px solid var(--ink);border-radius:var(--r-sm,4px);background:#fff;color:var(--ink);cursor:pointer;touch-action:manipulation}
 .tx button.pri{background:var(--orange);border-color:var(--orange)}
 .tx input,.tx select,.tx textarea{font:inherit;font-size:16px;max-width:100%;min-height:40px;padding:6px 8px;border:1px solid var(--line-strong,#999);border-radius:var(--r-sm,4px);background:#fff;color:var(--ink)}
 .tx textarea{width:100%;min-height:6rem}

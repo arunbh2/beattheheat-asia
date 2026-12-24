@@ -930,6 +930,23 @@
    "notes": []
   },
   {
+   "record": "signals:sig-nepal-heat-drought-plan-2026",
+   "sourceHash": "c21c1ff24e17e049",
+   "state": "supported",
+   "answers": {
+    "event_date": true,
+    "publication_date": false,
+    "claim_status": true,
+    "source_family": true
+   },
+   "links": [
+    "levers:hap"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
    "record": "signals:sig-niua-heat-resilient-cities-2026",
    "sourceHash": "eec165f6acfa4459",
    "state": "unresolved",
@@ -1886,6 +1903,24 @@
     {
      "sourceId": "site:data/site/signals.json",
      "locator": "signals[id=sig-narayanganj-hap] stage=\"adopted\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "signals"
+  },
+  {
+   "id": "assignment:signals:sig-nepal-heat-drought-plan-2026/CS-C-000212",
+   "record": "signals:sig-nepal-heat-drought-plan-2026",
+   "concept": "CS-C-000212",
+   "field": "stage",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/site/signals.json",
+     "locator": "signals[id=sig-nepal-heat-drought-plan-2026] stage=\"adopted\""
     }
    ],
    "version": "0.1.0",

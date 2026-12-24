@@ -1,0 +1,490 @@
+{
+ "_meta": {
+  "what": "Phase 6.4C search regression questions (work package C2). Expected meanings come from approved terms only and were written before the search was changed. This is a development set: not blinded, not independent. A case with a limit names what stays unsolved, and why.",
+  "top": 5
+ },
+ "cases": [
+  {
+   "id": "R01",
+   "query": "bus stop outside a clinic",
+   "mode": "retrieve",
+   "anyOf": [
+    "Transit stop and waiting area",
+    "Health facility"
+   ],
+   "noneOf": [],
+   "leftOut": [],
+   "why": "Both places are named, so both are offered."
+  },
+  {
+   "id": "R02",
+   "query": "clinic queue",
+   "mode": "retrieve",
+   "anyOf": [
+    "Service waiting area"
+   ],
+   "noneOf": [
+    "Transit stop and waiting area"
+   ],
+   "leftOut": [],
+   "why": "The term approved under D-0068 names it; the case asks for it now."
+  },
+  {
+   "id": "R03",
+   "query": "waiting for medicine in the sun",
+   "mode": "retrieve",
+   "anyOf": [
+    "Service waiting area"
+   ],
+   "noneOf": [],
+   "leftOut": [],
+   "why": "The term approved under D-0068 names it; the case asks for it now."
+  },
+  {
+   "id": "R04",
+   "query": "waiting for my turn online",
+   "mode": "abstain",
+   "anyOf": [],
+   "noneOf": [
+    "Transit stop and waiting area",
+    "Service waiting area"
+   ],
+   "leftOut": [],
+   "why": "A remote wait is not a place where people stand in the heat.",
+   "limit": "Service waiting area is offered from its search words, although its own note leaves out an online queue; the search does not read a note as a refusal yet."
+  },
+  {
+   "id": "R05",
+   "query": "excess deaths",
+   "mode": "retrieve",
+   "anyOf": [
+    "Excess death estimate"
+   ],
+   "noneOf": [],
+   "leftOut": [],
+   "why": "The term approved under D-0068 names it; the case asks for it now."
+  },
+  {
+   "id": "R06",
+   "query": "death certificate heat stroke",
+   "mode": "retrieve",
+   "anyOf": [
+    "Heat-related death"
+   ],
+   "noneOf": [],
+   "leftOut": [],
+   "why": "Deaths recorded as heat deaths are inside the definition."
+  },
+  {
+   "id": "R07",
+   "query": "avoidable deaths estimate",
+   "mode": "retrieve",
+   "anyOf": [
+    "Excess death estimate"
+   ],
+   "noneOf": [],
+   "leftOut": [],
+   "why": "The term approved under D-0068 names it; the case asks for it now."
+  },
+  {
+   "id": "R08",
+   "query": "hospital admissions",
+   "mode": "retrieve",
+   "anyOf": [
+    "Health facility"
+   ],
+   "noneOf": [
+    "Heat-related death"
+   ],
+   "leftOut": [],
+   "why": "Admissions are never deaths.",
+   "limit": "No approved term for admissions; the building is offered."
+  },
+  {
+   "id": "R09",
+   "query": "heat warning trigger",
+   "mode": "retrieve",
+   "anyOf": [
+    "Heat early warning service"
+   ],
+   "noneOf": [
+    "Index trigger",
+    "Payment trigger"
+   ],
+   "leftOut": [],
+   "why": "The public warning is meant, and the contract senses are a choice, never a match."
+  },
+  {
+   "id": "R10",
+   "query": "insurance trigger",
+   "mode": "retrieve",
+   "anyOf": [
+    "Insurance"
+   ],
+   "noneOf": [
+    "Heat early warning service"
+   ],
+   "leftOut": [],
+   "why": "A contract sense, never the public warning."
+  },
+  {
+   "id": "R11",
+   "query": "a warning was issued but nobody was paid",
+   "mode": "retrieve",
+   "anyOf": [
+    "Information and warning"
+   ],
+   "noneOf": [],
+   "leftOut": [],
+   "why": "A warning issued; no payment is stated.",
+   "limit": "Paid rest break shares the word paid and is offered lower down."
+  },
+  {
+   "id": "R12",
+   "query": "market vendor",
+   "mode": "retrieve",
+   "anyOf": [
+    "Street vendors",
+    "Market or vending area"
+   ],
+   "noneOf": [],
+   "leftOut": [],
+   "why": "A person and a place."
+  },
+  {
+   "id": "R13",
+   "query": "who repairs shade?",
+   "mode": "retrieve",
+   "anyOf": [
+    "Shade structure"
+   ],
+   "noneOf": [],
+   "leftOut": [],
+   "why": "Punctuation changes nothing."
+  },
+  {
+   "id": "R14",
+   "query": "occupational heat",
+   "mode": "retrieve",
+   "anyOf": [
+    "Workplace heat rule",
+    "Occupational process heat"
+   ],
+   "noneOf": [],
+   "leftOut": [],
+   "why": "Heat at work.",
+   "limit": "Occupational process heat (heat from machines) comes first."
+  },
+  {
+   "id": "R15",
+   "query": "paid rest",
+   "mode": "retrieve",
+   "anyOf": [
+    "Paid rest break"
+   ],
+   "noneOf": [],
+   "leftOut": [],
+   "why": "The approved term."
+  },
+  {
+   "id": "R16",
+   "query": "not paid for breaks",
+   "mode": "retrieve",
+   "anyOf": [
+    "Paid rest break"
+   ],
+   "noneOf": [],
+   "leftOut": [],
+   "why": "The question is about breaks without pay; the term for pay is where it is discussed."
+  },
+  {
+   "id": "R17",
+   "query": "heat risk in my bank's loan book",
+   "mode": "abstain",
+   "anyOf": [],
+   "noneOf": [
+    "Risk carrier",
+    "Transfer residual risk",
+    "Exposure"
+   ],
+   "leftOut": [],
+   "why": "What a lender holds is not in the approved vocabulary."
+  },
+  {
+   "id": "R18",
+   "query": "heat risk in our lender's credit portfolio",
+   "mode": "abstain",
+   "anyOf": [],
+   "noneOf": [
+    "Risk carrier",
+    "Transfer residual risk"
+   ],
+   "leftOut": [],
+   "why": "The same holding, another possessive."
+  },
+  {
+   "id": "R19",
+   "query": "my workers exposed to heat risk",
+   "mode": "retrieve",
+   "anyOf": [],
+   "noneOf": [],
+   "leftOut": [],
+   "why": "A possessive alone never makes a holding."
+  },
+  {
+   "id": "R20",
+   "query": "without air conditioning",
+   "mode": "abstain",
+   "anyOf": [],
+   "noneOf": [
+    "Air conditioning and mechanical cooling",
+    "Air temperature",
+    "Learning conditions"
+   ],
+   "leftOut": [
+    "Air conditioning and mechanical cooling"
+   ],
+   "why": "Only the thing left out is named."
+  },
+  {
+   "id": "R21",
+   "query": "keep a clinic cool without air conditioning",
+   "mode": "retrieve",
+   "anyOf": [
+    "Health facility"
+   ],
+   "noneOf": [
+    "Air conditioning and mechanical cooling"
+   ],
+   "leftOut": [
+    "Air conditioning and mechanical cooling"
+   ],
+   "why": "The clinic stays, the machine is left out."
+  },
+  {
+   "id": "R22",
+   "query": "air conditioning and fans",
+   "mode": "retrieve",
+   "anyOf": [
+    "Air conditioning and mechanical cooling"
+   ],
+   "noneOf": [],
+   "leftOut": [],
+   "why": "No leaving-out word."
+  },
+  {
+   "id": "R23",
+   "query": "no cool roof, but shaded stalls",
+   "mode": "retrieve",
+   "anyOf": [
+    "Shade structure"
+   ],
+   "noneOf": [
+    "Cool roof"
+   ],
+   "leftOut": [
+    "Cool roof"
+   ],
+   "why": "The clause after but is affirmative."
+  },
+  {
+   "id": "R24",
+   "query": "not only shade but water",
+   "mode": "retrieve",
+   "anyOf": [
+    "Shade structure"
+   ],
+   "noneOf": [],
+   "leftOut": [],
+   "why": "Not only is not a leaving-out word."
+  },
+  {
+   "id": "R25",
+   "query": "except insurance",
+   "mode": "abstain",
+   "anyOf": [],
+   "noneOf": [
+    "Insurance"
+   ],
+   "leftOut": [
+    "Insurance"
+   ],
+   "why": "Only the thing left out is named."
+  },
+  {
+   "id": "R26",
+   "query": "shade, not fans, and drinking water",
+   "mode": "retrieve",
+   "anyOf": [
+    "Shade structure",
+    "Drinking water provision"
+   ],
+   "noneOf": [
+    "Fan",
+    "Increase air movement"
+   ],
+   "leftOut": [
+    "Fan"
+   ],
+   "why": "A term reached only through a synonym of the left-out word is left out too."
+  },
+  {
+   "id": "R27",
+   "query": "fans and moving air, not insurance",
+   "mode": "retrieve",
+   "anyOf": [
+    "Fan",
+    "Increase air movement"
+   ],
+   "noneOf": [
+    "Insurance"
+   ],
+   "leftOut": [
+    "Insurance"
+   ],
+   "why": "Fans are wanted here."
+  },
+  {
+   "id": "R28",
+   "query": "dont want fans",
+   "mode": "abstain",
+   "anyOf": [],
+   "noneOf": [
+    "Fan",
+    "Increase air movement"
+   ],
+   "leftOut": [
+    "Fan"
+   ],
+   "why": "Want is part of the refusal."
+  },
+  {
+   "id": "R29",
+   "query": "I don't want fans, I want shade",
+   "mode": "retrieve",
+   "anyOf": [
+    "Shade structure"
+   ],
+   "noneOf": [
+    "Fan"
+   ],
+   "leftOut": [
+    "Fan"
+   ],
+   "why": "Two clauses."
+  },
+  {
+   "id": "R30",
+   "query": "workers who do not want to lose pay",
+   "mode": "retrieve",
+   "anyOf": [],
+   "noneOf": [],
+   "leftOut": [],
+   "why": "Want followed by no term leaves nothing out."
+  },
+  {
+   "id": "R31",
+   "query": "coolroof",
+   "mode": "retrieve",
+   "anyOf": [
+    "Cool roof"
+   ],
+   "noneOf": [],
+   "leftOut": [],
+   "why": "Spacing only."
+  },
+  {
+   "id": "R32",
+   "query": "cool-roof",
+   "mode": "retrieve",
+   "anyOf": [
+    "Cool roof"
+   ],
+   "noneOf": [],
+   "leftOut": [],
+   "why": "Punctuation only."
+  },
+  {
+   "id": "R33",
+   "query": "airconditioning in schools",
+   "mode": "retrieve",
+   "anyOf": [
+    "Air conditioning and mechanical cooling"
+   ],
+   "noneOf": [],
+   "leftOut": [],
+   "why": "Spacing only."
+  },
+  {
+   "id": "R34",
+   "query": "shade structre",
+   "mode": "retrieve",
+   "anyOf": [
+    "Shade structure"
+   ],
+   "noneOf": [],
+   "leftOut": [],
+   "why": "One misspelt word beside a good one."
+  },
+  {
+   "id": "R35",
+   "query": "WBGT",
+   "mode": "retrieve",
+   "anyOf": [
+    "Wet bulb globe temperature (WBGT)"
+   ],
+   "noneOf": [],
+   "leftOut": [],
+   "why": "A short acronym the vocabulary records."
+  },
+  {
+   "id": "R36",
+   "query": "AC",
+   "mode": "retrieve",
+   "anyOf": [
+    "Air conditioning and mechanical cooling"
+   ],
+   "noneOf": [],
+   "leftOut": [],
+   "why": "A short acronym the vocabulary records."
+  },
+  {
+   "id": "R37",
+   "query": "HRI",
+   "mode": "abstain",
+   "anyOf": [],
+   "noneOf": [],
+   "leftOut": [],
+   "why": "An acronym the vocabulary does not record is never guessed."
+  },
+  {
+   "id": "R38",
+   "query": "garmi लू",
+   "mode": "abstain",
+   "anyOf": [],
+   "noneOf": [],
+   "leftOut": [],
+   "why": "A word in a script with no reviewed term."
+  },
+  {
+   "id": "R39",
+   "query": "xqzv blorf",
+   "mode": "abstain",
+   "anyOf": [],
+   "noneOf": [],
+   "leftOut": [],
+   "why": "Nonsense."
+  },
+  {
+   "id": "R40",
+   "query": "neither shade nor water",
+   "mode": "retrieve",
+   "anyOf": [
+    "Shade structure"
+   ],
+   "noneOf": [],
+   "leftOut": [],
+   "why": "Often a place that lacks both, so nothing is left out."
+  }
+ ]
+}

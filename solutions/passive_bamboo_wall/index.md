@@ -1,6 +1,6 @@
 Title: Engineered or plastered bamboo wall assembly
 Address: https://beattheheat.asia/solutions/passive_bamboo_wall/
-Updated: 2026-12-15
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > The complete wall assembly controls heat conduction and thermal delay; bamboo configuration, cavities, plaster and any insulation matter.

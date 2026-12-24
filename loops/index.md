@@ -1,6 +1,6 @@
 Title: Vicious cycles of extreme heat, and where they can be broken | Common Shade
 Address: https://beattheheat.asia/loops/
-Updated: 2026-12-13
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > 22 vicious cycles in which extreme heat feeds itself, traps people or overwhelms institutions, with where each one plays out in Asia, the evidence, and the actions that could break it.
@@ -257,7 +257,7 @@ A composite, drawn from the evidence for this cycle. Not a real person.
 
 The cycle: Heatstroke and heat exhaustion → Health systems overwhelmed → back to the start. Evidence: emerging (each link is evidenced; the full cycle less so).
 
-**What breaking it saves (Ahmedabad, India):** 1,190. deaths a year were estimated to be avoided after Ahmedabad’s heat action plan prepared hospitals and warned the public. [Hess et al., Journal of Environmental and Public Health, 2018](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6236972/)
+**What breaking it saves (Ahmedabad, India):** 1,190. fewer deaths a year were estimated in the first two full summers of Ahmedabad’s heat action plan, which prepared hospitals and warned the public (95% range 162 to 2,218). A before-and-after study, so other causes are not ruled out. [Hess et al., Journal of Environmental and Public Health, 2018](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6236972/)
 
 **Where it plays out:** District and city hospitals during South Asia’s pre-monsoon heatwaves.
 
@@ -269,7 +269,7 @@ The cycle: Heatstroke and heat exhaustion → Health systems overwhelmed → bac
 
 - Heat-related deaths among people over 65 reached a record 167% above the 1990s level in 2023. [Lancet Countdown, The Lancet, 2024](https://doi.org/10.1016/S0140-6736(24)01822-1)
 Peer-reviewed global assessment · Global · Global indicators. Limit: A global figure; it does not give Asia’s share.
-- After Ahmedabad’s heat action plan prepared hospitals and warned the public, an estimated 1,190 deaths a year were avoided. [Hess et al., Journal of Environmental and Public Health, 2018](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6236972/)
+- After Ahmedabad’s heat action plan prepared hospitals and warned the public, a before-and-after study estimated 1,190 fewer deaths a year (95% range 162 to 2,218). [Hess et al., Journal of Environmental and Public Health, 2018](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6236972/)
 Peer-reviewed evaluation · Ahmedabad, India · One city, before and after the plan. Limit: A pilot evaluation; other changes over the same years could explain part of the drop.
 
 [Follow it on the map](https://beattheheat.asia/story/#loop-clinic) · [Watch the film (0:45)](https://beattheheat.asia/media/loops/clinic.mp4)

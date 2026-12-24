@@ -1,6 +1,6 @@
 Title: Free public drinking-water points at busy places during heatwaves
 Address: https://beattheheat.asia/solutions/sx_public_drinking_water_points/
-Updated: 2026-12-15
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > For the heat season, a water utility, city corporation or police service sets up free drinking-water points (tanks, mobile vans, kiosks or dispensers) at…
@@ -100,6 +100,8 @@ Each line above rests on words the source check found in the source. Area of wor
 [Back to the solutions library](https://beattheheat.asia/solutions/) · [Every solution, page by page](https://beattheheat.asia/solutions/all/) · [Your shortlist](https://beattheheat.asia/solutions/#compare)
 
 ## Where to go next
+
+- Who will refill it in the hottest week?[Plan a visit to a water point](https://beattheheat.asia/cities/land-water-and-heat/#market-water)
 
 Terms used for this record in the Heat Taxonomy: [Humid climate](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000221/) (what the record describes); [Dry climate](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000222/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
 

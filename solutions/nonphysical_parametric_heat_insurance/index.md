@@ -1,6 +1,6 @@
 Title: Parametric heat insurance for income shocks
 Address: https://beattheheat.asia/solutions/nonphysical_parametric_heat_insurance/
-Updated: 2026-12-15
+Updated: 2026-12-23
 Licence: CC BY 4.0
 
 > Pay according to an agreed index rather than individually assessed loss; retain prevention and non-trigger support.
@@ -134,6 +134,14 @@ On the map, it can help break: [The poverty–heat trap](https://beattheheat.asi
 Related practical actions: [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work) · [Homes](https://beattheheat.asia/practical/#practical-homes)
 
 [What to check here](https://beattheheat.asia/plan/field-check/?solution=nonphysical_parametric_heat_insurance)
+
+## What happened elsewhere
+
+**How long did the last claim take?**
+
+- Farmers interviewed in drought-prone Marathwada were unhappy with how crop losses were assessed and with claims that came late. About: Marathwada, Maharashtra. A field study read as an abstract. Rules have changed since. [International Food Policy Research Institute (abstract, OpenAlex), 2021](https://doi.org/10.2499/p15738coll2.134336)
+
+These studies didn’t look at heat. They show what kept this kind of help going, or stopped it. [Will it work here?](https://beattheheat.asia/plan/will-it-work-here/)
 
 **How to read this.** A rapid evidence map, not a ranking. The label is the strongest kind of evidence found for this solution, not a score. Not medical, legal or engineering advice.
 

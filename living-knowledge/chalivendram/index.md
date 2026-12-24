@@ -1,6 +1,6 @@
 Title: Chalivendrams: summer drinking-water booths kept by social organisations: Living Knowledge
 Address: https://beattheheat.asia/living-knowledge/chalivendram/
-Updated: 2026-11-30
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Telangana's heat wave plan relies on chalivendrams, drinking-water booths organised by social organisations in summer, alongside piped and purified water at bus stations, and asks for earthen pots at workplaces. It also names buttermilk for passengers in hot towns, through sponso

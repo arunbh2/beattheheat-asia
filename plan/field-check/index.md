@@ -1,6 +1,6 @@
 Title: What to check on the ground
 Address: https://beattheheat.asia/plan/field-check/
-Updated: 2026-12-21
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Prepare a short field visit for a place, a group of people and a decision: what the map tells you, what it cannot, three questions to take, a printable field sheet and a record of what changed after the visit.
@@ -99,6 +99,10 @@ Why this appears: Common Shade's editorial rule: a service that people need thro
 
 Three questions to take
 
+- Can someone move into the shade and still hear or see when it is their turn?
+
+Why this appears: Common Shade's editorial rule: the people affected can turn down or change an option, and the sheet records how.
+
 - Which waiting areas and essential services are exposed during outages?
 
 Why this appears: Common Shade's editorial rule: a service that people need through heat is checked for what happens when the power or water stops.
@@ -107,12 +111,9 @@ Why this appears: Common Shade's editorial rule: a service that people need thro
 
 Why this appears: Common Shade's editorial rule: a service that people need through heat is checked for what happens when the power or water stops.
 
-- Where do records miss people, for example care given privately or outside registries?
-
-Why this appears: Salata Institute for Climate and Sustainability, Harvard University, Critical Perspectives on Extreme Heat in India (2026), p. 35
-
 Methods, comparisons and monitoring
 
+- Where do records miss people, for example care given privately or outside registries? (Salata Institute for Climate and Sustainability, Harvard University, Critical Perspectives on Extreme Heat in India (2026), p. 35)
 - Track interruption hours and service availability in aggregate. No patient data is recorded.
 - Ask which heat warnings the clinic acts on, and what those warnings are based on. (Salata Institute for Climate and Sustainability, Harvard University, Critical Perspectives on Extreme Heat in India (2026), p. 35)
 
@@ -262,11 +263,21 @@ Coverage describes the minutes you counted, not the whole day or the whole seaso
 
 ## How long do people wait in the sun?
 
-A bus stop can have a roof and still leave its queue in full sun at three in the afternoon. Stand at the site for an hour, count where people wait, and compare two or three sites on one sheet before choosing where the shade goes.
+A woman waits outside a clinic with her father. There is shade ten steps away, but names are called at the door, and moving could cost them their turn. Watch one queue for an hour: who stands in the sun, who could step into the shade, and what keeps them where they are.
 
 An invented example
 
-An invented clinic queue, watched for 20 minutes. Five people stood behind a wall, so they are counted as not seen.
+An invented clinic queue, watched for 20 minutes. Five people stood behind a wall, so they are counted as not seen. On Thursday the desk tried calling numbers out loud under the shade.
+
+**Moving into the shade:** it costs people their turn. Changing how people are called comes before building anything, and that is up to: The clinic's front desk.
+
+**Getting to the shade:** not known yet for someone who cannot walk far or stand long.
+
+**Monday, 11:30:** 14 waiting outdoors, 9 of them in direct sun. Weather then: clear, no wind.
+
+**Thursday, 11:30, with a number to call:** 13 waiting outdoors, 2 of them in direct sun. Weather then: clear, no wind.
+
+**What those looks are:** a snapshot of people. They are not minutes in sunlight, unique daily patients or a health outcome, so they are not added together.
 
 **Share of waiting time in direct sun:** 66.7% (240 of 360 person-minutes).
 
@@ -280,8 +291,13 @@ Answers stay in this browser tab. Nothing is saved or sent. Leave out names and 
 
 - Share in the sun = person-minutes in direct sun, divided by person-minutes where someone could see. People who were out of view stay out of the share.
 - Count groups, not people. Keep the site to a street or a building type if naming it could point to homes where people are at risk.
+- Watch only the queue: no names, no photos, and nothing about why anyone is there.
 
 ### What the documents say
+
+- WHO's 2026 guidance for its European Region suggests checking wards and waiting areas for overheating while the heat is on, not only before the season.
+
+Source: [WHO Regional Office for Europe, Heat-health action plans: guidance, second edition (2026)](https://www.who.int/europe/publications/i/item/9789289062930)
 
 - Learning from elsewhere: a World Bank review reports that bus shelters in Austin did not clearly offset the fall in passengers on hot days, while tree canopy was linked with a smaller fall, and that people in Houston felt hotter inside a shelter. A roof over a stop is not yet a cool stop.
 
@@ -365,6 +381,25 @@ Lines from documents whose licence is not stated, or does not allow commercial r
 Limits
 
 This tool prepares a visit; it does not assess a place, rate a plan, certify anything as safe or replace local knowledge, a clinician or the national weather service. Nothing here is a worked or sample field visit, and the questions are prompts, not a survey instrument. Findings recorded here are the team's own and are never published as evidence.
+
+## What the evidence connects
+
+About [Public shade structures, sails and market/queue canopies](https://beattheheat.asia/solutions/passive_public_shade_structures/)
+
+### The record's evidence rests on one field trial in Pathum Thani, Thailand, comparing trial shade structures built to imitate street market shelters with tree canopies.
+
+Compared with the unshaded condition, the reduction in mean radiant temperature under the galvanized steel and HDPE tarpaulin sheets was 4.6 to 8.5 °C, larger than under the polycarbonate sheet. Of the two trees, the sparse canopy (Tree02) gave the smallest reduction.
+
+**What it does not show.** One place, two seasons, 2 m by 2 m trial canopies on a parking lot (the record's own limitation), not a working market; not a general result.
+
+Two seasons of the field trial, as the study reports. Source: [A comparative study of cooling performance and thermal comfort under street market shades and tree canopies in tropical savanna climate](https://www.mdpi.com/2071-1050/14/8/4653), Sustainability (MDPI), 2022; abstract. [How this statement is recorded](https://beattheheat.asia/evidence/heat-taxonomy/assertion/ev4a-m01/).
+
+Which kinds of shade have been tried, and with what limits? [Public shade structures in the solutions library](https://beattheheat.asia/solutions/passive_public_shade_structures/)
+
+## Where to go next
+
+- Is the plan a tank, a fodder bank, a food business or a pump?[Ask whether it would work here](https://beattheheat.asia/plan/will-it-work-here/)
+- Did someone on the visit describe a change?[Talk through what has changed](https://beattheheat.asia/what-is-changing/)
 
 ---
 Human edition: https://beattheheat.asia/plan/field-check/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

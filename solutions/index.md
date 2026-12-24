@@ -1,6 +1,6 @@
 Title: Solutions library
 Address: https://beattheheat.asia/solutions/
-Updated: 2026-12-19
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > 151 ways to protect people from extreme heat: passive cooling, active cooling, and the plans, rules and money that make it last, with evidence, costs and what each depends on.

@@ -1,6 +1,6 @@
 Title: Desiccant Rotors International - evaporative cooling: evaporative coolers
 Address: https://beattheheat.asia/heat-economy/businesses/dri/
-Updated: 2026-12-12
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Evaporative cooling pads and modules, alongside energy recovery and dehumidification wheels.

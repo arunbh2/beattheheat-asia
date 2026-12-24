@@ -92,7 +92,7 @@ More edge cases:
    - published records whose dates now change their status;
    - records due for review.
 
-   Merge it once reviewed. Nothing reaches the site from it.
+   Merge it once reviewed. Nothing reaches the site from it. While a review pull request is still open, the next run adds to it instead of opening another: `tools/review-queue.js` joins the runs by the listing's own address, keeps every decision a reviewer has written, and gives the same result whatever order the runs arrive in.
 2. **For each candidate,** find the primary page; an aggregator, newsletter or social post is discovery only.
    - If it is relevant and primary: add the source to `sources.js` with the terms its facts rest on, write the record, then run `node research/2026-11/funding-opportunities/stage.js` and `verify-sources.yml` (month `2026-11-funding-opps`).
    - Otherwise: set `decision` to `reject` with a reason, and add it to `rejected.json` if it was a serious candidate.
@@ -153,7 +153,7 @@ Commands: `node tools/opportunities-sweep.js` (everything not yet attempted in t
 
 ### Refresh
 
-`.github/workflows/opportunities-sweep.yml` runs daily: one seventh of the network, re-reads of listings closing soon (`verify-inbox.js` with `RECHECK`), and a review pull request. Nothing is published from it. `verify-sources.yml` also takes `recheck` (a pattern of source ids) for a manual re-read. Deadlines are recalculated at every build and in the reader's browser. The hub says the list is reviewed, never "updated automatically daily", because listings change only through review.
+`.github/workflows/opportunities-sweep.yml` runs daily: one seventh of the network, re-reads of listings closing soon (`verify-inbox.js` with `RECHECK`), and one review pull request per cycle, which later days join (`tools/review-queue.js`). Nothing is published from it. `verify-sources.yml` also takes `recheck` (a pattern of source ids) for a manual re-read. Deadlines are recalculated at every build and in the reader's browser. The hub says the list is reviewed, never "updated automatically daily", because listings change only through review.
 
 ### Adding a listing
 

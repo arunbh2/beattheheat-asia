@@ -5,9 +5,10 @@
 // names (batch 2026-12-phase-63). Lines keep their kind: measured, modelled, self-reported, the organisation's own
 // account, a rule or an announcement.
 //   page: as in tools/org-lines.js; "check-<id>" lines stand inside a printable check (tools/heat-checks-text.js)
-//   phase: which brief the line answers (c40, b, d, e, f, g, h, i)
+//   phase: which brief the line answers (c40, b, c, d, e, f, g, h, i)
 "use strict";
-const S = (id, title, publisher, year, kind, url, o) => Object.assign({ id, title, publisher, year, kind, url }, o || {});
+// an article read as open full text through Europe PMC is linked at its own page; `check` keeps the address that was read
+const S = (id, title, publisher, year, kind, url, o) => { const m = url.match(/(PMC\d+)\/fullTextXML$/); return Object.assign({ id, title, publisher, year, kind, url: m ? `https://pmc.ncbi.nlm.nih.gov/articles/${m[1]}/` : url }, m ? { check: url } : {}, o || {}); };
 const WB = "https://documents1.worldbank.org/curated/en/", WBG = "World Bank";
 const SOURCES = [
   S("p63-c40-maharashtra", "Scaling urban heat resilience: policy-driven and community-led heat action in Amravati and Chandrapur", "C40 Cities", 2026, "City roadmaps (surveys, demonstrations and simulation)", "https://www.c40knowledgehub.org/s/article/Scaling-urban-heat-resilience-Policy-driven-and-community-led-heat-action-in-Amravati-and-Chandrapur?language=en_US", { render: true }),
@@ -39,6 +40,22 @@ const SOURCES = [
   S("p63-ifc-44700", "Project 44700, Tabreed district cooling company: summary of investment information", "International Finance Corporation", 2021, "Project disclosure", "https://disclosures.ifc.org/project-detail/SII/44700/tabreed-district-cooling-company"),
   S("p63-min-mht", "Index insurance innovation: protecting families against extreme heat in India", "Microinsurance Network", 2024, "Industry account (figures from Mahila Housing Trust)", "https://microinsurancenetwork.org/posts/index-insurance-innovation-protecting-families-against-extreme-heat-in-india"),
   S("p63-axa-hk", "AXA launches heatwave parametric insurance in Hong Kong", "Artemis", 2024, "Trade news (announcement)", "https://www.artemis.bm/news/axa-launches-heatwave-parametric-insurance-in-hong-kong/"),
+  // ---- phase c: WHO, WMO, GHHIN and the evaluation literature ----
+  S("p63-who-hhap2", "Heat-health action plans: guidance, second edition", "WHO Regional Office for Europe", 2026, "International guidance, written for the WHO European Region", "https://www.who.int/europe/publications/i/item/9789289062930", { check: "https://repisalud.isciii.es/bitstreams/ff5bb55b-e654-44e9-b00c-3c2317d4ee79/download" }),
+  S("src-enc-ncdc26", "Advisory for State Health Departments for Summer 2026", "National Centre for Disease Control, India", 2026, "Government advisory", "https://ncdc.mohfw.gov.in/uploads/pdf/4.%20Heat%20wave%20advisory%20for%20State%20Health%20department_2026.pdf", { again: true }),
+  S("p63-ev-europe", "The effectiveness of heat prevention plans in reducing heat-related mortality across Europe", "Environmental Research Letters", 2025, "Peer-reviewed study (modelled comparison, 102 locations)", "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12724396/fullTextXML"),
+  S("p63-ev-us", "Effectiveness of heat alerts in 2,817 counties of the United States", "Environment International", 2021, "Peer-reviewed study (observational)", "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11549953/fullTextXML"),
+  S("p63-ev-sandiego", "Heat alerts and emergency department utilization: evidence from San Diego County, California", "Environmental Health", 2026, "Peer-reviewed study (observational)", "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13711694/fullTextXML"),
+  S("p63-ev-germany", "Effectiveness of heat alerts in preventing mortality in 15 German cities", "Environment International", 2025, "Peer-reviewed study (observational), read as an abstract", "https://pubmed.ncbi.nlm.nih.gov/40882423/"),
+  S("p63-ev-montreal", "Evaluating Montreal's heat action plan with a difference-in-differences design", "Environmental Health Perspectives", 2016, "Peer-reviewed study (quasi-experiment)", "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5089885/fullTextXML"),
+  S("p63-ev-korea", "The use of a quasi-experimental study on the mortality effect of a heat wave warning system in Korea", "International Journal of Environmental Research and Public Health", 2019, "Peer-reviewed study (quasi-experiment)", "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6617315/fullTextXML"),
+  S("p63-ev-adelaide", "Evaluation of a heat warning system in Adelaide, South Australia, using case-series analysis", "BMJ Open", 2016, "Peer-reviewed study (two heatwaves compared)", "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4964181/fullTextXML"),
+  S("p63-ev-review", "Evaluations of heat action plans: a review of methods", "International Journal of Biometeorology", 2022, "Peer-reviewed review", "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9283094/fullTextXML"),
+  S("src-enc-hess", "Building resilience to climate change: pilot evaluation of the impact of India's first heat action plan on all-cause mortality", "Journal of Environmental and Public Health", 2018, "Peer-reviewed study (before and after)", "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6236972/fullTextXML"),
+  S("src-lk-karachi-heat-education", "Impact of community education on heat-related health outcomes and heat literacy among low-income communities in Karachi, Pakistan: a randomised controlled trial", "BMJ Global Health", 2022, "Peer-reviewed cluster-randomised trial", "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8804631/fullTextXML", { again: true }),
+  S("p63-fan-mja", "Fan-first heat-health protection", "Medical Journal of Australia", 2025, "Peer-reviewed perspective (modelling and laboratory studies)", "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12167609/fullTextXML"),
+  S("p63-fan-cochrane", "Electric fans for reducing adverse health impacts in heatwaves", "Cochrane Database of Systematic Reviews", 2012, "Systematic review", "https://pubmed.ncbi.nlm.nih.gov/22786530/"),
+  S("p63-night-hk", "The risk of hospitalization associated with hot nights and excess nighttime heat in a subtropical metropolis", "The Lancet Regional Health Western Pacific", 2024, "Peer-reviewed study (observational)", "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11367509/fullTextXML"),
 ];
 const L = (key, phase, page, at, src, terms, text, o) => Object.assign({ key, phase, page, at, src, terms, text }, o || {});
 const LINES = [
@@ -126,6 +143,43 @@ const LINES = [
     "Its triggers differ by city, set at a level expected about once in five years and a higher one about once in twenty, on two days in a row. The account does not say who paid the premium."),
   L("p6Axa", "i", "check-payment", "", "p63-axa-hk", ["HKD 19.9", "36.0", "three consecutive days", "HKD100 per insured individual"],
     "In Hong Kong, a cover for outdoor workers announced in 2024 pays HKD 100, or a kit, after three days in a row above 36.0°C between August and October. That is an announcement; we have not found a payout record."),
+  // ---- phase c: from a heat warning to a cooler wait (WHO, WMO, GHHIN and the evaluation literature) ----
+  L("p6cAct", "c", "check-warning", "", "p63-who-hhap2", ["Warning levels should be clearly linked to predefined actions, responsibilities and decision pathways", "Were response measures activated in a timely manner"],
+    "WHO's 2026 guidance for its European Region ties each warning level to actions and people named beforehand, and asks afterwards whether they were set in motion in time. A level with no action attached has nothing to check.", { basis: "foreign-guidance", says: "recommendation" }),
+  L("p6cAhd", "c", "check-warning", "", "src-enc-hess", ["2014–2015 relative to a 2007–2010 baseline", "162", "2,218", "not able to completely rule out other possible reasons"],
+    "Ahmedabad, 2014 and 2015 with its heat plan against 2007 to 2010 before it: an estimated 1,190 fewer deaths a year from all causes, with a range of 162 to 2,218. The authors could not rule out other reasons.", { kind: "study", result: "modelled", basis: "evaluation", says: "association" }),
+  L("p6cAdelaide", "c", "check-warning", "", "p63-ev-adelaide", ["Mortality was not reduced in 2014", "cardiac-related call-outs"],
+    "Adelaide, a heatwave before its warning system against one after: fewer ambulance call-outs and emergency visits for heat, heart and kidney problems. Deaths were not reduced.", { kind: "study", result: "association", basis: "evaluation", says: "association" }),
+  L("p6cEurope", "c", "check-warning", "", "p63-ev-europe", ["25.2%", "102 locations", "counterfactual"],
+    "Europe, 102 places in 14 countries: plans are linked with 25.2% fewer excess deaths from extreme heat, against a modelled world without them.", { kind: "study", result: "modelled", basis: "evaluation", says: "association" }),
+  L("p6cGermany", "c", "check-warning", "", "p63-ev-germany", ["no overall significant protective effect of heat alerts on mortality", "0.85", "varied considerably across the cities"],
+    "Germany, 15 cities: no overall effect of alerts on deaths in the main result, a small one once differences between cities were allowed for, and wide variation from city to city.", { kind: "study", result: "association", basis: "evaluation", says: "association" }),
+  L("p6cKarachi", "c", "check-warning", "", "src-lk-karachi-heat-education", ["0.62", "no significant difference in all-cause mortality"],
+    "Karachi, a randomised trial of visits by community health workers: the odds of a hospital visit were 38% lower with them, and deaths did not differ significantly.", { kind: "study", result: "measured", basis: "trial", says: "measured-outcome" }),
+  L("p6cKorea", "c", "check-warning", "", "p63-ev-korea", ["No evidence was found for decreased all-cause mortality in the population", "7 major cities"],
+    "South Korea, seven cities: no evidence of fewer deaths overall, with smaller risks in some groups, among them adults without schooling and children.", { kind: "study", result: "association", basis: "evaluation", says: "association" }),
+  L("p6cMontreal", "c", "check-warning", "", "p63-ev-montreal", ["2.52", "0.34, 5.38"],
+    "Montreal, comparing days above and below its trigger, before and after the plan: an estimated 2.52 fewer deaths on a hot day, with a range that includes no change. The gap between older and younger people narrowed.", { kind: "study", result: "modelled", basis: "evaluation", says: "association" }),
+  L("p6cSanDiego", "c", "check-warning", "", "p63-ev-sandiego", ["2.1% increase in all-cause ED visits", "12.7% increase among those aged 65 years and older", "precludes causal interpretation", "obtained exclusively from UC San Diego Health facilities"],
+    "San Diego County, one hospital group, 2012 to 2023: emergency visits by adults were slightly higher on days with an advisory, and on warning days higher among people of 65 and over. The authors say the design cannot show cause, and that people may have acted on the alert.", { kind: "study", result: "association", basis: "evaluation", says: "association" }),
+  L("p6cUs", "c", "check-warning", "", "p63-ev-us", ["heat alerts were not associated with lower risk of mortality", "seek or access care"],
+    "United States, 2,817 counties: alerts were not linked with fewer deaths. Hospital stays for heat stroke were higher on alert days, perhaps because more people sought care.", { kind: "study", result: "association", basis: "evaluation", says: "association" }),
+  L("p6cReview", "c", "check-warning", "", "p63-ev-review", ["We found 11 evaluations", "low- and middle-income countries"],
+    "A 2022 review found 11 evaluations worldwide and asked for more in low- and middle-income countries, and for studies that count illness as well as deaths.", { kind: "study", basis: "review", says: "what-was-studied" }),
+  L("p6cWait", "c", "check-sun", "", "p63-who-hhap2", ["Conducting real-time facility checks to identify overheating risks in wards, waiting areas and high-occupancy zones"],
+    "WHO's 2026 guidance for its European Region suggests checking wards and waiting areas for overheating while the heat is on, not only before the season.", { basis: "foreign-guidance", says: "recommendation" }),
+  L("p6cWaitIn", "c", "check-sun", "", "src-enc-ncdc26", ["waiting", "cooling appliances", "waiting and patient treatment area"],
+    "India's summer 2026 advisory to state health departments asks for cooling in the waiting area as well as where patients are treated. It is a request to facilities, not a record of what they have.", { basis: "guidance", says: "recommendation" }),
+  L("p6cPower", "c", "check-outage", "", "p63-who-hhap2", ["Backup power systems are needed to ensure provision of cooling and critical services during outages"],
+    "WHO's 2026 guidance for its European Region lists backup power for cooling and critical services among what health facilities need in an outage.", { basis: "foreign-guidance", says: "recommendation" }),
+  L("p6cFan35", "c", "cooling-spaces", "NIGHT", "p63-who-hhap2", ["the protective effect of fans alone may be limited", "should not be interpreted as generally suitable for all population groups"],
+    "Fans, first answer: WHO's 2026 guidance for its European Region says that at 35°C and above a fan alone may protect little, least of all for people at higher risk.", { basis: "foreign-guidance", says: "recommendation" }),
+  L("p6cFanMja", "c", "cooling-spaces", "NIGHT", "p63-fan-mja", ["39°C for young healthy adults", "absence of any empirical evidence of harm from fans at 35°C"],
+    "Fans, second answer: a 2025 paper in the Medical Journal of Australia, from modelling and laboratory studies, argues for higher cut-offs that fall with age and some medicines. The two do not agree, so the choice for a cooling space belongs with a local health adviser.", { basis: "modelled", says: "modelled-estimate" }),
+  L("p6cFanCochrane", "c", "cooling-spaces", "NIGHT", "p63-fan-cochrane", ["did not identify any eligible studies"],
+    "Why they can differ: a 2012 Cochrane review looked for trials of fans in real heatwaves and found none that qualified.", { basis: "review", says: "what-was-studied" }),
+  L("p6cNightHk", "c", "home", "", "p63-night-hk", ["3.1%", "5.3%"],
+    "In Hong Kong, the hottest nights are linked with 3.1% more hospital stays over the days that follow, and 5.3% more among older people. How much heat a night holds told more than whether it passed 28°C.", { kind: "study", result: "association", basis: "evaluation", says: "association" }),
 ];
 const termsBySource = () => { const o = {}; for (const l of LINES) { (o[l.src] = o[l.src] || []).push(...l.terms); } for (const k in o) o[k] = [...new Set(o[k])]; return o; };
 const line = key => LINES.find(l => l.key === key);

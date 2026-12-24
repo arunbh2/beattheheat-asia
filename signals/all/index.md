@@ -1,9 +1,9 @@
 Title: Signals: every record
 Address: https://beattheheat.asia/signals/all/
-Updated: 2026-12-11
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
-> All 79 records on Signals, newest first, on one page.
+> All 80 records on Signals, newest first, on one page.
 
 Signals
 
@@ -2893,6 +2893,87 @@ Sources and review
 ReviewRecord last reviewed 6 December 2026. Sources last checked 6 December 2026. Next review due 6 March 2027. [What a review covers](https://beattheheat.asia/signals/#sg-method)
 
 Explore on Common Shade[Read beside it](https://beattheheat.asia/fund/public-finance/)[India](https://beattheheat.asia/countries/india/)[Income protection in heatwaves](https://beattheheat.asia/actions/#heatcash)
+
+CommitmentLatest development 2026
+
+### [Nepal adopts a national action plan on extreme heat and drought](https://beattheheat.asia/signals/#sig-nepal-heat-drought-plan-2026)
+
+National Disaster Risk Reduction and Management Authority, Nepal Nepal
+
+Nepal's disaster management authority issued a 2026 national action plan for preparing for, acting ahead of and responding to extreme heat and drought. A GHHIN South Asia Hub report describes it as wider than the first federal heat plan of 2024, with actions for health, education, infrastructure and agriculture, and says it gives limited guidance on dedicated financing.
+
+What is tracked (2 deliverables)
+
+#### A national action plan for extreme heat and drought, 2026 Plan
+
+- AdoptedAdopted, 2026: reported
+
+Announced: no separate evidence recorded. Funded and Delivered: not verified in the sources checked. No evaluation found.
+
+Next step, as the sources describe itA budget line, or a municipality reporting what it did. Commitment made by National Disaster Risk Reduction and Management Authority, Nepal.
+
+#### A national framework for anticipatory action covering nine hazards, extreme heat and heatwaves among them Plan
+
+- AdoptedAdopted, 2026: reported
+
+Announced: no separate evidence recorded. Funded and Delivered: not verified in the sources checked. No evaluation found.
+
+Next step, as the sources describe itA heat trigger agreed, with who acts and who pays. Commitment made by National Disaster Risk Reduction and Management Authority, Nepal.
+
+Evidence, history and what is not known
+
+#### A national action plan for extreme heat and drought, 2026
+
+- 2026 **Adopted**. Issued by the authority in 2026; the exact date was not found in the sources checked
+
+- [Global Heat Health Information Network (GHHIN) South Asia Hub, Living with Heat in Nepal: Heat-health Risks, Vulnerability, and Emerging Responses](https://www.ceew.in/sites/default/files/ceew-nepal-warming-world-heat-health-action.pdf) Secondary
+The report names the plan, its sectors and what it leaves open. reported: checked 22 December 2026 for “National Action Plan for Preparedness, Pre-Emptive Action and Rapid Response to Extreme Heat or Heat Wave (Loo) and Drought, 2026”, “sector-specific actions across health, education, infrastructure, agriculture, and drought management”, “offers limited guidance on dedicated financing”, “first federal heat plan in 2024”From the checked page…titutional responses to extreme heat: the National Disaster Risk Reduction and Management Authority (NDRRMA) issued the country’s first federal heat plan in 2024 and a broader, more anticipatory national plan covering extreme heat and drought in 2026 (NDRRMA 2024, 2026a).
+
+Not known yet
+
+- A budget for the plan's heat actions: not found in the sources checked
+- Action taken under it in a province or municipality: not found in the sources checked
+
+What would change this recordA budget line, or a municipality reporting what it did.
+
+#### A national framework for anticipatory action covering nine hazards, extreme heat and heatwaves among them
+
+- 2026 **Adopted**. Published in 2026
+
+- [Global Heat Health Information Network (GHHIN) South Asia Hub, Living with Heat in Nepal: Heat-health Risks, Vulnerability, and Emerging Responses](https://www.ceew.in/sites/default/files/ceew-nepal-warming-world-heat-health-action.pdf) Secondary
+The report names the framework and its hazards. reported: checked 22 December 2026 for “nine forecastable hazards, including extreme heat and heatwaves”
+
+Not known yet
+
+- Whether a heat trigger has been set or used: not found in the sources checked
+
+What would change this recordA heat trigger agreed, with who acts and who pays.
+
+ReviewRecord last reviewed 22 December 2026. Sources last checked 22 December 2026. Next review due 22 March 2027. [What a review covers](https://beattheheat.asia/signals/#sg-method)
+
+Health and equity reach
+
+**Intended beneficiaries**: Not assessed
+
+**Setting and geography**: Nepal
+
+**Type of protection**: Warning and response systems
+
+**Equity provisions**: Not assessed
+
+**Who delivers**: National Disaster Risk Reduction and Management Authority, Nepal
+
+**Participation or governance**: Not assessed
+
+**Funding stage**: No funding milestone recorded: a policy step is not funded action
+
+**Implementation stage**: Approved or adopted
+
+**Evidence of actual reach**: Not assessed
+
+Read by script from this record's own summary and its derived stage. Progress is never inferred from time passing.
+
+Explore on Common Shade[Read beside it](https://beattheheat.asia/plan/national/)[Nepal](https://beattheheat.asia/countries/nepal/)[Heat action plans](https://beattheheat.asia/actions/#hap)
 
 GuidanceLatest development 2026
 

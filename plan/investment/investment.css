@@ -85,3 +85,8 @@
   .hia-mx { min-width: 0; }
   @page { size: A4; margin: 15mm; }
 }
+
+/* the parts of an assessment: one underlined row */
+.hia-nav ul { gap: 0 24px; border-bottom: 1px solid var(--line-strong); }
+.hia-nav a, .hia-nav a[aria-current] { padding: 0; border: 0; border-bottom: 2px solid transparent; border-radius: 0; margin-bottom: -1px; background: none; color: var(--grey-700); }
+.hia-nav a[aria-current] { color: var(--ink); border-color: var(--ink); }

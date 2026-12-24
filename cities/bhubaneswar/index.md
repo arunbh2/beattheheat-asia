@@ -1,6 +1,6 @@
 Title: Extreme heat in Bhubaneswar: plans, cycles and who is at work | Common Shade
 Address: https://beattheheat.asia/cities/bhubaneswar/
-Updated: 2026-12-21
+Updated: 2026-12-23
 Licence: CC BY 4.0
 
 > An eastern state capital that has paired its heat plan with a plan for cooling demand. Heat plan: heat plan in force.
@@ -169,13 +169,13 @@ Heat and dry spells often arrive together: rain stops, the air draws more water 
 
 ### Modelled figures
 
-- Rain in the last 30 days4.5 mmModelled for one point; showers vary from street to street.
-- Reference evapotranspiration, last 7 days20.5 mmHow much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
+- Rain in the last 30 days3 mmModelled for one point; showers vary from street to street.
+- Reference evapotranspiration, last 7 days20.3 mmHow much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
 - Highest vapour pressure deficit, last 7 days1.94 kPaHow dry the air was at its driest hour; higher means faster drying of soil and plants.
-- Soil moisture in the top metre0.316 m³/m³Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.
-- River flow at the nearest model river cell0.94 m³/sThe nearest cell in a global river model, which may not be the river a city draws its water from.
+- Soil moisture in the top metre0.307 m³/m³Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.
+- River flow at the nearest model river cell0.87 m³/sThe nearest cell in a global river model, which may not be the river a city draws its water from.
 
-Weather to 20 December 2026; soil moisture for 20 December 2026 (it is published a few days behind); river flow for 21 December 2026.
+Weather to 22 December 2026; soil moisture for 22 December 2026 (it is published a few days behind); river flow for 23 December 2026.
 
 What these figures are not
 
@@ -226,6 +226,12 @@ Anyone can add a drinking water point, a public toilet, a shelter or a clinic to
 - [How to tag a drinking water point](https://wiki.openstreetmap.org/wiki/Tag:amenity%3Ddrinking_water)
 
 [© OpenStreetMap contributors, under the Open Database Licence.](https://www.openstreetmap.org/copyright) [Every open data source Common Shade reads](https://beattheheat.asia/sources/open-data/#osm-places).
+
+## Can the water point keep working through summer?
+
+Before choosing a water point, find out who will refill it and whether vendors can reach it during the busiest hour.
+
+[Plan a market visit](https://beattheheat.asia/cities/land-water-and-heat/?city=bhubaneswar#market-water)
 
 ## Vicious cycles the evidence ties to Bhubaneswar
 

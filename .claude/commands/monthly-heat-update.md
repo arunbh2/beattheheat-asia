@@ -92,7 +92,7 @@ At the end of every monthly update, record the month's changes in `data/site/gro
 - **Links.** List every outside link on the site and run `verify-urls.yml` with `archive: no`.
   - For each page that no longer exists: link a verified new address, or keep the label and say plainly that the original is no longer online.
   - Treat a blocked or timed-out government site as unconfirmed, not dead.
-- **Numbers typed by hand.** Compare the figures in `data/site/nav.json`, film specs (`tools/explainers/`, `tools/shorts/`) and page text with the build output (funders, solutions, cycles, levers, consequences, documents). Fix labels. For films, update the spec and re-render with the existing pipeline, or list them in the report.
+- **Numbers typed by hand.** Compare the figures in film specs (`tools/explainers/`, `tools/shorts/`) and page text with the build output (funders, solutions, cycles, levers, consequences, documents). Fix labels. For films, update the spec and re-render with the existing pipeline, or list them in the report.
 - **Text.** Scan the built pages for "undefined", "NaN", "null" and template leftovers.
 
 ## 9. Publish
@@ -121,7 +121,7 @@ State of the field is a monthly briefing built around one argument, not a summar
 9. To correct a published edition, add a dated `revisions` entry (`correction`, with a gist) and an entry in `data/site/corrections.json`, then `node tools/sof-review.js seal <month>`. Never edit a published edition silently; `node tools/check-sof.js` fails if one changes without a sealed revision.
 
 ## 11. Ship
-Bump the cache version (`?v=N`) if styles or scripts changed. Then run:
+The build raises the cache version (`?v=N`) by itself; never change it by hand. Run:
 - `node tools/check-voice.js`
 - `node tools/check-data.js`
 - `node tools/build-data.js --check`

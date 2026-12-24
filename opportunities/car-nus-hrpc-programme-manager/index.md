@@ -1,6 +1,6 @@
 Title: Programme Manager, Heat Resilience & Performance Centre (2-year contract) (National University of Singapore)
 Address: https://beattheheat.asia/opportunities/car-nus-hrpc-programme-manager/
-Updated: 2026-12-14
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Job at National University of Singapore. Kent Ridge Campus, Singapore.. Deadline: No deadline published (not the same as rolling). Manages programmes at a research centre on heat resilience and human performance.
@@ -21,7 +21,7 @@ JobFor individualsDirect heat relevanceOpenVerified
 
 **Why this is relevant to heat**: Manages programmes at a research centre on heat resilience and human performance.
 
-**Source checked**: 13 December 2026
+**Source checked**: 22 December 2026
 
 **Experience**: Experienced
 
@@ -36,9 +36,15 @@ JobFor individualsDirect heat relevanceOpenVerified
 
 Read the official listing before applying: the employer or funder's own words decide eligibility, deadlines and how to apply.
 
-**Source checked:** 13 December 2026 · [National University of Singapore: Programme Manager, Heat Resilience & Performance Centre (2-year contract)](https://careers.nus.edu.sg/NUS/job/YONG-LOO-LIN-SCH-OF-MEDICINE-Programme-Manager%2C-Heat-Resilience-&-Performance-Centre-%282-year-contract%29-Kent/58818644/)
+**Source checked:** 22 December 2026 · [National University of Singapore: Programme Manager, Heat Resilience & Performance Centre (2-year contract)](https://careers.nus.edu.sg/NUS/job/YONG-LOO-LIN-SCH-OF-MEDICINE-Programme-Manager%2C-Heat-Resilience-&-Performance-Centre-%282-year-contract%29-Kent/58818644/)
 
 [All heat opportunities](https://beattheheat.asia/opportunities/) · Being listed does not mean an organisation endorses Common Shade, or that Common Shade recommends or ranks it. Something wrong or missing? Tell us through the corrections page. [Corrections](https://beattheheat.asia/corrections/)
+
+## Where to go next
+
+- Who else works on heat in Singapore?[See who is doing what in Singapore](https://beattheheat.asia/cities/singapore/who-is-doing-what/)
+
+The page describes published work in the city. It says nothing about this post or its employer's hiring.
 
 ---
 Human edition: https://beattheheat.asia/opportunities/car-nus-hrpc-programme-manager/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

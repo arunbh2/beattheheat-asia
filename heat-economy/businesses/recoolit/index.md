@@ -1,6 +1,6 @@
 Title: Recoolit: safe servicing of cooling gases
 Address: https://beattheheat.asia/heat-economy/businesses/recoolit/
-Updated: 2026-12-12
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Recovery of used refrigerant gas from air conditioners and its destruction, with records of equipment, servicing, recovered gas and end-of-life treatment, financed by carbon credits.

@@ -1,6 +1,6 @@
 Title: Windcatchers / badgirs / barjeel
 Address: https://beattheheat.asia/solutions/passive_windcatcher/
-Updated: 2026-12-15
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > A roof-level tower captures wind pressure and directs air through a building, sometimes combining wind and buoyancy.

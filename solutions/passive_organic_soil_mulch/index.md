@@ -1,6 +1,6 @@
 Title: Organic residue mulch for cooler crop root zones
 Address: https://beattheheat.asia/solutions/passive_organic_soil_mulch/
-Updated: 2026-12-15
+Updated: 2026-12-23
 Licence: CC BY 4.0
 
 > A cover of organic residues shades and buffers the soil surface, altering soil temperature and moisture exchange.
@@ -108,6 +108,14 @@ On the map, it can help break: [The dry-soil loop](https://beattheheat.asia/stor
 Related practical actions: [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work) · [Before summer: for municipalities](https://beattheheat.asia/practical/#practical-summer)
 
 [What to check here](https://beattheheat.asia/plan/field-check/?solution=passive_organic_soil_mulch)
+
+## What happened elsewhere
+
+**Is this straw also someone’s animal feed?**
+
+- Across many trials, mulch raised maize and wheat yields on average. The authors note that single studies had reached contradictory results. About: Many countries, maize and wheat. Trials, mostly outside India. Straw used as mulch is straw not fed to animals. [Scientific Reports, 2015](https://doi.org/10.1038/srep16210)
+
+These studies didn’t look at heat. They show what kept this kind of help going, or stopped it. [Will it work here?](https://beattheheat.asia/plan/will-it-work-here/)
 
 **How to read this.** A rapid evidence map, not a ranking. The label is the strongest kind of evidence found for this solution, not a score. Not medical, legal or engineering advice.
 

@@ -14,7 +14,7 @@
  "scope": "Organisations and activities identified in public sources, read on 28 November 2026. It is not a complete list of everyone working on heat in Ahmedabad, and no organisation was contacted.",
  "orientation": [
   {
-   "text": "Ahmedabad wrote South Asia's first city heat action plan in 2013, after the 2010 heat wave, and an evaluation cited by the WHO Foundation credits it with lives saved. Since then the work has spread from warnings to homes, streets and income: cool roofs, a misted bus stop and a heat insurance for women in informal work, much of it carried by one women's housing organisation working with the city.",
+   "text": "Ahmedabad wrote South Asia's first city heat action plan in 2013, after the 2010 heat wave, and a 2018 evaluation found fewer deaths on hot days in the two summers after it was fully in place. Since then the work has spread from warnings to homes, streets and income: cool roofs, a misted bus stop and a heat insurance for women in informal work, much of it carried by one women's housing organisation working with the city.",
    "claims": [
     "c-ahm-hap2013",
     "c-ahm-eval",
@@ -151,7 +151,7 @@
     "120 heatstroke signboards (as reported)"
    ],
    "outcomes": [],
-   "evaluation": "An evaluation by researchers credits the plan with 1,190 lives saved a year in its first five years; the evaluation itself was not read for this profile.",
+   "evaluation": "A 2018 evaluation compared the plan's first two full summers (2014 and 2015) with 2007 to 2010 and estimated 1,190 fewer deaths a year from all causes, with a 95% range of 162 to 2,218. It is a before-and-after comparison, and its authors say other reasons for the drop cannot be ruled out.",
    "equity": {},
    "related": [],
    "id": "ahm-hap",

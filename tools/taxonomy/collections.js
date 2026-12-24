@@ -240,6 +240,8 @@ const REGISTER = [
   [/^data\/kb\//, "excluded", "knowledge-base change log"],
   [/^data\/national\/(india|bangladesh)\.json$/, "collection"],
   [/^data\/national\//, "excluded", "national money map and documentation: read on the country pages; a later collection"],
+  [/^data\/land-water-heat\//, "excluded", "a guide's steps, map coverage and resources: read on /cities/land-water-and-heat/; its solutions and tools are classified in their own collections"],
+  [/^data\/rains-fail\//, "excluded", "a register of places and the orders that name them: read on /when-the-rains-fail/maharashtra/; administrative records, not heat measures"],
   [/^data\/funding\/(organisations|programmes|opportunities)\.json$/, "collection"],
   [/^data\/funding\/careers\.json$/, "excluded", "individual job and consultancy listings: employment offers, not heat measures, places or finance; shown by heat relevance on the hub"],
   [/^data\/funding\/rejected\.json$/, "excluded", "candidates the funding review rejected: never published"],

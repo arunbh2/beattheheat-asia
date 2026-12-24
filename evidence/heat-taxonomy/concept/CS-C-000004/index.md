@@ -1,11 +1,11 @@
 Title: Humid heat · Heat Taxonomy
 Address: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000004/
-Updated: 2026-12-20
+Updated: 2026-12-23
 Licence: CC BY 4.0
 
 > Humid heat: Heat combined with high humidity, which limits how well sweat can cool the body.
 
-[Working edition 0.1.0-beta.5, 2026-12-20](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.7, 2026-12-23](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 Kinds of heat
 
@@ -112,7 +112,7 @@ Working on one of these for a project? [Name what you still need to know](https:
 
 **Also called**: moist heat
 
-**Version**: Term version 0.1.0, in working edition 0.1.0-beta.5.
+**Version**: Term version 0.1.0, in working edition 0.1.0-beta.7.
 
 **Permanent address**: [https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000004/](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000004/), identifier CS-C-000004
 

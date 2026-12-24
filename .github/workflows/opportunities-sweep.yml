@@ -1,8 +1,8 @@
 # Heat Opportunities: the daily sweep of the heat network (tools/opportunities-sweep.js). Each day it reads one seventh of the
 # organisations in data/core/ORGANISATIONS.json (so the whole network is covered once a week, in a cycle named after that
 # week's Monday), re-reads the official pages of published listings that close within 14 days or have not been read for a
-# week (tools/verify-inbox.js with RECHECK, batch 2026-11-funding-opps), and opens a review pull request with the coverage
-# ledger, the leads and the checker's results.
+# week (tools/verify-inbox.js with RECHECK, batch 2026-11-funding-opps), and keeps one review pull request a week with the
+# coverage ledger, the leads and the checker's results: each day's part joins the open one (tools/review-queue.js).
 # No listing reaches the website from this workflow; once merged, the coverage note reflects the new ledger. A person reviews the leads (research/2026-11/opportunities/review.js),
 # writes or updates a listing in data/funding/, and the next build publishes it only if the source check confirmed it.
 # A failed run changes nothing: the ledger keeps each organisation's last successful check, and published listings stay
@@ -43,11 +43,22 @@ jobs:
         id: s
         env:
           BATCH: ${{ inputs.batch || 'auto' }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           [[ "$BATCH" =~ ^(auto|all|[1-7]/7)$ ]] || { echo "::error::batch must be auto, all or k/7"; exit 1; }
           CYCLE=$(date -u -d "$(( $(date -u +%u) - 1 )) days ago" +%F)   # this week's Monday
           if [ "$BATCH" = "auto" ]; then BATCH="$(date -u +%u)/7"; fi   # Monday reads the first seventh, Sunday the last
           echo "cycle=$CYCLE" >> "$GITHUB_OUTPUT"; echo "date=$(date -u +%F)" >> "$GITHUB_OUTPUT"
+          # one review pull request per cycle: what its earlier runs read, and what a reviewer wrote, is joined in first
+          BR="opportunities/cycle-$CYCLE"
+          OPEN=$(gh api "repos/$GITHUB_REPOSITORY/pulls?state=open&per_page=100" --jq ".[].head.ref | select(. == \"$BR\")")
+          if [ -n "$OPEN" ]; then
+            git fetch -q origin "+refs/heads/$BR:refs/remotes/origin/$BR"
+            mkdir -p "$RUNNER_TEMP/open"
+            git archive "origin/$BR" data/funding data/inbox/2026-11-funding-opps | tar x -C "$RUNNER_TEMP/open"
+            node tools/review-queue.js sweep "$RUNNER_TEMP/open"
+          fi
+          echo "open=$OPEN" >> "$GITHUB_OUTPUT"
           if [ "$BATCH" = "all" ]; then node tools/opportunities-sweep.js --cycle "$CYCLE" --workers 6; else node tools/opportunities-sweep.js --cycle "$CYCLE" --batch "$BATCH" --workers 6; fi
       - name: Re-read listings closing soon
         if: ${{ inputs.recheck != 'false' }}
@@ -59,14 +70,22 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           DAY: ${{ steps.s.outputs.date }}
           CYCLE: ${{ steps.s.outputs.cycle }}
+          OPEN: ${{ steps.s.outputs.open }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/funding/coverage.json data/funding/candidates data/inbox/2026-11-funding-opps
           if git diff --cached --quiet; then echo "Nothing changed."; exit 0; fi
-          BR="opportunities/sweep-$DAY"
-          git checkout -b "$BR"
+          BR="opportunities/cycle-$CYCLE"
+          if [ -n "$OPEN" ]; then   # on top of the open review, never over it
+            TREE=$(git write-tree); git checkout -q -f -B "$BR" "origin/$BR"
+            git checkout -q "$TREE" -- data/funding/coverage.json data/funding/candidates data/inbox/2026-11-funding-opps
+            if git diff --cached --quiet; then echo "Nothing new today."; exit 0; fi
+            git commit -q -m "Heat Opportunities sweep $DAY (cycle $CYCLE)"
+            git push -q origin "$BR"; echo "Added to the open review pull request."; exit 0
+          fi
+          git checkout -q -b "$BR"
           git commit -q -m "Heat Opportunities sweep $DAY (cycle $CYCLE)"
-          git push -q origin "$BR"
+          git push -q -f origin "$BR"   # no open pull request uses this name: a branch left by a review merged or closed earlier in the week
           SUMMARY=$(node tools/opportunities-sweep.js --summary)
-          gh pr create --base "${GITHUB_REF_NAME}" --head "$BR" --title "Heat Opportunities sweep $DAY" --body "$(printf 'The daily sweep of the heat network (cycle %s) and re-reads of listings closing soon.\n\nLedger summary:\n\n```\n%s\n```\n\nLeads are in data/funding/candidates/sweep-%s.json. They are leads, not listings: review each against its official page, record decisions in research/2026-11/opportunities/review-%s.json and run review.js. Merging records the sweep and updates the coverage note; no listing is published from this pull request.' "$CYCLE" "$SUMMARY" "$CYCLE" "$CYCLE")"
+          gh pr create --base "${GITHUB_REF_NAME}" --head "$BR" --title "Heat Opportunities sweep: week of $CYCLE" --body "$(printf 'The daily sweep of the heat network (cycle %s) and re-reads of listings closing soon.\n\nEach day of the week adds its part to this pull request; decisions already written are kept.\n\nLedger summary at the first run:\n\n```\n%s\n```\n\nLeads are in data/funding/candidates/sweep-%s.json. They are leads, not listings: review each against its official page, record decisions in research/2026-11/opportunities/review-%s.json and run review.js. Merging records the sweep and updates the coverage note; no listing is published from this pull request.' "$CYCLE" "$SUMMARY" "$CYCLE" "$CYCLE")"

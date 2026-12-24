@@ -1,0 +1,120 @@
+{
+ "_terms": {
+  "https://vedas.sac.gov.in/static/pdf/Drought%20Manual-2020.pdf": {
+   "silent spread and gradual withdrawal": true,
+   "rainfall less than 50% of the normal in each of the weeks": true,
+   "(RFi": true,
+   "30 years": true,
+   "Successive years of hydrological drought will enhance the scarcity": true,
+   "will not be for more than 6 months unless de-notified earlier": true,
+   "default on agricultural loans, distress sale": true,
+   "in winter and following summer": true,
+   "Extent of fodder supply and its prevailing prices compared to normal prices": true
+  },
+  "https://www.droughtmanagement.info/indices/": {
+   "the simplest index/indicator is not necessarily the best one to use": true
+  },
+  "https://mausam.imd.gov.in/responsive/rainfallinformation.php": {
+   "District-wise Rainfall Distribution": true,
+   "Normal Rainfall Maps": true
+  },
+  "https://api.crossref.org/works/10.5194/egusphere-egu26-16340": {
+   "propagation time from meteorological to groundwater drought": true
+  },
+  "https://api.crossref.org/works/10.5194/egusphere-egu24-2685": {
+   "terminates": true
+  },
+  "https://api.crossref.org/works/10.1093/erae/jbaf014": {
+   "asset-poor households also sold livestock": true
+  },
+  "https://api.crossref.org/works/10.1017/s1355770x25100314": {
+   "in the year following a drought": true
+  },
+  "https://api.crossref.org/works/10.1111/ruso.12425": {
+   "are more dependent on informal credit sources and also pay higher rates of interest": true
+  },
+  "https://www.vaishnavisurendra.com/pdf/Surendra_ML.pdf": {
+   "in non-drought years increases household borrowing": true
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9683024/fullTextXML": {
+   "OR 1.64": true,
+   "not just a survival strategy of poor people": true
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7874564/fullTextXML": {
+   "provide cash advances during the lean post-monsoon months": true
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6853020/fullTextXML": {
+   "tend to increase the time burden on women": true
+  },
+  "https://agris.fao.org/search/en/providers/122535/records/65dfde5b4c5aef494fe60ec2": {
+   "55.71 percent": true
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10088608/fullTextXML": {
+   "leafless in early April; new leaves appear from late April to early May": true
+  },
+  "https://wri-india.org/blog/korchis-forest-communities-and-mahagramsabha": {
+   "recorded in their ‘tendu job cards’": true
+  },
+  "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2336824": {
+   "For a community title, the Gram Sabha": true,
+   "It cannot be sold or transferred": true
+  },
+  "https://tribal.maharashtra.gov.in/Site/Upload/GR/Administrative%20Report%2020-21%20Final%2017092024.pdf": {
+   "Madia Gonds": true
+  },
+  "https://cdnbbsr.s3waas.gov.in/s3c8758b517083196f05ac29810b924aca/uploads/2019/11/2019112141.pdf": {
+   "5873": true,
+   "LIST OF BLOCKS HAVING SCHEDULED AREA IN MAHARASHTRA": true
+  },
+  "https://www.icar-crida.res.in/CP-2012/statewiseplans/Maharastra(Pdf)/MPKVV,%20Rahuri/MH6-NANDURBAR%2031.03.2011.pdf": {
+   "Establishment of fodder bank at village level": true,
+   "Watershed management": true
+  },
+  "https://gr.maharashtra.gov.in/Site/Upload/Government%20Resolutions/Marathi/202609261117494941.pdf": {
+   "265": true,
+   "202609261117494941": true,
+   "Trigger-1": true
+  },
+  "https://gr.maharashtra.gov.in/Site/Upload/Government%20Resolutions/Marathi/202610141255534341.pdf": {
+   "305": true,
+   "202610141255534341": true,
+   "Trigger-2": true
+  },
+  "https://gr.maharashtra.gov.in/Site/Upload/Government%20Resolutions/Marathi/202610141941482941.pdf": {
+   "305": true,
+   "202610141941482941": true
+  },
+  "https://gr.maharashtra.gov.in/Site/Upload/Government%20Resolutions/Marathi/202611191555481141.pdf": {
+   "304": true,
+   "202611191555481141": true
+  },
+  "https://gr.maharashtra.gov.in/Site/Upload/Government%20Resolutions/Marathi/202612071101208041.pdf": {
+   "310": true,
+   "202612071101208041": true
+  }
+ },
+ "https://vedas.sac.gov.in/static/pdf/Drought%20Manual-2020.pdf": "OK",
+ "https://www.droughtmanagement.info/indices/": "OK",
+ "https://mausam.imd.gov.in/responsive/rainfallinformation.php": "OK",
+ "https://api.crossref.org/works/10.5194/egusphere-egu26-16340": "OK",
+ "https://api.crossref.org/works/10.5194/egusphere-egu24-2685": "OK",
+ "https://api.crossref.org/works/10.1093/erae/jbaf014": "OK",
+ "https://api.crossref.org/works/10.1017/s1355770x25100314": "OK",
+ "https://api.crossref.org/works/10.1111/ruso.12425": "OK",
+ "https://www.vaishnavisurendra.com/pdf/Surendra_ML.pdf": "OK",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9683024/fullTextXML": "OK",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7874564/fullTextXML": "OK",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6853020/fullTextXML": "OK",
+ "https://agris.fao.org/search/en/providers/122535/records/65dfde5b4c5aef494fe60ec2": "OK",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10088608/fullTextXML": "OK",
+ "https://wri-india.org/blog/korchis-forest-communities-and-mahagramsabha": "OK",
+ "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2336824": "OK",
+ "https://tribal.maharashtra.gov.in/Site/Upload/GR/Administrative%20Report%2020-21%20Final%2017092024.pdf": "OK",
+ "https://cdnbbsr.s3waas.gov.in/s3c8758b517083196f05ac29810b924aca/uploads/2019/11/2019112141.pdf": "OK",
+ "https://www.icar-crida.res.in/CP-2012/statewiseplans/Maharastra(Pdf)/MPKVV,%20Rahuri/MH6-NANDURBAR%2031.03.2011.pdf": "OK",
+ "https://gr.maharashtra.gov.in/Site/Upload/Government%20Resolutions/Marathi/202609261117494941.pdf": "OK",
+ "https://gr.maharashtra.gov.in/Site/Upload/Government%20Resolutions/Marathi/202610141255534341.pdf": "OK",
+ "https://gr.maharashtra.gov.in/Site/Upload/Government%20Resolutions/Marathi/202610141941482941.pdf": "OK",
+ "https://gr.maharashtra.gov.in/Site/Upload/Government%20Resolutions/Marathi/202611191555481141.pdf": "OK",
+ "https://gr.maharashtra.gov.in/Site/Upload/Government%20Resolutions/Marathi/202612071101208041.pdf": "OK"
+}

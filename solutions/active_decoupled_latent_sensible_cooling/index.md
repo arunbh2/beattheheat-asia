@@ -1,6 +1,6 @@
 Title: Integrated dehumidification with separate sensible cooling
 Address: https://beattheheat.asia/solutions/active_decoupled_latent_sensible_cooling/
-Updated: 2026-12-15
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > A dedicated subsystem removes moisture while another handles sensible heat.

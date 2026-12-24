@@ -1,6 +1,6 @@
 Title: Heat Opportunities
 Address: https://beattheheat.asia/opportunities/
-Updated: 2026-12-21
+Updated: 2026-12-23
 Licence: CC BY 4.0
 
 > Find work, research and funding opportunities to help protect people from extreme heat. 25 open with direct or related heat relevance, each checked against its official listing.
@@ -11,7 +11,7 @@ Opportunities
 
 Find work, research and funding opportunities to help protect people from extreme heat.
 
-Checked 116 of 389 network organisations in the latest review cycle (9 December 2026 to 15 December 2026). [How complete is this?](https://beattheheat.asia/opportunities/coverage/)
+Checked 193 of 389 network organisations in the latest review cycle (16 December 2026 to 22 December 2026). [How complete is this?](https://beattheheat.asia/opportunities/coverage/)
 
 FundingEligibilityGeographyDeadline
 
@@ -31,7 +31,7 @@ JobFor individualsHeat-network organisationOpenVerified
 
 **Why this is relevant to heat**: NRDC India works on extreme heat and cooling, but this administrative post lists no heat-specific duties; the listing says interest in climate, energy or the environment is a plus, not required.
 
-**Source checked**: 13 December 2026
+**Source checked**: 22 December 2026
 
 Eligibility and source details
 
@@ -54,7 +54,7 @@ FellowshipFor individualsRelated to heat resilienceStatus unclearVerified
 
 Harvard Global Health Institute
 
-**Deadline**: 3 January 2027, 23:59 ET · 13 days leftAs published: “January 3, 2027”
+**Deadline**: 3 January 2027, 23:59 ET · 11 days leftAs published: “January 3, 2027”
 
 **Location**: Harvard University; applicants need a Harvard faculty mentor whose department hosts the fellow.
 
@@ -77,7 +77,7 @@ Eligibility and source details
 **Sources**: [Harvard Global Health Institute: HGHI Burke Fellowship](https://globalhealth.harvard.edu/fellowships/hghi-burke-fellowship/)
 
 [View official listing](https://globalhealth.harvard.edu/fellowships/hghi-burke-fellowship/)
-[Share on WhatsApp](https://wa.me/?text=HGHI-Salata%20Burke%20Climate%20and%20Health%20Research%20Fellowship%2C%202027%20to%202028%20cohort%2C%20Harvard%20Global%20Health%20Institute%0ALocation%3A%20Harvard%20University%3B%20applicants%20need%20a%20Harvard%20faculty%20mentor%20whose%20department%20hosts%20the%20fellow.%0ADeadline%3A%203%20January%202027%2C%2023%3A59%20ET%20%C2%B7%2013%20days%20left%0ADetails%3A%20https%3A%2F%2Fbeattheheat.asia%2Fopportunities%2Fcar-hghi-burke-climate-2027%2F)
+[Share on WhatsApp](https://wa.me/?text=HGHI-Salata%20Burke%20Climate%20and%20Health%20Research%20Fellowship%2C%202027%20to%202028%20cohort%2C%20Harvard%20Global%20Health%20Institute%0ALocation%3A%20Harvard%20University%3B%20applicants%20need%20a%20Harvard%20faculty%20mentor%20whose%20department%20hosts%20the%20fellow.%0ADeadline%3A%203%20January%202027%2C%2023%3A59%20ET%20%C2%B7%2011%20days%20left%0ADetails%3A%20https%3A%2F%2Fbeattheheat.asia%2Fopportunities%2Fcar-hghi-burke-climate-2027%2F)
 
 Studentship or funded PhDFor individualsDirect heat relevanceOpenVerified
 
@@ -85,7 +85,7 @@ Studentship or funded PhDFor individualsDirect heat relevanceOpenVerified
 
 CENTA, University of Birmingham
 
-**Deadline**: 6 January 2027, 23:59 GMT · 16 days leftAs published: “Closes 23:59 GMT on Wednesday 6 January 2027”
+**Deadline**: 6 January 2027, 23:59 GMT · 14 days leftAs published: “Closes 23:59 GMT on Wednesday 6 January 2027”
 
 **Location**: CENTA, University of Birmingham, United Kingdom. On site
 
@@ -108,7 +108,7 @@ Eligibility and source details
 **Sources**: [CENTA (University of Birmingham): 2027-B13 Health risks from individual and synergistic heat and air pollution under climate change](https://centa.ac.uk/studentship/2027-b13-health-risks-from-individual-and-synergistic-heat-and-air-pollution-under-climate-change/) · [CENTA: Apply](https://centa.ac.uk/apply/) · [CENTA: CENTA Studentship Information](https://centa.ac.uk/apply/centa-studentship-information/)
 
 [View official listing](https://centa.ac.uk/studentship/2027-b13-health-risks-from-individual-and-synergistic-heat-and-air-pollution-under-climate-change/)
-[Share on WhatsApp](https://wa.me/?text=2027-B13%20Health%20risks%20from%20individual%20and%20synergistic%20heat%20and%20air%20pollution%20under%20climate%20change%2C%20CENTA%2C%20University%20of%20Birmingham%0ALocation%3A%20CENTA%2C%20University%20of%20Birmingham%2C%20United%20Kingdom.%0ADeadline%3A%206%20January%202027%2C%2023%3A59%20GMT%20%C2%B7%2016%20days%20left%0ADetails%3A%20https%3A%2F%2Fbeattheheat.asia%2Fopportunities%2Fcar-centa-2027-b13-heat-air-pollution%2F)
+[Share on WhatsApp](https://wa.me/?text=2027-B13%20Health%20risks%20from%20individual%20and%20synergistic%20heat%20and%20air%20pollution%20under%20climate%20change%2C%20CENTA%2C%20University%20of%20Birmingham%0ALocation%3A%20CENTA%2C%20University%20of%20Birmingham%2C%20United%20Kingdom.%0ADeadline%3A%206%20January%202027%2C%2023%3A59%20GMT%20%C2%B7%2014%20days%20left%0ADetails%3A%20https%3A%2F%2Fbeattheheat.asia%2Fopportunities%2Fcar-centa-2027-b13-heat-air-pollution%2F)
 
 Studentship or funded PhDFor individualsDirect heat relevanceOpenVerified
 
@@ -116,7 +116,7 @@ Studentship or funded PhDFor individualsDirect heat relevanceOpenVerified
 
 CENTA, University of Leicester
 
-**Deadline**: 6 January 2027, 23:59 GMT · 16 days leftAs published: “Closes 23:59 GMT on Wednesday 6 January 2027”
+**Deadline**: 6 January 2027, 23:59 GMT · 14 days leftAs published: “Closes 23:59 GMT on Wednesday 6 January 2027”
 
 **Location**: CENTA, University of Leicester, United Kingdom. On site
 
@@ -139,7 +139,7 @@ Eligibility and source details
 **Sources**: [CENTA (University of Leicester): 2027-L13 The role of air conditioning in both causing, and protecting against, extreme heat](https://centa.ac.uk/studentship/2027-l13-the-role-of-air-conditioning-in-both-causing-and-protecting-against-extreme-heat/) · [CENTA: Apply](https://centa.ac.uk/apply/) · [CENTA: CENTA Studentship Information](https://centa.ac.uk/apply/centa-studentship-information/)
 
 [View official listing](https://centa.ac.uk/studentship/2027-l13-the-role-of-air-conditioning-in-both-causing-and-protecting-against-extreme-heat/)
-[Share on WhatsApp](https://wa.me/?text=2027-L13%20The%20role%20of%20air%20conditioning%20in%20both%20causing%2C%20and%20protecting%20against%2C%20extreme%20heat%2C%20CENTA%2C%20University%20of%20Leicester%0ALocation%3A%20CENTA%2C%20University%20of%20Leicester%2C%20United%20Kingdom.%0ADeadline%3A%206%20January%202027%2C%2023%3A59%20GMT%20%C2%B7%2016%20days%20left%0ADetails%3A%20https%3A%2F%2Fbeattheheat.asia%2Fopportunities%2Fcar-centa-2027-l13-ac-heat%2F)
+[Share on WhatsApp](https://wa.me/?text=2027-L13%20The%20role%20of%20air%20conditioning%20in%20both%20causing%2C%20and%20protecting%20against%2C%20extreme%20heat%2C%20CENTA%2C%20University%20of%20Leicester%0ALocation%3A%20CENTA%2C%20University%20of%20Leicester%2C%20United%20Kingdom.%0ADeadline%3A%206%20January%202027%2C%2023%3A59%20GMT%20%C2%B7%2014%20days%20left%0ADetails%3A%20https%3A%2F%2Fbeattheheat.asia%2Fopportunities%2Fcar-centa-2027-l13-ac-heat%2F)
 
 Studentship or funded PhDFor individualsDirect heat relevanceOpenVerified
 
@@ -196,7 +196,7 @@ Open to cities anywhere.
 
 Deadline
 
-13 January 2027, 23:59 ET · 23 days left
+13 January 2027, 23:59 ET · 21 days left
 
 Related to heat resilience Source checked 20 December 2026
 
@@ -286,7 +286,7 @@ Solutions based in and led from India and/or Brazil; solutions based elsewhere q
 
 Deadline
 
-20 January 2027, 12:00 ET
+20 January 2027, 12:00 ET · 28 days left
 
 Direct heat relevance Source checked 20 December 2026
 
@@ -348,7 +348,7 @@ Deadline
 
 12 February 2027 (cut-off time not published)
 
-Direct heat relevance Source checked 9 December 2026
+Direct heat relevance Source checked 22 December 2026
 
 [Review details](https://beattheheat.asia/opportunities/opp-liveability-cool-earth-2027/)
 
@@ -380,7 +380,7 @@ Deadline
 
 31 March 2027 (cut-off time not published)
 
-Related to heat resilience Source checked 13 December 2026
+Related to heat resilience Source checked 22 December 2026
 
 [Review details](https://beattheheat.asia/opportunities/opp-gcf-readiness-2027/)
 
@@ -430,7 +430,7 @@ National University of Singapore
 
 **Why this is relevant to heat**: Communications for coordinated action on extreme heat and public health.
 
-**Source checked**: 9 December 2026
+**Source checked**: 22 December 2026
 
 Eligibility and source details
 
@@ -463,7 +463,7 @@ National University of Singapore
 
 **Why this is relevant to heat**: Faculty post whose listing names heat resilience among its areas.
 
-**Source checked**: 13 December 2026
+**Source checked**: 22 December 2026
 
 Eligibility and source details
 
@@ -494,7 +494,7 @@ JobFor individualsHeat-network organisationUntil filled (as stated)Verified
 
 **Why this is relevant to heat**: CLASP works on the efficiency of appliances including air conditioners and fans, but this role covers India's energy efficiency programmes broadly and lists no cooling- or heat-specific duties.
 
-**Source checked**: 13 December 2026
+**Source checked**: 22 December 2026
 
 Eligibility and source details
 
@@ -535,7 +535,7 @@ Deadline
 
 No deadline published (not the same as rolling)
 
-Direct heat relevance Source checked 9 December 2026
+Direct heat relevance Source checked 22 December 2026
 
 [Review details](https://beattheheat.asia/opportunities/opp-plos-climate-heat-health-2026/)
 
@@ -555,7 +555,7 @@ Individual consultancyFor individualsRelated to heat resilienceStatus unclearVer
 
 **Why this is relevant to heat**: Designs healthcare buildings for underserved communities; the listing asks for assessments of thermal comfort in existing facilities, one of several building needs it names.
 
-**Source checked**: 13 December 2026
+**Source checked**: 22 December 2026
 
 Eligibility and source details
 
@@ -622,7 +622,7 @@ National University of Singapore
 
 **Why this is relevant to heat**: Urban and regional climate modelling; the listing names heat-health among its concerns.
 
-**Source checked**: 13 December 2026
+**Source checked**: 22 December 2026
 
 Eligibility and source details
 
@@ -653,7 +653,7 @@ JobFor individualsHeat-network organisationStatus unclearVerified
 
 **Why this is relevant to heat**: SELCO Foundation works on heat (including design for work at high temperatures), but this disaster and climate resilience role lists no heat-specific duties.
 
-**Source checked**: 13 December 2026
+**Source checked**: 22 December 2026
 
 Eligibility and source details
 
@@ -684,7 +684,7 @@ National University of Singapore
 
 **Why this is relevant to heat**: Manages programmes at a research centre on heat resilience and human performance.
 
-**Source checked**: 13 December 2026
+**Source checked**: 22 December 2026
 
 Eligibility and source details
 
@@ -715,7 +715,7 @@ National University of Singapore
 
 **Why this is relevant to heat**: Turns heat-health research into practical policy recommendations with ASEAN partners.
 
-**Source checked**: 9 December 2026
+**Source checked**: 22 December 2026
 
 Eligibility and source details
 
@@ -748,7 +748,7 @@ National University of Singapore
 
 **Why this is relevant to heat**: A research post at the Heat Resilience and Performance Centre, which studies extreme heat as a health and performance challenge.
 
-**Source checked**: 9 December 2026
+**Source checked**: 22 December 2026
 
 Eligibility and source details
 
@@ -781,7 +781,7 @@ National University of Singapore
 
 **Why this is relevant to heat**: Supports the UrbanHeatMap project: outdoor microclimate measurement and high-resolution temperature mapping for urban heat research in Singapore.
 
-**Source checked**: 13 December 2026
+**Source checked**: 22 December 2026
 
 Eligibility and source details
 
@@ -814,7 +814,7 @@ National University of Singapore
 
 **Why this is relevant to heat**: Builds high-resolution urban thermal monitoring and early warning.
 
-**Source checked**: 13 December 2026
+**Source checked**: 22 December 2026
 
 Eligibility and source details
 
@@ -845,7 +845,7 @@ National University of Singapore
 
 **Why this is relevant to heat**: Simulation work for CoolNUS, a campus-scale living laboratory for urban heat.
 
-**Source checked**: 9 December 2026
+**Source checked**: 22 December 2026
 
 Eligibility and source details
 
@@ -878,7 +878,7 @@ National University of Singapore
 
 **Why this is relevant to heat**: Urban microclimate modelling informs where and how cities cool streets and buildings.
 
-**Source checked**: 13 December 2026
+**Source checked**: 22 December 2026
 
 Eligibility and source details
 
@@ -899,7 +899,7 @@ Jobs, individual consultancies, fellowships and research posts for people; grant
 
 [Jobs and consultancies5 current · Paid roles and individual consultancies, each linked to the employer's own listing.](?view=jobs)[For organisations10 current · Grants, research calls, tenders, readiness support, challenges and unpaid calls for contributions, each with what kind of support it offers.](?view=funding)[Fellowships and research10 current · Fellowships, studentships, internships, research posts and research funding calls.](?view=research)
 
-Checked 116 of 389 network organisations in the latest review cycle (9 December 2026 to 15 December 2026). [How complete is this?](https://beattheheat.asia/opportunities/coverage/)
+Checked 193 of 389 network organisations in the latest review cycle (16 December 2026 to 22 December 2026). [How complete is this?](https://beattheheat.asia/opportunities/coverage/)
 
 ## Archive
 
@@ -931,7 +931,7 @@ Deadline
 
 18 December 2026 (cut-off time not published)
 
-Direct heat relevance Source checked 13 December 2026
+Direct heat relevance Source checked 19 December 2026
 
 [Review details](https://beattheheat.asia/opportunities/opp-ghhinsea-heritage-practices-2026/)
 

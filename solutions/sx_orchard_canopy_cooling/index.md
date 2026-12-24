@@ -1,6 +1,6 @@
 Title: Overhead sprinkler or mist cooling of orchard canopies during heatwaves
 Address: https://beattheheat.asia/solutions/sx_orchard_canopy_cooling/
-Updated: 2026-12-15
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Run pulsing sprinklers, sprayers or micro-misters above or within the tree canopy during heatwaves, using the orchard's pressurised irrigation system.

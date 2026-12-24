@@ -1,9 +1,9 @@
 Title: Evidence map
 Address: https://beattheheat.asia/evidence-map/
-Updated: 2026-12-21
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
-> How sure we are, cycle by cycle: 218 studies graded by kind, where evidence looks stronger than the funding we traced, and 65 questions nobody has answered yet.
+> How sure we are, cycle by cycle: 217 studies graded by kind, where evidence looks stronger than the funding we traced, and 65 questions nobody has answered yet.
 
 What is still unknown?
 
@@ -33,7 +33,7 @@ A map of what the evidence shows firmly, what it suggests, and what nobody has m
 
 ## Cycle by cycle
 
-22 vicious cycles, 218 studies. 13 cycles rest on evidence that is still emerging; they come first. Each square is one study, coloured by its kind; select a cycle to see every study and the limits it states.
+22 vicious cycles, 217 studies. A study that speaks to two cycles is listed under both, so the rows below add up to 232. 13 cycles rest on evidence that is still emerging; they come first. Each square is one study in that cycle, coloured by its kind; select a cycle to see every study and the limits it states.
 
 - **Peer-reviewed
 - **Modelled or projected
@@ -319,8 +319,8 @@ Open question: [When heat cuts a harvest, how often does debt follow, and what h
 [See this cycle on the map](https://beattheheat.asia/story/#loop-farmdebt)
 
 The reactive-spending loopEvidence emerging
-*A******A**A**A**A**A**A**A**A**A*******
-15 studies · 5 peer-reviewed · 10 from the region
+*A******A**A**A**A**A**A**A**************A**A*******
+21 studies · 11 peer-reviewed · 10 from the region
 
 Stretched budgets skimp on prevention. Emergencies multiply, and costly emergency response stretches budgets further.
 
@@ -353,6 +353,24 @@ Its limit: A document review and interviews; describes plans and governance, not
 - Modelled or projected **[Prioritizing heat mitigation actions in Indian cities: a cost-benefit analysis under climate change scenarios](https://documents1.worldbank.org/curated/en/099304410282418477/pdf/IDU-4636d4df-ab37-4460-8579-7779c8690438.pdf)** World Bank, 2024 · Lucknow, Chennai and Surat, India ·
 A cost and benefit model finds the largest ratios for early warning and lower, steadier ones for greening. **Effect:** about 3 to 1 for urban greening; more than 50 to 1 for early warning **What was measured:** costs and benefits **Kind of result:** modelled result **How far it travels:** Evidence from the place studied
 Its limit: Modelled. The warning ratio depends on people being able to act, and the paper says moving work hours is hard in practice.
+- Peer-reviewed **[The effectiveness of heat prevention plans in reducing heat-related mortality across Europe](https://pmc.ncbi.nlm.nih.gov/articles/PMC12724396/)** Environmental Research Letters, 2025 · 102 places in 14 European countries ·
+Places with a heat prevention plan are linked with fewer deaths in extreme heat than a modelled world without one. **Effect:** 25.2% fewer excess deaths from extreme heat (95% range 19.8 to 31.9) **What was measured:** clinical health outcome **Kind of result:** modelled result **How far it travels:** Needs local assessment before use
+Its limit: The comparison is modelled; it does not show which part of a plan mattered.
+- Peer-reviewed **[Effectiveness of heat alerts in 2,817 counties of the United States](https://pmc.ncbi.nlm.nih.gov/articles/PMC11549953/)** Environment International, 2021 · 2,817 counties, United States ·
+Heat alerts were not linked with fewer deaths among older people; hospital stays for heat stroke were higher on alert days. **Effect:** deaths on alert days 1.005 times those on similar days (95% range 0.997 to 1.013) **What was measured:** clinical health outcome **Kind of result:** observational association **How far it travels:** Needs local assessment before use
+Its limit: More people may have sought care because of the alert; what each county did is not recorded.
+- Peer-reviewed **[Heat alerts and emergency department utilization: evidence from San Diego County, California](https://pmc.ncbi.nlm.nih.gov/articles/PMC13711694/)** Environmental Health, 2026 · San Diego County, United States ·
+Emergency visits were slightly higher on days with a heat alert, mostly for heat illness and among women and older people. **Effect:** emergency visits by adults 2.1% higher on advisory days (95% range 0.4 to 3.9); 12.7% higher among people of 65 and over on warning days (6.8 to 18.8) **What was measured:** health service use **Kind of result:** observational association **How far it travels:** Needs local assessment before use
+Its limit: One hospital group on the coast. The authors say the design cannot show cause: higher visits may reflect the heat, or people acting on the alert.
+- Peer-reviewed **[Effectiveness of heat alerts in preventing mortality in 15 German cities](https://pubmed.ncbi.nlm.nih.gov/40882423/)** Environment International, 2025 · 15 cities, Germany ·
+Alerts showed no overall effect on deaths, with wide variation from city to city. **Effect:** no overall effect (1.00, 95% range 0.98 to 1.01); 0.85 once differences between cities were allowed for **What was measured:** clinical health outcome **Kind of result:** observational association **How far it travels:** Needs local assessment before use
+Its limit: Read as an abstract. The two results rest on different models.
+- Peer-reviewed **[Evaluating Montreal's heat action plan with a difference-in-differences design](https://pmc.ncbi.nlm.nih.gov/articles/PMC5089885/)** Environmental Health Perspectives, 2016 · Montreal, Canada ·
+The overall estimate includes no change; the gap between older and younger people narrowed after the plan began. **Effect:** 2.52 fewer deaths on a hot day (95% range from 0.34 more to 5.38 fewer) **What was measured:** clinical health outcome **Kind of result:** observational association **How far it travels:** Needs local assessment before use
+Its limit: One city; other changes over the same years may matter.
+- Peer-reviewed **[The use of a quasi-experimental study on the mortality effect of a heat wave warning system in Korea](https://pmc.ncbi.nlm.nih.gov/articles/PMC6617315/)** International Journal of Environmental Research and Public Health, 2019 · Seven cities, South Korea ·
+No evidence of fewer deaths overall after heat warnings, with lower risks in some groups. **What was measured:** clinical health outcome **Kind of result:** observational association **How far it travels:** Evidence from a comparable setting
+Its limit: The study does not show how a warning reached those groups.
 - Peer-reviewed **[Building Resilience to Climate Change: Pilot Evaluation of the Impact of India's First Heat Action Plan on All-Cause Mortality](https://pmc.ncbi.nlm.nih.gov/articles/PMC6236972/)** Hess et al., Journal of Environmental and Public Health, 2018 · Ahmedabad, India · Sample: daily all-cause deaths
 After Ahmedabad adopted its heat action plan, hot days were associated with fewer excess deaths than before, with the largest declines at the highest temperatures. A before and after comparison cannot separate the plan from other changes in the city. **Effect:** an estimated 1,190 (95% CI 162 to 2,218) deaths avoided a year; the authors call it a pilot evaluation **What was measured:** clinical health outcome, institutional uptake and sustained operation **Kind of result:** observational association **How far it travels:** Evidence from the place studied
 Its limit: Two summers after; no control city; other changes in those years.
@@ -374,8 +392,8 @@ Open question: [Does money spent on prevention before summer reduce what is spen
 [See this cycle on the map](https://beattheheat.asia/story/#loop-reactive)
 
 The invisible-deaths loopEvidence emerging
-*A**A**A**A**A******A********A**A**A**A**A**A**A**A**A**A**A**A**A**A**A*
-26 studies · 12 peer-reviewed · 21 from the region
+*A**A**A**A**A******A********A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A*
+28 studies · 13 peer-reviewed · 23 from the region
 
 Heat deaths go uncounted, so heat protection goes unfunded, so more people die uncounted.
 
@@ -456,14 +474,20 @@ Its limit: City-wide modelled exposure; a time-series association, not proof of 
 - Peer-reviewed **[Assessing mortality risk attributable to high ambient temperatures in Ahmedabad, 1987 to 2017](https://doi.org/10.1016/j.envres.2021.111232)** Wei et al., Environmental Research, 2021 · Ahmedabad, India · Sample: summers of 1987 to 2017
 Hot days and hot nights were each associated with more deaths, more steeply for people aged 65 and over and in the zone where most slums were; the rise was flatter in 2003 to 2017 than before. **Effect:** 9.56% higher mortality risk per degree of daily maximum from 42°C; 9.82% per degree of daily minimum from 28°C **What was measured:** mortality **Kind of result:** observational association **How far it travels:** Evidence from the place studied
 Its limit: One city; an association that does not show which protections explain the later change, and not a safety limit.
+- Other studies and reports **[Data-driven estimation of the onset of heat-related mortality in five Indian cities](https://doi.org/10.64898/2026.11.08.26367540)** Robles Fontán MM, medRxiv, 2026 · Ahmedabad, Chennai, Delhi, Kolkata and Mumbai, India · Sample: daily deaths in five cities, between 2001 and 2018
+In all five cities, deaths began to rise above the seasonal level at temperatures lower than the current heat wave definitions, and the authors say warnings based on those definitions alone may come late. **What was measured:** mortality **Kind of result:** modelled result **How far it travels:** Evidence from the place studied Added in the weekly evidence review, 2026-W47.
+Its limit: A preprint. The temperatures it estimates are city averages from past records, not a line below which anyone is safe.
+- Peer-reviewed **[Road traffic deaths in relation to ambient temperature and urban heat: an exploratory longitudinal ecological study in Kolkata, India](https://europepmc.org/article/MED/43182658)** Roy S., Journal of Injury and Violence Research, 2026 · Kolkata, India · Sample: 1,033 road deaths over 60 months, 2019 to 2023
+Monthly road deaths did not rise with temperature once the season was taken into account, and the study supports no threshold. **Effect:** rate ratio 0.994 for each 1°C (95% CI 0.966 to 1.023) **What was measured:** road deaths **Kind of result:** observational association **How far it travels:** Evidence from the place studied Added in the weekly evidence review, 2026-W52.
+Its limit: Read from the abstract. Monthly counts for one city can hide short hot spells; finding no link is not proof that there is none.
 
 Open question: [How many heat deaths go uncounted, and which ways of counting close the gap?](#q-uncounted)
 
 [See this cycle on the map](https://beattheheat.asia/story/#loop-invisible)
 
 The overwhelmed-clinic loopEvidence emerging
-***A******************************A**A******A**A**A******A**A**A**A**A**A**A**A***
-34 studies · 31 peer-reviewed · 14 from the region
+***A******************************A**A******A**A**A********A**A**A**A**A**A**A**A****A**A*
+37 studies · 34 peer-reviewed · 16 from the region
 
 Heat illness floods clinics. Overwhelmed clinics treat people later, and more cases become severe.
 
@@ -538,6 +562,9 @@ Its limit: Surveillance counts, which miss deaths not recorded as heat-related.
 - Peer-reviewed **[Effects of Extreme Temperatures on Mortality and Hospitalization in Ho Chi Minh City, Vietnam](https://doi.org/10.3390/ijerph16030432)** Dang et al., International Journal of Environmental Research and Public Health, 2019 · Ho Chi Minh City, Viet Nam ·
 In a time-series study of Viet Nam's most populous city, heatwaves significantly raised the risk of death from all causes studied; their effect on hospital admissions was significant only for older people and people with respiratory diseases. **Effect:** heatwave main effect on hospitalisation: relative risk 1.28 for older people and 1.3 (95% CI 1.19 to 1.42) for respiratory diseases **What was measured:** clinical health outcome **Kind of result:** observational association **How far it travels:** Evidence from the place studied
 Its limit: One city and its records; a time-series association, not a measure of individual exposure.
+- Peer-reviewed **[Evaluation of a heat warning system in Adelaide, South Australia, using case-series analysis](https://pmc.ncbi.nlm.nih.gov/articles/PMC4964181/)** BMJ Open, 2016 · Adelaide, Australia · Sample: two heatwaves
+Ambulance call-outs and emergency visits for heat, heart and kidney problems were lower in the heatwave after the warning system began; deaths were not reduced. **What was measured:** clinical health outcome **Kind of result:** observational association **How far it travels:** Needs local assessment before use
+Its limit: Two events, and the heat differed between them.
 - Modelled or projected **[PM2.5-Associated Premature Mortality Attributable to Hot-And-Polluted Episodes and the Inequality Between the Global North and South](https://pmc.ncbi.nlm.nih.gov/articles/PMC12070252/)** Huang et al., GeoHealth, 2025 · global, with country estimates · Sample: not applicable (gridded data)
 Days that are both hot and polluted became more frequent worldwide from 1990 to 2019. The authors estimate about 694,000 deaths linked to fine particles on those days, around 80% of them in the Global South, with India carrying by far the largest burden among the most affected countries. **Effect:** 694,440 deaths (95% CI 687,996 to 715,311) **What was measured:** clinical health outcome **Kind of result:** modelled result **How far it travels:** Evidence from the place studied
 Its limit: Modelled from reanalysis and a derived response function; it does not test whether a joint warning protects people better.
@@ -571,6 +598,12 @@ Its limit: Registry data; shows doses recorded, not illness that followed or whe
 - Peer-reviewed **[A systematic review and meta-analysis of heat exposure impacts on maternal, fetal and neonatal health](https://doi.org/10.1038/s41591-024-03395-8)** Lakhoo et al., Nature Medicine, 2025 · 66 countries, most of them high-income · Sample: 198 studies
 Heat was associated with preterm birth, some birth defects, gestational diabetes and obstetric complications; the stillbirth estimate's interval includes no difference. **Effect:** odds ratio 1.25 (95% CI 1.09 to 1.42) for any obstetric complication in heat waves; 1.13 (0.95 to 1.34) for stillbirth **What was measured:** maternal and newborn health **Kind of result:** observational association **How far it travels:** Needs local assessment before use
 Its limit: Different measures of heat and mostly cooler, richer countries; associations.
+- Peer-reviewed **[Ambient temperature and non-communicable disease presentations and mortality in a Pakistani ED](https://pmc.ncbi.nlm.nih.gov/articles/PMC13742321/)** Saleem, The Journal of Climate Change and Health, 2026 · One emergency department, Karachi, Pakistan · Sample: 1,003,894 adult emergency visits, 2014 to 2024
+On hotter days fewer adults with long-term conditions came to the emergency department, while the share who died was higher on both the coldest and the hottest days. **Effect:** time to death or discharge 14 to 25% shorter at a daily mean of 31°C or more, for four conditions **What was measured:** emergency visits and deaths in hospital **Kind of result:** observational association **How far it travels:** Evidence from the place studied Added in the weekly evidence review, 2026-W47.
+Its limit: One hospital's records looked at afterwards; people who died at home or went elsewhere are not in them, and the study does not show why fewer came.
+- Peer-reviewed **[Prenatal heatwave exposure and child wasting in rural Andhra Pradesh, India: evidence from NFHS-4 and ERA5-land data](https://doi.org/10.1007/s00484-026-03404-0)** Nisha, International Journal of Biometeorology, 2026 · Rural Andhra Pradesh, India · Sample: rural children in India's fourth National Family Health Survey
+Children whose mothers were pregnant during the heatwave of 22 May to 1 June 2015 had higher odds of wasting, more so at higher temperatures; better maternal nutrition went with lower odds. **What was measured:** child nutrition **Kind of result:** observational association **How far it travels:** Evidence from the place studied Added in the weekly evidence review, 2026-W52.
+Its limit: Read from the abstract. One heatwave and a survey taken later; heat was estimated for the area, and other things that happened in the same weeks may play a part.
 
 Open question: [How much of the load on clinics in South and Southeast Asia during a heatwave is heat illness, and which early actions lower it?](#q-clinic-load)
 
@@ -777,8 +810,8 @@ Open question: [Does moving air conditioner condensers lower street heat and lat
 [See this cycle on the map](https://beattheheat.asia/story/#loop-cooling)
 
 The sleepless-nights loopWell established
-*A******A**A**A**A**A**A**A**A**A****A*****
-16 studies · 11 peer-reviewed · 11 from the region
+*A******A**A**A**A****A**A**A**A**A****A*****
+17 studies · 12 peer-reviewed · 11 from the region
 
 Hot nights wreck sleep. Poor sleep frays mental health, and stress makes sleep harder still.
 
@@ -802,6 +835,9 @@ Its limit: Recruited through one support organisation, mainly Indian and Banglad
 - Peer-reviewed **[Impacts of heat on sleep quality among heat-exposed workers: a systematic review](https://www.aoemj.org/journal/view.php?doi=10.35371/aoem.2026.38.e3)** Raja et al., Annals of Occupational and Environmental Medicine, 2026 · Global, including Asian settings · Sample: 11 studies
 Across 11 studies, heat was linked to poorer sleep among people who work in it. This supports the heat and sleep part of the cycle; few studies follow heat built up over a season.
 Its limit: Mostly cross-sectional studies with different measures, so the results were not pooled.
+- Peer-reviewed **[The risk of hospitalization associated with hot nights and excess nighttime heat in a subtropical metropolis](https://pmc.ncbi.nlm.nih.gov/articles/PMC11367509/)** The Lancet Regional Health Western Pacific, 2024 · Hong Kong ·
+How much heat a night holds told more about hospital stays than whether it passed 28°C. **Effect:** 3.1% more hospital stays after the hottest nights (95% range 1.5 to 4.8); 5.3% more among older people **What was measured:** clinical health outcome **Kind of result:** observational association **How far it travels:** Evidence from a comparable setting
+Its limit: Outdoor temperature; the heat in people's bedrooms was not measured.
 - Peer-reviewed **[Chronic heat stress in tropical urban informal settlements](https://pmc.ncbi.nlm.nih.gov/articles/PMC8609203/)** Ramsay et al., iScience, 2021 · Makassar (Indonesia) · Sample: 12 settlements
 Sensors in 12 informal settlements in Makassar showed chronic heat stress inside and outside homes that the weather stations underestimated; wet bulb globe temperatures regularly exceeded recommended limits for physical activity. **What was measured:** indoor air temperature, humidity and airflow **Kind of result:** measured result **How far it travels:** Evidence from the place studied
 Its limit: Measures heat, not health; one city.
@@ -835,8 +871,8 @@ Open question: [Does a practical cooling package for workers' dormitories improv
 [See this cycle on the map](https://beattheheat.asia/story/#loop-sleep)
 
 The poverty–heat trapWell established
-*A****A******A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A****A*****
-33 studies · 13 peer-reviewed · 27 from the region
+*A****A******A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A****A******A**A*
+35 studies · 15 peer-reviewed · 29 from the region
 
 People who can’t afford to stop working fall ill. Illness costs income, and lost income makes stopping even less affordable.
 
@@ -937,6 +973,12 @@ Its limit: Study results vary widely; pooled associations across different setti
 - Peer-reviewed **[An Umbrella Review of Systematic Reviews and Meta-Analyses on Occupational Heat Exposure, Health Risks, and Productivity Losses Globally](https://doi.org/10.1007/s40572-025-00520-8)** Nath et al., Current Environmental Health Reports, 2026 · Many countries (14 reviews) · Sample: 14 systematic reviews and meta-analyses
 Heat at work is consistently linked to heat illness, kidney impairment and injuries; the evidence is rated low to moderate. **What was measured:** worker health and output **Kind of result:** observational association **How far it travels:** Needs local assessment before use
 Its limit: Reviews overlap in the studies they include; most designs are observational.
+- Peer-reviewed **[Too Hot to Slow Down: Extreme Heat, Working Hours, and Constrained Adaptation in Punjab, Pakistan](https://doi.org/10.1007/s41885-026-00220-z)** Haroon MH, Economics of Disasters and Climate Change, 2026 · 30 districts of Punjab, Pakistan · Sample: 2,269 district-quarters, 2001 to 2021, and about 30 interviews
+In hotter spells people worked fewer hours rather than leaving work; daily-wage and piece-rate workers interviewed said they could not afford to stop, and more women took up work. **Effect:** 0.33 fewer hours a week for each 1°C of peak heat above the seasonal norm; 1.21 fewer in summer **What was measured:** working hours **Kind of result:** observational association **How far it travels:** Evidence from the place studied Added in the weekly evidence review, 2026-W48.
+Its limit: Figures read from the preprint's abstract; the journal version was not opened in full. District averages, not one person's hours or pay.
+- Peer-reviewed **[Physiological strain and hydration responses to occupational heat exposure among male brick molders in eastern India](https://doi.org/10.1080/15459624.2026.2763468)** Nath A, Journal of Occupational and Environmental Hygiene, 2026 · Nadia, Murshidabad and Hooghly, West Bengal, India · Sample: 200 male brick molders, April to June 2025
+Heat measured at the worksite rose through the shift, and with it workers' heart rate and body temperature; about twice as many were dehydrated after work as before it. **Effect:** dehydration in 20.5% before the shift and 41.5% after it **What was measured:** physical strain and hydration **Kind of result:** observational association **How far it travels:** Evidence from the place studied Added in the weekly evidence review, 2026-W52.
+Its limit: Read from the abstract. Men only, five hours of one season, no comparison group; it did not test whether water, shade or rest changed the result.
 
 Open question: [Which protections lower heat risks in pregnancy in South and Southeast Asia: rest and lighter work, cooler homes, antenatal advice, or cash that lets women stop work?](#q-pregnancy-heat)
 
@@ -1304,7 +1346,7 @@ Opened 7 November 2026. [How the commons is growing](https://beattheheat.asia/gr
 
 ### Does a cooler night help people recover for the next day's work without adding costs they cannot afford?
 
-Opened 7 November 2026 · Advanced 1 December 2026: Sensors in 12 informal settlements in Makassar showed chronic heat stress inside homes that weather stations underestimated; sleep and next-day work were not measured · Advanced 21 December 2026: Monitors worn by older residents of a Kolkata slum recorded the hottest indoor air at night, and a global review links heat to poorer sleep; neither followed people into the next day's work. [How the commons is growing](https://beattheheat.asia/growing/)
+Opened 7 November 2026 · Advanced 1 December 2026: Sensors in 12 informal settlements in Makassar showed chronic heat stress inside homes that weather stations underestimated; sleep and next-day work were not measured · Advanced 21 December 2026: Monitors worn by older residents of a Kolkata slum recorded the hottest indoor air at night, and a global review links heat to poorer sleep; neither followed people into the next day's work · Advanced 22 December 2026: In Hong Kong the hottest nights are linked with more hospital stays in the days after; bedroom heat and next-day work were not measured. [How the commons is growing](https://beattheheat.asia/growing/)
 
 **What we have**: Studies link heat with poorer sleep, and small roof comparisons measured daytime heat; the two have not been tested together in the region. [The studies](#ev-sleep)
 
@@ -1554,11 +1596,11 @@ Opened 30 November 2026. [How the commons is growing](https://beattheheat.asia/g
 
 **Scale**: Illustrative: one or two districts, one season
 
-- The reactive-spending loop · Uncertain
+- The reactive-spending loop · Advanced, not answered
 
 ### Have heat action plans beyond Ahmedabad changed how many people fall ill or die in hot weather?
 
-Opened 5 December 2026. [How the commons is growing](https://beattheheat.asia/growing/)
+Opened 5 December 2026 · Advanced 22 December 2026: Evaluations outside South Asia disagree: a modelled comparison across Europe links plans with fewer deaths, while studies in Germany, South Korea and the United States found no overall change; none was made in another Indian city. [How the commons is growing](https://beattheheat.asia/growing/)
 
 **What we have**: An evaluation of Ahmedabad's first heat action plan found fewer all-cause deaths on hot days after it began. A 2025 study of eight Indian cities' plans found heat framed mainly as a short disaster event, a framing its authors see as a barrier to plans that answer local conditions; no comparable health evaluation was found for those cities. [The studies](#ev-reactive)
 
@@ -1798,16 +1840,16 @@ Know of a study that answers one of these, or a better question? [Tell us](https
 
 This map keeps growing. Each week, a harvest asks open research services for new studies on heat and health, passive cooling and heat finance in South and Southeast Asia: Europe PMC (which includes PubMed and preprints), Crossref (including SSRN, World Bank and ADB papers), arXiv, OpenAlex (including university repositories), the World Bank’s document library and WHO’s repository. Studies set in the region that report new data are queued, with their sample size, place, climate zone, effect size, unit cost and shortcomings copied from the abstract where the abstract states them.
 
-Nothing reaches this map until a reviewer has read the study, written its finding in their own words, graded it and chosen the cycle it speaks to. So far, 140 studies have been added this way; each is marked in its cycle above. Studies that were queued but not added are not judged here: many are simply outside what this map covers.
+Nothing reaches this map until a reviewer has read the study, written its finding in their own words, graded it and chosen the cycle it speaks to. So far, 154 studies have been added this way; each is marked in its cycle above. Studies that were queued but not added are not judged here: many are simply outside what this map covers.
 
+- **[Road traffic deaths in relation to ambient temperature and urban heat: an exploratory longitudinal ecological study in Kolkata, India](https://europepmc.org/article/MED/43182658)** Peer-reviewed study · Kolkata, India · [The invisible-deaths loop](#ev-invisible) · 2026-W52
+- **[Physiological strain and hydration responses to occupational heat exposure among male brick molders in eastern India](https://doi.org/10.1080/15459624.2026.2763468)** Peer-reviewed study · Nadia, Murshidabad and Hooghly, West Bengal, India · [The poverty–heat trap](#ev-poverty) · 2026-W52
+- **[Prenatal heatwave exposure and child wasting in rural Andhra Pradesh, India: evidence from NFHS-4 and ERA5-land data](https://doi.org/10.1007/s00484-026-03404-0)** Peer-reviewed study · Rural Andhra Pradesh, India · [The overwhelmed-clinic loop](#ev-clinic) · 2026-W52
+- **[Too Hot to Slow Down: Extreme Heat, Working Hours, and Constrained Adaptation in Punjab, Pakistan](https://doi.org/10.1007/s41885-026-00220-z)** Peer-reviewed study · 30 districts of Punjab, Pakistan · [The poverty–heat trap](#ev-poverty) · 2026-W48
+- **[Ambient temperature and non-communicable disease presentations and mortality in a Pakistani ED](https://pmc.ncbi.nlm.nih.gov/articles/PMC13742321/)** Peer-reviewed study · One emergency department, Karachi, Pakistan · [The overwhelmed-clinic loop](#ev-clinic) · 2026-W47
+- **[Data-driven estimation of the onset of heat-related mortality in five Indian cities](https://doi.org/10.64898/2026.11.08.26367540)** Preprint, awaiting review by other researchers · Ahmedabad, Chennai, Delhi, Kolkata and Mumbai, India · [The invisible-deaths loop](#ev-invisible) · 2026-W47
 - **[Economic evaluation of adaptation interventions to reduce the adverse health effects of temperature extremes: a systematic review](https://doi.org/10.1186/s13561-026-00840-x)** Peer-reviewed study · Many countries (17 evaluations) · [The reactive-spending loop](#ev-reactive) · 2026-12-study-updates
 - **[A systematic review of ambient heat and sleep in a warming climate](https://doi.org/10.1016/j.smrv.2024.101915)** Peer-reviewed study · Worldwide · [The sleepless-nights loop](#ev-sleep) · 2026-12-study-updates
-- **[A systematic review and meta-analysis of heat exposure impacts on maternal, fetal and neonatal health](https://doi.org/10.1038/s41591-024-03395-8)** Peer-reviewed study · 66 countries, most of them high-income · [The overwhelmed-clinic loop](#ev-clinic) · 2026-12-study-updates
-- **[The cumulative effects of consecutive days of prolonged, physical work or activity on heat strain and physical performance: a systematic review](https://doi.org/10.1139/apnm-2024-0391)** Peer-reviewed study · Laboratory and field studies, several countries · [The sleepless-nights loop](#ev-sleep) · 2026-12-study-updates
-- **[An Umbrella Review of Systematic Reviews and Meta-Analyses on Occupational Heat Exposure, Health Risks, and Productivity Losses Globally](https://doi.org/10.1007/s40572-025-00520-8)** Peer-reviewed study · Many countries (14 reviews) · [The poverty–heat trap](#ev-poverty) · 2026-12-study-updates
-- **[The impact of high temperatures and heatwaves on health outcomes among working-age adults (15-64 years): a systematic review and meta-analysis](https://doi.org/10.1016/j.envint.2026.110142)** Peer-reviewed study · Many countries (165 studies) · [The poverty–heat trap](#ev-poverty) · 2026-12-study-updates
-- **[Assessing mortality risk attributable to high ambient temperatures in Ahmedabad, 1987 to 2017](https://doi.org/10.1016/j.envres.2021.111232)** Peer-reviewed study · Ahmedabad, India · [The invisible-deaths loop](#ev-invisible) · 2026-12-study-updates
-- **[Synergistic associations of ambient air pollution and heat on daily mortality in India](https://doi.org/10.1016/j.envint.2025.109426)** Peer-reviewed study · Ten cities in India · [The invisible-deaths loop](#ev-invisible) · 2026-12-study-updates
 
 ## AIDMI's heat issues: a practitioner series beside the studies
 
@@ -1856,6 +1898,28 @@ Each issue's description and quotes, with pages: [Sources and references](https:
 - **Read by a person before it counts**Fields copied automatically from abstracts are suggestions for the reviewer. Only what a reviewer has checked and signed off is shown, and a preprint is labelled as awaiting review by other researchers.
 
 - **Open to correction**If a study is missing or graded wrongly, [please tell us](https://beattheheat.asia/corrections/).
+
+## What the evidence connects
+
+About [Public shade structures, sails and market/queue canopies](https://beattheheat.asia/solutions/passive_public_shade_structures/)
+
+### The record's evidence rests on one field trial in Pathum Thani, Thailand, comparing trial shade structures built to imitate street market shelters with tree canopies.
+
+Compared with the unshaded condition, the reduction in mean radiant temperature under the galvanized steel and HDPE tarpaulin sheets was 4.6 to 8.5 °C, larger than under the polycarbonate sheet. Of the two trees, the sparse canopy (Tree02) gave the smallest reduction.
+
+**What it does not show.** One place, two seasons, 2 m by 2 m trial canopies on a parking lot (the record's own limitation), not a working market; not a general result.
+
+Two seasons of the field trial, as the study reports. Source: [A comparative study of cooling performance and thermal comfort under street market shades and tree canopies in tropical savanna climate](https://www.mdpi.com/2071-1050/14/8/4653), Sustainability (MDPI), 2022; abstract. [How this statement is recorded](https://beattheheat.asia/evidence/heat-taxonomy/assertion/ev4a-m01/).
+
+What would this mean in a working market? [Heat in markets and street vending](https://beattheheat.asia/market-heat/)
+
+### The Bangladesh Red Crescent Society activated its Heatwave Early Action Protocol EAP2023BD05 for Dhaka city on 21 April 2024 (IFRC operation MDRBD032).
+
+**What it does not show.** A record of one activation of a pre-established protocol. It does not establish what was delivered, that people received it, any protective action taken, a measured outcome, the original financing institution, or that the Society runs a standing heat forecasting or warning service.
+
+21 April 2024 (the trigger date in the activation notice). Source: [Bangladesh: Heatwave Early Action Protocol activation (EAP2023BD05, MDRBD032), 21 April 2024](https://go-api.ifrc.org/api/DownloadFile/87645/MDRBD032eapa), IFRC and Bangladesh Red Crescent Society, 2024; activation notice: header table (EAP №, Operation №, Trigger date) and the activation overview. [How this statement is recorded](https://beattheheat.asia/evidence/heat-taxonomy/assertion/ev4a-b02/).
+
+After a warning, who does what, and by when? [Follow a warning from alert to action](https://beattheheat.asia/plan/investment/warnings/#who-does-what-by-when)
 
 ---
 Human edition: https://beattheheat.asia/evidence-map/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

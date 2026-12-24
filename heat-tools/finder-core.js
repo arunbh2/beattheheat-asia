@@ -44,7 +44,7 @@
   const INTEGRATION = { link_out: "Link out only: nothing embedded, no API calls", api: "API", embedded: "Embedded" };
   const MAINT = { not_verified: "Maintenance not verified", provider_reports_updates_paused: "The provider reports updates are paused" };
   const LOCAL = { not_assessed: "Local validation not assessed" };
-  const DECISIONS = [["check_warnings", "Check official warnings"], ["prepare_seasonal", "Prepare for El Niño and seasonal risk"], ["prioritise_places", "Decide where to focus"], ["understand_future_heat", "Understand future heat"], ["analyse_exposure", "Analyse heat exposure"], ["protect_workers", "Plan worker protection"], ["design_cooling", "Design cooler places"], ["plan_response", "Build a heat response"], ["assess_finance", "Explore financial protection"], ["check_inclusion", "Check who protection misses"], ["find_resources", "Browse other directories"]];
+  const DECISIONS = [["check_warnings", "Check official warnings"], ["prepare_seasonal", "Prepare for El Niño and seasonal risk"], ["prioritise_places", "Decide where to focus"], ["understand_future_heat", "Understand future heat"], ["analyse_exposure", "Analyse heat exposure"], ["protect_workers", "Plan worker protection"], ["design_cooling", "Design cooler places"], ["plan_response", "Build a heat response"], ["check_land_water", "Check land, water and shade around a site"], ["assess_finance", "Explore financial protection"], ["check_inclusion", "Check who protection misses"], ["find_resources", "Browse other directories"]];
 
   // the El Niño route: tools by decision horizon (records carry a 'seasonal' block); never a local heatwave predictor
   const ROUTES = [["A", "ENSO monitoring", "What is happening in the Pacific?"], ["B", "Seasonal outlooks", "How might temperature and rainfall odds shift regionally?"],
@@ -111,7 +111,7 @@
   }
 
   const norm = x => String(x || "").toLowerCase().normalize("NFKD").replace(/[̀-ͯ]/g, "");
-  function haystack(r) { return norm([r.name, r.provider, r.summary, decisionLabel(r), typeLabel(r.resource_type)].join(" ")); }
+  function haystack(r) { return norm([r.name, r.provider, r.summary, decisionLabel(r), typeLabel(r.resource_type), ...(r.search_terms || [])].join(" ")); }
 
   // one record against the state: true, or the reason it is out (used to say which filter narrowed the set)
   function test(r, s) {

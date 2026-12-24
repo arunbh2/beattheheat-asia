@@ -1,6 +1,6 @@
 Title: Extreme heat in Bangkok: plans, cycles and who is at work | Common Shade
 Address: https://beattheheat.asia/cities/bangkok/
-Updated: 2026-12-21
+Updated: 2026-12-23
 Licence: CC BY 4.0
 
 > A tropical megacity where heat costs lives, livelihoods and a share of the city’s economy. Heat plan: heat plan in force.
@@ -192,13 +192,13 @@ Heat and dry spells often arrive together: rain stops, the air draws more water 
 
 ### Modelled figures
 
-- Rain in the last 30 days47.9 mmModelled for one point; showers vary from street to street.
-- Reference evapotranspiration, last 7 days27 mmHow much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
-- Highest vapour pressure deficit, last 7 days3.12 kPaHow dry the air was at its driest hour; higher means faster drying of soil and plants.
-- Soil moisture in the top metre0.32 m³/m³Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.
-- River flow at the nearest model river cell2.21 m³/sThe nearest cell in a global river model, which may not be the river a city draws its water from.
+- Rain in the last 30 days46 mmModelled for one point; showers vary from street to street.
+- Reference evapotranspiration, last 7 days27.1 mmHow much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
+- Highest vapour pressure deficit, last 7 days2.72 kPaHow dry the air was at its driest hour; higher means faster drying of soil and plants.
+- Soil moisture in the top metre0.325 m³/m³Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.
+- River flow at the nearest model river cell0.06 m³/sThe nearest cell in a global river model, which may not be the river a city draws its water from.
 
-Weather to 20 December 2026; soil moisture for 20 December 2026 (it is published a few days behind); river flow for 21 December 2026.
+Weather to 22 December 2026; soil moisture for 22 December 2026 (it is published a few days behind); river flow for 23 December 2026.
 
 What these figures are not
 
@@ -413,6 +413,16 @@ Developments in Thailand tracked on Signals, newest first, with the furthest ste
 
 [All 6 for Thailand on Signals](https://beattheheat.asia/signals/?place=thailand) · [24 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
 
+## What the evidence connects
+
+### Bangkok Metropolitan Administration opened 255 cooling centres in 2024.
+
+**What it does not show.** A news report of what the city said. Open from 10 a.m. to 3 p.m.; it gives no count of visitors.
+
+2024. Source: [Bangkok opens over 250 cooling centres as extreme heat grips Thai capital](https://www.eco-business.com/news/bangkok-opens-over-250-cooling-centres-as-extreme-heat-grips-thai-capital/), Eco-Business, 2024; opening paragraphs. [How this statement is recorded](https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-impl-bkk-centres/).
+
+Is a centre open at the hours people need it? [Cooling spaces people can reach, day and night](https://beattheheat.asia/community-cooling-spaces/)
+
 ## Where to go next
 
 Terms used for this record in the Heat Taxonomy: [Urban setting](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000224/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
@@ -464,6 +474,7 @@ Show every source and credit
 - [World Bank, 2025](https://documents1.worldbank.org/curated/en/099032525024532810/pdf/P181082-9cc5dd2a-bc60-49ed-a145-c3a8621dc1f4.pdf) documents1.worldbank.org
 - [Securities and Exchange Commission, Thailand, 2022](https://www.sec.or.th/TH/Documents/OneReport/OneReport-ESG.pdf) sec.or.th
 - [Tilleke &amp; Gibbins, 2021](https://www.tilleke.com/insights/thailands-sec-unifies-annual-report-listed-companies/35/) tilleke.com
+- [Bangkok opens over 250 cooling centres as extreme heat grips Thai capital](https://www.eco-business.com/news/bangkok-opens-over-250-cooling-centres-as-extreme-heat-grips-thai-capital/) eco-business.com
 
 Text and data © Common Shade contributors, CC BY 4.0; linked sources and data remain their owners'. [Every source Common Shade cites](https://beattheheat.asia/sources/) · [How to cite this page](https://beattheheat.asia/cite/)
 

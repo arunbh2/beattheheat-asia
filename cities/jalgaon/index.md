@@ -1,6 +1,6 @@
 Title: Extreme heat in Jalgaon: plans, cycles and who is at work | Common Shade
 Address: https://beattheheat.asia/cities/jalgaon/
-Updated: 2026-12-21
+Updated: 2026-12-23
 Licence: CC BY 4.0
 
 > A Khandesh city whose new climate action plan proposes passing a heat action plan. Heat plan: parts in place, no full plan found.
@@ -169,12 +169,12 @@ Heat and dry spells often arrive together: rain stops, the air draws more water 
 ### Modelled figures
 
 - Rain in the last 30 days0 mmModelled for one point; showers vary from street to street.
-- Reference evapotranspiration, last 7 days29.6 mmHow much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
+- Reference evapotranspiration, last 7 days27.8 mmHow much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
 - Highest vapour pressure deficit, last 7 days2.96 kPaHow dry the air was at its driest hour; higher means faster drying of soil and plants.
-- Soil moisture in the top metre0.409 m³/m³Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.
+- Soil moisture in the top metre0.413 m³/m³Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.
 - River flow at the nearest model river cell0.07 m³/sThe nearest cell in a global river model, which may not be the river a city draws its water from.
 
-Weather to 20 December 2026; soil moisture for 20 December 2026 (it is published a few days behind); river flow for 21 December 2026.
+Weather to 22 December 2026; soil moisture for 22 December 2026 (it is published a few days behind); river flow for 23 December 2026.
 
 What these figures are not
 
@@ -225,6 +225,12 @@ Anyone can add a drinking water point, a public toilet, a shelter or a clinic to
 - [How to tag a drinking water point](https://wiki.openstreetmap.org/wiki/Tag:amenity%3Ddrinking_water)
 
 [© OpenStreetMap contributors, under the Open Database Licence.](https://www.openstreetmap.org/copyright) [Every open data source Common Shade reads](https://beattheheat.asia/sources/open-data/#osm-places).
+
+## Is that lake connected to your tap?
+
+Public data can help you see when ponds around Jalgaon held water. Only the water team can show you which source serves your street.
+
+[Plan a water visit](https://beattheheat.asia/cities/land-water-and-heat/?city=jalgaon#water-service)
 
 ## Vicious cycles the evidence ties to Jalgaon
 

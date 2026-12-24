@@ -1,6 +1,6 @@
 Title: Sprinklers or soakers with fans for dairy cattle
 Address: https://beattheheat.asia/solutions/sx_dairy_sprinkler_fan_cooling/
-Updated: 2026-12-15
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Wet cows' backs with soakers or sprinklers in cycles and move air over them with fans, in addition to shade.

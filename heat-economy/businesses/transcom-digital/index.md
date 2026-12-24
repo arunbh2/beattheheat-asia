@@ -1,6 +1,6 @@
 Title: Transcom Digital - air conditioners: efficient air conditioning
 Address: https://beattheheat.asia/heat-economy/businesses/transcom-digital/
-Updated: 2026-12-12
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > A retailer selling residential and commercial air conditioners in Bangladesh, with installation and brand warranty.

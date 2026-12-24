@@ -1,11 +1,11 @@
 Title: Cooling place · Heat Taxonomy
 Address: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000124/
-Updated: 2026-12-20
+Updated: 2026-12-23
 Licence: CC BY 4.0
 
 > Cooling place: A space opened for people to rest out of the heat, by day or night.
 
-[Working edition 0.1.0-beta.5, 2026-12-20](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.7, 2026-12-23](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 Kinds of action
 
@@ -93,7 +93,7 @@ Working on one of these for a project? [Name what you still need to know](https:
 
 **Also called**: cooling centre; cooling center
 
-**Version**: Term version 0.1.0, in working edition 0.1.0-beta.5.
+**Version**: Term version 0.1.0, in working edition 0.1.0-beta.7.
 
 **Permanent address**: [https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000124/](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000124/), identifier CS-C-000124
 

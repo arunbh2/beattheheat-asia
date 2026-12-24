@@ -1,11 +1,11 @@
 Title: Health facility · Heat Taxonomy
 Address: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000041/
-Updated: 2026-12-20
+Updated: 2026-12-23
 Licence: CC BY 4.0
 
 > Health facility: A place where health care is given, from a small clinic to a hospital.
 
-[Working edition 0.1.0-beta.5, 2026-12-20](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.7, 2026-12-23](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 Places where people meet heat
 
@@ -98,6 +98,7 @@ Related
 Worth reading alongside. A related term is a way to move around the vocabulary, not a cause and not a finding.
 
 - [Health services](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000087/)
+- [Service waiting area](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000239/)
 
 Narrower
 
@@ -138,7 +139,7 @@ Working on one of these for a project? [Name what you still need to know](https:
 
 **Also called**: clinic; hospital
 
-**Version**: Term version 0.1.0, in working edition 0.1.0-beta.5.
+**Version**: Term version 0.1.0, in working edition 0.1.0-beta.7.
 
 **Permanent address**: [https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000041/](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000041/), identifier CS-C-000041
 

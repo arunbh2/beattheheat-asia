@@ -1,6 +1,6 @@
 Title: BMD Heat Wave Warnings: Heat Tool Finder
 Address: https://beattheheat.asia/heat-tools/bmd/
-Updated: 2026-12-10
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > BMD Heat Wave Warnings (Bangladesh Meteorological Department) helps you check official warnings. Important limit: Directory existence does not establish that an active warning exists today. Check the bulletin date, scope and validity.

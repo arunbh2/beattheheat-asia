@@ -1,11 +1,11 @@
 Title: Dry heat · Heat Taxonomy
 Address: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000005/
-Updated: 2026-12-20
+Updated: 2026-12-23
 Licence: CC BY 4.0
 
 > Dry heat: Very high air temperature with low humidity, where hot air and sun are the main load on the body.
 
-[Working edition 0.1.0-beta.5, 2026-12-20](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.7, 2026-12-23](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 Kinds of heat
 
@@ -110,7 +110,7 @@ Working on one of these for a project? [Name what you still need to know](https:
 
 **Also called**: hot dry wind
 
-**Version**: Term version 0.1.0, in working edition 0.1.0-beta.5.
+**Version**: Term version 0.1.0, in working edition 0.1.0-beta.7.
 
 **Permanent address**: [https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000005/](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000005/), identifier CS-C-000005
 

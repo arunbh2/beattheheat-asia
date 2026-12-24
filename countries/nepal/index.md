@@ -1,6 +1,6 @@
 Title: Nepal: heat country snapshot
 Address: https://beattheheat.asia/countries/nepal/
-Updated: 2026-12-21
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Extreme heat in Nepal: plans, warnings, rules at work, cooling, money for protection, cities, programmes and who is working on it.
@@ -9,9 +9,9 @@ Country snapshot
 
 # Nepal
 
-**Watch: Nepal and heat** · 0:41 · narrated, captions in the picture
-
 Heat, the plans and rules that shape protection, the organisations at work, and where a shared effort could help. Researched in October 2026.
+
+**Watch: Nepal and heat** · 0:41 · narrated, captions in the picture
 
 **How to read this.** Facts link to their sources; anything marked proposed or inferred is the researchers’ suggestion, not a commitment by anyone named. Gaps are gaps in what we found, not faults.
 
@@ -699,8 +699,31 @@ What the corporate social responsibility (CSR) rules read on Common Shade ask of
 Developments in Nepal tracked on Signals, newest first, with the furthest step each has evidence for.
 
 - [Nepal's plan to pool CSR funds meets opposition](https://beattheheat.asia/signals/#sig-np-csr-centralise-2026) Announced, reported · latest development May 2026
+- [Nepal adopts a national action plan on extreme heat and drought](https://beattheheat.asia/signals/#sig-nepal-heat-drought-plan-2026) Adopted, reported · latest development 2026
 
 [On Signals, with the evidence](https://beattheheat.asia/signals/?place=nepal) · [24 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
+
+## What the evidence connects
+
+About [Heat-tolerant crop variety](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000232/)
+
+### Heat-tolerant maize was studied in a survey of 404 farm households in Nepal's Terai, comparing growers with non-growers.
+
+**What it does not show.** Growers chose the seed, so other differences may remain; it measured the crop and income, not the heat people met in the field. This says where the measure was studied; it is not a statement that the measure works.
+
+One survey, as the study reports. Source: [Impact of adoption of heat-stress tolerant maize hybrid on yield and profitability: evidence from Terai region of Nepal](https://doi.org/10.3389/fsufs.2023.1101717), Frontiers in Sustainable Food Systems, 2023; abstract and methods. [How this statement is recorded](https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-maize-nepal/).
+
+How was the season for the people in the field? [Heat, crops and the people who grow them](https://beattheheat.asia/understand/food-and-agriculture/)
+
+About [Nature-based measure](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000109/)
+
+### Green spaces and water bodies were studied for their cooling effect in Kathmandu Valley.
+
+**What it does not show.** A satellite reads the surface of the ground and roofs, not the air people stand in; no health outcome or access was measured. This says where the measure was studied; it is not a statement that the measure works.
+
+Satellite data from 2003 to 2020. Source: [Urban Cooling: Green Spaces and Water Bodies' Effectiveness in Nepal](https://cdri.world/fellowship/urban-cooling-green-spaces-and-water-bodies-effectiveness-in-nepal/), Coalition for Disaster Resilient Infrastructure (CDRI) (Fellowship Programme), 2025; summary. [How this statement is recorded](https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-nature-nepal/).
+
+Is there shade where people walk and wait? [Check it on the ground](https://beattheheat.asia/plan/field-check/)
 
 ---
 Human edition: https://beattheheat.asia/countries/nepal/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

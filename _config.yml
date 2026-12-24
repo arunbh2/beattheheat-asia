@@ -17,6 +17,8 @@ exclude:
   - research/2026-12/study-updates
   - research/2026-12/phase-63
   - research/2026-12/c40
+  - research/2026-12/land-water-heat
+  - research/2026-12/what-is-changing
 # The heat taxonomy's working registries (drafts, candidates, framework readings, fixtures): never served until a reviewed
 # public view is built under /evidence/heat-taxonomy/ (Phase 6.0, Prompt 03).
   - data/taxonomy
@@ -32,3 +34,16 @@ exclude:
   - PHASE-6-PROMPT-04A-COMPLETION-REPORT.md
   - PHASE-6-PROMPT-05-COMPLETION-REPORT.md
   - PHASE-6-PROMPT-05B-COMPLETION-REPORT.md
+# Files for people who maintain the site, never used by a page: build scripts and film sources, test screenshots, the
+# written instructions for past work and the repository's own notes. They stay public on GitHub (docs/platform-capacity.md).
+# docs/ stays: a page names docs/mcp/heat-insurance-tools.md. tools/check-capacity.js fails when a page links to one of these.
+  - tools
+  - scripts
+  - kg
+  - shots-ct
+  - shots-fh
+  - briefs/*-prompt.md
+  - briefs/heat-insurance-brief.md
+  - CLAUDE.md
+  - AGENTS.md
+  - README.md

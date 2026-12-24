@@ -1,0 +1,138 @@
+{
+ "_terms": {
+  "https://docs.core-stack.org/community/know-your-landscape/": {
+   "Know Your Landscape": true,
+   "explore villages, micro-watersheds, and tehsils": true,
+   "79 socio-ecological indicators": true,
+   "4 at waterbody level": true,
+   "what should be verified on the ground": true,
+   "Tehsil Report": true
+  },
+  "https://core-stack.org/know-your-landscape-kyl-enhancements-strengthening-landscape-intelligence-for-better-planning/": {
+   "does not replace field assessment": true,
+   "waterbody report": true,
+   "participatory planning application": true
+  },
+  "https://www.explorer.core-stack.org/": {
+   "Know Your Landscape": true,
+   "Select State": true,
+   "Select District": true,
+   "Select Tehsil": true
+  },
+  "https://core-stack.org/core-stack-technical-manual-version-3-from-geospatial-data-to-better-informed-landscape-planning/": {
+   "Field knowledge, community priorities and local institutional processes remain essential": true
+  },
+  "https://core-stack.org/water-fortnight-by-fortnight-when-indias-ponds-fill-and-dry/": {
+   "A yearly land cover map marks a pond as water if it held water at some point in the year": true,
+   "Ponds under about 500": true,
+   "wet spells shorter than a fortnight": true,
+   "standing water on fields in the monsoon": true,
+   "it finds a third of the water": true
+  },
+  "https://core-stack.org/lulc/": {
+   "Kharif and rabi and zaid water": true
+  },
+  "https://core-stack.org/scalable-monitoring-of-tree-canopy-density-and-height-in-india-at-high-spatial-resolutions/": {
+   "resolution of 25m": true,
+   "accuracy of the order of 70%": true,
+   "tends to under-estimate tree cover": true,
+   "significant missing satellite data": true
+  },
+  "https://core-stack.org/a-micro-watershed-registry-for-india/": {
+   "units of about 1000ha each": true,
+   "does not model groundwater flow": true
+  },
+  "https://core-stack.org/from-500-m-to-30-m-bringing-evapotranspiration-insights-to-individual-farms/": {
+   "not direct measurements of evapotranspiration at every farm": true,
+   "from 2017 onwards": true
+  },
+  "https://core-stack.org/mapping-every-drop-introducing-hydro-stack/": {
+   "the outputs have not been validated against reference delineation": true
+  },
+  "https://core-stack.org/complexities-in-assessing-farm-ponds/": {
+   "the pond does not exist physically": true,
+   "did not necessarily lead to an increase in the cropping intensity": true
+  },
+  "https://core-stack.org/validating-impact-field-observations-from-waterbody-rejuvenation-in-madhya-pradesh/": {
+   "previously dried up by late November now retain water through February": true,
+   "equity concerns in silt procurement": true,
+   "satellite data alone may not capture meaningful impacts": true,
+   "Number of households dependent on the waterbody": true
+  },
+  "https://core-stack.org/towards-effective-and-equitable-natural-resource-management-field-stories-on-commons-connect/": {
+   "documenting caste-based access to water assets": true
+  },
+  "https://core-stack.org/mission-antyodaya-2020-data-now-on-kyl/": {
+   "relative groupings in the 2020 data": true,
+   "not service standards": true
+  },
+  "https://core-stack.org/use-apis/": {
+   "generate API keys": true
+  },
+  "https://docs.core-stack.org/reference/license/": {
+   "AGPLv3": true,
+   "without warranty": true
+  },
+  "https://www.mahilahousingtrust.org/wp-content/uploads/2026/08/Jalgaon_CAP_14082026pdf.pdf": {
+   "Jalgaon": true,
+   "urban water supply depends mainly on surface water from Waghur Dam": true,
+   "Umale Water Treatment Plant": true,
+   "approximately 84% of the city": true
+  },
+  "https://jcmc.gov.in/images/amrut/pdf10.pdf": {
+   "Jalgaon": true,
+   "Main source of the Jalgaon water supply system is Waghur": true,
+   "23 kilometers away from the city": true
+  },
+  "https://www.teriin.org/sites/default/files/2018-02/2013MC10%20Nanded_ESR_2014-15_2.pdf": {
+   "Nanded": true,
+   "receives its daily water supply from Vishnupuri dam": true
+  },
+  "https://www.susana.org/_resources/documents/default/3-4414-7-1632730817.pdf": {
+   "Nanded": true,
+   "Nanded gets its daily water supply from the Vishnupuri dam": true,
+   "Isapur Dam and Asna Weir": true
+  },
+  "https://www.nationalheraldindia.com/national/drought-hit-nanded-to-get-water-once-every-three-days": {
+   "Nanded": true,
+   "water once every three days": true,
+   "until August 2027": true
+  },
+  "https://urbanacres.in/akola-water-crisis-deepens-as-city-plans-%E2%82%B987-67-crore-pipeline/": {
+   "Akola": false,
+   "the Mahan project, which currently supplies the city": false,
+   "12.65% of its live capacity": false
+  },
+  "https://navbharatlive.com/maharashtra/akola/akola-water-supply-gap-10-days-katepurna-dam-low-water-storage-mgb06": {
+   "16.07%": true
+  },
+  "https://ee-corestackdev.projects.earthengine.app/view/core-stack-gee-app": {
+   "CoRE Stack datasets directory": true,
+   "Reservoir": true
+  }
+ },
+ "https://docs.core-stack.org/community/know-your-landscape/": "OK",
+ "https://core-stack.org/know-your-landscape-kyl-enhancements-strengthening-landscape-intelligence-for-better-planning/": "OK",
+ "https://www.explorer.core-stack.org/": "OK",
+ "https://core-stack.org/core-stack-technical-manual-version-3-from-geospatial-data-to-better-informed-landscape-planning/": "OK",
+ "https://core-stack.org/water-fortnight-by-fortnight-when-indias-ponds-fill-and-dry/": "OK",
+ "https://core-stack.org/lulc/": "OK",
+ "https://core-stack.org/scalable-monitoring-of-tree-canopy-density-and-height-in-india-at-high-spatial-resolutions/": "OK",
+ "https://core-stack.org/a-micro-watershed-registry-for-india/": "OK",
+ "https://core-stack.org/from-500-m-to-30-m-bringing-evapotranspiration-insights-to-individual-farms/": "OK",
+ "https://core-stack.org/mapping-every-drop-introducing-hydro-stack/": "OK",
+ "https://core-stack.org/complexities-in-assessing-farm-ponds/": "OK",
+ "https://core-stack.org/validating-impact-field-observations-from-waterbody-rejuvenation-in-madhya-pradesh/": "OK",
+ "https://core-stack.org/towards-effective-and-equitable-natural-resource-management-field-stories-on-commons-connect/": "OK",
+ "https://core-stack.org/mission-antyodaya-2020-data-now-on-kyl/": "OK",
+ "https://core-stack.org/use-apis/": "OK",
+ "https://docs.core-stack.org/reference/license/": "OK",
+ "https://www.mahilahousingtrust.org/wp-content/uploads/2026/08/Jalgaon_CAP_14082026pdf.pdf": "OK",
+ "https://jcmc.gov.in/images/amrut/pdf10.pdf": "OK",
+ "https://www.teriin.org/sites/default/files/2018-02/2013MC10%20Nanded_ESR_2014-15_2.pdf": "OK",
+ "https://www.susana.org/_resources/documents/default/3-4414-7-1632730817.pdf": "OK",
+ "https://www.nationalheraldindia.com/national/drought-hit-nanded-to-get-water-once-every-three-days": "OK",
+ "https://urbanacres.in/akola-water-crisis-deepens-as-city-plans-%E2%82%B987-67-crore-pipeline/": "FAIL",
+ "https://navbharatlive.com/maharashtra/akola/akola-water-supply-gap-10-days-katepurna-dam-low-water-storage-mgb06": "OK",
+ "https://ee-corestackdev.projects.earthengine.app/view/core-stack-gee-app": "OK"
+}

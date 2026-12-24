@@ -1,6 +1,6 @@
 Title: Disability-inclusive outreach, communication and referral
 Address: https://beattheheat.asia/solutions/nonphysical_disability_access/
-Updated: 2026-12-15
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Design warnings, cash access and physical service use around diverse access requirements and chosen support.

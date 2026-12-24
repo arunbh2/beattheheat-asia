@@ -1,6 +1,6 @@
 Title: i2Cool: cool roofs
 Address: https://beattheheat.asia/heat-economy/businesses/i2cool/
-Updated: 2026-12-12
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > i2Coating and i2Film radiative-cooling products for exposed surfaces and buildings.

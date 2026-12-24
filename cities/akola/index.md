@@ -1,6 +1,6 @@
 Title: Extreme heat in Akola: plans, cycles and who is at work | Common Shade
 Address: https://beattheheat.asia/cities/akola/
-Updated: 2026-12-21
+Updated: 2026-12-23
 Licence: CC BY 4.0
 
 > A town in Vidarbha's dry interior, where summer heat above 45 °C brings orange alerts and heat stroke cases. Heat plan: no published city heat plan found.
@@ -157,12 +157,12 @@ Heat and dry spells often arrive together: rain stops, the air draws more water 
 ### Modelled figures
 
 - Rain in the last 30 days0 mmModelled for one point; showers vary from street to street.
-- Reference evapotranspiration, last 7 days27.1 mmHow much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
+- Reference evapotranspiration, last 7 days26.1 mmHow much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
 - Highest vapour pressure deficit, last 7 days3.13 kPaHow dry the air was at its driest hour; higher means faster drying of soil and plants.
-- Soil moisture in the top metre0.404 m³/m³Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.
+- Soil moisture in the top metre0.407 m³/m³Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.
 - River flow at the nearest model river cell0 m³/sThe nearest cell in a global river model, which may not be the river a city draws its water from.
 
-Weather to 20 December 2026; soil moisture for 20 December 2026 (it is published a few days behind); river flow for 21 December 2026.
+Weather to 22 December 2026; soil moisture for 22 December 2026 (it is published a few days behind); river flow for 23 December 2026.
 
 What these figures are not
 
@@ -214,6 +214,12 @@ Anyone can add a drinking water point, a public toilet, a shelter or a clinic to
 
 [© OpenStreetMap contributors, under the Open Database Licence.](https://www.openstreetmap.org/copyright) [Every open data source Common Shade reads](https://beattheheat.asia/sources/open-data/#osm-places).
 
+## Can the water point keep working through summer?
+
+Before choosing a water point, find out who will refill it and whether vendors can reach it during the busiest hour.
+
+[Plan a market visit](https://beattheheat.asia/cities/land-water-and-heat/?city=akola#market-water)
+
 ## Vicious cycles the evidence ties to Akola
 
 ### [The overwhelmed-clinic loop](https://beattheheat.asia/loops/#clinic)
@@ -258,7 +264,7 @@ Plans and law, warnings, rules for heat at work, cooling, money and other cities
 
 - Where do people wait or work through the hottest hours, at bus stops, clinic queues and market stalls, and is there shade and somewhere to sit? (Common Shade's question, asked because this page describes the overwhelmed-clinic loop)
 - Where can people get safe drinking water in the hottest hours, and who pays for it? (Common Shade's question, asked because this page describes the overwhelmed-clinic loop)
-- Can older persons and persons with disabilities reach a cool place, get in and stay as long as they need? (Common Shade's question, asked because this page describes the overwhelmed-clinic loop)
+- At the clinics people use here, can someone wait in the shade and still keep their turn? (Common Shade's question, asked because this page describes the overwhelmed-clinic loop)
 
 The district panel on this page describes the whole district. The city sits inside it and does not take its figures.
 

@@ -1,6 +1,6 @@
 Title: Privacy and terms
 Address: https://beattheheat.asia/privacy/
-Updated: 2026-12-14
+Updated: 2026-12-23
 Licence: CC BY 4.0
 
 > What Common Shade keeps, what it asks other services for, and the terms for reusing its text, data and films.
@@ -18,6 +18,16 @@ There are no accounts and no sign-up. What you choose on the site, such as a map
 A shortlist of solutions is kept for this browser tab only (session storage) and goes when the tab closes. When options move from the solutions library into a plan, the plan page reads the list of options from the site itself and sends nothing; the place, the options and any question or note you write stay in your browser until you save or share them yourself.
 
 Assess a heat investment ([/plan/investment/](https://beattheheat.asia/plan/investment/)) keeps an assessment only when you press Save, in this browser's local storage, after saying what will be kept. In temporary mode nothing is kept, and the work goes when the tab closes. The pages make no request with your answers, never put them in the address, and keep no record of what you entered; the address carries only the site's own action, sector and solution ids. You can download an assessment as a file, import one after seeing what it holds, and delete it after confirming. The forms ask for no names, contact details, health records or exact addresses.
+
+The field brief in Where will the water and shade come from? ([/cities/land-water-and-heat/](https://beattheheat.asia/cities/land-water-and-heat/)) keeps what you write only when you press Save, in this browser's local storage. Delete removes it. Nothing you write goes into the address or to us. The outside maps on that page open only when you press their links.
+
+What is changing for you? ([/what-is-changing/](https://beattheheat.asia/what-is-changing/)) keeps nothing. What you choose and write stays in the open page and goes when you clear it, close it or leave. It isn't saved in this browser, put in an address, sent to us or added to My Common Shade, and links to other pages open without it. Copies and printouts are yours to look after.
+
+When the rains fail ([/when-the-rains-fail/](https://beattheheat.asia/when-the-rains-fail/)) and its two pages keep nothing either. What you tick or search for stays in the open page and goes when you leave. It isn't stored, put in an address or sent.
+
+Will it work here? ([/plan/will-it-work-here/](https://beattheheat.asia/plan/will-it-work-here/)) keeps nothing. Your answers, notes and store figures stay in the open page and go when you leave or reload. They aren't stored, put in an address or sent.
+
+Can the money reach the right people in time? ([/when-the-rains-fail/money-in-time/](https://beattheheat.asia/when-the-rains-fail/money-in-time/)) and Who can act? ([/when-the-rains-fail/who-can-act/](https://beattheheat.asia/when-the-rains-fail/who-can-act/)) keep nothing. The amounts and dates you type stay in the open page and go when you leave. They aren't stored, put in an address or sent. A file you download is made on your own device.
 
 My Common Shade ([/my/](https://beattheheat.asia/my/)) shows what you saved in this browser: the places, solutions, organisations, evidence, funding programmes, listings, Signals records and searches you pressed Save on, and your plan. It keeps them, with the date you last marked each one reviewed, in this browser's local storage. To see what changed, it reads the site's own public files, the same ones the pages use, and compares them in your browser; it never sends what you saved anywhere. The weekly note is prepared only when you ask for it, and leaves your plan's words out unless you tick the option for that visit. "Download saved references" gives you a file of references only, with no plan, notes or change history. Anyone using the same browser profile may be able to see what is saved; Manage what is saved removes each kind separately.
 

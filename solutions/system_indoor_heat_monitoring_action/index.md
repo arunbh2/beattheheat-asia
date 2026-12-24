@@ -1,6 +1,6 @@
 Title: Indoor temperature and humidity monitoring linked to an action protocol
 Address: https://beattheheat.asia/solutions/system_indoor_heat_monitoring_action/
-Updated: 2026-12-15
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Measure indoor conditions where people spend time and connect the readings to locally agreed actions such as reducing heat gain, changing the occupied space…

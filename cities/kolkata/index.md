@@ -1,6 +1,6 @@
 Title: Extreme heat in Kolkata: plans, cycles and who is at work | Common Shade
 Address: https://beattheheat.asia/cities/kolkata/
-Updated: 2026-12-21
+Updated: 2026-12-23
 Licence: CC BY 4.0
 
 > A humid delta megacity where the heat index runs far above the thermometer. Heat plan: parts in place, no full plan found.
@@ -169,13 +169,13 @@ Heat and dry spells often arrive together: rain stops, the air draws more water 
 
 ### Modelled figures
 
-- Rain in the last 30 days13.5 mmModelled for one point; showers vary from street to street.
-- Reference evapotranspiration, last 7 days18.7 mmHow much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
-- Highest vapour pressure deficit, last 7 days1.7 kPaHow dry the air was at its driest hour; higher means faster drying of soil and plants.
-- Soil moisture in the top metre0.326 m³/m³Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.
-- River flow at the nearest model river cell0.1 m³/sThe nearest cell in a global river model, which may not be the river a city draws its water from.
+- Rain in the last 30 days9.4 mmModelled for one point; showers vary from street to street.
+- Reference evapotranspiration, last 7 days18.3 mmHow much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
+- Highest vapour pressure deficit, last 7 days1.49 kPaHow dry the air was at its driest hour; higher means faster drying of soil and plants.
+- Soil moisture in the top metre0.327 m³/m³Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.
+- River flow at the nearest model river cell0.07 m³/sThe nearest cell in a global river model, which may not be the river a city draws its water from.
 
-Weather to 20 December 2026; soil moisture for 20 December 2026 (it is published a few days behind); river flow for 21 December 2026.
+Weather to 22 December 2026; soil moisture for 22 December 2026 (it is published a few days behind); river flow for 23 December 2026.
 
 What these figures are not
 
@@ -226,6 +226,12 @@ Anyone can add a drinking water point, a public toilet, a shelter or a clinic to
 - [How to tag a drinking water point](https://wiki.openstreetmap.org/wiki/Tag:amenity%3Ddrinking_water)
 
 [© OpenStreetMap contributors, under the Open Database Licence.](https://www.openstreetmap.org/copyright) [Every open data source Common Shade reads](https://beattheheat.asia/sources/open-data/#osm-places).
+
+## Can the water point keep working through summer?
+
+Before choosing a water point, find out who will refill it and whether vendors can reach it during the busiest hour.
+
+[Plan a market visit](https://beattheheat.asia/cities/land-water-and-heat/?city=kolkata#market-water)
 
 ## Vicious cycles the evidence ties to Kolkata
 
@@ -399,6 +405,18 @@ Developments in India tracked on Signals, newest first, with the furthest step e
 
 [All 25 for India on Signals](https://beattheheat.asia/signals/?place=india) · [24 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
 
+## What the evidence connects
+
+About [Dwelling](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000030/)
+
+### In the Kolkata slum homes studied, it was hotter indoors than outdoors throughout the day, and particularly at night.
+
+**What it does not show.** One city. The authors name building materials and the city's own heat acting together, and the study does not separate them. Small devices recorded the heat around people, not illness.
+
+Hot months, with 24-hour monitoring; study published in 2022. Source: [Individually experienced heat stress among elderly residents of an urban slum and rural village in India](https://doi.org/10.1007/s00484-022-02264-8), International Journal of Biometeorology, 2022; abstract. [How this statement is recorded](https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-kolkata-homes/).
+
+What keeps a home hot after dark, and what can be changed? [Home is also the workplace](https://beattheheat.asia/home-is-also-the-workplace/)
+
 ## Where to go next
 
 Terms used for this record in the Heat Taxonomy: [Urban setting](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000224/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
@@ -445,6 +463,7 @@ Show every source and credit
 - [CHAITRA - City Heat Action Intelligence and Risk Atlas: scaling data-driven heat action planning](https://iecc.gspp.berkeley.edu/wp-content/uploads/2026/09/IECC-CHAITRA-Report-SEP-26-web-FINAL.pdf) iecc.gspp.berkeley.edu
 - [ca2013.com, 2024](https://ca2013.com/?p=1551) ca2013.com
 - [Ministry of Corporate Affairs, India, 2021](https://ca2013.com/wp-content/uploads/2021/01/CSRAmendmentRules_22012021.pdf) ca2013.com
+- [Individually experienced heat stress among elderly residents of an urban slum and rural village in India](https://doi.org/10.1007/s00484-022-02264-8) doi.org
 
 Text and data © Common Shade contributors, CC BY 4.0; linked sources and data remain their owners'. [Every source Common Shade cites](https://beattheheat.asia/sources/) · [How to cite this page](https://beattheheat.asia/cite/)
 

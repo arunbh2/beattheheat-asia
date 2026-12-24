@@ -1,6 +1,6 @@
 Title: Procure and verify an operating protection service
 Address: https://beattheheat.asia/solutions/nonphysical_service_procurement/
-Updated: 2026-12-15
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Contract for service hours, staffing, maintenance and performance reporting, not just asset delivery.

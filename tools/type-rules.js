@@ -1,6 +1,6 @@
 // Common Shade: the type scale, shared by tools/normalise-type.js (which snaps existing styles to it) and
 // tools/check-type.js (which fails on drift). Seven roles from the site's own tokens in styles.css (:root):
-//   display   Anton capitals, fluid (--fs-display or a clamp)      page titles, homepage story heads
+//   display   Anton in sentence case, fluid (--fs-display or a clamp)      page titles, homepage story heads
 //   h2        Hanken bold 22px (--fs-22)                          section headings
 //   h3        Hanken bold 18px (--fs-18)                          subheadings
 //   body      Hanken 16px (--fs-16), line-height 1.55             running text
@@ -10,7 +10,7 @@
 // Nothing is smaller than 12px. Big numbers and display type above 28px (1.75rem) keep their own size.
 // Page titles have two roles since the Phase 2 page templates (December 2026), set by the template on <main>
 // (tools/page-templates.js, docs/design-system.md):
-//   title-ed  Anton capitals, --fs-title-ed (clamp 2.25-4rem), line-height 1.05   editorial pages (.cs-title--ed)
+//   title-ed  Anton, sentence case, --fs-title-ed (clamp 2.25-4rem), line-height 1.05   editorial pages (.cs-title--ed)
 //   title-fn  Hanken 800, sentence case, --fs-title-fn (clamp 1.75-2.5rem), 1.15   database, tool, directory, dashboard
 // This replaces "page titles (h1) keep Anton" below for those four templates: their h1 is functional.
 "use strict";
@@ -28,7 +28,7 @@ function step(px, isLabel) {
 }
 // line-height (unitless) -> three values; below 1 is display type and stays
 function leading(v) { if (v < 1) return null; if (v < 1.3) return "1.15"; if (v < 1.45) return "1.4"; return "1.55"; }
-const FILES = ["my/my.css", "styles.css", "home.css", "growing/growing.css", "heat-tools/heat-tools.css", "social-protection/sp.css", "how-heat-became-visible/visibility.css", "el-nino-and-cities/el-nino.css", "el-nino/el-nino.css", "brand/brand.css", "wet-bulb-wall/wbw.css", "heat-futures/hf.css", "health-equity/he.css", "el-nino/watch.css", "shared-heat/shared.css", "factory-heat/factory.css", "cotton-and-heat/cotton.css", "heat-network/network.css", "how-heat-is-reported/media.css", "heat-assembly/game.css", "cities/dossier.css"];
+const FILES = ["my/my.css", "styles.css", "home.css", "story/essay.css", "growing/growing.css", "heat-tools/heat-tools.css", "social-protection/sp.css", "how-heat-became-visible/visibility.css", "el-nino-and-cities/el-nino.css", "el-nino/el-nino.css", "brand/brand.css", "wet-bulb-wall/wbw.css", "heat-futures/hf.css", "health-equity/he.css", "el-nino/watch.css", "shared-heat/shared.css", "factory-heat/factory.css", "cotton-and-heat/cotton.css", "heat-network/network.css", "how-heat-is-reported/media.css", "heat-assembly/game.css", "cities/dossier.css"];
 // never touched: the map and its drawn labels, the site menu, the pop-ups, print and films
 const SKIP = /(^|[\s,.#>-])(svg|text|tspan|node|edge|map|zoom|key__|legend|tick|axis|chart|csn|csx|csp|invite|cs-tip|site-menu|visually-hidden|sr-only|ticker|brand|wordmark)\b|@font-face|^:root|^@/i;
 const skip = sel => SKIP.test(sel) || sel.includes(":root");

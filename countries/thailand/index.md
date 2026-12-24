@@ -1,6 +1,6 @@
 Title: Thailand: heat country snapshot
 Address: https://beattheheat.asia/countries/thailand/
-Updated: 2026-12-13
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Extreme heat in Thailand: plans, warnings, rules at work, cooling, money for protection, cities, programmes and who is working on it.
@@ -9,9 +9,9 @@ Country snapshot
 
 # Thailand
 
-**Watch: Thailand and heat** · 0:42 · narrated, captions in the picture
-
 Heat, the plans and rules that shape protection, the organisations at work, and where a shared effort could help. Researched in October 2026.
+
+**Watch: Thailand and heat** · 0:42 · narrated, captions in the picture
 
 **How to read this.** Facts link to their sources; anything marked proposed or inferred is the researchers’ suggestion, not a commitment by anyone named. Gaps are gaps in what we found, not faults.
 

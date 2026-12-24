@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T15:50:01.352Z",
+ "updated": "2026-12-24T06:25:53.862Z",
  "keepDays": 14,
  "sources": [
   {
@@ -21,14 +21,6 @@
    "url": "https://e.vnexpress.net/news/news/environment/hot-weather-persists-in-ho-chi-minh-city-as-xmas-around-the-corner-5156063.html",
    "domain": "e.vnexpress.net",
    "date": "2026-12-14T23:15:10Z",
-   "place": "Vietnam",
-   "via": "VnExpress International"
-  },
-  {
-   "title": "Hanoi temperature tops 33 C in the middle of winter as dozens of heat records set nationwide",
-   "url": "https://e.vnexpress.net/news/news/environment/hanoi-temperature-tops-33-c-in-the-middle-of-winter-as-dozens-of-heat-records-set-nationwide-5153379.html",
-   "domain": "e.vnexpress.net",
-   "date": "2026-12-07T23:16:08Z",
    "place": "Vietnam",
    "via": "VnExpress International"
   }

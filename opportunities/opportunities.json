@@ -1,6 +1,6 @@
 {
  "about": "Heat Opportunities (Common Shade): every published listing, with its status as of the build. Statuses change with the clock; recompute from deadlines with opportunities/hub-core.js. Read the official listing before applying.",
- "built": "2026-12-21",
+ "built": "2026-12-23",
  "items": [
   {
    "id": "car-nrdcin-admin-assistant-2026",
@@ -67,7 +67,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-12-13",
+    "checked": "2026-12-22",
     "ok": true,
     "confirmed": true,
     "by_owner": false
@@ -1189,7 +1189,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-12-09",
+    "checked": "2026-12-22",
     "ok": true,
     "confirmed": true,
     "by_owner": false
@@ -1308,7 +1308,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-12-13",
+    "checked": "2026-12-22",
     "ok": true,
     "confirmed": true,
     "by_owner": false
@@ -1524,7 +1524,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-12-09",
+    "checked": "2026-12-22",
     "ok": true,
     "confirmed": true,
     "by_owner": false
@@ -1608,7 +1608,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-12-13",
+    "checked": "2026-12-22",
     "ok": true,
     "confirmed": true,
     "by_owner": false
@@ -1694,7 +1694,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-12-13",
+    "checked": "2026-12-22",
     "ok": true,
     "confirmed": true,
     "by_owner": false
@@ -1781,7 +1781,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-12-09",
+    "checked": "2026-12-22",
     "ok": true,
     "confirmed": true,
     "by_owner": false
@@ -1885,7 +1885,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-12-13",
+    "checked": "2026-12-22",
     "ok": true,
     "confirmed": true,
     "by_owner": false
@@ -2066,7 +2066,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-12-13",
+    "checked": "2026-12-22",
     "ok": true,
     "confirmed": true,
     "by_owner": false
@@ -2152,7 +2152,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-12-13",
+    "checked": "2026-12-22",
     "ok": true,
     "confirmed": true,
     "by_owner": false
@@ -2236,7 +2236,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-12-13",
+    "checked": "2026-12-22",
     "ok": true,
     "confirmed": true,
     "by_owner": false
@@ -2320,7 +2320,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-12-09",
+    "checked": "2026-12-22",
     "ok": true,
     "confirmed": true,
     "by_owner": false
@@ -2404,7 +2404,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-12-09",
+    "checked": "2026-12-22",
     "ok": true,
     "confirmed": true,
     "by_owner": false
@@ -2488,7 +2488,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-12-13",
+    "checked": "2026-12-22",
     "ok": true,
     "confirmed": true,
     "by_owner": false
@@ -2572,7 +2572,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-12-13",
+    "checked": "2026-12-22",
     "ok": true,
     "confirmed": true,
     "by_owner": false
@@ -2656,7 +2656,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-12-09",
+    "checked": "2026-12-22",
     "ok": true,
     "confirmed": true,
     "by_owner": false
@@ -2740,7 +2740,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-12-13",
+    "checked": "2026-12-22",
     "ok": true,
     "confirmed": true,
     "by_owner": false
@@ -2843,7 +2843,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-12-13",
+    "checked": "2026-12-19",
     "ok": true,
     "confirmed": true,
     "by_owner": false

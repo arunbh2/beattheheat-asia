@@ -71,7 +71,7 @@ Steps:
 5. **Stills first:** render 6 to 10 frames from both formats and look at them. Check the layering, the guide's arm, caption fit and anything cut off.
 6. **Render:** both formats, a poster and the `.vtt` captions. Keep each MP4 under about 8 MB if you can.
 7. **QA:** check the length and loudness, and sample frames for black, frozen or popping frames. `templates/scripts/short_qa.py` shows a fuller frame-by-frame check that can be adapted.
-8. **On the site:** add the film to `data/core/SECTION_FILMS.json` (or to the shorts on its page) with a watch button. Then rebuild, run every check in CLAUDE.md, bump `?v=` if a script changed, and ship.
+8. **On the site:** add the film to `data/core/SECTION_FILMS.json` (or to the shorts on its page) with a watch button. Then rebuild, run every check in CLAUDE.md, and ship.
 9. **Tell the user** where the files are, for the site and for social channels.
 
 ## Route B: Remotion and three.js (only with the user's agreement)

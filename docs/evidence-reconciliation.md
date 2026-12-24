@@ -41,7 +41,7 @@ The actions: `preserve`, `reject`, `defer` and `investigate` change no page. `co
 | A source moved or changed | `node tools/reconcile/cli.js refresh pages --source <id>` |
 | What rests on this source? | `node tools/reconcile/cli.js impact <id, DOI or address>` (`--json` for everything) |
 | Where does this page's claim come from? | `node tools/reconcile/cli.js explain /act/workplace-heat-law/` |
-| A phase arrives later | `node tools/reconcile/cli.js import --stream C records.json`, then the same with `--batch 2027-01-health --write`, then `verify-sources.yml` with `month: 2027-01-health` |
+| More records arrive for a stream (here C, health, first read in December 2026) | `node tools/reconcile/cli.js import --stream C records.json`, then the same with `--batch 2027-01-health --write`, then `verify-sources.yml` with `month: 2027-01-health` |
 | A claim was reworded | rebuild, then `node tools/reconcile/cli.js impact <claim id>` |
 | Two sources disagree | add the pair to `relations.json` with `"status": "open"`; it joins the packet with both sides |
 | Two records are one work, or a wrong merge | `aliases.json`, under `merge` or `split`; a split always wins |

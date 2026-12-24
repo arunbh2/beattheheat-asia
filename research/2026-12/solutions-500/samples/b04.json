@@ -1,0 +1,7 @@
+{
+ "batch": "b04",
+ "of": 0,
+ "method": "seeded 20% (at least 5), stratified by mode; claims re-read against the checked passages; same pipeline, not independent",
+ "human_review": "pending",
+ "records": []
+}

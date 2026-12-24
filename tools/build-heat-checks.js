@@ -22,6 +22,7 @@ const linesOf = c => c.lines.filter(shown).map(k => C.line(k));
 const source = id => { const s = C.source(id); if (s) return s; const d = Object.values(IH.DOCS).find(x => x.id === id); if (!d) throw new Error(`heat checks: no source ${id}`); return d; };
 const srcLink = (id, short) => { const s = source(id); return `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(short ? s.publisher : `${s.publisher}, ${s.title}`)}${s.year ? ` (${s.year})` : ""}<span class="visually-hidden"> (opens in a new tab)</span></a>`; };
 const measures = () => T.MEASURES.rows.map(r => Object.assign({}, r, { shown: shown(r.ev), src: C.line(r.ev).src }));
+const evals = () => T.EVALS.rows.map(r => Object.assign({}, r, { shown: shown(r.ev), src: C.line(r.ev).src }));
 const trail = () => T.TRAIL.rows.map(r => Object.assign({}, r, { shown: r.rests.every(([s, t]) => G.found(s, t)) }));
 
 // ---- the form ----
@@ -38,10 +39,11 @@ function form(c) {
   const steps = c.steps ? `<div class="uhr-steps-in">${c.steps.map((s, i) => `<fieldset class="uhr-step" data-step="${s.id}" data-name="${esc(s.name)}"${s.ask ? ` data-ask="${esc(s.ask)}"` : ""}><legend>${i + 1}. ${esc(s.name)}</legend>${c.stepFields.map(f => field(f, (E.steps[s.id] || {})[f.name])).join("")}</fieldset>`).join("")}</div>` : "";
   const rows = c.rows ? table(c.h, c.rows.cols.map(f => f.label), E.rows.map((r, i) => `<tr data-row>${c.rows.cols.map(f => `<td>${control(f, r[f.name], `Row ${i + 1}: ${f.label}`)}</td>`).join("")}</tr>`), " uhr-in").replace("<tbody>", "<tbody data-rows>") : "";
   const b = (d, t) => `<button type="button" class="hx-btn" ${d}>${esc(t)}</button>`;
-  return `<form class="uhr-form" novalidate>${rows}${steps}${top}<p class="hx-actions hc-act">${b("data-run", L.done)} ${c.rows ? b("data-add", L.add) + " " : ""}${b("data-clear", L.clear)} ${b("data-reset", L.reset)} ${b("data-print", L.print)}</p></form>`;
+  const looks = c.looks ? `<p><strong>${esc(c.looks.h)}.</strong> ${esc(c.looks.lede)}</p>${table(c.looks.h, c.looks.cols.map(f => f.label), E.looks.map((r, i) => `<tr data-look>${c.looks.cols.map(f => `<td>${control(f, r[f.name], `Look ${i + 1}: ${f.label}`)}</td>`).join("")}</tr>`), " uhr-in")}` : "";
+  return `<form class="uhr-form" novalidate>${c.looks ? top : ""}${rows}${looks}${steps}${c.looks ? "" : top}<p class="hx-actions hc-act">${b("data-run", L.done)} ${c.rows ? b("data-add", L.add) + " " : ""}${b("data-clear", L.clear)} ${b("data-reset", L.reset)} ${b("data-print", L.print)}</p></form>`;
 }
 // the example as the form gives it to the rules
-const answers = c => Object.assign({}, c.example, { steps: (c.steps || []).map(s => Object.assign({ id: s.id, name: s.name, ask: s.ask || "" }, (c.example.steps || {})[s.id])), rows: c.example.rows || [] });
+const answers = c => Object.assign({}, c.example, { steps: (c.steps || []).map(s => Object.assign({ id: s.id, name: s.name, ask: s.ask || "" }, (c.example.steps || {})[s.id])), rows: c.example.rows || [], looks: c.example.looks || [] });
 const say = (id, a) => CORE.SAY[id](CORE.RUN[id](a));
 const sayHtml = s => s.map(([k, v]) => `<p><strong>${esc(CORE.lead(k))}</strong> ${esc(v)}</p>`).join("");
 
@@ -49,6 +51,10 @@ function extra(c) {
   if (c.id === "outage") {
     const rows = measures().filter(r => r.shown), M = T.MEASURES;
     return rows.length ? `<h3 id="${M.id}">${esc(M.h)}</h3><p>${esc(M.lede)}</p>${table(M.h, M.cols, rows.map(r => `<tr><th scope="row">${esc(r.m)}</th><td>${esc(r.who)}</td><td>${esc(r.evText)}. ${srcLink(r.src, true)}</td><td>${esc(r.dep)}</td><td>${esc(r.cost)}</td><td>${esc(r.measure)}</td></tr>`))}` : "";
+  }
+  if (c.id === "warning") {
+    const V = T.EVALS, rows = evals().filter(r => r.shown), after = V.after.filter(shown).map(k => C.line(k));
+    return rows.length ? `<h3 id="${V.id}">${esc(V.h)}</h3><p>${esc(V.lede)}</p>${table(V.h, V.cols, rows.map(r => `<tr><th scope="row">${esc(r.where)}</th><td>${esc(r.how)}</td><td>${esc(r.found)}. ${srcLink(r.src, true)}</td><td>${esc(r.open)}</td></tr>`).map(x => x.replace(/\.\. /g, ". ")))}<p class="uhr-limit">${esc(rows.length === V.rows.length ? V.note : V.note.replace(/^[^.]*\. /, ""))}</p>${after.map(l => `<p>${esc(l.text)} ${srcLink(l.src, true)}</p>`).join("")}` : "";
   }
   if (c.id === "sun") return `<h3>${esc(c.sites.h)}</h3><p>${esc(c.sites.lede)}</p>${table(c.sites.h, ["What to write down", ...c.sites.cols], c.sites.rows.map(r => `<tr><th scope="row">${esc(r[0])}</th>${r.slice(1).map(x => `<td>${esc(x)}</td>`).join("")}</tr>`))}`;
   if (c.id === "season") return `<h3>${esc(c.missing.h)}</h3>${table(c.missing.h, c.missing.cols, c.missing.rows.map(r => `<tr><th scope="row">${esc(r[0])}</th>${r.slice(1).map(x => `<td>${esc(x)}</td>`).join("")}</tr>`))}<p class="uhr-limit">${esc(c.missing.note)}</p>`;
@@ -82,7 +88,7 @@ const assets = v => `<link rel="stylesheet" href="/urban-heat-risk/uhr.css?v=${v
 function build() {
   const v = V();
   for (const c of T.CHECKS) place(`${c.page}/index.html`, c.id, c.anchor, assets(v) + section(c));
-  const all = T.CHECKS.flatMap(c => c.lines), held = all.filter(k => !shown(k)), th = trail().filter(r => !r.shown).map(r => r.id), mh = measures().filter(r => !r.shown).map(r => r.ev);
+  const all = T.CHECKS.flatMap(c => c.lines), held = all.filter(k => !shown(k)), th = trail().filter(r => !r.shown).map(r => r.id), mh = measures().concat(evals()).filter(r => !r.shown).map(r => r.ev);
   console.log(`heat checks: ${T.CHECKS.length} checks, ${all.length - held.length} of ${all.length} evidence lines shown${held.length ? `; held until their terms are found: ${held.join(", ")}` : ""}${th.length ? `; projects held: ${th.join(", ")}` : ""}${mh.length ? `; measures held: ${mh.join(", ")}` : ""}`);
 }
 
@@ -95,6 +101,7 @@ function sheetBody(c) {
   if (c.steps) parts.push(c.steps.map((s, i) => `<div class="box" style="break-inside:avoid;margin:0 0 7px"><b>${i + 1}. ${esc(s.name)}</b>${fl(c.stepFields)}${s.ask ? `<p style="font-size:8pt;color:#5E6570;margin:3px 0 0">${esc(s.ask)}</p>` : ""}</div>`).join(""));
   if (c.rows) parts.push(`<table><thead><tr>${c.rows.cols.map(f => `<th>${esc(f.label)}</th>`).join("")}</tr></thead><tbody>${Array.from({ length: 7 }, () => `<tr>${c.rows.cols.map(() => `<td style="height:20px"></td>`).join("")}</tr>`).join("")}</tbody></table><p style="font-size:8pt;color:#5E6570">${esc(c.rows.cols.filter(f => f.type === "select").map(f => `${f.label}: ${f.opts.map(o => o[1].toLowerCase()).join(", ")}`).join(". "))}.</p>`);
   if (c.top) parts.push(fl(c.top));
+  if (c.looks) parts.push(`<h2>${esc(c.looks.h)}</h2><table><thead><tr>${c.looks.cols.map(f => `<th>${esc(f.label)}</th>`).join("")}</tr></thead><tbody>${Array.from({ length: 4 }, () => `<tr>${c.looks.cols.map(() => `<td style="height:20px"></td>`).join("")}</tr>`).join("")}</tbody></table><p style="font-size:8pt;color:#5E6570">A snapshot of people, not minutes in sunlight, unique daily patients or a health outcome.</p>`);
   if (c.sites) parts.push(`<h2>${esc(c.sites.h)}</h2><table><thead><tr><th style="width:26%">What to write down</th><th>Site A</th><th>Site B</th><th>Site C</th></tr></thead><tbody>${c.sites.rows.map(r => `<tr><td><b>${esc(r[0])}</b></td><td style="height:26px"></td><td></td><td></td></tr>`).join("")}</tbody></table>`);
   if (c.buyer) parts.push(`<h2>${esc(c.buyer.h)}</h2><ul class="check">${c.buyer.items.map(([a, q]) => `<li style="break-inside:avoid"><b>${esc(a)}.</b> ${esc(q)}</li>`).join("")}</ul>`);
   const last = { outage: "First gap to close, and by when", warning: "First link without evidence, and who takes it on", break: "One change to try before the next hot week", sun: "The site we go back to, and when", season: "What we do differently next season", payment: "First missing record, and who we ask", budget: "The question we take to the meeting" }[c.id];
@@ -115,8 +122,10 @@ function md(site) {
   }
   const M = T.MEASURES, mr = measures().filter(r => r.shown), R = T.TRAIL, tr = trail().filter(r => r.shown);
   if (mr.length) out.push(`### ${M.h}\n\n${M.lede}\n\n${mr.map(r => `- ${r.m}. Protects: ${r.who}. Evidence: ${r.evText} (${source(r.src).url}). Depends on: ${r.dep} Cost: ${r.cost}. Measure: ${r.measure}.`).join("\n")}`);
+  const V = T.EVALS, ev = evals().filter(r => r.shown);
+  if (ev.length) out.push(`### ${V.h}\n\n${V.lede}\n\n${ev.map(r => `- ${r.where}. Compared: ${r.how}. Found: ${r.found.replace(/\.$/, "")}. Open: ${r.open}. (${source(r.src).url})`).join("\n")}\n\n${V.note}${V.after.filter(shown).map(k => `\n\n${C.line(k).text} (${source(C.line(k).src).url})`).join("")}`);
   if (tr.length) out.push(`### ${R.h}\n\n${R.lede}\n\n${tr.map(r => `- ${r.name}. Heat: ${r.says}. Amount: ${r.amount}. Record: ${r.record}. Not found in the documents read: ${r.gap}. (${source(r.src).url})`).join("\n")}\n\n${R.note}`);
   return out.join("\n\n");
 }
-module.exports = { build, md, sheets, section, answers, say, shown, measures, trail, linesOf };
+module.exports = { build, md, sheets, section, answers, say, shown, measures, trail, evals, linesOf };
 if (require.main === module) build();

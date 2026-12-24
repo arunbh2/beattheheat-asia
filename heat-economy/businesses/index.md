@@ -1,6 +1,6 @@
 Title: Businesses offering protection from heat
 Address: https://beattheheat.asia/heat-economy/businesses/
-Updated: 2026-12-13
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > 192 businesses offering protection from extreme heat, 129 working in South or Southeast Asia, with who pays, who could be left out and what to ask before buying.
@@ -18,9 +18,9 @@ The heat economy · Businesses
 # 192 businesses offering
 protection from heat.
 
-**Watch: Businesses that protect from heat** · 0:36 · narrated, captions in the picture
-
 Start-ups, small businesses, social enterprises, non-profits and established companies, from cool roofs and efficient fans to cold storage, heat sensors and insurance. 129 of them work in South or Southeast Asia.
+
+**Watch: Businesses that protect from heat** · 0:36 · narrated, captions in the picture
 
 **About this section.** This draws on public websites and reports. Being listed does not mean we recommend, partner with or rank anyone, and none of it is financial advice. Companies describe their own products; we have not tested them, so please check details with them directly. If something is missing or out of date, [tell us](https://beattheheat.asia/join/).
 

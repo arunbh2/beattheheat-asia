@@ -11,6 +11,8 @@ Heat, health and the ability to act
 
 What would make advice to stop working possible to follow?
 
+[Image: A loaded handcart waits in the sun while its workers sit in the shade with water. A clock marks the break and a supervisor writes it down.]Shade and water make a break possible. Whether the hour is paid decides who can take it. Illustrative drawing.
+
 “Take a break in the shade” is good advice that many people cannot follow. Street vendors, day-wage and contract workers, home-based pieceworkers and agricultural labourers often lose earnings for every hour they stop. Whether rest is possible depends on how people are paid, who sets the schedule and the targets, whether breaks are paid, and whether reporting feeling unwell is safe.
 
 ### What the evidence says

@@ -1,0 +1,578 @@
+{
+ "edition": "0.1.0-beta.7",
+ "meaning": "Only what a checked source shows, and a person has approved, appears here. A missing place, action or organisation means Common Shade has no approved statement about it yet. It does not mean that nothing was studied or done there, and a result from one place is never shown as if it came from another.",
+ "byEntity": {
+  "CS-C-000009": [
+   "assertion:c64-kolkata-homes"
+  ],
+  "CS-C-000030": [
+   "assertion:c64-kolkata-homes"
+  ],
+  "CS-C-000049": [
+   "assertion:c64-for-blr-centres"
+  ],
+  "CS-C-000109": [
+   "assertion:c64-nature-nepal"
+  ],
+  "CS-C-000114": [
+   "assertion:c64-roof-indonesia"
+  ],
+  "CS-C-000116": [
+   "assertion:c64-fan-rmg"
+  ],
+  "CS-C-000117": [
+   "assertion:c64-ac-california"
+  ],
+  "CS-C-000122": [
+   "assertion:c64-warn-adelaide",
+   "assertion:c64-warn-sandiego",
+   "assertion:h63c-01",
+   "assertion:h63c-02",
+   "assertion:h63c-05"
+  ],
+  "CS-C-000123": [
+   "assertion:c64-educ-karachi",
+   "assertion:c64-train-cccp",
+   "assertion:c64-train-ed-karachi"
+  ],
+  "CS-C-000124": [
+   "assertion:c64-cool-lab",
+   "assertion:c64-cool-reach"
+  ],
+  "CS-C-000131": [
+   "assertion:c64-plan-eight-cities",
+   "assertion:c64-plan-europe",
+   "assertion:c64-plan-ten-cities",
+   "assertion:h63c-03",
+   "assertion:h63c-04"
+  ],
+  "CS-C-000136": [
+   "assertion:ev4a-b02"
+  ],
+  "CS-C-000232": [
+   "assertion:c64-maize-nepal"
+  ],
+  "city_ecosystem_activities:ahmedabad/ahm-bus-stop": [
+   "assertion:c64-impl-ahm-busstop"
+  ],
+  "city_ecosystem_activities:ahmedabad/ahm-roof-pilot": [
+   "assertion:c64-impl-ahm-roofs"
+  ],
+  "city_ecosystem_activities:bangkok/bk-centres": [
+   "assertion:c64-impl-bkk-centres"
+  ],
+  "city_ecosystem_activities:bengaluru/blr-cooling-centres": [
+   "assertion:c64-for-blr-centres",
+   "assertion:c64-impl-blr-centres"
+  ],
+  "city_ecosystem_activities:bengaluru/blr-deft": [
+   "assertion:c64-fin-blr-deft"
+  ],
+  "city_ecosystem_activities:delhi/del-igsss-panels": [
+   "assertion:c64-impl-del-panels"
+  ],
+  "city_ecosystem_activities:dhaka/dha-eap": [
+   "assertion:c64-fin-dha-eap"
+  ],
+  "city_ecosystem_activities:hyderabad/hyd-pilot": [
+   "assertion:c64-impl-hyd-roofs"
+  ],
+  "instruments:eap2023bd05": [
+   "assertion:ev4a-b02"
+  ],
+  "organisations:ahmedabadmunicipalcorpor": [
+   "assertion:c64-impl-ahm-roofs"
+  ],
+  "organisations:bangkokmetropolitanadmin": [
+   "assertion:c64-impl-bkk-centres"
+  ],
+  "organisations:bdrcs": [
+   "assertion:ev4a-b02"
+  ],
+  "organisations:ghmc": [
+   "assertion:c64-impl-hyd-roofs"
+  ],
+  "organisations:ifrc": [
+   "assertion:c64-fin-dha-eap"
+  ],
+  "organisations:igsss": [
+   "assertion:c64-impl-del-panels"
+  ],
+  "organisations:iucn": [
+   "assertion:c64-fin-blr-deft"
+  ],
+  "organisations:jansahas": [
+   "assertion:c64-impl-blr-centres"
+  ],
+  "organisations:mht": [
+   "assertion:c64-impl-ahm-busstop"
+  ],
+  "solutions:passive_public_shade_structures": [
+   "assertion:ev4a-m01"
+  ],
+  "study:h2-cdri-nepal": [
+   "assertion:c64-nature-nepal"
+  ],
+  "study:hr-esc-118": [
+   "assertion:c64-plan-ten-cities"
+  ],
+  "study:p63-cg-nepal-maize": [
+   "assertion:c64-maize-nepal"
+  ],
+  "study:p63-ev-adelaide": [
+   "assertion:c64-warn-adelaide"
+  ],
+  "study:p63-ev-europe": [
+   "assertion:c64-plan-europe"
+  ],
+  "study:p63-ev-germany": [
+   "assertion:h63c-02"
+  ],
+  "study:p63-ev-korea": [
+   "assertion:h63c-05"
+  ],
+  "study:p63-ev-montreal": [
+   "assertion:h63c-04"
+  ],
+  "study:p63-ev-sandiego": [
+   "assertion:c64-warn-sandiego"
+  ],
+  "study:p63-ev-us": [
+   "assertion:h63c-01"
+  ],
+  "study:p63-wb-indonesia-homes": [
+   "assertion:c64-roof-indonesia"
+  ],
+  "study:pf-cccp-ap": [
+   "assertion:c64-train-cccp"
+  ],
+  "study:pf-hap-eight-cities": [
+   "assertion:c64-plan-eight-cities"
+  ],
+  "study:pf-heat-ed-karachi": [
+   "assertion:c64-train-ed-karachi"
+  ],
+  "study:pf-rmg-crossover": [
+   "assertion:c64-fan-rmg"
+  ],
+  "study:pf2-ca-ac-svi": [
+   "assertion:c64-ac-california"
+  ],
+  "study:pf2-cooling-centre-lab": [
+   "assertion:c64-cool-lab"
+  ],
+  "study:pf2-cooling-centre-reach": [
+   "assertion:c64-cool-reach"
+  ],
+  "study:src-enc-hess": [
+   "assertion:h63c-03"
+  ],
+  "study:src-lk-karachi-heat-education": [
+   "assertion:c64-educ-karachi"
+  ],
+  "study:src-mh-jareemit": [
+   "assertion:ev4a-m01"
+  ]
+ },
+ "bySource": {
+  "h2-cdri-nepal": [
+   "assertion:c64-nature-nepal"
+  ],
+  "hr-esc-118": [
+   "assertion:c64-plan-ten-cities"
+  ],
+  "p63-cg-nepal-maize": [
+   "assertion:c64-maize-nepal"
+  ],
+  "p63-ev-adelaide": [
+   "assertion:c64-warn-adelaide"
+  ],
+  "p63-ev-europe": [
+   "assertion:c64-plan-europe"
+  ],
+  "p63-ev-germany": [
+   "assertion:h63c-02"
+  ],
+  "p63-ev-korea": [
+   "assertion:h63c-05"
+  ],
+  "p63-ev-montreal": [
+   "assertion:h63c-04"
+  ],
+  "p63-ev-sandiego": [
+   "assertion:c64-warn-sandiego"
+  ],
+  "p63-ev-us": [
+   "assertion:h63c-01"
+  ],
+  "p63-wb-indonesia-homes": [
+   "assertion:c64-roof-indonesia"
+  ],
+  "pf-cccp-ap": [
+   "assertion:c64-train-cccp"
+  ],
+  "pf-hap-eight-cities": [
+   "assertion:c64-plan-eight-cities"
+  ],
+  "pf-heat-ed-karachi": [
+   "assertion:c64-train-ed-karachi"
+  ],
+  "pf-rmg-crossover": [
+   "assertion:c64-fan-rmg"
+  ],
+  "pf2-ca-ac-svi": [
+   "assertion:c64-ac-california"
+  ],
+  "pf2-cooling-centre-lab": [
+   "assertion:c64-cool-lab"
+  ],
+  "pf2-cooling-centre-reach": [
+   "assertion:c64-cool-reach"
+  ],
+  "src-blr-cstep-deft": [
+   "assertion:c64-fin-blr-deft"
+  ],
+  "src-blr-migration-story": [
+   "assertion:c64-for-blr-centres",
+   "assertion:c64-impl-blr-centres"
+  ],
+  "src-ce-ahm-dte": [
+   "assertion:c64-impl-ahm-busstop"
+  ],
+  "src-ce-ahm-nrdc": [
+   "assertion:c64-impl-ahm-roofs"
+  ],
+  "src-ce-bk-255": [
+   "assertion:c64-impl-bkk-centres"
+  ],
+  "src-ce-del-mongabay": [
+   "assertion:c64-impl-del-panels"
+  ],
+  "src-ce-dha-ah": [
+   "assertion:c64-fin-dha-eap"
+  ],
+  "src-ce-hyd-nrdc18": [
+   "assertion:c64-impl-hyd-roofs"
+  ],
+  "src-enc-hess": [
+   "assertion:h63c-03"
+  ],
+  "src-lk-karachi-heat-education": [
+   "assertion:c64-educ-karachi"
+  ],
+  "src-mh-jareemit": [
+   "assertion:ev4a-m01"
+  ],
+  "st-kolkata-older": [
+   "assertion:c64-kolkata-homes"
+  ],
+  "tx62c-bd032-act": [
+   "assertion:ev4a-b02"
+  ]
+ },
+ "byStudy": {
+  "study:h2-cdri-nepal": [
+   "assertion:c64-nature-nepal"
+  ],
+  "study:hr-esc-118": [
+   "assertion:c64-plan-ten-cities"
+  ],
+  "study:p63-cg-nepal-maize": [
+   "assertion:c64-maize-nepal"
+  ],
+  "study:p63-ev-adelaide": [
+   "assertion:c64-warn-adelaide"
+  ],
+  "study:p63-ev-europe": [
+   "assertion:c64-plan-europe"
+  ],
+  "study:p63-ev-germany": [
+   "assertion:h63c-02"
+  ],
+  "study:p63-ev-korea": [
+   "assertion:h63c-05"
+  ],
+  "study:p63-ev-montreal": [
+   "assertion:h63c-04"
+  ],
+  "study:p63-ev-sandiego": [
+   "assertion:c64-warn-sandiego"
+  ],
+  "study:p63-ev-us": [
+   "assertion:h63c-01"
+  ],
+  "study:p63-wb-indonesia-homes": [
+   "assertion:c64-roof-indonesia"
+  ],
+  "study:pf-cccp-ap": [
+   "assertion:c64-train-cccp"
+  ],
+  "study:pf-hap-eight-cities": [
+   "assertion:c64-plan-eight-cities"
+  ],
+  "study:pf-heat-ed-karachi": [
+   "assertion:c64-train-ed-karachi"
+  ],
+  "study:pf-rmg-crossover": [
+   "assertion:c64-fan-rmg"
+  ],
+  "study:pf2-ca-ac-svi": [
+   "assertion:c64-ac-california"
+  ],
+  "study:pf2-cooling-centre-lab": [
+   "assertion:c64-cool-lab"
+  ],
+  "study:pf2-cooling-centre-reach": [
+   "assertion:c64-cool-reach"
+  ],
+  "study:src-enc-hess": [
+   "assertion:h63c-03"
+  ],
+  "study:src-lk-karachi-heat-education": [
+   "assertion:c64-educ-karachi"
+  ],
+  "study:src-mh-jareemit": [
+   "assertion:ev4a-m01"
+  ]
+ },
+ "byPredicate": {
+  "activates": [
+   "assertion:ev4a-b02"
+  ],
+  "finances": [
+   "assertion:c64-fin-blr-deft",
+   "assertion:c64-fin-dha-eap"
+  ],
+  "implements": [
+   "assertion:c64-impl-ahm-busstop",
+   "assertion:c64-impl-ahm-roofs",
+   "assertion:c64-impl-bkk-centres",
+   "assertion:c64-impl-blr-centres",
+   "assertion:c64-impl-del-panels",
+   "assertion:c64-impl-hyd-roofs"
+  ],
+  "increasesExposureTo": [
+   "assertion:c64-kolkata-homes"
+  ],
+  "intendedFor": [
+   "assertion:c64-for-blr-centres"
+  ],
+  "studiedIn": [
+   "assertion:c64-ac-california",
+   "assertion:c64-cool-lab",
+   "assertion:c64-cool-reach",
+   "assertion:c64-educ-karachi",
+   "assertion:c64-fan-rmg",
+   "assertion:c64-maize-nepal",
+   "assertion:c64-nature-nepal",
+   "assertion:c64-plan-eight-cities",
+   "assertion:c64-plan-europe",
+   "assertion:c64-plan-ten-cities",
+   "assertion:c64-roof-indonesia",
+   "assertion:c64-train-cccp",
+   "assertion:c64-train-ed-karachi",
+   "assertion:c64-warn-adelaide",
+   "assertion:c64-warn-sandiego",
+   "assertion:ev4a-m01",
+   "assertion:h63c-01",
+   "assertion:h63c-02",
+   "assertion:h63c-03",
+   "assertion:h63c-04",
+   "assertion:h63c-05"
+  ]
+ },
+ "byStatement": {
+  "assertion:c64-ac-california": {
+   "page": "/evidence/heat-taxonomy/assertion/c64-ac-california/",
+   "subject": "CS-C-000117",
+   "predicate": "studiedIn",
+   "object": "study:pf2-ca-ac-svi"
+  },
+  "assertion:c64-cool-lab": {
+   "page": "/evidence/heat-taxonomy/assertion/c64-cool-lab/",
+   "subject": "CS-C-000124",
+   "predicate": "studiedIn",
+   "object": "study:pf2-cooling-centre-lab"
+  },
+  "assertion:c64-cool-reach": {
+   "page": "/evidence/heat-taxonomy/assertion/c64-cool-reach/",
+   "subject": "CS-C-000124",
+   "predicate": "studiedIn",
+   "object": "study:pf2-cooling-centre-reach"
+  },
+  "assertion:c64-educ-karachi": {
+   "page": "/evidence/heat-taxonomy/assertion/c64-educ-karachi/",
+   "subject": "CS-C-000123",
+   "predicate": "studiedIn",
+   "object": "study:src-lk-karachi-heat-education"
+  },
+  "assertion:c64-fan-rmg": {
+   "page": "/evidence/heat-taxonomy/assertion/c64-fan-rmg/",
+   "subject": "CS-C-000116",
+   "predicate": "studiedIn",
+   "object": "study:pf-rmg-crossover"
+  },
+  "assertion:c64-fin-blr-deft": {
+   "page": "/evidence/heat-taxonomy/assertion/c64-fin-blr-deft/",
+   "subject": "organisations:iucn",
+   "predicate": "finances",
+   "object": "city_ecosystem_activities:bengaluru/blr-deft"
+  },
+  "assertion:c64-fin-dha-eap": {
+   "page": "/evidence/heat-taxonomy/assertion/c64-fin-dha-eap/",
+   "subject": "organisations:ifrc",
+   "predicate": "finances",
+   "object": "city_ecosystem_activities:dhaka/dha-eap"
+  },
+  "assertion:c64-for-blr-centres": {
+   "page": "/evidence/heat-taxonomy/assertion/c64-for-blr-centres/",
+   "subject": "city_ecosystem_activities:bengaluru/blr-cooling-centres",
+   "predicate": "intendedFor",
+   "object": "CS-C-000049"
+  },
+  "assertion:c64-impl-ahm-busstop": {
+   "page": "/evidence/heat-taxonomy/assertion/c64-impl-ahm-busstop/",
+   "subject": "organisations:mht",
+   "predicate": "implements",
+   "object": "city_ecosystem_activities:ahmedabad/ahm-bus-stop"
+  },
+  "assertion:c64-impl-ahm-roofs": {
+   "page": "/evidence/heat-taxonomy/assertion/c64-impl-ahm-roofs/",
+   "subject": "organisations:ahmedabadmunicipalcorpor",
+   "predicate": "implements",
+   "object": "city_ecosystem_activities:ahmedabad/ahm-roof-pilot"
+  },
+  "assertion:c64-impl-bkk-centres": {
+   "page": "/evidence/heat-taxonomy/assertion/c64-impl-bkk-centres/",
+   "subject": "organisations:bangkokmetropolitanadmin",
+   "predicate": "implements",
+   "object": "city_ecosystem_activities:bangkok/bk-centres"
+  },
+  "assertion:c64-impl-blr-centres": {
+   "page": "/evidence/heat-taxonomy/assertion/c64-impl-blr-centres/",
+   "subject": "organisations:jansahas",
+   "predicate": "implements",
+   "object": "city_ecosystem_activities:bengaluru/blr-cooling-centres"
+  },
+  "assertion:c64-impl-del-panels": {
+   "page": "/evidence/heat-taxonomy/assertion/c64-impl-del-panels/",
+   "subject": "organisations:igsss",
+   "predicate": "implements",
+   "object": "city_ecosystem_activities:delhi/del-igsss-panels"
+  },
+  "assertion:c64-impl-hyd-roofs": {
+   "page": "/evidence/heat-taxonomy/assertion/c64-impl-hyd-roofs/",
+   "subject": "organisations:ghmc",
+   "predicate": "implements",
+   "object": "city_ecosystem_activities:hyderabad/hyd-pilot"
+  },
+  "assertion:c64-kolkata-homes": {
+   "page": "/evidence/heat-taxonomy/assertion/c64-kolkata-homes/",
+   "subject": "CS-C-000030",
+   "predicate": "increasesExposureTo",
+   "object": "CS-C-000009"
+  },
+  "assertion:c64-maize-nepal": {
+   "page": "/evidence/heat-taxonomy/assertion/c64-maize-nepal/",
+   "subject": "CS-C-000232",
+   "predicate": "studiedIn",
+   "object": "study:p63-cg-nepal-maize"
+  },
+  "assertion:c64-nature-nepal": {
+   "page": "/evidence/heat-taxonomy/assertion/c64-nature-nepal/",
+   "subject": "CS-C-000109",
+   "predicate": "studiedIn",
+   "object": "study:h2-cdri-nepal"
+  },
+  "assertion:c64-plan-eight-cities": {
+   "page": "/evidence/heat-taxonomy/assertion/c64-plan-eight-cities/",
+   "subject": "CS-C-000131",
+   "predicate": "studiedIn",
+   "object": "study:pf-hap-eight-cities"
+  },
+  "assertion:c64-plan-europe": {
+   "page": "/evidence/heat-taxonomy/assertion/c64-plan-europe/",
+   "subject": "CS-C-000131",
+   "predicate": "studiedIn",
+   "object": "study:p63-ev-europe"
+  },
+  "assertion:c64-plan-ten-cities": {
+   "page": "/evidence/heat-taxonomy/assertion/c64-plan-ten-cities/",
+   "subject": "CS-C-000131",
+   "predicate": "studiedIn",
+   "object": "study:hr-esc-118"
+  },
+  "assertion:c64-roof-indonesia": {
+   "page": "/evidence/heat-taxonomy/assertion/c64-roof-indonesia/",
+   "subject": "CS-C-000114",
+   "predicate": "studiedIn",
+   "object": "study:p63-wb-indonesia-homes"
+  },
+  "assertion:c64-train-cccp": {
+   "page": "/evidence/heat-taxonomy/assertion/c64-train-cccp/",
+   "subject": "CS-C-000123",
+   "predicate": "studiedIn",
+   "object": "study:pf-cccp-ap"
+  },
+  "assertion:c64-train-ed-karachi": {
+   "page": "/evidence/heat-taxonomy/assertion/c64-train-ed-karachi/",
+   "subject": "CS-C-000123",
+   "predicate": "studiedIn",
+   "object": "study:pf-heat-ed-karachi"
+  },
+  "assertion:c64-warn-adelaide": {
+   "page": "/evidence/heat-taxonomy/assertion/c64-warn-adelaide/",
+   "subject": "CS-C-000122",
+   "predicate": "studiedIn",
+   "object": "study:p63-ev-adelaide"
+  },
+  "assertion:c64-warn-sandiego": {
+   "page": "/evidence/heat-taxonomy/assertion/c64-warn-sandiego/",
+   "subject": "CS-C-000122",
+   "predicate": "studiedIn",
+   "object": "study:p63-ev-sandiego"
+  },
+  "assertion:ev4a-b02": {
+   "page": "/evidence/heat-taxonomy/assertion/ev4a-b02/",
+   "subject": "organisations:bdrcs",
+   "predicate": "activates",
+   "object": "instruments:eap2023bd05"
+  },
+  "assertion:ev4a-m01": {
+   "page": "/evidence/heat-taxonomy/assertion/ev4a-m01/",
+   "subject": "solutions:passive_public_shade_structures",
+   "predicate": "studiedIn",
+   "object": "study:src-mh-jareemit"
+  },
+  "assertion:h63c-01": {
+   "page": "/evidence/heat-taxonomy/assertion/h63c-01/",
+   "subject": "CS-C-000122",
+   "predicate": "studiedIn",
+   "object": "study:p63-ev-us"
+  },
+  "assertion:h63c-02": {
+   "page": "/evidence/heat-taxonomy/assertion/h63c-02/",
+   "subject": "CS-C-000122",
+   "predicate": "studiedIn",
+   "object": "study:p63-ev-germany"
+  },
+  "assertion:h63c-03": {
+   "page": "/evidence/heat-taxonomy/assertion/h63c-03/",
+   "subject": "CS-C-000131",
+   "predicate": "studiedIn",
+   "object": "study:src-enc-hess"
+  },
+  "assertion:h63c-04": {
+   "page": "/evidence/heat-taxonomy/assertion/h63c-04/",
+   "subject": "CS-C-000131",
+   "predicate": "studiedIn",
+   "object": "study:p63-ev-montreal"
+  },
+  "assertion:h63c-05": {
+   "page": "/evidence/heat-taxonomy/assertion/h63c-05/",
+   "subject": "CS-C-000122",
+   "predicate": "studiedIn",
+   "object": "study:p63-ev-korea"
+  }
+ }
+}

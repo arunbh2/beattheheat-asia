@@ -1,6 +1,6 @@
 Title: How extreme heat is reported in South and Southeast Asia
 Address: https://beattheheat.asia/how-heat-is-reported/
-Updated: 2026-12-13
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > How 101 news articles on extreme heat in South and Southeast Asia (2018–2026), in 10 languages, follow protection: an explorer with the reporting trail of each reviewed article, worked examples, comparisons and a question kit.
@@ -19,9 +19,9 @@ Heat in the news · a reading of the coverage
 
 # Heat’s damage is well reported. Does reporting follow protection all the way?
 
-**Watch: Follow the protection** · 0:20 · narrated, with captions
-
 A first reading of 71 English-language articles suggested that how protection is organised, paid for and kept going was rarely reported. A pilot that read 32 articles in full, in 10 languages, found more of it than expected. Together they point to a more precise question: does coverage follow protection from a named responsibility, through money and delivery, to results?
+
+**Watch: Follow the protection** · 0:20 · narrated, with captions
 
 For journalists, researchers, practitioners and funders: find reporting across countries and languages, see what each article contains, and follow how protection is authorised, financed, delivered and examined.
 

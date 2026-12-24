@@ -1,6 +1,6 @@
 Title: Ice thermal storage for cooling
 Address: https://beattheheat.asia/solutions/system_ice_thermal_storage/
-Updated: 2026-12-15
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > A chiller freezes water when electricity is available or cheaper; melting ice later supplies cooling.

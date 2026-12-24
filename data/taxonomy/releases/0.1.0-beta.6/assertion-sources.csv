@@ -1,0 +1,36 @@
+id,sourceId,locator
+assertion:c64-ac-california,pf2-ca-ac-svi,methods and results
+assertion:c64-cool-lab,pf2-cooling-centre-lab,abstract
+assertion:c64-cool-reach,pf2-cooling-centre-reach,abstract
+assertion:c64-educ-karachi,src-lk-karachi-heat-education,abstract
+assertion:c64-fan-rmg,pf-rmg-crossover,results
+assertion:c64-fin-blr-deft,src-blr-cstep-deft,overview
+assertion:c64-fin-dha-eap,src-ce-dha-ah,second and third sentences
+assertion:c64-for-blr-centres,src-blr-migration-story,headline and text
+assertion:c64-impl-ahm-busstop,src-ce-ahm-dte,paragraph on the Cool Bus Stop
+assertion:c64-impl-ahm-roofs,src-ce-ahm-nrdc,paragraph on the 2017 pilot
+assertion:c64-impl-bkk-centres,src-ce-bk-255,opening paragraphs
+assertion:c64-impl-blr-centres,src-blr-migration-story,paragraphs on Bengaluru
+assertion:c64-impl-del-panels,src-ce-del-mongabay,section on innovative techniques
+assertion:c64-impl-hyd-roofs,src-ce-hyd-nrdc18,section Hyderabad Cool Roofs Initiative
+assertion:c64-kolkata-homes,st-kolkata-older,abstract
+assertion:c64-maize-nepal,p63-cg-nepal-maize,abstract and methods
+assertion:c64-nature-nepal,h2-cdri-nepal,summary
+assertion:c64-plan-eight-cities,pf-hap-eight-cities,methods and results
+assertion:c64-plan-europe,p63-ev-europe,abstract and results
+assertion:c64-plan-ten-cities,hr-esc-118,title
+assertion:c64-roof-indonesia,p63-wb-indonesia-homes,results table
+assertion:c64-train-cccp,pf-cccp-ap,results
+assertion:c64-train-ed-karachi,pf-heat-ed-karachi,abstract and limitations
+assertion:c64-warn-adelaide,p63-ev-adelaide,abstract
+assertion:c64-warn-sandiego,p63-ev-sandiego,abstract and discussion
+assertion:ev4a-b02,tx62c-bd032-act,"activation notice: header table (EAP №, Operation №, Trigger date) and the activation overview"
+assertion:ev4a-b02,site:data/core/ORGANISATIONS.json,id=bdrcs
+assertion:ev4a-m01,src-mh-jareemit,abstract
+assertion:ev4a-m01,site:research/2026-10/passive_solutions.json,id=passive_public_shade_structures; field=effect[0].place
+assertion:ev4a-m01,site:research/2026-10/passive_solutions.json,id=passive_public_shade_structures; field=effect[0].limitations
+assertion:h63c-01,p63-ev-us,abstract
+assertion:h63c-02,p63-ev-germany,abstract
+assertion:h63c-03,src-enc-hess,abstract
+assertion:h63c-04,p63-ev-montreal,abstract
+assertion:h63c-05,p63-ev-korea,abstract

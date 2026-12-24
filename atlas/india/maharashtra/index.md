@@ -724,5 +724,9 @@ Days above 40 °C agree within the tolerance this atlas uses. Warm nights differ
 
 Boundaries are indicative. They are drawn to place the figures, not to settle any boundary. Each line is a counting line with its source, not a medical limit or a safety threshold.
 
+## Where to go next
+
+- What do public records say about one taluka?[Look up a place in Maharashtra](https://beattheheat.asia/when-the-rains-fail/maharashtra/)
+
 ---
 Human edition: https://beattheheat.asia/atlas/india/maharashtra/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

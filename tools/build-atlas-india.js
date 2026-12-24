@@ -184,14 +184,14 @@ function districtTable(S, ind) {
   const I = T.IND[ind], pj = !I.observedOnly && !!S.P, obsD = S.O && S.O.unit.unit === "district", rows = obsD || (S.P && S.P.unit.unit !== "state") ? S.st.districts.slice().sort((a, b) => a.name.localeCompare(b.name)) : [];
   const head = `<tr><th scope="col">${rows.length ? "District" : "State"}</th><th scope="col">1991-2020, a year</th><th scope="col">Last ten years, a year</th><th scope="col">Change across the record</th>${!pj ? "" : `<th scope="col">By 2041-2060, SSP2-4.5</th><th scope="col">At 2 °C of warming</th>`}</tr>`;
   const row = (id, name) => { const o = obsOf(S, id, ind), p = prjOf(S, id, ind);
-    return `<tr id="${id ? "d-" + esc(id) : "d-state"}"><th scope="row">${esc(name)}${o && o.state && id ? ` <span class="sol-note">(${esc(T.W.stateOnly.toLowerCase())})</span>` : ""}</th><td>${o ? fmt(o.normal, ind) : esc(why(S, id, ind))}</td><td>${o ? fmt(o.recent, ind) : ""}</td><td>${o && o.change != null ? `${fmt(o.change, ind, true)}${o.significant ? "" : " <span class=\"sol-note\">(not clear)</span>"}` : ""}</td>${!pj ? "" : `<td>${p ? projCell(p.area["ssp245|2041-2060"], ind) : ""}</td><td>${p ? projCell(p.area["gwl:2"], ind) : ""}</td>`}</tr>`; };
+    return `<tr${ind === "hot40" ? ` id="${id ? "d-" + esc(id) : "d-state"}"` : ""} data-row="${id ? "d-" + esc(id) : "d-state"}"><th scope="row">${esc(name)}${o && o.state && id ? ` <span class="sol-note">(${esc(T.W.stateOnly.toLowerCase())})</span>` : ""}</th><td>${o ? fmt(o.normal, ind) : esc(why(S, id, ind))}</td><td>${o ? fmt(o.recent, ind) : ""}</td><td>${o && o.change != null ? `${fmt(o.change, ind, true)}${o.significant ? "" : " <span class=\"sol-note\">(not clear)</span>"}` : ""}</td>${!pj ? "" : `<td>${p ? projCell(p.area["ssp245|2041-2060"], ind) : ""}</td><td>${p ? projCell(p.area["gwl:2"], ind) : ""}</td>`}</tr>`; };
   return `<div class="br-tablewrap" role="region" aria-label="${esc(S.st.name)}: ${esc(I.label.toLowerCase())}" tabindex="0"><table class="br-table iha-table"><caption>${esc(I.label)}, ${esc(I.unit)}. Observed: NOAA CPC, ${S.O ? `${S.O.firstYear}-${S.O.lastYear}` : ""}, averaged over the area.${pj ? " Projected: NEX-GDDP-CMIP6, change from the models' own 1995-2014 average, median, with the 10th to 90th percentile across models and how many agree on the direction." : ""}</caption><thead>${head}</thead><tbody>${rows.length ? rows.map(d => row(d.id, d.name)).join("") : row(null, S.st.name)}</tbody></table></div>`;
 }
 function subTable(S, ind) {
   if (!S.P || S.P.unit.unit !== "sub-district") return "";
   const rows = S.P.units.slice().sort((a, b) => (a.district || "").localeCompare(b.district || "") || a.name.localeCompare(b.name));
   const dn = id => (S.st.districts.find(d => d.id === id) || {}).name || id;
-  return `<div class="br-tablewrap" role="region" aria-label="${esc(S.st.name)}: sub-districts" tabindex="0"><table class="br-table iha-table"><caption>${esc(T.IND[ind].label)}: projected change from the models' own 1995-2014 average, by sub-district.</caption><thead><tr><th scope="col">Sub-district</th><th scope="col">District</th><th scope="col">By 2041-2060, SSP2-4.5</th><th scope="col">At 2 °C of warming</th></tr></thead><tbody>${rows.map(u => `<tr id="s-${esc(u.id)}"><th scope="row">${esc(u.name)}</th><td>${esc(dn(u.district))}</td><td>${projCell(u[ind].area["ssp245|2041-2060"], ind)}</td><td>${projCell(u[ind].area["gwl:2"], ind)}</td></tr>`).join("")}</tbody></table></div>`;
+  return `<div class="br-tablewrap" role="region" aria-label="${esc(S.st.name)}: sub-districts" tabindex="0"><table class="br-table iha-table"><caption>${esc(T.IND[ind].label)}: projected change from the models' own 1995-2014 average, by sub-district.</caption><thead><tr><th scope="col">Sub-district</th><th scope="col">District</th><th scope="col">By 2041-2060, SSP2-4.5</th><th scope="col">At 2 °C of warming</th></tr></thead><tbody>${rows.map(u => `<tr${ind === "hot40" ? ` id="s-${esc(u.id)}"` : ""} data-row="s-${esc(u.id)}"><th scope="row">${esc(u.name)}</th><td>${esc(dn(u.district))}</td><td>${projCell(u[ind].area["ssp245|2041-2060"], ind)}</td><td>${projCell(u[ind].area["gwl:2"], ind)}</td></tr>`).join("")}</tbody></table></div>`;
 }
 
 // ---- CSV -----------------------------------------------------------------------------------------------------------
@@ -232,8 +232,8 @@ const OV = { yes: "#8f3212", no: "#f4f1ec" };
 function overlapSVG(S) {
   const f = path.join(D, "geometry", `${S.st.id}.json`); if (!fs.existsSync(f)) return "";
   const g = J(f), name = id => (S.st.districts.find(x => x.id === id) || {}).name || id;
-  return `<svg class="iha-map" viewBox="${g.viewBox.join(" ")}" aria-labelledby="iha-ovcap">${DEFS}${g.paths.map(p => { const r = overlapOf(S, p.id), lab = !r || r.meets == null ? T.OVERLAP.missing : r.meets ? T.OVERLAP.meets : T.OVERLAP.nope;
-    return `<a href="#c-${esc(p.id)}" aria-label="${esc(name(p.id))}: ${esc(lab.toLowerCase())}"><path d="${p.d}" fill="${!r || r.meets == null ? "url(#iha-hatch)" : r.meets ? OV.yes : OV.no}"/></a>`; }).join("")}</svg>`;
+  return `<svg class="iha-map" viewBox="${g.viewBox.join(" ")}" aria-labelledby="iha-ovcap">${DEFS.replace("iha-hatch", "iha-hatch-ov")}${g.paths.map(p => { const r = overlapOf(S, p.id), lab = !r || r.meets == null ? T.OVERLAP.missing : r.meets ? T.OVERLAP.meets : T.OVERLAP.nope;
+    return `<a href="#c-${esc(p.id)}" aria-label="${esc(name(p.id))}: ${esc(lab.toLowerCase())}"><path d="${p.d}" fill="${!r || r.meets == null ? "url(#iha-hatch-ov)" : r.meets ? OV.yes : OV.no}"/></a>`; }).join("")}</svg>`;
 }
 function conditionsHTML(S) {
   const ks = condShown(); if (!S.C || !ks.length) return "";
@@ -284,12 +284,20 @@ function benchHTML() {
   const n = v => (+(+v).toFixed(1) || 0).toFixed(1), ours = s => `${n(s.median)} a year (${n(s.p10)} to ${n(s.p90)})`;
   return `<h3>${esc(T.BENCH.h)}</h3><div class="br-tablewrap" role="region" aria-label="${esc(T.BENCH.h)}" tabindex="0"><table class="br-table"><thead><tr>${T.BENCH.cols.map(c => `<th scope="col">${esc(c)}</th>`).join("")}</tr></thead><tbody>${rows.map(r => `<tr><th scope="row">${esc(r.label)}</th><td>${esc(r.theirs)}</td><td>${esc(ours(B[r.ind][r.win]))}</td></tr>`).join("")}</tbody></table></div><p>${esc(T.BENCH.why)} ${esc(T.BENCH.note)}</p>`;
 }
-function limitsHTML() {
+// the working files behind the atlas, as published with the site: what each holds, its place, years, limits and format
+function filesHTML(all) {
+  if (!all) return "";
+  const F = T.FILES, dir = "/data/atlas-india/", has = f => fs.existsSync(path.join(D, f)), mb = f => { const k = fs.statSync(path.join(D, f)).size / 1024; return k < 1000 ? Math.max(1, Math.round(k)) + " KB" : (k / 1024).toFixed(1) + " MB"; };
+  const names = fs.readdirSync(path.join(D, "geometry")).filter(f => f.endsWith(".json")).map(f => f.slice(0, -5)).sort(), st = k => { const p = path.join(D, "projections", k + ".json"); return fs.existsSync(p) ? JSON.parse(fs.readFileSync(p, "utf8")).name || k : null; };
+  return `<details class="iha-files" id="files"><summary>${esc(F.h)}</summary><p>${esc(F.lede)}</p><ul class="he-list">${F.one.filter(r => has(r[0])).map(([f, h, t]) => `<li><a href="${dir}${f}">${esc(h)}</a> (JSON, ${mb(f)}). ${esc(t)}</li>`).join("")}</ul><h3>${esc(F.stateH)}</h3><ul class="he-list">${F.kinds.map(([, h, t]) => `<li><b>${esc(h)}.</b> ${esc(t)}</li>`).join("")}</ul><ul class="he-list">${names.filter(st).map(k => `<li>${esc(st(k))}: ${F.kinds.filter(r => has(`${r[0]}/${k}.json`)).map(r => `<a href="${dir}${r[0]}/${k}.json" aria-label="${esc(st(k))}, ${esc(r[1].toLowerCase())}">${esc(r[1].toLowerCase())}</a>`).join(" · ")}</li>`).join("")}</ul><p>${esc(F.rights)}</p></details>`;
+}
+function limitsHTML(all) {
   const cr = T.gate([T.CREDIT]).shown, studies = T.gate(T.STUDIES).shown;
   return `<section class="br-s" id="method"><h2>How the figures were made</h2>
       <ol class="iha-method">${T.METHOD.map(([h, t]) => `<li><b>${esc(h)}.</b> ${esc(t)}</li>`).join("")}</ol>
       ${cr.length ? `<div class="cs-note cs-note--example"><p class="cs-note__label">Inspiration and benchmark</p><p>${esc(cr[0].text)} ${ext(T.src(cr[0].id).url, "Telangana Climate Atlas")}</p>${benchHTML()}</div>` : ""}
-      ${studies.length ? `<h3>Published studies the trends are read beside</h3><ul class="he-list">${studies.map(s => `<li>${esc(s.text)} ${ext(T.src(s.id).url, "Read the study")}</li>`).join("")}</ul>` : ""}</section>
+      ${studies.length ? `<h3>Published studies the trends are read beside</h3><ul class="he-list">${studies.map(s => `<li>${esc(s.text)} ${ext(T.src(s.id).url, "Read the study")}</li>`).join("")}</ul>` : ""}
+      ${filesHTML(all)}</section>
     <section class="br-s" id="limits"><h2>Limits</h2><ul>${T.LIMITS.map(t => `<li>${esc(t)}</li>`).join("")}</ul>
       <p class="sol-note">${esc(T.INDICATIVE)} ${esc(T.LINE_NOTE)}</p></section>`;
 }
@@ -346,7 +354,7 @@ function page({ page, write }) {
       <ul class="he-list">${OBS_IND.map(i => `<li><b>${esc(T.IND[i].label)}</b>: passed in ${passCount(i)} of ${L.states.length} states and union territories.</li>`).join("")}</ul>
       <p class="sol-note">The scores for each state are on its page, under "The check".</p></section>
     <section class="br-s" id="open-question"><h2>An open question</h2><p class="br-lede">${esc(Q.q)}</p><p class="sol-note">On the <a href="/evidence-map/#${esc(Q.id)}">learning agenda</a>: ${esc(Q.have)}</p></section>
-    ${limitsHTML()}
+    ${limitsHTML(true)}
     ${sourcesHTML(L)}
   </article>`;
   write(T.SLUG, page(T.SLUG, T.TITLE, T.DESC, nat, HEAD));
@@ -421,7 +429,7 @@ const ovSheet = S => { const w = ovWords(S); return w ? `<h2>${esc(T.OVERLAP.h)}
 function sheets() {
   const L = load(); if (!L) return [];
   return L.states.map(S => {
-    const dom = L.domains["hot40|normal"], svg = stateSVG(S, "hot40", "normal", dom, false).replace(/<a [^>]*>/g, "").replace(/<\/a>/g, "");
+    const dom = L.domains["hot40|normal"], svg = stateSVG(S, "hot40", "normal", dom, false).replace(/<a [^>]*>/g, "").replace(/<\/a>/g, "").replace(/^<svg /, '<svg style="max-height:115mm" ');   // a tall state (Mizoram, the Andaman and Nicobar Islands) keeps to its two pages
     const rows = (ind) => { const obsD = S.O && S.O.unit.unit === "district"; const list = obsD ? S.st.districts.slice().sort((a, b) => a.name.localeCompare(b.name)) : [{ id: null, name: S.st.name }];
       return list.map(d => { const o = obsOf(S, d.id, ind), p = prjOf(S, d.id, ind), e = p && p.area["ssp245|2041-2060"]; return `<tr><td>${esc(d.name)}</td><td>${o ? fmt(o.normal, ind) : esc(why(S, d.id, ind))}</td><td>${o && o.change != null ? fmt(o.change, ind, true) : ""}</td>${S.P ? `<td>${e ? `${fmt(e.median, ind, true)} (${range(e, ind)})` : ""}</td>` : ""}</tr>`; }).join(""); };
     const pth = (t) => S.P ? `<th>${t}</th>` : "";

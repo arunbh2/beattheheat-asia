@@ -1,6 +1,6 @@
 Title: Heat-triggered cash outside an insurance contract
 Address: https://beattheheat.asia/solutions/nonphysical_noninsurance_cash/
-Updated: 2026-12-15
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Use grants or other non-insurance funds for immediate needs that policy triggers may not cover.

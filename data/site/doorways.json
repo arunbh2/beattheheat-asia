@@ -3,6 +3,61 @@
  "on": true,
  "terms": true,
  "pages": {
+  "practical": {"entries": [{"ask": "Noticed something, but not sure what helps?", "say": "Talk through what has changed", "to": "/what-is-changing/", "why": "Start with one change, turn down what doesn’t fit and leave with a question to ask."}]},
+  "act": {"entries": [{"ask": "Helping a family rather than a city?", "say": "Talk through what has changed", "to": "/what-is-changing/", "why": "A short conversation about what has changed, with a guide to read aloud."}]},
+  "plan/field-check": {"entries": [{"ask": "Is the plan a tank, a fodder bank, a food business or a pump?", "say": "Ask whether it would work here", "to": "/plan/will-it-work-here/", "why": "It shows what has to be true first, and what would change the answer."}, {"ask": "Did someone on the visit describe a change?", "say": "Talk through what has changed", "to": "/what-is-changing/", "why": "A conversation to have with one person, kept apart from the field sheet. Nothing moves between the two."}]},
+  "cities/land-water-and-heat": {"entries": [{"ask": "Is this about a change at home or on one farm?", "say": "Talk through what has changed", "to": "/what-is-changing/", "why": "It starts from what a person noticed, and doesn’t need a map or a place."}, {"ask": "Was it the rain, or something else?", "say": "Follow one season, link by link", "to": "/when-the-rains-fail/", "why": "It helps tell a dry spell from a dry well or a hard year, before a visit is planned."}]},
+  "understand/food-and-agriculture": {"entries": [{"ask": "The rain came back. Why are families still short?", "say": "Follow one season, link by link", "to": "/when-the-rains-fail/", "why": "It keeps the weather, the crop and what a family could afford apart, and lets you rule drought out."}]},
+  "atlas/india/maharashtra": {"entries": [{"ask": "What do public records say about one taluka?", "say": "Look up a place in Maharashtra", "to": "/when-the-rains-fail/maharashtra/", "why": "Drought orders and Scheduled Areas for eleven districts, with what each record leaves out."}]},
+  "el-nino": {"entries": [{"ask": "Helping people talk through a dry season?", "say": "Read When the rains fail", "to": "/when-the-rains-fail/", "why": "El Niño changes the odds of a dry season. This follows what one can mean for a field and a family."}]},
+  "plan/will-it-work-here": {"entries": [{"ask": "Ready to go and look?", "say": "Prepare a short field visit", "to": "/plan/field-check/", "why": "It turns the open questions into a visit, with a printed sheet and room for accounts that differ."}, {"ask": "Working out who pays, and what comes back?", "say": "Follow a project through the Heat Finance Lab", "to": "/fund/heat-finance-lab/", "why": "It keeps a payout, a public benefit and an income apart."}, {"ask": "Know what is missing, but not whom to ask?", "say": "Find out who can act", "to": "/when-the-rains-fail/who-can-act/", "why": "The same four plans: which part is missing, which office to ask and what shows that help arrived."}]},
+  "solutions/passive_livestock_shade_structures": {"entries": [{"ask": "Is feed running out as well as shade?", "say": "Ask whether it would work here", "to": "/plan/will-it-work-here/", "why": "Four common plans after a dry season, what each depends on, and a cheaper step for each."}]},
+  "when-the-rains-fail/money-in-time": {"entries": [{"ask": "Is one income leaning on another?", "say": "Look at how a household makes a living", "to": "/when-the-rains-fail/making-a-living/", "why": "Three made-up families, and what happens when two sources of income need the same well."}, {"ask": "Would a payment come when a season goes wrong?", "say": "Read how heat insurance and financial protection work", "to": "/paying-when-heat-strikes/insurance/", "why": "What sets off a payment, and why a loss can go unpaid."}]},
+  "when-the-rains-fail/who-can-act": {"entries": [{"ask": "Not sure the plan is right yet?", "say": "Ask whether it would work here", "to": "/plan/will-it-work-here/", "why": "It finds the question that could change the plan before anyone looks for money."}, {"ask": "Ready to go and look?", "say": "Prepare a short field visit", "to": "/plan/field-check/", "why": "It turns the open questions into a visit, with a printed sheet and room for accounts that differ."}]},
+  "when-the-rains-fail": {"entries": [{"ask": "Has someone already suggested a tank, a store or a pump?", "say": "Ask whether it would work here", "to": "/plan/will-it-work-here/", "why": "It finds the question that could change the plan, and a cheaper step to try first."}, {"ask": "Who is paid when a season goes wrong, and who isn’t?", "say": "Read how heat insurance and financial protection work", "to": "/paying-when-heat-strikes/insurance/", "why": "What sets off a payment, and why a loss can go unpaid."}]},
+  "when-the-rains-fail/making-a-living": {"entries": [{"ask": "What would let someone rest in the heat without losing a day’s pay?", "say": "Read about rest without losing income", "to": "/rest-without-losing-income/", "why": "Paid breaks, piece rates and who carries the cost."}]},
+  "when-the-rains-fail/maharashtra": {"entries": [{"ask": "How is heat changing in these districts?", "say": "Open Maharashtra, district by district", "to": "/atlas/india/maharashtra/", "why": "The observed record and projections for each district, kept apart from drought orders."}]},
+  "what-is-changing": {"entries": [{"ask": "Planning for a group or a place?", "say": "Prepare a short field visit", "to": "/plan/field-check/", "why": "Questions for a school, market, clinic, housing or farm visit. Nothing from this page goes with you."}, {"ask": "What do people already do in the heat?", "say": "Read local practices, with their limits", "to": "/living-knowledge/", "why": "What people report doing, where, and when it does not suit."}]},
+  "sources": {
+   "entries": [
+    {
+     "ask": "Found a source that no longer matches its claim?",
+     "say": "See what has been corrected, and how to report it",
+     "to": "/corrections/",
+     "why": "Each correction keeps the earlier wording, its date and the reason."
+    }
+   ]
+  },
+  "solutions/sx_public_drinking_water_points": {
+   "entries": [
+    {
+     "ask": "Who will refill it in the hottest week?",
+     "say": "Plan a visit to a water point",
+     "to": "/cities/land-water-and-heat/#market-water",
+     "why": "The questions to settle on site before a water point is chosen, with a one-page brief."
+    }
+   ]
+  },
+  "solutions/passive_street_trees": {
+   "entries": [
+    {
+     "ask": "Will people have shade before the trees grow?",
+     "say": "Plan a school or clinic visit",
+     "to": "/cities/land-water-and-heat/#waiting-shade",
+     "why": "How to compare a canopy now with trees later, starting with who is waiting in the sun."
+    }
+   ]
+  },
+  "solutions/passive_urban_waterbodies": {
+   "entries": [
+    {
+     "ask": "Is the lake connected to anyone’s tap?",
+     "say": "Plan a visit about water supply",
+     "to": "/cities/land-water-and-heat/#water-service",
+     "why": "How to ask which source serves a street before a waterbody is repaired for that purpose."
+    }
+   ]
+  },
   "market-heat": {
    "entries": [
     {
@@ -10,6 +65,12 @@
      "say": "Compare ways to shade a stall",
      "to": "/solutions/passive_public_shade_structures/",
      "why": "The library record for canopies over stalls and queues, with its measured trial results and their limits."
+    },
+    {
+     "ask": "Can the water point keep working through summer?",
+     "say": "Plan a visit to a market water point",
+     "to": "/cities/land-water-and-heat/#market-water",
+     "why": "Five short steps from the question to a one-page field brief, starting with who refills the tap."
     }
    ]
   },
@@ -236,6 +297,87 @@
  },
  "_rules": "'rules' apply one set of entries to every page whose address (without slashes at the ends) matches 'match'. 'adapters' derive entries from a record's own fields (tools/doorways.js adapters()): the record's country leads to that country's snapshot, and its domain or reader group to the page named here. A page's own entries come first, then rules, then adapters; at most three survive.",
  "rules": [
+  {
+   "match": "^atlas/india/[a-z-]+/sub-districts$",
+   "entries": [
+    {
+     "ask": "Using a sub-district figure in a decision?",
+     "say": "Prepare a short field visit",
+     "to": "/plan/field-check/",
+     "why": "A model's figure for a sub-district says what may change there; a visit shows who meets the heat, where and when."
+    }
+   ],
+   "limit": "These figures are model projections for an area. They do not describe one village, building or street."
+  },
+  {
+   "match": "^living-knowledge/family/evaporative-cooling$",
+   "entries": [
+    {
+     "ask": "Does cooling with water suit humid places?",
+     "say": "Read the record for a direct evaporative cooler",
+     "to": "/solutions/active_direct_evaporative_cooler/",
+     "why": "The library record for the machine that works the same way, with its conditions and limits."
+    }
+   ]
+  },
+  {
+   "match": "^living-knowledge/family/light-clothing$",
+   "entries": [
+    {
+     "ask": "What applies when clothing is set by an employer?",
+     "say": "See what applies to a workplace",
+     "to": "/act/workplace-heat-law/",
+     "why": "Protective clothing and dress rules at work sit beside a workplace's duties in heat."
+    }
+   ]
+  },
+  {
+   "match": "^living-knowledge/churu$",
+   "entries": [
+    {
+     "ask": "How is heat changing around Churu?",
+     "say": "Open Rajasthan, district by district",
+     "to": "/atlas/india/rajasthan/",
+     "why": "The observed record and the projections for the state the plan belongs to."
+    }
+   ]
+  },
+  {
+   "match": "^living-knowledge$",
+   "entries": [
+    {
+     "ask": "Turning practice into a local plan?",
+     "say": "Plan a response",
+     "to": "/plan/",
+     "why": "The planning workbook, where a practice is one option beside others."
+    }
+   ],
+   "limit": "A documented local practice is described as its sources report it; it is not evidence that the practice works elsewhere."
+  },
+  {
+   "match": "^opportunities/car-nus-",
+   "entries": [
+    {
+     "ask": "Who else works on heat in Singapore?",
+     "say": "See who is doing what in Singapore",
+     "to": "/cities/singapore/who-is-doing-what/",
+     "why": "The organisations and work around a post based in Singapore."
+    }
+   ],
+   "limit": "The page describes published work in the city. It says nothing about this post or its employer's hiring."
+  },
+  {
+   "match": "^evidence/heat-taxonomy/assertion/ev4a-b02$",
+   "entries": [
+    {
+     "ask": "What else is recorded for Bangladesh?",
+     "say": "Open the Bangladesh snapshot",
+     "to": "/countries/bangladesh/",
+     "why": "The country this activation belongs to, with its plans, schemes and records."
+    }
+   ],
+   "limit": "An activation shows that a protocol was set in motion. It does not show who was reached or what changed."
+  },
   {
    "match": "^(market|factory|construction|kiln)-heat/worksheet$",
    "entries": [

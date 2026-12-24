@@ -22,7 +22,7 @@ The four hubs (`/understand/`, `/act/`, `/fund/`, `/evidence/`) are navigation i
 
 | Role | Font | Size | Line height | Where |
 |---|---|---|---|---|
-| Editorial title | Anton, capitals | `--fs-title-ed` clamp(2.25rem, 1.75rem + 2.5vw, 4rem) | 1.05 | editorial page titles (`.cs-title--ed`) |
+| Editorial title | Anton, sentence case | `--fs-title-ed` clamp(2.25rem, 1.75rem + 2.5vw, 4rem) | 1.05 | editorial page titles (`.cs-title--ed`) |
 | Functional title | Hanken 800, sentence case | `--fs-title-fn` clamp(1.75rem, 1.5rem + 1.25vw, 2.5rem) | 1.15 | database, tool, directory and dashboard titles (`.cs-title`, and any other `h1` under those templates except the city dossier; `heat-network/network.css` repeats the rule, since that page does not load styles.css) |
 | Section heading | Hanken bold | `--fs-22` | 1.15 | |
 | Subheading | Hanken bold | `--fs-18` | 1.25 | |
@@ -33,7 +33,21 @@ The four hubs (`/understand/`, `/act/`, `/fund/`, `/evidence/`) are navigation i
 
 Essential text is never under 14px. Reading text keeps a measure of 60-72 characters (`--measure: 68ch`, leads `--measure-lead: 54ch`). The scale is in `tools/type-rules.js` (`TITLES` for the two title roles); `tools/check-type.js` keeps it.
 
-City dossiers keep Anton capitals for their section heads and an orange break point (the owner's choice for those pages only).
+City dossiers keep Anton for their section heads and an orange break point (the owner's choice for those pages only).
+
+## Visual language (December 2026)
+
+The systems map is the image a reader keeps, so everything else borrows from it: circles for consequences, thin drawn links, one path at a time. The page itself behaves like a printed atlas: paper, ink, rules and open space.
+
+- **Orange is heat, or the one thing to notice. Green is protection.** Green says a protection exists on record; it never certifies that a place is safe. A state is always told by shape or words as well as colour.
+- **Rules before boxes.** Records in a list are separated by one hairline and space. A box is for something to fill in, a note with a limit, or a control panel. A small link is a link, not a pill.
+- **A section's own pages** are one underlined row (`.he-sub`, `.lk-nav`, `.hia-nav`).
+- **Setting drawings** are one family, in `tools/places/`: `art.js` draws them, `words.js` says which page carries which and what its alt and caption say, `index.js` writes `images/places/*.svg` and places one figure in a page's opening. People are faceless; each caption ends "Illustrative drawing.". One drawing serves one kind of place; a page about something else gets its own drawing or none.
+- **A hub leads with what it holds** (`HUB_VIEW` in `tools/build-pages.js`): the map and its ten systems, a street and the guides by setting, who is named as paying, every study as a square. The figures are read from the data at each build.
+- **A cycle is shown on the map it belongs to** (`pathOn()` in `tools/places/index.js`, on /loops/), and the cities on the site's own land outline (`cityMap` in `tools/build-static.js`).
+- **A chart makes one reading.** It carries a title, place, period, unit and source, a zero baseline for bars, and a list or table that says the same. Absent, zero and unknown never look alike. Where a sentence or a small table answers better, there is no chart.
+- **Films sit after the opening**, at most 600px wide, and load nothing until pressed.
+- **Reading rhythm** comes from the zero-specificity rules at the end of `styles.css`; a page that sets its own spacing keeps it.
 
 ## Spacing and grid
 

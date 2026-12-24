@@ -908,37 +908,44 @@
     {
      "n": 2,
      "first": "dh-spmi-education",
-     "last": "p63-wb-firms",
+     "last": "p63-ev-europe",
      "count": 25,
-     "hash": "b1ed798353ed48ec"
+     "hash": "0d0489059c62a915"
     },
     {
      "n": 3,
-     "first": "p63-wb-indonesia-homes",
-     "last": "pf-thatta-nutrition",
+     "first": "p63-ev-germany",
+     "last": "pf-isb-green",
      "count": 25,
-     "hash": "ec986c00cca0b82c"
+     "hash": "2ec3be316f1f0459"
     },
     {
      "n": 4,
-     "first": "pf-tn-productivity",
-     "last": "se-cp-hva",
+     "first": "pf-nepal-sanitation",
+     "last": "pf2-nursinghome-power",
      "count": 25,
-     "hash": "a7fce1be99d9c10e"
+     "hash": "ecfc42626b5cbc56"
     },
     {
      "n": 5,
-     "first": "se-cp-kills",
-     "last": "url:https://www.aoemj.org/journal/view.php?doi=10.35371/aoem.2026.38.e3",
+     "first": "pf2-ph-diarrhoea",
+     "last": "src-lk-wb-brickfields",
      "count": 25,
-     "hash": "7da6ed634d366438"
+     "hash": "b191706d472c9df0"
     },
     {
      "n": 6,
-     "first": "url:https://www.nature.com/articles/s41598-026-62477-4",
+     "first": "st-ahmedabad-deaths",
+     "last": "w3a-pmi-medan",
+     "count": 25,
+     "hash": "02e99bef93cd1b02"
+    },
+    {
+     "n": 7,
+     "first": "w3a-slycan",
      "last": "w3f-hera-eval",
-     "count": 15,
-     "hash": "bfc4ddcf43609e4e"
+     "count": 4,
+     "hash": "3d2e76cd8d2058ea"
     }
    ],
    "records": {
@@ -990,6 +997,14 @@
     "p63-cg-bd-school": "482a7c951b2ecb0f",
     "p63-cg-bihar-wheat": "25fe39ab3d020a58",
     "p63-cg-nepal-maize": "aa2e8e825e681468",
+    "p63-ev-adelaide": "aa1de394767cf581",
+    "p63-ev-europe": "d16b04ad4a9b9b52",
+    "p63-ev-germany": "9b272b719d2c0aa3",
+    "p63-ev-korea": "48607e2aea4825d5",
+    "p63-ev-montreal": "717f65f361426710",
+    "p63-ev-sandiego": "fecc4c30cd9e3072",
+    "p63-ev-us": "bb6cf2df293d98a8",
+    "p63-night-hk": "52a20f5a54c6c35f",
     "p63-wb-bd-health": "df2eb7e18eafadc3",
     "p63-wb-firms": "4ce03c0ebd70aaca",
     "p63-wb-indonesia-homes": "77567786d42f1372",
@@ -1041,6 +1056,12 @@
     "pf2-refugee-settlements": "a302988780537b5b",
     "pf2-rome-isolation": "f1cafd7344b9efd6",
     "pf2-tokyo-outage": "6279f57596eb408d",
+    "rq-ap-wasting": "3773388b51defda9",
+    "rq-five-cities-onset": "3f3471f0814f14e6",
+    "rq-karachi-ed": "b45038ce2a1cccd1",
+    "rq-kolkata-roads": "6f6692e399a92146",
+    "rq-punjab-hours": "c06d70c75be51d83",
+    "rq-wb-molders": "97fb4115416847e8",
     "se-cp-hva": "7d10f1c7393cb0a5",
     "se-cp-kills": "835100ee99319c04",
     "se-cp-lowenergy": "4140318b167a88de",
@@ -1425,11 +1446,11 @@
      "first": "ahmedabad",
      "last": "thane",
      "count": 5,
-     "hash": "4ce102fb783b5bdb"
+     "hash": "4f72656412ee14cd"
     }
    ],
    "records": {
-    "ahmedabad": "7d7dd07a3da39347",
+    "ahmedabad": "5667c0a72a4d6fd6",
     "dhaka": "a6abd2c315075e60",
     "singapore": "dd0c5e01613cdc31",
     "tamilnadu": "a11a139461e849c9",
@@ -2512,7 +2533,7 @@
      "first": "ahmedabad/ahm-bus-stop",
      "last": "bengaluru/blr-ward-plans",
      "count": 25,
-     "hash": "0b7e9cbc089fbb57"
+     "hash": "04ba78c5194dcb78"
     },
     {
      "n": 2,
@@ -2533,13 +2554,13 @@
      "first": "singapore/sg-duct",
      "last": "singapore/sg-work",
      "count": 8,
-     "hash": "eda3ea7725b828c3"
+     "hash": "88ac776728de2de7"
     }
    ],
    "records": {
     "ahmedabad/ahm-bus-stop": "0bfaacb6806dadd1",
     "ahmedabad/ahm-cool-roofs": "78600457e9136458",
-    "ahmedabad/ahm-hap": "f1d2a2965b6a68b6",
+    "ahmedabad/ahm-hap": "02c4434db841a34c",
     "ahmedabad/ahm-insurance": "66c661e590d111e3",
     "ahmedabad/ahm-roof-pilot": "2eec8fa8faa4972c",
     "bangkok/bk-centres": "fcc86f1a478801d5",
@@ -2619,7 +2640,7 @@
     "singapore/sg-hsa": "aa3e7120141396d3",
     "singapore/sg-paint": "4ea5a88c09e8e04d",
     "singapore/sg-strategy": "02c6f1f857d24bfe",
-    "singapore/sg-work": "85c4d0ff9db2e8ce"
+    "singapore/sg-work": "9a3cf5cbfc4efe74"
    }
   },
   "heat_economy_flows": {
@@ -2782,16 +2803,16 @@
     {
      "n": 1,
      "first": "artpark_heat_forecast",
-     "last": "imd",
+     "last": "ghhin",
      "count": 25,
-     "hash": "d826971e804651b0"
+     "hash": "008fa552574dbeeb"
     },
     {
      "n": 2,
-     "first": "imd_enso",
+     "first": "heatwatch_apartment_charter",
      "last": "wri_cool_cities_lab",
-     "count": 15,
-     "hash": "86613383e239ca5d"
+     "count": 18,
+     "hash": "153d4364048a0ef8"
     }
    ],
    "records": {
@@ -2807,10 +2828,13 @@
     "cil_gdpcir": "73c04d4db52a8e99",
     "climate_shift_index": "c30262bb28415b67",
     "cooling_singapore_duct": "78c6d258b76bb91f",
+    "core_stack_datasets_directory": "480aa5c8f7b117bc",
+    "core_stack_know_your_landscape": "70ed07b470da88fc",
     "cs_build": "74d2844370a74d97",
     "cs_enso_worksheet": "5d239da001cdae2c",
     "cs_finance": "f6f20f6a5ed25110",
     "cs_intersections": "6231572f7ac9ee62",
+    "cs_land_water_guide": "18d31af7e4f2b689",
     "cs_plan": "606dae850c31c1d5",
     "cstep_deft": "0a040edc3cd0162a",
     "dhm": "2bb0aac8e0d3dc37",
@@ -2851,7 +2875,7 @@
      "first": "q-farm-debt",
      "last": "q-outer-islands",
      "count": 25,
-     "hash": "ef4bebeff1dd2415"
+     "hash": "5cd09ed32d944aaa"
     },
     {
      "n": 3,
@@ -2890,7 +2914,7 @@
     "q-farm-debt": "7ebb187b5080210c",
     "q-green-rents": "1332afbe6384afcd",
     "q-hap-intentional": "f7a9f5400f0ac465",
-    "q-hap-outcomes": "e7ea7bd511064e6d",
+    "q-hap-outcomes": "3237c525f28161f4",
     "q-heat-budget-reach": "a301d8d6d844553a",
     "q-heat-debt": "1f9e6aaf86e315f9",
     "q-heat-injury-recorded": "3b570684e4e16f8c",
@@ -2908,7 +2932,7 @@
     "q-national-running-costs": "2bc04dcf041ab16c",
     "q-national-unit-costs": "70814885fe2bba61",
     "q-newborn-units": "9ba0242a7ea03cd3",
-    "q-night-recovery": "ab3ebb29bf88bd2d",
+    "q-night-recovery": "2ea34f23d0a7bc99",
     "q-outage-heat": "eec7e638846aad78",
     "q-outbreak-cooling": "508187f7fe266df2",
     "q-outer-islands": "428969de5c632d46",
@@ -2947,16 +2971,16 @@
     {
      "n": 3,
      "first": "sig-narayanganj-hap",
-     "last": "sig-vn-cooling-plan-2025",
+     "last": "sig-viet-nam-outdoor-workers-2026",
      "count": 25,
-     "hash": "55fda6aa793de590"
+     "hash": "edaed470d3d3ac4a"
     },
     {
      "n": 4,
-     "first": "sig-wheat-distress-sales-2025",
+     "first": "sig-vn-cooling-plan-2025",
      "last": "sig-world-bank-livable-future-2026",
-     "count": 4,
-     "hash": "9606fcd898dcee20"
+     "count": 5,
+     "hash": "8e791fdc0401bddf"
     }
    ],
    "records": {
@@ -3011,6 +3035,7 @@
     "sig-mumbai-climate-budget-2026": "5b51b7dbe1ded50c",
     "sig-my-heat-stress-employer-liability-2026": "6ff24d89bca1ccd7",
     "sig-narayanganj-hap": "a3479c8baaed4f08",
+    "sig-nepal-heat-drought-plan-2026": "c21c1ff24e17e049",
     "sig-niua-heat-resilient-cities-2026": "eec165f6acfa4459",
     "sig-np-csr-centralise-2026": "c6a3542d11b85ec3",
     "sig-odisha-midday-outdoor-work-2026": "980103995736d1b8",
@@ -3078,7 +3103,7 @@
      "first": "dieselheat",
      "last": "heatwave",
      "count": 25,
-     "hash": "f90e58a52dac180b"
+     "hash": "a4aadf71ea1ed512"
     },
     {
      "n": 3,
@@ -3136,7 +3161,7 @@
     "greyinfra": "1b2aa37e7e58b8e4",
     "gridheat": "87d159ca481162d6",
     "hap": "7fa2e4018cf07213",
-    "healthalert": "3ba01b18905c5e10",
+    "healthalert": "97cd894d566ab9dd",
     "heatalert": "c2e949635a3fd0c0",
     "heatcredit": "384ed25bbb88066b",
     "heatexhaustion": "c620e65ee7314416",

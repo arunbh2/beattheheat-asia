@@ -1,11 +1,11 @@
 Title: Heat-related death · Heat Taxonomy
 Address: https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000072/
-Updated: 2026-12-20
+Updated: 2026-12-23
 Licence: CC BY 4.0
 
 > Heat-related death: Deaths caused or brought forward by heat, including those not recorded as heat deaths.
 
-[Working edition 0.1.0-beta.5, 2026-12-20](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.7, 2026-12-23](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 What heat costs people
 
@@ -37,7 +37,7 @@ Related
 
 Worth reading alongside. A related term is a way to move around the vocabulary, not a cause and not a finding.
 
-None recorded.
+- [Excess death estimate](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000241/)
 
 Narrower
 
@@ -78,9 +78,9 @@ Working on one of these for a project? [Name what you still need to know](https:
 
 ## Cite this term
 
-**Also called**: mortality; excess deaths
+**Also called**: mortality
 
-**Version**: Term version 0.1.0, in working edition 0.1.0-beta.5.
+**Version**: Term version 0.1.0, in working edition 0.1.0-beta.7.
 
 **Permanent address**: [https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000072/](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000072/), identifier CS-C-000072
 

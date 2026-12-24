@@ -1,0 +1,32 @@
+{
+ "_meta": {
+  "what": "The Kolkata indoor heat statement, approved by the owner under D-0064 (owner message of 2026-12-22) with Dwelling as its subject and limited to the homes studied. It is never a statement about dwellings in general.",
+  "terms": {
+   "st-kolkata-older": [
+    "hotter indoor than outdoor conditions throughout the day, and particularly at night"
+   ]
+  }
+ },
+ "records": [
+  {
+   "id": "assertion:c64-kolkata-homes",
+   "subject": "CS-C-000030",
+   "predicate": "increasesExposureTo",
+   "object": "CS-C-000009",
+   "scope": "Homes of older residents of one Kolkata slum, compared with village homes about 75 km south. It is not about dwellings in general.",
+   "period": "Hot months, with 24-hour monitoring; study published in 2022",
+   "claim": "In the Kolkata slum homes studied, it was hotter indoors than outdoors throughout the day, and particularly at night.",
+   "certainty": "documented",
+   "limitation": "One city. The authors name building materials and the city's own heat acting together, and the study does not separate them. Small devices recorded the heat around people, not illness.",
+   "status": "approved",
+   "refs": [
+    {
+     "sourceId": "st-kolkata-older",
+     "locator": "abstract"
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": "D-0064"
+  }
+ ]
+}

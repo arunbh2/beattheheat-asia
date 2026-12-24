@@ -1,6 +1,6 @@
 Title: LG Electronics - India AC business: efficient air conditioning
 Address: https://beattheheat.asia/heat-economy/businesses/lg/
-Updated: 2026-12-12
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Room or commercial air-conditioning equipment from the named supplier’s published cooling catalogue.

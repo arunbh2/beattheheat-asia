@@ -18,7 +18,7 @@ const LABELS = "research/2026-12/heat-taxonomy/eval/dev-labels.json";
 const LABELS_SHA = "071a397ebb902121d2aa198623d6286e6ee5f080eb7b3026d3001d260b935021";   // frozen before search existed (D-0033)
 const QUESTIONS = "research/2026-12/heat-taxonomy/eval/kit/acceptance-tests/competency-questions.json";   // byte copies of the kit's files
 const SCORER = "research/2026-12/heat-taxonomy/eval/kit/scripts/score.cjs";            // the kit's scorer, unchanged
-const VERSION = "0.6.0";   // 0.6.0: Phase 6.0 05B holding frame (proposed D-0050: the exposure of a loan book or portfolio is not people exposed to heat or the terms of a loan); 0.5.0: Prompt 05 qualified senses ("financial exposure" is not physical exposure); 0.4.0: Prompt 04A search fixes
+const VERSION = "0.9.0";   // 0.9.0: D-0067 to D-0069 (three search words, "exposure" asks which sense, three new terms, "excess deaths" moved); 0.8.0: Phase 6.4C spacing ("coolroof"), "without air conditioning", "don't want", possessives in the holding frame, synonyms of a left-out word; 0.7.0: Phase 6.4B leaving-out words (a term named whole after "without", "not" or "rather than" is listed apart, never a match); 0.6.0: Phase 6.0 05B holding frame (proposed D-0050: the exposure of a loan book or portfolio is not people exposed to heat or the terms of a loan); 0.5.0: Prompt 05 qualified senses ("financial exposure" is not physical exposure); 0.4.0: Prompt 04A search fixes
 
 // ---------- electricity: affirmative evidence only ----------
 // independent: the record's own field says it needs none. dependent: it says it needs a supply. partial: it states a
@@ -218,7 +218,7 @@ function run() {
   const builtR = S.build(ixR);
   const files = {};
   const put = (p, v) => { files[p] = L.ser(v); };
-  put("manifest.json", { _meta: { what: "Release-safe heat taxonomy graph and search snapshot (Prompt 04). Approved concepts and their declared hierarchy only. No draft concept, draft tag, candidate or unapproved statement is in this folder.", version: VERSION, publicRoute: null, why: "config.json integration: false (D-0025); data/taxonomy is kept off GitHub Pages; the Explorer route is Prompt 05. Empty public links are suppressed (D-0032)." },
+  put("manifest.json", { _meta: { what: "Release-safe heat taxonomy graph and search snapshot (Prompt 04). Approved concepts, their declared hierarchy and any approved statement between two terms. No draft concept, draft tag, candidate or unapproved statement is in this folder.", version: VERSION, publicRoute: null, why: "config.json integration: false (D-0025); data/taxonomy is kept off GitHub Pages; the Explorer route is Prompt 05. Empty public links are suppressed (D-0032)." },
     counts: G.counts(Gr), excluded: { draftConcepts: T.candidates.length, draftTags: records.reduce((n, r) => n + r.tags.length, 0), candidateTags: records.reduce((n, r) => n + r.candidates.length, 0), draftStatements: T.assertions.filter(a => a.status !== "approved").length } });
   put("index.json", { _meta: { what: "Concept index for the search core (tools/taxonomy/search-core.js). Synonyms are the solutions library's editorial dictionary." }, ...ixR });
   const post = S.postings(builtR);

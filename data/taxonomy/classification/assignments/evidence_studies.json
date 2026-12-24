@@ -1001,6 +1001,158 @@
    "notes": []
   },
   {
+   "record": "evidence_studies:p63-ev-adelaide",
+   "sourceHash": "aa1de394767cf581",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:clinic"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:p63-ev-europe",
+   "sourceHash": "d16b04ad4a9b9b52",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:reactive"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:p63-ev-germany",
+   "sourceHash": "9b272b719d2c0aa3",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:reactive"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:p63-ev-korea",
+   "sourceHash": "48607e2aea4825d5",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:reactive"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:p63-ev-montreal",
+   "sourceHash": "717f65f361426710",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:reactive"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:p63-ev-sandiego",
+   "sourceHash": "fecc4c30cd9e3072",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:reactive"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:p63-ev-us",
+   "sourceHash": "bb6cf2df293d98a8",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:reactive"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:p63-night-hk",
+   "sourceHash": "52a20f5a54c6c35f",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": false,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:sleep"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
    "record": "evidence_studies:p63-wb-bd-health",
    "sourceHash": "df2eb7e18eafadc3",
    "state": "partial",
@@ -1994,6 +2146,120 @@
    "notes": []
   },
   {
+   "record": "evidence_studies:rq-ap-wasting",
+   "sourceHash": "3773388b51defda9",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:clinic"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:rq-five-cities-onset",
+   "sourceHash": "3f3471f0814f14e6",
+   "state": "supported",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:invisible"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:rq-karachi-ed",
+   "sourceHash": "b45038ce2a1cccd1",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:clinic"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:rq-kolkata-roads",
+   "sourceHash": "6f6692e399a92146",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:invisible"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:rq-punjab-hours",
+   "sourceHash": "c06d70c75be51d83",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:poverty"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
+   "record": "evidence_studies:rq-wb-molders",
+   "sourceHash": "97fb4115416847e8",
+   "state": "partial",
+   "answers": {
+    "studied": true,
+    "unit": true,
+    "method": true,
+    "population": false,
+    "place": true,
+    "endpoint": true
+   },
+   "links": [
+    "loops:poverty"
+   ],
+   "flags": [],
+   "none": [],
+   "notes": []
+  },
+  {
    "record": "evidence_studies:se-cp-hva",
    "sourceHash": "7d10f1c7393cb0a5",
    "state": "unresolved",
@@ -2967,6 +3233,24 @@
    "collection": "evidence_studies"
   },
   {
+   "id": "assignment:evidence_studies:p63-ev-europe/CS-C-000188",
+   "record": "evidence_studies:p63-ev-europe",
+   "concept": "CS-C-000188",
+   "field": "review.result_kind",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-12-phase-63.json",
+     "locator": "candidates[id=p63-ev-europe] review.result_kind=\"modelled result\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
    "id": "assignment:evidence_studies:p63-wb-three-cities/CS-C-000188",
    "record": "evidence_studies:p63-wb-three-cities",
    "concept": "CS-C-000188",
@@ -3086,6 +3370,24 @@
     {
      "sourceId": "site:data/evidence/inbox/2026-12-pmc-frontiers-2.json",
      "locator": "candidates[id=pf2-metro-hhr] review.result_kind=\"modelled result\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "evidence_studies"
+  },
+  {
+   "id": "assignment:evidence_studies:rq-five-cities-onset/CS-C-000188",
+   "record": "evidence_studies:rq-five-cities-onset",
+   "concept": "CS-C-000188",
+   "field": "review.result_kind",
+   "method": "direct",
+   "reason": "exact controlled value",
+   "status": "draft",
+   "refs": [
+    {
+     "sourceId": "site:data/evidence/inbox/2026-W47.json",
+     "locator": "candidates[id=rq-five-cities-onset] review.result_kind=\"modelled result\""
     }
    ],
    "version": "0.1.0",

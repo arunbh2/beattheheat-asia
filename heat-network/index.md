@@ -1,6 +1,6 @@
 Title: Organisations working on extreme heat | Common Shade
 Address: https://beattheheat.asia/heat-network/
-Updated: 2026-12-15
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > 389 organisations across Asia and the world already working on parts of the web of extreme heat. Inclusion describes relevant published work. It does not imply partnership, affiliation or endorsement.

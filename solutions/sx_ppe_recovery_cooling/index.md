@@ -1,6 +1,6 @@
 Title: Recovery cooling between tasks for workers in heavy protective clothing
 Address: https://beattheheat.asia/solutions/sx_ppe_recovery_cooling/
-Updated: 2026-12-15
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Between tasks, have workers in heavy protective clothing take it off and cool down with forearm immersion or towels, cool drinks and a fan or mist.

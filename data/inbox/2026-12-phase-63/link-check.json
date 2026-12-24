@@ -181,6 +181,76 @@
    "Chennai faced 34 hours": true,
    "1,464 hours": true,
    "926 hours": true
+  },
+  "https://repisalud.isciii.es/bitstreams/ff5bb55b-e654-44e9-b00c-3c2317d4ee79/download": {
+   "Warning levels should be clearly linked to predefined actions, responsibilities and decision pathways": true,
+   "Were response measures activated in a timely manner": true,
+   "Conducting real-time facility checks to identify overheating risks in wards, waiting areas and high-occupancy zones": true,
+   "Backup power systems are needed to ensure provision of cooling and critical services during outages": true,
+   "the protective effect of fans alone may be limited": true,
+   "should not be interpreted as generally suitable for all population groups": true
+  },
+  "https://ncdc.mohfw.gov.in/uploads/pdf/4.%20Heat%20wave%20advisory%20for%20State%20Health%20department_2026.pdf": {
+   "waiting": false,
+   "cooling appliances": false,
+   "waiting and patient treatment area": false
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12724396/fullTextXML": {
+   "25.2%": true,
+   "102 locations": true,
+   "counterfactual": true
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11549953/fullTextXML": {
+   "heat alerts were not associated with lower risk of mortality": true,
+   "seek or access care": true
+  },
+  "https://pubmed.ncbi.nlm.nih.gov/40882423/": {
+   "no overall significant protective effect of heat alerts on mortality": true,
+   "0.85": true,
+   "varied considerably across the cities": true
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5089885/fullTextXML": {
+   "2.52": true,
+   "0.34, 5.38": true
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6617315/fullTextXML": {
+   "No evidence was found for decreased all-cause mortality in the population": true,
+   "7 major cities": true
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4964181/fullTextXML": {
+   "Mortality was not reduced in 2014": true,
+   "cardiac-related call-outs": true
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9283094/fullTextXML": {
+   "We found 11 evaluations": true,
+   "low- and middle-income countries": true
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6236972/fullTextXML": {
+   "162": true,
+   "2014–2015 relative to a 2007–2010 baseline": true,
+   "2,218": true,
+   "not able to completely rule out other possible reasons": true
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8804631/fullTextXML": {
+   "0.62": true,
+   "no significant difference in all-cause mortality": true
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12167609/fullTextXML": {
+   "39°C for young healthy adults": true,
+   "absence of any empirical evidence of harm from fans at 35°C": true
+  },
+  "https://pubmed.ncbi.nlm.nih.gov/22786530/": {
+   "did not identify any eligible studies": true
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11367509/fullTextXML": {
+   "3.1%": true,
+   "5.3%": true
+  },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13711694/fullTextXML": {
+   "2.1% increase in all-cause ED visits": true,
+   "12.7% increase among those aged 65 years and older": true,
+   "precludes causal interpretation": true,
+   "obtained exclusively from UC San Diego Health facilities": true
   }
  },
  "https://www.c40knowledgehub.org/s/article/Scaling-urban-heat-resilience-Policy-driven-and-community-led-heat-action-in-Amravati-and-Chandrapur?language=en_US": "OK",
@@ -214,5 +284,20 @@
  "https://disclosures.ifc.org/project-detail/SII/44700/tabreed-district-cooling-company": "OK",
  "https://www.c40knowledgehub.org/s/article/C40-mayoral-briefing-Protecting-residents-from-rising-indoor-temperatures?language=en_US": "OK",
  "https://wri-india.org/perspectives/heat-stress-health-security-prioritising-solar-powered-health-facilities-jharkhand": "OK",
- "https://wri-india.org/data/unpacking-urban-heat-dynamics": "OK"
+ "https://wri-india.org/data/unpacking-urban-heat-dynamics": "OK",
+ "https://repisalud.isciii.es/bitstreams/ff5bb55b-e654-44e9-b00c-3c2317d4ee79/download": "OK",
+ "https://ncdc.mohfw.gov.in/uploads/pdf/4.%20Heat%20wave%20advisory%20for%20State%20Health%20department_2026.pdf": "BLOCKED",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12724396/fullTextXML": "OK",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11549953/fullTextXML": "FAIL",
+ "https://pubmed.ncbi.nlm.nih.gov/40882423/": "OK",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5089885/fullTextXML": "OK",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6617315/fullTextXML": "OK",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4964181/fullTextXML": "OK",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9283094/fullTextXML": "OK",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6236972/fullTextXML": "OK",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8804631/fullTextXML": "OK",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12167609/fullTextXML": "OK",
+ "https://pubmed.ncbi.nlm.nih.gov/22786530/": "OK",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11367509/fullTextXML": "OK",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13711694/fullTextXML": "OK"
 }

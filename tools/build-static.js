@@ -10,6 +10,8 @@
    and cited. They are generated: edit data/core, not the pages or data.js.
    ========================================================== */
 const fs = require("fs"), path = require("path"), vm = require("vm");
+const COUNTS = () => fs.readFileSync(path.join(__dirname, "../data/site/counts.json"), "utf8"), countsWere = COUNTS();
+require("./nav-data.js").sweep();   // a page that is switched off goes first, so no total or list below still counts it
 // data.js is generated from the knowledge base in data/ (tools/build-data.js); rebuild it first
 require("child_process").execFileSync(process.execPath, [path.join(__dirname, "build-data.js")], { stdio: "inherit" });
 const ROOT = path.join(__dirname, ".."), SITE = "https://beattheheat.asia";
@@ -17,7 +19,7 @@ const ctx = {}; vm.createContext(ctx);
 vm.runInContext(fs.readFileSync(path.join(ROOT, "data.js"), "utf8") + `
 ;Object.assign(this, { SYSTEMS, CONSEQUENCES, LINKS, LOOP_GROUPS, LOOPS, INSTITUTIONS, LEVERS, LOOP_PLACES, EVIDENCE, ORG_ROLES,
   ORGANISATIONS, GLOSSARY_GROUPS, GLOSSARY, WORKED_EXAMPLES, AT_RISK, AT_RISK_BARRIERS, STALLS, COOL_PLACES, COOL_TRAPS,
-  COOL_EVIDENCE, COOL_VALUE, COOL_READING, COOL_COST_NOTE, COOL_FX, COOL_REGION, HOME_HEATS, STRAIN, COOL_ASK, PLAN_GROUPS, PLAN_MECHANISMS, PLAN_MECH_NOTE, MCR2030, LIVE_FINGERPRINT, LOOP_STAKES, STAKES_LABEL, LIVE_CITIES, CITY_HAP, LIVE_WBGT, LIVE_LEVELS, LIVE_SOURCES, HEATWAVES, HEATWAVES_NOTE, ACTION_SETTINGS, ACTION_LINES, ACTION_JOURNEYS, FINANCE, EVIDENCE_STATUS, ACTION_HORIZONS, HEAT_WEEK, MARKET_EXPLORER, LOOP_SOLUTIONS, ORG_SIDES, ORG_SIDE });`, ctx);
+  COOL_EVIDENCE, COOL_VALUE, COOL_READING, COOL_COST_NOTE, COOL_FX, COOL_REGION, HOME_HEATS, STRAIN, COOL_ASK, PLAN_GROUPS, PLAN_MECHANISMS, PLAN_MECH_NOTE, MCR2030, LIVE_FINGERPRINT, LOOP_STAKES, STAKES_LABEL, LIVE_CITIES, CITY_HAP, LIVE_WBGT, LIVE_LEVELS, LIVE_SOURCES, HEATWAVES, HEATWAVE_LIMITS, HEATWAVES_NOTE, ACTION_SETTINGS, ACTION_LINES, ACTION_JOURNEYS, FINANCE, EVIDENCE_STATUS, ACTION_HORIZONS, HEAT_WEEK, MARKET_EXPLORER, LOOP_SOLUTIONS, ORG_SIDES, ORG_SIDE });`, ctx);
 Object.assign(ctx, require("./data-blocks.js")());   // plus build-only blocks (not in data.js)
 const D = ctx, TODAY = new Date().toISOString().slice(0, 10);
 // ---- the homepage's numbers: each [data-stat] holds a plain-HTML fallback (what readers see with no JavaScript, and what
@@ -127,7 +129,7 @@ function page(p, intro, body, extraLd) {
     header{padding-top:22px;display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;font-size:.9rem}
     header .home{font-weight:800;letter-spacing:.04em;text-decoration:none}
     nav a{margin-right:12px}
-    h1{font-family:Anton,Impact,"Arial Narrow",sans-serif;font-weight:400;text-transform:uppercase;font-size:clamp(2rem,1.5rem + 3vw,3.2rem);line-height:1.02;margin:28px 0 10px}
+    h1{font-family:Anton,Impact,"Arial Narrow",sans-serif;font-weight:400;font-size:clamp(2rem,1.5rem + 3vw,3.2rem);line-height:1.02;margin:28px 0 10px}
     h2{font-size:1.375rem;margin:34px 0 6px;border-top:2px solid #16202B;padding-top:14px}
     h3{font-size:1.125rem;margin:22px 0 4px}
     h3>a{display:inline-block;min-height:24px}
@@ -141,7 +143,13 @@ function page(p, intro, body, extraLd) {
     .en-promo .btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:10px 24px;border-radius:999px;background:#F26430;color:#16202B;font-weight:800;text-decoration:none}
     footer{margin-top:48px;padding-bottom:40px;font-size:.85rem;color:#5E6570;border-top:1px solid #E6DFD4}
     ul{padding-left:20px} li{margin:4px 0}
-  </style>${p.css ? `\n  <link rel="preload" href="/fonts/anton-latin.woff2" as="font" type="font/woff2" crossorigin>\n  <link rel="stylesheet" href="/fonts/fonts.css?v=1">\n  <link rel="stylesheet" href="${p.css}">` : ""}${p.js ? `\n  <script src="${p.js}" defer></script>` : ""}
+    .mm{position:relative;width:min(100%,260px);margin:10px 0 14px}.mm img,.mm svg{display:block;width:100%;height:auto;aspect-ratio:1}.mm svg{position:absolute;inset:0}
+    @media (min-width:720px){.mm{float:right;clear:right;width:250px;margin:0 0 18px 32px}h2,h3{clear:both}}
+    @media print{.mm{width:150px}}
+  </style>
+  <link rel="stylesheet" href="/fonts/fonts.css?v=1">${p.css ? `
+  <link rel="preload" href="/fonts/anton-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="${p.css}">` : ""}${p.js ? `\n  <script src="${p.js}" defer></script>` : ""}
 ${ld.map(x => `  <script type="application/ld+json">${JSON.stringify(x)}</script>`).join("\n")}
 </head>
 <body>
@@ -204,7 +212,7 @@ const checkFor = (key, label) => `<aside class="cs-check" data-check="${key}" da
     h += `<h2>${esc(g.name)}</h2>`; m.push(`### ${g.name}`);
     D.LOOPS.filter(l => l.group === g.id).forEach(l => {
       const lv = loopLevers(l), ev = (D.EVIDENCE[l.id] || []);
-      h += `<h3 id="${l.id}">${esc(l.name)}</h3><p>${esc(l.summary)}</p>${personOf(l.id)}
+      h += `<h3 id="${l.id}">${esc(l.name)}</h3>${require("./places/index.js").pathOn(l.path)}<p>${esc(l.summary)}</p>${personOf(l.id)}
         <p class="meta">The cycle: ${esc(l.path.map(name).join(" → "))} → back to the start. Evidence: ${l.evidence === "established" ? "well established" : "emerging (each link is evidenced; the full cycle less so)"}.</p>
         ${(x => x ? `<p><strong>${esc(D.STAKES_LABEL[x.kind])} (${esc(x.where)}):</strong> ${esc(x.n)}. ${esc(x.text)} ${ext(x.url, x.by)}</p>${x.sea ? `<p><strong>In Southeast Asia (${esc(x.sea.where)}):</strong> ${esc(x.sea.n)}. ${esc(x.sea.text)} ${ext(x.sea.url, x.sea.by)}</p>` : ""}` : `<p class="meta">${esc(D.STAKES_LABEL.none)}.</p>`)(D.LOOP_STAKES[l.id])}
         ${D.LOOP_PLACES[l.id] ? `<p><strong>Where it plays out:</strong> ${esc(D.LOOP_PLACES[l.id])}</p>` : ""}
@@ -414,7 +422,7 @@ const hapState = c => {
 // heat today and the next three days on each city page: an estimate of heat stress (WBGT) filled in the browser by
 // city-heat/city-heat.js from Open-Meteo, with the words in LIVE_WBGT. With no JavaScript the official warning link stays.
 const CHV = (fs.readFileSync(path.join(ROOT, "index.html"), "utf8").match(/styles\.css\?v=(\d+)/) || [])[1] || "1";
-const CH_CSS = `<style>.ch{margin:10px 0 6px;padding:14px 16px;border:1px solid #E6DFD4;border-radius:12px;background:#fff}.ch-msg{margin:0}.ch-k{margin:0;font-size:.75rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#5E6570}.ch-v{margin:2px 0 0;font-size:2.4rem;font-weight:800;line-height:1.15}.ch-v span{font-size:1rem;font-weight:700}.ch-n{margin:0;font-weight:700}.ch-air{margin:2px 0 8px;font-size:.875rem;color:#5E6570}.ch-meas,.ch-lv{margin:8px 0;font-size:.875rem}.ch-days{width:100%;border-collapse:collapse;margin:10px 0;font-size:.875rem}.ch-days caption{text-align:left;font-weight:700;margin-bottom:4px}.ch-days th,.ch-days td{text-align:left;padding:6px 8px 6px 0;border-top:1px solid #E6DFD4;vertical-align:top}.ch-h{color:#5E6570}.ch-note,.ch-src{margin:6px 0 0;font-size:.875rem;color:#5E6570}.ch-how{margin:8px 0}.ch-how summary{cursor:pointer;font-weight:700;min-height:24px}.visually-hidden{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}</style>`;
+const CH_CSS = `<style>.ch{margin:10px 0 6px;padding:14px 16px;border:1px solid #E6DFD4;border-radius:12px;background:#fff}.ch-msg{margin:0}.ch-k{margin:0;font-size:.75rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#5E6570}.ch-v{margin:2px 0 0;font-size:2.4rem;font-weight:800;line-height:1.15}.ch-v span{font-size:1rem;font-weight:700}.ch-n{margin:0;font-weight:700}.ch-air{margin:2px 0 8px;font-size:.875rem;color:#5E6570}.ch-meas,.ch-lv{margin:8px 0;font-size:.875rem}.ch-scroll{overflow-x:auto}.ch-days{width:100%;border-collapse:collapse;margin:10px 0;font-size:.875rem}.ch-days caption{text-align:left;font-weight:700;margin-bottom:4px}.ch-days th,.ch-days td{text-align:left;padding:6px 8px 6px 0;border-top:1px solid #E6DFD4;vertical-align:top}.ch-h{color:#5E6570}.ch-note,.ch-src{margin:6px 0 0;font-size:.875rem;color:#5E6570}.ch-how{margin:8px 0}.ch-how summary{cursor:pointer;font-weight:700;min-height:24px}.visually-hidden{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}</style>`;
 function cityHeat(c) {
   const W = D.LIVE_WBGT, LV = D.LIVE_LEVELS[c.country];
   const levels = LV && (!LV.only || LV.only.includes(c.id)) ? LV : null;
@@ -525,6 +533,22 @@ const SNAP_SLUG = { Bangladesh: "bangladesh", India: "india", Indonesia: "indone
   const CN = require("./city-names.js"), fold = t => String(t).normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
   const finder = `<div class="ct-find" id="find" role="search" aria-label="Find a city" hidden><label for="ct-q">Find a city</label><div class="ct-find__row"><input id="ct-q" type="search" autocomplete="off" spellcheck="false" placeholder="City, older name, state or country" aria-describedby="ct-count"><button type="button" id="ct-clear" hidden>Clear<span class="visually-hidden"> the city search</span></button></div><p class="ct-count" id="ct-count" role="status" aria-live="polite"></p><div class="ct-none" id="ct-none" hidden><p><b>No covered city matches that.</b> Common Shade has a dossier for ${D.CITY_PROFILES.length} cities so far and never makes one up.</p><p><a href="/solutions/">Browse all solutions</a> · <a href="/plan/#plan-step-1">Start a plan for another place</a></p></div></div>
     <style>.ct-find{margin:8px 0 24px;padding:14px 16px;border:1px solid #E6DFD4;border-radius:14px;background:#fff}.ct-find label{display:block;font-weight:700;margin:0 0 6px}.ct-find__row{display:flex;gap:8px;flex-wrap:wrap}.ct-find input{flex:1 1 200px;min-width:0;min-height:44px;box-sizing:border-box;font:inherit;font-size:16px;padding:8px 12px;border:1px solid #8A8F96;border-radius:10px;background:#fff;color:#16202B}.ct-find button{min-height:44px;padding:8px 16px;border-radius:999px;border:1px solid #16202B;background:#fff;color:#16202B;font:inherit;font-weight:700;cursor:pointer}.ct-count{margin:8px 0 0;font-size:.875rem;color:#39424D}.ct-none p{margin:8px 0 0}.ct-none a{display:inline-block;min-height:24px;font-weight:700}</style>`;
+  // where the dossiers are, and what plan is on record for each: drawn from LIVE_CITIES and CITY_HAP on the site's own land outline
+  const cityMap = (() => { const W = 1000, H = 721, xy = c => [(c.lon - 64) / 65 * W, (34 - c.lat) / 46 * H], kind = Object.fromEntries(D.CITY_PROFILES.map(x => [x.id, x.hap.status]));
+    const P = D.LIVE_CITIES.filter(c => kind[c.id]).map(c => ({ c, p: xy(c), w: c.name.length * 10.6 + 6 })), taken = P.map(q => [q.p[0] - 9, q.p[1] - 9, q.p[0] + 9, q.p[1] + 9]), hit = (a, b) => a[0] < b[2] && a[2] > b[0] && a[1] < b[3] && a[3] > b[1];
+    const n = k => P.filter(q => kind[q.c.id] === k).length, K = [["plan", "Heat plan in force"], ["building", "Parts in place, no full plan found"], ["none", "No published city heat plan found"]];
+    const body = P.map(q => { const [x, y] = q.p; let best = null;
+      [[14, 6, 0], [-14, 6, 1], [10, -12, 0], [10, 24, 0], [-10, -12, 1], [-10, 24, 1], [0, -16, 2], [0, 30, 2], [22, -26, 0], [22, 38, 0], [-22, -26, 1], [-22, 38, 1]].forEach(([dx, dy, a], i) => { const l = a === 1 ? x + dx - q.w : a === 2 ? x - q.w / 2 : x + dx, b = [l, y + dy - 15, l + q.w, y + dy + 5];
+        const s = i + taken.filter((t, j) => P[j] !== q && hit(b, t)).length * 100 + (b[0] < 4 || b[2] > W - 4 ? 400 : 0); if (!best || s < best.s) best = { s, x: x + dx, y: y + dy, a, b }; });
+      taken.push(best.b); const [cx, cy] = q.p.map(v => Math.round(v * 10) / 10);
+      return `<a href="/cities/${q.c.id}/" tabindex="-1"><circle class="cm-hit" cx="${cx}" cy="${cy}" r="17"/><circle class="cm-${kind[q.c.id]}" cx="${cx}" cy="${cy}" r="7"/>${kind[q.c.id] === "building" ? `<path class="cm-half" d="M${cx} ${cy - 7}A7 7 0 0 0 ${cx} ${cy + 7}Z"/>` : ""}<text x="${Math.round(best.x)}" y="${Math.round(best.y)}"${best.a ? ` text-anchor="${["", "end", "middle"][best.a]}"` : ""}>${esc(q.c.name)}</text></a>`; }).join("");
+    // the shared outline (images/asia-map.svg) reaches far beyond this frame: the page loads a copy with only the land inside it, in the paper tone of the page
+    { const land = fs.readFileSync(path.join(ROOT, "images", "asia-map.svg"), "utf8");
+      const cut = land.replace(/ d="([^"]+)"/g, (m0, d) => { const keep = d.split(/(?=M)/).filter(sub => { const v = (sub.match(/-?[\d.]+/g) || []).map(Number), x = v.filter((_, i) => !(i % 2)), y = v.filter((_, i) => i % 2); return Math.max(...x) >= 0 && Math.min(...x) <= W && Math.max(...y) >= 0 && Math.min(...y) <= H; }); return ` d="${keep.join("")}"`; });
+      fs.writeFileSync(path.join(ROOT, "images", "asia-map-cities.svg"), cut.replace(/fill="#[0-9A-Fa-f]{3,6}"/g, 'fill="#E4D9C6"')); }
+    return `<figure class="cmap"><div class="cmap__in"><img src="/images/asia-map-cities.svg" width="1000" height="721" alt="Map of South and Southeast Asia with ${P.length} cities: ${K.map(([k, t]) => `${n(k)}, ${t.toLowerCase()}`).join("; ")}. The list below names each one."><svg viewBox="0 0 ${W} ${H}" aria-hidden="true" focusable="false">${body}</svg></div><figcaption><ul class="cmap__key">${K.map(([k, t]) => `<li><svg viewBox="0 0 18 18" width="18" height="18" aria-hidden="true"><circle class="cm-${k}" cx="9" cy="9" r="7"/>${k === "building" ? '<path class="cm-half" d="M9 2A7 7 0 0 0 9 16Z"/>' : ""}</svg>${esc(t)} <b>${n(k)}</b></li>`).join("")}</ul><p class="meta">What the public record shows, not how well a city is protected. Choose a city on the map or in the list.</p></figcaption></figure>
+    <style>.cmap{margin:20px 0 28px}.cmap__in{position:relative}.cmap__in img,.cmap__in>svg{display:block;width:100%;height:auto}.cmap__in>svg{position:absolute;inset:0;overflow:visible}.cmap text{font:700 18px "Hanken Grotesk","Segoe UI",Arial,sans-serif;fill:#16202B;paint-order:stroke;stroke:#FAF7F2;stroke-width:5px;stroke-linejoin:round}.cmap a:hover text{text-decoration:underline}.cm-hit{fill:transparent}.cm-plan,.cm-half{fill:#1D6E64}.cm-building,.cm-none{fill:#FAF7F2}.cm-plan,.cm-building{stroke:#1D6E64;stroke-width:2.5}.cm-none{stroke:#5E6570;stroke-width:2.5;stroke-dasharray:3 2.5}.cmap__key{list-style:none;display:flex;flex-wrap:wrap;gap:6px 22px;margin:12px 0 6px;padding:0;font-size:.95rem}.cmap__key li{display:flex;align-items:center;gap:7px;margin:0}@media (max-width:600px){.cmap text{display:none}.cmap a circle:not(.cm-hit),.cmap a .cm-half{transform-box:fill-box;transform-origin:center;transform:scale(1.7)}.cmap a .cm-half{transform-origin:right}}</style>`; })();
+  const LW = require("./land-water-text.js"), lwCard = `<section class="cs-panel" aria-labelledby="lw-guide-h"><p class="eyebrow">${esc(LW.PAGE.eyebrow)}</p><h3 id="lw-guide-h"><a href="${LW.URL}">${esc(LW.PAGE.title)}</a></h3><p>Five short steps for a market, clinic, pond or farm: whom to ask, what to look at and a one-page brief.</p></section>`;
   let h = `
     <div class="ct-list" id="ct-list">`, m = [`## ${p.title}`, intro, ...ECO.map(x => `City deep dive: ${x.title} (${SITE}${x.url}).`)];
   const deepDives = ECO.map(x => `<section class="cs-panel" aria-labelledby="eco-${x.id}-h"><p class="eyebrow">City deep dive</p><h3 id="eco-${x.id}-h"><a href="${x.url}">${esc(x.title)}</a></h3><p>Who is working on heat in ${esc(x.name)}, what exactly they are doing, which tools anyone can use, what money has been announced and what is still only planned: ${x.n} activities and ${x.orgs} organisations, each line checked against its source.</p><p><a href="${x.url}">Open the ${esc(x.name)} profile <span aria-hidden="true">→</span></a></p></section>`).join("");
@@ -561,13 +585,13 @@ const SNAP_SLUG = { Bangladesh: "bangladesh", India: "india", Indonesia: "indone
       <h1>${esc(c.name)}</h1>
       <p class="dz-plan" data-cs-plan="${cover}"><a class="dz-pill dz-pill--${cp.hap.status === "plan" ? "ok" : "warn"}" href="#plan"><span aria-hidden="true">●</span> ${esc(status)}</a>${cover === "state" ? ` <span class="dz-plan__note">${stDocs.length} state-level ${stDocs.length === 1 ? "plan" : "plans"} for ${esc(c.state)} on file</span>` : ""}</p>
       <p class="dz-sum">${esc(cp.tagline)} ${esc(sum2)}</p>
-      <p class="dz-btns">${CSM.cities[cp.id] && CSM.cities[cp.id].options.length ? `<a class="dz-btn dz-btn--go" href="${CSOL.libraryUrl(cp.id)}" data-cs-explore>Explore options for ${esc(c.name)}</a>` : `<a class="dz-btn dz-btn--go" href="#options" data-cs-explore>Explore options for ${esc(c.name)}</a>`}<a class="dz-btn" href="/story/#city-${cp.id}">Open on interactive map</a><a class="dz-btn" href="/atlas/#city-${cp.id}">${PIN}Atlas view</a>${deep ? `<a class="dz-btn" href="${deep.url}">City deep dive</a>` : ""}</p>
+      <p class="dz-btns">${CSM.cities[cp.id] && CSM.cities[cp.id].options.length ? `<a class="dz-btn dz-btn--go" href="${CSOL.libraryUrl(cp.id)}" data-cs-explore>Explore options for ${esc(c.name)}</a>` : `<a class="dz-btn dz-btn--go" href="#options" data-cs-explore>Explore options for ${esc(c.name)}</a>`}<a class="dz-link" href="/story/#city-${cp.id}">Open on interactive map</a><a class="dz-link" href="/atlas/#city-${cp.id}">${PIN}Atlas view</a>${deep ? `<a class="dz-link" href="${deep.url}">City deep dive</a>` : ""}</p>
       ${cp.heat ? `<p class="dz-fact"><strong>Heat type:</strong> ${esc(cp.heat)} <a href="/glossary/#dryhumid">Dry heat and humid heat, explained</a>.</p>` : ""}
       <!--dz-media--></div>
       <div class="dz-hero__r">${cityHeat(c)}<p class="meta">The week’s forecast is on <a href="/story/#city-${cp.id}">the interactive map</a>. ${D.LIVE_FINGERPRINT ? `How much climate change shaped today’s heat: ${ext(D.LIVE_FINGERPRINT.map.url, D.LIVE_FINGERPRINT.map.label)}.` : ""}</p></div></div>
       <!--dz-start-->`;
     const body = sec("plan", "Heat plan", `<h2>The heat action plan</h2><p>${esc(cp.hap.text)}</p><p class="src">Sources: ${cp.hap.sources.map(s => ext(s.url, s.label)).join(" · ")}</p>`) + `
-      ${hist.html && /<svg/.test(hist.html) ? hist.html.replace('<h2 id="history">', '<h2 id="history" data-dz="Heat over time">') : ""}${brief.html.replace('<h2 id="brief">', '<h2 id="brief" data-dz="Costs and options">').replace(/<h3>[^<]*<\/h3><p>[^<]*<\/p>/, m => costLoop ? m : "")}${cityOptions(cp, c).html}${require("./el-nino-city-text.js").html(cp.id, esc, ext)}${require("./city-news-text.js").html(c, esc)}<script>window.CN_WORDS=${JSON.stringify(require("./city-news-text.js").words()).replace(/</g, "\\u003c")};</script><script src="/cities/city-news.js?v=${CHV}" defer></script>${require("./water-pulse-text.js").html(c, esc)}${require("./open-map-text.js").html(c, esc)}${cityDistricts(c).html.replace('<h2 id="districts">', '<h2 id="districts" data-dz="Districts">')}
+      ${hist.html && /<svg/.test(hist.html) ? hist.html.replace('<h2 id="history">', '<h2 id="history" data-dz="Heat over time">') : ""}${brief.html.replace('<h2 id="brief">', '<h2 id="brief" data-dz="Costs and options">').replace(/<h3>[^<]*<\/h3><p>[^<]*<\/p>/, m => costLoop ? m : "")}${cityOptions(cp, c).html}${require("./el-nino-city-text.js").html(cp.id, esc, ext)}${require("./city-news-text.js").html(c, esc)}<script>window.CN_WORDS=${JSON.stringify(require("./city-news-text.js").words()).replace(/</g, "\\u003c")};</script><script src="/cities/city-news.js?v=${CHV}" defer></script>${require("./water-pulse-text.js").html(c, esc)}${require("./open-map-text.js").html(c, esc)}${require("./build-land-water.js").invite(c)}${cityDistricts(c).html.replace('<h2 id="districts">', '<h2 id="districts" data-dz="Districts">')}
       ${sec("cycles", "Vicious cycles", `<h2>Vicious cycles the evidence ties to ${esc(c.name)}</h2><div class="dz-cycles">${loops.map(x => `<article class="dz-cycle"><h3><a href="/loops/#${x.l.id}">${esc(x.l.name)}</a></h3>${flow(x.l)}<p>${esc(x.why)}${x.src ? ` <span class="src">Source: ${ext(x.src.url, x.src.label)}</span>` : ""}</p><p class="meta">${esc(x.l.summary)} <a href="/story/#loop-${x.l.id}">Follow it on the map</a>.</p></article>`).join("")}</div>`)}
       ${(r => r ? sec("recent", "Recently updated", r) : "")(recentFor(["city-" + cp.id, "country-" + (SNAP_SLUG[c.country] || c.country.toLowerCase().replace(/\s+/g, "-"))]))}
       ${risks.length ? sec("who", "Who is hit hardest", `<h2>Who heat hits hardest here</h2><ul>${risks.map(g => `<li><a href="/who-is-at-risk/#${g.id}">${esc(g.name)}</a></li>`).join("")}</ul>`) : ""}
@@ -581,17 +605,18 @@ const SNAP_SLUG = { Bangladesh: "bangladesh", India: "india", Indonesia: "indone
     CITY_PAGES.push(cpPage);
     out[cpPage.slug] = page(cpPage, cIntro, body, [{ "@context": "https://schema.org", "@type": "City", name: c.name, containedInPlace: { "@type": "Country", name: c.country },
       geo: { "@type": "GeoCoordinates", latitude: c.lat, longitude: c.lon }, url }]);
-    m.push(`### ${c.name}, ${c.country}`, cp.tagline, `Heat action plan (${status}): ${cp.hap.text} Sources: ${cp.hap.sources.map(s => `${s.label} ${s.url}`).join("; ")}`, ...cityHistory(c).md, ...cityBrief(cp).md, ...cityOptions(cp, c).md, ...require("./el-nino-city-text.js").md(cp.id), ...require("./city-news-text.js").md(c), ...require("./water-pulse-text.js").md(c), ...require("./open-map-text.js").md(c), ...cityDistricts(c).md, `${D.LIVE_WBGT.title}: the page shows ${D.LIVE_WBGT.name.toLowerCase()} now and an estimated daily peak for today and the next three days, calculated in the browser from Open-Meteo. Official warnings: ${c.warn.label} ${c.warn.url}`,
+    m.push(`### ${c.name}, ${c.country}`, cp.tagline, `Heat action plan (${status}): ${cp.hap.text} Sources: ${cp.hap.sources.map(s => `${s.label} ${s.url}`).join("; ")}`, ...cityHistory(c).md, ...cityBrief(cp).md, ...cityOptions(cp, c).md, ...require("./el-nino-city-text.js").md(cp.id), ...require("./city-news-text.js").md(c), ...require("./water-pulse-text.js").md(c), ...require("./open-map-text.js").md(c), ...require("./build-land-water.js").cityMd(c), ...cityDistricts(c).md, `${D.LIVE_WBGT.title}: the page shows ${D.LIVE_WBGT.name.toLowerCase()} now and an estimated daily peak for today and the next three days, calculated in the browser from Open-Meteo. Official warnings: ${c.warn.label} ${c.warn.url}`,
       ...loops.map(x => `- ${x.l.name}: ${x.why}`), `Who heat hits hardest: ${risks.length ? risks.map(g => g.name).join("; ") : "Not found yet in the sources read for this city."}`, ...(ecoOf(cp.id) ? [`City deep dive: ${ecoOf(cp.id).title} (${SITE}${ecoOf(cp.id).url}).`] : []), ...(cp.work ? [`What partners are doing here: ${cp.work.text} ${(cp.work.trace || []).map(t => `${t.text} (Source: ${t.src.label}, ${t.src.url}.)`).join(" ")} ${cp.work.note}`.replace(/\s+/g, " ").trim()] : []), `Already at work: ${orgs.length ? orgs.map(o => o.name).join("; ") : "Not found yet: the heat network lists no organisation whose work is in this city. This describes the list, not the city."}`, `Page: ${url}`);
   });
-  h += `</div>${ECO.length ? `<h2 id="deep-dives">City deep dives</h2>${deepDives}` : ""}
+  h += `</div>${lwCard}${ECO.length ? `<h2 id="deep-dives">City deep dives</h2>${deepDives}` : ""}
     <script>(function(){"use strict";var f=document.getElementById("find"),q=document.getElementById("ct-q"),x=document.getElementById("ct-clear"),n=document.getElementById("ct-count"),no=document.getElementById("ct-none");if(!f||!q)return;f.hidden=false;
 var rows=[].slice.call(document.querySelectorAll(".ct-city")),fold=function(t){t=String(t||"").toLowerCase();return t.normalize?t.normalize("NFD").replace(/[\u0300-\u036f]/g,""):t;},timer=0;
 function run(){var ws=fold(q.value).split(/[^0-9a-z\u00c0-\uffff]+/).filter(Boolean),shown=0;rows.forEach(function(r){var hay=" "+r.dataset.q.replace(/[^0-9a-z\u00c0-\uffff]+/g," ")+" ",ok=ws.every(function(w){return hay.indexOf(" "+w)>=0;});r.hidden=!ok;if(ok)shown++;});
 x.hidden=!q.value;no.hidden=!ws.length||shown>0;clearTimeout(timer);timer=setTimeout(function(){n.textContent=!ws.length?"":shown?(shown===rows.length?"All "+rows.length+" cities":"Showing "+shown+" of "+rows.length+" cities"):"No city found";},250);}
 q.addEventListener("input",run);x.addEventListener("click",function(){q.value="";run();q.focus();});if(q.value)run();})();</script>`;
   // the finder sits on the first screen, before the opening link and the film (the explainer takes the slot after it)
-  out[p.slug] = page(p, intro, h).replace(`<a class="cta" href="${INTERACTIVE[p.slug]}">`, m0 => `${finder}\n<!--explainer-slot-->\n    ${m0}`); md.push(m.join("\n\n"));
+  h = h.replace(/(<div class="ct-list" id="ct-list">)/, "$1").replace(/$/, "\n<!--explainer-slot-->");   // the film closes the page's own list, never above the map
+  out[p.slug] = page(p, intro, h).replace(`<a class="cta" href="${INTERACTIVE[p.slug]}">`, m0 => `${finder}\n${cityMap}\n    ${m0}`); md.push(m.join("\n\n"));
   // the homepage city view loads this only when a reader nears it (script.js, loadProfiles)
   fs.writeFileSync(path.join(ROOT, "cities", "profiles.json"), JSON.stringify(D.CITY_PROFILES));
 }
@@ -601,9 +626,9 @@ q.addEventListener("input",run);x.addEventListener("click",function(){q.value=""
   const p = PAGES[9], intro = `${D.HEATWAVES.length} major heatwaves across South and Southeast Asia, from Odisha in 1998 to 2026: what happened, what it cost and what changed afterwards. ${D.HEATWAVES_NOTE}`;
   let h = "", m = [`## ${p.title}`, intro];
   D.HEATWAVES.forEach(x => {
-    h += `<h2 id="${x.id}">${esc(x.when)}, ${esc(x.place)}: ${esc(x.title)}</h2><p><strong>Peak:</strong> ${esc(x.peak)}. <strong>Toll:</strong> ${esc(x.toll)}.</p><p>${esc(x.what)}</p><p><strong>What changed:</strong> ${esc(x.changed)}</p><p><a class="cs-where" href="/atlas/#${x.id}">${PIN}Where this happens: see it on the Atlas <span aria-hidden="true">→</span></a></p>
+    h += `<h2 id="${x.id}">${esc(x.when)}, ${esc(x.place)}: ${esc(x.title)}</h2><p><strong>Peak:</strong> ${esc(x.peak)}. <strong>Toll:</strong> ${esc(x.toll)}.</p><p>${esc(x.what)}</p><p><strong>What changed:</strong> ${esc(x.changed)}${D.HEATWAVE_LIMITS[x.id] ? " " + esc(D.HEATWAVE_LIMITS[x.id]) : ""}</p><p><a class="cs-where" href="/atlas/#${x.id}">${PIN}Where this happens: see it on the Atlas <span aria-hidden="true">→</span></a></p>
       <p class="meta">On the map: ${x.nodes.map(n => `<a href="/story/#${n}">${esc(name(n))}</a>`).join(" · ")}</p>${srcs(x.sources)}`;
-    m.push(`### ${x.when}, ${x.place}: ${x.title}`, `Peak: ${x.peak}. Toll: ${x.toll}.`, x.what, `What changed: ${x.changed}`, ...x.sources.map(s => `Source: ${s.label} ${s.url}`));
+    m.push(`### ${x.when}, ${x.place}: ${x.title}`, `Peak: ${x.peak}. Toll: ${x.toll}.`, x.what, `What changed: ${x.changed}${D.HEATWAVE_LIMITS[x.id] ? " " + D.HEATWAVE_LIMITS[x.id] : ""}`, ...x.sources.map(s => `Source: ${s.label} ${s.url}`));
   });
   out[p.slug] = page(p, intro, h, [{ "@context": "https://schema.org", "@type": "ItemList", name: p.title, numberOfItems: D.HEATWAVES.length,
     itemListElement: D.HEATWAVES.map((x, i) => ({ "@type": "ListItem", position: i + 1, item: { "@type": "Event", name: `${x.title} (${x.place}, ${x.when})`, description: x.what,
@@ -710,6 +735,11 @@ md.push(require("./cooling-spaces-text.js").md(SITE));
 md.push(require("./national-text.js").md(SITE));
 md.push(require("./build-heat-investment.js").md(SITE));
 md.push(require("./build-field-check.js").md(SITE));
+md.push(require("./build-land-water.js").md(SITE));
+{ const w = require("./build-what-is-changing.js").md(SITE); if (w) md.push(w); }
+{ const w = require("./build-rains-fail.js").md(SITE); if (w) md.push(w); }
+{ const w = require("./build-will-it-work.js").md(SITE); if (w) md.push(w); }
+{ const w = require("./build-money-in-time.js").md(SITE); if (w) md.push(w); }
 md.push(require("./build-heat-taxonomy.js").md(SITE));
 md.push(require("./build-heat-finance-lab.js").md(SITE));
 md.push(require("./esg-workplace-text.js").md(SITE));
@@ -815,9 +845,12 @@ require("./build-print")().then(list => {
   fs.appendFileSync(path.join(ROOT, "llms.txt"), `\n## Printable one-pagers\n\n- [All one-pagers](${SITE}/print/): single A4 briefs for officials, planners and journalists\n${list.map(x => `- [${x.title}](${SITE}/print/${x.slug}/)`).join("\n")}\n`);
   console.log("Wrote", list.length, "printable one-pagers");
   // last of all, once every page exists: one navigation on every page
+  require("./build-story-essay.js").build();   // the drawings and illustrated blocks around the map on /story/ (tools/story-essay/); refuses to touch the map
   require("./build-ticker.js");
   require("./growth-dates.js"); require("./news-status.js"); require("./build-pages.js"); require("./build-field-check.js").context(); require("./build-heat-taxonomy.js").context(); require("./build-heat-finance-lab.js").context(); require("./build-urban-heat-risk.js").build(); require("./build-heat-checks.js").build(); require("./new-reads.js").fill(esc); require("./build-everything.js")({ llms: true }); require("./build-home.js")(); require("./build-nav.js")(); require("./shorts/embed.js"); require("./explainers/embed.js"); require("./city-dossier.js")();   // the city dossier: rail, gaps last, sources (after every block is in)
+  require("./places/index.js").run();   // one drawing in the opening of each setting guide and of the pages words.js names
   require("./build-doorways.js").run();   // "Where to go next" (data/site/doorways.json), after every block and before the sitemap and Markdown twins
+  require("./build-evidence-connects.js").run();   // "What the evidence connects" (data/site/evidence-connects.json): published statements on the pages they are about
   require("./city-dossier.js")();   // again, so a doorway block added to a city page keeps the gaps card and sources last (idempotent)
   // the sitemap lists every page that exists, so new sections never go missing from search engines
   {
@@ -837,10 +870,13 @@ require("./build-print")().then(list => {
   // last of all: when a stylesheet, script or data file pages load with ?v=N has changed, N rises by one in every served
   // file (tools/asset-version.js), and the site is built once more so every generated page takes it from index.html
   const av = require("./asset-version.js").run();
-  if (av.bumped) {
-    if (process.env.CS_ASSET_REBUILD) throw new Error("asset-version: the version rose again during the rebuild, so a loaded file changes on every build; run node tools/asset-version.js --status to see which");
-    console.log("asset-version: building again so every generated page carries ?v=" + av.to);
-    require("child_process").execFileSync(process.execPath, [__filename], { stdio: "inherit", env: { ...process.env, CS_ASSET_REBUILD: "1" } });
+  // a total is recorded part-way through a build, after some pages have used it, so a changed total needs one more build too
+  const moved = COUNTS() !== countsWere;
+  if (av.bumped || moved) {
+    const pass = +process.env.CS_ASSET_REBUILD || 0;   // a page that comes or goes takes one build to write and one for the totals to count it; a file that changes again after that changes on every build
+    if (pass > 1) throw new Error(av.bumped ? "asset-version: the version rose again during the second rebuild, so a loaded file changes on every build; run node tools/asset-version.js --status to see which" : "build-static: data/site/counts.json changed again during the second rebuild, so a total changes on every build; compare it between two builds to see which");
+    console.log(av.bumped ? "asset-version: building again so every generated page carries ?v=" + av.to : "build-static: a total changed, building again so every page carries it");
+    require("child_process").execFileSync(process.execPath, [__filename], { stdio: "inherit", env: { ...process.env, CS_ASSET_REBUILD: String(pass + 1) } });
   }
 });
 console.log("Wrote", PAGES.length + CITY_PAGES.length, "pages, llms.txt, llms-full.txt, sitemap.xml and robots.txt");
@@ -876,6 +912,7 @@ require("./build-csr.js").context(ROOT);   // "Company giving rules here" on cou
 require("./build-open-data.js").context(s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", "\"": "&quot;" })[c]));   // "Background figures from open data" on the country snapshots
 require("./build-national-scaffold.js").context();   // "Heat resilience, stage by stage" on the country snapshots
 require("./build-atlas-india.js").context();   // the district panel on the Akola, Nanded and Jalgaon pages (tools/atlas-india-text.js CITY)
+require("./build-will-it-work.js").context();   // "What happened elsewhere" on five solution pages (tools/will-it-work-text.js BESIDE)
 require("./build-atlas-india.js").openData();  // data/static/atlas-india/: the figures the pages show, for the partner API
 require("./build-heat-economy.js").exportData(ROOT);
 require("./build-institutional-heat.js").build();   // "Check a heat investment" in Plan a response, the ADB card on the money page, open data (tools/institutional-heat-text.js)

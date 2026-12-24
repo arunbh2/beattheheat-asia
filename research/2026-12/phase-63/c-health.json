@@ -1,0 +1,44 @@
+{
+ "phase": "p63c-health",
+ "render": false,
+ "concurrency": 4,
+ "delay": 400,
+ "sitemap_indexes": [
+  { "url": "https://wmo.int/sitemap.xml", "match": "(extreme-heat|heat-?wave|heat-health|heat-stress|heat-action|heat-governance|heat-warning|urban-heat|heat-island|heat-forum|climate-(services-)?(and-)?health|health-early-warning|health-desk|climahealth|integrated-health|health-services|name-heatwaves|heat-is|south-asia-climate-services-forum-health)", "skip": "(/(fr|es|ar|ru|zh)/|marine-heat|covid-19-research|focal-points|dust|air-pollution|sercom-member|team-members)" }
+ ],
+ "list": [
+  "https://www.who.int/news-room/fact-sheets/detail/climate-change-heat-and-health",
+  "https://www.who.int/india/heat-waves",
+  "https://www.who.int/india/beat-the-heat",
+  "https://www.who.int/myanmar/emergencies/protect-yourself-from-heat--heatwave",
+  "https://www.who.int/health-topics/heatwaves",
+  "https://www.who.int/europe/publications/i/item/9789289062930",
+  "https://www.who.int/southeastasia/publications/i/item/9789292800154",
+  "https://www.who.int/news-room/questions-and-answers/item/workplace-heat-stress",
+  "https://www.who.int/publications/i/item/9789240125063",
+  "https://www.who.int/publications/i/item/9789240022904",
+  "https://wmo.int/themes/extreme-heat",
+  "https://wmo.int/media/news/heatwaves-show-importance-of-health-early-warnings-and-action-plans",
+  { "url": "https://www.who.int/docs/librariesprovider2/default-document-library/who-hhap-guidance-exec-summary-eng-2026.pdf", "kind": "file" },
+  { "url": "https://repisalud.isciii.es/bitstreams/ff5bb55b-e654-44e9-b00c-3c2317d4ee79/download", "kind": "file" },
+  { "url": "https://cdn.who.int/media/docs/default-source/climate-change/heat-waves-and-health---guidance-on-warning-system-development.pdf", "kind": "file" },
+  { "url": "https://cdn.who.int/media/docs/default-source/searo/whe/him/phsa_el_nino_searo_301126.pdf", "kind": "file" },
+  { "url": "https://ncdc.mohfw.gov.in/uploads/pdf/4.%20Heat%20wave%20advisory%20for%20State%20Health%20department_2026.pdf", "kind": "file" },
+  { "url": "https://ncdc.mohfw.gov.in/uploads/pdf/5.%20Public%20Health%20Advisory_Extreme%20HeatHeatwave.pdf", "kind": "file" },
+  { "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/may/doc2026518872201.pdf", "kind": "file" },
+  { "url": "https://ncdc.mohfw.gov.in/wp-content/uploads/2024/03/4_Strengthening-Health-Systems-Preparedness-for-Heat-Related-Illnesses-HRI-in-India_180423.pdf", "kind": "file" },
+  { "url": "https://ncdc.mohfw.gov.in/wp-content/uploads/2024/12/Report-of-Heat-Related-Activities-2024_NPCCHH.pdf", "kind": "file" }
+ ],
+ "disallow": ["/search", "/admin/", "/user/", "iris\\.who\\.int/(search|browse|server/api/(?!core/(bitstreams|mapping)))", "heathealth\\.info/(wp-admin|resources/)"],
+ "internal": "$^",
+ "families": {
+  "heat": "\\b(extreme heat|heat ?waves?|heat[- ]stress|hot nights?|heat[- ]health|heatstroke|heat[- ]related|high temperatures?|hot weather|heat action|heat[- ]warning\\w*)\\b",
+  "health_service": "\\b(health (facilit\\w+|care|system|service|worker|sector|department)\\w*|hospitals?|clinics?|waiting (area|room|hall)s?|outpatients?|OPD|emergency department|primary (health )?care)\\b",
+  "warning": "\\b(early warning|warning system\\w*|thresholds?|triggers?|alerts?|lead time|forecast\\w*)\\b",
+  "evaluation": "\\b(evaluat\\w+|effectiveness|surveillance|excess (mortality|deaths)|attributable|difference-in-differences|randomi[sz]ed|comparator|confidence interval)\\b",
+  "access": "\\b(shade|cooling (centre|center|space)\\w*|drinking water|disabilit\\w+|older people|pregnan\\w+|informal workers?|outreach|power (cut|outage|supply)|back-?up)\\b"
+ },
+ "core": ["heat"],
+ "include_at": 5,
+ "maybe_at": 2
+}

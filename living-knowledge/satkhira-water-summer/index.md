@@ -1,6 +1,6 @@
 Title: Drinking more water and bathing in ponds through Satkhira's summers, as ponds dry and salinity spreads: Living Knowledge
 Address: https://beattheheat.asia/living-knowledge/satkhira-water-summer/
-Updated: 2026-11-30
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > In coastal Satkhira, people described drinking at least five litres of water a day in summer to keep up field work, and losing pond bathing as ponds dry up. Saline groundwater leaves little fresh water, and the work of collecting it falls on women, who also face limited hygiene f

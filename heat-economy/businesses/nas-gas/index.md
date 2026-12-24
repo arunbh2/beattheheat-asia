@@ -1,6 +1,6 @@
 Title: Nas Gas - air and water coolers: evaporative coolers
 Address: https://beattheheat.asia/heat-economy/businesses/nas-gas/
-Updated: 2026-12-12
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Room air coolers and water coolers among its home appliances.

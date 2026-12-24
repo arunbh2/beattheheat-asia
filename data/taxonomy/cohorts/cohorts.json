@@ -4,9 +4,9 @@
   "packet": {
    "version": "6.2A-2",
    "cohorts": 216,
-   "members": 1303,
-   "records": 889,
-   "hash": "ba96f4324fde2196"
+   "members": 1306,
+   "records": 892,
+   "hash": "f432fd3a80571a2c"
   }
  },
  "cohorts": [
@@ -5988,6 +5988,11 @@
      "sourceHash": "795257fe4bfef6bc"
     },
     {
+     "record": "evidence_studies:p63-ev-europe",
+     "label": "The effectiveness of heat prevention plans in reducing heat-related mortality across Europe",
+     "sourceHash": "d16b04ad4a9b9b52"
+    },
+    {
      "record": "evidence_studies:p63-wb-three-cities",
      "label": "Prioritizing heat mitigation actions in Indian cities: a cost-benefit analysis under climate change scenarios",
      "sourceHash": "6a8c68e21cd3dddc"
@@ -6023,6 +6028,11 @@
      "sourceHash": "0422982ccdd8573f"
     },
     {
+     "record": "evidence_studies:rq-five-cities-onset",
+     "label": "Data-driven estimation of the onset of heat-related mortality in five Indian cities",
+     "sourceHash": "3f3471f0814f14e6"
+    },
+    {
      "record": "evidence_studies:se-gca",
      "label": "Global Cooling Access Dashboard",
      "sourceHash": "4bb512ecb55b49e4"
@@ -6040,7 +6050,7 @@
    ],
    "controls": [],
    "id": "K-064",
-   "count": 16,
+   "count": 18,
    "examples": [
     "How Extreme Heat is Impacting India: Assessing District-level Heat Risk",
     "New Global Platform Maps Urban Heat Risks Block by Block, and Shows Cities How to Cool Them",
@@ -6048,8 +6058,8 @@
    ],
    "nearMisses": [],
    "meaning": "The record's own review.result_kind field reads \"modelled result\", which the lookup maps to Simulation modelling. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
-   "hash": "d5af949e7eebd6d9",
-   "open": 16
+   "hash": "4c12ecf494b606b7",
+   "open": 18
   },
   {
    "collection": "funding_organisations",
@@ -17458,6 +17468,11 @@
      "sourceHash": "a3479c8baaed4f08"
     },
     {
+     "record": "signals:sig-nepal-heat-drought-plan-2026",
+     "label": "Nepal adopts a national action plan on extreme heat and drought",
+     "sourceHash": "c21c1ff24e17e049"
+    },
+    {
      "record": "signals:sig-odisha-midday-outdoor-work-2026",
      "label": "Odisha bars outdoor labour in the hottest hours",
      "sourceHash": "980103995736d1b8"
@@ -17500,7 +17515,7 @@
    ],
    "controls": [],
    "id": "K-260",
-   "count": 22,
+   "count": 23,
    "examples": [
     "Bangladesh adopts its Health National Adaptation Plan",
     "Bangladesh Bank asks lenders for an annual CSR budget",
@@ -17511,8 +17526,8 @@
     "delivered goes to CS-C-000214 (Operational), not here"
    ],
    "meaning": "The record's own stage field reads \"adopted\", which the lookup maps to Adopted. The tag describes what the record is about; it does not report delivery, effectiveness or measured outcomes.",
-   "hash": "339d73505a49a496",
-   "open": 22
+   "hash": "bee4257395dc6311",
+   "open": 23
   },
   {
    "collection": "signals",

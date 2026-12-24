@@ -11,6 +11,8 @@ Licence: CC BY 4.0
 
 Heat reaches a city's plate long before the city's own heatwave: in a wheat field in March, a dairy shed at night, a fish pond short of oxygen, a packhouse that was never built. Read in their own checked words, agricultural research, central bank studies, market records and field evaluations show how heat moves from seed to farm to market to a household's budget, and where that chain has been broken.
 
+[Image: Two people work a field under the sun. A third rests in the shade of a tree with water.]Heat reaches the crop and the people who grow it on the same afternoon. Illustrative drawing.
+
 **The cycle this page follows:** The storage gap, where Farmers fall into debt → Harvests sold in distress, and round again. [See it on the systems map](https://beattheheat.asia/story/#loop-coldgap) · [Every cycle and route this page touches](#on-the-map)
 
 **What the documents state:** [The food system](#parts). **Common Shade's reading, kept apart:** [What these documents do not yet see](#reading).
@@ -309,6 +311,22 @@ Every document behind this page, with its kind. A document is linked once it ope
 A teaching case
 
 Solar-powered agricultural cold storage: How will the cold room be paid for? [Practise financing this intervention in the Heat Finance Lab](https://beattheheat.asia/fund/heat-finance-lab/cases/storage/)
+
+## What the evidence connects
+
+About [Heat-tolerant crop variety](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000232/)
+
+### Heat-tolerant maize was studied in a survey of 404 farm households in Nepal's Terai, comparing growers with non-growers.
+
+**What it does not show.** Growers chose the seed, so other differences may remain; it measured the crop and income, not the heat people met in the field. This says where the measure was studied; it is not a statement that the measure works.
+
+One survey, as the study reports. Source: [Impact of adoption of heat-stress tolerant maize hybrid on yield and profitability: evidence from Terai region of Nepal](https://doi.org/10.3389/fsufs.2023.1101717), Frontiers in Sustainable Food Systems, 2023; abstract and methods. [How this statement is recorded](https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-maize-nepal/).
+
+What else is recorded about heat in Nepal? [Nepal country page](https://beattheheat.asia/countries/nepal/)
+
+## Where to go next
+
+- The rain came back. Why are families still short?[Follow one season, link by link](https://beattheheat.asia/when-the-rains-fail/)
 
 ---
 Human edition: https://beattheheat.asia/understand/food-and-agriculture/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

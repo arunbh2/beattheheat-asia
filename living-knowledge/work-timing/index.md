@@ -1,6 +1,6 @@
 Title: Working in cooler hours: Living Knowledge
 Address: https://beattheheat.asia/living-knowledge/work-timing/
-Updated: 2026-11-30
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Shifting outdoor work to early morning and evening. In Jodhpur district, rural employment-scheme hours were moved from 9 am to 5 pm to 6 am to 11 am or noon after heat alerts; but daily-wage workers said they had to keep working to eat. In Dhaka, older workers' altered schedules 

@@ -1,6 +1,6 @@
 Title: Traditional Malay houses on stilts in Pontian: Living Knowledge
 Address: https://beattheheat.asia/living-knowledge/malay-raised-houses/
-Updated: 2026-11-30
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Two traditional Malay houses in Pontian, timber structures raised more than a metre above the ground, were measured. Indoor air was warmer than outdoors through the day except for a few morning hours; the authors point to open windows or ceiling fans for air movement.

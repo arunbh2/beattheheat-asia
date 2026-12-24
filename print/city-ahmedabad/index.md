@@ -1,6 +1,6 @@
 Title: Extreme heat in Ahmedabad | Common Shade one-pager
 Address: https://beattheheat.asia/print/city-ahmedabad/
-Updated: 2026-12-21
+Updated: 2026-12-23
 Licence: CC BY 4.0
 
 > Where South Asia’s first heat action plan began, and where its results were measured.
@@ -15,7 +15,7 @@ Where South Asia’s first heat action plan began, and where its results were me
 
 **Heat type.** Dry heat before the monsoon, then humid heat during it.
 
-**Heat action plan** Heat plan in forceAhmedabad launched South Asia’s first heat action plan in 2013, after a 2010 heatwave caused an estimated 1,344 excess deaths. An estimated 1,190 deaths a year were later avoided.
+**Heat action plan** Heat plan in forceAhmedabad launched South Asia’s first heat action plan in 2013, after a 2010 heatwave caused an estimated 1,344 excess deaths. An estimated 1,190 deaths a year were later avoided. That figure is a 2018 study's estimate for the first two full summers: its range runs from 162 to 2,218, and other causes were not ruled out.
 
 ## Vicious cycles the evidence ties to Ahmedabad
 
@@ -67,7 +67,7 @@ Listing does not imply partnership, affiliation or endorsement.
 
 Common Shade is in beta, currently at beattheheat.asia. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
 
-**Licence:** © Common Shade contributors. Shared under Creative Commons Attribution 4.0 (CC BY 4.0, creativecommons.org/licenses/by/4.0): you may copy, adapt, translate and share this sheet, with credit to Common Shade and a link to beattheheat.asia. Sources cited remain their owners’. Printed from the map’s data on 2026-12-21; check the live page for updates.
+**Licence:** © Common Shade contributors. Shared under Creative Commons Attribution 4.0 (CC BY 4.0, creativecommons.org/licenses/by/4.0): you may copy, adapt, translate and share this sheet, with credit to Common Shade and a link to beattheheat.asia. Sources cited remain their owners’. Printed from the map’s data on 2026-12-23; check the live page for updates.
 
 beattheheat.asia/story/#city-ahmedabad
 

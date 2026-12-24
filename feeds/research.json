@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T15:50:14.812Z",
+ "updated": "2026-12-24T06:26:08.623Z",
  "days": 120,
  "source": "Europe PMC",
  "items": [
@@ -13,6 +13,56 @@
    "url": "https://doi.org/10.1016/j.lanplh.2026.101575",
    "firstAuthor": "Baumgart N",
    "issue": "2027-12-14"
+  },
+  {
+   "title": "Urban Morphology Controls on Land Surface Temperature, Aerosol Radiative Warming, and Heat-Related Health Risk in Chennai, India",
+   "journal": "Preprint",
+   "date": "2026-12-22",
+   "doi": "10.21203/rs.3.rs-10357273/v1",
+   "pmid": "",
+   "preprint": true,
+   "url": "https://doi.org/10.21203/rs.3.rs-10357273/v1",
+   "firstAuthor": "K AL"
+  },
+  {
+   "title": "Spatiotemporal Changes in Heatwave Dynamics across Pakistan and Their Association with Large-Scale Climate Variability",
+   "journal": "Preprint",
+   "date": "2026-12-22",
+   "doi": "10.21203/rs.3.rs-12014555/v1",
+   "pmid": "",
+   "preprint": true,
+   "url": "https://doi.org/10.21203/rs.3.rs-12014555/v1",
+   "firstAuthor": "Sohail R"
+  },
+  {
+   "title": "When Water Is Medicine: Time-to-Harm and Preparedness for Rehabilitation Patients in Conflict and Extreme Heat.",
+   "journal": "Disaster medicine and public health preparedness",
+   "date": "2026-12-22",
+   "doi": "10.1017/dmp.2026.10526",
+   "pmid": "43225945",
+   "preprint": false,
+   "url": "https://doi.org/10.1017/dmp.2026.10526",
+   "firstAuthor": "Abdulsalam AJ"
+  },
+  {
+   "title": "Nondirected Para-Selective C─H Olefination of Phenol Derivatives Promoted by N-Ac-Gly-OH Ligand at Ambient Temperature.",
+   "journal": "Chemistry (Weinheim an der Bergstrasse, Germany)",
+   "date": "2026-12-21",
+   "doi": "10.1002/chem.72008",
+   "pmid": "43223862",
+   "preprint": false,
+   "url": "https://doi.org/10.1002/chem.72008",
+   "firstAuthor": "Patil V"
+  },
+  {
+   "title": "Social vulnerability, energy poverty, and household coping strategies during urban heatwaves in Pakistan",
+   "journal": "Preprint",
+   "date": "2026-12-21",
+   "doi": "10.21203/rs.3.rs-11905158/v1",
+   "pmid": "",
+   "preprint": true,
+   "url": "https://doi.org/10.21203/rs.3.rs-11905158/v1",
+   "firstAuthor": "Itikhar H"
   },
   {
    "title": "Microclimates and indoor heat exposure: applying local climate zones to inform adaptation strategies in Ghana and South Africa.",
@@ -85,6 +135,16 @@
    "firstAuthor": "Roy S."
   },
   {
+   "title": "Heat exposure and adverse pregnancy outcomes: Evidence from humans and other viviparous species.",
+   "journal": "One health (Amsterdam, Netherlands)",
+   "date": "2026-12-11",
+   "doi": "10.1016/j.onehlt.2026.101691",
+   "pmid": "43219766",
+   "preprint": false,
+   "url": "https://doi.org/10.1016/j.onehlt.2026.101691",
+   "firstAuthor": "Samoylova S"
+  },
+  {
    "title": "Heat stress drives contrasting redox shifts in temperate and tropical Drosophila melanogaster embryos.",
    "journal": "The Journal of experimental biology",
    "date": "2026-12-11",
@@ -143,6 +203,16 @@
    "preprint": false,
    "url": "https://doi.org/10.1007/s10661-026-16260-7",
    "firstAuthor": "Singh M"
+  },
+  {
+   "title": "Coral Holobionts During Long-Term Heat Stress and Recovery: Temporal Dynamics of Holobiont Physiology, Symbiotic Algae and Associated Bacteria.",
+   "journal": "Environmental microbiology",
+   "date": "2026-12-01",
+   "doi": "10.1111/1462-2920.70530",
+   "pmid": "43218045",
+   "preprint": false,
+   "url": "https://doi.org/10.1111/1462-2920.70530",
+   "firstAuthor": "Li Y"
   },
   {
    "title": "Heat on the Horizon: Ambient Heat Exposure and Perinatal Mental Health-An Integrative Systematic Review and Agenda for Mental Health Nursing in the Philippines.",
@@ -533,76 +603,6 @@
    "preprint": false,
    "url": "https://doi.org/10.3389/fphys.2026.1936332",
    "firstAuthor": "Gutiérrez-Arroyo J"
-  },
-  {
-   "title": "Intraspecific competition modulates heatwave effects on male reproduction in Drosophila prolongata.",
-   "journal": "Oecologia",
-   "date": "2026-10-27",
-   "doi": "10.1007/s00442-026-06006-0",
-   "pmid": "42944882",
-   "preprint": false,
-   "url": "https://doi.org/10.1007/s00442-026-06006-0",
-   "firstAuthor": "Gupta S"
-  },
-  {
-   "title": "Genome-Wide Identification and In Silico Characterization of the Salt Overly Sensitive 3/Calcineurin B-like (&lt;i&gt;GhSOS3&lt;/i&gt;) Gene Family in Upland Cotton (&lt;i&gt;Gossypium hirsutum&lt;/i&gt; L.) and Expression Profiling of Two Members Under Drought, Salt and Heat Stress.",
-   "journal": "International journal of molecular sciences",
-   "date": "2026-10-26",
-   "doi": "10.3390/ijms27219561",
-   "pmid": "43027812",
-   "preprint": false,
-   "url": "https://doi.org/10.3390/ijms27219561",
-   "firstAuthor": "Iqra L"
-  },
-  {
-   "title": "Projected Exposure of Canadian Children to Rare, High-Severity Heatwaves Under Continued Warming.",
-   "journal": "GeoHealth",
-   "date": "2026-10-26",
-   "doi": "10.1029/2026gh001873",
-   "pmid": "42936684",
-   "preprint": false,
-   "url": "https://doi.org/10.1029/2026gh001873",
-   "firstAuthor": "Zaerpour M"
-  },
-  {
-   "title": "Prenatal extreme heat exposure and neonatal mortality in Bangladesh, 2015 to 2025: a national birth-history study",
-   "journal": "Preprint",
-   "date": "2026-10-26",
-   "doi": "10.64898/2026.10.23.26366352",
-   "pmid": "",
-   "preprint": true,
-   "url": "https://doi.org/10.64898/2026.10.23.26366352",
-   "firstAuthor": "Hoque SMAU"
-  },
-  {
-   "title": "Climate-induced extreme heat associated with suicide risk mediated by poor sleep and emotional dysregulation: A nationally representative panel study from Bangladesh.",
-   "journal": "Environmental research",
-   "date": "2026-10-24",
-   "doi": "10.1016/j.envres.2026.125991",
-   "pmid": "42925946",
-   "preprint": false,
-   "url": "https://doi.org/10.1016/j.envres.2026.125991",
-   "firstAuthor": "Wahid SS"
-  },
-  {
-   "title": "Estimating hourly outdoor WBGT from routine meteorological observations for heat-stress assessment in tropical Singapore.",
-   "journal": "International journal of biometeorology",
-   "date": "2026-10-22",
-   "doi": "10.1007/s00484-026-03349-4",
-   "pmid": "42911288",
-   "preprint": false,
-   "url": "https://doi.org/10.1007/s00484-026-03349-4",
-   "firstAuthor": "Lai PY"
-  },
-  {
-   "title": "Dynamic responses of antioxidants in Tharparkar and Sahiwal during heat stress.",
-   "journal": "Tropical animal health and production",
-   "date": "2026-10-20",
-   "doi": "10.1007/s11250-026-05414-x",
-   "pmid": "42902114",
-   "preprint": false,
-   "url": "https://doi.org/10.1007/s11250-026-05414-x",
-   "firstAuthor": "Anjali"
   }
  ]
 }

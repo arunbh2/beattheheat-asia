@@ -12,10 +12,11 @@
     return o;
   };
   function read(form) {
-    var a = { steps: [], rows: [] };
+    var a = { steps: [], rows: [], looks: [] };
     Array.prototype.forEach.call(form.querySelectorAll("[data-top]"), function (d) { values(d, a); });
     Array.prototype.forEach.call(form.querySelectorAll("[data-step]"), function (f) { a.steps.push(values(f, { id: f.getAttribute("data-step"), name: f.getAttribute("data-name"), ask: f.getAttribute("data-ask") || "" })); });
     Array.prototype.forEach.call(form.querySelectorAll("[data-row]"), function (t) { a.rows.push(values(t, {})); });
+    Array.prototype.forEach.call(form.querySelectorAll("[data-look]"), function (t) { a.looks.push(values(t, {})); });
     return a;
   }
   Array.prototype.forEach.call(document.querySelectorAll("[data-hc]"), function (sec) {

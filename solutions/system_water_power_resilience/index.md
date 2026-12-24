@@ -1,6 +1,6 @@
 Title: Solar/hybrid pumping with water storage for resilient water service
 Address: https://beattheheat.asia/solutions/system_water_power_resilience/
-Updated: 2026-12-15
+Updated: 2026-12-23
 Licence: CC BY 4.0
 
 > PV or hybrid supply powers pumping/treatment and water storage can decouple delivery from immediate electricity availability.
@@ -127,6 +127,16 @@ On the map, it can help break: [The energy–water loop](https://beattheheat.asi
 Related practical actions: [Markets and neighbourhoods](https://beattheheat.asia/practical/#practical-neighbourhoods) · [Health facilities](https://beattheheat.asia/practical/#practical-clinics) · [Before summer: for municipalities](https://beattheheat.asia/practical/#practical-summer)
 
 [What to check here](https://beattheheat.asia/plan/field-check/?solution=system_water_power_resilience)
+
+## What happened elsewhere
+
+**Will the pump take more water than comes back?**
+
+- Farmers with solar pumps in Nepal often kept their old pumps and ran them more hours in all, and richer households were likelier to own one. About: Nepal’s southern plains. A place where groundwater is less scarce than in much of Maharashtra. A survey at one time, read as an abstract. [Environmental Research Letters (abstract, OpenAlex), 2024](https://doi.org/10.1088/1748-9326/ad5f46)
+- Where farmers could sell power to the grid, water use fell in one Gujarat district and showed no clear change in another, where water was already the limit. About: Gujarat, two districts. About 220 to 240 farmers over two seasons. The authors call the effect highly dependent on place. [Energy Nexus (abstract, OpenAlex), 2026](https://doi.org/10.1016/j.nexus.2026.100746)
+- In a survey of 240 farmers, those with solar pumps named weak support after installation as a problem. About: Haryana and Rajasthan. Farmers’ own accounts in two states. [Asian Journal of Agricultural Extension, Economics and Sociology, 2025](https://journalajaees.com/index.php/AJAEES/article/download/2793/5824)
+
+These studies didn’t look at heat. They show what kept this kind of help going, or stopped it. [Will it work here?](https://beattheheat.asia/plan/will-it-work-here/)
 
 **How to read this.** A rapid evidence map, not a ranking. The label is the strongest kind of evidence found for this solution, not a score. Not medical, legal or engineering advice.
 

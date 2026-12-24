@@ -1,6 +1,6 @@
 Title: Tree shade, airflow and water for mothers and newborns in coastal Kilifi: Living Knowledge
 Address: https://beattheheat.asia/living-knowledge/kilifi-mothers-shade/
-Updated: 2026-11-30
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > In a hot, dry season on Kenya's coast, pregnant and postpartum women rested on mats under trees, took their babies into shade on the advice of mothers-in-law, opened windows, bathed and drank cold water. Some slept outdoors at night, where mosquito nets cannot be used. Women coul

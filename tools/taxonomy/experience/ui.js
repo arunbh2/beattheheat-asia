@@ -44,6 +44,7 @@
       var r = CS_TAXSEARCH.search(IX, v), h = "";
       if (r.concepts.length) h += "<ul>" + r.concepts.slice(0, 12).map(function (c) { return '<li><a href="' + clink(c.id) + '">' + esc(c.label) + '</a> <span class="sec">(' + esc(W.FACETS[by[c.id].d].name) + "; " + esc(c.matched) + ")</span></li>"; }).join("") + "</ul>";
       (r.qualified || []).filter(function (x) { return !x.frame; }).forEach(function (x) { h += '<p class="sec">' + esc(x.matched) + "</p>"; });
+      (r.leftOut || []).forEach(function (x) { h += '<p class="sec">Left out of the matches: <a href="' + clink(x.id) + '">' + esc(x.label) + "</a> (" + esc(x.matched) + ").</p>"; });
       if (r.frame) {
         // the question names what a lender, insurer or investor holds: say what is missing, then offer the senses held
         h += '<div class="note note--limit" id="xgap"><span class="lab">Not in the vocabulary yet</span><p>' + esc(r.mode === "abstain" ? r.reason : "Part of your question is about the risk or exposure of what a lender, insurer or investor holds (\u201c" + r.frame.phrase + "\u201d). The approved vocabulary has no term for that part.") + "</p>";

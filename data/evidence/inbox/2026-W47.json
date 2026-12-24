@@ -1,0 +1,151 @@
+{
+ "week": "2026-W47",
+ "harvested": "2026-11-16T11:27:30.432Z",
+ "window": {
+  "from": "2026-11-08",
+  "to": "2026-11-16"
+ },
+ "sources": {
+  "europepmc": {
+   "ok": true,
+   "found": 3
+  },
+  "crossref": {
+   "ok": true,
+   "found": 103
+  },
+  "arxiv": {
+   "ok": true,
+   "found": 0
+  },
+  "openalex": {
+   "ok": true,
+   "found": 100
+  },
+  "worldbank": {
+   "ok": true,
+   "found": 0
+  },
+  "newsfeed": {
+   "ok": true,
+   "found": 142
+  },
+  "who": {
+   "ok": true,
+   "found": 50
+  }
+ },
+ "counts": {
+  "found": 398,
+  "distinct": 336,
+  "new": 221,
+  "kept": 2,
+  "set_aside": 219,
+  "news_page_no_abstract": 59
+ },
+ "candidates": [
+  {
+   "key": "doi:10.64898/2026.11.08.26367540",
+   "title": "Data-driven estimation of the onset of heat-related mortality in five Indian cities",
+   "url": "https://doi.org/10.64898/2026.11.08.26367540",
+   "doi": "10.64898/2026.11.08.26367540",
+   "date": "2026-11-10",
+   "venue": "medRxiv",
+   "kind": "preprint",
+   "first_author": "Robles Fontán MM",
+   "found_in": [
+    "Preprint via Europe PMC",
+    "Common Shade news page"
+   ],
+   "streams": [
+    "heat-health"
+   ],
+   "suggested": {
+    "sample_size": null,
+    "geography": {
+     "value": "South Asia; Ahmedabad; Chennai; Delhi; Kolkata; Mumbai",
+     "quote": ""
+    },
+    "agro_climatic_zone": null,
+    "effect_size_c": null,
+    "effect_size_pct": null,
+    "unit_cost": null,
+    "failure_modes": null,
+    "design": [
+     "time-series",
+     "modelling"
+    ],
+    "cycles": [
+     "invisible"
+    ]
+   },
+   "decision": "accept",
+   "review": {
+    "cycle": "invisible",
+    "grade": "preprint",
+    "where": "Ahmedabad, Chennai, Delhi, Kolkata and Mumbai, India",
+    "sample_size": "daily deaths in five cities, between 2001 and 2018",
+    "finding": "In all five cities, deaths began to rise above the seasonal level at temperatures lower than the current heat wave definitions, and the authors say warnings based on those definitions alone may come late.",
+    "limit": "A preprint. The temperatures it estimates are city averages from past records, not a line below which anyone is safe.",
+    "outcome": "mortality",
+    "result_kind": "modelled result",
+    "transfer": "local"
+   },
+   "by_queue": true,
+   "id": "rq-five-cities-onset"
+  },
+  {
+   "key": "doi:10.1016/j.joclim.2026.100768",
+   "title": "Ambient temperature and non-communicable disease presentations and mortality in a Pakistani ED",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13742321/",
+   "doi": "10.1016/j.joclim.2026.100768",
+   "date": "2026-10-28",
+   "venue": "The Journal of Climate Change and Health",
+   "kind": "article",
+   "first_author": "Saleem",
+   "found_in": [
+    "Common Shade news page"
+   ],
+   "streams": [
+    "heat-health"
+   ],
+   "suggested": {
+    "sample_size": null,
+    "geography": {
+     "value": "Pakistan; Karachi",
+     "quote": ""
+    },
+    "agro_climatic_zone": null,
+    "effect_size_c": {
+     "value": "31 °C",
+     "quote": "Autoregressive Distributed Lag (ARDL) models evaluated the delayed effect of extreme heat (≥31 °C) on daily mortality rates."
+    },
+    "effect_size_pct": null,
+    "unit_cost": null,
+    "failure_modes": null,
+    "design": [
+     "time-series",
+     "review"
+    ],
+    "cycles": [
+     "clinic"
+    ]
+   },
+   "decision": "accept",
+   "review": {
+    "cycle": "clinic",
+    "grade": "peer",
+    "where": "One emergency department, Karachi, Pakistan",
+    "sample_size": "1,003,894 adult emergency visits, 2014 to 2024",
+    "effect_size": "time to death or discharge 14 to 25% shorter at a daily mean of 31°C or more, for four conditions",
+    "finding": "On hotter days fewer adults with long-term conditions came to the emergency department, while the share who died was higher on both the coldest and the hottest days.",
+    "limit": "One hospital's records looked at afterwards; people who died at home or went elsewhere are not in them, and the study does not show why fewer came.",
+    "outcome": "emergency visits and deaths in hospital",
+    "result_kind": "observational association",
+    "transfer": "local"
+   },
+   "by_queue": true,
+   "id": "rq-karachi-ed"
+  }
+ ]
+}

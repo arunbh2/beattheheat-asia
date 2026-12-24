@@ -1,6 +1,6 @@
 Title: Extreme heat in Delhi: plans, cycles and who is at work | Common Shade
 Address: https://beattheheat.asia/cities/delhi/
-Updated: 2026-12-21
+Updated: 2026-12-23
 Licence: CC BY 4.0
 
 > A capital of extreme pre-monsoon heat, street trade and falling groundwater. Heat plan: heat plan in force.
@@ -189,12 +189,12 @@ Heat and dry spells often arrive together: rain stops, the air draws more water 
 ### Modelled figures
 
 - Rain in the last 30 days4 mmModelled for one point; showers vary from street to street.
-- Reference evapotranspiration, last 7 days14.6 mmHow much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
-- Highest vapour pressure deficit, last 7 days1.27 kPaHow dry the air was at its driest hour; higher means faster drying of soil and plants.
-- Soil moisture in the top metre0.322 m³/m³Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.
-- River flow at the nearest model river cell107.39 m³/sThe nearest cell in a global river model, which may not be the river a city draws its water from.
+- Reference evapotranspiration, last 7 days14.2 mmHow much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
+- Highest vapour pressure deficit, last 7 days1.28 kPaHow dry the air was at its driest hour; higher means faster drying of soil and plants.
+- Soil moisture in the top metre0.318 m³/m³Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.
+- River flow at the nearest model river cell112.5 m³/sThe nearest cell in a global river model, which may not be the river a city draws its water from.
 
-Weather to 20 December 2026; soil moisture for 20 December 2026 (it is published a few days behind); river flow for 21 December 2026.
+Weather to 22 December 2026; soil moisture for 22 December 2026 (it is published a few days behind); river flow for 23 December 2026.
 
 What these figures are not
 
@@ -245,6 +245,12 @@ Anyone can add a drinking water point, a public toilet, a shelter or a clinic to
 - [How to tag a drinking water point](https://wiki.openstreetmap.org/wiki/Tag:amenity%3Ddrinking_water)
 
 [© OpenStreetMap contributors, under the Open Database Licence.](https://www.openstreetmap.org/copyright) [Every open data source Common Shade reads](https://beattheheat.asia/sources/open-data/#osm-places).
+
+## Can the water point keep working through summer?
+
+Before choosing a water point, find out who will refill it and whether vendors can reach it during the busiest hour.
+
+[Plan a market visit](https://beattheheat.asia/cities/land-water-and-heat/?city=delhi#market-water)
 
 ## Inside the city: districts side by side
 
@@ -577,6 +583,16 @@ Developments in India tracked on Signals, newest first, with the furthest step e
 - [India adds heatwaves to its notified natural calamities](https://beattheheat.asia/signals/#sig-india-heatwave-calamity-2026) Adopted, not verified · latest development August 2026
 
 [All 25 for India on Signals](https://beattheheat.asia/signals/?place=india) · [24 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
+
+## What the evidence connects
+
+### Indo-Global Social Service Society tested straw wall panels in thirty houses in Delhi.
+
+**What it does not show.** Preliminary findings, reported by a news outlet; not a published evaluation.
+
+April 2022 to March 2023. Source: [When heat rises, incomes fall for the informal workforce](https://india.mongabay.com/2025/01/when-heat-rises-incomes-fall-for-the-informal-workforce/), Mongabay India, 2025; section on innovative techniques. [How this statement is recorded](https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-impl-del-panels/).
+
+Which materials for walls and roofs have been tried, and with what limits? [Search the solutions library](https://beattheheat.asia/solutions/)
 
 ## Where to go next
 

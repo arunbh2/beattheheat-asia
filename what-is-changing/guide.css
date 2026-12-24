@@ -1,0 +1,75 @@
+/* Common Shade: What is changing for you? (/what-is-changing/, tools/build-what-is-changing.js) */
+.wic { padding-bottom: var(--s-8); }
+.wic p, .wic li { max-width: 66ch; }
+.wic p { margin: 0 0 var(--s-3); }
+.wic h1 { line-height: 1.15; }
+.wic h2 { font-size: var(--fs-22); line-height: 1.15; margin: var(--s-6) 0 var(--s-2); scroll-margin-top: calc(var(--tk-h, 0px) + var(--csn-h, 72px) + 12px); }
+.wic h3 { font-size: var(--fs-18); line-height: 1.4; margin: var(--s-4) 0 var(--s-2); }
+.wic ul, .wic ol { padding-left: 1.2em; margin: 0 0 var(--s-3); }
+.wic li { margin: 0 0 var(--s-2); }
+.wic [hidden] { display: none !important; }
+.wic-start { margin: var(--s-5) 0; }
+.wic:not(.wic--js) .wic-start__b, .wic--js .wic-nojs { display: none; }
+.wic-start__b, .wic-moves { display: flex; flex-wrap: wrap; gap: var(--s-2) var(--s-3); margin: var(--s-4) 0; }
+.wic-btn, .wic-chip { font: inherit; font-size: var(--fs-16); line-height: 1.4; min-height: 44px; max-width: 100%; box-sizing: border-box; padding: var(--s-2) var(--s-4); border: 1px solid var(--line-strong); border-radius: var(--r-sm); background: #fff; color: var(--ink); cursor: pointer; text-align: left; overflow-wrap: break-word; }
+.wic-btn { font-weight: 700; }
+.wic-btn--go { background: var(--ink); border-color: var(--ink); color: #fff; }
+.wic-chip { border-radius: 999px; }
+.wic-btn[aria-pressed="true"], .wic-chip[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: #fff; }
+.wic-chips { display: flex; flex-wrap: wrap; gap: var(--s-2); margin: 0 0 var(--s-4); }
+.wic-btn:focus-visible, .wic-chip:focus-visible, .wic input:focus-visible, .wic textarea:focus-visible, .wic select:focus-visible, .wic summary:focus-visible, .wic-steps button:focus-visible { outline: 3px solid var(--orange); outline-offset: 2px; }
+.wic h2:focus { outline: none; }
+.wic-links { display: flex; flex-wrap: wrap; gap: var(--s-1) var(--s-5); }
+.wic-links a { display: inline-block; padding: var(--s-2) 0; }
+.wic-app { border-top: 1px solid var(--ink); padding: var(--s-4) 0 0; scroll-margin-top: calc(var(--tk-h, 0px) + var(--csn-h, 72px)); }
+.wic-steps { list-style: none; display: flex; flex-wrap: wrap; gap: 0 var(--s-4); padding: 0 !important; }
+.wic-steps li { margin: 0; }
+.wic-steps button { font: inherit; font-size: var(--fs-14); line-height: 1.4; min-height: 44px; padding: 0; border: 0; border-bottom: 2px solid transparent; background: none; color: var(--grey-700); cursor: pointer; }
+.wic-steps button[aria-current] { color: var(--ink); font-weight: 700; border-color: var(--orange); }
+.wic-ask { font-weight: 700; }
+.wic-q { margin: var(--s-5) 0 0; }
+.wic .wic-q .wic-ask { margin-bottom: var(--s-2); }
+.wic-hint, .wic-src { font-size: var(--fs-14); line-height: 1.5; color: var(--grey-700); }
+.wic-src { display: block; }
+.wic-field { margin: var(--s-4) 0; }
+.wic-field label { display: block; font-weight: 700; margin: 0 0 var(--s-1); }
+.wic input[type="text"], .wic textarea, .wic select { font: inherit; font-size: 16px; line-height: 1.4; width: 100%; max-width: 40em; min-height: 44px; box-sizing: border-box; padding: var(--s-2); border: 1px solid var(--line-strong); border-radius: var(--r-sm); background: #fff; color: var(--ink); }
+.wic-grid { display: grid; gap: 0 var(--s-4); grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); max-width: 40em; }
+.wic-told, .wic-checks, .wic-opts, .wic-apart { list-style: none; padding: 0 !important; }
+.wic-told li, .wic-checks li { border-top: 1px solid var(--line); margin: 0; }
+.wic-told label { display: flex; gap: var(--s-3); align-items: flex-start; min-height: 44px; box-sizing: border-box; padding: var(--s-2) 0; cursor: pointer; }
+.wic-told input { flex: none; width: 24px; height: 24px; margin: 0; accent-color: var(--ink); }
+.wic-told span { min-width: 0; overflow-wrap: anywhere; }
+.wic-told b, .wic-tag { font-size: var(--fs-12); font-weight: 700; text-transform: uppercase; letter-spacing: var(--label-track); color: var(--grey-700); }
+.wic .wic-tag { margin: 0 0 var(--s-1); }
+.wic-link, .wic-opts > li { margin: 0 0 var(--s-4); }
+.wic-link h3 { margin-top: 0; }
+.wic-opts { display: grid; gap: var(--s-4); grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); }
+.wic-opts > li { margin: 0; }
+.wic-mine .wic-tag, .wic-mine p { color: #fff; }
+.wic-mine p:last-child { margin: 0; }
+.wic--on .cs-lede { display: none; }
+.wic-checks li { padding: var(--s-3) 0; }
+.wic .wic-checks p { margin-bottom: var(--s-1); }
+.wic-fold { border-top: 1px solid var(--line); }
+.wic-fold > summary { cursor: pointer; font-weight: 700; padding: var(--s-3) 0; min-height: 44px; box-sizing: border-box; }
+.wic-tabs { display: flex; flex-wrap: wrap; gap: var(--s-2); margin: var(--s-4) 0; }
+.wic-big { font-size: var(--fs-22); line-height: 1.4; font-weight: 700; overflow-wrap: anywhere; }
+.wic-pre { border: 1px solid var(--line-strong); border-radius: var(--r-md); background: #fff; padding: var(--pad-std); margin: 0 0 var(--s-4); overflow-wrap: anywhere; }
+.wic-pre h2 { margin-top: 0; }
+.wic-bar { display: flex; flex-wrap: wrap; gap: var(--s-2); border-top: 1px solid var(--line); padding: var(--s-3) 0 0; margin: var(--s-5) 0 0; }
+.wic-bar .wic-btn { font-weight: 400; font-size: var(--fs-14); }
+.wic-sure { margin: var(--s-3) 0 0; }
+.wic-status { min-height: 1.5em; font-weight: 700; }
+.wic-paper { display: none; }
+.wic-two { display: grid; gap: var(--s-4); grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); }
+.wic-num { list-style: none; padding: 0 !important; }
+.wic-num li { border-top: 1px solid var(--line); margin: 0; padding: var(--s-2) 0; }
+@media print {
+  .wic-app, .wic-start { display: none !important; }
+  body.wic-printing > *:not(main), body.wic-printing main > *:not(.wic), body.wic-printing .wic > *:not(#wic-paper) { display: none !important; }
+  body.wic-printing .wic-paper { display: block; font-size: 11pt; line-height: 1.4; }
+  .wic-paper h2, .wic-paper h3 { break-after: avoid; margin: 5mm 0 1.5mm; }
+  .wic-paper li { break-inside: avoid; }
+  .wic-paper .wic-ticks { list-style: none; padding: 0 !important; columns: 2; }
+}

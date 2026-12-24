@@ -11,6 +11,8 @@ Workplaces
 
 Understand the sources. Protect the people. Improve the conditions.
 
+[Image: Three people sew under a warm factory roof. Vents let hot air out at the top, a fan turns above them and a water cooler stands by the wall.]Heat comes through the roof and off the machines. Vents, moving air and water each deal with a different part of it. Illustrative drawing.
+
 ## Why can two people in the same factory experience very different heat?
 
 Because heat is not one number. It depends on where a person stands, what the work asks of their body, what is near them, what they wear, how long they stay and whether they can step away to recover. A thermometer on the wall, or the weather forecast for the city, describes none of that on its own.
@@ -3246,6 +3248,18 @@ This library will keep growing as new interventions and evidence are checked. Fo
 A teaching case
 
 Factory heat and productivity: Which option goes forward? [Practise financing this intervention in the Heat Finance Lab](https://beattheheat.asia/fund/heat-finance-lab/cases/factory/)
+
+## What the evidence connects
+
+About [Fan](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000116/)
+
+### Fans for garment workers were studied in a climate chamber that simulated a factory in Bangladesh, with 42 participants. In women, core temperature fell only with air conditioning.
+
+**What it does not show.** A chamber in Sydney with volunteers, not workers in a factory in Bangladesh; results differ between women and men. This says where the measure was studied; it is not a statement that the measure works.
+
+Data collection completed in December 2023. Source: [Sustainable cooling strategies for workers in the ready-made garment factory industry in Bangladesh under simulated extreme heat: a randomised crossover trial](https://europepmc.org/article/PMC/PMC7618560), The Lancet Planetary Health, 2025; results. [How this statement is recorded](https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-fan-rmg/).
+
+Which cooling fits this heat and this humidity? [The cooling trap](https://beattheheat.asia/understand/cooling-trap/)
 
 ---
 Human edition: https://beattheheat.asia/factory-heat/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

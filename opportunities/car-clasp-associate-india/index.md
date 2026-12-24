@@ -1,6 +1,6 @@
 Title: Associate, India Program (CLASP)
 Address: https://beattheheat.asia/opportunities/car-clasp-associate-india/
-Updated: 2026-12-14
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Job at CLASP. New Delhi office, with time at government and private sector partners' offices.. Deadline: Until filled, as the source states. CLASP works on the efficiency of appliances including air conditioners and fans, but this role covers India's energy efficiency programmes broadly and lists no
@@ -21,7 +21,7 @@ JobFor individualsHeat-network organisationUntil filled (as stated)Verified
 
 **Why this is relevant to heat**: CLASP works on the efficiency of appliances including air conditioners and fans, but this role covers India's energy efficiency programmes broadly and lists no cooling- or heat-specific duties.
 
-**Source checked**: 13 December 2026
+**Source checked**: 22 December 2026
 
 **Experience**: Three to four years of professional experience in energy efficiency, clean energy or energy in India.
 
@@ -36,7 +36,7 @@ JobFor individualsHeat-network organisationUntil filled (as stated)Verified
 
 Read the official listing before applying: the employer or funder's own words decide eligibility, deadlines and how to apply.
 
-**Source checked:** 13 December 2026 · [CLASP: Associate, India Program](https://www.clasp.ngo/associate-india-program/)
+**Source checked:** 22 December 2026 · [CLASP: Associate, India Program](https://www.clasp.ngo/associate-india-program/)
 
 ## Related on Common Shade
 

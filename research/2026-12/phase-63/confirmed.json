@@ -214,5 +214,107 @@
   "page": "check-payment",
   "src": "p63-axa-hk",
   "text": "In Hong Kong, a cover for outdoor workers announced in 2024 pays HKD 100, or a kit, after three days in a row above 36.0°C between August and October. That is an announcement; we have not found a payout record."
+ },
+ {
+  "id": "p6cAct",
+  "page": "check-warning",
+  "src": "p63-who-hhap2",
+  "text": "WHO's 2026 guidance for its European Region ties each warning level to actions and people named beforehand, and asks afterwards whether they were set in motion in time. A level with no action attached has nothing to check."
+ },
+ {
+  "id": "p6cAhd",
+  "page": "check-warning",
+  "src": "src-enc-hess",
+  "text": "Ahmedabad, 2014 and 2015 with its heat plan against 2007 to 2010 before it: an estimated 1,190 fewer deaths a year from all causes, with a range of 162 to 2,218. The authors could not rule out other reasons."
+ },
+ {
+  "id": "p6cAdelaide",
+  "page": "check-warning",
+  "src": "p63-ev-adelaide",
+  "text": "Adelaide, a heatwave before its warning system against one after: fewer ambulance call-outs and emergency visits for heat, heart and kidney problems. Deaths were not reduced."
+ },
+ {
+  "id": "p6cEurope",
+  "page": "check-warning",
+  "src": "p63-ev-europe",
+  "text": "Europe, 102 places in 14 countries: plans are linked with 25.2% fewer excess deaths from extreme heat, against a modelled world without them."
+ },
+ {
+  "id": "p6cGermany",
+  "page": "check-warning",
+  "src": "p63-ev-germany",
+  "text": "Germany, 15 cities: no overall effect of alerts on deaths in the main result, a small one once differences between cities were allowed for, and wide variation from city to city."
+ },
+ {
+  "id": "p6cKarachi",
+  "page": "check-warning",
+  "src": "src-lk-karachi-heat-education",
+  "text": "Karachi, a randomised trial of visits by community health workers: the odds of a hospital visit were 38% lower with them, and deaths did not differ significantly."
+ },
+ {
+  "id": "p6cKorea",
+  "page": "check-warning",
+  "src": "p63-ev-korea",
+  "text": "South Korea, seven cities: no evidence of fewer deaths overall, with smaller risks in some groups, among them adults without schooling and children."
+ },
+ {
+  "id": "p6cMontreal",
+  "page": "check-warning",
+  "src": "p63-ev-montreal",
+  "text": "Montreal, comparing days above and below its trigger, before and after the plan: an estimated 2.52 fewer deaths on a hot day, with a range that includes no change. The gap between older and younger people narrowed."
+ },
+ {
+  "id": "p6cSanDiego",
+  "page": "check-warning",
+  "src": "p63-ev-sandiego",
+  "text": "San Diego County, one hospital group, 2012 to 2023: emergency visits by adults were slightly higher on days with an advisory, and on warning days higher among people of 65 and over. The authors say the design cannot show cause, and that people may have acted on the alert."
+ },
+ {
+  "id": "p6cUs",
+  "page": "check-warning",
+  "src": "p63-ev-us",
+  "text": "United States, 2,817 counties: alerts were not linked with fewer deaths. Hospital stays for heat stroke were higher on alert days, perhaps because more people sought care."
+ },
+ {
+  "id": "p6cReview",
+  "page": "check-warning",
+  "src": "p63-ev-review",
+  "text": "A 2022 review found 11 evaluations worldwide and asked for more in low- and middle-income countries, and for studies that count illness as well as deaths."
+ },
+ {
+  "id": "p6cWait",
+  "page": "check-sun",
+  "src": "p63-who-hhap2",
+  "text": "WHO's 2026 guidance for its European Region suggests checking wards and waiting areas for overheating while the heat is on, not only before the season."
+ },
+ {
+  "id": "p6cPower",
+  "page": "check-outage",
+  "src": "p63-who-hhap2",
+  "text": "WHO's 2026 guidance for its European Region lists backup power for cooling and critical services among what health facilities need in an outage."
+ },
+ {
+  "id": "p6cFan35",
+  "page": "cooling-spaces",
+  "src": "p63-who-hhap2",
+  "text": "Fans, first answer: WHO's 2026 guidance for its European Region says that at 35°C and above a fan alone may protect little, least of all for people at higher risk."
+ },
+ {
+  "id": "p6cFanMja",
+  "page": "cooling-spaces",
+  "src": "p63-fan-mja",
+  "text": "Fans, second answer: a 2025 paper in the Medical Journal of Australia, from modelling and laboratory studies, argues for higher cut-offs that fall with age and some medicines. The two do not agree, so the choice for a cooling space belongs with a local health adviser."
+ },
+ {
+  "id": "p6cFanCochrane",
+  "page": "cooling-spaces",
+  "src": "p63-fan-cochrane",
+  "text": "Why they can differ: a 2012 Cochrane review looked for trials of fans in real heatwaves and found none that qualified."
+ },
+ {
+  "id": "p6cNightHk",
+  "page": "home",
+  "src": "p63-night-hk",
+  "text": "In Hong Kong, the hottest nights are linked with 3.1% more hospital stays over the days that follow, and 5.3% more among older people. How much heat a night holds told more than whether it passed 28°C."
  }
 ]

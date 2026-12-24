@@ -1,6 +1,6 @@
 Title: Asian Paints - SmartCare roof line: cool roofs
 Address: https://beattheheat.asia/heat-economy/businesses/asianpaints/
-Updated: 2026-12-12
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > SmartCare Damp Proof Ultra roof waterproofing/coating with heat-reflective properties.

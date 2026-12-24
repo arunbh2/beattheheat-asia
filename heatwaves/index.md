@@ -1,15 +1,15 @@
 Title: Heatwaves that shaped South and Southeast Asia, 1998 to 2026 | Common Shade
 Address: https://beattheheat.asia/heatwaves/
-Updated: 2026-12-13
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > 10 major heatwaves across South and Southeast Asia, from Odisha in 1998 to 2026: what happened, what it cost and what changed afterwards. Recorded deaths are a floor, not a total: many heat deaths are never counted as heat deaths. Where no solid count exists, the timeline says so.
 
 # Heatwaves that shaped South and Southeast Asia, 1998 to 2026
 
-**Watch: What makes heat deadly** · 0:20 · narrated, with captions
-
 10 major heatwaves across South and Southeast Asia, from Odisha in 1998 to 2026: what happened, what it cost and what changed afterwards. Recorded deaths are a floor, not a total: many heat deaths are never counted as heat deaths. Where no solid count exists, the timeline says so.
+
+**Watch: What makes heat deadly** · 0:20 · narrated, with captions
 
 [Open the Atlas of Asia’s heat](https://beattheheat.asia/atlas/)
 
@@ -49,7 +49,7 @@ Sources: [The Tribune, 8 June 2003](https://www.tribuneindia.com/2003/20030608/m
 
 The toll was measured as excess deaths: the deaths above normal for those weeks, found by comparing death records with other years.
 
-**What changed:** In 2013 Ahmedabad launched South Asia’s first heat action plan: early warnings, prepared hospitals and outreach. An estimated 1,190 deaths a year were later avoided.
+**What changed:** In 2013 Ahmedabad launched South Asia’s first heat action plan: early warnings, prepared hospitals and outreach. An estimated 1,190 deaths a year were later avoided. That figure comes from one before-and-after study: its range runs from 162 to 2,218, and other causes were not ruled out.
 
 [Where this happens: see it on the Atlas](https://beattheheat.asia/atlas/#ahmedabad2010)
 

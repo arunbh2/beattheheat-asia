@@ -1,6 +1,6 @@
 Title: Corrections
 Address: https://beattheheat.asia/corrections/
-Updated: 2026-12-11
+Updated: 2026-12-23
 Licence: CC BY 4.0
 
 > Common Shade is built together. When something here is wrong, unfair or unclear, we say sorry, correct it in the open and record what changed.
@@ -34,6 +34,46 @@ The page changes, the change is listed below, and older figures are kept as supe
 If you hold the rights to something shown on the site and have a concern about how it is used, the same form reaches us: name the page and the material. We will look at it promptly and, where the concern holds, remove the material or correct its credit.
 
 ## What we have corrected
+
+- 23 December 2026 · When the rains fail: Maharashtra
+
+**What was wrong.** The page gave groundwater figures for talukas from a 2024 report whose cover is marked for official use only. We could open it, but opening a report is not permission to copy from it.
+
+**What changed.** Those figures are gone from the page, its text copy and the data behind it. In their place is the statewide figure from the open government release on the 2025 assessment, with a link to the official page. It says nothing about one taluka or one well.
+
+We are sorry. We read the figures more carefully than the cover.
+
+- 22 December 2026 · The homepage's study count and its evidence chart, The evidence map, its descriptions and its downloads, The figures for AI systems
+
+**What was wrong.** The number given as "studies" on the evidence map counted a study again for each cycle it speaks to. A study listed under two cycles was counted twice.
+
+**What changed.** Every headline now counts each study once. The evidence map says how many rows its list has and why that number is higher. No study was added, removed or graded differently by this change.
+
+We are sorry. A count of evidence is easy to repeat, so it needs to be right.
+
+- 22 December 2026 · Ahmedabad: the city page, who is doing what, worked plans and milestones, Evidence and practical action cards, glossary and city lines that name Ahmedabad's plan, Three films: the Ahmedabad short, 'Warning the hospitals first' and the Ahmedabad story
+
+**What was wrong.** Several lines said that Ahmedabad's heat action plan avoids an estimated 1,190 deaths a year. The study is a before-and-after comparison. Its estimate runs from 162 to 2,218, and its authors write that they could not rule out other reasons.
+
+**What changed.** The lines now say that a before-and-after study estimated 1,190 fewer deaths a year, with the range. The three films were narrated and drawn again. The warnings page now sets this study beside seven others, some of which found no fall in deaths.
+
+We are sorry. A city that borrows this number to make its case deserves to see how wide it is.
+
+- 22 December 2026 · Singapore: who is doing what about heat
+
+**What was wrong.** A card listed a buddy system and hourly rest breaks of at least 15 minutes, for heavy work at 33 °C WBGT, beside required measures as if all carried the same weight. The ministry's page marks acclimatisation as a requirement and lists those two without that mark.
+
+**What changed.** The card now says which measure is marked as a requirement and which are listed without that mark.
+
+We are sorry. We corrected the same reading on another page the day before and missed this one.
+
+- 21 December 2026 · Practical actions: Singapore's heat stress framework
+
+**What was wrong.** A line said Singapore's framework for outdoor work requires hourly rest breaks of at least 15 minutes for heavy work in the highest heat stress. The ministry's page lists 10 minutes an hour from 32 °C WBGT as the requirement and 15 minutes from 33 °C as a recommendation. The line also spoke of measures taking effect on 1 December 2026 as still ahead.
+
+**What changed.** The line now gives both figures, says which is required and which is recommended, and says that the enhanced measures took effect on 1 December 2026.
+
+We are sorry. A supervisor or worker reading one line needs to know what the rule asks for and what is advised beyond it.
 
 - 10 December 2026 · Company giving and heat: what CSR can fund (the Philippines), Signals: the Philippines' SEC adopts sustainability disclosure standards
 

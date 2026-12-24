@@ -1,6 +1,6 @@
 Title: Research Engineer/Assistant (Environmental and Thermal Sensing) (National University of Singapore)
 Address: https://beattheheat.asia/opportunities/car-nus-thermal-sensing-engineer/
-Updated: 2026-12-14
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Research position at National University of Singapore. Kent Ridge Campus, Singapore.. Deadline: No deadline published (not the same as rolling). Builds high-resolution urban thermal monitoring and early warning.
@@ -21,7 +21,7 @@ Research positionFor individualsDirect heat relevanceOpenVerified
 
 **Why this is relevant to heat**: Builds high-resolution urban thermal monitoring and early warning.
 
-**Source checked**: 13 December 2026
+**Source checked**: 22 December 2026
 
 **Experience**: Early career
 
@@ -36,9 +36,15 @@ Research positionFor individualsDirect heat relevanceOpenVerified
 
 Read the official listing before applying: the employer or funder's own words decide eligibility, deadlines and how to apply.
 
-**Source checked:** 13 December 2026 · [National University of Singapore: Research Engineer/Assistant (Environmental and Thermal Sensing)](https://careers.nus.edu.sg/NUS/job/COLLEGE-OF-DESIGN-&-ENG-Research-EngineerAssistant-%28Environmental-and-Thermal-Sensing%29-Kent/57408144/)
+**Source checked:** 22 December 2026 · [National University of Singapore: Research Engineer/Assistant (Environmental and Thermal Sensing)](https://careers.nus.edu.sg/NUS/job/COLLEGE-OF-DESIGN-&-ENG-Research-EngineerAssistant-%28Environmental-and-Thermal-Sensing%29-Kent/57408144/)
 
 [All heat opportunities](https://beattheheat.asia/opportunities/) · Being listed does not mean an organisation endorses Common Shade, or that Common Shade recommends or ranks it. Something wrong or missing? Tell us through the corrections page. [Corrections](https://beattheheat.asia/corrections/)
+
+## Where to go next
+
+- Who else works on heat in Singapore?[See who is doing what in Singapore](https://beattheheat.asia/cities/singapore/who-is-doing-what/)
+
+The page describes published work in the city. It says nothing about this post or its employer's hiring.
 
 ---
 Human edition: https://beattheheat.asia/opportunities/car-nus-thermal-sensing-engineer/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

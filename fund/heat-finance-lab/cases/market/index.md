@@ -1,6 +1,6 @@
 Title: Heat-resilient municipal markets · The Heat Finance Lab
 Address: https://beattheheat.asia/fund/heat-finance-lab/cases/market/
-Updated: 2026-12-16
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Who will pay to keep it working next summer? An illustrative teaching case with invented figures: the setting, the model, stress tests, ways to pay and who carries the cost.

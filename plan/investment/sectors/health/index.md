@@ -1,6 +1,6 @@
 Title: Health: heat investment workbook
 Address: https://beattheheat.asia/plan/investment/sectors/health/
-Updated: 2026-12-15
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Which essential clinic functions can continue under heat and service interruption? A climate, sector and gender assessment for health, with blank worksheets and answers kept in your browser only.
@@ -67,6 +67,10 @@ How do patients flow, where do they wait, and how are they referred?
 
 How sure is this?
 
+Can someone wait in the shade and still keep their turn?
+
+How sure is this?
+
 What is the staff workload in a heat surge?
 
 How sure is this?
@@ -79,7 +83,7 @@ Who holds responsibility for surge capacity?
 
 How sure is this?
 
-When was the fallback last tested, and was it a drill or a real event?
+When was the fallback last tested, was it a drill or a real event, and which role starts it?
 
 How sure is this?
 

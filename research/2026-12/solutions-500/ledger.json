@@ -30,13 +30,13 @@
  "complete": false,
  "counts": {
   "candidates_raw_leads": 276,
-  "screened": 100,
+  "screened": 114,
   "duplicate": 5,
   "merged": 6,
-  "enriched": 39,
-  "rejected": 2,
+  "enriched": 44,
+  "rejected": 9,
   "held": 2,
-  "pending": 26,
+  "pending": 28,
   "withdrawn": 0,
   "accepted": 20,
   "awaiting_verification": 0,
@@ -124,6 +124,14 @@
     "sx_household_task_sharing_pregnancy",
     "sx_public_drinking_water_points"
    ]
+  },
+  {
+   "batch": "b04",
+   "date": "2026-12-23",
+   "note": "Drought-response options screened against the library: findings set beside five records, no new heat solution.",
+   "records": [],
+   "decisions": 14,
+   "published": []
   }
  ],
  "verification": {
@@ -461,6 +469,36 @@
    "decision": "enriched",
    "into": "nonphysical_learning_continuity",
    "batch": "b03"
+  },
+  {
+   "cand": "Solar pump for irrigation",
+   "decision": "enriched",
+   "into": "system_water_power_resilience",
+   "batch": "b04"
+  },
+  {
+   "cand": "Upkeep by users, with fees and a named repairer",
+   "decision": "enriched",
+   "into": "nonphysical_community_maintenance",
+   "batch": "b04"
+  },
+  {
+   "cand": "Straw or leaves over the soil",
+   "decision": "enriched",
+   "into": "passive_organic_soil_mulch",
+   "batch": "b04"
+  },
+  {
+   "cand": "Crop and weather insurance claims in Marathwada",
+   "decision": "enriched",
+   "into": "nonphysical_parametric_heat_insurance",
+   "batch": "b04"
+  },
+  {
+   "cand": "Shared cold storage run by producer groups",
+   "decision": "enriched",
+   "into": "active_solar_community_cold_room",
+   "batch": "b04"
   }
  ],
  "ids_ever": [
@@ -543,8 +581,17 @@
    "claims_differ": 1,
    "claims_not_reread": 1,
    "human_review": "pending"
+  },
+  {
+   "batch": "b04",
+   "of": 0,
+   "sampled": 0,
+   "claims_agree": 0,
+   "claims_differ": 0,
+   "claims_not_reread": 0,
+   "human_review": "pending"
   }
  ],
  "failures": [],
- "next": "Write batches/b04.js (about 25 records from the leads), then node stage.js, node assemble.js and verify-sources.yml"
+ "next": "Write batches/b05.js (about 25 records from the leads), then node stage.js, node assemble.js and verify-sources.yml"
 }

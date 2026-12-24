@@ -1,6 +1,6 @@
 Title: Stratified chilled-water thermal storage
 Address: https://beattheheat.asia/solutions/system_chilled_water_storage/
-Updated: 2026-12-15
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > A tank stores cold water below warmer water; careful inlets limit mixing.

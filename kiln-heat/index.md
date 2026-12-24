@@ -11,6 +11,8 @@ Workplaces
 
 Where heat comes from at a brick kiln, from the moulding ground to the firing top, who it reaches across a season of migrant family work, and what helps people drink, rest and keep their earnings, with the evidence for each measure and its limits.
 
+[Image: A brick kiln gives off heat on every side. One person carries bricks past it in the sun, another drinks water under a shelter set apart.]At a kiln the heat comes from the sun above and the firing beside it. Illustrative drawing.
+
 ## Why the same kiln hits six people differently across one season
 
 A brick kiln is a workplace and, for months, a home. A moulder squatting in the sun, a woman carrying bricks to the firing chamber, a man feeding the fire at night, a child turning bricks on the drying ground, an older relative minding the hut and a new family that arrived last week all meet the same heat, with different work, pay and room to stop.

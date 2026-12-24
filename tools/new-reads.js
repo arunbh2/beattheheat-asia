@@ -29,7 +29,7 @@ function recent() { // anchored to the newest page that reads a checked document
   return { newest, from, since: +newest.slice(0, 4) - 1, pages };
 }
 function sectionOf(u) {
-  const nav = read("data/site/nav.json");
+  const nav = require("./nav-data.js")();
   for (const g of nav.groups) if (u.startsWith(g.hub) || g.items.some(i => i[0].split("#")[0] === u)) return { hub: g.hub, h: g.label || g.name };
   return { hub: "", h: "Elsewhere on Common Shade" };
 }
@@ -73,7 +73,7 @@ function model() {
     const f = path.join(ROOT, p.url.replace(/^\//, ""), "index.html"); if (!fs.existsSync(f)) continue;
     const sec = sectionOf(p.url); if (!groups.has(sec.h)) groups.set(sec.h, { id: sec.hub.replace(/\//g, "") || "elsewhere", h: sec.h, pages: [], items: [] });
     const grp = groups.get(sec.h); grp.pages.push(p.url);
-    const H = fs.readFileSync(f, "utf8"), main = H.slice(H.indexOf("<main") >= 0 ? H.indexOf("<main") : 0);
+    const H = fs.readFileSync(f, "utf8"), main = H.slice(H.indexOf("<main") >= 0 ? H.indexOf("<main") : 0).replace(/<!--ec-->[\s\S]*?<!--\/ec-->/g, "");   // evidence statements are placed after this list is written and cite their own sources
     for (const m of main.matchAll(/href="(https?:[^"]+)"/g)) {
       const url = unesc(m[1]), s = idx.get(url); if (!s) continue;
       if (byUrl.has(url)) { const it = byUrl.get(url); if (!it.pages.includes(p.url)) it.pages.push(p.url); continue; }
@@ -84,7 +84,7 @@ function model() {
       byUrl.set(url, it); grp.items.push(it);
     }
   }
-  const order = read("data/site/nav.json").groups.map(g => g.label || g.name);
+  const order = require("./nav-data.js")().groups.map(g => g.label || g.name);
   return [...groups.values()].filter(g => g.items.length)
     .map(g => { g.items.sort((a, b) => b.year - a.year || a.title.localeCompare(b.title)); g.pageTitles = g.pages.sort().map(u => [u, pageTitle(u)]); return g; })
     .sort((a, b) => (order.indexOf(a.h) + 1 || 99) - (order.indexOf(b.h) + 1 || 99));
@@ -104,8 +104,8 @@ const holderOf = d => { const h = HOLDERS.find(([, , re]) => re.test(`${d.publis
 const OUTCOMES = () => { const m = new Map(); const d = path.join(ROOT, "research"); const walk = p => { for (const f of fs.readdirSync(p, { withFileTypes: true })) { const q = path.join(p, f.name); if (f.isDirectory()) walk(q); else if (f.name === "outcome.json") try { for (const l of JSON.parse(fs.readFileSync(q, "utf8")).leads || []) m.set(l.id, Object.assign({ file: path.relative(ROOT, q) }, l)); } catch {} } }; walk(d); return m; }; // research/**/outcome.json: leads already examined
 function leads() { const O = OUTCOMES(); return model().flatMap(s => s.items).filter(d => !d.signal && (d.kind === "law" || d.kind === "policy")).map(d => Object.assign({}, d, holderOf(d), O.has(d.id) ? { examined: O.get(d.id) } : {})); }
 function leadsByHolder() { const L = leads(); return HOLDERS.map(([id, h]) => ({ id, h, items: L.filter(d => d.holder === id) })).filter(g => g.items.length); }
-function html(esc) {
-  const M = model(), n = M.reduce((a, s) => a + s.items.length, 0);
+function html(esc, M = model()) { // M is passed only by the check, to test how a list is drawn
+  const n = M.reduce((a, s) => a + s.items.length, 0);
   const ext = (u, t) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}<span class="visually-hidden"> (opens in a new tab)</span></a>`;
   // classes of the dark news page's own feeds (styles.css), so the list keeps AA contrast on var(--ink)
   return `<section class="feeds news-reads" id="new-reads" aria-labelledby="new-reads-h">

@@ -1,0 +1,390 @@
+id,kind,label,lang
+CS-C-000001,prefLabel,Ambient extreme heat,en
+CS-C-000001,altLabel,extreme heat,en
+CS-C-000002,prefLabel,Heatwave,en
+CS-C-000002,altLabel,heat wave,en
+CS-C-000002,altLabel,heatwaves,en
+CS-C-000003,prefLabel,Hot night,en
+CS-C-000003,altLabel,warm night,en
+CS-C-000003,altLabel,tropical night,en
+CS-C-000004,prefLabel,Humid heat,en
+CS-C-000004,altLabel,moist heat,en
+CS-C-000005,prefLabel,Dry heat,en
+CS-C-000005,altLabel,hot dry wind,en
+CS-C-000006,prefLabel,Concurrent heat and drought,en
+CS-C-000006,altLabel,compound heat and drought,en
+CS-C-000007,prefLabel,Heat-amplifying condition,en
+CS-C-000008,prefLabel,Urban heat island,en
+CS-C-000008,altLabel,UHI,en
+CS-C-000008,altLabel,urban heat island effect,en
+CS-C-000009,prefLabel,Indoor overheating,en
+CS-C-000009,altLabel,indoor heat,en
+CS-C-000010,prefLabel,Radiant heat load,en
+CS-C-000010,altLabel,radiant heat,en
+CS-C-000010,altLabel,solar load,en
+CS-C-000011,prefLabel,Heat during power outage,en
+CS-C-000011,altLabel,heat and blackout,en
+CS-C-000012,prefLabel,Occupational process heat,en
+CS-C-000012,altLabel,process heat,en
+CS-C-000012,altLabel,industrial heat,en
+CS-C-000013,prefLabel,Heat measure,en
+CS-C-000014,prefLabel,Air temperature,en
+CS-C-000014,altLabel,shade temperature,en
+CS-C-000015,prefLabel,Daily maximum temperature,en
+CS-C-000015,altLabel,Tmax,en
+CS-C-000016,prefLabel,Night minimum temperature,en
+CS-C-000016,altLabel,Tmin,en
+CS-C-000016,altLabel,night-time minimum,en
+CS-C-000017,prefLabel,Departure from normal temperature,en
+CS-C-000017,altLabel,anomaly,en
+CS-C-000018,prefLabel,Land surface temperature,en
+CS-C-000018,altLabel,LST,en
+CS-C-000018,altLabel,surface temperature,en
+CS-C-000019,prefLabel,Mean radiant temperature,en
+CS-C-000019,altLabel,MRT,en
+CS-C-000020,prefLabel,Relative humidity,en
+CS-C-000020,altLabel,RH,en
+CS-C-000021,prefLabel,Heat stress index,en
+CS-C-000021,altLabel,thermal index,en
+CS-C-000022,prefLabel,Wet-bulb temperature,en
+CS-C-000022,altLabel,Tw,en
+CS-C-000023,prefLabel,Wet bulb globe temperature (WBGT),en
+CS-C-000023,altLabel,WBGT,en
+CS-C-000024,prefLabel,Universal Thermal Climate Index (UTCI),en
+CS-C-000024,altLabel,UTCI,en
+CS-C-000025,prefLabel,Heat index,en
+CS-C-000025,altLabel,apparent temperature (one family of indices),en
+CS-C-000025,altLabel,feels-like temperature,en
+CS-C-000026,prefLabel,Indoor temperature,en
+CS-C-000026,altLabel,indoor operative temperature (a stricter form),en
+CS-C-000028,prefLabel,Exposure duration,en
+CS-C-000028,altLabel,time exposed,en
+CS-C-000028,altLabel,person-time,en
+CS-C-000029,prefLabel,Exposure setting,en
+CS-C-000030,prefLabel,Dwelling,en
+CS-C-000030,altLabel,home,en
+CS-C-000031,prefLabel,Kitchen and cooking space,en
+CS-C-000032,prefLabel,Workplace,en
+CS-C-000033,prefLabel,Home-based workplace,en
+CS-C-000033,altLabel,home as workplace,en
+CS-C-000034,prefLabel,Market or vending area,en
+CS-C-000034,altLabel,municipal market,en
+CS-C-000034,altLabel,bazaar,en
+CS-C-000034,altLabel,street market,en
+CS-C-000035,prefLabel,Street and open public space,en
+CS-C-000035,altLabel,public space,en
+CS-C-000036,prefLabel,Construction site,en
+CS-C-000037,prefLabel,Farm and field,en
+CS-C-000037,altLabel,field,en
+CS-C-000038,prefLabel,Factory,en
+CS-C-000039,prefLabel,Brick kiln,en
+CS-C-000040,prefLabel,School and childcare,en
+CS-C-000040,altLabel,school,en
+CS-C-000040,altLabel,"anganwadi (India, childcare centre)",en
+CS-C-000041,prefLabel,Health facility,en
+CS-C-000041,altLabel,clinic,en
+CS-C-000041,altLabel,hospital,en
+CS-C-000042,prefLabel,Transit stop and waiting area,en
+CS-C-000042,altLabel,bus stop,en
+CS-C-000043,prefLabel,Population group,en
+CS-C-000044,prefLabel,Children,en
+CS-C-000044,altLabel,newborns,en
+CS-C-000044,altLabel,infants,en
+CS-C-000045,prefLabel,Older persons,en
+CS-C-000045,altLabel,older people,en
+CS-C-000045,altLabel,elderly,en
+CS-C-000046,prefLabel,Pregnant and postpartum women,en
+CS-C-000046,altLabel,pregnant people,en
+CS-C-000046,altLabel,maternal,en
+CS-C-000047,prefLabel,Persons with disabilities,en
+CS-C-000047,altLabel,disabled people (used in some sources),en
+CS-C-000048,prefLabel,Heat-exposed workers,en
+CS-C-000049,prefLabel,Outdoor workers,en
+CS-C-000050,prefLabel,Informal workers,en
+CS-C-000050,altLabel,informal economy workers,en
+CS-C-000051,prefLabel,Street vendors,en
+CS-C-000051,altLabel,hawkers,en
+CS-C-000052,prefLabel,Home-based workers,en
+CS-C-000053,prefLabel,Migrant workers,en
+CS-C-000054,prefLabel,Smallholder farmers and farm workers,en
+CS-C-000054,altLabel,smallholders,en
+CS-C-000055,prefLabel,Carers,en
+CS-C-000055,altLabel,unpaid carers,en
+CS-C-000055,altLabel,caregivers,en
+CS-C-000056,prefLabel,Women and gender-excluded groups,en
+CS-C-000056,altLabel,women,en
+CS-C-000057,prefLabel,Tenants and informal settlement residents,en
+CS-C-000057,altLabel,renters,en
+CS-C-000057,altLabel,slum residents,en
+CS-C-000058,prefLabel,Driver of heat vulnerability,en
+CS-C-000058,altLabel,vulnerability,en
+CS-C-000059,prefLabel,Energy poverty,en
+CS-C-000059,altLabel,energy insecurity,en
+CS-C-000060,prefLabel,Household water insecurity,en
+CS-C-000060,altLabel,water insecurity,en
+CS-C-000061,prefLabel,Insecure tenure,en
+CS-C-000062,prefLabel,Unpaid care burden,en
+CS-C-000063,prefLabel,Income insecurity,en
+CS-C-000064,prefLabel,Restricted mobility,en
+CS-C-000065,prefLabel,Limited decision authority,en
+CS-C-000065,altLabel,limited voice,en
+CS-C-000066,prefLabel,Heat-trapping housing,en
+CS-C-000066,altLabel,unsafe housing (as used for heat),en
+CS-C-000067,prefLabel,Information barriers,en
+CS-C-000068,prefLabel,Insecure work,en
+CS-C-000069,prefLabel,Heat-sensitive health condition,en
+CS-C-000070,prefLabel,Heat consequence,en
+CS-C-000070,altLabel,impact,en
+CS-C-000071,prefLabel,Heat-related illness,en
+CS-C-000071,altLabel,heat illness,en
+CS-C-000071,altLabel,heat stress (health sense),en
+CS-C-000072,prefLabel,Heat-related death,en
+CS-C-000072,altLabel,mortality,en
+CS-C-000072,altLabel,excess deaths,en
+CS-C-000073,prefLabel,Mental health effects,en
+CS-C-000074,prefLabel,Sleep disruption,en
+CS-C-000075,prefLabel,Reduced work capacity,en
+CS-C-000075,altLabel,labour productivity loss,en
+CS-C-000076,prefLabel,Lost earnings,en
+CS-C-000076,altLabel,lost wages,en
+CS-C-000076,altLabel,income loss,en
+CS-C-000077,prefLabel,Learning disruption,en
+CS-C-000077,altLabel,learning loss,en
+CS-C-000078,prefLabel,Added care work,en
+CS-C-000078,altLabel,additional care,en
+CS-C-000079,prefLabel,Crop loss,en
+CS-C-000080,prefLabel,Livestock and fishery loss,en
+CS-C-000081,prefLabel,Service interruption,en
+CS-C-000081,altLabel,service disruption,en
+CS-C-000082,prefLabel,Heat-related debt,en
+CS-C-000082,altLabel,debt stress,en
+CS-C-000083,prefLabel,Social isolation in heat,en
+CS-C-000083,altLabel,social isolation,en
+CS-C-000084,prefLabel,System affected by heat,en
+CS-C-000085,prefLabel,Electricity supply,en
+CS-C-000085,altLabel,power,en
+CS-C-000086,prefLabel,Water services,en
+CS-C-000087,prefLabel,Health services,en
+CS-C-000088,prefLabel,Education,en
+CS-C-000089,prefLabel,Food system,en
+CS-C-000089,altLabel,food and agriculture,en
+CS-C-000090,prefLabel,Work and household economy,en
+CS-C-000090,altLabel,household economy,en
+CS-C-000091,prefLabel,Governance and public finance,en
+CS-C-000091,altLabel,urban governance,en
+CS-C-000092,prefLabel,Heat feedback loop,en
+CS-C-000092,altLabel,vicious cycle,en
+CS-C-000093,prefLabel,Cooling demand feedback,en
+CS-C-000093,altLabel,cooling trap,en
+CS-C-000094,prefLabel,Heat and debt feedback,en
+CS-C-000094,altLabel,medical-debt trap,en
+CS-C-000094,altLabel,farm-debt loop,en
+CS-C-000096,prefLabel,Protection mechanism,en
+CS-C-000097,prefLabel,Reduce solar exposure,en
+CS-C-000098,prefLabel,Limit heat transfer,en
+CS-C-000099,prefLabel,Increase air movement,en
+CS-C-000099,altLabel,ventilation,en
+CS-C-000100,prefLabel,Reduce internal heat gains,en
+CS-C-000101,prefLabel,Lower air temperature,en
+CS-C-000101,altLabel,active cooling,en
+CS-C-000102,prefLabel,Support body recovery,en
+CS-C-000103,prefLabel,Shorten exposure,en
+CS-C-000104,prefLabel,Enable early action,en
+CS-C-000105,prefLabel,Keep services running,en
+CS-C-000105,altLabel,maintain services,en
+CS-C-000106,prefLabel,Stabilise income,en
+CS-C-000107,prefLabel,Transfer residual risk,en
+CS-C-000108,prefLabel,Heat intervention,en
+CS-C-000108,altLabel,measure,en
+CS-C-000108,altLabel,solution,en
+CS-C-000109,prefLabel,Nature-based measure,en
+CS-C-000109,altLabel,nature-based solution,en
+CS-C-000110,prefLabel,Urban trees and green cover,en
+CS-C-000110,altLabel,urban greening,en
+CS-C-000111,prefLabel,Built-environment measure,en
+CS-C-000112,prefLabel,Shade structure,en
+CS-C-000112,altLabel,shade,en
+CS-C-000113,prefLabel,Cool roof,en
+CS-C-000113,altLabel,reflective roof,en
+CS-C-000114,prefLabel,Roof insulation,en
+CS-C-000115,prefLabel,Cooling equipment,en
+CS-C-000116,prefLabel,Fan,en
+CS-C-000117,prefLabel,Air conditioning and mechanical cooling,en
+CS-C-000117,altLabel,mechanical cooling,en
+CS-C-000117,altLabel,AC,en
+CS-C-000118,prefLabel,Work arrangement,en
+CS-C-000119,prefLabel,Paid rest break,en
+CS-C-000119,altLabel,paid rest,en
+CS-C-000120,prefLabel,Shifted working hours,en
+CS-C-000121,prefLabel,Information and warning,en
+CS-C-000122,prefLabel,Heat early warning service,en
+CS-C-000122,altLabel,heat warning,en
+CS-C-000122,altLabel,heat-health warning system,en
+CS-C-000123,prefLabel,Heat awareness and training,en
+CS-C-000124,prefLabel,Cooling place,en
+CS-C-000124,altLabel,cooling centre,en
+CS-C-000124,altLabel,cooling center,en
+CS-C-000125,prefLabel,Drinking water provision,en
+CS-C-000126,prefLabel,Social and financial protection measure,en
+CS-C-000127,prefLabel,Social protection programme,en
+CS-C-000127,altLabel,shock-responsive social protection (a form),en
+CS-C-000128,prefLabel,Regulation and standard,en
+CS-C-000129,prefLabel,Building regulation,en
+CS-C-000129,altLabel,building code,en
+CS-C-000130,prefLabel,Workplace heat rule,en
+CS-C-000131,prefLabel,Heat action plan,en
+CS-C-000131,altLabel,HAP,en
+CS-C-000132,prefLabel,Timing relative to heat,en
+CS-C-000133,prefLabel,Long-term risk reduction,en
+CS-C-000133,altLabel,long-term prevention,en
+CS-C-000133,altLabel,long-term adaptation,en
+CS-C-000134,prefLabel,Pre-season preparedness,en
+CS-C-000135,prefLabel,Forecast readiness,en
+CS-C-000136,prefLabel,Anticipatory action,en
+CS-C-000136,altLabel,early action,en
+CS-C-000137,prefLabel,During-event response,en
+CS-C-000137,altLabel,immediate response,en
+CS-C-000138,prefLabel,Overnight recovery,en
+CS-C-000139,prefLabel,Post-event assistance and recovery,en
+CS-C-000139,altLabel,post-event assistance,en
+CS-C-000139,altLabel,rehabilitation,en
+CS-C-000140,prefLabel,Maintenance cycle,en
+CS-C-000141,prefLabel,Institutional role,en
+CS-C-000142,prefLabel,Rights holder,en
+CS-C-000142,altLabel,beneficiary (in some sources),en
+CS-C-000143,prefLabel,Decision maker,en
+CS-C-000144,prefLabel,Budget holder,en
+CS-C-000145,prefLabel,Funder,en
+CS-C-000146,prefLabel,Regulator,en
+CS-C-000147,prefLabel,Implementer,en
+CS-C-000148,prefLabel,Service operator,en
+CS-C-000149,prefLabel,Maintainer,en
+CS-C-000149,altLabel,maintenance authority,en
+CS-C-000150,prefLabel,Evidence provider,en
+CS-C-000150,altLabel,research provider,en
+CS-C-000151,prefLabel,Convenor,en
+CS-C-000152,prefLabel,Risk carrier,en
+CS-C-000153,prefLabel,Accountability body,en
+CS-C-000154,prefLabel,Finance instrument,en
+CS-C-000155,prefLabel,Grant,en
+CS-C-000156,prefLabel,Concessional loan,en
+CS-C-000157,prefLabel,Guarantee,en
+CS-C-000158,prefLabel,Equity investment,en
+CS-C-000158,altLabel,equity,en
+CS-C-000159,prefLabel,Insurance,en
+CS-C-000160,prefLabel,Parametric insurance,en
+CS-C-000160,altLabel,index insurance,en
+CS-C-000161,prefLabel,Reinsurance,en
+CS-C-000162,prefLabel,Pre-arranged anticipatory finance,en
+CS-C-000162,altLabel,anticipatory finance,en
+CS-C-000163,prefLabel,Source of funds,en
+CS-C-000164,prefLabel,Public budget,en
+CS-C-000164,altLabel,public expenditure,en
+CS-C-000165,prefLabel,Development partner finance,en
+CS-C-000166,prefLabel,Private and philanthropic finance,en
+CS-C-000166,altLabel,CSR,en
+CS-C-000166,altLabel,philanthropy,en
+CS-C-000167,prefLabel,Cost purpose,en
+CS-C-000168,prefLabel,Capital expenditure,en
+CS-C-000168,altLabel,capex,en
+CS-C-000169,prefLabel,Operating and maintenance expenditure,en
+CS-C-000169,altLabel,recurring expenditure,en
+CS-C-000169,altLabel,opex,en
+CS-C-000170,prefLabel,Payment trigger,en
+CS-C-000171,prefLabel,Index trigger,en
+CS-C-000171,altLabel,parametric trigger,en
+CS-C-000172,prefLabel,Forecast trigger,en
+CS-C-000173,prefLabel,Kind of amount,en
+CS-C-000174,prefLabel,Commitment,en
+CS-C-000175,prefLabel,Disbursement,en
+CS-C-000176,prefLabel,Premium,en
+CS-C-000177,prefLabel,Coverage limit,en
+CS-C-000177,altLabel,sum insured,en
+CS-C-000178,prefLabel,Claim payout,en
+CS-C-000178,altLabel,claim,en
+CS-C-000179,prefLabel,Household receipt,en
+CS-C-000180,prefLabel,Heat contribution of spending,en
+CS-C-000181,prefLabel,Direct protection,en
+CS-C-000181,altLabel,adapting measure (Climate Bonds wording),en
+CS-C-000182,prefLabel,Enabling capability,en
+CS-C-000182,altLabel,enabling measure,en
+CS-C-000183,prefLabel,Ancillary benefit,en
+CS-C-000183,altLabel,co-benefit,en
+CS-C-000184,prefLabel,Unclear contribution,en
+CS-C-000185,prefLabel,Evidence method,en
+CS-C-000186,prefLabel,Remote sensing,en
+CS-C-000187,prefLabel,Field measurement and observation,en
+CS-C-000187,altLabel,field observation,en
+CS-C-000188,prefLabel,Simulation modelling,en
+CS-C-000188,altLabel,simulation,en
+CS-C-000189,prefLabel,Administrative record,en
+CS-C-000190,prefLabel,Community and local knowledge,en
+CS-C-000190,altLabel,local knowledge,en
+CS-C-000190,altLabel,traditional knowledge,en
+CS-C-000191,prefLabel,Qualitative study,en
+CS-C-000192,prefLabel,Survey,en
+CS-C-000193,prefLabel,Controlled experiment,en
+CS-C-000193,altLabel,randomised controlled trial,en
+CS-C-000193,altLabel,experiment,en
+CS-C-000194,prefLabel,Quasi-experimental evaluation,en
+CS-C-000195,prefLabel,Evidence synthesis,en
+CS-C-000195,altLabel,systematic review,en
+CS-C-000196,prefLabel,Economic modelling,en
+CS-C-000197,prefLabel,Outcome,en
+CS-C-000198,prefLabel,Reduced exposure,en
+CS-C-000199,prefLabel,Thermal comfort,en
+CS-C-000200,prefLabel,Avoided heat illness and death,en
+CS-C-000200,altLabel,avoided illness,en
+CS-C-000201,prefLabel,Income continuity,en
+CS-C-000202,prefLabel,Service continuity,en
+CS-C-000203,prefLabel,Learning conditions,en
+CS-C-000204,prefLabel,Reduced care burden,en
+CS-C-000204,altLabel,care time saved,en
+CS-C-000205,prefLabel,Affordable access to cooling,en
+CS-C-000205,altLabel,affordable cooling,en
+CS-C-000206,prefLabel,Decision-making agency,en
+CS-C-000207,prefLabel,Equitable access,en
+CS-C-000208,prefLabel,Implementation status,en
+CS-C-000209,prefLabel,Concept,en
+CS-C-000209,altLabel,proposed,en
+CS-C-000210,prefLabel,Announced,en
+CS-C-000211,prefLabel,Designed,en
+CS-C-000211,altLabel,modelled (as a status),en
+CS-C-000212,prefLabel,Adopted,en
+CS-C-000213,prefLabel,Pilot,en
+CS-C-000214,prefLabel,Operational,en
+CS-C-000214,altLabel,delivered,en
+CS-C-000215,prefLabel,Scaled up,en
+CS-C-000215,altLabel,expanded,en
+CS-C-000216,prefLabel,Institutionalised,en
+CS-C-000217,prefLabel,Paused,en
+CS-C-000218,prefLabel,Discontinued,en
+CS-C-000218,altLabel,ended,en
+CS-C-000218,altLabel,superseded,en
+CS-C-000219,prefLabel,Status not documented,en
+CS-C-000219,altLabel,status unknown,en
+CS-C-000219,altLabel,not assessed,en
+CS-C-000220,prefLabel,Operating context,en
+CS-C-000221,prefLabel,Humid climate,en
+CS-C-000222,prefLabel,Dry climate,en
+CS-C-000222,altLabel,arid,en
+CS-C-000222,altLabel,semi-arid,en
+CS-C-000223,prefLabel,Coastal setting,en
+CS-C-000224,prefLabel,Urban setting,en
+CS-C-000225,prefLabel,Peri-urban setting,en
+CS-C-000226,prefLabel,Rural setting,en
+CS-C-000227,prefLabel,Dense settlement,en
+CS-C-000227,altLabel,settlement density,en
+CS-C-000228,prefLabel,Informal or self-built housing,en
+CS-C-000228,altLabel,building typology (one value),en
+CS-C-000229,prefLabel,Unreliable water supply,en
+CS-C-000229,altLabel,water reliability,en
+CS-C-000230,prefLabel,Unreliable electricity supply,en
+CS-C-000230,altLabel,electricity reliability,en
+CS-C-000230,altLabel,off-grid,en
+CS-C-000231,prefLabel,Agricultural heat measure,en
+CS-C-000232,prefLabel,Heat-tolerant crop variety,en
+CS-C-000233,prefLabel,Farm-gate cold storage,en
+CS-C-000233,altLabel,cold chain,en
+CS-C-000234,prefLabel,Livestock heat measure,en
+CS-C-000234,altLabel,animal cooling,en

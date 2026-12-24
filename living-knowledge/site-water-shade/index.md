@@ -1,6 +1,6 @@
 Title: Water on the face and rest in shade on a Gujarat building site: Living Knowledge
 Address: https://beattheheat.asia/living-knowledge/site-water-shade/
-Updated: 2026-11-30
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Construction workers at a site in Gandhinagar described drinking a lot of water, sprinkling water on their faces and resting in the shade to prevent heat illness. Measured heat at the site exceeded recommended limits in summer, and workers said the rest room had no fan, so these 

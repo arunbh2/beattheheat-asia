@@ -1,6 +1,6 @@
 Title: Papyrus reed mat ceilings and white-painted roofs in rural western Kenya: Living Knowledge
 Address: https://beattheheat.asia/living-knowledge/siaya-mat-ceilings/
-Updated: 2026-11-30
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > In a pilot in Siaya County, forty mud-walled houses with corrugated iron roofs were given white roof paint, papyrus reed mat ceilings or new windows, with screened doors and eaves against malaria mosquitoes. White roofs lowered the indoor heat index the most. Mat ceilings cooled 

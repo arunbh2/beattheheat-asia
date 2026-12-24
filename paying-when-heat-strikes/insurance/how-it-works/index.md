@@ -1,6 +1,6 @@
 Title: How heat insurance works: Heat insurance
 Address: https://beattheheat.asia/paying-when-heat-strikes/insurance/how-it-works/
-Updated: 2026-12-04
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > The terms, the people involved, how money moves, where it fails, and what a funder, a regulator or a community organisation can ask. Beginner explanations first; the technical detail sits in the folds.

@@ -1,6 +1,6 @@
 Title: Windmill - window air conditioners: efficient air conditioning
 Address: https://beattheheat.asia/heat-economy/businesses/windmill/
-Updated: 2026-12-12
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Window air conditioners sold direct to households, with an app.

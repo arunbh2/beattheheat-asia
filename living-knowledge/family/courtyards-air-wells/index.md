@@ -1,6 +1,6 @@
 Title: Courtyards and air wells: Living Knowledge
 Address: https://beattheheat.asia/living-knowledge/family/courtyards-air-wells/
-Updated: 2026-11-29
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Openings through the middle of a house or block that let warm air leave and light in. How well they work depends on proportions, humidity and wind.

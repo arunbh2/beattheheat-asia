@@ -1,6 +1,6 @@
 Title: District cooling networks
 Address: https://beattheheat.asia/solutions/system_district_cooling/
-Updated: 2026-12-15
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > A central plant supplies chilled water through insulated pipes to several buildings.

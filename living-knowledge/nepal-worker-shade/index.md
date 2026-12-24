@@ -1,6 +1,6 @@
 Title: Shade breaks, water and head cloths among Nepal's outdoor workers: Living Knowledge
 Address: https://beattheheat.asia/living-knowledge/nepal-worker-shade/
-Updated: 2026-11-30
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Street vendors, farm workers, rickshaw drivers, labourers and service workers across eight districts of Nepal described taking breaks in the shade, drinking plenty of water and covering their heads with hats or shawls. Many said these were often not practical: daily wage earners 

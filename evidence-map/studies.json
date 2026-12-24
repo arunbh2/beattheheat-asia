@@ -1,5 +1,5 @@
 {
- "about": "Every study on Common Shade's evidence map, one row per study and cycle, graded by kind from each study's own description. It grades the knowledge, never a country, city or organisation.",
+ "about": "Every study on Common Shade's evidence map: 217 studies in 232 rows, one row per study and cycle, graded by kind from each study's own description. It grades the knowledge, never a country, city or organisation.",
  "licence": "CC BY 4.0",
  "fields": [
   "cycle",
@@ -913,6 +913,90 @@
   {
    "cycle": "reactive",
    "cycle_name": "The reactive-spending loop",
+   "title": "The effectiveness of heat prevention plans in reducing heat-related mortality across Europe",
+   "by": "Environmental Research Letters",
+   "year": "2025",
+   "kind": "Peer-reviewed",
+   "grade": "peer",
+   "from_region": "no",
+   "where": "102 places in 14 European countries",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12724396/",
+   "limit": "The comparison is modelled; it does not show which part of a plan mattered.",
+   "bib": "@misc{environmental2025,\n  title = {The effectiveness of heat prevention plans in reducing heat-related mortality across Europe},\n  author = {{Environmental Research Letters}},\n  year = {2025},\n  howpublished = {\\url{https://pmc.ncbi.nlm.nih.gov/articles/PMC12724396/}},\n  note = {Peer-reviewed. Listed on Common Shade's evidence map: The reactive-spending loop}\n}"
+  },
+  {
+   "cycle": "reactive",
+   "cycle_name": "The reactive-spending loop",
+   "title": "Effectiveness of heat alerts in 2,817 counties of the United States",
+   "by": "Environment International",
+   "year": "2021",
+   "kind": "Peer-reviewed",
+   "grade": "peer",
+   "from_region": "no",
+   "where": "2,817 counties, United States",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11549953/",
+   "limit": "More people may have sought care because of the alert; what each county did is not recorded.",
+   "bib": "@misc{environment2021,\n  title = {Effectiveness of heat alerts in 2,817 counties of the United States},\n  author = {{Environment International}},\n  year = {2021},\n  howpublished = {\\url{https://pmc.ncbi.nlm.nih.gov/articles/PMC11549953/}},\n  note = {Peer-reviewed. Listed on Common Shade's evidence map: The reactive-spending loop}\n}"
+  },
+  {
+   "cycle": "reactive",
+   "cycle_name": "The reactive-spending loop",
+   "title": "Heat alerts and emergency department utilization: evidence from San Diego County, California",
+   "by": "Environmental Health",
+   "year": "2026",
+   "kind": "Peer-reviewed",
+   "grade": "peer",
+   "from_region": "no",
+   "where": "San Diego County, United States",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13711694/",
+   "limit": "One hospital group on the coast. The authors say the design cannot show cause: higher visits may reflect the heat, or people acting on the alert.",
+   "bib": "@misc{environmental2026,\n  title = {Heat alerts and emergency department utilization: evidence from San Diego County, California},\n  author = {{Environmental Health}},\n  year = {2026},\n  howpublished = {\\url{https://pmc.ncbi.nlm.nih.gov/articles/PMC13711694/}},\n  note = {Peer-reviewed. Listed on Common Shade's evidence map: The reactive-spending loop}\n}"
+  },
+  {
+   "cycle": "reactive",
+   "cycle_name": "The reactive-spending loop",
+   "title": "Effectiveness of heat alerts in preventing mortality in 15 German cities",
+   "by": "Environment International",
+   "year": "2025",
+   "kind": "Peer-reviewed",
+   "grade": "peer",
+   "from_region": "no",
+   "where": "15 cities, Germany",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40882423/",
+   "limit": "Read as an abstract. The two results rest on different models.",
+   "bib": "@misc{environment2025,\n  title = {Effectiveness of heat alerts in preventing mortality in 15 German cities},\n  author = {{Environment International}},\n  year = {2025},\n  howpublished = {\\url{https://pubmed.ncbi.nlm.nih.gov/40882423/}},\n  note = {Peer-reviewed. Listed on Common Shade's evidence map: The reactive-spending loop}\n}"
+  },
+  {
+   "cycle": "reactive",
+   "cycle_name": "The reactive-spending loop",
+   "title": "Evaluating Montreal's heat action plan with a difference-in-differences design",
+   "by": "Environmental Health Perspectives",
+   "year": "2016",
+   "kind": "Peer-reviewed",
+   "grade": "peer",
+   "from_region": "no",
+   "where": "Montreal, Canada",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5089885/",
+   "limit": "One city; other changes over the same years may matter.",
+   "bib": "@misc{environmental2016,\n  title = {Evaluating Montreal's heat action plan with a difference-in-differences design},\n  author = {{Environmental Health Perspectives}},\n  year = {2016},\n  howpublished = {\\url{https://pmc.ncbi.nlm.nih.gov/articles/PMC5089885/}},\n  note = {Peer-reviewed. Listed on Common Shade's evidence map: The reactive-spending loop}\n}"
+  },
+  {
+   "cycle": "reactive",
+   "cycle_name": "The reactive-spending loop",
+   "title": "The use of a quasi-experimental study on the mortality effect of a heat wave warning system in Korea",
+   "by": "International Journal of Environmental Research and Public Health",
+   "year": "2019",
+   "kind": "Peer-reviewed",
+   "grade": "peer",
+   "from_region": "no",
+   "where": "Seven cities, South Korea",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6617315/",
+   "limit": "The study does not show how a warning reached those groups.",
+   "bib": "@misc{international2019,\n  title = {The use of a quasi-experimental study on the mortality effect of a heat wave warning system in Korea},\n  author = {{International Journal of Environmental Research and Public Health}},\n  year = {2019},\n  howpublished = {\\url{https://pmc.ncbi.nlm.nih.gov/articles/PMC6617315/}},\n  note = {Peer-reviewed. Listed on Common Shade's evidence map: The reactive-spending loop}\n}"
+  },
+  {
+   "cycle": "reactive",
+   "cycle_name": "The reactive-spending loop",
    "title": "Building Resilience to Climate Change: Pilot Evaluation of the Impact of India's First Heat Action Plan on All-Cause Mortality",
    "by": "Hess et al., Journal of Environmental and Public Health",
    "year": "2018",
@@ -1345,6 +1429,34 @@
    "bib": "@misc{wei2021,\n  title = {Assessing mortality risk attributable to high ambient temperatures in Ahmedabad, 1987 to 2017},\n  author = {{Wei et al., Environmental Research}},\n  year = {2021},\n  howpublished = {\\url{https://doi.org/10.1016/j.envres.2021.111232}},\n  note = {Peer-reviewed. Listed on Common Shade's evidence map: The invisible-deaths loop}\n}"
   },
   {
+   "cycle": "invisible",
+   "cycle_name": "The invisible-deaths loop",
+   "title": "Data-driven estimation of the onset of heat-related mortality in five Indian cities",
+   "by": "Robles Fontán MM, medRxiv",
+   "year": "2026",
+   "kind": "Other studies and reports",
+   "grade": "other",
+   "from_region": "yes",
+   "where": "Ahmedabad, Chennai, Delhi, Kolkata and Mumbai, India",
+   "url": "https://doi.org/10.64898/2026.11.08.26367540",
+   "limit": "A preprint. The temperatures it estimates are city averages from past records, not a line below which anyone is safe.",
+   "bib": "@misc{robles2026,\n  title = {Data-driven estimation of the onset of heat-related mortality in five Indian cities},\n  author = {{Robles Fontán MM, medRxiv}},\n  year = {2026},\n  howpublished = {\\url{https://doi.org/10.64898/2026.11.08.26367540}},\n  note = {Other studies and reports. Listed on Common Shade's evidence map: The invisible-deaths loop}\n}"
+  },
+  {
+   "cycle": "invisible",
+   "cycle_name": "The invisible-deaths loop",
+   "title": "Road traffic deaths in relation to ambient temperature and urban heat: an exploratory longitudinal ecological study in Kolkata, India",
+   "by": "Roy S., Journal of Injury and Violence Research",
+   "year": "2026",
+   "kind": "Peer-reviewed",
+   "grade": "peer",
+   "from_region": "yes",
+   "where": "Kolkata, India",
+   "url": "https://europepmc.org/article/MED/43182658",
+   "limit": "Read from the abstract. Monthly counts for one city can hide short hot spells; finding no link is not proof that there is none.",
+   "bib": "@misc{roy2026,\n  title = {Road traffic deaths in relation to ambient temperature and urban heat: an exploratory longitudinal ecological study in Kolkata, India},\n  author = {{Roy S., Journal of Injury and Violence Research}},\n  year = {2026},\n  howpublished = {\\url{https://europepmc.org/article/MED/43182658}},\n  note = {Peer-reviewed. Listed on Common Shade's evidence map: The invisible-deaths loop}\n}"
+  },
+  {
    "cycle": "clinic",
    "cycle_name": "The overwhelmed-clinic loop",
    "title": "The 2024 report of the Lancet Countdown on health and climate change",
@@ -1669,6 +1781,20 @@
   {
    "cycle": "clinic",
    "cycle_name": "The overwhelmed-clinic loop",
+   "title": "Evaluation of a heat warning system in Adelaide, South Australia, using case-series analysis",
+   "by": "BMJ Open",
+   "year": "2016",
+   "kind": "Peer-reviewed",
+   "grade": "peer",
+   "from_region": "no",
+   "where": "Adelaide, Australia",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4964181/",
+   "limit": "Two events, and the heat differed between them.",
+   "bib": "@misc{bmj2016,\n  title = {Evaluation of a heat warning system in Adelaide, South Australia, using case-series analysis},\n  author = {{BMJ Open}},\n  year = {2016},\n  howpublished = {\\url{https://pmc.ncbi.nlm.nih.gov/articles/PMC4964181/}},\n  note = {Peer-reviewed. Listed on Common Shade's evidence map: The overwhelmed-clinic loop}\n}"
+  },
+  {
+   "cycle": "clinic",
+   "cycle_name": "The overwhelmed-clinic loop",
    "title": "PM2.5-Associated Premature Mortality Attributable to Hot-And-Polluted Episodes and the Inequality Between the Global North and South",
    "by": "Huang et al., GeoHealth",
    "year": "2025",
@@ -1821,6 +1947,34 @@
    "bib": "@misc{lakhoo2025,\n  title = {A systematic review and meta-analysis of heat exposure impacts on maternal, fetal and neonatal health},\n  author = {{Lakhoo et al., Nature Medicine}},\n  year = {2025},\n  howpublished = {\\url{https://doi.org/10.1038/s41591-024-03395-8}},\n  note = {Peer-reviewed. Listed on Common Shade's evidence map: The overwhelmed-clinic loop}\n}"
   },
   {
+   "cycle": "clinic",
+   "cycle_name": "The overwhelmed-clinic loop",
+   "title": "Ambient temperature and non-communicable disease presentations and mortality in a Pakistani ED",
+   "by": "Saleem, The Journal of Climate Change and Health",
+   "year": "2026",
+   "kind": "Peer-reviewed",
+   "grade": "peer",
+   "from_region": "yes",
+   "where": "One emergency department, Karachi, Pakistan",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13742321/",
+   "limit": "One hospital's records looked at afterwards; people who died at home or went elsewhere are not in them, and the study does not show why fewer came.",
+   "bib": "@misc{saleem2026,\n  title = {Ambient temperature and non-communicable disease presentations and mortality in a Pakistani ED},\n  author = {{Saleem, The Journal of Climate Change and Health}},\n  year = {2026},\n  howpublished = {\\url{https://pmc.ncbi.nlm.nih.gov/articles/PMC13742321/}},\n  note = {Peer-reviewed. Listed on Common Shade's evidence map: The overwhelmed-clinic loop}\n}"
+  },
+  {
+   "cycle": "clinic",
+   "cycle_name": "The overwhelmed-clinic loop",
+   "title": "Prenatal heatwave exposure and child wasting in rural Andhra Pradesh, India: evidence from NFHS-4 and ERA5-land data",
+   "by": "Nisha, International Journal of Biometeorology",
+   "year": "2026",
+   "kind": "Peer-reviewed",
+   "grade": "peer",
+   "from_region": "yes",
+   "where": "Rural Andhra Pradesh, India",
+   "url": "https://doi.org/10.1007/s00484-026-03404-0",
+   "limit": "Read from the abstract. One heatwave and a survey taken later; heat was estimated for the area, and other things that happened in the same weeks may play a part.",
+   "bib": "@misc{nisha2026,\n  title = {Prenatal heatwave exposure and child wasting in rural Andhra Pradesh, India: evidence from NFHS-4 and ERA5-land data},\n  author = {{Nisha, International Journal of Biometeorology}},\n  year = {2026},\n  howpublished = {\\url{https://doi.org/10.1007/s00484-026-03404-0}},\n  note = {Peer-reviewed. Listed on Common Shade's evidence map: The overwhelmed-clinic loop}\n}"
+  },
+  {
    "cycle": "global",
    "cycle_name": "The global cooling loop",
    "title": "The Future of Cooling in Southeast Asia",
@@ -1832,7 +1986,7 @@
    "where": "Southeast Asia",
    "url": "https://www.iea.org/reports/the-future-of-cooling-in-southeast-asia",
    "limit": "A projection to 2040 under stated policies, not a forecast; it changes with efficiency rules.",
-   "bib": "@misc{international2019,\n  title = {The Future of Cooling in Southeast Asia},\n  author = {{International Energy Agency}},\n  year = {2019},\n  howpublished = {\\url{https://www.iea.org/reports/the-future-of-cooling-in-southeast-asia}},\n  note = {Modelled or projected. Listed on Common Shade's evidence map: The global cooling loop}\n}"
+   "bib": "@misc{international2019b,\n  title = {The Future of Cooling in Southeast Asia},\n  author = {{International Energy Agency}},\n  year = {2019},\n  howpublished = {\\url{https://www.iea.org/reports/the-future-of-cooling-in-southeast-asia}},\n  note = {Modelled or projected. Listed on Common Shade's evidence map: The global cooling loop}\n}"
   },
   {
    "cycle": "global",
@@ -2481,6 +2635,20 @@
   {
    "cycle": "sleep",
    "cycle_name": "The sleepless-nights loop",
+   "title": "The risk of hospitalization associated with hot nights and excess nighttime heat in a subtropical metropolis",
+   "by": "The Lancet Regional Health Western Pacific",
+   "year": "2024",
+   "kind": "Peer-reviewed",
+   "grade": "peer",
+   "from_region": "no",
+   "where": "Hong Kong",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11367509/",
+   "limit": "Outdoor temperature; the heat in people's bedrooms was not measured.",
+   "bib": "@misc{the2024,\n  title = {The risk of hospitalization associated with hot nights and excess nighttime heat in a subtropical metropolis},\n  author = {{The Lancet Regional Health Western Pacific}},\n  year = {2024},\n  howpublished = {\\url{https://pmc.ncbi.nlm.nih.gov/articles/PMC11367509/}},\n  note = {Peer-reviewed. Listed on Common Shade's evidence map: The sleepless-nights loop}\n}"
+  },
+  {
+   "cycle": "sleep",
+   "cycle_name": "The sleepless-nights loop",
    "title": "Chronic heat stress in tropical urban informal settlements",
    "by": "Ramsay et al., iScience",
    "year": "2021",
@@ -2658,7 +2826,7 @@
    "where": "Global, with regional figures",
    "url": "https://www.ilo.org/resource/news/increase-heat-stress-predicted-bring-productivity-loss-equivalent-80",
    "limit": "A projection to 2030 at about 1.5 °C of warming.",
-   "bib": "@misc{international2019b,\n  title = {Working on a warmer planet},\n  author = {{International Labour Organization}},\n  year = {2019},\n  howpublished = {\\url{https://www.ilo.org/resource/news/increase-heat-stress-predicted-bring-productivity-loss-equivalent-80}},\n  note = {Modelled or projected. Listed on Common Shade's evidence map: The poverty–heat trap}\n}"
+   "bib": "@misc{international2019c,\n  title = {Working on a warmer planet},\n  author = {{International Labour Organization}},\n  year = {2019},\n  howpublished = {\\url{https://www.ilo.org/resource/news/increase-heat-stress-predicted-bring-productivity-loss-equivalent-80}},\n  note = {Modelled or projected. Listed on Common Shade's evidence map: The poverty–heat trap}\n}"
   },
   {
    "cycle": "poverty",
@@ -3065,6 +3233,34 @@
    "url": "https://doi.org/10.1007/s40572-025-00520-8",
    "limit": "Reviews overlap in the studies they include; most designs are observational.",
    "bib": "@misc{nath2026,\n  title = {An Umbrella Review of Systematic Reviews and Meta-Analyses on Occupational Heat Exposure, Health Risks, and Productivity Losses Globally},\n  author = {{Nath et al., Current Environmental Health Reports}},\n  year = {2026},\n  howpublished = {\\url{https://doi.org/10.1007/s40572-025-00520-8}},\n  note = {Peer-reviewed. Listed on Common Shade's evidence map: The poverty–heat trap}\n}"
+  },
+  {
+   "cycle": "poverty",
+   "cycle_name": "The poverty–heat trap",
+   "title": "Too Hot to Slow Down: Extreme Heat, Working Hours, and Constrained Adaptation in Punjab, Pakistan",
+   "by": "Haroon MH, Economics of Disasters and Climate Change",
+   "year": "2026",
+   "kind": "Peer-reviewed",
+   "grade": "peer",
+   "from_region": "yes",
+   "where": "30 districts of Punjab, Pakistan",
+   "url": "https://doi.org/10.1007/s41885-026-00220-z",
+   "limit": "Figures read from the preprint's abstract; the journal version was not opened in full. District averages, not one person's hours or pay.",
+   "bib": "@misc{haroon2026,\n  title = {Too Hot to Slow Down: Extreme Heat, Working Hours, and Constrained Adaptation in Punjab, Pakistan},\n  author = {{Haroon MH, Economics of Disasters and Climate Change}},\n  year = {2026},\n  howpublished = {\\url{https://doi.org/10.1007/s41885-026-00220-z}},\n  note = {Peer-reviewed. Listed on Common Shade's evidence map: The poverty–heat trap}\n}"
+  },
+  {
+   "cycle": "poverty",
+   "cycle_name": "The poverty–heat trap",
+   "title": "Physiological strain and hydration responses to occupational heat exposure among male brick molders in eastern India",
+   "by": "Nath A, Journal of Occupational and Environmental Hygiene",
+   "year": "2026",
+   "kind": "Peer-reviewed",
+   "grade": "peer",
+   "from_region": "yes",
+   "where": "Nadia, Murshidabad and Hooghly, West Bengal, India",
+   "url": "https://doi.org/10.1080/15459624.2026.2763468",
+   "limit": "Read from the abstract. Men only, five hours of one season, no comparison group; it did not test whether water, shade or rest changed the result.",
+   "bib": "@misc{nath2026b,\n  title = {Physiological strain and hydration responses to occupational heat exposure among male brick molders in eastern India},\n  author = {{Nath A, Journal of Occupational and Environmental Hygiene}},\n  year = {2026},\n  howpublished = {\\url{https://doi.org/10.1080/15459624.2026.2763468}},\n  note = {Peer-reviewed. Listed on Common Shade's evidence map: The poverty–heat trap}\n}"
   }
  ]
 }

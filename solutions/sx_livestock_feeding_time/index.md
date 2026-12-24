@@ -1,6 +1,6 @@
 Title: Move livestock feeding to the cool hours
 Address: https://beattheheat.asia/solutions/sx_livestock_feeding_time/
-Updated: 2026-12-15
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Feed cattle early in the morning and in the evening rather than in the hot middle of the day.

@@ -64,11 +64,18 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           BR="funding/$DAY"
-          git checkout -B "$BR"
+          # a second run on the same day adds to the open review, and keeps what a reviewer wrote
+          OPEN=$(gh api "repos/$GITHUB_REPOSITORY/pulls?state=open&per_page=100" --jq ".[].head.ref | select(. == \"$BR\")")
+          if [ -n "$OPEN" ]; then
+            cp "data/funding/candidates/$DAY.json" "$RUNNER_TEMP/leads.json"; git checkout -q -- data/funding/candidates; git clean -fdq data/funding/candidates
+            git fetch -q origin "+refs/heads/$BR:refs/remotes/origin/$BR"; cp tools/review-queue.js "$RUNNER_TEMP/"
+            git checkout -q -B "$BR" "origin/$BR"; node "$RUNNER_TEMP/review-queue.js" leads "data/funding/candidates/$DAY.json" "$RUNNER_TEMP/leads.json"
+          else git checkout -q -B "$BR"; fi
           git add data/funding/candidates
           if git diff --cached --quiet; then echo "Nothing new this week."; exit 0; fi
           git commit -m "Funding and careers candidates for $DAY ($QUEUED leads, $CHANGED status changes)"
-          git push -f origin "$BR"
+          if [ -n "$OPEN" ]; then git push origin "$BR"; echo "Added to the open review pull request."; exit 0; fi
+          git push -f origin "$BR"   # no open pull request uses this name: a branch left by an earlier run
           BODY=$(printf '%s\n' \
             "**$QUEUED leads** and **$CHANGED status changes** in \`data/funding/candidates/$DAY.json\`." "" \
             "For each lead: find the primary page (an aggregator is discovery only), then set \`decision\` to \`propose\` or \`reject\` with a note. A proposed lead becomes a record only once its facts pass the source check (verify-sources.yml, batch 2026-11-funding-opps)." "" \

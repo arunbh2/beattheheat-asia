@@ -140,5 +140,37 @@ Related practical actions: [Before summer: for municipalities](https://beatthehe
 
 [Back to the solutions library](https://beattheheat.asia/solutions/) · [Every solution, page by page](https://beattheheat.asia/solutions/all/) · [Your shortlist](https://beattheheat.asia/solutions/#compare)
 
+## What the evidence connects
+
+About [Heat action plan](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000131/)
+
+### Ahmedabad's 2013 heat action plan was studied by comparing deaths before and after it.
+
+**What it does not show.** A before-and-after comparison; the authors could not rule out other reasons. The statement says where the service was studied; it is not a statement that it lowers deaths, exposure or illness.
+
+2007 to 2010 compared with 2014 to 2015. Source: [Building Resilience to Climate Change: Pilot Evaluation of the Impact of India's First Heat Action Plan on All-Cause Mortality](https://europepmc.org/article/PMC/PMC6236972), Journal of Environmental and Public Health (Hess et al.), 2018; abstract. [How this statement is recorded](https://beattheheat.asia/evidence/heat-taxonomy/assertion/h63c-03/).
+
+What did other evaluations find? [The studies, side by side](https://beattheheat.asia/plan/investment/warnings/#do-warnings-save-lives)
+
+About [Heat action plan](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000131/)
+
+### Montreal's heat action plan was studied by comparing days above and below its trigger, before and after the plan.
+
+**What it does not show.** The range includes no change; one city outside Asia. The statement says where the service was studied; it is not a statement that it lowers deaths, exposure or illness.
+
+Summers before and after the plan, as the study sets out. Source: [Evaluating Montreal's heat action plan with a difference-in-differences design](https://europepmc.org/article/PMC/PMC5089885), Environmental Health Perspectives, 2016; abstract. [How this statement is recorded](https://beattheheat.asia/evidence/heat-taxonomy/assertion/h63c-04/).
+
+Who can say go when the trigger is reached? [Follow a warning from alert to action](https://beattheheat.asia/plan/investment/warnings/#who-does-what-by-when)
+
+About [Heat action plan](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000131/)
+
+### Heat prevention plans at 102 locations in 14 European countries were studied by comparing estimated deaths with a modelled world without the plans.
+
+**What it does not show.** The comparison world is modelled, not observed, and plans differ between places. This says where the measure was studied; it is not a statement that the measure works.
+
+As the study reports; plans begin in different years. Source: [The effectiveness of heat prevention plans in reducing heat-related mortality across Europe](https://europepmc.org/article/PMC/PMC12724396), Environmental Research Letters, 2025; abstract and results. [How this statement is recorded](https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-plan-europe/).
+
+Is the estimate counted, or worked out against a modelled world? [The studies, side by side](https://beattheheat.asia/plan/investment/warnings/#do-warnings-save-lives)
+
 ---
 Human edition: https://beattheheat.asia/solutions/nonphysical_heat_action_plan/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

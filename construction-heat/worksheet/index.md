@@ -1,6 +1,6 @@
 Title: Walk the site together
 Address: https://beattheheat.asia/construction-heat/worksheet/
-Updated: 2026-10-01
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > A one-page printable heat check for construction workers, contractors, unions and inspectors: six quick checks, a protection check before any change, and three steps for the next 30 days.

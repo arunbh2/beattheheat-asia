@@ -1,6 +1,6 @@
 Title: ColdHubs: cold storage for food and medicine
 Address: https://beattheheat.asia/heat-economy/businesses/coldhubs/
-Updated: 2026-12-12
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Solar-powered walk-in cold rooms at markets and agricultural collection points.

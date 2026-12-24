@@ -2,7 +2,7 @@
 "use strict";
 // Phase 6.2A: the record classification layer and the public relationship schema.
 //   1. the cohorts and the owner's approval packet are fresh (a stale packet hash would let an approval name the wrong set)
-//   2. every one of the eighteen predicates passes its valid, reversed, unsupported and wrong-type fixtures
+//   2. every predicate passes its valid, reversed, unsupported and wrong-type fixtures
 //   3. a scratch decision on a sample of cohorts plans, binds and validates in memory (record -> assignment -> term -> record),
 //      and a tampered copy is held: a quote changed after binding, and an assignment whose decision is missing
 //   4. the published record index matches the public snapshot, links back from every term, and holds no held id
@@ -137,7 +137,10 @@ if (fs.existsSync(cp)) { const links = (fs.readFileSync(cp, "utf8").match(/href=
   const st = snap.assertions || [], m01 = st.find(a => a.id === "assertion:ev4a-m01"), raw01 = T.assertions.find(a => a.id === "assertion:ev4a-m01");
   if (!d59 || !m01 || !raw01) bad("assertion:ev4a-m01 is not public under D-0059");
   else {
-    st.length === 2 && st.some(a => a.id === "assertion:ev4a-b02") ? ok("two statements are public: assertion:ev4a-m01 (D-0059) and assertion:ev4a-b02 (D-0062)") : bad(`${st.length} statements are public; D-0059 and D-0062 approved one each`);
+    // every public statement stands under the decision that approved it, and each decision published what it said
+    const want = { "D-0059": 1, "D-0062": 1, "D-0063": 29, "D-0064": 1 }, got = {}; st.forEach(a => { const d = ((T.approvals.records || {})[a.id] || {}).decision || "none"; got[d] = (got[d] || 0) + 1; });
+    JSON.stringify(Object.entries(got).sort()) === JSON.stringify(Object.entries(want).sort()) ? ok(`${st.length} statements are public, each under its own decision: ${Object.entries(want).map(([d, n]) => `${n} under ${d}`).join(", ")}`) : bad(`public statements by decision are ${JSON.stringify(got)}, expected ${JSON.stringify(want)}; after a new decision, add it here with the number it approved`);
+    const kol = st.find(a => a.id === "assertion:c64-kolkata-homes"); kol && kol.subject === "CS-C-000030" && /Kolkata/.test(kol.claim) && /not about dwellings in general/.test(kol.scope) && /not illness/.test(kol.limitation) ? ok("the Kolkata statement stays with the homes studied and says it is not about dwellings in general (D-0064)") : bad("the Kolkata statement lost its limit to the homes studied");
     ["Pathum Thani", "parking", "not an operating street market"].every(w => JSON.stringify(m01).includes(w)) && m01.limitation ? ok("the statement keeps its location, the parking-area setting and its limitation") : bad("the statement lost its setting or limitation");
     const Gt = require("./source-gate.js"), terms = (JSON.parse(fs.readFileSync(path.join(ROOT, "data", "taxonomy", "assertions", "owner-d0059.json"), "utf8"))._meta || {}).terms || {};
     Object.entries(terms).every(([id, t]) => Gt.found(id, t)) && Object.keys(terms).length ? ok("its source passed with every term it rests on") : bad("its source terms are not all found");

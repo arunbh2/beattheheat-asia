@@ -489,6 +489,37 @@
   "symmetric": true
  },
  {
+  "id": "ee7aea65d368b",
+  "from": "CS-C-000030",
+  "to": "CS-C-000009",
+  "kind": "statement",
+  "predicate": "increasesExposureTo",
+  "label": "increasesExposureTo",
+  "status": "approved",
+  "statement": {
+   "id": "assertion:c64-kolkata-homes",
+   "subject": "CS-C-000030",
+   "predicate": "increasesExposureTo",
+   "object": "CS-C-000009",
+   "claim": "In the Kolkata slum homes studied, it was hotter indoors than outdoors throughout the day, and particularly at night.",
+   "sources": [
+    {
+     "sourceId": "st-kolkata-older",
+     "locator": "abstract"
+    }
+   ],
+   "jurisdiction": null,
+   "period": "Hot months, with 24-hour monitoring; study published in 2022",
+   "scope": "Homes of older residents of one Kolkata slum, compared with village homes about 75 km south. It is not about dwellings in general.",
+   "uncertainty": {
+    "certainty": "documented",
+    "limitation": "One city. The authors name building materials and the city's own heat acting together, and the study does not separate them. Small devices recorded the heat around people, not illness."
+   },
+   "direction": "subject to object: increasesExposureTo is read from CS-C-000030 to CS-C-000009 only",
+   "transitive": false
+  }
+ },
+ {
   "id": "e0e947395ea87",
   "from": "CS-C-000031",
   "to": "CS-C-000029",
@@ -669,6 +700,15 @@
   "id": "ee7514d783061",
   "from": "CS-C-000041",
   "to": "CS-C-000087",
+  "kind": "related",
+  "label": "related to",
+  "status": "approved",
+  "symmetric": true
+ },
+ {
+  "id": "e6055316ff649",
+  "from": "CS-C-000041",
+  "to": "CS-C-000239",
   "kind": "related",
   "label": "related to",
   "status": "approved",
@@ -1103,6 +1143,15 @@
   "kind": "hierarchy",
   "label": "narrower than",
   "status": "approved"
+ },
+ {
+  "id": "e9512b825c5f5",
+  "from": "CS-C-000072",
+  "to": "CS-C-000241",
+  "kind": "related",
+  "label": "related to",
+  "status": "approved",
+  "symmetric": true
  },
  {
   "id": "ef88a7d68c439",
@@ -1699,6 +1748,15 @@
   "status": "approved"
  },
  {
+  "id": "ef86fc79ec9ec",
+  "from": "CS-C-000112",
+  "to": "CS-C-000239",
+  "kind": "related",
+  "label": "related to",
+  "status": "approved",
+  "symmetric": true
+ },
+ {
   "id": "ea6baa940b1ea",
   "from": "CS-C-000113",
   "to": "CS-C-000111",
@@ -1795,6 +1853,15 @@
   "kind": "hierarchy",
   "label": "narrower than",
   "status": "approved"
+ },
+ {
+  "id": "e5ceeedc4027c",
+  "from": "CS-C-000122",
+  "to": "CS-C-000240",
+  "kind": "related",
+  "label": "related to",
+  "status": "approved",
+  "symmetric": true
  },
  {
   "id": "eeb0d5686c88e",
@@ -2745,6 +2812,30 @@
   "id": "e7902aa1ff3b2",
   "from": "CS-C-000234",
   "to": "CS-C-000231",
+  "kind": "hierarchy",
+  "label": "narrower than",
+  "status": "approved"
+ },
+ {
+  "id": "e83ecc7720342",
+  "from": "CS-C-000239",
+  "to": "CS-C-000029",
+  "kind": "hierarchy",
+  "label": "narrower than",
+  "status": "approved"
+ },
+ {
+  "id": "e4d6d8ab29524",
+  "from": "CS-C-000240",
+  "to": "CS-C-000121",
+  "kind": "hierarchy",
+  "label": "narrower than",
+  "status": "approved"
+ },
+ {
+  "id": "ebb079868c52a",
+  "from": "CS-C-000241",
+  "to": "CS-C-000185",
   "kind": "hierarchy",
   "label": "narrower than",
   "status": "approved"

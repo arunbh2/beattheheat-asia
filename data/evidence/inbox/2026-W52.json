@@ -1,0 +1,602 @@
+{
+ "week": "2026-W52",
+ "harvested": "2026-12-21T22:50:12.405Z",
+ "window": {
+  "from": "2026-11-21",
+  "to": "2026-12-21"
+ },
+ "sources": {
+  "europepmc": {
+   "ok": true,
+   "found": 26
+  },
+  "crossref": {
+   "ok": true,
+   "found": 116
+  },
+  "arxiv": {
+   "ok": true,
+   "found": 0
+  },
+  "openalex": {
+   "ok": true,
+   "found": 100
+  },
+  "worldbank": {
+   "ok": true,
+   "found": 0
+  },
+  "newsfeed": {
+   "ok": true,
+   "found": 186
+  },
+  "who": {
+   "ok": true,
+   "found": 49
+  }
+ },
+ "counts": {
+  "found": 477,
+  "distinct": 393,
+  "new": 82,
+  "kept": 1,
+  "set_aside": 81,
+  "news_page_no_abstract": 116
+ },
+ "candidates": [
+  {
+   "key": "doi:10.1111/inm.70420",
+   "title": "Heat on the Horizon: Ambient Heat Exposure and Perinatal Mental Health-An Integrative Systematic Review and Agenda for Mental Health Nursing in the Philippines.",
+   "url": "https://doi.org/10.1111/inm.70420",
+   "doi": "10.1111/inm.70420",
+   "date": "2026-12-01",
+   "venue": "International journal of mental health nursing",
+   "kind": "article",
+   "first_author": "Villarino",
+   "found_in": [
+    "Common Shade news page"
+   ],
+   "streams": [
+    "heat-health"
+   ],
+   "suggested": {
+    "sample_size": null,
+    "geography": {
+     "value": "Philippines; Southeast Asia",
+     "quote": ""
+    },
+    "agro_climatic_zone": null,
+    "effect_size_c": null,
+    "effect_size_pct": null,
+    "unit_cost": null,
+    "failure_modes": [
+     {
+      "value": "However",
+      "quote": "However, the nature of these links was inconsistent, and no modifying factors were assessed in an LMIC setting."
+     }
+    ],
+    "design": [
+     "meta-analysis",
+     "systematic review",
+     "review"
+    ],
+    "cycles": [
+     "clinic",
+     "sleep",
+     "poverty"
+    ]
+   },
+   "decision": "reject",
+   "review": {
+    "cycle": "",
+    "finding": "",
+    "grade": "",
+    "where": "",
+    "sample_size": "",
+    "effect_size": "",
+    "unit_cost": "",
+    "agro_climatic_zone": "",
+    "failure_modes": "",
+    "limit": "",
+    "note": ""
+   },
+   "by_queue": true,
+   "note": "A review of studies mostly from other regions; its included studies are the evidence to read, and it is not a second trial of them."
+  },
+  {
+   "key": "doi:10.1007/s00484-026-03404-0",
+   "title": "Prenatal heatwave exposure and child wasting in rural Andhra Pradesh, India: evidence from NFHS-4 and ERA5-land data",
+   "url": "https://doi.org/10.1007/s00484-026-03404-0",
+   "doi": "10.1007/s00484-026-03404-0",
+   "date": "2026-12-16",
+   "venue": "International Journal of Biometeorology",
+   "kind": "article",
+   "first_author": "Nisha",
+   "found_in": [
+    "PubMed via Europe PMC",
+    "Common Shade news page"
+   ],
+   "streams": [
+    "heat-health"
+   ],
+   "suggested": {
+    "sample_size": null,
+    "geography": {
+     "value": "India",
+     "quote": ""
+    },
+    "agro_climatic_zone": null,
+    "effect_size_c": null,
+    "effect_size_pct": null,
+    "unit_cost": null,
+    "failure_modes": null,
+    "design": [
+     "cross-sectional survey"
+    ],
+    "cycles": [
+     "school"
+    ]
+   },
+   "decision": "accept",
+   "review": {
+    "cycle": "clinic",
+    "grade": "peer",
+    "where": "Rural Andhra Pradesh, India",
+    "sample_size": "rural children in India's fourth National Family Health Survey",
+    "finding": "Children whose mothers were pregnant during the heatwave of 22 May to 1 June 2015 had higher odds of wasting, more so at higher temperatures; better maternal nutrition went with lower odds.",
+    "limit": "Read from the abstract. One heatwave and a survey taken later; heat was estimated for the area, and other things that happened in the same weeks may play a part.",
+    "outcome": "child nutrition",
+    "result_kind": "observational association",
+    "transfer": "local"
+   },
+   "by_queue": true,
+   "id": "rq-ap-wasting"
+  },
+  {
+   "key": "doi:10.1080/15459624.2026.2763468",
+   "title": "Physiological strain and hydration responses to occupational heat exposure among male brick molders in eastern India",
+   "url": "https://doi.org/10.1080/15459624.2026.2763468",
+   "doi": "10.1080/15459624.2026.2763468",
+   "date": "2026-12-15",
+   "venue": "Journal of Occupational and Environmental Hygiene",
+   "kind": "article",
+   "first_author": "Nath A",
+   "found_in": [
+    "PubMed via Europe PMC",
+    "Common Shade news page"
+   ],
+   "streams": [
+    "heat-health"
+   ],
+   "suggested": {
+    "sample_size": null,
+    "geography": {
+     "value": "India",
+     "quote": ""
+    },
+    "agro_climatic_zone": null,
+    "effect_size_c": null,
+    "effect_size_pct": null,
+    "unit_cost": null,
+    "failure_modes": null,
+    "design": [
+     "cross-sectional survey",
+     "field measurement"
+    ],
+    "cycles": []
+   },
+   "decision": "accept",
+   "review": {
+    "cycle": "poverty",
+    "grade": "peer",
+    "where": "Nadia, Murshidabad and Hooghly, West Bengal, India",
+    "sample_size": "200 male brick molders, April to June 2025",
+    "effect_size": "dehydration in 20.5% before the shift and 41.5% after it",
+    "finding": "Heat measured at the worksite rose through the shift, and with it workers' heart rate and body temperature; about twice as many were dehydrated after work as before it.",
+    "limit": "Read from the abstract. Men only, five hours of one season, no comparison group; it did not test whether water, shade or rest changed the result.",
+    "outcome": "physical strain and hydration",
+    "result_kind": "observational association",
+    "transfer": "local"
+   },
+   "by_queue": true,
+   "id": "rq-wb-molders"
+  },
+  {
+   "key": "t:road traffic deaths in relation to ambient temperature and urban heat an exploratory longitudinal ecological study in kolkata india",
+   "title": "Road traffic deaths in relation to ambient temperature and urban heat: an exploratory longitudinal ecological study in Kolkata, India",
+   "url": "https://europepmc.org/article/MED/43182658",
+   "doi": "",
+   "date": "2026-12-14",
+   "venue": "Journal of Injury and Violence Research",
+   "kind": "article",
+   "first_author": "Roy S.",
+   "found_in": [
+    "PubMed via Europe PMC"
+   ],
+   "streams": [
+    "heat-health"
+   ],
+   "suggested": {
+    "sample_size": null,
+    "geography": {
+     "value": "Kolkata; India",
+     "quote": ""
+    },
+    "agro_climatic_zone": null,
+    "effect_size_c": {
+     "value": "33.6°C",
+     "quote": "Results Overall, 1,033 road traffic deaths occurred (mean 17.2 per month), and mean monthly maximum temperature was 33.6°C."
+    },
+    "effect_size_pct": null,
+    "unit_cost": null,
+    "failure_modes": [
+     {
+      "value": "not significant",
+      "quote": "In the calendar-year-adjusted linear model the association between temperature and deaths was not significant (aIRR 1.004 per °C; 95% CI 0.992 to 1.015)."
+     }
+    ],
+    "design": [
+     "time-series"
+    ],
+    "cycles": []
+   },
+   "decision": "accept",
+   "review": {
+    "cycle": "invisible",
+    "grade": "peer",
+    "where": "Kolkata, India",
+    "sample_size": "1,033 road deaths over 60 months, 2019 to 2023",
+    "effect_size": "rate ratio 0.994 for each 1°C (95% CI 0.966 to 1.023)",
+    "finding": "Monthly road deaths did not rise with temperature once the season was taken into account, and the study supports no threshold.",
+    "limit": "Read from the abstract. Monthly counts for one city can hide short hot spells; finding no link is not proof that there is none.",
+    "outcome": "road deaths",
+    "result_kind": "observational association",
+    "transfer": "local"
+   },
+   "by_queue": true,
+   "id": "rq-kolkata-roads"
+  },
+  {
+   "key": "doi:10.21203/rs.3.rs-11611210/v1",
+   "title": "Health and occupational implications of heatwave exposure in Southern India",
+   "url": "https://doi.org/10.21203/rs.3.rs-11611210/v1",
+   "doi": "10.21203/rs.3.rs-11611210/v1",
+   "date": "2026-11-23",
+   "venue": "Preprint",
+   "kind": "preprint",
+   "first_author": "Mariaselvam",
+   "found_in": [
+    "Common Shade news page"
+   ],
+   "streams": [
+    "heat-health"
+   ],
+   "suggested": {
+    "sample_size": {
+     "value": "944 participants",
+     "quote": "A convenience sampling technique was employed to recruit 944 participants."
+    },
+    "geography": {
+     "value": "India; Chennai",
+     "quote": ""
+    },
+    "agro_climatic_zone": null,
+    "effect_size_c": {
+     "value": "1.55°C",
+     "quote": "Abstract Background and Objective The global average surface temperature has surpassed 1.55°C, driving climate and environmental changes that pose an explicit and escalating threat to public health."
+    },
+    "effect_size_pct": null,
+    "unit_cost": null,
+    "failure_modes": null,
+    "design": [
+     "cross-sectional survey"
+    ],
+    "cycles": [
+     "school",
+     "poverty"
+    ]
+   },
+   "decision": "reject",
+   "review": {
+    "cycle": "",
+    "finding": "",
+    "grade": "",
+    "where": "",
+    "sample_size": "",
+    "effect_size": "",
+    "unit_cost": "",
+    "agro_climatic_zone": "",
+    "failure_modes": "",
+    "limit": "",
+    "note": ""
+   },
+   "by_queue": true,
+   "note": "A preprint survey with a convenience sample; it cannot say how common these effects are."
+  },
+  {
+   "key": "doi:10.21203/rs.3.rs-10514260/v1",
+   "title": "Too Hot to Slow Down: Extreme Heat, Working Hours, and Constrained Adaptation in Punjab, Pakistan",
+   "url": "https://doi.org/10.21203/rs.3.rs-10514260/v1",
+   "doi": "10.21203/rs.3.rs-10514260/v1",
+   "date": "2026-11-18",
+   "venue": "Preprint",
+   "kind": "preprint",
+   "first_author": "Haroon",
+   "found_in": [
+    "Common Shade news page"
+   ],
+   "streams": [
+    "heat-health"
+   ],
+   "suggested": {
+    "sample_size": {
+     "value": "30 districts",
+     "quote": "We combine three decades of satellite-derived wet bulb globe temperature (WBGT) with Pakistan Labour Force Survey microdata collapsed to a district-quarter panel covering 30 districts from 2001 to 2021 (2,269 cells), alongside roughly thirty interviews across five districts."
+    },
+    "geography": {
+     "value": "Pakistan",
+     "quote": ""
+    },
+    "agro_climatic_zone": null,
+    "effect_size_c": {
+     "value": "1°C",
+     "quote": "A 1°C peak anomaly reduces average weekly hours by 0.33 (wild-cluster bootstrap p = 0.003), and by 1.21 hours in summer, close to 2.5 percent of mean hours, while raising underemployment."
+    },
+    "effect_size_pct": null,
+    "unit_cost": null,
+    "failure_modes": null,
+    "design": [
+     "cross-sectional survey",
+     "qualitative"
+    ],
+    "cycles": [
+     "poverty"
+    ]
+   },
+   "decision": "reject",
+   "review": {
+    "cycle": "",
+    "finding": "",
+    "grade": "",
+    "where": "",
+    "sample_size": "",
+    "effect_size": "",
+    "unit_cost": "",
+    "agro_climatic_zone": "",
+    "failure_modes": "",
+    "limit": "",
+    "note": ""
+   },
+   "by_queue": true,
+   "note": "Already in the queue for 2026-W48; decided there."
+  },
+  {
+   "key": "doi:10.3389/fpls.2026.1975808",
+   "title": "Quantitative trait loci mapping and candidate genes underlying heat stress tolerance in chickpea (<i>Cicer arietinum</i> L.) using a SNP Linkage map.",
+   "url": "https://doi.org/10.3389/fpls.2026.1975808",
+   "doi": "10.3389/fpls.2026.1975808",
+   "date": "2026-11-16",
+   "venue": "Frontiers in plant science",
+   "kind": "article",
+   "first_author": "Puranam",
+   "found_in": [
+    "Common Shade news page"
+   ],
+   "streams": [
+    "heat-health"
+   ],
+   "suggested": {
+    "sample_size": null,
+    "geography": {
+     "value": "India",
+     "quote": ""
+    },
+    "agro_climatic_zone": {
+     "value": "semi-arid",
+     "quote": "Introduction Reproductive-stage heat stress is a major constraint limiting chickpea ( Cicer arietinum L.) productivity, particularly in semi-arid tropical environments."
+    },
+    "effect_size_c": {
+     "value": "-35°C",
+     "quote": "Heat stress, with temperatures above 32-35°C, impairs pollen viability, pod set, and grain filling, thereby causing substantial yield losses."
+    },
+    "effect_size_pct": null,
+    "unit_cost": null,
+    "failure_modes": [
+     {
+      "value": "constraint",
+      "quote": "Introduction Reproductive-stage heat stress is a major constraint limiting chickpea ( Cicer arietinum L.) productivity, particularly in semi-arid tropical environments."
+     }
+    ],
+    "design": null,
+    "cycles": [
+     "poverty"
+    ]
+   },
+   "decision": "reject",
+   "review": {
+    "cycle": "",
+    "finding": "",
+    "grade": "",
+    "where": "",
+    "sample_size": "",
+    "effect_size": "",
+    "unit_cost": "",
+    "agro_climatic_zone": "",
+    "failure_modes": "",
+    "limit": "",
+    "note": ""
+   },
+   "by_queue": true,
+   "note": "Crop genetics for plant breeding; no result for a farm or a household."
+  },
+  {
+   "key": "doi:10.64898/2026.11.08.26367540",
+   "title": "Data-driven estimation of the onset of heat-related mortality in five Indian cities",
+   "url": "https://doi.org/10.64898/2026.11.08.26367540",
+   "doi": "10.64898/2026.11.08.26367540",
+   "date": "2026-11-10",
+   "venue": "Preprint",
+   "kind": "preprint",
+   "first_author": "Robles",
+   "found_in": [
+    "Common Shade news page"
+   ],
+   "streams": [
+    "heat-health"
+   ],
+   "suggested": {
+    "sample_size": null,
+    "geography": {
+     "value": "South Asia; Ahmedabad; Chennai; Delhi; Kolkata; Mumbai",
+     "quote": ""
+    },
+    "agro_climatic_zone": null,
+    "effect_size_c": null,
+    "effect_size_pct": null,
+    "unit_cost": null,
+    "failure_modes": null,
+    "design": [
+     "time-series",
+     "modelling"
+    ],
+    "cycles": [
+     "invisible"
+    ]
+   },
+   "decision": "reject",
+   "review": {
+    "cycle": "",
+    "finding": "",
+    "grade": "",
+    "where": "",
+    "sample_size": "",
+    "effect_size": "",
+    "unit_cost": "",
+    "agro_climatic_zone": "",
+    "failure_modes": "",
+    "limit": "",
+    "note": ""
+   },
+   "by_queue": true,
+   "note": "Already in the queue for 2026-W47; decided there."
+  },
+  {
+   "key": "doi:10.1016/j.joclim.2026.100768",
+   "title": "Ambient temperature and non-communicable disease presentations and mortality in a Pakistani ED.",
+   "url": "https://doi.org/10.1016/j.joclim.2026.100768",
+   "doi": "10.1016/j.joclim.2026.100768",
+   "date": "2026-10-28",
+   "venue": "The journal of climate change and health",
+   "kind": "article",
+   "first_author": "Saleem",
+   "found_in": [
+    "Common Shade news page"
+   ],
+   "streams": [
+    "heat-health"
+   ],
+   "suggested": {
+    "sample_size": null,
+    "geography": {
+     "value": "Pakistan; Karachi",
+     "quote": ""
+    },
+    "agro_climatic_zone": null,
+    "effect_size_c": {
+     "value": "31 °C",
+     "quote": "Autoregressive Distributed Lag (ARDL) models evaluated the delayed effect of extreme heat (≥31 °C) on daily mortality rates."
+    },
+    "effect_size_pct": null,
+    "unit_cost": null,
+    "failure_modes": null,
+    "design": [
+     "time-series",
+     "review"
+    ],
+    "cycles": [
+     "clinic"
+    ]
+   },
+   "decision": "reject",
+   "review": {
+    "cycle": "",
+    "finding": "",
+    "grade": "",
+    "where": "",
+    "sample_size": "",
+    "effect_size": "",
+    "unit_cost": "",
+    "agro_climatic_zone": "",
+    "failure_modes": "",
+    "limit": "",
+    "note": ""
+   },
+   "by_queue": true,
+   "note": "Already in the queue for 2026-W47; decided there."
+  },
+  {
+   "key": "doi:10.5271/sjweh/243611",
+   "title": "Occupational heat stress and productivity loss: methodological considerations and implications for worker protection. Response to: Tantipanjaporn et al. Effect of occupation-related heat stress exposure on productivity among sugarcane workers in Thailand",
+   "url": "https://doi.org/10.5271/sjweh/243611",
+   "doi": "10.5271/sjweh/243611",
+   "date": "2026-11-24",
+   "venue": "Scandinavian Journal of Work, Environment &amp; Health",
+   "kind": "article",
+   "first_author": "MOHD SUADI NATA",
+   "found_in": [
+    "Crossref"
+   ],
+   "streams": [
+    "heat-health"
+   ],
+   "suggested": {
+    "sample_size": null,
+    "geography": {
+     "value": "Thailand",
+     "quote": ""
+    },
+    "agro_climatic_zone": null,
+    "effect_size_c": {
+     "value": "1°C",
+     "quote": "The authors report that each 1°C rise in full-shift time-weighted average effective wet bulb globe temperature (WBGT) corresponds to 8.59 fewer sugarcane stalks harvested per hour (95% confidence interval -16.19– -0.99) (1)."
+    },
+    "effect_size_pct": null,
+    "unit_cost": null,
+    "failure_modes": [
+     {
+      "value": "challenges",
+      "quote": "It provides valuable field-based evidence of the challenges agricultural workers in tropical environments face, particularly as rising temperatures threaten both worker health and economic productivity."
+     },
+     {
+      "value": "However",
+      "quote": "However, several methodological and interpretive considerations deserve further attention before the findings can be translated into preventive strategies."
+     }
+    ],
+    "design": [
+     "cross-sectional survey"
+    ],
+    "cycles": [
+     "school",
+     "poverty",
+     "farmdebt"
+    ]
+   },
+   "decision": "reject",
+   "review": {
+    "cycle": "",
+    "finding": "",
+    "grade": "",
+    "where": "",
+    "sample_size": "",
+    "effect_size": "",
+    "unit_cost": "",
+    "agro_climatic_zone": "",
+    "failure_modes": "",
+    "limit": "",
+    "note": ""
+   },
+   "by_queue": true,
+   "note": "A letter about a study already in the queue (Tantipanjaporn and colleagues, week 45); it holds no new data."
+  }
+ ]
+}

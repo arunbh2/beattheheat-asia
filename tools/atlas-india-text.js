@@ -99,6 +99,25 @@ const METHOD = [
   PROJ && ["Levels from the models", "A projected level (not only a change) appears only where the indicator passed the observed check and the models' own 1995-2014 median sits close enough to the record for the same years."],
   ["A rerun", "The pipeline is a set of scripts with fixed inputs; rerunning it from the cached raw files gives the same files, byte for byte."]
 ].filter(Boolean);
+// the working files, for people who want to check or reuse the figures (names of files stay in the addresses only)
+const FILES = {
+  h: "Download the files behind this atlas", lede: "These are the working figures the pages are drawn from. All of them cover India only. They are averages for districts and states, never readings for a village, a street or a home.",
+  one: [
+    ["spine.json", "Districts, then and now", "Which 2011 census district each present-day district came from, and how its people were shared out. Boundaries change, so a shared-out figure is an estimate."],
+    ["conditions.json", "Who lives there", "Households with water on the premises and other measures from the 2011 census. They are old, and describe no household today."],
+    ["subdistricts.json", "Sub-districts", "Only where the projections are fine enough to say something."],
+    ["weights/cpc050.json", "How the half-degree weather grid meets each district", "The share of each square counted for each district. It covers the observed figures."],
+    ["weights/nex025.json", "How the quarter-degree model grid meets each district", "The same, for the projections."],
+    ["weights/nex025-sub.json", "How the model grid meets each sub-district", "The same, for sub-districts."],
+    ["weights/imd100.json", "How the one-degree grid meets each district", "Used only to compare the figures with India Meteorological Department records. It holds shares, not the department’s temperatures."]
+  ],
+  stateH: "State by state", kinds: [
+    ["observed", "Observed", "Temperature measures from the NOAA global grid. Each file names its first and last year, and which measures passed the comparison with other records. A measure that did not pass is still marked in the file and stays off the pages."],
+    ["projections", "Projected", "Changes from a set of climate models, each against its own 1995 to 2014 average, with the spread between models. A projection is not a forecast for a year."],
+    ["geometry", "Outlines", "Simplified district outlines for drawing the map. They are not fit for deciding where a boundary runs."]
+  ],
+  rights: "The sources are named with their own terms under Sources. Please credit them as well as Common Shade. The daily weather files they come from are not copied here; their publishers hold them."
+};
 const LIMITS = [
   `A grid cell covers about 55 km on a side for the observed record${PROJ ? " and about 27 km for the projections" : ""}. ${PROJ ? "Neither sees" : "It does not see"} a city's own heat, a street or a building; a district figure describes the district's area as the grid sees it.`,
   "The observed record is an analysis built from weather stations. Where stations are few, such as in the mountains and the northeast, it fills in between them, which is one reason the check exists.",
@@ -205,4 +224,4 @@ function llms(data) {
   return out.join("\n") + "\n";
 }
 
-module.exports = { COND, COND_YEAR, COND_NOTE, OVERLAP, SLUG, TITLE, NAV, H1, DESC, LEDE, INDICATIVE, IND, LINE_NOTE, VIEWS, WINDOWS, W, METHOD, LIMITS, CREDIT, BENCH, STUDIES, QUESTION, CITY, gate, src, fig, llms };
+module.exports = { COND, COND_YEAR, COND_NOTE, OVERLAP, SLUG, TITLE, NAV, H1, DESC, LEDE, INDICATIVE, IND, LINE_NOTE, VIEWS, WINDOWS, W, METHOD, FILES, LIMITS, CREDIT, BENCH, STUDIES, QUESTION, CITY, gate, src, fig, llms };

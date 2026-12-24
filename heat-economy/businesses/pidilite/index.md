@@ -1,6 +1,6 @@
 Title: Pidilite Industries - Dr. Fixit Roofseal: cool roofs
 Address: https://beattheheat.asia/heat-economy/businesses/pidilite/
-Updated: 2026-12-12
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Roofseal Classic and related heat-reflective roof waterproofing products.

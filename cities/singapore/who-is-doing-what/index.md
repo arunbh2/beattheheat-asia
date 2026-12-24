@@ -1,6 +1,6 @@
 Title: Singapore: who is doing what about heat?
 Address: https://beattheheat.asia/cities/singapore/who-is-doing-what/
-Updated: 2026-10-01
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Who is working on heat in Singapore, what they are doing, what can be used and what is still only planned: 7 activities, tools and open questions, each checked against its source.
@@ -113,7 +113,7 @@ UnderwayWorker and livelihood protection
 
 ### Heat stress measures at work
 
-Employers apply measures by WBGT band, including acclimatisation over at least 7 days, a buddy system and hourly rest breaks of at least 15 minutes for heavy work at 33°C WBGT. Enhanced measures took effect on 1 December 2026. The council counted 29 high heat stress days in 2025, up from 21 in 2024.
+Employers apply measures by WBGT band. Acclimatisation over at least 7 days is marked as a requirement. A buddy system, and hourly rest breaks of at least 15 minutes for heavy work at 33°C WBGT, are listed without that mark. Enhanced measures took effect on 1 December 2026. The council counted 29 high heat stress days in 2025, up from 21 in 2024.
 
 **Lead**: [Ministry of Manpower](#auth-mom)
 

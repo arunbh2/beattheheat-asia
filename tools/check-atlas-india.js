@@ -150,6 +150,8 @@ if (ex("atlas/india/index.html")) (function pages() {
   const one = (p, needs) => {
     if (!ex(p)) return fail(`pages: ${p} is missing; rebuild with node tools/build-static.js`);
     const h = html(p), t = text(h);
+    // an id names one place on the page: the first table's row carries it, the other tables' rows only data-row
+    { const seen = new Set(), twice = (h.replace(/<script[\s\S]*?<\/script>/g, "").match(/\sid="[^"]+"/g) || []).filter(x => seen.size === seen.add(x).size); if (twice.length) fail(`pages: ${p} uses an id twice (${twice[0].trim()}); give only the first one the id`); }
     for (const id of needs) if (!h.includes(`id="${id}"`)) fail(`pages: ${p} has no #${id} section (method and limits stay on every page)`);
     if (!t.includes(T.INDICATIVE)) fail(`pages: ${p} lacks the indicative boundaries note`);
     const m = T.LIMITS.reduce((a, l) => a.split(l).join(" "), t).match(NO); if (m) fail(`pages: ${p} says "${m[0]}" (no ranking, no ordered lists, no should, must or em dash in the site's voice)`);
@@ -169,7 +171,7 @@ if (ex("atlas/india/index.html")) (function pages() {
     // a figure is on the page exactly when its check passed, and it is the stored figure
     const obsD = S.O && S.O.unit.unit === "district";
     (obsD || (S.P && S.P.unit.unit !== "state") ? S.st.districts : [{ id: null }]).forEach((d) => A.IND.forEach((ind) => {
-      const o = B.obsOf(S, d.id, ind), row = (h.match(new RegExp(`<tr id="${d.id ? "d-" + d.id : "d-state"}">[\\s\\S]*?</tr>`, "g")) || []);
+      const o = B.obsOf(S, d.id, ind), row = (h.match(new RegExp(`<tr[^>]* data-row="${d.id ? "d-" + d.id : "d-state"}">[\\s\\S]*?</tr>`, "g")) || []);
       if (!row.length) return fail(`pages: ${p} has no row for ${d.id || "the state"}`);
       if (o && o.normal != null) { shown++; if (!row.some((r) => r.includes(T.fig(o.normal, ind)))) fail(`pages: ${p}: ${d.id || S.st.id} ${ind}: the stored figure ${T.fig(o.normal, ind)} is not on the page`); }
       else held++;

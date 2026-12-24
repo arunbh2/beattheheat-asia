@@ -62,5 +62,18 @@ The decisions are recorded in `research/2026-12/heat-taxonomy/decision-log.csv` 
 | D-0055 | Adopted: scheme address, scheme version 0.1.0-beta.1, CC BY 4.0 for original words with third-party rights kept, RDFLib pinned as a development-only parser, English labels only. |
 | D-0056 | Adopted: D-0013 kept for the 232 hash-matching terms; every other proposal and draft is reconciled one by one and stays out of the public edition. |
 | D-0057 | Adopted: two classifications of solution passive_public_shade_structures (Shade structure from its name and mechanism; School and childcare as a documented possible setting), each bound to its fields, concept and decision and held on any change; carried by working edition 0.1.0-beta.2, with 0.1.0-beta.1 kept unchanged. |
+| D-0058 | Adopted: 23 classification cohorts from packet 01f16fcaa0efa0d0; K-023 and K-290 rejected. |
+| D-0059 | Adopted: one evidence statement, ev4a-m01, the shade structure field trial in Pathum Thani, bound to its full content. |
+| D-0060 | Adopted: 64 classification cohorts from packet fb109187a6cc9f3f, with conflicting members held. |
+| D-0061 | Recorded: qualifiers for the shade trial outcome and the Dhaka protocol; the first form of b02 stays held. |
+| D-0062 | Adopted: ev4a-b02 through the focused `activates` relationship; one activation, never a standing service, a delivery or an outcome. |
+| D-0063 | Adopted: 29 evidence statements from packet e6390d06c6c3a016; three stay held. Accepting one records its link and limit, not that a measure works. |
+| D-0064 | Adopted: the Kolkata indoor heat statement with Dwelling as its subject, limited to the homes studied. |
+| D-0065 | Adopted: three missing terms open for term review; none approved. |
+| D-0066 | Adopted: the search word list prepared for the owner's review; none applied. |
+| D-0067 | Adopted: three search words and the double meaning of "exposure"; seven proposals left out. |
+| D-0068 | Adopted: three new terms, CS-C-000239 to CS-C-000241; none classifies a record. |
+| D-0069 | Adopted: "excess deaths" leads to Excess death estimate, no longer to Heat-related death. |
+| D-0070 | Adopted: three held statements stay held and one study stays pending. |
 
 Add a decision by appending a row with the next id, then a line here. A decision that replaces another names it in `supersedes`.

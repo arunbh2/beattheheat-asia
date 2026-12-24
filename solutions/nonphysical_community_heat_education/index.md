@@ -1,6 +1,6 @@
 Title: Community-health-worker heat education and referral
 Address: https://beattheheat.asia/solutions/nonphysical_community_heat_education/
-Updated: 2026-12-15
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Use trusted local workers to support practical heat knowledge, recognition and referral, with actual services behind the advice.
@@ -138,6 +138,18 @@ Related practical actions: [Homes](https://beattheheat.asia/practical/#practical
 **How to read this.** A rapid evidence map, not a ranking. The label is the strongest kind of evidence found for this solution, not a score. Not medical, legal or engineering advice.
 
 [Back to the solutions library](https://beattheheat.asia/solutions/) · [Every solution, page by page](https://beattheheat.asia/solutions/all/) · [Your shortlist](https://beattheheat.asia/solutions/#compare)
+
+## What the evidence connects
+
+About [Heat awareness and training](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000123/)
+
+### Home visits on heat by community health workers were studied in a randomised trial in Karachi. There was no significant difference in all-cause mortality.
+
+**What it does not show.** One city; fewer hospital visits were found and deaths did not differ significantly. This says where the measure was studied; it is not a statement that the measure works.
+
+One trial, as the study reports. Source: [Impact of community education on heat-related health outcomes and heat literacy among low-income communities in Karachi, Pakistan: a randomised controlled trial](https://europepmc.org/article/PMC/PMC8804631), BMJ Global Health, 2026; abstract. [How this statement is recorded](https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-educ-karachi/).
+
+Which part of the advice could a household act on? [Care through heat](https://beattheheat.asia/care-through-heat/)
 
 ## Where to go next
 

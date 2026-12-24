@@ -1,6 +1,6 @@
 Title: India: heat country snapshot
 Address: https://beattheheat.asia/countries/india/
-Updated: 2026-12-21
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Extreme heat in India: plans, warnings, rules at work, cooling, money for protection, cities, programmes and who is working on it.
@@ -9,9 +9,9 @@ Country snapshot
 
 # India
 
-**Watch: India and heat** · 0:47 · narrated, captions in the picture
-
 Heat, the plans and rules that shape protection, the organisations at work, and where a shared effort could help. Researched in October 2026.
+
+**Watch: India and heat** · 0:47 · narrated, captions in the picture
 
 **How to read this.** Facts link to their sources; anything marked proposed or inferred is the researchers’ suggestion, not a commitment by anyone named. Gaps are gaps in what we found, not faults.
 
@@ -647,7 +647,7 @@ What each lever is expected to change comes from its own source; an evaluation, 
 
 [Turn this into budget lines: the national workbook](https://beattheheat.asia/plan/national/?country=india) [Print two pages for India](https://beattheheat.asia/print/stage-by-stage-india/)
 
-**Open heat opportunities in India:** [ClimaFii Alliance, third cohort (India)](https://beattheheat.asia/opportunities/opp-climafii-india-cohort3-2027/) (Upaya Social Ventures, India partner of the ClimaFii Alliance; 15 January 2027); [Sanofi Foundation: Climate-Health Resilience for Youth Challenge](https://beattheheat.asia/opportunities/opp-solve-sanofi-youth-2027/) (MIT Solve with the Sanofi Foundation; 20 January 2027, 12:00 ET); [Consultant Project Architect - BE for Health](https://beattheheat.asia/opportunities/car-selco-architect-be-health/) (SELCO Foundation; No deadline published). [Heat Opportunities](https://beattheheat.asia/opportunities/?country=IN)
+**Open heat opportunities in India:** [ClimaFii Alliance, third cohort (India)](https://beattheheat.asia/opportunities/opp-climafii-india-cohort3-2027/) (Upaya Social Ventures, India partner of the ClimaFii Alliance; 15 January 2027); [Sanofi Foundation: Climate-Health Resilience for Youth Challenge](https://beattheheat.asia/opportunities/opp-solve-sanofi-youth-2027/) (MIT Solve with the Sanofi Foundation; 20 January 2027, 12:00 ET · 28 days left); [Consultant Project Architect - BE for Health](https://beattheheat.asia/opportunities/car-selco-architect-be-health/) (SELCO Foundation; No deadline published). [Heat Opportunities](https://beattheheat.asia/opportunities/?country=IN)
 
 **Where heat's costs land here.** Checked records of where heat's costs fall in this place: on work and earnings, health and care, household budgets, public budgets and more.
 
@@ -875,6 +875,28 @@ Developments in India tracked on Signals, newest first, with the furthest step e
 - [India adds heatwaves to its notified natural calamities](https://beattheheat.asia/signals/#sig-india-heatwave-calamity-2026) Adopted, not verified · latest development August 2026
 
 [All 25 for India on Signals](https://beattheheat.asia/signals/?place=india) · [24 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
+
+## What the evidence connects
+
+About [Heat action plan](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000131/)
+
+### Eight city heat action plans in India were studied by reading them against the elements WHO recommends.
+
+**What it does not show.** It read what plans say, not what was carried out or whether anyone was protected. This says where the measure was studied; it is not a statement that the measure works.
+
+Plans as published when the 2025 study read them. Source: [Heat action plans in eight Indian cities: Knowledge gaps & opportunities for intersectoral heat governance](https://europepmc.org/article/PMC/PMC12744582), Indian Journal of Medical Research, 2025; methods and results. [How this statement is recorded](https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-plan-eight-cities/).
+
+What does your city's own plan say, and who pays for it? [India's heat action plans on file](https://beattheheat.asia/resources/heat-action-plans/india/)
+
+About [Heat action plan](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000131/)
+
+### Ten urban heat action plans in India were studied for how heat risk is governed.
+
+**What it does not show.** It read plans, not delivery or outcomes. This says where the measure was studied; it is not a statement that the measure works.
+
+Plans read for the 2024 study. Source: [How are Indian cities adapting to extreme heat? Insights on heat risk governance and incremental adaptation from ten urban Heat Action Plans](https://doi.org/10.1371/journal.pclm.0000484), Singh, C., and others; ESCAP, Asia-Pacific Disaster Report 2025, bibliography, 2024; title. [How this statement is recorded](https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-plan-ten-cities/).
+
+Who decides, who pays and who carries it out? [Assess a heat investment](https://beattheheat.asia/plan/investment/)
 
 ---
 Human edition: https://beattheheat.asia/countries/india/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

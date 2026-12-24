@@ -1,6 +1,6 @@
 Title: Artificial shade shelters for livestock
 Address: https://beattheheat.asia/solutions/passive_livestock_shade_structures/
-Updated: 2026-12-15
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > An overhead shading material intercepts solar radiation before it reaches animals.
@@ -109,6 +109,8 @@ Related practical actions: [Outdoor and hot workplaces](https://beattheheat.asia
 [Back to the solutions library](https://beattheheat.asia/solutions/) · [Every solution, page by page](https://beattheheat.asia/solutions/all/) · [Your shortlist](https://beattheheat.asia/solutions/#compare)
 
 ## Where to go next
+
+- Is feed running out as well as shade?[Ask whether it would work here](https://beattheheat.asia/plan/will-it-work-here/)
 
 Terms used for this record in the Heat Taxonomy: [Workplace](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000032/) (a setting the record names as possible). A term says what a record describes; it does not report delivery, use or results.
 

@@ -2,17 +2,17 @@
  "version": "0.1.0",
  "note": "Records and tags are counted apart. Assessment is not classification: an unresolved record was read and holds no tag. direct_share is the proportion of tags that rest directly on an exact controlled value.",
  "totals": {
-  "raw": 2366,
-  "duplicate_aliases": 29,
-  "unique_entities": 2337,
-  "excluded": 26,
-  "eligible": 2311,
-  "supported": 1301,
-  "partial": 425,
-  "unresolved": 585,
+  "raw": 2394,
+  "duplicate_aliases": 31,
+  "unique_entities": 2363,
+  "excluded": 34,
+  "eligible": 2329,
+  "supported": 1304,
+  "partial": 439,
+  "unresolved": 586,
   "unassessed": 0,
-  "direct_tags": 2543,
-  "inferred_tags": 1545
+  "direct_tags": 2546,
+  "inferred_tags": 1594
  },
  "collections": [
   {
@@ -152,9 +152,9 @@
    "unresolved": 0,
    "unassessed": 0,
    "direct_tags": 737,
-   "inferred_tags": 220,
+   "inferred_tags": 221,
    "source_hash": "245fb1e42c1c849b",
-   "direct_share": 0.77,
+   "direct_share": 0.769,
    "records_with_direct_tag": 131,
    "questions": {
     "group": "intervention",
@@ -220,9 +220,9 @@
    "unresolved": 0,
    "unassessed": 0,
    "direct_tags": 256,
-   "inferred_tags": 53,
+   "inferred_tags": 54,
    "source_hash": "ddfda49a72b2140a",
-   "direct_share": 0.828,
+   "direct_share": 0.826,
    "records_with_direct_tag": 80,
    "questions": {
     "group": "intervention",
@@ -326,29 +326,29 @@
   },
   {
    "collection": "evidence_studies",
-   "raw": 150,
-   "duplicate_aliases": 0,
-   "unique_entities": 150,
-   "excluded": 10,
-   "eligible": 140,
-   "supported": 16,
-   "partial": 101,
+   "raw": 174,
+   "duplicate_aliases": 2,
+   "unique_entities": 172,
+   "excluded": 18,
+   "eligible": 154,
+   "supported": 18,
+   "partial": 113,
    "unresolved": 23,
    "unassessed": 0,
-   "direct_tags": 16,
-   "inferred_tags": 265,
-   "source_hash": "27baf674e28b13c4",
-   "direct_share": 0.057,
-   "records_with_direct_tag": 16,
+   "direct_tags": 18,
+   "inferred_tags": 310,
+   "source_hash": "2d9eba827d486bb7",
+   "direct_share": 0.055,
+   "records_with_direct_tag": 18,
    "questions": {
     "group": "research",
     "answered": {
-     "studied": 140,
-     "unit": 95,
-     "method": 134,
+     "studied": 154,
+     "unit": 102,
+     "method": 148,
      "population": 0,
-     "place": 140,
-     "endpoint": 140
+     "place": 154,
+     "endpoint": 154
     },
     "not_in_any_record": [
      "population"
@@ -356,12 +356,28 @@
    },
    "exclusions": [
     {
+     "id": "doi:10.1007/s44475-026-00083-8",
+     "reason": "not accepted by the weekly review (pending)"
+    },
+    {
      "id": "doi:10.1016/j.envres.2026.125991",
      "reason": "not accepted by the weekly review (pending)"
     },
     {
      "id": "doi:10.1016/j.isci.2026.117349",
      "reason": "not accepted by the weekly review (pending)"
+    },
+    {
+     "id": "doi:10.1016/j.joclim.2026.100768",
+     "reason": "not accepted by the weekly review (reject)"
+    },
+    {
+     "id": "doi:10.1016/j.joclim.2026.100768",
+     "reason": "not accepted by the weekly review (reject)"
+    },
+    {
+     "id": "doi:10.1111/inm.70420",
+     "reason": "not accepted by the weekly review (reject)"
     },
     {
      "id": "doi:10.1177/17449871261486792",
@@ -372,12 +388,24 @@
      "reason": "not accepted by the weekly review (pending)"
     },
     {
+     "id": "doi:10.21203/rs.3.rs-10514260/v1",
+     "reason": "not accepted by the weekly review (reject)"
+    },
+    {
      "id": "doi:10.21203/rs.3.rs-10780874/v1",
      "reason": "not accepted by the weekly review (pending)"
     },
     {
      "id": "doi:10.21203/rs.3.rs-11314189/v1",
      "reason": "not accepted by the weekly review (pending)"
+    },
+    {
+     "id": "doi:10.21203/rs.3.rs-11611210/v1",
+     "reason": "not accepted by the weekly review (reject)"
+    },
+    {
+     "id": "doi:10.3389/fpls.2026.1975808",
+     "reason": "not accepted by the weekly review (reject)"
     },
     {
      "id": "doi:10.4103/tjem.tjem_417_25",
@@ -388,12 +416,24 @@
      "reason": "not accepted by the weekly review (pending)"
     },
     {
+     "id": "doi:10.5271/sjweh/243611",
+     "reason": "not accepted by the weekly review (reject)"
+    },
+    {
      "id": "doi:10.53941/jhrr.2026.100029",
      "reason": "not accepted by the weekly review (pending)"
     },
     {
      "id": "doi:10.64898/2026.10.23.26366352",
      "reason": "not accepted by the weekly review (pending)"
+    },
+    {
+     "id": "doi:10.64898/2026.11.08.26367540",
+     "reason": "not accepted by the weekly review (reject)"
+    },
+    {
+     "id": "doi:10.64898/2026.11.08.26367540",
+     "reason": "not accepted by the weekly review (reject)"
     }
    ],
    "aliases": []
@@ -607,7 +647,7 @@
    "unassessed": 0,
    "direct_tags": 0,
    "inferred_tags": 2,
-   "source_hash": "5143f5c333d23797",
+   "source_hash": "c3097631c3b1dd12",
    "direct_share": 0,
    "records_with_direct_tag": 0,
    "questions": {
@@ -897,7 +937,7 @@
    "unassessed": 0,
    "direct_tags": 19,
    "inferred_tags": 118,
-   "source_hash": "1331f0cf28b51130",
+   "source_hash": "13ea0a23ef796145",
    "direct_share": 0.139,
    "records_with_direct_tag": 19,
    "questions": {
@@ -992,25 +1032,25 @@
   },
   {
    "collection": "heat_tools",
-   "raw": 40,
+   "raw": 43,
    "duplicate_aliases": 0,
-   "unique_entities": 40,
+   "unique_entities": 43,
    "excluded": 0,
-   "eligible": 40,
+   "eligible": 43,
    "supported": 16,
-   "partial": 6,
-   "unresolved": 18,
+   "partial": 7,
+   "unresolved": 20,
    "unassessed": 0,
    "direct_tags": 19,
-   "inferred_tags": 8,
-   "source_hash": "d5592faedcd4836d",
-   "direct_share": 0.704,
+   "inferred_tags": 9,
+   "source_hash": "f7192e74e5b07a24",
+   "direct_share": 0.679,
    "records_with_direct_tag": 16,
    "questions": {
     "group": "learning",
     "answered": {
-     "intent": 40,
-     "scope": 40
+     "intent": 43,
+     "scope": 43
     },
     "not_in_any_record": []
    },
@@ -1030,7 +1070,7 @@
    "unassessed": 0,
    "direct_tags": 0,
    "inferred_tags": 0,
-   "source_hash": "a65cc5760762f66b",
+   "source_hash": "b3e1c9fc2e1b6a70",
    "direct_share": null,
    "records_with_direct_tag": 0,
    "questions": {
@@ -1046,27 +1086,27 @@
   },
   {
    "collection": "signals",
-   "raw": 79,
+   "raw": 80,
    "duplicate_aliases": 0,
-   "unique_entities": 79,
+   "unique_entities": 80,
    "excluded": 0,
-   "eligible": 79,
-   "supported": 38,
+   "eligible": 80,
+   "supported": 39,
    "partial": 9,
    "unresolved": 32,
    "unassessed": 0,
-   "direct_tags": 38,
+   "direct_tags": 39,
    "inferred_tags": 21,
-   "source_hash": "f0b275512ee2bbc4",
-   "direct_share": 0.644,
-   "records_with_direct_tag": 38,
+   "source_hash": "2aff6469bf846136",
+   "direct_share": 0.65,
+   "records_with_direct_tag": 39,
    "questions": {
     "group": "signal",
     "answered": {
-     "event_date": 79,
+     "event_date": 80,
      "publication_date": 0,
-     "claim_status": 79,
-     "source_family": 79
+     "claim_status": 80,
+     "source_family": 80
     },
     "not_in_any_record": [
      "publication_date"
@@ -1109,13 +1149,13 @@
    "excluded": 0,
    "eligible": 96,
    "supported": 42,
-   "partial": 10,
-   "unresolved": 44,
+   "partial": 11,
+   "unresolved": 43,
    "unassessed": 0,
    "direct_tags": 53,
-   "inferred_tags": 20,
-   "source_hash": "cc263cf5af2a8d3d",
-   "direct_share": 0.726,
+   "inferred_tags": 21,
+   "source_hash": "1650e9f9888d73c2",
+   "direct_share": 0.716,
    "records_with_direct_tag": 42,
    "questions": {
     "group": "other",

@@ -1,11 +1,11 @@
 Title: How we know · Heat Taxonomy
 Address: https://beattheheat.asia/evidence/heat-taxonomy/facet/T13/
-Updated: 2026-12-20
+Updated: 2026-12-23
 Licence: CC BY 4.0
 
-> How was it studied? 12 terms in the Heat Taxonomy.
+> How was it studied? 13 terms in the Heat Taxonomy.
 
-[Working edition 0.1.0-beta.5, 2026-12-20](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
+[Working edition 0.1.0-beta.7, 2026-12-23](https://beattheheat.asia/evidence/heat-taxonomy/#edition)
 
 Facet T13
 
@@ -13,7 +13,7 @@ Facet T13
 
 How was it studied?
 
-12 terms, alphabetical, with narrower terms under the broader one. Choose one to see what it means and what it connects to.
+13 terms, alphabetical, with narrower terms under the broader one. Choose one to see what it means and what it connects to.
 
 - [Evidence method](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000185/)
 - [Administrative record](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000189/)
@@ -21,6 +21,7 @@ How was it studied?
 - [Controlled experiment](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000193/)
 - [Economic modelling](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000196/)
 - [Evidence synthesis](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000195/)
+- [Excess death estimate](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000241/)
 - [Field measurement and observation](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000187/)
 - [Qualitative study](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000191/)
 - [Quasi-experimental evaluation](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000194/)

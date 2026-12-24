@@ -1,6 +1,6 @@
 Title: Glacier Tek - cooling vests: cooling for workers
 Address: https://beattheheat.asia/heat-economy/businesses/glacier-tek/
-Updated: 2026-12-12
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Cooling vests and products for work, sport and medical relief, including relief for heat illness and for people with multiple sclerosis.

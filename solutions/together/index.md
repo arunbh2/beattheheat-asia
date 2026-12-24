@@ -1,6 +1,6 @@
 Title: Measures that work together
 Address: https://beattheheat.asia/solutions/together/
-Updated: 2026-10-01
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Solutions from the library grouped by what each does in one setting, starting with schools: an editorial reading, not new solutions.
@@ -10,6 +10,8 @@ Licence: CC BY 4.0
 # Measures that work together
 
 Some measures do more alongside others: a cooler roof makes a fan more useful, and a school plan decides when either is switched on. These pathways group solutions already in the library by what each one does in a setting. They are Common Shade's editorial reading, not new solutions, and they are not counted in the library.
+
+[Image: Children sit at desks under a pale roof and a fan. Outside, two people stand in the shade of a tree by a water tap.]Roof, fan, tree and tap: four measures in one school yard. Illustrative drawing.
 
 What this is not
 

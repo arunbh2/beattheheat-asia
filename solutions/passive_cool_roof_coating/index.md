@@ -1,6 +1,6 @@
 Title: Solar-reflective roof coatings
 Address: https://beattheheat.asia/solutions/passive_cool_roof_coating/
-Updated: 2026-12-15
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Reflect more incoming sunlight, reducing absorbed solar heat and heat conducted through the roof.
@@ -117,6 +117,24 @@ Related practical actions: [Homes](https://beattheheat.asia/practical/#practical
 **How to read this.** A rapid evidence map, not a ranking. The label is the strongest kind of evidence found for this solution, not a score. Not medical, legal or engineering advice.
 
 [Back to the solutions library](https://beattheheat.asia/solutions/) · [Every solution, page by page](https://beattheheat.asia/solutions/all/) · [Your shortlist](https://beattheheat.asia/solutions/#compare)
+
+## What the evidence connects
+
+### Ahmedabad Municipal Corporation introduced a cool roof pilot for over 3,000 low-income homes in 2017.
+
+**What it does not show.** An account by one of the partners. It does not say how many roofs are still coated, who recoats them or what changed indoors.
+
+2017. Source: [New Cool Roof Programs in India: Ahmedabad (Part 2)](https://www.nrdc.org/bio/anjali-jaiswal/new-cool-roof-programs-india-ahmedabad-part-2), NRDC, 2019; paragraph on the 2017 pilot. [How this statement is recorded](https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-impl-ahm-roofs/).
+
+Who would recoat the roofs, and who would pay? [See who keeps protections running, and where no one is named](https://beattheheat.asia/heat-economy/who-keeps-it-running/)
+
+### Greater Hyderabad Municipal Corporation, with partners, carried out a cool roof pilot on 25 roofs in one low-income neighbourhood.
+
+**What it does not show.** An account by one of the partners. It shows the pilot was done, not that the roofs are kept white today; no one is named for upkeep.
+
+2017 pilot, as described in 2018. Source: [Keeping It Cool: Models for City Cool Roof Programs](https://www.nrdc.org/bio/anjali-jaiswal/keeping-it-cool-models-city-cool-roof-programs), NRDC, 2018; section Hyderabad Cool Roofs Initiative. [How this statement is recorded](https://beattheheat.asia/evidence/heat-taxonomy/assertion/c64-impl-hyd-roofs/).
+
+Who would keep the roofs white, and who would pay? [See who keeps protections running, and where no one is named](https://beattheheat.asia/heat-economy/who-keeps-it-running/)
 
 ## Where to go next
 

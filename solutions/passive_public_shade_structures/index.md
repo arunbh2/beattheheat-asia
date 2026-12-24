@@ -1,6 +1,6 @@
 Title: Public shade structures, sails and market/queue canopies
 Address: https://beattheheat.asia/solutions/passive_public_shade_structures/
-Updated: 2026-12-15
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > An overhead or lateral opaque cover blocks direct solar radiation; material, height and sun angle determine how much of the occupied space remains shaded.
@@ -115,6 +115,18 @@ Related practical actions: [Outdoor and hot workplaces](https://beattheheat.asia
 
 [Back to the solutions library](https://beattheheat.asia/solutions/) · [Every solution, page by page](https://beattheheat.asia/solutions/all/) · [Your shortlist](https://beattheheat.asia/solutions/#compare)
 
+## What the evidence connects
+
+### The record's evidence rests on one field trial in Pathum Thani, Thailand, comparing trial shade structures built to imitate street market shelters with tree canopies.
+
+Compared with the unshaded condition, the reduction in mean radiant temperature under the galvanized steel and HDPE tarpaulin sheets was 4.6 to 8.5 °C, larger than under the polycarbonate sheet. Of the two trees, the sparse canopy (Tree02) gave the smallest reduction.
+
+**What it does not show.** One place, two seasons, 2 m by 2 m trial canopies on a parking lot (the record's own limitation), not a working market; not a general result.
+
+Two seasons of the field trial, as the study reports. Source: [A comparative study of cooling performance and thermal comfort under street market shades and tree canopies in tropical savanna climate](https://www.mdpi.com/2071-1050/14/8/4653), Sustainability (MDPI), 2022; abstract. [How this statement is recorded](https://beattheheat.asia/evidence/heat-taxonomy/assertion/ev4a-m01/).
+
+Who would keep the shade clean, repaired and paid for? [See who keeps protections running, and where no one is named](https://beattheheat.asia/heat-economy/who-keeps-it-running/)
+
 ## Where to go next
 
 - Can vendors stay at their stalls?[Read the market guide, zone by zone](https://beattheheat.asia/market-heat/)
@@ -122,8 +134,6 @@ Related practical actions: [Outdoor and hot workplaces](https://beattheheat.asia
 - Who will pay for upkeep next summer?[Work through an illustrative market case](https://beattheheat.asia/fund/heat-finance-lab/cases/market/)
 
 Terms used for this record in the Heat Taxonomy: [School and childcare](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000040/) (a setting the record names as possible); [Shade structure](https://beattheheat.asia/evidence/heat-taxonomy/concept/CS-C-000112/) (what the record describes). A term says what a record describes; it does not report delivery, use or results.
-
-Evidence statement in the Heat Taxonomy: The record's evidence rests on one field trial in Pathum Thani, Thailand, comparing trial shade structures built to imitate street market shelters with tree canopies. Limitation: One place, two seasons, 2 m by 2 m trial canopies on a parking lot (the record's own limitation), not a working market; not a general result. [How this statement is recorded](https://beattheheat.asia/evidence/heat-taxonomy/connections/#st-h).
 
 The measured results above come from trial canopies and paired street sites, as each source describes. They report air or radiant temperature, not health, income or results in another city's market. A question about upkeep does not say who is responsible.
 

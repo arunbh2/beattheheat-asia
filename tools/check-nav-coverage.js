@@ -8,7 +8,7 @@
 const fs = require("fs"), path = require("path");
 process.env.CS_NO_WRITE = "1";   // read the recorded first dates; never write them from a check
 const ROOT = path.join(__dirname, "..");
-const nav = JSON.parse(fs.readFileSync(path.join(ROOT, "data", "site", "nav.json"), "utf8"));
+const nav = require("./nav-data.js")();
 const FAMILY = [
   [/^\/cities\/[^/]+\/$/, "a city page, reached from /cities/"], [/^\/countries\/[^/]+\/$/, "a country snapshot, reached from /countries/"],
   [/^\/heat-tools\/[^/]+\/$/, "a tool profile, reached from /heat-tools/"], [/^\/paths\/[^/]+\/$/, "a path, reached from Start here and /paths/"],
@@ -83,7 +83,7 @@ ok(shown.join() === want.join(), `the counts in the menu are the build's own (da
 const cur = [...head.matchAll(/href="([^"]+)"[^>]*aria-current="page"/g)].map(m => m[1]).filter(u => u !== "/solutions/");
 ok(!cur.length, `aria-current marks only the page being read${cur.length ? "; also on " + cur.join(", ") : ""}`);
 ok(!onHub.length, `every page in a section is listed on its hub page${onHub.length ? "; not on: " + onHub.join(", ") : ""}`);
-const hubMarked = nav.groups.flatMap(g => [...fs.readFileSync(path.join(ROOT, g.hub.replace(/^\/|\/$/g, ""), "index.html"), "utf8").matchAll(/<a class="hub-card" href="([^"]+)"><b>[^<]*<span class="csn__new">/g)].map(m => m[1]));
+const hubMarked = nav.groups.flatMap(g => [...fs.readFileSync(path.join(ROOT, g.hub.replace(/^\/|\/$/g, ""), "index.html"), "utf8").matchAll(/<a class="hub-(?:card|pic)" href="([^"]+)">(?:<img[^>]*>)?<b>[^<]*<span class="csn__new">/g)].map(m => m[1]));
 ok(freshHub.every(u => hubMarked.includes(u)), `the hub pages mark "New" the ${freshHub.length} new page(s) that are not among the menu's five`);
 // Fund's "confirmed open" spotlight (openSnapshot in tools/site-nav.js, read by the menu from /menu-spot.json): fixtures at its
 // time boundaries. A snapshot is valid from its date for at most 24 hours, and never past a counted listing's deadline or re-check

@@ -7,7 +7,7 @@
 const fs = require("fs"), path = require("path"), { execFileSync } = require("child_process");
 const ROOT = path.join(__dirname, "..");
 const FILE = path.join(ROOT, "data", "site", "page-firsts.json");
-const NAV = JSON.parse(fs.readFileSync(path.join(ROOT, "data", "site", "nav.json"), "utf8"));
+const NAV = require("./nav-data.js")();
 const SOF = require("./sof-model.js");
 const TODAY = new Date().toISOString().slice(0, 10);
 

@@ -499,6 +499,18 @@ Places where people wait for or ride public transport.
 - Broader: Exposure setting
 - References: site:data/core/ACTION_SETTINGS.json (id=neighbourhoods)
 
+### Service waiting area (CS-C-000239) *approved, D-0068*
+
+The physical place where people wait their turn at a clinic, public counter or service point, indoors or outdoors.
+
+- Include: An outpatient registration line; a bench outside a ration shop or bank; the shaded strip outside a health centre.
+- Exclude: A bus stop or station; an online or phone queue; an appointment; the whole hospital; the practice of calling numbers.
+- Example: A row of benches under a roof outside a primary health centre.
+- Near miss: A token display that calls people in turn (a way of managing the wait, not the place).
+- Aliases: queue; clinic queue; waiting area; waiting for my turn; registration queue
+- Broader: Exposure setting
+- References: tx67-iphs-phc (term: "Waiting area for OPD")
+
 ## T04 People and circumstances
 
 ### Population group (CS-C-000043) *approved, D-0013*
@@ -838,7 +850,7 @@ Illness caused or worsened by heat, from heat rash and exhaustion to heatstroke 
 - Broader: Heat consequence
 - References: site:data/core/GLOSSARY.json (id=heatexhaustion); site:data/core/GLOSSARY.json (id=heatstroke)
 
-### Heat-related death (CS-C-000072) *approved, D-0013*
+### Heat-related death (CS-C-000072) *approved, D-0069*
 
 Deaths caused or brought forward by heat, including those not recorded as heat deaths.
 
@@ -846,7 +858,7 @@ Deaths caused or brought forward by heat, including those not recorded as heat d
 - Exclude: Illness without death.
 - Example: Excess deaths during a heatwave.
 - Near miss: Deaths during summer from other causes.
-- Aliases: mortality; excess deaths
+- Aliases: mortality
 - Broader: Heat consequence
 - References: site:data/core/GLOSSARY.json (id=excessdeaths); site:data/core/LOOPS.json (id=invisible)
 
@@ -1152,7 +1164,7 @@ Slowing heat moving through roofs, walls and windows into a space.
 - Broader: Protection mechanism
 - References: site:data/core/GLOSSARY.json (id=passivecooling)
 
-### Increase air movement (CS-C-000099) *approved, D-0013*
+### Increase air movement (CS-C-000099) *approved, D-0067*
 
 Moving air over people or through spaces to help cooling.
 
@@ -1160,7 +1172,7 @@ Moving air over people or through spaces to help cooling.
 - Exclude: Lowering air temperature with a compressor (mechanical cooling).
 - Example: Cross-ventilation in a classroom.
 - Near miss: Air conditioning.
-- Aliases: ventilation
+- Aliases: ventilation; airflow
 - Broader: Protection mechanism
 - References: site:data/core/GLOSSARY.json (id=passivecooling)
 
@@ -1416,7 +1428,7 @@ Telling people about heat and what to do, in time.
 - Broader: Heat intervention
 - References: site:data/core/GLOSSARY.json (id=ews)
 
-### Heat early warning service (CS-C-000122) *approved, D-0013*
+### Heat early warning service (CS-C-000122) *approved, D-0067*
 
 A standing service that forecasts heat and issues warnings with advice. A single warning issued is an event, recorded separately.
 
@@ -1424,9 +1436,21 @@ A standing service that forecasts heat and issues warnings with advice. A single
 - Exclude: One warning on one date (an event record).
 - Example: A district heat warning service with colour levels.
 - Near miss: A warning issued on 21 April (event).
-- Aliases: heat warning; heat-health warning system
+- Aliases: heat warning; heat-health warning system; heat alert
 - Broader: Information and warning
 - References: src-hv-s8 (term: "WMO-No. 1142"); ch-imd-heat (IMD heat wave warnings page (staged in 2026-11-city-heat)); tx-ipcc-ar6-wg2-gloss (term: "Early warning system")
+
+### Heat-health warning threshold (CS-C-000240) *approved, D-0068*
+
+The forecast or measured level at which a named public service considers or issues a heat-health warning, for a stated place and season.
+
+- Include: A city's published temperature for an orange alert, with the service that set it and the date it applied.
+- Exclude: A contract trigger for a payout; a workplace exposure limit; a safe temperature for one person; proof that a warning was sent or received.
+- Example: The forecast maximum at which a city health department issues its orange alert.
+- Near miss: An activation level in an early action protocol (it releases agreed actions or money).
+- Aliases: warning threshold; heat threshold; warning criteria
+- Broader: Information and warning
+- References: tx67-wmo-1142 (term: "HOW WARNING THRESHOLDS ARE DETERMINED")
 
 ### Heat awareness and training (CS-C-000123) *approved, D-0013*
 
@@ -2202,7 +2226,7 @@ How a finding was produced. The method shapes what a finding can show.
 - Near miss: A study's title.
 - References: site:tools/heat-economy.js (METHOD)
 
-### Remote sensing (CS-C-000186) *approved, D-0013*
+### Remote sensing (CS-C-000186) *approved, D-0067*
 
 Measurement from satellites or aircraft.
 
@@ -2210,8 +2234,21 @@ Measurement from satellites or aircraft.
 - Exclude: Ground sensors.
 - Example: Landsat land surface temperature.
 - Near miss: A weather station.
+- Aliases: satellite
 - Broader: Evidence method
 - References: uhr-cse-delhi (term: "Landsat")
+
+### Excess death estimate (CS-C-000241) *approved, D-0068*
+
+An estimate of how many more, or fewer, people died in a population and period than expected from a stated baseline.
+
+- Include: All-cause deaths in a hot month set against the same month in other years. The population, period, baseline and range are named, and a negative result is kept.
+- Exclude: Deaths certified as heat stroke; a count of heat-coded records; one person's cause of death.
+- Example: One May's deaths in a city compared with the average of the same weeks in two other years.
+- Near miss: Deaths attributed to heat by a temperature model (a modelled share, with its own method).
+- Aliases: excess deaths; excess mortality
+- Broader: Evidence method
+- References: tx67-ahm-2010 (term: "to calculate excess mortality"); tx67-who-excess (term: "Excess mortality is defined as")
 
 ### Field measurement and observation (CS-C-000187) *approved, D-0013*
 

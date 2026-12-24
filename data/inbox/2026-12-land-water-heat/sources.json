@@ -1,0 +1,411 @@
+[
+ {
+  "type": "source",
+  "id": "lw-kyl-guide",
+  "title": "Know Your Landscape: guide for planners and field teams",
+  "publisher": "CoRE Stack",
+  "year": 2026,
+  "kind": "Documentation page",
+  "tier": 2,
+  "url": "https://docs.core-stack.org/community/know-your-landscape/",
+  "expect": [
+   "Know Your Landscape",
+   "explore villages, micro-watersheds, and tehsils",
+   "79 socio-ecological indicators",
+   "4 at waterbody level",
+   "what should be verified on the ground",
+   "Tehsil Report"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261223045403/https://docs.core-stack.org/community/know-your-landscape/"
+ },
+ {
+  "type": "source",
+  "id": "lw-kyl-update",
+  "title": "Know Your Landscape (KYL) enhancements: strengthening landscape intelligence for better planning",
+  "publisher": "CoRE Stack",
+  "year": 2026,
+  "kind": "Release note",
+  "tier": 2,
+  "url": "https://core-stack.org/know-your-landscape-kyl-enhancements-strengthening-landscape-intelligence-for-better-planning/",
+  "expect": [
+   "does not replace field assessment",
+   "waterbody report",
+   "participatory planning application"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261223045430/https://core-stack.org/know-your-landscape-kyl-enhancements-strengthening-landscape-intelligence-for-better-planning/"
+ },
+ {
+  "type": "source",
+  "id": "lw-explorer",
+  "title": "Landscape Explorer",
+  "publisher": "CoRE Stack",
+  "year": 2026,
+  "kind": "Public web application",
+  "tier": 2,
+  "url": "https://www.explorer.core-stack.org/",
+  "render": true,
+  "expect": [
+   "Know Your Landscape",
+   "Select State",
+   "Select District",
+   "Select Tehsil"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261223045503/https://www.explorer.core-stack.org/"
+ },
+ {
+  "type": "source",
+  "id": "lw-manual3",
+  "title": "CoRE Stack Technical Manual Version 3: from geospatial data to better-informed landscape planning",
+  "publisher": "CoRE Stack",
+  "year": 2026,
+  "date": "2026-12-18",
+  "kind": "Method note",
+  "tier": 2,
+  "url": "https://core-stack.org/core-stack-technical-manual-version-3-from-geospatial-data-to-better-informed-landscape-planning/",
+  "expect": [
+   "Field knowledge, community priorities and local institutional processes remain essential"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261223045539/https://core-stack.org/core-stack-technical-manual-version-3-from-geospatial-data-to-better-informed-landscape-planning/"
+ },
+ {
+  "type": "source",
+  "id": "lw-water",
+  "title": "Fortnightly water detection: when India's ponds fill and dry",
+  "publisher": "CoRE Stack",
+  "year": 2026,
+  "date": "2026-11-02",
+  "kind": "Method note",
+  "tier": 2,
+  "url": "https://core-stack.org/water-fortnight-by-fortnight-when-indias-ponds-fill-and-dry/",
+  "expect": [
+   "A yearly land cover map marks a pond as water if it held water at some point in the year",
+   "Ponds under about 500",
+   "wet spells shorter than a fortnight",
+   "standing water on fields in the monsoon",
+   "it finds a third of the water"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261223045610/https://core-stack.org/water-fortnight-by-fortnight-when-indias-ponds-fill-and-dry/"
+ },
+ {
+  "type": "source",
+  "id": "lw-lulc",
+  "title": "Land use and land cover through the year",
+  "publisher": "CoRE Stack",
+  "year": 2024,
+  "kind": "Method note",
+  "tier": 2,
+  "url": "https://core-stack.org/lulc/",
+  "expect": [
+   "Kharif and rabi and zaid water"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261001094527/https://core-stack.org/lulc/"
+ },
+ {
+  "type": "source",
+  "id": "lw-canopy",
+  "title": "Scalable monitoring of tree canopy density and height in India at high spatial resolutions",
+  "publisher": "CoRE Stack",
+  "year": 2025,
+  "date": "2025-02-06",
+  "kind": "Method note",
+  "tier": 2,
+  "url": "https://core-stack.org/scalable-monitoring-of-tree-canopy-density-and-height-in-india-at-high-spatial-resolutions/",
+  "expect": [
+   "resolution of 25m",
+   "accuracy of the order of 70%",
+   "tends to under-estimate tree cover",
+   "significant missing satellite data"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "lw-gee",
+  "title": "CoRE Stack datasets directory (Earth Engine app)",
+  "publisher": "CoRE Stack",
+  "year": 2026,
+  "kind": "Public web application",
+  "tier": 2,
+  "url": "https://ee-corestackdev.projects.earthengine.app/view/core-stack-gee-app",
+  "render": true,
+  "expect": [
+   "CoRE Stack datasets directory",
+   "Reservoir"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261223050349/https://ee-corestackdev.projects.earthengine.app/view/core-stack-gee-app"
+ },
+ {
+  "type": "source",
+  "id": "lw-registry",
+  "title": "A micro-watershed registry for India",
+  "publisher": "CoRE Stack",
+  "year": 2025,
+  "date": "2025-12-12",
+  "kind": "Method note",
+  "tier": 2,
+  "url": "https://core-stack.org/a-micro-watershed-registry-for-india/",
+  "expect": [
+   "units of about 1000ha each",
+   "does not model groundwater flow"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20260810104851/https://core-stack.org/a-micro-watershed-registry-for-india/"
+ },
+ {
+  "type": "source",
+  "id": "lw-et",
+  "title": "From 500 m to 30 m: bringing evapotranspiration insights to individual farms",
+  "publisher": "CoRE Stack",
+  "year": 2026,
+  "date": "2026-12-16",
+  "kind": "Method note",
+  "tier": 2,
+  "url": "https://core-stack.org/from-500-m-to-30-m-bringing-evapotranspiration-insights-to-individual-farms/",
+  "expect": [
+   "not direct measurements of evapotranspiration at every farm",
+   "from 2017 onwards"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "lw-hydro",
+  "title": "Mapping every drop: introducing Hydro Stack",
+  "publisher": "CoRE Stack",
+  "year": 2026,
+  "date": "2026-11-06",
+  "kind": "Method note",
+  "tier": 2,
+  "url": "https://core-stack.org/mapping-every-drop-introducing-hydro-stack/",
+  "expect": [
+   "the outputs have not been validated against reference delineation"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "lw-ponds",
+  "title": "Complexities in assessing farm ponds",
+  "publisher": "CoRE Stack",
+  "year": 2024,
+  "kind": "Research note",
+  "tier": 2,
+  "url": "https://core-stack.org/complexities-in-assessing-farm-ponds/",
+  "expect": [
+   "the pond does not exist physically",
+   "did not necessarily lead to an increase in the cropping intensity"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20260713125140/https://core-stack.org/complexities-in-assessing-farm-ponds/"
+ },
+ {
+  "type": "source",
+  "id": "lw-mp-field",
+  "title": "Validating impact: field observations from waterbody rejuvenation in Madhya Pradesh",
+  "publisher": "CoRE Stack",
+  "year": 2026,
+  "date": "2026-04-08",
+  "kind": "Field observations",
+  "tier": 2,
+  "url": "https://core-stack.org/validating-impact-field-observations-from-waterbody-rejuvenation-in-madhya-pradesh/",
+  "expect": [
+   "previously dried up by late November now retain water through February",
+   "equity concerns in silt procurement",
+   "satellite data alone may not capture meaningful impacts",
+   "Number of households dependent on the waterbody"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20260810112709/https://core-stack.org/validating-impact-field-observations-from-waterbody-rejuvenation-in-madhya-pradesh/"
+ },
+ {
+  "type": "source",
+  "id": "lw-cc-stories",
+  "title": "Towards effective and equitable natural resource management: field stories on Commons Connect",
+  "publisher": "CoRE Stack",
+  "year": 2026,
+  "date": "2026-06-15",
+  "kind": "Field stories",
+  "tier": 2,
+  "url": "https://core-stack.org/towards-effective-and-equitable-natural-resource-management-field-stories-on-commons-connect/",
+  "expect": [
+   "documenting caste-based access to water assets"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "lw-antyodaya",
+  "title": "Mission Antyodaya 2020 data now on KYL",
+  "publisher": "CoRE Stack",
+  "year": 2026,
+  "date": "2026-08-01",
+  "kind": "Method note",
+  "tier": 2,
+  "url": "https://core-stack.org/mission-antyodaya-2020-data-now-on-kyl/",
+  "expect": [
+   "relative groupings in the 2020 data",
+   "not service standards"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "lw-apis",
+  "title": "Use APIs",
+  "publisher": "CoRE Stack",
+  "year": 2026,
+  "kind": "Developer page",
+  "tier": 2,
+  "url": "https://core-stack.org/use-apis/",
+  "expect": [
+   "generate API keys"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20260617200800/https://core-stack.org/use-apis/"
+ },
+ {
+  "type": "source",
+  "id": "lw-licence",
+  "title": "CoRE Stack documentation: licence",
+  "publisher": "CoRE Stack",
+  "year": 2026,
+  "kind": "Licence page",
+  "tier": 2,
+  "url": "https://docs.core-stack.org/reference/license/",
+  "expect": [
+   "AGPLv3",
+   "without warranty"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20260608203442/https://docs.core-stack.org/reference/license/"
+ },
+ {
+  "type": "source",
+  "id": "ch-jlg-cap",
+  "title": "Jalgaon Climate Action Plan",
+  "publisher": "Jalgaon City Municipal Corporation and Mahila Housing Trust",
+  "year": 2026,
+  "date": "2026-08-14",
+  "kind": "Government plan",
+  "tier": 1,
+  "url": "https://www.mahilahousingtrust.org/wp-content/uploads/2026/08/Jalgaon_CAP_14082026pdf.pdf",
+  "expect": [
+   "Jalgaon",
+   "urban water supply depends mainly on surface water from Waghur Dam",
+   "Umale Water Treatment Plant",
+   "approximately 84% of the city"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261119035436/https://www.mahilahousingtrust.org/wp-content/uploads/2026/08/Jalgaon_CAP_14082026pdf.pdf"
+ },
+ {
+  "type": "source",
+  "id": "lw-jal-nrw",
+  "title": "Non-revenue water reduction strategy, Jalgaon",
+  "publisher": "Jalgaon City Municipal Corporation",
+  "year": 2024,
+  "kind": "Municipal document (PDF)",
+  "tier": 1,
+  "url": "https://jcmc.gov.in/images/amrut/pdf10.pdf",
+  "expect": [
+   "Jalgaon",
+   "Main source of the Jalgaon water supply system is Waghur",
+   "23 kilometers away from the city"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20260922095924/https://jcmc.gov.in/images/amrut/pdf10.pdf"
+ },
+ {
+  "type": "source",
+  "id": "lw-nan-esr",
+  "title": "Environmental status report of Nanded city, 2014-15",
+  "publisher": "TERI",
+  "year": 2015,
+  "date": "2014-15",
+  "kind": "Environmental status report (PDF)",
+  "tier": 1,
+  "url": "https://www.teriin.org/sites/default/files/2018-02/2013MC10%20Nanded_ESR_2014-15_2.pdf",
+  "expect": [
+   "Nanded",
+   "receives its daily water supply from Vishnupuri dam"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20240525041933/https://www.teriin.org/sites/default/files/2018-02/2013MC10%20Nanded_ESR_2014-15_2.pdf"
+ },
+ {
+  "type": "source",
+  "id": "lw-nan-sfd",
+  "title": "SFD Lite Report: Nanded, India",
+  "publisher": "Centre for Science and Environment",
+  "year": 2021,
+  "date": "2021-08-28",
+  "kind": "Sanitation report (PDF)",
+  "tier": 3,
+  "url": "https://www.susana.org/_resources/documents/default/3-4414-7-1632730817.pdf",
+  "expect": [
+   "Nanded",
+   "Nanded gets its daily water supply from the Vishnupuri dam",
+   "Isapur Dam and Asna Weir"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20260722225631/https://www.susana.org/_resources/documents/default/3-4414-7-1632730817.pdf"
+ },
+ {
+  "type": "source",
+  "id": "lw-nan-news",
+  "title": "Drought-hit Nanded to get water once every three days",
+  "publisher": "National Herald",
+  "year": 2026,
+  "date": "2026-12-02",
+  "kind": "News report",
+  "tier": 3,
+  "url": "https://www.nationalheraldindia.com/national/drought-hit-nanded-to-get-water-once-every-three-days",
+  "expect": [
+   "Nanded",
+   "water once every three days",
+   "until August 2027"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261223045915/https://www.nationalheraldindia.com/national/drought-hit-nanded-to-get-water-once-every-three-days"
+ },
+ {
+  "type": "source",
+  "id": "lw-ako-news",
+  "title": "Akola water crisis deepens as city plans ₹87.67-crore pipeline",
+  "publisher": "Urban Acres",
+  "year": 2026,
+  "date": "2026-11-13",
+  "kind": "News report",
+  "tier": 3,
+  "url": "https://urbanacres.in/akola-water-crisis-deepens-as-city-plans-%E2%82%B987-67-crore-pipeline/",
+  "expect": [
+   "Akola",
+   "the Mahan project, which currently supplies the city",
+   "12.65% of its live capacity"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "lw-ako-news-hi",
+  "title": "Akola: water once in 10 days as Katepurna dam storage falls (title in Hindi)",
+  "publisher": "Navbharat Live",
+  "year": 2026,
+  "date": "2026-10-14",
+  "kind": "News report (in Hindi)",
+  "tier": 3,
+  "url": "https://navbharatlive.com/maharashtra/akola/akola-water-supply-gap-10-days-katepurna-dam-low-water-storage-mgb06",
+  "expect": [
+   "16.07%"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261014051951/https://navbharatlive.com/maharashtra/akola/akola-water-supply-gap-10-days-katepurna-dam-low-water-storage-mgb06"
+ }
+]

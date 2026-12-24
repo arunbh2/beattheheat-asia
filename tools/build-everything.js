@@ -48,7 +48,7 @@ const CSS = `.csx{width:min(1060px,calc(100vw - 24px));max-height:calc(100dvh - 
 .csx__art img{display:block;width:100%;height:100%;object-fit:cover;object-position:22% 100%}
 .csx__side-in{display:flex;flex-direction:column;gap:12px;padding:20px 24px 24px;flex:1}
 .csx__k{margin:0;font-weight:800;font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:#FF8A5C}
-.csx__h{margin:0;font-family:Anton,Impact,"Arial Narrow",sans-serif;font-weight:400;font-size:clamp(1.9rem,1.1rem + 2vw,2.5rem);line-height:1.02;text-transform:uppercase;letter-spacing:.01em}
+.csx__h{margin:0;padding:0;border:0;color:inherit;text-transform:none;font-family:Anton,Impact,"Arial Narrow",sans-serif;font-weight:400;font-size:clamp(1.9rem,1.1rem + 2vw,2.5rem);line-height:1.02;letter-spacing:.01em}
 .csx--sys .csx__h{font-family:inherit;font-weight:800;letter-spacing:-.01em;font-size:1.7rem;line-height:1.08}
 .csx__p{margin:0;color:#C9C3B8;font-size:.95rem}
 .csx__map{display:grid;grid-template-columns:84px minmax(0,1fr);gap:14px;align-items:center;margin-top:4px;padding:10px;border-radius:16px;background:#F26430;color:#16202B;text-decoration:none;box-shadow:0 14px 30px -14px rgba(242,100,48,.8);transition:transform .2s,background-color .2s}

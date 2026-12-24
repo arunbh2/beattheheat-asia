@@ -37,7 +37,7 @@ body { font-family: "Hanken Grotesk", "Segoe UI", Roboto, Arial, sans-serif; col
 .brand { display: flex; align-items: center; gap: 7px; font-family: Anton, Impact, sans-serif; font-size: 15pt; letter-spacing: .02em; }
 .brand i { width: 13px; height: 13px; border-radius: 50%; background: #F26430; border: 2.5px solid #16202B; }
 .kind { font-size: 8pt; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: #9A3A12; text-align: right; }
-h1 { font-family: Anton, Impact, sans-serif; font-weight: 400; font-size: 25pt; line-height: 1.02; text-transform: uppercase; margin: 9px 0 4px; }
+h1 { font-family: Anton, Impact, sans-serif; font-weight: 400; font-size: 25pt; line-height: 1.02; margin: 9px 0 4px; }
 .lede { font-size: 10.5pt; color: #39424D; max-width: 165mm; }
 h2 { font-size: 10.5pt; text-transform: uppercase; letter-spacing: .06em; margin: 9px 0 4px; color: #16202B; border-top: 1.5px solid #16202B; padding-top: 5px; }
 .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 0 7mm; }
@@ -64,7 +64,7 @@ footer p + p { margin-top: 2px; } footer b { color: #16202B; }
 /* on a phone screen: long source addresses wrap, and wide tables scroll inside the sheet instead of widening the page */
 .srcs a, .sheet a { overflow-wrap: anywhere; }
 @media screen and (max-width: 640px) { .sheet table { display: block; overflow-x: auto; max-width: 100%; } .sheet footer, .qr { min-width: 0; } .qr p, .sheet footer p { overflow-wrap: anywhere; } }
-@media print { body { background: none; } .sheet { margin: 0; box-shadow: none; width: auto; min-height: 0; height: 273mm; padding: 0; overflow: hidden; } .tools { display: none; } a { color: inherit; } .sheet.two { height: auto; overflow: visible; } }
+@media print { .csn-sub { display: none; } body { background: none; } .sheet { margin: 0; box-shadow: none; width: auto; min-height: 0; height: 273mm; padding: 0; overflow: hidden; } .tools { display: none; } a { color: inherit; } .sheet.two { height: auto; overflow: visible; } }
 @media screen { .sheet.two { min-height: 594mm; } .sheet.two .fit { min-height: 505mm; } }
 @media screen and (max-width: 820px) { .sheet { width: auto; margin: 8px; min-height: 0; } .fit { zoom: 1 !important; min-height: 0 !important; } .tools { width: auto; margin: 8px; flex-wrap: wrap; } .cols, .cols3 { grid-template-columns: 1fr; } }
 `;
@@ -286,7 +286,7 @@ async function build() {
         ${D.HEATWAVES.map(h => `<tr><td><b>${esc(h.when)}</b></td><td>${esc(h.place)}</td><td>${esc(h.peak)}</td><td>${esc(h.toll)}</td></tr>`).join("")}</table>
       <h2>Four lessons</h2>
       <div class="cols">
-        <div class="box good"><b>Plans save lives.</b> After 2,042 recorded heatstroke deaths in 1998, Odisha wrote a heat plan, and recorded deaths fell to 91 the next year. Ahmedabad’s plan was later estimated to avoid 1,190 deaths a year.</div>
+        <div class="box good"><b>Fewer deaths were recorded after plans began.</b> Odisha recorded 2,042 heatstroke deaths in 1998, wrote a heat plan, and recorded 91 the next year. In Ahmedabad a study estimated 1,190 fewer deaths a year (95% range 162 to 2,218). Summers differ, so neither count shows how much the plan did.</div>
         <div class="box hot"><b>Counts are a floor.</b> In 2024 India recorded 110 heat deaths against more than 40,000 suspected heatstroke cases by mid-June. Ahmedabad’s 2010 toll was only found by counting excess deaths.</div>
         <div class="box"><b>Heat arrives earlier, and wetter.</b> In 2022 it came in March, before the wheat was ready. Humid heat that once came less than once a century in Bangladesh and India can now be expected about every five years.</div>
         <div class="box"><b>Climate change raises the odds.</b> Scientists found the 2022 heatwave about 30 times more likely because of climate change, a 30-day South Asian heatwave like April 2024’s about 45 times more likely, and April 2026’s heat about three times more likely.</div></div>
@@ -455,6 +455,35 @@ async function build() {
       await sheet({ slug: d.slug, kind: "A heat check to fill in", title: d.title, lede: d.lede, body: d.body, live: d.live, sources: d.sources, undated: true, pages: 2 }));
   }
 
+  // the land, water and heat field brief: one page, blank and filled in with an invented example (tools/build-land-water.js)
+  for (const d of require("./build-land-water.js").sheets()) {
+    add(d.slug, { kind: "Field brief", title: d.title, for: d.for, group: "checks" },
+      await sheet({ slug: d.slug, kind: "Land, water and heat", title: d.title, lede: d.lede, body: d.body, live: d.live, sources: [], undated: true }));
+  }
+
+  // what is changing for you: the blank sheet, an invented example and the conversation guide (tools/build-what-is-changing.js; none while it is switched off)
+  for (const d of require("./build-what-is-changing.js").sheets()) {
+    add(d.slug, { kind: "Conversation sheet", title: d.title, for: d.for, group: "checks" },
+      await sheet({ slug: d.slug, kind: "What is changing for you?", title: d.title, lede: d.lede, body: d.body, live: d.live, sources: [], undated: true, pages: d.pages || 1 }));
+  }
+  // when the rains fail: the season sheet, the livelihood calendar and its example, the discussion and the place enquiry (tools/build-rains-fail.js; none while it is switched off)
+  for (const d of require("./build-rains-fail.js").sheets()) {
+    add(d.slug, { kind: "Conversation sheet", title: d.title, for: d.for, group: "checks" },
+      await sheet({ slug: d.slug, kind: d.kind, title: d.title, lede: d.lede, body: d.body, live: d.live, sources: [], undated: true, pages: d.pages || 1 }));
+  }
+
+  // will it work here: the blank sheet and the community review (tools/build-will-it-work.js; none while it is switched off)
+  for (const d of require("./build-will-it-work.js").sheets()) {
+    add(d.slug, { kind: "Conversation sheet", title: d.title, for: d.for, group: "checks" },
+      await sheet({ slug: d.slug, kind: d.kind, title: d.title, lede: d.lede, body: d.body, live: d.live, sources: [], undated: true }));
+  }
+
+  // money by the month, and who can act: four one-page sheets (tools/build-money-in-time.js; none while it is switched off)
+  for (const d of require("./build-money-in-time.js").sheets()) {
+    add(d.slug, { kind: "Conversation sheet", title: d.title, for: d.for, group: "checks" },
+      await sheet({ slug: d.slug, kind: d.kind, title: d.title, lede: d.lede, body: d.body, live: d.live, sources: [], undated: true }));
+  }
+
   // heat resilience, stage by stage: two pages for each country read lever by lever (tools/build-national-scaffold.js)
   for (const d of require("./build-national-scaffold.js").sheets()) {
     add(d.slug, { kind: "Stage by stage", title: d.title, for: "Two pages, for national and city teams", group: "national" },
@@ -489,14 +518,14 @@ async function build() {
 <meta property="og:type" content="website"><meta property="og:site_name" content="Common Shade"><meta property="og:url" content="${SITE}/print/"><meta property="og:title" content="Printable one-pagers"><meta property="og:description" content="Printable, one-page briefs from Common Shade for officials, planners, partners and journalists. Free to share under CC BY 4.0."><meta property="og:image" content="${SITE}/images/social-share-cs.jpg"><meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="/fonts/fonts.css?v=1">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2316202B'/%3E%3Cpath d='M5 14 Q16 4 27 14' fill='none' stroke='%23F26430' stroke-width='4.5' stroke-linecap='round'/%3E%3Cpath d='M9 13 V27 M23 13 V27' stroke='%23F6E7D7' stroke-width='2.6' stroke-linecap='round'/%3E%3C/svg%3E">
-<style>body{margin:0;font-family:"Hanken Grotesk",Arial,sans-serif;color:#16202B;background:#FAF7F2;line-height:1.5}main{max-width:900px;margin:0 auto;padding:24px 20px 48px}
+<style>@media print{.csn-sub{display:none}}body{margin:0;font-family:"Hanken Grotesk",Arial,sans-serif;color:#16202B;background:#FAF7F2;line-height:1.5}main{max-width:900px;margin:0 auto;padding:24px 20px 48px}
 .brand{display:flex;align-items:center;gap:8px;font-family:Anton,Impact,sans-serif;font-size:1.3rem;text-decoration:none;color:#16202B}.brand i{width:16px;height:16px;border-radius:50%;background:#F26430;border:3px solid #16202B}
-h1{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;font-size:clamp(2rem,1.5rem + 3vw,3rem);line-height:1.02;margin:22px 0 8px}h2{font-size:1.1rem;margin:28px 0 6px;border-top:2px solid #16202B;padding-top:12px}
+h1{font-family:Anton,Impact,sans-serif;font-weight:400;font-size:clamp(2rem,1.5rem + 3vw,3rem);line-height:1.02;margin:22px 0 8px}h2{font-size:1.1rem;margin:28px 0 6px;border-top:2px solid #16202B;padding-top:12px}
 .pl{list-style:none;padding:0;display:grid;gap:8px;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr))}.pl li{background:#fff;border:1px solid #E6DFD4;border-radius:10px;padding:12px 14px;display:flex;flex-direction:column;gap:2px}.pl a{color:#16202B;text-decoration-color:#F26430;text-decoration-thickness:2px;text-underline-offset:3px}.pl span{font-size:.85rem;color:#5E6570}
 footer{margin-top:40px;font-size:.85rem;color:#5E6570;border-top:1px solid #E6DFD4;padding-top:12px}</style></head>
 <body><main><a class="brand" href="/"><i></i>COMMON SHADE</a>
 <h1>Printable one-pagers</h1><p>Single A4 pages from the map, for meetings, briefings and noticeboards. Each one is generated from the same sourced data as the site, lists its sources, and links back to the live page with a QR code. Open one and choose <b>Print or save as PDF</b>.</p>
-${group("checks", "Heat checks to fill in by hand (two pages each)")}${group("newest", "The newest pages, read for action (two pages each)")}${group("national", "Heat resilience, stage by stage, by country (two pages each)")}${group("money", "How public money can reach a heat action, by country (two pages each)")}${group("csr", "Company giving (CSR) and heat, by country (two pages each)")}${list.some(x => x.group === "atlas") ? group("atlas", "India's heat, district by district, by state (two pages each)") : ""}${group("actions", "Practical actions, by setting")}${group("", "Briefs")}${group("city", "City briefs")}${group("cooling", "Cooling options, by place")}
+${group("checks", "Heat checks and field briefs to fill in by hand (one or two pages each)")}${group("newest", "The newest pages, read for action (two pages each)")}${group("national", "Heat resilience, stage by stage, by country (two pages each)")}${group("money", "How public money can reach a heat action, by country (two pages each)")}${group("csr", "Company giving (CSR) and heat, by country (two pages each)")}${list.some(x => x.group === "atlas") ? group("atlas", "India's heat, district by district, by state (two pages each)") : ""}${group("actions", "Practical actions, by setting")}${group("", "Briefs")}${group("city", "City briefs")}${group("cooling", "Cooling options, by place")}
 <footer><p>Common Shade is in beta, currently at beattheheat.asia. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.</p>
 <p>© Common Shade contributors. Shared under <a rel="license" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>: copy, adapt, translate and share, with credit and a link to beattheheat.asia. Sources cited remain their owners’. Generated ${TODAY}.</p></footer></main></body></html>
 `);

@@ -1,6 +1,6 @@
 Title: Printable one-pagers | Common Shade
 Address: https://beattheheat.asia/print/
-Updated: 2026-12-21
+Updated: 2026-12-23
 Licence: CC BY 4.0
 
 > Printable, one-page briefs from Common Shade for officials, planners, partners and journalists. Free to share under CC BY 4.0.
@@ -11,7 +11,7 @@ Licence: CC BY 4.0
 
 Single A4 pages from the map, for meetings, briefings and noticeboards. Each one is generated from the same sourced data as the site, lists its sources, and links back to the live page with a QR code. Open one and choose **Print or save as PDF**.
 
-## Heat checks to fill in by hand (two pages each)
+## Heat checks and field briefs to fill in by hand (one or two pages each)
 
 - [What still protects people when the electricity fails?](https://beattheheat.asia/print/heat-check-power-cut/)Schools, clinics, workplaces and the teams who fund them
 - [Who does what, by when, once the warning comes?](https://beattheheat.asia/print/heat-check-warning-action/)City teams, Red Cross and Red Crescent branches, unions and community groups
@@ -20,6 +20,22 @@ Single A4 pages from the map, for meetings, briefings and noticeboards. Each one
 - [One decision, through one hot season](https://beattheheat.asia/print/heat-check-season/)Farmer groups, extension workers and the programmes behind them
 - [Follow the payment](https://beattheheat.asia/print/heat-check-follow-the-payment/)Members of a scheme, the groups that run one and those thinking of buying
 - [What part of this budget protects people from heat, and who pays in year two?](https://beattheheat.asia/print/heat-check-budget/)Finance teams, councillors, journalists and civil society groups
+- [Field brief: water and shade](https://beattheheat.asia/print/land-water-field-brief/)City teams, market committees, schools, clinics and community groups
+- [Field brief: a filled-in example](https://beattheheat.asia/print/land-water-field-brief-example/)Anyone using the field brief for the first time
+- [What I want to understand](https://beattheheat.asia/print/what-i-want-to-understand/)One page, to fill in by hand
+- [What I want to understand: a made-up example](https://beattheheat.asia/print/what-i-want-to-understand-example/)One page, an invented example
+- [A conversation about what has changed](https://beattheheat.asia/print/what-is-changing-conversation-guide/)Two pages, to read aloud
+- [One season, step by step](https://beattheheat.asia/print/season-sheet/)A farmer group, field worker or teacher following one season
+- [A year of making a living](https://beattheheat.asia/print/livelihood-calendar/)A group talking about a made-up family’s year
+- [A year of making a living: a filled-in example](https://beattheheat.asia/print/livelihood-calendar-example/)Facilitators, to see the calendar in use
+- [What else can the family rely on? A 20-minute discussion](https://beattheheat.asia/print/livelihood-discussion/)Whoever leads the conversation
+- [What can we establish about this place?](https://beattheheat.asia/print/place-enquiry/)A team before and during a field visit
+- [Will it work here? A blank sheet](https://beattheheat.asia/print/will-it-work-here/)A group weighing a tank, a fodder bank, a food business or a solar pump
+- [Who is missing? A community review](https://beattheheat.asia/print/community-inclusion-review/)Whoever leads a village meeting, a committee or a survey
+- [Money by the month](https://beattheheat.asia/print/money-by-the-month/)A blank page for a family’s own use, or a training exercise with made-up figures
+- [One plan, one hour, one next step](https://beattheheat.asia/print/who-can-act-meeting/)Agenda for a village meeting with an office
+- [Register: who pays for which part](https://beattheheat.asia/print/funding-register/)Blank register for a village project
+- [What is paid for, and what isn’t](https://beattheheat.asia/print/funding-note/)Funding note and list of open questions
 
 ## The newest pages, read for action (two pages each)
 
@@ -166,7 +182,7 @@ Single A4 pages from the map, for meetings, briefings and noticeboards. Each one
 
 Common Shade is in beta, currently at beattheheat.asia. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
 
-© Common Shade contributors. Shared under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): copy, adapt, translate and share, with credit and a link to beattheheat.asia. Sources cited remain their owners’. Generated 2026-12-21.
+© Common Shade contributors. Shared under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): copy, adapt, translate and share, with credit and a link to beattheheat.asia. Sources cited remain their owners’. Generated 2026-12-23.
 
 ---
 Human edition: https://beattheheat.asia/print/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

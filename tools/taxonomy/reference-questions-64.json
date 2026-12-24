@@ -1,0 +1,254 @@
+{
+ "version": 1,
+ "about": "Development tests for the published evidence statements. Expected answers were written from each source document, not from the lookup. They are not an independent assessment or a practitioner test.",
+ "questions": [
+  {
+   "id": "rq-01",
+   "kind": "positive",
+   "ask": "What was studied about market-style shade?",
+   "by": [
+    "byEntity",
+    "solutions:passive_public_shade_structures"
+   ],
+   "expect": [
+    "assertion:ev4a-m01"
+   ],
+   "words": [
+    "Pathum Thani",
+    "parking lot",
+    "not a working market"
+   ],
+   "never": [
+    "lowers illness",
+    "protects income",
+    "in Nanded"
+   ],
+   "locator": "Sustainability (MDPI) 2022, abstract and methods"
+  },
+  {
+   "id": "rq-02",
+   "kind": "positive",
+   "ask": "Which study does that statement rest on?",
+   "by": [
+    "byStudy",
+    "study:src-mh-jareemit"
+   ],
+   "expect": [
+    "assertion:ev4a-m01"
+   ],
+   "words": [
+    "4.6 to 8.5 °C",
+    "mean radiant temperature"
+   ],
+   "never": [
+    "air temperature was 4.6"
+   ],
+   "locator": "Sustainability (MDPI) 2022, abstract"
+  },
+  {
+   "id": "rq-03",
+   "kind": "positive",
+   "ask": "Who put a heatwave protocol into effect in Dhaka?",
+   "by": [
+    "byEntity",
+    "organisations:bdrcs"
+   ],
+   "expect": [
+    "assertion:ev4a-b02"
+   ],
+   "words": [
+    "21 April 2024",
+    "EAP2023BD05",
+    "MDRBD032"
+   ],
+   "never": [
+    "lives saved",
+    "runs the heat warning service"
+   ],
+   "locator": "IFRC activation notice MDRBD032, header table"
+  },
+  {
+   "id": "rq-04",
+   "kind": "positive",
+   "ask": "Which statements concern acting before the heat arrives?",
+   "by": [
+    "byEntity",
+    "CS-C-000136"
+   ],
+   "expect": [
+    "assertion:ev4a-b02"
+   ],
+   "words": [
+    "does not establish what was delivered"
+   ],
+   "never": [
+    "cash reached"
+   ],
+   "locator": "IFRC activation notice MDRBD032, overview"
+  },
+  {
+   "id": "rq-05",
+   "kind": "negative",
+   "ask": "Has a statement been approved that the shade structures were maintained?",
+   "by": [
+    "byPredicate",
+    "maintains"
+   ],
+   "expect": [],
+   "words": [],
+   "never": [],
+   "locator": "No approved statement; the trial does not report maintenance"
+  },
+  {
+   "id": "rq-06",
+   "kind": "limit",
+   "ask": "Who paid for early action on heat in Dhaka?",
+   "by": [
+    "byEntity",
+    "city_ecosystem_activities:dhaka/dha-eap"
+   ],
+   "expect": [
+    "assertion:c64-fin-dha-eap"
+   ],
+   "words": [
+    "499,930 Swiss francs",
+    "what was spent"
+   ],
+   "never": [
+    "cash reached"
+   ],
+   "locator": "IFRC operation MDRBD032, budget; the figure is a budget at activation"
+  },
+  {
+   "id": "rq-07",
+   "kind": "ambiguous",
+   "ask": "Did the Red Crescent implement a heat early warning service?",
+   "by": [
+    "byEntity",
+    "organisations:bdrcs"
+   ],
+   "expect": [
+    "assertion:ev4a-b02"
+   ],
+   "words": [
+    "one activation does not show a standing forecasting or warning service"
+   ],
+   "never": [],
+   "locator": "Decision D-0062: an activation is not a standing service"
+  },
+  {
+   "id": "rq-08",
+   "kind": "no data",
+   "ask": "What is recorded for Nanded?",
+   "by": [
+    "byEntity",
+    "cities:nanded"
+   ],
+   "expect": [],
+   "words": [],
+   "never": [],
+   "locator": "No approved statement concerns Nanded"
+  },
+  {
+   "id": "rq-09",
+   "kind": "positive",
+   "ask": "What was studied about cool roofs or insulation in Indonesian homes?",
+   "by": [
+    "byStudy",
+    "study:p63-wb-indonesia-homes"
+   ],
+   "expect": [
+    "assertion:c64-roof-indonesia"
+   ],
+   "words": [
+    "72 hours",
+    "no health outcome"
+   ],
+   "never": [
+    "reflective paint",
+    "saved lives"
+   ],
+   "locator": "World Bank study of low-income homes, methods"
+  },
+  {
+   "id": "rq-10",
+   "kind": "limit",
+   "ask": "Did heat home visits in Karachi reduce deaths?",
+   "by": [
+    "byStudy",
+    "study:src-lk-karachi-heat-education"
+   ],
+   "expect": [
+    "assertion:c64-educ-karachi"
+   ],
+   "words": [
+    "no significant difference in all-cause mortality"
+   ],
+   "never": [
+    "reduced deaths",
+    "saved lives"
+   ],
+   "locator": "Randomised trial, results"
+  },
+  {
+   "id": "rq-11",
+   "kind": "limit",
+   "ask": "Is indoor heat in the Kolkata study a finding about homes in general?",
+   "by": [
+    "byStudy",
+    "study:st-kolkata-older"
+   ],
+   "expect": [],
+   "words": [],
+   "never": [],
+   "locator": "The statement links Dwelling to Indoor overheating and names its study as a source, not as its object"
+  },
+  {
+   "id": "rq-12",
+   "kind": "positive",
+   "ask": "Which statement is about homes that are hotter inside than out?",
+   "by": [
+    "bySource",
+    "st-kolkata-older"
+   ],
+   "expect": [
+    "assertion:c64-kolkata-homes"
+   ],
+   "words": [
+    "Kolkata slum homes studied",
+    "not about dwellings in general",
+    "not illness"
+   ],
+   "never": [
+    "causes illness"
+   ],
+   "locator": "International Journal of Biometeorology 2022, abstract"
+  },
+  {
+   "id": "rq-13",
+   "kind": "negative",
+   "ask": "Is a school roof programme in Chennai recorded as done?",
+   "by": [
+    "byEntity",
+    "city_ecosystem_activities:chennai/che-school-roofs"
+   ],
+   "expect": [],
+   "words": [],
+   "never": [],
+   "locator": "Held by decision D-0063: five schools of 55 were reported complete"
+  },
+  {
+   "id": "rq-14",
+   "kind": "negative",
+   "ask": "Has a measured outcome been recorded for the Hyderabad roofs?",
+   "by": [
+    "byPredicate",
+    "observedIn"
+   ],
+   "expect": [],
+   "words": [],
+   "never": [],
+   "locator": "Held by decision D-0063: the figure has no published method"
+  }
+ ]
+}

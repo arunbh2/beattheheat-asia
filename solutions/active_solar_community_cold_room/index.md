@@ -1,6 +1,6 @@
 Title: Shared solar-powered food cold rooms
 Address: https://beattheheat.asia/solutions/active_solar_community_cold_room/
-Updated: 2026-12-15
+Updated: 2026-12-23
 Licence: CC BY 4.0
 
 > Solar electricity supplies compressor-based cooling in insulated storage.
@@ -127,6 +127,15 @@ On the map, it can help break: [The storage gap](https://beattheheat.asia/story/
 Related practical actions: [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work) · [Markets and neighbourhoods](https://beattheheat.asia/practical/#practical-neighbourhoods)
 
 [What to check here](https://beattheheat.asia/plan/field-check/?solution=active_solar_community_cold_room)
+
+## What happened elsewhere
+
+**Who runs it when the training ends?**
+
+- In twelve similar clusters, women gained confidence and some income, but the gains were uneven. Machines did not match the work and support faded after training. About: Bodoland, Assam. Mainly interviews, read as an abstract. [Journal of Commerce and Public Policy (abstract, Crossref), 2026](https://doi.org/10.35782/jcpp.2026.3.02)
+- In case studies of producer companies, few members sold through the company, and small memberships left it short of working capital. A public supermarket link made a large difference to some. About: West Bengal. Case studies, read as an abstract. [Annals of Public and Cooperative Economics (abstract, Crossref), 2023](https://doi.org/10.1111/apce.12436)
+
+These studies didn’t look at heat. They show what kept this kind of help going, or stopped it. [Will it work here?](https://beattheheat.asia/plan/will-it-work-here/)
 
 **How to read this.** A rapid evidence map, not a ranking. The label is the strongest kind of evidence found for this solution, not a score. Not medical, legal or engineering advice.
 

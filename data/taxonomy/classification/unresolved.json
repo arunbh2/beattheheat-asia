@@ -2034,6 +2034,62 @@
    "next": "a person accepts or rejects the candidates"
   },
   {
+   "record": "evidence_studies:p63-ev-adelaide",
+   "facet": "*",
+   "field": "",
+   "value": "",
+   "reason": "candidate tags only",
+   "next": "a person accepts or rejects the candidates"
+  },
+  {
+   "record": "evidence_studies:p63-ev-germany",
+   "facet": "*",
+   "field": "",
+   "value": "",
+   "reason": "candidate tags only",
+   "next": "a person accepts or rejects the candidates"
+  },
+  {
+   "record": "evidence_studies:p63-ev-korea",
+   "facet": "*",
+   "field": "",
+   "value": "",
+   "reason": "candidate tags only",
+   "next": "a person accepts or rejects the candidates"
+  },
+  {
+   "record": "evidence_studies:p63-ev-montreal",
+   "facet": "*",
+   "field": "",
+   "value": "",
+   "reason": "candidate tags only",
+   "next": "a person accepts or rejects the candidates"
+  },
+  {
+   "record": "evidence_studies:p63-ev-sandiego",
+   "facet": "*",
+   "field": "",
+   "value": "",
+   "reason": "candidate tags only",
+   "next": "a person accepts or rejects the candidates"
+  },
+  {
+   "record": "evidence_studies:p63-ev-us",
+   "facet": "*",
+   "field": "",
+   "value": "",
+   "reason": "candidate tags only",
+   "next": "a person accepts or rejects the candidates"
+  },
+  {
+   "record": "evidence_studies:p63-night-hk",
+   "facet": "*",
+   "field": "",
+   "value": "",
+   "reason": "candidate tags only",
+   "next": "a person accepts or rejects the candidates"
+  },
+  {
    "record": "evidence_studies:p63-wb-bd-health",
    "facet": "*",
    "field": "",
@@ -2379,6 +2435,46 @@
   },
   {
    "record": "evidence_studies:pf2-tokyo-outage",
+   "facet": "*",
+   "field": "",
+   "value": "",
+   "reason": "candidate tags only",
+   "next": "a person accepts or rejects the candidates"
+  },
+  {
+   "record": "evidence_studies:rq-ap-wasting",
+   "facet": "*",
+   "field": "",
+   "value": "",
+   "reason": "candidate tags only",
+   "next": "a person accepts or rejects the candidates"
+  },
+  {
+   "record": "evidence_studies:rq-karachi-ed",
+   "facet": "*",
+   "field": "",
+   "value": "",
+   "reason": "candidate tags only",
+   "next": "a person accepts or rejects the candidates"
+  },
+  {
+   "record": "evidence_studies:rq-kolkata-roads",
+   "facet": "*",
+   "field": "",
+   "value": "",
+   "reason": "candidate tags only",
+   "next": "a person accepts or rejects the candidates"
+  },
+  {
+   "record": "evidence_studies:rq-punjab-hours",
+   "facet": "*",
+   "field": "",
+   "value": "",
+   "reason": "candidate tags only",
+   "next": "a person accepts or rejects the candidates"
+  },
+  {
+   "record": "evidence_studies:rq-wb-molders",
    "facet": "*",
    "field": "",
    "value": "",
@@ -8906,6 +9002,22 @@
    "next": "read the record and choose concepts, or record that none applies"
   },
   {
+   "record": "heat_tools:core_stack_datasets_directory",
+   "facet": "*",
+   "field": "",
+   "value": "",
+   "reason": "every controlled value maps to no concept or is not documented",
+   "next": "read the record and choose concepts, or record that none applies"
+  },
+  {
+   "record": "heat_tools:core_stack_know_your_landscape",
+   "facet": "*",
+   "field": "",
+   "value": "",
+   "reason": "every controlled value maps to no concept or is not documented",
+   "next": "read the record and choose concepts, or record that none applies"
+  },
+  {
    "record": "heat_tools:cs_build",
    "facet": "*",
    "field": "",
@@ -8931,6 +9043,14 @@
   },
   {
    "record": "heat_tools:cs_intersections",
+   "facet": "*",
+   "field": "",
+   "value": "",
+   "reason": "candidate tags only",
+   "next": "a person accepts or rejects the candidates"
+  },
+  {
+   "record": "heat_tools:cs_land_water_guide",
    "facet": "*",
    "field": "",
    "value": "",
@@ -10126,8 +10246,8 @@
    "facet": "*",
    "field": "",
    "value": "",
-   "reason": "no controlled field and no label in a title",
-   "next": "read the record and choose concepts, or record that none applies"
+   "reason": "candidate tags only",
+   "next": "a person accepts or rejects the candidates"
   },
   {
    "record": "glossary:heatcredit",

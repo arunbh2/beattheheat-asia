@@ -1,17 +1,32 @@
 Title: Understand heat
 Address: https://beattheheat.asia/understand/
-Updated: 2026-12-13
+Updated: 2026-12-23
 Licence: CC BY 4.0
 
 > Understand heat on Common Shade: What extreme heat does, where, to whom, and how one harm leads to the next.
-
-Section
 
 # Understand heat
 
 How does one hot day change a life?
 
 What extreme heat does, where, to whom, and how one harm leads to the next.
+
+[Explore the systems map](https://beattheheat.asia/story/#explore)
+
+## 92 consequences, in 10 systems
+
+Choose a system to open it on the map. The number is how many consequences are drawn there so far, not how serious they are.
+
+- [Nature and ecosystems9](https://beattheheat.asia/story/#nature)
+- [Food and agriculture10](https://beattheheat.asia/story/#food)
+- [Water8](https://beattheheat.asia/story/#water)
+- [Energy9](https://beattheheat.asia/story/#energy)
+- [Cities and infrastructure9](https://beattheheat.asia/story/#cities)
+- [Health13](https://beattheheat.asia/story/#health)
+- [Work and economy10](https://beattheheat.asia/story/#work)
+- [Education4](https://beattheheat.asia/story/#education)
+- [Society and security11](https://beattheheat.asia/story/#society)
+- [Governance and finance9](https://beattheheat.asia/story/#gov)
 
 [Start withSystems and consequencesEvery consequence of heat, how each leads to the next, and where the cycles can break.Open](https://beattheheat.asia/story/#explore)
 
@@ -45,6 +60,10 @@ Defence ministries, treasuries, central banks and investors each read heat throu
 - [Disability and extreme heat New since the November 2026 editionEight pathways where heat meets barriers, and who can change each](https://beattheheat.asia/heat-and-disability/)
 - [Rest without losing income New since the November 2026 editionWhat makes advice to stop working possible to follow](https://beattheheat.asia/rest-without-losing-income/)
 - [CitiesHeat, plans and cycles in 25 citiesOn the path for: Funders, City teams](https://beattheheat.asia/cities/)
+- [When the rains fail New since the November 2026 editionWhat changed first: the rain, the water, the crops, or what a family could afford](https://beattheheat.asia/when-the-rains-fail/)
+- [How a household makes a living New since the November 2026 editionWhen one source of income fails, what else can the family rely on? A seasonal calendar to talk through](https://beattheheat.asia/when-the-rains-fail/making-a-living/)
+- [Maharashtra: what can we establish about a place? New since the November 2026 editionDrought orders and local rule for each taluka we read about, with what each record leaves out](https://beattheheat.asia/when-the-rains-fail/maharashtra/)
+- [Where will the water and shade come from? New since the November 2026 editionPlan a visit about water or shade, and leave with a one-page field brief](https://beattheheat.asia/cities/land-water-and-heat/)
 - [The wet-bulb wall New since the November 2026 editionHow heat and humidity together limit the body’s ability to cool, with 25 cities’ latest weather](https://beattheheat.asia/wet-bulb-wall/)
 - [Heat futures: 2035–2050 New since the November 2026 editionProjected hot days and nights near 25 cities, beside who could be protected](https://beattheheat.asia/heat-futures/)
 - [Countries7 national snapshots: plans, rules and moneyOn the path for: National](https://beattheheat.asia/countries/)

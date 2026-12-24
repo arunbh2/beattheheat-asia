@@ -11,6 +11,8 @@ Value chains
 
 Cotton, informal work and the conditions that make protection possible.
 
+[Image: Cotton on its way: picked in a sunlit field, then ginned, spun and sewn into a shirt.]One crop, four places, and a different kind of heat in each. Illustrative drawing.
+
 A worker's exposure depends on the weather and the task. Their ability to protect themselves also depends on pay, water, rest, transport, care responsibilities and who controls the working day.
 
 The question this page keeps asking

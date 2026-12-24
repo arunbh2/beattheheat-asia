@@ -1,6 +1,6 @@
 Title: Haier Biomedical: heat-ready health care
 Address: https://beattheheat.asia/heat-economy/businesses/haier-biomedical/
-Updated: 2026-12-12
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Vaccine storage and transport: pharmacy refrigerators, freezers and active and passive transport coolers.

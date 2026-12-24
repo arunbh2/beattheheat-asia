@@ -33,3 +33,22 @@ Links both ways: /paying-when-heat-strikes/insurance/ and /act/workplace-heat-la
 ## Citations and later work
 
 `tools/ingest-study/harvest.js` holds the queues, page text, attachments and citation occurrences outside the repository. `status` and `extract` on each manifest here print the counts.
+
+## 6.3C: WHO, WMO, GHHIN and the evaluation literature (22 December 2026)
+
+One row per question the brief asks of heat and health evidence.
+
+| Question | What was read | What it permits | What stays open | Where it went |
+|---|---|---|---|---|
+| A. Which measure of heat | WHO Europe's 2026 guidance; Hong Kong night study | How much heat a night holds can say more than one cut-off | Bedroom heat was not measured | /home-is-also-the-workplace/ |
+| B. Who is exposed, and who can act | WHO Europe 2026; evaluations in Montreal, South Korea and Karachi | Effects differ by group; a warning can reach someone who cannot act on it | Few studies follow groups in South Asia | "Who gets the message and cannot act on it?" in the warning check |
+| C. From warning to action | WHO Europe 2026 | Levels tied beforehand to actions and named people, then checked | No local record of the links was found | /plan/investment/warnings/ |
+| D. What a public service can change | WHO Europe 2026; India's summer 2026 advisory | Check waiting areas in the heat; plan backup power | Whether moving the queue changes anyone's health | /plan/field-check/, /plan/investment/compare/, the health workbook |
+| E. Evaluated interventions | Nine evaluations and one review of evaluations | Results differ: some found fewer deaths, some found none avoided | Which part of a plan works; most are from high-income countries | "Do heat warnings and plans save lives?" and the Evidence map |
+| F. What to count | WHO Europe 2026 | Deaths, illness and whether the action happened are three counts | Records miss care outside registries | Warning check, "Checking what happened" |
+| G. Advice that depends on conditions | WHO Europe 2026; a 2025 Australian paper; a 2012 Cochrane review | Two authorities differ on when a fan alone helps | Left to a local health adviser; no cut-off is given as the site's own | /community-cooling-spaces/ |
+
+Three published claims traced from source to page before any change:
+- **1,190 fewer deaths a year in Ahmedabad.** Source, gate and page agreed on the number; most pages left out the range (162 to 2,218) and that other reasons were not ruled out. Corrected on each page and in three films; see /corrections/.
+- **1,344 excess deaths in 2010.** The journal's later correction concerns a funder's name only. Unchanged.
+- **Rejected before: a fan cut-off as advice.** Still rejected. The pages now say that two authorities differ.

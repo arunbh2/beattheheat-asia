@@ -1,6 +1,6 @@
 Title: On-site cold-water immersion for exertional heat stroke
 Address: https://beattheheat.asia/solutions/sx_onsite_cold_water_immersion/
-Updated: 2026-12-15
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Keep a tub, water and ice ready where people work or train hard in the heat, with trained staff to immerse a person with suspected exertional heat stroke at…

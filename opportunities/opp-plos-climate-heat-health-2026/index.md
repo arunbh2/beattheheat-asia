@@ -1,6 +1,6 @@
 Title: Call for submissions: heat and health (PLOS Climate) (PLOS Climate (call shared by the Global Heat Health Information Network))
 Address: https://beattheheat.asia/opportunities/opp-plos-climate-heat-health-2026/
-Updated: 2026-12-13
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Partnership or support call at PLOS Climate (call shared by the Global Heat Health Information Network). Open to research from anywhere.. Deadline: No deadline published (not the same as rolling). Heat and health is the subject of the call.
@@ -29,7 +29,7 @@ Unpaid contributions Open Verified Verified open
 
 **First deadline for a new applicant**: No deadline published (not the same as rolling)
 
-**Status and check**: Open: The source says it is open; no deadline is published.Verification: Verified. Source checked 9 December 2026. Added to Common Shade 9 December 2026.
+**Status and check**: Open: The source says it is open; no deadline is published.Verification: Verified. Source checked 22 December 2026. Added to Common Shade 9 December 2026.
 
 **Heat relevance and its limits**: Direct heat relevance. Heat and health is the subject of the call.From the listing: “Heat resilience in healthcare systems”
 

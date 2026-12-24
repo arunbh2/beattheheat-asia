@@ -1,6 +1,6 @@
 Title: Hatari: efficient fans
 Address: https://beattheheat.asia/heat-economy/businesses/hatari/
-Updated: 2026-12-12
+Updated: 2026-12-22
 Licence: CC BY 4.0
 
 > Portable, ceiling, industrial and ventilation fans and air coolers made in Thailand.
