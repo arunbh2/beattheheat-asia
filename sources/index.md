@@ -3,7 +3,7 @@ Address: https://beattheheat.asia/sources/
 Updated: 2026-12-25
 Licence: CC BY 4.0
 
-> Every paper, report, dataset and organisation cited on Common Shade, in one list you can search: 2710 sources, each with where it is used on the site.
+> Every paper, report, dataset and organisation cited on Common Shade, in one list you can search: 2711 sources, each with where it is used on the site.
 
 Where does every claim come from?
 
@@ -22,7 +22,7 @@ Every claim on Common Shade links to its source. Each entry below shows who publ
 
 Search sources
 
-2,710 sources
+2,711 sources
 
 Browse by source type
 
@@ -30,11 +30,13 @@ Watch the introduction
 
 **Watch: Every claim, linked** · 0:26 · narrated, captions in the picture
 
-## Heat in the news 284
+## Heat in the news 285
 
 Every headline and new paper that has appeared on Heat in the news, newest first. The live page shows the latest two weeks of news and four months of research; this list keeps them all. Headlines are the outlets’ own; listing one is not an endorsement of its framing.
 
 - [Detection and Attribution of Anthropogenic and Natural Influences on Compound Heatwave–Drought Events Over Bangladesh](https://doi.org/10.21203/rs.3.rs-11777328/v1)Laskor MAH et al. · Preprint · preprint · 24 Dec 2026 · doi.orgUsed on: Heat in the news: new research
+
+- [Effects of mild heat stress on the levels of Sirt1, HSP70 and Caspase-9 in primary cultures of mouse cerebrocortical neurons](https://doi.org/10.1016/j.jtherbio.2026.104664)Shivsharan DY et al. · Journal of thermal biology · 23 Dec 2026 · doi.orgUsed on: Heat in the news: new research
 
 - [When Water Is Medicine: Time-to-Harm and Preparedness for Rehabilitation Patients in Conflict and Extreme Heat](https://doi.org/10.1017/dmp.2026.10526)Abdulsalam AJ et al. · Disaster medicine and public health preparedness · 22 Dec 2026 · doi.orgUsed on: Heat in the news: new research
 

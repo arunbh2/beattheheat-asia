@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T06:31:29.941Z",
+ "updated": "2026-12-25T18:52:10.943Z",
  "days": 120,
  "source": "Europe PMC",
  "items": [
@@ -23,6 +23,16 @@
    "preprint": true,
    "url": "https://doi.org/10.21203/rs.3.rs-11777328/v1",
    "firstAuthor": "Laskor MAH"
+  },
+  {
+   "title": "Effects of mild heat stress on the levels of Sirt1, HSP70 and Caspase-9 in primary cultures of mouse cerebrocortical neurons.",
+   "journal": "Journal of thermal biology",
+   "date": "2026-12-23",
+   "doi": "10.1016/j.jtherbio.2026.104664",
+   "pmid": "43240527",
+   "preprint": false,
+   "url": "https://doi.org/10.1016/j.jtherbio.2026.104664",
+   "firstAuthor": "Shivsharan DY"
   },
   {
    "title": "Heat stress-induced male reproductive impairment: Protective role of resveratrol through NF-κB/Nrf2 regulation.",
@@ -593,16 +603,6 @@
    "preprint": false,
    "url": "https://doi.org/10.1016/j.joclim.2026.100768",
    "firstAuthor": "Saleem SG"
-  },
-  {
-   "title": "Heat exposure and perceived academic functioning among nursing students in a tropical higher education setting: a qualitative study.",
-   "journal": "Journal of research in nursing : JRN",
-   "date": "2026-10-28",
-   "doi": "10.1177/17449871261486792",
-   "pmid": "42964391",
-   "preprint": false,
-   "url": "https://doi.org/10.1177/17449871261486792",
-   "firstAuthor": "Costales KR"
   }
  ]
 }
