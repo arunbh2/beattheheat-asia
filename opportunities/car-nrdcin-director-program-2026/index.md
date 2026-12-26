@@ -1,6 +1,6 @@
 Title: Director of Program (NRDC India)
 Address: https://beattheheat.asia/opportunities/car-nrdcin-director-program-2026/
-Updated: 2026-12-20
+Updated: 2026-12-26
 Licence: CC BY 4.0
 
 > Job at NRDC India. New Delhi, India (hybrid; 30-40% domestic and international travel).. Deadline: 30 November 2026 (cut-off time not published). NRDC India works on extreme heat and cooling, among other areas; this leadership post is not specific to heat.
@@ -11,7 +11,7 @@ Licence: CC BY 4.0
 
 [NRDC India](https://beattheheat.asia/heat-network/#org-nrdc-india) · New Delhi, India (hybrid; 30-40% domestic and international travel).
 
-JobFor individualsHeat-network organisationDeadline passedReview due
+JobFor individualsHeat-network organisationDeadline passedSource unavailable
 
 **Deadline**: 30 November 2026 (cut-off time not published)As published: “Kindly send your Application by November 30, 2026.”
 

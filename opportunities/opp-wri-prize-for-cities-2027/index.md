@@ -29,7 +29,7 @@ Prizes and challenges Open Verified Verified open
 
 **First deadline for a new applicant**: 13 January 2027, 23:59 ET · 18 days leftAs published: “Applications close: January 13, 2027, 11:59 p.m. Eastern Time”
 
-**Status and check**: Open: Opened, and the deadline has not passed.Verification: Verified. Source checked 20 December 2026. Added to Common Shade 20 December 2026.
+**Status and check**: Open: Opened, and the deadline has not passed.Verification: Verified. Source checked 26 December 2026. Added to Common Shade 20 December 2026.
 
 **Heat relevance and its limits**: Related to heat resilience. A prize for implemented urban projects; heat is one of the threats WRI names, and past finalists reduced heat through green space. It recognises completed work; it does not fund a new pilot.From the listing: “Previous finalists have made school journeys safer, reduced heat and flooding through green space”
 

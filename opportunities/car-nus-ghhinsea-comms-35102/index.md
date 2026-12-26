@@ -1,6 +1,6 @@
 Title: Assistant Manager, Communications & Engagement (1-year contract) (National University of Singapore)
 Address: https://beattheheat.asia/opportunities/car-nus-ghhinsea-comms-35102/
-Updated: 2026-12-22
+Updated: 2026-12-26
 Licence: CC BY 4.0
 
 > Job at National University of Singapore. Singapore.. Deadline: No deadline published (not the same as rolling). Communications for coordinated action on extreme heat and public health.
@@ -21,7 +21,7 @@ JobFor individualsDirect heat relevanceOpenVerified
 
 **Why this is relevant to heat**: Communications for coordinated action on extreme heat and public health.
 
-**Source checked**: 22 December 2026
+**Source checked**: 26 December 2026
 
 **Experience**: Mid-level
 
@@ -36,7 +36,7 @@ JobFor individualsDirect heat relevanceOpenVerified
 
 Read the official listing before applying: the employer or funder's own words decide eligibility, deadlines and how to apply.
 
-**Source checked:** 22 December 2026 · [National University of Singapore: Assistant Manager, Communications & Engagement (1-year contract)](https://careers.nus.edu.sg/NUS/job/YONG-LOO-LIN-SCH-OF-MEDICINE-Assistant-Manager%2C-Communications-&-Engagement-%281-year-contract%29-Kent/61938344/)
+**Source checked:** 26 December 2026 · [National University of Singapore: Assistant Manager, Communications & Engagement (1-year contract)](https://careers.nus.edu.sg/NUS/job/YONG-LOO-LIN-SCH-OF-MEDICINE-Assistant-Manager%2C-Communications-&-Engagement-%281-year-contract%29-Kent/61938344/)
 
 [All heat opportunities](https://beattheheat.asia/opportunities/) · Being listed does not mean an organisation endorses Common Shade, or that Common Shade recommends or ranks it. Something wrong or missing? Tell us through the corrections page. [Corrections](https://beattheheat.asia/corrections/)
 

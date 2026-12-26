@@ -70,7 +70,7 @@ Two statuses are computed, never typed: application status, and verification sta
 **Verification status** (`verificationStatus`):
 
 - **Conflicting information:** sources disagree; the record carries `conflict`, saying what disagrees.
-- **Source unavailable:** the official page did not open at the last check. Last-known facts are kept and the record is marked, never erased.
+- **Source unavailable:** the official page did not open at the last check. Last-known facts are kept and the record is marked, never erased. When a provider takes a listing down (the address fails, or now lands on a general page), a reviewer writes `confirmed_before: "YYYY-MM-DD"`, the last day the source check found its terms; the listing then keeps its address and shows that day as its check date.
 - **Not confirmed:** core facts were not found on the page.
 - **Review due:** the last check is older than 14 days (opportunities and careers), 120 days (programmes) or 180 days (organisations).
 - **Verified:** otherwise.

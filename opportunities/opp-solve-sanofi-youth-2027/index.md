@@ -29,7 +29,7 @@ Prizes and challenges Open Verified Verified open
 
 **First deadline for a new applicant**: 20 January 2027, 12:00 ET · 25 days leftAs published: “January 20, 2027 12:00pm EST”
 
-**Status and check**: Open: Opened, and the deadline has not passed.Verification: Verified. Source checked 20 December 2026. Added to Common Shade 20 December 2026.
+**Status and check**: Open: Opened, and the deadline has not passed.Verification: Verified. Source checked 26 December 2026. Added to Common Shade 20 December 2026.
 
 **Heat relevance and its limits**: Direct heat relevance. The call names extreme heat and lists community cooling centres and shaded green spaces among the solutions it seeks.From the listing: “Build resilient local infrastructure such as community cooling centers, shaded green spaces, and flood-resistant health facilities to protect children and youth from extreme heat”
 

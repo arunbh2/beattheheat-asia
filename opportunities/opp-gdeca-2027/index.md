@@ -29,7 +29,7 @@ Prizes and challenges Open Verified Verified open
 
 **First deadline for a new applicant**: 22 January 2027, 23:59 CET · 27 days leftAs published: “Entries deadline 22-Jan-2027, 11:59 PM (GMT+01:00)”
 
-**Status and check**: Open: Opened, and the deadline has not passed.Verification: Verified. Source checked 20 December 2026. Added to Common Shade 20 December 2026.
+**Status and check**: Open: Opened, and the deadline has not passed.Verification: Verified. Source checked 26 December 2026. Added to Common Shade 20 December 2026.
 
 **Heat relevance and its limits**: Related to heat resilience. District cooling is within the awards' scope; the awards recognise system performance, not reduced heat exposure for people.From the listing: “submissions relating to either or both applications fall within the scope of the Awards”
 

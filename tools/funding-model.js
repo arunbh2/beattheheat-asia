@@ -42,6 +42,13 @@ function load() {
     // sources read before per-page dates were kept, the commit that recorded the check. Reading another source never moves it.
     const days = keys.map(k => own(k) ? SRC[k].owner_checked.date : (X[`src-fo-${k}`] || {}).checked || checked).filter(Boolean).sort();
     out.check = { checked: notRun.length ? "" : (days[0] || checked), ok: keys.length ? keys.every(opened) : null, confirmed: notRun.length ? null : !missing.length, missing, by_owner: keys.some(k => own(k)), batch: BATCH, not_run: notRun };
+    // a listing its provider has taken down (the address fails, or now lands on a general page) after an earlier check had
+    // confirmed it: confirmed_before holds that day. The last-known facts stay as that check read them and the record is
+    // marked "source unavailable"; it is never erased and never reads as verified.
+    if (missing.length && /^\d{4}-\d{2}-\d{2}$/.test(r.confirmed_before || "")) {
+      Object.assign(out.check, { ok: false, confirmed: false, checked: r.confirmed_before });
+      FIELDS.concat("deadlines").forEach(k => [].concat(out[k] || []).forEach(f => { if (f && f.confirmed === false) f.confirmed = null; }));
+    }
     out.sources = (r.sources || keys).map(k => SRC[k] ? { key: k, url: SRC[k].url, label: `${SRC[k].publisher}: ${SRC[k].title}`, opened: opened(k) } : { key: k, url: "", label: k, opened: false });
     return out;
   }

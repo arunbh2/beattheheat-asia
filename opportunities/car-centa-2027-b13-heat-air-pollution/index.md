@@ -23,7 +23,7 @@ A NERC-funded PhD on how extreme heat and air pollution together affect mortalit
 
 **Why this is relevant to heat**: The project studies the health risks of extreme heat, alone and together with air pollution.
 
-**Source checked**: 20 December 2026
+**Source checked**: 26 December 2026
 
 **Experience**: Doctoral
 
@@ -38,7 +38,7 @@ A NERC-funded PhD on how extreme heat and air pollution together affect mortalit
 
 Read the official listing before applying: the employer or funder's own words decide eligibility, deadlines and how to apply.
 
-**Source checked:** 20 December 2026 · [CENTA (University of Birmingham): 2027-B13 Health risks from individual and synergistic heat and air pollution under climate change](https://centa.ac.uk/studentship/2027-b13-health-risks-from-individual-and-synergistic-heat-and-air-pollution-under-climate-change/) · [CENTA: Apply](https://centa.ac.uk/apply/) · [CENTA: CENTA Studentship Information](https://centa.ac.uk/apply/centa-studentship-information/)
+**Source checked:** 26 December 2026 · [CENTA (University of Birmingham): 2027-B13 Health risks from individual and synergistic heat and air pollution under climate change](https://centa.ac.uk/studentship/2027-b13-health-risks-from-individual-and-synergistic-heat-and-air-pollution-under-climate-change/) · [CENTA: Apply](https://centa.ac.uk/apply/) · [CENTA: CENTA Studentship Information](https://centa.ac.uk/apply/centa-studentship-information/)
 
 [All heat opportunities](https://beattheheat.asia/opportunities/) · Being listed does not mean an organisation endorses Common Shade, or that Common Shade recommends or ranks it. Something wrong or missing? Tell us through the corrections page. [Corrections](https://beattheheat.asia/corrections/)
 

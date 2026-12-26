@@ -1,6 +1,6 @@
 Title: Research Assistant (Heat Resilience and Performance Centre) (National University of Singapore)
 Address: https://beattheheat.asia/opportunities/car-nus-hrpc-ra-33856/
-Updated: 2026-12-22
+Updated: 2026-12-26
 Licence: CC BY 4.0
 
 > Research position at National University of Singapore. Singapore.. Deadline: No deadline published (not the same as rolling). A research post at the Heat Resilience and Performance Centre, which studies extreme heat as a health and performance challenge.
@@ -21,7 +21,7 @@ Research positionFor individualsDirect heat relevanceOpenVerified
 
 **Why this is relevant to heat**: A research post at the Heat Resilience and Performance Centre, which studies extreme heat as a health and performance challenge.
 
-**Source checked**: 22 December 2026
+**Source checked**: 26 December 2026
 
 **Experience**: Entry
 
@@ -36,7 +36,7 @@ Research positionFor individualsDirect heat relevanceOpenVerified
 
 Read the official listing before applying: the employer or funder's own words decide eligibility, deadlines and how to apply.
 
-**Source checked:** 22 December 2026 · [National University of Singapore: Research Assistant (Heat Resilience and Performance Centre)](https://careers.nus.edu.sg/NUS/job/YONG-LOO-LIN-SCH-OF-MEDICINE-Research-Assistant-%28Heat-Resilience-and-Performance-Centre%29-Kent/58192044/)
+**Source checked:** 26 December 2026 · [National University of Singapore: Research Assistant (Heat Resilience and Performance Centre)](https://careers.nus.edu.sg/NUS/job/YONG-LOO-LIN-SCH-OF-MEDICINE-Research-Assistant-%28Heat-Resilience-and-Performance-Centre%29-Kent/58192044/)
 
 [All heat opportunities](https://beattheheat.asia/opportunities/) · Being listed does not mean an organisation endorses Common Shade, or that Common Shade recommends or ranks it. Something wrong or missing? Tell us through the corrections page. [Corrections](https://beattheheat.asia/corrections/)
 

@@ -1,6 +1,6 @@
 Title: Horizon Europe: integrating climate-related exposures into the human exposome (HORIZON-HLTH-2027-01-ENVHLTH-02) (European Commission)
 Address: https://beattheheat.asia/opportunities/opp-he-envhlth-02-2027/
-Updated: 2026-12-13
+Updated: 2026-12-26
 Licence: CC BY 4.0
 
 > Grant or funding call at European Commission. Not limited to Europe for participation; funding of non-European partners depends on the country list.. Deadline: No deadline published (not the same as rolling). Heat is a climate-related exposure; the topic is about the exposome broadly.
@@ -32,7 +32,7 @@ Conflicting informationPublished deadlines for this topic differ between sources
 
 **First deadline for a new applicant**: No deadline published (not the same as rolling)
 
-**Status and check**: Upcoming: The source does not say applications are open.Verification: Conflicting information. Source checked 5 December 2026. Added to Common Shade date not recorded.
+**Status and check**: Upcoming: The source does not say applications are open.Verification: Conflicting information. Source checked 26 December 2026. Added to Common Shade date not recorded.
 
 **Heat relevance and its limits**: Related to heat resilience. Heat is a climate-related exposure; the topic is about the exposome broadly.
 

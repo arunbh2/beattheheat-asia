@@ -1,6 +1,6 @@
 Title: Research Topic: Extreme Heat in Sports and Active Living: Prevention, Management, and Clinical Advances in Heat Stroke and Heat-Related Illness (Frontiers in Sports and Active Living)
 Address: https://beattheheat.asia/opportunities/opp-frontiers-heat-sports-2027/
-Updated: 2026-10-01
+Updated: 2026-12-26
 Licence: CC BY 4.0
 
 > Partnership or support call at Frontiers in Sports and Active Living. Open to research from anywhere.. Deadline: 22 July 2027 (cut-off time not published). Heat-related illness is the subject of the collection; it is about sport and physical activity and is not a clinical recommendation.
@@ -29,7 +29,7 @@ Unpaid contributions Open Verified Verified open
 
 **First deadline for a new applicant**: 22 July 2027 (cut-off time not published)As published: “Manuscript Submission Deadline 22 July 2027”
 
-**Status and check**: Open: Opened, and the deadline has not passed.Verification: Verified. Source checked 20 December 2026. Added to Common Shade 20 December 2026.
+**Status and check**: Open: Opened, and the deadline has not passed.Verification: Verified. Source checked 26 December 2026. Added to Common Shade 20 December 2026.
 
 **Heat relevance and its limits**: Direct heat relevance. Heat-related illness is the subject of the collection; it is about sport and physical activity and is not a clinical recommendation.From the listing: “Extreme Heat in Sports and Active Living”
 
