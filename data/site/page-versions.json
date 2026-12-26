@@ -17265,9 +17265,9 @@
   "t": "172e8c6d602e4b61"
  },
  "/cities/ahmedabad/": {
-  "hash": "611df5150d146922",
+  "hash": "bf6776157bf60a41",
   "changed": "2026-12-26",
-  "t": "4c94901a91ec8a86"
+  "t": "b289a32258b332a8"
  },
  "/cities/ahmedabad/who-is-doing-what/": {
   "hash": "55917a3497e911f4",
@@ -17275,14 +17275,14 @@
   "t": "b00044d8d08bb169"
  },
  "/cities/akola/": {
-  "hash": "49181b9ad984bbde",
+  "hash": "38e7586e6c2b9bf5",
   "changed": "2026-12-26",
-  "t": "61070500510753d8"
+  "t": "9282d7458ff47db4"
  },
  "/cities/bangkok/": {
-  "hash": "64a5ffbf358ab7e4",
+  "hash": "e5d1b849dfaa94fb",
   "changed": "2026-12-26",
-  "t": "8d82040ae0405632"
+  "t": "4273f54bc3441810"
  },
  "/cities/bangkok/who-is-doing-what/": {
   "hash": "99bd6c843f5a8964",
@@ -17290,9 +17290,9 @@
   "t": "642b849028cd0bd6"
  },
  "/cities/bengaluru/": {
-  "hash": "805945a0a3d97591",
+  "hash": "7fb072d3b28214a6",
   "changed": "2026-12-26",
-  "t": "966717b204b790f8"
+  "t": "fd77a405b298cdc4"
  },
  "/cities/bengaluru/who-is-doing-what/": {
   "hash": "8f5b91f35e997bb5",
@@ -17300,9 +17300,9 @@
   "t": "e77034ec2caa6b87"
  },
  "/cities/bhubaneswar/": {
-  "hash": "39ada2c32b14db6b",
+  "hash": "4bb59bde3118d7a4",
   "changed": "2026-12-26",
-  "t": "1be8f63b83de61b9"
+  "t": "fe1aca234a95da6f"
  },
  "/cities/bhubaneswar/who-is-doing-what/": {
   "hash": "caa4eb2eac041438",
@@ -17310,14 +17310,14 @@
   "t": "93a22601be0a2d1d"
  },
  "/cities/chattogram/": {
-  "hash": "88fe8a2f3b1945d4",
+  "hash": "fba7cd7d50f43d29",
   "changed": "2026-12-26",
-  "t": "1790442435f72ef6"
+  "t": "c21602f573f5d2f9"
  },
  "/cities/chennai/": {
-  "hash": "ac66c0a0254fe921",
+  "hash": "ce154aad1cde443d",
   "changed": "2026-12-26",
-  "t": "a9f5284c77ef6831"
+  "t": "80895f58e98e9adc"
  },
  "/cities/chennai/who-is-doing-what/": {
   "hash": "345653a8922cfb76",
@@ -17325,19 +17325,19 @@
   "t": "4700ee7006954750"
  },
  "/cities/chiangmai/": {
-  "hash": "766751a949e8beb2",
+  "hash": "7e188eba697c9264",
   "changed": "2026-12-26",
-  "t": "9f15b0e7c65b6fb0"
+  "t": "6e1175fb94502fbb"
  },
  "/cities/colombo/": {
-  "hash": "725074e96cf99ce9",
+  "hash": "26f7fac58163788d",
   "changed": "2026-12-26",
-  "t": "33b57ec5c4348c34"
+  "t": "f303ecc8275f323e"
  },
  "/cities/delhi/": {
-  "hash": "ca094c58be398a0b",
+  "hash": "fd5587faf3b77de0",
   "changed": "2026-12-26",
-  "t": "c6b8fb6018f21149"
+  "t": "fb6c999e9e4cfa58"
  },
  "/cities/delhi/who-is-doing-what/": {
   "hash": "73221c137555cc43",
@@ -17345,9 +17345,9 @@
   "t": "5320a7292d24d861"
  },
  "/cities/dhaka/": {
-  "hash": "3d4d90c9568dcf3c",
+  "hash": "c4c32e23b9408eb4",
   "changed": "2026-12-26",
-  "t": "5e89f35ae1c6d001"
+  "t": "09c2144e1d016780"
  },
  "/cities/dhaka/who-is-doing-what/": {
   "hash": "f895664fb0a29b62",
@@ -17355,19 +17355,19 @@
   "t": "875d3b06d71ec2f7"
  },
  "/cities/hanoi/": {
-  "hash": "5417ba2e884aa279",
+  "hash": "3f1a1ff707f95807",
   "changed": "2026-12-26",
-  "t": "5f681835a6187412"
+  "t": "bc22522790aaa2a9"
  },
  "/cities/hochiminh/": {
-  "hash": "e54dd803613b6c90",
+  "hash": "d6e399f498fcbbb9",
   "changed": "2026-12-26",
-  "t": "1263310d3f0e678d"
+  "t": "e88d7aa21855378a"
  },
  "/cities/hyderabad/": {
-  "hash": "c69b45e1ae681faa",
+  "hash": "6781803b4551d384",
   "changed": "2026-12-26",
-  "t": "fc2d29e6a6722b53"
+  "t": "842e2bac3507c2eb"
  },
  "/cities/hyderabad/who-is-doing-what/": {
   "hash": "44c6be62ded6e7ff",
@@ -17375,9 +17375,9 @@
   "t": "c6918584da488b46"
  },
  "/cities/jakarta/": {
-  "hash": "6ede5a349ec6af5b",
+  "hash": "9aae954e6cd5da25",
   "changed": "2026-12-26",
-  "t": "27fc3ca168db2198"
+  "t": "a3f99d1be80d1616"
  },
  "/cities/jakarta/who-is-doing-what/": {
   "hash": "77ed594af17049bd",
@@ -17385,14 +17385,14 @@
   "t": "d209f4f2423140d3"
  },
  "/cities/jalgaon/": {
-  "hash": "0edf7412d52b265c",
+  "hash": "cb084bc8dfacac55",
   "changed": "2026-12-26",
-  "t": "feee054396b413c5"
+  "t": "1f5c40ca36ff78ff"
  },
  "/cities/kathmandu/": {
-  "hash": "16596a28fca08bab",
+  "hash": "3a93ebe09daa6b3b",
   "changed": "2026-12-26",
-  "t": "30388697b080e0c1"
+  "t": "9ea9c372babad7d3"
  },
  "/cities/kathmandu/who-is-doing-what/": {
   "hash": "60271a0f427a5ccf",
@@ -17400,9 +17400,9 @@
   "t": "6a9c1788aeaa6f16"
  },
  "/cities/kolkata/": {
-  "hash": "35beadff0126fa34",
+  "hash": "5a34a149a3dcfa9f",
   "changed": "2026-12-26",
-  "t": "3a6b2e14c6893448"
+  "t": "48a7483f26b69105"
  },
  "/cities/kolkata/who-is-doing-what/": {
   "hash": "8f7e4aadbae6e59a",
@@ -17415,14 +17415,14 @@
   "t": "d08cf24ab2e37ec1"
  },
  "/cities/manila/": {
-  "hash": "609e6205ad4cf7e9",
+  "hash": "0e3bdf8416b4f18e",
   "changed": "2026-12-26",
-  "t": "d0deec214880e9bb"
+  "t": "4c8b883b258bcf45"
  },
  "/cities/mumbai/": {
-  "hash": "f428a2953f701ae6",
+  "hash": "276866bde12f21cc",
   "changed": "2026-12-26",
-  "t": "503f1a653179ac2d"
+  "t": "b951985b243a32f2"
  },
  "/cities/mumbai/who-is-doing-what/": {
   "hash": "041df37632ffe738",
@@ -17430,24 +17430,24 @@
   "t": "50d7de6e6b50b1fb"
  },
  "/cities/nanded/": {
-  "hash": "8449f2f9408e1bf2",
+  "hash": "ae7928276b3c6e0c",
   "changed": "2026-12-26",
-  "t": "b506204a5ee3675a"
+  "t": "855e7fe025b0a35e"
  },
  "/cities/phnompenh/": {
-  "hash": "c86d4b950e426af8",
+  "hash": "79c92eed9cc8300e",
   "changed": "2026-12-26",
-  "t": "dd0515581b5ebd7e"
+  "t": "7ef2a41d140122c3"
  },
  "/cities/quezoncity/": {
-  "hash": "dc5d507ad3dee7f8",
+  "hash": "dde3ce062ac2f73a",
   "changed": "2026-12-26",
-  "t": "b4fb2ee532be59f2"
+  "t": "f0e0dc29c7ad7880"
  },
  "/cities/singapore/": {
-  "hash": "4e2c931c97e119bf",
+  "hash": "a1be5e9d2456b9a4",
   "changed": "2026-12-26",
-  "t": "4188f47f73a613f3"
+  "t": "d3ee1e740905fab2"
  },
  "/cities/singapore/who-is-doing-what/": {
   "hash": "f25b0127b9569dee",
@@ -17455,9 +17455,9 @@
   "t": "afef9dca2bdfb1ff"
  },
  "/cities/surabaya/": {
-  "hash": "afd6398f3964a333",
+  "hash": "e8098bb88276c884",
   "changed": "2026-12-26",
-  "t": "f79a9e328c6b9505"
+  "t": "c1e4d75809098d72"
  },
  "/community-cooling-spaces/": {
   "hash": "d4037cf99b606b2c",
