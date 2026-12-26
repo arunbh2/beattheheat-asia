@@ -38,7 +38,7 @@ Set `data/site/cluster-plan.json` to `{ "on": false }` and rebuild. Both pages, 
 
 ## Who looks after it (a proposal)
 
-One maintainer rereads the ten sources and the three missing orders before each dry season, runs the checks and reads any case the build names. A person who has run village meetings reads the words. Neither has been appointed.
+One maintainer rereads the eleven sources (the nine in `data/inbox/2026-12-cluster-recovery/`, and `mt-silt` and `mt-village`, which the plan page takes from `data/inbox/2026-12-money-in-time/`) and looks again for the three missing orders before each dry season, runs the checks and reads any case the build names. A person who has run village meetings reads the words. Neither has been appointed.
 
 ## Checks
 
