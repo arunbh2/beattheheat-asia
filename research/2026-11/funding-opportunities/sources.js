@@ -142,5 +142,4 @@ module.exports = [
   { key: "unrisk-application-2027", url: "https://unrisk-cdt.ac.uk/application-process/", title: "Application process", publisher: "UNRISK Centre for Doctoral Training", expect: ["13:00 GMT on Wednesday 13 January 2027"] },
   { key: "unrisk-apply-now-2027", url: "https://unrisk-cdt.ac.uk/apply-now/", title: "Apply now", publisher: "UNRISK Centre for Doctoral Training", expect: ["Late applications cannot be accepted"] },
   { key: "unrisk-home", url: "https://unrisk-cdt.ac.uk/", title: "Understanding Uncertainty to Reduce Climate Risks", publisher: "UNRISK Centre for Doctoral Training", expect: ["tuition fees and a stipend for a period of 3 years 9 months"] },
-  { key: "ecsas-2027-call", url: "https://www.ecsas2027.com/call-for-papers/", title: "ECSAS 2027 call for papers", publisher: "European Conference on South Asian Studies 2027", expect: ["15 January 2027", "heat", "abstract"] },
 ];
