@@ -62,4 +62,23 @@ const SOURCES = [
   s("sd-hyderabad-iitm", "Hyderabad heat hotspots to be mapped in summer 2027", "Sakshi Post", "2026-12-09", "News report", 3, "https://www.sakshipost.com/news/telangana/hyderabad-heat-hotspots-be-mapped-summer-2027-483913",
     ["Hyderabad Heat Hotspots to Be Mapped in Summer 2027", "are planning a citywide temperature monitoring exercise in summer 2027"]),
 ];
+// Words added on a second reading (26 December 2026), so each detail a record states rests on its own passage.
+const MORE = {
+  "sd-mom-measures": ["Provide cool drinking water supply near work areas", "Provide hourly rest breaks of a minimum of 10 minutes for heavy physical work activity when WBGT reaches 32", "Establish heat stress training programme for workers exposed to heat", "Ensure cold water, icepacks or water spray on standby for emergency response"],
+  "sd-pdpe-jurnalpost": ["The launch took place during the first plenary session of the PMI National Working Meeting"],
+  "sd-mks-bugis": ["peta jalan menuju peraturan daerah", "KATALIS-HEAT", "Peraturan Wali Kota"],
+  "sd-dhk-amardesh": ["প্রণয়নের উদ্যোগ নিয়েছে"],
+  "sd-ihip-daiji": ["did not provide a state-wise breakdown of reporting facilities", "written reply", "48.8 per cent in 2025"],
+  "sd-csf-pdf": ["fund their own heat-regulating items"],
+  "sd-eti-blog": ["the findings are not statistically representative of the sector as a whole", "Gazipur, Ashulia and Tongi", "34% said heat reduces their efficiency and concentration", "The study was undertaken in some of the industry"],
+  "sd-adb-kashf": ["$200,000 technical assistance grant", "easing loan repayments after extreme weather-related events"],
+  "sd-adb-cambodia": ["construction of three referral hospitals and a specialist maternity hospital", "in six provinces"],
+  "sd-ilo-elnino": ["The estimates measure exposure to potential risks, rather than predicting job losses"],
+  "sd-c3s-november": ["above the 1850-1900 November average", "12 consecutive days"],
+  "sd-ca-pakistan": ["published in the journal Scientific Reports", "roughly twice as frequent over the last 45 years"],
+  "sd-hyderabad-iitm": ["improve the city's heat action plans"],
+  "sd-wmo-peak": ["2026 will be one of the warmest years on record"],
+  "sd-hcmc": ["trường học, bệnh viện"],
+};
+SOURCES.forEach(x => { if (MORE[x.id]) x.terms.push(...MORE[x.id]); if (["sd-coolcoalition", "sd-csf-colombo"].includes(x.id)) x.render = true; });
 module.exports = { BATCH: "2026-12-signals-december", SOURCES };
