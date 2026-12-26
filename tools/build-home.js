@@ -139,7 +139,8 @@ ${c2c}
 <div class="hp-routes">${routes.map(r => `<section class="hp-route" aria-labelledby="hp-r-${r.id}"><h3 id="hp-r-${r.id}">${esc(r.h)}</h3><p>${esc(r.p)}</p>
 <p class="hp-route__go">${a(r.lead[0], esc(r.lead[1]) + arrow, "hp-arrow", "do-" + r.id)}</p><ul>${r.more.map(([u, t]) => `<li>${a(u, esc(t), "", "do-" + r.id)}</li>`).join("")}</ul></section>`).join("")}</div>
 <p class="hp-my">${a(T.DO.my.href, esc(T.DO.my.t), "", "do-my")}: ${esc(T.DO.my.p)}</p>${(w => w ? `
-<p class="hp-my">${a(w.href, esc(w.t), "", "do-changing")} ${esc(w.p)}</p>` : "")(require("./build-what-is-changing.js").invite())}
+<p class="hp-my">${a(w.href, esc(w.t), "", "do-changing")} ${esc(w.p)}</p>` : "")(require("./build-what-is-changing.js").invite())}${(l => l.length ? `
+<p class="hp-my">${esc(T.DO.village.k)} ${l.map(([u, t]) => a(u, esc(t), "", "do-village")).join(" · ")}</p>` : "")(T.DO.village.links.filter(x => require("./nav-data.js").shows(x[0])))}
 </div></section>`;
 
   // 5. how far the evidence goes: the evidence map's studies by kind, and the word-for-word source check

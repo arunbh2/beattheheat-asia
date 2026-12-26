@@ -127,6 +127,8 @@ Take a sourced summary into a meeting.
 
 [What is changing for you?](https://beattheheat.asia/what-is-changing/) Start with something you’ve noticed, even if you’re unsure why.
 
+In a village: [Prepare for a dry season](https://beattheheat.asia/when-the-rains-fail/) · [Plan a village meeting](https://beattheheat.asia/when-the-rains-fail/cluster-plan/) · [Check who still goes without](https://beattheheat.asia/when-the-rains-fail/recovery/)
+
 Where heat enters your world
 
 ## Explore heat by sector

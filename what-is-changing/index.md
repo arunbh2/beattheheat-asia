@@ -506,6 +506,7 @@ Not found in the sources read: electricity charges when several homes share a me
 
 - Planning for a group or a place?[Prepare a short field visit](https://beattheheat.asia/plan/field-check/)
 - What do people already do in the heat?[Read local practices, with their limits](https://beattheheat.asia/living-knowledge/)
+- Is it the dry season, or something else?[Follow one dry season, link by link](https://beattheheat.asia/when-the-rains-fail/)
 
 ---
 Human edition: https://beattheheat.asia/what-is-changing/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

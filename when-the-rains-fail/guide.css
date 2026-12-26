@@ -16,6 +16,7 @@
 .wtr-evs .wtr-src { display: block; }
 .wtr-evs { list-style: none; padding: 0 !important; }
 .wtr-evs li { border-top: 1px solid var(--line); margin: 0; padding: var(--s-3) 0; }
+.wtr-know a { display: inline-block; padding: 5px 0; }
 .wtr-go { display: flex; flex-wrap: wrap; gap: var(--s-2) var(--s-3); margin: var(--s-4) 0 !important; }
 .wtr-btn, .wtr-chip { font: inherit; font-size: var(--fs-16); font-weight: 700; line-height: 1.4; min-height: 44px; max-width: 100%; box-sizing: border-box; display: inline-flex; align-items: center; padding: var(--s-2) var(--s-4); border: 1px solid var(--line-strong); border-radius: var(--r-sm); background: #fff; color: var(--ink); text-decoration: none; cursor: pointer; }
 .wtr-btn--go { background: var(--ink); border-color: var(--ink); color: #fff; }

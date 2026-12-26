@@ -653,11 +653,12 @@ if(sheet){$$("[data-csn-close]",sheet).forEach(function(x){x.addEventListener("c
  var dq=$("[data-csn-dq]",sheet);if(dq)dq.addEventListener("submit",function(e){e.preventDefault();var v=$("input",dq).value.trim();sheetSet(false,true);openSearch(false,v,bur)})}
 window.addEventListener("pageshow",function(){if(sheetOpen())sheetSet(false,true);else document.documentElement.style.overflow=""});
 document.addEventListener("keydown",function(e){if(e.key==="Escape"&&sheetOpen()&&!document.querySelector("dialog[open]")){e.preventDefault();sheetSet(false)}});
-/* search: the index loads the first time it is opened, checked with the server each time (no-cache), so a reader never searches yesterday's list */
+/* search: the index, and the rules for close matches (/search-close.js), load the first time it is opened, the index checked with the server each time (no-cache), so a reader never searches yesterday's list */
 var sd=$("#csn-search-d"),q=$("#csn-q"),res=$("#csn-res"),idx=null,sel=-1;
 var sret=null;
 // value: the exact words a reader typed in the drawer's field; ret: where focus goes back to when search closes
 function openSearch(fast,value,ret){if(!sd||!sd.showModal)return location.href="/sources/";sheetSet(false,true);close(false,true);sret=ret||null;sd.classList.toggle("csn-d--instant",fast===true);var y0=scrollY;sd.showModal();q.value=value||"";full=false;try{q.focus({preventScroll:true})}catch(x){q.focus()}if(Math.abs(scrollY-y0)>1)scrollTo(0,y0);res.innerHTML="";sel=-1;q.removeAttribute("aria-activedescendant");q.setAttribute("aria-expanded","false");if(chips)chips.hidden=false;
+ if(!window.CS_CLOSE){var e=document.createElement("script");e.src="/search-close.js";e.onload=run;document.head.appendChild(e)}
  if(!idx)fetch("/search-index.json",{cache:"no-cache"}).then(function(r){return r.json()}).then(function(j){idx=j;run()}).catch(function(){$("#csn-hint").textContent="Search could not load. Try the menu."});else if(q.value)run()}
 if(sd)sd.addEventListener("close",function(){if(sret&&document.contains(sret)&&sret.offsetParent){var r=sret,y=scrollY;sret=null;setTimeout(function(){try{r.focus({preventScroll:true})}catch(x){r.focus()}if(Math.abs(scrollY-y)>1)scrollTo(0,y)},0)}sret=null});
 $$("[data-csn-search]").forEach(function(b){b.addEventListener("click",function(){openSearch(false)})});
@@ -673,9 +674,10 @@ function run(){if(!idx)return;var w=norm(q.value).split(/\\s+/).filter(Boolean);
  var hay=function(x){return norm(x.t+" "+x.d+" "+(x.k||""))},close=false;
  var hits=score(w,idx.filter(function(x){var h=hay(x);return w.every(function(v){return h.indexOf(v)>-1})}));
  if(!hits.length){hits=score(w,idx.filter(function(x){var h=hay(x);return w.every(function(v){return h.indexOf(v)>-1||near(v,h)})}));close=hits.length>0}
+ var some=hits.length<3&&window.CS_CLOSE?CS_CLOSE(w,idx,norm,depth).filter(function(m){return!hits.some(function(h){return h[1]===m[1]})}):[],opt=function(x){return'<li><a role="option" id="csn-o'+(n++)+'" aria-selected="false" href="'+esc(x.u)+'"><b>'+esc(x.t)+'</b><small>'+esc(x.d)+'</small></a></li>'};
  var total=hits.length,shown=0;if(!full)hits=hits.slice(0,24);var groups={},order=[],n=0;hits.forEach(function(h){var x=h[1];if(!groups[x.g]){groups[x.g]=[];order.push(x.g)}if(full||groups[x.g].length<8){groups[x.g].push(x);shown++}});
- res.innerHTML=hits.length?(close?'<li role="presentation" class="csn-d__close">Close spellings</li>':'')+order.map(function(g){return'<li role="presentation">'+esc(g)+'</li>'+groups[g].map(function(x){return'<li><a role="option" id="csn-o'+(n++)+'" aria-selected="false" href="'+esc(x.u)+'"><b>'+esc(x.t)+'</b><small>'+esc(x.d)+'</small></a></li>'}).join("")}).join("")+(shown<total?'<li><a role="option" id="csn-o'+(n++)+'" aria-selected="false" href="#" data-csn-all><b>Show all '+total+' results</b></a></li>':''):'<li role="presentation">Nothing found. Try fewer words, or a place name.</li>';
- q.setAttribute("aria-expanded",String(hits.length>0))}
+ res.innerHTML=hits.length||some.length?(close?'<li role="presentation" class="csn-d__close">Close spellings</li>':'')+order.map(function(g){return'<li role="presentation">'+esc(g)+'</li>'+groups[g].map(opt).join("")}).join("")+(some.length?'<li role="presentation" class="csn-d__close">'+(hits.length?"Also close":"No page has all of those words. These come closest")+'</li>'+some.map(function(m){return opt(m[1])}).join(""):'')+(shown<total?'<li><a role="option" id="csn-o'+(n++)+'" aria-selected="false" href="#" data-csn-all><b>Show all '+total+' results</b></a></li>':''):'<li role="presentation">Nothing found. Try fewer words, or a place name.</li>';
+ q.setAttribute("aria-expanded",String(hits.length+some.length>0))}
 var chips=$("#csn-chips");if(chips)$$("button",chips).forEach(function(c){c.addEventListener("click",function(){q.value=c.textContent;full=false;run();q.focus()})});
 function showAll(){full=true;run();q.focus()}
 if(res)res.addEventListener("click",function(e){if(e.target.closest("[data-csn-all]")){e.preventDefault();showAll()}});
@@ -766,5 +768,5 @@ $$("[data-csn-copy]").forEach(function(b){b.addEventListener("click",function(){
 
 // the header script's comments stay in this file for maintainers and are left out of every page (about 3 KB each);
 // each one sits on lines of its own, so removing whole comment lines cannot touch the code around them
-const stripComments = t => t.replace(/^[ \t]*\/\*[\s\S]*?\*\/[ \t]*\n?/gm, "");
+const stripComments = t => t.replace(/^[ \t]*\/\*[\s\S]*?\*\/[ \t]*\n?/gm, "").replace(/^[ \t]*\/\/.*\n/gm, "");
 module.exports = { PIN_JS, SHARE_BUTTON, GROUPS, PATHS, NAMES, TEXT, MENU, header, crumbs, footer, ending, pathCards, CSS, JS: stripComments(js()), esc, groupOf, openSnapshot, spotValid, browse, allN, countOf };

@@ -27,11 +27,13 @@ const html = read("index.html");
 const a = html.indexOf("var norm=function"), b = html.indexOf("function run(){");
 ok(a > -1 && b > a, "the search ranking code is on the built page");
 const ctx = {}; vm.createContext(ctx);
-vm.runInContext(html.slice(a, b) + ";this.norm=norm;this.score=score;this.near=near;", ctx);
+vm.runInContext(html.slice(a, b) + ";this.norm=norm;this.score=score;this.near=near;this.depth=depth;", ctx);
+ctx.window = ctx; vm.runInContext(read("search-close.js"), ctx);
 const search = q => {
   const w = ctx.norm(q).split(/\s+/).filter(Boolean), hay = x => ctx.norm(x.t + " " + x.d + " " + (x.k || ""));
   let hits = ctx.score(w, idx.filter(x => { const h = hay(x); return w.every(v => h.includes(v)); }));
   if (!hits.length) hits = ctx.score(w, idx.filter(x => { const h = hay(x); return w.every(v => h.includes(v) || ctx.near(v, h)); }));
+  if (hits.length < 3) hits = hits.concat(ctx.CS_CLOSE(w, idx, ctx.norm, ctx.depth).filter(m => !hits.some(h => h[1] === m[1]))); // the closest pages, as run() lists them
   return hits.map(h => h[1]);
 };
 const first = (q, u) => { const r = search(q); ok(r.length && r[0].u === u, `"${q}" ranks ${u} first${r.length && r[0].u !== u ? ` (got ${r[0].u})` : ""}`); };
@@ -46,6 +48,13 @@ first("disability", "/heat-and-disability/");
 // the words health and city teams use (Phase 6.3C): each reaches a page that answers it within the first five
 [["heat warning", "/plan/investment/warnings/"], ["not sure what changed", "/what-is-changing/"], ["everything costs more", "/what-is-changing/"], ["less time to study", "/what-is-changing/"], ["selling animals after drought", "/when-the-rains-fail/"], ["fodder bank", "/plan/will-it-work-here/"], ["solar pump", "/plan/will-it-work-here/"], ["late payment", "/when-the-rains-fail/money-in-time/"], ["which office to ask", "/when-the-rains-fail/who-can-act/"], ["village plan", "/when-the-rains-fail/cluster-plan/"], ["still going without", "/when-the-rains-fail/recovery/"], ["livelihood calendar", "/when-the-rains-fail/making-a-living/"], ["drought declaration maharashtra", "/when-the-rains-fail/maharashtra/"], ["watershed", "/cities/land-water-and-heat/"], ["land water and heat", "/cities/land-water-and-heat/"], ["drinking water at a market", "/cities/land-water-and-heat/"], ["pond", "/cities/land-water-and-heat/"], ["core stack", "/heat-tools/core_stack_know_your_landscape/"], ["clinic queue", "/plan/field-check/#waiting-in-the-sun"], ["hot nights", "/glossary/#hotnights"], ["excess deaths", "/plan/investment/warnings/#do-warnings-save-lives"], ["heat action plan evaluation", "/plan/investment/warnings/#do-warnings-save-lives"]].filter(q => require("./nav-data.js").shows(q[1])).forEach(([q, u]) => {
   const r = search(q).slice(0, 5).map(x => x.u); ok(r.some(x => x.startsWith(u)), `"${q}" brings up ${u} in the first five (${r.slice(0, 3).join(", ")})`); });
+// a question in a reader's own words (Phase 7B): the page that answers it is in the first three. The pages carry everyday words in
+// searchIndex(); no query is written there. "paraphrase" rows were never used to choose those words
+{ const ND = require("./nav-data.js"), W = "/what-is-changing/", R = "/when-the-rains-fail/", in3 = (q, us, k) => { if (!us.every(u => ND.shows(u))) return; const r = search(q).slice(0, 3).map(x => x.u); ok(r.some(u => us.includes(u)), `${k}: "${q}" brings up ${us.join(" or ")} in the first three (${r.join(", ") || "nothing"})`); };
+  [["well dries earlier", [W, R]], ["selling cattle", [W, R]], ["fodder arrives late", [R + "money-in-time/"]], ["who looks after the tank", [R + "who-can-act/"]], ["money approved but not paid", [R + "money-in-time/", R + "who-can-act/"]], ["village meeting sheet", ["/print/cluster-meeting-guide/"]], ["who still has no water", [R + "recovery/"]], ["emergency number", [W + "#urgent"]], ["heatstroke first aid", ["/glossary/#firstaid"]]].forEach(([q, u]) => in3(q, u, "question"));
+  [["our borewell ran dry this month", [W, R]], ["we had to sell the buffalo", [R]], ["nobody repairs the tank", [R + "who-can-act/"]], ["paper for a village discussion", ["/print/cluster-meeting-guide/"]], ["work is complete but people complain", [R + "recovery/"]], ["is it drought or something else", [R]], ["I need an ambulance", [W + "#urgent"]]].forEach(([q, u]) => in3(q, u, "paraphrase"));
+  ["best phone to buy", "recipe for lentil soup", "stock market tips", "bicycle football"].forEach(q => ok(!search(q).length, `"${q}" finds nothing, rather than something close`));
+  ok(/No page has all of those words/.test(read("menu.js")) && read("menu.js").includes('"/search-close.js"'), "results that hold only some of the words say so"); }
 const typo = search("insurnce");
 ok(typo.length > 0 && typo[0].u.startsWith("/paying-when-heat-strikes/"), `a typo ("insurnce") still finds the insurance guide${typo.length ? "" : " (no results)"}`);
 ok(search("zzqx").length === 0, "nonsense finds nothing (typo tolerance stays narrow)");

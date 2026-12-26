@@ -114,6 +114,8 @@ const DO = {
       lead: ["/whats-new/", "State of the field, the monthly briefing"],
       more: [["/print/", "Printable sheets"], ["/use-with-ai/", "Evidence packs for your own AI"], ["/cite/", "How to cite Common Shade"]] }],
   // one quiet text link back to what a reader kept in this browser (Phase 5)
+  // one line beside the household invitation, for a reader whose question is about a village; each link goes when its page is off
+  village: { k: "In a village:", links: [["/when-the-rains-fail/", "Prepare for a dry season"], ["/when-the-rains-fail/cluster-plan/", "Plan a village meeting"], ["/when-the-rains-fail/recovery/", "Check who still goes without"]] },
   my: { href: "/my/", t: "My Common Shade", p: "Return to the places, evidence and decisions you saved in this browser." },
   // Assess a heat investment (Phase 5A), the second decision: its testing note, its five tasks and one school question.
   // The five routes and their order come from tools/heat-investment-text.js (CAPS and ROUTES, which also write

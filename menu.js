@@ -23,7 +23,6 @@ document.addEventListener("click",function(e){var a=e.target.closest&&e.target.c
  if(!H.hasAttribute("tabindex"))H.setAttribute("tabindex","-1");try{H.focus({preventScroll:true})}catch(x){H.focus()}});
 var slim=function(){if(open)return;H.classList.toggle("csn--slim",scrollY>40)};addEventListener("scroll",slim,{passive:true});slim();
 var btns=$$(".csn__gb"),RM=window.matchMedia?matchMedia("(prefers-reduced-motion: reduce)"):{matches:true},FINE=window.matchMedia?matchMedia("(hover: hover) and (pointer: fine)"):{matches:false},tIn=0,tOut=0,noHover=null,lastY=0,dy=0;
-// closing gets a short exit so a panel never vanishes mid-glance; switching panels and reduced motion are instant
 function hideLater(el,now){clearTimeout(el._csnT);if(now||RM.matches){el.hidden=true;el.classList.toggle("is-out",false);return}el.classList.add("is-out");el._csnT=setTimeout(function(){el.hidden=true;el.classList.toggle("is-out",false)},100)}
 function showNow(el){clearTimeout(el._csnT);el.classList.toggle("is-out",false);el.hidden=false}
 function panelOf(b){return $("#"+b.getAttribute("aria-controls"))}
@@ -65,7 +64,6 @@ function cont(where,root){var c=$('[data-csn-cont="'+where+'"]',root||document);
   if(stop&&!$$("a",root).some(function(a){return a.getAttribute("href")===stop.url}))row=[stop.url,P.w.path,P.names[stop.url]||stop.q]}}
  if(!row){c.hidden=true;c.innerHTML="";return}c.innerHTML=esc(row[1])+': <a href="'+esc(row[0])+'">'+esc(row[2])+' <span aria-hidden="true">→</span></a>';c.hidden=false}
 var sy=0;
-// the drawer fills the window below where it starts (the ticker above the bar differs from page to page), re-measured on resize
 function fitSheet(){if(!sheet||sheet.hidden)return;var vh=window.visualViewport?visualViewport.height:innerHeight,t=Math.max(0,Math.round(IN.getBoundingClientRect().bottom));sheet.style.position="fixed";sheet.style.top=t+"px";var an=sheet.style.animation;sheet.style.animation="none";var r=sheet.getBoundingClientRect().top;sheet.style.animation=an;if(Math.abs(r-t)>1)sheet.style.top=Math.round(2*t-r)+"px";sheet.style.height=Math.max(160,Math.round(vh-t))+"px"}
 addEventListener("resize",function(){if(sheetOpen())fitSheet()});
 function sheetOpen(){return sheet&&!sheet.hidden&&!sheet.classList.contains("is-out")}
@@ -84,8 +82,8 @@ window.addEventListener("pageshow",function(){if(sheetOpen())sheetSet(false,true
 document.addEventListener("keydown",function(e){if(e.key==="Escape"&&sheetOpen()&&!document.querySelector("dialog[open]")){e.preventDefault();sheetSet(false)}});
 var sd=$("#csn-search-d"),q=$("#csn-q"),res=$("#csn-res"),idx=null,sel=-1;
 var sret=null;
-// value: the exact words a reader typed in the drawer's field; ret: where focus goes back to when search closes
 function openSearch(fast,value,ret){if(!sd||!sd.showModal)return location.href="/sources/";sheetSet(false,true);close(false,true);sret=ret||null;sd.classList.toggle("csn-d--instant",fast===true);var y0=scrollY;sd.showModal();q.value=value||"";full=false;try{q.focus({preventScroll:true})}catch(x){q.focus()}if(Math.abs(scrollY-y0)>1)scrollTo(0,y0);res.innerHTML="";sel=-1;q.removeAttribute("aria-activedescendant");q.setAttribute("aria-expanded","false");if(chips)chips.hidden=false;
+ if(!window.CS_CLOSE){var e=document.createElement("script");e.src="/search-close.js";e.onload=run;document.head.appendChild(e)}
  if(!idx)fetch("/search-index.json",{cache:"no-cache"}).then(function(r){return r.json()}).then(function(j){idx=j;run()}).catch(function(){$("#csn-hint").textContent="Search could not load. Try the menu."});else if(q.value)run()}
 if(sd)sd.addEventListener("close",function(){if(sret&&document.contains(sret)&&sret.offsetParent){var r=sret,y=scrollY;sret=null;setTimeout(function(){try{r.focus({preventScroll:true})}catch(x){r.focus()}if(Math.abs(scrollY-y)>1)scrollTo(0,y)},0)}sret=null});
 $$("[data-csn-search]").forEach(function(b){b.addEventListener("click",function(){openSearch(false)})});
@@ -95,15 +93,15 @@ function lev(a,b,m){if(Math.abs(a.length-b.length)>m)return m+1;var p=[],i,j;for
 function near(v,h){var m=v.length>=8?2:v.length>=5?1:0;if(!m)return false;var t=h.split(/[^a-z0-9]+/);for(var i=0;i<t.length;i++)if(t[i].length>=v.length-m&&lev(v,t[i],m)<=m)return true;return false}
 function depth(u){return u.split("#")[0].split("/").filter(Boolean).length+(u.indexOf("#")>-1?1:0)}
 function score(w,list){return list.map(function(x){var s=0,t=norm(x.t),k=norm(x.k||"");w.forEach(function(v){if(t.indexOf(v)===0)s+=3;else if(t.indexOf(v)>-1)s+=2;else if(k.indexOf(v)>-1||near(v,t))s+=1});return[(1+s)*(x.w||1),x]}).sort(function(a,b){return b[0]-a[0]||depth(a[1].u)-depth(b[1].u)})}
-// the first 24 results, up to 8 a group, then "Show all", which lists every page that matches
 var full=false;
 function run(){if(!idx)return;var w=norm(q.value).split(/\s+/).filter(Boolean);sel=-1;q.removeAttribute("aria-activedescendant");if(chips)chips.hidden=!!w.length;if(!w.length){res.innerHTML="";q.setAttribute("aria-expanded","false");return}
  var hay=function(x){return norm(x.t+" "+x.d+" "+(x.k||""))},close=false;
  var hits=score(w,idx.filter(function(x){var h=hay(x);return w.every(function(v){return h.indexOf(v)>-1})}));
  if(!hits.length){hits=score(w,idx.filter(function(x){var h=hay(x);return w.every(function(v){return h.indexOf(v)>-1||near(v,h)})}));close=hits.length>0}
+ var some=hits.length<3&&window.CS_CLOSE?CS_CLOSE(w,idx,norm,depth).filter(function(m){return!hits.some(function(h){return h[1]===m[1]})}):[],opt=function(x){return'<li><a role="option" id="csn-o'+(n++)+'" aria-selected="false" href="'+esc(x.u)+'"><b>'+esc(x.t)+'</b><small>'+esc(x.d)+'</small></a></li>'};
  var total=hits.length,shown=0;if(!full)hits=hits.slice(0,24);var groups={},order=[],n=0;hits.forEach(function(h){var x=h[1];if(!groups[x.g]){groups[x.g]=[];order.push(x.g)}if(full||groups[x.g].length<8){groups[x.g].push(x);shown++}});
- res.innerHTML=hits.length?(close?'<li role="presentation" class="csn-d__close">Close spellings</li>':'')+order.map(function(g){return'<li role="presentation">'+esc(g)+'</li>'+groups[g].map(function(x){return'<li><a role="option" id="csn-o'+(n++)+'" aria-selected="false" href="'+esc(x.u)+'"><b>'+esc(x.t)+'</b><small>'+esc(x.d)+'</small></a></li>'}).join("")}).join("")+(shown<total?'<li><a role="option" id="csn-o'+(n++)+'" aria-selected="false" href="#" data-csn-all><b>Show all '+total+' results</b></a></li>':''):'<li role="presentation">Nothing found. Try fewer words, or a place name.</li>';
- q.setAttribute("aria-expanded",String(hits.length>0))}
+ res.innerHTML=hits.length||some.length?(close?'<li role="presentation" class="csn-d__close">Close spellings</li>':'')+order.map(function(g){return'<li role="presentation">'+esc(g)+'</li>'+groups[g].map(opt).join("")}).join("")+(some.length?'<li role="presentation" class="csn-d__close">'+(hits.length?"Also close":"No page has all of those words. These come closest")+'</li>'+some.map(function(m){return opt(m[1])}).join(""):'')+(shown<total?'<li><a role="option" id="csn-o'+(n++)+'" aria-selected="false" href="#" data-csn-all><b>Show all '+total+' results</b></a></li>':''):'<li role="presentation">Nothing found. Try fewer words, or a place name.</li>';
+ q.setAttribute("aria-expanded",String(hits.length+some.length>0))}
 var chips=$("#csn-chips");if(chips)$$("button",chips).forEach(function(c){c.addEventListener("click",function(){q.value=c.textContent;full=false;run();q.focus()})});
 function showAll(){full=true;run();q.focus()}
 if(res)res.addEventListener("click",function(e){if(e.target.closest("[data-csn-all]")){e.preventDefault();showAll()}});
