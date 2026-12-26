@@ -1,6 +1,6 @@
 Title: Plan a response to extreme heat | Common Shade
 Address: https://beattheheat.asia/plan/
-Updated: 2026-12-23
+Updated: 2026-12-26
 Licence: CC BY 4.0
 
 > A six-step workbook for a workshop or a team meeting: who you are protecting, the actions, who leads and pays, the alert levels that switch them on, what could stop it, and a check against WHO’s eight core elements of a heat-health action plan.
@@ -84,7 +84,7 @@ A plan holds up when it names the shared arrangement it depends on. Check that y
 
 [See it worked through for one market ](https://beattheheat.asia/shared-heat/)
 
-**Open heat opportunities on this topic:** [WRI Ross Center Prize for Cities, 2027–2028 cycle](https://beattheheat.asia/opportunities/opp-wri-prize-for-cities-2027/) (WRI Ross Center for Sustainable Cities (World Resources Institute); 13 January 2027, 23:59 ET · 21 days left); [GCF Readiness support: proposals accepted at any time, recommended by 31 March 2027](https://beattheheat.asia/opportunities/opp-gcf-readiness-2027/) (Green Climate Fund; 31 March 2027). [Heat Opportunities](https://beattheheat.asia/opportunities/?theme=municipal)
+**Open heat opportunities on this topic:** [WRI Ross Center Prize for Cities, 2027–2028 cycle](https://beattheheat.asia/opportunities/opp-wri-prize-for-cities-2027/) (WRI Ross Center for Sustainable Cities (World Resources Institute); 13 January 2027, 23:59 ET · 18 days left); [GCF Readiness support: proposals accepted at any time, recommended by 31 March 2027](https://beattheheat.asia/opportunities/opp-gcf-readiness-2027/) (Green Climate Fund; 31 March 2027). [Heat Opportunities](https://beattheheat.asia/opportunities/?theme=municipal)
 
 **Local practices documented for this topic.** [Lime or alum coating of roofs and floors, and lime plaster](https://beattheheat.asia/living-knowledge/lime-coating/); [Public water points: pots, taps and reservoirs](https://beattheheat.asia/living-knowledge/public-water/); [Village information groups that pass on heat alerts](https://beattheheat.asia/living-knowledge/village-alert-group/); [Chalivendrams: summer drinking-water booths kept by social organisations](https://beattheheat.asia/living-knowledge/chalivendram/); [Light-coloured and lime-washed roofs in Karnataka's and Ahmedabad's heat plans](https://beattheheat.asia/living-knowledge/plan-light-roofs/). Each with its evidence and limits. [Living Knowledge](https://beattheheat.asia/living-knowledge/)
 

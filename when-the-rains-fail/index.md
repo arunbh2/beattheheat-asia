@@ -1,6 +1,6 @@
 Title: When the rains fail
 Address: https://beattheheat.asia/when-the-rains-fail/
-Updated: 2026-12-23
+Updated: 2026-12-26
 Licence: CC BY 4.0
 
 > What changed first: the rain, the water, the crops, or what a family could afford? A guide to following a dry season without assuming that drought explains it all.
@@ -382,6 +382,10 @@ A tank, a fodder bank, a women’s food business or a solar pump: what has to be
 Follow a made-up family through two dry seasons, and see what one late payment does.
 - [Who can act?](https://beattheheat.asia/when-the-rains-fail/who-can-act/)
 Which part is missing, which office to ask, and what paper shows that help arrived.
+- [What can we agree today?](https://beattheheat.asia/when-the-rains-fail/cluster-plan/)
+One village problem, one next step, and what to leave out of the plan for now.
+- [Who is still going without?](https://beattheheat.asia/when-the-rains-fail/recovery/)
+The bill is paid and the work is done. Count again, hamlet by hamlet.
 - [A farm between two rains](https://beattheheat.asia/cities/land-water-and-heat/#farm-dry-spell)
 Prepare a visit about one farm or a shared pond.
 - [Food, seeds and cold chains](https://beattheheat.asia/understand/food-and-agriculture/)

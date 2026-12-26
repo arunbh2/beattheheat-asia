@@ -1,6 +1,6 @@
 {
  "note": "Written by tools/asset-version.js after every build: the site's cache version (?v=N) and a fingerprint of each stylesheet and script pages load with it, the number blanked out. N rises by one only when one of these files changes. Never edit by hand.",
- "version": 366,
+ "version": 369,
  "files": {
   "/a-city-under-strain/cy.js": "d3e5fe37f78e1b91",
   "/a-livable-future/wb-heat.css": "20779dc77f4796cd",
@@ -43,7 +43,7 @@
   "/el-nino/el-nino.css": "5d25732761efa576",
   "/el-nino/el-nino.js": "fde014226b25c070",
   "/el-nino/watch.css": "9345985b17f8e534",
-  "/everything.js": "e4a1980dc4e06b5f",
+  "/everything.js": "a5f0005a1cbb3c6e",
   "/evidence-map/evidence-map.js": "86dcbb4b8f30c451",
   "/evidence/heat-taxonomy/assets/classify-core.js": "e72275cf7b13d0f6",
   "/evidence/heat-taxonomy/assets/finance-core.js": "30dcd35d40d700bd",
@@ -113,7 +113,7 @@
   "/living-knowledge/lk.js": "d669b5fb38d88895",
   "/market-heat/market.css": "3731522543176b1a",
   "/market.js": "b1538b97f5642edb",
-  "/menu.js": "a65a7f7d0a78bdd2",
+  "/menu.js": "4057490d3c24e0e2",
   "/my/core.js": "ae1de9d05a8fe1bf",
   "/my/my.css": "e041114caf563d21",
   "/my/my.js": "aab8e6e0e593b8a0",
@@ -176,6 +176,10 @@
   "/what-is-changing/guide.css": "ad53e4ef2297d4be",
   "/what-is-changing/guide.js": "f8aab3b9e5928584",
   "/whats-new/sof.js": "3607e743d3406922",
+  "/when-the-rains-fail/cluster-plan/core.js": "a9762789f779ec67",
+  "/when-the-rains-fail/cluster-plan/tool.css": "cb2f9d664b747eec",
+  "/when-the-rains-fail/cluster-plan/tool.js": "e9ae3db0822fa7b3",
+  "/when-the-rains-fail/cluster-plan/view.js": "ee7041938d325083",
   "/when-the-rains-fail/core.js": "96cb962f5ba3a058",
   "/when-the-rains-fail/guide.css": "1a97f23674e45d3e",
   "/when-the-rains-fail/guide.js": "4ff18f1792444973",
@@ -183,6 +187,7 @@
   "/when-the-rains-fail/money-in-time/tool.css": "1550683b16c78412",
   "/when-the-rains-fail/money-in-time/tool.js": "a2e15fcb7c64a36f",
   "/when-the-rains-fail/money-in-time/view.js": "d5d3b0c8966709ba",
+  "/when-the-rains-fail/recovery/tool.js": "9ff7c3dc56baec5d",
   "/when-the-rains-fail/who-can-act/tool.js": "1268d9eaa64223ce",
   "/who-holds-it/holds.js": "eafbaab7f74734bb"
  }

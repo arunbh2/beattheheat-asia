@@ -98,6 +98,8 @@ const ROUTES = { h: "Where to go from here", items: [
   { t: "Will it work here?", p: "A tank, a fodder bank, a women’s food business or a solar pump: what has to be true first?", u: "/plan/will-it-work-here/" },
   { t: "Can the money reach the right people in time?", p: "Follow a made-up family through two dry seasons, and see what one late payment does.", u: URL + "money-in-time/" },
   { t: "Who can act?", p: "Which part is missing, which office to ask, and what paper shows that help arrived.", u: URL + "who-can-act/" },
+  { t: "What can we agree today?", p: "One village problem, one next step, and what to leave out of the plan for now.", u: URL + "cluster-plan/" },
+  { t: "Who is still going without?", p: "The bill is paid and the work is done. Count again, hamlet by hamlet.", u: URL + "recovery/" },
   { t: "A farm between two rains", p: "Prepare a visit about one farm or a shared pond.", u: "/cities/land-water-and-heat/#farm-dry-spell" },
   { t: "Food, seeds and cold chains", p: "How heat moves from the field to the plate.", u: "/understand/food-and-agriculture/" } ] };
 const EV = { h: "What this rests on", lede: "Each line gives where it was studied and what it can’t show. The seasons, village and families on this page are made up, and no source is about them.", limit: "Keep in mind",

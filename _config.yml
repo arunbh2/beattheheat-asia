@@ -19,6 +19,7 @@ exclude:
   - research/2026-12/c40
   - research/2026-12/land-water-heat
   - research/2026-12/what-is-changing
+  - research/2026-12/cluster-recovery
 # The heat taxonomy's working registries (drafts, candidates, framework readings, fixtures): never served until a reviewed
 # public view is built under /evidence/heat-taxonomy/ (Phase 6.0, Prompt 03).
   - data/taxonomy

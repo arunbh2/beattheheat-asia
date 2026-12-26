@@ -1,6 +1,6 @@
 Title: Heat Opportunities
 Address: https://beattheheat.asia/opportunities/
-Updated: 2026-12-23
+Updated: 2026-12-26
 Licence: CC BY 4.0
 
 > Find work, research and funding opportunities to help protect people from extreme heat. 25 open with direct or related heat relevance, each checked against its official listing.
@@ -15,7 +15,7 @@ Checked 193 of 389 network organisations in the latest review cycle (16 December
 
 FundingEligibilityGeographyDeadline
 
-JobFor individualsHeat-network organisationOpenVerified
+JobFor individualsHeat-network organisationDeadline dayVerified
 
 ### [Administrative Assistant](https://beattheheat.asia/opportunities/car-nrdcin-admin-assistant-2026/)
 
@@ -54,7 +54,7 @@ FellowshipFor individualsRelated to heat resilienceStatus unclearVerified
 
 Harvard Global Health Institute
 
-**Deadline**: 3 January 2027, 23:59 ET · 11 days leftAs published: “January 3, 2027”
+**Deadline**: 3 January 2027, 23:59 ET · 8 days leftAs published: “January 3, 2027”
 
 **Location**: Harvard University; applicants need a Harvard faculty mentor whose department hosts the fellow.
 
@@ -77,7 +77,7 @@ Eligibility and source details
 **Sources**: [Harvard Global Health Institute: HGHI Burke Fellowship](https://globalhealth.harvard.edu/fellowships/hghi-burke-fellowship/)
 
 [View official listing](https://globalhealth.harvard.edu/fellowships/hghi-burke-fellowship/)
-[Share on WhatsApp](https://wa.me/?text=HGHI-Salata%20Burke%20Climate%20and%20Health%20Research%20Fellowship%2C%202027%20to%202028%20cohort%2C%20Harvard%20Global%20Health%20Institute%0ALocation%3A%20Harvard%20University%3B%20applicants%20need%20a%20Harvard%20faculty%20mentor%20whose%20department%20hosts%20the%20fellow.%0ADeadline%3A%203%20January%202027%2C%2023%3A59%20ET%20%C2%B7%2011%20days%20left%0ADetails%3A%20https%3A%2F%2Fbeattheheat.asia%2Fopportunities%2Fcar-hghi-burke-climate-2027%2F)
+[Share on WhatsApp](https://wa.me/?text=HGHI-Salata%20Burke%20Climate%20and%20Health%20Research%20Fellowship%2C%202027%20to%202028%20cohort%2C%20Harvard%20Global%20Health%20Institute%0ALocation%3A%20Harvard%20University%3B%20applicants%20need%20a%20Harvard%20faculty%20mentor%20whose%20department%20hosts%20the%20fellow.%0ADeadline%3A%203%20January%202027%2C%2023%3A59%20ET%20%C2%B7%208%20days%20left%0ADetails%3A%20https%3A%2F%2Fbeattheheat.asia%2Fopportunities%2Fcar-hghi-burke-climate-2027%2F)
 
 Studentship or funded PhDFor individualsDirect heat relevanceOpenVerified
 
@@ -85,7 +85,7 @@ Studentship or funded PhDFor individualsDirect heat relevanceOpenVerified
 
 CENTA, University of Birmingham
 
-**Deadline**: 6 January 2027, 23:59 GMT · 14 days leftAs published: “Closes 23:59 GMT on Wednesday 6 January 2027”
+**Deadline**: 6 January 2027, 23:59 GMT · 11 days leftAs published: “Closes 23:59 GMT on Wednesday 6 January 2027”
 
 **Location**: CENTA, University of Birmingham, United Kingdom. On site
 
@@ -108,7 +108,7 @@ Eligibility and source details
 **Sources**: [CENTA (University of Birmingham): 2027-B13 Health risks from individual and synergistic heat and air pollution under climate change](https://centa.ac.uk/studentship/2027-b13-health-risks-from-individual-and-synergistic-heat-and-air-pollution-under-climate-change/) · [CENTA: Apply](https://centa.ac.uk/apply/) · [CENTA: CENTA Studentship Information](https://centa.ac.uk/apply/centa-studentship-information/)
 
 [View official listing](https://centa.ac.uk/studentship/2027-b13-health-risks-from-individual-and-synergistic-heat-and-air-pollution-under-climate-change/)
-[Share on WhatsApp](https://wa.me/?text=2027-B13%20Health%20risks%20from%20individual%20and%20synergistic%20heat%20and%20air%20pollution%20under%20climate%20change%2C%20CENTA%2C%20University%20of%20Birmingham%0ALocation%3A%20CENTA%2C%20University%20of%20Birmingham%2C%20United%20Kingdom.%0ADeadline%3A%206%20January%202027%2C%2023%3A59%20GMT%20%C2%B7%2014%20days%20left%0ADetails%3A%20https%3A%2F%2Fbeattheheat.asia%2Fopportunities%2Fcar-centa-2027-b13-heat-air-pollution%2F)
+[Share on WhatsApp](https://wa.me/?text=2027-B13%20Health%20risks%20from%20individual%20and%20synergistic%20heat%20and%20air%20pollution%20under%20climate%20change%2C%20CENTA%2C%20University%20of%20Birmingham%0ALocation%3A%20CENTA%2C%20University%20of%20Birmingham%2C%20United%20Kingdom.%0ADeadline%3A%206%20January%202027%2C%2023%3A59%20GMT%20%C2%B7%2011%20days%20left%0ADetails%3A%20https%3A%2F%2Fbeattheheat.asia%2Fopportunities%2Fcar-centa-2027-b13-heat-air-pollution%2F)
 
 Studentship or funded PhDFor individualsDirect heat relevanceOpenVerified
 
@@ -116,7 +116,7 @@ Studentship or funded PhDFor individualsDirect heat relevanceOpenVerified
 
 CENTA, University of Leicester
 
-**Deadline**: 6 January 2027, 23:59 GMT · 14 days leftAs published: “Closes 23:59 GMT on Wednesday 6 January 2027”
+**Deadline**: 6 January 2027, 23:59 GMT · 11 days leftAs published: “Closes 23:59 GMT on Wednesday 6 January 2027”
 
 **Location**: CENTA, University of Leicester, United Kingdom. On site
 
@@ -139,7 +139,7 @@ Eligibility and source details
 **Sources**: [CENTA (University of Leicester): 2027-L13 The role of air conditioning in both causing, and protecting against, extreme heat](https://centa.ac.uk/studentship/2027-l13-the-role-of-air-conditioning-in-both-causing-and-protecting-against-extreme-heat/) · [CENTA: Apply](https://centa.ac.uk/apply/) · [CENTA: CENTA Studentship Information](https://centa.ac.uk/apply/centa-studentship-information/)
 
 [View official listing](https://centa.ac.uk/studentship/2027-l13-the-role-of-air-conditioning-in-both-causing-and-protecting-against-extreme-heat/)
-[Share on WhatsApp](https://wa.me/?text=2027-L13%20The%20role%20of%20air%20conditioning%20in%20both%20causing%2C%20and%20protecting%20against%2C%20extreme%20heat%2C%20CENTA%2C%20University%20of%20Leicester%0ALocation%3A%20CENTA%2C%20University%20of%20Leicester%2C%20United%20Kingdom.%0ADeadline%3A%206%20January%202027%2C%2023%3A59%20GMT%20%C2%B7%2014%20days%20left%0ADetails%3A%20https%3A%2F%2Fbeattheheat.asia%2Fopportunities%2Fcar-centa-2027-l13-ac-heat%2F)
+[Share on WhatsApp](https://wa.me/?text=2027-L13%20The%20role%20of%20air%20conditioning%20in%20both%20causing%2C%20and%20protecting%20against%2C%20extreme%20heat%2C%20CENTA%2C%20University%20of%20Leicester%0ALocation%3A%20CENTA%2C%20University%20of%20Leicester%2C%20United%20Kingdom.%0ADeadline%3A%206%20January%202027%2C%2023%3A59%20GMT%20%C2%B7%2011%20days%20left%0ADetails%3A%20https%3A%2F%2Fbeattheheat.asia%2Fopportunities%2Fcar-centa-2027-l13-ac-heat%2F)
 
 Studentship or funded PhDFor individualsDirect heat relevanceOpenVerified
 
@@ -196,7 +196,7 @@ Open to cities anywhere.
 
 Deadline
 
-13 January 2027, 23:59 ET · 21 days left
+13 January 2027, 23:59 ET · 18 days left
 
 Related to heat resilience Source checked 20 December 2026
 
@@ -286,7 +286,7 @@ Solutions based in and led from India and/or Brazil; solutions based elsewhere q
 
 Deadline
 
-20 January 2027, 12:00 ET · 28 days left
+20 January 2027, 12:00 ET · 25 days left
 
 Direct heat relevance Source checked 20 December 2026
 
@@ -316,7 +316,7 @@ Open to district energy systems anywhere; the ceremony is in Bangkok.
 
 Deadline
 
-22 January 2027, 23:59 CET
+22 January 2027, 23:59 CET · 27 days left
 
 Related to heat resilience Source checked 20 December 2026
 
@@ -1032,7 +1032,7 @@ Direct heat relevance Source checked 9 December 2026
 
 [Review details](https://beattheheat.asia/opportunities/opp-ceew-incris-heat-insurance-broker-2026/)
 
-Individual consultancyFor individualsDirect heat relevanceDeadline passedVerified
+Individual consultancyFor individualsDirect heat relevanceDeadline passedReview due
 
 ### [Energy Efficiency Specialist: ASEAN Cooling Strategy (United for Efficiency)](https://beattheheat.asia/opportunities/car-unep-u4e-ee-specialist-288890/)
 

@@ -1,6 +1,6 @@
 Title: Heat in the news, and new research | Common Shade
 Address: https://beattheheat.asia/news/
-Updated: 2026-12-23
+Updated: 2026-12-26
 Licence: CC BY 4.0
 
 > Recent headlines about extreme heat in South and Southeast Asia, and new research papers and preprints, refreshed automatically from open sources.
@@ -28,7 +28,7 @@ How the region’s media covers heat, and what it leaves less visible: [How heat
 
 ## Behind the newest pages: reports, laws, policies and briefings
 
-The documents dated 2025 or later that Common Shade's newest pages read directly, from the pages first published in the week to 23 December 2026. Each one opened when checked, and the words its lines rest on were found there. Grouped by section, newest first, each with the pages that read it. Commitments among them are followed step by step on Signals. 62 documents in all.
+The documents dated 2025 or later that Common Shade's newest pages read directly, from the pages first published in the week to 26 December 2026. Each one opened when checked, and the words its lines rest on were found there. Grouped by section, newest first, each with the pages that read it. Commitments among them are followed step by step on Signals. 63 documents in all.
 
 **Understand** 27 documents
 
@@ -62,9 +62,9 @@ Read on: [Where will the water and shade come from?](https://beattheheat.asia/ci
 - [Scalable monitoring of tree canopy density and height in India at high spatial resolutions](https://core-stack.org/scalable-monitoring-of-tree-canopy-density-and-height-in-india-at-high-spatial-resolutions/) Report or briefing · CoRE Stack · 2025
 - [The Moneylender as Middleman](https://www.vaishnavisurendra.com/pdf/Surendra_ML.pdf) Study · Working paper · 2025
 
-**Act** 35 documents
+**Act** 36 documents
 
-Read on: [Will it work here?](https://beattheheat.asia/plan/will-it-work-here/) · [What is changing for you?](https://beattheheat.asia/what-is-changing/) · [Can the money reach the right people in time?](https://beattheheat.asia/when-the-rains-fail/money-in-time/) · [Who can act?](https://beattheheat.asia/when-the-rains-fail/who-can-act/)
+Read on: [Will it work here?](https://beattheheat.asia/plan/will-it-work-here/) · [What is changing for you?](https://beattheheat.asia/what-is-changing/) · [What can we agree today?](https://beattheheat.asia/when-the-rains-fail/cluster-plan/) · [Can the money reach the right people in time?](https://beattheheat.asia/when-the-rains-fail/money-in-time/) · [Who is still going without?](https://beattheheat.asia/when-the-rains-fail/recovery/) · [Who can act?](https://beattheheat.asia/when-the-rains-fail/who-can-act/)
 
 - [1990 Suwa Seriya](https://www.1990.lk/) Report or briefing · 1990 Suwa Seriya Foundation, Sri Lanka · 2026
 - [Aaple Sarkar grievance redressal portal](https://grievances.maharashtra.gov.in/en) Report or briefing · Government of Maharashtra · 2026
@@ -98,6 +98,7 @@ Read on: [Will it work here?](https://beattheheat.asia/plan/will-it-work-here/) 
 - [Comparative Analysis of Constraints Faced by Solar Water Pump Adopters and Non Adopters in Haryana and Rajasthan, India](https://journalajaees.com/index.php/AJAEES/article/download/2793/5824) Study · Asian Journal of Agricultural Extension, Economics and Sociology · 2025
 - [Empowering Women through CIFT Solar-Electric Backup Fish Dryers](https://epubs.icar.org.in/index.php/FT/article/download/145308/61637) Report or briefing · Fishery Technology · 2025
 - [Is cold storage a viable climate adaptation strategy for produce vendors in India?](https://aae.wisc.edu/2025/11/21/is-cold-storage-a-viable-climate-adaptation-strategy-for-produce-vendors-in-india/) Policy, plan or guidance · University of Wisconsin-Madison · 2025
+- [Performance audit on the Mahatma Gandhi National Rural Employment Guarantee Scheme in Maharashtra, chapter 6: monitoring, social audit and grievance redressal](https://cag.gov.in/uploads/download_audit_report/2025/10.-Chapter-6-069c3c930dd01e9.40597182.pdf) Report or briefing · Comptroller and Auditor General of India · 2025
 - [The Maharashtra Village Panchayats Act (III of 1959), text as modified up to 4 April 2025](https://cdnbbsr.s3waas.gov.in/s3b427426b8acd2c2e53827970f2c2f526/uploads/2025/08/20250820872671990.pdf) Law, regulation or standard · Government of Maharashtra · 2025
 - [Threshold effects of extreme heat on schooling and child labor in rural Bangladesh](https://cgspace.cgiar.org/server/api/core/items/6a2cb051-0fca-4a3c-ad1f-105612d893ec) Report or briefing · CGIAR · 2025
 - [Viksit Bharat - Guarantee for Rozgar and Ajeevika Mission (Gramin) Bill, 2025, as introduced (Bill No. 197 of 2025)](https://prsindia.org/files/bills_acts/bills_parliament/2025/Viksit_Bharat%E2%80%93Guarantee_for_Rozgar_and_Ajeevika_Mission_(Gramin)_VB%E2%80%93G_RAM_G_Bill,2025.pdf) Law, regulation or standard · Parliament of India, copy held by PRS Legislative Research · 2025

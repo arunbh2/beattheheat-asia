@@ -1,6 +1,6 @@
 {
  "about": "Heat Opportunities (Common Shade): every published listing, with its status as of the build. Statuses change with the clock; recompute from deadlines with opportunities/hub-core.js. Read the official listing before applying.",
- "built": "2026-12-23",
+ "built": "2026-12-26",
  "items": [
   {
    "id": "car-nrdcin-admin-assistant-2026",
@@ -101,7 +101,7 @@
    "amount": null,
    "network_name": "Natural Resources Defense Council (NRDC), India programme",
    "programme_name": "",
-   "lifecycle": "open",
+   "lifecycle": "closing",
    "verification": "verified",
    "verified_open": true,
    "url": "https://beattheheat.asia/opportunities/car-nrdcin-admin-assistant-2026/"
@@ -3334,7 +3334,7 @@
    "network_name": "UN Environment Programme",
    "programme_name": "",
    "lifecycle": "closed",
-   "verification": "verified",
+   "verification": "review-due",
    "verified_open": false,
    "url": "https://beattheheat.asia/opportunities/car-unep-u4e-ee-specialist-288890/"
   },

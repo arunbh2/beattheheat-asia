@@ -1,6 +1,6 @@
 Title: Printable one-pagers | Common Shade
 Address: https://beattheheat.asia/print/
-Updated: 2026-12-23
+Updated: 2026-12-26
 Licence: CC BY 4.0
 
 > Printable, one-page briefs from Common Shade for officials, planners, partners and journalists. Free to share under CC BY 4.0.
@@ -36,6 +36,11 @@ Single A4 pages from the map, for meetings, briefings and noticeboards. Each one
 - [One plan, one hour, one next step](https://beattheheat.asia/print/who-can-act-meeting/)Agenda for a village meeting with an office
 - [Register: who pays for which part](https://beattheheat.asia/print/funding-register/)Blank register for a village project
 - [What is paid for, and what isn’t](https://beattheheat.asia/print/funding-note/)Funding note and list of open questions
+- [What can we agree today? A guide for one meeting](https://beattheheat.asia/print/cluster-meeting-guide/)Two pages, for a village meeting
+- [Who does what, and when](https://beattheheat.asia/print/cluster-who-does-what/)Two pages, for a village plan
+- [What it costs, and how far the money has got](https://beattheheat.asia/print/cluster-costs-and-money/)Two pages, for whoever keeps the accounts
+- [Who is still going without? A count to do by hand](https://beattheheat.asia/print/who-is-going-without/)Two pages, for two people and a pencil
+- [Before the project leaves, and the year after](https://beattheheat.asia/print/before-the-project-leaves/)Two pages, for a handover meeting
 
 ## The newest pages, read for action (two pages each)
 
@@ -182,7 +187,7 @@ Single A4 pages from the map, for meetings, briefings and noticeboards. Each one
 
 Common Shade is in beta, currently at beattheheat.asia. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
 
-© Common Shade contributors. Shared under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): copy, adapt, translate and share, with credit and a link to beattheheat.asia. Sources cited remain their owners’. Generated 2026-12-23.
+© Common Shade contributors. Shared under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): copy, adapt, translate and share, with credit and a link to beattheheat.asia. Sources cited remain their owners’. Generated 2026-12-26.
 
 ---
 Human edition: https://beattheheat.asia/print/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
