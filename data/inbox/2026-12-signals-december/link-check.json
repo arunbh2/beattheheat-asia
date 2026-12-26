@@ -2,7 +2,11 @@
  "_terms": {
   "https://www.mom.gov.sg/heat-stress-measures-for-outdoor-work": {
    "Outdoor work refers to work done primarily in the open without permanent shade": true,
-   "There are enhancements made to the heat stress measures which are effective from 1 December 2026": true
+   "There are enhancements made to the heat stress measures which are effective from 1 December 2026": true,
+   "Provide cool drinking water supply near work areas": true,
+   "Provide hourly rest breaks of a minimum of 10 minutes for heavy physical work activity when WBGT reaches 32": true,
+   "Establish heat stress training programme for workers exposed to heat": true,
+   "Ensure cold water, icepacks or water spray on standby for emergency response": true
   },
   "https://www.gmanetwork.com/news/topstories/nation/1011791/explainer-when-are-classes-suspended-under-the-new-eo/story/": {
    "Joint Memorandum Circular No. 1, Series of 2026": true,
@@ -23,11 +27,15 @@
   },
   "https://jurnalpost.com/en/pmi-and-bmkg-strengthen-early-warning-systems-to-combat-extreme-heat/100246/": {
    "has launched an Extreme Heat Early Warning Dashboard (PDPE)": true,
-   "integrate early warning information with anticipatory action steps": true
+   "integrate early warning information with anticipatory action steps": true,
+   "The launch took place during the first plenary session of the PMI National Working Meeting": true
   },
   "https://bugispos.com/dkp-makassar-hadiri-workshop-heat-health-bahas-prioritas-intervensi-hingga-peta-jalan-perda/": {
    "Heat-Health Action Planning": true,
-   "delapan elemen strategis": true
+   "delapan elemen strategis": true,
+   "peta jalan menuju peraturan daerah": true,
+   "KATALIS-HEAT": true,
+   "Peraturan Wali Kota": true
   },
   "https://makassar.antaranews.com/berita/646937/makassar-dipilih-who-sebagai-contoh-implementasi-mitigasi-panas-ekstrem": {
    "Makassar dipilih WHO sebagai contoh implementasi mitigasi panas ekstrem": true,
@@ -39,11 +47,15 @@
   },
   "https://www.dailyamardesh.com/capital/amdehvutmyjs9": {
    "হিট অ্যাকশন প্ল্যান": true,
-   "ঢাকা দক্ষিণ সিটি": true
+   "ঢাকা দক্ষিণ সিটি": true,
+   "প্রণয়নের উদ্যোগ নিয়েছে": true
   },
   "https://daijiworld.com/news/newsDisplay?newsID=1339921": {
    "46,659 healthcare facilities mapped on the Integrated Health Information Platform (IHIP), only 28,537, or 61.2 per cent": true,
-   "44.6 per cent in 2024": true
+   "44.6 per cent in 2024": true,
+   "did not provide a state-wise breakdown of reporting facilities": true,
+   "written reply": true,
+   "48.8 per cent in 2025": true
   },
   "https://medgatetoday.com/heat-illness-data-india-2026": {
    "28,537 out of 46,659 healthcare facilities": true,
@@ -57,33 +69,46 @@
    "warming city": true,
    "street cleaners": true,
    "59%": true,
-   "66%": true
+   "66%": true,
+   "fund their own heat-regulating items": true
   },
   "https://www.ethicaltrade.org/resources/blog/beyond-weather-how-heat-impacts-bangladeshs-garment-workers": {
    "910 randomly selected workers (489 women, 421 men) across 11 factories": true,
-   "46% said extreme heat affects either their work or daily life": true
+   "46% said extreme heat affects either their work or daily life": true,
+   "the findings are not statistically representative of the sector as a whole": true,
+   "Gazipur, Ashulia and Tongi": true,
+   "34% said heat reduces their efficiency and concentration": true,
+   "The study was undertaken in some of the industry": true
   },
   "https://www.adb.org/news/adb-kashf-foundation-sign-deal-strengthen-women-financial-inclusion-and-resilience-pakistan": {
    "have signed a $45 million financing package": true,
    "such as floods and extreme heat": true,
-   "pilot parametric insurance coverage": true
+   "pilot parametric insurance coverage": true,
+   "$200,000 technical assistance grant": true,
+   "easing loan repayments after extreme weather-related events": true
   },
   "https://www.adb.org/news/adb-approves-52-2-million-loan-expand-quality-health-care-cambodia": {
    "ADB Approves $52.2 Million Loan to Expand Quality Health Care in Cambodia": true,
    "resilient features against flood and extreme heat": true,
-   "passive cooling and ventilation": true
+   "passive cooling and ventilation": true,
+   "construction of three referral hospitals and a specialist maternity hospital": true,
+   "in six provinces": true
   },
   "https://wmo.int/media/news/exceptional-el-nino-nears-its-peak-impacts-will-persist-2027": {
    "WMO will publish consolidated 2026 global temperature figures on 14 January": true,
-   "increase heat exposure and place additional pressure on agriculture and food security": true
+   "increase heat exposure and place additional pressure on agriculture and food security": true,
+   "2026 will be one of the warmest years on record": true
   },
   "https://climate.copernicus.eu/copernicus-november-2026-first-month-record-exceed-2degc-above-pre-industrial-levels": {
    "November 2026 was the first month on record with a global average temperature more than": true,
-   "scheduled for release on 14 January 2027": true
+   "scheduled for release on 14 January 2027": true,
+   "above the 1850-1900 November average": true,
+   "12 consecutive days": true
   },
   "https://www.ilo.org/resource/news/more-one-three-jobs-asia-pacific-highly-exposed-el-ni%C3%B1o-related-risks": {
    "756 million jobs, representing more than one in three jobs in Asia and the Pacific": true,
-   "Extreme heat could shorten the hours construction workers can work safely": true
+   "Extreme heat could shorten the hours construction workers can work safely": true,
+   "The estimates measure exposure to potential risks, rather than predicting job losses": true
   },
   "https://ncas.ac.uk/greenhouse-gas-emissions-are-driving-dangerous-humid-heat-across-india/": {
    "most regions in the country could see a threefold increase in humid heatwave days": true
@@ -93,7 +118,9 @@
    "relative to a low-emission scenario": true
   },
   "https://climateanalytics.org/press-releases/climate-change-fuels-rise-in-damaging-extreme-weather-combinations-across-pakistan": {
-   "Compound heatwave and extreme rain events have become twice as common in 45 years": true
+   "Compound heatwave and extreme rain events have become twice as common in 45 years": true,
+   "published in the journal Scientific Reports": true,
+   "roughly twice as frequent over the last 45 years": true
   },
   "https://wmo.int/media/project-update/extreme-heat-global-heat-forum-calls-investment-and-action-scale-proven-solutions": {
    "more than 300 institutions and 70 countries": true,
@@ -113,11 +140,13 @@
   },
   "https://www.sggp.org.vn/tphcm-chu-dong-phong-chong-ung-pho-anh-huong-cua-el-nino-post886918.html": {
    "12471/UBND-ĐT": true,
-   "thời kỳ nắng nóng": true
+   "thời kỳ nắng nóng": true,
+   "trường học, bệnh viện": true
   },
   "https://www.sakshipost.com/news/telangana/hyderabad-heat-hotspots-be-mapped-summer-2027-483913": {
    "Hyderabad Heat Hotspots to Be Mapped in Summer 2027": true,
-   "are planning a citywide temperature monitoring exercise in summer 2027": true
+   "are planning a citywide temperature monitoring exercise in summer 2027": true,
+   "improve the city's heat action plans": true
   }
  },
  "https://www.mom.gov.sg/heat-stress-measures-for-outdoor-work": "OK",
