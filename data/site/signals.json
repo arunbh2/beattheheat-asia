@@ -43,7 +43,8 @@
    "scope": "Heat in the 2027 hot season in the places this page covers: warnings issued, heat action plans activated or revised, workplace rules applied, insurance and cash payouts, health and care services, and strain on power and water. Each item enters only after its source passes the site's check.",
    "cutoff": "2027-06-30",
    "checkins": [
-    {"date":"2026-12-11","label":"Opening, before the season","added":[],"note":"The watch opens before the season. Nothing in it has happened yet; the records it starts from are listed under Already followed."}
+    {"date":"2026-12-11","label":"Opening, before the season","added":[],"note":"The watch opens before the season. Nothing in it has happened yet; the records it starts from are listed under Already followed."},
+    {"date":"2026-12-26","label":"December, preparing","added":["sig-philippines-class-suspension-heat-2026","sig-indonesia-heat-warning-dashboard-2026","sig-makassar-heat-health-plan-2026","sig-dhaka-south-heat-plan-2026","sig-hcmc-el-nino-directive-2026"],"note":"Five steps taken in December, before the season: a rule for closing classrooms, a warning dashboard, two city plans in preparation and one city directive. None of them shows protection reached in a hot spell."}
    ],
    "pending": "Not written yet. It will follow a review of what the season's records show after the cut-off, not the end of the season alone.",
    "note": "A plan, a warning system or a rule in force is not protection reached: each enters at the step its source shows, and later developments are added to the same record rather than as new cards.",
@@ -103,12 +104,13 @@
    "kind": "finding",
    "date": "2026-11-09",
    "title": "El Niño set to bring more heat into 2027",
-   "summary": "WMO's release of 3 December 2026 calls this El Niño the strongest event since the start of modern records in 1950 and puts the likelihood of El Niño conditions through March 2027 at near 100%. NOAA's discussion of 10 December 2026 expects a strong-to-very strong El Niño through January to March 2027, and says the chance of a historic event (a three-month RONI of +2.5 °C or more) has decreased to 1 in 4 for November 2026 to January 2027, down from about 60% in its November discussion. WMO calls El Niño a risk multiplier for health and writes that WHO has, for the first time, classified the anticipated health impacts as a health emergency. WHO's own plan describes a Grade 3 response, its internal grading of its operational response; no declaration of a public health emergency under the International Health Regulations was found.",
+   "summary": "WMO's release of 3 December 2026 calls this El Niño the strongest event since the start of modern records in 1950 and puts the likelihood of El Niño conditions through March 2027 at near 100%. On 22 December WMO wrote that the event was near its peak, and that in Southeast Asia warmer and drier conditions could increase heat exposure and add to pressure on agriculture and food security. NOAA's discussion of 10 December 2026 expects a strong-to-very strong El Niño through January to March 2027, and says the chance of a historic event (a three-month RONI of +2.5 °C or more) has decreased to 1 in 4 for November 2026 to January 2027, down from about 60% in its November discussion. WMO calls El Niño a risk multiplier for health and writes that WHO has, for the first time, classified the anticipated health impacts as a health emergency. WHO's own plan describes a Grade 3 response, its internal grading of its operational response; no declaration of a public health emergency under the International Health Regulations was found.",
    "who": "World Meteorological Organization",
    "places": ["region"],
    "levers": ["anticipatory","hap"],
    "next": "Early warnings and heat plans ready for the 2027 hot season, above all in Southeast Asia, where El Niño and warming broke records in April 2016.",
    "sources": [
+    {"id":"wmo-peak","type":"original","label":"World Meteorological Organization, 2026: Exceptional El Niño nears its peak, impacts will persist in 2027","url":"https://wmo.int/media/news/exceptional-el-nino-nears-its-peak-impacts-will-persist-2027"},
     {"id":"wmo-dec","type":"original","label":"World Meteorological Organization, 2026: Record-breaking El Niño set to continue until at least March 2027","url":"https://wmo.int/media/press-release/record-breaking-el-nino-set-continue-until-least-march-2027"},
     {"id":"noaa-dec","type":"original","label":"NOAA Climate Prediction Center, 2026: ENSO Diagnostic Discussion, 10 December 2026","url":"https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_disc_dec2026/ensodisc.pdf"},
     {"id":"wmo-press","type":"original","label":"WMO, 2026: State of the climate in 2026 gives new meaning to phrase 'off the charts'","url":"https://wmo.int/news/media-centre/state-of-climate-2026-gives-new-meaning-phrase-charts"},
@@ -118,7 +120,7 @@
    ],
    "where": "Global",
    "relevance": {"basis":"explicit"},
-   "review": {"reviewed":"2026-12-11","due":"2027-01-15"},
+   "review": {"reviewed":"2026-12-26","due":"2027-01-15"},
    "corrections": [
     {"date":"2026-11-26","note":"An earlier summary said, without qualification, that El Niño was expected to be the strongest on record by December and that WHO had classified its anticipated health impacts as a health emergency. Both are WMO's words. The first is a forecast, now shown beside NOAA's estimate of a historic event; the second is now set beside WHO's own description of a Grade 3 response, an internal operational grading rather than a declaration under the International Health Regulations."}
    ]
@@ -505,17 +507,21 @@
    "kind": "gathering",
    "date": "2026-10-06",
    "title": "The first Global Heat Forum, in Bangkok",
-   "summary": "Nearly 600 scientists, business leaders, philanthropists and health experts met in Bangkok from 6 to 9 October 2026. The Forum released the first country-level heat and health assessments for Bangladesh, Bhutan, India and Nepal, and a roadmap for investment and action on extreme heat.",
+   "summary": "Nearly 600 scientists, business leaders, philanthropists and health experts met in Bangkok from 6 to 9 October 2026. The Forum released the first country-level heat and health assessments for Bangladesh, Bhutan, India and Nepal. WMO's account of 8 December 2026 counts more than 300 institutions from 70 countries, and says a joint Roadmap for Extreme Heat Investment and Action is to be developed; no published roadmap was found.",
    "who": "Global Heat Forum",
    "places": ["thailand","region"],
    "levers": ["hap","anticipatory"],
-   "next": "Watch for the roadmap's investments to become funded commitments.",
+   "next": "The roadmap published, and money committed against it.",
    "sources": [
+    {"id":"wmo-forum","type":"original","label":"World Meteorological Organization, 2026: Extreme heat: Global Heat Forum calls for investment and action to scale proven solutions","url":"https://wmo.int/media/project-update/extreme-heat-global-heat-forum-calls-investment-and-action-scale-proven-solutions"},
     {"id":"climateworks","type":"secondary","label":"ClimateWorks Foundation, 2026: Global Heat Forum gathers 600 leaders","url":"https://www.climateworks.org/press-release/global-heat-forum-gathers-600-leaders-to-scale-investment-for-extreme-heat-action/"}
    ],
    "where": "Bangkok, Thailand (a global forum)",
    "relevance": {"basis":"explicit"},
-   "review": {"reviewed":"2026-11-16","due":"2027-02-16"}
+   "review": {"reviewed":"2026-12-26","due":"2027-03-26"},
+   "corrections": [
+    {"date":"2026-12-26","note":"This record said the Forum released a roadmap for investment and action. WMO's own account describes a roadmap to be developed, so the wording now says that."}
+   ]
   },
   {
    "id": "sig-narayanganj-hap",
@@ -775,7 +781,8 @@
    ],
    "next": "Delivered: heat-health work under way in Indonesia and Thailand in 2027.",
    "sources": [
-    {"id":"paa","type":"original","label":"Philanthropy Asia Alliance, via Eco-Business, 2026","url":"https://www.eco-business.com/press-releases/philanthropy-asia-alliance-supports-southeast-asia-heat-health-hub-to-scale-coordinated-action-on-extreme-heat/"}
+    {"id":"paa","type":"original","label":"Philanthropy Asia Alliance, via Eco-Business, 2026","url":"https://www.eco-business.com/press-releases/philanthropy-asia-alliance-supports-southeast-asia-heat-health-hub-to-scale-coordinated-action-on-extreme-heat/"},
+    {"id":"ghhin-sea","type":"original","label":"Global Heat Health Information Network, 2026: Building momentum for a heat-resilient Southeast Asia","url":"https://heathealth.info/news/building-momentum-for-a-heat-resilient-southeast-asia/"}
    ],
    "where": "Indonesia and Thailand",
    "relevance": {"basis":"explicit"},
@@ -792,7 +799,7 @@
     }
    ],
    "reading": {"changed":"Philanthropy Asia Alliance announced support for the next stage of the Southeast Asia Heat Health Hub, including heat-health work in Indonesia and Thailand in 2027.","matters":"Regional sharing of heat-health evidence gains support for a further stage, with named country work.","decisions":"Health agencies and cities in Indonesia and Thailand planning heat-health work for 2027.","uncertain":"The amount, the period, and whether money has been committed or paid are not disclosed; no application route was verified, and this is not an open funding opportunity.","examine":"A published amount or grant agreement, and work starting in the named cities in 2027.","reviewed":"2026-11-16"},
-   "review": {"reviewed":"2026-11-16","due":"2027-01-16"}
+   "review": {"reviewed":"2026-12-26","due":"2027-03-26"}
   },
   {
    "id": "sig-south-asia-pre-monsoon-2026",
@@ -872,8 +879,8 @@
    "group": "year",
    "kind": "commitment",
    "date": "2026-08-28",
-   "title": "Singapore makes heat stress measures mandatory for outdoor work from 1 December 2026",
-   "summary": "The Ministry of Manpower announced on 28 August 2026 that enhanced heat stress measures, including drinking water, become mandatory for outdoor work from 1 December 2026, giving employers three months to prepare. Measures that had been recommended become requirements.",
+   "title": "Singapore's mandatory heat stress measures for outdoor work take effect",
+   "summary": "Since 1 December 2026 employers in Singapore are required to give outdoor workers cool drinking water near the work area, heat stress training, cold water or ice packs on standby and suitable clothing. An hourly break of at least 10 minutes for heavy work applies once the heat stress reading (WBGT) reaches 32 °C. The Ministry of Manpower announced the change on 28 August 2026. The rule covers work done mainly in the open without permanent shade.",
    "who": "Ministry of Manpower, Singapore",
    "places": ["singapore"],
    "levers": ["heatrules"],
@@ -899,14 +906,14 @@
      "type": "rule",
      "milestones": [
       {"id":"m-announced","step":"adopted","date":"2026-08-28","note":"Enhancements to the heat stress framework announced","evidence":[{"source":"mom","establishes":"The Ministry of Manpower announced the enhancements on 28 August 2026.","terms":["28 August 2026"]},{"source":"rajah-tann","establishes":"A legal update describing the measures, including drinking water, from 1 December 2026.","terms":["1 December 2026","drinking water"]}]},
-      {"id":"m-effective","step":"effective","date":"2026-12-01","note":"In force from 1 December 2026; this date alone does not show compliance","evidence":[{"source":"mom","establishes":"States that the measures take effect on 1 December 2026.","terms":["1 December 2026"]},{"source":"mom-measures","establishes":"The ministry's guidance page states that the enhanced measures are effective from 1 December 2026.","terms":["enhancements made to the heat stress measures which are effective from 1 December 2026","Provide suitable clothing that can mitigate or protect workers from excessive heat stress"]},{"source":"wshc","establishes":"The Workplace Safety and Health Council sets out the four measures employers are required to implement from 1 December 2026.","terms":["Employers will be required to implement four enhanced measures for workers exposed to heat"]}]}
+      {"id":"m-effective","step":"effective","date":"2026-12-01","note":"In force from 1 December 2026; this date alone does not show compliance","evidence":[{"source":"mom","establishes":"States that the measures take effect on 1 December 2026.","terms":["1 December 2026"]},{"source":"mom-measures","establishes":"The ministry's guidance page states that the enhanced measures are effective from 1 December 2026.","terms":["enhancements made to the heat stress measures which are effective from 1 December 2026","Provide suitable clothing that can mitigate or protect workers from excessive heat stress","Outdoor work refers to work done primarily in the open without permanent shade","Provide cool drinking water supply near work areas","Provide hourly rest breaks of a minimum of 10 minutes for heavy physical work activity when WBGT reaches 32"]},{"source":"wshc","establishes":"The Workplace Safety and Health Council sets out the four measures employers are required to implement from 1 December 2026.","terms":["Employers will be required to implement four enhanced measures for workers exposed to heat"]}]}
      ],
-     "unknown": ["How compliance is inspected and reported: not found in the sources read","Inspection or enforcement reports since 1 December 2026: not found in the sources read (11 December 2026)"],
+     "unknown": ["How compliance is inspected and reported: not found in the sources read","Inspection or enforcement reports since 1 December 2026: not found in the sources read (26 December 2026)","Whether a worker keeps full pay during a heat break: not found on the ministry's page"],
      "next": "Inspection or enforcement reports since 1 December 2026."
     }
    ],
-   "reading": {"changed":"Heat stress measures for outdoor work, including drinking water, move from advice to requirements, announced on 28 August 2026 to apply from 1 December 2026.","matters":"A requirement, rather than advice, can give workers, worker organisations and inspectors a common standard to refer to.","decisions":"How employers prepare before 1 December; how worker organisations explain the new duties; what inspections cover.","uncertain":"How compliance will be inspected and reported, and how far the measures reach subcontracted and migrant workers, are not assessed in this record.","examine":"Inspection or enforcement reports after 1 December 2026, and the legal text that sets the duties.","reviewed":"2026-11-16"},
-   "review": {"reviewed":"2026-12-11","due":"2027-03-11"},
+   "reading": {"changed":"Drinking water near the work, heat training, cooling supplies for an emergency and suitable clothing moved from advice to requirements on 1 December 2026.","matters":"A requirement gives workers, worker organisations and inspectors a common standard to refer to.","decisions":"What an inspector looks at on site; how a subcontracted or migrant worker learns what is due to them; how a paid break is recorded.","uncertain":"No inspection figures since 1 December were found. The rule reaches work without permanent shade, so hot indoor work sits outside it.","examine":"Inspection or enforcement reports, and pay records for days when the heat breaks applied.","reviewed":"2026-12-26"},
+   "review": {"reviewed":"2026-12-26","due":"2027-02-26"},
    "topics": ["labour"]
   },
   {
@@ -2525,6 +2532,424 @@
    "history": [
     {"date":"2026","stage":"adopted","note":"Issued by the authority in 2026; the exact date was not found in the sources checked"},
     {"date":"2026","stage":"adopted","note":"Published in 2026"}
+   ]
+  },
+  {
+   "relevance": {"basis":"explicit"},
+   "review": {"reviewed":"2026-12-26","due":"2027-03-26"},
+   "id": "sig-philippines-class-suspension-heat-2026",
+   "group": "hot-season-2027",
+   "kind": "commitment",
+   "date": "2026-12-04",
+   "title": "The Philippines sets a heat index of 42 °C for suspending in-person classes",
+   "summary": "Joint Memorandum Circular No. 1, series of 2026, from the Department of Education and partner agencies sets one national rule for suspending classes. News reports say in-person classes are suspended in an area once PAGASA, the weather agency, issues a heat index of 42 °C or higher. The circular's own text did not open for this check.",
+   "who": "Department of Education and partner agencies, Philippines",
+   "places": ["philippines"],
+   "levers": ["heatrules","anticipatory"],
+   "where": "Philippines",
+   "next": "The circular's own text, and how schools teach and feed pupils on suspended days in the 2027 hot season.",
+   "sources": [
+    {"id":"gma","type":"secondary","label":"GMA News Online, 2026: EXPLAINER: When are classes suspended under the new EO?","url":"https://www.gmanetwork.com/news/topstories/nation/1011791/explainer-when-are-classes-suspended-under-the-new-eo/story/"},
+    {"id":"chronicle","type":"secondary","label":"The Chronicle (Philippines), 2026: DepEd, government agencies issue unified guidelines on class suspension and resumption","url":"https://thechronicle.com.ph/deped-government-agencies-issue-unified-guidelines-on-class-suspension-and-resumption/"},
+    {"id":"flow","type":"secondary","label":"Flow Galindez, 2026: DepEd, partner agencies set unified guidelines for class suspensions and resumptions","url":"https://www.flowgalindez.com/2026/12/deped-partner-agencies-set-unified-guidelines-for-class-suspensions-and-resumptions/"}
+   ],
+   "deliverables": [
+    {
+     "id": "d-circular",
+     "what": "A national rule for suspending and resuming classes, with a heat index threshold",
+     "type": "rule",
+     "milestones": [
+      {"id":"m-issued","step":"adopted","date":"2026-12-04","note":"Reported on 4 December 2026 as issued; the date is the report's","evidence":[{"source":"chronicle","establishes":"Reports the circular and its heat index threshold.","terms":["Joint Memorandum Circular No. 01, series of 2026","extreme heat indices of 42 degrees Celsius or higher issued by DOST-PAGASA"]},{"source":"gma","establishes":"Explains when classes are suspended under the circular.","terms":["Joint Memorandum Circular No. 1, Series of 2026","In-person classes are suspended once PAGASA issues a heat index of 42 degrees Celsius or higher over an area"]},{"source":"flow","establishes":"Reports that the agencies signed the circular.","terms":["signed Joint Memorandum Circular No. 01, series of 2026","extreme heat indexes of 42°C or higher"]}]}
+     ],
+     "unknown": ["The circular's own text: did not open for this check","How learning, school meals and care at home are covered on suspended days: not found in the sources read"],
+     "next": "The circular's text, and suspensions reported under it in the 2027 hot season."
+    }
+   ],
+   "reading": {"changed":"A forecast heat index of 42 °C or higher becomes a national reason to suspend in-person classes.","matters":"Families, teachers and local governments get one number to plan around, instead of a separate decision in each place.","decisions":"How schools move lessons, meals and care on a suspended day, and who tells parents the evening before.","uncertain":"The rule is known here only through news reports. Closing a classroom moves children home, and whether home is cooler is not something the reports cover.","examine":"The circular's text, and what schools record on the first suspended days of 2027.","reviewed":"2026-12-26"},
+   "stage": "adopted",
+   "history": [
+    {"date":"2026-12-04","stage":"adopted","note":"Reported on 4 December 2026 as issued; the date is the report's"}
+   ]
+  },
+  {
+   "relevance": {"basis":"explicit"},
+   "review": {"reviewed":"2026-12-26","due":"2027-03-26"},
+   "id": "sig-indonesia-heat-warning-dashboard-2026",
+   "group": "hot-season-2027",
+   "kind": "commitment",
+   "date": "2026-12-19",
+   "title": "Indonesia's Red Cross and weather agency launch an extreme heat early warning dashboard",
+   "summary": "The Indonesian Red Cross (PMI) and the weather agency BMKG launched a dashboard on 19 December 2026 that joins heat warnings to steps communities can take early. A news report describes the launch; which provinces it covers, and what level of heat sets off a warning, are not in it.",
+   "who": "Indonesian Red Cross (PMI) and BMKG",
+   "places": ["indonesia"],
+   "levers": ["anticipatory","hap"],
+   "where": "Indonesia",
+   "next": "The dashboard in use: a warning issued through it, and what volunteers and households did next.",
+   "sources": [
+    {"id":"jurnalpost","type":"secondary","label":"Jurnal Post, 2026: PMI and BMKG strengthen early warning systems to combat extreme heat","url":"https://jurnalpost.com/en/pmi-and-bmkg-strengthen-early-warning-systems-to-combat-extreme-heat/100246/"}
+   ],
+   "deliverables": [
+    {
+     "id": "d-dashboard",
+     "what": "A dashboard that joins extreme heat warnings to early action",
+     "type": "service",
+     "milestones": [
+      {"id":"m-launched","step":"announced","date":"2026-12-19","note":"Launched at the Red Cross national working meeting in Jakarta; a launch does not show that warnings reach people","evidence":[{"source":"jurnalpost","establishes":"Reports the launch, who built the dashboard and what it is for.","terms":["has launched an Extreme Heat Early Warning Dashboard (PDPE)","integrate early warning information with anticipatory action steps","The launch took place during the first plenary session of the PMI National Working Meeting"]}]}
+     ],
+     "unknown": ["BMKG's own release: did not open for this check","Provinces covered, warning levels and who acts on each: not found in the sources read"],
+     "next": "A warning issued through the dashboard, with the action that followed."
+    }
+   ],
+   "reading": {"changed":"A humanitarian organisation and a weather agency put heat warnings and early steps in one place.","matters":"A warning helps when someone is ready to act on it; this pairs the two from the start.","decisions":"Which branches act at which warning level, and what they carry with them.","uncertain":"The launch rests on one news report, and no use of the dashboard in a hot spell was found.","examine":"The first warning, when it reached a neighbourhood, and what was done.","reviewed":"2026-12-26"},
+   "stage": "announced",
+   "history": [
+    {"date":"2026-12-19","stage":"announced","note":"Launched at the Red Cross national working meeting in Jakarta; a launch does not show that warnings reach people"}
+   ]
+  },
+  {
+   "relevance": {"basis":"explicit"},
+   "review": {"reviewed":"2026-12-26","due":"2027-03-26"},
+   "id": "sig-makassar-heat-health-plan-2026",
+   "group": "hot-season-2027",
+   "kind": "commitment",
+   "date": "2026-12-14",
+   "title": "Makassar works out how a heat-health plan could become city regulation",
+   "summary": "On 14 December 2026 city agencies, Hasanuddin University, the Ministry of Health and WHO met in the third workshop on Makassar's heat-health action plan. The draft groups its steps under eight elements, and the meeting worked on a path to a city regulation. ANTARA reports that vulnerability was mapped in 143 urban villages. The plan is in preparation, not adopted.",
+   "who": "Makassar City Government, with Hasanuddin University, the Ministry of Health and WHO (KATALIS-HEAT)",
+   "places": ["indonesia"],
+   "levers": ["hap","readyclinics"],
+   "where": "Makassar, Indonesia",
+   "next": "The plan adopted, with the regulation, the budget line and the office that runs it.",
+   "sources": [
+    {"id":"bugispos","type":"secondary","label":"BugisPos, 2026: DKP Makassar hadiri workshop heat-health, bahas prioritas intervensi hingga peta jalan perda","url":"https://bugispos.com/dkp-makassar-hadiri-workshop-heat-health-bahas-prioritas-intervensi-hingga-peta-jalan-perda/"},
+    {"id":"antara","type":"secondary","label":"ANTARA News Makassar, 2026: Makassar dipilih WHO sebagai contoh implementasi mitigasi panas ekstrem","url":"https://makassar.antaranews.com/berita/646937/makassar-dipilih-who-sebagai-contoh-implementasi-mitigasi-panas-ekstrem"}
+   ],
+   "deliverables": [
+    {
+     "id": "d-hhap",
+     "what": "Makassar's Heat-Health Action Plan",
+     "type": "plan",
+     "milestones": [
+      {"id":"m-workshop","step":"announced","date":"2026-12-14","note":"Third workshop, on priorities and the path to a city regulation; the plan is in preparation","evidence":[{"source":"bugispos","establishes":"Reports the workshop, the plan's eight elements and the path to a regulation.","terms":["Heat-Health Action Planning","delapan elemen strategis","peta jalan menuju peraturan daerah","KATALIS-HEAT"]},{"source":"antara","establishes":"Reports the vulnerability mapping behind the plan.","terms":["143 kelurahan"]}]}
+     ],
+     "unknown": ["The draft plan itself: not found in the sources read","A budget for it: not found in the sources read"],
+     "next": "The plan adopted, with a budget and a responsible office."
+    }
+   ],
+   "reading": {"changed":"A city plan moved from study to choosing priorities and a legal route.","matters":"A plan written into regulation can outlast one season and one administration.","decisions":"Which steps come first in 2027, and which office pays for them.","uncertain":"The draft and its costs were not found, so nothing here shows what the city has committed.","examine":"A mayoral or city regulation, and the first budget line that names the plan.","reviewed":"2026-12-26"},
+   "stage": "announced",
+   "history": [
+    {"date":"2026-12-14","stage":"announced","note":"Third workshop, on priorities and the path to a city regulation; the plan is in preparation"}
+   ]
+  },
+  {
+   "relevance": {"basis":"explicit"},
+   "review": {"reviewed":"2026-12-26","due":"2027-03-26"},
+   "id": "sig-dhaka-south-heat-plan-2026",
+   "group": "hot-season-2027",
+   "kind": "commitment",
+   "date": "2026-12-02",
+   "title": "Dhaka South starts work on a heat action plan",
+   "summary": "Dhaka South City Corporation held the first stakeholder workshop for its heat action plan on 2 December 2026, two newspapers report. The work is at its beginning: no draft, adoption date or budget was found.",
+   "who": "Dhaka South City Corporation",
+   "places": ["bangladesh"],
+   "levers": ["hap"],
+   "where": "Dhaka, Bangladesh",
+   "next": "A published draft, open to the residents and workers it is meant for, before the 2027 hot season.",
+   "sources": [
+    {"id":"sangbad","type":"secondary","label":"Sangbad, 2026: ঢাকা দক্ষিণের জন্য হিট অ্যাকশন প্ল্যান (Heat action plan for Dhaka South)","url":"https://sangbad.net/news/24480"},
+    {"id":"amardesh","type":"secondary","label":"Amar Desh, 2026: ঢাকায় তাপপ্রবাহের ঝুঁকি মোকাবিলায় হিট অ্যাকশন প্ল্যান হচ্ছে (A heat action plan is being made for Dhaka)","url":"https://www.dailyamardesh.com/capital/amdehvutmyjs9"}
+   ],
+   "deliverables": [
+    {
+     "id": "d-hap",
+     "what": "A heat action plan for Dhaka South",
+     "type": "plan",
+     "milestones": [
+      {"id":"m-start","step":"announced","date":"2026-12-02","note":"First stakeholder workshop; drafting has begun","evidence":[{"source":"sangbad","establishes":"Reports the first workshop for the plan, held on 2 December.","terms":["২ ডিসেম্বর","ঢাকা দক্ষিণের জন্য হিট অ্যাকশন প্ল্যান"]},{"source":"amardesh","establishes":"Reports that the city corporation has taken up preparing the plan.","terms":["হিট অ্যাকশন প্ল্যান","ঢাকা দক্ষিণ সিটি","প্রণয়নের উদ্যোগ নিয়েছে"]}]}
+     ],
+     "unknown": ["When the plan is due, its budget and who took part: not found in the sources read"],
+     "next": "A published draft of the plan."
+    }
+   ],
+   "reading": {"changed":"Preparation of a heat action plan began for the southern half of Dhaka.","matters":"The months before the hot season are when a plan can still change what is ready in April.","decisions":"Whose working hours, water points and clinics the first draft covers.","uncertain":"Only news reports were found, and they give no timetable.","examine":"The draft, and whether street vendors, rickshaw pullers and settlement residents were asked.","reviewed":"2026-12-26"},
+   "stage": "announced",
+   "history": [
+    {"date":"2026-12-02","stage":"announced","note":"First stakeholder workshop; drafting has begun"}
+   ]
+  },
+  {
+   "relevance": {"basis":"explicit"},
+   "review": {"reviewed":"2026-12-26","due":"2027-03-26"},
+   "id": "sig-india-heat-illness-reporting-2026",
+   "group": "year",
+   "kind": "finding",
+   "date": "2026-12-22",
+   "title": "About 61% of India's mapped health facilities sent in heat illness data in 2026",
+   "summary": "In a written reply in the Rajya Sabha on 22 December 2026, reported by the press, India's health ministry said 28,537 of the 46,659 facilities mapped on its reporting platform sent heat-related illness data for March to July 2026: 61.2%, up from 44.6% in 2024 and 48.8% in 2025. The figure counts facilities that report, not illnesses or deaths.",
+   "who": "Ministry of Health and Family Welfare, India (as reported by the press)",
+   "places": ["india"],
+   "levers": ["readyclinics","countdeaths"],
+   "where": "India",
+   "next": "A state-by-state breakdown, which the reports say was not given, and the 2027 season's reporting.",
+   "sources": [
+    {"id":"daijiworld","type":"secondary","label":"Daijiworld, 2026: Heat-related illness reporting by mapped health facilities, March to July 2026","url":"https://daijiworld.com/news/newsDisplay?newsID=1339921"},
+    {"id":"medgate","type":"secondary","label":"Medgate Today, 2026: Heat illness data India 2026","url":"https://medgatetoday.com/heat-illness-data-india-2026"}
+   ]
+  },
+  {
+   "relevance": {"basis":"explicit"},
+   "review": {"reviewed":"2026-12-26","due":"2027-03-26"},
+   "id": "sig-colombo-outdoor-workers-heat-2026",
+   "group": "year",
+   "kind": "finding",
+   "date": "2026-12-15",
+   "title": "In Colombo, many street cleaners and platform riders pay for their own protection from heat",
+   "summary": "A research brief by the Centre for a Smart Future, published on 15 December 2026, reports that 66% of the street cleaners and 59% of the platform workers it interviewed pay for their own items to manage heat, such as hats, jackets and creams. The figures describe the workers interviewed in and around Colombo, not all outdoor workers in Sri Lanka.",
+   "who": "Centre for a Smart Future",
+   "places": ["sri-lanka"],
+   "levers": ["heatrules"],
+   "topics": ["labour"],
+   "populations": ["workers"],
+   "where": "Colombo, Sri Lanka",
+   "next": "Whether the city or the platforms take on the cost of water, clothing and rest.",
+   "sources": [
+    {"id":"csf","type":"original","label":"Centre for a Smart Future, 2026: Working in a Warming City (research brief)","url":"https://www.csf-asia.org/wp-content/uploads/2026/12/Research-Brief_Working-in-a-warming-city.pdf"}
+   ]
+  },
+  {
+   "relevance": {"basis":"explicit"},
+   "review": {"reviewed":"2026-12-26","due":"2027-03-26"},
+   "id": "sig-eti-bangladesh-garment-heat-2026",
+   "group": "year",
+   "kind": "finding",
+   "date": "2026-12-02",
+   "title": "Garment workers in Bangladesh describe heat at work, on the way and at home",
+   "summary": "The Ethical Trading Initiative reported on 2 December 2026 on a survey of 910 workers in 11 factories, done in August 2026. 46% said extreme heat affects their work or daily life, and 34% said it reduces their efficiency and concentration. It says these are among the industry's leading factories and that the findings do not represent the whole sector.",
+   "who": "Ethical Trading Initiative (Bangladesh)",
+   "places": ["bangladesh"],
+   "levers": ["heatrules","affordablecool"],
+   "topics": ["labour"],
+   "populations": ["workers"],
+   "where": "Gazipur, Ashulia and Tongi, Bangladesh",
+   "next": "The full study, and what factories and buyers change before the 2027 hot season.",
+   "sources": [
+    {"id":"eti","type":"original","label":"Ethical Trading Initiative, 2026: Beyond the weather: how heat impacts Bangladesh's garment workers","url":"https://www.ethicaltrade.org/resources/blog/beyond-weather-how-heat-impacts-bangladeshs-garment-workers"}
+   ]
+  },
+  {
+   "relevance": {"basis":"explicit"},
+   "review": {"reviewed":"2026-12-26","due":"2027-03-26"},
+   "id": "sig-adb-kashf-climate-insurance-2026",
+   "group": "year",
+   "kind": "commitment",
+   "date": "2026-12-17",
+   "title": "ADB and Kashf Foundation sign a loan package that includes a pilot of weather insurance for women borrowers",
+   "summary": "The Asian Development Bank and Kashf Foundation signed a US$45 million financing package on 17 December 2026 for microloans to women in Pakistan and insurance that eases repayments after extreme weather, naming floods and extreme heat. A US$200,000 grant supports a pilot of the insurance. The package is lending to an institution; how much relates to heat is not stated.",
+   "who": "Asian Development Bank and Kashf Foundation",
+   "places": ["pakistan"],
+   "levers": ["heatcash","farmcredit"],
+   "populations": ["women"],
+   "where": "Pakistan",
+   "next": "The pilot's terms: what temperature sets off a payment, for how long, and whom it covers.",
+   "sources": [
+    {"id":"adb","type":"original","label":"Asian Development Bank, 2026: ADB, Kashf Foundation sign deal to strengthen women's financial inclusion and resilience in Pakistan","url":"https://www.adb.org/news/adb-kashf-foundation-sign-deal-strengthen-women-financial-inclusion-and-resilience-pakistan"}
+   ],
+   "deliverables": [
+    {
+     "id": "d-package",
+     "what": "A US$45 million package for microloans and weather insurance for women borrowers",
+     "type": "funding",
+     "milestones": [
+      {"id":"m-signed","step":"funding-committed","date":"2026-12-17","note":"Financing agreement signed; US$45 million in loans and a grant, with the part for heat not stated","evidence":[{"source":"adb","establishes":"ADB's own release on the signing, what it finances and the insurance pilot.","terms":["have signed a $45 million financing package","such as floods and extreme heat","easing loan repayments after extreme weather-related events","$200,000 technical assistance grant","pilot parametric insurance coverage"]}]}
+     ],
+     "unknown": ["The heat trigger, the price and the number of women covered: not found in the sources read","Money paid out: not found in the sources read"],
+     "next": "The insurance pilot's terms, and its first cover."
+    }
+   ],
+   "reading": {"changed":"A signed loan package names extreme heat among the events its insurance is meant to cover.","matters":"Loan repayments fall due on hot days when earnings fall; cover that pauses or meets them could keep a borrower out of a second debt.","decisions":"What measurement sets off a payment, and whether it follows the heat women work in.","uncertain":"No heat trigger, premium or start date was found, and signing is not a payment to anyone.","examine":"The product's terms, and the first season in which it pays or does not.","reviewed":"2026-12-26"},
+   "stage": "funded",
+   "history": [
+    {"date":"2026-12-17","stage":"funded","note":"Financing agreement signed; US$45 million in loans and a grant, with the part for heat not stated"}
+   ]
+  },
+  {
+   "relevance": {"basis":"explicit"},
+   "review": {"reviewed":"2026-12-26","due":"2027-03-26"},
+   "id": "sig-adb-cambodia-hospitals-heat-2026",
+   "group": "year",
+   "kind": "commitment",
+   "date": "2026-12-02",
+   "title": "ADB approves a loan for Cambodian hospitals designed for floods and extreme heat",
+   "summary": "The Asian Development Bank approved a US$52.2 million loan on 2 December 2026 for hospitals in six provinces of Cambodia: three new referral hospitals, a specialist maternity hospital and upgrades to two others. The designs include passive cooling, ventilation, and backup power and water. Approval is not construction, and the cost of the heat features is not given apart.",
+   "who": "Asian Development Bank and the Royal Government of Cambodia",
+   "places": ["cambodia"],
+   "levers": ["readyclinics","coolbydesign"],
+   "where": "Six provinces, Cambodia",
+   "next": "The loan signed, the designs published and tenders issued.",
+   "sources": [
+    {"id":"adb","type":"original","label":"Asian Development Bank, 2026: ADB Approves $52.2 Million Loan to Expand Quality Health Care in Cambodia","url":"https://www.adb.org/news/adb-approves-52-2-million-loan-expand-quality-health-care-cambodia"}
+   ],
+   "deliverables": [
+    {
+     "id": "d-hospitals",
+     "what": "Referral and maternity hospitals with flood and heat features",
+     "type": "funding",
+     "milestones": [
+      {"id":"m-approved","step":"funding-announced","date":"2026-12-02","note":"US$52.2 million loan approved by ADB; the part for heat features is not stated","evidence":[{"source":"adb","establishes":"ADB's own release on the loan, the hospitals and their heat features.","terms":["ADB Approves $52.2 Million Loan to Expand Quality Health Care in Cambodia","construction of three referral hospitals and a specialist maternity hospital","resilient features against flood and extreme heat","passive cooling and ventilation","in six provinces"]}]}
+     ],
+     "unknown": ["The loan agreement's signature and start of works: not found in the sources read","Indoor temperatures the designs aim for: not found in the sources read"],
+     "next": "The loan signed and the designs published."
+    }
+   ],
+   "reading": {"changed":"Heat is named in the design of a national hospital loan.","matters":"Wards that stay usable when the power fails matter most to people who cannot leave: women in labour, newborns and patients in recovery.","decisions":"What indoor temperature the design holds in a power cut, and for how long.","uncertain":"The release names features, not performance.","examine":"Design documents and tenders, which would show what is specified.","reviewed":"2026-12-26"},
+   "stage": "funded",
+   "history": [
+    {"date":"2026-12-02","stage":"funded","note":"US$52.2 million loan approved by ADB; the part for heat features is not stated"}
+   ]
+  },
+  {
+   "relevance": {"basis":"explicit"},
+   "review": {"reviewed":"2026-12-26","due":"2027-03-26"},
+   "id": "sig-ilo-el-nino-jobs-asia-2026",
+   "group": "year",
+   "kind": "finding",
+   "date": "2026-12-04",
+   "title": "ILO: more than one in three jobs in Asia and the Pacific is highly exposed to El Niño-related risks",
+   "summary": "An ILO brief of 4 December 2026 estimates that 756 million jobs in Asia and the Pacific are highly exposed to risks linked to the 2026-27 El Niño, including heat that could shorten the hours construction workers can work safely. The ILO says this measures exposure to potential risks and does not predict job losses.",
+   "who": "International Labour Organization",
+   "places": ["region"],
+   "levers": ["heatrules","socialprotection"],
+   "topics": ["labour"],
+   "populations": ["workers"],
+   "where": "Asia and the Pacific",
+   "next": "Whether labour ministries and social protection schemes act on it before the 2027 hot season.",
+   "sources": [
+    {"id":"ilo","type":"original","label":"International Labour Organization, 2026: More than one in three jobs in Asia-Pacific highly exposed to El Niño-related risks","url":"https://www.ilo.org/resource/news/more-one-three-jobs-asia-pacific-highly-exposed-el-ni%C3%B1o-related-risks"}
+   ]
+  },
+  {
+   "relevance": {"basis":"explicit"},
+   "review": {"reviewed":"2026-12-26","due":"2027-03-26"},
+   "id": "sig-india-humid-heat-study-2026",
+   "group": "year",
+   "kind": "finding",
+   "date": "2026-12-08",
+   "title": "A study finds India's humid heat rising faster than dry heat",
+   "summary": "A modelling study published on 8 December 2026 finds that humid heat in India's summer monsoon has risen faster than dry heat, now driven mainly by greenhouse gases. By the end of the century, high-emission scenarios bring more than three times as many humid heat days in most regions as a low-emission one. These are model results for a season and a century, not a forecast for 2027.",
+   "who": "National Centre for Atmospheric Science and co-authors",
+   "places": ["india"],
+   "levers": ["coolnights","hap"],
+   "where": "India",
+   "next": "Heat plans and warnings that count humidity, and that run through the monsoon as well as the dry summer.",
+   "sources": [
+    {"id":"study","type":"original","label":"Communications Earth & Environment (abstract, Crossref), 2026: Greenhouse gases overtake aerosols in driving moist heat variability in India during the summer monsoon","url":"https://api.crossref.org/works/10.1038/s43247-026-04182-8"},
+    {"id":"ncas","type":"original","label":"National Centre for Atmospheric Science, 2026: Greenhouse gas emissions are driving dangerous humid heat across India","url":"https://ncas.ac.uk/greenhouse-gas-emissions-are-driving-dangerous-humid-heat-across-india/"}
+   ]
+  },
+  {
+   "relevance": {"basis":"explicit"},
+   "review": {"reviewed":"2026-12-26","due":"2027-03-26"},
+   "id": "sig-pakistan-heat-rain-study-2026",
+   "group": "year",
+   "kind": "finding",
+   "date": "2026-12-16",
+   "title": "In Pakistan, heatwaves followed by extreme rain have become about twice as frequent, a study finds",
+   "summary": "Research released on 16 December 2026 by Climate Analytics and Weather and Climate Services finds that a heatwave together with extreme rain has become about twice as common in Pakistan over 45 years. The study is about how often the two come together, not about the harm they cause.",
+   "who": "Climate Analytics and Weather and Climate Services, Islamabad",
+   "places": ["pakistan"],
+   "levers": ["anticipatory","hap"],
+   "where": "Pakistan",
+   "next": "Heat and flood plans that share the same people, stores and shelters.",
+   "sources": [
+    {"id":"climate-analytics","type":"original","label":"Climate Analytics, 2026: Climate change fuels rise in damaging extreme weather combinations across Pakistan","url":"https://climateanalytics.org/press-releases/climate-change-fuels-rise-in-damaging-extreme-weather-combinations-across-pakistan"}
+   ]
+  },
+  {
+   "relevance": {"basis":"explicit"},
+   "review": {"reviewed":"2026-12-26","due":"2027-03-26"},
+   "id": "sig-copernicus-november-2026",
+   "group": "year",
+   "kind": "finding",
+   "date": "2026-12-09",
+   "title": "November 2026 was the first month more than 2 °C above pre-industrial levels, Copernicus reports",
+   "summary": "The Copernicus Climate Change Service reported on 9 December 2026 that the global average surface air temperature in November was 2.05 °C above the 1850-1900 average for the month, the first month on record above 2 °C. One month is not a breach of the Paris Agreement, whose limits describe long-term averages, and a global average says little about any one place.",
+   "who": "Copernicus Climate Change Service (ECMWF)",
+   "places": ["global"],
+   "levers": ["anticipatory"],
+   "where": "Global",
+   "next": "The full-year figures for 2026, due from Copernicus and WMO on 14 January 2027.",
+   "sources": [
+    {"id":"c3s","type":"original","label":"Copernicus Climate Change Service, 2026: November 2026: first month on record to exceed 2°C above pre-industrial levels","url":"https://climate.copernicus.eu/copernicus-november-2026-first-month-record-exceed-2degc-above-pre-industrial-levels"},
+    {"id":"wmo-peak","type":"original","label":"World Meteorological Organization, 2026: Exceptional El Niño nears its peak, impacts will persist in 2027","url":"https://wmo.int/media/news/exceptional-el-nino-nears-its-peak-impacts-will-persist-2027"}
+   ]
+  },
+  {
+   "relevance": {"basis":"interpreted","note":"The directive is about El Niño as a whole; its heat part is power supply in hot spells and water for people who need it most."},
+   "review": {"reviewed":"2026-12-26","due":"2027-03-26"},
+   "id": "sig-hcmc-el-nino-directive-2026",
+   "group": "hot-season-2027",
+   "kind": "commitment",
+   "date": "2026-12-15",
+   "title": "Ho Chi Minh City tells its agencies to prepare water and power for El Niño",
+   "summary": "A city directive reported on 15 December 2026 (12471/UBND-ĐT) asks agencies and utilities to put water for homes, schools, hospitals and care homes first, and asks the power company to plan for higher demand in hot spells. It is an instruction to prepare; it does not show what is ready.",
+   "who": "Ho Chi Minh City People's Committee",
+   "places": ["viet-nam"],
+   "levers": ["anticipatory"],
+   "where": "Ho Chi Minh City, Viet Nam",
+   "next": "What the utilities report as ready before the hot months of 2027.",
+   "sources": [
+    {"id":"sggp","type":"secondary","label":"Sài Gòn Giải Phóng, 2026: TPHCM chủ động phòng, chống, ứng phó ảnh hưởng của El Nino","url":"https://www.sggp.org.vn/tphcm-chu-dong-phong-chong-ung-pho-anh-huong-cua-el-nino-post886918.html"}
+   ],
+   "deliverables": [
+    {
+     "id": "d-directive",
+     "what": "A directive on preparing water and power for El Niño",
+     "type": "rule",
+     "milestones": [
+      {"id":"m-issued","step":"adopted","date":"2026-12-15","note":"Reported on 15 December 2026 as signed; the date is the report's","evidence":[{"source":"sggp","establishes":"Reports the directive, its number and what it asks of water and power utilities.","terms":["12471/UBND-ĐT","thời kỳ nắng nóng","trường học, bệnh viện"]}]}
+     ],
+     "unknown": ["The directive's own text: not found in the sources read","Money for the work: not found in the sources read"],
+     "next": "Utilities reporting what is ready."
+    }
+   ],
+   "stage": "adopted",
+   "history": [
+    {"date":"2026-12-15","stage":"adopted","note":"Reported on 15 December 2026 as signed; the date is the report's"}
+   ]
+  },
+  {
+   "relevance": {"basis":"explicit"},
+   "review": {"reviewed":"2026-12-26","due":"2027-03-26"},
+   "id": "sig-hyderabad-heat-mapping-2027",
+   "group": "year",
+   "kind": "commitment",
+   "date": "2026-12-09",
+   "title": "Scientists plan to map Hyderabad's hottest localities in summer 2027",
+   "summary": "The Indian Institute of Tropical Meteorology is planning a citywide temperature survey of Hyderabad in summer 2027, a news report of 9 December 2026 says, to find heat hotspots and improve the city's heat action plan. It is a plan, with no dates given.",
+   "who": "Indian Institute of Tropical Meteorology",
+   "places": ["india"],
+   "levers": ["hap","greencity"],
+   "where": "Hyderabad, India",
+   "next": "The survey carried out, and its map used to choose where shade and water go first.",
+   "sources": [
+    {"id":"sakshi","type":"secondary","label":"Sakshi Post, 2026: Hyderabad heat hotspots to be mapped in summer 2027","url":"https://www.sakshipost.com/news/telangana/hyderabad-heat-hotspots-be-mapped-summer-2027-483913"}
+   ],
+   "deliverables": [
+    {
+     "id": "d-survey",
+     "what": "A citywide temperature survey of Hyderabad",
+     "type": "platform",
+     "milestones": [
+      {"id":"m-planned","step":"announced","date":"2026-12-09","note":"Reported as planned for summer 2027","evidence":[{"source":"sakshi","establishes":"Reports the planned survey and its purpose.","terms":["Hyderabad Heat Hotspots to Be Mapped in Summer 2027","are planning a citywide temperature monitoring exercise in summer 2027","improve the city's heat action plans"]}]}
+     ],
+     "unknown": ["Dates, funding and who will hold the data: not found in the sources read"],
+     "next": "The survey carried out and its results published."
+    }
+   ],
+   "stage": "announced",
+   "history": [
+    {"date":"2026-12-09","stage":"announced","note":"Reported as planned for summer 2027"}
    ]
   }
  ]
