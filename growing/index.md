@@ -1,9 +1,9 @@
 Title: Watch Common Shade grow
 Address: https://beattheheat.asia/growing/
-Updated: 2026-12-23
+Updated: 2026-12-26
 Licence: CC BY 4.0
 
-> See what we are learning, what is changing, and how it connects to protection from extreme heat. 210 changes recorded since 23 October 2026, with what it took to add each one.
+> See what we are learning, what is changing, and how it connects to protection from extreme heat. 211 changes recorded since 23 October 2026, with what it took to add each one.
 
 News and evidence
 
@@ -11,11 +11,28 @@ News and evidence
 
 See what we are learning, what is changing, and how it connects to protection from extreme heat.
 
-210 changes recorded since 23 October 2026: 13 corrections or revised interpretations, 16 connections documented and 28 questions opened. Beneath them, 1,171 works the commons draws on carry a publication date, and 808 are still being dated.
+211 changes recorded since 23 October 2026: 13 corrections or revised interpretations, 16 connections documented and 28 questions opened. Beneath them, 1,171 works the commons draws on carry a publication date, and 808 are still being dated.
 
 This is a record of how the knowledge on Common Shade changes. Growth here means more is known and connected; it never means people protected, partnerships formed or impact delivered.
 
 ## Updates, newest first
+
+Tool improved · Practical measures
+
+### From a village discussion to a plan, and back again
+
+Added 26 December 2026 · Underlying work: dates vary; each source shows its own
+
+Why it matters our readingOne page helps a meeting leave with a single next step and a list of what nobody knows yet. The other goes back after the work is finished and counts who still goes without, hamlet by hamlet.
+
+- India
+
+ReviewThe words behind each finding were found in their sources. Every plan and count shown is made up, and no village meeting has used either page yet..
+
+[Start with one problem](https://beattheheat.asia/when-the-rains-fail/cluster-plan/)
+[Who is still going without?](https://beattheheat.asia/when-the-rains-fail/recovery/)[A guide for one meeting](https://beattheheat.asia/print/cluster-meeting-guide/)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=From%20a%20village%20discussion%20to%20a%20plan%2C%20and%20back%20again&ref=g-cluster-plan#way-share)
 
 Evidence added · Evidence
 

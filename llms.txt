@@ -186,6 +186,11 @@ The interactive map is at https://beattheheat.asia/ and needs JavaScript. The li
 - [One plan, one hour, one next step](https://beattheheat.asia/print/who-can-act-meeting/index.md)
 - [Register: who pays for which part](https://beattheheat.asia/print/funding-register/index.md)
 - [What is paid for, and what isn’t](https://beattheheat.asia/print/funding-note/index.md)
+- [What can we agree today? A guide for one meeting](https://beattheheat.asia/print/cluster-meeting-guide/index.md)
+- [Who does what, and when](https://beattheheat.asia/print/cluster-who-does-what/index.md)
+- [What it costs, and how far the money has got](https://beattheheat.asia/print/cluster-costs-and-money/index.md)
+- [Who is still going without? A count to do by hand](https://beattheheat.asia/print/who-is-going-without/index.md)
+- [Before the project leaves, and the year after](https://beattheheat.asia/print/before-the-project-leaves/index.md)
 - [Bangladesh: heat resilience, stage by stage](https://beattheheat.asia/print/stage-by-stage-bangladesh/index.md)
 - [India: heat resilience, stage by stage](https://beattheheat.asia/print/stage-by-stage-india/index.md)
 - [Bangladesh: how public money can reach a heat action](https://beattheheat.asia/print/heat-money-bangladesh/index.md)
@@ -255,11 +260,11 @@ The interactive map is at https://beattheheat.asia/ and needs JavaScript. The li
 
 ## Everything the site covers: the evidence
 
-- [2,658 sources](https://beattheheat.asia/sources/index.md): cited, every one listed
+- [2,662 sources](https://beattheheat.asia/sources/index.md): cited, every one listed
 - [217 studies graded](https://beattheheat.asia/evidence-map/index.md): cycle by cycle, on the evidence map
 - [65 learning questions](https://beattheheat.asia/evidence-map/index.md): nobody has answered yet
 - [397 report references](https://beattheheat.asia/lancet-countdown-2026/index.md): the Lancet Countdown 2026, in plain language
-- [282 news headlines](https://beattheheat.asia/news/index.md): and 71 articles studied for how heat is reported
+- [285 news headlines](https://beattheheat.asia/news/index.md): and 71 articles studied for how heat is reported
 
 ## Everything the site covers: what helps
 
@@ -310,6 +315,8 @@ The interactive map is at https://beattheheat.asia/ and needs JavaScript. The li
 - [Will it work here?](https://beattheheat.asia/plan/will-it-work-here/index.md): A tank, a fodder bank, a food business or a solar pump: the one question that could change the plan; first published 2026-12-23
 - [Can the money reach the right people in time?](https://beattheheat.asia/when-the-rains-fail/money-in-time/index.md): A made-up family’s money through two dry seasons, and what one late payment does; first published 2026-12-23
 - [Who can act?](https://beattheheat.asia/when-the-rains-fail/who-can-act/index.md): Which part is missing, which office to ask, and what shows that help arrived; first published 2026-12-23
+- [What can we agree today?](https://beattheheat.asia/when-the-rains-fail/cluster-plan/index.md): From a village discussion to one next step, with papers to print and fill in; first published 2026-12-26
+- [Who is still going without?](https://beattheheat.asia/when-the-rains-fail/recovery/index.md): After the work is done, ask again in every hamlet before calling it a success; first published 2026-12-26
 - [What to check on the ground](https://beattheheat.asia/plan/field-check/index.md): Prepare a field visit before money is committed: a first check, three questions, a printable sheet and a record of what changed; first published 2026-12-15
 - [Assessing a city's heat risk](https://beattheheat.asia/heat-risk-assessment/index.md): Three levels of assessment, the questions to ask about heat, health, work and infrastructure, and the methods that answer them; first published 2026-12-05
 - [El Niño and smaller cities](https://beattheheat.asia/el-nino-and-cities/index.md): What a smaller Indian city can prepare before its hot season, and how to check people got relief; first published 2026-11-18

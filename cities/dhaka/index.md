@@ -1,6 +1,6 @@
 Title: Extreme heat in Dhaka: plans, cycles and who is at work | Common Shade
 Address: https://beattheheat.asia/cities/dhaka/
-Updated: 2026-12-23
+Updated: 2026-12-26
 Licence: CC BY 4.0
 
 > One of the world’s densest cities, where heat costs workdays and fills tin-roofed homes. Heat plan: parts in place, no full plan found.
@@ -123,13 +123,13 @@ Heat and dry spells often arrive together: rain stops, the air draws more water 
 
 ### Modelled figures
 
-- Rain in the last 30 days21.7 mmModelled for one point; showers vary from street to street.
-- Reference evapotranspiration, last 7 days17.9 mmHow much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
+- Rain in the last 30 days20.6 mmModelled for one point; showers vary from street to street.
+- Reference evapotranspiration, last 7 days17.7 mmHow much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
 - Highest vapour pressure deficit, last 7 days1.5 kPaHow dry the air was at its driest hour; higher means faster drying of soil and plants.
-- Soil moisture in the top metre0.349 m³/m³Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.
-- River flow at the nearest model river cell4.62 m³/sThe nearest cell in a global river model, which may not be the river a city draws its water from.
+- Soil moisture in the top metre0.35 m³/m³Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.
+- River flow at the nearest model river cell3.39 m³/sThe nearest cell in a global river model, which may not be the river a city draws its water from.
 
-Weather to 22 December 2026; soil moisture for 22 December 2026 (it is published a few days behind); river flow for 23 December 2026.
+Weather to 24 December 2026; soil moisture for 24 December 2026 (it is published a few days behind); river flow for 25 December 2026.
 
 What these figures are not
 

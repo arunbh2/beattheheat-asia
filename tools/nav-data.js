@@ -13,7 +13,8 @@ const SWITCHES = [
   { id: "what-is-changing", env: "CS_WIC_OFF", urls: ["/what-is-changing/", "/print/what-i-want-to-understand/", "/print/what-i-want-to-understand-example/", "/print/what-is-changing-conversation-guide/"] },
   { id: "when-the-rains-fail", env: "CS_RAIN_OFF", urls: ["/when-the-rains-fail/", "/when-the-rains-fail/making-a-living/", "/when-the-rains-fail/maharashtra/", "/print/season-sheet/", "/print/livelihood-calendar/", "/print/livelihood-calendar-example/", "/print/livelihood-discussion/", "/print/place-enquiry/"] },
   { id: "will-it-work-here", env: "CS_WORK_OFF", urls: ["/plan/will-it-work-here/", "/print/will-it-work-here/", "/print/community-inclusion-review/"] },
-  { id: "money-in-time", env: "CS_MONEY_OFF", urls: ["/when-the-rains-fail/money-in-time/", "/when-the-rains-fail/who-can-act/", "/print/money-by-the-month/", "/print/who-can-act-meeting/", "/print/funding-register/", "/print/funding-note/"] }
+  { id: "money-in-time", env: "CS_MONEY_OFF", urls: ["/when-the-rains-fail/money-in-time/", "/when-the-rains-fail/who-can-act/", "/print/money-by-the-month/", "/print/who-can-act-meeting/", "/print/funding-register/", "/print/funding-note/"] },
+  { id: "cluster-plan", env: "CS_CLUSTER_OFF", urls: ["/when-the-rains-fail/cluster-plan/", "/when-the-rains-fail/recovery/", "/print/cluster-meeting-guide/", "/print/cluster-who-does-what/", "/print/cluster-costs-and-money/", "/print/who-is-going-without/", "/print/before-the-project-leaves/"] }
 ];
 const get = id => { const s = SWITCHES.find(x => x.id === id); if (!s) throw new Error(`nav-data: no switch called "${id}"`); return s; };
 const on = (id = "what-is-changing") => { const s = get(id); if (process.env[s.env]) return false; try { return JSON.parse(fs.readFileSync(path.join(ROOT, "data", "site", id + ".json"), "utf8")).on === true; } catch (e) { return false; } };

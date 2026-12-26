@@ -5,8 +5,15 @@
   <link href="https://beattheheat.asia/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://beattheheat.asia/growing/" rel="alternate" type="text/html"/>
   <id>https://beattheheat.asia/</id>
-  <updated>2026-12-23T00:00:00Z</updated>
+  <updated>2026-12-26T00:00:00Z</updated>
   <rights>CC BY 4.0</rights>
+  <entry>
+    <title>From a village discussion to a plan, and back again</title>
+    <link href="https://beattheheat.asia/growing/#g-cluster-plan" rel="alternate" type="text/html"/>
+    <id>https://beattheheat.asia/growing/#g-cluster-plan</id>
+    <updated>2026-12-26T00:00:00Z</updated>
+    <summary>One page helps a meeting leave with a single next step and a list of what nobody knows yet. The other goes back after the work is finished and counts who still goes without, hamlet by hamlet.</summary>
+  </entry>
   <entry>
     <title>A name for the place where people queue</title>
     <link href="https://beattheheat.asia/growing/#g-taxonomy-waiting-place" rel="alternate" type="text/html"/>
@@ -209,12 +216,5 @@
     <id>https://beattheheat.asia/growing/#g-q-classroom-heat-2026-12-21</id>
     <updated>2026-12-21T00:00:00Z</updated>
     <summary>Days above 36°C are linked with girls in rural Bangladesh missing school for work at home. A cooler classroom answers only part of that.</summary>
-  </entry>
-  <entry>
-    <title>Cooler homes, measured</title>
-    <link href="https://beattheheat.asia/growing/#g-q-cooling-package-2026-12-21" rel="alternate" type="text/html"/>
-    <id>https://beattheheat.asia/growing/#g-q-cooling-package-2026-12-21</id>
-    <updated>2026-12-21T00:00:00Z</updated>
-    <summary>A short test in lived-in Indonesian homes measured what foil under a roof does. Sleep, strain and bills are the next things to measure.</summary>
   </entry>
 </feed>

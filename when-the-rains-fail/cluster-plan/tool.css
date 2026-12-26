@@ -1,0 +1,24 @@
+/* Common Shade: "What can we agree today?" and "Who is still going without?". Boxes and tables come from
+   /when-the-rains-fail/money-in-time/tool.css, and the rest from /when-the-rains-fail/guide.css */
+.cpl-note { margin: 0 0 var(--s-3); }
+.cpl-note > div { border-top: 1px solid var(--line); padding: var(--s-2) 0; }
+.cpl-note dt { font-weight: 700; }
+.cpl-note dd { margin: 0; }
+.cpl-note .cpl-now { border-top-color: var(--ink); }
+.cpl-now dd { font-size: var(--fs-18); line-height: 1.4; }
+.cpl-tick { display: flex; gap: var(--s-2); align-items: flex-start; padding: var(--s-2) 0; min-height: 28px; }
+.cpl-tick input { width: 24px; height: 24px; flex: none; margin: 0; }
+.cpl-bars { max-width: 27rem; margin-bottom: var(--s-3); }
+.wtr .cpl-bars p { display: grid; grid-template-columns: minmax(0, 7.5rem) minmax(0, 1fr) 3.5rem; gap: var(--s-2); align-items: center; margin: 0 0 var(--s-2); }
+.cpl-bars i { display: block; height: 14px; background: var(--sand-50); border: 1px solid var(--line-strong); }
+.cpl-bars b { display: block; height: 100%; background: var(--ink); }
+.cpl-files li { margin-bottom: var(--s-2); }
+.cpl-files a { display: inline-block; padding: 5px 0; }
+.cpl-stage ul { margin-bottom: var(--s-2); }
+.cpl-chain { list-style: none; padding: 0 !important; display: flex; flex-wrap: wrap; gap: var(--s-1) var(--s-3); }
+.cpl-chain li { margin: 0; }
+.cpl-chain li + li::before { content: "→ "; color: var(--grey-700); }
+@media (max-width: 640px) { .wtr .cpl-bars p { grid-template-columns: minmax(0, 1fr) 3.5rem; } .cpl-bars span:first-child { grid-column: 1 / -1; } }
+@media print { .cpl-note > div { break-inside: avoid; } }
+.cpl-stage h3 { margin-top: var(--s-3); }
+.wtr .mit-stack + p, .wtr .wtr-scroll + p { margin-top: var(--s-3); }

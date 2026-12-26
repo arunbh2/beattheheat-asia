@@ -1,0 +1,157 @@
+[
+ {
+  "type": "source",
+  "id": "cr-wdc",
+  "title": "Guidelines for New Generation Watershed Development Projects (WDC-PMKSY 2.0)",
+  "publisher": "Department of Land Resources, Ministry of Rural Development, Government of India",
+  "year": 2021,
+  "date": "2021",
+  "kind": "Official guidelines",
+  "url": "https://www.wdcpmksy.dolr.gov.in/reference/WDCPMKSY2.0_Guidelines.pdf",
+  "expect": [
+   "The data must be disaggregated",
+   "including the landless, small",
+   "must define the local success criteria",
+   "This shall be placed before the Gram Sabha",
+   "year-wise actions plan",
+   "50 % of the Fund shall be reserved for maintenance",
+   "when the project implementation team has withdrawn",
+   "The Gram Panchayat should maintain asset register",
+   "The Fund must undergo social audit",
+   "levied on from the landless, destitute"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20260412132250/https://www.wdcpmksy.dolr.gov.in/reference/WDCPMKSY2.0_Guidelines.pdf"
+ },
+ {
+  "type": "source",
+  "id": "cr-cag",
+  "title": "Performance audit on the Mahatma Gandhi National Rural Employment Guarantee Scheme in Maharashtra, chapter 6: monitoring, social audit and grievance redressal",
+  "publisher": "Comptroller and Auditor General of India",
+  "year": 2025,
+  "date": "2025",
+  "kind": "Official audit",
+  "url": "https://cag.gov.in/uploads/download_audit_report/2025/10.-Chapter-6-069c3c930dd01e9.40597182.pdf",
+  "expect": [
+   "as against the requirement of 480 SAs",
+   "only 25 SAs (in 21 GPs)",
+   "233 beneficiaries (49 per cent)",
+   "unaware of the grievance redressal mechanism",
+   "13,162 (36 per cent) issues were pending disposal"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20260710200028/https://cag.gov.in/uploads/download_audit_report/2025/10.-Chapter-6-069c3c930dd01e9.40597182.pdf"
+ },
+ {
+  "type": "source",
+  "id": "cr-audits",
+  "title": "Social Audits and MGNREGA Delivery: Lessons from Andhra Pradesh",
+  "publisher": "IZA Institute of Labor Economics",
+  "year": 2014,
+  "date": "2014-04",
+  "kind": "Working paper",
+  "url": "https://docs.iza.org/dp8095.pdf",
+  "expect": [
+   "repeated audits did not deter irregularities",
+   "effectiveness in detecting irregularities"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20240209173908/https://docs.iza.org/dp8095.pdf"
+ },
+ {
+  "type": "source",
+  "id": "cr-jmp",
+  "title": "Core questions on drinking water, sanitation and hygiene for household surveys: 2018 update",
+  "publisher": "WHO and UNICEF Joint Monitoring Programme",
+  "year": 2018,
+  "date": "2018",
+  "kind": "Measurement guidance",
+  "url": "https://washdata.org/sites/default/files/documents/reports/2019-03/JMP-2018-core-questions-for-household-surveys.pdf",
+  "expect": [
+   "30 minutes for a round trip, including",
+   "W5 assesses sufficiency of water available relative to need",
+   "Who usually goes to this source to fetch water"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261207124534/https://washdata.org/sites/default/files/documents/reports/2019-03/JMP-2018-core-questions-for-household-surveys.pdf"
+ },
+ {
+  "type": "source",
+  "id": "cr-pumps",
+  "title": "A methodology for assessment of the physical sub-system of hand pumped boreholes: initial insights from Ethiopia",
+  "publisher": "British Geological Survey, NERC Open Research Archive",
+  "year": 2019,
+  "date": "2019-03",
+  "kind": "Conference paper",
+  "url": "https://nora.nerc.ac.uk/id/eprint/526679/3/Rural_water_supply_borehole_systems.pdf",
+  "expect": [
+   "up to 80% of waterpoints may be producing",
+   "for more than 11 months of the year"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20260119205601/https://nora.nerc.ac.uk/id/eprint/526679/3/Rural_water_supply_borehole_systems.pdf"
+ },
+ {
+  "type": "source",
+  "id": "cr-compare",
+  "title": "Impact Evaluation in Practice",
+  "publisher": "World Bank",
+  "year": 2011,
+  "date": "2011",
+  "kind": "Handbook",
+  "url": "https://documents1.worldbank.org/curated/en/823791468325239704/pdf/108236-PUB-PUBLIC-PUBDATE-9-15-16.pdf",
+  "expect": [
+   "the preprogram outcome is almost never a good",
+   "before-and-after, or pre-post, comparisons"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261226035905/https://documents1.worldbank.org/curated/en/823791468325239704/pdf/108236-PUB-PUBLIC-PUBDATE-9-15-16.pdf"
+ },
+ {
+  "type": "source",
+  "id": "cr-small",
+  "title": "Guide to DHS Statistics, DHS-8",
+  "publisher": "The DHS Program",
+  "year": 2023,
+  "date": "2023-12",
+  "kind": "Measurement guidance",
+  "url": "https://www.dhsprogram.com/pubs/pdf/DHSG1/Guide_to_DHS_Statistics_DHS-8.pdf",
+  "expect": [
+   "an asterisk if based on fewer than 25 cases"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261226035918/https://dhsprogram.com:443/pubs/pdf/DHSG1/Guide_to_DHS_Statistics_DHS-8.pdf"
+ },
+ {
+  "type": "source",
+  "id": "cr-feed",
+  "title": "More Food for Thought: livestock feeding support during drought (policy brief)",
+  "publisher": "Feinstein International Center, Tufts University",
+  "year": 2008,
+  "date": "2008-08",
+  "kind": "Policy brief on an impact assessment",
+  "url": "https://fic.tufts.edu/wp-content/uploads/More_Food_for_Thought.pdf",
+  "expect": [
+   "108/425 (25.4%)",
+   "13/161 (8.1%)"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20250525195938/https://fic.tufts.edu/wp-content/uploads/More_Food_for_Thought.pdf"
+ },
+ {
+  "type": "source",
+  "id": "cr-farms",
+  "title": "Dichotomous outcomes and drivers of drought resilience mechanisms of smallholder farmers in semiarid India",
+  "publisher": "ICRISAT, through AgEcon Search",
+  "year": 2018,
+  "date": "2018",
+  "kind": "Conference paper",
+  "url": "https://ageconsearch.umn.edu/record/276026/files/2099.pdf",
+  "expect": [
+   "256 households",
+   "resilience ability of different farm households in a region is not uniform"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20250524011143/https://ageconsearch.umn.edu/record/276026/files/2099.pdf"
+ }
+]

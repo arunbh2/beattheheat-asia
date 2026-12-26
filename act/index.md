@@ -1,6 +1,6 @@
 Title: Act
 Address: https://beattheheat.asia/act/
-Updated: 2026-12-23
+Updated: 2026-12-26
 Licence: CC BY 4.0
 
 > Act on Common Shade: What can be done, in which setting, by whom, and what keeps it working.
@@ -47,6 +47,8 @@ One place each, in depth: a plan of the place, a library of measures with what t
 - [Will it work here? New since the November 2026 editionA tank, a fodder bank, a food business or a solar pump: the one question that could change the plan](https://beattheheat.asia/plan/will-it-work-here/)
 - [Can the money reach the right people in time? New since the November 2026 editionA made-up family’s money through two dry seasons, and what one late payment does](https://beattheheat.asia/when-the-rains-fail/money-in-time/)
 - [Who can act? New since the November 2026 editionWhich part is missing, which office to ask, and what shows that help arrived](https://beattheheat.asia/when-the-rains-fail/who-can-act/)
+- [What can we agree today? New since the November 2026 editionFrom a village discussion to one next step, with papers to print and fill in](https://beattheheat.asia/when-the-rains-fail/cluster-plan/)
+- [Who is still going without? New since the November 2026 editionAfter the work is done, ask again in every hamlet before calling it a success](https://beattheheat.asia/when-the-rains-fail/recovery/)
 - [What to check on the ground New since the November 2026 editionPrepare a field visit before money is committed: a first check, three questions, a printable sheet and a record of what changed](https://beattheheat.asia/plan/field-check/)
 - [Assessing a city's heat risk New since the November 2026 editionThree levels of assessment, the questions to ask about heat, health, work and infrastructure, and the methods that answer them](https://beattheheat.asia/heat-risk-assessment/)
 - [Worked plansHow places in Asia turned heat risk into a planOn the path for: City teams, National](https://beattheheat.asia/worked-plans/)
