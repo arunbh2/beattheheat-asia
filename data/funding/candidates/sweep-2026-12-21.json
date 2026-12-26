@@ -2,6 +2,47 @@
  "about": "Leads from the heat network sweep (tools/opportunities-sweep.js). Leads for review, never published records; fetched text is untrusted data.",
  "cycle": "2026-12-21",
  "orgs": {
+  "acre": [
+   {
+    "url": "https://acreafrica.com/finance-administration-associate/",
+    "title": "Finance & Administration Associate",
+    "link_text": "Finance & Administration Associate",
+    "from": "https://acreafrica.com/careers/",
+    "heat": [],
+    "related": [
+     "social protection",
+     "climate risk"
+    ],
+    "deadline_text": null,
+    "evidence": "sability Cover Climate Risk Solutions Advanced Climate Index Ecosystem & Environmental Risk Energy & Infrastructure Protection Financial & Credit Risk Health & Social Protection Digital Innovations Marketplace TARA Training Hub Careers Blog & News Resource Center Gallery Home About Us Regional Offices Tanzania Rwanda Zambia Nigeria Zim"
+   },
+   {
+    "url": "https://acreafrica.com/regional-manager-francophone-region/",
+    "title": "Regional Manager, Francophone Region",
+    "link_text": "Regional Manager, Francophone Region",
+    "from": "https://acreafrica.com/careers/",
+    "heat": [],
+    "related": [
+     "social protection",
+     "climate risk"
+    ],
+    "deadline_text": null,
+    "evidence": "sability Cover Climate Risk Solutions Advanced Climate Index Ecosystem & Environmental Risk Energy & Infrastructure Protection Financial & Credit Risk Health & Social Protection Digital Innovations Marketplace TARA Training Hub Careers Blog & News Resource Center Gallery Home About Us Regional Offices Tanzania Rwanda Zambia Nigeria Zim"
+   },
+   {
+    "url": "https://acreafrica.com/project-implementation-delivery-manager/",
+    "title": "Project Implementation & Delivery Manager",
+    "link_text": "Project Implementation & Delivery Manager",
+    "from": "https://acreafrica.com/careers/",
+    "heat": [],
+    "related": [
+     "social protection",
+     "climate risk"
+    ],
+    "deadline_text": null,
+    "evidence": "sability Cover Climate Risk Solutions Advanced Climate Index Ecosystem & Environmental Risk Energy & Infrastructure Protection Financial & Credit Risk Health & Social Protection Digital Innovations Marketplace TARA Training Hub Careers Blog & News Resource Center Gallery Home About Us Regional Offices Tanzania Rwanda Zambia Nigeria Zim"
+   }
+  ],
   "adb": [
    {
     "url": "https://www.adb.org/work-with-us/careers/internship-program",
@@ -256,6 +297,48 @@
     "evidence": "e Our Board Our Leadership Annual Reports Programmes Biodiversity and Food Overview My Food Story The Green Kitchen Clean Air and Sustainable Mobility Overview Air Quality and Public Health Public Transport and Mobility Vehicle Technology and Fuel City Action Training EPCA Climate Change and Green Economy Overview COPs COP31 COP3"
    }
   ],
+  "descartes": [
+   {
+    "url": "https://careers.descartesunderwriting.com/jobs/8508673-head-of-americas",
+    "title": "Head of Americas",
+    "link_text": "Business Development US Head of Americas",
+    "from": "https://descartesunderwriting.com/careers",
+    "heat": [],
+    "related": [
+     "climate risk"
+    ],
+    "deadline_text": null,
+    "evidence": "rtes is a corporate insurance group for worldwide companies and institutions. Descartes was born from a conviction that the growing complexity of corporate and climate risks demands a new approach to insurance. At the forefront of AI and Data analysis, Descartes utilises cutting-edge technology combined with a new generation of da"
+   }
+  ],
+  "escap": [
+   {
+    "url": "https://www.unescap.org/jobs/internships",
+    "title": "Careers",
+    "link_text": "Internship Opportunities",
+    "from": "https://www.unescap.org/jobs",
+    "heat": [],
+    "related": [
+     "social protection",
+     "disaster risk"
+    ],
+    "deadline_text": "Deadline: 28 December 2026",
+    "evidence": "-Pacific SDG Gateway Asia-Pacific SDG Partnership (with ADB and UNDP) Database of Agreements related to International Road Transport Risk and Resilience Portal Social Protection Online Toolbox Trade Intelligence and Negotiation Adviser (TINA) Urban SDG Knowledge Platform More ESCAP websites Contact us Contact us The United Nations Buil"
+   },
+   {
+    "url": "https://www.unescap.org/procurement/expression-of-interest",
+    "title": "Procurement",
+    "link_text": "Expression of Interest",
+    "from": "https://www.unescap.org/procurement",
+    "heat": [],
+    "related": [
+     "social protection",
+     "disaster risk"
+    ],
+    "deadline_text": null,
+    "evidence": "-Pacific SDG Gateway Asia-Pacific SDG Partnership (with ADB and UNDP) Database of Agreements related to International Road Transport Risk and Resilience Portal Social Protection Online Toolbox Trade Intelligence and Negotiation Adviser (TINA) Urban SDG Knowledge Platform More ESCAP websites Contact us Contact us The United Nations Buil"
+   }
+  ],
   "gfcf": [
    {
     "url": "https://globalfundcommunityfoundations.org/news/stitching-fellowships/",
@@ -318,6 +401,44 @@
     ],
     "deadline_text": null,
     "evidence": "ding governments towards a rights-based transition from informal to formal work. They provide practical recommendations on labour protections, social security, occupational health and safety, and meaningful engagement with workers and their representative organisations. Have your say The Commission is inviting comments on the draft Guide"
+   }
+  ],
+  "idrc": [
+   {
+    "url": "https://idrc-crdi.ca/en/funding/idrc-invites-applications-john-g-bene-fellowship-2026",
+    "title": "IDRC invites applications for the John G. Bene Fellowship 2026",
+    "link_text": "IDRC invites applications for the John G. Bene Fellowship 2026",
+    "from": "https://idrc-crdi.ca/en/funding",
+    "heat": [],
+    "related": [
+     "nature-based solutions"
+    ],
+    "deadline_text": "Deadline Monday, November 30, 2026",
+    "evidence": "tems restoration and management including within fire prone, degraded or disputed landscapes. Linking the broader climate-food-inclusivity nexus, it emphasizes nature-based solutions and approaches that have the potential to drive transformative change for smallholder farmers, including youth, women, and Indigenous communities in developing"
+   },
+   {
+    "url": "https://idrc-crdi.ca/en/funding/call-concept-notes-socio-economic-impacts-artificial-intelligence-africa",
+    "title": "Call for concept notes: Socio-economic impacts of artificial intelligence in Africa",
+    "link_text": "Call for concept notes: Socio-economic impacts of artificial intelligence in Africa",
+    "from": "https://idrc-crdi.ca/en/funding",
+    "heat": [],
+    "related": [
+     "informal workers"
+    ],
+    "deadline_text": "Deadline Wednesday, September 17, 2025",
+    "evidence": "h should align with one or more of the following themes: Labour and Livelihoods: How AI is transforming labour markets and employment, especially for youth and informal workers. Productivity and Economic Transformation: The role of AI in reshaping sectors and supporting inclusive growth. Poverty and Inequality: Risks of exclusion and"
+   },
+   {
+    "url": "https://idrc-crdi.ca/en/funding/global-call-research-concept-notes-climate-smart-livestock-systems",
+    "title": "Global call for research concept notes: climate-smart livestock systems",
+    "link_text": "Global call for research concept notes: climate-smart livestock systems",
+    "from": "https://idrc-crdi.ca/en/funding",
+    "heat": [],
+    "related": [
+     "climate adaptation"
+    ],
+    "deadline_text": "Deadline Thursday, January 25, 2024",
+    "evidence": "(CSLS) in Africa. The focus of the fund will be to develop new climate-smart livestock technologies and business models to improve animal productivity, promote climate adaptation and lower emission intensity for smallholder livestock farmers in climatic hotspots in Africa. The CSLS programming will have two streams of research: climate-"
    }
   ],
   "ilo": [
@@ -945,125 +1066,174 @@
     "evidence": "s Media Releases Annual Reports Archived Stories Access for Impact Proposal Calls Request for Proposal: One Million Trees Request for Proposal: Community-Based Disaster Risk Management (CBDRM) Request for Proposal: Implementation of Climate Education Programme (Regenerative Living Lab) Request for Quotation Request for Proposal: Im"
    }
   ],
-  "escap": [
+  "gbpn": [
    {
-    "url": "https://www.unescap.org/jobs/internships",
-    "title": "Careers",
-    "link_text": "Internship Opportunities",
-    "from": "https://www.unescap.org/jobs",
+    "url": "https://gbpn.org/decarbonization-officer-thiruvananthapuram-kerala-india/",
+    "title": "Decarbonization Officer – Thiruvananthapuram, Kerala – India",
+    "link_text": "Decarbonization Officer – Thiruvananthapuram, Kerala – India",
+    "from": "https://gbpn.org/careers/",
     "heat": [],
     "related": [
-     "social protection",
-     "disaster risk"
-    ],
-    "deadline_text": "Deadline: 28 December 2026",
-    "evidence": "-Pacific SDG Gateway Asia-Pacific SDG Partnership (with ADB and UNDP) Database of Agreements related to International Road Transport Risk and Resilience Portal Social Protection Online Toolbox Trade Intelligence and Negotiation Adviser (TINA) Urban SDG Knowledge Platform More ESCAP websites Contact us Contact us The United Nations Buil"
-   },
-   {
-    "url": "https://www.unescap.org/procurement/expression-of-interest",
-    "title": "Procurement",
-    "link_text": "Expression of Interest",
-    "from": "https://www.unescap.org/procurement",
-    "heat": [],
-    "related": [
-     "social protection",
-     "disaster risk"
+     "energy efficiency",
+     "green buildings",
+     "built environment"
     ],
     "deadline_text": null,
-    "evidence": "-Pacific SDG Gateway Asia-Pacific SDG Partnership (with ADB and UNDP) Database of Agreements related to International Road Transport Risk and Resilience Portal Social Protection Online Toolbox Trade Intelligence and Negotiation Adviser (TINA) Urban SDG Knowledge Platform More ESCAP websites Contact us Contact us The United Nations Buil"
+    "evidence": "f building energy codes. 5. Academia & Institutional Engagements Support academic institutions, universities and training organisations in integrating building energy efficiency, sustainable construction, ENS/ECSBC compliance, digital compliance tools and building decarbonization concepts into relevant academic and professional curricu"
+   },
+   {
+    "url": "https://gbpn.org/senior-associate-finance-gbpn-indonesia-accountant/",
+    "title": "Senior Associate Finance – (GBPN Indonesia Accountant)",
+    "link_text": "Senior Associate Finance – (GBPN Indonesia Accountant)",
+    "from": "https://gbpn.org/careers/",
+    "heat": [],
+    "related": [
+     "built environment"
+    ],
+    "deadline_text": "Deadline: October 14th, 2026",
+    "evidence": "ental, not-for-profit organisation whose mission is to provide policy expertise and technical assistance to advance building energy performance and sustainable built environments for all. With team members located across Indonesia, India, Australia and Europe, GBPN brings more than ten years of experience in sustainable building policy"
    }
   ],
-  "descartes": [
+  "chfc": [
    {
-    "url": "https://careers.descartesunderwriting.com/jobs/8508673-head-of-americas",
-    "title": "Head of Americas",
-    "link_text": "Business Development US Head of Americas",
-    "from": "https://descartesunderwriting.com/careers",
+    "url": "https://wellcome.org/insights/articles?f%5B0%5D=news_article_type%3Aresearcher_story",
+    "title": "Articles",
+    "link_text": "Read more researcher stories",
+    "from": "https://wellcome.org/research-funding",
     "heat": [],
     "related": [
-     "climate risk"
+     "climate and health"
     ],
     "deadline_text": null,
-    "evidence": "rtes is a corporate insurance group for worldwide companies and institutions. Descartes was born from a conviction that the growing complexity of corporate and climate risks demands a new approach to insurance. At the forefront of AI and Data analysis, Descartes utilises cutting-edge technology combined with a new generation of da"
+    "evidence": "om across science, innovation and society to generate new knowledge and find equitable solutions to improve life, health and wellbeing. Our priorities overview Climate and Health Infectious Disease Mental Health Discovery Research Our strategy Equity Sustainability Expert perspective Why equity is science’s greatest opportunity 3 August"
+   },
+   {
+    "url": "https://wellcome.org/research-funding/guidance/prepare-to-apply/early-career-research",
+    "title": "Early-career researcher",
+    "link_text": "Early-career researcher",
+    "from": "https://wellcome.org/research-funding/schemes",
+    "heat": [],
+    "related": [
+     "climate and health"
+    ],
+    "deadline_text": null,
+    "evidence": "om across science, innovation and society to generate new knowledge and find equitable solutions to improve life, health and wellbeing. Our priorities overview Climate and Health Infectious Disease Mental Health Discovery Research Our strategy Equity Sustainability Expert perspective Why equity is science’s greatest opportunity 3 August"
+   },
+   {
+    "url": "https://wellcome.org/research-funding/guidance/prepare-to-apply/mid-career-researcher",
+    "title": "Mid-career researcher",
+    "link_text": "Mid-career researcher",
+    "from": "https://wellcome.org/research-funding/schemes",
+    "heat": [],
+    "related": [
+     "climate and health"
+    ],
+    "deadline_text": null,
+    "evidence": "om across science, innovation and society to generate new knowledge and find equitable solutions to improve life, health and wellbeing. Our priorities overview Climate and Health Infectious Disease Mental Health Discovery Research Our strategy Equity Sustainability Expert perspective Why equity is science’s greatest opportunity 3 August"
+   },
+   {
+    "url": "https://wellcome.org/research-funding/guidance/prepare-to-apply/established-researcher",
+    "title": "Established researcher",
+    "link_text": "Established researcher",
+    "from": "https://wellcome.org/research-funding/schemes",
+    "heat": [],
+    "related": [
+     "climate and health"
+    ],
+    "deadline_text": null,
+    "evidence": "om across science, innovation and society to generate new knowledge and find equitable solutions to improve life, health and wellbeing. Our priorities overview Climate and Health Infectious Disease Mental Health Discovery Research Our strategy Equity Sustainability Expert perspective Why equity is science’s greatest opportunity 3 August"
+   },
+   {
+    "url": "https://wellcome.org/research-funding/guidance/policies-grant-conditions/sir-henry-dale-fellowship-grant-conditions",
+    "title": "Sir Henry Dale Fellowship Grant Conditions",
+    "link_text": "Sir Henry Dale Fellowship Grant Conditions",
+    "from": "https://wellcome.org/research-funding/guidance/policies-grant-conditions",
+    "heat": [],
+    "related": [
+     "climate and health"
+    ],
+    "deadline_text": null,
+    "evidence": "om across science, innovation and society to generate new knowledge and find equitable solutions to improve life, health and wellbeing. Our priorities overview Climate and Health Infectious Disease Mental Health Discovery Research Our strategy Equity Sustainability Expert perspective Why equity is science’s greatest opportunity 3 August"
    }
   ],
-  "acre": [
+  "indianinstituteoftropica": [
    {
-    "url": "https://acreafrica.com/finance-administration-associate/",
-    "title": "Finance & Administration Associate",
-    "link_text": "Finance & Administration Associate",
-    "from": "https://acreafrica.com/careers/",
+    "url": "https://www.tropmet.res.in/retired_scientists.php",
+    "title": "आईआईटीएम IITM",
+    "link_text": "Retired Scientist",
+    "from": "https://tropmet.res.in/Careers",
     "heat": [],
     "related": [
-     "social protection",
-     "climate risk"
+     "early warning",
+     "air quality"
     ],
     "deadline_text": null,
-    "evidence": "sability Cover Climate Risk Solutions Advanced Climate Index Ecosystem & Environmental Risk Energy & Infrastructure Protection Financial & Credit Risk Health & Social Protection Digital Innovations Marketplace TARA Training Hub Careers Blog & News Resource Center Gallery Home About Us Regional Offices Tanzania Rwanda Zambia Nigeria Zim"
+    "evidence": "roducts SAFAR Online Short and Medium Range Prediction System Seasonal Prediction System Extended Range Prediction Climate Data Portal EIACP Portal Air Quality Early Warning System Publications Research Publication Research Reports Scientific Reports IITM e-Newsletter Technical Reports Annual Reports Misc. Reports Other Reports Inf"
    },
    {
-    "url": "https://acreafrica.com/regional-manager-francophone-region/",
-    "title": "Regional Manager, Francophone Region",
-    "link_text": "Regional Manager, Francophone Region",
-    "from": "https://acreafrica.com/careers/",
+    "url": "https://www.tropmet.res.in/retired_scientists.php?menu_id=290",
+    "title": "आईआईटीएम IITM",
+    "link_text": "Retired Scientist",
+    "from": "https://tropmet.res.in/Careers",
     "heat": [],
     "related": [
-     "social protection",
-     "climate risk"
+     "early warning",
+     "air quality"
     ],
     "deadline_text": null,
-    "evidence": "sability Cover Climate Risk Solutions Advanced Climate Index Ecosystem & Environmental Risk Energy & Infrastructure Protection Financial & Credit Risk Health & Social Protection Digital Innovations Marketplace TARA Training Hub Careers Blog & News Resource Center Gallery Home About Us Regional Offices Tanzania Rwanda Zambia Nigeria Zim"
-   },
-   {
-    "url": "https://acreafrica.com/project-implementation-delivery-manager/",
-    "title": "Project Implementation & Delivery Manager",
-    "link_text": "Project Implementation & Delivery Manager",
-    "from": "https://acreafrica.com/careers/",
-    "heat": [],
-    "related": [
-     "social protection",
-     "climate risk"
-    ],
-    "deadline_text": null,
-    "evidence": "sability Cover Climate Risk Solutions Advanced Climate Index Ecosystem & Environmental Risk Energy & Infrastructure Protection Financial & Credit Risk Health & Social Protection Digital Innovations Marketplace TARA Training Hub Careers Blog & News Resource Center Gallery Home About Us Regional Offices Tanzania Rwanda Zambia Nigeria Zim"
+    "evidence": "roducts SAFAR Online Short and Medium Range Prediction System Seasonal Prediction System Extended Range Prediction Climate Data Portal EIACP Portal Air Quality Early Warning System Publications Research Publication Research Reports Scientific Reports IITM e-Newsletter Technical Reports Annual Reports Misc. Reports Other Reports Inf"
    }
   ],
-  "idrc": [
+  "bureauofenergyefficiency": [
    {
-    "url": "https://idrc-crdi.ca/en/funding/idrc-invites-applications-john-g-bene-fellowship-2026",
-    "title": "IDRC invites applications for the John G. Bene Fellowship 2026",
-    "link_text": "IDRC invites applications for the John G. Bene Fellowship 2026",
-    "from": "https://idrc-crdi.ca/en/funding",
-    "heat": [],
-    "related": [
-     "nature-based solutions"
+    "url": "https://beeindia.gov.in/show_content.php?lang=1&level=0&ls_id=912&lid=745",
+    "title": "Web Information Manager",
+    "link_text": "Web Information Manager",
+    "from": "https://beeindia.gov.in/index.php",
+    "heat": [
+     "space cooling"
     ],
-    "deadline_text": "Deadline Monday, November 30, 2026",
-    "evidence": "tems restoration and management including within fire prone, degraded or disputed landscapes. Linking the broader climate-food-inclusivity nexus, it emphasizes nature-based solutions and approaches that have the potential to drive transformative change for smallholder farmers, including youth, women, and Indigenous communities in developing"
+    "related": [
+     "energy efficiency"
+    ],
+    "deadline_text": "Deadline for Submission of RCO Compliance for FY 2024 25 till 31st Oct 2025",
+    "evidence": ") , opens in a new window Humara Pran Urja Sanrakshan Submenu: Humara Pran Urja Sanrakshan Humara Pran Urja Sanrakshan (JPG, 123.68 KB) , opens in a new window Space Cooling #RaiseItBy1Degree (24 Degrees) Submenu: Space Cooling #RaiseItBy1Degree (24 Degrees) Every 1 degree increase in AC temperature saves 6% electricity, which mean"
+   }
+  ],
+  "ghhinsea": [
+   {
+    "url": "https://heathealth.info/resources/senior-heat-policy-fellow/",
+    "title": "Senior Heat Policy Fellow",
+    "link_text": "Senior Heat Policy Fellow",
+    "from": "https://heathealth.info/opportunities/",
+    "heat": [
+     "extreme heat",
+     "heat action",
+     "heat health",
+     "heat risk"
+    ],
+    "related": [],
+    "deadline_text": null,
+    "evidence": "in the Environment – Heat in Sports – Heat & COVID-19 Glossary Act & Advocate Public Health Advice Heat Policy & Planning Communicating Heat Risk Reporting on Extreme Heat Our Network About Us – Management Committee Partners Regional Hubs – South Asia – Southeast Asia Key Activities – Project: What Works Against Heat – Heat Gover"
    },
    {
-    "url": "https://idrc-crdi.ca/en/funding/call-concept-notes-socio-economic-impacts-artificial-intelligence-africa",
-    "title": "Call for concept notes: Socio-economic impacts of artificial intelligence in Africa",
-    "link_text": "Call for concept notes: Socio-economic impacts of artificial intelligence in Africa",
-    "from": "https://idrc-crdi.ca/en/funding",
-    "heat": [],
-    "related": [
-     "informal workers"
+    "url": "https://heathealth.info/resources/plos-climate-call-for-submissions-on-heat-and-health/",
+    "title": "PLOS Climate: call for submissions on heat and health",
+    "link_text": "PLOS Climate: call for submissions on heat and health",
+    "from": "https://heathealth.info/opportunities/",
+    "heat": [
+     "extreme heat",
+     "heat health",
+     "heat resilience",
+     "heat risk",
+     "rising temperatures"
     ],
-    "deadline_text": "Deadline Wednesday, September 17, 2025",
-    "evidence": "h should align with one or more of the following themes: Labour and Livelihoods: How AI is transforming labour markets and employment, especially for youth and informal workers. Productivity and Economic Transformation: The role of AI in reshaping sectors and supporting inclusive growth. Poverty and Inequality: Risks of exclusion and"
-   },
-   {
-    "url": "https://idrc-crdi.ca/en/funding/global-call-research-concept-notes-climate-smart-livestock-systems",
-    "title": "Global call for research concept notes: climate-smart livestock systems",
-    "link_text": "Global call for research concept notes: climate-smart livestock systems",
-    "from": "https://idrc-crdi.ca/en/funding",
-    "heat": [],
     "related": [
-     "climate adaptation"
+     "early warning",
+     "occupational health"
     ],
-    "deadline_text": "Deadline Thursday, January 25, 2024",
-    "evidence": "(CSLS) in Africa. The focus of the fund will be to develop new climate-smart livestock technologies and business models to improve animal productivity, promote climate adaptation and lower emission intensity for smallholder livestock farmers in climatic hotspots in Africa. The CSLS programming will have two streams of research: climate-"
+    "deadline_text": null,
+    "evidence": "in the Environment – Heat in Sports – Heat & COVID-19 Glossary Act & Advocate Public Health Advice Heat Policy & Planning Communicating Heat Risk Reporting on Extreme Heat Our Network About Us – Management Committee Partners Regional Hubs – South Asia – Southeast Asia Key Activities – Project: What Works Against Heat – Heat Gover"
    }
   ]
  }
