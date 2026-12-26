@@ -9,8 +9,8 @@
   "coverage_note": "Counts what volunteers and local mappers have tagged within 5 km of each city's centre, not what exists: tagging depends on who has mapped a place, so a low count describes the map, not the city. There is no agreed tag for cooling centres, so none are counted, and a tag says nothing about whether a place is open, free, working or reachable. Each city appears on its own page only, never side by side.",
   "status": "ok",
   "stale": false,
-  "fetched_at": "2026-12-26T06:33:58Z",
-  "checked_at": "2026-12-26T06:33:58Z",
+  "fetched_at": "2026-12-26T13:39:46Z",
+  "checked_at": "2026-12-26T13:39:46Z",
   "record_count": 25
  },
  "kinds": [
@@ -160,11 +160,11 @@
    "lat": 27.72,
    "lon": 85.32,
    "radius_km": 5,
-   "map_as_of": "2026-12-06",
+   "map_as_of": "2026-12-26",
    "counts": {
     "drinking_water": 91,
     "toilets": 152,
-    "shelter": 39,
+    "shelter": 40,
     "park": 175,
     "health": 419
    }
@@ -208,7 +208,7 @@
    "lat": 6.93,
    "lon": 79.86,
    "radius_km": 5,
-   "map_as_of": "2026-12-06",
+   "map_as_of": "2026-12-26",
    "counts": {
     "drinking_water": 7,
     "toilets": 27,
@@ -224,10 +224,10 @@
    "lat": 11.56,
    "lon": 104.92,
    "radius_km": 5,
-   "map_as_of": "2026-12-06",
+   "map_as_of": "2026-12-26",
    "counts": {
     "drinking_water": 6,
-    "toilets": 39,
+    "toilets": 40,
     "shelter": 0,
     "park": 52,
     "health": 162
@@ -256,13 +256,13 @@
    "lat": 13.08,
    "lon": 80.27,
    "radius_km": 5,
-   "map_as_of": "2026-12-06",
+   "map_as_of": "2026-12-26",
    "counts": {
     "drinking_water": 15,
     "toilets": 50,
-    "shelter": 57,
+    "shelter": 54,
     "park": 111,
-    "health": 332
+    "health": 333
    }
   },
   {
@@ -272,13 +272,13 @@
    "lat": 17.39,
    "lon": 78.49,
    "radius_km": 5,
-   "map_as_of": "2026-12-06",
+   "map_as_of": "2026-12-26",
    "counts": {
     "drinking_water": 4,
     "toilets": 17,
     "shelter": 0,
     "park": 306,
-    "health": 356
+    "health": 353
    }
   },
   {
@@ -304,12 +304,12 @@
    "lat": 20.3,
    "lon": 85.82,
    "radius_km": 5,
-   "map_as_of": "2026-12-06",
+   "map_as_of": "2026-12-26",
    "counts": {
     "drinking_water": 4,
     "toilets": 12,
     "shelter": 0,
-    "park": 106,
+    "park": 107,
     "health": 121
    }
   },
@@ -352,7 +352,7 @@
    "lat": -7.25,
    "lon": 112.75,
    "radius_km": 5,
-   "map_as_of": "2026-12-06",
+   "map_as_of": "2026-12-26",
    "counts": {
     "drinking_water": 0,
     "toilets": 20,
@@ -368,7 +368,7 @@
    "lat": 14.68,
    "lon": 121.04,
    "radius_km": 5,
-   "map_as_of": "2026-12-06",
+   "map_as_of": "2026-12-26",
    "counts": {
     "drinking_water": 6,
     "toilets": 79,
@@ -384,13 +384,13 @@
    "lat": 18.79,
    "lon": 98.98,
    "radius_km": 5,
-   "map_as_of": "2026-12-06",
+   "map_as_of": "2026-12-26",
    "counts": {
-    "drinking_water": 74,
+    "drinking_water": 80,
     "toilets": 163,
     "shelter": 29,
-    "park": 94,
-    "health": 83
+    "park": 95,
+    "health": 84
    }
   },
   {
@@ -400,12 +400,12 @@
    "lat": 20.7,
    "lon": 77,
    "radius_km": 5,
-   "map_as_of": "2026-12-06",
+   "map_as_of": "2026-12-26",
    "counts": {
     "drinking_water": 0,
     "toilets": 1,
     "shelter": 0,
-    "park": 5,
+    "park": 8,
     "health": 150
    }
   },
@@ -416,7 +416,7 @@
    "lat": 19.15,
    "lon": 77.31,
    "radius_km": 5,
-   "map_as_of": "2026-12-06",
+   "map_as_of": "2026-12-26",
    "counts": {
     "drinking_water": 0,
     "toilets": 2,
@@ -432,7 +432,7 @@
    "lat": 21,
    "lon": 75.56,
    "radius_km": 5,
-   "map_as_of": "2026-12-06",
+   "map_as_of": "2026-12-26",
    "counts": {
     "drinking_water": 0,
     "toilets": 1,
