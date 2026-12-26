@@ -69,7 +69,8 @@ function guide(v) {
   return `<article class="container br wtr" id="wtr">
   ${open(P, `<a href="/understand/">Understand</a> · ${esc(P.eyebrow)}`)}
   <p>${esc(P.open)}</p>
-  <p class="wtr-go"><a class="wtr-btn wtr-btn--go" href="#what-changed">${esc(P.go)}</a><a class="wtr-btn" href="${wic ? "/what-is-changing/" : "#ask"}">${esc(P.ask)}</a><a class="wtr-btn" href="/plan/field-check/">${esc(P.field)}</a></p>
+  <p class="wtr-go"><a class="wtr-btn wtr-btn--go" href="#what-changed">${esc(P.go)}</a><a class="wtr-btn" href="${wic ? "/what-is-changing/" : "#ask"}">${esc(P.ask)}</a><a class="wtr-btn" href="/plan/field-check/">${esc(P.field)}</a></p>${(l => l.length ? `
+  <p class="wtr-know">${esc(P.know)} ${l.map(([u, t]) => `<a href="${u}">${esc(t)}</a>`).join(" · ")}</p>` : "")(P.straight.filter(x => ND.shows(x[0])))}
   ${sec("what-changed", T.LAYERS.h, `<ol class="wtr-layers">${T.LAYERS.items.map(i => `<li><h3>${esc(i.h)}</h3><p>${esc(i.t)}</p><p class="wtr-src"><b>Its clock:</b> ${esc(i.clock)}. <b>Look at:</b> ${esc(i.look)}</p>${cite(i.ev)}</li>`).join("")}</ol><p>${esc(T.LAYERS.then)}</p>`, T.LAYERS.lede)}
   ${sec("seasons", X.h, `<div class="wtr-two">${T.SEASONS.map(s => `<figure data-id="${s.id}"><figcaption><h3>${esc(s.name)}</h3><p>${esc(s.say)} <b>${C.total(s.weeks).mm} mm in all.</b></p></figcaption>${bars(s)}</figure>`).join("")}</div>
     <p class="wtr-src">Bars are rain each week. The line is the made-up normal.</p>

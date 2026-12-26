@@ -15,6 +15,8 @@ Rain can come back in a week. A crop takes a season, a herd takes years, and a l
 
 [Understand what changed](#what-changed)[Ask a better question](https://beattheheat.asia/what-is-changing/)[Plan a visit](https://beattheheat.asia/plan/field-check/)
 
+Already know the problem? [Plan a village meeting](https://beattheheat.asia/when-the-rains-fail/cluster-plan/) · [Money or feed is late](https://beattheheat.asia/when-the-rains-fail/who-can-act/) · [Test a tank, store or pump](https://beattheheat.asia/plan/will-it-work-here/) · [Check who still goes without](https://beattheheat.asia/when-the-rains-fail/recovery/)
+
 ## Three things that can change at different times
 
 They often get one name: drought. Each has its own clock, and each is checked in a different way.

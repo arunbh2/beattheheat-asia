@@ -8,7 +8,8 @@ const PAGE = {
   title: "When the rains fail", desc: "What changed first: the rain, the water, the crops, or what a family could afford? A guide to following a dry season without assuming that drought explains it all.",
   eyebrow: "Land, water and livelihoods", lede: "The rain has returned. Why is the family still selling animals?",
   open: "Rain can come back in a week. A crop takes a season, a herd takes years, and a loan has its own dates. So it helps to keep three questions apart, and to leave room for the answer to be something other than drought.",
-  go: "Understand what changed", ask: "Ask a better question", field: "Plan a visit"
+  go: "Understand what changed", ask: "Ask a better question", field: "Plan a visit",
+  know: "Already know the problem?", straight: [["/when-the-rains-fail/cluster-plan/", "Plan a village meeting"], ["/when-the-rains-fail/who-can-act/", "Money or feed is late"], ["/plan/will-it-work-here/", "Test a tank, store or pump"], ["/when-the-rains-fail/recovery/", "Check who still goes without"]]
 };
 // ---- three layers ----
 const LAYERS = { h: "Three things that can change at different times", lede: "They often get one name: drought. Each has its own clock, and each is checked in a different way.", items: [

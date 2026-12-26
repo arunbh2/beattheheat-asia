@@ -1,6 +1,6 @@
 {
  "note": "Written by tools/asset-version.js after every build: the site's cache version (?v=N) and a fingerprint of each stylesheet and script pages load with it, the number blanked out. N rises by one only when one of these files changes. Never edit by hand.",
- "version": 369,
+ "version": 373,
  "files": {
   "/a-city-under-strain/cy.js": "d3e5fe37f78e1b91",
   "/a-livable-future/wb-heat.css": "20779dc77f4796cd",
@@ -113,7 +113,7 @@
   "/living-knowledge/lk.js": "d669b5fb38d88895",
   "/market-heat/market.css": "3731522543176b1a",
   "/market.js": "b1538b97f5642edb",
-  "/menu.js": "4057490d3c24e0e2",
+  "/menu.js": "2ba1a90ad1ab4989",
   "/my/core.js": "ae1de9d05a8fe1bf",
   "/my/my.css": "e041114caf563d21",
   "/my/my.js": "aab8e6e0e593b8a0",
@@ -181,7 +181,7 @@
   "/when-the-rains-fail/cluster-plan/tool.js": "e9ae3db0822fa7b3",
   "/when-the-rains-fail/cluster-plan/view.js": "ee7041938d325083",
   "/when-the-rains-fail/core.js": "96cb962f5ba3a058",
-  "/when-the-rains-fail/guide.css": "1a97f23674e45d3e",
+  "/when-the-rains-fail/guide.css": "d56c8054e7cb6b77",
   "/when-the-rains-fail/guide.js": "4ff18f1792444973",
   "/when-the-rains-fail/money-in-time/core.js": "50fa963938a0a7d0",
   "/when-the-rains-fail/money-in-time/tool.css": "1550683b16c78412",
