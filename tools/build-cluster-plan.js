@@ -80,10 +80,10 @@ const scripts = (v, u) => [MIT + "core.js", T.URL + "core.js", T.URL + "view.js"
 const moneyRows = c => c.money.map(m => [m[0], m[1] ? VW.date(m[1]) : "Not known", m[2] === null ? "Not known" : M.inr(m[2]), m[3]]);
 function planPage(v) {
   const P = T.PAGE, N = T.NOTE, S = T.STAGES, ex = examples(), K = ex ? cases() : null, ids = ex ? Object.keys(K) : [], x0 = id => ({ pick: K[id].o[0][0], view: "", act: "ask" }), good = T.EV.keys.filter(ok), F = N.f;
-  const one = id => { const c = K[id]; return fold(c.q, tab(c.q + ": the money", W.SAY.cols, moneyRows(plan(id))) + c.o.map(([k, l], i) => `<h3>${esc(l)}</h3>${dl(VW.note(N, c, { pick: k, view: "", act: "ask" }).filter(r => ["now", "hold", "by", "money", "sum"].includes(r[0])).map(r => [r[1], r[2]]))}`).join("") + (c.split ? `<h3>${esc(c.split.h)}</h3>${tab(c.split.h, c.split.cols, c.split.rows)}<p>${esc(c.split.say)}</p>` : "") + `<p><a href="/when-the-rains-fail/who-can-act/#${id}">Which office to ask, and what paper<span class="visually-hidden">: ${esc(c.q)}</span></a></p>`); };
+  const one = id => { const c = K[id]; return fold(c.q, tab(c.q + ": the money", W.SAY.cols, moneyRows(plan(id))) + c.o.map(([k, l], i) => `<h3>${esc(l)}</h3>${dl(VW.note(N, c, { pick: k, view: "", act: "ask" }).filter(r => ["now", "hold", "by", "money", "sum"].includes(r[0])).map(r => [r[1], r[2]]))}`).join("") + (c.split ? `<h3>${esc(c.split.h)}</h3>${tab(c.split.h, c.split.cols, c.split.rows)}<p>${esc(c.split.say)}</p>` : "") + `<p class="cpl-files"><a href="/when-the-rains-fail/who-can-act/#${id}">Which office to ask, and what paper<span class="visually-hidden">: ${esc(c.q)}</span></a></p>`); };
   const stage = (s, i) => `<details class="wtr-fold cpl-stage" id="${s.id}"><summary>${i + 1}. ${esc(s.t)}</summary>${dl(["decide", "need", "who", "check", "stops", "when", "fix"].map(k => [S.f[k], s[k]]))}<h3>${esc(S.f.write)}</h3>${list(s.write)}${s.note ? `<p>${esc(s.note)}</p>` : ""}${cite(s.keys, s.t)}<p class="wca-links">${s.links.filter(l => ND.shows(l[0])).map(l => `<a href="${l[0]}">${esc(l[1])}</a>`).join("")}</p></details>`;
   return `${head(P, "cpl")}
-  <p>${esc(P.need)}</p><p class="wtr-src">${esc(ex ? P.not : P.not.replace(/^.*?made up\. /, ""))}</p><p><a href="/print/${T.SHEETS.guide.slug}/">${esc(P.paper)}</a></p>
+  <p>${esc(P.need)}</p><p class="wtr-src">${esc(ex ? P.not : P.not.replace(/^.*?made up\. /, ""))}</p><p class="cpl-files"><a href="/print/${T.SHEETS.guide.slug}/">${esc(P.paper)}</a></p>
   ${ex ? `<section id="start" aria-labelledby="start-h"><h2 id="start-h">${esc(P.pickH)}</h2>
     <form class="wtr-js" id="cpl-form" autocomplete="off" hidden><div class="wtr-ctl">${sel("plan", "Problem", ids.map(i => [i, K[i].q]), ids[0])}${sel("pick", K[ids[0]].pick, K[ids[0]].o, K[ids[0]].o[0][0], "cpl-pick-l")}${sel("view", N.view, N.viewO, "")}${sel("act", N.act, N.actO, "ask")}</div></form>
     <div class="mit-box"><p class="mit-tag" id="cpl-tag">${esc(P.tagMade)}</p><h3>${esc(N.h)}</h3><div id="cpl-out" aria-live="polite">${VW.noteHtml(N, K[ids[0]], x0(ids[0]))}</div></div>
@@ -93,7 +93,7 @@ function planPage(v) {
   ${sec("stages", S.h, S.list.map(stage).join(""), S.lede)}
   ${ex ? sec("stops", T.STOPS.h, tab(T.STOPS.h, T.STOPS.cols, stopRows().map(r => r.row)), T.STOPS.lede) : ""}
   ${sec("papers", T.PAPERS.h, `<h3>${esc(T.PAPERS.print)}</h3>${sheetLinks(T.SHEETS)}<h3>${esc(T.PAPERS.files)}</h3><p>${esc(T.PAPERS.blankNote)}</p>${files(PK().BLANK)}${ex ? `<h3>${esc(T.PAPERS.ex)}</h3><p>${esc(T.PAPERS.exNote)}</p>${files(PK().WORKED)}` : ""}`, T.PAPERS.lede)}
-  <p><a href="${T.BACK}">Something was built? Ask who is still going without</a></p>
+  <p class="cpl-files"><a href="${T.BACK}">Something was built? Ask who is still going without</a></p>
   ${sec("limits", T.LIMIT.h, list(T.LIMIT.p))}
   ${good.length ? sec("evidence", T.EV.h, fold(`Read the ${good.length} findings`, evs(good)), T.EV.lede) : ""}
   ${ex ? `<script type="application/json" id="cpl-data">${json({ note: N, cases: Object.fromEntries(ids.map(i => [i, Object.assign({}, K[i], { split: undefined })])), made: P.tagMade, iff: P.tagIf, cleared: N.cleared })}</script>` : ""}
@@ -103,7 +103,7 @@ function planPage(v) {
 function backPage(v) {
   const P = D.PAGE, X = D.TOOL, good = D.EV.keys.filter(ok), num = (k, q) => `<label>${esc(X.g[k])}: ${esc(X.f[q].charAt(0).toLowerCase() + X.f[q].slice(1))} <input name="${k}_${q}" type="text" inputmode="numeric" maxlength="7" value="${D.EX[k][q]}"></label>`;
   return `${head(P, "rec")}
-  <p>${esc(P.not)}</p><p><a href="/print/${D.SHEETS.count.slug}/">Print the count sheet</a></p>
+  <p>${esc(P.not)}</p><p class="cpl-files"><a href="/print/${D.SHEETS.count.slug}/">Print the count sheet</a></p>
   ${sec("count", X.h, `<form class="wtr-js" id="rec-form" autocomplete="off" hidden><p class="wtr-src">${esc(P.priv)}</p><div class="wtr-ctl">${["a", "b"].map(k => num(k, "asked") + num(k, "used")).join("")}</div><fieldset><legend>${esc(X.factsH)}</legend>${X.facts.map(([k, t]) => `<label class="cpl-tick"><input type="checkbox" name="${k}" checked> <span>${esc(t)}</span></label>`).join("")}</fieldset></form>
     <div class="mit-box"><p class="mit-tag" id="rec-tag">${esc(P.tagMade)}</p><div id="rec-out" aria-live="polite">${VW.reviewHtml(D, D.EX)}</div></div>
     <p class="wtr-go wtr-js" hidden><button type="button" class="wtr-btn wtr-btn--go" id="rec-print">${esc(X.print)}</button><button type="button" class="wtr-btn" id="rec-csv">${esc(X.csv)}</button><button type="button" class="wtr-btn" id="rec-reset">${esc(X.reset)}</button></p><p class="wtr-status" id="rec-st" role="status"></p>`, X.lede)}
@@ -111,12 +111,12 @@ function backPage(v) {
   ${sec("wrong", D.COUNT.h, tab(D.COUNT.h, D.COUNT.cols, counts()))}
   ${sec("when", D.TIME.h, tab(D.TIME.h, D.TIME.cols, D.TIME.rows), D.TIME.lede)}
   ${sec("claims", D.CLAIM.h, tab(D.CLAIM.h, D.CLAIM.cols, D.CLAIM.rows) + cite(D.CLAIM.keys, D.CLAIM.h), D.CLAIM.lede)}
-  ${sec("chains", D.CHAINS.h, D.CHAINS.list.map(c => fold(c.t, `<ol class="cpl-chain">${c.steps.map(s => `<li>${esc(s)}</li>`).join("")}</ol><p>${esc(c.also)}</p>${cite(c.keys, c.t)}${D.MEASURES.rows.filter(r => r[1] === c.id).map(r => `<h3>${esc(r[2])}</h3>${dl(D.FIELDS.slice(1).map((f, i) => [f, r[i + 3]]))}`).join("")}`, " cpl-stage")).join("") + `<h3>${esc(D.MEASURES.h)}</h3><p>${esc(D.MEASURES.lede)}</p><p><b>${esc(D.MEASURES.pub)}:</b> ${esc(D.PUB)}</p><p><a href="${T.URL}downloads/measures.csv" download>Save all ${D.MEASURES.rows.length} as a table</a></p>`, D.CHAINS.lede)}
+  ${sec("chains", D.CHAINS.h, D.CHAINS.list.map(c => fold(c.t, `<ol class="cpl-chain">${c.steps.map(s => `<li>${esc(s)}</li>`).join("")}</ol><p>${esc(c.also)}</p>${cite(c.keys, c.t)}${D.MEASURES.rows.filter(r => r[1] === c.id).map(r => `<h3>${esc(r[2])}</h3>${dl(D.FIELDS.slice(1).map((f, i) => [f, r[i + 3]]))}`).join("")}`, " cpl-stage")).join("") + `<h3>${esc(D.MEASURES.h)}</h3><p>${esc(D.MEASURES.lede)}</p><p><b>${esc(D.MEASURES.pub)}:</b> ${esc(D.PUB)}</p><p class="cpl-files"><a href="${T.URL}downloads/measures.csv" download>Save all ${D.MEASURES.rows.length} as a table</a></p>`, D.CHAINS.lede)}
   ${sec("check", D.VERIFY.h, `<h3>${esc(D.VERIFY.planH)}</h3>${list(D.VERIFY.plan)}<h3>${esc(D.VERIFY.argueH)}</h3>${list(D.VERIFY.argue)}`)}
   ${sec("hard-year", D.STRESS.h, `<form class="wtr-js" id="rec-stress" autocomplete="off" hidden><div class="wtr-ctl">${sel("what", D.STRESS.pick, D.STRESS.rows.map(r => [r[0], r[1]]), D.STRESS.rows[0][0])}</div></form><div class="wtr-js mit-box" id="rec-hard" aria-live="polite" hidden></div>${fold(`Read all ${D.STRESS.rows.length}`, D.STRESS.rows.map(r => VW.stress(D.STRESS, r[0])).join(""))}`, D.STRESS.lede)}
   ${sec("leaving", D.EXIT.h, list(D.EXIT.asks) + cite(D.EXIT.keys, D.EXIT.h), D.EXIT.lede)}
   ${sec("papers", "Papers to take away", sheetLinks(D.SHEETS) + files(PK().AFTER))}
-  <p><a href="${T.URL}">Planning something new? Start with one step</a></p>
+  <p class="cpl-files"><a href="${T.URL}">Planning something new? Start with one step</a></p>
   ${sec("limits", D.LIMIT.h, list(D.LIMIT.p))}
   ${good.length ? sec("evidence", D.EV.h, fold(`Read the ${good.length} findings`, evs(good)), D.EV.lede) : ""}
   <script type="application/json" id="rec-data">${json({ PAGE: { title: P.title, not: P.not, tagMade: P.tagMade, tagYours: P.tagYours }, EX: D.EX, TOOL: X, SAY: D.SAY, LOG: D.LOG, STRESS: D.STRESS })}</script>
