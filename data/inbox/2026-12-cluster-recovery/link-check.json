@@ -1,0 +1,60 @@
+{
+ "_terms": {
+  "https://www.wdcpmksy.dolr.gov.in/reference/WDCPMKSY2.0_Guidelines.pdf": {
+   "The data must be disaggregated": true,
+   "including the landless, small": true,
+   "must define the local success criteria": true,
+   "This shall be placed before the Gram Sabha": true,
+   "year-wise actions plan": true,
+   "50 % of the Fund shall be reserved for maintenance": true,
+   "when the project implementation team has withdrawn": true,
+   "The Gram Panchayat should maintain asset register": true,
+   "The Fund must undergo social audit": true,
+   "levied on from the landless, destitute": true
+  },
+  "https://cag.gov.in/uploads/download_audit_report/2025/10.-Chapter-6-069c3c930dd01e9.40597182.pdf": {
+   "as against the requirement of 480 SAs": true,
+   "only 25 SAs (in 21 GPs)": true,
+   "233 beneficiaries (49 per cent)": true,
+   "unaware of the grievance redressal mechanism": true,
+   "13,162 (36 per cent) issues were pending disposal": true
+  },
+  "https://docs.iza.org/dp8095.pdf": {
+   "repeated audits did not deter irregularities": true,
+   "effectiveness in detecting irregularities": true
+  },
+  "https://washdata.org/sites/default/files/documents/reports/2019-03/JMP-2018-core-questions-for-household-surveys.pdf": {
+   "30 minutes for a round trip, including": true,
+   "W5 assesses sufficiency of water available relative to need": true,
+   "Who usually goes to this source to fetch water": true
+  },
+  "https://nora.nerc.ac.uk/id/eprint/526679/3/Rural_water_supply_borehole_systems.pdf": {
+   "up to 80% of waterpoints may be producing": true,
+   "for more than 11 months of the year": true
+  },
+  "https://documents1.worldbank.org/curated/en/823791468325239704/pdf/108236-PUB-PUBLIC-PUBDATE-9-15-16.pdf": {
+   "the preprogram outcome is almost never a good": true,
+   "before-and-after, or pre-post, comparisons": true
+  },
+  "https://www.dhsprogram.com/pubs/pdf/DHSG1/Guide_to_DHS_Statistics_DHS-8.pdf": {
+   "an asterisk if based on fewer than 25 cases": true
+  },
+  "https://fic.tufts.edu/wp-content/uploads/More_Food_for_Thought.pdf": {
+   "108/425 (25.4%)": true,
+   "13/161 (8.1%)": true
+  },
+  "https://ageconsearch.umn.edu/record/276026/files/2099.pdf": {
+   "256 households": true,
+   "resilience ability of different farm households in a region is not uniform": true
+  }
+ },
+ "https://www.wdcpmksy.dolr.gov.in/reference/WDCPMKSY2.0_Guidelines.pdf": "OK",
+ "https://cag.gov.in/uploads/download_audit_report/2025/10.-Chapter-6-069c3c930dd01e9.40597182.pdf": "REDIRECT",
+ "https://docs.iza.org/dp8095.pdf": "OK",
+ "https://washdata.org/sites/default/files/documents/reports/2019-03/JMP-2018-core-questions-for-household-surveys.pdf": "OK",
+ "https://nora.nerc.ac.uk/id/eprint/526679/3/Rural_water_supply_borehole_systems.pdf": "OK",
+ "https://documents1.worldbank.org/curated/en/823791468325239704/pdf/108236-PUB-PUBLIC-PUBDATE-9-15-16.pdf": "OK",
+ "https://www.dhsprogram.com/pubs/pdf/DHSG1/Guide_to_DHS_Statistics_DHS-8.pdf": "REDIRECT",
+ "https://fic.tufts.edu/wp-content/uploads/More_Food_for_Thought.pdf": "OK",
+ "https://ageconsearch.umn.edu/record/276026/files/2099.pdf": "OK"
+}
