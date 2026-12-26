@@ -3894,7 +3894,7 @@ Places that volunteers and local mappers have tagged in OpenStreetMap within 5 k
 
 - Hospitals and clinics: 78 (amenity=hospital or clinic)
 
-Map as of 6 December 2026, within 5 km of the centre.
+Map as of 19 December 2026, within 5 km of the centre.
 
 What it misses: A count describes the map, not the city: tagging depends on who has mapped a place, and a tag says nothing about whether a place is open, free, working or reachable. There is no agreed tag for cooling centres, so none are counted.
 
@@ -3976,15 +3976,15 @@ Places that volunteers and local mappers have tagged in OpenStreetMap within 5 k
 
 - Drinking water points: 141 (amenity=drinking_water or water_point)
 
-- Public toilets: 210 (amenity=toilets)
+- Public toilets: 213 (amenity=toilets)
 
 - Shelters: 140 (amenity=shelter)
 
 - Parks: 88 (leisure=park)
 
-- Hospitals and clinics: 97 (amenity=hospital or clinic)
+- Hospitals and clinics: 99 (amenity=hospital or clinic)
 
-Map as of 6 December 2026, within 5 km of the centre.
+Map as of 26 December 2026, within 5 km of the centre.
 
 What it misses: A count describes the map, not the city: tagging depends on who has mapped a place, and a tag says nothing about whether a place is open, free, working or reachable. There is no agreed tag for cooling centres, so none are counted.
 
@@ -4070,13 +4070,13 @@ Places that volunteers and local mappers have tagged in OpenStreetMap within 5 k
 
 - Public toilets: 122 (amenity=toilets)
 
-- Shelters: 31 (amenity=shelter)
+- Shelters: 32 (amenity=shelter)
 
 - Parks: 136 (leisure=park)
 
-- Hospitals and clinics: 127 (amenity=hospital or clinic)
+- Hospitals and clinics: 128 (amenity=hospital or clinic)
 
-Map as of 6 December 2026, within 5 km of the centre.
+Map as of 26 December 2026, within 5 km of the centre.
 
 What it misses: A count describes the map, not the city: tagging depends on who has mapped a place, and a tag says nothing about whether a place is open, free, working or reachable. There is no agreed tag for cooling centres, so none are counted.
 
@@ -4158,9 +4158,9 @@ Places that volunteers and local mappers have tagged in OpenStreetMap within 5 k
 
 - Parks: 116 (leisure=park)
 
-- Hospitals and clinics: 152 (amenity=hospital or clinic)
+- Hospitals and clinics: 150 (amenity=hospital or clinic)
 
-Map as of 6 December 2026, within 5 km of the centre.
+Map as of 26 December 2026, within 5 km of the centre.
 
 What it misses: A count describes the map, not the city: tagging depends on who has mapped a place, and a tag says nothing about whether a place is open, free, working or reachable. There is no agreed tag for cooling centres, so none are counted.
 
@@ -4238,15 +4238,15 @@ Places that volunteers and local mappers have tagged in OpenStreetMap within 5 k
 
 - Drinking water points: 9 (amenity=drinking_water or water_point)
 
-- Public toilets: 28 (amenity=toilets)
+- Public toilets: 30 (amenity=toilets)
 
 - Shelters: 9 (amenity=shelter)
 
 - Parks: 200 (leisure=park)
 
-- Hospitals and clinics: 408 (amenity=hospital or clinic)
+- Hospitals and clinics: 409 (amenity=hospital or clinic)
 
-Map as of 6 December 2026, within 5 km of the centre.
+Map as of 26 December 2026, within 5 km of the centre.
 
 What it misses: A count describes the map, not the city: tagging depends on who has mapped a place, and a tag says nothing about whether a place is open, free, working or reachable. There is no agreed tag for cooling centres, so none are counted.
 
@@ -4334,9 +4334,9 @@ Places that volunteers and local mappers have tagged in OpenStreetMap within 5 k
 
 - Parks: 389 (leisure=park)
 
-- Hospitals and clinics: 111 (amenity=hospital or clinic)
+- Hospitals and clinics: 116 (amenity=hospital or clinic)
 
-Map as of 6 December 2026, within 5 km of the centre.
+Map as of 26 December 2026, within 5 km of the centre.
 
 What it misses: A count describes the map, not the city: tagging depends on who has mapped a place, and a tag says nothing about whether a place is open, free, working or reachable. There is no agreed tag for cooling centres, so none are counted.
 
@@ -4424,7 +4424,7 @@ Places that volunteers and local mappers have tagged in OpenStreetMap within 5 k
 
 - Hospitals and clinics: 177 (amenity=hospital or clinic)
 
-Map as of 6 December 2026, within 5 km of the centre.
+Map as of 26 December 2026, within 5 km of the centre.
 
 What it misses: A count describes the map, not the city: tagging depends on who has mapped a place, and a tag says nothing about whether a place is open, free, working or reachable. There is no agreed tag for cooling centres, so none are counted.
 
@@ -4590,9 +4590,9 @@ Places that volunteers and local mappers have tagged in OpenStreetMap within 5 k
 
 - Parks: 201 (leisure=park)
 
-- Hospitals and clinics: 371 (amenity=hospital or clinic)
+- Hospitals and clinics: 373 (amenity=hospital or clinic)
 
-Map as of 6 December 2026, within 5 km of the centre.
+Map as of 26 December 2026, within 5 km of the centre.
 
 What it misses: A count describes the map, not the city: tagging depends on who has mapped a place, and a tag says nothing about whether a place is open, free, working or reachable. There is no agreed tag for cooling centres, so none are counted.
 
@@ -4676,7 +4676,7 @@ Places that volunteers and local mappers have tagged in OpenStreetMap within 5 k
 
 - Hospitals and clinics: 451 (amenity=hospital or clinic)
 
-Map as of 6 December 2026, within 5 km of the centre.
+Map as of 26 December 2026, within 5 km of the centre.
 
 What it misses: A count describes the map, not the city: tagging depends on who has mapped a place, and a tag says nothing about whether a place is open, free, working or reachable. There is no agreed tag for cooling centres, so none are counted.
 
@@ -4924,7 +4924,7 @@ Places that volunteers and local mappers have tagged in OpenStreetMap within 5 k
 
 - Hospitals and clinics: 190 (amenity=hospital or clinic)
 
-Map as of 6 December 2026, within 5 km of the centre.
+Map as of 19 December 2026, within 5 km of the centre.
 
 What it misses: A count describes the map, not the city: tagging depends on who has mapped a place, and a tag says nothing about whether a place is open, free, working or reachable. There is no agreed tag for cooling centres, so none are counted.
 
@@ -5192,11 +5192,11 @@ Places that volunteers and local mappers have tagged in OpenStreetMap within 5 k
 
 - Shelters: 65 (amenity=shelter)
 
-- Parks: 256 (leisure=park)
+- Parks: 262 (leisure=park)
 
 - Hospitals and clinics: 529 (amenity=hospital or clinic)
 
-Map as of 6 December 2026, within 5 km of the centre.
+Map as of 26 December 2026, within 5 km of the centre.
 
 What it misses: A count describes the map, not the city: tagging depends on who has mapped a place, and a tag says nothing about whether a place is open, free, working or reachable. There is no agreed tag for cooling centres, so none are counted.
 
@@ -5368,15 +5368,15 @@ Places that volunteers and local mappers have tagged in OpenStreetMap within 5 k
 
 - Drinking water points: 4 (amenity=drinking_water or water_point)
 
-- Public toilets: 18 (amenity=toilets)
+- Public toilets: 21 (amenity=toilets)
 
-- Shelters: 46 (amenity=shelter)
+- Shelters: 45 (amenity=shelter)
 
-- Parks: 132 (leisure=park)
+- Parks: 133 (leisure=park)
 
 - Hospitals and clinics: 30 (amenity=hospital or clinic)
 
-Map as of 6 December 2026, within 5 km of the centre.
+Map as of 26 December 2026, within 5 km of the centre.
 
 What it misses: A count describes the map, not the city: tagging depends on who has mapped a place, and a tag says nothing about whether a place is open, free, working or reachable. There is no agreed tag for cooling centres, so none are counted.
 
@@ -5454,7 +5454,7 @@ Places that volunteers and local mappers have tagged in OpenStreetMap within 5 k
 
 - Hospitals and clinics: 66 (amenity=hospital or clinic)
 
-Map as of 6 December 2026, within 5 km of the centre.
+Map as of 26 December 2026, within 5 km of the centre.
 
 What it misses: A count describes the map, not the city: tagging depends on who has mapped a place, and a tag says nothing about whether a place is open, free, working or reachable. There is no agreed tag for cooling centres, so none are counted.
 
@@ -11037,7 +11037,7 @@ Public schemes that could cushion a household through a hot season, in 6 countri
 
 https://beattheheat.asia/growing/
 
-See what we are learning, what is changing, and how it connects to protection from extreme heat. This is a record of how the knowledge commons has changed, not a measure of protection achieved. 211 changes are recorded since 23 October 2026, 13 of them corrections or revised interpretations and 28 questions opened. "Why it matters" is Common Shade's reading; "What the source says" is quoted from the source.
+See what we are learning, what is changing, and how it connects to protection from extreme heat. This is a record of how the knowledge commons has changed, not a measure of protection achieved. 212 changes are recorded since 23 October 2026, 13 of them corrections or revised interpretations and 28 questions opened. "Why it matters" is Common Shade's reading; "What the source says" is quoted from the source.
 
 ### How the work behind the commons grew
 
@@ -11054,6 +11054,8 @@ Dated by the publication date of the work Common Shade draws on (1171 of 2004 wo
 ### Changes, newest first
 
 - Tool improved: From a village discussion to a plan, and back again. Added 26 December 2026 · Underlying work: dates vary; each source shows its own. Why it matters (our reading): One page helps a meeting leave with a single next step and a list of what nobody knows yet. The other goes back after the work is finished and counts who still goes without, hamlet by hamlet. Places: India. Review: The words behind each finding were found in their sources. Every plan and count shown is made up, and no village meeting has used either page yet.. Next: Start with one problem https://beattheheat.asia/when-the-rains-fail/cluster-plan/.
+
+- Evidence added: A month of heat news you can read in five minutes. Added 26 December 2026 · Underlying work: dates vary; each source shows its own. Why it matters (our reading): Signals now opens with December 2026: what changed, for whom, and what is still unproven. Each month keeps its own page, so a year from now a reader can see what was promised and what followed. Places: . Review: Fifteen new records and four updated ones, each tied to words found in its source. Several rest on news reports, and say so. December stays open until a last search in January. No step was found for ten countries, which describes the sources read, not the places.. Next: Read December https://beattheheat.asia/signals/2026-12/.
 
 - Evidence added: A name for the place where people queue. Added 23 December 2026 · Underlying work: dates vary; each source shows its own. Why it matters (our reading): The heat taxonomy can now name a clinic queue, an estimate of excess deaths and the level at which a public warning is issued. Searching "satellite", "airflow" or "heat alert" leads somewhere, and "exposure" asks which meaning you want. Places: South and Southeast Asia. Review: Each term rests on a source whose words were found. No record is classified with the new terms yet.. Next: Ask the taxonomy a question https://beattheheat.asia/evidence/heat-taxonomy/explore/.
 
@@ -11285,7 +11287,7 @@ Dated by the publication date of the work Common Shade draws on (1171 of 2004 wo
 
 - Tool improved: Who is doing what about heat, in nine more cities. Added 28 November 2026 · Feature published 28 November 2026. Why it matters (our reading): The Bengaluru deep dive now has nine siblings: Delhi, Mumbai, Ahmedabad, Kolkata, Chennai, Hyderabad, Bhubaneswar, Dhaka and Kathmandu. Each follows heat work activity by activity, from Ahmedabad's cool roofs and heat insurance to Dhaka's Red Crescent early action and Hyderabad's cool roof policy, with plans kept apart from delivery, and where the public record is thin, as in Kolkata and Kathmandu, the page says so. Places: India, Bangladesh, Nepal. People: Workers in heat-exposed jobs, Women whose livelihoods are held back by unequal access. Topics: Heat action plans, Cool by design. Review: Forty public sources staged and checked in two runs; all 78 claims passed. Asia News Network refused the checker, so the Kathmandu worker survey was restaged on the original Kathmandu Post article. Local-language sources were not searched systematically, and no organisation was contacted.. Next: Explore Delhi's heat work https://beattheheat.asia/cities/delhi/who-is-doing-what/#directory. Connections: Heat action plans (from the site's records): City and state heat plans in nine cities, each at the stage its source shows. What it took to add this: The question: In each city on Common Shade in India, and in Dhaka and Kathmandu, who is working on heat, what exactly are they doing, and what is still only planned? 100 sources were gathered for checking. Each source was opened and read for the terms and numbers it was cited for: 89 confirmed, and 11 could not be (9 blocked automated reading, 2 did not respond). 28 items that rested on what could not be confirmed were set aside, regraded or reworded, each with its reason. Still open: Delivery of Delhi's promised water coolers and cool roofs; progress against Telangana's cool roof targets; a city heat plan for Kolkata, Mumbai or Kathmandu; what Dhaka North's heat office has delivered since 2023; local-language sources.
 
-- Tool improved: Heat Opportunities: where you could help, and what is open now. Added 28 November 2026 · Feature published 28 November 2026. Why it matters (our reading): One search for jobs, individual consultancies, fellowships, grants, research calls and tenders on extreme heat, each saying why it matters for heat in the listing's own words, with deadlines as published. Behind it, every organisation in the heat network had its public opportunity pages checked, and the page says plainly how many could be read. Places: India, Singapore. People: Workers in heat-exposed jobs. Topics: Heat action plans, Cool by design. Review: All 367 heat network organisations were attempted: 204 had their opportunity pages read, 40 refused automated reading, 33 did not respond and 90 need a person to look. Leads from 32 organisations were reviewed by hand. Fifteen new listings were checked against their official pages and all passed; no organisation was contacted.. Next: Find a heat opportunity https://beattheheat.asia/opportunities/. Connections: Heat action plans (from the site's records): Roles supporting heat action planning, including Maharashtra's centre of excellence for heat resilience. What it took to add this: The question: Where can someone contribute to heat resilience, and what is genuinely open to them now? 125 sources were gathered for checking. Each source was opened and read for the terms and numbers it was cited for: 112 confirmed, and 13 could not be (6 blocked automated reading, 3 did not respond, 4 did not show the expected text). 66 items that rested on what could not be confirmed were set aside, regraded or reworded, each with its reason. Still open: Organisations whose opportunity pages need a login, JavaScript or a person to read; national-language listings; government procurement portals; an approved app name for ReliefWeb jobs.
+- Tool improved: Heat Opportunities: where you could help, and what is open now. Added 28 November 2026 · Feature published 28 November 2026. Why it matters (our reading): One search for jobs, individual consultancies, fellowships, grants, research calls and tenders on extreme heat, each saying why it matters for heat in the listing's own words, with deadlines as published. Behind it, every organisation in the heat network had its public opportunity pages checked, and the page says plainly how many could be read. Places: India, Singapore. People: Workers in heat-exposed jobs. Topics: Heat action plans, Cool by design. Review: All 367 heat network organisations were attempted: 204 had their opportunity pages read, 40 refused automated reading, 33 did not respond and 90 need a person to look. Leads from 32 organisations were reviewed by hand. Fifteen new listings were checked against their official pages and all passed; no organisation was contacted.. Next: Find a heat opportunity https://beattheheat.asia/opportunities/. Connections: Heat action plans (from the site's records): Roles supporting heat action planning, including Maharashtra's centre of excellence for heat resilience. What it took to add this: The question: Where can someone contribute to heat resilience, and what is genuinely open to them now? 131 sources were gathered for checking. Each source was opened and read for the terms and numbers it was cited for: 116 confirmed, and 16 could not be (6 blocked automated reading, 5 did not respond, 5 did not show the expected text). 66 items that rested on what could not be confirmed were set aside, regraded or reworded, each with its reason. Still open: Organisations whose opportunity pages need a login, JavaScript or a person to read; national-language listings; government procurement portals; an approved app name for ReliefWeb jobs.
 
 - Tool improved: Living Knowledge: local practices for living with heat. Added 28 November 2026 · Feature published 28 November 2026. Why it matters (our reading): Earthen water pots, mud and thatch roofs, cooking at the edges of the day, shifting work to cooler hours: practices people across South and Southeast Asia already use, each recorded with what kind of evidence exists, where it stops working, and who has to decide, pay or carry the labour to keep it usable. Places: India, Bangladesh, South and Southeast Asia. People: Workers in heat-exposed jobs, Women whose livelihoods are held back by unequal access. Topics: Cool by design, Heat action plans. Review: Drawn from studies and official pages from WHO, UNICEF, UNFPA and the World Bank; twenty-eight sources were checked and all 53 claims were found in their sources. Next: Browse the practices https://beattheheat.asia/living-knowledge/#browse. Connections: Heat action plans (from the site's records): The Churu plan writes traditional clothing, food and architecture into named public measures. What it took to add this: The question: What would allow a valuable local practice to remain usable as heat intensifies, and who needs to support that? 28 sources were gathered for checking. Each source was opened and read for the terms and numbers it was cited for: 30 confirmed, and 3 could not be (1 blocked automated reading, 1 did not respond, 1 did not show the expected text). 55 items that rested on what could not be confirmed were set aside, regraded or reworded, each with its reason. Still open: Local-language searches; traditional houses in Malaysia, Indonesia and the Philippines in journals not read in full; measured effects of any local practice on people's heat strain; findings on women's adaptation in pregnancy; community and expert review.
 
@@ -11315,7 +11317,7 @@ Dated by the publication date of the work Common Shade draws on (1171 of 2004 wo
 
 - Tool improved: Signals opens with what moved, and both briefings can be followed without visiting. Added 21 November 2026 · Tool improved 21 November 2026. Why it matters (our reading): Signals now opens with the steps dated in the last 45 days and the dates coming up, so a phone reader reaches the first development within the first screen rather than after more than seven, and the page stays light as records grow. Signals, its scheduled dates and State of the field each have a feed or calendar, and every edition has three reading depths, a chat version and its own share image. Places: South and Southeast Asia. People: Workers in heat-exposed jobs. Topics: Heat action plans, Heat-safe work. Review: Built from the existing records only: no new claims or sources. Dates in What moved are when steps happened, never when they were added; a scheduled date is marked as not showing compliance. Published editions keep their text and ledger hashes.. Next: See what moved https://beattheheat.asia/signals/#moved. Connections: Heat action plans (from the site's records): Signals tracks heat plans and rules step by step; following their dates helps teams prepare.
 
-- Tool improved: Funding landscape, open calls and careers, checked against official pages. Added 21 November 2026 · Feature published 21 November 2026. Why it matters (our reading): Funding for heat work is easy to misread: a funder is not an open call, a programme budget is not an award, and a tender is not a grant. The money page now opens with programmes and how each can be reached, and two new pages list calls and careers with application status and verification kept apart, so a closed or unconfirmed record never reads as open. What the source says: "submissions may be made at any time" (Green Climate Fund: Guide to accessing readiness support, country support modality, 2026 https://www.greenclimate.fund/sites/default/files/documents/2026-06/guide-accessing-readiness-support-country-support-modality.pdf) Places: South and Southeast Asia. People: Workers in heat-exposed jobs, Women whose livelihoods are held back by unequal access. Topics: Heat action plans, Anticipatory action. Review: Fifty-seven sources staged and checked, plus the 22 programme pages from the October research. Records whose key facts were not found stay held back; several secondary listings were corrected by the official pages, including a call listed as open that its funder shows as closed, and a tender deadline a week later than reported elsewhere.. Next: Find an open call https://beattheheat.asia/heat-economy/money/opportunities/. Connections: Heat action plans (from the site's records): Several programmes and calls fund heat action planning and the institutions that carry it out. What it took to add this: The question: Who funds work on extreme heat in South and Southeast Asia, which calls are open, who can apply, and where are the jobs? 125 sources were gathered for checking. Each source was opened and read for the terms and numbers it was cited for: 112 confirmed, and 13 could not be (6 blocked automated reading, 3 did not respond, 4 did not show the expected text). 125 items that rested on what could not be confirmed were set aside, regraded or reworded, each with its reason. Still open: More verified current calls and jobs, especially in national languages and from national schemes; funding for recurring delivery, worker organisations and locally led work; ReliefWeb jobs once its app name is approved.
+- Tool improved: Funding landscape, open calls and careers, checked against official pages. Added 21 November 2026 · Feature published 21 November 2026. Why it matters (our reading): Funding for heat work is easy to misread: a funder is not an open call, a programme budget is not an award, and a tender is not a grant. The money page now opens with programmes and how each can be reached, and two new pages list calls and careers with application status and verification kept apart, so a closed or unconfirmed record never reads as open. What the source says: "submissions may be made at any time" (Green Climate Fund: Guide to accessing readiness support, country support modality, 2026 https://www.greenclimate.fund/sites/default/files/documents/2026-06/guide-accessing-readiness-support-country-support-modality.pdf) Places: South and Southeast Asia. People: Workers in heat-exposed jobs, Women whose livelihoods are held back by unequal access. Topics: Heat action plans, Anticipatory action. Review: Fifty-seven sources staged and checked, plus the 22 programme pages from the October research. Records whose key facts were not found stay held back; several secondary listings were corrected by the official pages, including a call listed as open that its funder shows as closed, and a tender deadline a week later than reported elsewhere.. Next: Find an open call https://beattheheat.asia/heat-economy/money/opportunities/. Connections: Heat action plans (from the site's records): Several programmes and calls fund heat action planning and the institutions that carry it out. What it took to add this: The question: Who funds work on extreme heat in South and Southeast Asia, which calls are open, who can apply, and where are the jobs? 131 sources were gathered for checking. Each source was opened and read for the terms and numbers it was cited for: 116 confirmed, and 16 could not be (6 blocked automated reading, 5 did not respond, 5 did not show the expected text). 145 items that rested on what could not be confirmed were set aside, regraded or reworded, each with its reason. Still open: More verified current calls and jobs, especially in national languages and from national schemes; funding for recurring delivery, worker organisations and locally led work; ReliefWeb jobs once its app name is approved.
 
 - Evidence added: Heat strain measured in Asian field work, beside the cotton page. Added 20 November 2026 · Evidence added 20 November 2026. Why it matters (our reading): No study has measured heat strain among cotton workers in Asia, so the cotton page now sets out what researchers found in neighbouring work: rice and sugarcane fields, farming villages and salt pans in India, Thailand, Viet Nam, Malaysia and Sri Lanka. It keeps strain, symptoms, kidneys, output and the gaps in the research apart, and names what a cotton study could measure. What the source says: "bundles collected fell by about 5% for each degree of WBGT above 26°C" (Sahu et al., Industrial Health: Heat exposure, cardiovascular stress and work productivity in rice harvesters in India, 2013 https://pubmed.ncbi.nlm.nih.gov/23685851/) Places: India, Thailand, Sri Lanka, South and Southeast Asia. People: Workers in heat-exposed jobs, Smallholder and rainfed farming households, Women whose livelihoods are held back by unequal access. Topics: Heat-safe work. Review: Eighteen studies found through Europe PMC, staged and checked; all 18 claims passed (one source showed the checker a cookie wall on the first pass and was re-checked). None is about cotton, and the page says so. One study found no association, and is shown for that reason.. Next: Read the nearby evidence https://beattheheat.asia/cotton-and-heat/#nearby-evidence. Connections: Heat-safe work (from the site's records): The studies show heat at work exceeding occupational limits in rice, sugarcane and salt work, which is what heat-safe work rules address. What it took to add this: The question: What have field studies measured about heat strain among agricultural workers in South and Southeast Asia? 18 sources were gathered for checking. Each source was opened and read for the terms and numbers it was cited for: 18 confirmed. 0 items that rested on what could not be confirmed were set aside, regraded or reworded, each with its reason. Still open: Measured field studies from Pakistan and Bangladesh; any field trial of shade, water or rest in Asian agriculture; heat and pesticides measured together in cotton.
 
@@ -11485,13 +11487,39 @@ Which way heat policy, finance, research and practice are moving in South and So
 
 A count shows what this site has checked, not what has happened. Each deliverable is counted once, at the furthest step it has any evidence for; evidence at one step does not show the steps before it. Missing evidence means not verified, never failed. The ladder records how far a promise has got, never how well an institution performs, and it says nothing about places or institutions not shown.
 
-Of 59 deliverables in 45 commitments tracked here, among 80 records in all (45 commitments, 2 gatherings, 24 findings, 9 guidances). This is a selection of developments the site has checked, not a census of the region.
+Of 67 deliverables in 53 commitments tracked here, among 95 records in all (53 commitments, 2 gatherings, 31 findings, 9 guidances). This is a selection of developments the site has checked, not a census of the region.
 
-Overview, by the furthest step each deliverable has evidence for: Announced 15 (2 on secondary reports only); Adopted 29 (9 on secondary reports only); Funded 8 (4 on secondary reports only); Delivered 7 (1 on secondary reports only); Evaluated 0.
+Overview, by the furthest step each deliverable has evidence for: Announced 19 (6 on secondary reports only); Adopted 31 (11 on secondary reports only); Funded 10 (4 on secondary reports only); Delivered 7 (1 on secondary reports only); Evaluated 0.
 
 Evidence states: Checked against an original source; Reported by secondary sources; original not checked; Not verified: no source passed a content check.
 
-How records are kept: One canonical record per initiative, with stable identifiers for each record, deliverable and milestone; later developments are added to the same record, and nothing inconvenient is deleted. A commitment is tracked deliverable by deliverable. Funding announced, committed, paid out and spent are separate steps, as are a rule's adoption, the date it takes effect, and evidence that it is applied. Each milestone names its sources and what each one establishes. Whether it is confirmed comes from the site's source check (data/inbox/*/link-check.json): a page that only opens is not evidence, and a secondary report is shown as reported until the original is checked. An evaluation is recorded with its findings, positive, mixed or negative, and is not treated as proof of cause. Interpretation is labelled as Common Shade's reading and kept apart from what sources say. Broad climate or health funding is never shown as money for heat unless the source says so. Maintenance: node tools/signals-review.js lists records due for review and what each source's check found, and turns a proposed milestone into a record only with its evidence. Nothing is published without review.
+How records are kept: One canonical record per initiative, with stable identifiers for each record, deliverable and milestone; later developments are added to the same record, and nothing inconvenient is deleted. A commitment is tracked deliverable by deliverable. Funding announced, committed, paid out and spent are separate steps, as are a rule's adoption, the date it takes effect, and evidence that it is applied. Each milestone names its sources and what each one establishes. Whether it is confirmed comes from the site's source check: a page that only opens is not evidence, and a secondary report is shown as reported until the original is checked. An evaluation is recorded with its findings, positive, mixed or negative, and is not treated as proof of cause. Interpretation is labelled as Common Shade's reading and kept apart from what sources say. Broad climate or health funding is never shown as money for heat unless the source says so. Records are read again on a set date. A new milestone joins a record only with its evidence, and nothing is published without review.
+
+### December 2026 heat briefing
+
+https://beattheheat.asia/signals/2026-12/ (as text: https://beattheheat.asia/signals/2026-12/briefing.md). December so far: 1 to 25 December 2026. Sources last checked 26 December 2026. The month is still open. It is closed only after a last search for late publications and corrections.
+
+Singapore's heat rules for outdoor work took effect on 1 December. In Dhaka, Makassar and the Philippines, preparation for the 2027 hot season began. What a worker, a pupil or a patient will notice is still to be shown.
+
+In Singapore, water within reach and heat training are now required at outdoor work. Since 1 December, employers in Singapore are required to give outdoor workers cool drinking water near the work area, training on heat stress, and cold water or ice packs ready for an emergency. An hourly break of at least 10 minutes for heavy work applies once the heat stress reading (WBGT) reaches 32 °C. The rule covers work done mainly in the open without permanent shade. No inspection figures since 1 December were found, and the ministry's page does not say whether a break is paid.
+
+- A heat index of 42 °C becomes a national reason to close classrooms (Philippines). News reports say a joint circular suspends in-person classes in an area once the weather agency, PAGASA, issues a heat index of 42 °C or higher. What remains unproven: The circular's own text did not open for this check. Whether home is cooler than the classroom is not covered.
+- Dhaka South starts a heat plan, and Makassar looks for a way to write one into regulation (Bangladesh and Indonesia). Dhaka South held its first workshop on 2 December. On 14 December, Makassar's third workshop chose priorities and worked on a path to a city regulation. What remains unproven: Neither plan is adopted, and no budget for either was found in the sources read.
+- More of India's health facilities are reporting heat illness, and about four in ten are yet to appear (India). The health ministry said 61.2% of mapped facilities sent in heat illness data for March to July 2026, up from 48.8% in 2025, press reports of a parliamentary reply say. What remains unproven: The figure counts facilities, not illnesses or deaths. The reports say no state-by-state breakdown was given.
+- In Colombo, many people who work outside buy their own protection from heat (Sri Lanka). A research brief of 15 December reports that 66% of the street cleaners and 59% of the platform workers interviewed pay for items such as hats, jackets and creams themselves. What remains unproven: The shares describe the people interviewed, not all outdoor workers in Sri Lanka.
+- Two development bank loans name extreme heat in their design (Cambodia and Pakistan). The Asian Development Bank approved a loan for hospitals in six provinces of Cambodia, with passive cooling and backup power, and signed a package in Pakistan that includes a pilot of weather insurance for women borrowers. What remains unproven: How much of either loan is for heat is not stated. Approval is not a building, and a signature is not a payment to a borrower.
+
+What we still cannot confirm:
+- Whether Singapore's rules are being followed on site: no inspection or enforcement figures since 1 December were found.
+- The text of the Philippine circular, and of Indonesia's announcement of its heat warning dashboard. Both are known here from news reports.
+- Money for the new city plans in Dhaka South and Makassar, and for Ho Chi Minh City's directive on water and power: none was found in the sources read.
+- Which countries have joined the cooling roadmap launched around COP31, and the roadmap's own text.
+- No step dated in December was found for Afghanistan, Bhutan, Brunei, Laos, Malaysia, Maldives, Myanmar, Nepal, Thailand or Timor-Leste. This describes the sources that opened, many of them in English, not what happened there.
+
+Dates announced for January 2027:
+- 14 January 2027: Next monthly El Niño discussion, NOAA Climate Prediction Center
+- 14 January 2027: Consolidated global temperature figures for 2026, World Meteorological Organization
+- 14 January 2027: Global Climate Highlights 2026, Copernicus Climate Change Service
 
 ### El Niño watch: implications for Asia's next hot season
 
@@ -11584,10 +11612,10 @@ Closing synthesis: COP31 closed on 22 November without the presidency's cover de
   Review: record last reviewed 11 December 2026; next review due 11 March 2027.
   Sources: WMO, 2026: State of the climate in 2026 gives new meaning to phrase 'off the charts' (original) https://wmo.int/news/media-centre/state-of-climate-2026-gives-new-meaning-phrase-charts; WMO: State of the Climate Update for COP31 (original) https://wmo.int/resources/publication-series/state-of-climate-update-cop/state-of-climate-update-cop31; AFP via The Korea Times, 2026: 2026 most likely to be second-hottest year on record (secondary) https://www.koreatimes.co.kr/world/20261106/2026-most-likely-to-be-second-hottest-year-on-record-eu-monitor
 
-- El Niño set to bring more heat into 2027 [sig-el-nino-2026-2027] (Finding; Global; latest development 9 November 2026). WMO's release of 3 December 2026 calls this El Niño the strongest event since the start of modern records in 1950 and puts the likelihood of El Niño conditions through March 2027 at near 100%. NOAA's discussion of 10 December 2026 expects a strong-to-very strong El Niño through January to March 2027, and says the chance of a historic event (a three-month RONI of +2.5 °C or more) has decreased to 1 in 4 for November 2026 to January 2027, down from about 60% in its November discussion. WMO calls El Niño a risk multiplier for health and writes that WHO has, for the first time, classified the anticipated health impacts as a health emergency. WHO's own plan describes a Grade 3 response, its internal grading of its operational response; no declaration of a public health emergency under the International Health Regulations was found.
+- El Niño set to bring more heat into 2027 [sig-el-nino-2026-2027] (Finding; Global; latest development 9 November 2026). WMO's release of 3 December 2026 calls this El Niño the strongest event since the start of modern records in 1950 and puts the likelihood of El Niño conditions through March 2027 at near 100%. On 22 December WMO wrote that the event was near its peak, and that in Southeast Asia warmer and drier conditions could increase heat exposure and add to pressure on agriculture and food security. NOAA's discussion of 10 December 2026 expects a strong-to-very strong El Niño through January to March 2027, and says the chance of a historic event (a three-month RONI of +2.5 °C or more) has decreased to 1 in 4 for November 2026 to January 2027, down from about 60% in its November discussion. WMO calls El Niño a risk multiplier for health and writes that WHO has, for the first time, classified the anticipated health impacts as a health emergency. WHO's own plan describes a Grade 3 response, its internal grading of its operational response; no declaration of a public health emergency under the International Health Regulations was found.
   What to watch: Early warnings and heat plans ready for the 2027 hot season, above all in Southeast Asia, where El Niño and warming broke records in April 2016.
-  Review: record last reviewed 11 December 2026; next review due 15 January 2027.
-  Sources: World Meteorological Organization, 2026: Record-breaking El Niño set to continue until at least March 2027 (original) https://wmo.int/media/press-release/record-breaking-el-nino-set-continue-until-least-march-2027; NOAA Climate Prediction Center, 2026: ENSO Diagnostic Discussion, 10 December 2026 (original) https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_disc_dec2026/ensodisc.pdf; WMO, 2026: State of the climate in 2026 gives new meaning to phrase 'off the charts' (original) https://wmo.int/news/media-centre/state-of-climate-2026-gives-new-meaning-phrase-charts; WMO: El Niño/La Niña Update, August 2026 (original) https://wmo.int/node/38928; NOAA Climate Prediction Center, 12 November 2026: ENSO Diagnostic Discussion (archived copy) (original) https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_disc_nov2026/ensodisc.pdf; WHO, 2026: Global Preparedness and Response to El Niño-Related Public Health Risks and Emergencies, Strategic Preparedness and Response Plan (original) https://www.who.int/publications/m/item/who-global-preparedness-and-response-to-el-nino-related-public-health-risks-and-emergencies-strategic-preparedness-and-response-plan
+  Review: record last reviewed 26 December 2026; next review due 15 January 2027.
+  Sources: World Meteorological Organization, 2026: Exceptional El Niño nears its peak, impacts will persist in 2027 (original) https://wmo.int/media/news/exceptional-el-nino-nears-its-peak-impacts-will-persist-2027; World Meteorological Organization, 2026: Record-breaking El Niño set to continue until at least March 2027 (original) https://wmo.int/media/press-release/record-breaking-el-nino-set-continue-until-least-march-2027; NOAA Climate Prediction Center, 2026: ENSO Diagnostic Discussion, 10 December 2026 (original) https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_disc_dec2026/ensodisc.pdf; WMO, 2026: State of the climate in 2026 gives new meaning to phrase 'off the charts' (original) https://wmo.int/news/media-centre/state-of-climate-2026-gives-new-meaning-phrase-charts; WMO: El Niño/La Niña Update, August 2026 (original) https://wmo.int/node/38928; NOAA Climate Prediction Center, 12 November 2026: ENSO Diagnostic Discussion (archived copy) (original) https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_disc_nov2026/ensodisc.pdf; WHO, 2026: Global Preparedness and Response to El Niño-Related Public Health Risks and Emergencies, Strategic Preparedness and Response Plan (original) https://www.who.int/publications/m/item/who-global-preparedness-and-response-to-el-nino-related-public-health-risks-and-emergencies-strategic-preparedness-and-response-plan
 
 - The Antalya Initiative for Health Resilience (AIR) launches on Health Day [sig-cop31-air-2026] (Commitment; Global (UN climate process); latest development 9 November 2026). COP31 opened with the launch of the Antalya Initiative for Health Resilience (AIR), a voluntary platform for countries to share their experience of making health systems resilient to climate risks. Health Policy Watch calls it the Antalya Initiative for Resilient Health Systems; this page uses WHO's name. On the launch day no country had yet announced that it would take part. Alongside it, a joint initiative with WHO brings climate information into public health planning: a forecast of dangerously high temperatures, for example, can help hospitals prepare for more patients.
   Heat link (Common Shade's reading): The platform concerns climate risks to health in general; heat is one of those risks in UN News' account, not a stated focus.
@@ -11671,15 +11699,121 @@ Following: Heat warnings, Heat action plans, Workplace rules, Payouts and cash s
 
 Already followed: Records kept before the season that reach into it: El Niño and WHO's response to its health risks, workplace heat rules in force in Singapore and issued in the Philippines, heat insurance for pregnancy due to launch in the 2027 heat season, and planting advisories in Cambodia ahead of El Niño. Each is followed in its own record. (sig-el-nino-2026-2027, sig-who-el-nino-response-2026, sig-singapore-mandatory-heat-measures-2026, sig-philippines-heat-stress-advisories-2026, sig-hera-materna-heat-pregnancy-insurance-2026, sig-fao-cambodia-drought-advisories-2026)
 
-Check-ins: 11 December 2026, Opening, before the season: The watch opens before the season. Nothing in it has happened yet; the records it starts from are listed under Already followed. ()
+Check-ins: 11 December 2026, Opening, before the season: The watch opens before the season. Nothing in it has happened yet; the records it starts from are listed under Already followed. (); 26 December 2026, December, preparing: Five steps taken in December, before the season: a rule for closing classrooms, a warning dashboard, two city plans in preparation and one city directive. None of them shows protection reached in a hot spell. (sig-philippines-class-suspension-heat-2026, sig-indonesia-heat-warning-dashboard-2026, sig-makassar-heat-health-plan-2026, sig-dhaka-south-heat-plan-2026, sig-hcmc-el-nino-directive-2026)
 
 Closing synthesis: Not written yet. It will follow a review of what the season's records show after the cut-off, not the end of the season alone.
 
 A plan, a warning system or a rule in force is not protection reached: each enters at the step its source shows, and later developments are added to the same record rather than as new cards.
 
+- Indonesia's Red Cross and weather agency launch an extreme heat early warning dashboard [sig-indonesia-heat-warning-dashboard-2026] (Commitment; Indonesia; latest development 19 December 2026). The Indonesian Red Cross (PMI) and the weather agency BMKG launched a dashboard on 19 December 2026 that joins heat warnings to steps communities can take early. A news report describes the launch; which provinces it covers, and what level of heat sets off a warning, are not in it.
+  Deliverable [d-dashboard]: A dashboard that joins extreme heat warnings to early action (Service). Steps: Announced: Announced, 19 December 2026: reported; Adopted: Not verified in the sources checked; Funded: Not verified in the sources checked; Delivered: Not verified in the sources checked; Evaluated: No evaluation found in the sources checked.
+    19 December 2026 Announced: Launched at the Red Cross national working meeting in Jakarta; a launch does not show that warnings reach people. Evidence: Jurnal Post, 2026: PMI and BMKG strengthen early warning systems to combat extreme heat (secondary; reported): Reports the launch, who built the dashboard and what it is for.
+    Not known yet: BMKG's own release: did not open for this check; Provinces covered, warning levels and who acts on each: not found in the sources read.
+    What would change this record: A warning issued through the dashboard, with the action that followed.
+  Common Shade's reading (interpretation, reviewed 26 December 2026): changed: A humanitarian organisation and a weather agency put heat warnings and early steps in one place. Why it may matter: A warning helps when someone is ready to act on it; this pairs the two from the start. Decisions: Which branches act at which warning level, and what they carry with them. Uncertain: The launch rests on one news report, and no use of the dashboard in a hot spell was found. Next: The first warning, when it reached a neighbourhood, and what was done.
+  Review: record last reviewed 26 December 2026; next review due 26 March 2027.
+  Sources: Jurnal Post, 2026: PMI and BMKG strengthen early warning systems to combat extreme heat (secondary) https://jurnalpost.com/en/pmi-and-bmkg-strengthen-early-warning-systems-to-combat-extreme-heat/100246/
+
+- Ho Chi Minh City tells its agencies to prepare water and power for El Niño [sig-hcmc-el-nino-directive-2026] (Commitment; Ho Chi Minh City, Viet Nam; latest development 15 December 2026). A city directive reported on 15 December 2026 (12471/UBND-ĐT) asks agencies and utilities to put water for homes, schools, hospitals and care homes first, and asks the power company to plan for higher demand in hot spells. It is an instruction to prepare; it does not show what is ready.
+  Heat link (Common Shade's reading): The directive is about El Niño as a whole; its heat part is power supply in hot spells and water for people who need it most.
+  Deliverable [d-directive]: A directive on preparing water and power for El Niño (Rule or guideline). Steps: Announced: Not verified in the sources checked; Adopted: Adopted, 15 December 2026: reported; Delivered: Not verified in the sources checked; Evaluated: No evaluation found in the sources checked.
+    15 December 2026 Adopted: Reported on 15 December 2026 as signed; the date is the report's. Evidence: Sài Gòn Giải Phóng, 2026: TPHCM chủ động phòng, chống, ứng phó ảnh hưởng của El Nino (secondary; reported): Reports the directive, its number and what it asks of water and power utilities.
+    Not known yet: The directive's own text: not found in the sources read; Money for the work: not found in the sources read.
+    What would change this record: Utilities reporting what is ready.
+  Review: record last reviewed 26 December 2026; next review due 26 March 2027.
+  Sources: Sài Gòn Giải Phóng, 2026: TPHCM chủ động phòng, chống, ứng phó ảnh hưởng của El Nino (secondary) https://www.sggp.org.vn/tphcm-chu-dong-phong-chong-ung-pho-anh-huong-cua-el-nino-post886918.html
+
+- Makassar works out how a heat-health plan could become city regulation [sig-makassar-heat-health-plan-2026] (Commitment; Makassar, Indonesia; latest development 14 December 2026). On 14 December 2026 city agencies, Hasanuddin University, the Ministry of Health and WHO met in the third workshop on Makassar's heat-health action plan. The draft groups its steps under eight elements, and the meeting worked on a path to a city regulation. ANTARA reports that vulnerability was mapped in 143 urban villages. The plan is in preparation, not adopted.
+  Deliverable [d-hhap]: Makassar's Heat-Health Action Plan (Plan). Steps: Announced: Announced, 14 December 2026: reported; Adopted: Not verified in the sources checked; Funded: Not verified in the sources checked; Delivered: Not verified in the sources checked; Evaluated: No evaluation found in the sources checked.
+    14 December 2026 Announced: Third workshop, on priorities and the path to a city regulation; the plan is in preparation. Evidence: BugisPos, 2026: DKP Makassar hadiri workshop heat-health, bahas prioritas intervensi hingga peta jalan perda (secondary; reported): Reports the workshop, the plan's eight elements and the path to a regulation. | ANTARA News Makassar, 2026: Makassar dipilih WHO sebagai contoh implementasi mitigasi panas ekstrem (secondary; reported): Reports the vulnerability mapping behind the plan.
+    Not known yet: The draft plan itself: not found in the sources read; A budget for it: not found in the sources read.
+    What would change this record: The plan adopted, with a budget and a responsible office.
+  Common Shade's reading (interpretation, reviewed 26 December 2026): changed: A city plan moved from study to choosing priorities and a legal route. Why it may matter: A plan written into regulation can outlast one season and one administration. Decisions: Which steps come first in 2027, and which office pays for them. Uncertain: The draft and its costs were not found, so nothing here shows what the city has committed. Next: A mayoral or city regulation, and the first budget line that names the plan.
+  Review: record last reviewed 26 December 2026; next review due 26 March 2027.
+  Sources: BugisPos, 2026: DKP Makassar hadiri workshop heat-health, bahas prioritas intervensi hingga peta jalan perda (secondary) https://bugispos.com/dkp-makassar-hadiri-workshop-heat-health-bahas-prioritas-intervensi-hingga-peta-jalan-perda/; ANTARA News Makassar, 2026: Makassar dipilih WHO sebagai contoh implementasi mitigasi panas ekstrem (secondary) https://makassar.antaranews.com/berita/646937/makassar-dipilih-who-sebagai-contoh-implementasi-mitigasi-panas-ekstrem
+
+- The Philippines sets a heat index of 42 °C for suspending in-person classes [sig-philippines-class-suspension-heat-2026] (Commitment; Philippines; latest development 4 December 2026). Joint Memorandum Circular No. 1, series of 2026, from the Department of Education and partner agencies sets one national rule for suspending classes. News reports say in-person classes are suspended in an area once PAGASA, the weather agency, issues a heat index of 42 °C or higher. The circular's own text did not open for this check.
+  Deliverable [d-circular]: A national rule for suspending and resuming classes, with a heat index threshold (Rule or guideline). Steps: Announced: Not verified in the sources checked; Adopted: Adopted, 4 December 2026: reported; Delivered: Not verified in the sources checked; Evaluated: No evaluation found in the sources checked.
+    4 December 2026 Adopted: Reported on 4 December 2026 as issued; the date is the report's. Evidence: The Chronicle (Philippines), 2026: DepEd, government agencies issue unified guidelines on class suspension and resumption (secondary; reported): Reports the circular and its heat index threshold. | GMA News Online, 2026: EXPLAINER: When are classes suspended under the new EO? (secondary; reported): Explains when classes are suspended under the circular. | Flow Galindez, 2026: DepEd, partner agencies set unified guidelines for class suspensions and resumptions (secondary; reported): Reports that the agencies signed the circular.
+    Not known yet: The circular's own text: did not open for this check; How learning, school meals and care at home are covered on suspended days: not found in the sources read.
+    What would change this record: The circular's text, and suspensions reported under it in the 2027 hot season.
+  Common Shade's reading (interpretation, reviewed 26 December 2026): changed: A forecast heat index of 42 °C or higher becomes a national reason to suspend in-person classes. Why it may matter: Families, teachers and local governments get one number to plan around, instead of a separate decision in each place. Decisions: How schools move lessons, meals and care on a suspended day, and who tells parents the evening before. Uncertain: The rule is known here only through news reports. Closing a classroom moves children home, and whether home is cooler is not something the reports cover. Next: The circular's text, and what schools record on the first suspended days of 2027.
+  Review: record last reviewed 26 December 2026; next review due 26 March 2027.
+  Sources: GMA News Online, 2026: EXPLAINER: When are classes suspended under the new EO? (secondary) https://www.gmanetwork.com/news/topstories/nation/1011791/explainer-when-are-classes-suspended-under-the-new-eo/story/; The Chronicle (Philippines), 2026: DepEd, government agencies issue unified guidelines on class suspension and resumption (secondary) https://thechronicle.com.ph/deped-government-agencies-issue-unified-guidelines-on-class-suspension-and-resumption/; Flow Galindez, 2026: DepEd, partner agencies set unified guidelines for class suspensions and resumptions (secondary) https://www.flowgalindez.com/2026/12/deped-partner-agencies-set-unified-guidelines-for-class-suspensions-and-resumptions/
+
+- Dhaka South starts work on a heat action plan [sig-dhaka-south-heat-plan-2026] (Commitment; Dhaka, Bangladesh; latest development 2 December 2026). Dhaka South City Corporation held the first stakeholder workshop for its heat action plan on 2 December 2026, two newspapers report. The work is at its beginning: no draft, adoption date or budget was found.
+  Deliverable [d-hap]: A heat action plan for Dhaka South (Plan). Steps: Announced: Announced, 2 December 2026: reported; Adopted: Not verified in the sources checked; Funded: Not verified in the sources checked; Delivered: Not verified in the sources checked; Evaluated: No evaluation found in the sources checked.
+    2 December 2026 Announced: First stakeholder workshop; drafting has begun. Evidence: Sangbad, 2026: ঢাকা দক্ষিণের জন্য হিট অ্যাকশন প্ল্যান (Heat action plan for Dhaka South) (secondary; reported): Reports the first workshop for the plan, held on 2 December. | Amar Desh, 2026: ঢাকায় তাপপ্রবাহের ঝুঁকি মোকাবিলায় হিট অ্যাকশন প্ল্যান হচ্ছে (A heat action plan is being made for Dhaka) (secondary; reported): Reports that the city corporation has taken up preparing the plan.
+    Not known yet: When the plan is due, its budget and who took part: not found in the sources read.
+    What would change this record: A published draft of the plan.
+  Common Shade's reading (interpretation, reviewed 26 December 2026): changed: Preparation of a heat action plan began for the southern half of Dhaka. Why it may matter: The months before the hot season are when a plan can still change what is ready in April. Decisions: Whose working hours, water points and clinics the first draft covers. Uncertain: Only news reports were found, and they give no timetable. Next: The draft, and whether street vendors, rickshaw pullers and settlement residents were asked.
+  Review: record last reviewed 26 December 2026; next review due 26 March 2027.
+  Sources: Sangbad, 2026: ঢাকা দক্ষিণের জন্য হিট অ্যাকশন প্ল্যান (Heat action plan for Dhaka South) (secondary) https://sangbad.net/news/24480; Amar Desh, 2026: ঢাকায় তাপপ্রবাহের ঝুঁকি মোকাবিলায় হিট অ্যাকশন প্ল্যান হচ্ছে (A heat action plan is being made for Dhaka) (secondary) https://www.dailyamardesh.com/capital/amdehvutmyjs9
+
 ### Signals of the year
 
 This year's signals already on Common Shade, each with the source the site checked.
+
+- About 61% of India's mapped health facilities sent in heat illness data in 2026 [sig-india-heat-illness-reporting-2026] (Finding; India; latest development 22 December 2026). In a written reply in the Rajya Sabha on 22 December 2026, reported by the press, India's health ministry said 28,537 of the 46,659 facilities mapped on its reporting platform sent heat-related illness data for March to July 2026: 61.2%, up from 44.6% in 2024 and 48.8% in 2025. The figure counts facilities that report, not illnesses or deaths.
+  What to watch: A state-by-state breakdown, which the reports say was not given, and the 2027 season's reporting.
+  Review: record last reviewed 26 December 2026; next review due 26 March 2027.
+  Sources: Daijiworld, 2026: Heat-related illness reporting by mapped health facilities, March to July 2026 (secondary) https://daijiworld.com/news/newsDisplay?newsID=1339921; Medgate Today, 2026: Heat illness data India 2026 (secondary) https://medgatetoday.com/heat-illness-data-india-2026
+
+- ADB and Kashf Foundation sign a loan package that includes a pilot of weather insurance for women borrowers [sig-adb-kashf-climate-insurance-2026] (Commitment; Pakistan; latest development 17 December 2026). The Asian Development Bank and Kashf Foundation signed a US$45 million financing package on 17 December 2026 for microloans to women in Pakistan and insurance that eases repayments after extreme weather, naming floods and extreme heat. A US$200,000 grant supports a pilot of the insurance. The package is lending to an institution; how much relates to heat is not stated.
+  Deliverable [d-package]: A US$45 million package for microloans and weather insurance for women borrowers (Funding). Steps: Announced: Not verified in the sources checked; Funded: Funding committed, 17 December 2026: original checked; Delivered: Not verified in the sources checked; Evaluated: No evaluation found in the sources checked.
+    17 December 2026 Funding committed: Financing agreement signed; US$45 million in loans and a grant, with the part for heat not stated. Evidence: Asian Development Bank, 2026: ADB, Kashf Foundation sign deal to strengthen women's financial inclusion and resilience in Pakistan (original; original checked): ADB's own release on the signing, what it finances and the insurance pilot.
+    Not known yet: The heat trigger, the price and the number of women covered: not found in the sources read; Money paid out: not found in the sources read.
+    What would change this record: The insurance pilot's terms, and its first cover.
+  Common Shade's reading (interpretation, reviewed 26 December 2026): changed: A signed loan package names extreme heat among the events its insurance is meant to cover. Why it may matter: Loan repayments fall due on hot days when earnings fall; cover that pauses or meets them could keep a borrower out of a second debt. Decisions: What measurement sets off a payment, and whether it follows the heat women work in. Uncertain: No heat trigger, premium or start date was found, and signing is not a payment to anyone. Next: The product's terms, and the first season in which it pays or does not.
+  Review: record last reviewed 26 December 2026; next review due 26 March 2027.
+  Sources: Asian Development Bank, 2026: ADB, Kashf Foundation sign deal to strengthen women's financial inclusion and resilience in Pakistan (original) https://www.adb.org/news/adb-kashf-foundation-sign-deal-strengthen-women-financial-inclusion-and-resilience-pakistan
+
+- In Pakistan, heatwaves followed by extreme rain have become about twice as frequent, a study finds [sig-pakistan-heat-rain-study-2026] (Finding; Pakistan; latest development 16 December 2026). Research released on 16 December 2026 by Climate Analytics and Weather and Climate Services finds that a heatwave together with extreme rain has become about twice as common in Pakistan over 45 years. The study is about how often the two come together, not about the harm they cause.
+  What to watch: Heat and flood plans that share the same people, stores and shelters.
+  Review: record last reviewed 26 December 2026; next review due 26 March 2027.
+  Sources: Climate Analytics, 2026: Climate change fuels rise in damaging extreme weather combinations across Pakistan (original) https://climateanalytics.org/press-releases/climate-change-fuels-rise-in-damaging-extreme-weather-combinations-across-pakistan
+
+- In Colombo, many street cleaners and platform riders pay for their own protection from heat [sig-colombo-outdoor-workers-heat-2026] (Finding; Colombo, Sri Lanka; latest development 15 December 2026). A research brief by the Centre for a Smart Future, published on 15 December 2026, reports that 66% of the street cleaners and 59% of the platform workers it interviewed pay for their own items to manage heat, such as hats, jackets and creams. The figures describe the workers interviewed in and around Colombo, not all outdoor workers in Sri Lanka.
+  What to watch: Whether the city or the platforms take on the cost of water, clothing and rest.
+  Review: record last reviewed 26 December 2026; next review due 26 March 2027.
+  Sources: Centre for a Smart Future, 2026: Working in a Warming City (research brief) (original) https://www.csf-asia.org/wp-content/uploads/2026/12/Research-Brief_Working-in-a-warming-city.pdf
+
+- November 2026 was the first month more than 2 °C above pre-industrial levels, Copernicus reports [sig-copernicus-november-2026] (Finding; Global; latest development 9 December 2026). The Copernicus Climate Change Service reported on 9 December 2026 that the global average surface air temperature in November was 2.05 °C above the 1850-1900 average for the month, the first month on record above 2 °C. One month is not a breach of the Paris Agreement, whose limits describe long-term averages, and a global average says little about any one place.
+  What to watch: The full-year figures for 2026, due from Copernicus and WMO on 14 January 2027.
+  Review: record last reviewed 26 December 2026; next review due 26 March 2027.
+  Sources: Copernicus Climate Change Service, 2026: November 2026: first month on record to exceed 2°C above pre-industrial levels (original) https://climate.copernicus.eu/copernicus-november-2026-first-month-record-exceed-2degc-above-pre-industrial-levels; World Meteorological Organization, 2026: Exceptional El Niño nears its peak, impacts will persist in 2027 (original) https://wmo.int/media/news/exceptional-el-nino-nears-its-peak-impacts-will-persist-2027
+
+- Scientists plan to map Hyderabad's hottest localities in summer 2027 [sig-hyderabad-heat-mapping-2027] (Commitment; Hyderabad, India; latest development 9 December 2026). The Indian Institute of Tropical Meteorology is planning a citywide temperature survey of Hyderabad in summer 2027, a news report of 9 December 2026 says, to find heat hotspots and improve the city's heat action plan. It is a plan, with no dates given.
+  Deliverable [d-survey]: A citywide temperature survey of Hyderabad (Platform or initiative). Steps: Announced: Announced, 9 December 2026: reported; Adopted: Not verified in the sources checked; Funded: Not verified in the sources checked; Delivered: Not verified in the sources checked; Evaluated: No evaluation found in the sources checked.
+    9 December 2026 Announced: Reported as planned for summer 2027. Evidence: Sakshi Post, 2026: Hyderabad heat hotspots to be mapped in summer 2027 (secondary; reported): Reports the planned survey and its purpose.
+    Not known yet: Dates, funding and who will hold the data: not found in the sources read.
+    What would change this record: The survey carried out and its results published.
+  Review: record last reviewed 26 December 2026; next review due 26 March 2027.
+  Sources: Sakshi Post, 2026: Hyderabad heat hotspots to be mapped in summer 2027 (secondary) https://www.sakshipost.com/news/telangana/hyderabad-heat-hotspots-be-mapped-summer-2027-483913
+
+- A study finds India's humid heat rising faster than dry heat [sig-india-humid-heat-study-2026] (Finding; India; latest development 8 December 2026). A modelling study published on 8 December 2026 finds that humid heat in India's summer monsoon has risen faster than dry heat, now driven mainly by greenhouse gases. By the end of the century, high-emission scenarios bring more than three times as many humid heat days in most regions as a low-emission one. These are model results for a season and a century, not a forecast for 2027.
+  What to watch: Heat plans and warnings that count humidity, and that run through the monsoon as well as the dry summer.
+  Review: record last reviewed 26 December 2026; next review due 26 March 2027.
+  Sources: Communications Earth & Environment (abstract, Crossref), 2026: Greenhouse gases overtake aerosols in driving moist heat variability in India during the summer monsoon (original) https://api.crossref.org/works/10.1038/s43247-026-04182-8; National Centre for Atmospheric Science, 2026: Greenhouse gas emissions are driving dangerous humid heat across India (original) https://ncas.ac.uk/greenhouse-gas-emissions-are-driving-dangerous-humid-heat-across-india/
+
+- ILO: more than one in three jobs in Asia and the Pacific is highly exposed to El Niño-related risks [sig-ilo-el-nino-jobs-asia-2026] (Finding; Asia and the Pacific; latest development 4 December 2026). An ILO brief of 4 December 2026 estimates that 756 million jobs in Asia and the Pacific are highly exposed to risks linked to the 2026-27 El Niño, including heat that could shorten the hours construction workers can work safely. The ILO says this measures exposure to potential risks and does not predict job losses.
+  What to watch: Whether labour ministries and social protection schemes act on it before the 2027 hot season.
+  Review: record last reviewed 26 December 2026; next review due 26 March 2027.
+  Sources: International Labour Organization, 2026: More than one in three jobs in Asia-Pacific highly exposed to El Niño-related risks (original) https://www.ilo.org/resource/news/more-one-three-jobs-asia-pacific-highly-exposed-el-ni%C3%B1o-related-risks
+
+- Garment workers in Bangladesh describe heat at work, on the way and at home [sig-eti-bangladesh-garment-heat-2026] (Finding; Gazipur, Ashulia and Tongi, Bangladesh; latest development 2 December 2026). The Ethical Trading Initiative reported on 2 December 2026 on a survey of 910 workers in 11 factories, done in August 2026. 46% said extreme heat affects their work or daily life, and 34% said it reduces their efficiency and concentration. It says these are among the industry's leading factories and that the findings do not represent the whole sector.
+  What to watch: The full study, and what factories and buyers change before the 2027 hot season.
+  Review: record last reviewed 26 December 2026; next review due 26 March 2027.
+  Sources: Ethical Trading Initiative, 2026: Beyond the weather: how heat impacts Bangladesh's garment workers (original) https://www.ethicaltrade.org/resources/blog/beyond-weather-how-heat-impacts-bangladeshs-garment-workers
+
+- ADB approves a loan for Cambodian hospitals designed for floods and extreme heat [sig-adb-cambodia-hospitals-heat-2026] (Commitment; Six provinces, Cambodia; latest development 2 December 2026). The Asian Development Bank approved a US$52.2 million loan on 2 December 2026 for hospitals in six provinces of Cambodia: three new referral hospitals, a specialist maternity hospital and upgrades to two others. The designs include passive cooling, ventilation, and backup power and water. Approval is not construction, and the cost of the heat features is not given apart.
+  Deliverable [d-hospitals]: Referral and maternity hospitals with flood and heat features (Funding). Steps: Announced: Not verified in the sources checked; Funded: Funding announced, 2 December 2026: original checked; Delivered: Not verified in the sources checked; Evaluated: No evaluation found in the sources checked.
+    2 December 2026 Funding announced: US$52.2 million loan approved by ADB; the part for heat features is not stated. Evidence: Asian Development Bank, 2026: ADB Approves $52.2 Million Loan to Expand Quality Health Care in Cambodia (original; original checked): ADB's own release on the loan, the hospitals and their heat features.
+    Not known yet: The loan agreement's signature and start of works: not found in the sources read; Indoor temperatures the designs aim for: not found in the sources read.
+    What would change this record: The loan signed and the designs published.
+  Common Shade's reading (interpretation, reviewed 26 December 2026): changed: Heat is named in the design of a national hospital loan. Why it may matter: Wards that stay usable when the power fails matter most to people who cannot leave: women in labour, newborns and patients in recovery. Decisions: What indoor temperature the design holds in a power cut, and for how long. Uncertain: The release names features, not performance. Next: Design documents and tenders, which would show what is specified.
+  Review: record last reviewed 26 December 2026; next review due 26 March 2027.
+  Sources: Asian Development Bank, 2026: ADB Approves $52.2 Million Loan to Expand Quality Health Care in Cambodia (original) https://www.adb.org/news/adb-approves-52-2-million-loan-expand-quality-health-care-cambodia
 
 - A heat-tolerant hybrid rice line in IRRI's trials [sig-irri-heat-tolerant-hybrid-rice-2026] (Finding; India and the Philippines (trials); latest development December 2026). IRRI's heat-tolerant hybrid IR173374H recorded a 60% increase in grain yield per plant compared with Nagina 22, a known heat-tolerant variety, in its trials.
   What to watch: A finding from trials, not a release: watch for testing in farmers' fields and for seed reaching smallholders.
@@ -11721,8 +11855,8 @@ This year's signals already on Common Shade, each with the source the site check
     Not known yet: The amount and period: not disclosed; Money committed or paid: not verified; An application route: not verified.
     What would change this record: Heat-health work under way in Indonesia and Thailand in 2027.
   Common Shade's reading (interpretation, reviewed 16 November 2026): changed: Philanthropy Asia Alliance announced support for the next stage of the Southeast Asia Heat Health Hub, including heat-health work in Indonesia and Thailand in 2027. Why it may matter: Regional sharing of heat-health evidence gains support for a further stage, with named country work. Decisions: Health agencies and cities in Indonesia and Thailand planning heat-health work for 2027. Uncertain: The amount, the period, and whether money has been committed or paid are not disclosed; no application route was verified, and this is not an open funding opportunity. Next: A published amount or grant agreement, and work starting in the named cities in 2027.
-  Review: record last reviewed 16 November 2026; next review due 16 January 2027.
-  Sources: Philanthropy Asia Alliance, via Eco-Business, 2026 (original) https://www.eco-business.com/press-releases/philanthropy-asia-alliance-supports-southeast-asia-heat-health-hub-to-scale-coordinated-action-on-extreme-heat/
+  Review: record last reviewed 26 December 2026; next review due 26 March 2027.
+  Sources: Philanthropy Asia Alliance, via Eco-Business, 2026 (original) https://www.eco-business.com/press-releases/philanthropy-asia-alliance-supports-southeast-asia-heat-health-hub-to-scale-coordinated-action-on-extreme-heat/; Global Heat Health Information Network, 2026: Building momentum for a heat-resilient Southeast Asia (original) https://heathealth.info/news/building-momentum-for-a-heat-resilient-southeast-asia/
 
 - HERA and SEADRIF announce an Extreme Heat Insurance Accelerator for Southeast Asia [sig-hera-seadrif-heat-insurance-accelerator-2026] (Commitment; Southeast Asia (SEADRIF member countries); latest development 8 October 2026). HERA (Heat Resilience Action) and the SEADRIF Insurance Company, part of a regional platform owned by ASEAN+3 countries, announced a partnership to develop and deliver parametric insurance for extreme heat across Southeast Asia, combining HERA's work on heat insurance for women informal workers with SEADRIF's experience placing parametric disaster insurance for ASEAN governments.
   Deliverable [d-accelerator]: An Extreme Heat Insurance Accelerator to build a pipeline of heat insurance solutions (Platform or initiative). Steps: Announced: Announced, 8 October 2026: original checked; Adopted: Not verified in the sources checked; Funded: Not verified in the sources checked; Delivered: Not verified in the sources checked; Evaluated: No evaluation found in the sources checked.
@@ -11732,24 +11866,24 @@ This year's signals already on Common Shade, each with the source the site check
   Review: record last reviewed 11 December 2026; next review due 11 March 2027.
   Sources: HERA (Heat Resilience Action), HERA and SEADRIF partner to accelerate solutions to extreme heat across Southeast Asia (original) https://heranow.org/hera-and-seadrif-partner-to-accelerate-solutions-to-extreme-heat-across-southeast-asia/
 
-- The first Global Heat Forum, in Bangkok [sig-global-heat-forum-2026] (Gathering; Bangkok, Thailand (a global forum); latest development 6 October 2026). Nearly 600 scientists, business leaders, philanthropists and health experts met in Bangkok from 6 to 9 October 2026. The Forum released the first country-level heat and health assessments for Bangladesh, Bhutan, India and Nepal, and a roadmap for investment and action on extreme heat.
-  What to watch: Watch for the roadmap's investments to become funded commitments.
-  Review: record last reviewed 16 November 2026; next review due 16 February 2027.
-  Sources: ClimateWorks Foundation, 2026: Global Heat Forum gathers 600 leaders (secondary) https://www.climateworks.org/press-release/global-heat-forum-gathers-600-leaders-to-scale-investment-for-extreme-heat-action/
+- The first Global Heat Forum, in Bangkok [sig-global-heat-forum-2026] (Gathering; Bangkok, Thailand (a global forum); latest development 6 October 2026). Nearly 600 scientists, business leaders, philanthropists and health experts met in Bangkok from 6 to 9 October 2026. The Forum released the first country-level heat and health assessments for Bangladesh, Bhutan, India and Nepal. WMO's account of 8 December 2026 counts more than 300 institutions from 70 countries, and says a joint Roadmap for Extreme Heat Investment and Action is to be developed; no published roadmap was found.
+  What to watch: The roadmap published, and money committed against it.
+  Review: record last reviewed 26 December 2026; next review due 26 March 2027.
+  Sources: World Meteorological Organization, 2026: Extreme heat: Global Heat Forum calls for investment and action to scale proven solutions (original) https://wmo.int/media/project-update/extreme-heat-global-heat-forum-calls-investment-and-action-scale-proven-solutions; ClimateWorks Foundation, 2026: Global Heat Forum gathers 600 leaders (secondary) https://www.climateworks.org/press-release/global-heat-forum-gathers-600-leaders-to-scale-investment-for-extreme-heat-action/
 
 - Employers in Malaysia advised on heat stress at work [sig-my-heat-stress-employer-liability-2026] (Guidance; Malaysia; latest development 24 September 2026). A regional law firm's update sets out what Malaysia's Occupational Safety and Health Act 1994 means for employers managing heat stress at work. Advice to employers is guidance, not a change in the law.
   What to watch: Guidance, not a commitment: watch for heat stress enforcement, rulings or updated official guidelines in Malaysia.
   Review: record last reviewed 6 December 2026; next review due 6 March 2027.
   Sources: Rajah & Tann Asia, Too Hot to Handle? Legal Realities of Workplace Heat Stress (secondary) https://www.rajahtannasia.com/viewpoints/too-hot-to-handle-legal-realities-of-workplace-heat-stress/
 
-- Singapore makes heat stress measures mandatory for outdoor work from 1 December 2026 [sig-singapore-mandatory-heat-measures-2026] (Commitment; Singapore; latest development 1 December 2026). The Ministry of Manpower announced on 28 August 2026 that enhanced heat stress measures, including drinking water, become mandatory for outdoor work from 1 December 2026, giving employers three months to prepare. Measures that had been recommended become requirements.
+- Singapore's mandatory heat stress measures for outdoor work take effect [sig-singapore-mandatory-heat-measures-2026] (Commitment; Singapore; latest development 1 December 2026). Since 1 December 2026 employers in Singapore are required to give outdoor workers cool drinking water near the work area, heat stress training, cold water or ice packs on standby and suitable clothing. An hourly break of at least 10 minutes for heavy work applies once the heat stress reading (WBGT) reaches 32 °C. The Ministry of Manpower announced the change on 28 August 2026. The rule covers work done mainly in the open without permanent shade.
   Deliverable [d-rule]: Mandatory heat stress measures for outdoor work, including drinking water (Rule or guideline). Steps: Announced: Not verified in the sources checked; Adopted: Takes effect, 1 December 2026: original checked; Delivered: Not verified in the sources checked; Evaluated: No evaluation found in the sources checked.
     28 August 2026 Adopted: Enhancements to the heat stress framework announced. Evidence: Ministry of Manpower, Singapore, 2026: Enhancements to heat stress framework (from 1 December 2026) (original; original checked): The Ministry of Manpower announced the enhancements on 28 August 2026. | Rajah & Tann Asia, 2026: Heat stress management framework to be enhanced from 1 December 2026 (secondary; reported): A legal update describing the measures, including drinking water, from 1 December 2026.
-    1 December 2026 Takes effect: In force from 1 December 2026; this date alone does not show compliance. Evidence: Ministry of Manpower, Singapore, 2026: Enhancements to heat stress framework (from 1 December 2026) (original; original checked): States that the measures take effect on 1 December 2026. | Ministry of Manpower, Singapore, 2026: Heat stress measures for outdoor work (original; original checked): The ministry's guidance page states that the enhanced measures are effective from 1 December 2026. | Workplace Safety and Health Council, Singapore, 2026: Enhanced Heat Stress Measures for Outdoor Work (original; original checked): The Workplace Safety and Health Council sets out the four measures employers are required to implement from 1 December 2026.
-    Not known yet: How compliance is inspected and reported: not found in the sources read; Inspection or enforcement reports since 1 December 2026: not found in the sources read (11 December 2026).
+    1 December 2026 Takes effect: In force from 1 December 2026; this date alone does not show compliance. Evidence: Ministry of Manpower, Singapore, 2026: Enhancements to heat stress framework (from 1 December 2026) (original; original checked): States that the measures take effect on 1 December 2026. | Ministry of Manpower, Singapore, 2026: Heat stress measures for outdoor work (original; not verified): The ministry's guidance page states that the enhanced measures are effective from 1 December 2026. | Workplace Safety and Health Council, Singapore, 2026: Enhanced Heat Stress Measures for Outdoor Work (original; original checked): The Workplace Safety and Health Council sets out the four measures employers are required to implement from 1 December 2026.
+    Not known yet: How compliance is inspected and reported: not found in the sources read; Inspection or enforcement reports since 1 December 2026: not found in the sources read (26 December 2026); Whether a worker keeps full pay during a heat break: not found on the ministry's page.
     What would change this record: Inspection or enforcement reports since 1 December 2026.
-  Common Shade's reading (interpretation, reviewed 16 November 2026): changed: Heat stress measures for outdoor work, including drinking water, move from advice to requirements, announced on 28 August 2026 to apply from 1 December 2026. Why it may matter: A requirement, rather than advice, can give workers, worker organisations and inspectors a common standard to refer to. Decisions: How employers prepare before 1 December; how worker organisations explain the new duties; what inspections cover. Uncertain: How compliance will be inspected and reported, and how far the measures reach subcontracted and migrant workers, are not assessed in this record. Next: Inspection or enforcement reports after 1 December 2026, and the legal text that sets the duties.
-  Review: record last reviewed 11 December 2026; next review due 11 March 2027.
+  Common Shade's reading (interpretation, reviewed 26 December 2026): changed: Drinking water near the work, heat training, cooling supplies for an emergency and suitable clothing moved from advice to requirements on 1 December 2026. Why it may matter: A requirement gives workers, worker organisations and inspectors a common standard to refer to. Decisions: What an inspector looks at on site; how a subcontracted or migrant worker learns what is due to them; how a paid break is recorded. Uncertain: No inspection figures since 1 December were found. The rule reaches work without permanent shade, so hot indoor work sits outside it. Next: Inspection or enforcement reports, and pay records for days when the heat breaks applied.
+  Review: record last reviewed 26 December 2026; next review due 26 February 2027.
   Sources: Ministry of Manpower, Singapore, 2026: Enhancements to heat stress framework (from 1 December 2026) (original) https://www.mom.gov.sg/newsroom/press-releases/2026/0828-enhancements-to-heat-stress-framework; Rajah & Tann Asia, 2026: Heat stress management framework to be enhanced from 1 December 2026 (secondary) https://www.rajahtannasia.com/viewpoints/heat-stress-management-framework-to-be-enhanced-from-1-december-2026/; Ministry of Manpower, Singapore, 2026: Heat stress measures for outdoor work (original) https://www.mom.gov.sg/heat-stress-measures-for-outdoor-work; Workplace Safety and Health Council, Singapore, 2026: Enhanced Heat Stress Measures for Outdoor Work (original) https://www.tal.sg/wshc/media/announcements/2026/enhanced-heat-stress-measures-for-outdoor-work
 
 - India lists heatwaves among notified disasters [sig-india-heatwave-notified-disaster-2026] (Commitment; India; latest development 4 August 2026). India's Sixteenth Finance Commission recommended including heatwaves and lightning among national disasters, and in August 2026 the Ministry of Home Affairs told Parliament it has included them in the list of notified natural calamities, with heat wave mitigation projects eligible under the disaster mitigation funds.
@@ -12296,6 +12430,9 @@ Status rules: application status (upcoming, open, deadline day, rolling, closed,
 - 2027-L13 The role of air conditioning in both causing, and protecting against, extreme heat, CENTA, University of Leicester (Funded PhD; Paid). Open. https://centa.ac.uk/studentship/2027-l13-the-role-of-air-conditioning-in-both-causing-and-protecting-against-extreme-heat/
 - 2027-B13 Health risks from individual and synergistic heat and air pollution under climate change, CENTA, University of Birmingham (Funded PhD; Paid). Open. https://centa.ac.uk/studentship/2027-b13-health-risks-from-individual-and-synergistic-heat-and-air-pollution-under-climate-change/
 - Unequal Climate Resilience: AI-Enabled Flood and Heat Risk Intelligence for Equitable Adaptation, Loughborough University (Funded PhD; Paid). Open. https://www.lboro.ac.uk/study/postgraduate/research-degrees/phd-opportunities/unequal-climate-resilience/
+- International Consultant (Urban Heat Course Content Development), United Nations Office at Vienna (UN-SPIDER Beijing Office) (Individual consultancy; Pay not stated). Open. https://careers.un.org/jobSearchDescription/290680?language=en
+- PhD studentship 2027/28: Heat, work and adaptation, the economics of a warming South Asia, University of York, Centre for Health Economics (Funded PhD; Paid). Open. https://www.york.ac.uk/che/news/news-2026/phd-studentship-advert-2027/
+- PhD: Uncertainty in urban heat risk in Tier II Indian cities (UNRISK), UNRISK Centre for Doctoral Training (University College London project) (Funded PhD; Paid). Open. https://unrisk-cdt.ac.uk/projects/uncertainty-in-urban-heat-risk-thermal-exposure-social-vulnerability-and-adaptation-in-tier-ii-indian-cities/
 
 Being listed does not mean that an organisation endorses Common Shade, or that Common Shade recommends or ranks it. Summaries are short and link to the original listing; read the official documents before applying. Something wrong or missing? Tell us through the corrections page.
 
@@ -12308,13 +12445,16 @@ https://beattheheat.asia/opportunities/ · feed https://beattheheat.asia/opportu
 Coverage: checked 193 of 389 heat network organisations in review cycle 2026-12-16 to 2026-12-22. "None found" means none in the pages reviewed, not that the organisation has no opportunities anywhere.
 
 Open (direct or related heat relevance):
+- International Consultant (Urban Heat Course Content Development), United Nations Office at Vienna (UN-SPIDER Beijing Office) (Individual consultancy; Direct heat relevance). Home-based, as the listing states.. Open; deadline: 30 December 2026, 23:59 ET. https://beattheheat.asia/opportunities/car-unoov-urban-heat-course-290680/
 - HGHI-Salata Burke Climate and Health Research Fellowship, 2027 to 2028 cohort, Harvard Global Health Institute (Fellowship; Related to heat resilience). Harvard University; applicants need a Harvard faculty mentor whose department hosts the fellow.. Status unclear; deadline: 3 January 2027, 23:59 ET. https://beattheheat.asia/opportunities/car-hghi-burke-climate-2027/
 - 2027-B13 Health risks from individual and synergistic heat and air pollution under climate change, CENTA, University of Birmingham (Studentship or funded PhD; Direct heat relevance). CENTA, University of Birmingham, United Kingdom.. Open; deadline: 6 January 2027, 23:59 GMT. https://beattheheat.asia/opportunities/car-centa-2027-b13-heat-air-pollution/
 - 2027-L13 The role of air conditioning in both causing, and protecting against, extreme heat, CENTA, University of Leicester (Studentship or funded PhD; Direct heat relevance). CENTA, University of Leicester, United Kingdom.. Open; deadline: 6 January 2027, 23:59 GMT. https://beattheheat.asia/opportunities/car-centa-2027-l13-ac-heat/
+- PhD: Uncertainty in urban heat risk in Tier II Indian cities (UNRISK), UNRISK Centre for Doctoral Training (University College London project) (Studentship or funded PhD; Direct heat relevance). United Kingdom; the study area is Tier II cities in India.. Open; deadline: 13 January 2027, 13:00 GMT. https://beattheheat.asia/opportunities/car-unrisk-urban-heat-india-phd-2027/
 - Unequal Climate Resilience: AI-Enabled Flood and Heat Risk Intelligence for Equitable Adaptation, Loughborough University (Studentship or funded PhD; Direct heat relevance). Loughborough University, United Kingdom; the study area is Oxfordshire. Where the work is done does not limit who can apply.. Open; deadline: 13 January 2027 (cut-off time not published). https://beattheheat.asia/opportunities/car-lboro-unequal-climate-resilience-2027/
 - WRI Ross Center Prize for Cities, 2027–2028 cycle, WRI Ross Center for Sustainable Cities (World Resources Institute) (Prizes and challenges: Prize or challenge; Related to heat resilience). Open to cities anywhere.. Open; deadline: 13 January 2027, 23:59 ET. https://beattheheat.asia/opportunities/opp-wri-prize-for-cities-2027/
 - ClimaFii Alliance, third cohort (India), Upaya Social Ventures, India partner of the ClimaFii Alliance (Loans and investment (repayable or equity, not grants): Loan or debt (not a grant); Related to heat resilience). India (this record is the India round only; the sub-Saharan Africa round has its own terms).. Open; deadline: 15 January 2027 (cut-off time not published). https://beattheheat.asia/opportunities/opp-climafii-india-cohort3-2027/
 - ISHW 2027: International Symposium on Heat Waves, call for abstracts, Istanbul Technical University (Unpaid contributions: No payment; Direct heat relevance). Hybrid: in person at Istanbul Technical University, and online.. Open; deadline: 15 January 2027 (cut-off time not published). https://beattheheat.asia/opportunities/opp-ishw-2027-abstracts/
+- PhD studentship 2027/28: Heat, work and adaptation, the economics of a warming South Asia, University of York, Centre for Health Economics (Studentship or funded PhD; Direct heat relevance). University of York, United Kingdom; the topic is South Asia. Part-time and distance study are not offered.. Open; deadline: 15 January 2027, 16:00 UTC. https://beattheheat.asia/opportunities/car-york-che-heat-work-phd-2027/
 - Sanofi Foundation: Climate-Health Resilience for Youth Challenge, MIT Solve with the Sanofi Foundation (Prizes and challenges: Prize or challenge; Direct heat relevance). Solutions based in and led from India and/or Brazil; solutions based elsewhere qualify only if already operating there or designed with and for local communities.. Open; deadline: 20 January 2027, 12:00 ET. https://beattheheat.asia/opportunities/opp-solve-sanofi-youth-2027/
 - 10th Global District Energy Climate Awards 2027, Global District Energy Climate Awards (Prizes and challenges: Prize or challenge; Related to heat resilience). Open to district energy systems anywhere; the ceremony is in Bangkok.. Open; deadline: 22 January 2027, 23:59 CET. https://beattheheat.asia/opportunities/opp-gdeca-2027/
 - The Liveability Challenge 2027: Cool Earth, The Liveability Challenge (Temasek Foundation) (Prizes and challenges: Prize or challenge; Direct heat relevance). Southeast Asia.. Open; deadline: 12 February 2027 (cut-off time not published). https://beattheheat.asia/opportunities/opp-liveability-cool-earth-2027/
@@ -12653,7 +12793,7 @@ Source: NASA Langley Research Center, POWER Project (climatology, 2001 to 2020) 
 
 #### Places tagged in OpenStreetMap, by city
 
-Source: OpenStreetMap contributors, read through the Overpass API (https://www.openstreetmap.org/copyright). Licence: Open Database Licence (ODbL) 1.0; © OpenStreetMap contributors. Read monthly; content last changed 6 December 2026. What it misses: Counts what volunteers and local mappers have tagged within 5 km of each city's centre, not what exists: tagging depends on who has mapped a place, so a low count describes the map, not the city. There is no agreed tag for cooling centres, so none are counted, and a tag says nothing about whether a place is open, free, working or reachable. Each city appears on its own page only, never side by side. Data: https://beattheheat.asia/data/live/osm-places.json
+Source: OpenStreetMap contributors, read through the Overpass API (https://www.openstreetmap.org/copyright). Licence: Open Database Licence (ODbL) 1.0; © OpenStreetMap contributors. Read monthly; content last changed 26 December 2026. What it misses: Counts what volunteers and local mappers have tagged within 5 km of each city's centre, not what exists: tagging depends on who has mapped a place, so a low count describes the map, not the city. There is no agreed tag for cooling centres, so none are counted, and a tag says nothing about whether a place is open, free, working or reachable. Each city appears on its own page only, never side by side. Data: https://beattheheat.asia/data/live/osm-places.json
 
 - Bangladesh: 
 - India: 
@@ -12665,7 +12805,7 @@ Source: OpenStreetMap contributors, read through the Overpass API (https://www.o
 
 #### Official heat warnings in the WMO register
 
-Source: World Meteorological Organization, Severe Weather Information Centre (CAP warnings from national services) (https://severeweather.wmo.int/). Licence: WMO Unified Data Policy (Resolution 1, Cg-Ext 2021); each warning stays its issuing service's. Read every six hours; content last changed 23 December 2026. What it misses: Only services that send their warnings to the WMO register appear; many national services in the region publish warnings on their own sites and apps instead. A missing warning here never means no warning was issued. Data: https://beattheheat.asia/data/live/wmo-warnings.json
+Source: World Meteorological Organization, Severe Weather Information Centre (CAP warnings from national services) (https://severeweather.wmo.int/). Licence: WMO Unified Data Policy (Resolution 1, Cg-Ext 2021); each warning stays its issuing service's. Read every six hours; content last changed 26 December 2026. What it misses: Only services that send their warnings to the WMO register appear; many national services in the region publish warnings on their own sites and apps instead. A missing warning here never means no warning was issued. Data: https://beattheheat.asia/data/live/wmo-warnings.json
 
 No heat warning from a service in the region was in force in the register at the last check.
 

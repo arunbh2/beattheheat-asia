@@ -3602,6 +3602,26 @@
    "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
   },
   {
+   "file": "data/inbox/2026-12-signals-december/README.md",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-signals-december/_excerpts.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-signals-december/link-check.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
+   "file": "data/inbox/2026-12-signals-december/sources.json",
+   "disposition": "excluded",
+   "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
+  },
+  {
    "file": "data/inbox/2026-12-signals-regulators/README.md",
    "disposition": "excluded",
    "reason": "staged evidence sources: cited by id through the source gate, not records to classify"
@@ -4335,6 +4355,11 @@
    "file": "data/site/signals-checks.json",
    "disposition": "excluded",
    "reason": "derived evidence states for Signals (signals-sync.js): a generated copy"
+  },
+  {
+   "file": "data/site/signals-editions/2026-12.json",
+   "disposition": "excluded",
+   "reason": "site configuration, menus, counts, share words, growth log or page records"
   },
   {
    "file": "data/site/signals.json",

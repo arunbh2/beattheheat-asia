@@ -1,6 +1,6 @@
 Title: Dhaka: who is doing what about heat?
 Address: https://beattheheat.asia/cities/dhaka/who-is-doing-what/
-Updated: 2026-12-09
+Updated: 2026-12-26
 Licence: CC BY 4.0
 
 > Who is working on heat in Dhaka, what they are doing, what can be used and what is still only planned: 5 activities, announced money and open questions, each checked against its source.
@@ -406,7 +406,7 @@ Open questions, stated as gaps in what the sources show, not as failures of any 
 
 Organisations and activities identified in public sources, read on 28 November 2026. It is not a complete list of everyone working on heat in Dhaka, and no organisation was contacted.
 
-11 of 11 claims passed the source check, last run 9 December 2026: each was kept only when every word it rests on was found on its source. A source that only opened does not count. The date of the check is not a date any project moved.
+11 of 11 claims passed the source check, last run 21 December 2026: each was kept only when every word it rests on was found on its source. A source that only opened does not count. The date of the check is not a date any project moved.
 
 Sources were found by web search in English; local-language sources were not searched systematically. Where a source could not be read, nothing rests on it.
 

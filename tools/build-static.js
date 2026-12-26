@@ -822,6 +822,7 @@ fs.writeFileSync(path.join(ROOT, "sitemap.xml"), `<?xml version="1.0" encoding="
   <url><loc>${SITE}/join/</loc><lastmod>${TODAY}</lastmod><priority>0.7</priority></url>
   <url><loc>${SITE}/news/</loc><lastmod>${TODAY}</lastmod><priority>0.7</priority></url>
 ${[...PAGES, ...CITY_PAGES].map(p => `  <url><loc>${SITE}/${p.slug}/</loc><lastmod>${TODAY}</lastmod><priority>0.8</priority></url>`).join("\n")}
+${require("./signals-edition.js").all().map(e => `  <url><loc>${SITE}/signals/${e.id}/</loc><lastmod>${e.checked}</lastmod><priority>0.7</priority></url>`).join("\n")}
 ${require("./sof-model.js").published().map(e => `  <url><loc>${SITE}/whats-new/${e.id}/</loc><lastmod>${(require("./sof-model.js").revised(e) || e.published)}</lastmod><priority>0.6</priority></url>`).join("\n")}
 </urlset>
 `);

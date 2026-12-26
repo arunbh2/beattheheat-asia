@@ -1,6 +1,6 @@
 Title: How heat harms health, read for action: the two-page sheet | Common Shade two-page sheet
 Address: https://beattheheat.asia/print/heat-health-risks/
-Updated: 2026-12-11
+Updated: 2026-12-26
 Licence: CC BY 4.0
 
 > How does heat harm the body, and who carries more risk? The Lancet's 2021 review in plain language: work, sport, cities and the future, with a reading for South and Southeast Asia, every reference checked, and three questions to bring to a meeting for your role.
@@ -47,9 +47,9 @@ The first lines of the page, each with its source number. The page holds the res
 
 ## Moving now, on Signals
 
-- Singapore makes heat stress measures mandatory for outdoor work from 1 December 2026
-- The International Accord pilots heat stress assessments at garment factories
-- The Philippines issues guidelines on heat stress at work, on compensation for heat illness and for delivery riders
+- In Colombo, many street cleaners and platform riders pay for their own protection from heat
+- ILO: more than one in three jobs in Asia and the Pacific is highly exposed to El Niño-related risks
+- Garment workers in Bangladesh describe heat at work, on the way and at home
 
 **Read this first.** The findings are the report's, in its own frame and with its limits. The questions are Common Shade's suggestions for a meeting. Nothing here is policy, legal, medical or investment advice.
 

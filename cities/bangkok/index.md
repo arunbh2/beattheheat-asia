@@ -219,10 +219,10 @@ Data credits: [Weather data by Open-Meteo.com](https://open-meteo.com/) ([terms]
 Places that volunteers and local mappers have tagged in OpenStreetMap within 5 km of the centre of Bangkok. Open maps can help a team see where drinking water, toilets, shade and care are marked, and where the map is still blank.
 
 - Drinking water points141
-- Public toilets210
+- Public toilets213
 - Shelters140
 - Parks88
-- Hospitals and clinics97
+- Hospitals and clinics99
 
 Data source & OpenStreetMap tags
 
@@ -234,7 +234,7 @@ Data source & OpenStreetMap tags
 
 [© OpenStreetMap contributors, under the Open Database Licence.](https://www.openstreetmap.org/copyright)
 
-Map as of 6 December 2026, within 5 km of the centre.
+Map as of 26 December 2026, within 5 km of the centre.
 
 What it misses
 
@@ -411,7 +411,7 @@ Developments in Thailand tracked on Signals, newest first, with the furthest ste
 - [The first Global Heat Forum, in Bangkok](https://beattheheat.asia/signals/#sig-global-heat-forum-2026) Gathering · latest development 6 October 2026
 - [Thailand combines its two energy-saving labels into one](https://beattheheat.asia/signals/#sig-thailand-label-no5-merged-2026) Adopted, original checked · latest development 16 January 2026
 
-[All 6 for Thailand on Signals](https://beattheheat.asia/signals/?place=thailand) · [24 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
+[All 6 for Thailand on Signals](https://beattheheat.asia/signals/?place=thailand) · [25 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
 
 ## What the evidence connects
 

@@ -100,7 +100,8 @@ function validate(E, D, CHECKS) {
     const t = recs.map(textOf).join(" ") + E.snapshot.rows.filter(r => recs.includes(r.record)).map(r => dayMonth(r.date)).join(" ");
     nums(body).forEach(n => bad(t.includes(n), `${at}: the figure ${n} is not in its record`));
   });
-  bad(E.lead.question && /\?$/.test(E.lead.question), "the lead asks one question");
+  bad(!!E.lead === E.snapshot.rows.length > 0, "a month with dated steps has a lead, and an empty month has none");
+  bad(!E.lead || E.lead.question && /\?$/.test(E.lead.question), "the lead asks one question");
   ((E.ahead || {}).dates || []).forEach(d => { const s = byId.get(d.record);
     bad(DAY.test(d.date) && d.date > E.period.to, `ahead ${d.id}: a dated event after the month`);
     if (d.from === "enso") { const O = JSON.parse(fs.readFileSync(path.join(ROOT, "data/site/enso-outlook.json"), "utf8")); bad([O.status.next, O.status.issued].concat((O.history || []).map(h => h.issued)).includes(d.date), `ahead ${d.id}: the date is the outlook record's next bulletin`); }

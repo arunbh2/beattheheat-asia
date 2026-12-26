@@ -206,12 +206,12 @@ Studies on the evidence map, by kind, from each study's own description. It grad
 
 Source: Common Shade evidence map. [Download the studies (CSV)](https://beattheheat.asia/evidence-map/studies.csv) · [Open the evidence map](https://beattheheat.asia/evidence-map/)
 
-### 2,397 of 3,586 records put through the word-for-word check passed it
+### 2,424 of 3,621 records put through the word-for-word check passed it
 
 A record is one page or document read for the exact words a claim would rest on, whether or not the site came to use it. A page that only opened is not evidence.
 
-- Every word was found**2,397****
-- Not every word found, or the page could not be opened**1,189****
+- Every word was found**2,424****
+- Not every word found, or the page could not be opened**1,197****
 
 Lines resting on words not found stay off the pages until their source passes.
 

@@ -1,42 +1,42 @@
-/* Common Shade: the finder on /signals/. The newest records are on the page (built by tools/build-signals.js) and the rest
-   load from cards.json the first time a reader filters, searches, opens a view, follows a link to an older record, prints,
-   downloads or asks for them all; /signals/all/ lists every record without a script. This adds
-   search, filters and views kept in the URL (so a view survives refresh, sharing and Back/Forward), records saved in this
-   browser only, a printable briefing and a plain-text download of what is shown. With no script the page reads in full. */
+/* Common Shade: the finder on /signals/. The newest records are on the page (tools/build-signals.js); the rest load from
+   cards.json when first needed, and /signals/all/ lists every record without a script. Filters and views live in the
+   address; saved records stay in this browser. */
 (function () {
   "use strict";
   var form = document.getElementById("sg-find"), list = document.getElementById("sg-list"), empty = document.getElementById("sg-empty");
   if (!form || !list || !window.URLSearchParams) return;
   var cards = [].slice.call(list.querySelectorAll(".sg-card")), status = form.querySelector(".sg-status");
   var total = +list.getAttribute("data-total") || cards.length, moreUrl = list.getAttribute("data-more") || "", waiting = null, moreLink = document.getElementById("sg-morelink");
+  var failed = false, fail = document.getElementById("sg-fail"), chips = document.getElementById("sg-chips");
   var KEY = "cs-signals-saved", FIELDS = ["q", "place", "kind", "lever", "topic", "pop", "rung", "state", "recent", "due"];
   var today = new Date(), iso = function (d) { return d.toISOString().slice(0, 10); };
   var dayKey = function (s) { return String(s || "").padEnd(10, "-"); };
   var shift = function (n) { var d = new Date(today); d.setDate(d.getDate() + n); return iso(d); };
   var saved = function () { try { return JSON.parse(localStorage.getItem(KEY) || "[]"); } catch (e) { return []; } };
   var setSaved = function (a) { try { if (a.length) localStorage.setItem(KEY, JSON.stringify(a)); else localStorage.removeItem(KEY); return true; } catch (e) { return false; } };
-  // search text: the title, who and where, summary and deliverables, read once from the card itself
-  function prep(cs) { cs.forEach(function (c) { c._text = [].map.call(c.querySelectorAll(".sg-h, .sg-who, .sg-sum, .sg-del__what"), function (el) { return el.textContent; }).join(" ").toLowerCase().replace(/\s+/g, " "); var t = c.querySelector(".sg-tools"); if (t) t.hidden = false; }); }
+  function prep(cs) { cs.forEach(function (c) { c._text = [].map.call(c.querySelectorAll(".sg-h, .sg-meta__p, .sg-who, .sg-sum, .sg-del__what"), function (el) { return el.textContent; }).join(" ").toLowerCase().replace(/\s+/g, " "); var t = c.querySelector(".sg-tools"); if (t) t.hidden = false; }); }
   prep(cards);
   form.hidden = false;
-  // the other records, fetched once; every caller waits for the same request
   function loadAll(done) {
     if (!moreUrl) { done(); return; }
     if (waiting) { waiting.push(done); return; }
-    waiting = [done]; if (status) status.textContent = "Loading the other records…";
+    waiting = [done]; failed = false; if (fail) fail.hidden = true; list.setAttribute("aria-busy", "true"); status.textContent = "Loading the other records…";
+    var slow = setTimeout(function () { status.innerHTML = 'Still loading the other records. <a href="/signals/all/">Every record is also on one page</a>.'; }, 6000);
     fetch(moreUrl).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(function (j) {
-      var older = document.getElementById("sg-older"); if (older) older.parentNode.removeChild(older);   // its anchors move to the full cards
+      var older = document.getElementById("sg-older"); if (older) older.parentNode.removeChild(older);
       var have = {}; cards.forEach(function (c) { have[c.id] = 1; });
       var box = document.createElement("div"); box.innerHTML = j.cards.filter(function (c) { return !have[c.id]; }).map(function (c) { return c.html; }).join("");
       var added = [].slice.call(box.querySelectorAll(".sg-card")); added.forEach(function (c) { list.appendChild(c); });
-      prep(added); cards = cards.concat(added); moreUrl = ""; if (moreLink) moreLink.hidden = true;
+      clearTimeout(slow); list.removeAttribute("aria-busy"); prep(added); cards = cards.concat(added); moreUrl = ""; if (moreLink) moreLink.hidden = true;
       var w = waiting; waiting = null; w.forEach(function (f) { f(); });
     }).catch(function () {
-      var w = waiting; waiting = null; w.forEach(function (f) { f(); });   // filter what is here, then say what is missing
-      if (status) status.textContent += " The other records could not be loaded: check the connection and try again, or open every record on one page.";
-      if (moreLink) moreLink.hidden = false;
+      // a request that did not finish says nothing about what matches: show what is here, and say plainly that it is partial
+      clearTimeout(slow); list.removeAttribute("aria-busy"); failed = true;
+      var w = waiting; waiting = null; w.forEach(function (f) { f(); });
+      if (fail) fail.hidden = false; if (moreLink) moreLink.hidden = false; empty.hidden = true;
     });
   }
+  if (fail) fail.addEventListener("click", function (ev) { if (ev.target.closest("[data-retry]")) loadAll(function () { apply(read()); if (!failed) { status.focus({ preventScroll: true }); if (location.hash) reveal(); } }); });
   var olderList = document.getElementById("sg-older");
   if (olderList) olderList.addEventListener("click", function (ev) { var a = ev.target.closest("a"); if (!a) return; ev.preventDefault();
     var id = a.getAttribute("href").split("#")[1]; history.pushState(null, "", location.pathname + location.search + "#" + id); reveal(); });
@@ -54,7 +54,7 @@
     if (s.view !== "recent") p.set("view", s.view);
     if (s.layout === "table") p.set("layout", "table");
     FIELDS.forEach(function (f) { if (s[f]) p.set(f, s[f]); });
-    var qs = p.toString(), url = location.pathname + (qs ? "?" + qs : "") + location.hash;
+    var qs = p.toString(), url = location.pathname + (qs ? "?" + qs + "#records" : /^#sig-/.test(location.hash) ? "#records" : location.hash);   // a view opens at the records, never at one of them
     if (url !== location.pathname + location.search + location.hash) history[push ? "pushState" : "replaceState"](null, "", url);
   }
   function toForm(s) {
@@ -90,31 +90,50 @@
     upcoming: function (a, b) { var x = function (c) { var u = c.getAttribute("data-up"), d = c.getAttribute("data-due"); return dayKey(u && dayKey(u) > dayKey(iso(today)) ? u : d); }; return x(a).localeCompare(x(b)); }
   };
   ORDER.saved = ORDER.recent;
+  var SECOND = ["topic", "pop", "rung", "state", "recent", "due"];
+  var emptyText = empty.firstChild && empty.firstChild.nodeType === 3 ? empty.firstChild : null, emptyWords = emptyText ? emptyText.textContent : "";
+  function drawChips(s) {
+    if (!chips) return;
+    var on = FIELDS.filter(function (f) { return s[f]; });
+    chips.hidden = !on.length;
+    chips.innerHTML = on.map(function (f) {
+      var el = form.elements[f], lab = el && el.closest("label").querySelector("span").textContent;
+      var v = !el ? s[f] : el.type === "checkbox" ? lab : el.type === "search" ? "Words: " + s[f] : el.options[el.selectedIndex].text;
+      return '<button type="button" data-off="' + f + '">' + escH(v) + ' <span aria-hidden="true">×</span><span class="visually-hidden">, remove this filter</span></button>'; }).join("") +
+      (on.length ? '<button type="button" class="sg-link" data-act="reset">Clear all</button>' : "");
+  }
   function apply(s) {
     var sv = saved(), shown = cards.filter(function (c) { var ok = match(c, s, sv); c.hidden = !ok; return ok; });
     shown.sort(ORDER[s.view]).forEach(function (c) { list.appendChild(c); });
     cards.filter(function (c) { return c.hidden; }).forEach(function (c) { list.appendChild(c); });
-    empty.hidden = shown.length > 0;
+    empty.hidden = shown.length > 0 || failed;
+    if (emptyText) emptyText.textContent = s.view === "saved" && !sv.length ? "Nothing is saved in this browser yet. Open Newest and press Save on a record to keep it here. " : emptyWords;
+    if (fail) fail.hidden = !failed; drawChips(s);
     if (tableBox) { list.hidden = s.layout === "table"; tableBox.hidden = s.layout !== "table" || !shown.length; if (s.layout === "table") table(shown); }
-    var active = FIELDS.filter(function (f) { return s[f]; }).length, more = FIELDS.filter(function (f) { return f !== "q" && s[f]; }).length;
+    var active = FIELDS.filter(function (f) { return s[f]; }).length, more = FIELDS.filter(function (f) { return SECOND.indexOf(f) > -1 && s[f]; }).length;
     var nf = form.querySelector(".sg-nf"), det = form.querySelector(".sg-more-f");
     if (nf) nf.textContent = more ? "(" + more + " on)" : ""; if (det && more && !det.open) det.open = true;
-    status.textContent = (moreUrl && !needsAll(s) ? "The " + shown.length + " newest of " + total + " records shown" : shown.length + " of " + total + " records shown") + (s.view !== "recent" ? ", " + form.querySelector('[data-view="' + s.view + '"]').textContent.toLowerCase() : "") + (active ? ", with " + active + " filter" + (active > 1 ? "s" : "") : "") + ".";
-    cards.forEach(function (c) { var b = c.querySelector(".sg-save"); if (b) { var on = sv.indexOf(c.id) > -1; b.setAttribute("aria-pressed", String(on)); b.textContent = on ? "Saved" : "Save"; } });
+    status.textContent = (moreUrl && !needsAll(s) ? "The " + shown.length + " newest of " + total + " records shown" : failed ? shown.length + " of the " + cards.length + " records that loaded" : shown.length + " of " + total + " records shown") + (s.view !== "recent" ? ", " + form.querySelector('[data-view="' + s.view + '"]').textContent.toLowerCase() : "") + (active ? ", with " + active + " filter" + (active > 1 ? "s" : "") : "") + ".";
+    cards.forEach(function (c) { var b = c.querySelector(".sg-save"); if (b) { var on = sv.indexOf(c.id) > -1; b.setAttribute("aria-pressed", String(on)); b.firstChild.nodeValue = on ? "Saved" : "Save"; } });
     return shown;
   }
   var needsAll = function (s) { return s.view !== "recent" || s.layout === "table" || FIELDS.some(function (f) { return s[f]; }); };
   function go(push, view, layout) { var s = fromForm(view, layout); write(s, push); toForm(s); if (needsAll(s)) loadAll(function () { apply(s); }); else apply(s); }
-  var t;
-  form.addEventListener("input", function (ev) { clearTimeout(t); t = setTimeout(function () { go(false); }, ev.target.type === "search" ? 200 : 0); });
-  form.addEventListener("change", function () { go(false); });
+  // a choice is a step Back can undo; typing is one step, however many letters
+  var t, typing = false;
+  form.addEventListener("input", function (ev) { if (ev.target.type !== "search") return; clearTimeout(t); t = setTimeout(function () { go(!typing); typing = true; }, 200); });
+  form.addEventListener("focusout", function (ev) { if (ev.target.type === "search") typing = false; });
+  form.addEventListener("change", function (ev) { if (ev.target.type === "search") return; go(true); });
   form.addEventListener("click", function (ev) {
     var v = ev.target.closest("[data-view]"), a = ev.target.closest("[data-act]");
     if (v) { go(true, v.getAttribute("data-view")); return; }
     var l = ev.target.closest("[data-layout]"); if (l) { go(true, null, l.getAttribute("data-layout")); return; }
+    var off = ev.target.closest("[data-off]");
+    if (off) { var i = [].indexOf.call(chips.children, off), el = form.elements[off.getAttribute("data-off")]; if (el) { if (el.type === "checkbox") el.checked = false; else el.value = ""; } go(true);
+      var next = chips.querySelectorAll("[data-off]"); (next[Math.min(i, next.length - 1)] || status).focus(); return; }
     if (!a) return;
     var act = a.getAttribute("data-act");
-    if (act === "reset") { form.reset(); go(true, "recent"); }
+    if (act === "reset") { form.reset(); go(true, "recent"); status.focus({ preventScroll: true }); }
     if (act === "share") copy(location.href, a);
     if (act === "print") loadAll(function () { apply(read()); briefing(); });
     if (act === "download") loadAll(function () { apply(read()); download(); });
@@ -136,8 +155,7 @@
     else window.prompt("Copy this link:", text);
   }
   function visible() { return cards.filter(function (c) { return !c.hidden; }); }
-  // the records as rows (/signals/records.json, built with the page): the compact table and the CSV and JSON downloads of
-  // the view read the same rows, so a download says exactly what the table shows
+  // the compact table and the downloads read the same rows, so a download says what the table shows
   var tableBox = document.getElementById("sg-table"), rows = null, rowsWait = null;
   function getRows(done) {
     if (rows) { done(rows); return; } if (rowsWait) { rowsWait.push(done); return; } rowsWait = [done];
@@ -156,7 +174,6 @@
         shown.map(function (c) { var r = R[c.id]; if (!r) return ""; return '<tr><th scope="row"><a href="#' + escH(r.id) + '" data-to-card>' + escH(r.title) + "</a></th><td>" + escH(r.kind) + "</td><td>" + escH(r.who) + " · " + escH(r.where) + "</td><td>" + escH(r.latest_development) + "</td><td>" + escH(r.furthest_step_with_evidence || "No step with evidence yet") + "</td><td>" + escH(r.evidence_for_that_step || "–") + "</td><td>" + escH(r.next_scheduled_step || "–") + "</td></tr>"; }).join("") + "</tbody></table>";
     });
   }
-  // a row's link opens its card: back to the cards layout, then to the record
   if (tableBox) tableBox.addEventListener("click", function (ev) { var a = ev.target.closest("[data-to-card]"); if (!a) return; ev.preventDefault(); var id = a.getAttribute("href").slice(1);
     go(true, null, "cards"); history.replaceState(null, "", location.pathname + location.search + "#" + id); reveal(); var c = document.getElementById(id), h = c && c.querySelector(".sg-h a"); if (h) h.focus({ preventScroll: true }); });
   function save(name, text, type) {
@@ -172,7 +189,6 @@
       status.textContent = "Downloaded " + pick.length + " records as " + kind.toUpperCase() + ".";
     });
   }
-  // a short message for a chat: what the view is, the first few records and the link back to the same view
   function whatsapp(btn) {
     var v = visible(), msg = ["Signals from Common Shade: which way heat policy is moving in South and Southeast Asia.", v.length + " record" + (v.length === 1 ? "" : "s") + " in this view" + (v.length > 5 ? ", the first five:" : ":")]
       .concat(v.slice(0, 5).map(function (c) { return "- " + txt(c.querySelector(".sg-h")) + " (" + txt(c.querySelector(".sg-meta__d")).replace(/^Latest development /, "latest development ") + ")"; }))
@@ -181,12 +197,11 @@
     if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(msg).then(done, function () { window.prompt("Copy this message:", msg); });
     else window.prompt("Copy this message:", msg);
   }
-  // printing (from the button or the browser's own menu) opens the evidence of every record shown, then folds it back
   var opened = [];
   function expand() { visible().forEach(function (c) { [].forEach.call(c.querySelectorAll("details"), function (d) { if (!d.open) { d.open = true; opened.push(d); } }); }); document.documentElement.classList.add("sg-printing"); }
   function fold() { opened.forEach(function (d) { d.open = false; }); opened = []; document.documentElement.classList.remove("sg-printing"); }
   window.addEventListener("beforeprint", expand); window.addEventListener("afterprint", fold);
-  function briefing() { expand(); window.print(); setTimeout(fold, 1000); }
+  function briefing() { var h = document.documentElement; expand(); h.classList.add("sg-view-print"); window.print(); setTimeout(function () { fold(); h.classList.remove("sg-view-print"); }, 1000); }
   var txt = function (el) { return el ? el.textContent.replace(/\s+/g, " ").trim() : ""; };
   function download() {
     var s = read(), L = ["# Signals briefing, Common Shade", "", "Prepared " + iso(today) + " from " + location.href, "",
@@ -209,16 +224,21 @@
     status.textContent = "Downloaded " + visible().length + " records as text.";
   }
   var start = read(); toForm(start); if (needsAll(start)) loadAll(function () { apply(start); }); else apply(start);
+  // an address that carries a view opens at the records it filters, not at the briefing above them
+  if (needsAll(start) && !location.hash) { history.replaceState(null, "", location.pathname + location.search + "#records"); document.getElementById("records").scrollIntoView(); }
   // a link to a record or milestone opens its record, even if filters would hide it
   function reveal() {
     var id = decodeURIComponent(location.hash.slice(1)); if (!id) return;
     var el = document.getElementById(id);
-    if (!el || (moreUrl && el.closest("#sg-older"))) { if (moreUrl) loadAll(function () { apply(read()); var t = document.getElementById(id); if (t && !t.closest("#sg-older")) reveal(); }); return; }
-    var card = el.closest(".sg-card"); if (card && card.hidden) { form.reset(); go(false, "recent"); }
+    if (!el || (moreUrl && el.closest("#sg-older"))) { if (moreUrl && !failed) loadAll(function () { apply(read()); var t = document.getElementById(id); if (t && !t.closest("#sg-older")) reveal(); else if (failed && fail) { fail.querySelector("a").href = "/signals/all/#" + id; fail.scrollIntoView({ block: "center" }); } }); return; }
+    var card = el.closest(".sg-card"); if (card && card.hidden) { form.reset(); var keep = location.hash, all = fromForm("recent", "cards"); history.replaceState(null, "", location.pathname + keep); toForm(all); apply(all); }
+    if (card && list.hidden) { list.hidden = false; if (tableBox) tableBox.hidden = true; }
     var det = el.closest("details"); if (det) det.open = true;
     // the closed COP31 watch is folded: a link to it (the cards' "COP31 watch" tag, older links) opens the fold
     if (id === "cop31") { var fold = document.getElementById("cop31-fold"); if (fold) fold.open = true; }
-    if (el !== card) { var r = card && card.querySelector(".sg-rec"); if (r) r.open = true; }
+    if (!card && id !== "cop31") return;   // a section: the browser is already there
+    var r = card && card.querySelector(".sg-rec"); if (r) r.open = true;
+    var f = !card ? null : el === card ? card.querySelector(".sg-h a") : el; if (f) { if (f === el) f.tabIndex = -1; f.focus({ preventScroll: true }); }
     el.scrollIntoView();
     // cards above render lazily (content-visibility) and can change height: settle on the target once they have
     setTimeout(function () { el.scrollIntoView(); }, 350);

@@ -141,7 +141,7 @@ Data source & OpenStreetMap tags
 
 [© OpenStreetMap contributors, under the Open Database Licence.](https://www.openstreetmap.org/copyright)
 
-Map as of 6 December 2026, within 5 km of the centre.
+Map as of 26 December 2026, within 5 km of the centre.
 
 What it misses
 
@@ -251,12 +251,12 @@ What the corporate social responsibility (CSR) rules read on Common Shade ask of
 
 Developments in Bangladesh tracked on Signals, newest first, with the furthest step each has evidence for. They concern the country, not only this city.
 
+- [Dhaka South starts work on a heat action plan](https://beattheheat.asia/signals/#sig-dhaka-south-heat-plan-2026) Announced, reported · latest development 2 December 2026
+- [Garment workers in Bangladesh describe heat at work, on the way and at home](https://beattheheat.asia/signals/#sig-eti-bangladesh-garment-heat-2026) Finding · latest development 2 December 2026
 - [The International Accord pilots heat stress assessments at garment factories](https://beattheheat.asia/signals/#sig-accord-heat-stress-pilot-2026) Delivered, original checked · latest development 18 November 2026
 - [Bangladesh adopts its Health National Adaptation Plan](https://beattheheat.asia/signals/#sig-bangladesh-hnap-2026) Adopted, original checked · latest development 31 March 2026
-- [Bangladesh's first urban heatwave action plan, for Narayanganj](https://beattheheat.asia/signals/#sig-narayanganj-hap) Adopted, original checked · latest development 22 September 2025
-- [Bangladesh Bank asks lenders for an annual CSR budget](https://beattheheat.asia/signals/#sig-bd-bank-csr-budget-2025) Adopted, reported · latest development September 2025
 
-[All 6 for Bangladesh on Signals](https://beattheheat.asia/signals/?place=bangladesh) · [24 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
+[All 8 for Bangladesh on Signals](https://beattheheat.asia/signals/?place=bangladesh) · [25 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
 
 ## Where to go next
 

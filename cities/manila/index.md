@@ -214,7 +214,7 @@ Places that volunteers and local mappers have tagged in OpenStreetMap within 5 k
 - Public toilets123
 - Shelters55
 - Parks116
-- Hospitals and clinics152
+- Hospitals and clinics150
 
 Data source & OpenStreetMap tags
 
@@ -226,7 +226,7 @@ Data source & OpenStreetMap tags
 
 [© OpenStreetMap contributors, under the Open Database Licence.](https://www.openstreetmap.org/copyright)
 
-Map as of 6 December 2026, within 5 km of the centre.
+Map as of 26 December 2026, within 5 km of the centre.
 
 What it misses
 
@@ -344,11 +344,12 @@ What the corporate social responsibility (CSR) rules read on Common Shade ask of
 
 Developments in the Philippines tracked on Signals, newest first, with the furthest step each has evidence for. They concern the country, not only this city.
 
+- [The Philippines sets a heat index of 42 °C for suspending in-person classes](https://beattheheat.asia/signals/#sig-philippines-class-suspension-heat-2026) Adopted, reported · latest development 4 December 2026
 - [A heat-tolerant hybrid rice line in IRRI's trials](https://beattheheat.asia/signals/#sig-irri-heat-tolerant-hybrid-rice-2026) Finding · latest development December 2026
 - [The Philippines issues guidelines on heat stress at work, on compensation for heat illness and for delivery riders](https://beattheheat.asia/signals/#sig-philippines-heat-stress-advisories-2026) Adopted, reported · latest development 12 November 2026
 - [The Philippines' SEC adopts sustainability disclosure standards](https://beattheheat.asia/signals/#sig-ph-sec-sustainability-2025) Adopted, original checked · latest development December 2025
 
-[On Signals, with the evidence](https://beattheheat.asia/signals/?place=philippines) · [24 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
+[On Signals, with the evidence](https://beattheheat.asia/signals/?place=philippines) · [25 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
 
 ## Where to go next
 

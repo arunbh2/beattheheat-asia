@@ -95,7 +95,7 @@ There is a free, open evidence base on extreme heat in South and Southeast Asia 
 
 **who_it_is_for**: city officials · health workers · unions and workers' groups · NGOs and community organisations · funders · researchers
 
-**counts**: 92 consequences · 22 vicious cycles · 37 actions · 25 city profiles · 2,662 sources · 151 solutions · 147 verified heat action plans · 80 signals
+**counts**: 92 consequences · 22 vicious cycles · 37 actions · 25 city profiles · 2,662 sources · 151 solutions · 147 verified heat action plans · 95 signals
 
 **evidence_labels**: known: Measured in a study, or set out in an official record. · inferred: Models and projections. · uncertain: Reports not yet confirmed.
 
@@ -119,6 +119,7 @@ Plain files and pages, open to read. Nothing needs a key.
 - [/.well-known/ard.json](https://beattheheat.asia/.well-known/ard.json)the agent directory: where each machine-readable file isJSON
 - [/.well-known/api-catalog](https://beattheheat.asia/.well-known/api-catalog)API catalog (RFC 9727) pointing to the OpenAPI descriptionJSON
 - [/feed.xml](https://beattheheat.asia/feed.xml)Atom feed of each reviewed change to the siteXML
+- [/signals/2026-12/briefing.md](https://beattheheat.asia/signals/2026-12/briefing.md)December 2026 heat briefing: what changed, for whom, what is not confirmed and the dates ahead, as textMarkdown
 - [/signals/feed.xml](https://beattheheat.asia/signals/feed.xml)Atom feed of Signals records, each updated at its latest developmentXML
 - [/signals/calendar.ics](https://beattheheat.asia/signals/calendar.ics)Calendar of dates that tracked commitments are scheduled to reach, and the next El Niño bulletiniCalendar
 - [/whats-new/feed.xml](https://beattheheat.asia/whats-new/feed.xml)Atom feed of State of the field editionsXML

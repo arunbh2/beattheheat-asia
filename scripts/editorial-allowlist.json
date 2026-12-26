@@ -10,6 +10,7 @@
   {"text": "More workers than ever are losing the fight against heat stress", "files": ["llms-full.txt"], "reason": "Published ILO news title (2024), cited as a source title."},
   {"text": "as Korea's workplaces battle heat", "files": ["llms-full.txt"], "reason": "Published headline in The Star (2026), cited as a source title."},
   {"text": "mumbai-is-ignoring-a-quick-fix", "files": ["llms-full.txt"], "reason": "Part of a cited Scroll.in URL; URLs are never altered."},
-  {"text": "the financial system needs to move from financing vulnerability to financing resilience", "reason": "Attributed restatement of the Mongabay India commentary (FINANCE.lenders), gated by its checked terms; the sentence follows \"The commentary’s central point:\", so the modal is the commentary's, not the site's."}
+  {"text": "the financial system needs to move from financing vulnerability to financing resilience", "reason": "Attributed restatement of the Mongabay India commentary (FINANCE.lenders), gated by its checked terms; the sentence follows \"The commentary’s central point:\", so the modal is the commentary's, not the site's."},
+  {"text": "calls for investment and action to scale proven solutions", "files": ["llms-full.txt", "signals/cards.json", "signals/all/index.html", "signals/all/index.md", "signals/index.html", "signals/index.md"], "reason": "Verbatim title of the World Meteorological Organization's page on the Global Heat Forum, shown as the source's own title."}
  ]
 }

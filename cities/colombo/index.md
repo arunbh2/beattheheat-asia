@@ -258,9 +258,10 @@ What the corporate social responsibility (CSR) rules read on Common Shade ask of
 
 Developments in Sri Lanka tracked on Signals, newest first, with the furthest step each has evidence for. They concern the country, not only this city.
 
+- [In Colombo, many street cleaners and platform riders pay for their own protection from heat](https://beattheheat.asia/signals/#sig-colombo-outdoor-workers-heat-2026) Finding · latest development 15 December 2026
 - [Sri Lanka opens a test laboratory for air conditioner efficiency](https://beattheheat.asia/signals/#sig-sri-lanka-ac-test-lab-2024) Delivered, original checked · latest development November 2024
 
-[On Signals, with the evidence](https://beattheheat.asia/signals/?place=sri-lanka) · [24 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
+[On Signals, with the evidence](https://beattheheat.asia/signals/?place=sri-lanka) · [25 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
 
 ## Where to go next
 

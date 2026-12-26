@@ -1,6 +1,6 @@
 Title: Actions that break the vicious cycles of extreme heat | Common Shade
 Address: https://beattheheat.asia/actions/
-Updated: 2026-12-22
+Updated: 2026-12-26
 Licence: CC BY 4.0
 
 > 37 actions that cut a link in one or more vicious cycles of extreme heat: who can take each one, how soon it works, examples from Asia and practical guides.
@@ -126,7 +126,7 @@ Sources: [Vellingiri et al., 2020: Combating Climate Change-induced Heat Stress:
 
 [See it on the map](https://beattheheat.asia/story/#break-coolbydesign) · [Who works on this](https://beattheheat.asia/heat-network/?action=coolbydesign)
 
-Moving now [Governments back a heat resilience and sustainable cooling roadmap at the Cooling Ministerial](https://beattheheat.asia/signals/#sig-cop31-cooling-ministerial-2026) (Funded, original checked, 16 November 2026); [The Antalya Compact for Energy Efficient Buildings opens for endorsement](https://beattheheat.asia/signals/#sig-cop31-antalya-compact-2026) (Announced, original checked, 29 October 2026) · [All 7 on Signals](https://beattheheat.asia/signals/?lever=coolbydesign)
+Moving now [ADB approves a loan for Cambodian hospitals designed for floods and extreme heat](https://beattheheat.asia/signals/#sig-adb-cambodia-hospitals-heat-2026) (Funded, original checked, 2 December 2026); [Governments back a heat resilience and sustainable cooling roadmap at the Cooling Ministerial](https://beattheheat.asia/signals/#sig-cop31-cooling-ministerial-2026) (Funded, original checked, 16 November 2026) · [All 8 on Signals](https://beattheheat.asia/signals/?lever=coolbydesign)
 
 ## Green, cool cities
 
@@ -152,7 +152,7 @@ Sources: [Cooling Singapore: digital urban climate twin](https://www.thegpsc.org
 
 [See it on the map](https://beattheheat.asia/story/#break-greencity) · [Who works on this](https://beattheheat.asia/heat-network/?action=greencity)
 
-Moving now [World Bank: extreme heat already costs jobs and growth in South Asia's cities](https://beattheheat.asia/signals/#sig-world-bank-livable-future-2026) (Finding, 29 July 2026)
+Moving now [Scientists plan to map Hyderabad's hottest localities in summer 2027](https://beattheheat.asia/signals/#sig-hyderabad-heat-mapping-2027) (Announced, reported, 9 December 2026); [World Bank: extreme heat already costs jobs and growth in South Asia's cities](https://beattheheat.asia/signals/#sig-world-bank-livable-future-2026) (Finding, 29 July 2026)
 
 ## Keep city trees alive
 
@@ -257,7 +257,7 @@ Cuts the link: Failing harvests → Farmers fall into debt. How soon it works: 1
 
 [See it on the map](https://beattheheat.asia/story/#break-farmcredit) · [Who works on this](https://beattheheat.asia/heat-network/?action=farmcredit)
 
-Moving now [Crop insurance claims still pending](https://beattheheat.asia/signals/#sig-pmfby-pending-claims-2026) (Finding, July 2026); [Debt, storage and wheat sold below the support price](https://beattheheat.asia/signals/#sig-wheat-distress-sales-2025) (Finding, 2025)
+Moving now [ADB and Kashf Foundation sign a loan package that includes a pilot of weather insurance for women borrowers](https://beattheheat.asia/signals/#sig-adb-kashf-climate-insurance-2026) (Funded, original checked, 17 December 2026); [Crop insurance claims still pending](https://beattheheat.asia/signals/#sig-pmfby-pending-claims-2026) (Finding, July 2026) · [All 3 on Signals](https://beattheheat.asia/signals/?lever=farmcredit)
 
 ## Heat action plans
 
@@ -292,7 +292,7 @@ Sources: [Scientific Reports, 2025: widespread heat stress will become the norm 
 
 [See it on the map](https://beattheheat.asia/story/#break-hap) · [Who works on this](https://beattheheat.asia/heat-network/?action=hap)
 
-Moving now [59 Belém Adaptation Indicators to measure progress on adaptation](https://beattheheat.asia/signals/#sig-belem-adaptation-indicators-2025) (Adopted, original checked, 22 November 2026); [COP31 lets the Adaptation Fund receive a share of carbon-market proceeds](https://beattheheat.asia/signals/#sig-cop31-adaptation-fund-2026) (Adopted, reported, 22 November 2026) · [All 27 on Signals](https://beattheheat.asia/signals/?lever=hap)
+Moving now [Indonesia's Red Cross and weather agency launch an extreme heat early warning dashboard](https://beattheheat.asia/signals/#sig-indonesia-heat-warning-dashboard-2026) (Announced, reported, 19 December 2026); [In Pakistan, heatwaves followed by extreme rain have become about twice as frequent, a study finds](https://beattheheat.asia/signals/#sig-pakistan-heat-rain-study-2026) (Finding, 16 December 2026) · [All 33 on Signals](https://beattheheat.asia/signals/?lever=hap)
 
 ## Heat-ready health services
 
@@ -316,7 +316,7 @@ Sources: [Thomson Reuters Foundation, via Eco-Business: Brahmaputra boat clinic 
 
 [See it on the map](https://beattheheat.asia/story/#break-readyclinics) · [Who works on this](https://beattheheat.asia/heat-network/?action=readyclinics)
 
-Moving now [The Antalya Initiative for Health Resilience (AIR) launches on Health Day](https://beattheheat.asia/signals/#sig-cop31-air-2026) (Announced, original checked, 9 November 2026); [WHO responds to El Niño's health risks at Grade 3](https://beattheheat.asia/signals/#sig-who-el-nino-response-2026) (Adopted, original checked, November 2026) · [All 8 on Signals](https://beattheheat.asia/signals/?lever=readyclinics)
+Moving now [About 61% of India's mapped health facilities sent in heat illness data in 2026](https://beattheheat.asia/signals/#sig-india-heat-illness-reporting-2026) (Finding, 22 December 2026); [Makassar works out how a heat-health plan could become city regulation](https://beattheheat.asia/signals/#sig-makassar-heat-health-plan-2026) (Announced, reported, 14 December 2026) · [All 11 on Signals](https://beattheheat.asia/signals/?lever=readyclinics)
 
 ## Heat-safe work
 
@@ -344,7 +344,7 @@ Illustrative drawing of the watch-out above: an outdoor cleaner sweeping in the 
 
 [See it on the map](https://beattheheat.asia/story/#break-heatrules) · [Who works on this](https://beattheheat.asia/heat-network/?action=heatrules)
 
-Moving now [Singapore makes heat stress measures mandatory for outdoor work from 1 December 2026](https://beattheheat.asia/signals/#sig-singapore-mandatory-heat-measures-2026) (Adopted, original checked, 1 December 2026); [The International Accord pilots heat stress assessments at garment factories](https://beattheheat.asia/signals/#sig-accord-heat-stress-pilot-2026) (Delivered, original checked, 18 November 2026) · [All 16 on Signals](https://beattheheat.asia/signals/?lever=heatrules)
+Moving now [In Colombo, many street cleaners and platform riders pay for their own protection from heat](https://beattheheat.asia/signals/#sig-colombo-outdoor-workers-heat-2026) (Finding, 15 December 2026); [ILO: more than one in three jobs in Asia and the Pacific is highly exposed to El Niño-related risks](https://beattheheat.asia/signals/#sig-ilo-el-nino-jobs-asia-2026) (Finding, 4 December 2026) · [All 20 on Signals](https://beattheheat.asia/signals/?lever=heatrules)
 
 ## Income protection in heatwaves
 
@@ -374,7 +374,7 @@ Sources: [CGAP, 2026: Confronting the climate and health nexus: lessons from SEW
 
 [See it on the map](https://beattheheat.asia/story/#break-heatcash) · [Who works on this](https://beattheheat.asia/heat-network/?action=heatcash)
 
-Moving now [The Philippines issues guidelines on heat stress at work, on compensation for heat illness and for delivery riders](https://beattheheat.asia/signals/#sig-philippines-heat-stress-advisories-2026) (Adopted, reported, 12 November 2026); [HERA and SEADRIF announce an Extreme Heat Insurance Accelerator for Southeast Asia](https://beattheheat.asia/signals/#sig-hera-seadrif-heat-insurance-accelerator-2026) (Announced, original checked, 8 October 2026) · [All 11 on Signals](https://beattheheat.asia/signals/?lever=heatcash)
+Moving now [ADB and Kashf Foundation sign a loan package that includes a pilot of weather insurance for women borrowers](https://beattheheat.asia/signals/#sig-adb-kashf-climate-insurance-2026) (Funded, original checked, 17 December 2026); [The Philippines issues guidelines on heat stress at work, on compensation for heat illness and for delivery riders](https://beattheheat.asia/signals/#sig-philippines-heat-stress-advisories-2026) (Adopted, reported, 12 November 2026) · [All 12 on Signals](https://beattheheat.asia/signals/?lever=heatcash)
 
 ## Social protection floors
 
@@ -396,7 +396,7 @@ Sources: [Anticipation Hub: shock-responsive social protection simulation for an
 
 [See it on the map](https://beattheheat.asia/story/#break-socialprotection) · [Who works on this](https://beattheheat.asia/heat-network/?action=socialprotection)
 
-Moving now [Only 35% of countries report health early warning systems for heat-related illness](https://beattheheat.asia/signals/#sig-ifrc-heat-warnings-2026) (Finding, October 2026); [Heat, lost wages and kidney symptoms among informal workers in India](https://beattheheat.asia/signals/#sig-iied-heat-wages-kidney-2026) (Finding, July 2026) · [All 5 on Signals](https://beattheheat.asia/signals/?lever=socialprotection)
+Moving now [ILO: more than one in three jobs in Asia and the Pacific is highly exposed to El Niño-related risks](https://beattheheat.asia/signals/#sig-ilo-el-nino-jobs-asia-2026) (Finding, 4 December 2026); [Only 35% of countries report health early warning systems for heat-related illness](https://beattheheat.asia/signals/#sig-ifrc-heat-warnings-2026) (Finding, October 2026) · [All 6 on Signals](https://beattheheat.asia/signals/?lever=socialprotection)
 
 ## Free care for heat illness
 
@@ -443,7 +443,7 @@ Sources: [Jay et al., 2021: electric fan use for cooling during hot weather, a b
 
 [See it on the map](https://beattheheat.asia/story/#break-affordablecool) · [Who works on this](https://beattheheat.asia/heat-network/?action=affordablecool)
 
-Moving now [EESL's efficient fans and air conditioners](https://beattheheat.asia/signals/#sig-eesl-efficient-appliances-2026) (Delivered, original checked, August 2026); [Delhi's rebate for efficient air conditioners and fans](https://beattheheat.asia/signals/#sig-delhi-ac-rebate-2025) (Adopted, original checked, June 2025)
+Moving now [Garment workers in Bangladesh describe heat at work, on the way and at home](https://beattheheat.asia/signals/#sig-eti-bangladesh-garment-heat-2026) (Finding, 2 December 2026); [EESL's efficient fans and air conditioners](https://beattheheat.asia/signals/#sig-eesl-efficient-appliances-2026) (Delivered, original checked, August 2026) · [All 3 on Signals](https://beattheheat.asia/signals/?lever=affordablecool)
 
 ## Cool, affordable housing
 
@@ -505,7 +505,7 @@ Cuts the link: Sleepless hot nights → Mental health suffers. How soon it works
 
 [See it on the map](https://beattheheat.asia/story/#break-coolnights) · [Who works on this](https://beattheheat.asia/heat-network/?action=coolnights)
 
-Moving now [South Korea issues its first emergency heatwave warning under a new rating system](https://beattheheat.asia/signals/#sig-korea-heat-emergency-warning-2026) (Delivered, reported, 12 July 2026)
+Moving now [A study finds India's humid heat rising faster than dry heat](https://beattheheat.asia/signals/#sig-india-humid-heat-study-2026) (Finding, 8 December 2026); [South Korea issues its first emergency heatwave warning under a new rating system](https://beattheheat.asia/signals/#sig-korea-heat-emergency-warning-2026) (Delivered, reported, 12 July 2026)
 
 ## Count every heat death
 
@@ -529,7 +529,7 @@ Sources: [WHO, 2026: climate change country profile, Timor-Leste](https://cdn.wh
 
 [See it on the map](https://beattheheat.asia/story/#break-countdeaths) · [Who works on this](https://beattheheat.asia/heat-network/?action=countdeaths)
 
-Moving now [59 Belém Adaptation Indicators to measure progress on adaptation](https://beattheheat.asia/signals/#sig-belem-adaptation-indicators-2025) (Adopted, original checked, 22 November 2026); [A climate and health funders coalition that names extreme heat](https://beattheheat.asia/signals/#sig-climate-health-funders-coalition-2025) (Funded, original checked, 9 November 2026) · [All 3 on Signals](https://beattheheat.asia/signals/?lever=countdeaths)
+Moving now [About 61% of India's mapped health facilities sent in heat illness data in 2026](https://beattheheat.asia/signals/#sig-india-heat-illness-reporting-2026) (Finding, 22 December 2026); [59 Belém Adaptation Indicators to measure progress on adaptation](https://beattheheat.asia/signals/#sig-belem-adaptation-indicators-2025) (Adopted, original checked, 22 November 2026) · [All 4 on Signals](https://beattheheat.asia/signals/?lever=countdeaths)
 
 ## Cooling centres and check-ins
 
@@ -608,7 +608,7 @@ Sources: [Red Cross Red Crescent Climate Centre, 2024](https://www.climatecentre
 
 [See it on the map](https://beattheheat.asia/story/#break-anticipatory) · [Who works on this](https://beattheheat.asia/heat-network/?action=anticipatory)
 
-Moving now [A heat-tolerant hybrid rice line in IRRI's trials](https://beattheheat.asia/signals/#sig-irri-heat-tolerant-hybrid-rice-2026) (Finding, December 2026); [COP31 in Antalya](https://beattheheat.asia/signals/#sig-cop31-2026) (Gathering, 9 November 2026) · [All 15 on Signals](https://beattheheat.asia/signals/?lever=anticipatory)
+Moving now [Indonesia's Red Cross and weather agency launch an extreme heat early warning dashboard](https://beattheheat.asia/signals/#sig-indonesia-heat-warning-dashboard-2026) (Announced, reported, 19 December 2026); [In Pakistan, heatwaves followed by extreme rain have become about twice as frequent, a study finds](https://beattheheat.asia/signals/#sig-pakistan-heat-rain-study-2026) (Finding, 16 December 2026) · [All 20 on Signals](https://beattheheat.asia/signals/?lever=anticipatory)
 
 ## Heat-smart lending
 

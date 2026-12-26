@@ -236,7 +236,7 @@ Data source & OpenStreetMap tags
 
 [© OpenStreetMap contributors, under the Open Database Licence.](https://www.openstreetmap.org/copyright)
 
-Map as of 6 December 2026, within 5 km of the centre.
+Map as of 19 December 2026, within 5 km of the centre.
 
 What it misses
 
@@ -392,12 +392,12 @@ On the page: [1 more line](https://beattheheat.asia/act/workplace-heat-law/)
 
 Developments in Singapore tracked on Signals, newest first, with the furthest step each has evidence for. They concern the country, not only this city.
 
-- [Singapore makes heat stress measures mandatory for outdoor work from 1 December 2026](https://beattheheat.asia/signals/#sig-singapore-mandatory-heat-measures-2026) Adopted, original checked · latest development 1 December 2026
+- [Singapore's mandatory heat stress measures for outdoor work take effect](https://beattheheat.asia/signals/#sig-singapore-mandatory-heat-measures-2026) Adopted, original checked · latest development 1 December 2026
 - [Singapore sets up a Heat Resilience Policy Office and funds heat research](https://beattheheat.asia/signals/#sig-singapore-heat-office-2026) Funded, original checked · latest development March 2026
 - [Singapore's buildings and the energy efficiency target](https://beattheheat.asia/signals/#sig-singapore-bca-efficiency-2026) Finding · latest development 2026
 - [Singapore extends most climate reporting timelines](https://beattheheat.asia/signals/#sig-singapore-climate-reporting-timelines-2025) Adopted, original checked · latest development August 2025
 
-[All 5 for Singapore on Signals](https://beattheheat.asia/signals/?place=singapore) · [24 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
+[All 5 for Singapore on Signals](https://beattheheat.asia/signals/?place=singapore) · [25 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
 
 ## Where to go next
 

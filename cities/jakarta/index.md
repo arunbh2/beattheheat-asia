@@ -206,10 +206,10 @@ Data credits: [Weather data by Open-Meteo.com](https://open-meteo.com/) ([terms]
 Places that volunteers and local mappers have tagged in OpenStreetMap within 5 km of the centre of Jakarta. Open maps can help a team see where drinking water, toilets, shade and care are marked, and where the map is still blank.
 
 - Drinking water points9
-- Public toilets28
+- Public toilets30
 - Shelters9
 - Parks200
-- Hospitals and clinics408
+- Hospitals and clinics409
 
 Data source & OpenStreetMap tags
 
@@ -221,7 +221,7 @@ Data source & OpenStreetMap tags
 
 [© OpenStreetMap contributors, under the Open Database Licence.](https://www.openstreetmap.org/copyright)
 
-Map as of 6 December 2026, within 5 km of the centre.
+Map as of 26 December 2026, within 5 km of the centre.
 
 What it misses
 
@@ -378,12 +378,12 @@ What the corporate social responsibility (CSR) rules read on Common Shade ask of
 
 Developments in Indonesia tracked on Signals, newest first, with the furthest step each has evidence for. They concern the country, not only this city.
 
+- [Indonesia's Red Cross and weather agency launch an extreme heat early warning dashboard](https://beattheheat.asia/signals/#sig-indonesia-heat-warning-dashboard-2026) Announced, reported · latest development 19 December 2026
+- [Makassar works out how a heat-health plan could become city regulation](https://beattheheat.asia/signals/#sig-makassar-heat-health-plan-2026) Announced, reported · latest development 14 December 2026
 - [Support for the Southeast Asia Heat Health Hub's next stage](https://beattheheat.asia/signals/#sig-sea-heat-health-hub-2026) Funded, original checked · latest development 8 October 2026
 - [Indonesia adopts a climate action plan for the health sector](https://beattheheat.asia/signals/#sig-indonesia-health-climate-action-plan-2025) Adopted, original checked · latest development 22 January 2026
-- [Indonesia's bank climate risk assessment](https://beattheheat.asia/signals/#sig-ojk-climate-risk-banking-2026) Guidance · latest development 2026
-- [Indonesia raises its minimum efficiency standard for air conditioners](https://beattheheat.asia/signals/#sig-indonesia-ac-meps-2023) Adopted, original checked · latest development 23 October 2023
 
-[On Signals, with the evidence](https://beattheheat.asia/signals/?place=indonesia) · [24 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
+[All 6 for Indonesia on Signals](https://beattheheat.asia/signals/?place=indonesia) · [25 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
 
 ## Where to go next
 

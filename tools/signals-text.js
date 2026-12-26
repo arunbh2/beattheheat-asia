@@ -35,15 +35,15 @@ const COV_NOT_YET = "Weekly search not yet run";
 const COV_REGION = "Region-wide";
 const PROOF = "From the checked page";
 const PATH = "Dated path, as far as the evidence shows";
-const OLDER = "Older records, newest first. Each opens here with its evidence; without JavaScript, on the page of every record.";
+const OLDER = "Newest first, with the date of the latest development. Each opens here with its evidence; without JavaScript, on the page of every record.";
 const EMPTY = "No record matches these filters. This describes the records tracked here, not what has happened in the world.";
 const METHOD = [
   "One canonical record per initiative, with stable identifiers for each record, deliverable and milestone; later developments are added to the same record, and nothing inconvenient is deleted.",
   "A commitment is tracked deliverable by deliverable. Funding announced, committed, paid out and spent are separate steps, as are a rule's adoption, the date it takes effect, and evidence that it is applied.",
-  "Each milestone names its sources and what each one establishes. Whether it is confirmed comes from the site's source check (data/inbox/*/link-check.json): a page that only opens is not evidence, and a secondary report is shown as reported until the original is checked.",
+  "Each milestone names its sources and what each one establishes. Whether it is confirmed comes from the site's source check: a page that only opens is not evidence, and a secondary report is shown as reported until the original is checked.",
   "An evaluation is recorded with its findings, positive, mixed or negative, and is not treated as proof of cause.",
   "Interpretation is labelled as Common Shade's reading and kept apart from what sources say. Broad climate or health funding is never shown as money for heat unless the source says so.",
-  "Maintenance: node tools/signals-review.js lists records due for review and what each source's check found, and turns a proposed milestone into a record only with its evidence. Nothing is published without review."
+  "Records are read again on a set date. A new milestone joins a record only with its evidence, and nothing is published without review."
 ];
 const kindOf = s => ({ commitment: { label: "Commitment" }, gathering: { label: "Gathering" }, finding: { label: "Finding" }, guidance: { label: "Guidance" } })[s.kind] || { label: s.kind };
 const V = (fs.readFileSync(path.join(ROOT, "index.html"), "utf8").match(/styles\.css\?v=(\d+)/) || [])[1] || "1";
@@ -70,6 +70,10 @@ function md(SITE) {
   const L = [`## ${TITLE}`, `${SITE}/signals/`, LEDE, NOTE, denominator(O),
     "Overview, by the furthest step each deliverable has evidence for: " + [...SM.RUNGS, "none"].filter(r => r !== "none" || O.buckets.none.n).map(r => `${r === "none" ? "no step with evidence" : SM.RUNG_LABEL[r]} ${O.buckets[r].n}${O.buckets[r].reportedOnly ? ` (${O.buckets[r].reportedOnly} on secondary reports only)` : ""}`).join("; ") + ".",
     "Evidence states: " + Object.values(SM.STATE).map(s => s.label).join("; ") + ".", "How records are kept: " + METHOD.join(" ")];
+  { const ED = require("./signals-edition.js"), EV = require("./signals-edition-view.js"), E = ED.current(ED.all());   // the month's briefing first, as on the page
+    if (E) { const S = ED.status(E, today); L.push(`### ${E.title}`, `${SITE}${EV.url(E)} (as text: ${SITE}${EV.url(E)}briefing.md). ${S.label}: ${S.range}. Sources last checked ${date(E.checked)}. ${S.note}`, E.deck,
+      ...(E.lead ? [`${E.lead.h}. ${E.lead.text.join(" ")}`] : []), E.items.map(i => `- ${i.h} (${i.place}). ${i.changed} What remains unproven: ${i.unproven}`).join("\n"), `${EV.W.unconfirmed}:\n${E.unconfirmed.map(x => `- ${x}`).join("\n")}`,
+      `Dates announced for ${E.ahead.month}:\n${E.ahead.dates.map(x => `- ${date(x.date)}: ${x.what}, ${x.issuer}`).join("\n") || "- None was found."}`); } }
   L.push("### El Niño watch: implications for Asia's next hot season", require("./enso-outlook.js").md(SITE), `An outlook is a finding, not a commitment; it stays outside the commitment counts. Explainer: ${SITE}/el-nino/`, "A hot, dry season can strain water, power, work, schools and care at once, in the same households; the explainer shows how these pathways connect.");
   { const SH = require("./shared-heat-text.js"); L.push(`### ${SH.COMMITMENT.h}`, SH.COMMITMENT.intro, ...SH.COMMITMENT.questions.map(q => `- ${q}`)); }
   for (const g of D.groups) {

@@ -108,7 +108,7 @@ Every record from both collections, once each: 101 unique records from 103 publi
 
 Downloads: [all 101 records (CSV)](https://beattheheat.asia/how-heat-is-reported/records.csv) · [the same as JSON](https://beattheheat.asia/how-heat-is-reported/records.json) · [the curated collection as first published (CSV)](https://beattheheat.asia/how-heat-is-reported/extreme-heat-journalism-2018-2026.csv). Every article is also in [Sources and references ](https://beattheheat.asia/sources/#media)
 
-Links last checked automatically on 16 November 2026: 68 opened, 33 could not be checked automatically (publishers that limit automated visits, need a subscription or did not answer in time), and 0 did not open. Opened means the page answered; its content was not re-read.
+Links last checked automatically on 21 December 2026: 68 opened, 33 could not be checked automatically (publishers that limit automated visits, need a subscription or did not answer in time), and 0 did not open. Opened means the page answered; its content was not re-read.
 
 - PilotFull text, provisional coding
 
@@ -356,7 +356,7 @@ English: Heat reaches poor households’ cooking pots Working translation, not y
 
 Workers describe shrinking sales and difficulty feeding their families during heat. Household debt makes stopping work harder.
 
-Link: could not be checked automatically on 16 November 2026 (the publisher limits automated visits, needs a subscription or did not answer in time); it may open in a browser. [Archived copy](https://web.archive.org/web/20260722064045/https://ekantipur.com/news/2026/05/27/the-heat-wave-reaches-the-poors-stove-00-04.html)
+Link: could not be checked automatically on 21 December 2026 (the publisher limits automated visits, needs a subscription or did not answer in time); it may open in a browser. [Archived copy](https://web.archive.org/web/20260722064045/https://ekantipur.com/news/2026/05/27/the-heat-wave-reaches-the-poors-stove-00-04.html)
 
 Reporting trail: what the review found
 
@@ -424,7 +424,7 @@ English: Heatwave in the Tarai; advice to stay at home Working translation, not 
 
 The report relays a heat warning for western Nepal. It names the issuing agencies and gives protective advice.
 
-Link: could not be checked automatically on 16 November 2026 (the publisher limits automated visits, needs a subscription or did not answer in time); it may open in a browser. [Archived copy](https://web.archive.org/web/20260719140856/https://ekantipur.com/news/2026/05/23/hot-winds-increasing-risk-to-public-life-in-western-nepal-47-56.html)
+Link: could not be checked automatically on 21 December 2026 (the publisher limits automated visits, needs a subscription or did not answer in time); it may open in a browser. [Archived copy](https://web.archive.org/web/20260719140856/https://ekantipur.com/news/2026/05/23/hot-winds-increasing-risk-to-public-life-in-western-nepal-47-56.html)
 
 Reporting trail: what the review found
 
@@ -522,7 +522,7 @@ Associated Press · 2026 (year only recorded) · India · English · Format not 
 
 Story angle, as listed Manufacturing and worker adaptation
 
-Link: could not be checked automatically on 16 November 2026 (the publisher limits automated visits, needs a subscription or did not answer in time); it may open in a browser.
+Link: could not be checked automatically on 21 December 2026 (the publisher limits automated visits, needs a subscription or did not answer in time); it may open in a browser.
 
 [Link](#rec-b28)
 
@@ -534,7 +534,7 @@ Associated Press · 2026 (year only recorded) · India · English · Format not 
 
 Story angle, as listed Lived experience of heat
 
-Link: could not be checked automatically on 16 November 2026 (the publisher limits automated visits, needs a subscription or did not answer in time); it may open in a browser.
+Link: could not be checked automatically on 21 December 2026 (the publisher limits automated visits, needs a subscription or did not answer in time); it may open in a browser.
 
 [Link](#rec-b29)
 
@@ -566,7 +566,7 @@ Financial Times · 2026 (year only recorded) · India · English · Format not r
 
 Story angle, as listed Nighttime heat, electricity demand
 
-Link: could not be checked automatically on 16 November 2026 (the publisher limits automated visits, needs a subscription or did not answer in time); it may open in a browser.
+Link: could not be checked automatically on 21 December 2026 (the publisher limits automated visits, needs a subscription or did not answer in time); it may open in a browser.
 
 [Link](#rec-b30)
 
@@ -758,7 +758,7 @@ Associated Press · 2025 (year only recorded) · India · English · Format not 
 
 Story angle, as listed Local cooling solutions
 
-Link: could not be checked automatically on 16 November 2026 (the publisher limits automated visits, needs a subscription or did not answer in time); it may open in a browser.
+Link: could not be checked automatically on 21 December 2026 (the publisher limits automated visits, needs a subscription or did not answer in time); it may open in a browser.
 
 [Link](#rec-b35)
 
@@ -790,7 +790,7 @@ Reuters · 2025 (year only recorded) · India · English · Format not recorded
 
 Story angle, as listed Climate risk mapping
 
-Link: could not be checked automatically on 16 November 2026 (the publisher limits automated visits, needs a subscription or did not answer in time); it may open in a browser.
+Link: could not be checked automatically on 21 December 2026 (the publisher limits automated visits, needs a subscription or did not answer in time); it may open in a browser.
 
 [Link](#rec-b37)
 
@@ -842,7 +842,7 @@ The Straits Times / Asia News Network · 2025 (year only recorded) · Southeast 
 
 Story angle, as listed Heat risks and adaptation
 
-Link: could not be checked automatically on 16 November 2026 (the publisher limits automated visits, needs a subscription or did not answer in time); it may open in a browser. [Archived copy](https://web.archive.org/web/20250723232351/https://asianews.network/degrees-of-danger-beating-the-heat-in-southeast-asia/)
+Link: could not be checked automatically on 21 December 2026 (the publisher limits automated visits, needs a subscription or did not answer in time); it may open in a browser. [Archived copy](https://web.archive.org/web/20250723232351/https://asianews.network/degrees-of-danger-beating-the-heat-in-southeast-asia/)
 
 [Link](#rec-b38)
 
@@ -954,7 +954,7 @@ English: Maximum temperature 43 degrees, but what respite from heat for the poor
 
 Brick workers, repairers and vendors explain why they keep working in dangerous heat. Family expenses limit their choices.
 
-Link: could not be checked automatically on 16 November 2026 (the publisher limits automated visits, needs a subscription or did not answer in time); it may open in a browser. [Archived copy](https://web.archive.org/web/20240825084518/https://ekantipur.com/news/2024/06/01/the-maximum-temperature-is-43-degrees-but-what-is-the-heat-for-the-poor-57-49.html)
+Link: could not be checked automatically on 21 December 2026 (the publisher limits automated visits, needs a subscription or did not answer in time); it may open in a browser. [Archived copy](https://web.archive.org/web/20240825084518/https://ekantipur.com/news/2024/06/01/the-maximum-temperature-is-43-degrees-but-what-is-the-heat-for-the-poor-57-49.html)
 
 Reporting trail: what the review found
 
@@ -1058,7 +1058,7 @@ UrduPoint (from این این آئی (NNI)) · 6 May 2024 · Pakistan · Urdu ·
 
 A Karachi meeting assigns heat-response tasks across city services. It explains proposed coordination without checking subsequent delivery.
 
-Link: could not be checked automatically on 16 November 2026 (the publisher limits automated visits, needs a subscription or did not answer in time); it may open in a browser.
+Link: could not be checked automatically on 21 December 2026 (the publisher limits automated visits, needs a subscription or did not answer in time); it may open in a browser.
 
 Reporting trail: what the review found
 
@@ -1258,7 +1258,7 @@ Eleven Media Group · 23 April 2024 · Myanmar · English · News report
 
 Residents link drinking-water shortages to heat and electricity cuts. The report identifies relief providers and the dependence of wells on power.
 
-Link: could not be checked automatically on 16 November 2026 (the publisher limits automated visits, needs a subscription or did not answer in time); it may open in a browser. [Archived copy](https://web.archive.org/web/20240423054409/https://elevenmyanmar.com/news/heatwave-and-power-outages-intensify-water-woes-in-thaton-and-surrounding-areas)
+Link: could not be checked automatically on 21 December 2026 (the publisher limits automated visits, needs a subscription or did not answer in time); it may open in a browser. [Archived copy](https://web.archive.org/web/20240423054409/https://elevenmyanmar.com/news/heatwave-and-power-outages-intensify-water-woes-in-thaton-and-surrounding-areas)
 
 Reporting trail: what the review found
 
@@ -1426,7 +1426,7 @@ Associated Press · 2024 (year only recorded) · India · English · Format not 
 
 Story angle, as listed Mortality and elections
 
-Link: could not be checked automatically on 16 November 2026 (the publisher limits automated visits, needs a subscription or did not answer in time); it may open in a browser.
+Link: could not be checked automatically on 21 December 2026 (the publisher limits automated visits, needs a subscription or did not answer in time); it may open in a browser.
 
 [Link](#rec-b42)
 
@@ -1438,7 +1438,7 @@ Associated Press · 2024 (year only recorded) · India · English · Format not 
 
 Story angle, as listed Heat mortality
 
-Link: could not be checked automatically on 16 November 2026 (the publisher limits automated visits, needs a subscription or did not answer in time); it may open in a browser.
+Link: could not be checked automatically on 21 December 2026 (the publisher limits automated visits, needs a subscription or did not answer in time); it may open in a browser.
 
 [Link](#rec-b43)
 
@@ -1450,7 +1450,7 @@ Associated Press · 2024 (year only recorded) · Asia, Global · English · Form
 
 Story angle, as listed Extreme heat and climate disruption
 
-Link: could not be checked automatically on 16 November 2026 (the publisher limits automated visits, needs a subscription or did not answer in time); it may open in a browser.
+Link: could not be checked automatically on 21 December 2026 (the publisher limits automated visits, needs a subscription or did not answer in time); it may open in a browser.
 
 [Link](#rec-b44)
 
@@ -1462,7 +1462,7 @@ Associated Press · 2024 (year only recorded) · Philippines, Southeast Asia · 
 
 Story angle, as listed Schools, regional warnings
 
-Link: could not be checked automatically on 16 November 2026 (the publisher limits automated visits, needs a subscription or did not answer in time); it may open in a browser.
+Link: could not be checked automatically on 21 December 2026 (the publisher limits automated visits, needs a subscription or did not answer in time); it may open in a browser.
 
 [Link](#rec-b45)
 
@@ -1494,7 +1494,7 @@ Financial Times · 2024 (year only recorded) · Gulf, South Asian migrant worker
 
 Story angle, as listed Migrant workers, extreme heat, adaptation
 
-Link: could not be checked automatically on 16 November 2026 (the publisher limits automated visits, needs a subscription or did not answer in time); it may open in a browser.
+Link: could not be checked automatically on 21 December 2026 (the publisher limits automated visits, needs a subscription or did not answer in time); it may open in a browser.
 
 [Link](#rec-b47)
 
@@ -1516,7 +1516,7 @@ NDTV Profit / Bloomberg Opinion · 2024 (year only recorded) · India · English
 
 Story angle, as listed Heat and democracy; public systems
 
-Link: could not be checked automatically on 16 November 2026 (the publisher limits automated visits, needs a subscription or did not answer in time); it may open in a browser.
+Link: could not be checked automatically on 21 December 2026 (the publisher limits automated visits, needs a subscription or did not answer in time); it may open in a browser.
 
 [Link](#rec-b04)
 
@@ -1528,7 +1528,7 @@ Reuters · 2024 (year only recorded) · India · English · Format not recorded
 
 Story angle, as listed Homelessness and heat mortality
 
-Link: could not be checked automatically on 16 November 2026 (the publisher limits automated visits, needs a subscription or did not answer in time); it may open in a browser.
+Link: could not be checked automatically on 21 December 2026 (the publisher limits automated visits, needs a subscription or did not answer in time); it may open in a browser.
 
 [Link](#rec-b49)
 
@@ -1540,7 +1540,7 @@ Reuters · 2024 (year only recorded) · India · English · Format not recorded
 
 Story angle, as listed Construction and informal workers
 
-Link: could not be checked automatically on 16 November 2026 (the publisher limits automated visits, needs a subscription or did not answer in time); it may open in a browser. [Archived copy](https://web.archive.org/web/20240528073813/https://www.reuters.com/world/india/indias-heat-delhi-labourers-toil-red-hot-conditions-2024-05-23/)
+Link: could not be checked automatically on 21 December 2026 (the publisher limits automated visits, needs a subscription or did not answer in time); it may open in a browser. [Archived copy](https://web.archive.org/web/20240528073813/https://www.reuters.com/world/india/indias-heat-delhi-labourers-toil-red-hot-conditions-2024-05-23/)
 
 [Link](#rec-b50)
 
@@ -1552,7 +1552,7 @@ Reuters · 2024 (year only recorded) · India, Bangladesh · English · Format n
 
 Story angle, as listed Concurrent regional hazards
 
-Link: could not be checked automatically on 16 November 2026 (the publisher limits automated visits, needs a subscription or did not answer in time); it may open in a browser. [Archived copy](https://web.archive.org/web/20240610171553/https://www.reuters.com/world/india/scorching-heatwave-indias-rajasthan-kills-nine-2024-05-24/)
+Link: could not be checked automatically on 21 December 2026 (the publisher limits automated visits, needs a subscription or did not answer in time); it may open in a browser. [Archived copy](https://web.archive.org/web/20240610171553/https://www.reuters.com/world/india/scorching-heatwave-indias-rajasthan-kills-nine-2024-05-24/)
 
 [Link](#rec-b51)
 
@@ -1574,7 +1574,7 @@ South China Morning Post · 2024 (year only recorded) · Southeast Asia · Engli
 
 Story angle, as listed Agriculture, health, daily life
 
-Link: could not be checked automatically on 16 November 2026 (the publisher limits automated visits, needs a subscription or did not answer in time); it may open in a browser. [Archived copy](https://web.archive.org/web/20251006142458/https://www.scmp.com/week-asia/health-environment/article/3261584/southeast-asias-brutal-heatwave-daily-life-and-agriculture-endangered-rising-temperatures)
+Link: could not be checked automatically on 21 December 2026 (the publisher limits automated visits, needs a subscription or did not answer in time); it may open in a browser. [Archived copy](https://web.archive.org/web/20251006142458/https://www.scmp.com/week-asia/health-environment/article/3261584/southeast-asias-brutal-heatwave-daily-life-and-agriculture-endangered-rising-temperatures)
 
 [Link](#rec-b54)
 
@@ -1686,7 +1686,7 @@ The Washington Post · 2024 (year only recorded) · India · English · Format n
 
 Story angle, as listed Water access, extreme heat
 
-Link: could not be checked automatically on 16 November 2026 (the publisher limits automated visits, needs a subscription or did not answer in time); it may open in a browser. [Archived copy](https://web.archive.org/web/20250725074841/https://www.washingtonpost.com/world/2024/05/31/india-heat-deaths/)
+Link: could not be checked automatically on 21 December 2026 (the publisher limits automated visits, needs a subscription or did not answer in time); it may open in a browser. [Archived copy](https://web.archive.org/web/20250725074841/https://www.washingtonpost.com/world/2024/05/31/india-heat-deaths/)
 
 [Link](#rec-b59)
 
@@ -1698,7 +1698,7 @@ The Washington Post · 2024 (year only recorded) · India, Global · English · 
 
 Story angle, as listed Cooling technology
 
-Link: could not be checked automatically on 16 November 2026 (the publisher limits automated visits, needs a subscription or did not answer in time); it may open in a browser. [Archived copy](https://web.archive.org/web/20250724153217/https://www.washingtonpost.com/climate-solutions/interactive/2024/air-conditioning-humidity-hotter-summers-solutions/)
+Link: could not be checked automatically on 21 December 2026 (the publisher limits automated visits, needs a subscription or did not answer in time); it may open in a browser. [Archived copy](https://web.archive.org/web/20250724153217/https://www.washingtonpost.com/climate-solutions/interactive/2024/air-conditioning-humidity-hotter-summers-solutions/)
 
 [Link](#rec-b60)
 
@@ -1710,7 +1710,7 @@ The Washington Post · 2024 (year only recorded) · Southeast Asia · English ·
 
 Story angle, as listed Meteorology and heat extremes
 
-Link: could not be checked automatically on 16 November 2026 (the publisher limits automated visits, needs a subscription or did not answer in time); it may open in a browser. [Archived copy](https://web.archive.org/web/20250726224902/https://www.washingtonpost.com/weather/2024/04/30/southeast-asia-heat-india-thailand-philippines/)
+Link: could not be checked automatically on 21 December 2026 (the publisher limits automated visits, needs a subscription or did not answer in time); it may open in a browser. [Archived copy](https://web.archive.org/web/20250726224902/https://www.washingtonpost.com/weather/2024/04/30/southeast-asia-heat-india-thailand-philippines/)
 
 [Link](#rec-b61)
 
@@ -1722,7 +1722,7 @@ The Washington Post · 2024 (year only recorded) · India · English · Format n
 
 Story angle, as listed Climate risk, health
 
-Link: could not be checked automatically on 16 November 2026 (the publisher limits automated visits, needs a subscription or did not answer in time); it may open in a browser. [Archived copy](https://web.archive.org/web/20240620095842/https://www.washingtonpost.com/weather/2024/05/29/record-heat-delhi-india-climate-survival/)
+Link: could not be checked automatically on 21 December 2026 (the publisher limits automated visits, needs a subscription or did not answer in time); it may open in a browser. [Archived copy](https://web.archive.org/web/20240620095842/https://www.washingtonpost.com/weather/2024/05/29/record-heat-delhi-india-climate-survival/)
 
 [Link](#rec-b62)
 
@@ -1780,7 +1780,7 @@ NDTV / Bloomberg Opinion · 2023 (year only recorded) · India · English · Opi
 
 Story angle, as listed Energy policy; climate vulnerability
 
-Link: could not be checked automatically on 16 November 2026 (the publisher limits automated visits, needs a subscription or did not answer in time); it may open in a browser. [Archived copy](https://web.archive.org/web/20240822121446/https://www.ndtv.com/opinion/india-is-encouraging-the-heatwaves-that-will-cripple-it-3937443/amp/1)
+Link: could not be checked automatically on 21 December 2026 (the publisher limits automated visits, needs a subscription or did not answer in time); it may open in a browser. [Archived copy](https://web.archive.org/web/20240822121446/https://www.ndtv.com/opinion/india-is-encouraging-the-heatwaves-that-will-cripple-it-3937443/amp/1)
 
 [Link](#rec-b07)
 
@@ -1792,7 +1792,7 @@ NDTV Profit / Bloomberg Opinion · 2023 (year only recorded) · South & Southeas
 
 Story angle, as listed Home cooling; energy; adaptation
 
-Link: could not be checked automatically on 16 November 2026 (the publisher limits automated visits, needs a subscription or did not answer in time); it may open in a browser.
+Link: could not be checked automatically on 21 December 2026 (the publisher limits automated visits, needs a subscription or did not answer in time); it may open in a browser.
 
 [Link](#rec-b08)
 
@@ -1844,7 +1844,7 @@ The Washington Post · 2023 (year only recorded) · Thailand, Southeast Asia · 
 
 Story angle, as listed Manufacturing and indoor heat
 
-Link: could not be checked automatically on 16 November 2026 (the publisher limits automated visits, needs a subscription or did not answer in time); it may open in a browser.
+Link: could not be checked automatically on 21 December 2026 (the publisher limits automated visits, needs a subscription or did not answer in time); it may open in a browser.
 
 [Link](#rec-b66)
 
@@ -1856,7 +1856,7 @@ The Washington Post · 2023 (year only recorded) · India · English · Format n
 
 Story angle, as listed Heat inequality and urban poverty
 
-Link: could not be checked automatically on 16 November 2026 (the publisher limits automated visits, needs a subscription or did not answer in time); it may open in a browser. [Archived copy](https://web.archive.org/web/20250724120835/https://www.washingtonpost.com/climate-environment/interactive/2023/india-deadly-extreme-heat-poverty/)
+Link: could not be checked automatically on 21 December 2026 (the publisher limits automated visits, needs a subscription or did not answer in time); it may open in a browser. [Archived copy](https://web.archive.org/web/20250724120835/https://www.washingtonpost.com/climate-environment/interactive/2023/india-deadly-extreme-heat-poverty/)
 
 [Link](#rec-b67)
 
@@ -1868,7 +1868,7 @@ NDTV / Bloomberg Opinion · 2022 (year only recorded) · India, South Asia · En
 
 Story angle, as listed Wet-bulb heat; human survival
 
-Link: could not be checked automatically on 16 November 2026 (the publisher limits automated visits, needs a subscription or did not answer in time); it may open in a browser. [Archived copy](https://web.archive.org/web/20250505102021/https://www.ndtv.com/opinion/indias-heatwaves-are-testing-the-limits-of-human-survival-2943822)
+Link: could not be checked automatically on 21 December 2026 (the publisher limits automated visits, needs a subscription or did not answer in time); it may open in a browser. [Archived copy](https://web.archive.org/web/20250505102021/https://www.ndtv.com/opinion/indias-heatwaves-are-testing-the-limits-of-human-survival-2943822)
 
 [Link](#rec-b09)
 
@@ -1880,7 +1880,7 @@ NDTV Profit / Bloomberg Opinion · 2022 (year only recorded) · South Asia, Glob
 
 Story angle, as listed Humid heat; physiological limits
 
-Link: could not be checked automatically on 16 November 2026 (the publisher limits automated visits, needs a subscription or did not answer in time); it may open in a browser.
+Link: could not be checked automatically on 21 December 2026 (the publisher limits automated visits, needs a subscription or did not answer in time); it may open in a browser.
 
 [Link](#rec-b10)
 
@@ -1912,7 +1912,7 @@ The Washington Post · 2022 (year only recorded) · India · English · Format n
 
 Story angle, as listed Adaptation policy and economy
 
-Link: could not be checked automatically on 16 November 2026 (the publisher limits automated visits, needs a subscription or did not answer in time); it may open in a browser. [Archived copy](https://web.archive.org/web/20230329110532/https://www.washingtonpost.com/world/2022/05/09/india-heat-wave-climate-change/)
+Link: could not be checked automatically on 21 December 2026 (the publisher limits automated visits, needs a subscription or did not answer in time); it may open in a browser. [Archived copy](https://web.archive.org/web/20230329110532/https://www.washingtonpost.com/world/2022/05/09/india-heat-wave-climate-change/)
 
 [Link](#rec-b69)
 
@@ -1924,7 +1924,7 @@ The Washington Post · 2022 (year only recorded) · India · English · Format n
 
 Story angle, as listed Occupational heat, worker exposure
 
-Link: could not be checked automatically on 16 November 2026 (the publisher limits automated visits, needs a subscription or did not answer in time); it may open in a browser. [Archived copy](https://web.archive.org/web/20250722225809/https://www.washingtonpost.com/world/interactive/2022/india-extreme-heat-climate-change/)
+Link: could not be checked automatically on 21 December 2026 (the publisher limits automated visits, needs a subscription or did not answer in time); it may open in a browser. [Archived copy](https://web.archive.org/web/20250722225809/https://www.washingtonpost.com/world/interactive/2022/india-extreme-heat-climate-change/)
 
 [Link](#rec-b70)
 

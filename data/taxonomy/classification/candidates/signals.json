@@ -22,6 +22,42 @@
    "collection": "signals"
   },
   {
+   "id": "assignment:signals:sig-adb-cambodia-hospitals-heat-2026/CS-C-000041",
+   "record": "signals:sig-adb-cambodia-hospitals-heat-2026",
+   "concept": "CS-C-000041",
+   "field": "title",
+   "method": "inferred",
+   "reason": "cue word in title: 'hospitals' (health facilities)",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/site/signals.json",
+     "locator": "signals[id=sig-adb-cambodia-hospitals-heat-2026] title=\"hospitals\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "signals"
+  },
+  {
+   "id": "assignment:signals:sig-adb-kashf-climate-insurance-2026/CS-C-000056",
+   "record": "signals:sig-adb-kashf-climate-insurance-2026",
+   "concept": "CS-C-000056",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'women'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/site/signals.json",
+     "locator": "signals[id=sig-adb-kashf-climate-insurance-2026] title=\"women\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "signals"
+  },
+  {
    "id": "assignment:signals:sig-bangladesh-heat-illness-guideline-2024/CS-C-000071",
    "record": "signals:sig-bangladesh-heat-illness-guideline-2024",
    "concept": "CS-C-000071",
@@ -40,6 +76,24 @@
    "collection": "signals"
   },
   {
+   "id": "assignment:signals:sig-colombo-outdoor-workers-heat-2026/CS-C-000048",
+   "record": "signals:sig-colombo-outdoor-workers-heat-2026",
+   "concept": "CS-C-000048",
+   "field": "populations",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: workers named; heat exposure is not stated by the field",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/site/signals.json",
+     "locator": "signals[id=sig-colombo-outdoor-workers-heat-2026] populations=\"workers\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "signals"
+  },
+  {
    "id": "assignment:signals:sig-cop31-adaptation-fund-2026/CS-C-000034",
    "record": "signals:sig-cop31-adaptation-fund-2026",
    "concept": "CS-C-000034",
@@ -51,6 +105,60 @@
     {
      "sourceId": "site:data/site/signals.json",
      "locator": "signals[id=sig-cop31-adaptation-fund-2026] title=\"market\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "signals"
+  },
+  {
+   "id": "assignment:signals:sig-dhaka-south-heat-plan-2026/CS-C-000131",
+   "record": "signals:sig-dhaka-south-heat-plan-2026",
+   "concept": "CS-C-000131",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'heat action plan'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/site/signals.json",
+     "locator": "signals[id=sig-dhaka-south-heat-plan-2026] title=\"heat action plan\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "signals"
+  },
+  {
+   "id": "assignment:signals:sig-eti-bangladesh-garment-heat-2026/CS-C-000048",
+   "record": "signals:sig-eti-bangladesh-garment-heat-2026",
+   "concept": "CS-C-000048",
+   "field": "populations",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: workers named; heat exposure is not stated by the field",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/site/signals.json",
+     "locator": "signals[id=sig-eti-bangladesh-garment-heat-2026] populations=\"workers\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "signals"
+  },
+  {
+   "id": "assignment:signals:sig-hcmc-el-nino-directive-2026/CS-C-000085",
+   "record": "signals:sig-hcmc-el-nino-directive-2026",
+   "concept": "CS-C-000085",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'power'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/site/signals.json",
+     "locator": "signals[id=sig-hcmc-el-nino-directive-2026] title=\"power\""
     }
    ],
    "version": "0.1.0",
@@ -112,6 +220,24 @@
    "collection": "signals"
   },
   {
+   "id": "assignment:signals:sig-ilo-el-nino-jobs-asia-2026/CS-C-000048",
+   "record": "signals:sig-ilo-el-nino-jobs-asia-2026",
+   "concept": "CS-C-000048",
+   "field": "populations",
+   "method": "inferred",
+   "reason": "ambiguous controlled value: workers named; heat exposure is not stated by the field",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/site/signals.json",
+     "locator": "signals[id=sig-ilo-el-nino-jobs-asia-2026] populations=\"workers\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "signals"
+  },
+  {
    "id": "assignment:signals:sig-ilo-osh-extreme-weather-2026/CS-C-000048",
    "record": "signals:sig-ilo-osh-extreme-weather-2026",
    "concept": "CS-C-000048",
@@ -123,6 +249,24 @@
     {
      "sourceId": "site:data/site/signals.json",
      "locator": "signals[id=sig-ilo-osh-extreme-weather-2026] populations=\"workers\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "signals"
+  },
+  {
+   "id": "assignment:signals:sig-india-heat-illness-reporting-2026/CS-C-000071",
+   "record": "signals:sig-india-heat-illness-reporting-2026",
+   "concept": "CS-C-000071",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'heat illness'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/site/signals.json",
+     "locator": "signals[id=sig-india-heat-illness-reporting-2026] title=\"heat illness\""
     }
    ],
    "version": "0.1.0",
@@ -159,6 +303,42 @@
     {
      "sourceId": "site:data/site/signals.json",
      "locator": "signals[id=sig-india-heatwave-notified-disaster-2026] title=\"heatwaves\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "signals"
+  },
+  {
+   "id": "assignment:signals:sig-india-humid-heat-study-2026/CS-C-000004",
+   "record": "signals:sig-india-humid-heat-study-2026",
+   "concept": "CS-C-000004",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'humid heat'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/site/signals.json",
+     "locator": "signals[id=sig-india-humid-heat-study-2026] title=\"humid heat\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "signals"
+  },
+  {
+   "id": "assignment:signals:sig-india-humid-heat-study-2026/CS-C-000005",
+   "record": "signals:sig-india-humid-heat-study-2026",
+   "concept": "CS-C-000005",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'dry heat'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/site/signals.json",
+     "locator": "signals[id=sig-india-humid-heat-study-2026] title=\"dry heat\""
     }
    ],
    "version": "0.1.0",
@@ -249,6 +429,42 @@
     {
      "sourceId": "site:data/site/signals.json",
      "locator": "signals[id=sig-narayanganj-hap] title=\"heatwave\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "signals"
+  },
+  {
+   "id": "assignment:signals:sig-pakistan-heat-rain-study-2026/CS-C-000002",
+   "record": "signals:sig-pakistan-heat-rain-study-2026",
+   "concept": "CS-C-000002",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'heatwaves'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/site/signals.json",
+     "locator": "signals[id=sig-pakistan-heat-rain-study-2026] title=\"heatwaves\""
+    }
+   ],
+   "version": "0.1.0",
+   "reviewRef": null,
+   "collection": "signals"
+  },
+  {
+   "id": "assignment:signals:sig-philippines-class-suspension-heat-2026/CS-C-000025",
+   "record": "signals:sig-philippines-class-suspension-heat-2026",
+   "concept": "CS-C-000025",
+   "field": "title",
+   "method": "inferred",
+   "reason": "label match in title: 'heat index'",
+   "status": "review",
+   "refs": [
+    {
+     "sourceId": "site:data/site/signals.json",
+     "locator": "signals[id=sig-philippines-class-suspension-heat-2026] title=\"heat index\""
     }
    ],
    "version": "0.1.0",

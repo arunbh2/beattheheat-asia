@@ -1,6 +1,6 @@
 Title: Corrections
 Address: https://beattheheat.asia/corrections/
-Updated: 2026-12-23
+Updated: 2026-12-26
 Licence: CC BY 4.0
 
 > Common Shade is built together. When something here is wrong, unfair or unclear, we say sorry, correct it in the open and record what changed.
@@ -34,6 +34,14 @@ The page changes, the change is listed below, and older figures are kept as supe
 If you hold the rights to something shown on the site and have a concern about how it is used, the same form reaches us: name the page and the material. We will look at it promptly and, where the concern holds, remove the material or correct its credit.
 
 ## What we have corrected
+
+- 26 December 2026 · Signals: the first Global Heat Forum, in Bangkok
+
+**What was wrong.** The record said the Forum released a roadmap for investment and action. The World Meteorological Organization's own account describes a roadmap that is still to be developed.
+
+**What changed.** The record now says so, and carries the date of the correction.
+
+We are sorry. A plan to write a roadmap is not a roadmap in hand.
 
 - 23 December 2026 · When the rains fail: Maharashtra
 
