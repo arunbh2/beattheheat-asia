@@ -253,9 +253,13 @@ Signals now tracks each commitment deliverable by deliverable, with what the evi
 
 28 August 2026 · Original source · At this edition: Content checked 15 November 2026 · Checked again 7 December 2026
 
+The record this came from has changed since this edition: [see the current record](https://beattheheat.asia/signals/#sig-singapore-mandatory-heat-measures-2026).
+
 - [Rajah & Tann Asia, 2026: Heat stress management framework to be enhanced from 1 December 2026](https://www.rajahtannasia.com/viewpoints/heat-stress-management-framework-to-be-enhanced-from-1-december-2026/)
 
 2026 · Secondary report · At this edition: Content checked 15 November 2026
+
+The record this came from has changed since this edition: [see the current record](https://beattheheat.asia/signals/#sig-singapore-mandatory-heat-measures-2026).
 
 - [Daily Tribune, 2026: DOLE issues workplace heat stress guidelines](https://tribune.net.ph/2026/10/27/dole-issues-workplace-heat-stress-guidelines)
 

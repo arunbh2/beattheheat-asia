@@ -68,6 +68,12 @@ ok(C.csv(["a"], [["b"]]).startsWith("﻿"), "fixture: CSV starts with a byte-ord
 const M = require("./funding-model.js").load();
 const all = [...M.all.ORG, ...M.all.PROG, ...M.all.OPP, ...M.all.CAR], ids = new Set();
 all.forEach(r => { ok(r.id && !ids.has(r.id), `duplicate or missing id: ${r.id}`); ids.add(r.id); });
+// a listing its provider has taken down after an earlier check confirmed it keeps its page and its last-known facts, never
+// reads as verified or open, and its check date is the earlier one, not the day its page was found gone
+{ const gone = [...M.OPP, ...M.CAR].filter(r => r.confirmed_before && r.check.ok === false);
+  gone.forEach(r => ok(r.check.confirmed === false && r.check.checked === r.confirmed_before && !C.isVerifiedOpen(r, r.confirmed_before, r.kind), `${r.id}: a listing taken down reads as source unavailable, with its earlier check date`));
+  ok(!M.held.some(r => r.confirmed_before), "no listing confirmed before disappears from the site because its provider removed the page");
+  ok(all.every(r => !r.confirmed_before || /^\d{4}-\d{2}-\d{2}$/.test(r.confirmed_before)), "confirmed_before is a date"); }
 const nm = s => String(s || "").toLowerCase().replace(/^the /, "").replace(/[^a-z0-9]/g, "");
 { const seen = {}; M.all.ORG.forEach(o => [o.name, ...(o.aliases || [])].forEach(n => { const k = nm(n); ok(!seen[k] || seen[k] === o.id, `duplicate organisation: ${o.id} and ${seen[k]} share the name "${n}"`); seen[k] = o.id; }));
   const dom = {}; M.all.ORG.forEach(o => { const d = String(o.website || "").replace(/^https?:\/\/(www\.)?/, "").split("/")[0]; if (d) { ok(!dom[d] || dom[d] === o.id, `duplicate organisation website: ${o.id} and ${dom[d]} (${d})`); dom[d] = o.id; } }); }

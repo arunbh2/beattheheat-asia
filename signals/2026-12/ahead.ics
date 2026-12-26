@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Common Shade//Signals//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Common Shade: January 2027\, dates announced
+X-WR-CALDESC:Dates that issuers have announced for January 2027\, from th
+ e December 2026 heat briefing. Open questions in the briefing carry no d
+ ate.
+BEGIN:VEVENT
+UID:edition-2026-12-noaa@beattheheat.asia
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:NOAA Climate Prediction Center: Next monthly El Niño discussion
+DESCRIPTION:Compare its odds for March to May with your plans for water a
+ nd power. Briefing: https://beattheheat.asia/signals/2026-12/#ahead
+URL:https://beattheheat.asia/signals/#sig-el-nino-2026-2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-2026-12-wmo@beattheheat.asia
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:World Meteorological Organization: Consolidated global temperatur
+ e figures for 2026
+DESCRIPTION:Use the figure for the year in briefings\; it says nothing ab
+ out one city. Briefing: https://beattheheat.asia/signals/2026-12/#ahead
+URL:https://beattheheat.asia/signals/#sig-copernicus-november-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:edition-2026-12-c3s@beattheheat.asia
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Copernicus Climate Change Service: Global Climate Highlights 2026
+DESCRIPTION:Look for the regional maps before quoting a global average. B
+ riefing: https://beattheheat.asia/signals/2026-12/#ahead
+URL:https://beattheheat.asia/signals/#sig-copernicus-november-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

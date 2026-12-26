@@ -263,10 +263,11 @@ The lines on Common Shade's newest pages that name this place, each in its docum
 
 Developments in Cambodia tracked on Signals, newest first, with the furthest step each has evidence for. They concern the country, not only this city.
 
+- [ADB approves a loan for Cambodian hospitals designed for floods and extreme heat](https://beattheheat.asia/signals/#sig-adb-cambodia-hospitals-heat-2026) Funded, original checked · latest development 2 December 2026
 - [Planting advisories for Cambodia's farmers ahead of El Niño](https://beattheheat.asia/signals/#sig-fao-cambodia-drought-advisories-2026) Delivered, original checked · latest development 2026
 - [The Extreme Heat Risk Governance Framework is piloted in Cambodia, Barbados and Senegal](https://beattheheat.asia/signals/#sig-heat-governance-pilots-2026) Delivered, original checked · latest development 2026
 
-[On Signals, with the evidence](https://beattheheat.asia/signals/?place=cambodia) · [24 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
+[On Signals, with the evidence](https://beattheheat.asia/signals/?place=cambodia) · [25 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
 
 ## Where to go next
 

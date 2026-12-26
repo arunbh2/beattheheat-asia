@@ -1,6 +1,6 @@
 Title: Climate Resilience Associate (2 positions) (NRDC India)
 Address: https://beattheheat.asia/opportunities/car-nrdcin-climate-resilience-assoc-2026/
-Updated: 2026-12-20
+Updated: 2026-12-26
 Licence: CC BY 4.0
 
 > Job at NRDC India. New Delhi, India; about 30% travel.. Deadline: 20 November 2026 (cut-off time not published). The role works on NRDC India's climate resilience programme, whose listing describes work on extreme heat and heat action, with cooling and energy efficiency.
@@ -11,7 +11,7 @@ Licence: CC BY 4.0
 
 [NRDC India](https://beattheheat.asia/heat-network/#org-nrdc-india) · New Delhi, India; about 30% travel.
 
-JobFor individualsDirect heat relevanceDeadline passedReview due
+JobFor individualsDirect heat relevanceDeadline passedSource unavailable
 
 **Deadline**: 20 November 2026 (cut-off time not published)As published: “Kindly send your application by November 20, 2026.”
 

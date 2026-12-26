@@ -75,12 +75,17 @@ function ics(D, today, enso) {
   if (enso && enso.status && full(enso.status.next || "") && enso.status.next > today) ev.push({ uid: `enso-next-${enso.status.next}@beattheheat.asia`, date: enso.status.next,
     title: `Next scheduled bulletin: ${enso.status.issuer}, ${enso.status.bulletin}`, desc: `The El Niño watch on Signals is reviewed against each new bulletin. ${SITE}/signals/#el-nino-watch`, url: `${SITE}/signals/#el-nino-watch` });
   ev.sort((a, b) => a.date.localeCompare(b.date) || a.uid.localeCompare(b.uid));
-  const L = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Common Shade//Signals//EN", "CALSCALE:GREGORIAN", "METHOD:PUBLISH", "X-WR-CALNAME:Common Shade: Signals, scheduled dates",
-    "X-WR-CALDESC:" + ix("Dates that commitments tracked on Common Shade's Signals are scheduled to reach, and the next El Niño bulletin. A date reached is not evidence of implementation.")];
+  return { text: calendar("Common Shade: Signals, scheduled dates", "Dates that commitments tracked on Common Shade's Signals are scheduled to reach, and the next El Niño bulletin. A date reached is not evidence of implementation.", ev, stamp), n: ev.length };
+}
+function calendar(name, desc, ev, stamp) {
+  const L = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Common Shade//Signals//EN", "CALSCALE:GREGORIAN", "METHOD:PUBLISH", "X-WR-CALNAME:" + ix(name), "X-WR-CALDESC:" + ix(desc)];
   for (const e of ev) L.push("BEGIN:VEVENT", `UID:${e.uid}`, `DTSTAMP:${stamp}`, `DTSTART;VALUE=DATE:${e.date.replace(/-/g, "")}`, `DTEND;VALUE=DATE:${addDays(e.date, 1).replace(/-/g, "")}`,
     "SUMMARY:" + ix(e.title), "DESCRIPTION:" + ix(e.desc), `URL:${e.url}`, "TRANSP:TRANSPARENT", "END:VEVENT");
   L.push("END:VCALENDAR");
-  return { text: L.map(fold).join("\r\n") + "\r\n", n: ev.length };
+  return L.map(fold).join("\r\n") + "\r\n";
 }
+// the dates a month's briefing looks ahead to: only those an issuer has announced (data/site/signals-editions)
+const aheadIcs = (E, url) => calendar(`Common Shade: ${E.ahead.month}, dates announced`, `Dates that issuers have announced for ${E.ahead.month}, from the ${E.title}. Open questions in the briefing carry no date.`,
+  E.ahead.dates.map(d => ({ uid: `edition-${E.id}-${d.id}@beattheheat.asia`, date: d.date, title: `${d.issuer}: ${d.what}`, desc: `${d.use} Briefing: ${SITE}${url}#ahead`, url: `${SITE}/signals/#${d.record}` })), E.checked.replace(/-/g, "") + "T000000Z");
 
-module.exports = { moved, between, atom, ics, WINDOW, AHEAD };
+module.exports = { moved, between, atom, ics, aheadIcs, WINDOW, AHEAD };

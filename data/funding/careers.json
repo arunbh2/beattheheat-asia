@@ -484,6 +484,7 @@
   },
   {
    "id": "car-nrdcin-cehsc-analyst-2026",
+   "confirmed_before": "2026-12-05",
    "title": "Analyst (Consultant) - Centre of Excellence for Heat Resilience and Sustainable Cooling (CEHSC)",
    "aliases": [
     "Analyst Consultant CEHSC (careers page)",
@@ -592,6 +593,7 @@
   },
   {
    "id": "car-nrdcin-cehsc-senior-analyst-2026",
+   "confirmed_before": "2026-12-05",
    "title": "Senior Analyst (Consultant) - Centre of Excellence for Heat Resilience and Sustainable Cooling (CEHSC)",
    "aliases": [
     "Senior Analyst Consultant CEHSC (careers page)",
@@ -789,6 +791,7 @@
   },
   {
    "id": "car-nrdcin-climate-resilience-assoc-2026",
+   "confirmed_before": "2026-12-05",
    "title": "Climate Resilience Associate (2 positions)",
    "aliases": [
     "Cooling & Climate Resilience Associate (the subject line the listing asks for)"
@@ -869,6 +872,7 @@
   },
   {
    "id": "car-nrdcin-director-program-2026",
+   "confirmed_before": "2026-12-05",
    "title": "Director of Program",
    "aliases": [],
    "employer": "NRDC India",
@@ -936,6 +940,7 @@
   },
   {
    "id": "car-selco-architect-be-health",
+   "confirmed_before": "2026-12-22",
    "title": "Consultant Project Architect - BE for Health",
    "aliases": [],
    "employer": "SELCO Foundation",
@@ -1685,6 +1690,247 @@
     [
      "lboro-unequal-climate-resilience",
      "extreme heat"
+    ]
+   ]
+  },
+  {
+   "id": "car-unoov-urban-heat-course-290680",
+   "title": "International Consultant (Urban Heat Course Content Development)",
+   "employer": "United Nations Office at Vienna (UN-SPIDER Beijing Office)",
+   "reference": "290680",
+   "role": "consultancy-individual",
+   "discipline": "Urban heat, remote sensing and training",
+   "contribution": "design",
+   "seniority": "At least five years of experience",
+   "summary": {
+    "text": "An individual consultancy to write the content of an online course on urban heat, using satellite data.",
+    "src": "uncareers-290680-api",
+    "term": "Urban Heat Course Content Development"
+   },
+   "location": {
+    "text": "Home-based, as the listing states.",
+    "src": "uncareers-290680-api",
+    "term": "Home-based"
+   },
+   "countries": [
+    "GLOBAL"
+   ],
+   "remote": false,
+   "remote_text": "Home-based; the countries it can be done from are not stated",
+   "contract": {
+    "text": "From 1 February 2027 to 30 June 2027.",
+    "src": "uncareers-290680-api",
+    "term": "1 February 2027"
+   },
+   "pay": "not-stated",
+   "deadlines": [
+    {
+     "stage": "Application",
+     "date": "2026-12-30",
+     "time": "23:59",
+     "tz": "ET",
+     "wording": "Closes 31 December 2026, 04:59 UTC (30 December, 23:59 in New York)",
+     "src": "uncareers-290680-api",
+     "term": "endDate"
+    }
+   ],
+   "stated_status": "open",
+   "official_url": "https://careers.un.org/jobSearchDescription/290680?language=en",
+   "relevance_strength": "direct",
+   "relevance_why": "The course is on urban heat, and experience of urban heat modelling is named as an asset.",
+   "asia": true,
+   "first_seen": "2026-12-26",
+   "published": "2026-12-17",
+   "sources": [
+    "uncareers-290680-api"
+   ],
+   "core": [
+    [
+     "uncareers-290680-api",
+     "Urban Heat Course Content Development"
+    ],
+    [
+     "uncareers-290680-api",
+     "Home-based"
+    ],
+    [
+     "uncareers-290680-api",
+     "endDate"
+    ]
+   ],
+   "work_mode": "remote"
+  },
+  {
+   "id": "car-york-che-heat-work-phd-2027",
+   "title": "PhD studentship 2027/28: Heat, work and adaptation, the economics of a warming South Asia",
+   "aliases": [],
+   "employer": "University of York, Centre for Health Economics",
+   "network_id": null,
+   "reference": "CHE PHD 2027",
+   "role": "funded-phd",
+   "discipline": "Health economics and labour",
+   "contribution": "evidence",
+   "seniority": "Doctoral",
+   "level": "early",
+   "summary": {
+    "text": "One studentship is offered across six topic areas; the fifth is heat, work and adaptation in South Asia. Choosing the heat topic does not set the studentship aside for it.",
+    "src": "york-che-phd-2027",
+    "term": "CHE will fund a studentship from the following 6 topic areas"
+   },
+   "location": {
+    "text": "University of York, United Kingdom; the topic is South Asia. Part-time and distance study are not offered.",
+    "src": "york-che-phd-2027",
+    "term": "unable to offer the studentship on a part-time basis or via Distance Learning"
+   },
+   "countries": [
+    "GB"
+   ],
+   "cities": [],
+   "work_mode": "onsite",
+   "remote": false,
+   "remote_text": "Not offered by distance learning",
+   "pay": "paid",
+   "deadlines": [
+    {
+     "stage": "Application",
+     "date": "2027-01-15",
+     "time": "16:00",
+     "tz": "UTC",
+     "wording": "No later than 15 January 2027 before 4pm (UTC)",
+     "src": "york-che-phd-2027",
+     "term": "no later than 15 January 2027 before 4pm (UTC)"
+    }
+   ],
+   "stated_status": "open",
+   "official_url": "https://www.york.ac.uk/che/news/news-2026/phd-studentship-advert-2027/",
+   "application_url": null,
+   "relevance_strength": "direct",
+   "first_seen": "2026-12-26",
+   "published": "2026-12-18",
+   "themes": [],
+   "compensation": {
+    "disclosed": false,
+    "text": "Tuition fees at UK or international rates as appropriate, and a maintenance stipend for three years at UKRI rates. The rate for 2027/28 is not given.",
+    "src": "york-che-phd-2027",
+    "term": "maintenance stipend for 3 years at UKRI rates"
+   },
+   "contract": {
+    "text": "Three years of funding, for 2027/28 entry.",
+    "src": "york-che-phd-2027",
+    "term": "maintenance stipend for 3 years at UKRI rates"
+   },
+   "apply": {
+    "text": "Through the University of York, as the notice describes, quoting the topic.",
+    "src": "york-che-phd-2027",
+    "term": "no later than 15 January 2027 before 4pm (UTC)"
+   },
+   "relevance_why": "One of its six topics is heat, work and adaptation in South Asia.",
+   "asia": true,
+   "sources": [
+    "york-che-phd-2027"
+   ],
+   "core": [
+    [
+     "york-che-phd-2027",
+     "Heat, work and adaptation: the economics of a warming South Asia"
+    ],
+    [
+     "york-che-phd-2027",
+     "no later than 15 January 2027 before 4pm (UTC)"
+    ],
+    [
+     "york-che-phd-2027",
+     "at UK or international rates as appropriate"
+    ],
+    [
+     "york-che-phd-2027",
+     "CHE will fund a studentship from the following 6 topic areas"
+    ]
+   ]
+  },
+  {
+   "id": "car-unrisk-urban-heat-india-phd-2027",
+   "title": "PhD: Uncertainty in urban heat risk in Tier II Indian cities (UNRISK)",
+   "aliases": [],
+   "employer": "UNRISK Centre for Doctoral Training (University College London project)",
+   "network_id": null,
+   "role": "funded-phd",
+   "discipline": "Urban climate, vulnerability and uncertainty",
+   "contribution": "evidence",
+   "seniority": "Doctoral",
+   "level": "early",
+   "summary": {
+    "text": "A doctoral project on thermal exposure, social vulnerability and adaptation in India's Tier II cities. It is one of a list of projects; being listed does not mean a place is reserved for it.",
+    "src": "unrisk-urban-heat-india-2027",
+    "term": "Tier II Indian cities"
+   },
+   "location": {
+    "text": "United Kingdom; the study area is Tier II cities in India.",
+    "src": "unrisk-urban-heat-india-2027",
+    "term": "Tier II Indian cities"
+   },
+   "countries": [
+    "GB"
+   ],
+   "cities": [],
+   "work_mode": "onsite",
+   "remote": false,
+   "remote_text": "Not stated",
+   "pay": "paid",
+   "deadlines": [
+    {
+     "stage": "Application",
+     "date": "2027-01-13",
+     "time": "13:00",
+     "tz": "GMT",
+     "wording": "13:00 GMT on Wednesday 13 January 2027; late applications cannot be accepted",
+     "src": "unrisk-application-2027",
+     "term": "13:00 GMT on Wednesday 13 January 2027"
+    }
+   ],
+   "stated_status": "open",
+   "official_url": "https://unrisk-cdt.ac.uk/projects/uncertainty-in-urban-heat-risk-thermal-exposure-social-vulnerability-and-adaptation-in-tier-ii-indian-cities/",
+   "application_url": "https://unrisk-cdt.ac.uk/apply-now/",
+   "relevance_strength": "direct",
+   "first_seen": "2026-12-26",
+   "published": null,
+   "themes": [],
+   "compensation": {
+    "disclosed": false,
+    "text": "Tuition fees and a stipend for 3 years 9 months, as the centre describes its studentships. How fees work for international candidates was not confirmed in the pages read.",
+    "src": "unrisk-home",
+    "term": "tuition fees and a stipend for a period of 3 years 9 months"
+   },
+   "contract": {
+    "text": "3 years 9 months of funding.",
+    "src": "unrisk-home",
+    "term": "tuition fees and a stipend for a period of 3 years 9 months"
+   },
+   "apply": {
+    "text": "Through the centre's application process; read its steps before starting, since late applications cannot be accepted.",
+    "src": "unrisk-apply-now-2027",
+    "term": "Late applications cannot be accepted"
+   },
+   "relevance_why": "The project studies urban heat risk in Indian cities.",
+   "asia": true,
+   "sources": [
+    "unrisk-urban-heat-india-2027",
+    "unrisk-application-2027",
+    "unrisk-apply-now-2027",
+    "unrisk-home"
+   ],
+   "core": [
+    [
+     "unrisk-urban-heat-india-2027",
+     "Uncertainty in Urban Heat Risk"
+    ],
+    [
+     "unrisk-application-2027",
+     "13:00 GMT on Wednesday 13 January 2027"
+    ],
+    [
+     "unrisk-home",
+     "tuition fees and a stipend for a period of 3 years 9 months"
     ]
    ]
   }

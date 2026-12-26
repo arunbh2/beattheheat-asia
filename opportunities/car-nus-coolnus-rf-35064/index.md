@@ -1,6 +1,6 @@
 Title: Research Fellow (Environmental, Energy and Thermal Simulation) (National University of Singapore)
 Address: https://beattheheat.asia/opportunities/car-nus-coolnus-rf-35064/
-Updated: 2026-12-22
+Updated: 2026-12-26
 Licence: CC BY 4.0
 
 > Research position at National University of Singapore. Singapore.. Deadline: No deadline published (not the same as rolling). Simulation work for CoolNUS, a campus-scale living laboratory for urban heat.
@@ -21,7 +21,7 @@ Research positionFor individualsDirect heat relevanceOpenVerified
 
 **Why this is relevant to heat**: Simulation work for CoolNUS, a campus-scale living laboratory for urban heat.
 
-**Source checked**: 22 December 2026
+**Source checked**: 26 December 2026
 
 **Experience**: Postdoctoral
 
@@ -36,7 +36,7 @@ Research positionFor individualsDirect heat relevanceOpenVerified
 
 Read the official listing before applying: the employer or funder's own words decide eligibility, deadlines and how to apply.
 
-**Source checked:** 22 December 2026 · [National University of Singapore: Research Fellow (Environmental, Energy and Thermal Simulation)](https://careers.nus.edu.sg/NUS/job/COLLEGE-OF-DESIGN-&-ENG-Research-Fellow-%28Environmental%2C-Energy-and-Thermal-Simulation%29-Kent/61760544/)
+**Source checked:** 26 December 2026 · [National University of Singapore: Research Fellow (Environmental, Energy and Thermal Simulation)](https://careers.nus.edu.sg/NUS/job/COLLEGE-OF-DESIGN-&-ENG-Research-Fellow-%28Environmental%2C-Energy-and-Thermal-Simulation%29-Kent/61760544/)
 
 [All heat opportunities](https://beattheheat.asia/opportunities/) · Being listed does not mean an organisation endorses Common Shade, or that Common Shade recommends or ranks it. Something wrong or missing? Tell us through the corrections page. [Corrections](https://beattheheat.asia/corrections/)
 

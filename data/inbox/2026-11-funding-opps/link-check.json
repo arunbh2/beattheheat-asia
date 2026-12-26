@@ -588,29 +588,29 @@
    "Director of Program": true
   },
   "https://www.nrdcindia.org/jobdetail/Analyst-Consultant-CEHSC": {
-   "Centre of Excellence for Heat Resilience and Sustainable Cooling": true,
-   "Nagpur, Maharashtra": true,
-   "2 - 3 years of relevant experience": true,
-   "initial period of one (1) year": true,
-   "December 11, 2026": true,
-   "extreme heat and access to cooling": true,
-   "Junior Consultant": true,
-   "Mumbai or Nagpur": true,
-   "curriculum vitae and a cover letter": true,
-   "Competitive compensation": true
+   "Centre of Excellence for Heat Resilience and Sustainable Cooling": false,
+   "Nagpur, Maharashtra": false,
+   "2 - 3 years of relevant experience": false,
+   "initial period of one (1) year": false,
+   "December 11, 2026": false,
+   "extreme heat and access to cooling": false,
+   "Junior Consultant": false,
+   "Mumbai or Nagpur": false,
+   "curriculum vitae and a cover letter": false,
+   "Competitive compensation": false
   },
   "https://www.nrdcindia.org/jobdetail/Senior-Analyst-Consultant-CEHSC": {
-   "Centre of Excellence for Heat Resilience and Sustainable Cooling": true,
-   "Mumbai, Maharashtra": true,
-   "8 - 10 years of relevant experience": true,
-   "Minimum 8 years of relevant professional experience": true,
-   "initial period of one (1) year": true,
-   "December 11, 2026": true,
-   "research on extreme heat": true,
-   "Senior Consultant": true,
-   "Mumbai or Nagpur": true,
-   "curriculum vitae and a cover letter": true,
-   "Competitive compensation": true
+   "Centre of Excellence for Heat Resilience and Sustainable Cooling": false,
+   "Mumbai, Maharashtra": false,
+   "8 - 10 years of relevant experience": false,
+   "Minimum 8 years of relevant professional experience": false,
+   "initial period of one (1) year": false,
+   "December 11, 2026": false,
+   "research on extreme heat": false,
+   "Senior Consultant": false,
+   "Mumbai or Nagpur": false,
+   "curriculum vitae and a cover letter": false,
+   "Competitive compensation": false
   },
   "https://www.nrdcindia.org/jobdetail/Administrative-assistant": {
    "Administrative Assistant": true,
@@ -624,25 +624,25 @@
   },
   "https://www.nrdcindia.org/jobdetail/Climate-resilience-associate": {
    "CLIMATE RESILIENCE ASSOCIATE": true,
-   "New Delhi, India": true,
-   "1-3 years related experience": true,
-   "November 20, 2026": true,
-   "Cooling & Climate Resilience Associate": true,
-   "heat": true
+   "New Delhi, India": false,
+   "1-3 years related experience": false,
+   "November 20, 2026": false,
+   "Cooling & Climate Resilience Associate": false,
+   "heat": false
   },
   "https://www.nrdcindia.org/jobdetail/Director-of-program": {
    "Director of Program": true,
-   "No Longer Accepting Applications": true,
-   "New Delhi, India": true,
-   "November 30, 2026": true
+   "No Longer Accepting Applications": false,
+   "New Delhi, India": false,
+   "November 30, 2026": false
   },
   "https://selcofoundation.org/careers/consultant-project-architect-be-for-health/": {
-   "Consultant Project Architect": true,
-   "thermal comfort": true,
-   "healthcare": true,
-   "2–4 years of experience": true,
-   "Bachelor’s degree in Architecture": true,
-   "application form": true
+   "Consultant Project Architect": false,
+   "thermal comfort": false,
+   "healthcare": false,
+   "2–4 years of experience": false,
+   "Bachelor’s degree in Architecture": false,
+   "application form": false
   },
   "https://selcofoundation.org/careers/program-manager-disaster-climate-resilience/": {
    "Program Manager": true,
@@ -866,6 +866,41 @@
    "Manuscript Submission Deadline 22 July 2027": true,
    "heat-related illness": true,
    "currently accepting articles": true
+  },
+  "https://careers.un.org/api/public/opening/jo/290680/en": {
+   "290680": true,
+   "Urban Heat Course Content Development": true,
+   "Home-based": true,
+   "1 February 2027": true,
+   "urban heat modelling": true,
+   "endDate": true,
+   "At least five years": true
+  },
+  "https://www.york.ac.uk/che/news/news-2026/phd-studentship-advert-2027/": {
+   "Heat, work and adaptation: the economics of a warming South Asia": true,
+   "no later than 15 January 2027 before 4pm (UTC)": true,
+   "at UK or international rates as appropriate": true,
+   "CHE will fund a studentship from the following 6 topic areas": true,
+   "maintenance stipend for 3 years at UKRI rates": true,
+   "unable to offer the studentship on a part-time basis or via Distance Learning": true
+  },
+  "https://unrisk-cdt.ac.uk/projects/uncertainty-in-urban-heat-risk-thermal-exposure-social-vulnerability-and-adaptation-in-tier-ii-indian-cities/": {
+   "Uncertainty in Urban Heat Risk": true,
+   "Tier II Indian cities": true
+  },
+  "https://unrisk-cdt.ac.uk/application-process/": {
+   "13:00 GMT on Wednesday 13 January 2027": true
+  },
+  "https://unrisk-cdt.ac.uk/apply-now/": {
+   "Late applications cannot be accepted": true
+  },
+  "https://unrisk-cdt.ac.uk/": {
+   "tuition fees and a stipend for a period of 3 years 9 months": true
+  },
+  "https://www.ecsas2027.com/call-for-papers/": {
+   "15 January 2027": false,
+   "heat": false,
+   "abstract": true
   }
  },
  "https://www.grandchallenges.ca/funding-opportunity-nexa-lighthouse/": "OK",
@@ -963,7 +998,7 @@
  "https://www.nrdcindia.org/jobdetail/Administrative-assistant": "OK",
  "https://www.nrdcindia.org/jobdetail/Climate-resilience-associate": "OK",
  "https://www.nrdcindia.org/jobdetail/Director-of-program": "OK",
- "https://selcofoundation.org/careers/consultant-project-architect-be-for-health/": "OK",
+ "https://selcofoundation.org/careers/consultant-project-architect-be-for-health/": "FAIL",
  "https://selcofoundation.org/careers/program-manager-disaster-climate-resilience/": "OK",
  "https://www.clasp.ngo/associate-india-program/": "OK",
  "https://heathealth.info/news/new-regional-initiative-documenting-traditional-cultural-practices-of-heat-management-in-southeast-asia/": "OK",
@@ -991,6 +1026,13 @@
  "https://centa.ac.uk/apply/centa-studentship-information/": "OK",
  "https://www.lboro.ac.uk/study/postgraduate/research-degrees/phd-opportunities/unequal-climate-resilience/": "OK",
  "https://heatwave.itu.edu.tr/": "OK",
- "https://www.nature.com/collections/jfgahgfhdc": "REDIRECT",
- "https://www.frontiersin.org/research-topics/86087/extreme-heat-in-sports-and-active-living-prevention-management-and-clinical-advances-in-heat-stroke-and-heat-related-illness": "OK"
+ "https://www.nature.com/collections/jfgahgfhdc": "FAIL",
+ "https://www.frontiersin.org/research-topics/86087/extreme-heat-in-sports-and-active-living-prevention-management-and-clinical-advances-in-heat-stroke-and-heat-related-illness": "OK",
+ "https://careers.un.org/api/public/opening/jo/290680/en": "OK",
+ "https://www.york.ac.uk/che/news/news-2026/phd-studentship-advert-2027/": "OK",
+ "https://unrisk-cdt.ac.uk/projects/uncertainty-in-urban-heat-risk-thermal-exposure-social-vulnerability-and-adaptation-in-tier-ii-indian-cities/": "OK",
+ "https://unrisk-cdt.ac.uk/application-process/": "OK",
+ "https://unrisk-cdt.ac.uk/apply-now/": "OK",
+ "https://unrisk-cdt.ac.uk/": "OK",
+ "https://www.ecsas2027.com/call-for-papers/": "OK"
 }

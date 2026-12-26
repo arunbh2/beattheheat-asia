@@ -1,6 +1,6 @@
 Title: Bengaluru: who is doing what about heat?
 Address: https://beattheheat.asia/cities/bengaluru/who-is-doing-what/
-Updated: 2026-11-30
+Updated: 2026-12-26
 Licence: CC BY 4.0
 
 > Who is working on heat in Bengaluru, what they are doing, what can be used and what is still only planned: 13 activities, the Bengaluru Heat Collective, tools, announced money and open questions, each checked against its source.
@@ -1199,7 +1199,7 @@ Open questions, stated as gaps in what the sources show, not as failures of any 
 
 Organisations and activities identified in public sources, read between 24 and 28 November 2026. It is not a complete list of everyone working on heat in Bengaluru, and no organisation was contacted. Common Shade is not a member, partner or representative of the Bengaluru Heat Collective.
 
-52 of 54 claims passed the source check, last run 28 November 2026: each was kept only when every word it rests on was found on its source. A source that only opened does not count. The date of the check is not a date any project moved.
+52 of 54 claims passed the source check, last run 21 December 2026: each was kept only when every word it rests on was found on its source. A source that only opened does not count. The date of the check is not a date any project moved.
 
 CSTEP's organisational mapping of heat actors was used to find leads; every entry used here was checked separately.
 

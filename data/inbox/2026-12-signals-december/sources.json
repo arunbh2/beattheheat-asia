@@ -1,0 +1,518 @@
+[
+ {
+  "type": "source",
+  "id": "sd-mom-measures",
+  "title": "Heat stress measures for outdoor work",
+  "publisher": "Ministry of Manpower, Singapore",
+  "year": 2026,
+  "date": "2026-12",
+  "kind": "Guidance page",
+  "tier": 1,
+  "url": "https://www.mom.gov.sg/heat-stress-measures-for-outdoor-work",
+  "expect": [
+   "Outdoor work refers to work done primarily in the open without permanent shade",
+   "There are enhancements made to the heat stress measures which are effective from 1 December 2026",
+   "Provide cool drinking water supply near work areas",
+   "Provide hourly rest breaks of a minimum of 10 minutes for heavy physical work activity when WBGT reaches 32",
+   "Establish heat stress training programme for workers exposed to heat",
+   "Ensure cold water, icepacks or water spray on standby for emergency response"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before Signals uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261123132059/https://www.mom.gov.sg/heat-stress-measures-for-outdoor-work"
+ },
+ {
+  "type": "source",
+  "id": "sd-ph-gma",
+  "title": "EXPLAINER: When are classes suspended under the new EO?",
+  "publisher": "GMA News Online",
+  "year": 2026,
+  "date": "2026-12-05",
+  "kind": "News report",
+  "tier": 3,
+  "url": "https://www.gmanetwork.com/news/topstories/nation/1011791/explainer-when-are-classes-suspended-under-the-new-eo/story/",
+  "expect": [
+   "Joint Memorandum Circular No. 1, Series of 2026",
+   "In-person classes are suspended once PAGASA issues a heat index of 42 degrees Celsius or higher over an area"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before Signals uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261226070531/https://www.gmanetwork.com/news/topstories/nation/1011791/explainer-when-are-classes-suspended-under-the-new-eo/story/"
+ },
+ {
+  "type": "source",
+  "id": "sd-ph-chronicle",
+  "title": "DepEd, government agencies issue unified guidelines on class suspension and resumption",
+  "publisher": "The Chronicle (Philippines)",
+  "year": 2026,
+  "date": "2026-12-04",
+  "kind": "News report",
+  "tier": 3,
+  "url": "https://thechronicle.com.ph/deped-government-agencies-issue-unified-guidelines-on-class-suspension-and-resumption/",
+  "expect": [
+   "Joint Memorandum Circular No. 01, series of 2026",
+   "extreme heat indices of 42 degrees Celsius or higher issued by DOST-PAGASA"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before Signals uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261226070555/https://thechronicle.com.ph/deped-government-agencies-issue-unified-guidelines-on-class-suspension-and-resumption/"
+ },
+ {
+  "type": "source",
+  "id": "sd-ph-flow",
+  "title": "DepEd, partner agencies set unified guidelines for class suspensions and resumptions",
+  "publisher": "Flow Galindez",
+  "year": 2026,
+  "date": "2026-12",
+  "kind": "News report",
+  "tier": 3,
+  "url": "https://www.flowgalindez.com/2026/12/deped-partner-agencies-set-unified-guidelines-for-class-suspensions-and-resumptions/",
+  "expect": [
+   "signed Joint Memorandum Circular No. 01, series of 2026",
+   "extreme heat indexes of 42°C or higher"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before Signals uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261226070643/https://www.flowgalindez.com/2026/12/feu-chorale-celebrates-christmas-through-polaris-the-guiding-light-on-december-9/"
+ },
+ {
+  "type": "source",
+  "id": "sd-bmkg-pdpe",
+  "title": "BMKG dan PMI luncurkan Dashboard Peringatan Dini Panas Ekstrem (PDPE)",
+  "publisher": "BMKG, Indonesia",
+  "year": 2026,
+  "date": "2026-12",
+  "kind": "News release",
+  "tier": 1,
+  "url": "https://www.bmkg.go.id/berita/hadapi-risiko-tekanan-panas-akibat-perubahan-iklim-bmkg-dan-pmi-luncurkan-dashboard-peringatan-dini-panas-ekstrem-pdpe",
+  "render": true,
+  "expect": [
+   "PDPE",
+   "PMI",
+   "panas ekstrem"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before Signals uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261226070733/https://www.bmkg.go.id/berita/hadapi-risiko-tekanan-panas-akibat-perubahan-iklim-bmkg-dan-pmi-luncurkan-dashboard-peringatan-dini-panas-ekstrem-pdpe"
+ },
+ {
+  "type": "source",
+  "id": "sd-pdpe-jurnalpost",
+  "title": "PMI and BMKG strengthen early warning systems to combat extreme heat",
+  "publisher": "Jurnal Post",
+  "year": 2026,
+  "date": "2026-12-21",
+  "kind": "News report",
+  "tier": 3,
+  "url": "https://jurnalpost.com/en/pmi-and-bmkg-strengthen-early-warning-systems-to-combat-extreme-heat/100246/",
+  "render": true,
+  "expect": [
+   "has launched an Extreme Heat Early Warning Dashboard (PDPE)",
+   "integrate early warning information with anticipatory action steps",
+   "The launch took place during the first plenary session of the PMI National Working Meeting"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before Signals uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261226095334/https://jurnalpost.com/en/pmi-and-bmkg-strengthen-early-warning-systems-to-combat-extreme-heat/100246/"
+ },
+ {
+  "type": "source",
+  "id": "sd-mks-bugis",
+  "title": "DKP Makassar hadiri workshop heat-health, bahas prioritas intervensi hingga peta jalan perda",
+  "publisher": "BugisPos",
+  "year": 2026,
+  "date": "2026-12-14",
+  "kind": "News report",
+  "tier": 3,
+  "url": "https://bugispos.com/dkp-makassar-hadiri-workshop-heat-health-bahas-prioritas-intervensi-hingga-peta-jalan-perda/",
+  "expect": [
+   "Heat-Health Action Planning",
+   "delapan elemen strategis",
+   "peta jalan menuju peraturan daerah",
+   "KATALIS-HEAT",
+   "Peraturan Wali Kota"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before Signals uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261226095418/https://bugispos.com/dkp-makassar-hadiri-workshop-heat-health-bahas-prioritas-intervensi-hingga-peta-jalan-perda/"
+ },
+ {
+  "type": "source",
+  "id": "sd-mks-antara",
+  "title": "Makassar dipilih WHO sebagai contoh implementasi mitigasi panas ekstrem",
+  "publisher": "ANTARA News Makassar",
+  "year": 2026,
+  "date": "2026-12-15",
+  "kind": "News agency report",
+  "tier": 3,
+  "url": "https://makassar.antaranews.com/berita/646937/makassar-dipilih-who-sebagai-contoh-implementasi-mitigasi-panas-ekstrem",
+  "expect": [
+   "Makassar dipilih WHO sebagai contoh implementasi mitigasi panas ekstrem",
+   "143 kelurahan"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before Signals uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "sd-dhk-sangbad",
+  "title": "ঢাকা দক্ষিণের জন্য হিট অ্যাকশন প্ল্যান (Heat action plan for Dhaka South)",
+  "publisher": "Sangbad",
+  "year": 2026,
+  "date": "2026-12-03",
+  "kind": "News report",
+  "tier": 3,
+  "url": "https://sangbad.net/news/24480",
+  "expect": [
+   "২ ডিসেম্বর",
+   "ঢাকা দক্ষিণের জন্য হিট অ্যাকশন প্ল্যান"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before Signals uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "sd-dhk-amardesh",
+  "title": "ঢাকায় তাপপ্রবাহের ঝুঁকি মোকাবিলায় হিট অ্যাকশন প্ল্যান হচ্ছে (A heat action plan is being made for Dhaka)",
+  "publisher": "Amar Desh",
+  "year": 2026,
+  "date": "2026-12",
+  "kind": "News report",
+  "tier": 3,
+  "url": "https://www.dailyamardesh.com/capital/amdehvutmyjs9",
+  "expect": [
+   "হিট অ্যাকশন প্ল্যান",
+   "ঢাকা দক্ষিণ সিটি",
+   "প্রণয়নের উদ্যোগ নিয়েছে"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before Signals uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261226095450/https://www.dailyamardesh.com/capital/amdehvutmyjs9"
+ },
+ {
+  "type": "source",
+  "id": "sd-ihip-daiji",
+  "title": "Heat-related illness reporting by mapped health facilities, March to July 2026",
+  "publisher": "Daijiworld",
+  "year": 2026,
+  "date": "2026-12-25",
+  "kind": "News report",
+  "tier": 3,
+  "url": "https://daijiworld.com/news/newsDisplay?newsID=1339921",
+  "expect": [
+   "46,659 healthcare facilities mapped on the Integrated Health Information Platform (IHIP), only 28,537, or 61.2 per cent",
+   "44.6 per cent in 2024",
+   "did not provide a state-wise breakdown of reporting facilities",
+   "written reply",
+   "48.8 per cent in 2025"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before Signals uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "sd-ihip-medgate",
+  "title": "Heat illness data India 2026",
+  "publisher": "Medgate Today",
+  "year": 2026,
+  "date": "2026-12-25",
+  "kind": "News report",
+  "tier": 3,
+  "url": "https://medgatetoday.com/heat-illness-data-india-2026",
+  "expect": [
+   "28,537 out of 46,659 healthcare facilities",
+   "between March and July 2026"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before Signals uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "sd-csf-colombo",
+  "title": "Research brief: Working in a warming city",
+  "publisher": "Centre for a Smart Future",
+  "year": 2026,
+  "date": "2026-12-15",
+  "kind": "Research brief page",
+  "tier": 2,
+  "url": "https://www.csf-asia.org/research-brief-working-in-a-warming-city/",
+  "render": true,
+  "expect": [
+   "150 semi-structured interviews with gig workers and street cleaners",
+   "Dehiwala"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before Signals uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "sd-csf-pdf",
+  "title": "Working in a Warming City (research brief)",
+  "publisher": "Centre for a Smart Future",
+  "year": 2026,
+  "date": "2026-12-15",
+  "kind": "Research brief (PDF)",
+  "tier": 2,
+  "url": "https://www.csf-asia.org/wp-content/uploads/2026/12/Research-Brief_Working-in-a-warming-city.pdf",
+  "expect": [
+   "warming city",
+   "street cleaners",
+   "59%",
+   "66%",
+   "fund their own heat-regulating items"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before Signals uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "sd-eti-blog",
+  "title": "Beyond the weather: how heat impacts Bangladesh's garment workers",
+  "publisher": "Ethical Trading Initiative",
+  "year": 2026,
+  "date": "2026-12-02",
+  "kind": "Survey account by the organisation",
+  "tier": 2,
+  "url": "https://www.ethicaltrade.org/resources/blog/beyond-weather-how-heat-impacts-bangladeshs-garment-workers",
+  "expect": [
+   "910 randomly selected workers (489 women, 421 men) across 11 factories",
+   "46% said extreme heat affects either their work or daily life",
+   "the findings are not statistically representative of the sector as a whole",
+   "Gazipur, Ashulia and Tongi",
+   "34% said heat reduces their efficiency and concentration",
+   "The study was undertaken in some of the industry"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before Signals uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261226071043/https://www.ethicaltrade.org/resources/blog/beyond-weather-how-heat-impacts-bangladeshs-garment-workers"
+ },
+ {
+  "type": "source",
+  "id": "sd-adb-kashf",
+  "title": "ADB, Kashf Foundation sign deal to strengthen women's financial inclusion and resilience in Pakistan",
+  "publisher": "Asian Development Bank",
+  "year": 2026,
+  "date": "2026-12-17",
+  "kind": "News release",
+  "tier": 1,
+  "url": "https://www.adb.org/news/adb-kashf-foundation-sign-deal-strengthen-women-financial-inclusion-and-resilience-pakistan",
+  "expect": [
+   "have signed a $45 million financing package",
+   "such as floods and extreme heat",
+   "pilot parametric insurance coverage",
+   "$200,000 technical assistance grant",
+   "easing loan repayments after extreme weather-related events"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before Signals uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261218154424/https://www.adb.org/news/adb-kashf-foundation-sign-deal-strengthen-women-financial-inclusion-and-resilience-pakistan"
+ },
+ {
+  "type": "source",
+  "id": "sd-adb-cambodia",
+  "title": "ADB Approves $52.2 Million Loan to Expand Quality Health Care in Cambodia",
+  "publisher": "Asian Development Bank",
+  "year": 2026,
+  "date": "2026-12-02",
+  "kind": "News release",
+  "tier": 1,
+  "url": "https://www.adb.org/news/adb-approves-52-2-million-loan-expand-quality-health-care-cambodia",
+  "expect": [
+   "ADB Approves $52.2 Million Loan to Expand Quality Health Care in Cambodia",
+   "resilient features against flood and extreme heat",
+   "passive cooling and ventilation",
+   "construction of three referral hospitals and a specialist maternity hospital",
+   "in six provinces"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before Signals uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261226071121/https://www.adb.org/news/adb-approves-52-2-million-loan-expand-quality-health-care-cambodia"
+ },
+ {
+  "type": "source",
+  "id": "sd-wmo-peak",
+  "title": "Exceptional El Niño nears its peak, impacts will persist in 2027",
+  "publisher": "World Meteorological Organization",
+  "year": 2026,
+  "date": "2026-12-22",
+  "kind": "News",
+  "tier": 1,
+  "url": "https://wmo.int/media/news/exceptional-el-nino-nears-its-peak-impacts-will-persist-2027",
+  "expect": [
+   "WMO will publish consolidated 2026 global temperature figures on 14 January",
+   "increase heat exposure and place additional pressure on agriculture and food security",
+   "2026 will be one of the warmest years on record"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before Signals uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261224175306/https://wmo.int/media/news/exceptional-el-nino-nears-its-peak-impacts-will-persist-2027"
+ },
+ {
+  "type": "source",
+  "id": "sd-c3s-november",
+  "title": "November 2026: first month on record to exceed 2°C above pre-industrial levels",
+  "publisher": "Copernicus Climate Change Service",
+  "year": 2026,
+  "date": "2026-12",
+  "kind": "Climate bulletin release",
+  "tier": 1,
+  "url": "https://climate.copernicus.eu/copernicus-november-2026-first-month-record-exceed-2degc-above-pre-industrial-levels",
+  "expect": [
+   "November 2026 was the first month on record with a global average temperature more than",
+   "scheduled for release on 14 January 2027",
+   "above the 1850-1900 November average",
+   "12 consecutive days"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before Signals uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261223001722/https://climate.copernicus.eu/copernicus-november-2026-first-month-record-exceed-2degc-above-pre-industrial-levels"
+ },
+ {
+  "type": "source",
+  "id": "sd-ilo-elnino",
+  "title": "More than one in three jobs in Asia-Pacific highly exposed to El Niño-related risks",
+  "publisher": "International Labour Organization",
+  "year": 2026,
+  "date": "2026-12-04",
+  "kind": "News release",
+  "tier": 1,
+  "url": "https://www.ilo.org/resource/news/more-one-three-jobs-asia-pacific-highly-exposed-el-ni%C3%B1o-related-risks",
+  "expect": [
+   "756 million jobs, representing more than one in three jobs in Asia and the Pacific",
+   "Extreme heat could shorten the hours construction workers can work safely",
+   "The estimates measure exposure to potential risks, rather than predicting job losses"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before Signals uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261207063655/https://www.ilo.org/resource/news/more-one-three-jobs-asia-pacific-highly-exposed-el-ni%C3%B1o-related-risks"
+ },
+ {
+  "type": "source",
+  "id": "sd-ncas-humid",
+  "title": "Greenhouse gas emissions are driving dangerous humid heat across India",
+  "publisher": "National Centre for Atmospheric Science",
+  "year": 2026,
+  "date": "2026-12-08",
+  "kind": "News release on a study",
+  "tier": 1,
+  "url": "https://ncas.ac.uk/greenhouse-gas-emissions-are-driving-dangerous-humid-heat-across-india/",
+  "expect": [
+   "most regions in the country could see a threefold increase in humid heatwave days"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before Signals uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "sd-humid-crossref",
+  "title": "Greenhouse gases overtake aerosols in driving moist heat variability in India during the summer monsoon",
+  "publisher": "Communications Earth & Environment (abstract, Crossref)",
+  "year": 2026,
+  "date": "2026-12-08",
+  "kind": "Peer-reviewed study (abstract)",
+  "tier": 1,
+  "url": "https://api.crossref.org/works/10.1038/s43247-026-04182-8",
+  "expect": [
+   "Greenhouse gases overtake aerosols in driving moist heat variability in India during the summer monsoon",
+   "relative to a low-emission scenario"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before Signals uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "sd-ca-pakistan",
+  "title": "Climate change fuels rise in damaging extreme weather combinations across Pakistan",
+  "publisher": "Climate Analytics",
+  "year": 2026,
+  "date": "2026-12-16",
+  "kind": "News release on a study",
+  "tier": 1,
+  "url": "https://climateanalytics.org/press-releases/climate-change-fuels-rise-in-damaging-extreme-weather-combinations-across-pakistan",
+  "expect": [
+   "Compound heatwave and extreme rain events have become twice as common in 45 years",
+   "published in the journal Scientific Reports",
+   "roughly twice as frequent over the last 45 years"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before Signals uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "sd-wmo-forum",
+  "title": "Extreme heat: Global Heat Forum calls for investment and action to scale proven solutions",
+  "publisher": "World Meteorological Organization",
+  "year": 2026,
+  "date": "2026-12-08",
+  "kind": "Project update",
+  "tier": 1,
+  "url": "https://wmo.int/media/project-update/extreme-heat-global-heat-forum-calls-investment-and-action-scale-proven-solutions",
+  "expect": [
+   "more than 300 institutions and 70 countries",
+   "the development of a joint Roadmap for Extreme Heat Investment and Action"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before Signals uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "sd-ghhin-forum",
+  "title": "Global Heat Forum closes",
+  "publisher": "Global Heat Health Information Network",
+  "year": 2026,
+  "date": "2026-10-09",
+  "kind": "News",
+  "tier": 1,
+  "url": "https://heathealth.info/news/global-heat-forum-closes/",
+  "expect": [
+   "Global Heat Forum"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before Signals uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "sd-ghhin-sea",
+  "title": "Building momentum for a heat-resilient Southeast Asia",
+  "publisher": "Global Heat Health Information Network",
+  "year": 2026,
+  "date": "2026-12-08",
+  "kind": "Year in review",
+  "tier": 1,
+  "url": "https://heathealth.info/news/building-momentum-for-a-heat-resilient-southeast-asia/",
+  "expect": [
+   "Published: December 8, 2026",
+   "year in review"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before Signals uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "sd-coolcoalition",
+  "title": "COP31 advances joint agenda on heat resilience and sustainable cooling",
+  "publisher": "Cool Coalition",
+  "year": 2026,
+  "date": "2026-11",
+  "kind": "News",
+  "tier": 1,
+  "url": "https://coolcoalition.org/news/cop31-advances-joint-agenda-heat-resilience-and-sustainable-cooling",
+  "render": true,
+  "expect": [
+   "for which forty countries have already signed up",
+   "Throughout 2027, participating governments will co-develop and test the Roadmap",
+   "opened the draft Antalya-to-Addis Heat Resilience Declaration for consultation"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before Signals uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "sd-hcmc",
+  "title": "TPHCM chủ động phòng, chống, ứng phó ảnh hưởng của El Nino",
+  "publisher": "Sài Gòn Giải Phóng",
+  "year": 2026,
+  "date": "2026-12-15",
+  "kind": "News report",
+  "tier": 3,
+  "url": "https://www.sggp.org.vn/tphcm-chu-dong-phong-chong-ung-pho-anh-huong-cua-el-nino-post886918.html",
+  "expect": [
+   "12471/UBND-ĐT",
+   "thời kỳ nắng nóng",
+   "trường học, bệnh viện"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before Signals uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261226071524/https://www.sggp.org.vn/tphcm-chu-dong-phong-chong-ung-pho-anh-huong-cua-el-nino-post886918.html"
+ },
+ {
+  "type": "source",
+  "id": "sd-hyderabad-iitm",
+  "title": "Hyderabad heat hotspots to be mapped in summer 2027",
+  "publisher": "Sakshi Post",
+  "year": 2026,
+  "date": "2026-12-09",
+  "kind": "News report",
+  "tier": 3,
+  "url": "https://www.sakshipost.com/news/telangana/hyderabad-heat-hotspots-be-mapped-summer-2027-483913",
+  "expect": [
+   "Hyderabad Heat Hotspots to Be Mapped in Summer 2027",
+   "are planning a citywide temperature monitoring exercise in summer 2027",
+   "improve the city's heat action plans"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before Signals uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261209190030/https://www.sakshipost.com/news/telangana/hyderabad-heat-hotspots-be-mapped-summer-2027-483913"
+ }
+]

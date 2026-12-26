@@ -1,6 +1,6 @@
 Title: ISHW 2027: International Symposium on Heat Waves, call for abstracts (Istanbul Technical University)
 Address: https://beattheheat.asia/opportunities/opp-ishw-2027-abstracts/
-Updated: 2026-10-01
+Updated: 2026-12-26
 Licence: CC BY 4.0
 
 > Partnership or support call at Istanbul Technical University. Hybrid: in person at Istanbul Technical University, and online.. Deadline: 15 January 2027 (cut-off time not published). Heat waves are the subject of the symposium.
@@ -29,7 +29,7 @@ Unpaid contributions Open Verified Verified open
 
 **First deadline for a new applicant**: 15 January 2027 (cut-off time not published)As published: “15 January 2027: Abstract submission”
 
-**Status and check**: Open: Opened, and the deadline has not passed.Verification: Verified. Source checked 20 December 2026. Added to Common Shade 20 December 2026.
+**Status and check**: Open: Opened, and the deadline has not passed.Verification: Verified. Source checked 26 December 2026. Added to Common Shade 20 December 2026.
 
 **Heat relevance and its limits**: Direct heat relevance. Heat waves are the subject of the symposium.From the listing: “how heat extremes form, how cities amplify them, and how early warnings protect lives”
 

@@ -1,6 +1,6 @@
 Title: The wet-bulb wall
 Address: https://beattheheat.asia/wet-bulb-wall/
-Updated: 2026-12-15
+Updated: 2026-12-26
 Licence: CC BY 4.0
 
 > Explore how heat and humidity together limit the body’s ability to cool: drag temperature and humidity across a wet-bulb chart and compare 25 Asian cities’ latest available weather.
@@ -291,7 +291,7 @@ Limits of this page
 
 - The studies behind the overlays tested healthy younger and older volunteers. People whose bodies shed heat differently, for example after a high spinal cord injury that stops sweating, were not tested, so no line here applies to them. [Disability and extreme heat](https://beattheheat.asia/heat-and-disability/#body)
 
-Sources checked 2026-11-27 with the site’s source checker. More on heat stress measures: [Glossary: wet-bulb temperature](https://beattheheat.asia/glossary/#wetbulb) · [Heat Tool Finder](https://beattheheat.asia/heat-tools/) · [Heat futures: 2035–2050](https://beattheheat.asia/heat-futures/).
+Sources checked 2026-12-21 with the site’s source checker. More on heat stress measures: [Glossary: wet-bulb temperature](https://beattheheat.asia/glossary/#wetbulb) · [Heat Tool Finder](https://beattheheat.asia/heat-tools/) · [Heat futures: 2035–2050](https://beattheheat.asia/heat-futures/).
 
 ---
 Human edition: https://beattheheat.asia/wet-bulb-wall/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

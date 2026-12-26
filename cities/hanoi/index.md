@@ -198,9 +198,9 @@ Places that volunteers and local mappers have tagged in OpenStreetMap within 5 k
 
 - Drinking water points19
 - Public toilets122
-- Shelters31
+- Shelters32
 - Parks136
-- Hospitals and clinics127
+- Hospitals and clinics128
 
 Data source & OpenStreetMap tags
 
@@ -212,7 +212,7 @@ Data source & OpenStreetMap tags
 
 [© OpenStreetMap contributors, under the Open Database Licence.](https://www.openstreetmap.org/copyright)
 
-Map as of 6 December 2026, within 5 km of the centre.
+Map as of 26 December 2026, within 5 km of the centre.
 
 What it misses
 
@@ -305,9 +305,10 @@ The lines on Common Shade's newest pages that name this place, each in its docum
 
 Developments in Viet Nam tracked on Signals, newest first, with the furthest step each has evidence for. They concern the country, not only this city.
 
+- [Ho Chi Minh City tells its agencies to prepare water and power for El Niño](https://beattheheat.asia/signals/#sig-hcmc-el-nino-directive-2026) Adopted, reported · latest development 15 December 2026
 - [Viet Nam's National Cooling Action Plan](https://beattheheat.asia/signals/#sig-vn-cooling-plan-2025) Announced, original checked · latest development August 2025
 
-[On Signals, with the evidence](https://beattheheat.asia/signals/?place=viet-nam) · [24 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
+[On Signals, with the evidence](https://beattheheat.asia/signals/?place=viet-nam) · [25 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
 
 ## Where to go next
 

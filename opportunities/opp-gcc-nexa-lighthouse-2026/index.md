@@ -1,6 +1,6 @@
 Title: Nexa Lighthouse: Transition to Scale funding for climate and health innovation in Asia and the Pacific (Grand Challenges Canada)
 Address: https://beattheheat.asia/opportunities/opp-gcc-nexa-lighthouse-2026/
-Updated: 2026-12-20
+Updated: 2026-12-26
 Licence: CC BY 4.0
 
 > Grant or funding call at Grand Challenges Canada. Projects implemented in eligible countries in Asia and the Pacific, listed in Appendix B of the funding opportunity.. Deadline: 8 December 2026, 14:00 ET. Extreme heat is one of the hazards named in the call.
@@ -31,7 +31,7 @@ Not openThe published deadline has passed. This listing is kept in the archive f
 
 **First deadline for a new applicant**: 8 December 2026, 14:00 ETAs published: “December 8, 2026, 2:00 p.m. ET (extended)”Extended: earlier deadline 17 November 2026
 
-**Status and check**: Deadline passed: The published deadline has passed.Verification: Verified. Source checked 20 December 2026. Added to Common Shade date not recorded.
+**Status and check**: Deadline passed: The published deadline has passed.Verification: Verified. Source checked 26 December 2026. Added to Common Shade date not recorded.
 
 **Heat relevance and its limits**: Direct heat relevance. Extreme heat is one of the hazards named in the call.
 

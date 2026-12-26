@@ -47,8 +47,8 @@
     "businesses": 192,
     "funders": 78,
     "organisations": 389,
-    "signals": 80,
-    "commitments_tracked": 45
+    "signals": 95,
+    "commitments_tracked": 53
   },
   "evidence_labels": {
     "known": "Measured in a study, or set out in an official record.",
@@ -202,6 +202,12 @@
       "path": "/feed.xml",
       "what": "Atom feed of each reviewed change to the site",
       "format": "XML"
+    },
+    {
+      "url": "https://beattheheat.asia/signals/2026-12/briefing.md",
+      "path": "/signals/2026-12/briefing.md",
+      "what": "December 2026 heat briefing: what changed, for whom, what is not confirmed and the dates ahead, as text",
+      "format": "Markdown"
     },
     {
       "url": "https://beattheheat.asia/signals/feed.xml",

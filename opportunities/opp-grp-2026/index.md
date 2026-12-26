@@ -1,6 +1,6 @@
 Title: GRP Innovation Challenge 2026 (Global Resilience Partnership)
 Address: https://beattheheat.asia/opportunities/opp-grp-2026/
-Updated: 2026-12-20
+Updated: 2026-12-26
 Licence: CC BY 4.0
 
 > Innovation challenge or prize at Global Resilience Partnership. The Global South.. Deadline: 22 May 2026 (cut-off time not published). Themes are set each year; heat was not confirmed as a 2026 theme.
@@ -31,7 +31,7 @@ Not openThe deadline day has ended everywhere. This listing is kept in the archi
 
 **First deadline for a new applicant**: 22 May 2026 (cut-off time not published)As published: “22 May 2026”
 
-**Status and check**: Deadline passed: The deadline day has ended everywhere.Verification: Verified. Source checked 20 December 2026. Added to Common Shade date not recorded.
+**Status and check**: Deadline passed: The deadline day has ended everywhere.Verification: Verified. Source checked 26 December 2026. Added to Common Shade date not recorded.
 
 **Heat relevance and its limits**: Heat-network organisation. Themes are set each year; heat was not confirmed as a 2026 theme.
 

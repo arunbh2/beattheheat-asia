@@ -1,6 +1,6 @@
 Title: Public finance and procurement: the two-page sheet | Common Shade two-page sheet
 Address: https://beattheheat.asia/print/public-finance/
-Updated: 2026-12-11
+Updated: 2026-12-26
 Licence: CC BY 4.0
 
 > Where does heat sit in a public budget? This page reads what finance ministries, finance commissions, cities and audits say about heat, in their own checked words, with a tool to find heat in a national, state or city budget and to tell a budget line from money spent.
@@ -47,9 +47,9 @@ The first lines of the page, each with its source number. The page holds the res
 
 ## Moving now, on Signals
 
-- Singapore makes heat stress measures mandatory for outdoor work from 1 December 2026
-- The International Accord pilots heat stress assessments at garment factories
-- The Philippines issues guidelines on heat stress at work, on compensation for heat illness and for delivery riders
+- In Colombo, many street cleaners and platform riders pay for their own protection from heat
+- ILO: more than one in three jobs in Asia and the Pacific is highly exposed to El Niño-related risks
+- Garment workers in Bangladesh describe heat at work, on the way and at home
 
 ## An open question
 

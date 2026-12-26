@@ -34,6 +34,7 @@ const ENDPOINTS = [
   ["/.well-known/ard.json", "the agent directory: where each machine-readable file is", "JSON"],
   ["/.well-known/api-catalog", "API catalog (RFC 9727) pointing to the OpenAPI description", "JSON"],
   ["/feed.xml", "Atom feed of each reviewed change to the site", "XML"],
+  ...require("./signals-edition.js").all().slice(-1).map(x => [`/signals/${x.id}/briefing.md`, `${x.title}: what changed, for whom, what is not confirmed and the dates ahead, as text`, "Markdown"]),
   ["/signals/feed.xml", "Atom feed of Signals records, each updated at its latest development", "XML"],
   ["/signals/calendar.ics", "Calendar of dates that tracked commitments are scheduled to reach, and the next El Niño bulletin", "iCalendar"],
   ["/whats-new/feed.xml", "Atom feed of State of the field editions", "XML"],

@@ -1,6 +1,6 @@
 Title: Research Fellow (Urban Microclimate Modeling and Graph Neural Networks) (National University of Singapore)
 Address: https://beattheheat.asia/opportunities/car-nus-microclimate-rf/
-Updated: 2026-12-22
+Updated: 2026-12-26
 Licence: CC BY 4.0
 
 > Research position at National University of Singapore. Singapore.. Deadline: No deadline published (not the same as rolling). Urban microclimate modelling informs where and how cities cool streets and buildings.
@@ -21,7 +21,7 @@ Research positionFor individualsRelated to heat resilienceOpenVerified
 
 **Why this is relevant to heat**: Urban microclimate modelling informs where and how cities cool streets and buildings.
 
-**Source checked**: 22 December 2026
+**Source checked**: 26 December 2026
 
 **Experience**: Postdoctoral
 
@@ -36,7 +36,7 @@ Research positionFor individualsRelated to heat resilienceOpenVerified
 
 Read the official listing before applying: the employer or funder's own words decide eligibility, deadlines and how to apply.
 
-**Source checked:** 22 December 2026 · [National University of Singapore: Research Fellow (Urban Microclimate Modeling and Graph Neural Networks)](https://careers.nus.edu.sg/job/Research-Fellow-%28Urban-Microclimate-Modeling-and-Graph-Neural-Networks%29/33563-en_GB)
+**Source checked:** 26 December 2026 · [National University of Singapore: Research Fellow (Urban Microclimate Modeling and Graph Neural Networks)](https://careers.nus.edu.sg/job/Research-Fellow-%28Urban-Microclimate-Modeling-and-Graph-Neural-Networks%29/33563-en_GB)
 
 [All heat opportunities](https://beattheheat.asia/opportunities/) · Being listed does not mean an organisation endorses Common Shade, or that Common Shade recommends or ranks it. Something wrong or missing? Tell us through the corrections page. [Corrections](https://beattheheat.asia/corrections/)
 

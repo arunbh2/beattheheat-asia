@@ -1,6 +1,6 @@
 Title: Thailand: heat country snapshot
 Address: https://beattheheat.asia/countries/thailand/
-Updated: 2026-12-22
+Updated: 2026-12-26
 Licence: CC BY 4.0
 
 > Extreme heat in Thailand: plans, warnings, rules at work, cooling, money for protection, cities, programmes and who is working on it.
@@ -681,7 +681,7 @@ Developments in Thailand tracked on Signals, newest first, with the furthest ste
 - [The first Global Heat Forum, in Bangkok](https://beattheheat.asia/signals/#sig-global-heat-forum-2026) Gathering · latest development 6 October 2026
 - [Thailand combines its two energy-saving labels into one](https://beattheheat.asia/signals/#sig-thailand-label-no5-merged-2026) Adopted, original checked · latest development 16 January 2026
 
-[All 6 for Thailand on Signals](https://beattheheat.asia/signals/?place=thailand) · [24 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
+[All 6 for Thailand on Signals](https://beattheheat.asia/signals/?place=thailand) · [25 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
 
 ---
 Human edition: https://beattheheat.asia/countries/thailand/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

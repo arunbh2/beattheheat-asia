@@ -22,6 +22,7 @@ const CHECKS = [
   { name: "city-heat", cmd: "node tools/check-city-heat.js", guards: "the heat-stress formula, its copy and its checked source" },
   { name: "city-districts", cmd: "node tools/check-city-districts.js", guards: "the district picture and its geometry" },
   { name: "city-history", cmd: "node tools/check-city-history.js", guards: "heat over time: statistics and station rules" },
+  { name: "signals-edition", cmd: "node tools/check-signals-edition.js", guards: "the monthly heat briefing: which month a step belongs to, what is kept as it was, and its permanent page" },
   { name: "signals", cmd: "node tools/check-signals.js", guards: "the Signals tracking model, cards and anchors" },
   { name: "enso", cmd: "node tools/check-enso.js", guards: "the El Niño pages: one outlook record, the same status sentences on every page, forecast periods, probabilities, anchors and the tools route" },
   { name: "nav-coverage", cmd: "node tools/check-nav-coverage.js", guards: "every top-level page is in the menu or footer, every menu link exists, and each section lists its further pages under More in" },

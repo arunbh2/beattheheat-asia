@@ -1,6 +1,6 @@
 Title: Unequal Climate Resilience: AI-Enabled Flood and Heat Risk Intelligence for Equitable Adaptation (Loughborough University)
 Address: https://beattheheat.asia/opportunities/car-lboro-unequal-climate-resilience-2027/
-Updated: 2026-10-01
+Updated: 2026-12-26
 Licence: CC BY 4.0
 
 > Studentship or funded PhD at Loughborough University. Loughborough University, United Kingdom; the study area is Oxfordshire. Where the work is done does not limit who can apply.. Deadline: 13 January 2027 (cut-off time not published). The project maps heat and flood risk against social vulnerabilit
@@ -23,7 +23,7 @@ A funded PhD mapping how flood and heat risks meet social vulnerability and hous
 
 **Why this is relevant to heat**: The project maps heat and flood risk against social vulnerability for local planning.
 
-**Source checked**: 20 December 2026
+**Source checked**: 26 December 2026
 
 **Experience**: Doctoral
 
@@ -38,7 +38,7 @@ A funded PhD mapping how flood and heat risks meet social vulnerability and hous
 
 Read the official listing before applying: the employer or funder's own words decide eligibility, deadlines and how to apply.
 
-**Source checked:** 20 December 2026 · [Loughborough University: Unequal Climate Resilience: AI-Enabled Flood and Heat Risk Intelligence for Equitable Adaptation](https://www.lboro.ac.uk/study/postgraduate/research-degrees/phd-opportunities/unequal-climate-resilience/)
+**Source checked:** 26 December 2026 · [Loughborough University: Unequal Climate Resilience: AI-Enabled Flood and Heat Risk Intelligence for Equitable Adaptation](https://www.lboro.ac.uk/study/postgraduate/research-degrees/phd-opportunities/unequal-climate-resilience/)
 
 [All heat opportunities](https://beattheheat.asia/opportunities/) · Being listed does not mean an organisation endorses Common Shade, or that Common Shade recommends or ranks it. Something wrong or missing? Tell us through the corrections page. [Corrections](https://beattheheat.asia/corrections/)
 

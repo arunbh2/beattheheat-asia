@@ -1,6 +1,6 @@
 Title: ClimaFii Alliance, third cohort (India) (Upaya Social Ventures, India partner of the ClimaFii Alliance)
 Address: https://beattheheat.asia/opportunities/opp-climafii-india-cohort3-2027/
-Updated: 2026-10-01
+Updated: 2026-12-26
 Licence: CC BY 4.0
 
 > Partnership or support call at Upaya Social Ventures, India partner of the ClimaFii Alliance. India (this record is the India round only; the sub-Saharan Africa round has its own terms).. Deadline: 15 January 2027 (cut-off time not published). Solar-powered cooling units and cold storage for small p
@@ -29,7 +29,7 @@ Loans and investment (repayable or equity, not grants) Open Verified Verified op
 
 **First deadline for a new applicant**: 15 January 2027 (cut-off time not published)As published: “Application Deadline: January 15, 2027”
 
-**Status and check**: Open: Opened, and the deadline has not passed.Verification: Verified. Source checked 20 December 2026. Added to Common Shade 20 December 2026.
+**Status and check**: Open: Opened, and the deadline has not passed.Verification: Verified. Source checked 26 December 2026. Added to Common Shade 20 December 2026.
 
 **Heat relevance and its limits**: Related to heat resilience. Solar-powered cooling units and cold storage for small producers are named eligible solutions; the programme itself is about clean energy for livelihoods, not heat protection as such.From the listing: “irrigation (solar pumps), farm mechanisation tools, food processing machinery, aquaculture aerators, cooling units, and cold storage”
 

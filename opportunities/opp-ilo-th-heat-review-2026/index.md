@@ -1,6 +1,6 @@
 Title: ILO request for quotation: desk review and evidence mapping of occupational exposure to excessive heat in Thailand (International Labour Organization)
 Address: https://beattheheat.asia/opportunities/opp-ilo-th-heat-review-2026/
-Updated: 2026-12-20
+Updated: 2026-12-26
 Licence: CC BY 4.0
 
 > Consulting RFP or tender at International Labour Organization. Thailand.. Deadline: 2 November 2026, 17:00 GMT+1. Occupational heat exposure is the subject.
@@ -31,7 +31,7 @@ Not openThe published deadline has passed. This listing is kept in the archive f
 
 **First deadline for a new applicant**: 2 November 2026, 17:00 GMT+1As published: “02-Nov-2026 17:00 (GMT 1.00)”
 
-**Status and check**: Deadline passed: The published deadline has passed.Verification: Verified. Source checked 20 December 2026. Added to Common Shade date not recorded.
+**Status and check**: Deadline passed: The published deadline has passed.Verification: Verified. Source checked 26 December 2026. Added to Common Shade date not recorded.
 
 **Heat relevance and its limits**: Direct heat relevance. Occupational heat exposure is the subject.
 

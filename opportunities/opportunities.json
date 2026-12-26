@@ -67,7 +67,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-12-22",
+    "checked": "2026-12-26",
     "ok": true,
     "confirmed": true,
     "by_owner": false
@@ -105,6 +105,104 @@
    "verification": "verified",
    "verified_open": true,
    "url": "https://beattheheat.asia/opportunities/car-nrdcin-admin-assistant-2026/"
+  },
+  {
+   "id": "car-unoov-urban-heat-course-290680",
+   "kind": "career",
+   "cat": "consultancy",
+   "cat_label": "Individual consultancy",
+   "who": "individual",
+   "title": "International Consultant (Urban Heat Course Content Development)",
+   "aliases": [],
+   "org": null,
+   "org_name": "United Nations Office at Vienna (UN-SPIDER Beijing Office)",
+   "network_id": null,
+   "rel": "direct",
+   "rel_why": "The course is on urban heat, and experience of urban heat modelling is named as an asset.",
+   "rel_evidence": null,
+   "summary": "An individual consultancy to write the content of an online course on urban heat, using satellite data.",
+   "themes": [],
+   "countries": [
+    "GLOBAL"
+   ],
+   "cities": [],
+   "location": "Home-based, as the listing states.",
+   "mode": "remote",
+   "remote_text": "Home-based; the countries it can be done from are not stated",
+   "eligibility_geo": "Not stated",
+   "experience": "At least five years of experience",
+   "level": null,
+   "qualifications": "",
+   "contract": "From 1 February 2027 to 30 June 2027.",
+   "comp_disclosed": false,
+   "comp_text": "Not disclosed",
+   "comp_kind": "pay",
+   "deadline": {
+    "date": "2026-12-30",
+    "time": "23:59",
+    "tz": "ET",
+    "wording": "Closes 31 December 2026, 04:59 UTC (30 December, 23:59 in New York)",
+    "confirmed": true
+   },
+   "deadlines": [
+    {
+     "stage": "Application",
+     "date": "2026-12-30",
+     "time": "23:59",
+     "tz": "ET",
+     "wording": "Closes 31 December 2026, 04:59 UTC (30 December, 23:59 in New York)"
+    }
+   ],
+   "deadline_history": [],
+   "stated_status": "open",
+   "rolling": false,
+   "until_filled": false,
+   "withdrawn": false,
+   "opens": null,
+   "published": "2026-12-17",
+   "first_seen": "2026-12-26",
+   "requisition": "290680",
+   "official_url": "https://careers.un.org/jobSearchDescription/290680?language=en",
+   "application_url": "",
+   "apply_text": "",
+   "repost_of": null,
+   "duplicates": [],
+   "conflict": "",
+   "check": {
+    "checked": "2026-12-26",
+    "ok": true,
+    "confirmed": true,
+    "by_owner": false
+   },
+   "sources": [
+    {
+     "url": "https://careers.un.org/api/public/opening/jo/290680/en",
+     "label": "United Nations Office at Vienna (UN Careers): International Consultant (Urban Heat Course Content Development)"
+    }
+   ],
+   "jobposting": null,
+   "type": null,
+   "instrument": null,
+   "programme": null,
+   "round": "",
+   "access": [],
+   "applicants": [],
+   "lead_countries": [],
+   "requires": [],
+   "lead_text": "",
+   "elig_text": "",
+   "geo_codes": [
+    "GLOBAL"
+   ],
+   "geo_text": "",
+   "partnership_text": "",
+   "amount": null,
+   "network_name": "",
+   "programme_name": "",
+   "lifecycle": "open",
+   "verification": "verified",
+   "verified_open": true,
+   "url": "https://beattheheat.asia/opportunities/car-unoov-urban-heat-course-290680/"
   },
   {
    "id": "car-hghi-burke-climate-2027",
@@ -167,7 +265,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-12-20",
+    "checked": "2026-12-26",
     "ok": true,
     "confirmed": true,
     "by_owner": false
@@ -263,7 +361,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-12-20",
+    "checked": "2026-12-26",
     "ok": true,
     "confirmed": true,
     "by_owner": false
@@ -369,7 +467,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-12-20",
+    "checked": "2026-12-26",
     "ok": true,
     "confirmed": true,
     "by_owner": false
@@ -411,6 +509,116 @@
    "verification": "verified",
    "verified_open": true,
    "url": "https://beattheheat.asia/opportunities/car-centa-2027-l13-ac-heat/"
+  },
+  {
+   "id": "car-unrisk-urban-heat-india-phd-2027",
+   "kind": "career",
+   "cat": "studentship",
+   "cat_label": "Studentship or funded PhD",
+   "who": "individual",
+   "title": "PhD: Uncertainty in urban heat risk in Tier II Indian cities (UNRISK)",
+   "aliases": [],
+   "org": null,
+   "org_name": "UNRISK Centre for Doctoral Training (University College London project)",
+   "network_id": null,
+   "rel": "direct",
+   "rel_why": "The project studies urban heat risk in Indian cities.",
+   "rel_evidence": null,
+   "summary": "A doctoral project on thermal exposure, social vulnerability and adaptation in India's Tier II cities. It is one of a list of projects; being listed does not mean a place is reserved for it.",
+   "themes": [],
+   "countries": [
+    "GB"
+   ],
+   "cities": [],
+   "location": "United Kingdom; the study area is Tier II cities in India.",
+   "mode": "onsite",
+   "remote_text": "Not stated",
+   "eligibility_geo": "Not stated",
+   "experience": "Doctoral",
+   "level": "early",
+   "qualifications": "",
+   "contract": "3 years 9 months of funding.",
+   "comp_disclosed": false,
+   "comp_text": "Tuition fees and a stipend for 3 years 9 months, as the centre describes its studentships. How fees work for international candidates was not confirmed in the pages read.",
+   "comp_kind": "pay",
+   "deadline": {
+    "date": "2027-01-13",
+    "time": "13:00",
+    "tz": "GMT",
+    "wording": "13:00 GMT on Wednesday 13 January 2027; late applications cannot be accepted",
+    "confirmed": true
+   },
+   "deadlines": [
+    {
+     "stage": "Application",
+     "date": "2027-01-13",
+     "time": "13:00",
+     "tz": "GMT",
+     "wording": "13:00 GMT on Wednesday 13 January 2027; late applications cannot be accepted"
+    }
+   ],
+   "deadline_history": [],
+   "stated_status": "open",
+   "rolling": false,
+   "until_filled": false,
+   "withdrawn": false,
+   "opens": null,
+   "published": null,
+   "first_seen": "2026-12-26",
+   "requisition": "",
+   "official_url": "https://unrisk-cdt.ac.uk/projects/uncertainty-in-urban-heat-risk-thermal-exposure-social-vulnerability-and-adaptation-in-tier-ii-indian-cities/",
+   "application_url": "https://unrisk-cdt.ac.uk/apply-now/",
+   "apply_text": "Through the centre's application process; read its steps before starting, since late applications cannot be accepted.",
+   "repost_of": null,
+   "duplicates": [],
+   "conflict": "",
+   "check": {
+    "checked": "2026-12-26",
+    "ok": true,
+    "confirmed": true,
+    "by_owner": false
+   },
+   "sources": [
+    {
+     "url": "https://unrisk-cdt.ac.uk/projects/uncertainty-in-urban-heat-risk-thermal-exposure-social-vulnerability-and-adaptation-in-tier-ii-indian-cities/",
+     "label": "UNRISK Centre for Doctoral Training: Uncertainty in Urban Heat Risk: Thermal Exposure, Social Vulnerability and Adaptation in Tier II Indian cities"
+    },
+    {
+     "url": "https://unrisk-cdt.ac.uk/application-process/",
+     "label": "UNRISK Centre for Doctoral Training: Application process"
+    },
+    {
+     "url": "https://unrisk-cdt.ac.uk/apply-now/",
+     "label": "UNRISK Centre for Doctoral Training: Dates and how to apply"
+    },
+    {
+     "url": "https://unrisk-cdt.ac.uk/",
+     "label": "UNRISK Centre for Doctoral Training: Understanding Uncertainty to Reduce Climate Risks"
+    }
+   ],
+   "jobposting": null,
+   "type": null,
+   "instrument": null,
+   "programme": null,
+   "round": "",
+   "access": [],
+   "applicants": [],
+   "lead_countries": [],
+   "requires": [],
+   "lead_text": "",
+   "elig_text": "",
+   "geo_codes": [
+    "GB"
+   ],
+   "geo_text": "",
+   "partnership_text": "",
+   "amount": null,
+   "network_name": "",
+   "programme_name": "",
+   "lifecycle": "open",
+   "verification": "verified",
+   "verified_open": true,
+   "url": "https://beattheheat.asia/opportunities/car-unrisk-urban-heat-india-phd-2027/"
   },
   {
    "id": "car-lboro-unequal-climate-resilience-2027",
@@ -475,7 +683,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-12-20",
+    "checked": "2026-12-26",
     "ok": true,
     "confirmed": true,
     "by_owner": false
@@ -577,7 +785,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-12-20",
+    "checked": "2026-12-26",
     "ok": true,
     "confirmed": true,
     "by_owner": false
@@ -706,7 +914,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-12-20",
+    "checked": "2026-12-26",
     "ok": true,
     "confirmed": true,
     "by_owner": false
@@ -829,7 +1037,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-12-20",
+    "checked": "2026-12-26",
     "ok": true,
     "confirmed": true,
     "by_owner": false
@@ -877,6 +1085,104 @@
     "unpaid": true
    },
    "url": "https://beattheheat.asia/opportunities/opp-ishw-2027-abstracts/"
+  },
+  {
+   "id": "car-york-che-heat-work-phd-2027",
+   "kind": "career",
+   "cat": "studentship",
+   "cat_label": "Studentship or funded PhD",
+   "who": "individual",
+   "title": "PhD studentship 2027/28: Heat, work and adaptation, the economics of a warming South Asia",
+   "aliases": [],
+   "org": null,
+   "org_name": "University of York, Centre for Health Economics",
+   "network_id": null,
+   "rel": "direct",
+   "rel_why": "One of its six topics is heat, work and adaptation in South Asia.",
+   "rel_evidence": null,
+   "summary": "One studentship is offered across six topic areas; the fifth is heat, work and adaptation in South Asia. Choosing the heat topic does not set the studentship aside for it.",
+   "themes": [],
+   "countries": [
+    "GB"
+   ],
+   "cities": [],
+   "location": "University of York, United Kingdom; the topic is South Asia. Part-time and distance study are not offered.",
+   "mode": "onsite",
+   "remote_text": "Not offered by distance learning",
+   "eligibility_geo": "Not stated",
+   "experience": "Doctoral",
+   "level": "early",
+   "qualifications": "",
+   "contract": "Three years of funding, for 2027/28 entry.",
+   "comp_disclosed": false,
+   "comp_text": "Tuition fees at UK or international rates as appropriate, and a maintenance stipend for three years at UKRI rates. The rate for 2027/28 is not given.",
+   "comp_kind": "pay",
+   "deadline": {
+    "date": "2027-01-15",
+    "time": "16:00",
+    "tz": "UTC",
+    "wording": "No later than 15 January 2027 before 4pm (UTC)",
+    "confirmed": true
+   },
+   "deadlines": [
+    {
+     "stage": "Application",
+     "date": "2027-01-15",
+     "time": "16:00",
+     "tz": "UTC",
+     "wording": "No later than 15 January 2027 before 4pm (UTC)"
+    }
+   ],
+   "deadline_history": [],
+   "stated_status": "open",
+   "rolling": false,
+   "until_filled": false,
+   "withdrawn": false,
+   "opens": null,
+   "published": "2026-12-18",
+   "first_seen": "2026-12-26",
+   "requisition": "CHE PHD 2027",
+   "official_url": "https://www.york.ac.uk/che/news/news-2026/phd-studentship-advert-2027/",
+   "application_url": "",
+   "apply_text": "Through the University of York, as the notice describes, quoting the topic.",
+   "repost_of": null,
+   "duplicates": [],
+   "conflict": "",
+   "check": {
+    "checked": "2026-12-26",
+    "ok": true,
+    "confirmed": true,
+    "by_owner": false
+   },
+   "sources": [
+    {
+     "url": "https://www.york.ac.uk/che/news/news-2026/phd-studentship-advert-2027/",
+     "label": "Centre for Health Economics, University of York: CHE PhD studentship opportunity 2027/28"
+    }
+   ],
+   "jobposting": null,
+   "type": null,
+   "instrument": null,
+   "programme": null,
+   "round": "",
+   "access": [],
+   "applicants": [],
+   "lead_countries": [],
+   "requires": [],
+   "lead_text": "",
+   "elig_text": "",
+   "geo_codes": [
+    "GB"
+   ],
+   "geo_text": "",
+   "partnership_text": "",
+   "amount": null,
+   "network_name": "",
+   "programme_name": "",
+   "lifecycle": "open",
+   "verification": "verified",
+   "verified_open": true,
+   "url": "https://beattheheat.asia/opportunities/car-york-che-heat-work-phd-2027/"
   },
   {
    "id": "opp-solve-sanofi-youth-2027",
@@ -948,7 +1254,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-12-20",
+    "checked": "2026-12-26",
     "ok": true,
     "confirmed": true,
     "by_owner": false
@@ -1069,7 +1375,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-12-20",
+    "checked": "2026-12-26",
     "ok": true,
     "confirmed": true,
     "by_owner": false
@@ -1189,7 +1495,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-12-22",
+    "checked": "2026-12-26",
     "ok": true,
     "confirmed": true,
     "by_owner": false
@@ -1308,7 +1614,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-12-22",
+    "checked": "2026-12-26",
     "ok": true,
     "confirmed": true,
     "by_owner": false
@@ -1426,7 +1732,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-12-20",
+    "checked": "2026-12-26",
     "ok": true,
     "confirmed": true,
     "by_owner": false
@@ -1524,7 +1830,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-12-22",
+    "checked": "2026-12-26",
     "ok": true,
     "confirmed": true,
     "by_owner": false
@@ -1608,7 +1914,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-12-22",
+    "checked": "2026-12-26",
     "ok": true,
     "confirmed": true,
     "by_owner": false
@@ -1694,7 +2000,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-12-22",
+    "checked": "2026-12-26",
     "ok": true,
     "confirmed": true,
     "by_owner": false
@@ -1781,7 +2087,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-12-22",
+    "checked": "2026-12-26",
     "ok": true,
     "confirmed": true,
     "by_owner": false
@@ -1845,7 +2151,7 @@
    "rel_why": "Designs healthcare buildings for underserved communities; the listing asks for assessments of thermal comfort in existing facilities, one of several building needs it names.",
    "rel_evidence": {
     "text": "thermal comfort",
-    "confirmed": true
+    "confirmed": null
    },
    "summary": "Research, design and implementation support for healthcare buildings in underserved areas, including assessments of thermal comfort, daylight, ventilation and energy access in existing facilities.",
    "themes": [
@@ -1886,8 +2192,8 @@
    "conflict": "",
    "check": {
     "checked": "2026-12-22",
-    "ok": true,
-    "confirmed": true,
+    "ok": false,
+    "confirmed": false,
     "by_owner": false
    },
    "sources": [
@@ -1916,7 +2222,7 @@
    "network_name": "SELCO Foundation",
    "programme_name": "",
    "lifecycle": "unknown",
-   "verification": "verified",
+   "verification": "unavailable",
    "verified_open": false,
    "url": "https://beattheheat.asia/opportunities/car-selco-architect-be-health/"
   },
@@ -1969,7 +2275,7 @@
    "duplicates": [],
    "conflict": "Published deadlines for this topic differ between sources (17 February 2027 and 13 April 2027); check the Funding and Tenders portal.",
    "check": {
-    "checked": "2026-12-05",
+    "checked": "2026-12-26",
     "ok": true,
     "confirmed": true,
     "by_owner": false
@@ -2066,7 +2372,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-12-22",
+    "checked": "2026-12-26",
     "ok": true,
     "confirmed": true,
     "by_owner": false
@@ -2152,7 +2458,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-12-22",
+    "checked": "2026-12-26",
     "ok": true,
     "confirmed": true,
     "by_owner": false
@@ -2236,7 +2542,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-12-22",
+    "checked": "2026-12-26",
     "ok": true,
     "confirmed": true,
     "by_owner": false
@@ -2320,7 +2626,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-12-22",
+    "checked": "2026-12-26",
     "ok": true,
     "confirmed": true,
     "by_owner": false
@@ -2404,7 +2710,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-12-22",
+    "checked": "2026-12-26",
     "ok": true,
     "confirmed": true,
     "by_owner": false
@@ -2488,7 +2794,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-12-22",
+    "checked": "2026-12-26",
     "ok": true,
     "confirmed": true,
     "by_owner": false
@@ -2572,7 +2878,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-12-22",
+    "checked": "2026-12-26",
     "ok": true,
     "confirmed": true,
     "by_owner": false
@@ -2656,7 +2962,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-12-22",
+    "checked": "2026-12-26",
     "ok": true,
     "confirmed": true,
     "by_owner": false
@@ -2740,7 +3046,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-12-22",
+    "checked": "2026-12-26",
     "ok": true,
     "confirmed": true,
     "by_owner": false
@@ -3025,7 +3331,7 @@
    "rel_why": "The role supports the Maharashtra Centre of Excellence for Heat Resilience and Sustainable Cooling, with research on heat action planning and sustainable cooling.",
    "rel_evidence": {
     "text": "support its work on extreme heat and access to cooling",
-    "confirmed": true
+    "confirmed": null
    },
    "summary": "Supports NRDC India's technical assistance to the Government of Maharashtra for its Centre of Excellence for Heat Resilience and Sustainable Cooling in Nagpur: research, knowledge products, communications and coordination of the Centre's working groups.",
    "themes": [
@@ -3055,7 +3361,7 @@
     "time": null,
     "tz": null,
     "wording": "Kindly send your application by December 11, 2026.",
-    "confirmed": true
+    "confirmed": null
    },
    "deadlines": [
     {
@@ -3083,8 +3389,8 @@
    "conflict": "",
    "check": {
     "checked": "2026-12-05",
-    "ok": true,
-    "confirmed": true,
+    "ok": false,
+    "confirmed": false,
     "by_owner": false
    },
    "sources": [
@@ -3117,7 +3423,7 @@
    "network_name": "Natural Resources Defense Council (NRDC), India programme",
    "programme_name": "",
    "lifecycle": "closed",
-   "verification": "review-due",
+   "verification": "unavailable",
    "verified_open": false,
    "url": "https://beattheheat.asia/opportunities/car-nrdcin-cehsc-analyst-2026/"
   },
@@ -3356,7 +3662,7 @@
    "rel_why": "The role leads research on extreme heat and health and reviews heat action plans for the Maharashtra Centre of Excellence for Heat Resilience and Sustainable Cooling.",
    "rel_evidence": {
     "text": "research on extreme heat",
-    "confirmed": true
+    "confirmed": null
    },
    "summary": "Leads research on extreme heat, including health impacts, occupational exposure and health-system preparedness, and manages NRDC India's technical support to the Government of Maharashtra for its Centre of Excellence for Heat Resilience and Sustainable Cooling.",
    "themes": [
@@ -3387,7 +3693,7 @@
     "time": null,
     "tz": null,
     "wording": "Kindly send your application by December 11, 2026.",
-    "confirmed": true
+    "confirmed": null
    },
    "deadlines": [
     {
@@ -3415,8 +3721,8 @@
    "conflict": "",
    "check": {
     "checked": "2026-12-05",
-    "ok": true,
-    "confirmed": true,
+    "ok": false,
+    "confirmed": false,
     "by_owner": false
    },
    "sources": [
@@ -3449,7 +3755,7 @@
    "network_name": "Natural Resources Defense Council (NRDC), India programme",
    "programme_name": "",
    "lifecycle": "closed",
-   "verification": "review-due",
+   "verification": "unavailable",
    "verified_open": false,
    "url": "https://beattheheat.asia/opportunities/car-nrdcin-cehsc-senior-analyst-2026/"
   },
@@ -3522,7 +3828,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-12-20",
+    "checked": "2026-12-26",
     "ok": true,
     "confirmed": true,
     "by_owner": false
@@ -3613,7 +3919,7 @@
     "time": null,
     "tz": null,
     "wording": "Kindly send your Application by November 30, 2026.",
-    "confirmed": true
+    "confirmed": null
    },
    "deadlines": [
     {
@@ -3641,8 +3947,8 @@
    "conflict": "",
    "check": {
     "checked": "2026-12-05",
-    "ok": true,
-    "confirmed": true,
+    "ok": false,
+    "confirmed": false,
     "by_owner": false
    },
    "sources": [
@@ -3675,7 +3981,7 @@
    "network_name": "Natural Resources Defense Council (NRDC), India programme",
    "programme_name": "",
    "lifecycle": "closed",
-   "verification": "review-due",
+   "verification": "unavailable",
    "verified_open": false,
    "url": "https://beattheheat.asia/opportunities/car-nrdcin-director-program-2026/"
   },
@@ -3740,7 +4046,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-12-20",
+    "checked": "2026-12-26",
     "ok": true,
     "confirmed": true,
     "by_owner": false
@@ -3790,7 +4096,7 @@
    "rel_why": "The role works on NRDC India's climate resilience programme, whose listing describes work on extreme heat and heat action, with cooling and energy efficiency.",
    "rel_evidence": {
     "text": "heat",
-    "confirmed": true
+    "confirmed": null
    },
    "summary": "",
    "themes": [
@@ -3819,7 +4125,7 @@
     "time": null,
     "tz": null,
     "wording": "Kindly send your application by November 20, 2026.",
-    "confirmed": true
+    "confirmed": null
    },
    "deadlines": [
     {
@@ -3847,8 +4153,8 @@
    "conflict": "",
    "check": {
     "checked": "2026-12-05",
-    "ok": true,
-    "confirmed": true,
+    "ok": false,
+    "confirmed": false,
     "by_owner": false
    },
    "sources": [
@@ -3877,7 +4183,7 @@
    "network_name": "Natural Resources Defense Council (NRDC), India programme",
    "programme_name": "",
    "lifecycle": "closed",
-   "verification": "review-due",
+   "verification": "unavailable",
    "verified_open": false,
    "url": "https://beattheheat.asia/opportunities/car-nrdcin-climate-resilience-assoc-2026/"
   },
@@ -4044,7 +4350,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-12-20",
+    "checked": "2026-12-26",
     "ok": true,
     "confirmed": true,
     "by_owner": false
@@ -4829,7 +5135,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-12-20",
+    "checked": "2026-12-26",
     "ok": true,
     "confirmed": true,
     "by_owner": false
@@ -4943,7 +5249,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-12-20",
+    "checked": "2026-12-26",
     "ok": true,
     "confirmed": true,
     "by_owner": false
@@ -5046,7 +5352,7 @@
    "duplicates": [],
    "conflict": "The IKI page lists Medium Grants 2026 as closed; secondary listings gave a deadline of 12 January 2027. The official page is followed here.",
    "check": {
-    "checked": "2026-12-20",
+    "checked": "2026-12-26",
     "ok": true,
     "confirmed": true,
     "by_owner": false
@@ -5155,7 +5461,7 @@
    "duplicates": [],
    "conflict": "",
    "check": {
-    "checked": "2026-12-20",
+    "checked": "2026-12-26",
     "ok": true,
     "confirmed": true,
     "by_owner": false

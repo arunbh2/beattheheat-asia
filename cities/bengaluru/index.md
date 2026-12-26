@@ -195,7 +195,7 @@ Places that volunteers and local mappers have tagged in OpenStreetMap within 5 k
 - Drinking water points55
 - Public toilets214
 - Shelters65
-- Parks256
+- Parks262
 - Hospitals and clinics529
 
 Data source & OpenStreetMap tags
@@ -208,7 +208,7 @@ Data source & OpenStreetMap tags
 
 [© OpenStreetMap contributors, under the Open Database Licence.](https://www.openstreetmap.org/copyright)
 
-Map as of 6 December 2026, within 5 km of the centre.
+Map as of 26 December 2026, within 5 km of the centre.
 
 What it misses
 
@@ -411,12 +411,12 @@ What the corporate social responsibility (CSR) rules read on Common Shade ask of
 
 Developments in India tracked on Signals, newest first, with the furthest step each has evidence for. They concern the country, not only this city.
 
+- [About 61% of India's mapped health facilities sent in heat illness data in 2026](https://beattheheat.asia/signals/#sig-india-heat-illness-reporting-2026) Finding · latest development 22 December 2026
+- [Scientists plan to map Hyderabad's hottest localities in summer 2027](https://beattheheat.asia/signals/#sig-hyderabad-heat-mapping-2027) Announced, reported · latest development 9 December 2026
+- [A study finds India's humid heat rising faster than dry heat](https://beattheheat.asia/signals/#sig-india-humid-heat-study-2026) Finding · latest development 8 December 2026
 - [A heat-tolerant hybrid rice line in IRRI's trials](https://beattheheat.asia/signals/#sig-irri-heat-tolerant-hybrid-rice-2026) Finding · latest development December 2026
-- [India lists heatwaves among notified disasters](https://beattheheat.asia/signals/#sig-india-heatwave-notified-disaster-2026) Adopted, original checked · latest development 4 August 2026
-- [EESL's efficient fans and air conditioners](https://beattheheat.asia/signals/#sig-eesl-efficient-appliances-2026) Delivered, original checked · latest development August 2026
-- [India adds heatwaves to its notified natural calamities](https://beattheheat.asia/signals/#sig-india-heatwave-calamity-2026) Adopted, not verified · latest development August 2026
 
-[All 25 for India on Signals](https://beattheheat.asia/signals/?place=india) · [24 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
+[All 28 for India on Signals](https://beattheheat.asia/signals/?place=india) · [25 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
 
 ## What the evidence connects
 

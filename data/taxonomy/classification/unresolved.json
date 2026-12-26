@@ -9690,6 +9690,22 @@
    "next": "read the record and choose concepts, or record that none applies"
   },
   {
+   "record": "signals:sig-adb-cambodia-hospitals-heat-2026",
+   "facet": "*",
+   "field": "",
+   "value": "",
+   "reason": "candidate tags only",
+   "next": "a person accepts or rejects the candidates"
+  },
+  {
+   "record": "signals:sig-adb-kashf-climate-insurance-2026",
+   "facet": "?",
+   "field": "populations",
+   "value": "women",
+   "reason": "value not in the lookup table",
+   "next": "add the value to research/2026-12/heat-taxonomy/lookups.js as D, C, N, O or F"
+  },
+  {
    "record": "signals:sig-bangladesh-climate-budget-2025",
    "facet": "*",
    "field": "",
@@ -9754,6 +9770,14 @@
    "next": "read the record and choose concepts, or record that none applies"
   },
   {
+   "record": "signals:sig-colombo-outdoor-workers-heat-2026",
+   "facet": "*",
+   "field": "",
+   "value": "",
+   "reason": "candidate tags only",
+   "next": "a person accepts or rejects the candidates"
+  },
+  {
    "record": "signals:sig-cop31-2026",
    "facet": "*",
    "field": "",
@@ -9767,6 +9791,14 @@
    "field": "",
    "value": "",
    "reason": "every controlled value maps to no concept or is not documented",
+   "next": "read the record and choose concepts, or record that none applies"
+  },
+  {
+   "record": "signals:sig-copernicus-november-2026",
+   "facet": "*",
+   "field": "",
+   "value": "",
+   "reason": "no controlled field and no label in a title",
    "next": "read the record and choose concepts, or record that none applies"
   },
   {
@@ -9784,6 +9816,14 @@
    "value": "",
    "reason": "no controlled field and no label in a title",
    "next": "read the record and choose concepts, or record that none applies"
+  },
+  {
+   "record": "signals:sig-eti-bangladesh-garment-heat-2026",
+   "facet": "*",
+   "field": "",
+   "value": "",
+   "reason": "candidate tags only",
+   "next": "a person accepts or rejects the candidates"
   },
   {
    "record": "signals:sig-fao-wmo-extreme-heat-agriculture-2026",
@@ -9834,7 +9874,31 @@
    "next": "a person accepts or rejects the candidates"
   },
   {
+   "record": "signals:sig-ilo-el-nino-jobs-asia-2026",
+   "facet": "*",
+   "field": "",
+   "value": "",
+   "reason": "candidate tags only",
+   "next": "a person accepts or rejects the candidates"
+  },
+  {
    "record": "signals:sig-ilo-osh-extreme-weather-2026",
+   "facet": "*",
+   "field": "",
+   "value": "",
+   "reason": "candidate tags only",
+   "next": "a person accepts or rejects the candidates"
+  },
+  {
+   "record": "signals:sig-india-heat-illness-reporting-2026",
+   "facet": "*",
+   "field": "",
+   "value": "",
+   "reason": "candidate tags only",
+   "next": "a person accepts or rejects the candidates"
+  },
+  {
+   "record": "signals:sig-india-humid-heat-study-2026",
    "facet": "*",
    "field": "",
    "value": "",
@@ -9896,6 +9960,14 @@
    "value": "",
    "reason": "no controlled field and no label in a title",
    "next": "read the record and choose concepts, or record that none applies"
+  },
+  {
+   "record": "signals:sig-pakistan-heat-rain-study-2026",
+   "facet": "*",
+   "field": "",
+   "value": "",
+   "reason": "candidate tags only",
+   "next": "a person accepts or rejects the candidates"
   },
   {
    "record": "signals:sig-pmfby-pending-claims-2026",
