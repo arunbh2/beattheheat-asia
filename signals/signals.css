@@ -53,6 +53,7 @@
 .sge-rest { margin: 16px 0 0; }
 .sge-rest a { display: inline-flex; align-items: center; min-height: 44px; color: var(--ink); font-weight: 700; text-decoration-color: var(--orange); text-underline-offset: 3px; }
 /* a folded part of the page: its words, then a plus that becomes a minus */
+.sg-mv li > a { padding-block: 3px; }
 .sg-older > summary, .sge-tab > summary, .sg-mvfold > summary, .sg-more-f > summary, .sg-use > summary, .sg-rec > summary { display: flex; flex-wrap: nowrap; align-items: center; gap: 12px; min-height: 44px; font-weight: 700; cursor: pointer; list-style: none; }
 .sg-older > summary::-webkit-details-marker, .sge-tab > summary::-webkit-details-marker, .sg-mvfold > summary::-webkit-details-marker, .sg-more-f > summary::-webkit-details-marker, .sg-use > summary::-webkit-details-marker, .sg-rec > summary::-webkit-details-marker { display: none; }
 .sg-older > summary::before, .sge-tab > summary::before, .sg-mvfold > summary::before, .sg-more-f > summary::before, .sg-use > summary::before, .sg-rec > summary::before { content: "+"; flex: none; width: 24px; height: 24px; border: 1px solid var(--line-strong); border-radius: 999px; background: var(--white); font-weight: 600; line-height: 22px; text-align: center; }
