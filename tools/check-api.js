@@ -55,6 +55,7 @@ ok(A.live ? page.includes(A.mcp) && !!rec.api.setup : !page.includes(A.mcp) && !
 const live = T.api.call(null); ok(live && live.status, "api() record builds");
 const dw = read(".github/workflows/deploy-api.yml");
 ok(/workflow_dispatch:/.test(dw) && !/schedule:|push:|pull_request:/.test(dw) && /contents: read/.test(dw) && (dw.match(/secrets\.\w+/g) || []).every(x => /CLOUDFLARE_(API_TOKEN|ACCOUNT_ID)/.test(x)) && /actions\/checkout@[0-9a-f]{40}/.test(dw) && /actions\/setup-node@[0-9a-f]{40}/.test(dw) && /npm run deploy/.test(dw) && /\/v1\/meta/.test(dw) && /tools\/check-api-live\.js/.test(dw), "deploy workflow: runs only when pressed, reads only the two Cloudflare secrets, pins actions, deploys with the bundle and checks /v1/meta and the MCP tool list");
+ok(/^\[observability\]\r?\nenabled = false$/m.test(read("workers/api/wrangler.toml")), "wrangler.toml keeps request logs off ([observability] enabled = false), as the README and /privacy/ describe");
 ok(/Cloudflare Workers/.test(read("privacy/index.html")), "/privacy/ names Cloudflare Workers for the partner API");
 console.log(fails ? `\n${fails} check(s) failed` : "\napi: all checks passed");
 process.exit(fails ? 1 : 0);
