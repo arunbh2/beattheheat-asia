@@ -1,6 +1,6 @@
 Title: How heat harms health, read for action
 Address: https://beattheheat.asia/heat-health-risks/
-Updated: 2026-12-26
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > The Lancet's 2021 review of heat and health risks, read for action: how heat harms the body, who is at higher risk, work, sport, cities and the future, with a reading for South and Southeast Asia and every reference it cites, each checked.

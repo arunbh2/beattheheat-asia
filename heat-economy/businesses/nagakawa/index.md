@@ -1,6 +1,6 @@
 Title: Nagakawa - air conditioning: efficient air conditioning
 Address: https://beattheheat.asia/heat-economy/businesses/nagakawa/
-Updated: 2026-12-22
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Inverter and central air conditioners made in Vietnam for homes and commercial buildings.

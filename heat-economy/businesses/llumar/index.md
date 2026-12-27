@@ -1,6 +1,6 @@
 Title: LLumar window films: cooler building design
 Address: https://beattheheat.asia/heat-economy/businesses/llumar/
-Updated: 2026-12-22
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Solar control window films that the company says reduce heat and glare.

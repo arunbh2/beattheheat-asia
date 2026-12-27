@@ -1,6 +1,6 @@
 Title: KDK Malaysia - fans: efficient fans
 Address: https://beattheheat.asia/heat-economy/businesses/kdk-my/
-Updated: 2026-12-22
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Ceiling, general and ventilating fans sold in Malaysia.

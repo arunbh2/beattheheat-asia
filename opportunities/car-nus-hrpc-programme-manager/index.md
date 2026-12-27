@@ -1,6 +1,6 @@
 Title: Programme Manager, Heat Resilience & Performance Centre (2-year contract) (National University of Singapore)
 Address: https://beattheheat.asia/opportunities/car-nus-hrpc-programme-manager/
-Updated: 2026-12-26
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Job at National University of Singapore. Kent Ridge Campus, Singapore.. Deadline: No deadline published (not the same as rolling). Manages programmes at a research centre on heat resilience and human performance.

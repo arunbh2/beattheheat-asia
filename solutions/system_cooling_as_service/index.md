@@ -1,6 +1,6 @@
 Title: Cooling as a Service contracts
 Address: https://beattheheat.asia/solutions/system_cooling_as_service/
-Updated: 2026-12-22
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Users buy a cooling service while a provider owns and operates equipment.

@@ -1,6 +1,6 @@
 Title: Assistant Manager, Communications & Engagement (1-year contract) (National University of Singapore)
 Address: https://beattheheat.asia/opportunities/car-nus-ghhinsea-comms-35102/
-Updated: 2026-12-26
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Job at National University of Singapore. Singapore.. Deadline: No deadline published (not the same as rolling). Communications for coordinated action on extreme heat and public health.

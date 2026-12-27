@@ -1,6 +1,6 @@
 Title: Electric cooking in institutional and commercial kitchens to reduce cooks' heat exposure
 Address: https://beattheheat.asia/solutions/sx_kitchen_electric_cooking/
-Updated: 2026-12-22
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Replace charcoal, wood or other combustion stoves with electric cooking appliances in institutional and commercial kitchens, and track kitchen heat before…

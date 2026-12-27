@@ -1,6 +1,6 @@
 Title: The Bangladesh Red Crescent Society activated its Heatwave Early Action… · Heat Taxonomy
 Address: https://beattheheat.asia/evidence/heat-taxonomy/assertion/ev4a-b02/
-Updated: 2026-12-23
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > The Bangladesh Red Crescent Society activated its Heatwave Early Action Protocol EAP2023BD05 for Dhaka city on 21 April 2024 (IFRC operation MDRBD032).

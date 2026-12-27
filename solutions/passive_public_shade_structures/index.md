@@ -1,6 +1,6 @@
 Title: Public shade structures, sails and market/queue canopies
 Address: https://beattheheat.asia/solutions/passive_public_shade_structures/
-Updated: 2026-12-22
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > An overhead or lateral opaque cover blocks direct solar radiation; material, height and sun angle determine how much of the occupied space remains shaded.

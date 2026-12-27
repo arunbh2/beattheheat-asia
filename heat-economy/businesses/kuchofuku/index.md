@@ -1,6 +1,6 @@
 Title: Kuchofuku - fan-cooled clothing: cooling for workers
 Address: https://beattheheat.asia/heat-economy/businesses/kuchofuku/
-Updated: 2026-12-22
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Work clothing with built-in fans that cool the body by evaporating sweat.

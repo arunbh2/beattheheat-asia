@@ -1,6 +1,6 @@
 Title: Heat insurance and financial protection: Paying when heat strikes
 Address: https://beattheheat.asia/paying-when-heat-strikes/insurance/
-Updated: 2026-12-21
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Insurance is one possible instrument. These pages explain when heat insurance helps, when it fails, and when another instrument, or a combination, fits better: with the products documented so far, what each contract says, and what is still not known.

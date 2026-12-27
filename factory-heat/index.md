@@ -1,6 +1,6 @@
 Title: Heat inside factories
 Address: https://beattheheat.asia/factory-heat/
-Updated: 2026-12-19
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Why two people in the same factory can face very different heat, what each source of heat does to the body, and which measures address it: an interactive floor plan, an intervention library with its evidence and limits, a finder, four worked examples, a measurement guide and a worksheet for workers and managers to fill in together. Garment manufacturing is the main example.

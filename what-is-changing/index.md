@@ -1,6 +1,6 @@
 Title: What is changing for you?
 Address: https://beattheheat.asia/what-is-changing/
-Updated: 2026-12-23
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Start with something you’ve noticed: water, work, sleep, study, food or a bill. Leave with one good question to ask. Nothing you write is saved or sent.

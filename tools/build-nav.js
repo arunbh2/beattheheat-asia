@@ -54,7 +54,8 @@ const VERS = fs.existsSync(VERS_FILE) ? JSON.parse(fs.readFileSync(VERS_FILE, "u
 const TODAY = new Date().toISOString().slice(0, 10);
 function changedOn(pathname, html) {
   const m = html.match(/<main[\s\S]*<\/main>/); if (!m) return "";
-  const body = m[0].replace(/<!--csn-->[\s\S]*?<!--\/csn-->/g, "").replace(/<script[\s\S]*?<\/script>/g, "").replace(/\s+/g, " ");
+  const body = m[0].replace(/<!--csn-->[\s\S]*?<!--\/csn-->/g, "").replace(/<script[\s\S]*?<\/script>/g, "").replace(/\s+/g, " ")
+    .split(`Common Shade is ${ORIGIN.BETA}.`).join(`Common Shade is in beta, currently at ${ORIGIN.ID_HOST}.`).split(ORIGIN.HOST).join(ORIGIN.ID_HOST); // the site moving to another address is not a change to a page's content
   const h = crypto.createHash("sha1").update(body).digest("hex").slice(0, 16), v = VERS[pathname];
   // t: the page's words alone, as a sorted set (no tags, attributes or order), so a change of layout only (a wrapper,
   // a moved film, a template marker) keeps the date the page's own content last changed (Phase 2, December 2026)

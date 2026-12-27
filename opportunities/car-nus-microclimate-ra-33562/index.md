@@ -1,6 +1,6 @@
 Title: Research Assistant (Urban Microclimate Modeling and Graph Neural Networks) (National University of Singapore)
 Address: https://beattheheat.asia/opportunities/car-nus-microclimate-ra-33562/
-Updated: 2026-12-26
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Research position at National University of Singapore. Kent Ridge Campus, Singapore; field work in HDB precincts and test-bed sites.. Deadline: No deadline published (not the same as rolling). Supports the UrbanHeatMap project: outdoor microclimate measurement and high-resolution temperature mapping

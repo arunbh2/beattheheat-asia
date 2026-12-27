@@ -1,6 +1,6 @@
 Title: Can the money reach the right people in time?
 Address: https://beattheheat.asia/when-the-rains-fail/money-in-time/
-Updated: 2026-12-23
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > A made-up family’s money, month by month, through two dry seasons: what came in, what was owed on which day, and what help changes when it’s late.

@@ -1,6 +1,6 @@
 Title: Rivulis - greenhouse foggers: heat-tolerant farming
 Address: https://beattheheat.asia/heat-economy/businesses/rivulis/
-Updated: 2026-12-22
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Foggers and misters that the company describes as a solution for cooling and humidifying greenhouses.

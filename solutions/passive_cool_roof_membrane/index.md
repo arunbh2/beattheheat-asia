@@ -1,6 +1,6 @@
 Title: Reflective single-ply roof membranes
 Address: https://beattheheat.asia/solutions/passive_cool_roof_membrane/
-Updated: 2026-12-22
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > A light, solar-reflective sheet forms the exposed roof surface and reduces solar absorption; seams and attachment provide the waterproofing system.

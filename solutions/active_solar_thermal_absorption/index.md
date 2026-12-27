@@ -1,6 +1,6 @@
 Title: Solar-thermal absorption cooling
 Address: https://beattheheat.asia/solutions/active_solar_thermal_absorption/
-Updated: 2026-12-22
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Solar collectors supply heat to drive an absorption refrigeration cycle instead of a mechanical compressor.

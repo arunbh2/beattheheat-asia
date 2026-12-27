@@ -1,6 +1,6 @@
 Title: Measures that work together
 Address: https://beattheheat.asia/solutions/together/
-Updated: 2026-12-22
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Solutions from the library grouped by what each does in one setting, starting with schools: an editorial reading, not new solutions.

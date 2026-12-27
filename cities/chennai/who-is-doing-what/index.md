@@ -1,6 +1,6 @@
 Title: Chennai: who is doing what about heat?
 Address: https://beattheheat.asia/cities/chennai/who-is-doing-what/
-Updated: 2026-12-26
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Who is working on heat in Chennai, what they are doing, what can be used and what is still only planned: 3 activities and open questions, each checked against its source.

@@ -1,6 +1,6 @@
 Title: What can we agree today?
 Address: https://beattheheat.asia/when-the-rains-fail/cluster-plan/
-Updated: 2026-10-01
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Take one village problem from what people saw to one next step: what is known, what waits, who has to agree and what to ask for. With a meeting guide and blank papers.

@@ -1,6 +1,6 @@
 Title: Targeted premium support and renewal finance
 Address: https://beattheheat.asia/solutions/nonphysical_premium_support/
-Updated: 2026-12-22
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Use transparent subsidy or co-contribution arrangements where premiums otherwise exclude vulnerable users.

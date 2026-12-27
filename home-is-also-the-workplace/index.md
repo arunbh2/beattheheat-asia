@@ -1,6 +1,6 @@
 Title: When home is also the workplace
 Address: https://beattheheat.asia/home-is-also-the-workplace/
-Updated: 2026-12-22
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Where do you recover when the place you earn, cook, care and sleep stays hot? Home-based work, housing, tenure, electricity and night-time recovery, with what could change and who decides.

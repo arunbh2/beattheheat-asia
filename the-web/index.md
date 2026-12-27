@@ -1,6 +1,6 @@
 Title: The web of extreme heat: every consequence, system by system | Common Shade
 Address: https://beattheheat.asia/the-web/
-Updated: 2026-12-22
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > How extreme heat ripples through 10 systems: 92 consequences and the links between them, each with its evidence.

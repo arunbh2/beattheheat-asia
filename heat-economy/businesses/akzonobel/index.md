@@ -1,6 +1,6 @@
 Title: AkzoNobel / Dulux - Singapore roof line: cool roofs
 Address: https://beattheheat.asia/heat-economy/businesses/akzonobel/
-Updated: 2026-12-22
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Dulux Weathershield Roof with Keep Cool heat-reflective properties.

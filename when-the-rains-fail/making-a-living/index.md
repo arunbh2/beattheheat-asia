@@ -1,6 +1,6 @@
 Title: How a household makes a living
 Address: https://beattheheat.asia/when-the-rains-fail/making-a-living/
-Updated: 2026-12-26
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > A seasonal calendar of cash, food, feed, credit, work and care for three made-up families, and what happens when two sources of income lean on the same thing.

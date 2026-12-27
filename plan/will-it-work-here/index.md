@@ -1,6 +1,6 @@
 Title: Will it work here?
 Address: https://beattheheat.asia/plan/will-it-work-here/
-Updated: 2026-12-23
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Four things people often plan after a drought: a repaired tank, a fodder bank, a women’s food business and a solar pump. Find the question that could change the plan.

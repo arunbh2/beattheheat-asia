@@ -1,6 +1,6 @@
 Title: Operable exterior shutters
 Address: https://beattheheat.asia/solutions/passive_external_shutters/
-Updated: 2026-12-22
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Closing an exterior shutter blocks solar gain; an insulating shutter also changes window heat transfer.

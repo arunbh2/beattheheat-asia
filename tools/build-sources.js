@@ -75,9 +75,12 @@ const PAGES_HTML = { "index.html": "Home page", "news/index.html": "Heat in the 
   "heat-economy/index.html": "The heat economy", "heat-economy/businesses/index.html": "The heat economy: businesses", "heat-economy/money/index.html": "The heat economy: money and support",
   "heat-economy/opportunities/index.html": "The heat economy: what could come up", "heat-economy/conditions/index.html": "The heat economy: what makes markets work",
   "lancet-countdown-2026/index.html": "Lancet Countdown 2026, in plain language", "how-heat-is-reported/index.html": "How heat is reported" };
+// "What the evidence connects" reaches a page after this list is made, so its links are read from the block itself
+const EC = require("./build-evidence-connects.js"), ecBy = EC.published(), ecOn = EC.plan(EC.manifest(), ecBy);
 for (const [f, where] of Object.entries(PAGES_HTML)) {
   if (!fs.existsSync(path.join(ROOT, f))) continue;
-  const t = fs.readFileSync(path.join(ROOT, f), "utf8").replace(/<!--csn-->[\s\S]*?<!--\/csn-->/g, "");   // the shared header and footer (official channels) are not citations
+  const slug = f.replace(/\/?index\.html$/, "");
+  const t = (fs.readFileSync(path.join(ROOT, f), "utf8").replace(EC.BLOCK, "\n") + (ecOn[slug] ? EC.block(ecOn[slug], ecBy, slug) : "")).replace(/<!--csn-->[\s\S]*?<!--\/csn-->/g, "");   // the shared header and footer (official channels) are not citations
   for (const m of t.matchAll(/<a [^>]*href="(https?:\/\/[^"]+)"[^>]*>([\s\S]*?)<\/a>/g)) add(decodeHtml(m[1]), decodeHtml(m[2].replace(/<[^>]+>/g, "")).replace(/\(opens in a new tab\)|↗/g, ""), "ref", where);
 }
 const DATA_TOOLS = [

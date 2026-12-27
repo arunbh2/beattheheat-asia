@@ -1,6 +1,6 @@
 Title: Owens Corning insulation: cooler building design
 Address: https://beattheheat.asia/heat-economy/businesses/owens-corning/
-Updated: 2026-12-22
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Residential and commercial insulation for walls, attics and floors.

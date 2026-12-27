@@ -531,7 +531,7 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "Title: Common Shade · Extreme heat in Asia, an open evidence platform\nAddress: https://beattheheat.asia/\nUpdated: 2026-12-26\nLicence: CC BY 4.0\n\n> An open evidence platform on extreme heat in South and Southeast Asia: how heat breaks the systems people rely on, who it reaches first, and what helps."
+                "example": "Title: Common Shade · Extreme heat in Asia, an open evidence platform\nAddress: https://beattheheat.asia/\nUpdated: 2026-12-27\nLicence: CC BY 4.0\n\n> An open evidence platform on extreme heat in South and Southeast Asia: how heat breaks the systems people rely on, who it reaches first, and what helps."
               }
             }
           }
@@ -1526,13 +1526,13 @@
                   ]
                 },
                 "example": {
-                  "updated": "2026-12-27T06:03:37.360Z",
+                  "updated": "2026-12-27T13:40:41.169Z",
                   "keepDays": 14,
                   "sources": [
                     {
                       "name": "regional news outlets",
                       "ok": true,
-                      "found": 476
+                      "found": 477
                     },
                     {
                       "name": "GDELT Project",

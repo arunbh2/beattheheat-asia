@@ -1,6 +1,6 @@
 Title: Heat at brick kilns
 Address: https://beattheheat.asia/kiln-heat/
-Updated: 2026-12-19
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Heat at brick kilns in South and Southeast Asia: an illustrative kiln plan from moulding to firing and the workers' housing, the seven things that set a kiln worker's heat load, health and equity for migrant families, women and children, an intervention library with comparison and shortlist, worked examples, evidence gaps and a printable kiln walk worksheet.

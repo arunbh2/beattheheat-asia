@@ -1,6 +1,6 @@
 Title: Feeding infants in hot weather: Living Knowledge
 Address: https://beattheheat.asia/living-knowledge/family/infant-feeding/
-Updated: 2026-12-22
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Practices and advice around infants' fluids in heat, read against official guidance and reviews.

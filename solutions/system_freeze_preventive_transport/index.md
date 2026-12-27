@@ -1,6 +1,6 @@
 Title: Validated cold transport: freeze-preventive vaccine carriers
 Address: https://beattheheat.asia/solutions/system_freeze_preventive_transport/
-Updated: 2026-12-22
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Insulation and a thermal-buffer liner separate vaccines from frozen packs, reducing accidental freezing while maintaining a transport cold chain.

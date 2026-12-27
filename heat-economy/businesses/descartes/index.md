@@ -1,6 +1,6 @@
 Title: Descartes Underwriting: heat insurance
 Address: https://beattheheat.asia/heat-economy/businesses/descartes/
-Updated: 2026-12-22
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Parametric insurance with measurable triggers such as rainfall or temperature; extreme temperatures are among the risks it lists.

@@ -1,6 +1,6 @@
 Title: Heat on construction sites
 Address: https://beattheheat.asia/construction-heat/
-Updated: 2026-12-19
+Updated: 2026-12-27
 Licence: CC BY 4.0
 
 > Heat on construction sites in South and Southeast Asia: an illustrative site plan from slab to labour camp, the seven things that set a construction worker's heat load, health and equity for migrant, women and contract workers, an intervention library with comparison and shortlist, worked examples, evidence gaps and a printable site walk worksheet.
